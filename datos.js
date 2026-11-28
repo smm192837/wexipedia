@@ -1210,6 +1210,48 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "acta-de-helsinki-1975",
+   "tipo": "hecho",
+   "titulo": "El Acta final de Helsinki (1975)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1975,
+    "fuente": "oficial",
+    "texto": "1 de agosto de 1975"
+   },
+   "resumen": "Declaración de 35 países de ambos bloques sobre seguridad y cooperación en Europa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Conferencia sobre la Seguridad y la Cooperación en Europa culminó el 1 de agosto de 1975 con un Acta final firmada por 35 países, entre ellos Estados Unidos, Canadá y la Unión Soviética. No era un tratado vinculante. De ella nació la actual OSCE.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conferencia sobre la Seguridad y la Cooperación en Europa",
+      "url": "https://es.wikipedia.org/wiki/Conferencia_sobre_la_Seguridad_y_la_Cooperaci%C3%B3n_en_Europa",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Hubo reuniones de seguimiento en Belgrado, Madrid y Viena hasta la cumbre de París de 1990."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "acuerdo-del-plaza-1985",
    "tipo": "hecho",
    "titulo": "El acuerdo del Plaza (1985)",
@@ -1368,6 +1410,52 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "acuerdos-de-camp-david-1978",
+   "tipo": "hecho",
+   "titulo": "Los acuerdos de Camp David (1978)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1978,
+    "fuente": "oficial",
+    "texto": "17 de septiembre de 1978"
+   },
+   "resumen": "Acuerdos entre Egipto e Israel, mediados por Carter, que abrieron la paz entre ambos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El presidente egipcio Anuar el-Sadat y el primer ministro israelí Menájem Beguín los firmaron el 17 de septiembre de 1978, tras doce días de negociaciones secretas con la mediación de Jimmy Carter.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Acuerdos de Camp David",
+      "url": "https://es.wikipedia.org/wiki/Acuerdos_de_Camp_David",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "estado-de-israel",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-de-los-seis-dias-1967",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El camino",
+     "nivel": "hecho",
+     "texto": "Carter había abierto contactos con Egipto, Siria, Jordania, Israel y representantes palestinos, retomando las reuniones de Ginebra de 1973."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "acuerdos-de-munich-1938",
    "tipo": "hecho",
    "titulo": "Los acuerdos de Múnich (1938)",
@@ -1413,6 +1501,52 @@ window.CRONO = {
      "titulo": "La mediación",
      "nivel": "hecho",
      "texto": "El acuerdo llegó con la mediación de Mussolini y a iniciativa de Hermann Göring."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "acuerdos-de-oslo-1993",
+   "tipo": "hecho",
+   "titulo": "Los acuerdos de Oslo (1993)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1993,
+    "fuente": "oficial",
+    "texto": "13 de septiembre de 1993"
+   },
+   "resumen": "Acuerdos entre Israel y la Organización para la Liberación de Palestina sobre un autogobierno provisional.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Declaración de Principios firmada el 13 de septiembre de 1993 entre el gobierno de Israel y la OLP buscaba una solución permanente al conflicto mediante un autogobierno provisional. Se completó con los llamados Oslo II o acuerdos de Taba.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Acuerdos de Oslo",
+      "url": "https://es.wikipedia.org/wiki/Acuerdos_de_Oslo",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "estado-de-israel",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "acuerdos-de-camp-david-1978",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién firmó",
+     "nivel": "hecho",
+     "texto": "Mahmoud Abbas por la OLP y Shimon Peres por Israel, con Warren Christopher y Andréi Kozyrev por Estados Unidos y Rusia."
     }
    ],
    "vista": "politica"
@@ -1632,6 +1766,56 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "adhesion-de-espana-a-la-cee-1986",
+   "tipo": "hecho",
+   "titulo": "La entrada de España en las Comunidades Europeas (1986)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1986,
+    "fuente": "oficial",
+    "texto": "1 de enero de 1986"
+   },
+   "resumen": "Ingreso de España, junto con Portugal, en las Comunidades Europeas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El tratado se firmó en Madrid el 12 de junio de 1985 y entró en vigor el 1 de enero de 1986, a la vez que la adhesión de Portugal. Supuso la salida del aislamiento y afianzó la democracia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Adhesión de España a las Comunidades Europeas",
+      "url": "https://es.wikipedia.org/wiki/Adhesi%C3%B3n_de_Espa%C3%B1a_a_las_Comunidades_Europeas",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratados-de-roma-1957",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "tratado-de-maastricht-1992",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Siguieron cinco años en que España logró el mayor crecimiento de la Comunidad, con una liberalización de la economía comparable solo a la del Plan de Estabilización de 1959."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "admonitio-generalis-789",
@@ -2452,6 +2636,52 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "anschluss-1938",
+   "tipo": "hecho",
+   "titulo": "La anexión de Austria (1938)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1938,
+    "fuente": "oficial",
+    "texto": "12 de marzo de 1938"
+   },
+   "resumen": "Anexión de Austria por la Alemania nazi.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 12 de marzo de 1938 la Wehrmacht entró en Austria sin hallar resistencia y el país pasó a ser una provincia del Reich, llamada Ostmark. Formaba parte de los planes expansionistas de Hitler y precedió a la crisis de los Sudetes, la ocupación de Checoslovaquia y la invasión de Polonia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Anschluss",
+      "url": "https://es.wikipedia.org/wiki/Anschluss",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tercer-reich",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "acuerdos-de-munich-1938",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedente",
+     "nivel": "hecho",
+     "texto": "La unión política con Alemania era una idea del siglo XIX en Austria. En 1935 el Sarre había vuelto a Alemania por plebiscito."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "apartheid-en-sudafrica-1948",
    "tipo": "hecho",
    "titulo": "El apartheid en Sudáfrica (1948–1991)",
@@ -2927,6 +3157,76 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "aristoteles-preceptor-de-alejandro-magno",
+   "tipo": "hecho",
+   "titulo": "Aristóteles, preceptor de Alejandro Magno (hacia 343–340 a. C.)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [
+    "ciencia-saber"
+   ],
+   "fecha": {
+    "desde": -342,
+    "hasta": -339,
+    "aprox": true,
+    "texto": "hacia 343–340 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Filipo II de Macedonia encargó al filósofo Aristóteles la educación de su hijo Alejandro, en Mieza.",
+   "oficial": {
+    "resumen": "Hacia 343 a. C. Filipo II llamó a Aristóteles para que fuera el tutor de su hijo, de trece años. Le enseñó en Mieza, junto a otros jóvenes de la nobleza, hasta alrededor de 340 a. C.; hacia los dieciséis años Alejandro volvió a Pela como regente. Cuánto duró exactamente varía según la fuente, entre dos y cinco años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Aristóteles",
+      "url": "https://es.wikipedia.org/wiki/Arist%C3%B3teles",
+      "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (es): Alejandro Magno",
+      "url": "https://es.wikipedia.org/wiki/Alejandro_Magno",
+      "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): Alexander the Great",
+      "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "El maestro."
+    },
+    {
+     "id": "alejandro-magno",
+     "nota": "El discípulo."
+    }
+   ],
+   "detalle": [
+    {
+     "titulo": "Qué se enseñó",
+     "nivel": "hecho",
+     "texto": "Las fuentes no precisan las materias; se supone que filosofía, retórica, geometría, medicina, zoología y geografía, además de ética, política y los clásicos. Alejandro se aficionó a Homero y llevó en campaña un ejemplar de la Ilíada anotado, regalo de Aristóteles. Entre los compañeros de aquella escuela se citan Ptolomeo y Casandro, futuros reyes, y Hefestión."
+    },
+    {
+     "titulo": "Seguir el poder",
+     "nivel": "hecho",
+     "texto": "Aristóteles tenía vínculos de familia y amistad con la casa real macedonia. Según la Wikipedia en inglés, a cambio de las clases Filipo se comprometió a reconstruir Estagira, la ciudad natal del filósofo, que él mismo había arrasado, y a repoblarla. El filósofo animó a Alejandro a conquistar Oriente y se le atribuye el consejo de ser jefe para los griegos y déspota para los bárbaros."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Alejandro llevó en su expedición zoólogos, botánicos e investigadores, lo que se toma como huella de su maestro. La relación se enfrió; Calístenes, sobrino de Aristóteles e historiador de la corte, se enfrentó al rey y fue víctima suya, y los seguidores del filósofo fueron los primeros críticos de Alejandro."
+    }
+   ],
+   "segun": [],
+   "citas": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "armisticio-del-11-de-noviembre-1918",
@@ -8685,6 +8985,57 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "bloqueo-de-berlin-1948",
+   "tipo": "hecho",
+   "titulo": "El bloqueo de Berlín (1948–1949)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1948,
+    "fuente": "oficial",
+    "texto": "24 de junio de 1948 – 12 de mayo de 1949",
+    "hasta": 1949
+   },
+   "resumen": "Cierre soviético de los accesos a Berlín Oeste, abastecido durante once meses por vía aérea.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Del 24 de junio de 1948 al 12 de mayo de 1949 la Unión Soviética aisló la parte occidental de Berlín. Estados Unidos y el Reino Unido la abastecieron por tres corredores aéreos hasta que se levantó el bloqueo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Bloqueo de Berlín",
+      "url": "https://es.wikipedia.org/wiki/Bloqueo_de_Berl%C3%ADn",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "plan-marshall-1948",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "bundesbank-1957",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Fue la respuesta soviética a la reforma monetaria occidental, que sustituyó el devaluado Reichsmark por el nuevo marco alemán y la extendió a sus zonas de Berlín."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "bloques-de-la-primera-guerra-mundial",
    "tipo": "hecho",
    "titulo": "La Triple Alianza y la Triple Entente",
@@ -10487,6 +10838,43 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "canal-de-panama-1914",
+   "tipo": "hecho",
+   "titulo": "La apertura del canal de Panamá (1914)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1914,
+    "fuente": "oficial",
+    "texto": "1914"
+   },
+   "resumen": "Canal que une el Caribe y el Pacífico, empezado por Francia y terminado y controlado por Estados Unidos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El canal de Panamá atraviesa el punto más estrecho del istmo y evita el paso por el extremo sur de América. Francia empezó las obras en 1881 y las paró en 1889; Estados Unidos asumió el proyecto en 1904 y lo inauguró en 1914. Los tratados Torrijos-Carter, de 1977, dispusieron su entrega a Panamá.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Canal de Panamá",
+      "url": "https://es.wikipedia.org/wiki/Canal_de_Panam%C3%A1",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Las obras francesas se detuvieron por la desconfianza de los inversores ante los problemas de ingeniería y la mortalidad de los trabajadores. Estados Unidos siguió controlando el canal y la zona que lo rodea."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "canal-troncos-schauberger",
    "tipo": "hecho",
    "titulo": "Canal de troncos con agua fría de Schauberger",
@@ -10742,6 +11130,52 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "carta-del-atlantico-1941",
+   "tipo": "hecho",
+   "titulo": "La Carta del Atlántico (1941)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1941,
+    "fuente": "oficial",
+    "texto": "14 de agosto de 1941"
+   },
+   "resumen": "Declaración de Roosevelt y Churchill con los principios que querían para la posguerra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Suscrita el 14 de agosto de 1941 a bordo del USS Augusta, recogía principios comunes de Estados Unidos y el Reino Unido: no buscar engrandecimiento territorial ni cambios de fronteras contra la voluntad de los pueblos y respetar su derecho a elegir gobierno. No era un tratado. Se incorporó a la Declaración de las Naciones Unidas de 1942.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Carta del Atlántico",
+      "url": "https://es.wikipedia.org/wiki/Carta_del_Atl%C3%A1ntico",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "onu",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "segunda-guerra-mundial",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Inspiración",
+     "nivel": "hecho",
+     "texto": "Recordaba el idealismo de los Catorce Puntos de Wilson."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -15722,6 +16156,52 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "conferencia-de-potsdam-1945",
+   "tipo": "hecho",
+   "titulo": "La conferencia de Potsdam (1945)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1945,
+    "fuente": "oficial",
+    "texto": "17 de julio de 1945"
+   },
+   "resumen": "Reunión de la Unión Soviética, el Reino Unido y Estados Unidos para decidir sobre la Alemania vencida y la posguerra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Del 17 de julio al 2 de agosto de 1945 Stalin, Truman y Churchill, sustituido por Attlee, negociaron cómo administrar Alemania. Acordaron revertir las anexiones nazis desde 1938, separar Austria, desmilitarizar, desnazificar, democratizar y descartelizar Alemania y dividirla, como Austria, en cuatro zonas de ocupación.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conferencia de Potsdam",
+      "url": "https://es.wikipedia.org/wiki/Conferencia_de_Potsdam",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conferencia-de-yalta-1945",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Entre los acuerdos estaba la descartelización: deshacer los grandes cárteles económicos alemanes."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "conferencia-de-yalta-1945",
    "tipo": "hecho",
    "titulo": "La conferencia de Yalta (1945)",
@@ -18372,6 +18852,49 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "crisis-del-congo-1960",
+   "tipo": "hecho",
+   "titulo": "La crisis del Congo (1960–1965)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1960,
+    "fuente": "oficial",
+    "texto": "30 de junio de 1960 – 1965",
+    "hasta": 1965
+   },
+   "resumen": "Desórdenes tras la independencia del Congo belga, con secesión, intervención de la ONU y pugna de las superpotencias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Empezó con la independencia de 1960 y terminó con la toma del poder por Joseph Mobutu en 1965. Hubo luchas anticoloniales y tribales, la secesión de Katanga, una misión de la ONU y la rivalidad entre Estados Unidos y la Unión Soviética. Fueron asesinado el primer ministro Patrice Lumumba (1961) y muerto en accidente aéreo el secretario general de la ONU, Dag Hammarskjöld.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Crisis del Congo",
+      "url": "https://es.wikipedia.org/wiki/Crisis_del_Congo",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el poder",
+     "nivel": "hecho",
+     "texto": "Los países occidentales aceptaron el golpe de Mobutu, a quien veían como un muro contra el comunismo en África."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "crisis-del-petroleo-1973",
    "tipo": "hecho",
    "titulo": "La crisis del petróleo de 1973",
@@ -18542,6 +19065,98 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Tailandia dejó flotar su moneda, atada al dólar, cuando la deuda externa y el exceso inmobiliario la tenían de hecho en quiebra. En las primeras semanas un millón de tailandeses y 21 millones de indonesios cayeron en la pobreza oficial."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "crisis-mexicana-de-1994",
+   "tipo": "hecho",
+   "titulo": "La crisis mexicana de 1994 (efecto tequila)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1994,
+    "fuente": "oficial",
+    "texto": "1994"
+   },
+   "resumen": "Devaluación del peso por falta de reservas, al empezar el gobierno de Zedillo, con contagio internacional.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La crisis estalló por la falta de reservas internacionales y llevó a devaluar el peso en los primeros días de Ernesto Zedillo. La fuente la atribuye en buena parte a la opacidad del gobierno de Salinas de Gortari y a grandes déficits mal financiados. Fuera se llamó efecto tequila; en México, error de diciembre.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Crisis económica en México de 1994",
+      "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_M%C3%A9xico_de_1994",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tlcan-1994",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-de-mexico-1925",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Clinton pidió al Congreso una línea de crédito de 20.000 millones de dólares para que México cumpliera con sus acreedores en dólares."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "crisis-rusa-de-1998",
+   "tipo": "hecho",
+   "titulo": "La crisis financiera rusa de 1998",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1998,
+    "fuente": "oficial",
+    "texto": "17 de agosto de 1998"
+   },
+   "resumen": "Desplome del rublo e impago de deuda en Rusia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estalló el 17 de agosto de 1998, agravada por la crisis asiática y la caída de las materias primas, con una gran devaluación del rublo y un impago de la deuda. La fuente señala como causa principal la falta de pago de impuestos de las industrias de la energía y las manufacturas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Crisis financiera en Rusia de 1998",
+      "url": "https://es.wikipedia.org/wiki/Crisis_financiera_en_Rusia_de_1998",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "crisis-financiera-asiatica-1997",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-de-rusia-1990",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Petróleo, gas, metales y madera eran más del 80 % de las exportaciones, y el petróleo la mayor fuente de ingresos fiscales."
     }
    ],
    "vista": "economia"
@@ -23164,6 +23779,57 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "escandalo-iran-contra-1985",
+   "tipo": "hecho",
+   "titulo": "El escándalo Irán-Contra (1985–1986)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1985,
+    "fuente": "oficial",
+    "texto": "1985 – 1986",
+    "hasta": 1986
+   },
+   "resumen": "Venta secreta de armas estadounidenses a Irán, embargado, para financiar a la Contra nicaragüense.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Altos cargos del gobierno de Reagan facilitaron en secreto la venta de armas a Irán, sometido a embargo por el propio Estados Unidos, y financiaron a los Contras que combatían al gobierno sandinista. Ambas cosas estaban prohibidas por el Senado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Irán-Contra",
+      "url": "https://es.wikipedia.org/wiki/Ir%C3%A1n-Contra",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-sandinista-1979",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "revolucion-islamica-1979",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-iran-irak-1980",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "La venta produjo más de 47 millones de dólares, gestionados por Oliver North mediante cuentas en Suiza y destinados sobre todo a la Contra. La fuente añade que también se recurrió al narcotráfico para financiarla."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "escandalo-watergate-1972",
@@ -28291,6 +28957,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "genocidio-camboyano-1975",
+   "tipo": "hecho",
+   "titulo": "El genocidio camboyano (1975–1979)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1975,
+    "fuente": "oficial",
+    "texto": "1975 – 1979",
+    "hasta": 1979
+   },
+   "resumen": "Matanza del régimen de los Jemeres Rojos de Pol Pot en Camboya.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los Jemeres Rojos, que gobernaron la llamada Kampuchea Democrática entre 1975 y 1979, impusieron la ruralización forzosa, torturas, ejecuciones y trabajos forzados. Murieron entre 1,5 y 3 millones de personas, alrededor de un cuarto de la población. Acabó con la invasión vietnamita apoyada por la URSS.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Genocidio camboyano",
+      "url": "https://es.wikipedia.org/wiki/Genocidio_camboyano",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-vietnam",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Según la fuente, se estima que al menos el 90 % de la ayuda exterior al régimen llegó de China, que solo en 1975 le dio al menos mil millones de dólares sin intereses."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "genocidio-de-ruanda-1994",
    "tipo": "hecho",
    "titulo": "El genocidio de Ruanda (1994)",
@@ -28559,6 +29272,52 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "golpe-de-estado-en-brasil-1964",
+   "tipo": "hecho",
+   "titulo": "El golpe militar en Brasil (1964)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1964,
+    "fuente": "oficial",
+    "texto": "1 de abril de 1964"
+   },
+   "resumen": "Golpe contra el presidente João Goulart que abrió una dictadura militar de dos décadas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 1 de abril de 1964 los militares se alzaron contra Goulart; el Congreso declaró vacante la presidencia, se formó una junta y el presidente marchó al exilio. Asumió el poder el general Castelo Branco y comenzó la dictadura de 1964–1985.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado en Brasil de 1964",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Brasil_de_1964",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-central-de-brasil-1964",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "operacion-condor",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contexto",
+     "nivel": "hecho",
+     "texto": "Goulart gobernaba desde 1961, en medio de una crisis económica y conflictos sociales cada vez mayores."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "golpe-de-estado-en-guatemala-1954",
    "tipo": "hecho",
    "titulo": "El golpe de Estado en Guatemala (1954)",
@@ -28650,6 +29409,52 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Mosaddegh quiso auditar la Anglo-Iranian Oil Company, hoy parte de BP, y limitar su control del petróleo. El parlamento nacionalizó la industria y el Reino Unido promovió un boicot mundial al crudo iraní antes de apoyar el golpe, por temor también a una toma del poder comunista."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "golpe-del-23-f-1981",
+   "tipo": "hecho",
+   "titulo": "El golpe del 23-F (1981)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1981,
+    "fuente": "oficial",
+    "texto": "23 de febrero de 1981"
+   },
+   "resumen": "Golpe de Estado fallido de algunos mandos militares españoles, con el asalto al Congreso.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 23 de febrero de 1981 guardias civiles al mando del teniente coronel Antonio Tejero asaltaron el Congreso durante la investidura de Leopoldo Calvo-Sotelo y secuestraron a diputados y gobierno. En Valencia, el capitán general Milans del Bosch sacó tropas y carros a la calle. De madrugada intervino el rey Juan Carlos I y el golpe fracasó.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado en España de 1981",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Espa%C3%B1a_de_1981",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "En Valencia",
+     "nivel": "hecho",
+     "texto": "Se desplegaron dos mil hombres y cincuenta carros de combate bajo un estado de excepción proclamado por Milans del Bosch."
     }
    ],
    "vista": "politica"
@@ -28977,6 +29782,53 @@ window.CRONO = {
      "titulo": "Quién la ejecutó",
      "nivel": "hecho",
      "texto": "La mayoría de las detenciones las hizo el NKVD dirigido por Nikolái Yezhov, y en los grandes juicios intervino el fiscal general Andréi Vyshinski. En 1937 se autorizó la tortura para obtener confesiones. Muchas víctimas eran del propio partido y del Ejército Rojo."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "gran-salto-adelante-1958",
+   "tipo": "hecho",
+   "titulo": "El Gran Salto Adelante (1958–1962)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1958,
+    "fuente": "oficial",
+    "texto": "1958 – 1962",
+    "hasta": 1962
+   },
+   "resumen": "Campaña de Mao para industrializar y colectivizar China con rapidez, seguida de una enorme hambruna.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1958 y 1962 el gobierno de Mao quiso transformar la economía agraria china con industrialización rápida y colectivización. La visión predominante en Occidente, y en el propio Partido Comunista desde Deng, es que fue un fracaso por errores políticos que causó la muerte por hambre de entre 15 y 55 millones de personas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Gran Salto Adelante",
+      "url": "https://es.wikipedia.org/wiki/Gran_Salto_Adelante",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-cultural-china-1966",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "revolucion-china-1949",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Medidas",
+     "nivel": "hecho",
+     "texto": "Comunas populares, prohibición de la agricultura privada y proyectos intensivos en mano de obra, alejándose del modelo soviético."
     }
    ],
    "vista": "politica"
@@ -29499,6 +30351,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-civil-rusa-1917",
+   "tipo": "hecho",
+   "titulo": "La guerra civil rusa (1917–1923)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1917,
+    "fuente": "oficial",
+    "texto": "1917 – 1923",
+    "hasta": 1923
+   },
+   "resumen": "Conflicto entre el Ejército Rojo bolchevique y el Movimiento Blanco, con intervención extranjera.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1917 y 1923 el gobierno bolchevique y su Ejército Rojo combatieron en el antiguo Imperio ruso contra los Blancos —militares zaristas, conservadores, liberales y socialistas contrarios a los bolcheviques— y otras fuerzas nacionalistas y anarquistas. Los combates más intensos fueron entre 1918 y 1920.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra civil rusa",
+      "url": "https://es.wikipedia.org/wiki/Guerra_civil_rusa",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-rusa-1917",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "union-sovietica",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "tratado-de-brest-litovsk-1918",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los apoyos extranjeros",
+     "nivel": "hecho",
+     "texto": "Estados Unidos, Japón, Francia y el Imperio británico, entre otros, apoyaron a los ejércitos blancos en la llamada intervención aliada."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-afganistan-1979",
    "tipo": "hecho",
    "titulo": "La guerra soviética en Afganistán (1979–1989)",
@@ -29609,6 +30512,49 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. La fuente leída termina en el final de la guerra y no recoge las cifras de muertos ni de gasto, ni las consecuencias posteriores. Siguiendo la regla de seguir el dinero y el poder, queda por documentar cuánto costó la guerra a Estados Unidos y a sus aliados, qué empresas de seguridad y de armamento se beneficiaron, y qué pasó con el gobierno que se financió durante veinte años. No consta aquí y queda como tema abierto, no como dato. Lo que sí consta es el desacuerdo sobre las pruebas contra Bin Laden: Estados Unidos se negó a compartirlas con los talibanes y los talibanes pidieron pruebas públicas; la fuente expone las dos posiciones sin resolverlas."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-argelia-1954",
+   "tipo": "hecho",
+   "titulo": "La guerra de independencia de Argelia (1954–1962)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1954,
+    "fuente": "oficial",
+    "texto": "1954 – 1962",
+    "hasta": 1962
+   },
+   "resumen": "Lucha del Frente de Liberación Nacional contra la colonización francesa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1954 y 1962 el FLN combatió con guerrillas la presencia francesa, establecida desde 1830. Los civiles europeos y argelinos sufrieron atentados tanto del FLN como de grupos paramilitares franceses como la OAS.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de Independencia de Argelia",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Independencia_de_Argelia",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "oas-1961",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo creció",
+     "nivel": "hecho",
+     "texto": "Tras la Segunda Guerra Mundial creció el anticolonialismo, también entre argelinos que habían luchado por liberar Francia o habían combatido en Indochina."
     }
    ],
    "vista": "politica"
@@ -34522,6 +35468,48 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "incidente-de-mukden-1931",
+   "tipo": "hecho",
+   "titulo": "El incidente de Mukden (1931)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1931,
+    "fuente": "oficial",
+    "texto": "18 de septiembre de 1931"
+   },
+   "resumen": "Falso atentado ferroviario que Japón usó para ocupar Manchuria.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 18 de septiembre de 1931 oficiales ultranacionalistas japoneses volaron un pequeño tramo del Ferrocarril del Sur de Manchuria cerca de Mukden. El falso ataque, atribuido a soldados chinos, sirvió para justificar la ocupación de Manchuria por el Ejército de Kwantung y provocó una crisis internacional.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Incidente de Mukden",
+      "url": "https://es.wikipedia.org/wiki/Incidente_de_Mukden",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-guerra-mundial",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el poder",
+     "nivel": "hecho",
+     "texto": "El ferrocarril lo gestionaba una compañía japonesa. Los mandos del Ejército de Kwantung querían la fuerza aunque el Estado Mayor creía posible negociar."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "independencia-y-particion-de-la-india-1947",
    "tipo": "hecho",
    "titulo": "La partición de la India (1947)",
@@ -37439,6 +38427,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "larga-marcha-1934",
+   "tipo": "hecho",
+   "titulo": "La Larga Marcha (1934–1935)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1934,
+    "fuente": "oficial",
+    "texto": "16 de octubre de 1934",
+    "hasta": 1935
+   },
+   "resumen": "Retirada de miles de kilómetros del Ejército Rojo chino ante las tropas nacionalistas, que consagró a Mao.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Acosados por las fuerzas de Chiang Kai-shek, los comunistas abandonaron en octubre de 1934 su zona de Jiangxi y recorrieron unos 12.500 kilómetros en 370 días hasta Shaanxi. Solo completó el viaje alrededor de una décima parte. Supuso el reconocimiento del liderazgo de Mao Zedong.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Larga Marcha",
+      "url": "https://es.wikipedia.org/wiki/Larga_Marcha",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "partido-comunista-de-china-1921",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "revolucion-china-1949",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "De dónde salían",
+     "nivel": "hecho",
+     "texto": "En Jiangxi los comunistas habían creado la República Soviética de China."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "lascaris-comneno-habsburgo",
    "tipo": "hecho",
    "titulo": "Los Láscaris-Comneno: el linaje bizantino tras los Habsburgo",
@@ -38073,6 +39108,49 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "levantamiento-de-los-boxers-1899",
+   "tipo": "hecho",
+   "titulo": "El levantamiento de los bóxers (1898–1901)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1898,
+    "fuente": "oficial",
+    "texto": "1898 – 7 de septiembre de 1901",
+    "hasta": 1901
+   },
+   "resumen": "Sublevación en la China de los Qing contra la intervención de las potencias extranjeras.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El movimiento de los bóxers surgió en el norte de China contra la intervención de las potencias occidentales y de Japón en el territorio, la economía, la religión y la cultura. Lo reprimieron una parte del ejército chino y tropas europeas, estadounidenses y japonesas. Se calcula que murieron más de 100.000 personas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Levantamiento de los bóxers",
+      "url": "https://es.wikipedia.org/wiki/Levantamiento_de_los_b%C3%B3xers",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-de-xinhai-1911",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "De dónde venía",
+     "nivel": "hecho",
+     "texto": "Lo inició la sociedad de la justicia y la armonía; muchos miembros practicaban artes marciales. Había resentimiento contra misioneros que ignoraban obligaciones fiscales y usaban la extraterritorialidad para proteger a sus fieles ante los tribunales."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "ley-conservacion-masa-lavoisier",
    "tipo": "hecho",
    "titulo": "Lavoisier formula la conservación de la masa",
@@ -38120,6 +39198,93 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
+  },
+  {
+   "id": "ley-de-derechos-civiles-1964",
+   "tipo": "hecho",
+   "titulo": "La Ley de Derechos Civiles de EE. UU. (1964)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1964,
+    "fuente": "oficial",
+    "texto": "2 de julio de 1964"
+   },
+   "resumen": "Ley estadounidense contra la discriminación y la segregación racial.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Promulgada el 2 de julio de 1964, fue una pieza clave contra la discriminación: reguló la inscripción de votantes para frenar arbitrariedades contra los afroamericanos, prohibió segregar en establecimientos y servicios abiertos al público, impulsó la desegregación escolar y fijó normas contra la discriminación laboral.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de Derechos Civiles de 1964",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_Derechos_Civiles_de_1964",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "La prohibición cubre los motivos de raza, color, religión u origen nacional."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "ley-de-seguridad-nacional-1947",
+   "tipo": "hecho",
+   "titulo": "La Ley de Seguridad Nacional y el nacimiento de la CIA (1947)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1947,
+    "fuente": "oficial",
+    "texto": "18 de septiembre de 1947"
+   },
+   "resumen": "Ley estadounidense que reorganizó las fuerzas armadas y creó el Consejo de Seguridad Nacional y la CIA.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Promulgada por Truman, reorganizó el ejército, la política exterior y la inteligencia tras la guerra. Creó el Consejo de Seguridad Nacional y la Agencia Central de Inteligencia, la primera agencia de inteligencia estadounidense en tiempo de paz; la mayor parte entró en vigor el 18 de septiembre de 1947.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de Seguridad Nacional de 1947",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_Seguridad_Nacional_de_1947",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pentagono",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "doctrina-truman-1947",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "allen-dulles",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El ejército",
+     "nivel": "hecho",
+     "texto": "Unió los departamentos de Guerra y Marina bajo un secretario de Defensa y separó la Fuerza Aérea; en 1949 el conjunto pasó a llamarse Departamento de Defensa."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "ley-distrito-columbia-1871",
@@ -38271,6 +39436,56 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
+  },
+  {
+   "id": "ley-smoot-hawley-1930",
+   "tipo": "hecho",
+   "titulo": "El arancel Smoot-Hawley (1930)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1930,
+    "fuente": "oficial",
+    "texto": "17 de junio de 1930"
+   },
+   "resumen": "Ley proteccionista estadounidense que subió los aranceles al empezar la Gran Depresión.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El presidente Hoover firmó el 17 de junio de 1930 una ley que subía los aranceles de más de 20.000 productos para proteger a la industria. Los socios comerciales respondieron con sus propios aranceles, se hundieron las exportaciones y el comercio mundial, y economistas e historiadores la consideran en general un error que agravó la Depresión.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Smoot–Hawley Tariff Act",
+      "url": "https://en.wikipedia.org/wiki/Smoot%E2%80%93Hawley_Tariff_Act",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "crac-de-1929",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "new-deal-1933",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "gatt-1947",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Hoover la firmó contra el consejo de muchos economistas, cediendo a la presión de su partido y de dirigentes empresariales. En 1934 la siguió la ley de acuerdos comerciales recíprocos."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "leyenda-negra",
@@ -43268,6 +44483,52 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "nacimiento-del-euro-1999",
+   "tipo": "hecho",
+   "titulo": "El nacimiento del euro (1999)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1999,
+    "fuente": "oficial",
+    "texto": "1 de enero de 1999"
+   },
+   "resumen": "Moneda única europea, creada en 1999 como unidad de cuenta y en circulación desde 2002.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 1 de enero de 1999 el euro se introdujo en los mercados como moneda de cuenta, sustituyendo uno a uno al ecu, y once países dejaron de tener monedas independientes. Las monedas y billetes circularon desde el 1 de enero de 2002, entonces en doce Estados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Euro",
+      "url": "https://es.wikipedia.org/wiki/Euro",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-maastricht-1992",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "bce-1998",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El nombre",
+     "nivel": "hecho",
+     "texto": "Se adoptó oficialmente en Madrid el 16 de diciembre de 1995."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "napoleon-ocupa-malta-1798",
@@ -51755,6 +53016,56 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "putsch-de-munich-1923",
+   "tipo": "hecho",
+   "titulo": "El Putsch de Múnich (1923)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1923,
+    "fuente": "oficial",
+    "texto": "8 de noviembre de 1923"
+   },
+   "resumen": "Golpe fallido de los nazis en Baviera, por el que Hitler fue condenado a prisión.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 8 y 9 de noviembre de 1923 miembros del Partido Nazi intentaron un golpe en Múnich. Fracasó, y Hitler, Rudolf Hess y otros dirigentes fueron procesados y condenados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Putsch de Múnich",
+      "url": "https://es.wikipedia.org/wiki/Putsch_de_M%C3%BAnich",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "marcha-sobre-roma-1922",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "tercer-reich",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "hiperinflacion-alemana-1923",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El plan",
+     "nivel": "hecho",
+     "texto": "Inspirado en la Marcha sobre Roma, Hitler quería usar Múnich como base contra la República de Weimar. Su partido rechazaba las condiciones del tratado de Versalles."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "quema-libros-reich",
    "tipo": "hecho",
    "titulo": "La quema de los libros de Reich",
@@ -53897,6 +55208,52 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "revolucion-de-noviembre-1918",
+   "tipo": "hecho",
+   "titulo": "La Revolución de Noviembre en Alemania (1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1918,
+    "fuente": "oficial",
+    "texto": "9 de noviembre de 1918"
+   },
+   "resumen": "Movimiento popular que derribó la monarquía alemana y abrió el paso a la República de Weimar.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La revolución empezó con un motín de marineros en Kiel y Wilhelmshaven, que se negaron a una última batalla contra la flota británica, y en pocos días se extendió por Alemania. El 9 de noviembre de 1918 abdicó el káiser Guillermo II y el país pasó a ser una república parlamentaria.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución de Noviembre",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Noviembre",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-guerra-mundial",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "hiperinflacion-alemana-1923",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Causas",
+     "nivel": "hecho",
+     "texto": "Las cargas de cuatro años de guerra, el golpe de la derrota y la tensión entre las clases populares y la élite aristocrática y burguesa."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "revolucion-de-xinhai-1911",
    "tipo": "hecho",
    "titulo": "La Revolución de Xinhai y el fin del Imperio chino (1911)",
@@ -54540,6 +55897,53 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "revolucion-sandinista-1979",
+   "tipo": "hecho",
+   "titulo": "La Revolución Sandinista (1979–1990)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1979,
+    "fuente": "oficial",
+    "texto": "20 de julio de 1979",
+    "hasta": 1990
+   },
+   "resumen": "Derrocamiento de la dictadura de los Somoza en Nicaragua y gobierno del Frente Sandinista.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Frente Sandinista entró en Managua el 20 de julio de 1979, tras la ofensiva final y la huelga general, y acabó con la dictadura de la familia Somoza. El proceso se prolongó hasta febrero de 1990, con un gobierno de izquierda que intentó reformas económicas y políticas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución Sandinista",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Sandinista",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "escandalo-iran-contra-1985",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo se precipitó",
+     "nivel": "hecho",
+     "texto": "La lucha se intensificó en 1978 tras el asesinato de Pedro Joaquín Chamorro, director del diario La Prensa."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -56629,6 +58033,53 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "segunda-guerra-de-los-boeres-1899",
+   "tipo": "hecho",
+   "titulo": "La segunda guerra de los bóeres (1899–1902)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1899,
+    "fuente": "oficial",
+    "texto": "11 de octubre de 1899 – 31 de mayo de 1902",
+    "hasta": 1902
+   },
+   "resumen": "Guerra del Imperio británico contra las repúblicas bóeres de Sudáfrica, que acabaron anexionadas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Las guerras de los bóeres enfrentaron al Imperio británico con los colonos de origen neerlandés. La segunda duró de 1899 a 1902; vencieron los británicos y desaparecieron el Estado Libre de Orange y la República de Transvaal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerras de los bóeres",
+      "url": "https://es.wikipedia.org/wiki/Guerras_de_los_b%C3%B3eres",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-reserva-de-sudafrica-1921",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "apartheid-en-sudafrica-1948",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "En las décadas de 1830 y 1840 los bóeres habían emigrado desde la colonia británica del Cabo en el Gran Trek. La primera guerra fue en 1880–1881."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "segunda-guerra-mundial",
    "tipo": "hecho",
    "titulo": "La Segunda Guerra Mundial",
@@ -56781,6 +58232,57 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "segunda-republica-espanola-1931",
+   "tipo": "hecho",
+   "titulo": "La proclamación de la Segunda República española (1931)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1931,
+    "fuente": "oficial",
+    "texto": "14 de abril de 1931",
+    "hasta": 1939
+   },
+   "resumen": "Régimen democrático que sustituyó a la monarquía de Alfonso XIII y duró hasta el final de la Guerra Civil.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La República se proclamó el 14 de abril de 1931 y duró hasta el 1 de abril de 1939. Tras el gobierno provisional y la Constitución de 1931 hubo un bienio reformista con Azaña (1931–1933), otro de derechas con Lerroux apoyado por la CEDA (1933–1935) y la victoria posterior de la coalición de izquierdas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segunda República española",
+      "url": "https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_espa%C3%B1ola",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "1934",
+     "nivel": "hecho",
+     "texto": "El episodio más grave en paz fue la insurrección anarquista y socialista de 1934, que en Asturias fue una revolución social sofocada con el ejército."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -57683,6 +59185,56 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "solidaridad-polonia-1980",
+   "tipo": "hecho",
+   "titulo": "El sindicato Solidaridad en Polonia (1980)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1980,
+    "fuente": "oficial",
+    "texto": "septiembre de 1980"
+   },
+   "resumen": "Sindicato independiente dirigido por Lech Wałęsa que se enfrentó al gobierno comunista polaco.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fundado en septiembre de 1980, de raíces cristianas y dirigido por Lech Wałęsa, nació de las luchas obreras por la libertad sindical frente al partido gobernante. Después se convirtió en partido y Wałęsa llegó a la presidencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Solidaridad (Polonia)",
+      "url": "https://es.wikipedia.org/wiki/Solidaridad_%28Polonia%29",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "caida-del-muro-de-berlin-1989",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "pacto-de-varsovia-1955",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el poder",
+     "nivel": "hecho",
+     "texto": "Lo apoyaron los gobiernos de Reagan y de Thatcher, y la Iglesia católica participó activamente; Karol Wojtyła, luego Juan Pablo II, tuvo un papel relevante."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "sollicitudo-omnium-ecclesiarum-1814",
@@ -60985,6 +62537,98 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "tratado-de-brest-litovsk-1918",
+   "tipo": "hecho",
+   "titulo": "El tratado de Brest-Litovsk (1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1918,
+    "fuente": "oficial",
+    "texto": "3 de marzo de 1918"
+   },
+   "resumen": "Paz entre la Rusia soviética y los Imperios Centrales, con grandes cesiones territoriales rusas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Firmado el 3 de marzo de 1918 con Alemania, Austria-Hungría, Bulgaria y el Imperio otomano, obligaba a Rusia a renunciar a Finlandia, Polonia, los países bálticos, Ucrania y Besarabia y a entregar territorios a los otomanos. La derrota alemana lo anuló.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Brest-Litovsk",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Brest-Litovsk",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-rusa-1917",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "primera-guerra-mundial",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Los territorios cedidos quedaban bajo dominio y explotación económica de los Imperios Centrales, y Alemania pudo reforzar el frente occidental con tropas del este."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-de-lausana-1923",
+   "tipo": "hecho",
+   "titulo": "El tratado de Lausana (1923)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1923,
+    "fuente": "oficial",
+    "texto": "24 de julio de 1923"
+   },
+   "resumen": "Tratado de paz que fijó las fronteras de la Turquía moderna.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Firmado el 24 de julio de 1923 entre Grecia, Turquía y los aliados, sustituyó al tratado de Sèvres, rechazado por el movimiento nacional turco. Fijó las fronteras de la Turquía moderna, previó un intercambio de población entre griegos y turcos y reguló el paso por los estrechos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Lausana (1923)",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Lausana_%281923%29",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "genocidio-armenio-1915",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-central-de-turquia-1930",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La amnistía",
+     "nivel": "hecho",
+     "texto": "Una declaración dio inmunidad por los crímenes de 1914 a 1922, entre ellos el genocidio armenio. El historiador Hans-Lukas Kieser sostiene que Lausana respaldó tácitamente políticas de expulsión y exterminio."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "tratado-de-maastricht-1992",
    "tipo": "hecho",
    "titulo": "El Tratado de Maastricht (1992)",
@@ -61347,6 +62991,48 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "tratados-de-locarno-1925",
+   "tipo": "hecho",
+   "titulo": "Los tratados de Locarno (1925)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1925,
+    "fuente": "oficial",
+    "texto": "1 de diciembre de 1925"
+   },
+   "resumen": "Pactos para afianzar la paz en Europa, con Alemania reconociendo su frontera occidental.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Negociados en Locarno en octubre de 1925 y firmados en Londres el 1 de diciembre, fueron ocho pactos entre Alemania, Francia, el Reino Unido, Italia, Bélgica, Polonia y Checoslovaquia. Francia, Bélgica y Alemania renunciaron a cambiar por la fuerza sus fronteras.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratados de Locarno",
+      "url": "https://es.wikipedia.org/wiki/Tratados_de_Locarno",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-versalles",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quiénes negociaron",
+     "nivel": "hecho",
+     "texto": "Los ministros Stresemann, Briand y Austen Chamberlain, y Mussolini, entre otros."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -64370,6 +66056,56 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "visita-de-nixon-a-china-1972",
+   "tipo": "hecho",
+   "titulo": "La visita de Nixon a China (1972)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1972,
+    "fuente": "oficial",
+    "texto": "21 de febrero de 1972"
+   },
+   "resumen": "Primer viaje de un presidente estadounidense a la China comunista, paso hacia la normalización.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Del 21 al 28 de febrero de 1972 Nixon visitó la República Popular China, que entonces tenía a Estados Unidos por uno de sus principales enemigos. Fue un paso importante hacia relaciones formales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Visita de Richard Nixon a la República Popular China en 1972",
+      "url": "https://es.wikipedia.org/wiki/Visita_de_Richard_Nixon_a_la_Rep%C3%BAblica_Popular_China_en_1972",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-fria",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "reforma-economica-china-1978",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "shock-de-nixon-1971",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contexto",
+     "nivel": "hecho",
+     "texto": "La fuente la cuenta, junto a la mejora de las relaciones con la URSS, entre los éxitos diplomáticos de Nixon."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "visita-gates-enea-2014",
    "tipo": "hecho",
    "titulo": "Bill Gates visita el centro ENEA de Frascati",
@@ -66665,6 +68401,64 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "alejandro-magno",
+   "tipo": "persona",
+   "titulo": "Alejandro Magno",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [
+    "ciencia-saber"
+   ],
+   "fecha": {
+    "desde": -355,
+    "hasta": -322,
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Macedonia (356–323 a. C.), discípulo de Aristóteles, que conquistó el Imperio persa y formó uno de los mayores imperios de la Antigüedad.",
+   "oficial": {
+    "resumen": "Alejandro III de Macedonia nació en Pela en 356 a. C. y murió en Babilonia en 323 a. C. Sucedió a su padre, Filipo II, en 336 a. C., con veinte años, y dedicó casi todo su reinado a una campaña militar por Asia y Egipto. A los treinta años dominaba desde el mar Jónico hasta el noroeste de la India. Recibió enseñanzas de Aristóteles hasta los dieciséis.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alejandro Magno",
+      "url": "https://es.wikipedia.org/wiki/Alejandro_Magno",
+      "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): Alexander the Great",
+      "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+      "consultado": "2026-11-28"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Su maestro."
+    },
+    {
+     "id": "aristoteles-preceptor-de-alejandro-magno",
+     "nota": "Sus años de formación."
+    }
+   ],
+   "detalle": [
+    {
+     "titulo": "Las campañas",
+     "nivel": "hecho",
+     "texto": "En 335 a. C. aseguró los Balcanes y destruyó Tebas, y asumió la hegemonía de la Liga de Corinto que había creado su padre. En 334 a. C. invadió el Imperio persa; venció en Issos y Gaugamela y derrocó a Darío III. En 326 a. C. entró en la India y venció a Poros en el Hidaspes, hasta que el motín de sus tropas le obligó a volver."
+    },
+    {
+     "titulo": "La muerte",
+     "nivel": "hipotesis",
+     "texto": "Murió en Babilonia cuando preparaba nuevas campañas. Algunos relatos hablan de un complot instigado por Antípatro, y fuentes tardías llegan a implicar a Aristóteles; Plutarco rechazaba la conspiración como una invención. No está probada."
+    }
+   ],
+   "segun": [],
+   "citas": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "alessandro-torlonia",
    "tipo": "persona",
    "titulo": "Alessandro Torlonia",
@@ -68271,6 +70065,14 @@ window.CRONO = {
     {
      "id": "psincronologia",
      "nota": "El autor ve en el acto y la potencia un antecedente de la autorrealización."
+    },
+    {
+     "id": "alejandro-magno",
+     "nota": "Su discípulo."
+    },
+    {
+     "id": "aristoteles-preceptor-de-alejandro-magno",
+     "nota": "Los años en que lo educó."
     }
    ],
    "estado": "aprobado",
@@ -109680,6 +111482,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "acta-de-helsinki-1975": {
+    "fecha": "1975-08-01",
+    "pos": {
+     "Sol": "8°Leo",
+     "Mercurio": "8°Leo",
+     "Venus": "11°Vir",
+     "Marte": "21°Tau",
+     "Júpiter": "24°Ari",
+     "Saturno": "24°Can",
+     "Urano": "28°Lib",
+     "Neptuno": "9°Sag",
+     "Plutón": "7°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 0.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Tau",
+     "oposiciones": []
+    }
+   },
    "acuerdo-del-plaza-1985": {
     "fecha": "1985-09-22",
     "pos": {
@@ -109740,6 +111575,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "acuerdos-de-camp-david-1978": {
+    "fecha": "1978-09-17",
+    "pos": {
+     "Sol": "24°Vir",
+     "Mercurio": "13°Vir",
+     "Venus": "8°Esc",
+     "Marte": "28°Lib",
+     "Júpiter": "2°Leo",
+     "Saturno": "6°Vir",
+     "Urano": "13°Esc",
+     "Neptuno": "15°Sag",
+     "Plutón": "15°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Ari",
+     "oposiciones": []
+    }
+   },
    "acuerdos-de-munich-1938": {
     "fecha": "1938-09-30",
     "pos": {
@@ -109764,6 +111626,63 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "25°Sag",
+     "oposiciones": []
+    }
+   },
+   "acuerdos-de-oslo-1993": {
+    "fecha": "1993-09-13",
+    "pos": {
+     "Sol": "20°Vir",
+     "Mercurio": "3°Lib",
+     "Venus": "20°Leo",
+     "Marte": "20°Lib",
+     "Júpiter": "17°Lib",
+     "Saturno": "25°Acu",
+     "Urano": "18°Cap",
+     "Neptuno": "18°Cap",
+     "Plutón": "23°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.6
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.8
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.0
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 0.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Leo",
      "oposiciones": []
     }
    },
@@ -109823,6 +111742,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "adhesion-de-espana-a-la-cee-1986": {
+    "fecha": "1986-01-01",
+    "pos": {
+     "Sol": "10°Cap",
+     "Mercurio": "23°Sag",
+     "Venus": "6°Cap",
+     "Marte": "10°Esc",
+     "Júpiter": "18°Acu",
+     "Saturno": "5°Sag",
+     "Urano": "19°Sag",
+     "Neptuno": "3°Cap",
+     "Plutón": "6°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "11°Vir",
+     "oposiciones": []
+    }
+   },
    "agenda-2030": {
     "fecha": "2015-09-25",
     "pos": {
@@ -109853,6 +111799,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "25°Acu",
+     "oposiciones": []
+    }
+   },
+   "anschluss-1938": {
+    "fecha": "1938-03-12",
+    "pos": {
+     "Sol": "21°Pis",
+     "Mercurio": "25°Pis",
+     "Venus": "0°Ari",
+     "Marte": "0°Tau",
+     "Júpiter": "19°Acu",
+     "Saturno": "5°Ari",
+     "Urano": "10°Tau",
+     "Neptuno": "19°Vir",
+     "Plutón": "28°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Leo",
      "oposiciones": []
     }
    },
@@ -110268,6 +112241,26 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "bloqueo-de-berlin-1948": {
+    "fecha": "1948-06-24",
+    "pos": {
+     "Sol": "2°Can",
+     "Mercurio": "2°Can",
+     "Venus": "2°Can",
+     "Marte": "17°Vir",
+     "Júpiter": "22°Sag",
+     "Saturno": "19°Leo",
+     "Urano": "26°Gem",
+     "Neptuno": "10°Lib",
+     "Plutón": "13°Leo"
+    },
+    "aspectos": [],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "6°Acu",
+     "oposiciones": []
+    }
+   },
    "boda-jean-christophe-napoleon-olimpia-2019": {
     "fecha": "2019-10-19",
     "pos": {
@@ -110549,6 +112542,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "carta-del-atlantico-1941": {
+    "fecha": "1941-08-14",
+    "pos": {
+     "Sol": "21°Leo",
+     "Mercurio": "16°Leo",
+     "Venus": "22°Vir",
+     "Marte": "20°Ari",
+     "Júpiter": "16°Gem",
+     "Saturno": "27°Tau",
+     "Urano": "0°Gem",
+     "Neptuno": "26°Vir",
+     "Plutón": "4°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 2.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Tau",
+     "oposiciones": []
+    }
+   },
    "clericis-laicos-1296": {
     "fecha": "1296-02-24",
     "pos": {
@@ -110708,6 +112734,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "3°Pis",
+     "oposiciones": []
+    }
+   },
+   "conferencia-de-potsdam-1945": {
+    "fecha": "1945-07-17",
+    "pos": {
+     "Sol": "24°Can",
+     "Mercurio": "20°Leo",
+     "Venus": "10°Gem",
+     "Marte": "25°Tau",
+     "Júpiter": "22°Vir",
+     "Saturno": "15°Can",
+     "Urano": "15°Gem",
+     "Neptuno": "3°Lib",
+     "Plutón": "9°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "trígono",
+      "orbe": 3.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "26°Lib",
      "oposiciones": []
     }
    },
@@ -111018,6 +113071,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "crisis-del-congo-1960": {
+    "fecha": "1960-06-30",
+    "pos": {
+     "Sol": "8°Can",
+     "Mercurio": "29°Can",
+     "Venus": "10°Can",
+     "Marte": "7°Tau",
+     "Júpiter": "27°Sag",
+     "Saturno": "15°Cap",
+     "Urano": "18°Leo",
+     "Neptuno": "6°Esc",
+     "Plutón": "4°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.9
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Vir",
+     "oposiciones": []
+    }
+   },
    "crisis-del-petroleo-1973": {
     "fecha": "1973-10-16",
     "pos": {
@@ -111111,6 +113197,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "13°Gem",
+     "oposiciones": []
+    }
+   },
+   "crisis-rusa-de-1998": {
+    "fecha": "1998-08-17",
+    "pos": {
+     "Sol": "24°Leo",
+     "Mercurio": "18°Leo",
+     "Venus": "5°Leo",
+     "Marte": "27°Can",
+     "Júpiter": "26°Pis",
+     "Saturno": "3°Tau",
+     "Urano": "10°Acu",
+     "Neptuno": "0°Acu",
+     "Plutón": "5°Sag"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "28°Gem",
      "oposiciones": []
     }
    },
@@ -112019,6 +114138,26 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "golpe-de-estado-en-brasil-1964": {
+    "fecha": "1964-04-01",
+    "pos": {
+     "Sol": "11°Ari",
+     "Mercurio": "29°Ari",
+     "Venus": "27°Tau",
+     "Marte": "2°Ari",
+     "Júpiter": "27°Ari",
+     "Saturno": "0°Pis",
+     "Urano": "6°Vir",
+     "Neptuno": "17°Esc",
+     "Plutón": "12°Vir"
+    },
+    "aspectos": [],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Sag",
+     "oposiciones": []
+    }
+   },
    "golpe-de-estado-en-guatemala-1954": {
     "fecha": "1954-06-18",
     "pos": {
@@ -112141,6 +114280,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "15°Sag",
+     "oposiciones": []
+    }
+   },
+   "golpe-del-23-f-1981": {
+    "fecha": "1981-02-23",
+    "pos": {
+     "Sol": "4°Pis",
+     "Mercurio": "22°Acu",
+     "Venus": "24°Acu",
+     "Marte": "13°Pis",
+     "Júpiter": "9°Lib",
+     "Saturno": "8°Lib",
+     "Urano": "0°Sag",
+     "Neptuno": "24°Sag",
+     "Plutón": "24°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 0.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "26°Lib",
      "oposiciones": []
     }
    },
@@ -112758,6 +114930,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "incidente-de-mukden-1931": {
+    "fecha": "1931-09-18",
+    "pos": {
+     "Sol": "24°Vir",
+     "Mercurio": "7°Vir",
+     "Venus": "27°Vir",
+     "Marte": "0°Esc",
+     "Júpiter": "13°Leo",
+     "Saturno": "16°Cap",
+     "Urano": "18°Ari",
+     "Neptuno": "6°Vir",
+     "Plutón": "21°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "20°Sag",
+     "oposiciones": []
+    }
+   },
    "independencia-y-particion-de-la-india-1947": {
     "fecha": "1947-08-15",
     "pos": {
@@ -112877,6 +115076,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "larga-marcha-1934": {
+    "fecha": "1934-10-16",
+    "pos": {
+     "Sol": "22°Lib",
+     "Mercurio": "16°Esc",
+     "Venus": "13°Lib",
+     "Marte": "28°Leo",
+     "Júpiter": "1°Esc",
+     "Saturno": "21°Acu",
+     "Urano": "29°Ari",
+     "Neptuno": "13°Vir",
+     "Plutón": "26°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 2.2
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Acu",
+     "oposiciones": []
+    }
+   },
    "laudate-deum-2023": {
     "fecha": "2023-10-04",
     "pos": {
@@ -112928,6 +115166,93 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "22°Sag",
+     "oposiciones": []
+    }
+   },
+   "ley-de-derechos-civiles-1964": {
+    "fecha": "1964-07-02",
+    "pos": {
+     "Sol": "10°Can",
+     "Mercurio": "16°Can",
+     "Venus": "21°Gem",
+     "Marte": "10°Gem",
+     "Júpiter": "18°Tau",
+     "Saturno": "4°Pis",
+     "Urano": "6°Vir",
+     "Neptuno": "15°Esc",
+     "Plutón": "12°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 2.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "6°Ari",
+     "oposiciones": []
+    }
+   },
+   "ley-de-seguridad-nacional-1947": {
+    "fecha": "1947-09-18",
+    "pos": {
+     "Sol": "24°Vir",
+     "Mercurio": "10°Lib",
+     "Venus": "28°Vir",
+     "Marte": "22°Can",
+     "Júpiter": "23°Esc",
+     "Saturno": "17°Leo",
+     "Urano": "26°Gem",
+     "Neptuno": "9°Lib",
+     "Plutón": "14°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "trígono",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "12°Esc",
+     "oposiciones": []
+    }
+   },
+   "ley-smoot-hawley-1930": {
+    "fecha": "1930-06-17",
+    "pos": {
+     "Sol": "25°Gem",
+     "Mercurio": "2°Gem",
+     "Venus": "27°Can",
+     "Marte": "10°Tau",
+     "Júpiter": "27°Gem",
+     "Saturno": "9°Cap",
+     "Urano": "14°Ari",
+     "Neptuno": "1°Vir",
+     "Plutón": "18°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "4°Pis",
      "oposiciones": []
     }
    },
@@ -113303,6 +115628,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "25°Lib",
+     "oposiciones": []
+    }
+   },
+   "nacimiento-del-euro-1999": {
+    "fecha": "1999-01-01",
+    "pos": {
+     "Sol": "10°Cap",
+     "Mercurio": "21°Sag",
+     "Venus": "26°Cap",
+     "Marte": "18°Lib",
+     "Júpiter": "22°Pis",
+     "Saturno": "26°Ari",
+     "Urano": "10°Acu",
+     "Neptuno": "1°Acu",
+     "Plutón": "9°Sag"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Can",
      "oposiciones": []
     }
    },
@@ -114051,6 +116403,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "putsch-de-munich-1923": {
+    "fecha": "1923-11-08",
+    "pos": {
+     "Sol": "15°Esc",
+     "Mercurio": "10°Esc",
+     "Venus": "0°Sag",
+     "Marte": "13°Lib",
+     "Júpiter": "26°Esc",
+     "Saturno": "25°Lib",
+     "Urano": "13°Pis",
+     "Neptuno": "20°Leo",
+     "Plutón": "12°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.4
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "12°Esc",
+     "oposiciones": []
+    }
+   },
    "reforma-corte-papal-pontificalis-domus": {
     "fecha": "1968-03-28",
     "pos": {
@@ -114323,6 +116708,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "revolucion-de-noviembre-1918": {
+    "fecha": "1918-11-09",
+    "pos": {
+     "Sol": "16°Esc",
+     "Mercurio": "0°Sag",
+     "Venus": "12°Esc",
+     "Marte": "28°Sag",
+     "Júpiter": "15°Can",
+     "Saturno": "27°Leo",
+     "Urano": "23°Acu",
+     "Neptuno": "9°Leo",
+     "Plutón": "6°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Cap",
+     "oposiciones": []
+    }
+   },
    "revolucion-de-xinhai-1911": {
     "fecha": "1911-10-10",
     "pos": {
@@ -114425,6 +116837,68 @@ window.CRONO = {
     "luna": {
      "pos": "15°Can",
      "oposiciones": []
+    }
+   },
+   "revolucion-sandinista-1979": {
+    "fecha": "1979-07-20",
+    "pos": {
+     "Sol": "27°Can",
+     "Mercurio": "14°Leo",
+     "Venus": "17°Can",
+     "Marte": "17°Gem",
+     "Júpiter": "14°Leo",
+     "Saturno": "11°Vir",
+     "Urano": "16°Esc",
+     "Neptuno": "18°Sag",
+     "Plutón": "16°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.0
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.7
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "16°Gem",
+     "oposiciones": [
+      {
+       "planeta": "Neptuno",
+       "orbe": 1.6
+      }
+     ]
     }
    },
    "romanus-pontifex-1455": {
@@ -114639,6 +117113,66 @@ window.CRONO = {
        "orbe": 0.3
       }
      ]
+    }
+   },
+   "segunda-guerra-de-los-boeres-1899": {
+    "fecha": "1899-10-11",
+    "pos": {
+     "Sol": "17°Lib",
+     "Mercurio": "25°Lib",
+     "Venus": "24°Lib",
+     "Marte": "13°Esc",
+     "Júpiter": "13°Esc",
+     "Saturno": "19°Sag",
+     "Urano": "5°Sag",
+     "Neptuno": "26°Gem",
+     "Plutón": "16°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "conjunción",
+      "orbe": 0.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 2.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "8°Cap",
+     "oposiciones": []
+    }
+   },
+   "segunda-republica-espanola-1931": {
+    "fecha": "1931-04-14",
+    "pos": {
+     "Sol": "23°Ari",
+     "Mercurio": "11°Tau",
+     "Venus": "16°Pis",
+     "Marte": "4°Leo",
+     "Júpiter": "12°Can",
+     "Saturno": "22°Cap",
+     "Urano": "15°Ari",
+     "Neptuno": "3°Vir",
+     "Plutón": "18°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "14°Pis",
+     "oposiciones": []
     }
    },
    "sistema-reserva-federal": {
@@ -114962,6 +117496,66 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "tratado-de-brest-litovsk-1918": {
+    "fecha": "1918-03-03",
+    "pos": {
+     "Sol": "12°Pis",
+     "Mercurio": "3°Pis",
+     "Venus": "12°Acu",
+     "Marte": "28°Vir",
+     "Júpiter": "3°Gem",
+     "Saturno": "8°Leo",
+     "Urano": "24°Acu",
+     "Neptuno": "4°Leo",
+     "Plutón": "3°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Esc",
+     "oposiciones": []
+    }
+   },
+   "tratado-de-lausana-1923": {
+    "fecha": "1923-07-24",
+    "pos": {
+     "Sol": "0°Leo",
+     "Mercurio": "2°Leo",
+     "Venus": "17°Can",
+     "Marte": "5°Leo",
+     "Júpiter": "9°Esc",
+     "Saturno": "14°Lib",
+     "Urano": "17°Pis",
+     "Neptuno": "17°Leo",
+     "Plutón": "11°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.7
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "16°Sag",
+     "oposiciones": []
+    }
+   },
    "tratado-de-maastricht-1992": {
     "fecha": "1992-02-07",
     "pos": {
@@ -115058,6 +117652,51 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "14°Can",
+     "oposiciones": []
+    }
+   },
+   "tratados-de-locarno-1925": {
+    "fecha": "1925-12-01",
+    "pos": {
+     "Sol": "8°Sag",
+     "Mercurio": "27°Sag",
+     "Venus": "25°Cap",
+     "Marte": "11°Esc",
+     "Júpiter": "22°Cap",
+     "Saturno": "19°Esc",
+     "Urano": "21°Pis",
+     "Neptuno": "24°Leo",
+     "Plutón": "14°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 2.6
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 0.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "22°Gem",
      "oposiciones": []
     }
    },
@@ -115348,6 +117987,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "visita-de-nixon-a-china-1972": {
+    "fecha": "1972-02-21",
+    "pos": {
+     "Sol": "1°Pis",
+     "Mercurio": "5°Pis",
+     "Venus": "13°Ari",
+     "Marte": "7°Tau",
+     "Júpiter": "2°Cap",
+     "Saturno": "29°Tau",
+     "Urano": "17°Lib",
+     "Neptuno": "5°Sag",
+     "Plutón": "1°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "29°Tau",
+     "oposiciones": []
+    }
+   },
    "visita-uss-enterprise-napoles-2018": {
     "fecha": "2018-11-05",
     "pos": {
@@ -115491,13 +118163,14 @@ window.CRONO = {
     "id": "PAR-001",
     "titulo": "Saturno-Plutón en los hechos con día exacto",
     "pregunta": "¿Caen los hechos fechados al día más a menudo en un aspecto duro de Saturno y Plutón (conjunción, cuadratura u oposición, orbe 3°) que un día cualquiera?",
-    "n": 137,
-    "aciertos": 10,
-    "esperado": 9.1,
+    "n": 164,
+    "aciertos": 12,
+    "esperado": 10.9,
     "porc_hechos": 7.3,
     "porc_azar": 6.6,
     "hechos": [
      "hundimiento-del-maine-1898",
+     "segunda-guerra-de-los-boeres-1899",
      "marcha-sobre-roma-1922",
      "independencia-y-particion-de-la-india-1947",
      "revolucion-hungara-1956",
@@ -115505,6 +118178,7 @@ window.CRONO = {
      "dictadura-militar-chile",
      "crisis-del-petroleo-1973",
      "atentado-wtc-1993",
+     "acuerdos-de-oslo-1993",
      "atentados-11s",
      "guerra-de-afganistan-2001"
     ],
@@ -115515,12 +118189,14 @@ window.CRONO = {
     "id": "PAR-002",
     "titulo": "Ciclo largo Saturno-Plutón y hechos fechados por año",
     "pregunta": "¿Caen los hechos de Wexipedia (1800-2026) más a menudo en los años con aspecto duro de Saturno y Plutón (orbe 6°) que un año cualquiera?",
-    "n": 510,
-    "aciertos": 162,
-    "esperado": 161.8,
-    "porc_hechos": 31.8,
+    "n": 546,
+    "aciertos": 178,
+    "esperado": 173.2,
+    "porc_hechos": 32.6,
     "porc_azar": 31.7,
     "hechos": [
+     "acta-de-helsinki-1975",
+     "acuerdos-de-oslo-1993",
      "america-first-movimiento",
      "apartheid-en-sudafrica-1948",
      "arco-iris-y-gusano-mae-wan-ho",
@@ -115539,13 +118215,16 @@ window.CRONO = {
      "banco-popular-de-china-1948",
      "bayer-heroina-1898",
      "biopatia-del-cancer-1948",
+     "bloqueo-de-berlin-1948",
      "bloques-de-la-primera-guerra-mundial",
      "boda-jean-christophe-napoleon-olimpia-2019",
      "bpi-reichsbank-guerra-mundial",
      "bunker-villa-torlonia",
      "bush-escuela-sarasota-2001",
      "caballeros-de-colon",
+     "canal-de-panama-1914",
      "canal-troncos-schauberger",
+     "carta-del-atlantico-1941",
      "centro-internacional-de-cabala",
      "cimatica-hans-jenny",
      "college-holy-cross-1843",
@@ -115559,6 +118238,7 @@ window.CRONO = {
      "crisis-de-la-deuda-latinoamericana-1982",
      "crisis-de-suez-1956",
      "crisis-del-petroleo-1973",
+     "crisis-mexicana-de-1994",
      "csic-1939",
      "cuatro-imperios-1914",
      "declaracion-derechos-humanos",
@@ -115584,7 +118264,9 @@ window.CRONO = {
      "gates-vacunas-poblacion-2010",
      "gatt-1947",
      "genocidio-armenio-1915",
+     "genocidio-camboyano-1975",
      "genocidio-de-ruanda-1994",
+     "golpe-del-23-f-1981",
      "gosbank-1921",
      "guerra-de-afganistan-2001",
      "guerra-de-irak",
@@ -115600,6 +118282,7 @@ window.CRONO = {
      "iglesia-de-satan",
      "imperio-austrohungaro-1867",
      "incendio-primer-goetheanum-1922",
+     "incidente-de-mukden-1931",
      "independencia-y-particion-de-la-india-1947",
      "informe-iron-mountain-1967",
      "instituto-tavistock",
@@ -115609,6 +118292,9 @@ window.CRONO = {
      "legion-de-honor",
      "lenin-readmite-jesuitas-1922",
      "les-savants-maudits-lance",
+     "levantamiento-de-los-boxers-1899",
+     "ley-de-seguridad-nacional-1947",
+     "ley-smoot-hawley-1930",
      "libro-bechamp-or-pasteur",
      "lock-step-rockefeller-2010",
      "lockdown-files-2020",
@@ -115654,6 +118340,7 @@ window.CRONO = {
      "potencial-transferido-grinberg",
      "primera-guerra-mundial",
      "proton-21-mct",
+     "putsch-de-munich-1923",
      "quema-libros-reich",
      "reconstruccion-santo-sepulcro-1810",
      "reichsbank-1876",
@@ -115667,11 +118354,14 @@ window.CRONO = {
      "salvamento-banco-de-roma-1922",
      "secuestro-hijo-lindbergh-1932",
      "secuestro-pio-vii-1809",
+     "segunda-guerra-de-los-boeres-1899",
      "segunda-guerra-mundial",
+     "segunda-republica-espanola-1931",
      "society-for-scientific-exploration",
      "the-lone-gunmen-piloto-2001",
      "tlcan-1994",
      "transistor",
+     "tratado-de-lausana-1923",
      "tratado-de-maastricht-1992",
      "uicn-fundacion-1948",
      "uit-itu-1865",
@@ -115685,16 +118375,16 @@ window.CRONO = {
      "world-trade-center"
     ],
     "lectura": "Observación, no prueba. Los autores no reparten sus hechos por igual en el tiempo (hay más en ciertas décadas), y eso solo ya puede subir o bajar el porcentaje.",
-    "razon": 1.0
+    "razon": 1.03
    },
    {
     "id": "PAR-003",
     "titulo": "Naturaleza de las estrellas y hechos con día exacto",
     "pregunta": "¿Tienen los hechos fechados al día, más a menudo que un día cualquiera, un planeta a menos de 1° de una estrella fija de su misma naturaleza, según Robson?",
-    "n": 174,
-    "aciertos": 63,
-    "esperado": 63.9,
-    "porc_hechos": 36.2,
+    "n": 201,
+    "aciertos": 77,
+    "esperado": 73.9,
+    "porc_hechos": 38.3,
     "porc_azar": 36.7,
     "hechos": [
      "omne-datum-optimum-1139",
@@ -115717,39 +118407,53 @@ window.CRONO = {
      "guerra-franco-prusiana",
      "sagrada-familia-fecha-882",
      "estatua-de-la-libertad-pedestal-1884",
+     "segunda-guerra-de-los-boeres-1899",
      "sociedad-de-los-peregrinos",
      "atentado-de-sarajevo",
+     "tratado-de-brest-litovsk-1918",
      "liga-de-naciones-1919",
      "partido-comunista-de-china-1921",
      "union-sovietica",
      "incendio-primer-goetheanum-1922",
      "mussolini-caballero-de-malta",
      "dictadura-primo-de-rivera",
+     "putsch-de-munich-1923",
      "muerte-de-lenin-1924",
+     "segunda-republica-espanola-1931",
+     "larga-marcha-1934",
      "acuerdos-de-munich-1938",
      "guerra-de-los-mundos-radio-1938",
+     "carta-del-atlantico-1941",
      "ataque-a-pearl-harbor-1941",
      "bretton-woods-1944",
      "huida-hitler-argentina",
      "onu",
      "unesco-fundacion-1946",
      "independencia-y-particion-de-la-india-1947",
+     "ley-de-seguridad-nacional-1947",
      "estado-de-israel",
+     "bloqueo-de-berlin-1948",
      "uicn-fundacion-1948",
      "acnur-1950",
      "pacto-de-varsovia-1955",
      "revolucion-hungara-1956",
      "crisis-de-suez-1956",
      "tratados-de-roma-1957",
+     "crisis-del-congo-1960",
+     "ley-de-derechos-civiles-1964",
      "comision-warren-zapruder-1964",
      "numero-911-emergencias-1968",
      "festival-altamont-1969",
+     "visita-de-nixon-a-china-1972",
      "crisis-del-petroleo-1973",
      "atentado-bolonia-1980",
+     "golpe-del-23-f-1981",
+     "adhesion-de-espana-a-la-cee-1986",
      "protestas-de-tiananmen-1989",
      "atentado-wtc-1993",
      "genocidio-de-ruanda-1994",
      "comision-bergier",
+     "crisis-rusa-de-1998",
      "derogacion-de-la-ley-glass-steagall-1999",
      "the-lone-gunmen-piloto-2001",
      "guerra-de-afganistan-2001",
@@ -115766,18 +118470,18 @@ window.CRONO = {
      "ventana_azar": "1885-2026",
      "dias_azar": 20000,
      "dias_azar_con_coincidencia": 7349,
-     "p_una_cola": 0.587,
+     "p_una_cola": 0.348,
      "desde_1885": {
       "nombre": "hechos de 1885 a 2026",
-      "n": 123,
-      "aciertos": 43,
-      "porc": 35.0,
-      "esperado": 45.2,
-      "p_una_cola": 0.691
+      "n": 150,
+      "aciertos": 57,
+      "porc": 38.0,
+      "esperado": 55.1,
+      "p_una_cola": 0.405
      }
     },
-    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 43 de 123 (35,0 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
-    "razon": 0.99
+    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 57 de 150 (38,0 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
+    "razon": 1.04
    }
   ],
   "anios": {
@@ -117573,6 +120277,277 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "sextil"
+     }
+    ]
+   },
+   "-360": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Pis",
+     "Urano": "Sag",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Tau",
+     "Saturno": "10°Pis",
+     "Urano": "16°Sag",
+     "Neptuno": "4°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-355": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Tau",
+     "Urano": "Cap",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "22°Vir",
+     "Saturno": "17°Tau",
+     "Urano": "8°Cap",
+     "Neptuno": "15°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-351": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Can",
+     "Urano": "Cap",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "11°Acu",
+     "Saturno": "7°Can",
+     "Urano": "24°Cap",
+     "Neptuno": "24°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-350": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Can",
+     "Urano": "Cap",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "19°Pis",
+     "Saturno": "19°Can",
+     "Urano": "28°Cap",
+     "Neptuno": "26°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-342": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Lib",
+     "Urano": "Pis",
+     "Neptuno": "Lib",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "25°Lib",
+     "Saturno": "19°Lib",
+     "Urano": "1°Pis",
+     "Neptuno": "13°Lib",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-341": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Esc",
+     "Urano": "Pis",
+     "Neptuno": "Lib",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "29°Esc",
+     "Saturno": "1°Esc",
+     "Urano": "5°Pis",
+     "Neptuno": "15°Lib",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
      }
     ]
    },
