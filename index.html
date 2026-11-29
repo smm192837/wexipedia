@@ -86,6 +86,17 @@ button, input, select { font: inherit; color: inherit; }
 .busca { display: flex; gap: 8px; flex-wrap: wrap; }
 .busca input, .busca select { border: 1px solid var(--linea); border-radius: 6px; background: var(--bg); padding: 6px 10px; min-width: 0; }
 .busca input { width: 190px; }
+/* Resultados del buscador (29-11-2026): lista de fichas, también personas y sin fecha */
+.buscador { position: relative; display: flex; }
+.resultados { position: absolute; top: calc(100% + 6px); left: 0; z-index: 15; width: min(460px, 90vw); max-height: 65vh; overflow-y: auto;
+  background: var(--hoja); border: 1px solid var(--linea); border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,.28); padding: 4px; }
+.resultados[hidden] { display: none; }
+.resultados button { display: grid; grid-template-columns: 10px 1fr; gap: 1px 9px; width: 100%; text-align: left; border: 0; background: transparent; border-radius: 6px; padding: 7px 9px; cursor: pointer; }
+.resultados button i { grid-row: span 2; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-top: 4px; }
+.resultados button strong { font-weight: 600; font-size: 14px; }
+.resultados button small { color: var(--tenue); font-size: 12px; }
+.resultados button:hover, .resultados button.activo { background: var(--banda); }
+.resultados p { margin: 0; padding: 7px 9px; color: var(--tenue); font-size: 12.5px; }
 
 .carriles-sw { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--linea); border-radius: 999px;
@@ -619,7 +630,10 @@ button, input, select { font: inherit; color: inherit; }
       <div class="busca">
         <span id="ahora" class="ahora-top" title="Siglo visible"></span>
         <select id="ira" aria-label="Ir a un siglo"></select>
-        <input id="buscar" type="search" placeholder="Buscar…" aria-label="Buscar en las fichas">
+        <span class="buscador" id="buscador">
+          <input id="buscar" type="search" placeholder="Buscar…" aria-label="Buscar en las fichas" autocomplete="off" aria-controls="resultados">
+          <div class="resultados" id="resultados" hidden></div>
+        </span>
         <select id="autor" aria-label="Filtrar por autor"></select>
         <div class="feed" id="feed" title="Pulsa para abrir la ficha" aria-live="off"><div class="feed-i"></div><div class="feed-i"></div></div>
         
@@ -731,7 +745,11 @@ const $ = id => document.getElementById(id);
 const app = document.querySelector(".app"), transitosEl = $("transitos");
 const escena = $("escena"), lienzo = $("lienzo"), cab = $("cab"), fondo = $("fondo"), vidaSel = $("vida-sel"), tarjEl = $("tarjetas"), svg = $("lineas"), ficha = $("ficha");
 function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
-const coincide = f => !st.q || (f.titulo + " " + f.resumen).toLowerCase().includes(st.q);
+// Búsqueda sin distinguir mayúsculas ni acentos; todas las palabras, en cualquier orden, en título o resumen
+const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const palabras = q => q.split(/\s+/).filter(Boolean);
+for (const f of todas) { f.nt = norm(f.titulo); f.nr = norm(f.resumen); }
+const coincide = f => !st.q || palabras(st.q).every(w => f.nt.includes(w) || f.nr.includes(w));
 const deAutor = f => (!st.autor || (f.segun || []).some(s => s.autor === st.autor)) && (!st.nat || f.naturaleza === st.nat);
 const corto = (t, n = 26) => t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t;
 
@@ -750,8 +768,50 @@ const selAutor = $("autor");
 selAutor.innerHTML = `<option value="">Todos los autores</option>` + D.autores.map(a => `<option value="${a.id}">${esc(a.nombre)}</option>`).join("");
 selAutor.onchange = () => { st.autor = selAutor.value; pintar(); };
 
-$("buscar").oninput = e => { st.q = e.target.value.trim().toLowerCase(); pintar(); };
-$("buscar").onkeydown = e => { if (e.key === "Enter") { const f = fichas.find(f => coincide(f) && deAutor(f) && !st.ocultos.has(vistaDe(f))); if (f) ir(f.id); } };
+// Resultados: primero lo que coincide en el título (palabra entera, luego principio de palabra), después el resumen
+const buscar = $("buscar"), resultados = $("resultados"), MAX_RES = 50;
+let activo = 0;
+function puntuar(f, ws) {
+  const re = (w, fin) => new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (fin ? "($|[^a-z0-9])" : ""));
+  if (ws.every(w => re(w, true).test(f.nt))) return 0;
+  if (ws.every(w => re(w).test(f.nt))) return 1;
+  if (ws.every(w => f.nt.includes(w))) return 2;
+  if (ws.every(w => re(w, true).test(f.nt + " " + f.nr))) return 3;
+  return 4;
+}
+function listar() {
+  if (!st.q) { resultados.hidden = true; return; }
+  const ws = palabras(st.q);
+  const hallados = todas.filter(f => coincide(f) && deAutor(f)).map(f => [puntuar(f, ws), f])
+    .sort((a, b) => a[0] - b[0] || a[1].titulo.length - b[1].titulo.length || (a[1].ini ?? 1e9) - (b[1].ini ?? 1e9));
+  const TIPO = { persona: "Persona", hecho: "Hecho", saber: "Saber" };
+  resultados.innerHTML = !hallados.length ? `<p>Ninguna ficha con «${esc(buscar.value.trim())}».</p>` :
+    `<p>${hallados.length} ${hallados.length === 1 ? "ficha" : "fichas"}</p>` + hallados.slice(0, MAX_RES).map(([, f]) =>
+      `<button type="button" data-r="${f.id}" style="--c:${colorFicha(f)}"><i></i><strong>${esc(f.titulo)}</strong><small>${esc(TIPO[f.tipo] || f.tipo)} · ${esc(fmtFecha(f, f.tipo === "persona", f.vivo))} · ${esc(nombreVista(vistaDe(f)))}</small></button>`).join("") +
+    (hallados.length > MAX_RES ? `<p>Y ${hallados.length - MAX_RES} más: escribe algo más para acotar.</p>` : "");
+  resultados.querySelectorAll("[data-r]").forEach(b => b.onclick = () => elegir(b.dataset.r));
+  resultados.hidden = false; resultados.scrollTop = 0; marcarActivo(0);
+}
+function marcarActivo(n) {
+  const bs = resultados.querySelectorAll("[data-r]"); if (!bs.length) return;
+  activo = (n + bs.length) % bs.length;
+  bs.forEach((b, i) => b.classList.toggle("activo", i === activo));
+  bs[activo].scrollIntoView({ block: "nearest" });
+}
+// Al elegir se quita el atenuado de la búsqueda, para que se vean las conexiones; el texto se queda en la caja
+function elegir(id) { resultados.hidden = true; st.q = ""; buscar.blur(); ir(id, st.sel || undefined); }
+const alEscribir = () => { st.q = norm(buscar.value).trim(); pintar(); listar(); };
+buscar.oninput = alEscribir;
+buscar.onfocus = () => { if (buscar.value.trim()) alEscribir(); };
+buscar.onclick = () => { if (resultados.hidden && buscar.value.trim()) alEscribir(); };
+buscar.onkeydown = e => {
+  if (resultados.hidden) return;
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); marcarActivo(activo + (e.key === "ArrowDown" ? 1 : -1)); }
+  else if (e.key === "Enter") { e.preventDefault(); const b = resultados.querySelectorAll("[data-r]")[activo]; if (b) elegir(b.dataset.r); }
+  else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); resultados.hidden = true; }
+};
+document.addEventListener("pointerdown", e => { if (!$("buscador").contains(e.target)) resultados.hidden = true; });
+$("buscador").addEventListener("focusout", e => { if (e.relatedTarget && !$("buscador").contains(e.relatedTarget)) resultados.hidden = true; });
 document.querySelectorAll("[data-modo]").forEach(b => b.onclick = () => { st.modo = b.dataset.modo; guardar("crono.modo", st.modo); maquetar(true); });
 // Capa «Cielo»: franja de ciclos y panel de paralelos (solo si datos.js trae D.cielo)
 const CIELO = D.cielo || null;
