@@ -941,6 +941,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ley de abolición de la esclavitud de 1833",
       "url": "https://es.wikipedia.org/wiki/Ley_de_abolici%C3%B3n_de_la_esclavitud_de_1833",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: British Empire Abolishes Slavery",
+      "url": "https://www.ebsco.com/research-starters/history/british-empire-abolishes-slavery/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -963,6 +968,11 @@ window.CRONO = {
      "titulo": "Libertad por fases",
      "nivel": "hecho",
      "texto": "Solo los menores de seis años quedaron libres de inmediato; los demás pasaron a ser «aprendices», una servidumbre que se suprimió en dos etapas."
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Para que los propietarios aceptaran, un préstamo previsto de quince millones se convirtió en una indemnización de veinte millones de libras a su favor. La fuente cifra en unos 800.000 los esclavos emancipados."
     }
    ],
    "vista": "politica"
@@ -3438,6 +3448,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Armada Invencible",
       "url": "https://es.wikipedia.org/wiki/Armada_Invencible",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Defeat of the Spanish Armada",
+      "url": "https://www.ebsco.com/research-starters/history/defeat-spanish-armada/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -3464,6 +3479,11 @@ window.CRONO = {
      "titulo": "La guerra siguió",
      "nivel": "hecho",
      "texto": "En 1589 Inglaterra lanzó su propia expedición contra puertos peninsulares. La guerra duró dieciséis años más y acabó con el Tratado de Londres de 1604, favorable a España."
+    },
+    {
+     "titulo": "El combate",
+     "nivel": "hecho",
+     "texto": "La fuente cuenta unos 120 barcos y 30.000 hombres. Los brulotes ingleses desordenaron la formación y llevaron a la batalla de Gravelinas; en el regreso los temporales causaron más pérdidas."
     }
    ],
    "vista": "politica"
@@ -8267,6 +8287,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Lepanto",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Lepanto",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Battle of Lepanto",
+      "url": "https://www.ebsco.com/research-starters/history/battle-lepanto/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -8293,6 +8318,11 @@ window.CRONO = {
      "titulo": "Alcance",
      "nivel": "hecho",
      "texto": "Los turcos reconstruyeron pronto la flota, pero la pérdida de tripulaciones les quitó la iniciativa naval desde la década de 1580. Fue el último gran combate occidental librado casi por entero entre naves de remo."
+    },
+    {
+     "titulo": "Las flotas",
+     "nivel": "hecho",
+     "texto": "Más de doscientas galeras cristianas se enfrentaron a casi trescientas otomanas; murió el almirante Alí Bajá. Los otomanos se rehicieron pronto."
     }
    ],
    "vista": "politica"
@@ -16027,6 +16057,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Comuna de París",
       "url": "https://es.wikipedia.org/wiki/Comuna_de_Par%C3%ADs",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Paris Commune",
+      "url": "https://www.ebsco.com/research-starters/history/paris-commune/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -16053,6 +16088,11 @@ window.CRONO = {
      "titulo": "Cómo se interpreta",
      "nivel": "hecho",
      "texto": "Los marxistas la consideran la primera dictadura del proletariado; los anarquistas no están de acuerdo."
+    },
+    {
+     "titulo": "La represión",
+     "nivel": "hecho",
+     "texto": "La «semana sangrienta» dejó, según estimaciones, hasta 30.000 comuneros muertos. Las divisiones internas impidieron una defensa unida."
     }
    ],
    "vista": "politica"
@@ -16659,6 +16699,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conferencia de Berlín",
       "url": "https://es.wikipedia.org/wiki/Conferencia_de_Berl%C3%ADn",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Scramble for Africa",
+      "url": "https://www.ebsco.com/research-starters/history/scramble-africa/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -16685,6 +16730,11 @@ window.CRONO = {
      "titulo": "Resultado",
      "nivel": "hecho",
      "texto": "Sentó las bases de una ocupación del continente prácticamente concluida en 1914."
+    },
+    {
+     "titulo": "Quién quedó libre",
+     "nivel": "hecho",
+     "texto": "En 1914 solo Liberia y Etiopía seguían independientes."
     }
    ],
    "vista": "politica"
@@ -16907,6 +16957,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Congreso de Berlín",
       "url": "https://es.wikipedia.org/wiki/Congreso_de_Berl%C3%ADn",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Congress of Berlin",
+      "url": "https://www.ebsco.com/research-starters/history/congress-berlin/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -16928,6 +16983,11 @@ window.CRONO = {
      "titulo": "Por qué",
      "nivel": "hecho",
      "texto": "Gran Bretaña no aceptaba una Gran Bulgaria alineada con Rusia y envió su flota cerca de Constantinopla; la conferencia buscó evitar la guerra."
+    },
+    {
+     "titulo": "El reparto",
+     "nivel": "hecho",
+     "texto": "Bulgaria se dividió en tres partes y Austria quedó autorizada a ocupar Bosnia-Herzegovina; Rusia salió humillada y varios Estados balcánicos descontentos."
     }
    ],
    "vista": "politica"
@@ -16953,6 +17013,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Congreso de Viena",
       "url": "https://es.wikipedia.org/wiki/Congreso_de_Viena",
+      "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Congress of Vienna",
+      "url": "https://www.ebsco.com/research-starters/history/congress-vienna/",
       "consultado": "2026-11-29"
      }
     ]
@@ -16980,6 +17045,11 @@ window.CRONO = {
      "titulo": "Acta Final",
      "nivel": "hecho",
      "texto": "Los cambios territoriales y las alianzas se recogieron en un Acta Final firmada nueve días antes de Waterloo. Fernando VII se negó a firmarla hasta 1817."
+    },
+    {
+     "titulo": "Principios y resultado",
+     "nivel": "hecho",
+     "texto": "La fuente resume los principios en legitimidad, seguridad y compensación; hubo fuertes disputas sobre Polonia y nació la Confederación Germánica bajo presidencia austriaca."
     }
    ],
    "vista": "politica"
@@ -24563,6 +24633,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Entente Cordiale",
       "url": "https://es.wikipedia.org/wiki/Entente_Cordiale",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Entente Cordiale",
+      "url": "https://www.ebsco.com/research-starters/history/entente-cordiale/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -27550,6 +27625,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Expulsión de los judíos de España",
       "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_jud%C3%ADos_de_Espa%C3%B1a",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Jews Are Expelled from Spain",
+      "url": "https://www.ebsco.com/research-starters/history/jews-are-expelled-spain/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -27576,6 +27656,11 @@ window.CRONO = {
      "titulo": "Cifras en discusión",
      "nivel": "hecho",
      "texto": "Las fuentes de la época dan entre 150.000 y 600.000 expulsados; los estudios modernos, entre 50.000 y 200.000. Algunos historiadores creen que la mayoría optó por convertirse."
+    },
+    {
+     "titulo": "El decreto",
+     "nivel": "hecho",
+     "texto": "Fechado el 31 de marzo de 1492, daba hasta finales de julio para salir bajo pena de muerte. La fuente estima unos 180.000 expulsados, repartidos sobre todo entre el norte de África, Italia y Turquía."
     }
    ],
    "vista": "politica"
@@ -30020,6 +30105,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Genocidio camboyano",
       "url": "https://es.wikipedia.org/wiki/Genocidio_camboyano",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Khmer Rouge",
+      "url": "https://www.ebsco.com/research-starters/history/khmer-rouge/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -30041,6 +30131,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Según la fuente, se estima que al menos el 90 % de la ayuda exterior al régimen llegó de China, que solo en 1975 le dio al menos mil millones de dólares sin intereses."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Los Jemeres Rojos conservaron durante años el reconocimiento en la ONU; juicios posteriores confirmaron crímenes contra la humanidad y genocidio."
     }
    ],
    "vista": "politica"
@@ -30516,6 +30611,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Golpe de Estado en España de 1981",
       "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Espa%C3%B1a_de_1981",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Juan Carlos I",
+      "url": "https://www.ebsco.com/research-starters/biography/juan-carlos-i/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -30843,6 +30943,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Gran Purga",
       "url": "https://es.wikipedia.org/wiki/Gran_Purga",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Encyclopedia.com: Purges",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/purges",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -30864,6 +30969,11 @@ window.CRONO = {
      "titulo": "Quién la ejecutó",
      "nivel": "hecho",
      "texto": "La mayoría de las detenciones las hizo el NKVD dirigido por Nikolái Yezhov, y en los grandes juicios intervino el fiscal general Andréi Vyshinski. En 1937 se autorizó la tortura para obtener confesiones. Muchas víctimas eran del propio partido y del Ejército Rojo."
+    },
+    {
+     "titulo": "Las cifras",
+     "nivel": "hecho",
+     "texto": "Según la fuente, entre 1935 y 1938 hubo casi 2 millones de detenidos, más de 1,3 millones en 1937 y 1938, y cerca de 700.000 condenas a muerte, datos probablemente incompletos."
     }
    ],
    "vista": "politica"
@@ -31383,6 +31493,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Primera guerra sino-japonesa",
       "url": "https://es.wikipedia.org/wiki/Primera_guerra_sino-japonesa",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Sino-Japanese War",
+      "url": "https://www.ebsco.com/research-starters/history/sino-japanese-war/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -31404,6 +31519,11 @@ window.CRONO = {
      "titulo": "Detonante",
      "nivel": "hecho",
      "texto": "En 1894 China envió tropas a Corea contra la revuelta Donghak; Japón respondió con su propio ejército, tomó Seúl e instaló un gobierno afín."
+    },
+    {
+     "titulo": "Lo cedido",
+     "nivel": "hecho",
+     "texto": "China entregó Taiwán y reconoció la independencia de Corea."
     }
    ],
    "vista": "politica"
@@ -31692,6 +31812,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de Independencia de Argelia",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Independencia_de_Argelia",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Algeria Gains Independence from France",
+      "url": "https://www.ebsco.com/research-starters/history/algeria-gains-independence-france/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -31709,6 +31834,11 @@ window.CRONO = {
      "titulo": "Cómo creció",
      "nivel": "hecho",
      "texto": "Tras la Segunda Guerra Mundial creció el anticolonialismo, también entre argelinos que habían luchado por liberar Francia o habían combatido en Indochina."
+    },
+    {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "Los acuerdos de Évian se firmaron el 18 de marzo de 1962 y la independencia llegó el 5 de julio. La fuente estima cerca de un millón de argelinos muertos; otras estimaciones son menores."
     }
    ],
    "vista": "politica"
@@ -31974,6 +32104,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de Granada",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Granada",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Fall of Granada",
+      "url": "https://www.ebsco.com/research-starters/history/fall-granada/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -32000,6 +32135,11 @@ window.CRONO = {
      "titulo": "Consecuencia",
      "nivel": "hecho",
      "texto": "Cerró la Reconquista, y el papa Alejandro VI concedió en 1496 a Isabel y Fernando el título de Reyes Católicos."
+    },
+    {
+     "titulo": "El asedio",
+     "nivel": "hecho",
+     "texto": "El sitio de la ciudad empezó en abril de 1491. La fuente subraya el ejército organizado y la artillería de los Reyes Católicos."
     }
    ],
    "vista": "politica"
@@ -32099,6 +32239,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de la Triple Alianza",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_la_Triple_Alianza",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Paraguayan War",
+      "url": "https://www.ebsco.com/research-starters/history/paraguayan-war/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -32116,6 +32261,11 @@ window.CRONO = {
      "titulo": "Coste humano",
      "nivel": "hecho",
      "texto": "Las cifras de muertos paraguayos por combate, hambre y epidemias varían, pero se acepta que la mortandad, sobre todo masculina, fue enorme."
+    },
+    {
+     "titulo": "Cifras y consecuencias",
+     "nivel": "hecho",
+     "texto": "La fuente estima que Paraguay perdió el 70 % de su población masculina. En Brasil la guerra trajo reformas militares y sociales, hasta la abolición de la esclavitud en 1888."
     }
    ],
    "vista": "politica"
@@ -32142,6 +32292,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de las Comunidades de Castilla",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_las_Comunidades_de_Castilla",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Comunero Revolt",
+      "url": "https://www.ebsco.com/research-starters/history/comunero-revolt/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -32164,6 +32319,11 @@ window.CRONO = {
      "titulo": "Debate abierto",
      "nivel": "hecho",
      "texto": "Los historiadores discuten si fue una revuelta antiseñorial, una de las primeras revoluciones burguesas o un movimiento antifiscal de tono medieval."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Carlos reformó los tribunales reales y limitó los cargos a extranjeros. La fuente añade que la industria textil castellana se hundió ante la competencia exterior y que creció la represión inquisitorial."
     }
    ],
    "vista": "politica"
@@ -32189,6 +32349,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de las Malvinas",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_las_Malvinas",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Encyclopedia.com: Falklands War (The Oxford Companion to British History)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/falklands-war",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -32206,6 +32371,11 @@ window.CRONO = {
      "titulo": "Las víctimas",
      "nivel": "hecho",
      "texto": "Murieron 649 militares argentinos, 255 británicos y tres civiles de las islas."
+    },
+    {
+     "titulo": "La campaña",
+     "nivel": "hecho",
+     "texto": "Londres envió 10.000 soldados y 44 buques de guerra; Estados Unidos intentó mediar sin éxito. La fuente ve en la guerra un punto de inflexión para el gobierno de Thatcher."
     }
    ],
    "vista": "politica"
@@ -32485,6 +32655,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de los Ochenta Años",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Ochenta_A%C3%B1os",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Encyclopedia.com: Dutch Revolt (1568-1648)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dutch-revolt-1568-1648",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -32515,6 +32690,11 @@ window.CRONO = {
      "titulo": "Resultado",
      "nivel": "hecho",
      "texto": "Las Provincias Unidas salieron convertidas en potencia mundial por su armada y su flota mercante, con un gran auge económico y cultural."
+    },
+    {
+     "titulo": "El comienzo y la tregua",
+     "nivel": "hecho",
+     "texto": "Suele fecharse en junio de 1568, con la ejecución de los condes de Egmont y Horn en Bruselas. El resultado quedó casi decidido con la Tregua de los Doce Años de 1609."
     }
    ],
    "vista": "politica"
@@ -34153,6 +34333,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerras de los Balcanes",
       "url": "https://es.wikipedia.org/wiki/Guerras_de_los_Balcanes",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Encyclopedia.com: Balkan Wars",
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/balkan-wars",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -34174,6 +34359,11 @@ window.CRONO = {
      "titulo": "Las potencias",
      "nivel": "hecho",
      "texto": "Las grandes potencias, en especial Rusia y Austria-Hungría, trataron de influir en la evolución política de la zona."
+    },
+    {
+     "titulo": "La mano rusa",
+     "nivel": "hecho",
+     "texto": "La diplomacia rusa facilitó en marzo de 1912 la alianza búlgaro-serbia para frenar el avance de Austria-Hungría; ambos pactaron además con Grecia y Montenegro."
     }
    ],
    "vista": "politica"
@@ -36683,6 +36873,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Imprenta",
       "url": "https://es.wikipedia.org/wiki/Imprenta",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Gutenberg Pioneers the Printing Press",
+      "url": "https://www.ebsco.com/research-starters/history/gutenberg-pioneers-printing-press/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -36705,6 +36900,11 @@ window.CRONO = {
      "titulo": "Antes de la imprenta",
      "nivel": "hecho",
      "texto": "Los libros se difundían en copias manuscritas, muchas hechas por monjes y frailes; producir un solo ejemplar podía llevar años."
+    },
+    {
+     "titulo": "La Biblia",
+     "nivel": "hecho",
+     "texto": "La Biblia de Gutenberg, impresa en Maguncia entre 1452 y 1455, es su logro más conocido; la técnica se extendió por Europa antes de acabar el siglo."
     }
    ],
    "vista": "politica"
@@ -37019,6 +37219,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Partición de la India",
       "url": "https://es.wikipedia.org/wiki/Partici%C3%B3n_de_la_India",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Partition of India",
+      "url": "https://www.ebsco.com/research-starters/history/partition-india/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -37036,6 +37241,11 @@ window.CRONO = {
      "titulo": "El coste",
      "nivel": "hecho",
      "texto": "En la violencia entre comunidades religiosas en el Punjab hubo entre 200.000 y 2 millones de muertos. ACNUR estima en 14 millones los hindúes, sijes y musulmanes desplazados."
+    },
+    {
+     "titulo": "Otras cifras",
+     "nivel": "hecho",
+     "texto": "Esta fuente habla de más de diez millones de personas que cruzaron las fronteras y más de un millón de muertos."
     }
    ],
    "vista": "politica"
@@ -37061,6 +37271,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Guerras de independencia hispanoamericanas",
       "url": "https://es.wikipedia.org/wiki/Guerras_de_independencia_hispanoamericanas",
+      "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Latin American Wars of Independence",
+      "url": "https://www.ebsco.com/research-starters/history/latin-american-wars-independence/",
       "consultado": "2026-11-29"
      }
     ]
@@ -37092,6 +37307,11 @@ window.CRONO = {
      "titulo": "1814 y 1820",
      "nivel": "hecho",
      "texto": "Fernando VII recuperó el trono y reprimió a los liberales, pero no venció a los revolucionarios americanos, que tuvieron apoyo británico. En 1820 se pronunció Riego en Cádiz."
+    },
+    {
+     "titulo": "Los dirigentes",
+     "nivel": "hecho",
+     "texto": "Destacaron Hidalgo, Morelos, Bolívar y San Martín. A mediados de la década de 1820 casi toda la región era independiente, con gran inestabilidad."
     }
    ],
    "vista": "politica"
@@ -40704,6 +40924,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Levantamiento de los bóxers",
       "url": "https://es.wikipedia.org/wiki/Levantamiento_de_los_b%C3%B3xers",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Boxer Rebellion",
+      "url": "https://www.ebsco.com/research-starters/history/boxer-rebellion/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -40721,6 +40946,11 @@ window.CRONO = {
      "titulo": "De dónde venía",
      "nivel": "hecho",
      "texto": "Lo inició la sociedad de la justicia y la armonía; muchos miembros practicaban artes marciales. Había resentimiento contra misioneros que ignoraban obligaciones fiscales y usaban la extraterritorialidad para proteger a sus fieles ante los tribunales."
+    },
+    {
+     "titulo": "El castigo",
+     "nivel": "hecho",
+     "texto": "Intervino una coalición de ocho potencias y el Protocolo de 1901 impuso severas penas a China."
     }
    ],
    "vista": "politica"
@@ -42923,6 +43153,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Marcha sobre Roma",
       "url": "https://es.wikipedia.org/wiki/Marcha_sobre_Roma",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Mussolini's March on Rome",
+      "url": "https://www.ebsco.com/research-starters/history/mussolinis-march-rome/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -42948,6 +43183,11 @@ window.CRONO = {
      "titulo": "Antes de la marcha",
      "nivel": "hecho",
      "texto": "Desde 1919 las escuadras fascistas atacaban a socialistas, comunistas y opositores. Mussolini entró en el parlamento en 1921, y la élite conservadora aceptó al principio el fascismo."
+    },
+    {
+     "titulo": "La decisión del rey",
+     "nivel": "hecho",
+     "texto": "El primer ministro Facta quiso declarar la ley marcial; Víctor Manuel III no la firmó, Facta dimitió y el rey encargó gobierno a Mussolini. Le apoyaban, entre otros, industriales."
     }
    ],
    "vista": "politica"
@@ -43703,6 +43943,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Mayo de 1968 en Francia",
       "url": "https://es.wikipedia.org/wiki/Mayo_de_1968_en_Francia",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: French Students and Workers Rebel Against the Political Order",
+      "url": "https://www.ebsco.com/research-starters/history/french-students-and-workers-rebel-against-political-order/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -43715,6 +43960,11 @@ window.CRONO = {
      "titulo": "Hasta dónde llegó",
      "nivel": "hecho",
      "texto": "De Gaulle llegó a temer una insurrección, aunque la mayoría de los participantes, incluido el Partido Comunista, no se planteó tomar el poder."
+    },
+    {
+     "titulo": "El resultado",
+     "nivel": "hecho",
+     "texto": "Casi diez millones de trabajadores pararon; hubo concesiones en salarios y condiciones, y las fuerzas políticas establecidas frenaron las aspiraciones más radicales."
     }
    ],
    "vista": "politica"
@@ -52784,6 +53034,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Paz de Augsburgo",
       "url": "https://es.wikipedia.org/wiki/Paz_de_Augsburgo",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Peace of Augsburg",
+      "url": "https://www.ebsco.com/research-starters/history/peace-augsburg/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -52814,6 +53069,11 @@ window.CRONO = {
      "titulo": "Lo que quedó fuera",
      "nivel": "hecho",
      "texto": "El calvinismo no se admitía."
+    },
+    {
+     "titulo": "Los excluidos",
+     "nivel": "hecho",
+     "texto": "Quedaron fuera otros grupos protestantes, como zuinglianos y anabaptistas, sin apoyo político suficiente."
     }
    ],
    "vista": "politica"
@@ -54379,6 +54639,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Primera guerra carlista",
       "url": "https://es.wikipedia.org/wiki/Primera_guerra_carlista",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Carlist Wars",
+      "url": "https://www.ebsco.com/research-starters/history/carlist-wars/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -54405,6 +54670,11 @@ window.CRONO = {
      "titulo": "El final en el norte",
      "nivel": "hecho",
      "texto": "El convenio de agosto de 1839, sellado con el abrazo de Vergara entre Maroto y Espartero, cerró el frente norte; en el Maestrazgo se combatió un año más."
+    },
+    {
+     "titulo": "Apoyo exterior",
+     "nivel": "hecho",
+     "texto": "Francia e Inglaterra prestaron ayuda militar importante; hubo guerra de guerrillas en el País Vasco y Navarra y represalias contra la población."
     }
    ],
    "vista": "politica"
@@ -55452,6 +55722,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Rebelión de la India de 1857",
       "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_la_India_de_1857",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Indian Mutiny",
+      "url": "https://www.ebsco.com/research-starters/history/indian-mutiny/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -55478,6 +55753,11 @@ window.CRONO = {
      "titulo": "Nombre",
      "nivel": "hecho",
      "texto": "Algunos historiadores indios la llaman Primera Guerra de Independencia."
+    },
+    {
+     "titulo": "La chispa",
+     "nivel": "hecho",
+     "texto": "Los cartuchos del nuevo fusil Enfield ofendían a soldados hindúes y musulmanes. Entre los dirigentes destacó Lakshmi Bai, rani de Jhansi."
     }
    ],
    "vista": "politica"
@@ -55504,6 +55784,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Rebelión Taiping",
       "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_Taiping",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Taiping Rebellion",
+      "url": "https://www.ebsco.com/research-starters/history/taiping-rebellion/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -55526,6 +55811,11 @@ window.CRONO = {
      "titulo": "Cómo acabó",
      "nivel": "hecho",
      "texto": "La intervención de las potencias occidentales a favor de los Qing, la muerte de Hong en 1864 y la incapacidad de su sucesor. Dejó a la vista la fragilidad del imperio, que cayó en 1911."
+    },
+    {
+     "titulo": "El programa",
+     "nivel": "hecho",
+     "texto": "Tomaron Nankín como capital y defendían reformas radicales, entre ellas el reparto de tierras. La ciudad cayó en 1864."
     }
    ],
    "vista": "politica"
@@ -56386,6 +56676,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Repartos de Polonia",
       "url": "https://es.wikipedia.org/wiki/Repartos_de_Polonia",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Third Partition of Poland",
+      "url": "https://www.ebsco.com/research-starters/politics-and-government/third-partition-poland/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -56408,6 +56703,11 @@ window.CRONO = {
      "titulo": "Después",
      "nivel": "hecho",
      "texto": "El Congreso de Viena de 1815 volvió a trazar las fronteras de las tres zonas."
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "La fuente menciona el soborno de nobles influyentes por las potencias vecinas y una autoridad central débil. En el último reparto Rusia se quedó con cerca de la mitad."
     }
    ],
    "vista": "politica"
@@ -56769,6 +57069,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Restauración borbónica en España",
       "url": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_borb%C3%B3nica_en_Espa%C3%B1a",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Spanish Constitution of 1876",
+      "url": "https://www.ebsco.com/research-starters/law/spanish-constitution-1876/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -56799,6 +57104,11 @@ window.CRONO = {
      "titulo": "Declive",
      "nivel": "hecho",
      "texto": "Dio estabilidad hasta la crisis de 1917 y la dictadura de Primo de Rivera."
+    },
+    {
+     "titulo": "La Constitución",
+     "nivel": "hecho",
+     "texto": "Parlamento de dos cámaras, monarquía limitada y voto ligado a la propiedad; la fuente señala el peso del ejército en el orden público."
     }
    ],
    "vista": "politica"
@@ -57083,6 +57393,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reunificación alemana",
       "url": "https://es.wikipedia.org/wiki/Reunificaci%C3%B3n_alemana",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): East Germany, relaciones y reconocimiento",
+      "url": "https://history.state.gov/countries/german-democratic-republic",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57872,6 +58187,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución Gloriosa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Gloriosa",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Glorious Revolution",
+      "url": "https://www.ebsco.com/research-starters/history/glorious-revolution/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57923,6 +58243,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución de 1868",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_1868",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Spanish Revolution of 1868",
+      "url": "https://www.ebsco.com/research-starters/history/spanish-revolution-1868/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57940,6 +58265,11 @@ window.CRONO = {
      "titulo": "Oposición",
      "nivel": "hecho",
      "texto": "Al desgaste del moderantismo se sumó la alianza de progresistas, con Prim, y desde 1867 la Unión Liberal de Serrano en torno al pacto de Ostende."
+    },
+    {
+     "titulo": "El nuevo régimen",
+     "nivel": "hecho",
+     "texto": "La Constitución de 1869 creó una monarquía constitucional con sufragio universal y declaración de derechos, con Serrano como regente y Prim al frente del gobierno."
     }
    ],
    "vista": "politica"
@@ -58027,6 +58357,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución húngara de 1956",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_h%C3%BAngara_de_1956",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Soviets Crush Hungarian Uprising",
+      "url": "https://www.ebsco.com/research-starters/history/soviets-crush-hungarian-uprising/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -58048,6 +58383,11 @@ window.CRONO = {
      "titulo": "Contexto",
      "nivel": "hecho",
      "texto": "Tras la denuncia de los excesos de Stalin por Jruschov, surgieron movimientos que pedían libertad para elegir el sistema político y frenar a la policía secreta."
+    },
+    {
+     "titulo": "El coste",
+     "nivel": "hecho",
+     "texto": "La intervención a gran escala empezó el 4 de noviembre; la fuente cifra unos 3.000 húngaros muertos, miles de detenidos o ejecutados y muchos huidos."
     }
    ],
    "vista": "politica"
@@ -58311,6 +58651,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución mexicana",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_mexicana",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Mexican Revolution",
+      "url": "https://www.ebsco.com/research-starters/history/mexican-revolution/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -58333,6 +58678,11 @@ window.CRONO = {
      "titulo": "Coste",
      "nivel": "hecho",
      "texto": "Sumando hambrunas, emigración, la gripe de 1918 y la caída de la natalidad, México perdió hasta 3,4 millones de personas."
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "La fuente destaca en el régimen de Díaz la fuerte inversión extranjera, sobre todo estadounidense, entre las causas del malestar."
     }
    ],
    "vista": "politica"
@@ -58629,6 +58979,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revoluciones de 1830",
       "url": "https://es.wikipedia.org/wiki/Revoluciones_de_1830",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: July Revolution",
+      "url": "https://www.ebsco.com/research-starters/history/july-revolution/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -58650,6 +59005,11 @@ window.CRONO = {
      "titulo": "El Reino Unido",
      "nivel": "hecho",
      "texto": "No participó, pero en esos años surgieron allí el movimiento obrero y el cartismo, que pedía ampliar el voto."
+    },
+    {
+     "titulo": "El detonante",
+     "nivel": "hecho",
+     "texto": "Carlos X disolvió la Cámara de Diputados e impuso censura; París se levantó del 26 al 28 de julio."
     }
    ],
    "vista": "politica"
@@ -58675,6 +59035,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Revoluciones de 1848",
       "url": "https://es.wikipedia.org/wiki/Revoluciones_de_1848",
+      "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: European Revolutions of 1848",
+      "url": "https://www.ebsco.com/research-starters/history/european-revolutions-1848/",
       "consultado": "2026-11-29"
      }
     ]
@@ -58706,6 +59071,11 @@ window.CRONO = {
      "titulo": "Novedad",
      "nivel": "hecho",
      "texto": "Junto a lo liberal y nacional, aparecen las primeras muestras organizadas del movimiento obrero."
+    },
+    {
+     "titulo": "Francia",
+     "nivel": "hecho",
+     "texto": "El levantamiento de febrero creó la Segunda República, con sufragio universal masculino y derecho al trabajo; las divisiones sociales entre los revolucionarios facilitaron la reacción."
     }
    ],
    "vista": "politica"
@@ -60273,6 +60643,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Santa Alianza",
       "url": "https://es.wikipedia.org/wiki/Santa_Alianza",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Holy Alliance Is Formed",
+      "url": "https://www.ebsco.com/research-starters/history/holy-alliance-formed/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -60294,6 +60669,11 @@ window.CRONO = {
      "titulo": "Quién quedó fuera",
      "nivel": "hecho",
      "texto": "Dejaba fuera al Imperio otomano y al Reino Unido. No debe confundirse con la Cuádruple Alianza del mismo año, que sí incluía a los británicos."
+    },
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "Después se sumaron otros países; el texto era tan vago que apenas obligaba a nada, aunque se invocó para justificar la represión de revueltas."
     }
    ],
    "vista": "politica"
@@ -61081,6 +61461,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Segunda República española",
       "url": "https://es.wikipedia.org/wiki/Segunda_Rep%C3%BAblica_espa%C3%B1ola",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Second Spanish Republic Is Proclaimed",
+      "url": "https://www.ebsco.com/research-starters/history/second-spanish-republic-proclaimed/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -61106,6 +61491,11 @@ window.CRONO = {
      "titulo": "1934",
      "nivel": "hecho",
      "texto": "El episodio más grave en paz fue la insurrección anarquista y socialista de 1934, que en Asturias fue una revolución social sofocada con el ejército."
+    },
+    {
+     "titulo": "Las reformas",
+     "nivel": "hecho",
+     "texto": "La República emprendió la autonomía regional y la separación de la Iglesia, lo que polarizó el país."
     }
    ],
    "vista": "politica"
@@ -62032,6 +62422,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Solidaridad (Polonia)",
       "url": "https://es.wikipedia.org/wiki/Solidaridad_%28Polonia%29",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Encyclopedia.com: Solidarity",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/solidarity",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -62057,6 +62452,11 @@ window.CRONO = {
      "titulo": "Seguir el poder",
      "nivel": "hecho",
      "texto": "Lo apoyaron los gobiernos de Reagan y de Thatcher, y la Iglesia católica participó activamente; Karol Wojtyła, luego Juan Pablo II, tuvo un papel relevante."
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "En los años setenta el gobierno de Gierek financió con préstamos de bancos occidentales la modernización y el consumo. La elección de Juan Pablo II en 1978 y su visita de 1979 movilizaron a la sociedad."
     }
    ],
    "vista": "politica"
@@ -65764,6 +66164,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Utrecht",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Utrecht",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Encyclopedia.com: Peace of Utrecht (1713)",
+      "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/peace-utrecht",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -65781,6 +66186,11 @@ window.CRONO = {
      "titulo": "Lo que ganó Gran Bretaña",
      "nivel": "hecho",
      "texto": "Gibraltar, Menorca y ventajas comerciales en la América española: el asiento de esclavos, concedido a la Compañía de los Mares del Sur, por 144.000 personas en treinta años, y un navío de permiso anual."
+    },
+    {
+     "titulo": "Varios finales",
+     "nivel": "hecho",
+     "texto": "Fueron veintitrés tratados y convenios: Francia y Austria pactaron en Rastatt en marzo de 1714, España y Portugal en febrero de 1715, y Austria no firmó con España hasta 1725."
     }
    ],
    "vista": "politica"
@@ -66179,6 +66589,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Trienio Liberal",
       "url": "https://es.wikipedia.org/wiki/Trienio_Liberal",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Encyclopedia.com: Rafael del Riego (The Columbia Encyclopedia)",
+      "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/riego-y-nunez-rafael-del",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -66209,6 +66624,11 @@ window.CRONO = {
      "titulo": "América",
      "nivel": "hecho",
      "texto": "Durante estos años se independizaron casi todos los territorios continentales americanos."
+    },
+    {
+     "titulo": "Riego",
+     "nivel": "hecho",
+     "texto": "Fue presidente de las Cortes, combatió a la invasión francesa y fue ejecutado por traición en 1823. La marcha de sus tropas, el Himno de Riego, quedó como himno republicano."
     }
    ],
    "vista": "politica"
