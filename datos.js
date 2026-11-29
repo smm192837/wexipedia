@@ -921,6 +921,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "abolicion-de-la-esclavitud-imperio-britanico-1833",
+   "tipo": "hecho",
+   "titulo": "La ley de abolición de la esclavitud en el Imperio británico (1833)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1833,
+    "fuente": "oficial",
+    "texto": "28 de agosto de 1833"
+   },
+   "resumen": "El Parlamento británico ilegaliza la esclavitud en la mayor parte de su imperio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La ley recibió la sanción real el 28 de agosto de 1833 y entró en vigor el 1 de agosto de 1834. Ampliaba la prohibición de la trata de 1807 y hacía ilegal poseer esclavos en la mayor parte del Imperio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de abolición de la esclavitud de 1833",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_abolici%C3%B3n_de_la_esclavitud_de_1833",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "east-india-company-1600",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Excepciones",
+     "nivel": "hecho",
+     "texto": "Quedaron fuera los territorios de la Compañía de las Indias Orientales, Ceilán y Santa Elena."
+    },
+    {
+     "titulo": "Libertad por fases",
+     "nivel": "hecho",
+     "texto": "Solo los menores de seis años quedaron libres de inmediato; los demás pasaron a ser «aprendices», una servidumbre que se suprimió en dos etapas."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "abuelo-de-hitler",
    "tipo": "hecho",
    "titulo": "El abuelo desconocido de Hitler",
@@ -2814,6 +2861,48 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "apertura-del-canal-de-suez-1869",
+   "tipo": "hecho",
+   "titulo": "La apertura del canal de Suez (1869)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1869,
+    "fuente": "oficial",
+    "texto": "17 de noviembre de 1869"
+   },
+   "resumen": "Se inaugura el canal que une el Mediterráneo con el mar Rojo y acorta la ruta entre Europa y Asia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El canal de Suez, impulsado por Fernando de Lesseps entre 1859 y 1869, se inauguró oficialmente el 17 de noviembre de 1869. Evita rodear África por el cabo de Buena Esperanza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Canal de Suez",
+      "url": "https://es.wikipedia.org/wiki/Canal_de_Suez",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "crisis-de-suez-1956",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Propiedad",
+     "nivel": "hecho",
+     "texto": "Egipto nacionalizó en 1956 la compañía franco-británica que lo explotaba."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "apollo-global-management",
    "tipo": "hecho",
    "titulo": "Apollo Global Management",
@@ -3226,6 +3315,57 @@ window.CRONO = {
    "citas": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "armada-invencible-1588",
+   "tipo": "hecho",
+   "titulo": "La Armada Invencible (1588)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1588,
+    "fuente": "oficial",
+    "texto": "1588"
+   },
+   "resumen": "Expedición de Felipe II para invadir Inglaterra y destronar a Isabel I, que fracasa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1588 Felipe II envió la Grande y Felicísima Armada para apoyar un desembarco de los Tercios de Flandes en Inglaterra y echar del trono a Isabel I, sin intención de anexionar las islas. Los temporales causaron muchos naufragios; unos 87 barcos, dos tercios, volvieron a España sin cumplir la misión.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Armada Invencible",
+      "url": "https://es.wikipedia.org/wiki/Armada_Invencible",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-ii",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-de-los-ochenta-anos-1568",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Motivos",
+     "nivel": "hecho",
+     "texto": "La ejecución de María Estuardo, la piratería inglesa contra España y la guerra de Flandes."
+    },
+    {
+     "titulo": "La guerra siguió",
+     "nivel": "hecho",
+     "texto": "En 1589 Inglaterra lanzó su propia expedición contra puertos peninsulares. La guerra duró dieciséis años más y acabó con el Tratado de Londres de 1604, favorable a España."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -7997,6 +8137,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "batalla-de-lepanto-1571",
+   "tipo": "hecho",
+   "titulo": "La batalla de Lepanto (1571)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1571,
+    "fuente": "oficial",
+    "texto": "1571"
+   },
+   "resumen": "La Liga Santa, impulsada por Pío V, derrota a la flota otomana frente a Grecia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 7 de octubre de 1571, en el golfo de Patras, la Liga Santa —Monarquía Hispánica, Estados Pontificios, Venecia, Orden de Malta, Génova y Saboya—, mandada por Juan de Austria, venció a la armada otomana. Frenó durante unas décadas su expansión por el Mediterráneo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Lepanto",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Lepanto",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-ii",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "caida-constantinopla-1453",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién pagó",
+     "nivel": "hecho",
+     "texto": "La liga la financió en gran parte Felipe II, y Venecia fue quien más barcos aportó."
+    },
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "Los turcos reconstruyeron pronto la flota, pero la pérdida de tripulaciones les quitó la iniciativa naval desde la década de 1580. Fue el último gran combate occidental librado casi por entero entre naves de remo."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "bateria-niquel-hierro",
    "tipo": "hecho",
    "titulo": "La batería de níquel-hierro de Edison",
@@ -10171,6 +10362,56 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "burbuja-de-los-mares-del-sur-1720",
+   "tipo": "hecho",
+   "titulo": "La burbuja de los Mares del Sur (1720)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1720,
+    "fuente": "oficial",
+    "texto": "1720"
+   },
+   "resumen": "Especulación con las acciones de la Compañía de los Mares del Sur que estalla en Gran Bretaña.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía de los Mares del Sur tenía el monopolio del comercio británico con la América española, concedido tras Utrecht, y a cambio asumió la deuda pública de la guerra. La fiebre por sus acciones estalló en 1720, cuando se vio que las oportunidades prometidas no eran realizables.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Burbuja de los mares del Sur",
+      "url": "https://es.wikipedia.org/wiki/Burbuja_de_los_mares_del_Sur",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-utrecht-1713",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "tulipomania-1637",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién invirtió",
+     "nivel": "hecho",
+     "texto": "Desde pequeños ahorradores hasta los lores más ricos, atraídos por los rumores sobre las riquezas de Sudamérica, aunque el comercio con los virreinatos estaba muy restringido."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "bush-escuela-sarasota-2001",
@@ -15586,6 +15827,57 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "comuna-de-paris-1871",
+   "tipo": "hecho",
+   "titulo": "La Comuna de París (1871)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1871,
+    "fuente": "oficial",
+    "texto": "18 de marzo de 1871 – 28 de mayo de 1871"
+   },
+   "resumen": "Gobierno insurreccional de París de inspiración socialista que duró unos dos meses.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Del 18 de marzo al 28 de mayo de 1871, tras la derrota ante Alemania, la Guardia Nacional tomó París, rechazó la autoridad de la Tercera República y formó un gobierno propio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Comuna de París",
+      "url": "https://es.wikipedia.org/wiki/Comuna_de_Par%C3%ADs",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-franco-prusiana",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "manifiesto-comunista-1848",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Medidas",
+     "nivel": "hecho",
+     "texto": "Autogestión de fábricas abandonadas, guarderías para hijos de obreras, laicidad del Estado, condonación de alquileres impagados y abolición del trabajo infantil; cerraron iglesias y escuelas católicas."
+    },
+    {
+     "titulo": "Cómo se interpreta",
+     "nivel": "hecho",
+     "texto": "Los marxistas la consideran la primera dictadura del proletariado; los anarquistas no están de acuerdo."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "concesiones-mussolini-iglesia-1937",
    "tipo": "hecho",
    "titulo": "Las concesiones de Mussolini a la Santa Sede (1937)",
@@ -16156,6 +16448,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "conferencia-de-berlin-1884",
+   "tipo": "hecho",
+   "titulo": "La Conferencia de Berlín y el reparto de África (1884-1885)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1884,
+    "fuente": "oficial",
+    "texto": "15 de noviembre de 1884 – 26 de febrero de 1885",
+    "hasta": 1885
+   },
+   "resumen": "Las potencias fijan reglas para repartirse África.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Conferencia de Berlín, organizada por Bismarck del 15 de noviembre de 1884 al 26 de febrero de 1885, trató los problemas de la expansión colonial en África y su reparto. Estableció que para reclamar soberanía sobre un territorio había que ocuparlo de forma efectiva y comunicarlo a los demás.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conferencia de Berlín",
+      "url": "https://es.wikipedia.org/wiki/Conferencia_de_Berl%C3%ADn",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "congreso-de-berlin-1878",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El Congo",
+     "nivel": "hecho",
+     "texto": "El Estado Libre del Congo quedó como posesión personal de Leopoldo II de Bélgica y pasó más tarde al Estado belga."
+    },
+    {
+     "titulo": "Resultado",
+     "nivel": "hecho",
+     "texto": "Sentó las bases de una ocupación del continente prácticamente concluida en 1914."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "conferencia-de-potsdam-1945",
    "tipo": "hecho",
    "titulo": "La conferencia de Potsdam (1945)",
@@ -16331,6 +16675,104 @@ window.CRONO = {
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
+  },
+  {
+   "id": "congreso-de-berlin-1878",
+   "tipo": "hecho",
+   "titulo": "El Congreso de Berlín (1878)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1878,
+    "fuente": "oficial",
+    "texto": "13 de junio de 1878 – 13 de julio de 1878"
+   },
+   "resumen": "Las potencias revisan lo que Rusia había impuesto al Imperio otomano y reordenan los Balcanes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Del 13 de junio al 13 de julio de 1878, con Bismarck como mediador, las potencias revisaron el Tratado de San Stefano, salido de la guerra ruso-turca. Quitaron a los otomanos muchas posesiones europeas, no se las dieron a Rusia y redujeron mucho lo ganado por Bulgaria.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Congreso de Berlín",
+      "url": "https://es.wikipedia.org/wiki/Congreso_de_Berl%C3%ADn",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-de-crimea",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Por qué",
+     "nivel": "hecho",
+     "texto": "Gran Bretaña no aceptaba una Gran Bulgaria alineada con Rusia y envió su flota cerca de Constantinopla; la conferencia buscó evitar la guerra."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "congreso-de-viena-1814",
+   "tipo": "hecho",
+   "titulo": "El Congreso de Viena (1814-1815)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1814,
+    "fuente": "oficial",
+    "texto": "18 de septiembre de 1814 – 9 de junio de 1815",
+    "hasta": 1815
+   },
+   "resumen": "Las potencias vencedoras de Napoleón rehacen las fronteras de Europa y restauran las monarquías.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Congreso de Viena se reunió del 18 de septiembre de 1814 al 9 de junio de 1815 para restablecer fronteras tras la derrota de Napoleón y asegurar un equilibrio de poder. Sus principios fueron la legitimidad monárquica y ese equilibrio; el impulsor principal fue Metternich.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Congreso de Viena",
+      "url": "https://es.wikipedia.org/wiki/Congreso_de_Viena",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerras-napoleonicas",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "santa-alianza-1815",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién marcó la línea",
+     "nivel": "hecho",
+     "texto": "Metternich y el británico Castlereagh quisieron que los monarcas garantizaran el orden y sofocaran el liberalismo; la idea agradó al zar Alejandro I."
+    },
+    {
+     "titulo": "Acta Final",
+     "nivel": "hecho",
+     "texto": "Los cambios territoriales y las alianzas se recogieron en un Acta Final firmada nueve días antes de Waterloo. Fernando VII se negó a firmarla hasta 1817."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "congreso-iberico-astrologia-vigo-2016",
@@ -17272,6 +17714,61 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "constitucion-de-cadiz-1812",
+   "tipo": "hecho",
+   "titulo": "La Constitución de Cádiz (1812)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1812,
+    "fuente": "oficial",
+    "texto": "19 de marzo de 1812"
+   },
+   "resumen": "Primera Constitución española, aprobada por las Cortes en plena guerra y pensada para todo el imperio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Constitución de 1812 fue promulgada por las Cortes reunidas en Cádiz el 19 de marzo de 1812. Ponía la soberanía en la Nación y no en el rey, establecía monarquía constitucional y separación de poderes, y regiría también en América.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución española de 1812",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1812",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "trienio-liberal-1820",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "independencias-hispanoamericanas-1809",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contenido",
+     "nivel": "hecho",
+     "texto": "Limitaba los poderes del rey y recogía sufragio masculino indirecto, libertad de imprenta y de industria, derecho de propiedad y abolición de los señoríos."
+    },
+    {
+     "titulo": "Vigencia",
+     "nivel": "hecho",
+     "texto": "Fernando VII la derogó el 4 de mayo de 1814. Volvió entre 1820 y 1823 y, brevemente, en 1836-1837. En su primera etapa apenas llegó a aplicarse."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "constitucion-espanola-de-1978",
@@ -20606,6 +21103,100 @@ window.CRONO = {
      "titulo": "Cómo nació",
      "nivel": "hecho",
      "texto": "Siguió a las audiencias en el Senado en las que Ferdinand Pecora interrogó a directivos de la banca sobre su papel en la crisis."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "derogacion-de-las-leyes-de-cereales-1846",
+   "tipo": "hecho",
+   "titulo": "La derogación de las leyes de cereales en Gran Bretaña (1846)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1846,
+    "fuente": "oficial",
+    "texto": "1846"
+   },
+   "resumen": "Gran Bretaña suprime los aranceles que protegían a sus cereales y avanza hacia el libre comercio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Las leyes de cereales gravaron la importación de grano entre 1815 y 1846 para sostener los precios en favor de los terratenientes. Se derogaron en 1846 tras la campaña de la Liga contra las Leyes de Cereales, creada en Mánchester en 1839 con el patrocinio de Richard Cobden.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leyes de cereales",
+      "url": "https://es.wikipedia.org/wiki/Leyes_de_cereales",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-industrial",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "patron-oro-1870",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Intereses en juego",
+     "nivel": "hecho",
+     "texto": "Sus contrarios sostenían que subían los costes de la industria. La abolición mostró el nuevo peso político de la clase media inglesa."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "desamortizacion-de-mendizabal-1836",
+   "tipo": "hecho",
+   "titulo": "La desamortización de Mendizábal (1836-1837)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1836,
+    "fuente": "oficial",
+    "texto": "1836 – 1837",
+    "hasta": 1837
+   },
+   "resumen": "El Estado español suprime conventos y subasta sus bienes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El gobierno de Juan Álvarez Mendizábal suprimió los monasterios de órdenes monacales y militares (1835), ordenó vender sus inmuebles (19 de febrero de 1836) y extendió la supresión a las congregaciones masculinas. Es, con la de Madoz, una de las dos grandes desamortizaciones liberales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Desamortización española",
+      "url": "https://es.wikipedia.org/wiki/Desamortizaci%C3%B3n_espa%C3%B1ola",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-guerra-carlista-1833",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién compró",
+     "nivel": "hecho",
+     "texto": "Las comisiones municipales que dividían los lotes aprovecharon para formar lotes grandes, fuera del alcance de los pequeños propietarios y asequibles a las oligarquías adineradas."
+    },
+    {
+     "titulo": "Proceso largo",
+     "nivel": "hecho",
+     "texto": "Las desamortizaciones empezaron en 1798, con Godoy, y se cerraron en 1924."
     }
    ],
    "vista": "economia"
@@ -26559,6 +27150,57 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "expulsion-de-los-judios-de-espana-1492",
+   "tipo": "hecho",
+   "titulo": "La expulsión de los judíos de España (1492)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1492,
+    "fuente": "oficial",
+    "texto": "1492"
+   },
+   "resumen": "Los Reyes Católicos ordenan por el Edicto de Granada la salida de los judíos de Castilla y Aragón que no se convirtieran.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1492 los Reyes Católicos expulsaron a los judíos de Castilla y Aragón mediante el Edicto de Granada, con el argumento declarado de que dejaran de influir en los conversos para que siguieran practicando el judaísmo. Portugal los expulsó en 1497 y Navarra en 1498.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Expulsión de los judíos de España",
+      "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_jud%C3%ADos_de_Espa%C3%B1a",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-granada-1482",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "inquisicion-espanola",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "De dónde venía",
+     "nivel": "hecho",
+     "texto": "El decreto cerró un siglo de persecuciones, matanzas como las de 1391 y conversiones forzadas. La Inquisición se había creado para perseguir a los conversos que seguían con su antigua fe."
+    },
+    {
+     "titulo": "Cifras en discusión",
+     "nivel": "hecho",
+     "texto": "Las fuentes de la época dan entre 150.000 y 600.000 expulsados; los estudios modernos, entre 50.000 y 200.000. Algunos historiadores creen que la mayoría optó por convertirse."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "expulsion-jesuitas-1767",
    "tipo": "hecho",
    "titulo": "Expulsión de los jesuitas (1767)",
@@ -30275,6 +30917,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-chino-japonesa-1894",
+   "tipo": "hecho",
+   "titulo": "La primera guerra chino-japonesa (1894-1895)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1894,
+    "fuente": "oficial",
+    "texto": "25 de julio de 1894 – 17 de abril de 1895",
+    "hasta": 1895
+   },
+   "resumen": "Japón derrota a la China Qing en la disputa por Corea.",
+   "segun": [],
+   "oficial": {
+    "resumen": "China y Japón combatieron del 25 de julio de 1894 al 17 de abril de 1895, sobre todo por la influencia en Corea, Estado tributario chino. Tras meses de victorias japonesas y la pérdida de Port Arthur y Weihaiwei, China pidió la paz y firmó el Tratado de Shimonoseki.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera guerra sino-japonesa",
+      "url": "https://es.wikipedia.org/wiki/Primera_guerra_sino-japonesa",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "restauracion-meiji-1868",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-ruso-japonesa",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Detonante",
+     "nivel": "hecho",
+     "texto": "En 1894 China envió tropas a Corea contra la revuelta Donghak; Japón respondió con su propio ejército, tomó Seúl e instaló un gobierno afín."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-civil-espanola",
    "tipo": "hecho",
    "titulo": "Guerra civil española (1936-1939)",
@@ -30799,6 +31488,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-granada-1482",
+   "tipo": "hecho",
+   "titulo": "La guerra y la toma de Granada (1482-1492)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1482,
+    "fuente": "oficial",
+    "texto": "1482 – 1492",
+    "hasta": 1492
+   },
+   "resumen": "Campañas de Isabel I de Castilla y Fernando II de Aragón que acaban con el reino nazarí, el último reino musulmán de la península.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de Granada enfrentó entre 1482 y 1492 a los Reyes Católicos con el reino nazarí. Terminó con la rendición de Boabdil; las llaves de la ciudad se entregaron el 2 de enero de 1492 y el reino se integró en la Corona de Castilla.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de Granada",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Granada",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "expulsion-de-los-judios-de-espana-1492",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "caida-constantinopla-1453",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién puso qué",
+     "nivel": "hecho",
+     "texto": "El peso principal fue de Castilla, con la nobleza y el clero. Aragón aportó al rey, colaboración naval, expertos artilleros y préstamos. Las luchas internas del bando nazarí favorecieron la victoria cristiana."
+    },
+    {
+     "titulo": "Consecuencia",
+     "nivel": "hecho",
+     "texto": "Cerró la Reconquista, y el papa Alejandro VI concedió en 1496 a Isabel y Fernando el título de Reyes Católicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-irak",
    "tipo": "hecho",
    "titulo": "Guerra de Irak",
@@ -30869,6 +31610,97 @@ window.CRONO = {
     }
    ],
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-la-triple-alianza-1864",
+   "tipo": "hecho",
+   "titulo": "La guerra de la Triple Alianza (1864-1870)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1864,
+    "fuente": "oficial",
+    "texto": "1864 – 1870",
+    "hasta": 1870
+   },
+   "resumen": "Brasil, Argentina y Uruguay contra Paraguay, con una mortandad enorme para los paraguayos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra del Paraguay enfrentó de 1864 a 1870 al Paraguay de Francisco Solano López con Brasil, Argentina y Uruguay. López acudió en ayuda del gobierno blanco uruguayo frente a la intervención brasileña. Murió en Cerro Corá el 1 de marzo de 1870.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de la Triple Alianza",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_la_Triple_Alianza",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Causas discutidas",
+     "nivel": "hecho",
+     "texto": "El revisionismo argentino y la visión tradicional paraguaya dan un papel principal a los intereses británicos; la historiografía liberal clásica señala la política de López en el Río de la Plata."
+    },
+    {
+     "titulo": "Coste humano",
+     "nivel": "hecho",
+     "texto": "Las cifras de muertos paraguayos por combate, hambre y epidemias varían, pero se acepta que la mortandad, sobre todo masculina, fue enorme."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-las-comunidades-de-castilla-1520",
+   "tipo": "hecho",
+   "titulo": "La guerra de las Comunidades de Castilla (1520-1522)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1520,
+    "fuente": "oficial",
+    "texto": "1520 – 1522",
+    "hasta": 1522
+   },
+   "resumen": "Levantamiento de ciudades castellanas contra el gobierno de Carlos I, derrotado en Villalar.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1520 y 1522 las ciudades comuneras, con Segovia, Toledo y Valladolid a la cabeza, se alzaron al comienzo del reinado de Carlos I. Las tropas imperiales, apoyadas por la alta nobleza, las derrotaron en Villalar el 23 de abril de 1521; Padilla, Bravo y Maldonado fueron decapitados al día siguiente.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de las Comunidades de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_las_Comunidades_de_Castilla",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-v",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Causas",
+     "nivel": "hecho",
+     "texto": "El malestar con la corte flamenca del rey y las exigencias de dinero antes de su viaje a Alemania para la elección imperial. Los rebeldes miraron a la reina Juana, que no colaboró."
+    },
+    {
+     "titulo": "Debate abierto",
+     "nivel": "hecho",
+     "texto": "Los historiadores discuten si fue una revuelta antiseñorial, una de las primeras revoluciones burguesas o un movimiento antifiscal de tono medieval."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -31164,6 +31996,62 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-los-ochenta-anos-1568",
+   "tipo": "hecho",
+   "titulo": "La guerra de los Ochenta Años o de Flandes (1568-1648)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1568,
+    "fuente": "oficial",
+    "texto": "1568 – 1648",
+    "hasta": 1648
+   },
+   "resumen": "Rebelión de parte de los Países Bajos contra Felipe II que acaba con la independencia de las Provincias Unidas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La rebelión neerlandesa empezó en 1568, bajo la gobernación de Margarita de Parma, y terminó en 1648, cuando la Paz de Westfalia reconoció la independencia de las siete Provincias Unidas. Bélgica y Luxemburgo siguieron leales a la Corona.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de los Ochenta Años",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Ochenta_A%C3%B1os",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-ii",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "paz-de-westfalia-1648",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-de-amsterdam",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Dinero",
+     "nivel": "hecho",
+     "texto": "El coste de sostener la guerra contribuyó en gran parte a las sucesivas bancarrotas de la Corona española en los siglos XVI y XVII y al hundimiento de su economía."
+    },
+    {
+     "titulo": "Resultado",
+     "nivel": "hecho",
+     "texto": "Las Provincias Unidas salieron convertidas en potencia mundial por su armada y su flota mercante, con un gran auge económico y cultural."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -32204,6 +33092,44 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. Siguiendo la regla de seguir el dinero y el poder, hay un hecho incómodo en la fuente: Irak recibió ayuda de Estados Unidos, Francia, la Unión Soviética y otras potencias mientras usaba armas químicas, y la comunidad internacional no reaccionó. Cuánto dinero, qué armas y qué empresas, y en qué condiciones, no consta con cifras en esta fuente: queda como tema abierto, a documentar con fuentes específicas, no como dato. La deuda iraquí con Kuwait de esta guerra es una de las causas de la siguiente, la del Golfo de 1991, que tiene ficha propia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-mexico-estados-unidos-1846",
+   "tipo": "hecho",
+   "titulo": "La guerra entre México y Estados Unidos (1846-1848)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1846,
+    "fuente": "oficial",
+    "texto": "1846 – 1848",
+    "hasta": 1848
+   },
+   "resumen": "La invasión estadounidense acaba con la cesión de más de la mitad del territorio mexicano.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra comenzó en 1846, cuando Estados Unidos desplegó tropas más allá del río Nueces; en 1847 desembarcó en Veracruz y tomó la capital. Por el Tratado de Guadalupe Hidalgo, México cedió más de la mitad de su territorio, incluidas California, Nuevo México, Arizona, Nevada, Utah y Texas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Intervención estadounidense en México",
+      "url": "https://es.wikipedia.org/wiki/Intervenci%C3%B3n_estadounidense_en_M%C3%A9xico",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedente",
+     "nivel": "hecho",
+     "texto": "La colonización y separación de Texas, república desde 1836 y admitida como estado en 1845; México nunca reconoció su independencia."
     }
    ],
    "vista": "politica"
@@ -35231,6 +36157,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "imprenta-de-gutenberg-1450",
+   "tipo": "hecho",
+   "titulo": "La imprenta de tipos móviles de Gutenberg (c. 1450)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1450,
+    "fuente": "oficial",
+    "texto": "mediados del siglo XV",
+    "aprox": true
+   },
+   "resumen": "Gutenberg reúne técnicas ya conocidas y otras nuevas en un sistema de impresión sencillo y barato que transforma la difusión de libros en Europa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La imprenta es un método mecánico para reproducir textos e imágenes. Su implantación en Europa a mediados del siglo XV trajo una enorme transformación cultural. La aportación decisiva de Gutenberg fue unir elementos diversos, añadir otros y combinarlos en un sistema completo, funcional y económico.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imprenta",
+      "url": "https://es.wikipedia.org/wiki/Imprenta",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reforma-protestante-1517",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "En China, Bi Sheng creó entre 1041 y 1048 tipos móviles de porcelana, y en Corea se fabricaron tipos metálicos en 1234. En la Europa medieval se imprimía con xilografía, tallando a mano cada plancha."
+    },
+    {
+     "titulo": "Antes de la imprenta",
+     "nivel": "hecho",
+     "texto": "Los libros se difundían en copias manuscritas, muchas hechas por monjes y frailes; producir un solo ejemplar podía llevar años."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "in-eminenti-apostolatus-1738",
    "tipo": "hecho",
    "titulo": "Bula In eminenti apostolatus specula (1738)",
@@ -35547,6 +36521,62 @@ window.CRONO = {
      "titulo": "El coste",
      "nivel": "hecho",
      "texto": "En la violencia entre comunidades religiosas en el Punjab hubo entre 200.000 y 2 millones de muertos. ACNUR estima en 14 millones los hindúes, sijes y musulmanes desplazados."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "independencias-hispanoamericanas-1809",
+   "tipo": "hecho",
+   "titulo": "Las independencias hispanoamericanas (1809-1829)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1809,
+    "fuente": "oficial",
+    "texto": "1809 – 1829",
+    "hasta": 1829
+   },
+   "resumen": "Guerras en las que la mayor parte de la América española se separa de la Monarquía.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1809 y 1829 se enfrentaron en el Imperio español los partidarios de mantener la autoridad de la Corona y los de la independencia, que vencieron y formaron nuevos Estados. Se consideran también guerras civiles.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerras de independencia hispanoamericanas",
+      "url": "https://es.wikipedia.org/wiki/Guerras_de_independencia_hispanoamericanas",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "constitucion-de-cadiz-1812",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "trienio-liberal-1820",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El vacío de poder",
+     "nivel": "hecho",
+     "texto": "En 1808 Napoleón forzó las abdicaciones de Bayona y puso en el trono a su hermano José; en España y en América se consideró ilegítimo."
+    },
+    {
+     "titulo": "1814 y 1820",
+     "nivel": "hecho",
+     "texto": "Fernando VII recuperó el trono y reprimió a los liberales, pero no venció a los revolucionarios americanos, que tuvieron apoyo británico. En 1820 se pronunció Riego en Cádiz."
     }
    ],
    "vista": "politica"
@@ -50225,6 +51255,108 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "panico-de-1873",
+   "tipo": "hecho",
+   "titulo": "El pánico de 1873",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1873,
+    "fuente": "oficial",
+    "texto": "9 de mayo de 1873 – 18 de septiembre de 1873"
+   },
+   "resumen": "Caída de la bolsa de Viena y quiebra de Jay Cooke que abren una larga depresión internacional.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La caída de la bolsa de Viena en mayo y la quiebra de la firma Jay Cooke and Company, de Filadelfia, el 18 de septiembre de 1873 desataron un pánico que inició una depresión de alcance mundial, prolongada según la fuente hasta 1879.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pánico de 1873",
+      "url": "https://es.wikipedia.org/wiki/P%C3%A1nico_de_1873",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "panico-financiero-de-1907",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "patron-oro-1870",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El ferrocarril",
+     "nivel": "hecho",
+     "texto": "Cooke no logró colocar los bonos del Ferrocarril del Pacífico Norte, del que había acabado controlando el 75 %; al saberse, los inversores retiraron su dinero."
+    },
+    {
+     "titulo": "Dinero escaso",
+     "nivel": "hecho",
+     "texto": "La política monetaria restrictiva del gobierno de Grant agravó la situación de las entidades endeudadas."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "panico-financiero-de-1907",
+   "tipo": "hecho",
+   "titulo": "El pánico financiero de 1907",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1907,
+    "fuente": "oficial",
+    "texto": "octubre de 1907"
+   },
+   "resumen": "Crisis bancaria en Estados Unidos, contenida con ayuda de J. P. Morgan, que impulsa la creación de la Reserva Federal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1907 la bolsa de Nueva York cayó cerca de un 51 % respecto al máximo del año anterior y quebraron bancos y sociedades fiduciarias. Tras fracasar en octubre un intento de acaparar las acciones de United Copper, el pánico se extendió; J. P. Morgan aportó grandes sumas y convenció a otros banqueros.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pánico financiero de 1907",
+      "url": "https://es.wikipedia.org/wiki/P%C3%A1nico_financiero_de_1907",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "creacion-reserva-federal-1913",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "panico-de-1873",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Causas en discusión",
+     "nivel": "hecho",
+     "texto": "La mayoría de economistas señala la falta de liquidez, la desconfianza y la ausencia de un prestamista de última instancia; la escuela austriaca culpa a la inflación impulsada por el secretario del Tesoro."
+    },
+    {
+     "titulo": "Consecuencia",
+     "nivel": "hecho",
+     "texto": "Al año siguiente el senador Aldrich presidió una comisión sobre la crisis cuyas propuestas llevaron a la Reserva Federal."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "papas-negro-blanco-gris",
    "tipo": "hecho",
    "titulo": "El papa blanco, el papa negro y el papa gris",
@@ -50908,6 +52040,168 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "patron-oro-1870",
+   "tipo": "hecho",
+   "titulo": "El patrón oro internacional (1870-1913)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1870,
+    "fuente": "oficial",
+    "texto": "1870 – 1913",
+    "hasta": 1913
+   },
+   "resumen": "Sistema en que cada moneda equivale a una cantidad fija de oro y los billetes pueden cambiarse por él.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En el patrón oro el valor de la moneda se fija en una cantidad de oro y el emisor se compromete a convertirla. Reguló el sistema monetario internacional aproximadamente entre 1870 y 1913.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Patrón oro",
+      "url": "https://es.wikipedia.org/wiki/Patr%C3%B3n_oro",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "bretton-woods-fmi-1944",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su final",
+     "nivel": "hecho",
+     "texto": "En la Primera Guerra Mundial los gobiernos imprimieron más dinero del que podían respaldar. Gran Bretaña, país central del sistema, lo abandonó en 1931."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "En Bretton Woods el dólar pasó a ser la divisa internacional ligada al oro, vínculo roto definitivamente en 1971."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "paz-de-augsburgo-1555",
+   "tipo": "hecho",
+   "titulo": "La Paz de Augsburgo (1555)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1555,
+    "fuente": "oficial",
+    "texto": "1555"
+   },
+   "resumen": "Acuerdo del Imperio que permite a cada príncipe alemán elegir entre catolicismo y luteranismo para su territorio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Paz de Augsburgo, firmada el 25 de septiembre de 1555 por Fernando I, en representación de Carlos V, y los Estados imperiales, buscó resolver el conflicto abierto por la Reforma. Cada príncipe elegía la religión de su Estado, solo católica o luterana; los súbditos que no la aceptaran podían emigrar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Paz de Augsburgo",
+      "url": "https://es.wikipedia.org/wiki/Paz_de_Augsburgo",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reforma-protestante-1517",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La cláusula de los bienes",
+     "nivel": "hecho",
+     "texto": "La reserva eclesiástica impedía que un príncipe de la Iglesia que se hiciera luterano se quedara con los bienes del obispado o abadía. Fue muy discutida y su ambigüedad fue una de las causas de la guerra de los Treinta Años."
+    },
+    {
+     "titulo": "Lo que quedó fuera",
+     "nivel": "hecho",
+     "texto": "El calvinismo no se admitía."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "paz-de-westfalia-1648",
+   "tipo": "hecho",
+   "titulo": "La Paz de Westfalia (1648)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1648,
+    "fuente": "oficial",
+    "texto": "24 de octubre de 1648"
+   },
+   "resumen": "Los tratados de Osnabrück y Münster ponen fin a la guerra de los Treinta Años y a la de los Ochenta Años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Paz de Westfalia son los tratados de Osnabrück y Münster, firmados el 24 de octubre de 1648. Participaron el emperador, la Monarquía Hispánica, Francia, Suecia, las Provincias Unidas y príncipes del Imperio. Dio lugar al primer congreso diplomático moderno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Paz de Westfalia",
+      "url": "https://es.wikipedia.org/wiki/Paz_de_Westfalia",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-de-los-ochenta-anos-1568",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "paz-de-augsburgo-1555",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Soberanía",
+     "nivel": "hecho",
+     "texto": "Varios historiadores le dan una importancia capital porque asentó la integridad territorial como base de los Estados, frente a la idea feudal de los territorios como patrimonio hereditario."
+    },
+    {
+     "titulo": "Garantes",
+     "nivel": "hecho",
+     "texto": "Francia y Suecia quedaron como garantes: sin su autorización no podía cambiarse lo pactado para el Imperio."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "pedagogia-waldorf-1919",
@@ -52354,6 +53648,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "primera-guerra-carlista-1833",
+   "tipo": "hecho",
+   "titulo": "La primera guerra carlista (1833-1840)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1833,
+    "fuente": "oficial",
+    "texto": "1833 – 1840",
+    "hasta": 1840
+   },
+   "resumen": "Guerra civil por el trono entre los partidarios de Carlos María Isidro y los de Isabel II.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tras morir Fernando VII en 1833, su hermano Carlos María Isidro no reconoció a Isabel II, y los partidarios de la monarquía tradicional se enfrentaron a los de la regente María Cristina, cuyo gobierno acabó haciéndose liberal. La guerra duró hasta 1840.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera guerra carlista",
+      "url": "https://es.wikipedia.org/wiki/Primera_guerra_carlista",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "trienio-liberal-1820",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "desamortizacion-de-mendizabal-1836",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La sucesión",
+     "nivel": "hecho",
+     "texto": "La Pragmática Sanción, publicada en 1830, permitía heredar a las hijas. La cuestión dinástica no fue la única razón de la guerra."
+    },
+    {
+     "titulo": "El final en el norte",
+     "nivel": "hecho",
+     "texto": "El convenio de agosto de 1839, sellado con el abrazo de Vergara entre Maroto y Espartero, cerró el frente norte; en el Maestrazgo se combatió un año más."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "primera-guerra-mundial",
    "tipo": "hecho",
    "titulo": "La Primera Guerra Mundial",
@@ -52502,6 +53848,58 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "primera-republica-espanola-1873",
+   "tipo": "hecho",
+   "titulo": "La Primera República española (1873-1874)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1873,
+    "fuente": "oficial",
+    "texto": "11 de febrero de 1873 – 29 de diciembre de 1874",
+    "hasta": 1874
+   },
+   "resumen": "Primer ensayo republicano en España, breve e inestable.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Las Cortes la proclamaron el 11 de febrero de 1873 y acabó el 29 de diciembre de 1874 con el pronunciamiento de Martínez Campos, que devolvió el trono a los Borbones. En sus primeros once meses hubo cuatro presidentes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera República española",
+      "url": "https://es.wikipedia.org/wiki/Primera_Rep%C3%BAblica_espa%C3%B1ola",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "restauracion-borbonica-en-espana-1874",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Tres guerras a la vez",
+     "nivel": "hecho",
+     "texto": "La de Cuba, la tercera carlista y la sublevación cantonal, además de las divisiones entre republicanos."
+    },
+    {
+     "titulo": "Golpe de Pavía",
+     "nivel": "hecho",
+     "texto": "El 3 de enero de 1874 puso fin a la república federal y dio paso a una unitaria bajo el general Serrano."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -53301,6 +54699,106 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "rebelion-de-la-india-1857",
+   "tipo": "hecho",
+   "titulo": "La rebelión de la India (1857-1858)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1857,
+    "fuente": "oficial",
+    "texto": "10 de mayo de 1857 – 20 de junio de 1858",
+    "hasta": 1858
+   },
+   "resumen": "Motín de los cipayos que se convierte en revuelta contra la Compañía de las Indias y termina con el gobierno directo de la Corona británica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Empezó el 10 de mayo de 1857 como motín de los soldados indios del ejército de la Compañía de las Indias Orientales en Meerut y se extendió por el Ganges y el centro del país hasta junio de 1858. La Compañía se disolvió en 1858 y la India pasó a gobernarla la Corona.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rebelión de la India de 1857",
+      "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_la_India_de_1857",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "east-india-company-1600",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "independencia-y-particion-de-la-india-1947",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "No toda la India",
+     "nivel": "hecho",
+     "texto": "Bengala, Bombay y Madrás siguieron en gran parte en calma, los príncipes sijes apoyaron a la Compañía y varios principados no se sumaron."
+    },
+    {
+     "titulo": "Nombre",
+     "nivel": "hecho",
+     "texto": "Algunos historiadores indios la llaman Primera Guerra de Independencia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "rebelion-taiping-1850",
+   "tipo": "hecho",
+   "titulo": "La rebelión Taiping en China (1850-1864)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1850,
+    "fuente": "oficial",
+    "texto": "1850 – 1864",
+    "hasta": 1864
+   },
+   "resumen": "Guerra civil de raíz religiosa y social contra la dinastía Qing, con decenas de millones de muertos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1850 y 1864 el Reino Celestial de la Gran Paz, un Estado teocrático dirigido por Hong Xiuquan, combatió al imperio Qing y ocupó amplias zonas del sur de China. Las estimaciones más fiables dan de 20 a 30 millones de muertos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rebelión Taiping",
+      "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_Taiping",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerras-del-opio",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La doctrina",
+     "nivel": "hecho",
+     "texto": "Hong se proclamó hermano menor de Jesucristo y nuevo mesías."
+    },
+    {
+     "titulo": "Cómo acabó",
+     "nivel": "hecho",
+     "texto": "La intervención de las potencias occidentales a favor de los Qing, la muerte de Hong en 1864 y la incapacidad de su sucesor. Dejó a la vista la fragilidad del imperio, que cayó en 1911."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "reconstruccion-santo-sepulcro-1810",
@@ -54127,6 +55625,54 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "repartos-de-polonia-1772",
+   "tipo": "hecho",
+   "titulo": "Los repartos de Polonia (1772-1795)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1772,
+    "fuente": "oficial",
+    "texto": "1772 – 1795",
+    "hasta": 1795
+   },
+   "resumen": "Rusia, Prusia y Austria se dividen la República de las Dos Naciones en tres repartos hasta hacerla desaparecer.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Mancomunidad polaco-lituana fue repartida en 1772, 1793 y 1795 entre Rusia, Prusia y Austria; en el segundo reparto no participó Austria. Tras el tercero dejó de existir como Estado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Repartos de Polonia",
+      "url": "https://es.wikipedia.org/wiki/Repartos_de_Polonia",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "congreso-de-viena-1814",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo se llegó",
+     "nivel": "hecho",
+     "texto": "El primer reparto siguió a la derrota de la Confederación de Bar ante Rusia; el segundo, a la guerra ruso-polaca de 1792; el tercero respondió al fracasado levantamiento de Kościuszko."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "El Congreso de Viena de 1815 volvió a trazar las fronteras de las tres zonas."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "repulsin-schauberger",
    "tipo": "hecho",
    "titulo": "El «repulsín» de Schauberger",
@@ -54462,6 +56008,62 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "restauracion-borbonica-en-espana-1874",
+   "tipo": "hecho",
+   "titulo": "La Restauración borbónica en España (1874-1931)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1874,
+    "fuente": "oficial",
+    "texto": "29 de diciembre de 1874 – 14 de abril de 1931",
+    "hasta": 1931
+   },
+   "resumen": "Vuelta de los Borbones con Alfonso XII y régimen de turno entre conservadores y liberales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Restauración fue la etapa de monarquía que va del pronunciamiento de Martínez Campos, el 29 de diciembre de 1874, a la proclamación de la Segunda República el 14 de abril de 1931. Su artífice, Cánovas, la basó en rey, Cortes, la Constitución de 1876 y el turno de partidos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Restauración borbónica en España",
+      "url": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_borb%C3%B3nica_en_Espa%C3%B1a",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-republica-espanola-1873",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El turno",
+     "nivel": "hecho",
+     "texto": "Los conservadores de Cánovas y los liberales de Sagasta se alternaban mediante un fraude electoral sistemático apoyado en la red caciquil."
+    },
+    {
+     "titulo": "Declive",
+     "nivel": "hecho",
+     "texto": "Dio estabilidad hasta la crisis de 1917 y la dictadura de Primo de Rivera."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "restauracion-jesuitas-1814",
    "tipo": "hecho",
    "titulo": "Vuelta de los jesuitas (1814)",
@@ -54562,6 +56164,52 @@ window.CRONO = {
    ],
    "naturaleza": "logias",
    "vista": "religion"
+  },
+  {
+   "id": "restauracion-meiji-1868",
+   "tipo": "hecho",
+   "titulo": "La Restauración Meiji en Japón (1868)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1868,
+    "fuente": "oficial",
+    "texto": "1868"
+   },
+   "resumen": "Cae el shogunato Tokugawa y empieza la era Meiji, de reformas políticas y sociales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La alianza de los dominios de Satsuma y Chōshū, formada en 1866, derrotó en 1868 a las fuerzas del antiguo shogun. En nombre de la restauración imperial, el poder pasó en realidad a una oligarquía, y comenzó la era Meiji (1868-1912).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Restauración Meiji",
+      "url": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_Meiji",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-chino-japonesa-1894",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-ruso-japonesa",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cambios",
+     "nivel": "hecho",
+     "texto": "Se abolieron los privilegios de los samuráis y la población pudo tener apellido. Hubo muchas revueltas, entre ellas la de Saigō Takamori, antes protagonista de la restauración."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "restauracion-orden-templo-2007",
@@ -55423,6 +57071,152 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "revolucion-gloriosa-1688",
+   "tipo": "hecho",
+   "titulo": "La Revolución Gloriosa en Inglaterra (1688)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1688,
+    "fuente": "oficial",
+    "texto": "1688 – 1689",
+    "hasta": 1689
+   },
+   "resumen": "El Parlamento y Guillermo de Orange derriban a Jacobo II; suben al trono María II y Guillermo III.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1688 y 1689 una conspiración de parlamentarios ingleses con Guillermo de Orange derrocó a Jacobo II y llevó al trono a su hija María II y a Guillermo III. La Declaración de Derechos limitó con fuerza los poderes del monarca.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución Gloriosa",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Gloriosa",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-inglesa-1642",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Detonante",
+     "nivel": "hecho",
+     "texto": "El nacimiento en 1688 de un hijo varón de Jacobo abría una dinastía católica, y un grupo de opositores pidió ayuda a Guillermo."
+    },
+    {
+     "titulo": "Nombre discutido",
+     "nivel": "hecho",
+     "texto": "Se la llamó incruenta, aunque hubo combates y muertos en Irlanda y Escocia. Algunos historiadores prefieren «Revolución de 1688»."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revolucion-gloriosa-en-espana-1868",
+   "tipo": "hecho",
+   "titulo": "La Revolución de 1868 en España",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1868,
+    "fuente": "oficial",
+    "texto": "septiembre de 1868"
+   },
+   "resumen": "Sublevación militar con apoyo civil que destrona a Isabel II y abre el Sexenio Democrático.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Gloriosa, en septiembre de 1868, destronó y envió al exilio a Isabel II. Abrió el Sexenio Democrático (1868-1874), que probó la monarquía parlamentaria con Amadeo I y después la república.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución de 1868",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_1868",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-republica-espanola-1873",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Oposición",
+     "nivel": "hecho",
+     "texto": "Al desgaste del moderantismo se sumó la alianza de progresistas, con Prim, y desde 1867 la Unión Liberal de Serrano en torno al pacto de Ostende."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revolucion-haitiana-1791",
+   "tipo": "hecho",
+   "titulo": "La Revolución haitiana (1791-1804)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1791,
+    "fuente": "oficial",
+    "texto": "1791 – 1804",
+    "hasta": 1804
+   },
+   "resumen": "Los esclavos de Saint-Domingue se levantan y la colonia francesa acaba convertida en Haití independiente.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La revolución empezó con los levantamientos de esclavos de 1791 en el norte de Saint-Domingue, llevó a la abolición de la esclavitud en 1793 y a la proclamación del Imperio de Haití en 1804. Fue el caso de rebelión de esclavos con éxito.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución haitiana",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_haitiana",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-independencia-estados-unidos",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Etapas",
+     "nivel": "hecho",
+     "texto": "Alzamientos desde 1791; ocupación británica fallida entre 1793 y 1798; dominio de Toussaint Louverture, que ocupó en 1801 la parte española de la isla; y expedición enviada por Napoleón, que fracasó en 1802-1803."
+    },
+    {
+     "titulo": "Consecuencias",
+     "nivel": "hecho",
+     "texto": "Perdida la que había sido la posesión francesa más rica, Bonaparte decidió vender Luisiana a Estados Unidos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "revolucion-hungara-1956",
    "tipo": "hecho",
    "titulo": "La revolución húngara (1956)",
@@ -55542,6 +57336,54 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. La fuente es una enciclopedia abierta con partes de calidad dispar (el apartado de consecuencias es muy general y tiene una afirmación marcada «cita requerida»). No he leído las secciones sobre carreteras y canales ni el reparto detallado entre sectores. Siguiendo la regla de seguir el dinero y el poder, el artículo apunta quién ganó (la burguesía industrial, los dueños del capital) y quién perdió (el proletariado), pero no cuenta cómo se financió la industrialización: el papel de la banca, de las compañías coloniales, del comercio de esclavos y del algodón del sur de Estados Unidos, la deuda pública británica o los privilegios de las compañías ferroviarias. Tampoco explica por qué la banca inglesa pasó a dominar las finanzas mundiales. No consta aquí y queda como tema abierto, no como dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revolucion-inglesa-1642",
+   "tipo": "hecho",
+   "titulo": "La Revolución inglesa y la guerra civil (1640-1660)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1640,
+    "fuente": "oficial",
+    "texto": "1640 – 1660 (guerras civiles: 1642 – 1651)",
+    "hasta": 1660
+   },
+   "resumen": "Enfrentamiento entre Carlos I y el Parlamento que lleva a la guerra civil, la ejecución del rey y la república de Cromwell.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El periodo que algunos historiadores fijan entre 1640 y 1660 incluye las guerras civiles de 1642 a 1651 entre realistas y parlamentarios. Carlos I fue condenado a muerte por alta traición en 1649; siguieron la república y el Protectorado de Oliver Cromwell, hasta la restauración de Carlos II en 1660.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución inglesa",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_inglesa",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El pulso por los impuestos",
+     "nivel": "hecho",
+     "texto": "El rey necesitaba la aprobación del Parlamento para crear impuestos: ese era su principal poder de negociación frente a la Corona."
+    },
+    {
+     "titulo": "Religión",
+     "nivel": "hecho",
+     "texto": "A la disputa política se sumaban la reina católica y la convicción de Carlos en su derecho divino y su autoridad sobre la Iglesia de Inglaterra."
     }
    ],
    "vista": "politica"
@@ -55942,6 +57784,108 @@ window.CRONO = {
      "titulo": "Cómo se precipitó",
      "nivel": "hecho",
      "texto": "La lucha se intensificó en 1978 tras el asesinato de Pedro Joaquín Chamorro, director del diario La Prensa."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revoluciones-de-1830",
+   "tipo": "hecho",
+   "titulo": "Las revoluciones de 1830",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1830,
+    "fuente": "oficial",
+    "texto": "1830"
+   },
+   "resumen": "La revolución de julio en París lleva al trono a Luis Felipe y se extiende por Europa; Bélgica logra la independencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El ciclo empezó en París con la Revolución de Julio, que dio el trono a Luis Felipe I. Se extendió a Bélgica, que se independizó de los Países Bajos, y a Alemania, Italia, Polonia y Austria. Las potencias de la Santa Alianza reconducieron el proceso hasta 1848.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revoluciones de 1830",
+      "url": "https://es.wikipedia.org/wiki/Revoluciones_de_1830",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "santa-alianza-1815",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "revoluciones-de-1848",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El Reino Unido",
+     "nivel": "hecho",
+     "texto": "No participó, pero en esos años surgieron allí el movimiento obrero y el cartismo, que pedía ampliar el voto."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revoluciones-de-1848",
+   "tipo": "hecho",
+   "titulo": "Las revoluciones de 1848",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1848,
+    "fuente": "oficial",
+    "texto": "1848 – 1849",
+    "hasta": 1849
+   },
+   "resumen": "Oleada revolucionaria liberal, nacional y obrera por toda Europa que acaba en fracaso.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Primavera de los Pueblos empezó en Sicilia en enero de 1848 y afectó a decenas de países hasta 1849. Fue la oleada revolucionaria más extendida de la historia europea; todas las revoluciones acabaron en fracaso y represión.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revoluciones de 1848",
+      "url": "https://es.wikipedia.org/wiki/Revoluciones_de_1848",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1830",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "manifiesto-comunista-1848",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "congreso-de-viena-1814",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Causas",
+     "nivel": "hecho",
+     "texto": "Rechazo a los gobernantes, demandas de participación y libertad de prensa, reivindicaciones económicas de los trabajadores, nacionalismo y las hambrunas ligadas a la crisis de la patata."
+    },
+    {
+     "titulo": "Novedad",
+     "nivel": "hecho",
+     "texto": "Junto a lo liberal y nacional, aparecen las primeras muestras organizadas del movimiento obrero."
     }
    ],
    "vista": "politica"
@@ -57487,6 +59431,52 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "santa-alianza-1815",
+   "tipo": "hecho",
+   "titulo": "La Santa Alianza (1815)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1815,
+    "fuente": "oficial",
+    "texto": "26 de septiembre de 1815"
+   },
+   "resumen": "Rusia, Prusia y Austria se comprometen a defender las monarquías frente a las revoluciones.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Santa Alianza se firmó en París el 26 de septiembre de 1815, por iniciativa del zar Alejandro I, entre Rusia, Prusia y Austria. Invocaba principios cristianos y preveía intervenir donde hiciera falta contra los movimientos revolucionarios.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Santa Alianza",
+      "url": "https://es.wikipedia.org/wiki/Santa_Alianza",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "congreso-de-viena-1814",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "revoluciones-de-1830",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién quedó fuera",
+     "nivel": "hecho",
+     "texto": "Dejaba fuera al Imperio otomano y al Reino Unido. No debe confundirse con la Cuádruple Alianza del mismo año, que sí incluía a los británicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "santa-sofia-templo-de-salomon",
@@ -62878,6 +64868,49 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "tratado-de-utrecht-1713",
+   "tipo": "hecho",
+   "titulo": "El Tratado de Utrecht (1713-1715)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1713,
+    "fuente": "oficial",
+    "texto": "1713 – 1715",
+    "hasta": 1715
+   },
+   "resumen": "Tratados que cierran la guerra de Sucesión española y cambian el mapa de Europa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Utrecht es el conjunto de tratados firmados entre 1713 y 1715 en Utrecht y Rastatt por los contendientes de la guerra de Sucesión española. En territorio español se siguió combatiendo hasta julio de 1715, con la toma de Mallorca.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Utrecht",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Utrecht",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "burbuja-de-los-mares-del-sur-1720",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que ganó Gran Bretaña",
+     "nivel": "hecho",
+     "texto": "Gibraltar, Menorca y ventajas comerciales en la América española: el asiento de esclavos, concedido a la Compañía de los Mares del Sur, por 144.000 personas en treinta años, y un navío de permiso anual."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "tratado-de-versalles",
    "tipo": "hecho",
    "titulo": "El Tratado de Versalles",
@@ -63230,6 +65263,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "trienio-liberal-1820",
+   "tipo": "hecho",
+   "titulo": "El Trienio Liberal en España (1820-1823)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1820,
+    "fuente": "oficial",
+    "texto": "1 de enero de 1820 – 1 de octubre de 1823",
+    "hasta": 1823
+   },
+   "resumen": "El pronunciamiento de Riego obliga a Fernando VII a jurar la Constitución de Cádiz, hasta la invasión francesa de 1823.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Trienio empezó con el pronunciamiento de Riego el 1 de enero de 1820, que forzó a Fernando VII a restablecer la Constitución de 1812. La reacción realista y la entrada del ejército francés de los Cien Mil Hijos de San Luis, en abril de 1823, acabaron con él: el 1 de octubre el rey restauró el absolutismo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Trienio Liberal",
+      "url": "https://es.wikipedia.org/wiki/Trienio_Liberal",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "constitucion-de-cadiz-1812",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "santa-alianza-1815",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "independencias-hispanoamericanas-1809",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Repercusión",
+     "nivel": "hecho",
+     "texto": "Desencadenó las revoluciones de 1820: Nápoles y Piamonte adoptaron la Constitución de Cádiz y Portugal la tomó como modelo."
+    },
+    {
+     "titulo": "América",
+     "nivel": "hecho",
+     "texto": "Durante estos años se independizaron casi todos los territorios continentales americanos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "triple-division-poderes-gran-khan",
    "tipo": "hecho",
    "titulo": "Triple división de poderes del Gran Khan",
@@ -63425,6 +65514,57 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "tulipomania-1637",
+   "tipo": "hecho",
+   "titulo": "La tulipomanía neerlandesa (1637)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1637,
+    "fuente": "oficial",
+    "texto": "hasta febrero de 1637"
+   },
+   "resumen": "Especulación con bulbos de tulipán en los Países Bajos, considerada la primera burbuja económica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En los años anteriores a 1637 el precio de los bulbos de tulipán alcanzó niveles desorbitados en los Países Bajos. La burbuja estalló en febrero de 1637, cuando un lote dejó de encontrar comprador. En economía se la considera la primera burbuja de la historia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tulipomanía",
+      "url": "https://es.wikipedia.org/wiki/Tulipoman%C3%ADa",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "burbuja-de-los-mares-del-sur-1720",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "banco-de-amsterdam",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Por qué los tulipanes",
+     "nivel": "hecho",
+     "texto": "La prosperidad comercial y el gusto por las flores exóticas los hicieron símbolo de riqueza. Un virus transmitido por el pulgón creaba flores de varios colores, irrepetibles y más caras."
+    },
+    {
+     "titulo": "Cuánto daño hizo",
+     "nivel": "hecho",
+     "texto": "El relato lo popularizó Charles Mackay en 1841. Investigaciones posteriores sostienen que se exageró: el estallido no afectó tanto a la economía neerlandesa ni a la mayoría de la sociedad."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "uicn-fundacion-1948",
@@ -63859,6 +65999,61 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. La fuente es un artículo de una enciclopedia abierta con cifras de 2011-2013 sin actualizar. No he leído sus apartados de proyectos concretos (Ciudades Amigas de la Infancia, Niño Esperanza, embajadores de buena voluntad). Según la regla de seguir el dinero y el poder, queda abierto cuánto aporta cada gobierno, empresa y fundación (la fuente solo dice que es voluntario) y qué influencia tienen los grandes donantes en sus prioridades; tampoco aparece cómo se reparte el gasto entre programas y administración. No consta aquí y queda como tema abierto, no como dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "unificacion-alemana-1871",
+   "tipo": "hecho",
+   "titulo": "La unificación alemana (1871)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1871,
+    "fuente": "oficial",
+    "texto": "18 de enero de 1871"
+   },
+   "resumen": "Prusia reúne a los Estados alemanes en un imperio proclamado en Versalles.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Imperio alemán se proclamó el 18 de enero de 1871 en la Galería de los Espejos de Versalles, con Guillermo I como emperador, tras la victoria de Prusia en la guerra franco-prusiana. Reunió Estados hasta entonces independientes de un mosaico de 39.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Unificación alemana",
+      "url": "https://es.wikipedia.org/wiki/Unificaci%C3%B3n_alemana",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "zollverein-1834",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guerra-franco-prusiana",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Bismarck",
+     "nivel": "hecho",
+     "texto": "Primer ministro prusiano desde 1862, dirigió el proceso; la guerra de 1866 contra Austria buscaba expulsarla de la Confederación Germánica."
+    },
+    {
+     "titulo": "Base económica",
+     "nivel": "hecho",
+     "texto": "La unión aduanera de 1834 había creado antes un mercado común sin Austria."
     }
    ],
    "vista": "politica"
@@ -67331,6 +69526,53 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
+  },
+  {
+   "id": "zollverein-1834",
+   "tipo": "hecho",
+   "titulo": "El Zollverein, la unión aduanera alemana (1834)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1834,
+    "fuente": "oficial",
+    "texto": "1834 – 1871",
+    "hasta": 1871
+   },
+   "resumen": "Estados alemanes suprimen los aranceles entre ellos, sin Austria, y crean un mercado común.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Unión Aduanera suprimió desde 1834 los aranceles entre Estados de la Confederación Germánica, dejando fuera a Austria. Creó un mercado interno y armonizó sistemas comerciales y fiscales hasta 1871, cuando el Imperio alemán asumió esas competencias.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Unión Aduanera de Alemania",
+      "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Aduanera_de_Alemania",
+      "consultado": "2026-11-29"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "unificacion-alemana-1871",
+     "nota": "Hecho relacionado."
+    },
+    {
+     "id": "congreso-de-viena-1814",
+     "nota": "Hecho relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Del mercado al Estado",
+     "nivel": "hecho",
+     "texto": "Favoreció el ascenso industrial de Prusia y abrió el camino a la unificación según la fórmula de la «Pequeña Alemania», que Austria no pudo impedir."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "abraham-flexner",
@@ -109940,7 +112182,7 @@ window.CRONO = {
   }
  ],
  "cielo": {
-  "generado": "2026-11-28",
+  "generado": "2026-11-29",
   "metodo": "Calculado con VSOP87D (planetas), ELP2000-82B (Luna), ΔT de Espenak y Meeus, nutación y tiempo de luz: el mismo motor que usa la web. 12:00 UTC, zodiaco tropical, geocéntrico, longitudes aparentes. Rango -3000 a 3000. Plutón: tabla de JPL Horizons 1599-1890 y fórmula de Schlyter 1885-2099; en ciclos y recuentos, desde 1800. Sin Luna ni casas en las fichas: ninguna da la hora.",
   "motor": "VSOP87D-ELP2000",
   "rango": {
@@ -111449,6 +113691,45 @@ window.CRONO = {
    }
   ],
   "dias": {
+   "abolicion-de-la-esclavitud-imperio-britanico-1833": {
+    "fecha": "1833-08-28",
+    "pos": {
+     "Sol": "4°Vir",
+     "Mercurio": "25°Leo",
+     "Venus": "21°Can",
+     "Marte": "25°Vir",
+     "Júpiter": "5°Tau",
+     "Saturno": "27°Vir",
+     "Urano": "19°Acu",
+     "Neptuno": "27°Cap",
+     "Plutón": "12°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 2.2
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Acu",
+     "oposiciones": []
+    }
+   },
    "acnur-1950": {
     "fecha": "1950-12-14",
     "pos": {
@@ -111826,6 +114107,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "2°Leo",
+     "oposiciones": []
+    }
+   },
+   "apertura-del-canal-de-suez-1869": {
+    "fecha": "1869-11-17",
+    "pos": {
+     "Sol": "25°Esc",
+     "Mercurio": "10°Esc",
+     "Venus": "10°Cap",
+     "Marte": "22°Sag",
+     "Júpiter": "14°Tau",
+     "Saturno": "16°Sag",
+     "Urano": "21°Can",
+     "Neptuno": "17°Ari",
+     "Plutón": "16°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "4°Tau",
      "oposiciones": []
     }
    },
@@ -112698,6 +115012,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "comuna-de-paris-1871": {
+    "fecha": "1871-03-18",
+    "pos": {
+     "Sol": "27°Pis",
+     "Mercurio": "18°Pis",
+     "Venus": "21°Ari",
+     "Marte": "29°Vir",
+     "Júpiter": "18°Gem",
+     "Saturno": "9°Cap",
+     "Urano": "22°Can",
+     "Neptuno": "20°Ari",
+     "Plutón": "17°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "25°Acu",
+     "oposiciones": []
+    }
+   },
    "conferencia-de-bandung-1955": {
     "fecha": "1955-04-18",
     "pos": {
@@ -112734,6 +115081,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "3°Pis",
+     "oposiciones": []
+    }
+   },
+   "conferencia-de-berlin-1884": {
+    "fecha": "1884-11-15",
+    "pos": {
+     "Sol": "23°Esc",
+     "Mercurio": "29°Esc",
+     "Venus": "13°Lib",
+     "Marte": "14°Sag",
+     "Júpiter": "3°Vir",
+     "Saturno": "22°Gem",
+     "Urano": "1°Lib",
+     "Neptuno": "21°Tau",
+     "Plutón": "1°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "28°Lib",
      "oposiciones": []
     }
    },
@@ -112806,6 +115186,90 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "5°Esc",
+     "oposiciones": []
+    }
+   },
+   "congreso-de-berlin-1878": {
+    "fecha": "1878-06-13",
+    "pos": {
+     "Sol": "22°Gem",
+     "Mercurio": "1°Gem",
+     "Venus": "10°Tau",
+     "Marte": "24°Can",
+     "Júpiter": "6°Acu",
+     "Saturno": "2°Ari",
+     "Urano": "26°Leo",
+     "Neptuno": "8°Tau",
+     "Plutón": "25°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.6
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.3
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Sag",
+     "oposiciones": []
+    }
+   },
+   "congreso-de-viena-1814": {
+    "fecha": "1814-09-18",
+    "pos": {
+     "Sol": "24°Vir",
+     "Mercurio": "22°Vir",
+     "Venus": "0°Vir",
+     "Marte": "19°Vir",
+     "Júpiter": "21°Vir",
+     "Saturno": "24°Cap",
+     "Urano": "29°Esc",
+     "Neptuno": "15°Sag",
+     "Plutón": "20°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "conjunción",
+      "orbe": 2.1
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.2
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 2.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 0.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Esc",
      "oposiciones": []
     }
    },
@@ -112922,6 +115386,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "24°Pis",
+     "oposiciones": []
+    }
+   },
+   "constitucion-de-cadiz-1812": {
+    "fecha": "1812-03-19",
+    "pos": {
+     "Sol": "28°Pis",
+     "Mercurio": "23°Pis",
+     "Venus": "5°Tau",
+     "Marte": "6°Tau",
+     "Júpiter": "27°Gem",
+     "Saturno": "7°Cap",
+     "Urano": "23°Esc",
+     "Neptuno": "13°Sag",
+     "Plutón": "18°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "23°Gem",
      "oposiciones": []
     }
    },
@@ -114313,6 +116804,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "26°Lib",
+     "oposiciones": []
+    }
+   },
+   "guerra-chino-japonesa-1894": {
+    "fecha": "1894-07-25",
+    "pos": {
+     "Sol": "2°Leo",
+     "Mercurio": "25°Can",
+     "Venus": "0°Can",
+     "Marte": "18°Ari",
+     "Júpiter": "25°Gem",
+     "Saturno": "19°Lib",
+     "Urano": "11°Esc",
+     "Neptuno": "15°Gem",
+     "Plutón": "11°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "27°Ari",
      "oposiciones": []
     }
    },
@@ -116076,6 +118594,51 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "panico-de-1873": {
+    "fecha": "1873-05-09",
+    "pos": {
+     "Sol": "18°Tau",
+     "Mercurio": "23°Ari",
+     "Venus": "12°Tau",
+     "Marte": "3°Esc",
+     "Júpiter": "22°Leo",
+     "Saturno": "2°Acu",
+     "Urano": "2°Leo",
+     "Neptuno": "26°Ari",
+     "Plutón": "20°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 0.3
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Lib",
+     "oposiciones": []
+    }
+   },
    "partido-comunista-de-china-1921": {
     "fecha": "1921-07-31",
     "pos": {
@@ -116127,6 +118690,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "12°Lib",
+     "oposiciones": []
+    }
+   },
+   "paz-de-westfalia-1648": {
+    "fecha": "1648-10-24",
+    "pos": {
+     "Sol": "1°Esc",
+     "Mercurio": "5°Esc",
+     "Venus": "11°Esc",
+     "Marte": "18°Leo",
+     "Júpiter": "28°Vir",
+     "Saturno": "15°Gem",
+     "Urano": "7°Sag",
+     "Neptuno": "11°Sag",
+     "Plutón": "9°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 2.9
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 2.7
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "14°Acu",
      "oposiciones": []
     }
    },
@@ -116276,6 +118878,26 @@ window.CRONO = {
        "orbe": 1.9
       }
      ]
+    }
+   },
+   "primera-republica-espanola-1873": {
+    "fecha": "1873-02-11",
+    "pos": {
+     "Sol": "22°Acu",
+     "Mercurio": "15°Acu",
+     "Venus": "9°Ari",
+     "Marte": "7°Esc",
+     "Júpiter": "26°Leo",
+     "Saturno": "26°Cap",
+     "Urano": "3°Leo",
+     "Neptuno": "23°Ari",
+     "Plutón": "18°Tau"
+    },
+    "aspectos": [],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "12°Leo",
+     "oposiciones": []
     }
    },
    "privilegios-inmunidad-bpi": {
@@ -116436,6 +119058,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "rebelion-de-la-india-1857": {
+    "fecha": "1857-05-10",
+    "pos": {
+     "Sol": "19°Tau",
+     "Mercurio": "10°Gem",
+     "Venus": "19°Tau",
+     "Marte": "27°Tau",
+     "Júpiter": "28°Ari",
+     "Saturno": "10°Can",
+     "Urano": "24°Tau",
+     "Neptuno": "22°Pis",
+     "Plutón": "5°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 2.3
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "5°Sag",
+     "oposiciones": []
+    }
+   },
    "reforma-corte-papal-pontificalis-domus": {
     "fecha": "1968-03-28",
     "pos": {
@@ -116546,6 +119201,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "21°Leo",
+     "oposiciones": []
+    }
+   },
+   "restauracion-borbonica-en-espana-1874": {
+    "fecha": "1874-12-29",
+    "pos": {
+     "Sol": "7°Cap",
+     "Mercurio": "27°Sag",
+     "Venus": "9°Sag",
+     "Marte": "4°Esc",
+     "Júpiter": "28°Lib",
+     "Saturno": "12°Acu",
+     "Urano": "14°Leo",
+     "Neptuno": "28°Ari",
+     "Plutón": "20°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 2.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "25°Vir",
      "oposiciones": []
     }
    },
@@ -116984,6 +119672,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "16°Lib",
+     "oposiciones": []
+    }
+   },
+   "santa-alianza-1815": {
+    "fecha": "1815-09-26",
+    "pos": {
+     "Sol": "2°Lib",
+     "Mercurio": "18°Lib",
+     "Venus": "26°Lib",
+     "Marte": "29°Ari",
+     "Júpiter": "16°Lib",
+     "Saturno": "5°Acu",
+     "Urano": "3°Sag",
+     "Neptuno": "17°Sag",
+     "Plutón": "21°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 2.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "4°Can",
      "oposiciones": []
     }
    },
@@ -117733,6 +120454,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "trienio-liberal-1820": {
+    "fecha": "1820-01-01",
+    "pos": {
+     "Sol": "10°Cap",
+     "Mercurio": "22°Sag",
+     "Venus": "0°Acu",
+     "Marte": "1°Leo",
+     "Júpiter": "18°Acu",
+     "Saturno": "25°Pis",
+     "Urano": "25°Sag",
+     "Neptuno": "28°Sag",
+     "Plutón": "25°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 0.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Can",
+     "oposiciones": []
+    }
+   },
    "uicn-fundacion-1948": {
     "fecha": "1948-10-05",
     "pos": {
@@ -117861,6 +120621,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "8°Pis",
+     "oposiciones": []
+    }
+   },
+   "unificacion-alemana-1871": {
+    "fecha": "1871-01-18",
+    "pos": {
+     "Sol": "28°Cap",
+     "Mercurio": "26°Cap",
+     "Venus": "7°Acu",
+     "Marte": "5°Lib",
+     "Júpiter": "17°Gem",
+     "Saturno": "4°Cap",
+     "Urano": "24°Can",
+     "Neptuno": "19°Ari",
+     "Plutón": "17°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Sag",
      "oposiciones": []
     }
    },
@@ -118163,12 +120956,13 @@ window.CRONO = {
     "id": "PAR-001",
     "titulo": "Saturno-Plutón en los hechos con día exacto",
     "pregunta": "¿Caen los hechos fechados al día más a menudo en un aspecto duro de Saturno y Plutón (conjunción, cuadratura u oposición, orbe 3°) que un día cualquiera?",
-    "n": 164,
-    "aciertos": 12,
-    "esperado": 10.9,
+    "n": 179,
+    "aciertos": 13,
+    "esperado": 11.9,
     "porc_hechos": 7.3,
     "porc_azar": 6.6,
     "hechos": [
+     "trienio-liberal-1820",
      "hundimiento-del-maine-1898",
      "segunda-guerra-de-los-boeres-1899",
      "marcha-sobre-roma-1922",
@@ -118189,12 +120983,13 @@ window.CRONO = {
     "id": "PAR-002",
     "titulo": "Ciclo largo Saturno-Plutón y hechos fechados por año",
     "pregunta": "¿Caen los hechos de Wexipedia (1800-2026) más a menudo en los años con aspecto duro de Saturno y Plutón (orbe 6°) que un año cualquiera?",
-    "n": 546,
-    "aciertos": 178,
-    "esperado": 173.2,
-    "porc_hechos": 32.6,
+    "n": 575,
+    "aciertos": 185,
+    "esperado": 182.4,
+    "porc_hechos": 32.2,
     "porc_azar": 31.7,
     "hechos": [
+     "abolicion-de-la-esclavitud-imperio-britanico-1833",
      "acta-de-helsinki-1975",
      "acuerdos-de-oslo-1993",
      "america-first-movimiento",
@@ -118229,6 +121024,7 @@ window.CRONO = {
      "cimatica-hans-jenny",
      "college-holy-cross-1843",
      "conferencia-de-bandung-1955",
+     "conferencia-de-berlin-1884",
      "conjuncion-jupiter-saturno-2020",
      "consejo-de-seguridad-estadounidense",
      "consejo-mundial-de-la-energia-1923",
@@ -118284,6 +121080,7 @@ window.CRONO = {
      "incendio-primer-goetheanum-1922",
      "incidente-de-mukden-1931",
      "independencia-y-particion-de-la-india-1947",
+     "independencias-hispanoamericanas-1809",
      "informe-iron-mountain-1967",
      "instituto-tavistock",
      "iran-criptomonedas-sanciones",
@@ -118329,6 +121126,7 @@ window.CRONO = {
      "pacto-germano-sovietico-1939",
      "palantir",
      "pandemia-covid-19",
+     "panico-financiero-de-1907",
      "partido-comunista-de-china-1921",
      "pasteur-gusano-de-seda",
      "pentagono",
@@ -118338,6 +121136,7 @@ window.CRONO = {
      "plan-marshall-1948",
      "postulados-de-koch-1884",
      "potencial-transferido-grinberg",
+     "primera-guerra-carlista-1833",
      "primera-guerra-mundial",
      "proton-21-mct",
      "putsch-de-munich-1923",
@@ -118363,6 +121162,7 @@ window.CRONO = {
      "transistor",
      "tratado-de-lausana-1923",
      "tratado-de-maastricht-1992",
+     "trienio-liberal-1820",
      "uicn-fundacion-1948",
      "uit-itu-1865",
      "unesco-fundacion-1946",
@@ -118372,19 +121172,20 @@ window.CRONO = {
      "union-sovietica",
      "universidad-johns-hopkins-1876",
      "universidad-pontificia-comillas-1890",
-     "world-trade-center"
+     "world-trade-center",
+     "zollverein-1834"
     ],
     "lectura": "Observación, no prueba. Los autores no reparten sus hechos por igual en el tiempo (hay más en ciertas décadas), y eso solo ya puede subir o bajar el porcentaje.",
-    "razon": 1.03
+    "razon": 1.02
    },
    {
     "id": "PAR-003",
     "titulo": "Naturaleza de las estrellas y hechos con día exacto",
     "pregunta": "¿Tienen los hechos fechados al día, más a menudo que un día cualquiera, un planeta a menos de 1° de una estrella fija de su misma naturaleza, según Robson?",
-    "n": 201,
-    "aciertos": 77,
-    "esperado": 73.9,
-    "porc_hechos": 38.3,
+    "n": 217,
+    "aciertos": 82,
+    "esperado": 79.7,
+    "porc_hechos": 37.8,
     "porc_azar": 36.7,
     "hechos": [
      "omne-datum-optimum-1139",
@@ -118402,11 +121203,16 @@ window.CRONO = {
      "expulsion-jesuitas-1767",
      "legion-de-honor",
      "secuestro-pio-vii-1809",
+     "trienio-liberal-1820",
      "ecclesiam-a-jesu-christo-1821",
      "origen-de-las-especies",
+     "apertura-del-canal-de-suez-1869",
      "guerra-franco-prusiana",
+     "congreso-de-berlin-1878",
      "sagrada-familia-fecha-882",
      "estatua-de-la-libertad-pedestal-1884",
+     "conferencia-de-berlin-1884",
+     "guerra-chino-japonesa-1894",
      "segunda-guerra-de-los-boeres-1899",
      "sociedad-de-los-peregrinos",
      "atentado-de-sarajevo",
@@ -118470,18 +121276,18 @@ window.CRONO = {
      "ventana_azar": "1885-2026",
      "dias_azar": 20000,
      "dias_azar_con_coincidencia": 7349,
-     "p_una_cola": 0.348,
+     "p_una_cola": 0.4,
      "desde_1885": {
       "nombre": "hechos de 1885 a 2026",
-      "n": 150,
-      "aciertos": 57,
-      "porc": 38.0,
-      "esperado": 55.1,
-      "p_una_cola": 0.405
+      "n": 151,
+      "aciertos": 58,
+      "porc": 38.4,
+      "esperado": 55.5,
+      "p_una_cola": 0.364
      }
     },
-    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 57 de 150 (38,0 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
-    "razon": 1.04
+    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 58 de 151 (38,4 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
+    "razon": 1.03
    }
   ],
   "anios": {
@@ -129337,6 +132143,57 @@ window.CRONO = {
      }
     ]
    },
+   "1482": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Lib",
+     "Urano": "Sag",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "6°Vir",
+     "Saturno": "19°Lib",
+     "Urano": "12°Sag",
+     "Neptuno": "5°Sag",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
    "1483": {
     "pos": {
      "Júpiter": "Lib",
@@ -133711,6 +136568,67 @@ window.CRONO = {
      }
     ]
    },
+   "1637": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Cap",
+     "Urano": "Lib",
+     "Neptuno": "Esc",
+     "Plutón": "Tau"
+    },
+    "grados": {
+     "Júpiter": "27°Vir",
+     "Saturno": "23°Cap",
+     "Urano": "14°Lib",
+     "Neptuno": "16°Esc",
+     "Plutón": "28°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     }
+    ]
+   },
    "1639": {
     "pos": {
      "Júpiter": "Esc",
@@ -133998,6 +136916,100 @@ window.CRONO = {
      {
       "a": "Saturno",
       "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "1648": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Gem",
+     "Urano": "Sag",
+     "Neptuno": "Sag",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "5°Vir",
+     "Saturno": "10°Gem",
+     "Urano": "5°Sag",
+     "Neptuno": "10°Sag",
+     "Plutón": "9°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 0.7
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
       "aspecto": "oposición"
      },
      {
@@ -134875,6 +137887,84 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Plutón",
       "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1688": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Lib",
+     "Urano": "Tau",
+     "Neptuno": "Pis",
+     "Plutón": "Can"
+    },
+    "grados": {
+     "Júpiter": "23°Cap",
+     "Saturno": "18°Lib",
+     "Urano": "21°Tau",
+     "Neptuno": "10°Pis",
+     "Plutón": "22°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.0
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
      },
      {
       "a": "Urano",
@@ -137824,6 +140914,67 @@ window.CRONO = {
      }
     ]
    },
+   "1772": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Leo",
+     "Urano": "Tau",
+     "Neptuno": "Vir",
+     "Plutón": "Cap"
+    },
+    "grados": {
+     "Júpiter": "2°Pis",
+     "Saturno": "26°Leo",
+     "Urano": "22°Tau",
+     "Neptuno": "13°Vir",
+     "Plutón": "20°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1773": {
     "pos": {
      "Júpiter": "Ari",
@@ -138705,6 +141856,55 @@ window.CRONO = {
       "b": "Plutón",
       "aspecto": "oposición"
      },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1791": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Ari",
+     "Urano": "Leo",
+     "Neptuno": "Lib",
+     "Plutón": "Acu"
+    },
+    "grados": {
+     "Júpiter": "24°Vir",
+     "Saturno": "18°Ari",
+     "Urano": "12°Leo",
+     "Neptuno": "24°Lib",
+     "Plutón": "21°Acu"
+    },
+    "aspectos": [],
+    "sinergias": [
      {
       "a": "Saturno",
       "b": "Urano",
