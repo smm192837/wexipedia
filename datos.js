@@ -1277,6 +1277,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conferencia sobre la Seguridad y la Cooperación en Europa",
       "url": "https://es.wikipedia.org/wiki/Conferencia_sobre_la_Seguridad_y_la_Cooperaci%C3%B3n_en_Europa",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Helsinki Final Act, 1975",
+      "url": "https://history.state.gov/milestones/1969-1976/helsinki",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -1294,6 +1299,11 @@ window.CRONO = {
      "titulo": "Después",
      "nivel": "hecho",
      "texto": "Hubo reuniones de seguimiento en Belgrado, Madrid y Viena hasta la cumbre de París de 1990."
+    },
+    {
+     "titulo": "Lo que ganó cada bando",
+     "nivel": "hecho",
+     "texto": "Moscú buscaba desde 1954 que se reconocieran las fronteras de posguerra; se le criticó a Occidente aceptar así la anexión de los países bálticos. El apartado de derechos humanos acabó sirviendo a los disidentes del este."
     }
    ],
    "vista": "politica"
@@ -1441,6 +1451,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acuerdo Sykes-Picot",
       "url": "https://es.wikipedia.org/wiki/Acuerdo_Sykes-Picot",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Avalon Project (Universidad de Yale): The Sykes-Picot Agreement, 1916",
+      "url": "https://avalon.law.yale.edu/20th_century/sykes.asp",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -1462,6 +1477,11 @@ window.CRONO = {
      "titulo": "El reparto",
      "nivel": "hecho",
      "texto": "Los británicos recibían la zona entre el Mediterráneo y el Jordán, Jordania, el sur de Irak y un acceso al mar por Haifa y Acre. Se incumplían las promesas de una patria árabe en la Gran Siria hechas a cambio de la alianza contra los otomanos."
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "El texto daba a Francia en su zona, y al Reino Unido en la suya, prioridad para las empresas y los préstamos locales y la exclusiva de los consejeros extranjeros; preveía una administración internacional en parte del territorio y garantizaba a los británicos agua del Tigris y el Éufrates."
     }
    ],
    "vista": "politica"
@@ -1487,6 +1507,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acuerdos de Camp David",
       "url": "https://es.wikipedia.org/wiki/Acuerdos_de_Camp_David",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Camp David Accords and the Arab-Israeli Peace Process",
+      "url": "https://history.state.gov/milestones/1977-1980/camp-david",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -1508,6 +1533,11 @@ window.CRONO = {
      "titulo": "El camino",
      "nivel": "hecho",
      "texto": "Carter había abierto contactos con Egipto, Siria, Jordania, Israel y representantes palestinos, retomando las reuniones de Ginebra de 1973."
+    },
+    {
+     "titulo": "Resultado",
+     "nivel": "hecho",
+     "texto": "La cumbre duró del 5 al 17 de septiembre y fijó el marco del tratado de paz entre Egipto e Israel de marzo de 1979."
     }
    ],
    "vista": "politica"
@@ -1533,6 +1563,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acuerdos de Múnich",
       "url": "https://es.wikipedia.org/wiki/Acuerdos_de_M%C3%BAnich",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Avalon Project (Universidad de Yale): Munich Pact",
+      "url": "https://avalon.law.yale.edu/imt/munich1.asp",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -1558,6 +1593,11 @@ window.CRONO = {
      "titulo": "La mediación",
      "nivel": "hecho",
      "texto": "El acuerdo llegó con la mediación de Mussolini y a iniciativa de Hermann Göring."
+    },
+    {
+     "titulo": "El calendario",
+     "nivel": "hecho",
+     "texto": "El texto, fechado el 29 de septiembre, ordenaba evacuar entre el 1 y el 10 de octubre, hacía responsable al gobierno checoslovaco de entregar las instalaciones intactas y creaba una comisión internacional con un representante checoslovaco."
     }
    ],
    "vista": "politica"
@@ -1583,6 +1623,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acuerdos de Oslo",
       "url": "https://es.wikipedia.org/wiki/Acuerdos_de_Oslo",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Oslo Accords and the Arab-Israeli Peace Process",
+      "url": "https://history.state.gov/milestones/1993-2000/oslo",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -1604,6 +1649,16 @@ window.CRONO = {
      "titulo": "Quién firmó",
      "nivel": "hecho",
      "texto": "Mahmoud Abbas por la OLP y Shimon Peres por Israel, con Warren Christopher y Andréi Kozyrev por Estados Unidos y Rusia."
+    },
+    {
+     "titulo": "Qué se acordó",
+     "nivel": "hecho",
+     "texto": "Israel aceptó a la OLP como representante palestina; la OLP renunció al terrorismo y reconoció el derecho de Israel a existir en paz. Una Autoridad Palestina gobernaría durante cinco años Cisjordania y Gaza antes de negociar fronteras, refugiados y Jerusalén."
+    },
+    {
+     "titulo": "Fuentes que difieren",
+     "nivel": "hecho",
+     "texto": "El Departamento de Estado dice que firmaron Rabin y Abbas; la primera fuente de esta ficha, que firmó Peres por Israel."
     }
    ],
    "vista": "politica"
@@ -2713,6 +2768,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Anschluss",
       "url": "https://es.wikipedia.org/wiki/Anschluss",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "USHMM, Enciclopedia del Holocausto: Austria",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/austria",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -2734,6 +2794,11 @@ window.CRONO = {
      "titulo": "Antecedente",
      "nivel": "hecho",
      "texto": "La unión política con Alemania era una idea del siglo XIX en Austria. En 1935 el Sarre había vuelto a Alemania por plebiscito."
+    },
+    {
+     "titulo": "Apoyo y plebiscito",
+     "nivel": "hecho",
+     "texto": "Las tropas contaron con el apoyo entusiasta de la mayoría. En abril un plebiscito manipulado, sin voto de judíos ni gitanos, dio cerca del 99 % a favor. Austria tenía unos 192.000 judíos, a quienes se extendió enseguida la legislación antisemita."
     }
    ],
    "vista": "politica"
@@ -9217,6 +9282,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Bloqueo de Berlín",
       "url": "https://es.wikipedia.org/wiki/Bloqueo_de_Berl%C3%ADn",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Berlin Airlift, 1948-1949",
+      "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -9242,6 +9312,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Fue la respuesta soviética a la reforma monetaria occidental, que sustituyó el devaluado Reichsmark por el nuevo marco alemán y la extendió a sus zonas de Berlín."
+    },
+    {
+     "titulo": "La moneda",
+     "nivel": "hecho",
+     "texto": "En junio de 1948 estadounidenses y británicos introdujeron el nuevo marco sin avisar a los soviéticos, para quitarles el control económico de la ciudad, permitir la ayuda del Plan Marshall y frenar el mercado negro. Moscú respondió con su propia moneda y el cierre."
     }
    ],
    "vista": "politica"
@@ -10898,6 +10973,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Caída del Muro de Berlín",
       "url": "https://es.wikipedia.org/wiki/Ca%C3%ADda_del_Muro_de_Berl%C3%ADn",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Berlin Wall Falls and USSR Dissolves",
+      "url": "https://history.state.gov/departmenthistory/short-history/berlinwall",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -10923,6 +11003,11 @@ window.CRONO = {
      "titulo": "La reacción en cadena",
      "nivel": "hecho",
      "texto": "En abril de 1989 se desmanteló la valla eléctrica entre Hungría y Austria, y el 19 de agosto el Pícnic Paneuropeo, idea de Otto de Habsburgo, abrió el paso. Fue la mayor huida de alemanes orientales desde 1961."
+    },
+    {
+     "titulo": "Lo que vino",
+     "nivel": "hecho",
+     "texto": "Tras disolverse la Unión Soviética en diciembre de 1991, Bush comprometió 4.500 millones de dólares para las reformas económicas de Rusia."
     }
    ],
    "vista": "politica"
@@ -11129,6 +11214,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Canal de Panamá",
       "url": "https://es.wikipedia.org/wiki/Canal_de_Panam%C3%A1",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Building the Panama Canal, 1903-1914",
+      "url": "https://history.state.gov/milestones/1899-1913/panama-canal",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -11141,6 +11231,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Las obras francesas se detuvieron por la desconfianza de los inversores ante los problemas de ingeniería y la mortalidad de los trabajadores. Estados Unidos siguió controlando el canal y la zona que lo rodea."
+    },
+    {
+     "titulo": "Cómo se consiguió",
+     "nivel": "hecho",
+     "texto": "Colombia rechazó las condiciones económicas de Estados Unidos; Roosevelt envió buques de guerra en apoyo de la independencia de Panamá, proclamada el 3 de noviembre de 1903. El nuevo tratado dio a Estados Unidos una franja de diez millas a cambio de 10 millones de dólares y 250.000 al año. La fuente cifra en unas 20.000 las muertes del intento francés, que fecha desde 1880."
     }
    ],
    "vista": "politica"
@@ -11418,12 +11513,17 @@ window.CRONO = {
    "resumen": "Declaración de Roosevelt y Churchill con los principios que querían para la posguerra.",
    "segun": [],
    "oficial": {
-    "resumen": "Suscrita el 14 de agosto de 1941 a bordo del USS Augusta, recogía principios comunes de Estados Unidos y el Reino Unido: no buscar engrandecimiento territorial ni cambios de fronteras contra la voluntad de los pueblos y respetar su derecho a elegir gobierno. No era un tratado. Se incorporó a la Declaración de las Naciones Unidas de 1942.",
+    "resumen": "Publicada el 14 de agosto de 1941, tras reunirse Roosevelt y Churchill a bordo del USS Augusta en Terranova, recogía principios comunes de Estados Unidos y el Reino Unido: no buscar engrandecimiento territorial ni cambios de fronteras contra la voluntad de los pueblos y respetar su derecho a elegir gobierno. No era un tratado. Se incorporó a la Declaración de las Naciones Unidas de 1942.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Carta del Atlántico",
       "url": "https://es.wikipedia.org/wiki/Carta_del_Atl%C3%A1ntico",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Atlantic Conference and Charter, 1941",
+      "url": "https://history.state.gov/milestones/1937-1945/atlantic-conf",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -11445,6 +11545,11 @@ window.CRONO = {
      "titulo": "Inspiración",
      "nivel": "hecho",
      "texto": "Recordaba el idealismo de los Catorce Puntos de Wilson."
+    },
+    {
+     "titulo": "Qué buscaba cada uno",
+     "nivel": "hecho",
+     "texto": "Eran ocho principios, entre ellos liberalizar el comercio y la libertad de los mares. Roosevelt esperaba animar a su país a intervenir y Churchill quería meter a Estados Unidos en la guerra; ninguno lo logró entonces."
     }
    ],
    "vista": "politica"
@@ -13387,6 +13492,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Comunidad Europea del Carbón y del Acero",
       "url": "https://es.wikipedia.org/wiki/Comunidad_Europea_del_Carb%C3%B3n_y_del_Acero",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EUR-Lex: Treaty of Paris setting up the ECSC (resumen)",
+      "url": "https://eur-lex.europa.eu/EN/legal-content/summary/treaty-establishing-the-european-coal-and-steel-community-ecsc-treaty.html",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -13408,6 +13518,11 @@ window.CRONO = {
      "titulo": "Para qué",
      "nivel": "hecho",
      "texto": "Acercar a Francia y Alemania para evitar nuevas disputas, empezando por las zonas industriales del Ruhr y el Sarre, en el centro de sus disputas."
+    },
+    {
+     "titulo": "La Alta Autoridad",
+     "nivel": "hecho",
+     "texto": "Un órgano común vigilaba el mercado, la competencia y la transparencia de precios; el mercado se abrió en 1953."
     }
    ],
    "vista": "politica"
@@ -16450,12 +16565,17 @@ window.CRONO = {
    "resumen": "Reunión de Estados asiáticos y africanos, muchos recién independizados, contra el colonialismo.",
    "segun": [],
    "oficial": {
-    "resumen": "Del 18 al 24 de abril de 1955 se reunieron en Bandung, Indonesia, Estados de Asia y África, la mayoría recién independientes. La impulsaron Nasser, Nehru y Sukarno junto con los dirigentes de Pakistán, Birmania y Ceilán. Buscaba la cooperación económica y cultural afroasiática frente al colonialismo y el neocolonialismo, y fue un paso hacia el Movimiento de Países No Alineados.",
+    "resumen": "Del 18 al 24 de abril de 1955 se reunieron en Bandung, Indonesia, Estados de Asia y África, la mayoría recién independientes. La convocaron conjuntamente Birmania, la India, Indonesia, Pakistán y Ceilán. Buscaba la cooperación económica y cultural afroasiática frente al colonialismo y el neocolonialismo, y fue un paso hacia el Movimiento de Países No Alineados.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Conferencia de Bandung",
       "url": "https://es.wikipedia.org/wiki/Conferencia_de_Bandung",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Bandung Conference, 1955",
+      "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -16472,7 +16592,12 @@ window.CRONO = {
     {
      "titulo": "Quién invitaba",
      "nivel": "hecho",
-     "texto": "Cinco países asiáticos invitaron a otros veinticinco."
+     "texto": "Cinco países asiáticos reunieron a otros veinticuatro: 29 gobiernos en total."
+    },
+    {
+     "titulo": "El comunicado",
+     "nivel": "hecho",
+     "texto": "Pedía cooperación económica y cultural, derechos humanos y autodeterminación y el fin de la discriminación racial, y buscaba depender menos de Europa y Norteamérica."
     }
    ],
    "vista": "politica"
@@ -16550,6 +16675,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conferencia de Potsdam",
       "url": "https://es.wikipedia.org/wiki/Conferencia_de_Potsdam",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Potsdam Conference, 1945",
+      "url": "https://history.state.gov/milestones/1937-1945/potsdam-conf",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -16571,6 +16701,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Entre los acuerdos estaba la descartelización: deshacer los grandes cárteles económicos alemanes."
+    },
+    {
+     "titulo": "Reparaciones, expulsiones y la bomba",
+     "nivel": "hecho",
+     "texto": "Truman defendió que cada ocupante cobrara reparaciones de su propia zona, para no repetir Versalles. Los aliados pidieron que la expulsión de millones de alemanes fuera ordenada y humana, y el 24 de julio Truman informó a Stalin de la bomba atómica."
     }
    ],
    "vista": "politica"
@@ -16596,6 +16731,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conferencia de Yalta",
       "url": "https://es.wikipedia.org/wiki/Conferencia_de_Yalta",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Yalta Conference, 1945",
+      "url": "https://history.state.gov/milestones/1937-1945/yalta-conf",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -16617,6 +16757,11 @@ window.CRONO = {
      "titulo": "La serie de cumbres",
      "nivel": "hecho",
      "texto": "Seguía a las de Moscú (1942), Casablanca, El Cairo y Teherán (1943), y precedió a la de Potsdam. Francia no estaba en las negociaciones."
+    },
+    {
+     "titulo": "El precio de la guerra en Asia",
+     "nivel": "hecho",
+     "texto": "A cambio de entrar en la guerra contra Japón, la Unión Soviética obtenía influencia en Manchuria, el sur de Sajalín, las Kuriles, el arriendo de Port Arthur y parte de la gestión de los ferrocarriles. Se prometieron elecciones libres en los territorios liberados y veto a los cinco miembros permanentes del Consejo de Seguridad."
     }
    ],
    "vista": "politica"
@@ -19322,6 +19467,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Crisis de los misiles de Cuba",
       "url": "https://es.wikipedia.org/wiki/Crisis_de_los_misiles_de_Cuba",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Cuban Missile Crisis, October 1962",
+      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19343,6 +19493,11 @@ window.CRONO = {
      "titulo": "Antecedentes",
      "nivel": "hecho",
      "texto": "En 1961 Estados Unidos había puesto misiles Júpiter en Italia y Turquía, al alcance de Moscú, apoyado la invasión de bahía de Cochinos y lanzado la Operación Mangosta de sabotajes. Jruschov y Castro acordaron los misiles en julio de 1962."
+    },
+    {
+     "titulo": "El trato",
+     "nivel": "hecho",
+     "texto": "El 22 de octubre Kennedy ordenó una «cuarentena» naval. Ofreció no atacar Cuba si se retiraban los misiles y, en secreto, hizo saber que quitaría los Júpiter de Turquía. Jruschov anunció la retirada el 28; los Júpiter salieron en abril de 1963."
     }
    ],
    "vista": "politica"
@@ -19368,6 +19523,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra del Sinaí",
       "url": "https://es.wikipedia.org/wiki/Guerra_del_Sina%C3%AD",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Suez Crisis, 1956",
+      "url": "https://history.state.gov/milestones/1953-1960/suez",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19389,6 +19549,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Nasser había nacionalizado la Compañía del Canal de Suez, de propiedad extranjera, y pasado su gestión a una autoridad pública egipcia."
+    },
+    {
+     "titulo": "El plan secreto",
+     "nivel": "hecho",
+     "texto": "Nasser anunció la nacionalización el 26 de julio y ofreció indemnizar. Británicos y franceses prepararon en secreto con Israel un plan para invadir Egipto y derribarlo. Estados Unidos presionó para aceptar el alto el fuego de la ONU el 6 de noviembre; el primer ministro Eden dimitió en enero de 1957."
     }
    ],
    "vista": "politica"
@@ -19409,12 +19574,17 @@ window.CRONO = {
    "resumen": "Desórdenes tras la independencia del Congo belga, con secesión, intervención de la ONU y pugna de las superpotencias.",
    "segun": [],
    "oficial": {
-    "resumen": "Empezó con la independencia de 1960 y terminó con la toma del poder por Joseph Mobutu en 1965. Hubo luchas anticoloniales y tribales, la secesión de Katanga, una misión de la ONU y la rivalidad entre Estados Unidos y la Unión Soviética. Fueron asesinado el primer ministro Patrice Lumumba (1961) y muerto en accidente aéreo el secretario general de la ONU, Dag Hammarskjöld.",
+    "resumen": "Empezó con la independencia de 1960 y terminó con la toma del poder por Joseph Mobutu en 1965. Hubo luchas anticoloniales y tribales, la secesión de Katanga, una misión de la ONU y la rivalidad entre Estados Unidos y la Unión Soviética. El primer ministro Patrice Lumumba fue asesinado en 1961 y el secretario general de la ONU, Dag Hammarskjöld, murió en un accidente aéreo.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Crisis del Congo",
       "url": "https://es.wikipedia.org/wiki/Crisis_del_Congo",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Congo, Decolonization, and the Cold War, 1960-1965",
+      "url": "https://history.state.gov/milestones/1961-1968/congo-decolonization",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19432,6 +19602,11 @@ window.CRONO = {
      "titulo": "Seguir el poder",
      "nivel": "hecho",
      "texto": "Los países occidentales aceptaron el golpe de Mobutu, a quien veían como un muro contra el comunismo en África."
+    },
+    {
+     "titulo": "Seguir el dinero: Washington",
+     "nivel": "hecho",
+     "texto": "Según el Departamento de Estado, su gobierno quiso apartar a Lumumba y llegó a preparar planes para asesinarlo si hacía falta. Mobutu dio un primer golpe en septiembre de 1960; Lumumba fue detenido y muerto el 17 de enero de 1961. Estados Unidos compró votos, financió a candidatos prooccidentales y dio fondos a Mobutu, a quien luego sostuvo durante décadas."
     }
    ],
    "vista": "politica"
@@ -22338,6 +22513,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Disolución de la Unión Soviética",
       "url": "https://es.wikipedia.org/wiki/Disoluci%C3%B3n_de_la_Uni%C3%B3n_Sovi%C3%A9tica",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Collapse of the Soviet Union",
+      "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -22367,6 +22547,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "El derrumbe fue económico y territorial: las reformas de Gorbachov, la perestroika, intentaban pasar con rapidez de la economía planificada a una de mercado ante el colapso económico."
+    },
+    {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "Los tres dirigentes formaron la Comunidad de Estados Independientes. El 25 de diciembre Gorbachov dimitió y la bandera soviética se arrió en el Kremlin. Washington había preferido trabajar con Gorbachov frente a Yeltsin."
     }
    ],
    "vista": "politica"
@@ -22583,6 +22768,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Doctrina Truman",
       "url": "https://es.wikipedia.org/wiki/Doctrina_Truman",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Truman Doctrine, 1947",
+      "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -22608,6 +22798,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "El instrumento fue la ayuda financiera votada por el Congreso, antes que las tropas."
+    },
+    {
+     "titulo": "Seguir el dinero: la cifra",
+     "nivel": "hecho",
+     "texto": "Truman pidió 400 millones de dólares y envío de personal y material, después de que Londres anunciara que dejaba de ayudar a Grecia. Washington creía que Moscú apoyaba a los comunistas griegos; según la fuente, Stalin se había abstenido de hacerlo."
     }
    ],
    "vista": "politica"
@@ -24564,6 +24759,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Escándalo Watergate",
       "url": "https://es.wikipedia.org/wiki/Esc%C3%A1ndalo_Watergate",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Senado de EE. UU.: Select Committee on Presidential Campaign Activities",
+      "url": "https://www.senate.gov/about/powers-procedures/investigations/watergate.htm",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -24576,6 +24776,11 @@ window.CRONO = {
      "titulo": "Alcance",
      "nivel": "hecho",
      "texto": "Salieron a la luz acosos a opositores usando el FBI, la CIA y Hacienda. De 69 personas afectadas, 48 fueron declaradas culpables, muchas de ellas altos cargos."
+    },
+    {
+     "titulo": "Las cintas",
+     "nivel": "hecho",
+     "texto": "El comité del Senado, creado en febrero de 1973, supo que había un sistema de grabación en la Casa Blanca y reclamó las cintas en julio. Nixon dimitió el 9 de agosto de 1974, antes de que la Cámara votara su destitución."
     }
    ],
    "vista": "politica"
@@ -31272,6 +31477,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de Afganistán (1978-1989)",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Afganist%C3%A1n_%281978-1989%29",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Soviet Invasion of Afghanistan and the U.S. Response, 1978-1980",
+      "url": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -31293,6 +31503,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Según la fuente, Estados Unidos armó y financió a los rebeldes con la Operación Ciclón desde antes de la intervención, que el Consejo Revolucionario afgano pidió a Moscú."
+    },
+    {
+     "titulo": "Antes de diciembre",
+     "nivel": "hecho",
+     "texto": "Según el Departamento de Estado, el gobierno de Carter empezó a mediados de 1979 a dar ayuda no letal a los muyahidines, cuando Moscú envió tropas a la base de Bagram. En diciembre los soviéticos mataron a Amín e instalaron a Babrak Karmal."
     }
    ],
    "vista": "politica"
@@ -36632,6 +36847,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Incidente de Mukden",
       "url": "https://es.wikipedia.org/wiki/Incidente_de_Mukden",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Mukden Incident of 1931 and the Stimson Doctrine",
+      "url": "https://history.state.gov/milestones/1921-1936/mukden-incident",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -36649,6 +36869,11 @@ window.CRONO = {
      "titulo": "Seguir el poder",
      "nivel": "hecho",
      "texto": "El ferrocarril lo gestionaba una compañía japonesa. Los mandos del Ejército de Kwantung querían la fuerza aunque el Estado Mayor creía posible negociar."
+    },
+    {
+     "titulo": "Respuesta",
+     "nivel": "hecho",
+     "texto": "Japón culpó a nacionalistas chinos y creó Manchukuo, en realidad bajo control del ejército. La fuente recoge como especulación que oficiales japoneses pusieran la bomba. En 1932 la doctrina Stimson negó el reconocimiento estadounidense a acuerdos que limitaran el libre comercio en la región."
     }
    ],
    "vista": "politica"
@@ -37636,12 +37861,17 @@ window.CRONO = {
    "resumen": "Desembarco fallido de exiliados cubanos financiados por Estados Unidos para derribar a Fidel Castro.",
    "segun": [],
    "oficial": {
-    "resumen": "En abril de 1961 una fuerza de exiliados cubanos, financiada y apoyada de forma clandestina por el gobierno estadounidense, desembarcó en Playa Girón. Las fuerzas armadas cubanas la derrotaron en tres días. El fracaso pesó en las relaciones entre Cuba, Estados Unidos y la Unión Soviética.",
+    "resumen": "En abril de 1961 una fuerza de exiliados cubanos, financiada y apoyada de forma clandestina por el gobierno estadounidense, desembarcó en Playa Girón. Las fuerzas armadas cubanas la derrotaron en dos o tres días, según la fuente. El fracaso pesó en las relaciones entre Cuba, Estados Unidos y la Unión Soviética.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Invasión de bahía de Cochinos",
       "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_de_bah%C3%ADa_de_Cochinos",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Bay of Pigs Invasion and its Aftermath",
+      "url": "https://history.state.gov/milestones/1961-1968/bay-of-pigs",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -37667,6 +37897,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Tras la revolución de 1959 Castro nacionalizó empresas estadounidenses: bancos, refinerías y plantaciones de azúcar y café. Eisenhower buscó desde 1960 cómo apartarlo y aprobó el plan de Richard Bissell."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "La fuerza, la Brigada 2506, partió de Guatemala. En noviembre de 1961 se decidió un nuevo programa encubierto, la Operación Mangosta, con sabotajes y propuestas de atentados contra dirigentes."
     }
    ],
    "vista": "politica"
@@ -39170,6 +39405,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juicios de Núremberg",
       "url": "https://es.wikipedia.org/wiki/Juicios_de_N%C3%BAremberg",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "USHMM, Enciclopedia del Holocausto: International Military Tribunal at Nuremberg",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/international-military-tribunal-at-nuremberg",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -39199,6 +39439,11 @@ window.CRONO = {
      "titulo": "El proceso principal",
      "nivel": "hecho",
      "texto": "Declararon 240 testigos y se leyeron unas 300.000 declaraciones; hubo doce condenas a muerte."
+    },
+    {
+     "titulo": "El veredicto",
+     "nivel": "hecho",
+     "texto": "El 1 de octubre de 1946 hubo 19 condenados y 3 absueltos; Göring se suicidó la noche antes de las ejecuciones. El tribunal declaró criminales, entre otras, a la Gestapo y las SS."
     }
    ],
    "vista": "politica"
@@ -40457,6 +40702,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ley de Seguridad Nacional de 1947",
       "url": "https://es.wikipedia.org/wiki/Ley_de_Seguridad_Nacional_de_1947",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): National Security Act of 1947",
+      "url": "https://history.state.gov/milestones/1945-1952/national-security-act",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -40482,6 +40732,11 @@ window.CRONO = {
      "titulo": "El ejército",
      "nivel": "hecho",
      "texto": "Unió los departamentos de Guerra y Marina bajo un secretario de Defensa y separó la Fuerza Aérea; en 1949 el conjunto pasó a llamarse Departamento de Defensa."
+    },
+    {
+     "titulo": "De dónde salió la CIA",
+     "nivel": "hecho",
+     "texto": "Nació de la Oficina de Servicios Estratégicos de la guerra y de pequeños organismos posteriores, como principal servicio civil de información."
     }
    ],
    "vista": "politica"
@@ -45499,6 +45754,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Muro de Berlín",
       "url": "https://es.wikipedia.org/wiki/Muro_de_Berl%C3%ADn",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Berlin Crisis, 1958-1961",
+      "url": "https://history.state.gov/milestones/1953-1960/berlin-crises",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -45520,6 +45780,11 @@ window.CRONO = {
      "titulo": "Cómo era",
      "nivel": "hecho",
      "texto": "45 kilómetros dividían la ciudad y otros 115 rodeaban su parte occidental. Unas 3.000 personas fueron detenidas al intentar cruzar; el número de muertos no se conoce con exactitud."
+    },
+    {
+     "titulo": "La crisis previa",
+     "nivel": "hecho",
+     "texto": "En noviembre de 1958 Jruschov exigió la salida occidental de Berlín Oeste en seis meses. El éxodo desde el este empujó la solución: el 13 de agosto de 1961, por orden de Walter Ulbricht, apareció de noche una alambrada, ampliada después con muros y torres."
     }
    ],
    "vista": "politica"
@@ -50872,6 +51137,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pacto de Varsovia",
       "url": "https://es.wikipedia.org/wiki/Pacto_de_Varsovia",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Warsaw Treaty Organization, 1955",
+      "url": "https://history.state.gov/milestones/1953-1960/warsaw-treaty",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -50897,6 +51167,11 @@ window.CRONO = {
      "titulo": "Su mayor operación",
      "nivel": "hecho",
      "texto": "La invasión de Checoslovaquia en agosto de 1968, con todos los miembros salvo Albania y Rumanía; Albania se retiró menos de un mes después."
+    },
+    {
+     "titulo": "Hacia dentro",
+     "nivel": "hecho",
+     "texto": "La Unión Soviética lo usó para contener la disidencia en Hungría (1956), Checoslovaquia (1968) y Polonia (1981). Alemania Oriental lo dejó en septiembre de 1990 y se disolvió en 1991."
     }
    ],
    "vista": "politica"
@@ -53816,6 +54091,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Primavera de Praga",
       "url": "https://es.wikipedia.org/wiki/Primavera_de_Praga",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Soviet Invasion of Czechoslovakia, 1968",
+      "url": "https://history.state.gov/milestones/1961-1968/soviet-invasion-czechoslavkia",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -53837,6 +54117,11 @@ window.CRONO = {
      "titulo": "La invasión",
      "nivel": "hecho",
      "texto": "Tras negociaciones fallidas se envió medio millón de soldados y tanques del Pacto de Varsovia. De las reformas solo sobrevivió formalmente la federación de las repúblicas checa y eslovaca."
+    },
+    {
+     "titulo": "Por qué invadió Moscú",
+     "nivel": "hecho",
+     "texto": "Temía el contagio a otros países del bloque y a repúblicas soviéticas. Luego lo justificó con la llamada doctrina Brézhnev: derecho a intervenir donde peligrase un gobierno comunista."
     }
    ],
    "vista": "politica"
@@ -64842,6 +65127,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Brest-Litovsk",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Brest-Litovsk",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Avalon Project (Universidad de Yale): The Conclusion of the Peace of Brest-Litovsk (documentos estadounidenses de 1918)",
+      "url": "https://avalon.law.yale.edu/20th_century/bl34.asp",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -64863,6 +65153,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Los territorios cedidos quedaban bajo dominio y explotación económica de los Imperios Centrales, y Alemania pudo reforzar el frente occidental con tropas del este."
+    },
+    {
+     "titulo": "El texto",
+     "nivel": "hecho",
+     "texto": "Rusia debía retirarse también de Ardahan, Kars y Batum. El artículo 9 renunciaba mutuamente a indemnizaciones por gastos y daños de guerra."
     }
    ],
    "vista": "politica"
@@ -64934,6 +65229,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Maastricht",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Maastricht",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Parlamento Europeo: Maastricht Treaty",
+      "url": "https://www.europarl.europa.eu/about-parliament/en/in-the-past/the-parliament-and-the-treaties/maastricht-treaty",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -64955,6 +65255,11 @@ window.CRONO = {
      "titulo": "Después",
      "nivel": "hecho",
      "texto": "Lo modificaron los tratados de Ámsterdam, Niza y Lisboa."
+    },
+    {
+     "titulo": "Cambios",
+     "nivel": "hecho",
+     "texto": "La Comunidad Económica Europea pasó a llamarse Comunidad Europea y el Parlamento ganó poder con la codecisión."
     }
    ],
    "vista": "politica"
@@ -65342,6 +65647,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratados de Locarno",
       "url": "https://es.wikipedia.org/wiki/Tratados_de_Locarno",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Avalon Project (Universidad de Yale): Treaty of Mutual Guarantee (Locarno), 16-10-1925",
+      "url": "https://avalon.law.yale.edu/20th_century/locarno_001.asp",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -65359,6 +65669,11 @@ window.CRONO = {
      "titulo": "Quiénes negociaron",
      "nivel": "hecho",
      "texto": "Los ministros Stresemann, Briand y Austen Chamberlain, y Mussolini, entre otros."
+    },
+    {
+     "titulo": "La garantía",
+     "nivel": "hecho",
+     "texto": "Alemania, Bélgica, Francia, el Reino Unido e Italia garantizaban las fronteras fijadas en Versalles y la zona desmilitarizada."
     }
    ],
    "vista": "politica"
@@ -65384,6 +65699,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratados de Roma",
       "url": "https://es.wikipedia.org/wiki/Tratados_de_Roma",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Parlamento Europeo: Treaty of Rome",
+      "url": "https://www.europarl.europa.eu/about-parliament/en/in-the-past/the-parliament-and-the-treaties/treaty-of-rome",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -65405,6 +65725,11 @@ window.CRONO = {
      "titulo": "Antecedente",
      "nivel": "hecho",
      "texto": "Seguían a la propuesta de Schuman de 1950 y a la Comunidad del Carbón y del Acero de 1951."
+    },
+    {
+     "titulo": "Quién decidía",
+     "nivel": "hecho",
+     "texto": "El Consejo de Ministros decidía a propuesta de la Comisión; la asamblea parlamentaria solo opinaba."
     }
    ],
    "vista": "politica"
@@ -68576,6 +68901,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Visita de Richard Nixon a la República Popular China en 1972",
       "url": "https://es.wikipedia.org/wiki/Visita_de_Richard_Nixon_a_la_Rep%C3%BAblica_Popular_China_en_1972",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Rapprochement with China, 1972",
+      "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -68601,6 +68931,11 @@ window.CRONO = {
      "titulo": "Contexto",
      "nivel": "hecho",
      "texto": "La fuente la cuenta, junto a la mejora de las relaciones con la URSS, entre los éxitos diplomáticos de Nixon."
+    },
+    {
+     "titulo": "El canal secreto",
+     "nivel": "hecho",
+     "texto": "Nixon usó como intermediario al presidente pakistaní Yahya Khan y Kissinger viajó a Pekín en 1971. En el Comunicado de Shanghái, Estados Unidos reconoció que los chinos a ambos lados del estrecho sostienen que hay una sola China de la que Taiwán forma parte, y no discutió esa posición."
     }
    ],
    "vista": "politica"
