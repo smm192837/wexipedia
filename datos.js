@@ -1319,6 +1319,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acuerdo del Plaza",
       "url": "https://es.wikipedia.org/wiki/Acuerdo_del_Plaza",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "G7 Information Centre (Universidad de Toronto): comunicado del Plaza, 22-9-1985",
+      "url": "https://g7.utoronto.ca/finance/fm850922.htm",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -1340,6 +1345,11 @@ window.CRONO = {
      "titulo": "Consecuencias",
      "nivel": "hecho",
      "texto": "Algunos analistas creen que contribuyó a la burbuja financiera e inmobiliaria de Japón a finales de los ochenta."
+    },
+    {
+     "titulo": "Las palabras del comunicado",
+     "nivel": "hecho",
+     "texto": "El texto consideraba deseable una apreciación ordenada de las principales monedas frente al dólar y anunciaba que los cinco cooperarían más para alentarla."
     }
    ],
    "vista": "economia"
@@ -2881,6 +2891,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Canal de Suez",
       "url": "https://es.wikipedia.org/wiki/Canal_de_Suez",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Bibliothèques d'Orient (Caroline Piquet): The Suez canal",
+      "url": "https://heritage.bnf.fr/bibliothequesorient/en/suez-canal",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -2898,6 +2913,11 @@ window.CRONO = {
      "titulo": "Propiedad",
      "nivel": "hecho",
      "texto": "Egipto nacionalizó en 1956 la compañía franco-británica que lo explotaba."
+    },
+    {
+     "titulo": "Quién lo usó",
+     "nivel": "hecho",
+     "texto": "El Reino Unido, antes hostil al proyecto, fue su principal usuario desde la apertura hasta los años cincuenta."
     }
    ],
    "vista": "economia"
@@ -10378,11 +10398,16 @@ window.CRONO = {
    "resumen": "Especulación con las acciones de la Compañía de los Mares del Sur que estalla en Gran Bretaña.",
    "segun": [],
    "oficial": {
-    "resumen": "La Compañía de los Mares del Sur tenía el monopolio del comercio británico con la América española, concedido tras Utrecht, y a cambio asumió la deuda pública de la guerra. La fiebre por sus acciones estalló en 1720, cuando se vio que las oportunidades prometidas no eran realizables.",
+    "resumen": "La Compañía de los Mares del Sur, creada en 1711 para ordenar la deuda pública, obtuvo en 1713 el monopolio del comercio británico con la América española; en 1720 el Parlamento le permitió hacerse cargo de la deuda nacional. La fiebre por sus acciones estalló en 1720, cuando se vio que las oportunidades prometidas no eran realizables.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Burbuja de los mares del Sur",
       "url": "https://es.wikipedia.org/wiki/Burbuja_de_los_mares_del_Sur",
+      "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Historic UK: The South Sea Bubble",
+      "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble/",
       "consultado": "2026-11-29"
      }
     ]
@@ -10409,6 +10434,11 @@ window.CRONO = {
      "titulo": "Quién invirtió",
      "nivel": "hecho",
      "texto": "Desde pequeños ahorradores hasta los lores más ricos, atraídos por los rumores sobre las riquezas de Sudamérica, aunque el comercio con los virreinatos estaba muy restringido."
+    },
+    {
+     "titulo": "Subida y caída",
+     "nivel": "hecho",
+     "texto": "Compró 32 millones de libras de deuda nacional por 7,5 millones. La acción llegó a 1.000 libras en agosto de 1720 y había caído a 124 en diciembre."
     }
    ],
    "vista": "economia"
@@ -19235,6 +19265,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Crisis de la deuda latinoamericana",
       "url": "https://es.wikipedia.org/wiki/Crisis_de_la_deuda_latinoamericana",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Federal Reserve History: Latin American Debt Crisis of the 1980s",
+      "url": "https://www.federalreservehistory.org/essays/latin-american-debt-crisis",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19252,6 +19287,16 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "La deuda con la banca comercial creció un 20,4 % al año entre 1975 y 1982. La deuda externa pasó de 75.000 millones de dólares en 1975 a más de 315.000 en 1983, la mitad del producto de la región, y su servicio subió de 12.000 millones en 1975 a 66.000 en 1982."
+    },
+    {
+     "titulo": "Los petrodólares",
+     "nivel": "hecho",
+     "texto": "Según la Reserva Federal, los grandes bancos estadounidenses, animados por su gobierno, canalizaron hacia Latinoamérica el dinero de los países exportadores de petróleo. La deuda total pasó de 29.000 millones de dólares en 1970 a 159.000 en 1978 y 327.000 en 1982."
+    },
+    {
+     "titulo": "La chispa",
+     "nivel": "hecho",
+     "texto": "En agosto de 1982 México comunicó que no podía seguir pagando; la Reserva Federal organizó un préstamo puente y animó a los bancos a reprogramar la deuda."
     }
    ],
    "vista": "economia"
@@ -19403,15 +19448,20 @@ window.CRONO = {
     "fuente": "oficial",
     "texto": "16 de octubre de 1973"
    },
-   "resumen": "Embargo de los países exportadores de petróleo a quienes apoyaron a Israel, que disparó el precio y la inflación.",
+   "resumen": "Embargo petrolero de los productores árabes a quienes apoyaron a Israel, que disparó el precio y la inflación.",
    "segun": [],
    "oficial": {
-    "resumen": "La crisis empezó en octubre de 1973, cuando la OPEP decidió no exportar petróleo a los países que habían apoyado a Israel en la guerra de Yom Kipur. El embargo afectó primero a Estados Unidos, Canadá, Japón, los Países Bajos y el Reino Unido y se extendió después a otros. El encarecimiento, unido a la dependencia del petróleo, provocó inflación y frenó la actividad.",
+    "resumen": "La crisis empezó en octubre de 1973, cuando los productores árabes organizados en la OPAEP decretaron un embargo contra quienes habían apoyado a Israel en la guerra de Yom Kipur. El embargo afectó primero a Estados Unidos, Canadá, Japón, los Países Bajos y el Reino Unido y se extendió después a otros. El encarecimiento, unido a la dependencia del petróleo, provocó inflación y frenó la actividad.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Crisis del petróleo de 1973",
       "url": "https://es.wikipedia.org/wiki/Crisis_del_petr%C3%B3leo_de_1973",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Federal Reserve History: Oil Shock of 1973-74",
+      "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19437,6 +19487,11 @@ window.CRONO = {
      "titulo": "La dependencia",
      "nivel": "hecho",
      "texto": "Entre 1945 y finales de los sesenta Occidente y Japón consumieron más petróleo que nunca. Estados Unidos, con el 6 % de la población mundial, gastaba el 33 % de la energía."
+    },
+    {
+     "titulo": "Precio y causas",
+     "nivel": "hecho",
+     "texto": "El barril pasó de 2,90 dólares antes del embargo a 11,65 en enero de 1974; el embargo se levantó en marzo y los precios se quedaron. La fuente advierte de que fue una causa entre varias de la inflación de los setenta, junto a errores de política económica y la devaluación del dólar."
     }
    ],
    "vista": "economia"
@@ -19550,6 +19605,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Crisis financiera asiática",
       "url": "https://es.wikipedia.org/wiki/Crisis_financiera_asi%C3%A1tica",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Federal Reserve History: Asian Financial Crisis",
+      "url": "https://www.federalreservehistory.org/essays/asian-financial-crisis",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19562,6 +19622,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Tailandia dejó flotar su moneda, atada al dólar, cuando la deuda externa y el exceso inmobiliario la tenían de hecho en quiebra. En las primeras semanas un millón de tailandeses y 21 millones de indonesios cayeron en la pobreza oficial."
+    },
+    {
+     "titulo": "El rescate",
+     "nivel": "hecho",
+     "texto": "La comunidad internacional reunió préstamos por 118.000 millones de dólares para Tailandia, Indonesia y Corea del Sur, que estuvo al borde del impago."
     }
    ],
    "vista": "economia"
@@ -19587,6 +19652,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Crisis económica en México de 1994",
       "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_M%C3%A9xico_de_1994",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "GAO (EE. UU.): Mexico's Financial Crisis, GGD-96-56",
+      "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GGD-96-56/html/GAOREPORTS-GGD-96-56.htm",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19607,7 +19677,12 @@ window.CRONO = {
     {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
-     "texto": "Clinton pidió al Congreso una línea de crédito de 20.000 millones de dólares para que México cumpliera con sus acreedores en dólares."
+     "texto": "En enero de 1995 un plan de avales de hasta 40.000 millones de dólares, que necesitaba al Congreso, encontró fuerte oposición. Estados Unidos ofreció entonces hasta 20.000 millones por vías que no requerían su voto (el fondo de estabilización cambiaria y la Reserva Federal), y el FMI comprometió 17.800 millones."
+    },
+    {
+     "titulo": "Diciembre de 1994",
+     "nivel": "hecho",
+     "texto": "El 20 de diciembre se ensanchó la banda del peso, una devaluación de cerca del 15 %; al día siguiente se perdieron más de 4.000 millones de dólares de reservas y el 22 la moneda quedó flotando. Vencían en 1995 bonos ligados al dólar (tesobonos) muy por encima de las reservas."
     }
    ],
    "vista": "economia"
@@ -19633,6 +19708,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Crisis financiera en Rusia de 1998",
       "url": "https://es.wikipedia.org/wiki/Crisis_financiera_en_Rusia_de_1998",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Brookings: An Analysis of Russia's 1998 Meltdown (Pinto, Kharas y Ulatov, 2001), presentación",
+      "url": "https://www.brookings.edu/articles/an-analysis-of-russias-1998-meltdown-fundamentals-and-market-signals/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -19654,6 +19734,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Petróleo, gas, metales y madera eran más del 80 % de las exportaciones, y el petróleo la mayor fuente de ingresos fiscales."
+    },
+    {
+     "titulo": "Las medidas",
+     "nivel": "hecho",
+     "texto": "Rusia devaluó, anunció la reestructuración de su deuda interna y suspendió 90 días pagos de deuda externa privada, un mes después de un paquete internacional de ayuda. El 2 de septiembre dejó flotar el rublo, que pasó de 6,29 por dólar el 14 de agosto a 21 el 9 de septiembre."
     }
    ],
    "vista": "economia"
@@ -21077,6 +21162,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ley Glass-Steagall",
       "url": "https://es.wikipedia.org/wiki/Ley_Glass-Steagall",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Federal Reserve History: Banking Act of 1933 (Glass-Steagall)",
+      "url": "https://www.federalreservehistory.org/essays/glass-steagall-act",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -21103,6 +21193,11 @@ window.CRONO = {
      "titulo": "Cómo nació",
      "nivel": "hecho",
      "texto": "Siguió a las audiencias en el Senado en las que Ferdinand Pecora interrogó a directivos de la banca sobre su papel en la crisis."
+    },
+    {
+     "titulo": "Quién pidió el seguro",
+     "nivel": "hecho",
+     "texto": "El seguro de depósitos entró por empeño de Steagall, atento a los pequeños bancos rurales, y contra la oposición de los grandes, que temían subvencionarlos."
     }
    ],
    "vista": "economia"
@@ -21128,6 +21223,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Leyes de cereales",
       "url": "https://es.wikipedia.org/wiki/Leyes_de_cereales",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "The Victorian Web (Marjie Bloy): The Corn Laws",
+      "url": "https://victorianweb.org/history/cornlaws1.html",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -21149,6 +21249,11 @@ window.CRONO = {
      "titulo": "Intereses en juego",
      "nivel": "hecho",
      "texto": "Sus contrarios sostenían que subían los costes de la industria. La abolición mostró el nuevo peso político de la clase media inglesa."
+    },
+    {
+     "titulo": "Cómo funcionaban",
+     "nivel": "hecho",
+     "texto": "La ley de 1815 impedía importar grano hasta que el nacional alcanzara 80 chelines el cuarter; en 1828 se pasó a una escala móvil. La derogó en 1846 el primer ministro Robert Peel."
     }
    ],
    "vista": "economia"
@@ -21174,6 +21279,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Desamortización española",
       "url": "https://es.wikipedia.org/wiki/Desamortizaci%C3%B3n_espa%C3%B1ola",
+      "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Diccionario panhispánico del español jurídico (RAE): desamortización de Mendizábal",
+      "url": "https://dpej.rae.es/lema/desamortizaci%C3%B3n-de-mendiz%C3%A1bal",
       "consultado": "2026-11-29"
      }
     ]
@@ -24387,12 +24497,17 @@ window.CRONO = {
    "resumen": "Venta secreta de armas estadounidenses a Irán, embargado, para financiar a la Contra nicaragüense.",
    "segun": [],
    "oficial": {
-    "resumen": "Altos cargos del gobierno de Reagan facilitaron en secreto la venta de armas a Irán, sometido a embargo por el propio Estados Unidos, y financiaron a los Contras que combatían al gobierno sandinista. Ambas cosas estaban prohibidas por el Senado.",
+    "resumen": "Altos cargos del gobierno de Reagan facilitaron en secreto la venta de armas a Irán, sometido a embargo por el propio Estados Unidos, y financiaron a los Contras que combatían al gobierno sandinista. La venta de armas violaba el embargo, y la ayuda a la Contra chocaba con las enmiendas Boland aprobadas por el Congreso.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Irán-Contra",
       "url": "https://es.wikipedia.org/wiki/Ir%C3%A1n-Contra",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "PBS American Experience: The Iran-Contra Affair",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/reagan-iran/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -24418,6 +24533,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "La venta produjo más de 47 millones de dólares, gestionados por Oliver North mediante cuentas en Suiza y destinados sobre todo a la Contra. La fuente añade que también se recurrió al narcotráfico para financiarla."
+    },
+    {
+     "titulo": "Otra cifra y las condenas",
+     "nivel": "hecho",
+     "texto": "Según PBS, a las arcas públicas solo llegaron 12 de los 30 millones de dólares que al parecer pagó Irán, y North desvió la diferencia a la Contra. El fiscal independiente imputó a catorce personas; la condena de North fue anulada por un defecto técnico y Bush indultó a seis."
     }
    ],
    "vista": "politica"
@@ -29390,6 +29510,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acuerdo General sobre Aranceles Aduaneros y Comercio",
       "url": "https://es.wikipedia.org/wiki/Acuerdo_General_sobre_Aranceles_Aduaneros_y_Comercio",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "OMC: The GATT years, from Havana to Marrakesh",
+      "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact4_e.htm",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -29407,6 +29532,11 @@ window.CRONO = {
      "titulo": "Cómo se negocia",
      "nivel": "hecho",
      "texto": "Producto a producto y entre miembros, con peticiones y ofertas. Antes, la ley estadounidense de acuerdos recíprocos de 1934 había permitido pactos bilaterales que apenas ampliaron el comercio."
+    },
+    {
+     "titulo": "La primera ronda",
+     "nivel": "hecho",
+     "texto": "El acuerdo se firmó el 30 de octubre de 1947 con 45.000 concesiones arancelarias sobre un comercio de 10.000 millones de dólares, cerca de la quinta parte del mundial. Fue provisional durante 47 años."
     }
    ],
    "vista": "economia"
@@ -29928,12 +30058,17 @@ window.CRONO = {
    "resumen": "Golpe contra el presidente João Goulart que abrió una dictadura militar de dos décadas.",
    "segun": [],
    "oficial": {
-    "resumen": "El 1 de abril de 1964 los militares se alzaron contra Goulart; el Congreso declaró vacante la presidencia, se formó una junta y el presidente marchó al exilio. Asumió el poder el general Castelo Branco y comenzó la dictadura de 1964–1985.",
+    "resumen": "Entre el 31 de marzo y el 1 de abril de 1964 los militares se alzaron contra Goulart; el Congreso declaró vacante la presidencia, se formó una junta y el presidente marchó al exilio. Asumió el poder el general Castelo Branco y comenzó la dictadura de 1964–1985.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Golpe de Estado en Brasil de 1964",
       "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Brasil_de_1964",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "National Security Archive: Brazil Marks 50th Anniversary of Military Coup",
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB465/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -29955,6 +30090,11 @@ window.CRONO = {
      "titulo": "Contexto",
      "nivel": "hecho",
      "texto": "Goulart gobernaba desde 1961, en medio de una crisis económica y conflictos sociales cada vez mayores."
+    },
+    {
+     "titulo": "El papel de Estados Unidos",
+     "nivel": "hecho",
+     "texto": "Documentos desclasificados y grabaciones de la Casa Blanca muestran que Kennedy ya había planteado derribar a Goulart y que Johnson heredó esa política y dio luz verde a apoyar el golpe. La operación «Brother Sam» preveía suministrar armas y combustible, e incluso tropas, si había resistencia fuerte; no hizo falta. El National Security Archive advierte de que el registro sigue incompleto, sobre todo en las operaciones clandestinas de la CIA contra Goulart entre 1961 y 1964."
     }
    ],
    "vista": "politica"
@@ -29980,6 +30120,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Golpe de Estado en Guatemala de 1954",
       "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Guatemala_de_1954",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Foreign Relations, Guatemala 1952-1954, prefacio",
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54Guat/preface",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -30001,6 +30146,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "La reforma agraria de Árbenz perjudicaba a la multinacional estadounidense United Fruit Company y a la oligarquía local, que movilizaron grupos de presión en Estados Unidos."
+    },
+    {
+     "titulo": "Los documentos",
+     "nivel": "hecho",
+     "texto": "El primer volumen oficial sobre Guatemala no recogía el papel de la CIA. A principios de los noventa la dirección de la Agencia reconoció la operación y un nuevo volumen, con acceso a sus archivos, lo documentó."
     }
    ],
    "vista": "politica"
@@ -30026,6 +30176,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Golpe de Estado en Irán de 1953",
       "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Ir%C3%A1n_de_1953",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Foreign Relations, Irán 1951-1954, prefacio",
+      "url": "https://history.state.gov/historicaldocuments/frus1951-54Iran/preface",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -30051,6 +30206,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Mosaddegh quiso auditar la Anglo-Iranian Oil Company, hoy parte de BP, y limitar su control del petróleo. El parlamento nacionalizó la industria y el Reino Unido promovió un boicot mundial al crudo iraní antes de apoyar el golpe, por temor también a una toma del poder comunista."
+    },
+    {
+     "titulo": "Los documentos",
+     "nivel": "hecho",
+     "texto": "El Departamento de Estado publicó un volumen que omitía la acción encubierta; las críticas llevaron a una ley y, más tarde, a un volumen suplementario que documenta la participación de los servicios de inteligencia."
     }
    ],
    "vista": "politica"
@@ -34189,6 +34349,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Hiperinflación en la República de Weimar",
       "url": "https://es.wikipedia.org/wiki/Hiperinflaci%C3%B3n_en_la_Rep%C3%BAblica_de_Weimar",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Econlib (John Phelan): Hyperinflation in Germany, 1921-1923",
+      "url": "https://www.econlib.org/hyperinflation-in-germany-1921-1923/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -34214,6 +34379,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "El imperio había abandonado el respaldo en oro para pagar la guerra emitiendo papel moneda; la derrota añadió el pago de reparaciones a las potencias vencedoras."
+    },
+    {
+     "titulo": "Cómo se disparó y cómo acabó",
+     "nivel": "hecho",
+     "texto": "Según Phelan, al dejar los alemanes de prestar al Estado, el Reichsbank compró su deuda con dinero recién impreso. El Rentenmark empezó a circular el 15 de noviembre de 1923 y la hiperinflación terminó con rapidez; el Plan Dawes redujo en 1924 los pagos anuales."
     }
    ],
    "vista": "economia"
@@ -40488,6 +40658,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Smoot–Hawley Tariff Act",
       "url": "https://en.wikipedia.org/wiki/Smoot%E2%80%93Hawley_Tariff_Act",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Senado de EE. UU.: The Senate Passes the Smoot-Hawley Tariff",
+      "url": "https://www.senate.gov/artandhistory/history/minute/Senate_Passes_Smoot_Hawley_Tariff.htm",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -40513,6 +40688,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Hoover la firmó contra el consejo de muchos economistas, cediendo a la presión de su partido y de dirigentes empresariales. En 1934 la siguió la ley de acuerdos comerciales recíprocos."
+    },
+    {
+     "titulo": "La advertencia",
+     "nivel": "hecho",
+     "texto": "Mil economistas firmaron una petición para que Hoover vetara la ley. Los socios comerciales empezaron a subir sus aranceles antes incluso de que se aprobara."
     }
    ],
    "vista": "economia"
@@ -41652,12 +41832,17 @@ window.CRONO = {
    "resumen": "Desplome simultáneo de las bolsas de todo el mundo en una sola jornada.",
    "segun": [],
    "oficial": {
-    "resumen": "El lunes 19 de octubre de 1987 los mercados se hundieron en muy poco tiempo: la caída empezó en Hong Kong, pasó a Europa y llegó a Estados Unidos, donde el Dow Jones perdió 408 puntos, un 22,6 %.",
+    "resumen": "El lunes 19 de octubre de 1987 los mercados se hundieron en muy poco tiempo: la caída empezó en Hong Kong, pasó a Europa y llegó a Estados Unidos, donde el Dow Jones perdió 508 puntos, un 22,6 %.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Lunes negro (1987)",
       "url": "https://es.wikipedia.org/wiki/Lunes_negro_%281987%29",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Federal Reserve History: Stock Market Crash of 1987",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -41675,6 +41860,11 @@ window.CRONO = {
      "titulo": "A fin de mes",
      "nivel": "hecho",
      "texto": "Hong Kong había caído un 45,8 %, Australia un 41,8 %, el Reino Unido un 26,4 % y Canadá un 22,5 %. Nueva Zelanda cayó un 60 % desde su máximo y tardó años en recuperarse."
+    },
+    {
+     "titulo": "Reformas",
+     "nivel": "hecho",
+     "texto": "Sigue siendo la mayor caída porcentual en un día del Dow Jones. Después las bolsas introdujeron paradas de cotización y la Reserva Federal sentó el precedente de aportar liquidez para frenar una crisis."
     }
    ],
    "vista": "economia"
@@ -45535,6 +45725,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Euro",
       "url": "https://es.wikipedia.org/wiki/Euro",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Unión Europea: Euro, history and purpose",
+      "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -45556,6 +45751,11 @@ window.CRONO = {
      "titulo": "El nombre",
      "nivel": "hecho",
      "texto": "Se adoptó oficialmente en Madrid el 16 de diciembre de 1995."
+    },
+    {
+     "titulo": "El camino",
+     "nivel": "hecho",
+     "texto": "El informe Delors (1989) propuso tres etapas entre 1990 y 1999, y el Tratado de Maastricht (acordado en diciembre de 1991) fijó las bases de la unión monetaria."
     }
    ],
    "vista": "economia"
@@ -46240,6 +46440,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): New Deal",
       "url": "https://es.wikipedia.org/wiki/New_Deal",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Encyclopedia.com: The New Deal",
+      "url": "https://www.encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/new-deal",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -46265,6 +46470,11 @@ window.CRONO = {
      "titulo": "Medidas",
      "nivel": "hecho",
      "texto": "Reforma bancaria, ayudas de urgencia, empleo y programas agrícolas en la primera fase, con resultados moderados; leyes sindicales y la Ley de Seguridad Social en la segunda. El Tribunal Supremo anuló varias reformas."
+    },
+    {
+     "titulo": "Fechas y tribunales",
+     "nivel": "hecho",
+     "texto": "La fuente fecha el primer New Deal entre marzo de 1933 y junio de 1934 y el segundo entre abril de 1935 y junio de 1938. El Tribunal Supremo anuló la ley de recuperación industrial el 27 de mayo de 1935 y, en 1936, la ley agraria de 1933."
     }
    ],
    "vista": "economia"
@@ -49903,6 +50113,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Orden Ejecutiva 6102",
       "url": "https://es.wikipedia.org/wiki/Orden_Ejecutiva_6102",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Federal Reserve History: Roosevelt's Gold Program",
+      "url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -49933,6 +50148,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "El gobierno pagó 20,67 dólares por onza y, una vez reunidas grandes cantidades de oro, elevó su precio a 35 dólares para las transacciones con el exterior."
+    },
+    {
+     "titulo": "El camino",
+     "nivel": "hecho",
+     "texto": "La ley bancaria de urgencia de marzo de 1933 dio poder para exigir la entrega del oro; el 20 de abril se suspendió formalmente el patrón oro y se prohibió exportarlo; en mayo el presidente pudo reducir hasta un 50 % el contenido en oro del dólar."
     }
    ],
    "vista": "economia"
@@ -50270,6 +50490,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Organización Mundial del Comercio",
       "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Mundial_del_Comercio",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "OMC: What is the World Trade Organization?",
+      "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact1_e.htm",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -51275,6 +51500,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pánico de 1873",
       "url": "https://es.wikipedia.org/wiki/P%C3%A1nico_de_1873",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Federal Reserve History: Banking Panics of the Gilded Age",
+      "url": "https://www.federalreservehistory.org/essays/banking-panics-of-the-gilded-age",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -51301,6 +51531,11 @@ window.CRONO = {
      "titulo": "Dinero escaso",
      "nivel": "hecho",
      "texto": "La política monetaria restrictiva del gobierno de Grant agravó la situación de las entidades endeudadas."
+    },
+    {
+     "titulo": "El contagio",
+     "nivel": "hecho",
+     "texto": "El 20 de septiembre la Bolsa de Nueva York cerró por primera vez en su historia y no reabrió en diez días."
     }
    ],
    "vista": "economia"
@@ -51325,6 +51560,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pánico financiero de 1907",
       "url": "https://es.wikipedia.org/wiki/P%C3%A1nico_financiero_de_1907",
+      "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Federal Reserve History: The Panic of 1907",
+      "url": "https://www.federalreservehistory.org/essays/panic-of-1907",
       "consultado": "2026-11-29"
      }
     ]
@@ -51352,6 +51592,11 @@ window.CRONO = {
      "titulo": "Consecuencia",
      "nivel": "hecho",
      "texto": "Al año siguiente el senador Aldrich presidió una comisión sobre la crisis cuyas propuestas llevaron a la Reserva Federal."
+    },
+    {
+     "titulo": "Las sociedades fiduciarias",
+     "nivel": "hecho",
+     "texto": "El intento fallido, el 16 de octubre, fue de F. Augustus Heinze y Charles W. Morse. La crisis prendió en las sociedades fiduciarias, con pocas reservas y fuera de la cámara de compensación; Morgan se negó a auxiliar a una de ellas, Knickerbocker."
     }
    ],
    "vista": "economia"
@@ -52063,6 +52308,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Patrón oro",
       "url": "https://es.wikipedia.org/wiki/Patr%C3%B3n_oro",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Econlib (Michael D. Bordo): Gold Standard",
+      "url": "https://www.econlib.org/library/Enc/GoldStandard.html",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -52089,6 +52339,11 @@ window.CRONO = {
      "titulo": "Después",
      "nivel": "hecho",
      "texto": "En Bretton Woods el dólar pasó a ser la divisa internacional ligada al oro, vínculo roto definitivamente en 1971."
+    },
+    {
+     "titulo": "Fechas según Bordo",
+     "nivel": "hecho",
+     "texto": "Inglaterra lo tenía de hecho desde 1717 y lo adoptó formalmente en 1819. El periodo clásico va de 1880 a 1914; entre 1925 y 1931 se restableció como patrón de cambio oro."
     }
    ],
    "vista": "economia"
@@ -52873,6 +53128,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Plan Dawes",
       "url": "https://es.wikipedia.org/wiki/Plan_Dawes",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Dawes Plan, the Young Plan, German Reparations and Inter-allied War Debts",
+      "url": "https://history.state.gov/milestones/1921-1936/dawes",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -52894,6 +53154,11 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "La comisión de reparaciones fijó en 1921 la deuda alemana en 132.000 millones de marcos oro. Varios aliados, como Italia, Francia y Bélgica, debían dinero de la guerra al Reino Unido y a Estados Unidos, y esperaban cobrar de Alemania para pagar."
+    },
+    {
+     "titulo": "El callejón sin salida",
+     "nivel": "hecho",
+     "texto": "Ante un impago alemán en enero de 1923, Francia y Bélgica ocuparon el Ruhr y chocaron con la resistencia pasiva; la inflación se convirtió en hiperinflación. El plan rebajó las anualidades, crecientes según mejorara la economía, y dejó sin fijar el total."
     }
    ],
    "vista": "economia"
@@ -52992,12 +53257,17 @@ window.CRONO = {
    "resumen": "Programa de ayuda de Estados Unidos para reconstruir Europa Occidental y frenar el comunismo.",
    "segun": [],
    "oficial": {
-    "resumen": "El Plan Marshall, oficialmente Programa de Recuperación Europea, aportó unos 13.000 millones de dólares de la época durante cuatro años desde abril de 1948. Buscaba reconstruir las zonas destruidas, quitar barreras al comercio, modernizar la industria y hacer próspera a Europa para evitar la propagación del comunismo. Se beneficiaron 18 países.",
+    "resumen": "El Plan Marshall, oficialmente Programa de Recuperación Europea, aportó entre 12.000 y 13.000 millones de dólares de la época, según la fuente, durante cuatro años desde abril de 1948. Buscaba reconstruir las zonas destruidas, quitar barreras al comercio, modernizar la industria y hacer próspera a Europa para evitar la propagación del comunismo. Se beneficiaron 18 países.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Plan Marshall",
       "url": "https://es.wikipedia.org/wiki/Plan_Marshall",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Marshall Plan, 1948",
+      "url": "https://history.state.gov/milestones/1945-1952/marshall-plan",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -53028,6 +53298,11 @@ window.CRONO = {
      "titulo": "Condiciones",
      "nivel": "hecho",
      "texto": "Exigía rebajar barreras entre Estados y la regulación de las empresas, y alentaba la productividad, la afiliación sindical y modelos de negocio nuevos."
+    },
+    {
+     "titulo": "También para Estados Unidos",
+     "nivel": "hecho",
+     "texto": "Según el Departamento de Estado, estimuló la economía estadounidense al abrir mercados a sus productos. Los historiadores económicos discuten cuánto pesó en la recuperación europea."
     }
    ],
    "vista": "economia"
@@ -55133,6 +55408,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reforma económica china",
       "url": "https://es.wikipedia.org/wiki/Reforma_econ%C3%B3mica_china",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Banco Mundial: China, panorama",
+      "url": "https://www.worldbank.org/ext/en/country/china",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -55154,6 +55434,11 @@ window.CRONO = {
      "titulo": "Resultado",
      "nivel": "hecho",
      "texto": "En 2010 China era la segunda economía del mundo y en 2014 la primera medida en paridad de poder adquisitivo."
+    },
+    {
+     "titulo": "Crecimiento",
+     "nivel": "hecho",
+     "texto": "Según el Banco Mundial, desde 1978 el PIB creció de media más de un 9 % anual y cerca de 800 millones de personas salieron de la pobreza extrema."
     }
    ],
    "vista": "economia"
@@ -63778,12 +64063,17 @@ window.CRONO = {
    "resumen": "Zona de libre comercio entre Canadá, Estados Unidos y México.",
    "segun": [],
    "oficial": {
-    "resumen": "El TLCAN creó una zona de libre comercio, sin unión aduanera, entre Canadá, Estados Unidos y México. Ampliaba el acuerdo entre Canadá y Estados Unidos de 1988. Se firmó en diciembre de 1992 y entró en vigor en 1994.",
+    "resumen": "El TLCAN creó una zona de libre comercio, sin unión aduanera, entre Canadá, Estados Unidos y México. Ampliaba el acuerdo entre Canadá y Estados Unidos en vigor desde 1989. Se firmó en diciembre de 1992 y entró en vigor en 1994.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Tratado de Libre Comercio de América del Norte",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Libre_Comercio_de_Am%C3%A9rica_del_Norte",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Gobierno de Canadá: History of multilateral agreements between Canada, Mexico and the United States",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/history-multilateral-historique-multilateraux.aspx?lang=eng",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -63801,6 +64091,11 @@ window.CRONO = {
      "titulo": "Cómo se negoció",
      "nivel": "hecho",
      "texto": "Los tres países acordaron negociar en 1990 y empezaron en febrero de 1991; lo firmaron Bush, Mulroney y Salinas de Gortari."
+    },
+    {
+     "titulo": "Acuerdos paralelos",
+     "nivel": "hecho",
+     "texto": "Junto al tratado entraron en vigor acuerdos complementarios, entre ellos el de cooperación laboral."
     }
    ],
    "vista": "economia"
@@ -65536,6 +65831,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tulipomanía",
       "url": "https://es.wikipedia.org/wiki/Tulipoman%C3%ADa",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Smithsonian Magazine: There Never Was a Real Tulip Fever",
+      "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -65562,6 +65862,11 @@ window.CRONO = {
      "titulo": "Cuánto daño hizo",
      "nivel": "hecho",
      "texto": "El relato lo popularizó Charles Mackay en 1841. Investigaciones posteriores sostienen que se exageró: el estallido no afectó tanto a la economía neerlandesa ni a la mayoría de la sociedad."
+    },
+    {
+     "titulo": "Lo que halló en los archivos",
+     "nivel": "hecho",
+     "texto": "La historiadora Anne Goldgar sostiene que participó poca gente, que las repercusiones económicas fueron menores y que no encontró a nadie que quebrara; el daño fue sobre todo a la confianza entre comerciantes."
     }
    ],
    "vista": "economia"
@@ -69549,6 +69854,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Unión Aduanera de Alemania",
       "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Aduanera_de_Alemania",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Encyclopedia.com: Zollverein",
+      "url": "https://www.encyclopedia.com/history/modern-europe/german-history/zollverein",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -69570,6 +69880,11 @@ window.CRONO = {
      "titulo": "Del mercado al Estado",
      "nivel": "hecho",
      "texto": "Favoreció el ascenso industrial de Prusia y abrió el camino a la unificación según la fórmula de la «Pequeña Alemania», que Austria no pudo impedir."
+    },
+    {
+     "titulo": "Cuánto explica",
+     "nivel": "hecho",
+     "texto": "Los autores recientes dudan de que la unión llevara en línea recta a la unificación o causara por sí sola la industrialización; sí intensificó la integración económica y se convirtió en un arma de Prusia contra Austria."
     }
    ],
    "vista": "economia"
