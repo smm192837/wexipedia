@@ -1900,6 +1900,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Adhesión de España a las Comunidades Europeas",
       "url": "https://es.wikipedia.org/wiki/Adhesi%C3%B3n_de_Espa%C3%B1a_a_las_Comunidades_Europeas",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Parlamento Europeo: The enlargement of the Union",
+      "url": "https://www.europarl.europa.eu/factsheets/en/sheet/167/the-enlargements-of-the-union",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -2825,6 +2830,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Apartheid",
       "url": "https://es.wikipedia.org/wiki/Apartheid",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "South African History Online: A history of Apartheid in South Africa",
+      "url": "https://sahistory.org.za/article/history-apartheid-south-africa",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -2846,6 +2856,11 @@ window.CRONO = {
      "titulo": "El final",
      "nivel": "hecho",
      "texto": "A finales de los ochenta la Unión Soviética retiró su apoyo a Angola y Cuba en la guerra de la frontera y Estados Unidos cortó la ayuda financiera a Pretoria, lo que fue el principio del fin del régimen."
+    },
+    {
+     "titulo": "Las leyes",
+     "nivel": "hecho",
+     "texto": "Sostenían el sistema, entre otras, la prohibición de matrimonios mixtos (1949) y la ley de registro de la población por raza (1950). Antes ya había segregación; el apartheid la convirtió en ley."
     }
    ],
    "vista": "politica"
@@ -3883,6 +3898,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ataque a Pearl Harbor",
       "url": "https://es.wikipedia.org/wiki/Ataque_a_Pearl_Harbor",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Japan, China, the United States and the Road to Pearl Harbor, 1937-41",
+      "url": "https://history.state.gov/milestones/1937-1945/pearl-harbor",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -3904,6 +3924,11 @@ window.CRONO = {
      "titulo": "Lo que no se atacó",
      "nivel": "hecho",
      "texto": "Japón no atacó la central eléctrica, el astillero, los depósitos de combustible ni las instalaciones de mantenimiento. Seis de los ocho acorazados volvieron al servicio durante la guerra."
+    },
+    {
+     "titulo": "Seguir el dinero: el embargo",
+     "nivel": "hecho",
+     "texto": "Estados Unidos era el principal proveedor japonés de petróleo y acero. Cuando Japón avanzó por Indochina, impuso un embargo total y congeló los activos japoneses; la escasez empujó a Tokio a atacar."
     }
    ],
    "vista": "politica"
@@ -9888,6 +9913,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Bombardeos atómicos de Hiroshima y Nagasaki",
       "url": "https://es.wikipedia.org/wiki/Bombardeos_at%C3%B3micos_de_Hiroshima_y_Nagasaki",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Departamento de Energía de EE. UU. (OSTI), Manhattan Project: The Atomic Bombing of Hiroshima",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/hiroshima.htm",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -9909,6 +9939,11 @@ window.CRONO = {
      "titulo": "Las cifras",
      "nivel": "hecho",
      "texto": "Se estima que a finales de 1945 habían muerto 166.000 personas en Hiroshima y 80.000 en Nagasaki, alrededor de la mitad en los días de los bombardeos. Antes se había bombardeado intensamente otras 67 ciudades."
+    },
+    {
+     "titulo": "Hiroshima",
+     "nivel": "hecho",
+     "texto": "La ciudad tenía casi 300.000 civiles y unos 43.000 soldados. La bomba de uranio, de unos 15 kilotones, estalló sobre ella hacia las 8:15."
     }
    ],
    "vista": "politica"
@@ -17911,6 +17946,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución española de 1812",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1812",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Constitución de 1812",
+      "url": "https://www.congreso.es/es/cem/const1812",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -17941,6 +17981,11 @@ window.CRONO = {
      "titulo": "Vigencia",
      "nivel": "hecho",
      "texto": "Fernando VII la derogó el 4 de mayo de 1814. Volvió entre 1820 y 1823 y, brevemente, en 1836-1837. En su primera etapa apenas llegó a aplicarse."
+    },
+    {
+     "titulo": "Las Cortes",
+     "nivel": "hecho",
+     "texto": "La Regencia convocó las Cortes, que se reunieron en la isla de León el 24 de septiembre de 1810 en medio de la disputa entre partidarios del Antiguo Régimen, de una reforma moderada y de cambios más radicales."
     }
    ],
    "vista": "politica"
@@ -17966,6 +18011,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución española de 1978",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1978",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Constitución de 1978",
+      "url": "https://www.congreso.es/es/cem/const1978",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -17987,6 +18037,11 @@ window.CRONO = {
      "titulo": "Transición",
      "nivel": "hecho",
      "texto": "Culmina el proceso abierto con la muerte de Franco el 20 de noviembre de 1975 y deroga las Leyes Fundamentales del régimen."
+    },
+    {
+     "titulo": "De la ley a la ley",
+     "nivel": "hecho",
+     "texto": "Las Cortes aprobaron el 18 de noviembre de 1976 la Ley para la Reforma Política, ratificada en referéndum; las elecciones del 15 de junio de 1977 formaron las Cortes constituyentes. Una ponencia de siete diputados redactó el texto."
     }
    ],
    "vista": "politica"
@@ -29897,12 +29952,17 @@ window.CRONO = {
    "resumen": "Deportación y exterminio de la población armenia del Imperio otomano por el gobierno de los Jóvenes Turcos.",
    "segun": [],
    "oficial": {
-    "resumen": "El genocidio armenio fue la deportación forzosa y el exterminio sistemático de alrededor de 1,5 millones de armenios cristianos del Imperio otomano, entre 1915 y 1923, por el gobierno del Comité de Unión y Progreso. La mayoría de los historiadores y numerosos países lo reconocen como genocidio; el gobierno de Turquía niega ese carácter.",
+    "resumen": "El genocidio armenio fue la deportación forzosa y el exterminio sistemático de los armenios cristianos del Imperio otomano por el gobierno del Comité de Unión y Progreso. La mayoría de los historiadores y numerosos países lo reconocen como genocidio; el gobierno de Turquía niega ese carácter.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Genocidio armenio",
       "url": "https://es.wikipedia.org/wiki/Genocidio_armenio",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "USHMM, Enciclopedia del Holocausto: The Armenian Genocide (1915-16): Overview",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -29929,6 +29989,11 @@ window.CRONO = {
      "titulo": "Contexto",
      "nivel": "hecho",
      "texto": "Las derrotas de las guerras de los Balcanes despertaron entre los dirigentes el temor a que los armenios buscaran la independencia en Anatolia, que consideraban el último refugio de la nación turca."
+    },
+    {
+     "titulo": "Cifras que difieren",
+     "nivel": "hecho",
+     "texto": "Según el Museo del Holocausto, en 1915 vivían en el imperio alrededor de 1,5 millones de armenios y murieron al menos 664.000, quizá hasta 1,2 millones, entre la primavera de 1915 y el otoño de 1916. La primera fuente de esta ficha habla de alrededor de 1,5 millones y alarga el periodo hasta 1923."
     }
    ],
    "vista": "politica"
@@ -29992,7 +30057,7 @@ window.CRONO = {
     "fuente": "oficial",
     "texto": "7 de abril de 1994"
    },
-   "resumen": "Exterminio de gran parte de la población tutsi, y de hutus moderados, ejecutado por el gobierno y la población hutu.",
+   "resumen": "Exterminio de gran parte de la población tutsi, y de hutus moderados, ejecutado por dirigentes extremistas hutus con participación de cientos de miles de civiles.",
    "segun": [],
    "oficial": {
     "resumen": "Entre el 7 de abril y el 15 de julio de 1994 fueron asesinadas entre 500.000 y un millón de personas, alrededor del 70 % de los tutsis. La matanza empezó tras el derribo del avión en que viajaban los presidentes de Ruanda y Burundi; quién lo hizo sigue sin aclararse. Acabó cuando el Frente Patriótico Ruandés tomó Kigali.",
@@ -30001,6 +30066,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Genocidio de Ruanda",
       "url": "https://es.wikipedia.org/wiki/Genocidio_de_Ruanda",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "USHMM, Enciclopedia del Holocausto: The Rwanda Genocide",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-rwanda-genocide",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -30013,6 +30083,11 @@ window.CRONO = {
      "titulo": "Antecedentes",
      "nivel": "hecho",
      "texto": "El gobierno colonial belga había establecido un sistema social racista a partir de una antigua distinción dentro del pueblo banyaruanda. La violencia sexual fue generalizada."
+    },
+    {
+     "titulo": "Organización",
+     "nivel": "hecho",
+     "texto": "La fuente describe una campaña planeada por dirigentes extremistas, ejecutada por militares, milicias y civiles. Cifra hasta un millón de muertos, en su mayoría tutsis, en unos cien días. El avión fue derribado el 6 de abril."
     }
    ],
    "vista": "politica"
@@ -30815,6 +30890,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Gran Salto Adelante",
       "url": "https://es.wikipedia.org/wiki/Gran_Salto_Adelante",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Alpha History (web educativa): The Great Leap Forward",
+      "url": "https://alphahistory.com/chineserevolution/great-leap-forward/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -31426,6 +31506,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra civil rusa",
       "url": "https://es.wikipedia.org/wiki/Guerra_civil_rusa",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Alpha History (web educativa): The Russian Civil War",
+      "url": "https://alphahistory.com/russianrevolution/russian-civil-war/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -31451,6 +31536,11 @@ window.CRONO = {
      "titulo": "Los apoyos extranjeros",
      "nivel": "hecho",
      "texto": "Estados Unidos, Japón, Francia y el Imperio británico, entre otros, apoyaron a los ejércitos blancos en la llamada intervención aliada."
+    },
+    {
+     "titulo": "La chispa",
+     "nivel": "hecho",
+     "texto": "La fuente señala la sublevación de la Legión Checa, unos 40.000 hombres atascados en mayo de 1918 a lo largo del Transiberiano. Las potencias extranjeras aportaron tropas, armas y suministros."
     }
    ],
    "vista": "politica"
@@ -33493,6 +33583,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Intervención estadounidense en México",
       "url": "https://es.wikipedia.org/wiki/Intervenci%C3%B3n_estadounidense_en_M%C3%A9xico",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Annexation of Texas, the Mexican-American War, and the Treaty of Guadalupe-Hidalgo",
+      "url": "https://history.state.gov/milestones/1830-1860/texas-annexation",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -33505,6 +33600,11 @@ window.CRONO = {
      "titulo": "Antecedente",
      "nivel": "hecho",
      "texto": "La colonización y separación de Texas, república desde 1836 y admitida como estado en 1845; México nunca reconoció su independencia."
+    },
+    {
+     "titulo": "Seguir el dinero: el precio",
+     "nivel": "hecho",
+     "texto": "Polk, elegido con un programa expansionista, intentó antes comprar los territorios. El tratado del 2 de febrero de 1848 entregó a México 15 millones de dólares y asumió hasta 3,25 millones de deudas; México cedió el 55 % de su territorio."
     }
    ],
    "vista": "politica"
@@ -34821,6 +34921,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Holocausto",
       "url": "https://es.wikipedia.org/wiki/Holocausto",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "USHMM, Enciclopedia del Holocausto: Introduction to the Holocaust",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -34850,6 +34955,11 @@ window.CRONO = {
      "titulo": "Otras víctimas",
      "nivel": "hecho",
      "texto": "La persecución alcanzó también a romaníes y prisioneros de guerra soviéticos, entre otros; el término se usa a veces para incluirlos."
+    },
+    {
+     "titulo": "La cifra",
+     "nivel": "hecho",
+     "texto": "El Museo del Holocausto cifra en seis millones los judíos europeos asesinados por el régimen nazi, sus aliados y colaboradores, y fecha el periodo de persecución desde 1933."
     }
    ],
    "vista": "politica"
@@ -34876,6 +34986,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Holodomor",
       "url": "https://es.wikipedia.org/wiki/Holodomor",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Holodomor Research and Education Consortium: Holodomor Basic Facts",
+      "url": "https://holodomor.ca/resource/holodomor-basic-facts/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -34897,6 +35012,11 @@ window.CRONO = {
      "titulo": "Los archivos",
      "nivel": "hecho",
      "texto": "Los documentos soviéticos desclasificados registran un exceso de mortalidad de unas 150.000 personas en 1932 y algo más de 1,3 millones en 1933: unos 1,5 millones en total."
+    },
+    {
+     "titulo": "Cómo se produjo, según este centro",
+     "nivel": "hecho",
+     "texto": "En 1932 se fijaron cuotas de grano imposibles; se requisó hasta la semilla, se prohibió a los campesinos ucranianos salir del país y se castigó con la muerte sustraer grano."
     }
    ],
    "vista": "politica"
@@ -39887,12 +40007,17 @@ window.CRONO = {
    "resumen": "Retirada de miles de kilómetros del Ejército Rojo chino ante las tropas nacionalistas, que consagró a Mao.",
    "segun": [],
    "oficial": {
-    "resumen": "Acosados por las fuerzas de Chiang Kai-shek, los comunistas abandonaron en octubre de 1934 su zona de Jiangxi y recorrieron unos 12.500 kilómetros en 370 días hasta Shaanxi. Solo completó el viaje alrededor de una décima parte. Supuso el reconocimiento del liderazgo de Mao Zedong.",
+    "resumen": "Acosados por las fuerzas de Chiang Kai-shek, los comunistas abandonaron en octubre de 1934 su zona de Jiangxi y recorrieron hasta Shaanxi, en cerca de un año, una distancia que las fuentes cifran entre 6.000 y 12.500 kilómetros. Solo completó el viaje alrededor de una décima parte. Supuso el reconocimiento del liderazgo de Mao Zedong.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Larga Marcha",
       "url": "https://es.wikipedia.org/wiki/Larga_Marcha",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Alpha History (web educativa): The Long March",
+      "url": "https://alphahistory.com/chineserevolution/long-march/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -39914,6 +40039,11 @@ window.CRONO = {
      "titulo": "De dónde salían",
      "nivel": "hecho",
      "texto": "En Jiangxi los comunistas habían creado la República Soviética de China."
+    },
+    {
+     "titulo": "La columna",
+     "nivel": "hecho",
+     "texto": "De Jiangxi salieron en octubre de 1934 más de 97.000 comunistas, empujados por una gran campaña nacionalista asesorada por el general alemán Hans von Seeckt."
     }
    ],
    "vista": "politica"
@@ -40665,6 +40795,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ley de Derechos Civiles de 1964",
       "url": "https://es.wikipedia.org/wiki/Ley_de_Derechos_Civiles_de_1964",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "National Archives (EE. UU.): Civil Rights Act (1964)",
+      "url": "https://www.archives.gov/milestone-documents/civil-rights-act",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -40677,6 +40812,11 @@ window.CRONO = {
      "titulo": "Alcance",
      "nivel": "hecho",
      "texto": "La prohibición cubre los motivos de raza, color, religión u origen nacional."
+    },
+    {
+     "titulo": "El trámite",
+     "nivel": "hecho",
+     "texto": "Kennedy propuso la ley en 1963. Los demócratas del sur intentaron bloquearla en el Senado con filibusterismo; superado con apoyo republicano, se aprobó por 73 votos a 27."
     }
    ],
    "vista": "politica"
@@ -52699,6 +52839,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Paz de Westfalia",
       "url": "https://es.wikipedia.org/wiki/Paz_de_Westfalia",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Avalon Project (Universidad de Yale): Treaty of Westphalia",
+      "url": "https://avalon.law.yale.edu/17th_century/westphal.asp",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -52729,6 +52874,11 @@ window.CRONO = {
      "titulo": "Garantes",
      "nivel": "hecho",
      "texto": "Francia y Suecia quedaron como garantes: sin su autorización no podía cambiarse lo pactado para el Imperio."
+    },
+    {
+     "titulo": "La mediación",
+     "nivel": "hecho",
+     "texto": "El preámbulo del tratado con Francia reconoce el trabajo de la República de Venecia para lograr la paz."
     }
    ],
    "vista": "politica"
@@ -54581,6 +54731,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Protestas y masacre de la plaza de Tiananmén de 1989",
       "url": "https://es.wikipedia.org/wiki/Protestas_y_masacre_de_la_plaza_de_Tiananm%C3%A9n_de_1989",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "National Security Archive: Tiananmen Square, 1989, The Declassified History",
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB16/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -54598,6 +54753,11 @@ window.CRONO = {
      "titulo": "Quiénes protestaban",
      "nivel": "hecho",
      "texto": "Intelectuales que veían un gobierno represivo y corrupto, y trabajadores urbanos que creían que las reformas de mercado habían ido demasiado lejos, con inflación y paro."
+    },
+    {
+     "titulo": "Consecuencias exteriores",
+     "nivel": "hecho",
+     "texto": "Estados Unidos impuso sanciones, suspendió los contactos de alto nivel y detuvo la transferencia de tecnología militar."
     }
    ],
    "vista": "politica"
@@ -54994,6 +55154,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Putsch de Múnich",
       "url": "https://es.wikipedia.org/wiki/Putsch_de_M%C3%BAnich",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "USHMM, Enciclopedia del Holocausto: Beer Hall Putsch (Munich Putsch)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/beer-hall-putsch-munich-putsch",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -55019,6 +55184,11 @@ window.CRONO = {
      "titulo": "El plan",
      "nivel": "hecho",
      "texto": "Inspirado en la Marcha sobre Roma, Hitler quería usar Múnich como base contra la República de Weimar. Su partido rechazaba las condiciones del tratado de Versalles."
+    },
+    {
+     "titulo": "La condena",
+     "nivel": "hecho",
+     "texto": "Hubo nueve procesados. Hitler fue condenado por alta traición a la pena mínima, cinco años, y salió en diciembre de 1924."
     }
    ],
    "vista": "politica"
@@ -56756,6 +56926,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Restauración Meiji",
       "url": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_Meiji",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The United States and the Opening to Japan, 1853",
+      "url": "https://history.state.gov/milestones/1830-1860/opening-to-japan",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -56777,6 +56952,11 @@ window.CRONO = {
      "titulo": "Cambios",
      "nivel": "hecho",
      "texto": "Se abolieron los privilegios de los samuráis y la población pudo tener apellido. Hubo muchas revueltas, entre ellas la de Saigō Takamori, antes protagonista de la restauración."
+    },
+    {
+     "titulo": "La presión exterior",
+     "nivel": "hecho",
+     "texto": "En 1853 el comodoro estadounidense Perry entró con cuatro barcos en la bahía de Tokio. El comercio forzado por las potencias occidentales, junto con factores internos, debilitó al shogun."
     }
    ],
    "vista": "politica"
@@ -57358,6 +57538,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución Cultural",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Cultural",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Alpha History (web educativa): The Cultural Revolution begins",
+      "url": "https://alphahistory.com/chineserevolution/cultural-revolution-begins/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57379,6 +57564,11 @@ window.CRONO = {
      "titulo": "Seguir el poder",
      "nivel": "hecho",
      "texto": "Supuso el regreso de Mao al poder tras el fracaso del Gran Salto Adelante, durante el cual murieron unos 30 millones de personas en la gran hambruna."
+    },
+    {
+     "titulo": "De dónde venía",
+     "nivel": "hecho",
+     "texto": "Tras el desastre del Gran Salto, Mao cedió en 1959 la presidencia del país a Liu Shaoqi; las reformas de este grupo y de Deng Xiaoping le parecieron una traición."
     }
    ],
    "vista": "politica"
@@ -57446,6 +57636,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución de Noviembre",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Noviembre",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "USHMM, Enciclopedia del Holocausto: The Weimar Republic",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57467,6 +57662,11 @@ window.CRONO = {
      "titulo": "Causas",
      "nivel": "hecho",
      "texto": "Las cargas de cuatro años de guerra, el golpe de la derrota y la tensión entre las clases populares y la élite aristocrática y burguesa."
+    },
+    {
+     "titulo": "Seguir el poder: el pacto",
+     "nivel": "hecho",
+     "texto": "El general Groener ofreció al canciller socialdemócrata Ebert el apoyo del ejército a cambio de no reformar el cuerpo de oficiales ni recortar el poder militar; Ebert aceptó."
     }
    ],
    "vista": "politica"
@@ -57493,6 +57693,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución de Xinhai",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Xinhai",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The Chinese Revolution of 1911",
+      "url": "https://history.state.gov/milestones/1899-1913/chinese-rev",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57514,6 +57719,11 @@ window.CRONO = {
      "titulo": "Cómo se resolvió",
      "nivel": "hecho",
      "texto": "La breve guerra civil acabó en un compromiso entre Yuan Shikai, el hombre fuerte militar de los Qing, y Sun Yat-sen, líder de la Liga Unida. El detonante del levantamiento fue la mala gestión del conflicto por la protección de los ferrocarriles."
+    },
+    {
+     "titulo": "Quién pagaba",
+     "nivel": "hecho",
+     "texto": "Los chinos emigrados financiaban a los revolucionarios. Sun Yat-sen prometió la presidencia a Yuan Shikai si aceptaba la república. El nuevo gobierno no logró unificar el país y surgieron los señores de la guerra."
     }
    ],
    "vista": "politica"
@@ -57756,6 +57966,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución haitiana",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_haitiana",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): The United States and the Haitian Revolution, 1791-1804",
+      "url": "https://history.state.gov/milestones/1784-1800/haitian-rev",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57782,6 +57997,11 @@ window.CRONO = {
      "titulo": "Consecuencias",
      "nivel": "hecho",
      "texto": "Perdida la que había sido la posesión francesa más rica, Bonaparte decidió vender Luisiana a Estados Unidos."
+    },
+    {
+     "titulo": "La actitud de Estados Unidos",
+     "nivel": "hecho",
+     "texto": "Sus dirigentes, muchos propietarios de esclavos, ayudaron primero contra la revuelta y más tarde a Toussaint Louverture; no reconocieron la independencia de Haití hasta 1862."
     }
    ],
    "vista": "politica"
@@ -57932,6 +58152,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución inglesa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_inglesa",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "National Army Museum (Reino Unido): British Civil Wars",
+      "url": "https://www.nam.ac.uk/explore/british-civil-wars",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -57954,6 +58179,11 @@ window.CRONO = {
      "titulo": "Religión",
      "nivel": "hecho",
      "texto": "A la disputa política se sumaban la reina católica y la convicción de Carlos en su derecho divino y su autoridad sobre la Iglesia de Inglaterra."
+    },
+    {
+     "titulo": "El gobierno sin Parlamento",
+     "nivel": "hecho",
+     "texto": "Entre 1629 y 1640 Carlos I gobernó sin Parlamento y recaudó con medidas impopulares como el impuesto naval. La derrota ante los escoceses le obligó a convocarlo. Fue ejecutado el 30 de enero de 1649."
     }
    ],
    "vista": "politica"
@@ -58128,6 +58358,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución rusa de 1905",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_rusa_de_1905",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Alpha History (web educativa): The 1905 Revolution",
+      "url": "https://alphahistory.com/russianrevolution/1905-revolution/",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -58153,6 +58388,11 @@ window.CRONO = {
      "titulo": "Antecedentes",
      "nivel": "hecho",
      "texto": "Las reformas iniciadas en la década de 1860 liberalizaron la economía y la sociedad, pero dejaron casi intacto el sistema político. Medio siglo después de aprobarse los consejos rurales, menos de cuarenta provincias los tenían."
+    },
+    {
+     "titulo": "Los detonantes",
+     "nivel": "hecho",
+     "texto": "La derrota en la guerra contra Japón y la represión del «Domingo Sangriento». Fue un alzamiento sin dirección común, lo que permitió al zarismo calmar a unos grupos y no a otros."
     }
    ],
    "vista": "politica"
@@ -58321,18 +58561,23 @@ window.CRONO = {
    "fecha": {
     "desde": 1979,
     "fuente": "oficial",
-    "texto": "20 de julio de 1979",
+    "texto": "19 de julio de 1979",
     "hasta": 1990
    },
    "resumen": "Derrocamiento de la dictadura de los Somoza en Nicaragua y gobierno del Frente Sandinista.",
    "segun": [],
    "oficial": {
-    "resumen": "El Frente Sandinista entró en Managua el 20 de julio de 1979, tras la ofensiva final y la huelga general, y acabó con la dictadura de la familia Somoza. El proceso se prolongó hasta febrero de 1990, con un gobierno de izquierda que intentó reformas económicas y políticas.",
+    "resumen": "El Frente Sandinista entró en Managua el 19 de julio de 1979, tras la ofensiva final y la huelga general, y acabó con la dictadura de la familia Somoza. El proceso se prolongó hasta febrero de 1990, con un gobierno de izquierda que intentó reformas económicas y políticas.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Revolución Sandinista",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Sandinista",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Office of the Historian (EE. UU.): Central America, 1977-1980",
+      "url": "https://history.state.gov/milestones/1977-1980/central-america-carter",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -58354,6 +58599,11 @@ window.CRONO = {
      "titulo": "Cómo se precipitó",
      "nivel": "hecho",
      "texto": "La lucha se intensificó en 1978 tras el asesinato de Pedro Joaquín Chamorro, director del diario La Prensa."
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "Tras el terremoto de 1972, empresas, allegados y militares de Somoza se apropiaron de la mayor parte de la ayuda internacional. Somoza salió hacia Estados Unidos el 17 de julio de 1979."
     }
    ],
    "vista": "politica"
@@ -60614,6 +60864,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerras de los bóeres",
       "url": "https://es.wikipedia.org/wiki/Guerras_de_los_b%C3%B3eres",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "National Army Museum (Reino Unido): Boer War",
+      "url": "https://www.nam.ac.uk/explore/boer-war",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -60635,6 +60890,16 @@ window.CRONO = {
      "titulo": "Antecedentes",
      "nivel": "hecho",
      "texto": "En las décadas de 1830 y 1840 los bóeres habían emigrado desde la colonia británica del Cabo en el Gran Trek. La primera guerra fue en 1880–1881."
+    },
+    {
+     "titulo": "Seguir el dinero: el oro",
+     "nivel": "hecho",
+     "texto": "El hallazgo de oro en el Transvaal en 1886 elevó lo que estaba en juego; la llegada de buscadores anglófonos y sus derechos políticos fueron el pretexto del choque, tras el fallido asalto de Jameson."
+    },
+    {
+     "titulo": "Campos de concentración",
+     "nivel": "hecho",
+     "texto": "Murieron en ellos 28.000 bóeres, sobre todo mujeres y niños, y alrededor de la mitad de esa cifra de africanos negros en campos aparte. La paz se firmó en Vereeniging el 31 de mayo de 1902."
     }
    ],
    "vista": "politica"
@@ -65183,6 +65448,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Lausana (1923)",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Lausana_%281923%29",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "World War I Document Archive: Treaty of Peace with Turkey, Lausanne, 24-7-1923",
+      "url": "https://wwi.lib.byu.edu/index.php/Treaty_of_Lausanne",
+      "consultado": "2026-11-29"
      }
     ]
    },
@@ -65204,6 +65474,11 @@ window.CRONO = {
      "titulo": "La amnistía",
      "nivel": "hecho",
      "texto": "Una declaración dio inmunidad por los crímenes de 1914 a 1922, entre ellos el genocidio armenio. El historiador Hans-Lukas Kieser sostiene que Lausana respaldó tácitamente políticas de expulsión y exterminio."
+    },
+    {
+     "titulo": "El texto",
+     "nivel": "hecho",
+     "texto": "Fija las fronteras desde el artículo 2, remite el régimen de los estrechos a un convenio aparte y excluye a los habitantes de Imbros y Ténedos del intercambio de griegos y turcos."
     }
    ],
    "vista": "politica"
@@ -120178,12 +120453,12 @@ window.CRONO = {
     }
    },
    "revolucion-sandinista-1979": {
-    "fecha": "1979-07-20",
+    "fecha": "1979-07-19",
     "pos": {
-     "Sol": "27°Can",
+     "Sol": "26°Can",
      "Mercurio": "14°Leo",
-     "Venus": "17°Can",
-     "Marte": "17°Gem",
+     "Venus": "16°Can",
+     "Marte": "16°Gem",
      "Júpiter": "14°Leo",
      "Saturno": "11°Vir",
      "Urano": "16°Esc",
@@ -120195,31 +120470,31 @@ window.CRONO = {
       "a": "Marte",
       "b": "Júpiter",
       "aspecto": "sextil",
-      "orbe": 2.3
+      "orbe": 1.8
      },
      {
       "a": "Marte",
       "b": "Neptuno",
       "aspecto": "oposición",
-      "orbe": 1.0
+      "orbe": 1.7
      },
      {
       "a": "Marte",
       "b": "Plutón",
       "aspecto": "trígono",
-      "orbe": 0.5
+      "orbe": 0.2
      },
      {
       "a": "Júpiter",
       "b": "Urano",
       "aspecto": "cuadratura",
-      "orbe": 2.1
+      "orbe": 2.3
      },
      {
       "a": "Júpiter",
       "b": "Plutón",
       "aspecto": "sextil",
-      "orbe": 1.7
+      "orbe": 1.9
      },
      {
       "a": "Neptuno",
@@ -120230,13 +120505,8 @@ window.CRONO = {
     ],
     "sin_pluton": false,
     "luna": {
-     "pos": "16°Gem",
-     "oposiciones": [
-      {
-       "planeta": "Neptuno",
-       "orbe": 1.6
-      }
-     ]
+     "pos": "3°Gem",
+     "oposiciones": []
     }
    },
    "romanus-pontifex-1455": {
