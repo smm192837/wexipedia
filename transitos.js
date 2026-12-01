@@ -78,16 +78,9 @@
      recuerdan en este navegador; si el almacenamiento falla, todos encendidos. */
   let OCULTOS;
   try { OCULTOS = new Set(JSON.parse(localStorage.getItem("crono.signosOcultos") || "[]")); } catch (e) { OCULTOS = new Set(); }
-  /* Paleta de colores a elegir (2026-12-01); los valores viven en index.html (:root[data-paleta]). */
-  const PALETAS = {
-    gamas: { n: "Gamas por elemento", nota: "Una gama por elemento: fuego Aries morado, Leo rojo, Sagitario rojo pastel; tierra Tauro verde azulado, Virgo verde, Capricornio verde pastel; aire Géminis naranja, Libra amarillo, Acuario amarillo pastel; agua Cáncer azul morado, Escorpio azul, Piscis azul pastel." },
-    elementos: { n: "Elementos (la anterior)", nota: "Color por elemento (rojo fuego, verde tierra, amarillo aire, azul agua); el tono, por modalidad: cardinal claro, fijo oscuro, mutable medio." },
-    doce: { n: "Doce colores", nota: "Un color distinto para cada signo, sin agrupar por elemento." }
-  };
-  let PALETA = "gamas";
-  try { const p = localStorage.getItem("crono.paleta"); if (p && PALETAS[p]) PALETA = p; } catch (e) { /* sin almacenamiento */ }
-  const aplicarPaleta = () => { document.documentElement.dataset.paleta = PALETA; };
-  aplicarPaleta();
+  /* Paleta única de Tránsitos (2026-12-01): una gama por elemento. Ya no hay
+     selector; los colores viven en index.html (:root). */
+  const NOTA_PALETA = "Una gama por elemento: fuego Aries morado, Leo rojo, Sagitario rojo pastel; tierra Tauro verde azulado, Virgo verde, Capricornio verde pastel; aire Géminis naranja, Libra amarillo, Acuario amarillo pastel; agua Cáncer azul morado, Escorpio azul, Piscis azul pastel.";
   const guardarOcultos =() => { try { localStorage.setItem("crono.signosOcultos", JSON.stringify([...OCULTOS])); } catch (e) { /* sin almacenamiento */ } };
   function ventanasTodas(pk) {
     const ing = ING(pk);
@@ -124,9 +117,7 @@
     let ley = `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
       `<button type="button" class="chip" data-s="${i}" style="--c:var(--s${i})" aria-pressed="${!OCULTOS.has(i)}"><i></i>${GLIFO[i]} ${esc(x)}</button>`).join("") +
       `<button type="button" class="chip m-todos" data-todos="1">Todos</button></div>` +
-      `<div class="m-pal" role="group" aria-label="Colores"><span>Colores:</span>` +
-      Object.keys(PALETAS).map(k => `<button type="button" class="chip" data-pal="${k}" aria-pressed="${k === PALETA}">${PALETAS[k].n}</button>`).join("") + `</div>` +
-      `<p class="t-nota">Pulsa un signo para desmarcarlo o volver a marcarlo. <span id="m-nota">${PALETAS[PALETA].nota}</span></p>`;
+      `<p class="t-nota">Pulsa un signo para desmarcarlo o volver a marcarlo. ${NOTA_PALETA}</p>`;
     let cab = `<div class="m-cab" id="m-cab"><div></div>`;
     let cols = "";
     for (const k in PL) {
@@ -181,9 +172,8 @@
   const CUERPOS_ANO = ["Marte", "Júpiter", "Saturno", "Urano", "Neptuno", "Plutón"];
   const SIMB = { Marte: "♂", "Júpiter": "♃", Saturno: "♄", Urano: "♅", Neptuno: "♆", "Plutón": "♇" };
   const ASP = [[0, "☌", "conjunción"], [90, "□", "cuadratura"], [-90, "□", "cuadratura"], [180, "☍", "oposición"]];
-  const FILTROS = { marte: "♂︎ Marte", lentos: "Planetas lentos", eclipses: "Eclipses" };
-  let APAGADOS;
-  try { APAGADOS = new Set(JSON.parse(localStorage.getItem("crono.anoOcultos") || "[]")); } catch (e) { APAGADOS = new Set(); }
+  /* La vista de un año enseña todo junto (cruces de Marte, cruces de los planetas
+     lentos y eclipses), sin filtros (2026-12-01). */
 
   const dif = (a, b) => ((((a - b + 180) % 360) + 360) % 360) - 180;
   /* Instante en que f pasa por cero entre a y b (f cambia de signo). */
@@ -277,11 +267,9 @@
     h += `<div class="a-barra"><button type="button" class="chip" data-ano="${y - 1}"${y <= ANO_A ? " disabled" : ""} aria-label="Año anterior">‹ ${y - 1}</button>` +
       `<form id="a-form"><label>Año <input id="a-num" type="number" min="${ANO_A}" max="${ANO_B}" value="${y}"></label></form>` +
       `<button type="button" class="chip" data-ano="${y + 1}"${y >= ANO_B ? " disabled" : ""} aria-label="Año siguiente">${y + 1} ›</button>` +
-      (de ? `<a class="a-volver" href="#${esc(de)}">← Volver a la ficha</a>` : "") +
-      `<span class="a-filtros" role="group" aria-label="Qué se enseña">` + Object.keys(FILTROS).map(k =>
-        `<button type="button" class="chip" data-f="${k}" aria-pressed="${!APAGADOS.has(k)}">${FILTROS[k]}</button>`).join("") + `</span></div>`;
+      (de ? `<a class="a-volver" href="#${esc(de)}">← Volver a la ficha</a>` : "") + `</div>`;
     if (!window.MOTOR || !window.MOTOR.lunaUt) return h + `<p class="t-vacio">El motor del cielo no está cargado.</p></main>`;
-    const cielo = cieloDelAno(y).filter(x => !APAGADOS.has(x.tipo)), hechos = hechosDelAno(y);
+    const cielo = cieloDelAno(y), hechos = hechosDelAno(y);
     h += `<div class="a-tabla"><div class="a-fila a-th"><span>Día</span><span>Cielo calculado · hora UT</span><span>Wexipedia · hechos con día</span></div>`;
     let vacios = [];
     const volcar = () => {
@@ -473,16 +461,9 @@
       cont.scrollTo(0, 0);
       const m = cont.querySelector(".a-marca");
       if (m) cont.scrollTo({ top: m.getBoundingClientRect().top - cont.getBoundingClientRect().top - 220 });
-      const extra = qs ? `?${qs}` : "";
       cont.querySelectorAll("[data-ano]").forEach(b => b.onclick = () => irAno(+b.dataset.ano, q.get("de") ? `?de=${encodeURIComponent(q.get("de"))}` : ""));
       const form = document.getElementById("a-form");
       if (form) form.onsubmit = e => { e.preventDefault(); irAno(parseInt(document.getElementById("a-num").value, 10) || y, ""); };
-      cont.querySelectorAll(".a-filtros .chip").forEach(b => b.onclick = () => {
-        const k = b.dataset.f;
-        APAGADOS.has(k) ? APAGADOS.delete(k) : APAGADOS.add(k);
-        try { localStorage.setItem("crono.anoOcultos", JSON.stringify([...APAGADOS])); } catch (e) { /* sin almacenamiento */ }
-        render(`#/transitos/ano/${y}${extra}`);
-      });
       return;
     }
     if (r[0] !== "transitos" || !r[1] || !PL[r[1]] || !r[2]) {
@@ -509,13 +490,6 @@
         guardarOcultos();
         cont.querySelectorAll(".m-ley .chip[data-s]").forEach(x => x.setAttribute("aria-pressed", String(!OCULTOS.has(+x.dataset.s))));
         cont.querySelectorAll(".m-b").forEach(x => x.classList.toggle("m-off", OCULTOS.has(+x.dataset.s)));
-      });
-      cont.querySelectorAll(".m-pal .chip").forEach(b => b.onclick = () => {
-        PALETA = b.dataset.pal;
-        try { localStorage.setItem("crono.paleta", PALETA); } catch (e) { /* sin almacenamiento */ }
-        aplicarPaleta();
-        cont.querySelectorAll(".m-pal .chip").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.pal === PALETA)));
-        const n = document.getElementById("m-nota"); if (n) n.textContent = PALETAS[PALETA].nota;
       });
       cont.scrollTo(0, 0);
       return;

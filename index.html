@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"></head><body>
 <title>Wexipedia · Cronología y tránsitos</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -505,15 +505,8 @@ button, input, select { font: inherit; color: inherit; }
         --s1: hsl(168 60% 26%); --s5: hsl(122 52% 36%); --s9: hsl(105 50% 72%);
         --s2: hsl(28 90% 52%); --s6: hsl(48 92% 48%); --s10: hsl(54 92% 76%);
         --s3: hsl(238 50% 44%); --s7: hsl(208 78% 42%); --s11: hsl(200 75% 76%); }
-/* Paletas a elegir en Tránsitos (2026-12-01); la elegida va en <html data-paleta="…">. Sin atributo = gamas. */
-:root[data-paleta="elementos"] { --s0: hsl(8 62% 56%); --s1: hsl(98 62% 34%); --s2: hsl(48 62% 45%); --s3: hsl(205 62% 56%); --s4: hsl(8 62% 34%); --s5: hsl(98 62% 45%); --s6: hsl(48 62% 56%); --s7: hsl(205 62% 34%); --s8: hsl(8 62% 45%); --s9: hsl(98 62% 56%); --s10: hsl(48 62% 34%); --s11: hsl(205 62% 45%); }
-:root[data-paleta="doce"] { --s0: #d62728; --s1: #2e8b3a; --s2: #f2d024; --s3: #9ecae1; --s4: #f28e1c; --s5: #8c564b; --s6: #f0a6ca; --s7: #6a1b4d; --s8: #8e6cc0; --s9: #555555; --s10: #19c3d1; --s11: #1f4e9c; }
-:root:not([data-paleta]) .m-b:is([data-s="6"], [data-s="8"], [data-s="9"], [data-s="10"], [data-s="11"]),
-:root[data-paleta="gamas"] .m-b:is([data-s="6"], [data-s="8"], [data-s="9"], [data-s="10"], [data-s="11"]),
-:root[data-paleta="doce"] .m-b:is([data-s="2"], [data-s="3"], [data-s="6"], [data-s="10"]) { color: #1a1a1a; text-shadow: none; }
-.m-pal { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0 0; font-size: 12px; color: var(--tenue); }
-.m-pal .chip { background: transparent; color: var(--tinta); padding: 4px 10px; cursor: pointer; font: inherit; }
-.m-pal .chip[aria-pressed="true"] { background: var(--tinta); color: var(--hoja); border-style: solid; }
+/* Con la gama por elemento (única desde 2026-12-01), estos signos llevan texto oscuro sobre el bloque claro. */
+.m-b:is([data-s="6"], [data-s="8"], [data-s="9"], [data-s="10"], [data-s="11"]) { color: #1a1a1a; text-shadow: none; }
 :root { --el-fuego: #c0392b; --el-tierra: #6f8f3a; --el-aire: #c9a227; --el-agua: #2f6f9e; --mod-cardinal: #a03a5b; --mod-fijo: #5b4aa8; --mod-mutable: #1f7a7a; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --el-fuego: #e06a5a; --el-tierra: #b5c46a; --el-aire: #e6c44a; --el-agua: #6fb0d9; --mod-cardinal: #e07a9a; --mod-fijo: #a99af0; --mod-mutable: #5cc6c2; } }
 :root[data-theme="dark"] { --el-fuego: #e06a5a; --el-tierra: #b5c46a; --el-aire: #e6c44a; --el-agua: #6fb0d9; --mod-cardinal: #e07a9a; --mod-fijo: #a99af0; --mod-mutable: #5cc6c2; }
@@ -581,8 +574,6 @@ button, input, select { font: inherit; color: inherit; }
 .a-barra input { width: 6.5em; font: inherit; font-family: var(--f-num); background: var(--hoja); color: var(--tinta); border: 1px solid var(--linea); border-radius: 6px; padding: 3px 6px; }
 .a-barra .t-nota { margin: 0; }
 .a-volver { color: var(--acento); }
-.a-filtros { display: flex; gap: 6px; margin-left: auto; }
-.a-filtros .chip[aria-pressed="true"] { background: var(--tinta); color: var(--hoja); border-style: solid; }
 .a-tabla { max-width: 1100px; }
 .a-fila { display: grid; grid-template-columns: 44px minmax(0, 1.2fr) minmax(0, 1fr); gap: 0 14px; border-top: 1px solid var(--linea); padding: 6px 8px; align-items: start; }
 .a-th { border-top: 0; color: var(--tenue); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; }
