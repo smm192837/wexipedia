@@ -113954,7 +113954,7 @@ window.CRONO = {
     "desde": 2026,
     "fuente": "oficial"
    },
-   "resumen": "Lectura astrológica de las fechas de la guerra: conjunciones de Marte, Urano, Saturno y Neptuno.",
+   "resumen": "Lectura astrológica de las fechas de la guerra: la cuadratura de Marte con Urano, la conjunción de Saturno con Neptuno, un eclipse lunar y un eclipse solar.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -113966,7 +113966,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: una lectura astrológica de las fechas de la guerra de 2026 con Irán, basada en conjunciones de Marte, Urano, Saturno y Neptuno. La astrología no tiene base científica: no se ha demostrado que las posiciones planetarias influyan en los acontecimientos humanos. Las conjunciones citadas son hechos astronómicos, no causas de la guerra.",
+    "resumen": "Qué es: una lectura astrológica de las fechas de la guerra de 2026 con Irán, basada en la cuadratura de Marte con Urano, la conjunción de Saturno con Neptuno, un eclipse lunar y un eclipse solar. La astrología no tiene base científica: no se ha demostrado que las posiciones planetarias influyan en los acontecimientos humanos. Los cruces y los eclipses citados son hechos astronómicos, no causas de la guerra.",
     "fuentes": [
      {
       "titulo": "NASA Science",
