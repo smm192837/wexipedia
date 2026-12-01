@@ -518,6 +518,8 @@ button, input, select { font: inherit; color: inherit; }
 .t-marca span { color: var(--tenue); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
 .t-nav { display: flex; gap: 4px; flex-wrap: wrap; }
 .t-nav a { color: var(--acento); text-decoration: none; padding: 4px 10px; border: 1px solid var(--linea); border-radius: 14px; }
+/* Parte superior siempre en mayúsculas (2026-12-01) */
+.t-nav a, .barra .seg button, .barra select, .barra .ahora-top, .barra input::placeholder, .barra .chip, .barra .aviso, .barra .aviso button { text-transform: uppercase; letter-spacing: .06em; }
 .t-nav a.on { background: var(--acento); color: var(--hoja); border-color: var(--acento); }
 .t-nav a.t-eje { border-color: var(--tinta); color: var(--tinta); }
 .t-main { max-width: 1500px; margin: 0 auto; padding: 18px 16px 60px; }
