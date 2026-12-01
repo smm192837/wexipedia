@@ -62,7 +62,7 @@
   const actual = pk => V(pk).find(v => v.ini <= HOYA && (v.fin === null || v.fin > HOYA));
 
   /* Web pública (2026-12-01): sin indicaciones ni controles de ayuda; solo en local se ven. */
-  const PUB = !(location.protocol === "file:" || /^(localhost|127\.|\[::1\])/.test(location.hostname));
+  const PUB = !(location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname));
   function nav(pk) {
     return `<nav class="t-nav"><a href="#/transitos" class="${pk === "ano" ? "" : "on"}">Mapa</a>` +
       `<a href="#/transitos/ano/${HOY.getFullYear()}" class="${pk === "ano" ? "on" : ""}">Años</a>` +
@@ -448,7 +448,7 @@
       h += `</div>`;
     }
     h += `<p class="t-nota">Solo se cuenta la fecha de inicio de cada hecho. Ingresos calculados con el motor de la capa Cielo (VSOP87D; Plutón con JPL Horizons hasta 1890), en UT y al día. ` +
-      `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`);
+      `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`;
     return h + `</main>`;
   }
 
