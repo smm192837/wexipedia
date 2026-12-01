@@ -813,50 +813,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "186-anos-borrados-jesuitas",
-   "tipo": "hecho",
-   "titulo": "186 años eliminados de la historia tras la creación de los jesuitas",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1601,
-    "hasta": 1800,
-    "aprox": true,
-    "texto": "siglos XVII-XVIII"
-   },
-   "resumen": "Una tesis de la cronología alternativa según la cual se habrían eliminado 186 años de los siglos XVII y XVIII tras crear a los jesuitas. La Compañía de Jesús se aprobó en 1540 y los siglos XVII y XVIII están ampliamente documentados; las fuentes consultadas sobre la reforma del calendario (1582) no recogen la eliminación de 186 años.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 446-450",
-     "url": null,
-     "resumen": "Según el autor, las Guerras de Religión repartieron la herencia del imperio, y los cosacos fueron expulsados hacia las fronteras; los siglos XVII y XVIII son casi borrados porque, tras crear a los jesuitas, se eliminan 186 años de historia para ocultar la disputa europea por el control de los ejércitos.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: una tesis de la cronología alternativa según la cual se habrían eliminado 186 años de los siglos XVII y XVIII tras crear a los jesuitas. La Compañía de Jesús se aprobó en 1540 y los siglos XVII y XVIII están ampliamente documentados; las fuentes consultadas sobre la reforma del calendario (1582) no recogen la eliminación de 186 años. Es tesis del autor, sin respaldo académico en lo consultado.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: Ten Days That Vanished",
-      "url": "https://www.britannica.com/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia: Gregorian calendar",
-      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "2001-odisea-del-espacio",
    "tipo": "hecho",
    "titulo": "«2001: una odisea del espacio» (1968)",
@@ -2790,56 +2746,6 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
-  },
-  {
-   "id": "almagesto-traslado-biblioteca-italia",
-   "tipo": "hecho",
-   "titulo": "Almagesto, estudios generales y bibliotecas trasladadas a Italia",
-   "carril": "ciencia-saber",
-   "naturaleza": "institutos",
-   "temas": [],
-   "fecha": {
-    "desde": 1581,
-    "hasta": 1719
-   },
-   "resumen": "El traslado a Italia del Almagesto, el tratado de astronomía de Ptolomeo, que un autor fecha mucho más tarde que la versión oficial. El Almagesto es el tratado astronómico que Claudio Ptolomeo escribió en Alejandría en el siglo II: contiene el catálogo estelar más completo de la Antigüedad y la exposición del modelo geocéntrico.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 576-580",
-     "url": null,
-     "resumen": "Según el autor: el Almagesto se traslada a Italia en 1581-1671 (=1396-1486); los «estudios generales» de Europa occidental se crean en 1574-1657 (=1399-1472); Clemente VII crea la biblioteca Medici con obras helénicas en 1630-1719 (=1445-1534); y la biblioteca de Constantinopla se traslada a Italia en 1653 (=1648) para manipularse.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 616-617",
-     "url": null,
-     "resumen": "Según el autor, tras la muerte de Lorenzo de Médici (1877 =1492) la biblioteca Médici se envía a París y en 1889 se crea la colección de papiros de Viena, con 18.000 objetos de Egipto.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: el traslado a Italia del Almagesto, el tratado de astronomía de Ptolomeo, que un autor fecha mucho más tarde que la versión oficial. El Almagesto es el tratado astronómico que Claudio Ptolomeo escribió en Alejandría en el siglo II: contiene el catálogo estelar más completo de la Antigüedad y la exposición del modelo geocéntrico. Los manuscritos griegos llegaron a Italia en el Renacimiento, sobre todo tras la caída de Constantinopla (1453), y la biblioteca medicea Laurenciana, proyectada por Miguel Ángel para Clemente VII, abrió al público en 1571.",
-    "fuentes": [
-     {
-      "titulo": "Almagesto (datos de autoridad de la Biblioteca Nacional de España)",
-      "url": "https://datos.bne.es/entidad/XX1933208.html",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Biblioteca Medicea Laurenziana: visita en breve",
-      "url": "https://www.bmlonline.it/en/visita-in-breve/",
-      "consultado": "2026-11-18"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "vista": "ciencia"
   },
   {
    "id": "amazonas-escolta-zarinas-1602",
@@ -10082,76 +9988,6 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
-  },
-  {
-   "id": "biblia-catolica-1777",
-   "tipo": "hecho",
-   "titulo": "Última Biblia católica (1777 = 1592) y conversión de Enrique IV (1778 = 1593)",
-   "carril": "religion",
-   "naturaleza": "tratados-y-escritos",
-   "temas": [],
-   "fecha": {
-    "desde": 1777,
-    "hasta": 1778
-   },
-   "fecha_autor": "1777 (=1592); 1778 (=1593)",
-   "resumen": "La Iglesia católica promulgó la Vulgata Sixtina en 1590 y, tras retirarla, la Sixto-Clementina en 1592, que fue la oficial hasta la Nova Vulgata de 1979.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 604-605, 655",
-     "url": null,
-     "resumen": "Según el autor, la última Biblia católica (1777 =1592) se impone como relato histórico que legitima a los imperios y al Papa; su publicación en Francia obliga al rey hugonote a hacerse católico en 1778 (=1593) y desemboca en la Revolución Francesa de 1789.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "La Iglesia católica promulgó la Vulgata Sixtina en 1590 y, tras retirarla, la Sixto-Clementina en 1592, que fue la oficial hasta la Nova Vulgata de 1979. No he encontrado una «última Biblia católica» de 1777 en las fuentes consultadas; la fecha y su función de legitimar imperios son del autor.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Sixtine Vulgate",
-      "url": "https://en.wikipedia.org/wiki/Sixtine_Vulgate",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia: Sixto-Clementine Vulgate",
-      "url": "https://en.wikipedia.org/wiki/Sixto-Clementine_Vulgate",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia (es): Vulgata clementina",
-      "url": "https://es.wikipedia.org/wiki/Vulgata_clementina",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "La Sixtina",
-     "nivel": "hecho",
-     "texto": "Sixto V publicó en 1590 una edición de la Vulgata preparada por una comisión y revisada por él mismo, la primera autorizada por un papa. A los nueve días de su muerte los cardenales suspendieron la venta y después ordenaron destruir ejemplares."
-    },
-    {
-     "titulo": "La Clementina",
-     "nivel": "hecho",
-     "texto": "En 1592 Clemente VIII retiró las copias alegando erratas y promulgó la versión revisada, que fue la oficial hasta la Nova Vulgata de 1979. Algunos sospechan influencia jesuita; Sixto V había chocado con la Compañía y quiso incluir una obra de Belarmino en el Índice."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la última Biblia católica (1777, equivalente a 1592) se impone como relato que legitima imperios y papado; su publicación en Francia obliga al rey hugonote a hacerse católico y desemboca en la Revolución."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La edición documentada es de 1592. En los pasajes leídos no aparece relación con la conversión de Enrique IV, y la fecha de 1777 pertenece a la cronología del autor."
-    }
-   ],
-   "vista": "religion"
   },
   {
    "id": "biblia-rey-jacobo-1611",
@@ -25369,79 +25205,6 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
-  },
-  {
-   "id": "creacion-de-la-biblia-1600",
-   "tipo": "hecho",
-   "titulo": "Creación de la Biblia (1600 = año 415 del calendario juliano)",
-   "carril": "religion",
-   "naturaleza": "tratados-y-escritos",
-   "temas": [],
-   "fecha": {
-    "desde": 1600
-   },
-   "resumen": "Los manuscritos más antiguos de la Biblia hebrea son los rollos del mar Muerto (siglos III a. C.-I d. C.; unos 25 % son libros bíblicos), y los códices completos más antiguos, el de Alepo (c. 930) y el de Leningrado (c. 1008), son medievales.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 645",
-     "url": null,
-     "resumen": "Según el autor, la Biblia se compuso hacia 1600 (año 415 de un primer calendario «juliano»): un pasado reciente que honra a Israel y rinde culto en el Templo de Salomón (Santa Sofía), con el fin de legitimar las colonizaciones.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Los manuscritos más antiguos de la Biblia hebrea son los rollos del mar Muerto (siglos III a. C.-I d. C.; unos 25 % son libros bíblicos), y los códices completos más antiguos, el de Alepo (c. 930) y el de Leningrado (c. 1008), son medievales. La Vulgata latina se encargó en 382 y la Sixto-Clementina es de 1592. Datar la composición de la Biblia hacia 1600 contradice esos manuscritos; es tesis del autor.",
-    "fuentes": [
-     {
-      "titulo": "Biblical Archaeology Society: oldest Hebrew Bible",
-      "url": "https://www.biblicalarchaeology.org/daily/biblical-topics/hebrew-bible/what-is-the-oldest-hebrew-bible/",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Logos: Dead Sea Scrolls, 9 questions",
-      "url": "https://www.logos.com/logos-pro/dead-sea-scrolls",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia: List of Hebrew Bible manuscripts",
-      "url": "https://en.wikipedia.org/wiki/List_of_Hebrew_Bible_manuscripts",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Los manuscritos más antiguos",
-     "nivel": "hecho",
-     "texto": "Los rollos del mar Muerto, hallados por beduinos desde 1947 en cuevas próximas a Qumrán, se escribieron entre hacia 300 a. C. y el año 68, cuando los romanos destruyeron Qumrán. Son fragmentos del texto bíblico hebreo más antiguo conocido."
-    },
-    {
-     "titulo": "Del rollo al códice",
-     "nivel": "hecho",
-     "texto": "Los códices completos más antiguos, el de Alepo y el de Leningrado, los copiaron los masoretas en los siglos X y XI. El manuscrito Ashkar-Gilson, de los siglos VII-VIII, cubre parte del hueco entre unos y otros."
-    },
-    {
-     "titulo": "Cómo se fecha",
-     "nivel": "hecho",
-     "texto": "Además de la escritura, algunos manuscritos llevan colofones que dicen dónde se copiaron, quién los encargó y sus ventas o donaciones posteriores."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la Biblia se compuso hacia 1600 (año 415 de un primer calendario «juliano») como un pasado reciente que honra a Israel y rinde culto en el Templo de Salomón, que identifica con Santa Sofía, para legitimar las colonizaciones."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los manuscritos conservados son muy anteriores a 1600, así que la tesis no se sostiene con ellos. Quedan abiertas, entre especialistas, las preguntas sobre cuándo y cómo se compuso cada libro, que no se resumen aquí."
-    }
-   ],
-   "vista": "religion"
   },
   {
    "id": "creacion-reserva-federal-1913",
@@ -55880,47 +55643,6 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
-  },
-  {
-   "id": "mil-anos-extra-pax-romana-1650",
-   "tipo": "hecho",
-   "titulo": "Se añaden 1000 años a la historia: «Pax Romana» (1650)",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1650
-   },
-   "resumen": "Una tesis de un autor según la cual se añadieron mil años ficticios de paz romana a la historia; la Pax Romana oficial dura unos dos siglos. La Pax Romana designa el periodo de unos dos siglos de estabilidad y hegemonía romana que se suele datar entre el 27 a. C., con el acceso de Augusto, y el 180 d. C., con la muerte de Marco Aurelio.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 647",
-     "url": null,
-     "resumen": "Según el autor, en 1650 (año 465) se añaden 1000 años ficticios de paz (la «Pax Romana», el milenio del Apocalipsis 20) para engrandecer a Roma y a Cristo y proteger el Texto Sagrado.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: una tesis de un autor según la cual se añadieron mil años ficticios de paz romana a la historia; la Pax Romana oficial dura unos dos siglos. La Pax Romana designa el periodo de unos dos siglos de estabilidad y hegemonía romana que se suele datar entre el 27 a. C., con el acceso de Augusto, y el 180 d. C., con la muerte de Marco Aurelio. No hay evidencia documental ni arqueológica de que se hayan añadido mil años ficticios a la cronología ni de que el cómputo histórico se alterara en 1650. La Nueva cronología de Fomenko, de la que procede esa hipótesis, es rechazada por la comunidad académica por sus métodos y sus conclusiones.",
-    "fuentes": [
-     {
-      "titulo": "National Geographic: Was de Pax Romana echt zo'n vredige tijd?",
-      "url": "https://www.nationalgeographic.nl/geschiedenis-archeologie/a61991414/pax-romana",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Carl Beck Papers: Fomenko and Nosovskii's New Chronology",
-      "url": "https://carlbeckpapers.pitt.edu/ojs/index.php/cbp/article/viewFile/160/156",
-      "consultado": "2026-11-18"
-     }
-    ]
-   },
-   "vista": "ciencia"
   },
   {
    "id": "mil-novecientos-ochenta-y-cuatro-1949",
@@ -89915,37 +89637,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "anatoli-fomenko",
-   "tipo": "persona",
-   "titulo": "Anatoli Fomenko",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1945,
-    "hasta": null,
-    "fuente": "oficial"
-   },
-   "vivo": true,
-   "resumen": "Matemático ruso, autor de la Nueva Cronología.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Anatoli Timoféyevich Fomenko (Stalino, hoy Donetsk, 13-3-1945) es un topólogo y académico de la Universidad de Moscú, conocido por la Nueva Cronología, una teoría que los historiadores consideran pseudohistórica.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Anatoly Fomenko",
-      "url": "https://en.wikipedia.org/wiki/Anatoly_Fomenko",
-      "consultado": "2026-12-01"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "vista": "ciencia"
-  },
-  {
    "id": "anatoli-lunacharski",
    "tipo": "persona",
    "titulo": "Anatoli Lunacharski",
@@ -95076,49 +94767,6 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
-  },
-  {
-   "id": "edwin-johnson",
-   "tipo": "persona",
-   "titulo": "Edwin Johnson",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1842,
-    "hasta": 1901,
-    "fuente": "oficial"
-   },
-   "resumen": "Edwin Johnson (1842-1901), historiador inglés, escribió «Antiqua Mater» (1887), «The Rise of Christendom» (1890) y otras obras en las que sostenía que gran parte de la historia anterior al siglo XV era invención posterior.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 74",
-     "url": null,
-     "resumen": "Según el autor, el historiador inglés Edwin Johnson (1842-1901) criticó seriamente la cronología de Scaliger y la acortó mucho.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Edwin Johnson (1842-1901), historiador inglés, escribió «Antiqua Mater» (1887), «The Rise of Christendom» (1890) y otras obras en las que sostenía que gran parte de la historia anterior al siglo XV era invención posterior. Sus fechas coinciden con las del autor; su tesis no es aceptada por la historiografía académica.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Edwin Johnson (historian)",
-      "url": "https://en.wikipedia.org/wiki/Edwin_Johnson_(historian)",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Princeton Theological Seminary: The Rise of Christendom (1890)",
-      "url": "https://commons.ptsem.edu/id/riseofchristendo00john",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "vista": "ciencia"
   },
   {
    "id": "edwin-sandys",
@@ -105044,49 +104692,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "jean-hardouin",
-   "tipo": "persona",
-   "titulo": "Jean Hardouin",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1646,
-    "hasta": 1729,
-    "fuente": "oficial"
-   },
-   "resumen": "Jean Hardouin (Quimper, 22-23 de diciembre de 1646 – París, 3 de septiembre de 1729), jesuita y bibliotecario del Colegio Louis-le-Grand, editó los concilios de la Iglesia y creyó que casi todos los textos de la antigüedad grecolatina eran falsificaciones medievales.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 68",
-     "url": null,
-     "resumen": "Según el autor, el jesuita Jean Hardouin (1646-1729), director de la Biblioteca Real francesa, concluyó que la historia antigua se hizo mucho más tarde o era una falsificación.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Jean Hardouin (Quimper, 22-23 de diciembre de 1646 – París, 3 de septiembre de 1729), jesuita y bibliotecario del Colegio Louis-le-Grand, editó los concilios de la Iglesia y creyó que casi todos los textos de la antigüedad grecolatina eran falsificaciones medievales. Tuvo que desmentir públicamente esa teoría en 1708; las fechas coinciden con las del autor.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: Jean Hardouin",
-      "url": "https://www.britannica.com/biography/Jean-Hardouin",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Catholic Encyclopedia (1913): Jean Hardouin",
-      "url": "https://www.newadvent.org/cathen/07135c.htm",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "jean-pierre-garnier-malet",
    "tipo": "persona",
    "titulo": "Jean-Pierre Garnier Malet",
@@ -113539,57 +113144,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "nikolai-morozov",
-   "tipo": "persona",
-   "titulo": "Nikolái Morózov",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1854,
-    "hasta": 1946,
-    "fuente": "oficial"
-   },
-   "resumen": "Nikolái Morózov nació el 7 de julio de 1854 en Borok y murió el 30 de julio de 1946; fue revolucionario, preso en Shlisselburg y luego científico, y publicó «La Revelación en la tormenta y el trueno» (1907) y «Cristo».",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 35",
-     "url": null,
-     "resumen": "Según el autor, el astrónomo ruso Morozov ya había cuestionado la datación de los hechos anteriores al siglo VI a partir de los eclipses y propuesto fechas distintas en su libro «Cristo» (1924-1936); fue olvidado hasta que Fomenko recogió su trabajo.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 76",
-     "url": null,
-     "resumen": "Según el autor, Morozov (1854-1946), que pasó 25 años preso por motivos políticos, criticó con detalle la cronología de Scaliger y propuso métodos de las ciencias naturales para analizarla, convirtiendo la cronología en una ciencia.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Nikolái Morózov nació el 7 de julio de 1854 en Borok y murió el 30 de julio de 1946; fue revolucionario, preso en Shlisselburg y luego científico, y publicó «La Revelación en la tormenta y el trueno» (1907) y «Cristo». Sus dataciones astronómicas por eclipses y su cronología corta no han sido aceptadas por la historiografía académica.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Nikolai Morozov (revolutionary)",
-      "url": "https://en.wikipedia.org/wiki/Nikolai_Morozov_(revolutionary)",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Enciclopedia de San Petersburgo: Morozov N. A.",
-      "url": "https://encspb.ru/object/2804023352?lc=en",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "oliver-cromwell",
    "tipo": "persona",
    "titulo": "Oliver Cromwell",
@@ -115523,49 +115077,6 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
-  },
-  {
-   "id": "petr-krekshin",
-   "tipo": "persona",
-   "titulo": "Piotr Krekshin",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1684,
-    "hasta": 1763,
-    "fuente": "oficial"
-   },
-   "resumen": "Piotr Nikíforovich Krekshin (1684-1763) fue un escritor e historiador ruso, autor de una de las primeras biografías de Pedro I. Las fechas del autor coinciden con las del catálogo de la Biblioteca Presidencial de Rusia.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 70",
-     "url": null,
-     "resumen": "Según el autor, Krekshin (1684-1763), secretario de Pedro el Grande, criticó en un libro la versión aceptada de la historia romana, entonces «bastante reciente».",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Piotr Nikíforovich Krekshin (1684-1763) fue un escritor e historiador ruso, autor de una de las primeras biografías de Pedro I. Las fechas del autor coinciden con las del catálogo de la Biblioteca Presidencial de Rusia. Su biografía en la Wikipedia en ruso lo presenta como funcionario de la época de Pedro I, genealogista y autor de obras sobre ese reinado y la historia rusa, entre ellas una comparación de los emperadores de Occidente y Oriente con Pedro I; no recoge una crítica suya a la versión aceptada de la historia romana ni que fuera secretario del zar.",
-    "fuentes": [
-     {
-      "titulo": "Biblioteca Presidencial de Rusia: Krekshin P. N. (1684-1763)",
-      "url": "https://prlib.ru/en/item/713211",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia (ru): Крёкшин, Пётр Никифорович",
-      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%91%D0%BA%D1%88%D0%B8%D0%BD,_%D0%9F%D1%91%D1%82%D1%80_%D0%9D%D0%B8%D0%BA%D0%B8%D1%84%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "vista": "ciencia"
   },
   {
    "id": "philip-k-dick",
@@ -123374,58 +122885,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "almagesto-manipulado",
-   "tipo": "saber",
-   "titulo": "El Almagesto manipulado entre los siglos XVII y XVIII",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1581,
-    "hasta": 1671,
-    "aprox": true
-   },
-   "fecha_autor": "trasladado a Italia en 1581-1671 (=1396-1486 oficial); manipulado entre los siglos XVII y XVIII",
-   "resumen": "Una tesis de un autor según la cual el Almagesto, el tratado de astronomía de Ptolomeo, se creó y manipuló siglos después de la fecha oficial. El Almagesto es el manual astronómico que Claudio Ptolomeo redactó en Alejandría hacia el año 150 d. C., conocido entonces como Mathematike Syntaxis, que expone un cosmos geocéntrico y un catálogo de 1.022 estrellas.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 101",
-     "url": null,
-     "resumen": "Según el autor, entre los siglos XII y XVII las élites crearon un Almagesto y lo manipularon entre los XVII y XVIII para fechar un pasado sobre eclipses «supuestamente» documentados.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 576-580",
-     "url": null,
-     "resumen": "Según el autor: el Almagesto se traslada a Italia en 1581-1671 (=1396-1486); los «estudios generales» de Europa occidental se crean en 1574-1657 (=1399-1472); Clemente VII crea la biblioteca Medici con obras helénicas en 1630-1719 (=1445-1534); y la biblioteca de Constantinopla se traslada a Italia en 1653 (=1648) para manipularse.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: una tesis de un autor según la cual el Almagesto, el tratado de astronomía de Ptolomeo, se creó y manipuló siglos después de la fecha oficial. El Almagesto es el manual astronómico que Claudio Ptolomeo redactó en Alejandría hacia el año 150 d. C., conocido entonces como Mathematike Syntaxis, que expone un cosmos geocéntrico y un catálogo de 1.022 estrellas. Se tradujo al árabe entre los siglos VIII y IX y al latín por Gerardo de Cremona en el siglo XII, y fue la obra de referencia de la astronomía europea hasta comienzos del siglo XVII.",
-    "fuentes": [
-     {
-      "titulo": "Almagest (Encyclopaedia Britannica)",
-      "url": "https://www.britannica.com/topic/Almagest",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Mathematical Treasure: Ptolemy's Almagest (Mathematical Association of America)",
-      "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-ptolemy-s-almagest",
-      "consultado": "2026-11-18"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "alquimia-origen-quimica",
    "tipo": "saber",
    "titulo": "Alquimia, origen de la química y la medicina",
@@ -123879,50 +123338,6 @@ window.CRONO = {
      "nota": "Ritmos lunares."
     }
    ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
-   "id": "calendarios-sacerdotales-babilonia",
-   "tipo": "saber",
-   "titulo": "Calendarios y cálculo del tiempo en manos de sacerdotes (Babilonia)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [],
-   "fecha": {
-    "desde": -1999,
-    "hasta": -1000,
-    "aprox": true,
-    "texto": "segundo milenio a. C."
-   },
-   "resumen": "El cómputo del tiempo por sacerdotes y sacerdotisas, que según un autor ya hacían un cálculo aritmético del calendario en Babilonia en el segundo milenio a. C. El calendario babilónico era lunisolar: doce meses lunares de 29 o 30 días que comenzaban con la primera aparición de la luna creciente, con un mes intercalar que se añadía para mantener la correspondencia con el año solar.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 90-99",
-     "url": null,
-     "resumen": "Según el autor, el cómputo del tiempo estuvo en manos de sacerdotes y sacerdotisas que predecían fenómenos útiles a la comunidad; en Babilonia, en el segundo milenio a. C., ya había un cálculo aritmético del calendario escrito en tablillas cocidas.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: el cómputo del tiempo por sacerdotes y sacerdotisas, que según un autor ya hacían un cálculo aritmético del calendario en Babilonia en el segundo milenio a. C. El calendario babilónico era lunisolar: doce meses lunares de 29 o 30 días que comenzaban con la primera aparición de la luna creciente, con un mes intercalar que se añadía para mantener la correspondencia con el año solar. Desde el siglo V a. C. la intercalación se reguló mediante un ciclo de 19 años y 235 meses, y ese saber astronómico y aritmético lo cultivaban y transmitían los sacerdotes de los templos, que lo dejaron por escrito en tablillas de arcilla.",
-    "fuentes": [
-     {
-      "titulo": "How did the Babylonian 19-year lunisolar cycle work? | Britannica",
-      "url": "https://www.britannica.com/science/How-did-the-Babylonian-19-year-lunisolar-cycle-work",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Babylonian calendar - Wikipedia",
-      "url": "https://en.m.wikipedia.org/wiki/Babylonian_calendar",
-      "consultado": "2026-11-18"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
@@ -125476,45 +124891,6 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
-   "vista": "ciencia"
-  },
-  {
-   "id": "edad-media-no-fue-oscurantismo",
-   "tipo": "saber",
-   "titulo": "La Edad Media no fue un periodo de oscurantismo",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": null,
-   "resumen": "La tesis de un autor de que la imagen de una Edad Media oscura es falsa, porque en ella se construyeron ciudades, megalitos y catedrales.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 25",
-     "url": null,
-     "resumen": "Según el autor, la imagen de un mundo en tinieblas es falsa: las grandes ciudades europeas, los megalitos y las catedrales se levantaron en la Edad Media, algo imposible en un periodo de barbarie.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la tesis de un autor de que la imagen de una Edad Media oscura es falsa, porque en ella se construyeron ciudades, megalitos y catedrales. La Edad Media es el periodo de la historia europea comprendido entre la desaparición del Imperio romano de Occidente (siglo V) y el Renacimiento (siglos XIII-XV según las regiones); el nombre lo acuñaron los humanistas italianos con intención despectiva, como un milenio de tinieblas entre la Antigüedad y su propia época. La historiografía actual rechaza esa imagen: las catedrales góticas, las universidades, la escolástica, el derecho, la cartografía y la ciencia medievales muestran una civilización dinámica y creativa. El «oscurantismo» medieval es, por tanto, un prejuicio heredado del Renacimiento y de la polémica confesional, no una descripción histórica.",
-    "fuentes": [
-     {
-      "titulo": "Middle Ages | Britannica",
-      "url": "https://www.britannica.com/event/Middle-Ages",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "The not so dark Middle Ages | Europeana",
-      "url": "https://www.europeana.eu/de/stories/the-not-so-dark-middle-ages",
-      "consultado": "2026-11-18"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
