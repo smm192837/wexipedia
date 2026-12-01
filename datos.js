@@ -9929,6 +9929,61 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "bautistas",
+   "tipo": "hecho",
+   "titulo": "Las Iglesias bautistas (desde 1609)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1609,
+    "texto": "desde 1609",
+    "fuente": "oficial"
+   },
+   "resumen": "Rama principal del movimiento evangélico iniciada en 1609 por John Smyth y Thomas Helwys, con 170 millones de creyentes en 2020.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Las Iglesias bautistas son una de las ramas principales del movimiento evangélico iniciado en 1609 por los pastores ingleses John Smyth y Thomas Helwys. El movimiento se adhiere a la doctrina de la Iglesia de creyentes, con énfasis en el nuevo nacimiento y en el bautismo del creyente. En 2020 el movimiento contaba con 170 millones de creyentes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Iglesias bautistas",
+      "url": "https://es.wikipedia.org/wiki/Iglesias_bautistas",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "puritanismo",
+     "nota": "Raíz inglesa común."
+    },
+    {
+     "id": "metodismo",
+     "nota": "Otro gran movimiento evangélico."
+    },
+    {
+     "id": "segundo-gran-despertar",
+     "nota": "Los bautistas crecieron con él."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las grandes familias protestantes, nacida del ala radical de la Reforma inglesa y extendida por todo el mundo, con el bautismo de adultos como señal de identidad."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "bayer-heroina-1898",
    "tipo": "hecho",
    "titulo": "Heroína de Bayer y opio",
@@ -13792,6 +13847,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-coutts",
+   "tipo": "hecho",
+   "titulo": "Coutts, el banco privado de Londres (desde 1692)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1692,
+    "texto": "desde 1692",
+    "fuente": "oficial"
+   },
+   "resumen": "Banco privado británico fundado en 1692, el séptimo más antiguo del mundo y gestor de patrimonios de la nobleza y la realeza.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Coutts and Co. es un banco privado y gestor de patrimonio británico. Fundado en 1692, es el séptimo banco más antiguo del mundo. Su filial internacional fue vendida a la Union Bancaire Privée en marzo de 2015. Es propiedad del Royal Bank of Scotland Group desde 2000, cuando RBS adquirió su empresa matriz, NatWest. Coutts formaba parte de la división de banca privada de RBS. En 2008 adquirió el banco de Zúrich Bank von Ernst & Cie, que fusionó con sus filiales internacionales para formar RBS Coutts Bank.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Coutts",
+      "url": "https://es.wikipedia.org/wiki/Coutts",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Banco central de su plaza."
+    },
+    {
+     "id": "casa-de-hope",
+     "nota": "Otro banco privado de la misma época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un banco privado londinense que durante tres siglos ha gestionado el dinero de la aristocracia y de la casa real británica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "casa-de-alba",
    "tipo": "hecho",
    "titulo": "La casa de Alba (desde el siglo XIV)",
@@ -13831,6 +13937,58 @@ window.CRONO = {
      "titulo": "Qué fue",
      "nivel": "hecho",
      "texto": "Una de las grandes casas de la nobleza castellana, con el ducado de Alba de Tormes, una enorme acumulación de títulos y un patrimonio artístico excepcional."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-anhalt",
+   "tipo": "hecho",
+   "titulo": "La casa de Anhalt (1212-1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1212,
+    "hasta": 1918,
+    "texto": "1212 – 1918",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa soberana alemana que gobernó Anhalt, condado desde 1212 y ducado desde 1806, hasta 1918.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Anhalt fue un condado soberano desde 1212 a 1918 (después de 1806, ducado) en Alemania, situado entre los montes Harz y el río Elba, en el centro de Alemania. Hoy forma parte del estado de Sajonia-Anhalt.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Anhalt",
+      "url": "https://es.wikipedia.org/wiki/Anhalt",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-wettin",
+     "nota": "Vecina en el centro de Alemania."
+    },
+    {
+     "id": "casa-de-hohenzollern",
+     "nota": "Vecina y rival en el Imperio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa condal y luego ducal del centro de Alemania, con una larga continuidad y varias ramas, que desapareció con las monarquías alemanas en 1918."
     },
     {
      "titulo": "Qué queda abierto",
@@ -13891,6 +14049,57 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "casa-de-berenberg",
+   "tipo": "hecho",
+   "titulo": "El banco Berenberg de Hamburgo (desde 1590)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1590,
+    "texto": "desde 1590",
+    "fuente": "oficial"
+   },
+   "resumen": "Banco fundado en Hamburgo en 1590 por los hermanos Hans y Paul Berenberg, el más antiguo de Alemania y el segundo familiar más antiguo del mundo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Joh. Berenberg, Gossler & Co., conocida como Berenberg Bank, es una institución financiera multinacional alemana con sede en Hamburgo, banco de inversión y de banca privada. Es el más antiguo en el ámbito mercantil, el segundo más antiguo en general y el primero de Alemania. Lo fundaron en la ciudad imperial libre de Hamburgo en 1590 los hermanos Hans y Paul Berenberg, luteranos que huyeron de Amberes, en los Países Bajos españoles, en 1585. Ha sido propiedad continua de sus descendientes, una dinastía familiar hanseática que fue una de las principales familias de la ciudad-estado de Hamburgo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Berenberg Bank",
+      "url": "https://es.wikipedia.org/wiki/Berenberg_Bank",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-hamburgo-1619",
+     "nota": "El banco público de la misma ciudad."
+    },
+    {
+     "id": "banco-bethmann",
+     "nota": "Otro banco alemán familiar."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa bancaria hanseática que ha sobrevivido más de cuatro siglos en manos de la misma familia, especializada en banca privada y de inversión."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "casa-de-borbon",
@@ -14880,6 +15089,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-lippe",
+   "tipo": "hecho",
+   "titulo": "El principado de Lippe (1789-1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1789,
+    "hasta": 1918,
+    "texto": "1789 – 1918",
+    "fuente": "oficial"
+   },
+   "resumen": "Estado alemán gobernado por la casa de Lippe, entre el Weser y el Teutoburgo, principado desde 1789 y Estado libre tras 1918.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Lippe (después Lippe-Detmold y de nuevo Lippe) fue un Estado de Alemania gobernado por la Casa de Lippe, situado entre el río Weser y la parte sureste del bosque de Teutoburgo. Nació como Estado del Sacro Imperio y fue elevado a principado en 1789. Durante ese periodo la casa gobernante se dividió en varias ramas, con la línea principal en Detmold. En la Reforma, Lippe se convirtió al luteranismo en 1538 y luego al calvinismo en 1604. Desde la disolución del Imperio en 1806 el principado fue independiente, se unió a la Confederación de Alemania del Norte en 1866 y fue uno de los Estados del Imperio alemán en 1871. En el siglo XIX se convirtió en una monarquía constitucional con participación moderada de la nobleza terrateniente; su economía era sobre todo agraria y de las más débiles del Imperio. Tras la abdicación del último príncipe en 1918 siguió como Estado libre hasta su integración en Renania del Norte-Westfalia en 1947.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Principality of Lippe",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Lippe",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-schwarzburg",
+     "nota": "Otra casa condal del centro de Alemania."
+    },
+    {
+     "id": "casa-de-anhalt",
+     "nota": "Vecina en el centro de Alemania."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un principado pequeño del norte de Alemania, agrario y con una casa que pasó del luteranismo al calvinismo, ejemplo de la fragmentación territorial del Imperio."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-lorena",
    "tipo": "hecho",
    "titulo": "La casa de Lorena (siglo XI-1736)",
@@ -15088,6 +15349,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-medinaceli",
+   "tipo": "hecho",
+   "titulo": "La casa de Medinaceli (desde 1368)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1368,
+    "texto": "1368 (condado); ducado desde 1479",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa nobiliaria española de Castilla, con el condado de Medinaceli de 1368, elevado a ducado en 1479 por Isabel la Católica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Medinaceli es una casa nobiliaria española originaria de la Corona de Castilla, cuyo nombre proviene del condado de Medinaceli, título hereditario concedido por el rey Enrique II en 1368 a Bernardo de Bearne, hijo bastardo del conde de Foix y esposo de Isabel de la Cerda, bisnieta del infante Fernando de la Cerda. Posteriormente, los descendientes adoptaron el apellido «de la Cerda», y la reina Isabel la Católica elevó el condado a ducado de Medinaceli en 1479 en la persona del V conde. El nombre se refiere al municipio castellano de Medinaceli, en la provincia de Soria, y tiene asociada la grandeza de España desde 1520. El ducado permaneció en la casa de la Cerda hasta recaer en la casa de Córdoba y actualmente en la casa de Hohenlohe.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Medinaceli",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Medinaceli",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-alba",
+     "nota": "Otra gran casa nobiliaria castellana."
+    },
+    {
+     "id": "casa-de-osuna",
+     "nota": "Otra casa ducal española."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa nobiliaria castellana con raíces en la casa real de Castilla, un ducado de 1479 y una enorme acumulación de títulos y patrimonios."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-nassau",
    "tipo": "hecho",
    "titulo": "La casa de Nassau (desde 1100)",
@@ -15259,6 +15571,165 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-osuna",
+   "tipo": "hecho",
+   "titulo": "La casa de Osuna (desde 1562)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1562,
+    "texto": "desde 1562",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa nobiliaria española de Castilla, con el ducado de Osuna creado en 1562 por Felipe II para Pedro Téllez-Girón.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Osuna es una casa nobiliaria española originaria de la Corona de Castilla, cuyo nombre proviene del ducado de Osuna, título nobiliario español con grandeza de España creado el 5 de octubre de 1562 por el rey Felipe II y otorgado al V conde de Ureña, Pedro Téllez-Girón, VI señor de la ciudad andaluza de Osuna.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Osuna",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Osuna",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-alba",
+     "nota": "Otra gran casa nobiliaria castellana."
+    },
+    {
+     "id": "casa-de-medina-sidonia",
+     "nota": "Otra casa ducal andaluza."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las grandes casas nobiliarias andaluzas, con un ducado de 1562, un señorío urbano y una fuerte presencia en la corte y el ejército."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-pomerania",
+   "tipo": "hecho",
+   "titulo": "La casa de Pomerania o del Grifo (siglo XII-1637)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1121,
+    "hasta": 1637,
+    "texto": "1121 – 1637",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía de duques que gobernó Pomerania desde el siglo XII hasta la muerte de Bogislao XIV en 1637, cuando el ducado se repartió entre Brandeburgo-Prusia y Suecia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Pomerania o casa del Grifo, también conocida como casa de Greifen o de Gryf, fue una dinastía real de duques que gobernaron el ducado de Pomerania desde el siglo XII hasta la muerte del último duque, Bogislao XIV, en 1637, cuando Pomerania fue dividida entre Brandeburgo-Prusia y Suecia. El nombre lo usó la dinastía después del siglo XV y lo tomó de su escudo, que representaba un grifo al menos desde finales del siglo XII. Wartislaw I, vasallo del duque Boleslao III de Polonia entre 1121 y 1135, fue el primer miembro conocido no legendario. El Grifo más prominente fue Erico de Pomerania, que se convirtió en rey de la Unión de Kalmar en 1397. El último gobernante, Bogislao XIV, abdicó en 1634 y murió en 1637.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Pomerania",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Pomerania",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-mecklenburg",
+     "nota": "Vecina en el Báltico."
+    },
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Marcó el final de la dinastía."
+    },
+    {
+     "id": "casa-de-hohenzollern",
+     "nota": "Brandeburgo-Prusia se repartió Pomerania."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La dinastía que dominó la Pomerania medieval y moderna temprana, con proyección escandinava (Erico de Pomerania) y un final ligado a la guerra de los Treinta Años."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-reuss",
+   "tipo": "hecho",
+   "titulo": "La casa de Reuss (1806-1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1806,
+    "hasta": 1918,
+    "texto": "1806 – 1918",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa soberana alemana que gobernó los principados de Reuss, elevada a príncipes en 1806 y desaparecida con las monarquías alemanas en 1918.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Principado de Reuss-Gera, llamado oficialmente Principado de Reuss Línea Joven después de 1848, fue un Estado soberano de la Alemania moderna gobernado por miembros de la Casa de Reuss. Fue uno de los Estados sucesores del condado imperial de Reuss. Los condes Reuss, con sus capitales y residencias en Gera, Schleiz, Lobenstein, Köstritz y Ebersdorf, fueron elevados al título de príncipe en 1806. Todos los varones de la familia eran «Príncipe Heinrich (número romano) Reuss, L.J.», sin partícula nobiliaria, aunque por comodidad siguieron usándose los nombres de las ramas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Principality of Reuss-Gera",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Reuss-Gera",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-schwarzburg",
+     "nota": "Vecina en Turingia."
+    },
+    {
+     "id": "casa-de-lippe",
+     "nota": "Otra casa principesca alemana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa condal y principesca de Turingia, con la particularidad de que todos sus varones se llamaban Heinrich con un número romano. Sus Estados desaparecieron en 1918."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-saboya",
    "tipo": "hecho",
    "titulo": "La casa de Saboya",
@@ -15396,6 +15867,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-sajonia-coburgo-gotha",
+   "tipo": "hecho",
+   "titulo": "La casa de Sajonia-Coburgo y Gotha (desde 1826)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1826,
+    "texto": "desde 1826 (ducado)",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía alemana de la línea sajona de la casa de Wettin que gobernó los ducados ernestinos y dio reyes a Bélgica y al Reino Unido.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Sajonia-Coburgo y Gotha es una dinastía alemana, la línea sajona de la Casa de Wettin que gobernó los ducados ernestinos, incluido el ducado de Sajonia-Coburgo y Gotha. La fundó Ernesto I, sexto duque de Sajonia-Coburgo-Saalfeld, y es también la casa real de varias monarquías europeas, con ramas reinantes en Bélgica, a través de los descendientes de Leopoldo I, y en el Reino Unido, a través de los descendientes del príncipe Alberto, esposo de la reina Victoria. Por el sentimiento germanófobo en Gran Bretaña durante la Primera Guerra Mundial, Jorge V renombró esta rama como «Windsor» en 1917.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Sajonia-Coburgo y Gotha",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Sajonia-Coburgo_y_Gotha",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-wettin",
+     "nota": "Línea sajona de la que procede."
+    },
+    {
+     "id": "casa-de-hannover",
+     "nota": "La precedió en el trono británico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una rama de los Wettin que, en el siglo XIX, se convirtió en la casa real de Bélgica y del Reino Unido. Su nombre británico pasó a ser Windsor en 1917."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-sayn-wittgenstein",
    "tipo": "hecho",
    "titulo": "El condado de Sayn-Wittgenstein (1345-1607)",
@@ -15438,6 +15960,59 @@ window.CRONO = {
      "titulo": "Qué fue",
      "nivel": "hecho",
      "texto": "Un condado pequeño pero bien documentado del Imperio, ejemplo de cómo los matrimonios y las herencias construían y dividían territorios nobiliarios."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-schwarzburg",
+   "tipo": "hecho",
+   "titulo": "La casa de Schwarzburg",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1101,
+    "aprox": true,
+    "margen": 60,
+    "texto": "desde el siglo XII",
+    "fuente": "oficial"
+   },
+   "resumen": "Una de las familias nobles más antiguas de Turingia, fundada por Sizzo I en el siglo XII y dividida desde el XVI en las líneas de Sondershausen y Rudolstadt.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Schwarzburg fue una de las familias nobles más antiguas de Turingia, en la actual Alemania central. Gobernó el condado de Schwarzburg y la fundó Sizzo I de Schwarzburg (muerto en 1160); en el siglo XVI se dividió en las líneas de Schwarzburg-Sondershausen y Schwarzburg-Rudolstadt, y la de Sondershausen se extinguió en 1909. Tras la muerte del príncipe Friedrich Günther en 1971, la jefatura de la casa pasó por primogenitura semisálica a su hermana mayor, la princesa Marie Antoinette de Schwarzburg.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): House of Schwarzburg",
+      "url": "https://en.wikipedia.org/wiki/House_of_Schwarzburg",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-reuss",
+     "nota": "Vecina en Turingia."
+    },
+    {
+     "id": "casa-de-sajonia-coburgo-gotha",
+     "nota": "Otra casa de la zona."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa condal de Turingia con casi nueve siglos de presencia, dividida en dos líneas y con un final dinástico en el siglo XX."
     },
     {
      "titulo": "Qué queda abierto",
@@ -16714,6 +17289,59 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-spinola",
+   "tipo": "hecho",
+   "titulo": "La casa Spinola (siglos XIII-XIV)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1201,
+    "hasta": 1400,
+    "aprox": true,
+    "texto": "siglos XIII-XIV",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia noble genovesa que tuvo un papel dirigente en la República de Génova, con su máxima influencia en los siglos XIII y XIV.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Spinola, o familia Spinola, fue una destacada familia noble genovesa que tuvo un papel dirigente en la República de Génova. Su influencia alcanzó su punto máximo durante los siglos XIII y XIV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): House of Spinola",
+      "url": "https://en.wikipedia.org/wiki/House_of_Spinola",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-san-giorgio-1407",
+     "nota": "La institución financiera de Génova."
+    },
+    {
+     "id": "casa-grimaldi",
+     "nota": "Otra gran familia genovesa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las grandes familias patricias de Génova, con peso político y militar en la república y en la financiación de la monarquía española."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "casa-torlonia",
    "tipo": "hecho",
    "titulo": "La casa Torlonia",
@@ -17377,6 +18005,67 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "cautiverio-de-babilonia",
+   "tipo": "hecho",
+   "titulo": "El cautiverio de Babilonia",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": -596,
+    "hasta": -537,
+    "aprox": true,
+    "texto": "597-538 a.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Exilio de parte de la población de Judá en Babilonia, desde 597 a.C. hasta el edicto de Ciro de 538 a.C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Se conoce como Cautiverio de Babilonia o Cautividad en Babilonia al periodo en el que parte considerable de los habitantes del reino de Judá estuvo exiliada en Babilonia por el Imperio neobabilónico. La deportación y el exilio comenzaron en varias oleadas: tras el asedio de Jerusalén en 597 a.C., alrededor de 7000 personas fueron exiliadas a Mesopotamia; otra oleada llegó inmediatamente después de la toma de Jerusalén y la destrucción del templo por Nabucodonosor II, y el periodo terminó con el edicto del rey persa Ciro de 538 a.C., que permitió el regreso de los judíos a sus tierras al año siguiente. El Imperio babilónico llevó a los judíos al cautiverio en 586 o 597 a.C. (primera deportación), lo que implicaría entre cincuenta y sesenta años de exilio; como Jeremías indica setenta años, algunos autores fijan el comienzo en 608 a.C. y otros el fin en 516 a.C., con la reconstrucción del templo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cautiverio de Babilonia",
+      "url": "https://es.wikipedia.org/wiki/Cautiverio_de_Babilonia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "destruccion-del-primer-templo-587-ac",
+     "nota": "Origen del exilio."
+    },
+    {
+     "id": "ciro-el-grande",
+     "nota": "Permitió el regreso."
+    },
+    {
+     "id": "segundo-templo-de-jerusalen",
+     "nota": "Reconstrucción tras el exilio."
+    },
+    {
+     "id": "diaspora-judia",
+     "nota": "Comunidades que quedaron fuera."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El exilio que transformó el judaísmo: sin Templo ni reino, la fe se reorganizó en torno a la Ley, la sinagoga y la memoria. Parte de la población se quedó en Mesopotamia (la «golah»)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las fechas, el número de deportaciones y el de exiliados varían en los relatos bíblicos."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "ceca-1951",
@@ -21772,6 +22461,63 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "congregacionalismo",
+   "tipo": "hecho",
+   "titulo": "El congregacionalismo (desde finales del siglo XVI)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1580,
+    "aprox": true,
+    "margen": 20,
+    "texto": "finales del siglo XVI",
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento protestante inglés, extensión del puritanismo, que defiende el gobierno autónomo de cada congregación.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El congregacionalismo es un movimiento que surgió de las iglesias protestantes inglesas desde finales del siglo XVI hasta principios del XVII. Creado como una extensión del puritanismo, hizo énfasis en el derecho y deber de cada congregación a gobernarse por sí misma, independientemente de cualquier autoridad. Su mayor influencia y número de partidarios estuvo en Estados Unidos, donde los puritanos se asentaron en la colonia de Plymouth. El Pacto Half-Way (1662) suavizó las condiciones de afiliación y, después del Primer Gran Despertar, el congregacionalismo estadounidense se alejó de sus raíces calvinistas; varias iglesias pasaron al unitarismo. En general evitaron credos formales y dieron prioridad a la predicación del evangelio sobre los sacramentos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Congregacionalismo",
+      "url": "https://es.wikipedia.org/wiki/Congregacionalismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "puritanismo",
+     "nota": "Movimiento del que nace."
+    },
+    {
+     "id": "padres-peregrinos-1620",
+     "nota": "Congregacionalistas en Plymouth."
+    },
+    {
+     "id": "primer-gran-despertar",
+     "nota": "Lo transformó en el siglo XVIII."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La versión organizativa del puritanismo: cada iglesia se gobierna sola, sin obispos ni sínodos superiores. Fue la base religiosa de Nueva Inglaterra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "congreso-de-berlin-1878",
    "tipo": "hecho",
    "titulo": "El Congreso de Berlín (1878)",
@@ -22847,6 +23593,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "conspiracion-de-los-iguales-1796",
+   "tipo": "hecho",
+   "titulo": "La Conspiración de los Iguales (1796)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1796,
+    "texto": "1796",
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento revolucionario fracasado de 1796 encabezado por François Babeuf, considerado antecedente del comunismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Conspiración de los Iguales fue un fracasado movimiento revolucionario que tuvo lugar en 1796 durante la Revolución francesa y que estuvo encabezado por François Babeuf, cuya ideología suele considerarse el antecedente o el germen del comunismo. Pretendía derrocar el Directorio para instaurar un régimen que garantizara la «igualdad perfecta».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conspiración de los Iguales",
+      "url": "https://es.wikipedia.org/wiki/Conspiraci%C3%B3n_de_los_Iguales",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "directorio",
+     "nota": "Régimen que quiso derrocar."
+    },
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Fase radical de la Revolución."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El primer intento revolucionario explícitamente igualitario y comunista, aplastado por el Directorio."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "constantino-dinero-fiat-constantinopla",
    "tipo": "hecho",
    "titulo": "Constantino, Constantinopla y el «dinero fiat»",
@@ -23251,6 +24048,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "constitucion-francesa-1791",
+   "tipo": "hecho",
+   "titulo": "La Constitución francesa de 1791",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1791,
+    "texto": "1791",
+    "fuente": "oficial"
+   },
+   "resumen": "Primera constitución escrita de Francia, promulgada el 3 de septiembre de 1791, que instauró una monarquía constitucional.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Constitución francesa de 1791, la primera constitución escrita de la historia francesa, fue promulgada por la Asamblea Nacional Legislativa el 3 de septiembre de 1791 y aceptada por Luis XVI. Contenía la reforma del Estado francés, que quedó configurado como una monarquía constitucional.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución francesa de 1791",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_francesa_de_1791",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Primera constitución de la Revolución."
+    },
+    {
+     "id": "declaracion-de-derechos-1789",
+     "nota": "Su prefacio."
+    },
+    {
+     "id": "convencion-nacional",
+     "nota": "La sustituyó al proclamarse la república."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El primer intento de ordenar la Revolución con una monarquía limitada y una ciudadanía censataria; duró menos de un año."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "constitucion-meiji-1890",
    "tipo": "hecho",
    "titulo": "Entra en vigor la Constitución Meiji (1890)",
@@ -23373,6 +24225,62 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "consulado",
+   "tipo": "hecho",
+   "titulo": "El Consulado (1799-1804)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1799,
+    "hasta": 1804,
+    "texto": "1799 – 1804",
+    "fuente": "oficial"
+   },
+   "resumen": "Régimen político de Francia entre 1799 y 1804, tras el 18 de brumario, con Bonaparte como primer cónsul y luego cónsul vitalicio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Consulado fue el régimen político que existió en Francia entre 1799 y 1804, durante la Primera República, tras el triunfo del golpe de Estado del 18 de brumario (9 de noviembre de 1799), que puso fin al Directorio y proporcionó todo el poder al general Bonaparte. Durante sus dos primeros años se rigió por la Constitución del Año VIII, hecha a la medida de Bonaparte, proclamado primer cónsul por diez años. En 1802 se promulgó la Constitución del Año X, que lo convirtió en cónsul vitalicio. Finalmente, en 1804 Bonaparte se proclamó emperador de los franceses, poniendo fin a la República y dando nacimiento al Primer Imperio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Consulado (Francia)",
+      "url": "https://es.wikipedia.org/wiki/Consulado_(Francia)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "18-brumario-1799",
+     "nota": "Golpe que lo instauró."
+    },
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Su protagonista."
+    },
+    {
+     "id": "directorio",
+     "nota": "Régimen que sustituyó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El régimen que consolidó el poder personal de Napoleón y cerró la República, con reformas administrativas y jurídicas duraderas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -23684,6 +24592,62 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "convencion-nacional",
+   "tipo": "hecho",
+   "titulo": "La Convención Nacional (1792-1795)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1792,
+    "hasta": 1795,
+    "texto": "1792 – 1795",
+    "fuente": "oficial"
+   },
+   "resumen": "Asamblea constituyente de la Primera República francesa, en funciones del 20 de septiembre de 1792 al 26 de octubre de 1795.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Convención Nacional fue la asamblea constituyente del Reino de Francia durante un día y de la Primera República francesa durante sus tres primeros años, tras la Asamblea Nacional Constituyente y la Asamblea Legislativa. Se creó tras la insurrección del 10 de agosto de 1792 y fue el primer gobierno francés organizado como república, abandonando la monarquía. Sesionó como asamblea unicameral del 20 de septiembre de 1792 al 26 de octubre de 1795. Surgió cuando la Asamblea Legislativa decretó la suspensión provisional de Luis XVI y la convocatoria de una Convención para redactar una nueva constitución sin monarquía; sus diputados fueron elegidos por todos los franceses mayores de 21 años. Aunque duró hasta 1795, el poder se concentró desde abril de 1793 en el pequeño Comité de Salvación Pública; los ocho meses en que Robespierre y sus aliados lo dominaron representan la fase más radical y sangrienta, el Terror.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): National Convention",
+      "url": "https://en.wikipedia.org/wiki/National_Convention",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "constitucion-francesa-1791",
+     "nota": "Régimen al que sustituyó."
+    },
+    {
+     "id": "el-terror",
+     "nota": "Fase dominada por el Comité de Salvación Pública."
+    },
+    {
+     "id": "directorio",
+     "nota": "Régimen que la sucedió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La asamblea que proclamó la república, juzgó y ejecutó a Luis XVI y dio paso al Terror y al Directorio."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -27186,6 +28150,118 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "destruccion-del-primer-templo-587-ac",
+   "tipo": "hecho",
+   "titulo": "La destrucción del Primer Templo (587 a.C.)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": -586,
+    "aprox": true,
+    "margen": 1,
+    "texto": "587/586 a.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Asedio y conquista de Jerusalén por Nabucodonosor II hacia 587/586 a.C., con la destrucción del Templo y la deportación a Babilonia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El asedio de Jerusalén tuvo lugar hacia 587 o 586 antes de Cristo, como etapa final de los diez años de guerra entre el Imperio babilónico y el reino de Judá. En este evento fue sitiada y finalmente conquistada Jerusalén, capital del reino de Judá, a manos de las tropas del rey Nabucodonosor II durante el verano de 587 o 586 a.C. Una vez tomada, Jerusalén fue destruida y con ella su templo, construido según la tradición por Salomón, considerado el centro religioso del yahvismo. El hecho se convirtió en un acontecimiento fundamental para el desarrollo posterior del judaísmo, conmemorado anualmente desde el siglo V a.C. por los cuatro ayunos del libro de Zacarías, y para el cristianismo posterior. Las crónicas babilónicas en escritura cuneiforme mencionan el hecho, y Flavio Josefo lo relata basándose en la Biblia y en Beroso.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asedio de Jerusalén (587 a. C.)",
+      "url": "https://es.wikipedia.org/wiki/Asedio_de_Jerusal%C3%A9n_(587_a._C.)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reino-de-juda",
+     "nota": "Reino destruido."
+    },
+    {
+     "id": "primer-templo-de-jerusalen",
+     "nota": "Templo destruido."
+    },
+    {
+     "id": "cautiverio-de-babilonia",
+     "nota": "Deportación que siguió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El final del reino de Judá y del Primer Templo, y el inicio del exilio. Es el hecho que estructura la memoria religiosa judía y buena parte de la Biblia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fecha exacta oscila entre 587 y 586 a.C.; las fuentes bíblicas y las crónicas babilónicas no coinciden en todos los detalles."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "destruccion-del-segundo-templo-70",
+   "tipo": "hecho",
+   "titulo": "La destrucción del Segundo Templo (70 d.C.)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 70,
+    "texto": "70 d.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Sitio y conquista de Jerusalén por el ejército romano de Tito en el año 70, con la destrucción del Templo, en la primera guerra judeo-romana.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El sitio de Jerusalén del año 70 fue un acontecimiento decisivo en la primera guerra judeo-romana, que finalizó con la caída de Masada en el año 73. El ejército romano, dirigido por el futuro emperador Tito, con Tiberio Julio Alejandro como segundo al mando, sitió y conquistó Jerusalén, que había estado ocupada por sus defensores judíos desde el año 66. La ciudad y su importante templo fueron destruidos el mismo año de su conquista. La destrucción del Templo todavía se lamenta anualmente en la festividad judía de Tisha b'Av y aparece en el Arco de Tito, en Roma, donde se representa y celebra el saqueo de Jerusalén y del Templo. El hecho es importante también para la teología cristiana y lo relató en detalle Flavio Josefo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sitio de Jerusalén (70)",
+      "url": "https://es.wikipedia.org/wiki/Sitio_de_Jerusal%C3%A9n_(70)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segundo-templo-de-jerusalen",
+     "nota": "Templo destruido."
+    },
+    {
+     "id": "diaspora-judia",
+     "nota": "Acentuó la dispersión."
+    },
+    {
+     "id": "herodes-el-grande",
+     "nota": "Había ampliado el Templo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El final del Segundo Templo y de Jerusalén como centro del judaísmo sacrificial; a partir de ahí se impone el judaísmo rabínico y se consolida la diáspora."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "detencion-jesus-cohorte-romana",
    "tipo": "hecho",
    "titulo": "La «cohorte» del arresto de Jesús (lectura de Nocera)",
@@ -27480,6 +28556,61 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "diaspora-judia",
+   "tipo": "hecho",
+   "titulo": "La diáspora judía",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": -721,
+    "texto": "desde el siglo VIII a.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Dispersión de los judíos fuera de la Tierra de Israel y las comunidades que establecieron por el mundo, desde las deportaciones asirias y babilónicas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La diáspora judía o simplemente la diáspora es, en términos generales, la dispersión de los judíos fuera de la Tierra de Israel y las comunidades establecidas por ellos en todo el mundo. En su interpretación moderna, su uso se aplica al conjunto de comunidades judías y descendientes de judíos, de cualquier corriente o denominación, fuera del moderno Estado de Israel. En la Biblia hebrea, el vocablo «exilio» indica el destino de los hebreos expulsados del reino de Israel por Tiglatpileser III y Sargón II de Asiria en el siglo VIII a.C., y del reino de Judá en 597 a.C. por los babilónicos. Durante el exilio, los hebreos procedentes de Judá empezaron a ser conocidos por su gentilicio: «judíos». Ciro II de Persia autorizó a los exiliados a regresar a Jerusalén y construir el Segundo Templo. La religión judía se propagó por el Mediterráneo oriental, hasta profesarla entre el 7 % y el 10 % de la población del Imperio romano. Tras el sitio de Jerusalén del año 63 a.C., el reino hasmoneo se convirtió en protectorado romano; la revuelta del 66 d.C. culminó con la destrucción del Segundo Templo y de la mayor parte de Jerusalén. En 135 d.C., tras la revuelta de Bar Kojba, Adriano cambió el nombre de Jerusalén a Aelia Capitolina y prohibió a los judíos vivir allí.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Diáspora judía",
+      "url": "https://es.wikipedia.org/wiki/Di%C3%A1spora_jud%C3%ADa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cautiverio-de-babilonia",
+     "nota": "Una de sus oleadas."
+    },
+    {
+     "id": "destruccion-del-segundo-templo-70",
+     "nota": "La acentuó."
+    },
+    {
+     "id": "historia-de-los-hebreos",
+     "nota": "Parte de su historia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La dispersión en varias oleadas: la deportación asiria del norte, el exilio babilónico del sur y, sobre todo, las revueltas contra Roma de los años 66-70 y 132-135."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "dictadura-argentina-1976",
@@ -38475,6 +39606,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-austro-turca-1716-1718",
+   "tipo": "hecho",
+   "titulo": "La guerra austro-turca (1716-1718)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1716,
+    "hasta": 1718,
+    "texto": "1716 – 1718",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra entre el Sacro Imperio y Venecia contra el Imperio otomano, que terminó con el Tratado de Passarowitz y la cesión de Belgrado a Austria.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra austro-turca de 1716-1718 enfrentó al Sacro Imperio Romano Germánico, con el apoyo de la República de Venecia, contra el Imperio otomano, aliado con los tártaros de Crimea y Moldavia. Estalló por el deseo otomano de reconquistar los territorios perdidos tras la guerra de la Liga Santa y por las ambiciones del Imperio de controlar los Balcanes. Terminó con el Tratado de Passarowitz, por el que el Imperio otomano entregaba al Sacro Imperio el Banato de Temesvar, el oeste de Valaquia (Oltenia) y Belgrado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra austro-turca (1716-1718)",
+      "url": "https://es.wikipedia.org/wiki/Guerra_austro-turca_(1716-1718)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "paz-de-passarowitz-1718",
+     "nota": "Paz que la cerró."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "El Imperio, vencedor."
+    },
+    {
+     "id": "tratado-de-belgrado-1739",
+     "nota": "Revisión posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La última gran expansión austríaca en los Balcanes, que se perdió en parte veinte años después."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-boshin-1868",
    "tipo": "hecho",
    "titulo": "La guerra Boshin en Japón (1868-1869)",
@@ -39709,6 +40896,118 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-la-primera-coalicion",
+   "tipo": "hecho",
+   "titulo": "La Guerra de la Primera Coalición (1792-1797)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1792,
+    "hasta": 1797,
+    "texto": "1792 – 1797",
+    "fuente": "oficial"
+   },
+   "resumen": "Primer esfuerzo coordinado de las monarquías europeas para contener la Revolución francesa, que terminó con el Tratado de Campo Formio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Guerra de la Primera Coalición (1792-1797) fue el primer esfuerzo coordinado de las monarquías europeas para contener la Revolución francesa. Las campañas se extendieron por Europa Occidental y el Caribe, lo que la convirtió en una guerra a gran escala. La coalición se inició como respuesta a la declaración de guerra de Francia a Austria y Prusia el 20 de abril de 1792, a la que pronto se unieron Prusia, Gran Bretaña, España y otros países. A pesar de las derrotas iniciales, desde 1794 los ejércitos franceses se impusieron y derrotaron sucesivamente a los países de la coalición. En 1795 Prusia y España firmaron la paz y se retiraron, mientras se creaba la República Bátava como Estado satélite francés. En 1797 se firmó el Tratado de Campo Formio entre Francia y Austria, que puso fin a la primera coalición.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera Coalición",
+      "url": "https://es.wikipedia.org/wiki/Primera_Coalici%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Conflicto externo de la Revolución."
+    },
+    {
+     "id": "tratado-de-campo-formio",
+     "nota": "Paz que la cerró."
+    },
+    {
+     "id": "guerra-de-la-segunda-coalicion",
+     "nota": "Continuación inmediata."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La primera de las guerras revolucionarias francesas, que llevó a la expansión de Francia y a la creación de repúblicas satélite."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-la-segunda-coalicion",
+   "tipo": "hecho",
+   "titulo": "La Guerra de la Segunda Coalición (1798-1802)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1798,
+    "hasta": 1802,
+    "texto": "1798 – 1802",
+    "fuente": "oficial"
+   },
+   "resumen": "Segundo esfuerzo combinado de potencias europeas, liderado por Austria, Rusia y el Imperio otomano, para contener a la Francia revolucionaria.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Se conoce como la Segunda Coalición (1798-1802) al segundo esfuerzo combinado de múltiples países europeos, liderados por la Monarquía de los Habsburgo y los imperios ruso y otomano, para contener a la Revolución francesa. Varios enemigos de Francia prepararon una nueva alianza con Inglaterra para deshacer las conquistas francesas. Austria y Rusia movilizaron ejércitos de refresco para las campañas de Alemania e Italia en 1799. La coalición comprendía el Sacro Imperio, el Reino Unido, el Imperio ruso, el Imperio otomano, Portugal, Nápoles y Sicilia y los Estados Papales. En el verano de 1798 Napoleón dirigió una expedición a Egipto, con numerosas victorias, pero quedó aislado tras la batalla del Nilo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segunda Coalición",
+      "url": "https://es.wikipedia.org/wiki/Segunda_Coalici%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-la-primera-coalicion",
+     "nota": "Continuación."
+    },
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Su campaña de Egipto."
+    },
+    {
+     "id": "tratado-de-campo-formio",
+     "nota": "Paz anterior que no duró."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La guerra que deshizo buena parte de las conquistas francesas en Italia y llevó a Napoleón a Egipto y luego al 18 de brumario."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-la-triple-alianza-1864",
    "tipo": "hecho",
    "titulo": "La guerra de la Triple Alianza (1864-1870)",
@@ -39757,6 +41056,62 @@ window.CRONO = {
      "titulo": "Cifras y consecuencias",
      "nivel": "hecho",
      "texto": "La fuente estima que Paraguay perdió el 70 % de su población masculina. En Brasil la guerra trajo reformas militares y sociales, hasta la abolición de la esclavitud en 1888."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-la-vendee",
+   "tipo": "hecho",
+   "titulo": "La Guerra de la Vendée (1793-1796)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1793,
+    "hasta": 1796,
+    "texto": "1793 – 1796",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra civil en el oeste de Francia entre partidarios de la Revolución y contrarrevolucionarios, desencadenada por la leva masiva de 1793.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Guerra de la Vandea o Guerra de la Vendée es la denominación historiográfica de la rebelión que derivó en una guerra civil entre los partidarios de la Revolución francesa y los contrarrevolucionarios. Se desarrolló en la región francesa de Vendée entre 1793 y 1796. Como en toda Francia, la Vendée vio rebeliones campesinas entre 1789 y 1792; sin embargo, fue en el momento de la leva masiva de 1793 cuando se desencadenó la rebelión vandeana, que acabó adoptando la forma de un movimiento popular contrarrevolucionario. El conflicto tuvo varias fases, con un breve periodo de paz en la primavera de 1795 que terminó a principios de 1796.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de la Vendée",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_la_Vend%C3%A9e",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Conflicto interno de la Revolución."
+    },
+    {
+     "id": "el-terror",
+     "nota": "La represión se intensificó durante el Terror."
+    },
+    {
+     "id": "constitucion-civil-del-clero",
+     "nota": "La política religiosa que alimentó la revuelta."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La mayor guerra civil de la Revolución: campesinos católicos y realistas contra la República, con una represión brutal por ambos bandos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -40754,6 +42109,66 @@ window.CRONO = {
      "titulo": "Qué fue",
      "nivel": "hecho",
      "texto": "La primera gran guerra de la Prusia de Federico II, que arrebató Silesia a Austria y desencadenó un realineamiento europeo. María Teresa conservó sus Estados, pero Prusia se consolidó como potencia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-sucesion-espanola-1701",
+   "tipo": "hecho",
+   "titulo": "La guerra de sucesión española (1701-1714)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1701,
+    "hasta": 1714,
+    "texto": "1701 – 1714",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra internacional por el control del Imperio español tras la muerte sin descendencia de Carlos II, que acabó con la casa de Borbón en el trono español.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de sucesión española fue una guerra internacional entre grandes potencias europeas que duró desde 1701 hasta la firma del Tratado de Utrecht en 1714. Tuvo como causa fundamental la muerte sin descendencia de Carlos II de España, último representante de la Casa de Habsburgo, en noviembre de 1700, lo que dio lugar a una lucha por el control del Imperio español entre los partidarios de los Borbones y los Habsburgo. El heredero oficial era Felipe de Anjou, nieto de Luis XIV, cuyos principales partidarios eran Francia y la mayor parte de España; su rival, el archiduque Carlos de Austria, contaba con el apoyo de la Gran Alianza, con Austria, las Provincias Unidas y Gran Bretaña. La guerra dejó como principal consecuencia la instauración de la casa de Borbón en el trono de España. En el interior evolucionó a una guerra civil entre borbónicos, con apoyo en Castilla, y austracistas, mayoritarios en Aragón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de sucesión española",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_espa%C3%B1ola",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-borbon",
+     "nota": "Su resultado dinástico."
+    },
+    {
+     "id": "tratado-de-utrecht-1713",
+     "nota": "Paz que la cerró."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Carlos II, el último Austria español."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Impulsó a su nieto."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La guerra que repartió el Imperio español: Felipe V se quedó España y América, pero perdió los Países Bajos e Italia; Gran Bretaña ganó Gibraltar y Menorca."
     },
     {
      "titulo": "Qué queda abierto",
@@ -42240,6 +43655,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-ruso-turca-1735-1739",
+   "tipo": "hecho",
+   "titulo": "La guerra ruso-turca (1735-1739)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1735,
+    "hasta": 1739,
+    "texto": "1735 – 1739",
+    "fuente": "oficial"
+   },
+   "resumen": "Cuarto conflicto entre los imperios ruso y otomano, por las incursiones tártaras y el acceso ruso al mar Negro, con Austria aliada desde 1737.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra ruso-turca o guerra austro-turca de 1735-1739 fue el cuarto conflicto bélico entre los imperios ruso y otomano. El casus belli fueron las incursiones de los tártaros de Crimea, vasallos otomanos, en territorio ruso. El conflicto se venía gestando por las diferencias sobre el destino de Polonia y el deseo ruso de conseguir acceso al mar Negro, cuyas costas dominaban por completo los otomanos. El Archiducado de Austria se alió con Rusia en 1737; por eso el conflicto también se llama guerra austro-turca, una de las guerras habsburgo-otomanas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra ruso-turca (1735-1739)",
+      "url": "https://es.wikipedia.org/wiki/Guerra_ruso-turca_(1735-1739)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-belgrado-1739",
+     "nota": "Paz que la cerró."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Austria, aliada de Rusia."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "Rusia, la potencia en ascenso."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La guerra que llevó a Rusia a Azov y a Austria a perder Belgrado en 1739; el reparto de influencia en el mar Negro y los Balcanes quedó pendiente."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-ruso-turca-1877",
    "tipo": "hecho",
    "titulo": "La guerra ruso-turca de 1877-1878",
@@ -43463,6 +44934,76 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "historia-de-los-hebreos",
+   "tipo": "hecho",
+   "titulo": "La historia de los hebreos (1209 a.C.-70 d.C.)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": -1208,
+    "hasta": 70,
+    "aprox": true,
+    "texto": "1209 a.C. – 70 d.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Historia de los israelitas y de los reinos de Israel y Judá, desde las primeras menciones en el siglo XIII a.C. hasta la destrucción del Segundo Templo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La historia del Israel antiguo comprende la historia de los israelitas, es decir, de los habitantes de los antiguos reinos de Israel y de Judá, dos Estados de la Edad del Hierro situados en el antiguo Oriente Próximo. Los restos arqueológicos más antiguos de la civilización israelita se fechan entre los siglos XII y X a.C. y el nombre «Israel» se menciona por primera vez en 1209 a.C. En el siglo X a.C. el Reino de Israel se convirtió en una potencia regional hasta su conquista por el Imperio asirio en 722 a.C. El Reino de Judá, al sur, surgió hacia los siglos IX y VIII a.C. y, tras ser independiente, se convirtió en Estado clientelar primero de Asiria y después de Babilonia. Cuando los israelitas se levantaron contra la dominación babilonia, el Imperio babilonio conquistó y destruyó Jerusalén y llevó a los judíos al exilio. Las fuentes son sobre todo la Biblia hebrea o Tanaj, el Talmud, el Kebra Nagast y autores como Flavio Josefo, junto con la arqueología de Asiria, Babilonia, Egipto y Moab.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia del antiguo Israel",
+      "url": "https://es.wikipedia.org/wiki/Historia_del_antiguo_Israel",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "monarquia-unida-de-israel",
+     "nota": "Primera etapa del relato."
+    },
+    {
+     "id": "reino-de-israel",
+     "nota": "Reino del norte."
+    },
+    {
+     "id": "reino-de-juda",
+     "nota": "Reino del sur."
+    },
+    {
+     "id": "primer-templo-de-jerusalen",
+     "nota": "Su centro religioso."
+    },
+    {
+     "id": "segundo-templo-de-jerusalen",
+     "nota": "Su reconstrucción."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La historia de dos reinos de la Edad del Hierro, Israel (norte) y Judá (sur), y de su población deportada a Asiria y Babilonia. De ahí salen el judaísmo y la Biblia hebrea."
+    },
+    {
+     "titulo": "Las fuentes",
+     "nivel": "hecho",
+     "texto": "El relato bíblico es la fuente principal, pero está escrito siglos después. La arqueología y las inscripciones asirias y babilónicas permiten contrastarlo, y en varios puntos lo corrigen o lo matizan."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "historia-natural-buffon",
    "tipo": "hecho",
    "titulo": "La «Historia natural» de Buffon",
@@ -44570,6 +46111,59 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "iglesia-de-irlanda",
+   "tipo": "hecho",
+   "titulo": "La Iglesia de Irlanda (desde la Reforma)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1534,
+    "aprox": true,
+    "margen": 8,
+    "texto": "desde la Reforma",
+    "fuente": "oficial"
+   },
+   "resumen": "Provincia autónoma de la Comunión anglicana en Irlanda, heredera de la Iglesia medieval y confesión estatal hasta 1869.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Iglesia de Irlanda es una provincia autónoma de la Comunión anglicana, extendida sobre todo a lo largo de la frontera entre la República de Irlanda e Irlanda del Norte. Es la segunda Iglesia cristiana más grande de Irlanda, tras la católica, y la tercera en Irlanda del Norte. Tiene unos 390.000 miembros. Cuando la Iglesia de Inglaterra rompió su comunión con Roma, la Iglesia de Irlanda desarrolló su propia reforma independentista, encabezada por la mayoría de sus obispos. Conserva la mayor parte de la herencia histórica del cristianismo medieval en la isla. La Iglesia católica siguió siendo la preferida de la gran mayoría del pueblo irlandés y del bajo clero, y resistió la imposición de la Iglesia de Irlanda como confesión estatal hasta 1869, cuando se produjo la separación entre esta Iglesia y el Estado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Iglesia de Irlanda",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_de_Irlanda",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "anglicanismo",
+     "nota": "Comunión a la que pertenece."
+    },
+    {
+     "id": "recusancia",
+     "nota": "Los católicos irlandeses quedaron como disidentes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La Iglesia anglicana de Irlanda, minoritaria pero dueña de los templos y rentas medievales, desestablecida en 1869."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "iglesia-de-satan",
    "tipo": "hecho",
    "titulo": "La Iglesia de Satán",
@@ -44747,6 +46341,155 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "iglesia-episcopal",
+   "tipo": "hecho",
+   "titulo": "La Iglesia Episcopal de Estados Unidos (desde 1789)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1789,
+    "texto": "desde 1789",
+    "fuente": "oficial"
+   },
+   "resumen": "Iglesia nacional estadounidense de la Comunión anglicana, con 113 diócesis en Estados Unidos y varios países.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Iglesia episcopal de los Estados Unidos, autodenominada Iglesia episcopal, es la iglesia nacional estadounidense de la Comunión anglicana, que comprende 113 diócesis dentro de los Estados Unidos, las Islas Vírgenes Estadounidenses, Haití, Taiwán, Colombia, República Dominicana, Ecuador, Honduras, Nicaragua, Puerto Rico y Venezuela. Su forma abreviada en inglés es ECUSA. La principal iglesia episcopal es la Catedral Nacional de Washington, que funciona además como centro de reunión nacional y está afiliada al gobierno por una ley del Congreso de 6 de enero de 1883.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Iglesia episcopal en los Estados Unidos",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_episcopal_en_los_Estados_Unidos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "anglicanismo",
+     "nota": "Comunión a la que pertenece."
+    },
+    {
+     "id": "guerra-independencia-estados-unidos",
+     "nota": "Conflicto que precipitó su separación."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La rama anglicana que se organizó en Estados Unidos tras la independencia, separada de la Iglesia de Inglaterra y con una estructura diocesana propia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "iglesia-greco-catolica",
+   "tipo": "hecho",
+   "titulo": "La Iglesia greco-católica",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Conjunto de Iglesias católicas orientales en comunión con Roma que siguen el rito bizantino o griego.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Una Iglesia greco-católica, grecocatólica o católica griega, también llamada católica helénica, católica ortodoxa griega o católica de rito griego, se refiere a varias Iglesias católicas orientales en comunión con la Iglesia de Roma que siguen el rito bizantino o griego, originarias de Constantinopla y Tracia, consideradas colectiva o individualmente.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Iglesia greco-católica",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_greco-cat%C3%B3lica",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "union-de-brest-1596",
+     "nota": "Un caso concreto de unión greco-católica."
+    },
+    {
+     "id": "iglesia-ortodoxa-rusa",
+     "nota": "Iglesia de la que proceden muchas de estas uniones."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La fórmula de unión con Roma que conserva la liturgia bizantina: una de las formas de incorporar a los ortodoxos a la obediencia papal sin borrar su rito."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "iglesia-ortodoxa-rusa",
+   "tipo": "hecho",
+   "titulo": "La Iglesia ortodoxa rusa",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Una de las Iglesias autocéfalas de la comunión ortodoxa, la mayor del mundo, liderada por el patriarca de Moscú y toda Rusia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Iglesia ortodoxa rusa es una de las Iglesias autocéfalas de la comunión ortodoxa. La lidera el patriarca de Moscú, que lleva el título de patriarca de Moscú y toda Rusia. Es la mayor de las Iglesias ortodoxas del mundo: incluyendo todas las Iglesias autónomas bajo su supervisión, sus seguidores son alrededor de 150 millones, cerca de la mitad de los 220 millones de fieles estimados de la Iglesia ortodoxa. Entre las Iglesias cristianas es la segunda tras la católica en número de seguidores. No debe confundirse con la Iglesia ortodoxa en América ni con la Iglesia ortodoxa rusa fuera de Rusia, reconciliada con el Patriarcado de Moscú en 2007.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Iglesia ortodoxa rusa",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_ortodoxa_rusa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "viejos-creyentes",
+     "nota": "Cisma interno del siglo XVII."
+    },
+    {
+     "id": "santo-sinodo-ruso",
+     "nota": "Gobierno sin patriarca entre 1721 y 1917."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "Dinastía que la protegió y la sometió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La Iglesia nacional rusa, con una historia marcada por el cisma de los viejos creyentes, la abolición del patriarcado por Pedro el Grande y su restauración en 1917."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "illuminati-de-baviera-1776",
    "tipo": "hecho",
    "titulo": "Fundación de los Illuminati de Baviera (1776)",
@@ -44863,6 +46606,63 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "ilustracion-catolica",
+   "tipo": "hecho",
+   "titulo": "La Ilustración católica (siglo XVIII)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1701,
+    "hasta": 1800,
+    "aprox": true,
+    "texto": "siglo XVIII",
+    "fuente": "oficial"
+   },
+   "resumen": "Variante de la Ilustración que buscaba conciliar la fe católica con la nueva cultura política de la Modernidad, sin caer en el laicismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Ilustración católica fue una variante de la Ilustración con tintes eclécticos que no deseaba caer en el laicismo ni en el anticlericalismo irreligioso de sus corrientes más características (como la Ilustración francesa), sino que buscaba lograr concordia con la Iglesia católica en un intento por superar la contraposición rígida entre el pensamiento tradicionalista y ortodoxo y la nueva cultura política de la Modernidad. Sería un precedente del catolicismo liberal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ilustración católica",
+      "url": "https://es.wikipedia.org/wiki/Ilustraci%C3%B3n_cat%C3%B3lica",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "josefinismo",
+     "nota": "Su expresión política."
+    },
+    {
+     "id": "febronianismo",
+     "nota": "Su expresión eclesial alemana."
+    },
+    {
+     "id": "sinodo-de-pistoya",
+     "nota": "Su expresión italiana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La vía católica de la Ilustración: reformismo, ciencia y razón dentro de la Iglesia, visible en el josefinismo, el febronianismo y el Sínodo de Pistoya."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "impeller-pax-jay-harman",
@@ -54570,6 +56370,62 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "misiones-en-china",
+   "tipo": "hecho",
+   "titulo": "Las misiones jesuitas en China (1552-1800)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1552,
+    "hasta": 1800,
+    "texto": "1552 – 1800",
+    "fuente": "oficial"
+   },
+   "resumen": "Misión de la Compañía de Jesús en China entre los siglos XVI y XVII, que introdujo ciencia y arte occidentales en la corte imperial y dialogó con el confucianismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La historia de las misiones de los jesuitas en China forma parte de la historia de las relaciones entre China y Occidente. El esfuerzo misionero y el trabajo de la Compañía de Jesús entre los siglos XVI y XVII desempeñaron un papel importante en la transmisión de conocimiento, ciencia y cultura entre China y Occidente, e influyeron en la cultura cristiana de la sociedad china actual. El primer intento de los jesuitas de llegar a China lo hizo en 1552 San Francisco Javier, que nunca llegó al continente y murió tras un año en la isla de Shangchuan. Tres décadas después, en 1582, los jesuitas reanudaron la misión, dirigidos por figuras como el italiano Matteo Ricci, que introdujo ciencia, matemáticas, astronomía y artes visuales occidentales en la corte imperial. Según David E. Mungello, entre 1552 y 1800 participaron en la misión china 920 jesuitas, de ellos 314 portugueses y 130 franceses.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Jesuit China missions",
+      "url": "https://en.wikipedia.org/wiki/Jesuit_China_missions",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "La orden misionera."
+    },
+    {
+     "id": "querella-de-los-ritos",
+     "nota": "Conflicto que acabó con la misión."
+    },
+    {
+     "id": "propaganda-fide",
+     "nota": "Congregación que la supervisó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La gran aventura intelectual jesuita en China: cartógrafos, astrónomos y matemáticos en la corte Ming y Qing, y un diálogo con el confucianismo que acabó en la querella de los ritos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
    "tipo": "hecho",
    "titulo": "El modelo de negocio farmacéutico: síntomas, patentes y clientes recurrentes",
@@ -54734,6 +56590,64 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "monarquia-unida-de-israel",
+   "tipo": "hecho",
+   "titulo": "La monarquía unida de Israel",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1020,
+    "hasta": -930,
+    "aprox": true,
+    "margen": 20,
+    "texto": "c. 1030-930 a.C. (relato bíblico)",
+    "fuente": "oficial"
+   },
+   "resumen": "Reino bíblico que, según el Tanaj, unió las tribus de Israel bajo Saúl, David y Salomón antes de dividirse en Israel y Judá.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Monarquía Unida o Reino de Israel es un reino bíblico. Según el Tanaj, el primer rey fue Saúl, que unificó las tribus de Israel en un solo Estado; le sucedió David, que expandió el reino, y el tercero y último fue Salomón, tras cuya muerte el reino se dividió en norte (Samaria) y sur (Judá). Hoy varios eruditos sostienen que la Monarquía Unida es una construcción literaria y no una realidad histórica, por la falta de evidencia arqueológica; en general se acepta que existió una «Casa de David», pero muchos creen que David solo pudo ser jefe tribal de Judá y que el reino del norte era un territorio separado. Otros sostienen que la evidencia disponible favorece su existencia. La Estela de Tel Dan se traduce por la mayoría de los expertos como «Casa de David».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino de Israel (monarquía unida)",
+      "url": "https://es.wikipedia.org/wiki/Reino_de_Israel_(monarqu%C3%ADa_unida)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reino-de-israel",
+     "nota": "Parte norte tras la división."
+    },
+    {
+     "id": "reino-de-juda",
+     "nota": "Parte sur tras la división."
+    },
+    {
+     "id": "primer-templo-de-jerusalen",
+     "nota": "Construido según la Biblia por Salomón."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El reino de Saúl, David y Salomón tal como lo cuenta la Biblia, con Jerusalén como capital y el Primer Templo como centro. Su historicidad está discutida."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La existencia y la extensión de la monarquía unida siguen siendo un tema abierto entre arqueólogos e historiadores; la ficha no toma partido."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "monarquias-accionistas-multinacionales",
@@ -66063,6 +67977,63 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "primer-templo-de-jerusalen",
+   "tipo": "hecho",
+   "titulo": "El Primer Templo de Jerusalén",
+   "carril": "religion",
+   "naturaleza": "arquitecturas",
+   "temas": [],
+   "fecha": {
+    "desde": -956,
+    "hasta": -585,
+    "aprox": true,
+    "texto": "957-586 a.C. (según la Biblia)",
+    "fuente": "oficial"
+   },
+   "resumen": "Templo construido según la Biblia bajo Salomón y terminado en 957 a.C., saqueado y destruido por Nabucodonosor II en 586/587 a.C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Templo de Salomón, también conocido como el Primer Templo, según la narración bíblica fue un templo de Jerusalén construido bajo el reinado de Salomón y terminado en el año 957 a.C. Fue saqueado y luego destruido en 586/587 a.C. a manos del rey babilónico Nabucodonosor II, que también deportó a los judíos a Babilonia. La destrucción del templo y la deportación se consideraron cumplimientos de la profecía y reforzaron las creencias religiosas judaicas. Según la Biblia, David capturó Jerusalén e introdujo el Arca de la Alianza, eligió el monte Moriah para el futuro templo, pero Dios no le permitió construirlo porque había derramado mucha sangre; lo edificó su hijo Salomón, que colocó el Arca en el Sanctasanctórum, donde solo entraba el sumo sacerdote una vez al año en el Día de la Expiación. Muchos estudiosos dudan hoy de la existencia de un templo construido ya en el siglo X a.C., y no se han encontrado pruebas directas; el lugar es demasiado sensible para excavar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Templo de Salomón",
+      "url": "https://es.wikipedia.org/wiki/Templo_de_Salom%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "monarquia-unida-de-israel",
+     "nota": "Lo construyó Salomón según el relato."
+    },
+    {
+     "id": "destruccion-del-primer-templo-587-ac",
+     "nota": "Su destrucción."
+    },
+    {
+     "id": "segundo-templo-de-jerusalen",
+     "nota": "Lo sustituyó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El centro del culto de Israel según la Biblia: el edificio del Arca, el Sanctasanctórum y el sacrificio del Día de la Expiación. Su destrucción marcó el inicio del exilio."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La arqueología no ha confirmado el templo de Salomón; se acepta que había una estructura ritual en el Monte del Templo en época del asedio babilónico, pero no su autoría ni su tamaño."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "primera-guerra-anglo-afgana-1839",
    "tipo": "hecho",
    "titulo": "La primera guerra anglo-afgana (1839-1842)",
@@ -67841,6 +69812,58 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "rebelion-de-tupac-amaru-ii",
+   "tipo": "hecho",
+   "titulo": "La rebelión de Túpac Amaru II (1780-1783)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1780,
+    "hasta": 1783,
+    "texto": "1780 – 1783",
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento anticolonial en el Virreinato del Perú, iniciado en 1780 por José Gabriel Condorcanqui, que se extendió por el sur andino y acabó reprimido.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La rebelión de Túpac Amaru II fue un movimiento anticolonial ocurrido entre 1780 y 1783 en el Virreinato del Perú. Iniciada el 4 de noviembre de 1780 en la provincia de Tinta, la insurrección la encabezó el curaca José Gabriel Condorcanqui Noguera, conocido como Túpac Amaru II, que proclamó la abolición de los repartos mercantiles y de la mita minera. El levantamiento, que comenzó como protesta contra los abusos fiscales y las reformas borbónicas, evolucionó hacia un amplio movimiento de resistencia indígena y mestiza que pretendía restaurar un nuevo imperio incaico. Tras victorias iniciales, la reacción realista y la superioridad militar acabaron con el núcleo rebelde en 1781; Túpac Amaru fue capturado, torturado y ejecutado el 18 de mayo de 1781. La rebelión continuó en el Alto Perú con Túpac Katari y Diego Cristóbal Túpac Amaru hasta 1783.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rebelión de Túpac Amaru II",
+      "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_T%C3%BApac_Amaru_II",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-de-los-comuneros-1781",
+     "nota": "Otra revuelta contra las reformas borbónicas."
+    },
+    {
+     "id": "casa-de-borbon",
+     "nota": "Las reformas que la provocaron."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La mayor insurrección indígena de la América colonial, detonada por las reformas fiscales borbónicas y reprimida con una dureza ejemplar."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "rebelion-donghak-1894",
    "tipo": "hecho",
    "titulo": "La rebelión campesina Donghak en Corea (1894)",
@@ -68081,6 +70104,63 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "1810 es una reconstrucción de una iglesia documentada desde el siglo IV. La tesis de una Jerusalén creada en el XVI no tiene apoyo en lo leído."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "recusancia",
+   "tipo": "hecho",
+   "titulo": "La recusancia en Inglaterra (desde el siglo XVI)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1559,
+    "aprox": true,
+    "margen": 10,
+    "texto": "desde el siglo XVI",
+    "fuente": "oficial"
+   },
+   "resumen": "Delito de no cumplir con la ley adoptando la religión del Estado, la Iglesia de Inglaterra, que sufrieron los católicos ingleses.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En la historia de Inglaterra, recusación (recusancy) era el término utilizado para describir el delito estatutario de no cumplir con la ley adoptando la religión del Estado, la Iglesia de Inglaterra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Recusación (religión)",
+      "url": "https://es.wikipedia.org/wiki/Recusaci%C3%B3n_(religi%C3%B3n)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "anglicanismo",
+     "nota": "Religión del Estado."
+    },
+    {
+     "id": "test-act-1673",
+     "nota": "Ley que la reforzó."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía con reyes católicos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El mecanismo legal que convirtió la fidelidad católica en delito: multas, incapacidades y persecución durante los siglos XVI a XVIII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "religion"
@@ -68794,6 +70874,120 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "reino-de-israel",
+   "tipo": "hecho",
+   "titulo": "El reino de Israel (norte)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -929,
+    "hasta": -721,
+    "aprox": true,
+    "texto": "c. 930-722 a.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Reino del norte o de Samaria, Estado del Levante de la Edad del Hierro, conquistado por Asiria en 722 a.C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El reino de Israel, reino del norte o reino de Samaria fue un Estado del Levante mediterráneo durante la Edad del Hierro. Tras dos décadas de ataques e invasiones del Imperio asirio, Israel fue finalmente conquistado y el rey Sargón terminó exiliando una parte de sus habitantes. Según el Tanaj, fue el sucesor de la parte norte del reino unificado de Israel, dividido tras la muerte de Salomón, mientras la parte sur fue el reino de Judá. Actualmente no hay consenso sobre si Judá se desarrolló como una división del reino de Israel o de forma independiente.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino de Israel",
+      "url": "https://es.wikipedia.org/wiki/Reino_de_Israel",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reino-de-juda",
+     "nota": "Reino hermano del sur."
+    },
+    {
+     "id": "historia-de-los-hebreos",
+     "nota": "Parte de su historia."
+    },
+    {
+     "id": "diaspora-judia",
+     "nota": "Su deportación inició la dispersión."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El reino del norte, con capital en Samaria, más rico y poblado que Judá. Su conquista por Asiria en 722 a.C. dio lugar a la primera gran deportación."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "reino-de-juda",
+   "tipo": "hecho",
+   "titulo": "El reino de Judá",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -929,
+    "hasta": -585,
+    "aprox": true,
+    "texto": "c. 930-586 a.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Reino del sur, con capital en Jerusalén, que terminó cuando Nabucodonosor II lo anexionó al Imperio neobabilónico.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El reino de Judá, reino del sur o reino de Judea fue un Estado del Levante mediterráneo durante la Edad del Hierro, que llegó a su fin cuando el rey Nabucodonosor II lo anexionó como provincia del Imperio neobabilónico. Laquis y Beerseba estaban entre sus ciudades más importantes, y Jerusalén fue su capital. Según el Tanaj, fue uno de los dos Estados que sucedieron al reino unificado de Israel tras el cisma posterior a la muerte de Salomón. Desde el punto de vista histórico no hay consenso sobre si el relato bíblico, escrito siglos más tarde, es fuente fiable sobre su origen y desarrollo. Estudiosos como Israel Finkelstein, Nadav Na'aman, Emanuel Pfoh o Mario Liverani sostienen que la evidencia arqueológica contradice el relato que lo describe como un extenso reino entre los siglos X y IX a.C.; otros discrepan. En el siglo XXI, una mayoría de historiadores lo considera una pequeña entidad de origen tribal limitada a Jerusalén y sus alrededores, que tras la caída de Israel se volvió un reino relativamente importante, tributario de Asiria.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino de Judá",
+      "url": "https://es.wikipedia.org/wiki/Reino_de_Jud%C3%A1",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "destruccion-del-primer-templo-587-ac",
+     "nota": "Su final."
+    },
+    {
+     "id": "cautiverio-de-babilonia",
+     "nota": "Consecuencia de la conquista."
+    },
+    {
+     "id": "reino-de-israel",
+     "nota": "Reino hermano del norte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El reino del sur, con Jerusalén y el Templo, que sobrevivió a Asiria pero cayó ante Babilonia en 587/586 a.C."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su origen, extensión e identidad cultural siguen debatiéndose; la ficha recoge las dos posiciones."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "reino-dos-sicilias",
@@ -70231,6 +72425,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "revolucion-brabantina",
+   "tipo": "hecho",
+   "titulo": "La Revolución brabanzona (1787-1790)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1787,
+    "hasta": 1790,
+    "texto": "1787 – 1790",
+    "fuente": "oficial"
+   },
+   "resumen": "Revolución en los Países Bajos Austríacos contra las reformas de José II, que llevó a la creación de los Estados Belgas Unidos en 1790.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Revolución brabanzona, también conocida como la Contrarrevolución, se desarrolló en los Países Bajos Austríacos entre 1787 y 1790, bajo el reinado de José II de Habsburgo. Rechazaba las reformas progresistas de José II y condujo, tras la batalla de Turnhout (1789), a la creación en 1790 de los Estados Belgas Unidos, que no alcanzaron el año de vida por la derrota en la batalla de Falmagne el 22 de septiembre. Sería uno de los orígenes de la futura Revolución francesa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución brabanzona",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_brabanzona",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "josefinismo",
+     "nota": "Reformas que provocaron la revuelta."
+    },
+    {
+     "id": "revolucion-de-lieja",
+     "nota": "Revolución vecina del mismo año."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "José II, el reformador."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una revolución conservadora y católica contra el reformismo ilustrado de Viena, que creó un Estado belga efímero."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "revolucion-china-1949",
    "tipo": "hecho",
    "titulo": "Revolución china de 1949",
@@ -70432,6 +72682,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "revolucion-de-lieja",
+   "tipo": "hecho",
+   "titulo": "La Revolución de Lieja (1789-1795)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1789,
+    "hasta": 1795,
+    "texto": "1789 – 1795",
+    "fuente": "oficial"
+   },
+   "resumen": "Revolución en el principado episcopal de Lieja entre 1789 y 1795, que acabó con ocho siglos de principado episcopal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Revolución de Lieja es el periodo de la historia liejense que va de 1789 a 1795 y que supuso la desaparición del principado episcopal de Lieja después de ocho siglos de existencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución liejense",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_liejense",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-brabantina",
+     "nota": "Revolución vecina contemporánea."
+    },
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Influjo y contexto."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una revolución urbana y antiepiscopal que abolió el principado y lo integró en la órbita francesa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "revolucion-de-los-claveles-1974",
    "tipo": "hecho",
    "titulo": "La Revolución de los Claveles (1974)",
@@ -70484,6 +72786,57 @@ window.CRONO = {
      "titulo": "Las colonias",
      "nivel": "hecho",
      "texto": "Obtuvieron la independencia Angola, Cabo Verde, Guinea-Bisáu, Mozambique, Santo Tomé y Timor Oriental tras las guerras coloniales. Macao no pasó a China hasta 1999."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revolucion-de-los-comuneros-1781",
+   "tipo": "hecho",
+   "titulo": "La revolución de los Comuneros de Nueva Granada (1781)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1781,
+    "texto": "1781",
+    "fuente": "oficial"
+   },
+   "resumen": "Levantamiento popular en el Virreinato de Nueva Granada entre marzo y octubre de 1781 contra los impuestos y las reformas borbónicas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Revolución de los Comuneros fue un levantamiento popular en el Virreinato de Nueva Granada (actuales Colombia y partes de Venezuela) contra las autoridades españolas entre marzo y octubre de 1781. La revuelta reaccionaba al aumento de impuestos para recaudar fondos con que defender la región de los británicos y a la subida del precio del tabaco y del aguardiente, medidas de las reformas borbónicas de finales del siglo XVIII. La revuelta inicial fue local y poco conocida fuera de la región de Socorro, pero en el siglo XIX el historiador Manuel Briceño la vio como precursora de la independencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Revolt of the Comuneros (New Granada)",
+      "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros_(New_Granada)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "rebelion-de-tupac-amaru-ii",
+     "nota": "Otra revuelta contra las reformas borbónicas."
+    },
+    {
+     "id": "casa-de-borbon",
+     "nota": "Reformas que la provocaron."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una revuelta fiscal y antimonárquica que mostró el descontento criollo y popular con el reformismo borbónico en América."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -74691,6 +77044,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "segundo-gran-despertar",
+   "tipo": "hecho",
+   "titulo": "El Segundo Gran Despertar (1790-1840)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1790,
+    "hasta": 1840,
+    "texto": "1790 – 1840",
+    "fuente": "oficial"
+   },
+   "resumen": "Época de reavivamiento protestante en Estados Unidos entre 1790 y 1840, con grandes conversiones y movimientos reformistas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Segundo Gran Despertar o Segundo Gran Avivamiento (1790-1840) fue una época de inusitado reavivamiento cristiano protestante durante las primeras décadas del siglo XIX en Estados Unidos. Se caracterizó por una actividad evangelizadora sin precedentes y grandes cifras de conversiones, a través de reuniones de avivamiento y predicaciones emocionales, y dio origen a movimientos reformistas. Empezó en Kentucky y Tennessee en la década de 1790 entre presbiterianos, metodistas y bautistas, y produjo un hondo sentimiento en iglesias de Nueva Inglaterra, la zona medio-atlántica, el Noroeste y el sur. Llevó a un periodo de reforma social (abolicionismo, abstinencia, reforma de prisiones) y a la fundación de universidades, seminarios y sociedades misionales. Nuevos movimientos religiosos aparecieron entonces, como el adventismo, el dispensacionalismo y el movimiento mormón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segundo Gran Despertar",
+      "url": "https://es.wikipedia.org/wiki/Segundo_Gran_Despertar",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primer-gran-despertar",
+     "nota": "Ola anterior."
+    },
+    {
+     "id": "metodismo",
+     "nota": "Uno de sus motores."
+    },
+    {
+     "id": "bautistas",
+     "nota": "Otro de sus motores."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La segunda ola de avivamiento americano, que transformó el paisaje religioso de Estados Unidos y vinculó la evangelización con la reforma social."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "segundo-imperio-frances-1852",
    "tipo": "hecho",
    "titulo": "Napoleón III y el Segundo Imperio francés (1852-1870)",
@@ -74741,6 +77150,62 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "segundo-templo-de-jerusalen",
+   "tipo": "hecho",
+   "titulo": "El Segundo Templo de Jerusalén (515 a.C.-70 d.C.)",
+   "carril": "religion",
+   "naturaleza": "arquitecturas",
+   "temas": [],
+   "fecha": {
+    "desde": -514,
+    "hasta": 70,
+    "texto": "c. 515 a.C. – 70 d.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Templo reconstruido tras el exilio, reformado por Herodes el Grande y destruido por los romanos en el año 70.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Segundo Templo fue el sagrado Templo de Jerusalén, erigido en el Monte del Templo entre c. 515 a.C. y c. 70 d.C. Dio nombre al periodo del Segundo Templo, fue símbolo fundamental de la identidad judía y base del judaísmo del Segundo Templo. Servía como principal lugar de culto, sacrificio ritual y reunión comunitaria, y atraía peregrinos para las tres fiestas de peregrinación: Pésaj, Shavuot y Sucot. Según la Biblia hebrea, sustituyó al Templo de Salomón, destruido por Babilonia en 586 a.C. Fue originalmente una estructura modesta construida por exiliados que volvían de Babilonia bajo el gobernador Zorobabel, nombrado por los aqueménidas; durante el reinado de Herodes I el Grande fue completamente reformado y ampliado. Los romanos lo destruyeron hacia el año 70 como represalia por una revuelta judía. Duró en total 585 años, del 516 a.C. al 70 d.C.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segundo Templo",
+      "url": "https://es.wikipedia.org/wiki/Segundo_Templo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primer-templo-de-jerusalen",
+     "nota": "Lo sustituyó."
+    },
+    {
+     "id": "destruccion-del-segundo-templo-70",
+     "nota": "Su destrucción."
+    },
+    {
+     "id": "herodes-el-grande",
+     "nota": "Lo reformó y amplió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El centro del judaísmo durante Medio Milenio: reconstruido por los repatriados, ampliado por Herodes y destruido por Tito. Su pérdida dio paso al judaísmo rabínico."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "seguros-sociales-de-bismarck-1883",
@@ -79753,6 +82218,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "tratado-de-campo-formio",
+   "tipo": "hecho",
+   "titulo": "El Tratado de Campo Formio (1797)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1797,
+    "texto": "1797",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado firmado el 17 de octubre de 1797 por Napoleón y Austria que puso fin a la Primera Coalición y repartió Venecia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Campo Formio fue firmado el 17 de octubre de 1797 por Napoleón Bonaparte y el conde Ludwig von Coblenz como representantes de Francia y del emperador Francisco II. Marcó el final de la Primera Coalición, la conclusión victoriosa de las campañas de Napoleón en Italia y el final de la primera fase de las guerras revolucionarias francesas. Traspasó territorios austriacos a Francia, incluidos los Países Bajos Austríacos y algunas islas del Mediterráneo; Venecia y sus territorios se dividieron entre los dos Estados, con Venecia, Istria y Dalmacia para Austria. Austria reconoció la República Cisalpina y la República de Liguria. El tratado contenía cláusulas secretas y extendía las fronteras francesas hasta el Rin. Fue un aplazamiento: pronto estallaría la guerra de la Segunda Coalición.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Campo Formio",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Campo_Formio",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-la-primera-coalicion",
+     "nota": "Conflicto que cerró."
+    },
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Lo firmó por Francia."
+    },
+    {
+     "id": "guerra-de-la-segunda-coalicion",
+     "nota": "La paz no duró."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La paz que consagró las conquistas francesas en Italia y Bélgica, y el reparto de Venecia que dejó a Austria una cabeza de puente en Italia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "tratado-de-karlowitz-1699",
    "tipo": "hecho",
    "titulo": "La Paz de Karlowitz (1699)",
@@ -80497,6 +83017,65 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-de-viena-1738",
+   "tipo": "hecho",
+   "titulo": "El Tratado de Viena de 1738",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1738,
+    "texto": "1738",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado del 18 de noviembre de 1738 que puso fin a la guerra de sucesión polaca y reordenó Lorena, Toscana y Nápoles.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado o Paz de Viena fue firmado el 18 de noviembre de 1738 y puso fin a la guerra de sucesión polaca. Estuvo acompañado de una serie de disposiciones dinásticas que modificaron el mapa político europeo y aseguraron un equilibrio entre Francia y el Sacro Imperio. Según sus términos, Estanislao I Leszczynski renunciaba a reclamar el trono polaco y reconocía a Augusto III, duque de Sajonia, como rey de Polonia. Como compensación, Estanislao recibiría el ducado de Lorena, que pasaría a Francia tras su muerte en 1766, mientras Francia aceptaba la Pragmática Sanción. Francisco Esteban, duque de Lorena y futuro marido de María Teresa, fue indemnizado con el Gran Ducado de Toscana, vacante tras la muerte del último Médici en 1737. Carlos, hijo menor de Felipe V, renunciaba a la Toscana, cedía Parma a María Teresa y recibía de Austria Nápoles y Sicilia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Viena (1738)",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Viena_(1738)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-sucesion-polaca",
+     "nota": "Conflicto que cerró."
+    },
+    {
+     "id": "casa-de-habsburgo-lorena",
+     "nota": "Francisco Esteban recibió Toscana."
+    },
+    {
+     "id": "pragmatica-sancion-1713",
+     "nota": "Francia la aceptó."
+    },
+    {
+     "id": "casa-de-borbon",
+     "nota": "Carlos recibió Nápoles y Sicilia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El reparto dinástico que llevó Lorena a Francia, Toscana a los Habsburgo-Lorena y Nápoles y Sicilia a los Borbones españoles."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -90625,6 +93204,60 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "ciro-el-grande",
+   "tipo": "persona",
+   "titulo": "Ciro el Grande (c. 600-530 a.C.)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -599,
+    "hasta": -529,
+    "aprox": true,
+    "margen": 2,
+    "texto": "c. 600-530 a.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Fundador del Imperio aqueménida, que conquistó Babilonia y permitió a los judíos exiliados volver a Jerusalén y reconstruir el Templo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ciro II de Persia (c. 600-530 a.C.), conocido como Ciro el Grande, fue el instaurador de la dinastía aqueménida de Persia (c. 559-530 a.C.) y el fundador del Imperio aqueménida, el primero persa tras vencer a Astiages, último rey medo (550 a.C.), y extender su dominio por la meseta central de Irán y gran parte de Mesopotamia. Sus conquistas se extendieron sobre Media, Lidia y Babilonia, desde el Mediterráneo hasta el Hindu Kush, y creó el mayor imperio conocido hasta entonces, que duró más de doscientos años hasta Alejandro Magno. Respetó las costumbres y religiones de las tierras conquistadas, con una administración centralizada y sátrapas. Es exaltado en el judaísmo por su papel en la liberación del pueblo judío del cautiverio babilónico al emitir el Edicto de restauración tras la conquista persa de Babilonia; el libro de Isaías lo llama «mesías», el único no judío al que se aplica ese título en la Biblia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ciro el Grande",
+      "url": "https://es.wikipedia.org/wiki/Ciro_el_Grande",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cautiverio-de-babilonia",
+     "nota": "Puso fin al exilio."
+    },
+    {
+     "id": "segundo-templo-de-jerusalen",
+     "nota": "Su edicto permitió reconstruirlo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El fundador del Imperio persa que acabó con Babilonia y devolvió a los judíos a su tierra, con el edicto que permitió reconstruir el Templo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "clay-shaw",
    "tipo": "persona",
    "titulo": "Clay Shaw",
@@ -99508,6 +102141,58 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "La filiación leída es otra: hijo de Martín Cortés de Monroy y Catalina Pizarro. En lo buscado no aparecen Láscaris ni Ribagorza; los elementos del escudo no se han analizado."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "herodes-el-grande",
+   "tipo": "persona",
+   "titulo": "Herodes el Grande (73/74-4 a.C.)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -73,
+    "hasta": -3,
+    "texto": "73/74 – 4 a.C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Judea, Galilea, Samaria e Idumea entre 37 y 4 a.C., vasallo de Roma, famoso por ampliar el Segundo Templo y por sus grandes obras.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Herodes, también conocido como Herodes el Grande o Herodes I (probablemente en la región de Edom, 73/74 a.C.-Jericó, 4 a.C.), fue rey de Judea, Galilea, Samaria e Idumea (el reino herodiano) entre los años 37 y 4 a.C. como vasallo de Roma. Fue conocido por sus proyectos constructivos colosales, entre ellos la expansión del Segundo Templo de Jerusalén (el Templo de Herodes), la construcción del puerto de Cesarea Marítima y las fortalezas de Masada y Herodión. Su biografía aparece en la obra de Flavio Josefo. También aparece en el Nuevo Testamento como el gobernante de Judea que ordenó la matanza de los Inocentes en la época del nacimiento de Jesús. Creó una nueva aristocracia prácticamente de la nada; su legado suscita opiniones diversas, entre quienes consideran su reinado un éxito y quienes lo tienen por tiránico.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Herodes I el Grande",
+      "url": "https://es.wikipedia.org/wiki/Herodes_I_el_Grande",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segundo-templo-de-jerusalen",
+     "nota": "Lo amplió y reformó."
+    },
+    {
+     "id": "destruccion-del-segundo-templo-70",
+     "nota": "Su obra fue destruida por Roma."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El rey cliente de Roma que reconstruyó el Templo y convirtió Judea en un Estado próspero y vigilado, con obras públicas enormes y una reputación de crueldad."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
