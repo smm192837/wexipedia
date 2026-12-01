@@ -921,6 +921,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "abolicion-de-la-esclavitud-en-brasil-1888",
+   "tipo": "hecho",
+   "titulo": "Brasil abole la esclavitud: la Ley Áurea (1888)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1888,
+    "fuente": "oficial",
+    "texto": "13 de mayo de 1888"
+   },
+   "resumen": "La princesa regente Isabel firma la ley que pone fin a la esclavitud en Brasil.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Ley Áurea, de 13 de mayo de 1888, abolió la esclavitud en Brasil. La aprobó el Senado y la promulgó la princesa Isabel, regente en ausencia de su padre, Pedro II.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley Áurea",
+      "url": "https://es.wikipedia.org/wiki/Ley_Áurea",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "independencia-de-brasil-1822",
+     "nota": "El imperio."
+    },
+    {
+     "id": "abolicion-de-la-esclavitud-imperio-britanico-1833",
+     "nota": "Abolición anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antes y alrededor",
+     "nivel": "hecho",
+     "texto": "La ley de libertad de vientres de 1871 había liberado a los hijos de esclavas nacidos desde entonces. En 1888 buena parte de las élites urbanas apoyaba ya la abolición, frente a la oposición de otros sectores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "abolicion-de-la-esclavitud-imperio-britanico-1833",
    "tipo": "hecho",
    "titulo": "La ley de abolición de la esclavitud en el Imperio británico (1833)",
@@ -2308,6 +2359,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "alianza-franco-rusa-1892",
+   "tipo": "hecho",
+   "titulo": "La alianza franco-rusa (1892-1917)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1892,
+    "hasta": 1917,
+    "fuente": "oficial",
+    "texto": "1892 – 1917"
+   },
+   "resumen": "Francia y Rusia se alían, y Francia sale del aislamiento que le había impuesto Bismarck.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Tercera República francesa y el Imperio ruso mantuvieron una alianza militar de 1892 a 1917. Puso fin al aislamiento diplomático de Francia y dio a Rusia un apoyo frente a Austria-Hungría, aliada de Alemania, y un contrapeso a los intereses coloniales británicos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alianza franco-rusa",
+      "url": "https://es.wikipedia.org/wiki/Alianza_franco-rusa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "bloques-de-la-primera-guerra-mundial",
+     "nota": "Formó uno de los bloques."
+    },
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Rompió su sistema."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Más que militar",
+     "nivel": "hecho",
+     "texto": "Francia fue hasta 1917 el principal aliado de Rusia en lo económico, financiero y militar."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "alianza-jesuitas-rothschild",
    "tipo": "hecho",
    "titulo": "Alianza entre los jesuitas y los Rothschild",
@@ -2781,6 +2884,54 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "anexion-de-hawai-1893",
+   "tipo": "hecho",
+   "titulo": "El derrocamiento de la reina de Hawái y la anexión (1893-1898)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1893,
+    "hasta": 1898,
+    "fuente": "oficial",
+    "texto": "1893 – 1898"
+   },
+   "resumen": "Empresarios estadounidenses, con apoyo militar, derrocan a la reina y Estados Unidos acaba anexionando las islas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1893 empresarios estadounidenses apoyados por militares de su país derrocaron a la reina Liliuokalani y crearon un gobierno provisional. El gobierno de Estados Unidos rechazó al principio la anexión, y en 1898 el Congreso aprobó incorporar Hawái como territorio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Anexión de Hawái",
+      "url": "https://es.wikipedia.org/wiki/Anexión_de_Hawái",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-hispano-estadounidense-1898",
+     "nota": "Expansión del mismo año."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién la impulsó",
+     "nivel": "hecho",
+     "texto": "La iniciativa partió de empresarios, con respaldo militar."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "anschluss-1938",
@@ -3655,6 +3806,396 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "asesinato-de-alejandro-ii-1881",
+   "tipo": "hecho",
+   "titulo": "Asesinato del zar Alejandro II (1881)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1881,
+    "fuente": "oficial",
+    "texto": "13 de marzo de 1881"
+   },
+   "resumen": "Una bomba de la organización Voluntad del Pueblo mata al zar en San Petersburgo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 13 de marzo de 1881 (1 de marzo en el calendario juliano) el zar Alejandro II fue asesinado en San Petersburgo cuando volvía al Palacio de Invierno. Lo planeó el comité ejecutivo de Voluntad del Pueblo; una primera bomba dañó el carruaje y una segunda, lanzada por Ignacy Hryniewiecki, lo hirió de muerte.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Assassination of Alexander II of Russia",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Alexander_II_of_Russia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "emancipacion-de-los-siervos-en-rusia-1861",
+     "nota": "Su gran reforma."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los organizadores",
+     "nivel": "hecho",
+     "texto": "La operación la dirigió sobre todo Andréi Zheliábov y Sofía Peróvskaya coordinó a cuatro atacantes. El zar había sobrevivido a atentados anteriores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-garfield-1881",
+   "tipo": "hecho",
+   "titulo": "Asesinato del presidente Garfield (1881)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1881,
+    "fuente": "oficial",
+    "texto": "2 de julio de 1881 (murió el 19 de septiembre)"
+   },
+   "resumen": "Charles Guiteau dispara al presidente Garfield en una estación de Washington; Garfield muere semanas después.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 2 de julio de 1881 Charles J. Guiteau disparó al presidente Garfield en la estación de ferrocarril de Baltimore y Potomac. Garfield murió el 19 de septiembre. Guiteau, que creía merecer un consulado por haber ayudado a su elección y se sintió rechazado, fue ahorcado en 1882.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Charles J. Guiteau",
+      "url": "https://es.wikipedia.org/wiki/Charles_J._Guiteau",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): James A. Garfield",
+      "url": "https://es.wikipedia.org/wiki/James_A._Garfield",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "james-a-garfield",
+     "nota": "La víctima."
+    },
+    {
+     "id": "asesinato-de-lincoln-1865",
+     "nota": "Primer magnicidio presidencial."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Fechas",
+     "nivel": "hecho",
+     "texto": "La ejecución fue el 30 de junio de 1882."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-lincoln-1865",
+   "tipo": "hecho",
+   "titulo": "Asesinato de Abraham Lincoln (1865)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1865,
+    "fuente": "oficial",
+    "texto": "14 de abril de 1865 (murió el 15)"
+   },
+   "resumen": "El actor confederado John Wilkes Booth dispara a Lincoln en Washington; es el primer presidente estadounidense asesinado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 14 de abril de 1865, cinco días después de la rendición del general Lee, Lincoln recibió un disparo en Washington y murió a la mañana siguiente. El atentado lo planeó y ejecutó el actor John Wilkes Booth, partidario de la Confederación, dentro de una conspiración más amplia para que siguiera la lucha.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asesinato de Abraham Lincoln",
+      "url": "https://es.wikipedia.org/wiki/Asesinato_de_Abraham_Lincoln",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "abraham-lincoln",
+     "nota": "La víctima."
+    },
+    {
+     "id": "guerra-de-secesion",
+     "nota": "Su final."
+    },
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Otro magnicidio presidencial."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La conspiración",
+     "nivel": "hecho",
+     "texto": "Booth reclutó cómplices, entre ellos David Herold, Lewis Powell y George Atzerodt, para matar también al secretario de Estado Seward y al vicepresidente Andrew Johnson y sembrar el caos."
+    },
+    {
+     "titulo": "Precedente",
+     "nivel": "hecho",
+     "texto": "Treinta años antes había fracasado un intento contra Andrew Jackson."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-malcolm-x-1965",
+   "tipo": "hecho",
+   "titulo": "Asesinato de Malcolm X (1965)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1965,
+    "fuente": "oficial",
+    "texto": "21 de febrero de 1965"
+   },
+   "resumen": "Malcolm X es tiroteado en Manhattan; de los tres condenados, dos fueron exonerados en 2021.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 21 de febrero de 1965 Malcolm X murió tiroteado en el salón Audubon de Manhattan cuando se disponía a hablar ante la Organización de la Unidad Afroamericana. Tres miembros de la Nación del Islam fueron condenados a cadena perpetua indeterminada; Thomas Hagan salió en libertad en 2010, y Muhammad Abdul Aziz y Khalil Islam fueron exonerados en noviembre de 2021.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Assassination of Malcolm X",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Malcolm_X",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "malcolm-x",
+     "nota": "La víctima."
+    },
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Antecedente de la década."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su lugar en la década",
+     "nivel": "hecho",
+     "texto": "Fue uno de los cuatro grandes magnicidios de los años sesenta en Estados Unidos, entre el de John F. Kennedy y los de King y Robert Kennedy."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Persisten las especulaciones sobre la intervención de otros dirigentes de la Nación del Islam o de agencias como el FBI y la CIA."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-martin-luther-king-1968",
+   "tipo": "hecho",
+   "titulo": "Asesinato de Martin Luther King (1968)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1968,
+    "fuente": "oficial",
+    "texto": "4 de abril de 1968"
+   },
+   "resumen": "King es asesinado en Memphis; James Earl Ray se declaró culpable, y la existencia de una conspiración se ha discutido desde entonces.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Martin Luther King fue asesinado en Memphis el 4 de abril de 1968, a los 39 años. James Earl Ray, fugado de una prisión de Misuri, fue detenido el 8 de junio en el aeropuerto de Heathrow, extraditado y condenado a 99 años tras declararse culpable el 10 de marzo de 1969. Intentó sin éxito retirar esa declaración y murió en 1998.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asesinato de Martin Luther King",
+      "url": "https://es.wikipedia.org/wiki/Asesinato_de_Martin_Luther_King",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (en): United States House Select Committee on Assassinations",
+      "url": "https://en.wikipedia.org/wiki/United_States_House_Select_Committee_on_Assassinations",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "martin-luther-king",
+     "nota": "La víctima."
+    },
+    {
+     "id": "comite-de-asesinatos-de-la-camara-1976",
+     "nota": "Lo reinvestigó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El comité de la Cámara",
+     "nivel": "hecho",
+     "texto": "En 1979 el comité de asesinatos habló de una probabilidad de conspiración, con pruebas circunstanciales."
+    },
+    {
+     "titulo": "El pleito civil de 1999",
+     "nivel": "hecho",
+     "texto": "La familia demandó a Loyd Jowers; un jurado de Memphis concluyó que él y otros fueron parte de una conspiración y concedió los 100 dólares simbólicos pedidos. Las agencias acusadas no eran parte y no pudieron defenderse. En 2000 el Departamento de Justicia cuestionó el veredicto por falta de pruebas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La autoría de Ray es la versión judicial; la conspiración sigue discutida."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-mckinley-1901",
+   "tipo": "hecho",
+   "titulo": "Asesinato del presidente McKinley (1901)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1901,
+    "fuente": "oficial",
+    "texto": "6 de septiembre de 1901 (murió el 14)"
+   },
+   "resumen": "Un anarquista dispara a McKinley en la Exposición Panamericana de Búfalo; es el tercer presidente asesinado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 6 de septiembre de 1901, mientras saludaba al público en el Templo de la Música de la Exposición Panamericana de Búfalo, McKinley recibió dos disparos en el abdomen de Leon Czolgosz, un anarquista. Murió el 14 de septiembre por la gangrena de las heridas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asesinato de William McKinley",
+      "url": "https://es.wikipedia.org/wiki/Asesinato_de_William_McKinley",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "william-mckinley",
+     "nota": "La víctima."
+    },
+    {
+     "id": "asesinato-de-garfield-1881",
+     "nota": "Magnicidio anterior."
+    },
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Magnicidio posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El autor",
+     "nivel": "hecho",
+     "texto": "Czolgosz había perdido su trabajo en la crisis de 1893, se hizo anarquista y veía en McKinley un símbolo de la opresión."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-robert-kennedy-1968",
+   "tipo": "hecho",
+   "titulo": "Asesinato de Robert F. Kennedy (1968)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1968,
+    "fuente": "oficial",
+    "texto": "5 de junio de 1968 (murió el día 6)"
+   },
+   "resumen": "El senador es tiroteado en Los Ángeles tras ganar las primarias de California y muere al día siguiente.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En la madrugada del 5 de junio de 1968, poco después de celebrar su victoria en las primarias de California, el senador Robert F. Kennedy fue tiroteado en el hotel Ambassador de Los Ángeles por Sirhan Sirhan, un inmigrante palestino de 24 años. Murió al día siguiente. Está enterrado en Arlington, cerca de su hermano.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asesinato de Robert F. Kennedy",
+      "url": "https://es.wikipedia.org/wiki/Asesinato_de_Robert_F._Kennedy",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Robert F. Kennedy",
+      "url": "https://es.wikipedia.org/wiki/Robert_F._Kennedy",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "robert-f-kennedy",
+     "nota": "La víctima."
+    },
+    {
+     "id": "asesinato-kennedy",
+     "nota": "El de su hermano."
+    },
+    {
+     "id": "asesinato-de-martin-luther-king-1968",
+     "nota": "Dos meses antes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Consecuencias",
+     "nivel": "hecho",
+     "texto": "Desde entonces el Servicio Secreto protege a los candidatos presidenciales."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Como con su hermano, han surgido teorías, en particular sobre un segundo tirador; no se han contrastado aquí."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "asesinato-kennedy",
    "tipo": "hecho",
    "titulo": "Asesinato de John F. Kennedy",
@@ -3807,6 +4348,26 @@ window.CRONO = {
     {
      "id": "comision-warren-zapruder-1964",
      "nota": "Comisión Warren (1964) y película de Zapruder sobre este hecho."
+    },
+    {
+     "id": "lee-harvey-oswald",
+     "nota": "Acusado."
+    },
+    {
+     "id": "muerte-de-oswald-1963",
+     "nota": "Dos días después."
+    },
+    {
+     "id": "comite-de-asesinatos-de-la-camara-1976",
+     "nota": "Reabrió el caso."
+    },
+    {
+     "id": "juicio-de-clay-shaw-1969",
+     "nota": "Único juicio penal."
+    },
+    {
+     "id": "ley-de-registros-jfk-1992",
+     "nota": "Documentación oficial."
     }
    ],
    "estado": "aprobado",
@@ -11967,6 +12528,63 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "cartismo-1838",
+   "tipo": "hecho",
+   "titulo": "El cartismo (1838-1848)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1838,
+    "hasta": 1848,
+    "fuente": "oficial",
+    "texto": "1838 – 1848"
+   },
+   "resumen": "Movimiento obrero británico que reclamó el sufragio masculino y otras reformas políticas con la Carta del Pueblo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El cartismo fue un movimiento popular radical del Reino Unido, entre 1838 y 1848, expresión del malestar obrero por los cambios de la Revolución Industrial, la economía y las leyes del Parlamento. Su Carta del Pueblo se envió al Parlamento en 1838.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cartismo",
+      "url": "https://es.wikipedia.org/wiki/Cartismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ley-de-reforma-britanica-1832",
+     "nota": "Antecedente."
+    },
+    {
+     "id": "manifiesto-comunista-1848",
+     "nota": "Misma época de agitación obrera."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Las seis peticiones",
+     "nivel": "hecho",
+     "texto": "Entre ellas, sufragio universal masculino, voto secreto, sueldo para los diputados, elecciones anuales, supresión del requisito de propiedad para ser diputado y circunscripciones iguales."
+    },
+    {
+     "titulo": "Su carácter",
+     "nivel": "hecho",
+     "texto": "A diferencia del ludismo, fue un movimiento esencialmente político."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-borghese",
    "tipo": "hecho",
    "titulo": "La casa Borghese",
@@ -13691,6 +14309,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "caso-dreyfus-1894",
+   "tipo": "hecho",
+   "titulo": "El caso Dreyfus (1894-1906)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1894,
+    "hasta": 1906,
+    "fuente": "oficial",
+    "texto": "diciembre de 1894 – 1906"
+   },
+   "resumen": "La condena injusta de un capitán judío del ejército francés divide a Francia durante doce años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En diciembre de 1894 el capitán Alfred Dreyfus, oficial judío de origen alsaciano, fue condenado injustamente por traición, acusado de pasar secretos a la embajada alemana, y deportado a la isla del Diablo. La controversia, con un fondo de espionaje y antisemitismo, sacudió a Francia hasta 1906.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Caso Dreyfus",
+      "url": "https://es.wikipedia.org/wiki/Caso_Dreyfus",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "movimiento-sionista",
+     "nota": "Antisemitismo de la época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El ocultamiento",
+     "nivel": "hecho",
+     "texto": "En 1896 aparecieron pruebas contra el comandante Esterhazy; altos mandos las ocultaron, un consejo de guerra lo absolvió y el ejército añadió cargos contra Dreyfus basados en documentos falsificados."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "caso-profumo-1961",
    "tipo": "hecho",
    "titulo": "Caso Profumo (1961–1963)",
@@ -14306,6 +14972,57 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "cien-mil-hijos-de-san-luis-1823",
+   "tipo": "hecho",
+   "titulo": "Los Cien Mil Hijos de San Luis invaden España (1823)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1823,
+    "fuente": "oficial",
+    "texto": "1823"
+   },
+   "resumen": "Un ejército francés acaba con el régimen constitucional español y devuelve el poder absoluto a Fernando VII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1823 un ejército del reino de Francia, al mando del duque de Angulema, invadió España para terminar con el régimen constitucional nacido de la revolución de 1820 y «liberar» a Fernando VII de los liberales. Le apoyaron unos 30 000 realistas españoles. La derrota constitucional cerró el Trienio Liberal y abrió la segunda restauración absolutista.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cien Mil Hijos de San Luis",
+      "url": "https://es.wikipedia.org/wiki/Cien_Mil_Hijos_de_San_Luis",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "trienio-liberal-1820",
+     "nota": "El régimen que derribaron."
+    },
+    {
+     "id": "santa-alianza-1815",
+     "nota": "Marco de las intervenciones."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Parte del ejército francés permaneció en España hasta 1828. Los historiadores citados en la fuente consideran decisiva la intervención para el hundimiento del régimen liberal."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "cimatica-hans-jenny",
@@ -15756,6 +16473,139 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "comite-church-1975",
+   "tipo": "hecho",
+   "titulo": "El Comité Church investiga a los servicios de inteligencia (1975-1976)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1975,
+    "hasta": 1976,
+    "fuente": "oficial",
+    "texto": "1975 – 1976"
+   },
+   "resumen": "Comité del Senado estadounidense que destapó abusos de la CIA, el FBI y la NSA, incluidos planes contra líderes extranjeros.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El comité selecto del Senado de Estados Unidos sobre las actividades de inteligencia, presidido por el demócrata Frank Church, funcionó entre 1975 y 1976 e investigó abusos de la CIA, la NSA, el FBI y la agencia tributaria. Elaboró 14 informes y llevó a crear un comité permanente de inteligencia en el Senado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Comité Church",
+      "url": "https://es.wikipedia.org/wiki/Comité_Church",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (en): Church Committee",
+      "url": "https://en.wikipedia.org/wiki/Church_Committee",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "escandalo-watergate-1972",
+     "nota": "Impulsó la investigación."
+    },
+    {
+     "id": "j-edgar-hoover",
+     "nota": "Dirigía el FBI en buena parte del periodo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que salió a la luz",
+     "nivel": "hecho",
+     "texto": "Entre otras cosas, el programa MKUltra de experimentos de control mental con drogas sobre ciudadanos, el programa COINTELPRO de vigilancia e infiltración de organizaciones políticas y de derechos civiles, el programa SHAMROCK de entrega de comunicaciones a la NSA y la planificación de asesinatos de líderes extranjeros."
+    },
+    {
+     "titulo": "Varios gobiernos",
+     "nivel": "hecho",
+     "texto": "Revisó actuaciones desde Roosevelt hasta Nixon y mostró abusos en administraciones de los dos partidos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Los informes no se han leído para esta ficha."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "comite-de-asesinatos-de-la-camara-1976",
+   "tipo": "hecho",
+   "titulo": "El comité de asesinatos de la Cámara (HSCA, 1976-1979)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1976,
+    "hasta": 1979,
+    "fuente": "oficial",
+    "texto": "1976 – informe de 1979"
+   },
+   "resumen": "Comité de la Cámara de Representantes que reabrió los casos de Kennedy y de Martin Luther King y concluyó que probablemente hubo conspiración.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Comité Selecto de la Cámara de Representantes sobre Asesinatos se creó el 15 de septiembre de 1976 para investigar las muertes de John F. Kennedy y Martin Luther King. Terminó su investigación en 1978 y publicó el informe en 1979: concluyó que Kennedy fue probablemente asesinado como resultado de una conspiración, sin poder identificar al otro tirador ni su alcance.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): United States House Select Committee on Assassinations",
+      "url": "https://en.wikipedia.org/wiki/United_States_House_Select_Committee_on_Assassinations",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Archives: HSCA, Summary of Findings",
+      "url": "https://www.archives.gov/research/jfk/select-committee-report/summary.html",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Reabrió el caso."
+    },
+    {
+     "id": "asesinato-de-martin-luther-king-1968",
+     "nota": "El otro caso."
+    },
+    {
+     "id": "comision-warren-zapruder-1964",
+     "nota": "Revisó sus conclusiones."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que dio por probado sobre Kennedy",
+     "nivel": "hecho",
+     "texto": "Que Oswald hizo tres disparos; el segundo y el tercero alcanzaron al presidente y el tercero lo mató; que se hicieron desde el sexto piso del Depósito de Libros y que el rifle era de Oswald."
+    },
+    {
+     "titulo": "La acústica y la conspiración",
+     "nivel": "hecho",
+     "texto": "El comité sostuvo que la prueba acústica indicaba una alta probabilidad de dos tiradores. Consideró que no estaban implicados los gobiernos soviético ni cubano, ni el Servicio Secreto, el FBI o la CIA; tampoco los grupos anticastristas ni el crimen organizado como tales, sin descartar a miembros sueltos."
+    },
+    {
+     "titulo": "Martin Luther King",
+     "nivel": "hecho",
+     "texto": "Sobre King habló también de una probabilidad de conspiración, con pruebas circunstanciales."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Recomendó que el Departamento de Justicia revisara sus hallazgos. El valor de la prueba acústica es el punto más discutido; esta ficha no abre esa discusión técnica."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "committee-on-public-information",
    "tipo": "hecho",
    "titulo": "Committee on Public Information (CPI)",
@@ -16277,6 +17127,100 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "compra-de-alaska-1867",
+   "tipo": "hecho",
+   "titulo": "Estados Unidos compra Alaska a Rusia (1867)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1867,
+    "fuente": "oficial",
+    "texto": "1867"
+   },
+   "resumen": "El Imperio ruso vende Alaska a Estados Unidos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1867, a instancia del secretario de Estado William Seward, Estados Unidos adquirió al Imperio ruso unos 1,5 millones de kilómetros cuadrados del actual estado de Alaska.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compra de Alaska",
+      "url": "https://es.wikipedia.org/wiki/Compra_de_Alaska",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-crimea",
+     "nota": "Guerra rusa anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Superficie",
+     "nivel": "hecho",
+     "texto": "La fuente da 1 518 800 km². El precio y los motivos rusos no figuran en lo leído."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "compromiso-de-misuri-1820",
+   "tipo": "hecho",
+   "titulo": "El Compromiso de Misuri (1820)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1820,
+    "fuente": "oficial",
+    "texto": "1820"
+   },
+   "resumen": "El Congreso de Estados Unidos pacta cómo regular la esclavitud en los nuevos territorios para mantener el equilibrio entre estados.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1820 los representantes de los estados esclavistas y abolicionistas acordaron en el Congreso una regla para la esclavitud en los territorios del oeste que se convertirían en estados, con el fin de conservar el equilibrio entre ambos bloques.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compromiso de Misuri",
+      "url": "https://es.wikipedia.org/wiki/Compromiso_de_Misuri",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-secesion",
+     "nota": "La cuestión desembocó en la guerra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El problema",
+     "nivel": "hecho",
+     "texto": "Había once estados de cada lado y la admisión de Misuri, esclavista, planteada en 1819, rompía el equilibrio del Senado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "comuna-de-paris-1871",
    "tipo": "hecho",
    "titulo": "La Comuna de París (1871)",
@@ -16611,6 +17555,62 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "concilio-vaticano-i-1869",
+   "tipo": "hecho",
+   "titulo": "El Concilio Vaticano I (1869-1870)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1869,
+    "hasta": 1870,
+    "fuente": "oficial",
+    "texto": "8 de diciembre de 1869 – 20 de septiembre de 1870"
+   },
+   "resumen": "Concilio convocado por Pío IX que condena corrientes modernas y define la infalibilidad papal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El vigésimo concilio ecuménico, convocado por Pío IX en 1868, se abrió el 8 de diciembre de 1869 y se suspendió el 20 de septiembre de 1870 tras la toma de Roma por Italia. Condenó, entre otros, el racionalismo, el comunismo, el socialismo, el liberalismo y el materialismo, y aprobó como dogma la infalibilidad del papa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Concilio Vaticano I",
+      "url": "https://es.wikipedia.org/wiki/Concilio_Vaticano_I",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "infalibilidad-papal-1870",
+     "nota": "Su definición principal."
+    },
+    {
+     "id": "fin-estados-pontificios-1870",
+     "nota": "Lo interrumpió."
+    },
+    {
+     "id": "concilio-trento",
+     "nota": "El anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contexto",
+     "nivel": "hecho",
+     "texto": "Fue el primero desde Trento, tres siglos antes, y se convocó bajo la amenaza sobre los Estados Pontificios."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "concilio-vaticano-ii",
    "tipo": "hecho",
    "titulo": "Concilio Vaticano II",
@@ -16866,6 +17866,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "confederacion-canadiense-1867",
+   "tipo": "hecho",
+   "titulo": "La Confederación canadiense (1867)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1867,
+    "fuente": "oficial",
+    "texto": "desde el 1 de julio de 1867"
+   },
+   "resumen": "Las colonias británicas de Norteamérica empiezan a formar el dominio de Canadá.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Confederación canadiense fue el proceso por el que, a partir del 1 de julio de 1867, se formó el dominio federal de Canadá con las provincias, colonias y territorios de la Norteamérica británica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Confederación canadiense",
+      "url": "https://es.wikipedia.org/wiki/Confederación_canadiense",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-canada-1934",
+     "nota": "Institución posterior del país."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Un proceso",
+     "nivel": "hecho",
+     "texto": "La fecha de 1867 es el arranque: el dominio se fue completando después con nuevas provincias y territorios."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "conferencia-de-bandung-1955",
    "tipo": "hecho",
    "titulo": "La conferencia de Bandung (1955)",
@@ -16975,6 +18022,53 @@ window.CRONO = {
      "titulo": "Quién quedó libre",
      "nivel": "hecho",
      "texto": "En 1914 solo Liberia y Etiopía seguían independientes."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "conferencia-de-la-haya-1899",
+   "tipo": "hecho",
+   "titulo": "La primera Conferencia de Paz de La Haya (1899)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1899,
+    "fuente": "oficial",
+    "texto": "1899"
+   },
+   "resumen": "Primera conferencia de La Haya sobre las leyes de la guerra; crea un tribunal de arbitraje.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La conferencia de La Haya de 1899, seguida de otra en 1907, produjo con ella algunos de los primeros textos formales de derecho internacional sobre las leyes y los crímenes de guerra. Su resultado más tangible fue el Tribunal Permanente de Arbitraje.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Hague Conventions of 1899 and 1907",
+      "url": "https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primer-convenio-de-ginebra-1864",
+     "nota": "Derecho humanitario anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La tercera",
+     "nivel": "hecho",
+     "texto": "Se preveía otra para 1914, aplazada a 1915, que no se celebró por la Primera Guerra Mundial."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -17348,6 +18442,57 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "congreso-nacional-indio-1885",
+   "tipo": "hecho",
+   "titulo": "Fundación del Congreso Nacional Indio (1885)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1885,
+    "fuente": "oficial",
+    "texto": "1885"
+   },
+   "resumen": "Nace el partido que encabezaría la independencia de la India.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Congreso Nacional Indio se fundó en 1885 y fue el primer movimiento nacionalista moderno surgido en el Imperio británico en Asia y África. Desde 1920, con Gandhi, lideró el movimiento de independencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Congreso Nacional Indio",
+      "url": "https://es.wikipedia.org/wiki/Congreso_Nacional_Indio",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "rebelion-de-la-india-1857",
+     "nota": "Resistencia anterior."
+    },
+    {
+     "id": "independencia-y-particion-de-la-india-1947",
+     "nota": "Resultado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Tras 1947 fue el principal partido del país."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "congreso-solvay-1927",
    "tipo": "hecho",
    "titulo": "El quinto Congreso Solvay (1927)",
@@ -17571,6 +18716,144 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "conquista-britanica-de-egipto-1882",
+   "tipo": "hecho",
+   "titulo": "La conquista británica de Egipto (1882)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1882,
+    "fuente": "oficial",
+    "texto": "1882"
+   },
+   "resumen": "El Reino Unido derrota la revuelta de Urabi y ocupa Egipto.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1882 fuerzas británicas vencieron a las egipcias y sudanesas de Ahmed Urabi, oficial que se había rebelado contra el jedive Tewfik en un país sometido a creciente influencia extranjera. Siguieron la ocupación británica y el juicio y destierro de Urabi.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Anglo-Egyptian War",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Egyptian_War",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "apertura-del-canal-de-suez-1869",
+     "nota": "Hecho cercano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién perdió influencia",
+     "nivel": "hecho",
+     "texto": "La influencia británica se afirmó a costa de los egipcios, de los franceses y del Imperio otomano, cuya autoridad quedó en nominal."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "conquista-del-desierto-1878",
+   "tipo": "hecho",
+   "titulo": "La Conquista del Desierto en Argentina (1878-1885)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1878,
+    "hasta": 1885,
+    "fuente": "oficial",
+    "texto": "1878 – 1885"
+   },
+   "resumen": "Campaña militar argentina contra los pueblos originarios de la Pampa y la Patagonia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1878 y 1885 el ejército argentino conquistó grandes extensiones de la Pampa y la Patagonia ocupadas por pueblos pampas, ranqueles, mapuches y tehuelches. Los sometidos perdieron tierras e identidad y fueron deportados a reservas o a trabajos forzados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conquista del Desierto",
+      "url": "https://es.wikipedia.org/wiki/Conquista_del_Desierto",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Debate",
+     "nivel": "hecho",
+     "texto": "La posición oficial tradicional la presentó como campaña militar legítima en respuesta a los malones; otros autores la rechazan y los hechos siguen discutiéndose."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "conquista-francesa-de-argelia-1830",
+   "tipo": "hecho",
+   "titulo": "La conquista francesa de Argelia (1830-1903)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1830,
+    "hasta": 1903,
+    "fuente": "oficial",
+    "texto": "1830 – 1903"
+   },
+   "resumen": "Francia ocupa Argel y extiende durante décadas su dominio sobre Argelia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tras una disputa de 1827 entre el dey de Argel y el cónsul francés, que derivó en un bloqueo, Francia invadió Argel en 1830 y tomó otras plazas costeras. La conquista terminó en lo esencial en 1847, antes de la anexión formal, y las fronteras no quedaron aseguradas hasta 1903.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): French conquest of Algeria",
+      "url": "https://en.wikipedia.org/wiki/French_conquest_of_Algeria",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-argelia-1954",
+     "nota": "Guerra de independencia posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La permanencia",
+     "nivel": "hecho",
+     "texto": "En medio de sus luchas políticas internas, Francia decidió una y otra vez conservar el territorio y envió más tropas contra la resistencia del interior."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "conquista-otomana-siglo-xv-epidemias",
@@ -18352,6 +19635,54 @@ window.CRONO = {
      "titulo": "De la ley a la ley",
      "nivel": "hecho",
      "texto": "Las Cortes aprobaron el 18 de noviembre de 1976 la Ley para la Reforma Política, ratificada en referéndum; las elecciones del 15 de junio de 1977 formaron las Cortes constituyentes. Una ponencia de siete diputados redactó el texto."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "constitucion-meiji-1890",
+   "tipo": "hecho",
+   "titulo": "Entra en vigor la Constitución Meiji (1890)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1890,
+    "hasta": 1947,
+    "fuente": "oficial",
+    "texto": "29 de noviembre de 1890"
+   },
+   "resumen": "Japón estrena una constitución que combina parlamentarismo y poder imperial.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Constitución del Imperio del Japón rigió desde el 29 de noviembre de 1890 hasta el 2 de mayo de 1947.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución Meiji",
+      "url": "https://es.wikipedia.org/wiki/Constitución_Meiji",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "restauracion-meiji-1868",
+     "nota": "Su origen."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su carácter",
+     "nivel": "hecho",
+     "texto": "El orientalista Lionel Babicz la define como una unión de constitucionalismo y absolutismo para reforzar la unidad en torno al emperador."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -21597,6 +22928,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "decretos-de-carlsbad-1819",
+   "tipo": "hecho",
+   "titulo": "Los Decretos de Carlsbad (1819)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1819,
+    "fuente": "oficial",
+    "texto": "20 de septiembre de 1819"
+   },
+   "resumen": "La Confederación Germánica censura la prensa y persigue a las asociaciones nacionalistas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 20 de septiembre de 1819 el órgano parlamentario de la Confederación Germánica aprobó, tras una conferencia en Carlsbad, un paquete de restricciones: prohibió las hermandades nacionalistas de estudiantes, apartó a profesores liberales y amplió la censura de prensa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Carlsbad Decrees",
+      "url": "https://en.wikipedia.org/wiki/Carlsbad_Decrees",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "congreso-de-viena-1814",
+     "nota": "Creó la Confederación."
+    },
+    {
+     "id": "parlamento-de-francfort-1848",
+     "nota": "El nacionalismo alemán reaparece."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su objetivo",
+     "nivel": "hecho",
+     "texto": "Querían frenar el creciente deseo de unificación alemana. Se aprobaron en plena ola de disturbios antijudíos Hep-Hep."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "decretos-proclericales-fascismo-1922",
    "tipo": "hecho",
    "titulo": "Los decretos proclericales del primer fascismo",
@@ -23047,6 +24429,57 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "doctrina-monroe-1823",
+   "tipo": "hecho",
+   "titulo": "La Doctrina Monroe (1823)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1823,
+    "fuente": "oficial",
+    "texto": "2 de diciembre de 1823"
+   },
+   "resumen": "Estados Unidos declara que se opone a nuevas intervenciones europeas en América.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 2 de diciembre de 1823, en su discurso anual al Congreso, el presidente James Monroe formuló la postura que llevaría su nombre desde 1850: toda intervención de potencias de otros continentes en América se consideraría un acto potencialmente hostil contra Estados Unidos. A cambio, el país no interferiría en las colonias europeas existentes ni en los asuntos internos de Europa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Doctrina Monroe",
+      "url": "https://es.wikipedia.org/wiki/Doctrina_Monroe",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "independencias-hispanoamericanas-1809",
+     "nota": "Su contexto."
+    },
+    {
+     "id": "santa-alianza-1815",
+     "nota": "Potencias europeas intervencionistas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contexto y alcance",
+     "nivel": "hecho",
+     "texto": "Casi todas las colonias españolas de América habían logrado la independencia o estaban cerca. La doctrina fue clave en la política exterior estadounidense del siglo XX."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "doctrina-sanson",
    "tipo": "hecho",
    "titulo": "Doctrina Sansón",
@@ -23250,6 +24683,53 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "dogma-de-la-inmaculada-concepcion-1854",
+   "tipo": "hecho",
+   "titulo": "Pío IX define el dogma de la Inmaculada Concepción (1854)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1854,
+    "fuente": "oficial",
+    "texto": "1854"
+   },
+   "resumen": "La Iglesia católica declara dogma que María estuvo libre del pecado original desde su concepción.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1854 el papa Pío IX proclamó, con la bula Ineffabilis Deus, el dogma de la Inmaculada Concepción: María estuvo libre del pecado original desde el primer momento de su concepción por los méritos de Cristo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Inmaculada Concepción",
+      "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepción",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "concilio-vaticano-i-1869",
+     "nota": "Mismo pontificado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Se debatía desde la Edad Media. No debe confundirse con la concepción virginal de Jesús."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "dominus-ac-redemptor-1773",
@@ -24409,6 +25889,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "elecciones-de-estados-unidos-1960",
+   "tipo": "hecho",
+   "titulo": "Elecciones presidenciales de 1960: Kennedy contra Nixon",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1960,
+    "fuente": "oficial",
+    "texto": "1960"
+   },
+   "resumen": "Kennedy gana a Richard Nixon por uno de los márgenes más estrechos de la historia estadounidense.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En las elecciones presidenciales de 1960, al terminar los dos mandatos de Eisenhower, el senador demócrata John F. Kennedy venció al vicepresidente republicano Richard Nixon, con uno de los márgenes en voto popular más ajustados de la historia del país.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Elecciones presidenciales de Estados Unidos de 1960",
+      "url": "https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Estados_Unidos_de_1960",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "john-f-kennedy",
+     "nota": "El vencedor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Particularidades",
+     "nivel": "hecho",
+     "texto": "Fueron las primeras con Alaska y Hawái como estados y las primeras con los dos candidatos nacidos en el siglo XX. El senador Harry Byrd recibió 15 votos electorales."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Algunos historiadores siguen debatiendo si hubo fraude en algunos estados a favor de Kennedy."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "elecciones-generales-2026",
    "tipo": "hecho",
    "titulo": "Elecciones generales anticipadas de 2026",
@@ -24560,6 +26087,104 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "emancipacion-catolica-britanica-1829",
+   "tipo": "hecho",
+   "titulo": "La emancipación católica en el Reino Unido (1829)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1829,
+    "fuente": "oficial",
+    "texto": "24 de marzo de 1829"
+   },
+   "resumen": "El Parlamento británico permite a los católicos ocupar escaño y deroga las últimas leyes penales contra ellos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La ley de 1829, aprobada por el Parlamento el 24 de marzo y sancionada el 13 de abril, derogó las últimas leyes penales contra los católicos y les permitió sentarse en el Parlamento. Fue fruto de la campaña de Daniel O'Connell, que había ganado un escaño por Clare que no podía ocupar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de Emancipación Católica de 1829",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_Emancipación_Católica_de_1829",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "home-rule-irlandes-1886",
+     "nota": "La cuestión irlandesa continúa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La razón de ceder",
+     "nivel": "hecho",
+     "texto": "Robert Peel, contrario durante toda su carrera, la aceptó al juzgar la revuelta civil un peligro mayor."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "emancipacion-de-los-siervos-en-rusia-1861",
+   "tipo": "hecho",
+   "titulo": "La emancipación de los siervos en Rusia (1861)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1861,
+    "fuente": "oficial",
+    "texto": "3 de marzo de 1861 (19 de febrero juliano)"
+   },
+   "resumen": "Alejandro II pone fin a la servidumbre de los campesinos rusos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El manifiesto del zar Alejandro II de 3 de marzo de 1861 (19 de febrero juliano), con sus reglamentos, liquidó la servidumbre: dio a los siervos los derechos de ciudadanos libres y previó que los campesinos pudieran comprar tierras a los propietarios. Fue la primera y más importante de sus reformas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reforma emancipadora de 1861",
+      "url": "https://es.wikipedia.org/wiki/Reforma_emancipadora_de_1861",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-crimea",
+     "nota": "Antecedente."
+    },
+    {
+     "id": "revuelta-decembrista-1825",
+     "nota": "Reivindicaciones previas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedente",
+     "nivel": "hecho",
+     "texto": "La derrota en Crimea había mostrado a las élites la necesidad de reformas, según la ficha de esa guerra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -25929,6 +27554,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "estado-libre-del-congo-1885",
+   "tipo": "hecho",
+   "titulo": "El Estado Libre del Congo de Leopoldo II (1885-1908)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1885,
+    "hasta": 1908,
+    "fuente": "oficial",
+    "texto": "1885 – 1908"
+   },
+   "resumen": "El rey de Bélgica gobierna el Congo como colonia personal, con explotación brutal de la población.",
+   "segun": [],
+   "oficial": {
+    "resumen": "De 1885 a 1908 el actual territorio de la República Democrática del Congo fue una colonia personal del rey Leopoldo II. Sus recursos, sobre todo marfil y caucho, se explotaron con mano de obra indígena bajo un régimen de terror con matanzas y mutilaciones. En 1908 pasó a Bélgica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Estado Libre del Congo",
+      "url": "https://es.wikipedia.org/wiki/Estado_Libre_del_Congo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conferencia-de-berlin-1884",
+     "nota": "Reparto de África."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Víctimas",
+     "nivel": "hecho",
+     "texto": "Algunos estiman un número de muertos elevadísimo; la cifra no se fija aquí."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "estado-novo-portugal",
    "tipo": "hecho",
    "titulo": "Estado Novo de Portugal (1933-1974)",
@@ -26976,6 +28649,54 @@ window.CRONO = {
     }
    ],
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "expedicion-de-perry-a-japon-1853",
+   "tipo": "hecho",
+   "titulo": "La expedición de Perry abre Japón (1853-1854)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1853,
+    "hasta": 1855,
+    "fuente": "oficial",
+    "texto": "1852-1853 y 1854-1855"
+   },
+   "resumen": "Una escuadra de Estados Unidos fuerza el fin del aislamiento japonés.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El comodoro Matthew Perry, por orden del presidente Fillmore, encabezó dos viajes de buques de guerra estadounidenses al Japón del shogunato Tokugawa (1852-1853 y 1854-1855). Su fin principal era acabar con el aislamiento de unos 220 años y abrir puertos al comercio, recurriendo si hacía falta a la diplomacia de las cañoneras.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Perry Expedition",
+      "url": "https://en.wikipedia.org/wiki/Perry_Expedition",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "restauracion-meiji-1868",
+     "nota": "Consecuencia a medio plazo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Consecuencias",
+     "nivel": "hecho",
+     "texto": "Llevó a relaciones diplomáticas con las potencias occidentales y, con el tiempo, a la caída del shogunato y la restauración del emperador."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -28919,6 +30640,54 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "fiebre-del-oro-de-california-1848",
+   "tipo": "hecho",
+   "titulo": "La fiebre del oro de California (1848-1855)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1848,
+    "hasta": 1855,
+    "fuente": "oficial",
+    "texto": "1848 – 1855"
+   },
+   "resumen": "El hallazgo de oro atrae a unas 300 000 personas a California.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1848 y 1855, tras el descubrimiento de oro en Sutter's Mill, cerca de Coloma, unas 300 000 personas llegaron a California desde el resto de Estados Unidos y desde Latinoamérica, Europa, Australia y Asia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fiebre del oro de California",
+      "url": "https://es.wikipedia.org/wiki/Fiebre_del_oro_de_California",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-mexico-estados-unidos-1846",
+     "nota": "Hecho cercano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El viaje y el método",
+     "nivel": "hecho",
+     "texto": "Muchos llegaron rodeando el cabo de Hornos o en caravanas por el continente. Al principio se lavaba el oro de arroyos y ríos; después llegaron técnicas más complejas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "figuras-chladni",
@@ -30979,6 +32748,54 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "gran-hambruna-irlandesa-1845",
+   "tipo": "hecho",
+   "titulo": "La Gran Hambruna irlandesa (1845-1849)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1845,
+    "hasta": 1849,
+    "fuente": "oficial",
+    "texto": "1845 – 1849"
+   },
+   "resumen": "Hambre, epidemias y emigración en Irlanda: alrededor de un millón de muertos y otro millón de emigrados.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1845 y 1849 Irlanda sufrió hambre, enfermedades y emigración masiva. Murió alrededor de un millón de personas y otro millón emigró, y la población cayó entre un 20 y un 25 %. La causa inmediata fue la plaga de la patata, que afectó a toda Europa, con un efecto desproporcionado en Irlanda por su dependencia de ese cultivo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Gran hambruna irlandesa",
+      "url": "https://es.wikipedia.org/wiki/Gran_hambruna_irlandesa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "derogacion-de-las-leyes-de-cereales-1846",
+     "nota": "Hecho cercano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Las epidemias",
+     "nivel": "hecho",
+     "texto": "El hacinamiento, la falta de alimentos y la mala higiene extendieron cólera, tifus y disentería, responsables principales de la mortalidad."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "gran-imperio-mongol-horda-rusa",
    "tipo": "hecho",
    "titulo": "El Gran Imperio Mongol y la Horda Rusa",
@@ -31683,6 +33500,53 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "guerra-anglo-zulu-1879",
+   "tipo": "hecho",
+   "titulo": "La guerra anglo-zulú (1879)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1879,
+    "fuente": "oficial",
+    "texto": "1879"
+   },
+   "resumen": "Los británicos derrotan al reino zulú y acaban con su independencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1879 británicos y zulúes combatieron en la actual Sudáfrica. La guerra acabó con la independencia de la nación zulú; entre sus batallas están la victoria zulú de Isandlwana y la defensa británica de Rorke's Drift.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra anglo-zulú",
+      "url": "https://es.wikipedia.org/wiki/Guerra_anglo-zulú",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-guerra-de-los-boeres-1899",
+     "nota": "Conflicto posterior en la zona."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El plan previo",
+     "nivel": "hecho",
+     "texto": "La fuente la enmarca en el proyecto de Carnarvon y Bartle Frere de federar Sudáfrica bajo una minoría blanca, con reserva de mano de obra barata para plantaciones y minas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-asimetrica-iran-2026",
    "tipo": "hecho",
    "titulo": "Guerra asimétrica de Irán (2026)",
@@ -31749,6 +33613,113 @@ window.CRONO = {
     }
    ],
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-austro-prusiana-1866",
+   "tipo": "hecho",
+   "titulo": "La guerra austro-prusiana (1866)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1866,
+    "fuente": "oficial",
+    "texto": "14 de junio – 23 de agosto de 1866"
+   },
+   "resumen": "Prusia derrota a Austria en siete semanas y se impone entre los estados alemanes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Del 14 de junio al 23 de agosto de 1866 se enfrentaron el Imperio austríaco y Prusia, cada uno con aliados alemanes; Prusia contaba además con Italia. Ganó Prusia: desapareció la Confederación Alemana, se formó la del Norte sin Austria e Italia se anexionó Venecia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra austro-prusiana",
+      "url": "https://es.wikipedia.org/wiki/Guerra_austro-prusiana",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "unificacion-alemana-1871",
+     "nota": "Paso previo."
+    },
+    {
+     "id": "unificacion-italiana",
+     "nota": "Anexión de Venecia."
+    },
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Dirigía Prusia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El significado",
+     "nivel": "hecho",
+     "texto": "El poder entre los estados alemanes pasó de Austria a la hegemonía prusiana."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-boshin-1868",
+   "tipo": "hecho",
+   "titulo": "La guerra Boshin en Japón (1868-1869)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1868,
+    "hasta": 1869,
+    "fuente": "oficial",
+    "texto": "1868 – 1869"
+   },
+   "resumen": "Guerra civil entre el shogunato Tokugawa y quienes querían devolver el poder a la corte imperial.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1868 y 1869 se enfrentaron en Japón los partidarios del shogunato Tokugawa y quienes querían devolver el poder a la corte imperial. La alianza de clanes del sur, como Chōshū y Satsuma, con funcionarios de la corte controló esta e influyó en el joven emperador Meiji; el shōgun Yoshinobu abdicó, pero la lucha siguió.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra Boshin",
+      "url": "https://es.wikipedia.org/wiki/Guerra_Boshin",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "expedicion-de-perry-a-japon-1853",
+     "nota": "La apertura."
+    },
+    {
+     "id": "restauracion-meiji-1868",
+     "nota": "Resultado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El origen",
+     "nivel": "hecho",
+     "texto": "Descontento de nobles y jóvenes samuráis con el trato a los extranjeros tras la apertura del país."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -31956,6 +33927,102 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-contra-la-confederacion-peru-boliviana-1836",
+   "tipo": "hecho",
+   "titulo": "La guerra contra la Confederación Perú-Boliviana (1836-1839)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1836,
+    "hasta": 1839,
+    "fuente": "oficial",
+    "texto": "1836 – 1839"
+   },
+   "resumen": "Chile, peruanos opositores y la Confederación Argentina combaten para disolver la unión de Perú y Bolivia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1836 y 1839 la Confederación Perú-Boliviana, dirigida por Andrés de Santa Cruz, se enfrentó a quienes querían disolverla: un ejército de chilenos y peruanos y la Confederación Argentina de Juan Manuel de Rosas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra contra la Confederación Perú-Boliviana",
+      "url": "https://es.wikipedia.org/wiki/Guerra_contra_la_Confederación_Perú-Boliviana",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-del-pacifico-1879",
+     "nota": "Nuevo conflicto entre los mismos países."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los mandos",
+     "nivel": "hecho",
+     "texto": "El ejército restaurador lo mandaron Blanco Encalada y después Manuel Bulnes."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-aceh-1873",
+   "tipo": "hecho",
+   "titulo": "La guerra de Aceh (1873-1914)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1873,
+    "hasta": 1914,
+    "fuente": "oficial",
+    "texto": "1873 – 1914"
+   },
+   "resumen": "Larga guerra entre los Países Bajos y el sultanato de Aceh.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra entre el sultanato de Aceh y los Países Bajos duró de 1873 a 1914 y formó parte de los conflictos que consolidaron el dominio neerlandés sobre lo que hoy es Indonesia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de Aceh",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Aceh",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-java-1825",
+     "nota": "Guerra anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El detonante",
+     "nivel": "hecho",
+     "texto": "Empezó tras los contactos de representantes de Aceh con los de Estados Unidos en Singapur a principios de 1873."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-afganistan-1979",
    "tipo": "hecho",
    "titulo": "La guerra soviética en Afganistán (1979–1989)",
@@ -32081,6 +34148,49 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. La fuente leída termina en el final de la guerra y no recoge las cifras de muertos ni de gasto, ni las consecuencias posteriores. Siguiendo la regla de seguir el dinero y el poder, queda por documentar cuánto costó la guerra a Estados Unidos y a sus aliados, qué empresas de seguridad y de armamento se beneficiaron, y qué pasó con el gobierno que se financió durante veinte años. No consta aquí y queda como tema abierto, no como dato. Lo que sí consta es el desacuerdo sobre las pruebas contra Bin Laden: Estados Unidos se negó a compartirlas con los talibanes y los talibanes pidieron pruebas públicas; la fuente expone las dos posiciones sin resolverlas."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-africa-1859",
+   "tipo": "hecho",
+   "titulo": "La guerra de África entre España y Marruecos (1859-1860)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1859,
+    "hasta": 1860,
+    "fuente": "oficial",
+    "texto": "22 de octubre de 1859 – 26 de abril de 1860"
+   },
+   "resumen": "España declara la guerra a Marruecos por los límites de Ceuta y vence en Tetuán.",
+   "segun": [],
+   "oficial": {
+    "resumen": "España declaró la guerra a Marruecos el 22 de octubre de 1859 por un conflicto sobre los límites de Ceuta. Tras la victoria española en Tetuán, Marruecos pidió la paz, firmada en Wad-Ras el 26 de abril de 1860.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Hispano-Moroccan War (1859–1860)",
+      "url": "https://en.wikipedia.org/wiki/Hispano-Moroccan_War_(1859–1860)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El escenario",
+     "nivel": "hecho",
+     "texto": "Se combatió en el norte de Marruecos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -32523,6 +34633,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-java-1825",
+   "tipo": "hecho",
+   "titulo": "La guerra de Java o de Diponegoro (1825-1830)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1825,
+    "hasta": 1830,
+    "fuente": "oficial",
+    "texto": "1825 – 1830"
+   },
+   "resumen": "El príncipe Diponegoro encabeza una rebelión contra el dominio neerlandés, que acaba venciendo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1825 y 1830 el príncipe Diponegoro, aristócrata que antes había cooperado con los neerlandeses, dirigió en Java central una rebelión contra su dominio. Los rebeldes sitiaron Yogyakarta y luego mantuvieron cinco años de guerrilla. Vencieron los neerlandeses.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de Java",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Java",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-aceh-1873",
+     "nota": "Otra guerra neerlandesa en Indonesia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "Diponegoro fue invitado a una conferencia de paz y allí fue traicionado y capturado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-la-triple-alianza-1864",
    "tipo": "hecho",
    "titulo": "La guerra de la Triple Alianza (1864-1870)",
@@ -32859,6 +35017,105 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-los-diez-anos-cuba-1868",
+   "tipo": "hecho",
+   "titulo": "La Guerra de los Diez Años en Cuba (1868-1878)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1868,
+    "hasta": 1878,
+    "fuente": "oficial",
+    "texto": "10 de octubre de 1868 – 1878"
+   },
+   "resumen": "Primera guerra de independencia cubana contra España, cerrada con la Paz de Zanjón.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra empezó con el Grito de Yara, la noche del 9 al 10 de octubre de 1868, en la finca La Demajagua de Carlos Manuel de Céspedes. Fue la primera de las tres guerras de independencia cubanas y terminó con la Paz de Zanjón, por la que el ejército independentista capituló.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de los Diez Años",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Diez_Años",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Mismo año en España."
+    },
+    {
+     "id": "guerra-hispano-estadounidense-1898",
+     "nota": "Desenlace de la cuestión cubana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El coste",
+     "nivel": "hecho",
+     "texto": "Según el informe de Cánovas ante las Cortes citado por la fuente, hubo unos cien mil muertos y costó 250 millones de pesetas. Grupos sueltos siguieron combatiendo en 1878 y hubo una Guerra Chiquita en 1879-1880."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-los-ducados-1864",
+   "tipo": "hecho",
+   "titulo": "La guerra de los Ducados contra Dinamarca (1864)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1864,
+    "fuente": "oficial",
+    "texto": "1864 (paz el 30 de octubre)"
+   },
+   "resumen": "Prusia y Austria derrotan a Dinamarca y le arrebatan Schleswig y Holstein.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1864 Austria y Prusia combatieron contra Dinamarca, que fue derrotada. El Tratado de Viena del 30 de octubre formalizó la cesión de Schleswig, Holstein y Sajonia-Lauenburgo a los vencedores.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de los Ducados",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Ducados",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-austro-prusiana-1866",
+     "nota": "Los vencedores se enfrentan después."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Nombre",
+     "nivel": "hecho",
+     "texto": "Se llama también segunda guerra de Schleswig."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-los-mundos-radio-1938",
    "tipo": "hecho",
    "titulo": "Emisión radiofónica de «La guerra de los mundos» (1938)",
@@ -33010,6 +35267,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-los-pasteles-1838",
+   "tipo": "hecho",
+   "titulo": "La guerra de los Pasteles entre Francia y México (1838-1839)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1838,
+    "hasta": 1839,
+    "fuente": "oficial",
+    "texto": "16 de abril de 1838 – 9 de marzo de 1839"
+   },
+   "resumen": "Primera intervención francesa en México, originada en reclamaciones de comerciantes franceses.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El primer conflicto armado entre México y Francia duró del 16 de abril de 1838 al 9 de marzo de 1839. Nació de reclamaciones de comerciantes franceses residentes en México, entre ellas la de un pastelero de Tacubaya que pedía indemnización por lo ocurrido en su local en 1832.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera intervención francesa en México",
+      "url": "https://es.wikipedia.org/wiki/Primera_intervención_francesa_en_México",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "intervencion-francesa-en-mexico-1861",
+     "nota": "Segunda intervención."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El nombre",
+     "nivel": "hecho",
+     "texto": "De esa reclamación viene el nombre popular."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-los-seis-dias-1967",
    "tipo": "hecho",
    "titulo": "Guerra de los Seis Días (1967)",
@@ -33130,6 +35435,54 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. La fuente que he leído llega hasta las campañas de 1759-1760 y los datos generales; no cubre en detalle el frente colonial, la entrada de España ni las condiciones del Tratado de París. Siguiendo la regla de seguir el dinero y el poder, queda abierto quién financió a cada coalición y cómo se pagó la guerra, lo que se relaciona con la deuda británica y con los impuestos coloniales que se discutirían después. No consta aquí y queda como tema abierto, no como dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-reforma-en-mexico-1857",
+   "tipo": "hecho",
+   "titulo": "La guerra de Reforma en México (1857-1861)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1857,
+    "hasta": 1861,
+    "fuente": "oficial",
+    "texto": "17 de diciembre de 1857 – 11 de enero de 1861"
+   },
+   "resumen": "Liberales y conservadores combaten por las Leyes de Reforma; vencen los liberales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra civil mexicana de los Tres Años, entre diciembre de 1857 y enero de 1861, estalló por la Constitución de 1857 y las Leyes de Reforma. Enfrentó a liberales y conservadores y ganaron los primeros.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de Reforma",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Reforma",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "intervencion-francesa-en-mexico-1861",
+     "nota": "Los conservadores buscaron después apoyo francés."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "Se le atribuye el paso a una economía capitalista y las primeras instituciones republicanas; por un tiempo hubo gobiernos paralelos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -33456,6 +35809,144 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-del-pacifico-1879",
+   "tipo": "hecho",
+   "titulo": "La Guerra del Pacífico (1879-1884)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1879,
+    "hasta": 1884,
+    "fuente": "oficial",
+    "texto": "1879 – 1884"
+   },
+   "resumen": "Chile se enfrenta a Bolivia y Perú en una guerra por el desierto salitrero.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1879 y 1884 Chile combatió contra Bolivia y Perú en el Pacífico, el desierto de Atacama y el Perú. En la historiografía peruana se la llama también guerra del Guano y del Salitre.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra del Pacífico",
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_Pacífico",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El detonante",
+     "nivel": "hecho",
+     "texto": "En 1878 Bolivia impuso un nuevo tributo a la Compañía de Salitres y Ferrocarril de Antofagasta, chilena, contra el tratado de límites de 1874; después rescindió su licencia y embargó sus bienes. La fuente leída recoge la secuencia desde el punto de vista del incumplimiento boliviano."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-del-sonderbund-1847",
+   "tipo": "hecho",
+   "titulo": "La guerra del Sonderbund en Suiza (1847)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1847,
+    "fuente": "oficial",
+    "texto": "noviembre de 1847"
+   },
+   "resumen": "Guerra civil suiza contra la alianza de cantones católicos; de ella sale el Estado federal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En noviembre de 1847 Suiza vivió una guerra civil contra el Sonderbund, alianza que siete cantones católicos de gobierno conservador habían formado en 1845 para defenderse de la centralización. La Dieta lo declaró inconstitucional; fue derrotado y Suiza pasó a ser un Estado federal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra del Sonderbund",
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_Sonderbund",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1848",
+     "nota": "Antesala de esa oleada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los cantones",
+     "nivel": "hecho",
+     "texto": "Lucerna, Friburgo, Valais, Uri, Schwyz, Unterwalden y Zug."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-franco-china-1884",
+   "tipo": "hecho",
+   "titulo": "La guerra franco-china (1884-1885)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1884,
+    "hasta": 1885,
+    "fuente": "oficial",
+    "texto": "agosto de 1884 – abril de 1885"
+   },
+   "resumen": "Francia vence a China y establece su protectorado en Tonkín.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre agosto de 1884 y abril de 1885 Francia y la China Qing combatieron por la expansión francesa en Tonkín, el norte del actual Vietnam. Vencieron los franceses y por el Tratado de Tianjin China cedió la región, que pasó a ser protectorado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra franco-china",
+      "url": "https://es.wikipedia.org/wiki/Guerra_franco-china",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-vietnam",
+     "nota": "El mismo territorio, un siglo después."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Frentes",
+     "nivel": "hecho",
+     "texto": "Se combatió en tierra, en Tonkín, y en el mar."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-franco-prusiana",
    "tipo": "hecho",
    "titulo": "Guerra franco-prusiana (1870-1871)",
@@ -33591,6 +36082,57 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados, así que aquí solo hay hechos y el desacuerdo entre historiadores sobre el origen: 1945 o 1917. Hay una pregunta que sigue abierta en las fuentes leídas: quién se benefició de cada fase. Los hechos que constan, como el Plan Cóndor, dan datos sobre qué se apoyó y a quién se reprimió, pero no sobre los intereses económicos detrás, y la «Operación Impensable» muestra planes que no se ejecutaron. Siguiendo la regla de seguir el dinero y el poder, queda por documentar en fichas concretas qué empresas, bancos y Estados financiaron cada bloque. Es una hipótesis de Nexus sobre lo que falta, no un dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-hispano-estadounidense-1898",
+   "tipo": "hecho",
+   "titulo": "La guerra hispano-estadounidense (1898)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1898,
+    "fuente": "oficial",
+    "texto": "abril – agosto de 1898"
+   },
+   "resumen": "Estados Unidos derrota a España, que pierde Cuba, Puerto Rico, Filipinas y Guam.",
+   "segun": [],
+   "oficial": {
+    "resumen": "De abril a agosto de 1898 Estados Unidos combatió contra España tras intervenir en la guerra de independencia cubana (1895-1898). España perdió Cuba, que quedó bajo tutela estadounidense, y Puerto Rico, Filipinas y Guam pasaron a depender de Estados Unidos. En España se habló del «Desastre del 98».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra hispano-estadounidense",
+      "url": "https://es.wikipedia.org/wiki/Guerra_hispano-estadounidense",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "hundimiento-del-maine-1898",
+     "nota": "Antecedente inmediato."
+    },
+    {
+     "id": "guerra-de-los-diez-anos-cuba-1868",
+     "nota": "Primera guerra cubana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El resto del Pacífico",
+     "nivel": "hecho",
+     "texto": "Por el tratado hispano-alemán del 12 de febrero de 1899, España cedió a Alemania las Marianas (salvo Guam), las Palaos y las Carolinas por 25 millones de pesetas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -34052,6 +36594,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-mahdista-1881",
+   "tipo": "hecho",
+   "titulo": "La guerra del Mahdi en Sudán (1881-1899)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1881,
+    "hasta": 1899,
+    "fuente": "oficial",
+    "texto": "1881 – 1899"
+   },
+   "resumen": "Rebelión sudanesa dirigida por el Mahdi contra Egipto y el Reino Unido; Sudán se reconquista en 1898.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Desde 1881 los seguidores de Muhammad Ahmad, que se proclamó Mahdi, combatieron al jedivato egipcio y después a los británicos. A los cuatro años tomaron Jartum y dominaron Sudán. Fuerzas anglo-egipcias lo reconquistaron en 1898 y el Estado mahdista cayó tras la batalla de Omdurmán.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Mahdist War",
+      "url": "https://en.wikipedia.org/wiki/Mahdist_War",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conquista-britanica-de-egipto-1882",
+     "nota": "Contexto."
+    },
+    {
+     "id": "incidente-de-fachoda-1898",
+     "nota": "Crisis tras la reconquista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Un conflicto amplio",
+     "nivel": "hecho",
+     "texto": "El Estado mahdista atacó a sus vecinos, lo que implicó a Italia, el Congo y Etiopía, y sufrió rebeliones internas y hambre."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-mexico-estados-unidos-1846",
    "tipo": "hecho",
    "titulo": "La guerra entre México y Estados Unidos (1846-1848)",
@@ -34321,6 +36915,58 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. La fuente deja claro que el trasfondo era el control de puertos, ferrocarriles y esferas de influencia entre las potencias, y que Gran Bretaña (alianza anglo-japonesa de 1902) y Estados Unidos (mediación de Roosevelt) tuvieron papel. Siguiendo la regla de seguir el dinero y el poder, queda por documentar cómo se financió cada bando y qué papel tuvieron los bancos en la guerra y en el tratado: no consta en esta fuente y queda como tema abierto, no como dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-ruso-turca-1877",
+   "tipo": "hecho",
+   "titulo": "La guerra ruso-turca de 1877-1878",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1877,
+    "hasta": 1878,
+    "fuente": "oficial",
+    "texto": "1877 – 1878"
+   },
+   "resumen": "Rusia combate al Imperio otomano en los Balcanes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de 1877-1878 tuvo su origen en el objetivo ruso de acceder al Mediterráneo y liberar del dominio otomano a los pueblos eslavos de los Balcanes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra ruso-turca (1877-1878)",
+      "url": "https://es.wikipedia.org/wiki/Guerra_ruso-turca_(1877-1878)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "congreso-de-berlin-1878",
+     "nota": "Reordenó el resultado."
+    },
+    {
+     "id": "guerra-de-crimea",
+     "nota": "Conflicto anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La memoria balcánica",
+     "nivel": "hecho",
+     "texto": "Naciones liberadas indirectamente por la acción rusa la consideran un segundo comienzo de su nacionalidad; en Rumanía y Bulgaria se la ve como guerra de independencia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -35583,6 +38229,58 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "home-rule-irlandes-1886",
+   "tipo": "hecho",
+   "titulo": "El primer proyecto de autonomía para Irlanda (1886)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1886,
+    "hasta": 1920,
+    "fuente": "oficial",
+    "texto": "1886 (primer proyecto)"
+   },
+   "resumen": "El Parlamento británico rechaza el primer proyecto de Home Rule para Irlanda.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Desde finales del siglo XIX el Partido Parlamentario Irlandés pidió un parlamento propio dentro del Reino Unido. El proyecto de 1886 no pasó los Comunes y el de 1893 lo rechazaron los Lores; el de 1912 se aprobó pero no entró en vigor, y solo la ley de 1920 llegó a aplicarse.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Home Rule (Irlanda)",
+      "url": "https://es.wikipedia.org/wiki/Home_Rule_(Irlanda)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "emancipacion-catolica-britanica-1829",
+     "nota": "Antecedente irlandés."
+    },
+    {
+     "id": "gran-hambruna-irlandesa-1845",
+     "nota": "Contexto irlandés."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los unionistas",
+     "nivel": "hecho",
+     "texto": "Desde el tercer proyecto organizaron su oposición."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "homeopatia",
@@ -37467,6 +40165,53 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "incidente-de-fachoda-1898",
+   "tipo": "hecho",
+   "titulo": "El incidente de Fachoda (1898)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1898,
+    "fuente": "oficial",
+    "texto": "1898"
+   },
+   "resumen": "Francia y el Reino Unido chocan en Sudán por sus ejes coloniales en África.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1898 los proyectos británico, de norte a sur, y francés, de oeste a este, para enlazar sus colonias africanas se cruzaron en Kodok (Fachoda), en el actual Sudán del Sur, donde coincidieron expediciones militares de ambos países.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Incidente de Fachoda",
+      "url": "https://es.wikipedia.org/wiki/Incidente_de_Fachoda",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-mahdista-1881",
+     "nota": "Guerra en Sudán."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El proyecto británico",
+     "nivel": "hecho",
+     "texto": "Respondía a la idea de Cecil Rhodes de un dominio continuo de El Cabo a El Cairo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La resolución de la crisis no figura en lo leído; falta completarla."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "incidente-de-mukden-1931",
    "tipo": "hecho",
    "titulo": "El incidente de Mukden (1931)",
@@ -37529,6 +40274,157 @@ window.CRONO = {
      "titulo": "Quién puso la bomba",
      "nivel": "hecho",
      "texto": "La Biblioteca Nacional de la Dieta de Japón dice que oficiales del Ejército de Kwantung volaron el tramo de vía, y el Centro de Archivos Históricos de Asia, que ese ejército montó el incidente. La página del Departamento de Estado lo recoge como especulación."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "independencia-de-brasil-1822",
+   "tipo": "hecho",
+   "titulo": "Independencia de Brasil (1822)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1822,
+    "fuente": "oficial",
+    "texto": "7 de septiembre de 1822"
+   },
+   "resumen": "Pedro I, heredero de la corona portuguesa, separa Brasil de Portugal y se convierte en su emperador.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La independencia de Brasil comprende los sucesos de 1821 a 1824, con enfrentamientos con Portugal. El 7 de septiembre de 1822 se proclamó la independencia; la dirigió el príncipe heredero Pedro, que fue emperador de un régimen monárquico constitucional.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Independencia de Brasil",
+      "url": "https://es.wikipedia.org/wiki/Independencia_de_Brasil",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "independencias-hispanoamericanas-1809",
+     "nota": "Proceso paralelo."
+    },
+    {
+     "id": "abolicion-de-la-esclavitud-en-brasil-1888",
+     "nota": "Final del imperio esclavista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Diferencia con sus vecinos",
+     "nivel": "hecho",
+     "texto": "Fue un proceso menos violento que las guerras hispanoamericanas y encabezado por un miembro de la familia real. El imperio duró hasta 1889."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "independencia-de-grecia-1821",
+   "tipo": "hecho",
+   "titulo": "Guerra de independencia de Grecia (1821-1830)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1821,
+    "hasta": 1830,
+    "fuente": "oficial",
+    "texto": "1821 – 1830"
+   },
+   "resumen": "Los griegos se alzan contra el dominio otomano y, con apoyo de potencias europeas, nace la Grecia moderna.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1821 y 1830 los revolucionarios griegos combatieron el dominio del Imperio otomano. Más tarde les ayudaron Rusia, Francia y el Reino Unido, mientras los otomanos recibían apoyo de sus vasallos del norte de África, sobre todo Egipto. La guerra condujo a la formación de la Grecia moderna.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de independencia de Grecia",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_independencia_de_Grecia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "santa-alianza-1815",
+     "nota": "Orden europeo de la época."
+    },
+    {
+     "id": "guerra-de-crimea",
+     "nota": "La cuestión otomana continuó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Grecia estaba bajo dominio otomano desde el siglo XV. En 1814 se fundó la Filikí Etería, sociedad secreta para liberarla."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "independencia-de-texas-1835",
+   "tipo": "hecho",
+   "titulo": "La revolución de Texas (1835-1836)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1835,
+    "hasta": 1836,
+    "fuente": "oficial",
+    "texto": "2 de octubre de 1835 – 21 de abril de 1836"
+   },
+   "resumen": "Los colonos de Texas se rebelan contra México y logran separarse.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La revolución de Texas se libró entre el 2 de octubre de 1835 y el 21 de abril de 1836 entre México y la provincia de Texas, con participación de partes de Estados Unidos. Estalló en un contexto de fuerte inmigración desde estados esclavistas a un país que había abolido la esclavitud, y tras la constitución centralista mexicana de 1835.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Independencia de Texas",
+      "url": "https://es.wikipedia.org/wiki/Independencia_de_Texas",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-mexico-estados-unidos-1846",
+     "nota": "Conflicto posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Las causas",
+     "nivel": "hecho",
+     "texto": "Para 1830 la población de origen estadounidense ya era mayoría. Las Siete Leyes anularon la constitución federal de 1824 y provocaron pronunciamientos en varias regiones."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -38436,6 +41332,58 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "La fundación y el estatus consultivo constan. Los lazos con tiranías son interpretación del autor; en lo leído no aparecen los Castro."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "intervencion-francesa-en-mexico-1861",
+   "tipo": "hecho",
+   "titulo": "La intervención francesa en México (1861-1867)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1861,
+    "hasta": 1867,
+    "fuente": "oficial",
+    "texto": "8 de diciembre de 1861 – 19 de junio de 1867"
+   },
+   "resumen": "Francia invade México y sostiene el imperio de Maximiliano, que acaba hundiéndose.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Napoleón III invadió México, en principio para cobrar deudas junto con Gran Bretaña y España. Los conservadores mexicanos, derrotados por los liberales de Benito Juárez, apoyaron la invasión y se instauró la monarquía del archiduque Maximiliano, que se derrumbó en pocos años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segunda intervención francesa en México",
+      "url": "https://es.wikipedia.org/wiki/Segunda_intervención_francesa_en_México",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segundo-imperio-frances-1852",
+     "nota": "La potencia invasora."
+    },
+    {
+     "id": "guerra-de-secesion",
+     "nota": "Condicionó la respuesta estadounidense."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El desenlace",
+     "nivel": "hecho",
+     "texto": "La ayuda material de Estados Unidos, acabada su guerra civil en 1865, reforzó a los republicanos, y en 1866 Napoleón III decidió retirar sus tropas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -40059,6 +43007,66 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "juicio-de-clay-shaw-1969",
+   "tipo": "hecho",
+   "titulo": "El juicio de Clay Shaw (1969)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1969,
+    "fuente": "oficial",
+    "texto": "29 de enero – 1 de marzo de 1969"
+   },
+   "resumen": "Único proceso penal celebrado por el asesinato de Kennedy: el jurado de Nueva Orleans absolvió a Clay Shaw.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El fiscal de distrito de Nueva Orleans, Jim Garrison, detuvo el 1 de marzo de 1967 al empresario Clay Shaw y lo acusó de conspirar para asesinar a Kennedy con Lee Harvey Oswald, David Ferrie y otros. El juicio comenzó el 29 de enero de 1969 y el 1 de marzo el jurado lo declaró no culpable tras deliberar menos de una hora. Es el único juicio penal celebrado por el magnicidio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Trial of Clay Shaw",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Clay_Shaw",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (en): Clay Shaw",
+      "url": "https://en.wikipedia.org/wiki/Clay_Shaw",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-kennedy",
+     "nota": "El crimen juzgado."
+    },
+    {
+     "id": "jim-garrison",
+     "nota": "El fiscal."
+    },
+    {
+     "id": "clay-shaw",
+     "nota": "El acusado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El acusado",
+     "nivel": "hecho",
+     "texto": "Shaw había sido militar y empresario, y contacto ocasional del servicio de contactos internos de la CIA."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente señala que algunos siguen especulando sobre su participación; el veredicto fue absolutorio."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "juicios-de-nuremberg-1945",
    "tipo": "hecho",
    "titulo": "Los juicios de Núremberg (1945–1946)",
@@ -40476,6 +43484,58 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "kulturkampf-1871",
+   "tipo": "hecho",
+   "titulo": "El Kulturkampf de Bismarck contra la Iglesia católica (1871-1878)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1871,
+    "hasta": 1878,
+    "fuente": "oficial",
+    "texto": "1871 – 1878"
+   },
+   "resumen": "El canciller alemán se enfrenta con leyes a la Iglesia católica y al partido de los católicos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1871 y 1878 Bismarck mantuvo un conflicto, sobre todo legislativo, con la Iglesia católica y el Zentrum, partido de los católicos alemanes, con apoyo de partidos liberales y anticlericales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Kulturkampf",
+      "url": "https://es.wikipedia.org/wiki/Kulturkampf",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Lo dirigió."
+    },
+    {
+     "id": "infalibilidad-papal-1870",
+     "nota": "Tensión previa con Roma."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El nombre",
+     "nivel": "hecho",
+     "texto": "Se lo dio Rudolf Virchow; significa combate cultural. Tenía base pangermanista y anticatólica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "la-forma-de-las-cosas-futuras-1933",
@@ -41306,6 +44366,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "levantamiento-polaco-de-noviembre-1830",
+   "tipo": "hecho",
+   "titulo": "El levantamiento de noviembre en Polonia (1830-1831)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1830,
+    "hasta": 1831,
+    "fuente": "oficial",
+    "texto": "29 de noviembre de 1830 – 1831"
+   },
+   "resumen": "Varsovia se alza contra el dominio ruso y el ejército del zar aplasta la rebelión.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 29 de noviembre de 1830 jóvenes de la escuela de oficiales iniciaron en Varsovia una rebelión contra el dominio ruso en la Polonia del Congreso, apoyada pronto por buena parte de la sociedad. Convertida en guerra, fue aplastada por el ejército ruso al mando de Paskévich.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Levantamiento de Noviembre",
+      "url": "https://es.wikipedia.org/wiki/Levantamiento_de_Noviembre",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1830",
+     "nota": "Parte de esa oleada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El exilio",
+     "nivel": "hecho",
+     "texto": "El 5 de octubre de 1831 unos 20 000 polacos cruzaron a Prusia y empezó una emigración hacia Francia y otros países."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "ley-conservacion-masa-lavoisier",
    "tipo": "hecho",
    "titulo": "Lavoisier formula la conservación de la masa",
@@ -41397,6 +44505,165 @@ window.CRONO = {
      "titulo": "El trámite",
      "nivel": "hecho",
      "texto": "Kennedy propuso la ley en 1963. Los demócratas del sur intentaron bloquearla en el Senado con filibusterismo; superado con apoyo republicano, se aprobó por 73 votos a 27."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "ley-de-pobres-britanica-1834",
+   "tipo": "hecho",
+   "titulo": "La nueva Ley de Pobres británica (1834)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1834,
+    "fuente": "oficial",
+    "texto": "1834"
+   },
+   "resumen": "El Parlamento británico sustituye el viejo sistema de socorro a los pobres.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La ley de 1834, del gobierno whig de Earl Grey, reemplazó por completo la legislación basada en la de 1601 y cambió el sistema de ayuda a los pobres en Inglaterra y Gales. Salió de una comisión real de 1832.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Poor Law Amendment Act 1834",
+      "url": "https://en.wikipedia.org/wiki/Poor_Law_Amendment_Act_1834",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ley-de-reforma-britanica-1832",
+     "nota": "Parlamento renovado."
+    },
+    {
+     "id": "cartismo-1838",
+     "nota": "Malestar posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Autores y contexto",
+     "nivel": "hecho",
+     "texto": "En la comisión participaron Edwin Chadwick y Nassau Senior; Chadwick quedó descontento con la ley resultante. Escocia reformó la suya en 1845."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "ley-de-reforma-britanica-1832",
+   "tipo": "hecho",
+   "titulo": "La Gran Ley de Reforma británica (1832)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1832,
+    "fuente": "oficial",
+    "texto": "1832"
+   },
+   "resumen": "El Parlamento británico amplía el censo electoral y redistribuye escaños.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Ley de Representación del Pueblo de 1832, impulsada por el gobierno whig de Charles Grey, reformó el sistema electoral de Inglaterra y Gales: amplió el voto masculino unificando los requisitos de propiedad, incluyendo a quienes pagaran un alquiler anual de 10 libras o más, y redistribuyó los distritos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de Reforma de 1832",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_Reforma_de_1832",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cartismo-1838",
+     "nota": "Reivindicación posterior de más sufragio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El problema anterior",
+     "nivel": "hecho",
+     "texto": "Los distritos eran muy desiguales: algunos tenían una docena de electores y otros hasta 12 000. Hubo leyes paralelas para Escocia e Irlanda."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "ley-de-registros-jfk-1992",
+   "tipo": "hecho",
+   "titulo": "La ley de registros del asesinato de Kennedy (1992) y la desclasificación de 2025",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1992,
+    "fuente": "oficial",
+    "texto": "en vigor el 26 de octubre de 1992"
+   },
+   "resumen": "Ley que reunió en los Archivos Nacionales los documentos oficiales sobre el magnicidio; en 2025 se publicaron los que seguían reservados por clasificación.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Ley de Recopilación de Registros del Asesinato del Presidente John F. Kennedy, en vigor desde el 26 de octubre de 1992, ordenó a los Archivos Nacionales formar una colección con copias de todos los registros del Gobierno relativos al asesinato. Por una directiva del presidente Trump del 17 de marzo de 2025, el 18 de marzo se publicaron todos los registros de la colección que seguían retenidos por clasificación.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): President John F. Kennedy Assassination Records Collection Act of 1992",
+      "url": "https://en.wikipedia.org/wiki/President_John_F._Kennedy_Assassination_Records_Collection_Act_of_1992",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Archives: JFK Records, 2025 Documents Release",
+      "url": "https://www.archives.gov/research/jfk/release-2025",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-kennedy",
+     "nota": "El caso documentado."
+    },
+    {
+     "id": "comite-de-asesinatos-de-la-camara-1976",
+     "nota": "Investigación anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La colección",
+     "nivel": "hecho",
+     "texto": "Se custodia en el edificio de los Archivos Nacionales en College Park (Maryland) e incluye material de policías estatales y locales que colaboraron en investigaciones federales."
+    },
+    {
+     "titulo": "La publicación de 2025",
+     "nivel": "hecho",
+     "texto": "Los Archivos indican que se difundieron sin tachaduras, en apoyo de la Orden Ejecutiva 14176, y que se iban colgando a medida que se digitalizaban."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El contenido de los documentos publicados en 2025 no se ha revisado para esta ficha."
     }
    ],
    "vista": "politica"
@@ -41613,6 +44880,53 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "ley-sherman-antitrust-1890",
+   "tipo": "hecho",
+   "titulo": "La ley Sherman contra los monopolios (1890)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1890,
+    "fuente": "oficial",
+    "texto": "2 de julio de 1890"
+   },
+   "resumen": "Primera norma federal estadounidense para limitar los monopolios.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La ley Sherman, publicada el 2 de julio de 1890, impulsada por el senador John Sherman y aprobada por el presidente Harrison, fue la primera medida federal para limitar los monopolios y declaró ilegales los trusts que restringieran el comercio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley Sherman Antitrust",
+      "url": "https://es.wikipedia.org/wiki/Ley_Sherman_Antitrust",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "standard-oil-1870",
+     "nota": "El gran caso de la época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "No prohíbe el monopolio por sí mismo, sino las prácticas para crearlo o mantenerlo artificialmente."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "ley-smoot-hawley-1930",
    "tipo": "hecho",
    "titulo": "El arancel Smoot-Hawley (1930)",
@@ -41748,6 +45062,58 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "leyes-antisocialistas-1878",
+   "tipo": "hecho",
+   "titulo": "Las leyes antisocialistas de Bismarck (1878)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1878,
+    "hasta": 1888,
+    "fuente": "oficial",
+    "texto": "desde el 19 de octubre de 1878; última reforma en 1888"
+   },
+   "resumen": "Alemania prohíbe actividades, reuniones y periódicos socialdemócratas sin ilegalizar el partido.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Desde el 19 de octubre de 1878 el Reichstag aprobó leyes contra la socialdemocracia, tras dos atentados fallidos contra Guillermo I. No ilegalizaron el partido, pero prohibieron grupos y reuniones, proscribieron sindicatos y cerraron cuarenta y cinco periódicos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leyes antisocialistas",
+      "url": "https://es.wikipedia.org/wiki/Leyes_antisocialistas",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "seguros-sociales-de-bismarck-1883",
+     "nota": "La otra cara de la misma política."
+    },
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Su impulsor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La respuesta",
+     "nivel": "hecho",
+     "texto": "El partido las eludió presentando candidatos como independientes. Las leyes se reformaron y ampliaron varias veces, la última en 1888."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -43716,6 +47082,152 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "masacre-de-peterloo-1819",
+   "tipo": "hecho",
+   "titulo": "La masacre de Peterloo, en Mánchester (1819)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1819,
+    "fuente": "oficial",
+    "texto": "16 de agosto de 1819"
+   },
+   "resumen": "La caballería carga en Mánchester contra una multitud que pedía una reforma del voto.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 16 de agosto de 1819, en St. Peter's Field de Mánchester, la caballería de la milicia local cargó por orden de los magistrados contra unas 60 000 personas reunidas pacíficamente para escuchar a Henry Hunt y pedir la reforma de la representación parlamentaria. Murieron dieciocho y hubo cientos de heridos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Masacre de Peterloo",
+      "url": "https://es.wikipedia.org/wiki/Masacre_de_Peterloo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ley-de-reforma-britanica-1832",
+     "nota": "La reforma llegó después."
+    },
+    {
+     "id": "cartismo-1838",
+     "nota": "Continuación de la demanda."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El contexto",
+     "nivel": "hecho",
+     "texto": "Entonces solo votaban los terratenientes ricos y el Reino Unido vivía una crisis económica, social y política tras las guerras napoleónicas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "masacre-de-wounded-knee-1890",
+   "tipo": "hecho",
+   "titulo": "La masacre de Wounded Knee (1890)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1890,
+    "fuente": "oficial",
+    "texto": "29 de diciembre de 1890"
+   },
+   "resumen": "El ejército estadounidense ataca un campamento lakota en Dakota del Sur.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 29 de diciembre de 1890, junto al arroyo Wounded Knee, en la reserva de Pine Ridge, soldados del 7.º de Caballería entraron en un campamento lakota rodeado para desarmarlo. En un forcejeo se disparó un arma y ello desencadenó la matanza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Masacre de Wounded Knee",
+      "url": "https://es.wikipedia.org/wiki/Masacre_de_Wounded_Knee",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "traslado-forzoso-de-los-indios-1830",
+     "nota": "Antecedente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La víspera",
+     "nivel": "hecho",
+     "texto": "El grupo del jefe Si Tanka había sido interceptado y escoltado hasta el arroyo; el regimiento rodeó el campamento con cañones Hotchkiss. El disparo inicial se conoce por una de las versiones."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La ficha no da cifra de víctimas porque no figura en lo leído; falta la segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "masacres-hamidianas-1894",
+   "tipo": "hecho",
+   "titulo": "Las matanzas de armenios bajo Abdul Hamid II (1894-1896)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1894,
+    "hasta": 1896,
+    "fuente": "oficial",
+    "texto": "1894 – 1896"
+   },
+   "resumen": "Matanzas contra armenios y otros cristianos del Imperio otomano.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1894 y 1896 se sucedieron en el Imperio otomano matanzas contra los armenios, y también contra cristianos arameos, con un número de víctimas estimado entre 200 000 y 300 000. Toman el nombre del sultán Abdul Hamid II.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Masacres hamidianas",
+      "url": "https://es.wikipedia.org/wiki/Masacres_hamidianas",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-ruso-turca-1877",
+     "nota": "Crisis previa del imperio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El contexto",
+     "nivel": "hecho",
+     "texto": "El sultán adoptó el panislamismo como ideología para sostener el imperio, en plena crisis política, social y económica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -46304,6 +49816,62 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "muerte-de-oswald-1963",
+   "tipo": "hecho",
+   "titulo": "Jack Ruby mata a Lee Harvey Oswald",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1963,
+    "fuente": "oficial",
+    "texto": "24 de noviembre de 1963"
+   },
+   "resumen": "Dos días después del magnicidio, Jack Ruby mata a Oswald en la sede de la policía de Dallas, ante las cámaras.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 24 de noviembre de 1963, cuando era trasladado desde la sede de la policía de Dallas, Lee Harvey Oswald fue muerto a tiros en el sótano del edificio por Jack Ruby, dueño de un club nocturno. La escena se retransmitió en directo por televisión. La muerte impidió que Oswald fuera juzgado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Lee Harvey Oswald",
+      "url": "https://es.wikipedia.org/wiki/Lee_Harvey_Oswald",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Jack Ruby",
+      "url": "https://es.wikipedia.org/wiki/Jack_Ruby",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Dos días antes."
+    },
+    {
+     "id": "lee-harvey-oswald",
+     "nota": "La víctima."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Consecuencias judiciales",
+     "nivel": "hecho",
+     "texto": "Ruby fue declarado culpable y condenado a muerte; logró un nuevo juicio en apelación y murió en 1967 sin que se celebrara."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La Comisión Warren dijo que Ruby actuó solo; la discusión sobre posibles vínculos con el crimen organizado sigue en la bibliografía."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -50153,6 +53721,116 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "operacion-mangosta-1961",
+   "tipo": "hecho",
+   "titulo": "Operación Mangosta contra Cuba (1961)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1961,
+    "fuente": "oficial",
+    "texto": "autorizada el 30 de noviembre de 1961"
+   },
+   "resumen": "Campaña encubierta de la CIA contra el Gobierno de Fidel Castro, aprobada por Kennedy tras el fracaso de bahía de Cochinos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Proyecto Cubano u Operación Mangosta fue una campaña de operaciones encubiertas y atentados, también contra civiles, dirigida por la CIA contra el Gobierno de Fidel Castro. Se ideó tras el fracaso de la invasión de bahía de Cochinos y Kennedy la autorizó oficialmente el 30 de noviembre de 1961.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Operación Mangosta",
+      "url": "https://es.wikipedia.org/wiki/Operación_Mangosta",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "invasion-de-bahia-de-cochinos-1961",
+     "nota": "Antecedente."
+    },
+    {
+     "id": "operacion-northwoods-1962",
+     "nota": "Plan dentro de esta campaña."
+    },
+    {
+     "id": "crisis-de-los-misiles-1962",
+     "nota": "Mismo pulso con Cuba."
+    },
+    {
+     "id": "fidel-castro",
+     "nota": "Objetivo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El nombre",
+     "nivel": "hecho",
+     "texto": "El nombre se acordó en una reunión en la Casa Blanca el 4 de noviembre de 1961."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente leída es solo la introducción; el detalle de las acciones queda por documentar."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "operacion-northwoods-1962",
+   "tipo": "hecho",
+   "titulo": "Operación Northwoods (1962)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1962,
+    "fuente": "oficial",
+    "texto": "1962"
+   },
+   "resumen": "Plan de la cúpula militar estadounidense para fingir o cometer atentados y culpar a Cuba; no se ejecutó.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Operación Northwoods fue un plan militar estadounidense de 1962, propuesto por altos cargos de Defensa, entre ellos el presidente de la Junta de Jefes de Estado Mayor, Lyman Lemnitzer. Preveía operaciones encubiertas, incluidos actos de terrorismo reales y simulados contra objetivos civiles y militares, para culpar al Gobierno cubano y justificar una acción militar. No se llevó a cabo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Operación Northwoods",
+      "url": "https://es.wikipedia.org/wiki/Operación_Northwoods",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "operacion-mangosta-1961",
+     "nota": "Iniciativa que lo englobaba."
+    },
+    {
+     "id": "fidel-castro",
+     "nota": "Contra su Gobierno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su marco",
+     "nivel": "hecho",
+     "texto": "Formaba parte de la Operación Mangosta, la iniciativa general contra Castro, y es del mandato de Kennedy."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La ficha recoge un plan propuesto y no ejecutado; no prueba nada sobre otros sucesos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "operacion-paperclip",
    "tipo": "hecho",
    "titulo": "Operación Paperclip",
@@ -51096,6 +54774,57 @@ window.CRONO = {
    ],
    "naturaleza": "logias",
    "vista": "religion"
+  },
+  {
+   "id": "orden-ejecutiva-11110-1963",
+   "tipo": "hecho",
+   "titulo": "La Orden Ejecutiva 11110 (1963)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1963,
+    "fuente": "oficial",
+    "texto": "4 de junio de 1963"
+   },
+   "resumen": "Kennedy delega en el secretario del Tesoro la emisión de certificados de plata durante la transición a los billetes de la Reserva Federal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 4 de junio de 1963 el presidente Kennedy firmó la Orden Ejecutiva 11110, que modificó una orden de 1951 para delegar en el secretario del Tesoro la facultad presidencial de emitir certificados de plata, prevista en la legislación de 1933 y 1934. Servía para emitirlos si hacía falta durante la transición, dentro del plan de Kennedy de eliminarlos y usar billetes de la Reserva Federal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Orden Ejecutiva 11110",
+      "url": "https://es.wikipedia.org/wiki/Orden_Ejecutiva_11110",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "john-f-kennedy",
+     "nota": "La firmó."
+    },
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Se cita en las teorías sobre el crimen."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué hacía",
+     "nivel": "hecho",
+     "texto": "La base legal era la enmienda Thomas de la Ley de Ajuste Agrícola de 1933, modificada por la Ley de la Reserva de Oro de 1934."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Circulan lecturas que ligan esta orden con el magnicidio; la fuente leída aquí describe una delegación dentro de un plan para retirar los certificados de plata. Esas lecturas no se han contrastado en esta ficha."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "orden-ejecutiva-6102-oro-1933",
@@ -52505,6 +56234,155 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "panico-de-1825",
+   "tipo": "hecho",
+   "titulo": "El pánico bursátil de 1825",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1825,
+    "fuente": "oficial",
+    "texto": "1825"
+   },
+   "resumen": "Una burbuja de inversiones, en parte en América Latina, hunde bancos en Inglaterra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El pánico de 1825 fue un hundimiento bursátil que empezó en el Banco de Inglaterra, alimentado por inversiones especulativas en América Latina, incluido el país imaginario de Poyais. En Inglaterra cerraron decenas de bancos y se notó en Europa, América Latina y Estados Unidos. Una transferencia de oro del Banco de Francia evitó el colapso del Banco de Inglaterra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pánico de 1825",
+      "url": "https://es.wikipedia.org/wiki/Pánico_de_1825",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "independencias-hispanoamericanas-1809",
+     "nota": "Los nuevos países atrajeron inversión."
+    },
+    {
+     "id": "panico-de-1837",
+     "nota": "Crisis posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su lugar en la historia",
+     "nivel": "hecho",
+     "texto": "Se le considera la primera crisis económica moderna no provocada por un suceso externo como una guerra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "panico-de-1837",
+   "tipo": "hecho",
+   "titulo": "El pánico de 1837 en Estados Unidos",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1837,
+    "fuente": "oficial",
+    "texto": "10 de mayo de 1837"
+   },
+   "resumen": "Tras una fiebre especulativa, los bancos de Nueva York suspenden los pagos en metálico y llega una crisis de cinco años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 10 de mayo de 1837 todos los bancos de Nueva York dejaron de pagar en oro y plata, tras una fiebre especulativa. Siguió una crisis de cinco años con quiebras bancarias y mucho desempleo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pánico de 1837",
+      "url": "https://es.wikipedia.org/wiki/Pánico_de_1837",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "panico-de-1857",
+     "nota": "Crisis posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El origen",
+     "nivel": "hecho",
+     "texto": "La fuente lo atribuye a la especulación previa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "panico-de-1857",
+   "tipo": "hecho",
+   "titulo": "El pánico financiero de 1857",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1857,
+    "fuente": "oficial",
+    "texto": "desde septiembre de 1857"
+   },
+   "resumen": "Una crisis nacida en Estados Unidos se convierte en la primera de alcance mundial.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La crisis de 1857 se originó en Estados Unidos, por el declive de la economía internacional y la sobreexpansión interna, y por la interdependencia de la época fue la primera crisis económica de alcance mundial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pánico de 1857",
+      "url": "https://es.wikipedia.org/wiki/Pánico_de_1857",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "panico-de-1837",
+     "nota": "Anterior."
+    },
+    {
+     "id": "panico-de-1873",
+     "nota": "Posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Detonantes",
+     "nivel": "hecho",
+     "texto": "En el Reino Unido el gobierno de Palmerston eludió la exigencia de reservas de la ley bancaria de 1844. El hundimiento del Central America, con oro esperado por los bancos de Nueva York, agravó el pánico."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "panico-de-1873",
    "tipo": "hecho",
    "titulo": "El pánico de 1873",
@@ -52561,6 +56439,58 @@ window.CRONO = {
      "titulo": "El contagio",
      "nivel": "hecho",
      "texto": "El 20 de septiembre la Bolsa de Nueva York cerró por primera vez en su historia y no reabrió en diez días."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "panico-de-1893",
+   "tipo": "hecho",
+   "titulo": "El pánico de 1893 en Estados Unidos",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1893,
+    "hasta": 1897,
+    "fuente": "oficial",
+    "texto": "1893 – 1897"
+   },
+   "resumen": "Depresión que afecta a toda la economía estadounidense y cambia el mapa político.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La depresión que empezó en 1893 y acabó en 1897 afectó a todos los sectores de la economía de Estados Unidos y provocó una agitación política que llevó al realineamiento de 1896 y a la presidencia de McKinley.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pánico de 1893",
+      "url": "https://es.wikipedia.org/wiki/Pánico_de_1893",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "william-mckinley",
+     "nota": "Llegó a la presidencia."
+    },
+    {
+     "id": "asesinato-de-mckinley-1901",
+     "nota": "Eco posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Consecuencia",
+     "nivel": "hecho",
+     "texto": "El autor del atentado contra McKinley había perdido su trabajo en esta crisis."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "economia"
@@ -52781,6 +56711,57 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
+  },
+  {
+   "id": "parlamento-de-francfort-1848",
+   "tipo": "hecho",
+   "titulo": "El Parlamento de Fráncfort (1848)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1848,
+    "fuente": "oficial",
+    "texto": "1848"
+   },
+   "resumen": "Asamblea constituyente que intentó unificar Alemania por vía democrática.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tras la revolución de marzo de 1848 se convocó en Fráncfort una asamblea constituyente alemana, presidida por Heinrich von Gagern, que intentó unificar Alemania de forma democrática.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Parlamento de Fráncfort",
+      "url": "https://es.wikipedia.org/wiki/Parlamento_de_Fráncfort",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1848",
+     "nota": "Su origen."
+    },
+    {
+     "id": "unificacion-alemana-1871",
+     "nota": "La unificación llegó por otra vía."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La convocatoria",
+     "nivel": "hecho",
+     "texto": "La Confederación nombró un comité para redactar el texto y pidió elecciones; la fuente da 585 diputados elegidos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "particion-final-imperio-1814",
@@ -54897,6 +58878,152 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "primer-cable-transatlantico-1858",
+   "tipo": "hecho",
+   "titulo": "El primer cable telegráfico transatlántico (1858)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1858,
+    "hasta": 1866,
+    "fuente": "oficial",
+    "texto": "16 de agosto de 1858"
+   },
+   "resumen": "Un cable submarino une Irlanda y Terranova; falla a las tres semanas y se restablece en 1866.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 16 de agosto de 1858 hubo las primeras comunicaciones por un cable tendido entre la isla de Valentia (Irlanda) y Terranova, que redujo la comunicación de unos diez días a minutos u horas. Funcionó solo tres semanas. Un nuevo intento en 1865 culminó el 28 de julio de 1866 con un cable duradero.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cable telegráfico transatlántico",
+      "url": "https://es.wikipedia.org/wiki/Cable_telegráfico_transatlántico",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "uit-itu-1865",
+     "nota": "Regulación internacional del telégrafo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Confianza e inversión",
+     "nivel": "hecho",
+     "texto": "El fallo minó la confianza del público y de los inversores y retrasó el segundo tendido."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "primer-convenio-de-ginebra-1864",
+   "tipo": "hecho",
+   "titulo": "El primer Convenio de Ginebra (1864)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1864,
+    "fuente": "oficial",
+    "texto": "1864"
+   },
+   "resumen": "Primer tratado internacional para proteger a los heridos en campaña, ligado al nacimiento de la Cruz Roja.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1864 se adoptó el primer Convenio de Ginebra, para aliviar la suerte de los heridos de los ejércitos en campaña. Está ligado al Comité Internacional de la Cruz Roja, que lo impulsó y vela por su cumplimiento.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primer Convenio de Ginebra",
+      "url": "https://es.wikipedia.org/wiki/Primer_Convenio_de_Ginebra",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-crimea",
+     "nota": "Antecedente sanitario, según la ficha de esa guerra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su recorrido",
+     "nivel": "hecho",
+     "texto": "Se actualizó de forma importante en 1906, 1929 y 1949 y es uno de los cuatro convenios sobre los que descansa la protección de las víctimas de los conflictos armados."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "primer-ferrocarril-transcontinental-1869",
+   "tipo": "hecho",
+   "titulo": "El primer ferrocarril transcontinental de Estados Unidos (1869)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1869,
+    "fuente": "oficial",
+    "texto": "10 de mayo de 1869"
+   },
+   "resumen": "La línea de Omaha a Sacramento une la red ferroviaria del este con el Pacífico.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 10 de mayo de 1869, con la ceremonia del Clavo de Oro en Promontory (Utah), se completó la línea que unió Omaha con Sacramento y enlazó la red del este con California. Fue autorizada por la ley del Ferrocarril del Pacífico de 1862 y muy apoyada por el gobierno federal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primer ferrocarril transcontinental de Estados Unidos",
+      "url": "https://es.wikipedia.org/wiki/Primer_ferrocarril_transcontinental_de_Estados_Unidos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "fiebre-del-oro-de-california-1848",
+     "nota": "La migración anterior."
+    },
+    {
+     "id": "abraham-lincoln",
+     "nota": "Uno de sus logros."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Efectos",
+     "nivel": "hecho",
+     "texto": "Dejó obsoletas las caravanas de carretas y transformó la población y la economía del Oeste."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "primer-imperio-egipto-medieval",
    "tipo": "hecho",
    "titulo": "Primer imperio medieval en el delta del Nilo",
@@ -54978,6 +59105,97 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "primera-guerra-anglo-afgana-1839",
+   "tipo": "hecho",
+   "titulo": "La primera guerra anglo-afgana (1839-1842)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1839,
+    "hasta": 1842,
+    "fuente": "oficial",
+    "texto": "1839 – 1842"
+   },
+   "resumen": "Los británicos toman Kabul para imponer a su candidato y su ejército es aniquilado en la retirada.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1839 los británicos intervinieron en una disputa sucesoria en Afganistán y repusieron a Shuja Shah tomando Kabul en agosto. En la retirada de 1842 la fuerza principal fue aniquilada casi por completo. Una expedición de castigo recuperó a los prisioneros y se retiró; Dost Mohammed volvió al trono.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera guerra anglo-afgana",
+      "url": "https://es.wikipedia.org/wiki/Primera_guerra_anglo-afgana",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-guerra-anglo-afgana-1878",
+     "nota": "Segunda invasión."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El Gran Juego",
+     "nivel": "hecho",
+     "texto": "Fue uno de los primeros grandes choques de la pugna entre Reino Unido y Rusia por Asia Central."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "primera-guerra-anglo-birmana-1824",
+   "tipo": "hecho",
+   "titulo": "La primera guerra anglo-birmana (1824-1826)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1824,
+    "hasta": 1826,
+    "fuente": "oficial",
+    "texto": "5 de marzo de 1824 – 24 de febrero de 1826"
+   },
+   "resumen": "Los británicos vencen a Birmania y se quedan con amplios territorios.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre marzo de 1824 y febrero de 1826 el Imperio británico y el birmano libraron la primera de sus tres guerras del siglo. Ganaron los británicos, que obtuvieron el control de Assam, Manipur, Cachar, Jaintia, Arakan y Tenasserim, e impusieron una indemnización de un millón de libras y un tratado comercial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera guerra anglo-birmana",
+      "url": "https://es.wikipedia.org/wiki/Primera_guerra_anglo-birmana",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El coste",
+     "nivel": "hecho",
+     "texto": "Fue la guerra más larga y cara de la India británica: murieron quince mil miembros del ejército británico y un número desconocido de birmanos y civiles; el gasto contribuyó a una crisis en 1833. Para Birmania fue el principio del fin de su independencia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "primera-guerra-carlista-1833",
    "tipo": "hecho",
    "titulo": "La primera guerra carlista (1833-1840)",
@@ -55045,6 +59263,54 @@ window.CRONO = {
      "titulo": "Cuándo acaba",
      "nivel": "hecho",
      "texto": "El convenio de Vergara (31 de agosto de 1839) cerró la guerra en el norte; Cabrera resistió en el Maestrazgo hasta 1840 (caída de Morella y paso a Francia)."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "primera-guerra-italo-etiope-1895",
+   "tipo": "hecho",
+   "titulo": "La primera guerra ítalo-etíope (1895-1896)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1895,
+    "hasta": 1896,
+    "fuente": "oficial",
+    "texto": "1895 – 1896"
+   },
+   "resumen": "Etiopía rechaza la invasión italiana.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre 1895 y 1896 Italia intentó conquistar Etiopía, que resistió con éxito; es uno de los pocos casos del siglo XIX en que un país africano frenó a una potencia europea.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera guerra ítalo-etíope",
+      "url": "https://es.wikipedia.org/wiki/Primera_guerra_ítalo-etíope",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conferencia-de-berlin-1884",
+     "nota": "Reparto de África."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Fuerzas",
+     "nivel": "hecho",
+     "texto": "Los etíopes eran muy superiores en número, estaban bien armados y contaron con ayuda rusa y francesa; el ejército italiano usaba material anticuado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -55201,6 +59467,63 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "primera-internacional-1864",
+   "tipo": "hecho",
+   "titulo": "La Primera Internacional (1864)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1864,
+    "hasta": 1876,
+    "fuente": "oficial",
+    "texto": "1864 – 1876"
+   },
+   "resumen": "En Londres nace la Asociación Internacional de Trabajadores, que reúne a sindicalistas, socialistas y anarquistas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Asociación Internacional de Trabajadores se fundó en Londres en 1864 y agrupó al principio a sindicalistas ingleses, anarquistas y socialistas franceses y republicanos italianos, para organizar políticamente al proletariado. Colaboraron Marx, Engels y Bakunin.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera Internacional",
+      "url": "https://es.wikipedia.org/wiki/Primera_Internacional",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Asociación Internacional de los Trabajadores",
+      "url": "https://es.wikipedia.org/wiki/Asociación_Internacional_de_los_Trabajadores",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "karl-marx",
+     "nota": "Participante."
+    },
+    {
+     "id": "segunda-internacional-1889",
+     "nota": "Su sucesora socialista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La ruptura",
+     "nivel": "hecho",
+     "texto": "Las diferencias entre los partidarios de Marx, favorables a partidos obreros centralizados que conquistaran el poder del Estado, y los de Bakunin llevaron a la escisión."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "primera-republica-espanola-1873",
    "tipo": "hecho",
    "titulo": "La Primera República española (1873-1874)",
@@ -55354,6 +59677,57 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "proclamacion-de-la-republica-en-brasil-1889",
+   "tipo": "hecho",
+   "titulo": "Brasil proclama la República (1889)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1889,
+    "fuente": "oficial",
+    "texto": "15 de noviembre de 1889"
+   },
+   "resumen": "Un golpe militar sin violencia depone al emperador Pedro II.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 15 de noviembre de 1889 un grupo de militares encabezados por el mariscal Deodoro da Fonseca depuso en Río de Janeiro, sin violencia, al emperador Pedro II y a su gobierno, e instauró la república.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Proclamación de la República (Brasil)",
+      "url": "https://es.wikipedia.org/wiki/Proclamación_de_la_República_(Brasil)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "abolicion-de-la-esclavitud-en-brasil-1888",
+     "nota": "El año anterior."
+    },
+    {
+     "id": "independencia-de-brasil-1822",
+     "nota": "Origen del imperio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El mismo día",
+     "nivel": "hecho",
+     "texto": "Se formó un gobierno provisional presidido por Deodoro."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "protestas-de-tiananmen-1989",
@@ -56138,6 +60512,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "rebelion-donghak-1894",
+   "tipo": "hecho",
+   "titulo": "La rebelión campesina Donghak en Corea (1894)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1894,
+    "fuente": "oficial",
+    "texto": "1894"
+   },
+   "resumen": "Campesinos coreanos y seguidores de la religión Donghak se alzan contra los abusos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1894 campesinos y seguidores de la religión Donghak se levantaron en armas en Corea contra las medidas opresivas del magistrado de Gobu. Dirigidos por Jeon Bongjun, vencieron a fuerzas del gobierno y tomaron la fortaleza de Jeonju.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rebelión Donghak",
+      "url": "https://es.wikipedia.org/wiki/Rebelión_Donghak",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-chino-japonesa-1894",
+     "nota": "Guerra del mismo año por Corea."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El detonante",
+     "nivel": "hecho",
+     "texto": "Obras forzosas, impuestos y multas para enriquecer al magistrado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El desenlace no figura en lo leído; falta completarlo."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "rebelion-taiping-1850",
    "tipo": "hecho",
    "titulo": "La rebelión Taiping en China (1850-1864)",
@@ -56196,6 +60617,58 @@ window.CRONO = {
      "titulo": "El programa",
      "nivel": "hecho",
      "texto": "Tomaron Nankín como capital y defendían reformas radicales, entre ellas el reparto de tierras. La ciudad cayó en 1864."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "reconstruccion-de-estados-unidos-1865",
+   "tipo": "hecho",
+   "titulo": "La Reconstrucción en Estados Unidos (1865-1877)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1865,
+    "hasta": 1877,
+    "fuente": "oficial",
+    "texto": "1865 – 1877"
+   },
+   "resumen": "Etapa posterior a la guerra de Secesión: reintegración del sur, fin de la esclavitud y derechos para los libertos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Reconstrucción abarca de 1865 a 1877. Acabó con los restos del nacionalismo confederado y con la esclavitud, e hizo de los antiguos esclavos ciudadanos con derechos en apariencia garantizados por tres enmiendas constitucionales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reconstrucción (Estados Unidos)",
+      "url": "https://es.wikipedia.org/wiki/Reconstrucción_(Estados_Unidos)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-secesion",
+     "nota": "Su origen."
+    },
+    {
+     "id": "asesinato-de-lincoln-1865",
+     "nota": "Cambio de presidente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Tres memorias",
+     "nivel": "hecho",
+     "texto": "La fuente distingue una visión de reconciliación, otra de supremacía blanca, con terror y violencia, y otra de emancipación e igualdad para los afroamericanos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -56511,6 +60984,53 @@ window.CRONO = {
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
+  },
+  {
+   "id": "reforma-de-los-cien-dias-1898",
+   "tipo": "hecho",
+   "titulo": "La reforma de los Cien Días en China (1898)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1898,
+    "fuente": "oficial",
+    "texto": "11 de junio – 21 de septiembre de 1898"
+   },
+   "resumen": "El emperador Guangxu emprende reformas que la emperatriz viuda corta de raíz.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre el 11 de junio y el 21 de septiembre de 1898 el emperador Guangxu, con reformistas encabezados por Kang Youwei, lanzó un amplio programa para sacar a China de la postración. La emperatriz viuda Cixi lo cortó, recluyó al emperador y detuvo a los reformistas; seis fueron decapitados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reforma de los Cien Días",
+      "url": "https://es.wikipedia.org/wiki/Reforma_de_los_Cien_Días",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "levantamiento-de-los-boxers-1899",
+     "nota": "Reacción posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El motivo",
+     "nivel": "hecho",
+     "texto": "Respondía a las agresiones de las potencias occidentales y de Japón."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "reforma-economica-china-1978",
@@ -57088,6 +61608,61 @@ window.CRONO = {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "La fuente menciona el soborno de nobles influyentes por las potencias vecinas y una autoridad central débil. En el último reparto Rusia se quedó con cerca de la mitad."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "republica-romana-1849",
+   "tipo": "hecho",
+   "titulo": "La República Romana (1849)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1849,
+    "fuente": "oficial",
+    "texto": "1849"
+   },
+   "resumen": "Tras huir Pío IX, Roma proclama una república con un triunvirato en el que está Mazzini.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1849, después de que Pío IX huyera ante la presión de los liberales romanos, se instauró en los Estados Pontificios la República Romana, gobernada por un triunvirato de Carlo Armellini, Giuseppe Mazzini y Aurelio Saffi.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): República Romana (1849)",
+      "url": "https://es.wikipedia.org/wiki/República_Romana_(1849)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1848",
+     "nota": "Su contexto."
+    },
+    {
+     "id": "joven-italia",
+     "nota": "Obra de Mazzini."
+    },
+    {
+     "id": "fin-estados-pontificios-1870",
+     "nota": "Final del poder temporal."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El contexto",
+     "nivel": "hecho",
+     "texto": "Italia vivía la agitación de 1848: constituciones, rebeliones en Milán y Venecia y la primera guerra de independencia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -58068,6 +62643,57 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "revolucion-belga-1830",
+   "tipo": "hecho",
+   "titulo": "La Revolución belga (1830)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1830,
+    "fuente": "oficial",
+    "texto": "agosto – septiembre de 1830"
+   },
+   "resumen": "Las provincias del sur se separan del Reino Unido de los Países Bajos y nace Bélgica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En 1830 las provincias meridionales, de mayoría católica, se alzaron contra el predominio del norte, mayoritariamente protestante, en el Reino Unido de los Países Bajos. En pocas semanas lograron la secesión de Flandes y Valonia y la formación de Bélgica; parte de Luxemburgo siguió en unión personal con el reino hasta 1890.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución belga",
+      "url": "https://es.wikipedia.org/wiki/Revolución_belga",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1830",
+     "nota": "Parte de esa oleada."
+    },
+    {
+     "id": "congreso-de-viena-1814",
+     "nota": "Creó el reino que se rompió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Raíces",
+     "nivel": "hecho",
+     "texto": "Norte y sur habían sido reunidos en 1815 tras el Congreso de Viena; las diferencias religiosas, lingüísticas y económicas de unos 250 años de separación salieron pronto a la luz."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "revolucion-china-1949",
    "tipo": "hecho",
    "titulo": "Revolución china de 1949",
@@ -58561,6 +63187,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "revolucion-francesa-de-1848",
+   "tipo": "hecho",
+   "titulo": "La Revolución de febrero de 1848 en Francia",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1848,
+    "fuente": "oficial",
+    "texto": "22 – 25 de febrero de 1848"
+   },
+   "resumen": "Una insurrección en París derriba a Luis Felipe y proclama la Segunda República.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre el 22 y el 24 de febrero de 1848 una insurrección en París, desatada por la prohibición de un acto de la campaña de los banquetes, obligó al rey Luis Felipe a abdicar y acabó con la Monarquía de Julio. El 25 se proclamó la Segunda República.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución francesa de 1848",
+      "url": "https://es.wikipedia.org/wiki/Revolución_francesa_de_1848",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1848",
+     "nota": "La oleada europea."
+    },
+    {
+     "id": "segundo-imperio-frances-1852",
+     "nota": "Final de la república."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su eco",
+     "nivel": "hecho",
+     "texto": "Fracasaron los intentos de salvar la monarquía con una regencia y se formó un gobierno provisional. La revolución contribuyó a desencadenar la «Primavera de los Pueblos»."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "revolucion-gloriosa-1688",
    "tipo": "hecho",
    "titulo": "La Revolución Gloriosa en Inglaterra (1688)",
@@ -58783,6 +63460,58 @@ window.CRONO = {
      "titulo": "El coste",
      "nivel": "hecho",
      "texto": "La intervención a gran escala empezó el 4 de noviembre; la fuente cifra unos 3.000 húngaros muertos, miles de detenidos o ejecutados y muchos huidos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revolucion-hungara-de-1848",
+   "tipo": "hecho",
+   "titulo": "La revolución y guerra de independencia de Hungría (1848-1849)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1848,
+    "hasta": 1849,
+    "fuente": "oficial",
+    "texto": "desde el 15 de marzo de 1848"
+   },
+   "resumen": "Hungría se levanta contra los Habsburgo; la revolución se convierte en guerra de independencia y fracasa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La revolución húngara empezó el 15 de marzo de 1848 y, a diferencia de otras del mismo año, se convirtió en una guerra por la independencia del Imperio austríaco. Fracasó, pero es uno de los pilares de la identidad nacional húngara.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución húngara de 1848",
+      "url": "https://es.wikipedia.org/wiki/Revolución_húngara_de_1848",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revoluciones-de-1848",
+     "nota": "La oleada europea."
+    },
+    {
+     "id": "imperio-austrohungaro-1867",
+     "nota": "Arreglo posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Figuras",
+     "nivel": "hecho",
+     "texto": "Entre sus dirigentes y símbolos están Lajos Kossuth, Sándor Petőfi y Mór Jókai."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -59022,6 +63751,57 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "revolucion-liberal-de-oporto-1820",
+   "tipo": "hecho",
+   "titulo": "La revolución liberal de Oporto (1820)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1820,
+    "fuente": "oficial",
+    "texto": "24 de agosto de 1820"
+   },
+   "resumen": "Un levantamiento en Oporto acaba con la monarquía absoluta en Portugal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La revolución iniciada en Oporto el 24 de agosto de 1820 extendió el liberalismo por Portugal y puso fin a la monarquía absoluta. Las Cortes constituyentes aprobaron la Constitución de 1822, inspirada en la de Cádiz.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución liberal de Oporto",
+      "url": "https://es.wikipedia.org/wiki/Revolución_liberal_de_Oporto",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "trienio-liberal-1820",
+     "nota": "Movimiento paralelo en España."
+    },
+    {
+     "id": "independencia-de-brasil-1822",
+     "nota": "Consecuencia en Brasil."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Brasil",
+     "nivel": "hecho",
+     "texto": "En ese contexto se produjo la independencia de Brasil."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -59481,6 +64261,105 @@ window.CRONO = {
      "titulo": "Dónde empieza y cuándo acaba",
      "nivel": "hecho",
      "texto": "La primera revuelta estalló en Palermo el 12 de enero de 1848; la de París, en febrero, es la que encendió la oleada europea. Las revoluciones habían fracasado en su mayoría a mediados de 1849, y hacia 1851 casi toda Europa había vuelto políticamente a la situación anterior."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revuelta-de-haymarket-1886",
+   "tipo": "hecho",
+   "titulo": "La revuelta de Haymarket, en Chicago (1886)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1886,
+    "fuente": "oficial",
+    "texto": "4 de mayo de 1886"
+   },
+   "resumen": "Una bomba y la represión en Chicago, durante la huelga por la jornada de ocho horas, dan origen al Primero de Mayo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 4 de mayo de 1886, en la plaza Haymarket de Chicago, culminaron las protestas iniciadas el 1 de mayo por la jornada de ocho horas: durante una concentración se lanzó una bomba contra la policía que intentaba disolverla. En el juicio posterior, luego considerado ilegítimo, ocho trabajadores anarquistas fueron procesados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revuelta de Haymarket",
+      "url": "https://es.wikipedia.org/wiki/Revuelta_de_Haymarket",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-internacional-1889",
+     "nota": "Movimiento obrero de la época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Las condenas",
+     "nivel": "hecho",
+     "texto": "Cinco fueron condenados a muerte, uno de ellos se suicidó antes de la ejecución, y tres fueron encarcelados. Se les conoce como los Mártires de Chicago."
+    },
+    {
+     "titulo": "El legado",
+     "nivel": "hecho",
+     "texto": "De aquí viene la conmemoración del 1 de mayo; Estados Unidos y Canadá celebran el trabajo en septiembre."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La autoría de la bomba es cuestión discutida y no se fija aquí."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "revuelta-decembrista-1825",
+   "tipo": "hecho",
+   "titulo": "La revuelta decembrista en Rusia (1825)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1825,
+    "fuente": "oficial",
+    "texto": "26 de diciembre de 1825 (14 en calendario juliano)"
+   },
+   "resumen": "Oficiales rusos sublevan a unos 3000 soldados en San Petersburgo contra el poder imperial.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 14 de diciembre de 1825 según el calendario juliano (26 en el gregoriano), un grupo de oficiales del ejército ruso se sublevó con cerca de 3000 soldados y tomó la plaza del Senado de San Petersburgo. Por el mes se les llamó decembristas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revuelta decembrista",
+      "url": "https://es.wikipedia.org/wiki/Revuelta_decembrista",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "emancipacion-de-los-siervos-en-rusia-1861",
+     "nota": "Reforma posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La memoria",
+     "nivel": "hecho",
+     "texto": "La plaza fue rebautizada como plaza Decembrista en 1925, en el centenario."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -61628,6 +66507,111 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "segunda-guerra-anglo-afgana-1878",
+   "tipo": "hecho",
+   "titulo": "La segunda guerra anglo-afgana (1878-1880)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1878,
+    "hasta": 1880,
+    "fuente": "oficial",
+    "texto": "1878 – 1880"
+   },
+   "resumen": "Victoria británica: Afganistán conserva su gobierno interior y entrega su política exterior.",
+   "segun": [],
+   "oficial": {
+    "resumen": "De 1878 a 1880 el Reino Unido combatió al emirato de Sher Ali Khan. Venció y, por el Tratado de Gandamak, Afganistán mantuvo la soberanía interna pero cedió a los británicos sus relaciones exteriores y territorios fronterizos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segunda guerra anglo-afgana",
+      "url": "https://es.wikipedia.org/wiki/Segunda_guerra_anglo-afgana",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-guerra-anglo-afgana-1839",
+     "nota": "La primera."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El objetivo",
+     "nivel": "hecho",
+     "texto": "Frenar la expansión rusa hacia la India."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "segunda-guerra-carlista-1846",
+   "tipo": "hecho",
+   "titulo": "La guerra de los Matiners (1846-1849)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1846,
+    "hasta": 1849,
+    "fuente": "oficial",
+    "texto": "septiembre de 1846 – mayo de 1849"
+   },
+   "resumen": "Levantamiento carlista, sobre todo en Cataluña, tras fracasar el proyecto de casar a Isabel II con el pretendiente.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre septiembre de 1846 y mayo de 1849 hubo en Cataluña un levantamiento carlista, llamado de los Matiners, motivado por el fracaso del proyecto de casar a Isabel II con Carlos Luis de Borbón; la reina se casó con su primo Francisco de Asís.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segunda guerra carlista",
+      "url": "https://es.wikipedia.org/wiki/Segunda_guerra_carlista",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-guerra-carlista-1833",
+     "nota": "La anterior."
+    },
+    {
+     "id": "tercera-guerra-carlista-1872",
+     "nota": "La siguiente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Las fuerzas",
+     "nivel": "hecho",
+     "texto": "A fines de 1847 había unos 4000 carlistas armados frente a 40 000 soldados; Cabrera volvió a las montañas."
+    },
+    {
+     "titulo": "Un nombre discutido",
+     "nivel": "hecho",
+     "texto": "Algunos historiadores la ven más como levantamiento que como guerra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "segunda-guerra-de-los-boeres-1899",
    "tipo": "hecho",
    "titulo": "La segunda guerra de los bóeres (1899–1902)",
@@ -61845,6 +66829,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "segunda-internacional-1889",
+   "tipo": "hecho",
+   "titulo": "La Segunda Internacional (1889)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1889,
+    "fuente": "oficial",
+    "texto": "1889"
+   },
+   "resumen": "Los partidos socialistas y laboristas se coordinan en una nueva Internacional.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Segunda Internacional se formó en 1889 con partidos socialistas y laboristas que querían coordinar su actividad. A diferencia de la primera, no tenía un consejo general que la dirigiera: cada partido era independiente en su país.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segunda Internacional",
+      "url": "https://es.wikipedia.org/wiki/Segunda_Internacional",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-internacional-1864",
+     "nota": "Antecesora."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Diferencia clave",
+     "nivel": "hecho",
+     "texto": "Era una coordinación de partidos autónomos, no una organización centralizada."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "segunda-republica-espanola-1931",
    "tipo": "hecho",
    "titulo": "La proclamación de la Segunda República española (1931)",
@@ -61901,6 +66932,109 @@ window.CRONO = {
      "titulo": "Las reformas",
      "nivel": "hecho",
      "texto": "La República emprendió la autonomía regional y la separación de la Iglesia, lo que polarizó el país."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "segundo-imperio-frances-1852",
+   "tipo": "hecho",
+   "titulo": "Napoleón III y el Segundo Imperio francés (1852-1870)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1852,
+    "hasta": 1870,
+    "fuente": "oficial",
+    "texto": "2 de diciembre de 1852 – 1870"
+   },
+   "resumen": "Luis Napoleón Bonaparte, presidente de la República, se proclama emperador tras un golpe de Estado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 2 de diciembre de 1851 Luis Napoleón Bonaparte, presidente de la Segunda República, dio un golpe de Estado y disolvió el parlamento. Un año después se proclamó el Imperio y tomó el nombre de Napoleón III. El régimen duró hasta 1870.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segundo Imperio francés",
+      "url": "https://es.wikipedia.org/wiki/Segundo_Imperio_francés",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-de-1848",
+     "nota": "Origen de la república."
+    },
+    {
+     "id": "guerra-franco-prusiana",
+     "nota": "Su final."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La legitimación",
+     "nivel": "hecho",
+     "texto": "La proclamación la aprobó un Senado depurado de oposición y la ratificó un referéndum. En su primera etapa el Imperio limitó libertades y censuró."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "seguros-sociales-de-bismarck-1883",
+   "tipo": "hecho",
+   "titulo": "Los seguros sociales de Bismarck (1883)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1883,
+    "fuente": "oficial",
+    "texto": "desde 1883"
+   },
+   "resumen": "El canciller alemán pone en marcha programas sociales para frenar al socialismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Desde 1883 el Imperio alemán aplicó, por iniciativa de Otto von Bismarck, un conjunto de programas sociales pensado para apaciguar a la clase obrera y restar apoyo al socialismo y al Partido Socialdemócrata, después de haberlo intentado con las leyes antisocialistas. Se le llamó «socialismo de Estado».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): State Socialism (Germany)",
+      "url": "https://en.wikipedia.org/wiki/State_Socialism_(Germany)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Su impulsor."
+    },
+    {
+     "id": "unificacion-alemana-1871",
+     "nota": "El Estado que los aplicó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El resultado político",
+     "nivel": "hecho",
+     "texto": "No logró apartar a los socialdemócratas del poder parlamentario: en 1912 eran el partido más numeroso del Reichstag. El nombre lo acuñaron sus adversarios liberales y Bismarck acabó aceptándolo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -63270,6 +68404,57 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "standard-oil-1870",
+   "tipo": "hecho",
+   "titulo": "Nace la Standard Oil (1870)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1870,
+    "fuente": "oficial",
+    "texto": "1870"
+   },
+   "resumen": "La empresa petrolera de John D. Rockefeller se convierte en el mayor refinador del mundo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Standard Oil, fundada en Ohio en 1870 y presidida por John D. Rockefeller, su principal accionista, abarcó producción, transporte, refino y venta y llegó a ser el mayor refinador de petróleo del mundo y una de las primeras grandes multinacionales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Standard Oil",
+      "url": "https://es.wikipedia.org/wiki/Standard_Oil",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "rockefeller-monopolio-petroquimica-medicina",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "ley-sherman-antitrust-1890",
+     "nota": "Respuesta legal a los monopolios."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los ferrocarriles",
+     "nivel": "hecho",
+     "texto": "Creció gracias a acuerdos secretos con las compañías ferroviarias para abaratar el transporte a cambio de un volumen constante; los precios bajaron mucho. La fuente recoge también los abusos posteriores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "steiner-archivo-goethe-weimar",
    "tipo": "hecho",
    "titulo": "Steiner y el archivo de Goethe y Schiller en Weimar",
@@ -63962,6 +69147,57 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "syllabus-de-pio-ix-1864",
+   "tipo": "hecho",
+   "titulo": "El Syllabus de errores de Pío IX (1864)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1864,
+    "fuente": "oficial",
+    "texto": "8 de diciembre de 1864"
+   },
+   "resumen": "Pío IX publica una lista de ochenta proposiciones que considera errores de su tiempo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 8 de diciembre de 1864, junto con la encíclica Quanta cura, la Santa Sede publicó el Syllabus: un índice de 80 proposiciones que Pío IX consideraba errores o herejías, con remisión a los documentos donde se explicaban.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Syllabus of Errors",
+      "url": "https://en.wikipedia.org/wiki/Syllabus_of_Errors",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "concilio-vaticano-i-1869",
+     "nota": "Concilio posterior."
+    },
+    {
+     "id": "mirari-vos-1832",
+     "nota": "Antecedente doctrinal."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contra qué iba",
+     "nivel": "hecho",
+     "texto": "Los documentos remitidos respondían al liberalismo, el modernismo, el relativismo moral, la secularización y la separación política de Europa respecto de las monarquías católicas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "taula-de-canvi-barcelona",
@@ -64842,6 +70078,58 @@ window.CRONO = {
    ],
    "naturaleza": "arquitecturas",
    "vista": "religion"
+  },
+  {
+   "id": "tercera-guerra-carlista-1872",
+   "tipo": "hecho",
+   "titulo": "La tercera guerra carlista (1872-1876)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1872,
+    "hasta": 1876,
+    "fuente": "oficial",
+    "texto": "desde el 21 de abril de 1872 hasta 1876"
+   },
+   "resumen": "Guerra civil española entre los partidarios del pretendiente Carlos y los gobiernos de Amadeo I, la República y Alfonso XII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La tercera guerra carlista, de 1872 a 1876, enfrentó a los partidarios de Carlos, duque de Madrid, con los gobiernos de Amadeo I, de la Primera República y de Alfonso XII, sobre todo en las provincias vascas, Navarra y Cataluña. El pretendiente fijó el inicio para el 21 de abril de 1872.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tercera Guerra Carlista",
+      "url": "https://es.wikipedia.org/wiki/Tercera_Guerra_Carlista",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "amadeo-i-de-espana",
+     "nota": "Rey al empezar."
+    },
+    {
+     "id": "restauracion-borbonica-en-espana-1874",
+     "nota": "Gobierno al acabar."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El programa",
+     "nivel": "hecho",
+     "texto": "Defendía el orden y la unidad católica y la restauración de fueros. Cabrera había dejado antes la jefatura por no ver posible la victoria."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "testamento-hitler",
@@ -66177,6 +71465,111 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "traslado-forzoso-de-los-indios-1830",
+   "tipo": "hecho",
+   "titulo": "La ley de traslado forzoso de los indios y el Sendero de Lágrimas (1830-1850)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1830,
+    "hasta": 1850,
+    "fuente": "oficial",
+    "texto": "ley del 28 de mayo de 1830"
+   },
+   "resumen": "Estados Unidos expulsa a decenas de miles de indígenas del este al oeste del Misisipi.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La ley promulgada el 28 de mayo de 1830 por el presidente Andrew Jackson autorizó negociar con las tribus su salida del este a cambio de bienes y tierras al oeste del Misisipi. Entre 1830 y 1850 unos 100 000 indígenas de las llamadas Cinco Tribus Civilizadas fueron desplazados por la fuerza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de Traslado Forzoso de los Indios",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_Traslado_Forzoso_de_los_Indios",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Sendero de Lágrimas",
+      "url": "https://es.wikipedia.org/wiki/Sendero_de_Lágrimas",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "masacre-de-wounded-knee-1890",
+     "nota": "Violencia posterior contra pueblos indígenas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Apoyos y resistencia",
+     "nivel": "hecho",
+     "texto": "La apoyaban la población del sur y del noroeste; se oponían las tribus y el Partido Whig. Los cherokees intentaron pararla sin éxito."
+    },
+    {
+     "titulo": "La calificación",
+     "nivel": "hecho",
+     "texto": "Las fuentes lo describen como limpieza étnica y recogen que se ha calificado de genocidio por las muertes en los traslados."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-cobden-chevalier-1860",
+   "tipo": "hecho",
+   "titulo": "El tratado de libre comercio Cobden-Chevalier (1860)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1860,
+    "fuente": "oficial",
+    "texto": "23 de enero de 1860"
+   },
+   "resumen": "Francia y el Reino Unido firman un tratado de libre comercio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 23 de enero de 1860 el Reino Unido y Francia firmaron un tratado de libre comercio conocido por los nombres de sus principales inspiradores, Richard Cobden y Michel Chevalier.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado Cobden-Chevalier",
+      "url": "https://es.wikipedia.org/wiki/Tratado_Cobden-Chevalier",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "derogacion-de-las-leyes-de-cereales-1846",
+     "nota": "Giro librecambista británico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo leído",
+     "nivel": "hecho",
+     "texto": "La fuente consultada solo da fecha, partes e inspiradores en su introducción."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "tratado-de-brest-litovsk-1918",
    "tipo": "hecho",
    "titulo": "El tratado de Brest-Litovsk (1918)",
@@ -66340,6 +71733,53 @@ window.CRONO = {
      "titulo": "Cambios",
      "nivel": "hecho",
      "texto": "La Comunidad Económica Europea pasó a llamarse Comunidad Europea y el Parlamento ganó poder con la codecisión."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-de-nankin-1842",
+   "tipo": "hecho",
+   "titulo": "El Tratado de Nankín (1842)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1842,
+    "fuente": "oficial",
+    "texto": "29 de agosto de 1842"
+   },
+   "resumen": "China firma la paz con el Reino Unido tras perder la primera guerra del Opio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El 29 de agosto de 1842, a bordo del buque británico Cornwallis, Henry Pottinger y los representantes de la dinastía Qing firmaron el tratado que cerró la primera guerra del Opio. Tenía trece artículos y lo ratificaron diez meses después.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Nankín",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Nankín",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerras-del-opio",
+     "nota": "La guerra que cierra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La forma",
+     "nivel": "hecho",
+     "texto": "Se negoció tras la derrota china; el contenido de las cláusulas no figura en lo leído."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -68295,6 +73735,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "union-monetaria-latina-1865",
+   "tipo": "hecho",
+   "titulo": "La Unión Monetaria Latina (1865-1927)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1865,
+    "hasta": 1927,
+    "fuente": "oficial",
+    "texto": "1865 – 1927"
+   },
+   "resumen": "Varios países europeos intentan unificar sus monedas en un sistema común.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Unión Monetaria Latina se creó en 1865 para unificar varias divisas europeas en una moneda utilizable en todos los Estados miembros, cuando las monedas nacionales eran aún de oro y plata. Se disolvió en 1927.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Unión Monetaria Latina",
+      "url": "https://es.wikipedia.org/wiki/Unión_Monetaria_Latina",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "patron-oro-1870",
+     "nota": "Sistema monetario de la época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Duración",
+     "nivel": "hecho",
+     "texto": "Duró más de sesenta años."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "union-protestante-liga-catolica",
    "tipo": "hecho",
    "titulo": "Unión Protestante y Liga Católica",
@@ -69465,6 +74953,53 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "vicalvarada-1854",
+   "tipo": "hecho",
+   "titulo": "La Vicalvarada (1854)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1854,
+    "fuente": "oficial",
+    "texto": "28 de junio – 28 de julio de 1854"
+   },
+   "resumen": "Pronunciamiento de O'Donnell e insurrección popular que abren el bienio progresista en España.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entre el 28 de junio y el 28 de julio de 1854 un pronunciamiento militar encabezado por Leopoldo O'Donnell, que empezó con un choque junto a Vicálvaro, seguido de una insurrección popular, puso fin a la década moderada y abrió el bienio progresista (1854-1856).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución española de 1854",
+      "url": "https://es.wikipedia.org/wiki/Revolución_española_de_1854",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Revolución posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El reinado",
+     "nivel": "hecho",
+     "texto": "Ocurrió bajo Isabel II."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -71385,6 +76920,58 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "abraham-lincoln",
+   "tipo": "persona",
+   "titulo": "Abraham Lincoln",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1809,
+    "hasta": 1865,
+    "fuente": "oficial",
+    "texto": "12-2-1809 – 15-4-1865"
+   },
+   "resumen": "Decimosexto presidente de Estados Unidos; dirigió la guerra de Secesión, contribuyó a abolir la esclavitud y fue asesinado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Abraham Lincoln (Kentucky, 12-2-1809 – Washington, 15-4-1865) presidió Estados Unidos desde marzo de 1861 hasta su asesinato. Dirigió el país en la guerra de Secesión, venció a los Estados Confederados y tuvo un papel importante en la abolición de la esclavitud.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Abraham Lincoln",
+      "url": "https://es.wikipedia.org/wiki/Abraham_Lincoln",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-de-lincoln-1865",
+     "nota": "Su muerte."
+    },
+    {
+     "id": "guerra-de-secesion",
+     "nota": "La dirigió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antes de la presidencia",
+     "nivel": "hecho",
+     "texto": "Autodidacta, abogado en Illinois y dirigente whig, llegó al Congreso en 1846; defendió la modernización económica con banca, impuestos y ferrocarriles."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "abraham-maslow",
    "tipo": "persona",
    "titulo": "Abraham Maslow",
@@ -73095,6 +78682,58 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "amadeo-i-de-espana",
+   "tipo": "persona",
+   "titulo": "Amadeo I de España",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1845,
+    "hasta": 1890,
+    "fuente": "oficial",
+    "texto": "30-5-1845 – 18-1-1890"
+   },
+   "resumen": "Príncipe de la casa de Saboya elegido rey de España en 1870; abdicó en 1873.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Amadeo I (Turín, 30-5-1845 – Turín, 18-1-1890), primer duque de Aosta, fue elegido rey de España por las Cortes en 1870, tras el destronamiento de Isabel II, y reinó desde el 2 de enero de 1871 hasta el 11 de febrero de 1873. Su abdicación llevó a la Primera República.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Amadeo I de España",
+      "url": "https://es.wikipedia.org/wiki/Amadeo_I_de_España",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Abrió el trono."
+    },
+    {
+     "id": "primera-republica-espanola-1873",
+     "nota": "Le sucedió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Un reinado inestable",
+     "nivel": "hecho",
+     "texto": "Hubo seis gabinetes, la guerra independentista de Cuba y una nueva guerra carlista desde 1872."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -76205,6 +81844,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "clay-shaw",
+   "tipo": "persona",
+   "titulo": "Clay Shaw",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1913,
+    "hasta": 1974,
+    "fuente": "oficial",
+    "texto": "17-3-1913 – 15-8-1974"
+   },
+   "resumen": "Empresario de Nueva Orleans, único procesado por el asesinato de Kennedy y absuelto en 1969.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Clay Shaw (17-3-1913 – 15-8-1974) fue un militar y empresario de Nueva Orleans, y contacto ocasional del servicio de contactos internos de la CIA. Fue la única persona llevada a juicio por participar en el asesinato de Kennedy, a raíz de la investigación del fiscal Jim Garrison, y un jurado lo absolvió en 1969.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Clay Shaw",
+      "url": "https://en.wikipedia.org/wiki/Clay_Shaw",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Clay Shaw",
+      "url": "https://es.wikipedia.org/wiki/Clay_Shaw",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "juicio-de-clay-shaw-1969",
+     "nota": "Su juicio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El veredicto",
+     "nivel": "hecho",
+     "texto": "El jurado deliberó menos de una hora antes de absolverlo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La especulación posterior sobre su papel no cambia el veredicto."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "clinton-roosevelt",
    "tipo": "persona",
    "titulo": "Clinton Roosevelt",
@@ -77803,6 +83495,54 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "earl-warren",
+   "tipo": "persona",
+   "titulo": "Earl Warren",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1891,
+    "hasta": 1974,
+    "fuente": "oficial",
+    "texto": "19-3-1891 – 9-7-1974"
+   },
+   "resumen": "Presidente del Tribunal Supremo de Estados Unidos (1953-1969) y de la comisión que investigó el asesinato de Kennedy.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Earl Warren (Los Ángeles, 19-3-1891 – Washington, 9-7-1974) fue gobernador de California de 1943 a 1953, candidato a la vicepresidencia en 1948 y presidente del Tribunal Supremo desde octubre de 1953 hasta junio de 1969. En 1964 presidió la comisión que investigó el asesinato de Kennedy.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Earl Warren",
+      "url": "https://es.wikipedia.org/wiki/Earl_Warren",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "comision-warren-zapruder-1964",
+     "nota": "La presidió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su peso",
+     "nivel": "hecho",
+     "texto": "Se le considera uno de los jueces y dirigentes políticos más influyentes de la historia del Tribunal Supremo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las conclusiones de su comisión se discuten en las fichas del caso."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -86728,6 +92468,58 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "jack-ruby",
+   "tipo": "persona",
+   "titulo": "Jack Ruby",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1911,
+    "hasta": 1967,
+    "fuente": "oficial",
+    "texto": "25-3-1911 – 3-1-1967"
+   },
+   "resumen": "Empresario de clubes nocturnos de Dallas que mató a Lee Harvey Oswald el 24 de noviembre de 1963.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Jack Ruby, nacido Jacob Rubenstein (Chicago, 25-3-1911 – Dallas, 3-1-1967), fue un empresario de la noche y figura secundaria del hampa que mató a Lee Harvey Oswald el 24 de noviembre de 1963. Un jurado lo declaró culpable y lo condenó a muerte; obtuvo en apelación un nuevo juicio, pero murió antes, de una embolia pulmonar causada por un cáncer de pulmón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jack Ruby",
+      "url": "https://es.wikipedia.org/wiki/Jack_Ruby",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "muerte-de-oswald-1963",
+     "nota": "Fue quien disparó."
+    },
+    {
+     "id": "comision-warren-zapruder-1964",
+     "nota": "Investigó su actuación."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que concluyó la Comisión Warren",
+     "nivel": "hecho",
+     "texto": "En septiembre de 1964 la comisión concluyó que Ruby actuó solo, por un impulso de rabia por la muerte de Kennedy."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Varios críticos sostuvieron que protegía a figuras del crimen organizado y que formaba parte de una trama; la fuente lo recoge como objeción, no como hecho probado."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "jacob-rothschild",
    "tipo": "persona",
    "titulo": "Jacob Rothschild",
@@ -87230,6 +93022,54 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "james-a-garfield",
+   "tipo": "persona",
+   "titulo": "James A. Garfield",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1831,
+    "hasta": 1881,
+    "fuente": "oficial",
+    "texto": "19-11-1831 – 19-9-1881"
+   },
+   "resumen": "Vigésimo presidente de Estados Unidos, el segundo asesinado, a los pocos meses de asumir.",
+   "segun": [],
+   "oficial": {
+    "resumen": "James Abram Garfield (Ohio, 19-11-1831 – Nueva Jersey, 19-9-1881) fue presidente de Estados Unidos desde el 4 de marzo de 1881 hasta su asesinato en septiembre. Abogado y republicano, fue general en la guerra de Secesión y miembro de la Cámara de Representantes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): James A. Garfield",
+      "url": "https://es.wikipedia.org/wiki/James_A._Garfield",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-de-garfield-1881",
+     "nota": "Su muerte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Una presidencia breve",
+     "nivel": "hecho",
+     "texto": "Duró unos seis meses; es la segunda más corta de la historia del país."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -88122,6 +93962,58 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "jim-garrison",
+   "tipo": "persona",
+   "titulo": "Jim Garrison",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1921,
+    "hasta": 1992,
+    "fuente": "oficial",
+    "texto": "20-11-1921 – 21-10-1992"
+   },
+   "resumen": "Fiscal de distrito de Nueva Orleans que investigó el asesinato de Kennedy y llevó a juicio a Clay Shaw, absuelto en 1969.",
+   "segun": [],
+   "oficial": {
+    "resumen": "James Carothers Garrison (Denison, Iowa, 20-11-1921 – Nueva Orleans, 21-10-1992), del Partido Demócrata, fue fiscal de distrito de Nueva Orleans de 1962 a 1973. Se le conoce sobre todo por su investigación del asesinato de Kennedy y por procesar a Clay Shaw, juicio que acabó en absolución en 1969.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jim Garrison",
+      "url": "https://es.wikipedia.org/wiki/Jim_Garrison",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "juicio-de-clay-shaw-1969",
+     "nota": "Llevó la acusación."
+    },
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Lo investigó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "En el cine",
+     "nivel": "hecho",
+     "texto": "La película «JFK», de Oliver Stone, lo convierte en protagonista, interpretado por Kevin Costner; Garrison aparece brevemente en el papel de Earl Warren."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El juicio no probó la conspiración que sostenía."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "joaquin-de-fiore",
@@ -90951,6 +96843,72 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "lee-harvey-oswald",
+   "tipo": "persona",
+   "titulo": "Lee Harvey Oswald",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1939,
+    "hasta": 1963,
+    "fuente": "oficial",
+    "texto": "18-10-1939 – 24-11-1963"
+   },
+   "resumen": "Antiguo infante de marina estadounidense acusado de asesinar a John F. Kennedy; fue muerto a tiros dos días después, antes de ser juzgado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Lee Harvey Oswald (Nueva Orleans, 18-10-1939 – Dallas, 24-11-1963) fue un antiguo infante de marina estadounidense, acusado del asesinato del presidente Kennedy el 22 de noviembre de 1963. Cinco investigaciones gubernamentales concluyeron que disparó desde el sexto piso del Depósito de Libros Escolares de Texas. Negó las acusaciones. Jack Ruby lo mató el 24 de noviembre en la sede de la policía de Dallas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Lee Harvey Oswald",
+      "url": "https://es.wikipedia.org/wiki/Lee_Harvey_Oswald",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Archives: HSCA, Summary of Findings",
+      "url": "https://www.archives.gov/research/jfk/select-committee-report/summary.html",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Acusado del magnicidio."
+    },
+    {
+     "id": "jack-ruby",
+     "nota": "Lo mató el 24-11-1963."
+    },
+    {
+     "id": "muerte-de-oswald-1963",
+     "nota": "Su muerte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La Unión Soviética",
+     "nivel": "hecho",
+     "texto": "Tras dejar el servicio activo, desertó a la URSS en octubre de 1959, vivió en Minsk hasta junio de 1962 y volvió a Estados Unidos con Marina, su esposa rusa; se estableció en Dallas."
+    },
+    {
+     "titulo": "El 22 de noviembre",
+     "nivel": "hecho",
+     "texto": "Según la fuente, unos 45 minutos después del magnicidio mató al policía J. D. Tippit y fue detenido en un cine por esa muerte; después se le acusó también del asesinato del presidente."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "No llegó a haber juicio. El comité de la Cámara coincidió en que Oswald disparó los tiros que hirieron y mataron al presidente, pero concluyó que probablemente hubo una conspiración; ver la ficha del comité."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "lenin",
    "tipo": "persona",
    "titulo": "Vladímir Lenin",
@@ -92725,6 +98683,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "lyndon-b-johnson",
+   "tipo": "persona",
+   "titulo": "Lyndon B. Johnson",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1908,
+    "hasta": 1973,
+    "fuente": "oficial",
+    "texto": "27-8-1908 – 22-1-1973"
+   },
+   "resumen": "Presidente de Estados Unidos de 1963 a 1969; juró el cargo tras el asesinato de Kennedy.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Lyndon Baines Johnson (Stonewall, Texas, 27-8-1908 – 22-1-1973), demócrata, fue vicepresidente con Kennedy desde 1961 y trigésimo sexto presidente de Estados Unidos de 1963 a 1969; juró el cargo tras el magnicidio. Antes fue representante, senador y líder del Senado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Lyndon B. Johnson",
+      "url": "https://es.wikipedia.org/wiki/Lyndon_B._Johnson",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-kennedy",
+     "nota": "Le sucedió."
+    },
+    {
+     "id": "ley-de-derechos-civiles-1964",
+     "nota": "La impulsó."
+    },
+    {
+     "id": "guerra-de-vietnam",
+     "nota": "La amplió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su balance",
+     "nivel": "hecho",
+     "texto": "Logró la Ley de Derechos Civiles y la del voto, con oposición en su propio partido, además de programas contra la pobreza y de seguro médico para ancianos y pobres. Se le critica por ampliar la participación en la guerra de Vietnam."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Es uno de los presidentes más discutidos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "mably",
    "tipo": "persona",
    "titulo": "Gabriel Bonnot de Mably",
@@ -93049,6 +99063,54 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "malcolm-x",
+   "tipo": "persona",
+   "titulo": "Malcolm X",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1925,
+    "hasta": 1965,
+    "fuente": "oficial",
+    "texto": "19-5-1925 – 21-2-1965"
+   },
+   "resumen": "Orador y ministro religioso, referente de la lucha de los afroestadounidenses y figura de la Nación del Islam, asesinado en 1965.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Malcolm X, nacido Malcolm Little (Omaha, 19-5-1925 – Nueva York, 21-2-1965), fue un orador, ministro religioso y activista estadounidense. En prisión, donde cumplía condena por hurto y allanamiento, se unió a la Nación del Islam; tras salir en 1952 fue uno de sus dirigentes más influyentes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Malcolm X",
+      "url": "https://es.wikipedia.org/wiki/Malcolm_X",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-de-malcolm-x-1965",
+     "nota": "Su muerte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo se le ha juzgado",
+     "nivel": "hecho",
+     "texto": "Se le describe como un defensor de los derechos de los negros y uno de los líderes más influyentes del movimiento; sus detractores lo acusaron de predicar el racismo y la violencia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su ruptura con la organización y sus últimos años quedan por documentar."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "mao-zedong",
@@ -93742,6 +99804,58 @@ window.CRONO = {
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
+  },
+  {
+   "id": "martin-luther-king",
+   "tipo": "persona",
+   "titulo": "Martin Luther King",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1929,
+    "hasta": 1968,
+    "fuente": "oficial",
+    "texto": "15-1-1929 – 4-4-1968"
+   },
+   "resumen": "Pastor bautista y principal portavoz del movimiento por los derechos civiles, premio Nobel de la Paz de 1964, asesinado en 1968.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Martin Luther King Jr. (Atlanta, 15-1-1929 – Memphis, 4-4-1968) fue un pastor y activista bautista, la voz más visible del movimiento por los derechos civiles desde 1955 hasta su asesinato. Defendió métodos no violentos contra la segregación y recibió el Nobel de la Paz en 1964.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Martin Luther King",
+      "url": "https://es.wikipedia.org/wiki/Martin_Luther_King",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-de-martin-luther-king-1968",
+     "nota": "Su muerte."
+    },
+    {
+     "id": "ley-de-derechos-civiles-1964",
+     "nota": "Fruto del movimiento."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los últimos años",
+     "nivel": "hecho",
+     "texto": "Orientó su trabajo hacia la oposición a la guerra de Vietnam y la lucha contra la pobreza."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Ver la ficha de su asesinato."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "masaru-emoto",
@@ -99790,6 +105904,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "robert-f-kennedy",
+   "tipo": "persona",
+   "titulo": "Robert F. Kennedy",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1925,
+    "hasta": 1968,
+    "fuente": "oficial",
+    "texto": "20-11-1925 – 6-6-1968"
+   },
+   "resumen": "Fiscal general y senador, hermano y consejero del presidente Kennedy; asesinado en 1968 cuando aspiraba a la presidencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Robert Francis Kennedy (Brookline, 20-11-1925 – Los Ángeles, 6-6-1968) fue fiscal general de Estados Unidos de 1961 a 1964 y uno de los consejeros de más confianza de su hermano, el presidente. Elegido senador por Nueva York en 1964, murió asesinado en 1968 durante su campaña por la candidatura demócrata.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Robert F. Kennedy",
+      "url": "https://es.wikipedia.org/wiki/Robert_F._Kennedy",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "john-f-kennedy",
+     "nota": "Su hermano."
+    },
+    {
+     "id": "asesinato-de-robert-kennedy-1968",
+     "nota": "Su muerte."
+    },
+    {
+     "id": "crisis-de-los-misiles-1962",
+     "nota": "Intervino."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su trayectoria",
+     "nivel": "hecho",
+     "texto": "Trabajó estrechamente con su hermano en la crisis de los misiles; su apoyo al movimiento por los derechos civiles se considera su principal legado. Rompió con Johnson, entre otras cosas por Vietnam."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Ver la ficha de su asesinato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "robert-hooke",
    "tipo": "persona",
    "titulo": "Robert Hooke",
@@ -104095,6 +110265,58 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "william-mckinley",
+   "tipo": "persona",
+   "titulo": "William McKinley",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1843,
+    "hasta": 1901,
+    "fuente": "oficial",
+    "texto": "29-1-1843 – 14-9-1901"
+   },
+   "resumen": "Vigésimo quinto presidente de Estados Unidos, que gobernó la guerra de 1898 y fue asesinado en 1901.",
+   "segun": [],
+   "oficial": {
+    "resumen": "William McKinley (Ohio, 29-1-1843 – Búfalo, 14-9-1901), republicano y veterano de la guerra de Secesión, fue presidente de Estados Unidos desde 1897 hasta su asesinato. Venció en 1896 y 1900, y con la victoria sobre España el país se convirtió en potencia mundial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): William McKinley",
+      "url": "https://es.wikipedia.org/wiki/William_McKinley",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-de-mckinley-1901",
+     "nota": "Su muerte."
+    },
+    {
+     "id": "guerra-hispano-estadounidense-1898",
+     "nota": "Bajo su mandato."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Economía y campaña",
+     "nivel": "hecho",
+     "texto": "Como congresista había subido los aranceles. Su campaña de 1896, dirigida por Mark Hanna, introdujo nuevas técnicas publicitarias."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "william-randolph-hearst",
@@ -113962,7 +120184,7 @@ window.CRONO = {
   }
  ],
  "cielo": {
-  "generado": "2026-11-29",
+  "generado": "2026-12-01",
   "metodo": "Calculado con VSOP87D (planetas), ELP2000-82B (Luna), ΔT de Espenak y Meeus, nutación y tiempo de luz: el mismo motor que usa la web. 12:00 UTC, zodiaco tropical, geocéntrico, longitudes aparentes. Rango -3000 a 3000. Plutón: tabla de JPL Horizons 1599-1890 y fórmula de Schlyter 1885-2099; en ciclos y recuentos, desde 1800. Sin Luna ni casas en las fichas: ninguna da la hora.",
   "motor": "VSOP87D-ELP2000",
   "rango": {
@@ -115471,6 +121693,57 @@ window.CRONO = {
    }
   ],
   "dias": {
+   "abolicion-de-la-esclavitud-en-brasil-1888": {
+    "fecha": "1888-05-13",
+    "pos": {
+     "Sol": "23°Tau",
+     "Mercurio": "26°Tau",
+     "Venus": "7°Tau",
+     "Marte": "12°Lib",
+     "Júpiter": "2°Sag",
+     "Saturno": "1°Leo",
+     "Urano": "13°Lib",
+     "Neptuno": "29°Tau",
+     "Plutón": "4°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 1.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 3.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Gem",
+     "oposiciones": []
+    }
+   },
    "abolicion-de-la-esclavitud-imperio-britanico-1833": {
     "fecha": "1833-08-28",
     "pos": {
@@ -115947,6 +122220,267 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "15°Acu",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-alejandro-ii-1881": {
+    "fecha": "1881-03-13",
+    "pos": {
+     "Sol": "23°Pis",
+     "Mercurio": "18°Pis",
+     "Venus": "7°Tau",
+     "Marte": "13°Acu",
+     "Júpiter": "23°Ari",
+     "Saturno": "27°Ari",
+     "Urano": "11°Vir",
+     "Neptuno": "12°Tau",
+     "Plutón": "26°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.6
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Leo",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-garfield-1881": {
+    "fecha": "1881-07-02",
+    "pos": {
+     "Sol": "10°Can",
+     "Mercurio": "0°Leo",
+     "Venus": "25°Tau",
+     "Marte": "7°Tau",
+     "Júpiter": "18°Tau",
+     "Saturno": "10°Tau",
+     "Urano": "10°Vir",
+     "Neptuno": "15°Tau",
+     "Plutón": "28°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 2.4
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 2.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Vir",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-lincoln-1865": {
+    "fecha": "1865-04-14",
+    "pos": {
+     "Sol": "24°Ari",
+     "Mercurio": "13°Tau",
+     "Venus": "25°Tau",
+     "Marte": "7°Can",
+     "Júpiter": "29°Sag",
+     "Saturno": "27°Lib",
+     "Urano": "26°Gem",
+     "Neptuno": "8°Ari",
+     "Plutón": "12°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 1.8
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 2.8
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Sag",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-malcolm-x-1965": {
+    "fecha": "1965-02-21",
+    "pos": {
+     "Sol": "2°Pis",
+     "Mercurio": "0°Pis",
+     "Venus": "20°Acu",
+     "Marte": "24°Vir",
+     "Júpiter": "18°Tau",
+     "Saturno": "6°Pis",
+     "Urano": "13°Vir",
+     "Neptuno": "20°Esc",
+     "Plutón": "15°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.0
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "12°Esc",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-martin-luther-king-1968": {
+    "fecha": "1968-04-04",
+    "pos": {
+     "Sol": "14°Ari",
+     "Mercurio": "25°Pis",
+     "Venus": "24°Pis",
+     "Marte": "5°Tau",
+     "Júpiter": "26°Leo",
+     "Saturno": "15°Ari",
+     "Urano": "26°Vir",
+     "Neptuno": "26°Esc",
+     "Plutón": "20°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "26°Gem",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-mckinley-1901": {
+    "fecha": "1901-09-06",
+    "pos": {
+     "Sol": "13°Vir",
+     "Mercurio": "21°Vir",
+     "Venus": "16°Lib",
+     "Marte": "3°Esc",
+     "Júpiter": "3°Cap",
+     "Saturno": "9°Cap",
+     "Urano": "12°Sag",
+     "Neptuno": "1°Can",
+     "Plutón": "18°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "25°Gem",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-robert-kennedy-1968": {
+    "fecha": "1968-06-05",
+    "pos": {
+     "Sol": "14°Gem",
+     "Mercurio": "2°Can",
+     "Venus": "10°Gem",
+     "Marte": "19°Gem",
+     "Júpiter": "28°Leo",
+     "Saturno": "22°Ari",
+     "Urano": "25°Vir",
+     "Neptuno": "24°Esc",
+     "Plutón": "20°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.8
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Lib",
      "oposiciones": []
     }
    },
@@ -116825,6 +123359,72 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "concilio-vaticano-i-1869": {
+    "fecha": "1869-12-08",
+    "pos": {
+     "Sol": "16°Sag",
+     "Mercurio": "13°Sag",
+     "Venus": "3°Acu",
+     "Marte": "7°Cap",
+     "Júpiter": "12°Tau",
+     "Saturno": "19°Sag",
+     "Urano": "21°Can",
+     "Neptuno": "16°Ari",
+     "Plutón": "16°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Acu",
+     "oposiciones": []
+    }
+   },
+   "confederacion-canadiense-1867": {
+    "fecha": "1867-07-01",
+    "pos": {
+     "Sol": "9°Can",
+     "Mercurio": "4°Leo",
+     "Venus": "16°Gem",
+     "Marte": "5°Vir",
+     "Júpiter": "7°Pis",
+     "Saturno": "17°Esc",
+     "Urano": "8°Can",
+     "Neptuno": "14°Ari",
+     "Plutón": "15°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "oposición",
+      "orbe": 2.2
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Can",
+     "oposiciones": []
+    }
+   },
    "conferencia-de-bandung-1955": {
     "fecha": "1955-04-18",
     "pos": {
@@ -117220,6 +123820,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "7°Pis",
+     "oposiciones": []
+    }
+   },
+   "constitucion-meiji-1890": {
+    "fecha": "1890-11-29",
+    "pos": {
+     "Sol": "7°Sag",
+     "Mercurio": "14°Sag",
+     "Venus": "14°Sag",
+     "Marte": "16°Acu",
+     "Júpiter": "8°Acu",
+     "Saturno": "16°Vir",
+     "Urano": "29°Lib",
+     "Neptuno": "5°Gem",
+     "Plutón": "6°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.2
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "11°Can",
      "oposiciones": []
     }
    },
@@ -117636,6 +124275,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "decretos-de-carlsbad-1819": {
+    "fecha": "1819-09-20",
+    "pos": {
+     "Sol": "26°Vir",
+     "Mercurio": "9°Vir",
+     "Venus": "21°Vir",
+     "Marte": "8°Can",
+     "Júpiter": "7°Acu",
+     "Saturno": "27°Pis",
+     "Urano": "20°Sag",
+     "Neptuno": "25°Sag",
+     "Plutón": "26°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 0.8
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "7°Lib",
+     "oposiciones": []
+    }
+   },
    "derogacion-de-la-ley-glass-steagall-1999": {
     "fecha": "1999-11-12",
     "pos": {
@@ -117843,6 +124521,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "11°Cap",
+     "oposiciones": []
+    }
+   },
+   "doctrina-monroe-1823": {
+    "fecha": "1823-12-02",
+    "pos": {
+     "Sol": "9°Sag",
+     "Mercurio": "3°Sag",
+     "Venus": "24°Lib",
+     "Marte": "20°Vir",
+     "Júpiter": "9°Can",
+     "Saturno": "18°Tau",
+     "Urano": "9°Cap",
+     "Neptuno": "6°Cap",
+     "Plutón": "0°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 0.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "8°Sag",
      "oposiciones": []
     }
    },
@@ -118071,6 +124782,83 @@ window.CRONO = {
     "luna": {
      "pos": "7°Leo",
      "oposiciones": []
+    }
+   },
+   "emancipacion-catolica-britanica-1829": {
+    "fecha": "1829-03-24",
+    "pos": {
+     "Sol": "3°Ari",
+     "Mercurio": "6°Pis",
+     "Venus": "18°Pis",
+     "Marte": "19°Tau",
+     "Júpiter": "15°Sag",
+     "Saturno": "27°Can",
+     "Urano": "5°Acu",
+     "Neptuno": "20°Cap",
+     "Plutón": "6°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "17°Esc",
+     "oposiciones": []
+    }
+   },
+   "emancipacion-de-los-siervos-en-rusia-1861": {
+    "fecha": "1861-03-03",
+    "pos": {
+     "Sol": "12°Pis",
+     "Mercurio": "0°Ari",
+     "Venus": "25°Acu",
+     "Marte": "9°Tau",
+     "Júpiter": "19°Leo",
+     "Saturno": "5°Vir",
+     "Urano": "8°Gem",
+     "Neptuno": "28°Pis",
+     "Plutón": "7°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.5
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Sag",
+     "oposiciones": [
+      {
+       "planeta": "Urano",
+       "orbe": 1.0
+      }
+     ]
     }
    },
    "entente-cordiale-1904": {
@@ -118587,6 +125375,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "guerra-austro-prusiana-1866": {
+    "fecha": "1866-08-23",
+    "pos": {
+     "Sol": "0°Vir",
+     "Mercurio": "25°Leo",
+     "Venus": "12°Lib",
+     "Marte": "19°Gem",
+     "Júpiter": "23°Cap",
+     "Saturno": "7°Esc",
+     "Urano": "7°Can",
+     "Neptuno": "12°Ari",
+     "Plutón": "15°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "27°Cap",
+     "oposiciones": []
+    }
+   },
    "guerra-chino-japonesa-1894": {
     "fecha": "1894-07-25",
     "pos": {
@@ -118685,6 +125500,45 @@ window.CRONO = {
      ]
     }
    },
+   "guerra-de-africa-1859": {
+    "fecha": "1859-10-22",
+    "pos": {
+     "Sol": "28°Lib",
+     "Mercurio": "6°Esc",
+     "Venus": "4°Esc",
+     "Marte": "27°Vir",
+     "Júpiter": "24°Can",
+     "Saturno": "24°Leo",
+     "Urano": "7°Gem",
+     "Neptuno": "24°Pis",
+     "Plutón": "7°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 2.8
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.4
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "11°Vir",
+     "oposiciones": []
+    }
+   },
    "guerra-de-las-malvinas-1982": {
     "fecha": "1982-04-02",
     "pos": {
@@ -118756,6 +125610,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "guerra-de-los-diez-anos-cuba-1868": {
+    "fecha": "1868-10-10",
+    "pos": {
+     "Sol": "17°Lib",
+     "Mercurio": "12°Esc",
+     "Venus": "1°Vir",
+     "Marte": "4°Leo",
+     "Júpiter": "8°Ari",
+     "Saturno": "2°Sag",
+     "Urano": "17°Can",
+     "Neptuno": "15°Ari",
+     "Plutón": "16°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 2.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.5
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Leo",
+     "oposiciones": []
+    }
+   },
    "guerra-de-los-mundos-radio-1938": {
     "fecha": "1938-10-30",
     "pos": {
@@ -118780,6 +125673,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "27°Cap",
+     "oposiciones": []
+    }
+   },
+   "guerra-de-los-pasteles-1838": {
+    "fecha": "1838-04-16",
+    "pos": {
+     "Sol": "26°Ari",
+     "Mercurio": "13°Tau",
+     "Venus": "13°Pis",
+     "Marte": "15°Ari",
+     "Júpiter": "9°Vir",
+     "Saturno": "27°Esc",
+     "Urano": "10°Pis",
+     "Neptuno": "10°Acu",
+     "Plutón": "16°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.4
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "11°Cap",
      "oposiciones": []
     }
    },
@@ -118813,6 +125739,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "16°Can",
+     "oposiciones": []
+    }
+   },
+   "guerra-de-reforma-en-mexico-1857": {
+    "fecha": "1857-12-17",
+    "pos": {
+     "Sol": "25°Sag",
+     "Mercurio": "10°Cap",
+     "Venus": "8°Sag",
+     "Marte": "18°Lib",
+     "Júpiter": "6°Tau",
+     "Saturno": "27°Can",
+     "Urano": "26°Tau",
+     "Neptuno": "19°Pis",
+     "Plutón": "4°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.5
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "7°Cap",
      "oposiciones": []
     }
    },
@@ -119255,6 +126214,84 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "independencia-de-brasil-1822": {
+    "fecha": "1822-09-07",
+    "pos": {
+     "Sol": "14°Vir",
+     "Mercurio": "23°Vir",
+     "Venus": "17°Leo",
+     "Marte": "3°Esc",
+     "Júpiter": "6°Gem",
+     "Saturno": "9°Tau",
+     "Urano": "3°Cap",
+     "Neptuno": "2°Cap",
+     "Plutón": "0°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 0.1
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.0
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 0.9
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Gem",
+     "oposiciones": []
+    }
+   },
+   "independencia-de-texas-1835": {
+    "fecha": "1835-10-02",
+    "pos": {
+     "Sol": "8°Lib",
+     "Mercurio": "0°Esc",
+     "Venus": "7°Lib",
+     "Marte": "1°Esc",
+     "Júpiter": "14°Can",
+     "Saturno": "23°Lib",
+     "Urano": "27°Acu",
+     "Neptuno": "1°Acu",
+     "Plutón": "13°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "18°Acu",
+     "oposiciones": []
+    }
+   },
    "independencia-y-particion-de-la-india-1947": {
     "fecha": "1947-08-15",
     "pos": {
@@ -119327,6 +126364,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "intervencion-francesa-en-mexico-1861": {
+    "fecha": "1861-12-08",
+    "pos": {
+     "Sol": "16°Sag",
+     "Mercurio": "28°Esc",
+     "Venus": "3°Acu",
+     "Marte": "10°Esc",
+     "Júpiter": "25°Vir",
+     "Saturno": "22°Vir",
+     "Urano": "14°Gem",
+     "Neptuno": "28°Pis",
+     "Plutón": "8°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Pis",
+     "oposiciones": []
+    }
+   },
    "invasion-de-bahia-de-cochinos-1961": {
     "fecha": "1961-04-17",
     "pos": {
@@ -119344,6 +126408,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "25°Tau",
+     "oposiciones": []
+    }
+   },
+   "juicio-de-clay-shaw-1969": {
+    "fecha": "1969-03-01",
+    "pos": {
+     "Sol": "10°Pis",
+     "Mercurio": "14°Acu",
+     "Venus": "21°Ari",
+     "Marte": "1°Sag",
+     "Júpiter": "3°Lib",
+     "Saturno": "22°Ari",
+     "Urano": "2°Lib",
+     "Neptuno": "28°Esc",
+     "Plutón": "24°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 1.8
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.0
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Leo",
      "oposiciones": []
     }
    },
@@ -119467,6 +126570,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "levantamiento-polaco-de-noviembre-1830": {
+    "fecha": "1830-11-29",
+    "pos": {
+     "Sol": "6°Sag",
+     "Mercurio": "4°Sag",
+     "Venus": "1°Sag",
+     "Marte": "0°Ari",
+     "Júpiter": "18°Cap",
+     "Saturno": "1°Vir",
+     "Urano": "7°Acu",
+     "Neptuno": "20°Cap",
+     "Plutón": "7°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 2.9
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "27°Tau",
+     "oposiciones": []
+    }
+   },
    "ley-de-derechos-civiles-1964": {
     "fecha": "1964-07-02",
     "pos": {
@@ -119500,6 +126636,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "ley-de-registros-jfk-1992": {
+    "fecha": "1992-10-26",
+    "pos": {
+     "Sol": "3°Esc",
+     "Mercurio": "26°Esc",
+     "Venus": "8°Sag",
+     "Marte": "21°Can",
+     "Júpiter": "3°Lib",
+     "Saturno": "11°Acu",
+     "Urano": "14°Cap",
+     "Neptuno": "16°Cap",
+     "Plutón": "22°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.0
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "11°Esc",
+     "oposiciones": []
+    }
+   },
    "ley-de-seguridad-nacional-1947": {
     "fecha": "1947-09-18",
     "pos": {
@@ -119524,6 +126693,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "12°Esc",
+     "oposiciones": []
+    }
+   },
+   "ley-sherman-antitrust-1890": {
+    "fecha": "1890-07-02",
+    "pos": {
+     "Sol": "10°Can",
+     "Mercurio": "20°Gem",
+     "Venus": "14°Leo",
+     "Marte": "28°Esc",
+     "Júpiter": "10°Acu",
+     "Saturno": "0°Vir",
+     "Urano": "22°Lib",
+     "Neptuno": "5°Gem",
+     "Plutón": "7°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 2.4
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Cap",
      "oposiciones": []
     }
    },
@@ -119552,6 +126754,50 @@ window.CRONO = {
     "luna": {
      "pos": "4°Pis",
      "oposiciones": []
+    }
+   },
+   "leyes-antisocialistas-1878": {
+    "fecha": "1878-10-19",
+    "pos": {
+     "Sol": "25°Lib",
+     "Mercurio": "22°Lib",
+     "Venus": "14°Lib",
+     "Marte": "15°Lib",
+     "Júpiter": "28°Cap",
+     "Saturno": "27°Pis",
+     "Urano": "3°Vir",
+     "Neptuno": "8°Tau",
+     "Plutón": "26°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 0.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "28°Can",
+     "oposiciones": [
+      {
+       "planeta": "Júpiter",
+       "orbe": 0.0
+      }
+     ]
     }
    },
    "liga-de-naciones-1919": {
@@ -119651,6 +126897,77 @@ window.CRONO = {
     "luna": {
      "pos": "14°Acu",
      "oposiciones": []
+    }
+   },
+   "masacre-de-peterloo-1819": {
+    "fecha": "1819-08-16",
+    "pos": {
+     "Sol": "22°Leo",
+     "Mercurio": "19°Vir",
+     "Venus": "8°Leo",
+     "Marte": "17°Gem",
+     "Júpiter": "10°Acu",
+     "Saturno": "29°Pis",
+     "Urano": "20°Sag",
+     "Neptuno": "26°Sag",
+     "Plutón": "27°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.6
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "4°Can",
+     "oposiciones": []
+    }
+   },
+   "masacre-de-wounded-knee-1890": {
+    "fecha": "1890-12-29",
+    "pos": {
+     "Sol": "7°Cap",
+     "Mercurio": "27°Cap",
+     "Venus": "4°Sag",
+     "Marte": "9°Pis",
+     "Júpiter": "13°Acu",
+     "Saturno": "17°Vir",
+     "Urano": "0°Esc",
+     "Neptuno": "4°Gem",
+     "Plutón": "6°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 3.0
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "14°Leo",
+     "oposiciones": [
+      {
+       "planeta": "Júpiter",
+       "orbe": 0.1
+      }
+     ]
     }
    },
    "matanza-de-kansas-city-1933": {
@@ -119842,6 +127159,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "23°Can",
+     "oposiciones": []
+    }
+   },
+   "muerte-de-oswald-1963": {
+    "fecha": "1963-11-24",
+    "pos": {
+     "Sol": "1°Sag",
+     "Mercurio": "12°Sag",
+     "Venus": "23°Sag",
+     "Marte": "21°Sag",
+     "Júpiter": "9°Ari",
+     "Saturno": "17°Acu",
+     "Urano": "9°Vir",
+     "Neptuno": "15°Esc",
+     "Plutón": "14°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.4
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Pis",
      "oposiciones": []
     }
    },
@@ -120209,6 +127559,66 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "operacion-mangosta-1961": {
+    "fecha": "1961-11-30",
+    "pos": {
+     "Sol": "8°Sag",
+     "Mercurio": "29°Esc",
+     "Venus": "24°Esc",
+     "Marte": "12°Sag",
+     "Júpiter": "4°Acu",
+     "Saturno": "26°Cap",
+     "Urano": "0°Vir",
+     "Neptuno": "12°Esc",
+     "Plutón": "10°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "10°Vir",
+     "oposiciones": []
+    }
+   },
+   "orden-ejecutiva-11110-1963": {
+    "fecha": "1963-06-04",
+    "pos": {
+     "Sol": "13°Gem",
+     "Mercurio": "22°Tau",
+     "Venus": "19°Tau",
+     "Marte": "0°Vir",
+     "Júpiter": "13°Ari",
+     "Saturno": "23°Acu",
+     "Urano": "1°Vir",
+     "Neptuno": "13°Esc",
+     "Plutón": "9°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "11°Esc",
+     "oposiciones": []
+    }
+   },
    "orden-ejecutiva-6102-oro-1933": {
     "fecha": "1933-04-05",
     "pos": {
@@ -120371,6 +127781,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "16°Lib",
+     "oposiciones": []
+    }
+   },
+   "panico-de-1837": {
+    "fecha": "1837-05-10",
+    "pos": {
+     "Sol": "19°Tau",
+     "Mercurio": "11°Gem",
+     "Venus": "17°Tau",
+     "Marte": "20°Leo",
+     "Júpiter": "10°Leo",
+     "Saturno": "13°Esc",
+     "Urano": "8°Pis",
+     "Neptuno": "8°Acu",
+     "Plutón": "16°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "25°Can",
      "oposiciones": []
     }
    },
@@ -120660,6 +128097,111 @@ window.CRONO = {
      ]
     }
    },
+   "primer-cable-transatlantico-1858": {
+    "fecha": "1858-08-16",
+    "pos": {
+     "Sol": "23°Leo",
+     "Mercurio": "20°Vir",
+     "Venus": "4°Lib",
+     "Marte": "1°Sag",
+     "Júpiter": "17°Gem",
+     "Saturno": "4°Leo",
+     "Urano": "3°Gem",
+     "Neptuno": "24°Pis",
+     "Plutón": "7°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.5
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "23°Esc",
+     "oposiciones": []
+    }
+   },
+   "primer-ferrocarril-transcontinental-1869": {
+    "fecha": "1869-05-10",
+    "pos": {
+     "Sol": "19°Tau",
+     "Mercurio": "2°Gem",
+     "Venus": "20°Tau",
+     "Marte": "25°Leo",
+     "Júpiter": "2°Tau",
+     "Saturno": "15°Sag",
+     "Urano": "14°Can",
+     "Neptuno": "18°Ari",
+     "Plutón": "16°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "6°Tau",
+     "oposiciones": []
+    }
+   },
+   "primera-guerra-anglo-birmana-1824": {
+    "fecha": "1824-03-05",
+    "pos": {
+     "Sol": "14°Pis",
+     "Mercurio": "18°Acu",
+     "Venus": "8°Acu",
+     "Marte": "11°Lib",
+     "Júpiter": "1°Can",
+     "Saturno": "18°Tau",
+     "Urano": "14°Cap",
+     "Neptuno": "9°Cap",
+     "Plutón": "1°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.8
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "6°Tau",
+     "oposiciones": []
+    }
+   },
    "primera-republica-espanola-1873": {
     "fecha": "1873-02-11",
     "pos": {
@@ -120716,6 +128258,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "13°Can",
+     "oposiciones": []
+    }
+   },
+   "proclamacion-de-la-republica-en-brasil-1889": {
+    "fecha": "1889-11-15",
+    "pos": {
+     "Sol": "23°Esc",
+     "Mercurio": "10°Esc",
+     "Venus": "0°Esc",
+     "Marte": "2°Lib",
+     "Júpiter": "7°Cap",
+     "Saturno": "3°Vir",
+     "Urano": "24°Lib",
+     "Neptuno": "3°Gem",
+     "Plutón": "6°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.7
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Leo",
      "oposiciones": []
     }
    },
@@ -120901,6 +128482,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "2°Ari",
+     "oposiciones": []
+    }
+   },
+   "reforma-de-los-cien-dias-1898": {
+    "fecha": "1898-09-21",
+    "pos": {
+     "Sol": "28°Vir",
+     "Mercurio": "10°Vir",
+     "Venus": "14°Esc",
+     "Marte": "10°Can",
+     "Júpiter": "15°Lib",
+     "Saturno": "7°Sag",
+     "Urano": "0°Sag",
+     "Neptuno": "24°Gem",
+     "Plutón": "15°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "7°Sag",
      "oposiciones": []
     }
    },
@@ -121241,6 +128849,33 @@ window.CRONO = {
      ]
     }
    },
+   "revolucion-francesa-de-1848": {
+    "fecha": "1848-02-25",
+    "pos": {
+     "Sol": "6°Pis",
+     "Mercurio": "24°Pis",
+     "Venus": "28°Cap",
+     "Marte": "0°Gem",
+     "Júpiter": "10°Can",
+     "Saturno": "14°Pis",
+     "Urano": "15°Ari",
+     "Neptuno": "0°Pis",
+     "Plutón": "25°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Esc",
+     "oposiciones": []
+    }
+   },
    "revolucion-hungara-1956": {
     "fecha": "1956-10-23",
     "pos": {
@@ -121271,6 +128906,59 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "17°Gem",
+     "oposiciones": []
+    }
+   },
+   "revolucion-hungara-de-1848": {
+    "fecha": "1848-03-15",
+    "pos": {
+     "Sol": "25°Pis",
+     "Mercurio": "20°Pis",
+     "Venus": "21°Acu",
+     "Marte": "10°Gem",
+     "Júpiter": "10°Can",
+     "Saturno": "16°Pis",
+     "Urano": "16°Ari",
+     "Neptuno": "0°Pis",
+     "Plutón": "25°Ari"
+    },
+    "aspectos": [],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "5°Leo",
+     "oposiciones": []
+    }
+   },
+   "revolucion-liberal-de-oporto-1820": {
+    "fecha": "1820-08-24",
+    "pos": {
+     "Sol": "1°Vir",
+     "Mercurio": "23°Leo",
+     "Venus": "29°Can",
+     "Marte": "10°Lib",
+     "Júpiter": "20°Pis",
+     "Saturno": "12°Ari",
+     "Urano": "24°Sag",
+     "Neptuno": "28°Sag",
+     "Plutón": "28°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 2.1
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Pis",
      "oposiciones": []
     }
    },
@@ -121362,6 +129050,95 @@ window.CRONO = {
     "luna": {
      "pos": "3°Gem",
      "oposiciones": []
+    }
+   },
+   "revuelta-de-haymarket-1886": {
+    "fecha": "1886-05-04",
+    "pos": {
+     "Sol": "13°Tau",
+     "Mercurio": "17°Ari",
+     "Venus": "27°Pis",
+     "Marte": "7°Vir",
+     "Júpiter": "26°Vir",
+     "Saturno": "4°Can",
+     "Urano": "4°Lib",
+     "Neptuno": "24°Tau",
+     "Plutón": "2°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 2.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "18°Tau",
+     "oposiciones": []
+    }
+   },
+   "revuelta-decembrista-1825": {
+    "fecha": "1825-12-26",
+    "pos": {
+     "Sol": "4°Cap",
+     "Mercurio": "16°Cap",
+     "Venus": "16°Sag",
+     "Marte": "19°Lib",
+     "Júpiter": "14°Vir",
+     "Saturno": "17°Gem",
+     "Urano": "19°Cap",
+     "Neptuno": "11°Cap",
+     "Plutón": "2°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 2.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "17°Can",
+     "oposiciones": [
+      {
+       "planeta": "Urano",
+       "orbe": 1.2
+      }
+     ]
     }
    },
    "romanus-pontifex-1455": {
@@ -121671,6 +129448,26 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "segundo-imperio-frances-1852": {
+    "fecha": "1852-12-02",
+    "pos": {
+     "Sol": "10°Sag",
+     "Mercurio": "1°Cap",
+     "Venus": "2°Esc",
+     "Marte": "24°Sag",
+     "Júpiter": "5°Sag",
+     "Saturno": "12°Tau",
+     "Urano": "5°Tau",
+     "Neptuno": "8°Pis",
+     "Plutón": "0°Tau"
+    },
+    "aspectos": [],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Leo",
+     "oposiciones": []
+    }
+   },
    "sistema-reserva-federal": {
     "fecha": "1913-12-23",
     "pos": {
@@ -121879,6 +129676,90 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "syllabus-de-pio-ix-1864": {
+    "fecha": "1864-12-08",
+    "pos": {
+     "Sol": "16°Sag",
+     "Mercurio": "1°Cap",
+     "Venus": "22°Cap",
+     "Marte": "6°Gem",
+     "Júpiter": "10°Sag",
+     "Saturno": "27°Lib",
+     "Urano": "27°Gem",
+     "Neptuno": "5°Ari",
+     "Plutón": "11°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Ari",
+     "oposiciones": []
+    }
+   },
+   "tercera-guerra-carlista-1872": {
+    "fecha": "1872-04-21",
+    "pos": {
+     "Sol": "1°Tau",
+     "Mercurio": "7°Tau",
+     "Venus": "8°Ari",
+     "Marte": "8°Tau",
+     "Júpiter": "21°Can",
+     "Saturno": "21°Cap",
+     "Urano": "27°Can",
+     "Neptuno": "24°Ari",
+     "Plutón": "18°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 0.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 3.0
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.9
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "5°Lib",
+     "oposiciones": []
+    }
+   },
    "testamento-hitler": {
     "fecha": "1945-04-29",
     "pos": {
@@ -121992,6 +129873,72 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "traslado-forzoso-de-los-indios-1830": {
+    "fecha": "1830-05-28",
+    "pos": {
+     "Sol": "6°Gem",
+     "Mercurio": "27°Gem",
+     "Venus": "21°Ari",
+     "Marte": "29°Acu",
+     "Júpiter": "16°Cap",
+     "Saturno": "13°Leo",
+     "Urano": "10°Acu",
+     "Neptuno": "22°Cap",
+     "Plutón": "9°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 2.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "25°Leo",
+     "oposiciones": []
+    }
+   },
+   "tratado-cobden-chevalier-1860": {
+    "fecha": "1860-01-23",
+    "pos": {
+     "Sol": "2°Acu",
+     "Mercurio": "15°Cap",
+     "Venus": "1°Pis",
+     "Marte": "25°Esc",
+     "Júpiter": "18°Can",
+     "Saturno": "24°Leo",
+     "Urano": "3°Gem",
+     "Neptuno": "25°Pis",
+     "Plutón": "6°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.1
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "8°Acu",
+     "oposiciones": []
+    }
+   },
    "tratado-de-brest-litovsk-1918": {
     "fecha": "1918-03-03",
     "pos": {
@@ -122082,6 +130029,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "28°Pis",
+     "oposiciones": []
+    }
+   },
+   "tratado-de-nankin-1842": {
+    "fecha": "1842-08-29",
+    "pos": {
+     "Sol": "5°Vir",
+     "Mercurio": "11°Vir",
+     "Venus": "18°Lib",
+     "Marte": "15°Leo",
+     "Júpiter": "13°Cap",
+     "Saturno": "7°Cap",
+     "Urano": "27°Pis",
+     "Neptuno": "17°Acu",
+     "Plutón": "21°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Gem",
      "oposiciones": []
     }
    },
@@ -122555,6 +130529,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "vicalvarada-1854": {
+    "fecha": "1854-07-28",
+    "pos": {
+     "Sol": "5°Leo",
+     "Mercurio": "9°Leo",
+     "Venus": "0°Can",
+     "Marte": "11°Lib",
+     "Júpiter": "20°Cap",
+     "Saturno": "12°Gem",
+     "Urano": "16°Tau",
+     "Neptuno": "15°Pis",
+     "Plutón": "3°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.9
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "12°Vir",
+     "oposiciones": []
+    }
+   },
    "visita-de-nixon-a-china-1972": {
     "fecha": "1972-02-21",
     "pos": {
@@ -122731,13 +130744,17 @@ window.CRONO = {
     "id": "PAR-001",
     "titulo": "Saturno-Plutón en los hechos con día exacto",
     "pregunta": "¿Caen los hechos fechados al día más a menudo en un aspecto duro de Saturno y Plutón (conjunción, cuadratura u oposición, orbe 3°) que un día cualquiera?",
-    "n": 179,
-    "aciertos": 13,
-    "esperado": 11.9,
-    "porc_hechos": 7.3,
+    "n": 230,
+    "aciertos": 17,
+    "esperado": 15.3,
+    "porc_hechos": 7.4,
     "porc_azar": 6.6,
     "hechos": [
+     "masacre-de-peterloo-1819",
+     "decretos-de-carlsbad-1819",
      "trienio-liberal-1820",
+     "primer-cable-transatlantico-1858",
+     "confederacion-canadiense-1867",
      "hundimiento-del-maine-1898",
      "segunda-guerra-de-los-boeres-1899",
      "marcha-sobre-roma-1922",
@@ -122752,16 +130769,16 @@ window.CRONO = {
      "guerra-de-afganistan-2001"
     ],
     "lectura": "Observación, no prueba: la diferencia con el azar es pequeña y la muestra está sesgada (sobre todo atentados fechados al día).",
-    "razon": 1.11
+    "razon": 1.12
    },
    {
     "id": "PAR-002",
     "titulo": "Ciclo largo Saturno-Plutón y hechos fechados por año",
     "pregunta": "¿Caen los hechos de Wexipedia (1800-2026) más a menudo en los años con aspecto duro de Saturno y Plutón (orbe 6°) que un año cualquiera?",
-    "n": 575,
-    "aciertos": 185,
-    "esperado": 182.4,
-    "porc_hechos": 32.2,
+    "n": 684,
+    "aciertos": 216,
+    "esperado": 217.0,
+    "porc_hechos": 31.6,
     "porc_azar": 31.7,
     "hechos": [
      "abolicion-de-la-esclavitud-imperio-britanico-1833",
@@ -122770,6 +130787,8 @@ window.CRONO = {
      "america-first-movimiento",
      "apartheid-en-sudafrica-1948",
      "arco-iris-y-gusano-mae-wan-ho",
+     "asesinato-de-lincoln-1865",
+     "asesinato-de-malcolm-x-1965",
      "asesinatos-osage",
      "ataque-a-pearl-harbor-1941",
      "atentado-de-sarajevo",
@@ -122798,12 +130817,19 @@ window.CRONO = {
      "centro-internacional-de-cabala",
      "cimatica-hans-jenny",
      "college-holy-cross-1843",
+     "comite-church-1975",
+     "compra-de-alaska-1867",
+     "compromiso-de-misuri-1820",
+     "confederacion-canadiense-1867",
      "conferencia-de-bandung-1955",
      "conferencia-de-berlin-1884",
+     "conferencia-de-la-haya-1899",
      "conjuncion-jupiter-saturno-2020",
+     "conquista-britanica-de-egipto-1882",
      "consejo-de-seguridad-estadounidense",
      "consejo-mundial-de-la-energia-1923",
      "consejo-relaciones-exteriores",
+     "constitucion-meiji-1890",
      "corte-penal-internacional-2002",
      "cowan-cancer-potencial-agua",
      "crisis-de-la-deuda-latinoamericana-1982",
@@ -122813,6 +130839,7 @@ window.CRONO = {
      "csic-1939",
      "cuatro-imperios-1914",
      "declaracion-derechos-humanos",
+     "decretos-de-carlsbad-1819",
      "decretos-proclericales-fascismo-1922",
      "dictadura-franquista",
      "dictadura-militar-chile",
@@ -122839,11 +130866,15 @@ window.CRONO = {
      "genocidio-de-ruanda-1994",
      "golpe-del-23-f-1981",
      "gosbank-1921",
+     "guerra-austro-prusiana-1866",
      "guerra-de-afganistan-2001",
+     "guerra-de-africa-1859",
      "guerra-de-irak",
      "guerra-de-las-malvinas-1982",
      "guerra-de-los-seis-dias-1967",
      "guerra-de-vietnam",
+     "guerra-franco-china-1884",
+     "guerra-hispano-estadounidense-1898",
      "guerras-napoleonicas",
      "hiperinflacion-alemana-1923",
      "holocausto",
@@ -122853,7 +130884,9 @@ window.CRONO = {
      "iglesia-de-satan",
      "imperio-austrohungaro-1867",
      "incendio-primer-goetheanum-1922",
+     "incidente-de-fachoda-1898",
      "incidente-de-mukden-1931",
+     "independencia-de-texas-1835",
      "independencia-y-particion-de-la-india-1947",
      "independencias-hispanoamericanas-1809",
      "informe-iron-mountain-1967",
@@ -122865,12 +130898,17 @@ window.CRONO = {
      "lenin-readmite-jesuitas-1922",
      "les-savants-maudits-lance",
      "levantamiento-de-los-boxers-1899",
+     "ley-de-pobres-britanica-1834",
+     "ley-de-registros-jfk-1992",
      "ley-de-seguridad-nacional-1947",
+     "ley-sherman-antitrust-1890",
      "ley-smoot-hawley-1930",
      "libro-bechamp-or-pasteur",
      "lock-step-rockefeller-2010",
      "lockdown-files-2020",
      "marcha-sobre-roma-1922",
+     "masacre-de-peterloo-1819",
+     "masacre-de-wounded-knee-1890",
      "masoneria-italiana-1908",
      "memorando-cia-1967",
      "montagnier-adn",
@@ -122911,17 +130949,22 @@ window.CRONO = {
      "plan-marshall-1948",
      "postulados-de-koch-1884",
      "potencial-transferido-grinberg",
+     "primer-cable-transatlantico-1858",
      "primera-guerra-carlista-1833",
      "primera-guerra-mundial",
+     "proclamacion-de-la-republica-en-brasil-1889",
      "proton-21-mct",
      "putsch-de-munich-1923",
      "quema-libros-reich",
+     "reconstruccion-de-estados-unidos-1865",
      "reconstruccion-santo-sepulcro-1810",
+     "reforma-de-los-cien-dias-1898",
      "reichsbank-1876",
      "rerum-novarum-1891",
      "revolucion-cultural-china-1966",
      "revolucion-de-los-claveles-1974",
      "revolucion-hungara-1956",
+     "revolucion-liberal-de-oporto-1820",
      "rosetta-confiscada-1801",
      "ruptura-reich-psicoanalisis",
      "sagrada-familia-fecha-882",
@@ -122930,13 +130973,17 @@ window.CRONO = {
      "secuestro-pio-vii-1809",
      "segunda-guerra-de-los-boeres-1899",
      "segunda-guerra-mundial",
+     "segunda-internacional-1889",
      "segunda-republica-espanola-1931",
+     "segundo-imperio-frances-1852",
+     "seguros-sociales-de-bismarck-1883",
      "society-for-scientific-exploration",
      "the-lone-gunmen-piloto-2001",
      "tlcan-1994",
      "transistor",
      "tratado-de-lausana-1923",
      "tratado-de-maastricht-1992",
+     "tratado-de-nankin-1842",
      "trienio-liberal-1820",
      "uicn-fundacion-1948",
      "uit-itu-1865",
@@ -122944,6 +130991,7 @@ window.CRONO = {
      "unicef-1946",
      "unificacion-italiana",
      "union-interparlamentaria-1889",
+     "union-monetaria-latina-1865",
      "union-sovietica",
      "universidad-johns-hopkins-1876",
      "universidad-pontificia-comillas-1890",
@@ -122951,16 +130999,16 @@ window.CRONO = {
      "zollverein-1834"
     ],
     "lectura": "Observación, no prueba. Los autores no reparten sus hechos por igual en el tiempo (hay más en ciertas décadas), y eso solo ya puede subir o bajar el porcentaje.",
-    "razon": 1.02
+    "razon": 1.0
    },
    {
     "id": "PAR-003",
     "titulo": "Naturaleza de las estrellas y hechos con día exacto",
     "pregunta": "¿Tienen los hechos fechados al día, más a menudo que un día cualquiera, un planeta a menos de 1° de una estrella fija de su misma naturaleza, según Robson?",
-    "n": 217,
-    "aciertos": 82,
-    "esperado": 79.7,
-    "porc_hechos": 37.8,
+    "n": 268,
+    "aciertos": 100,
+    "esperado": 98.5,
+    "porc_hechos": 37.3,
     "porc_azar": 36.7,
     "hechos": [
      "omne-datum-optimum-1139",
@@ -122978,15 +131026,29 @@ window.CRONO = {
      "expulsion-jesuitas-1767",
      "legion-de-honor",
      "secuestro-pio-vii-1809",
+     "masacre-de-peterloo-1819",
      "trienio-liberal-1820",
+     "revolucion-liberal-de-oporto-1820",
      "ecclesiam-a-jesu-christo-1821",
+     "primera-guerra-anglo-birmana-1824",
+     "traslado-forzoso-de-los-indios-1830",
+     "levantamiento-polaco-de-noviembre-1830",
+     "revolucion-hungara-de-1848",
+     "segundo-imperio-frances-1852",
+     "vicalvarada-1854",
+     "guerra-de-reforma-en-mexico-1857",
+     "primer-cable-transatlantico-1858",
      "origen-de-las-especies",
+     "guerra-austro-prusiana-1866",
      "apertura-del-canal-de-suez-1869",
      "guerra-franco-prusiana",
      "congreso-de-berlin-1878",
      "sagrada-familia-fecha-882",
      "estatua-de-la-libertad-pedestal-1884",
      "conferencia-de-berlin-1884",
+     "revuelta-de-haymarket-1886",
+     "abolicion-de-la-esclavitud-en-brasil-1888",
+     "ley-sherman-antitrust-1890",
      "guerra-chino-japonesa-1894",
      "segunda-guerra-de-los-boeres-1899",
      "sociedad-de-los-peregrinos",
@@ -123021,9 +131083,13 @@ window.CRONO = {
      "crisis-de-suez-1956",
      "tratados-de-roma-1957",
      "crisis-del-congo-1960",
+     "operacion-mangosta-1961",
+     "orden-ejecutiva-11110-1963",
      "ley-de-derechos-civiles-1964",
      "comision-warren-zapruder-1964",
      "numero-911-emergencias-1968",
+     "asesinato-de-robert-kennedy-1968",
+     "juicio-de-clay-shaw-1969",
      "festival-altamont-1969",
      "visita-de-nixon-a-china-1972",
      "crisis-del-petroleo-1973",
@@ -123051,18 +131117,18 @@ window.CRONO = {
      "ventana_azar": "1885-2026",
      "dias_azar": 20000,
      "dias_azar_con_coincidencia": 7349,
-     "p_una_cola": 0.4,
+     "p_una_cola": 0.446,
      "desde_1885": {
       "nombre": "hechos de 1885 a 2026",
-      "n": 151,
-      "aciertos": 58,
-      "porc": 38.4,
-      "esperado": 55.5,
-      "p_una_cola": 0.364
+      "n": 167,
+      "aciertos": 65,
+      "porc": 38.9,
+      "esperado": 61.4,
+      "p_una_cola": 0.306
      }
     },
-    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 58 de 151 (38,4 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
-    "razon": 1.03
+    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 65 de 167 (38,9 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
+    "razon": 1.02
    }
   ],
   "anios": {
