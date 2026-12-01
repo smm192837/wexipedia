@@ -77,7 +77,17 @@
      recuerdan en este navegador; si el almacenamiento falla, todos encendidos. */
   let OCULTOS;
   try { OCULTOS = new Set(JSON.parse(localStorage.getItem("crono.signosOcultos") || "[]")); } catch (e) { OCULTOS = new Set(); }
-  const guardarOcultos = () => { try { localStorage.setItem("crono.signosOcultos", JSON.stringify([...OCULTOS])); } catch (e) { /* sin almacenamiento */ } };
+  /* Paleta de colores a elegir (2026-12-01); los valores viven en index.html (:root[data-paleta]). */
+  const PALETAS = {
+    gamas: { n: "Gamas por elemento", nota: "Una gama por elemento: fuego Aries morado, Leo rojo, Sagitario rojo pastel; tierra Tauro verde azulado, Virgo verde, Capricornio verde pastel; aire Géminis naranja, Libra amarillo, Acuario amarillo pastel; agua Cáncer azul morado, Escorpio azul, Piscis azul pastel." },
+    elementos: { n: "Elementos (la anterior)", nota: "Color por elemento (rojo fuego, verde tierra, amarillo aire, azul agua); el tono, por modalidad: cardinal claro, fijo oscuro, mutable medio." },
+    doce: { n: "Doce colores", nota: "Un color distinto para cada signo, sin agrupar por elemento." }
+  };
+  let PALETA = "gamas";
+  try { const p = localStorage.getItem("crono.paleta"); if (p && PALETAS[p]) PALETA = p; } catch (e) { /* sin almacenamiento */ }
+  const aplicarPaleta = () => { document.documentElement.dataset.paleta = PALETA; };
+  aplicarPaleta();
+  const guardarOcultos =() => { try { localStorage.setItem("crono.signosOcultos", JSON.stringify([...OCULTOS])); } catch (e) { /* sin almacenamiento */ } };
   function ventanasTodas(pk) {
     const ing = ING(pk);
     if (!ing.length) return [];
@@ -111,7 +121,9 @@
     let ley = `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
       `<button type="button" class="chip" data-s="${i}" style="--c:var(--s${i})" aria-pressed="${!OCULTOS.has(i)}"><i></i>${GLIFO[i]} ${esc(x)}</button>`).join("") +
       `<button type="button" class="chip m-todos" data-todos="1">Todos</button></div>` +
-      `<p class="t-nota">Pulsa un signo para desmarcarlo o volver a marcarlo. Color por elemento (rojos fuego, verdes tierra, amarillos aire, azules agua); el tono, por modalidad: cardinal hacia morado, fijo el color puro, mutable pastel.</p>`;
+      `<div class="m-pal" role="group" aria-label="Colores"><span>Colores:</span>` +
+      Object.keys(PALETAS).map(k => `<button type="button" class="chip" data-pal="${k}" aria-pressed="${k === PALETA}">${PALETAS[k].n}</button>`).join("") + `</div>` +
+      `<p class="t-nota">Pulsa un signo para desmarcarlo o volver a marcarlo. <span id="m-nota">${PALETAS[PALETA].nota}</span></p>`;
     let cab = `<div class="m-cab" id="m-cab"><div></div>`;
     let cols = "";
     for (const k in PL) {
@@ -334,6 +346,13 @@
         guardarOcultos();
         cont.querySelectorAll(".m-ley .chip[data-s]").forEach(x => x.setAttribute("aria-pressed", String(!OCULTOS.has(+x.dataset.s))));
         cont.querySelectorAll(".m-b").forEach(x => x.classList.toggle("m-off", OCULTOS.has(+x.dataset.s)));
+      });
+      cont.querySelectorAll(".m-pal .chip").forEach(b => b.onclick = () => {
+        PALETA = b.dataset.pal;
+        try { localStorage.setItem("crono.paleta", PALETA); } catch (e) { /* sin almacenamiento */ }
+        aplicarPaleta();
+        cont.querySelectorAll(".m-pal .chip").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.pal === PALETA)));
+        const n = document.getElementById("m-nota"); if (n) n.textContent = PALETAS[PALETA].nota;
       });
       cont.scrollTo(0, 0);
       return;

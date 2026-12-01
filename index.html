@@ -498,12 +498,22 @@ button, input, select { font: inherit; color: inherit; }
 .t-tabla td:not(:last-child) { white-space: nowrap; }
 /* Portada de tránsitos (REGLAS §9, 2026-11-19): vista propia sobre el eje. */
 /* Colores de los signos (2026-12-01): una gama por elemento (fuego rojo, tierra verde, aire amarillo, agua azul);
-   cardinal = el tono hacia morado, fijo = el color puro, mutable = pastel. Aries morado, Leo rojo, Sagitario rojo pastel. */
+   tres tonos en cada una (ajustados por smiguel1 el mismo día): Aries morado, Leo rojo, Sagitario rojo pastel;
+   Tauro verde azulado, Virgo verde, Capricornio verde pastel; Géminis naranja, Libra amarillo, Acuario amarillo pastel;
+   Cáncer azul morado, Escorpio azul, Piscis azul pastel. */
 :root { --s0: hsl(335 58% 38%); --s4: hsl(2 74% 47%); --s8: hsl(4 80% 76%);
-        --s9: hsl(168 60% 26%); --s1: hsl(122 52% 36%); --s5: hsl(105 50% 72%);
-        --s6: hsl(32 78% 42%); --s10: hsl(48 92% 48%); --s2: hsl(54 92% 76%);
+        --s1: hsl(168 60% 26%); --s5: hsl(122 52% 36%); --s9: hsl(105 50% 72%);
+        --s2: hsl(28 90% 52%); --s6: hsl(48 92% 48%); --s10: hsl(54 92% 76%);
         --s3: hsl(238 50% 44%); --s7: hsl(208 78% 42%); --s11: hsl(200 75% 76%); }
-.m-b[data-s="2"], .m-b[data-s="5"], .m-b[data-s="8"], .m-b[data-s="11"] { color: #1a1a1a; text-shadow: none; }
+/* Paletas a elegir en Tránsitos (2026-12-01); la elegida va en <html data-paleta="…">. Sin atributo = gamas. */
+:root[data-paleta="elementos"] { --s0: hsl(8 62% 56%); --s1: hsl(98 62% 34%); --s2: hsl(48 62% 45%); --s3: hsl(205 62% 56%); --s4: hsl(8 62% 34%); --s5: hsl(98 62% 45%); --s6: hsl(48 62% 56%); --s7: hsl(205 62% 34%); --s8: hsl(8 62% 45%); --s9: hsl(98 62% 56%); --s10: hsl(48 62% 34%); --s11: hsl(205 62% 45%); }
+:root[data-paleta="doce"] { --s0: #d62728; --s1: #2e8b3a; --s2: #f2d024; --s3: #9ecae1; --s4: #f28e1c; --s5: #8c564b; --s6: #f0a6ca; --s7: #6a1b4d; --s8: #8e6cc0; --s9: #555555; --s10: #19c3d1; --s11: #1f4e9c; }
+:root:not([data-paleta]) .m-b:is([data-s="6"], [data-s="8"], [data-s="9"], [data-s="10"], [data-s="11"]),
+:root[data-paleta="gamas"] .m-b:is([data-s="6"], [data-s="8"], [data-s="9"], [data-s="10"], [data-s="11"]),
+:root[data-paleta="doce"] .m-b:is([data-s="2"], [data-s="3"], [data-s="6"], [data-s="10"]) { color: #1a1a1a; text-shadow: none; }
+.m-pal { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0 0; font-size: 12px; color: var(--tenue); }
+.m-pal .chip { background: transparent; color: var(--tinta); padding: 4px 10px; cursor: pointer; font: inherit; }
+.m-pal .chip[aria-pressed="true"] { background: var(--tinta); color: var(--hoja); border-style: solid; }
 :root { --el-fuego: #c0392b; --el-tierra: #6f8f3a; --el-aire: #c9a227; --el-agua: #2f6f9e; --mod-cardinal: #a03a5b; --mod-fijo: #5b4aa8; --mod-mutable: #1f7a7a; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --el-fuego: #e06a5a; --el-tierra: #b5c46a; --el-aire: #e6c44a; --el-agua: #6fb0d9; --mod-cardinal: #e07a9a; --mod-fijo: #a99af0; --mod-mutable: #5cc6c2; } }
 :root[data-theme="dark"] { --el-fuego: #e06a5a; --el-tierra: #b5c46a; --el-aire: #e6c44a; --el-agua: #6fb0d9; --mod-cardinal: #e07a9a; --mod-fijo: #a99af0; --mod-mutable: #5cc6c2; }
