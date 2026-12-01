@@ -61,9 +61,11 @@
   const V = pk => CACHE[pk] || (CACHE[pk] = ventanas(pk));
   const actual = pk => V(pk).find(v => v.ini <= HOYA && (v.fin === null || v.fin > HOYA));
 
+  /* Web pública (2026-12-01): sin indicaciones ni controles de ayuda; solo en local se ven. */
+  const PUB = !(location.protocol === "file:" || /^(localhost|127\.|\[::1\])/.test(location.hostname));
   function nav(pk) {
-    return `<nav class="t-nav"><a href="#/transitos" class="${pk === "ano" ? "" : "on"}">Mapa de color</a>` +
-      `<a href="#/transitos/ano/${HOY.getFullYear()}" class="${pk === "ano" ? "on" : ""}">Un año</a>` +
+    return `<nav class="t-nav"><a href="#/transitos" class="${pk === "ano" ? "" : "on"}">Mapa</a>` +
+      `<a href="#/transitos/ano/${HOY.getFullYear()}" class="${pk === "ano" ? "on" : ""}">Años</a>` +
       `<a href="#/eje" class="t-eje">Eje cronológico →</a></nav>`;
   }
 
@@ -108,13 +110,13 @@
 
   function mapa() {
     const Y = x => (MAPA_B - x) * PX, H = Y(MAPA_A);
-    const h = cabecera(null, "MAPA",
+    const h = cabecera(null, "MAPA", PUB ? "" :
       `Una columna por planeta y el tiempo en vertical, como en el eje: ${MAPA_B} arriba y ${MAPA_A} abajo. ` +
       `Cada bloque es un signo con lo que dura el tránsito. La línea roja marca hoy. Pulsa un bloque para ver los hechos de Wexipedia de esa ventana. ` +
-      `<a href="#" id="m-hoy">Ir a hoy</a>`) +
+      `<a href="#" id="m-hoy">Ir a hoy</a>`) + (PUB ? "" :
       `<form class="a-barra" id="m-ano"><label>Ver un año día a día (cruces y eclipses): <input type="number" min="${ANO_A}" max="${ANO_B}" value="${HOY.getFullYear()}"></label>` +
-      `<button type="submit" class="chip">Abrir</button><span class="t-nota">También pulsando en la regla de años.</span></form>`;
-    let ley = `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
+      `<button type="submit" class="chip">Abrir</button><span class="t-nota">También pulsando en la regla de años.</span></form>`);
+    let ley = PUB ? "" : `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
       `<button type="button" class="chip" data-s="${i}" style="--c:var(--s${i})" aria-pressed="${!OCULTOS.has(i)}"><i></i>${GLIFO[i]} ${esc(x)}</button>`).join("") +
       `<button type="button" class="chip m-todos" data-todos="1">Todos</button></div>` +
       `<p class="t-nota">Pulsa un signo para desmarcarlo o volver a marcarlo. ${NOTA_PALETA}</p>`;
@@ -161,7 +163,7 @@
     const nota = `<p class="t-nota">Ingresos calculados con el motor de la capa Cielo (VSOP87D; Plutón con la tabla de JPL Horizons hasta 1890, que empieza en 1606), en UT y al día. ` +
       `La duración va de la primera entrada en el signo a la salida definitiva: las vueltas atrás por retrogradación de menos de 3 años quedan dentro y se ven como franjas finas del otro color. ` +
       `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`;
-    return h + ley + `<div class="m-wrap">${cab}${plot}</div>` + nota + `</main>`;
+    return h + ley + `<div class="m-wrap">${cab}${plot}</div>` + (PUB ? "" : nota) + `</main>`;
   }
 
   /* Vista de un año (2026-12-01): cruces exactos y eclipses calculados en el
@@ -293,9 +295,9 @@
       });
     }
     volcar();
-    h += `</div><p class="t-nota">Cruces: solo el instante exacto de conjunción, cuadratura y oposición entre Marte, Júpiter, Saturno, Urano, Neptuno y Plutón. ` +
+    h += `</div>` + (PUB ? "" : `<p class="t-nota">Cruces: solo el instante exacto de conjunción, cuadratura y oposición entre Marte, Júpiter, Saturno, Urano, Neptuno y Plutón. ` +
       `Eclipses: calculados con la latitud y la distancia de la Luna; la visibilidad desde un lugar no se calcula. ` +
-      `Hechos: solo los que tienen día conocido en la ficha. Que caigan cerca no indica relación. El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`;
+      `Hechos: solo los que tienen día conocido en la ficha. Que caigan cerca no indica relación. El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`);
     return h + `</main>`;
   }
 
@@ -446,7 +448,7 @@
       h += `</div>`;
     }
     h += `<p class="t-nota">Solo se cuenta la fecha de inicio de cada hecho. Ingresos calculados con el motor de la capa Cielo (VSOP87D; Plutón con JPL Horizons hasta 1890), en UT y al día. ` +
-      `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`;
+      `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`);
     return h + `</main>`;
   }
 

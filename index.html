@@ -886,7 +886,7 @@ document.querySelectorAll("[data-modo]").forEach(b => b.onclick = () => { st.mod
 // Capa «Cielo»: franja de ciclos y panel de paralelos (solo si datos.js trae D.cielo)
 const CIELO = D.cielo || null;
 if (!CIELO) $("cielo-b").parentElement.hidden = true;
-$("tr-b").onclick = () => { location.hash = "#/transitos"; };
+$("tr-b").onclick = () => { const h = location.hostname, loc = location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "[::1]"; location.hash = loc ? "#/transitos" : "#/transitos/ano/" + new Date().getFullYear(); };
 $("cielo-b").onclick =() => { st.cielo = !st.cielo; guardar("crono.cielo", st.cielo); maquetar(true); };
 $("epocas-b").onclick = () => { st.epocas = !st.epocas; guardar("crono.epocas", st.epocas); maquetar(true); };
 $("rueda-b").onclick = () => abrirRueda();
