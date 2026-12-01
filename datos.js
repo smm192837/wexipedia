@@ -1578,6 +1578,16 @@ window.CRONO = {
       "titulo": "Avalon Project (Universidad de Yale): Munich Pact",
       "url": "https://avalon.law.yale.edu/imt/munich1.asp",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "RFE/RL: 75th Anniversary of the Munich Agreement",
+      "url": "https://www.rferl.org/a/25118344.html",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Holocaust Encyclopedia (USHMM): Munich Agreement",
+      "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/munich-agreement",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -1608,6 +1618,11 @@ window.CRONO = {
      "titulo": "El calendario",
      "nivel": "hecho",
      "texto": "El texto, fechado el 29 de septiembre, ordenaba evacuar entre el 1 y el 10 de octubre, hacía responsable al gobierno checoslovaco de entregar las instalaciones intactas y creaba una comisión internacional con un representante checoslovaco."
+    },
+    {
+     "titulo": "Qué día",
+     "nivel": "hecho",
+     "texto": "El texto está fechado el 29 de septiembre y se firmó en las primeras horas del 30. Por eso unas fuentes dan un día, otras el otro y el Museo del Holocausto los dos."
     }
    ],
    "vista": "politica"
@@ -1638,6 +1653,11 @@ window.CRONO = {
       "titulo": "Office of the Historian (EE. UU.): The Oslo Accords and the Arab-Israeli Peace Process",
       "url": "https://history.state.gov/milestones/1993-2000/oslo",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Naciones Unidas A/48/486: Declaration of Principles (texto firmado)",
+      "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/il20ps930913declarationprinciplesnterimself-government28oslo20accords29.pdf",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -1668,7 +1688,7 @@ window.CRONO = {
     {
      "titulo": "Fuentes que difieren",
      "nivel": "hecho",
-     "texto": "El Departamento de Estado dice que firmaron Rabin y Abbas; la primera fuente de esta ficha, que firmó Peres por Israel."
+     "texto": "El Departamento de Estado atribuye la firma a Rabin y Abbas. El texto registrado en la ONU está firmado por Shimon Peres, por Israel, y Mahmud Abbas, por la OLP."
     }
    ],
    "vista": "politica"
@@ -11494,6 +11514,11 @@ window.CRONO = {
       "titulo": "Office of the Historian (EE. UU.): Building the Panama Canal, 1903-1914",
       "url": "https://history.state.gov/milestones/1899-1913/panama-canal",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Autoridad del Canal de Panamá: The French Canal Construction",
+      "url": "https://pancanal.com/en/the-french-canal-construction/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -11511,6 +11536,11 @@ window.CRONO = {
      "titulo": "Cómo se consiguió",
      "nivel": "hecho",
      "texto": "Colombia rechazó las condiciones económicas de Estados Unidos; Roosevelt envió buques de guerra en apoyo de la independencia de Panamá, proclamada el 3 de noviembre de 1903. El nuevo tratado dio a Estados Unidos una franja de diez millas a cambio de 10 millones de dólares y 250.000 al año. La fuente cifra en unas 20.000 las muertes del intento francés, que fecha desde 1880."
+    },
+    {
+     "titulo": "1880 o 1881",
+     "nivel": "hecho",
+     "texto": "Lesseps celebró la ceremonia de la primera palada el 1 de enero de 1880. La primera fase de los trabajos corrió desde el 12 de marzo de 1881. Las dos fechas son correctas y miden cosas distintas."
     }
    ],
    "vista": "politica"
@@ -27870,7 +27900,7 @@ window.CRONO = {
     {
      "titulo": "El decreto",
      "nivel": "hecho",
-     "texto": "Fechado el 31 de marzo de 1492, daba hasta finales de julio para salir bajo pena de muerte. La fuente estima unos 180.000 expulsados, repartidos sobre todo entre el norte de África, Italia y Turquía."
+     "texto": "Fechado el 31 de marzo de 1492, daba hasta finales de julio para salir bajo pena de muerte. Una de las fuentes estima unos 180.000 expulsados, una cifra entre otras, repartidos sobre todo entre el norte de África, Italia y Turquía."
     }
    ],
    "vista": "politica"
@@ -30320,6 +30350,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Khmer Rouge",
       "url": "https://www.ebsco.com/research-starters/history/khmer-rouge/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Mekong.net, Sharp: Counting Hell, the death toll of the Khmer Rouge regime",
+      "url": "https://www.mekong.net/cambodia/deaths.htm",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -30346,6 +30381,11 @@ window.CRONO = {
      "titulo": "Después",
      "nivel": "hecho",
      "texto": "Los Jemeres Rojos conservaron durante años el reconocimiento en la ONU; juicios posteriores confirmaron crímenes contra la humanidad y genocidio."
+    },
+    {
+     "titulo": "Cuántos murieron",
+     "nivel": "hecho",
+     "texto": "Son estimaciones y dependen del método. El historiador Ben Kiernan calculó entre 1,671 y 1,871 millones, del 21 al 24 % de la población de 1975; EBSCO da cerca de dos millones y la Wikipedia en español, entre 1,5 y 3 millones. No hay una cifra cerrada."
     }
    ],
    "vista": "politica"
@@ -31846,6 +31886,11 @@ window.CRONO = {
       "titulo": "Alpha History (web educativa): The Russian Civil War",
       "url": "https://alphahistory.com/russianrevolution/russian-civil-war/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Encyclopedia.com: Civil War of 1917-1922",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/civil-war-1917-1922",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -31876,6 +31921,11 @@ window.CRONO = {
      "titulo": "La chispa",
      "nivel": "hecho",
      "texto": "La fuente señala la sublevación de la Legión Checa, unos 40.000 hombres atascados en mayo de 1918 a lo largo del Transiberiano. Las potencias extranjeras aportaron tropas, armas y suministros."
+    },
+    {
+     "titulo": "Qué fechas",
+     "nivel": "hecho",
+     "texto": "No hay unas fechas únicas. Una enciclopedia la sitúa entre octubre de 1917 y 1922, aunque señala resistencia en Asia Central hasta 1923; otra fuente da 1918-1921. La ficha usa el intervalo largo, 1917-1923."
     }
    ],
    "vista": "politica"
@@ -31907,6 +31957,11 @@ window.CRONO = {
       "titulo": "Office of the Historian (EE. UU.): The Soviet Invasion of Afghanistan and the U.S. Response, 1978-1980",
       "url": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Departamento de Estado, FRUS 1977-1980, vol. XII, doc. 53",
+      "url": "https://history.state.gov/historicaldocuments/frus1977-80v12/d53",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -31927,7 +31982,7 @@ window.CRONO = {
     {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
-     "texto": "Según la fuente, Estados Unidos armó y financió a los rebeldes con la Operación Ciclón desde antes de la intervención, que el Consejo Revolucionario afgano pidió a Moscú."
+     "texto": "Estados Unidos empezó a apoyar a los rebeldes antes de la intervención: Carter firmó el 3 de julio de 1979 autorizaciones para propaganda y ayuda en dinero o suministros no militares. La Wikipedia en español habla de armas y financiación desde antes, con la Operación Ciclón; ese documento de julio no autoriza armas. El Consejo Revolucionario afgano había pedido a Moscú la intervención."
     },
     {
      "titulo": "Antes de diciembre",
@@ -32324,6 +32379,16 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Fall of Granada",
       "url": "https://www.ebsco.com/research-starters/history/fall-granada/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "El Orden Mundial: 2 de enero de 1492",
+      "url": "https://elordenmundial.com/hoy-en-la-historia/2-enero/2-de-enero-de-1492-el-reino-de-granada-se-rinde-ante-los-reyes-catolicos-que-ponen-fin-a-la-reconquista/",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Historiae: La toma de Granada, 2 de enero de 1492",
+      "url": "https://historiaeweb.com/2022/01/02/toma-de-granada/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -32569,6 +32634,11 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Falklands War (The Oxford Companion to British History)",
       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/falklands-war",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Imperial War Museums: Falklands conflict",
+      "url": "https://www.iwm.org.uk/history/cold-war/falklands-conflict",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -35396,6 +35466,11 @@ window.CRONO = {
       "titulo": "Holodomor Research and Education Consortium: Holodomor Basic Facts",
       "url": "https://holodomor.ca/resource/holodomor-basic-facts/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Parlamento Europeo: Holodomor recognised as genocide (15-12-2022)",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20221209IPR64427/holodomor-parliament-recognises-soviet-starvation-of-ukrainians-as-genocide",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -35422,6 +35497,11 @@ window.CRONO = {
      "titulo": "Cómo se produjo, según este centro",
      "nivel": "hecho",
      "texto": "En 1932 se fijaron cuotas de grano imposibles; se requisó hasta la semilla, se prohibió a los campesinos ucranianos salir del país y se castigó con la muerte sustraer grano."
+    },
+    {
+     "titulo": "Reconocimiento político",
+     "nivel": "hecho",
+     "texto": "El 15 de diciembre de 2022 el Parlamento Europeo reconoció como genocidio la hambruna de 1932-1933 provocada por el régimen soviético en Ucrania. Es una decisión política; no cierra el debate entre historiadores sobre la intención."
     }
    ],
    "vista": "politica"
@@ -37387,6 +37467,16 @@ window.CRONO = {
       "titulo": "Office of the Historian (EE. UU.): The Mukden Incident of 1931 and the Stimson Doctrine",
       "url": "https://history.state.gov/milestones/1921-1936/mukden-incident",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Biblioteca Nacional de la Dieta de Japón: Manchurian Incident of 1931",
+      "url": "https://www.ndl.go.jp/modern/e/cha4/description01.html",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "JACAR (Centro de Archivos Históricos de Asia): Newsletter 29",
+      "url": "https://www.jacar.go.jp/english/newsletter/newsletter_029e/newsletter_029e.html",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -37409,6 +37499,11 @@ window.CRONO = {
      "titulo": "Respuesta",
      "nivel": "hecho",
      "texto": "Japón culpó a nacionalistas chinos y creó Manchukuo, en realidad bajo control del ejército. La fuente recoge como especulación que oficiales japoneses pusieran la bomba. En 1932 la doctrina Stimson negó el reconocimiento estadounidense a acuerdos que limitaran el libre comercio en la región."
+    },
+    {
+     "titulo": "Quién puso la bomba",
+     "nivel": "hecho",
+     "texto": "La Biblioteca Nacional de la Dieta de Japón dice que oficiales del Ejército de Kwantung volaron el tramo de vía, y el Centro de Archivos Históricos de Asia, que ese ejército montó el incidente. La página del Departamento de Estado lo recoge como especulación."
     }
    ],
    "vista": "politica"
@@ -41144,6 +41239,16 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Boxer Rebellion",
       "url": "https://www.ebsco.com/research-starters/history/boxer-rebellion/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Encyclopedia.com: Boxer Uprising",
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/chinese-and-taiwanese-history/boxer-uprising",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "MIT Visualizing Cultures: The Boxer Uprising",
+      "url": "https://visualizingcultures.mit.edu/boxer_uprising/bx_essay01.html",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -41166,6 +41271,11 @@ window.CRONO = {
      "titulo": "El castigo",
      "nivel": "hecho",
      "texto": "Intervino una coalición de ocho potencias y el Protocolo de 1901 impuso severas penas a China."
+    },
+    {
+     "titulo": "1898 o 1899",
+     "nivel": "hecho",
+     "texto": "El nombre aparece en documentos oficiales en 1898 y el movimiento se origina en Shandong esa primavera, con ataques a cristianos chinos en 1898 y 1899. En 1899 se extendió por el norte y en 1900 llegó a Pekín. De ahí que unas fuentes empiecen en 1898 y otras en 1899."
     }
    ],
    "vista": "politica"
@@ -54869,6 +54979,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Carlist Wars",
       "url": "https://www.ebsco.com/research-starters/history/carlist-wars/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Aula de Historia: Convenio de Vergara (1839), comentario de texto",
+      "url": "https://auladehistoria.org/comentario-de-texto-convenio-de-vergara/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -54900,6 +55015,11 @@ window.CRONO = {
      "titulo": "Apoyo exterior",
      "nivel": "hecho",
      "texto": "Francia e Inglaterra prestaron ayuda militar importante; hubo guerra de guerrillas en el País Vasco y Navarra y represalias contra la población."
+    },
+    {
+     "titulo": "Cuándo acaba",
+     "nivel": "hecho",
+     "texto": "El convenio de Vergara (31 de agosto de 1839) cerró la guerra en el norte; Cabrera resistió en el Maestrazgo hasta 1840 (caída de Morella y paso a Francia)."
     }
    ],
    "vista": "politica"
@@ -56008,7 +56128,7 @@ window.CRONO = {
    "resumen": "Guerra civil de raíz religiosa y social contra la dinastía Qing, con decenas de millones de muertos.",
    "segun": [],
    "oficial": {
-    "resumen": "Entre 1850 y 1864 el Reino Celestial de la Gran Paz, un Estado teocrático dirigido por Hong Xiuquan, combatió al imperio Qing y ocupó amplias zonas del sur de China. Las estimaciones más fiables dan de 20 a 30 millones de muertos.",
+    "resumen": "Entre 1850 y 1864 el Reino Celestial de la Gran Paz, un Estado teocrático dirigido por Hong Xiuquan, combatió al imperio Qing y ocupó amplias zonas del sur de China. No hay un recuento de muertos: las estimaciones van sobre todo de 20 a 30 millones, y alguna llega a 50.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Rebelión Taiping",
@@ -56019,6 +56139,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Taiping Rebellion",
       "url": "https://www.ebsco.com/research-starters/history/taiping-rebellion/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "New World Encyclopedia: Taiping Rebellion",
+      "url": "https://www.newworldencyclopedia.org/entry/Taiping_Rebellion",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -59286,6 +59411,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: European Revolutions of 1848",
       "url": "https://www.ebsco.com/research-starters/history/european-revolutions-1848/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Italian Revolution of 1848",
+      "url": "https://www.ebsco.com/research-starters/history/italian-revolution-1848/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -59321,6 +59451,11 @@ window.CRONO = {
      "titulo": "Francia",
      "nivel": "hecho",
      "texto": "El levantamiento de febrero creó la Segunda República, con sufragio universal masculino y derecho al trabajo; las divisiones sociales entre los revolucionarios facilitaron la reacción."
+    },
+    {
+     "titulo": "Dónde empieza y cuándo acaba",
+     "nivel": "hecho",
+     "texto": "La primera revuelta estalló en Palermo el 12 de enero de 1848; la de París, en febrero, es la que encendió la oleada europea. Las revoluciones habían fracasado en su mayoría a mediados de 1849, y hacia 1851 casi toda Europa había vuelto políticamente a la situación anterior."
     }
    ],
    "vista": "politica"
