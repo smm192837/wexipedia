@@ -788,12 +788,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: una tesis de la cronología alternativa según la cual se habrían añadido 185 años a la historia hacia 1725, ligados al proyecto del calendario gregoriano; la versión oficial es la reforma de 1582. El calendario gregoriano lo promulgó el papa Gregorio XIII en 1582 (bula Inter gravissimas): se saltaron 10 días (al jueves 4 de octubre siguió el viernes 15) para corregir la deriva del calendario juliano desde el concilio de Nicea (325). No consta en las fuentes consultadas ningún añadido de 185 años a la historia en 1725 ni un proyecto imperial del Arca de Salomón; es tesis del autor (Nueva Cronología).",
@@ -842,12 +837,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: una tesis de la cronología alternativa según la cual se habrían eliminado 186 años de los siglos XVII y XVIII tras crear a los jesuitas. La Compañía de Jesús se aprobó en 1540 y los siglos XVII y XVIII están ampliamente documentados; las fuentes consultadas sobre la reforma del calendario (1582) no recogen la eliminación de 186 años. Es tesis del autor, sin respaldo académico en lo consultado.",
@@ -2847,12 +2837,7 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
@@ -10122,12 +10107,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "La Iglesia católica promulgó la Vulgata Sixtina en 1590 y, tras retirarla, la Sixto-Clementina en 1592, que fue la oficial hasta la Nova Vulgata de 1979. No he encontrado una «última Biblia católica» de 1777 en las fuentes consultadas; la fecha y su función de legitimar imperios son del autor.",
@@ -12873,12 +12853,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: la reforma del calendario que promulgó el papa Gregorio XIII en 1582 para corregir el desfase del calendario juliano. La bula «Inter gravissimas» de Gregorio XIII (24 de febrero de 1582) reformó el calendario juliano para corregir su desfase; el proyecto lo desarrolló el astrónomo calabrés Luigi Lilio y lo completó el jesuita Christopher Clavius. Se quitaron diez días en octubre de 1582 y lo adoptaron primero los países católicos (Italia, España, Portugal, Polonia). Las fuentes consultadas no mencionan a la Universidad de Salamanca ni a los Alba, ni describen el calendario como un engaño. Época y lugar: Roma y Europa católica, en la Edad Moderna y la Contrarreforma (1582).",
@@ -25417,12 +25392,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Los manuscritos más antiguos de la Biblia hebrea son los rollos del mar Muerto (siglos III a. C.-I d. C.; unos 25 % son libros bíblicos), y los códices completos más antiguos, el de Alepo (c. 930) y el de Leningrado (c. 1008), son medievales. La Vulgata latina se encargó en 382 y la Sixto-Clementina es de 1592. Datar la composición de la Biblia hacia 1600 contradice esos manuscritos; es tesis del autor.",
@@ -26432,90 +26402,6 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
-  },
-  {
-   "id": "cruzadas-1189-1204-guerra-de-troya",
-   "tipo": "hecho",
-   "titulo": "Cruzadas de 1189-1204 = guerra de Troya (según la Nueva cronología)",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1189,
-    "hasta": 1204
-   },
-   "resumen": "La Tercera Cruzada fue en 1189-1192 y la Cuarta acabó con la toma de Constantinopla en abril de 1204; la guerra de Troya se sitúa en la Edad del Bronce (c. 1200 a. C.) y su historicidad es debatida.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 86",
-     "url": null,
-     "resumen": "Según el autor, la guerra de Troya y la guerra gótica son relatos hechos a partir de las cruzadas reales de los siglos XI-XIII; la caída de Troya coincide con la de la Nueva Roma de Constantinopla (Jerusalén) en el siglo XIII.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 107-109",
-     "url": null,
-     "resumen": "Según el autor, en el siglo XI la capital pasó al estrecho del Bósforo, donde surgió Jeros (Jerusalén = Zar Grad = Troya), y en los siglos XIII-XIV se movió al sur, a Constantinopla; esa es la Jerusalén de la Biblia y a la que fueron los cruzados (dos cruzadas, 1189-1192 y 1199-1204).",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "gran-imperio-mongol-horda-rusa",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "La Tercera Cruzada fue en 1189-1192 y la Cuarta acabó con la toma de Constantinopla en abril de 1204; la guerra de Troya se sitúa en la Edad del Bronce (c. 1200 a. C.) y su historicidad es debatida. La identificación Troya = Constantinopla medieval es tesis de la Nueva Cronología, sin respaldo académico.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: Fourth Crusade and Latin empire",
-      "url": "https://www.britannica.com/event/Crusades/The-Fourth-Crusade-and-the-Latin-empire-of-Constantinople",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia: Latin Empire",
-      "url": "https://en.wikipedia.org/wiki/Latin_Empire",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia (es): Imperio latino",
-      "url": "https://es.wikipedia.org/wiki/Imperio_latino",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La Cuarta Cruzada se convocó para recuperar Jerusalén, pero una cadena de hechos económicos y políticos acabó con los cruzados saqueando Constantinopla. El plan inicial era reponer en el trono al emperador depuesto Isaac II."
-    },
-    {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1204 los jefes cruzados, con la República de Venecia, fundaron sobre las tierras conquistadas el Imperio latino, con un emperador católico, pensado para sustituir al bizantino. Duró hasta 1261."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la guerra de Troya y la guerra gótica son relatos hechos a partir de las cruzadas de los siglos XI-XIII, y la caída de Troya coincide con la de la Nueva Roma de Constantinopla, identificada con la Jerusalén de la Biblia."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las cruzadas y la toma de 1204 constan. La identificación con Troya es tesis de la Nueva Cronología; en lo buscado no aparece nada que la apoye."
-    }
-   ],
-   "vista": "politica"
   },
   {
    "id": "cruzadas-siglo-xiv-con-mongoles",
@@ -36981,84 +36867,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "fundacion-constantinopla-nueva-cronologia",
-   "tipo": "hecho",
-   "titulo": "Fundación de la Nueva Roma de Constantinopla (según la Nueva cronología)",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1370,
-    "hasta": 1390,
-    "aprox": true
-   },
-   "fecha_autor": "cerca del año 1380",
-   "resumen": "Constantinopla se fundó sobre la antigua Bizancio por decisión de Constantino I, que la consagró el 11 de mayo del 330 como Nueva Roma y segunda capital del Imperio romano.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 82",
-     "url": null,
-     "resumen": "Según el autor, siguiendo la Nueva cronología de Fomenko, la Nueva Roma de Constantinopla no la fundó Constantino en 333 sino hacia 1380, y duró poco.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "gran-imperio-mongol-horda-rusa",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Constantinopla se fundó sobre la antigua Bizancio por decisión de Constantino I, que la consagró el 11 de mayo del 330 como Nueva Roma y segunda capital del Imperio romano. Desde entonces fue el centro político, religioso y cultural del Imperio bizantino hasta su caída en 1453. La fecha hacia 1380 que propone la Nueva cronología de Fomenko no tiene respaldo documental ni arqueológico, y esa teoría es rechazada por la comunidad académica.",
-    "fuentes": [
-     {
-      "titulo": "Oxford University Press Blog: Constantine dedicates Constantinople",
-      "url": "https://blog.oup.com/2012/05/constantine-dedicates-constantinople/",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Hussey: The Byzantine Empire Takes Shape 324-717 (The Byzantine World)",
-      "url": "https://www.taylorfrancis.com/chapters/mono/10.4324/9781003610878-1/byzantine-empire-takes-shape-324%E2%80%93717-hussey",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Wikipedia (es): Constantinopla",
-      "url": "https://es.wikipedia.org/wiki/Constantinopla",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La ciudad se levantó sobre la colonia griega de Bizancio, fundada hacia 667 a. C., en un lugar estratégico entre Europa y Asia."
-    },
-    {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Constantino ordenó la nueva ciudad y la consagró el 11 de mayo de 330 como Nueva Roma y capital. Lo fue del Imperio romano, del de Oriente, del Imperio latino y del otomano hasta 1922; hasta el siglo XIII se la tuvo por la mayor y más rica de Europa."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, siguiendo a Fomenko, la Nueva Roma no la fundó Constantino en el siglo IV sino alguien hacia 1380, y duró poco."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La datación en 330 es la de las fuentes leídas, que encadenan imperios en la ciudad desde entonces. Hacia 1380 Constantinopla llevaba siglos documentada como capital; en lo buscado nada apoya la nueva fecha."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
    "id": "fundacion-de-napoles",
    "tipo": "hecho",
    "titulo": "Fundación griega de Nápoles",
@@ -44817,10 +44625,6 @@ window.CRONO = {
    ],
    "citas": [],
    "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    },
     {
      "id": "heribert-illig",
      "nota": ""
@@ -56099,12 +55903,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: una tesis de un autor según la cual se añadieron mil años ficticios de paz romana a la historia; la Pax Romana oficial dura unos dos siglos. La Pax Romana designa el periodo de unos dos siglos de estabilidad y hegemonía romana que se suele datar entre el 27 a. C., con el acceso de Augusto, y el 180 d. C., con la muerte de Marco Aurelio. No hay evidencia documental ni arqueológica de que se hayan añadido mil años ficticios a la cronología ni de que el cómputo histórico se alterara en 1650. La Nueva cronología de Fomenko, de la que procede esa hipótesis, es rechazada por la comunidad académica por sus métodos y sus conclusiones.",
@@ -72217,12 +72016,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: una reunión de la Royal Society de Londres en 1972 sobre la aceleración de la Luna, que un autor cuenta como un debate sin solución. La aceleración secular de la Luna se estudia con eclipses antiguos (Morrison, Stephenson, Newton) y con ocultaciones modernas; esos análisis dan valores del orden de −30″/siglo², y existe literatura previa y posterior al 1972 (Morrison presentó resultados en 1971-72). La reunión de la Royal Society de 1972 la cita el propio Fomenko, pero que dejara «incoherencias» en el siglo X no figura en las fuentes consultadas. Época y lugar: Londres (Reino Unido), en la Guerra Fría (1972).",
@@ -83623,12 +83417,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: los eclipses que cita el historiador Tucídides en su relato de la guerra del Peloponeso, que sirven para fechar esa guerra con cálculo astronómico. Tucídides (II.28) registra un eclipse solar en el verano del primer año de la guerra del Peloponeso, identificado con el eclipse anular del 3 de agosto del 431 a. C.; los astrónomos lo toman como fiable. Que Newton contactara con Fomenko en 1973 y que la datación esté en duda es relato del autor, sin respaldo en las fuentes consultadas. Época y lugar: Grecia, en la Edad Antigua (guerra del Peloponeso, 431-404 a. C.).",
@@ -90138,55 +89927,22 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Matemático ruso, autor de la «nueva cronología».",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 1:48:29",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6509s",
-     "resumen": "Según el autor, la nueva cronología de Fomenko es interesante porque sitúa el inicio de la civilización en Egipto.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 29-33",
-     "url": null,
-     "resumen": "Según el autor, en 1973 Robert Newton contactó con el matemático Anatoli Fomenko, que supo que la datación de la aceleración lunar se basaba en los eclipses registrados por Tucídides (uno solar total, uno solar parcial y uno lunar), que fechan la guerra del Peloponeso entre 431 y 404 a. C. Newton resolvió su problema, pero Fomenko siguió dudando.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 37-41",
-     "url": null,
-     "resumen": "Según el autor, tras dos décadas de investigación con ayuda de colegas soviéticos, Fomenko publicó «Chronology» (siete volúmenes de más de mil páginas, con una bibliografía de 1.492 fuentes), cuyos resultados la comunidad científica tachó de «pseudohistoria».",
-     "contradice": []
-    }
-   ],
+   "resumen": "Matemático ruso, autor de la Nueva Cronología.",
+   "segun": [],
    "oficial": {
-    "resumen": "Anatoli Timoféyevich Fomenko, nacido en Stalino (hoy Donetsk) el 13-3-1945; topólogo de la Universidad de Moscú y académico. Su nueva cronología es considerada pseudocientífica por los historiadores. Vivo según las fuentes consultadas.",
+    "resumen": "Anatoli Timoféyevich Fomenko (Stalino, hoy Donetsk, 13-3-1945) es un topólogo y académico de la Universidad de Moscú, conocido por la Nueva Cronología, una teoría que los historiadores consideran pseudohistórica.",
     "fuentes": [
      {
-      "titulo": "Wikipedia",
+      "titulo": "Wikipedia: Anatoly Fomenko",
       "url": "https://en.wikipedia.org/wiki/Anatoly_Fomenko",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-01"
      }
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    },
-    {
-     "id": "cronologia-escaligero-petavio",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -95345,12 +95101,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Edwin Johnson (1842-1901), historiador inglés, escribió «Antiqua Mater» (1887), «The Rise of Christendom» (1890) y otras obras en las que sostenía que gran parte de la historia anterior al siglo XV era invención posterior. Sus fechas coinciden con las del autor; su tesis no es aceptada por la historiografía académica.",
@@ -105316,12 +105067,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Jean Hardouin (Quimper, 22-23 de diciembre de 1646 – París, 3 de septiembre de 1729), jesuita y bibliotecario del Colegio Louis-le-Grand, editó los concilios de la Iglesia y creyó que casi todos los textos de la antigüedad grecolatina eran falsificaciones medievales. Tuvo que desmentir públicamente esa teoría en 1708; las fechas coinciden con las del autor.",
@@ -113824,12 +113570,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Nikolái Morózov nació el 7 de julio de 1854 en Borok y murió el 30 de julio de 1946; fue revolucionario, preso en Shlisselburg y luego científico, y publicó «La Revelación en la tormenta y el trueno» (1907) y «Cristo». Sus dataciones astronómicas por eclipses y su cronología corta no han sido aceptadas por la historiografía académica.",
@@ -115807,12 +115548,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Piotr Nikíforovich Krekshin (1684-1763) fue un escritor e historiador ruso, autor de una de las primeras biografías de Pedro I. Las fechas del autor coinciden con las del catálogo de la Biblioteca Presidencial de Rusia. Su biografía en la Wikipedia en ruso lo presenta como funcionario de la época de Pedro I, genealogista y autor de obras sobre ese reinado y la historia rusa, entre ellas una comparación de los emperadores de Occidente y Oriente con Pedro I; no recoge una crítica suya a la versión aceptada de la historia romana ni que fuera secretario del zar.",
@@ -123685,12 +123421,7 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
@@ -124191,12 +123922,7 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
@@ -125143,12 +124869,7 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
@@ -125792,12 +125513,7 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
@@ -127617,10 +127333,6 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    },
-    {
      "id": "abraham-ortelius",
      "nota": ""
     },
@@ -128926,126 +128638,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "nueva-cronologia-fomenko",
-   "tipo": "saber",
-   "titulo": "Nueva cronología de Fomenko",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": null,
-   "resumen": "Teoría del matemático ruso Anatoli Fomenko que sostiene que la cronología histórica convencional es errónea y pretende reescribir la historia del mundo; los historiadores la consideran pseudohistoria.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 1:48:29",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6509s",
-     "resumen": "La simbología egipcia está en todo el mundo porque ahí empezó la civilización, y algunos linajes vienen de allí; cita la «nueva cronología» de Fomenko.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 18:40",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1120s",
-     "resumen": "Escalígero y el jesuita Petavio reescribieron y manipularon la historia anterior a su época para adaptarla a la Biblia, y esa cronología es la que se enseña hoy.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-regimiento-militar-roma",
-     "ubicacion": "párr. 2",
-     "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
-     "resumen": "Dice que los jesuitas fijaron la cronología oficial anterior al siglo XVIII y que Fomenko y Nosovsky demostraron que los reinos antiguos son copias inventadas con la misma duración.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 35",
-     "url": null,
-     "resumen": "Según el autor, el astrónomo ruso Morozov ya había cuestionado la datación de los hechos anteriores al siglo VI a partir de los eclipses y propuesto fechas distintas en su libro «Cristo» (1924-1936); fue olvidado hasta que Fomenko recogió su trabajo.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 37-41",
-     "url": null,
-     "resumen": "Según el autor, tras dos décadas de investigación con ayuda de colegas soviéticos, Fomenko publicó «Chronology» (siete volúmenes de más de mil páginas, con una bibliografía de 1.492 fuentes), cuyos resultados la comunidad científica tachó de «pseudohistoria».",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 43",
-     "url": null,
-     "resumen": "Según el autor, el equipo de la Nueva cronología analizó más de cien zodiacos y dató la construcción de esos templos y palacios entre los siglos XIV y XVII (alguno en el XVIII, como el Vaticano), con zodiacos de un palacio Farnese y otro Borgia de finales del XVII.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 61",
-     "url": null,
-     "resumen": "Según el autor, citando «Historia: ficción o ciencia» de Fomenko y Nosovsky, toda la historia del Sacro Imperio se desplazó al menos 1050 años y gran parte ocurrió en la Edad Media, hasta el siglo XII, y no en el siglo I.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la nueva cronología es una teoría pseudohistórica asociada al matemático ruso Anatoli Fomenko y a colegas como Gleb Nosovski. Usan matemática aplicada, astrofísica y otras ciencias para afirmar que la cronología histórica convencional es fundamentalmente errónea e intentan reescribir la historia mundial. Continúa las ideas del astrónomo ruso Nikolai Morózov y quizá tiene origen en las del erudito francés Jean Hardouin. El matemático ruso Anatoli Fomenko sostiene que la historia antigua es mucho más corta de lo aceptado y que gran parte de lo atribuido a Roma, Grecia o Egipto ocurrió en la Edad Media. Historiadores, arqueólogos y científicos la rechazan, y se la considera pseudohistoria: contradice la datación por radiocarbono y la dendrocronología y sus cálculos astronómicos se han refutado con los mismos métodos. Esto no pone en duda la trayectoria de Fomenko como matemático.",
-    "fuentes": [
-     {
-      "titulo": "New chronology (Fomenko) (Wikipedia, resultado de búsqueda)",
-      "url": "https://en.wikipedia.org/wiki/New_chronology_(Fomenko)",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Astronomical Refutation of the New Chronology (arXiv 2504.12962)",
-      "url": "https://arxiv.org/abs/2504.12962",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Jason Colavito: What's behind the attempt to impose a «New Chronology»",
-      "url": "https://www.jasoncolavito.com/who-lost-the-middle-ages.html",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia (es): Nueva cronología",
-      "url": "https://es.wikipedia.org/wiki/Nueva_cronolog%C3%ADa",
-      "consultado": "2026-11-24"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "magos-caldeos",
-     "nota": ""
-    },
-    {
-     "id": "cronologia-escaligero-petavio",
-     "nota": ""
-    },
-    {
-     "id": "anatoli-fomenko",
-     "nota": "Matemático ruso al que se asocia."
-    },
-    {
-     "id": "jean-hardouin",
-     "nota": "Erudito francés en cuyas ideas podría tener origen."
-    },
-    {
-     "id": "joseph-scaliger",
-     "nota": "Autor de una de las bases de la cronología convencional."
-    }
-   ],
-   "estado": "aprobado",
-   "citas": [],
-   "vista": "ciencia"
-  },
-  {
    "id": "obra-al-negro-blanco-y-rojo",
    "tipo": "saber",
    "titulo": "Obra al negro, al blanco y al rojo (según Trallero)",
@@ -129616,10 +129208,6 @@ window.CRONO = {
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "nueva-cronologia-fomenko",
-     "nota": ""
-    },
     {
      "id": "robert-baldauf",
      "nota": ""
