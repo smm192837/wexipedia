@@ -3391,6 +3391,21 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Alexander the Great",
       "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Plutarco, Vida de Alejandro, parte 1 (Loeb, 1919, LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/3.html",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Plutarco, Vida de Alejandro, parte 5 (Loeb, 1919, LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/8.html",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Aristotle",
+      "url": "https://plato.stanford.edu/entries/aristotle/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -3408,17 +3423,17 @@ window.CRONO = {
     {
      "titulo": "Qué se enseñó",
      "nivel": "hecho",
-     "texto": "Las fuentes no precisan las materias; se supone que filosofía, retórica, geometría, medicina, zoología y geografía, además de ética, política y los clásicos. Alejandro se aficionó a Homero y llevó en campaña un ejemplar de la Ilíada anotado, regalo de Aristóteles. Entre los compañeros de aquella escuela se citan Ptolomeo y Casandro, futuros reyes, y Hefestión."
+     "texto": "No hay un programa conservado. Plutarco cita la ética, la política, enseñanzas reservadas a pocos y la afición a la medicina; se supone que también retórica, geometría, zoología, geografía y los clásicos. Alejandro se aficionó a Homero y llevó en campaña un ejemplar de la Ilíada anotado, regalo de Aristóteles. Entre los compañeros de aquella escuela se citan Ptolomeo y Casandro, futuros reyes, y Hefestión."
     },
     {
      "titulo": "Seguir el poder",
      "nivel": "hecho",
-     "texto": "Aristóteles tenía vínculos de familia y amistad con la casa real macedonia. Según la Wikipedia en inglés, a cambio de las clases Filipo se comprometió a reconstruir Estagira, la ciudad natal del filósofo, que él mismo había arrasado, y a repoblarla. El filósofo animó a Alejandro a conquistar Oriente y se le atribuye el consejo de ser jefe para los griegos y déspota para los bárbaros."
+     "texto": "Aristóteles tenía vínculos de familia y amistad con la casa real macedonia. Según Plutarco y la Wikipedia en inglés, a cambio de las clases Filipo se comprometió a reconstruir Estagira, la ciudad natal del filósofo, que él mismo había arrasado, y a repoblarla. El filósofo animó a Alejandro a conquistar Oriente y se le atribuye el consejo de ser jefe para los griegos y déspota para los bárbaros."
     },
     {
      "titulo": "Después",
      "nivel": "hecho",
-     "texto": "Alejandro llevó en su expedición zoólogos, botánicos e investigadores, lo que se toma como huella de su maestro. La relación se enfrió; Calístenes, sobrino de Aristóteles e historiador de la corte, se enfrentó al rey y fue víctima suya, y los seguidores del filósofo fueron los primeros críticos de Alejandro."
+     "texto": "Alejandro llevó en su expedición zoólogos, botánicos e investigadores, lo que se toma como huella de su maestro. La relación se enfrió; Calístenes, historiador de la corte y pariente de Aristóteles (Plutarco lo hace hijo de una sobrina suya), se enfrentó al rey y cayó en desgracia; sobre su muerte hay versiones distintas, y los seguidores del filósofo fueron los primeros críticos de Alejandro."
     }
    ],
    "segun": [],
@@ -72243,7 +72258,7 @@ window.CRONO = {
    },
    "resumen": "Rey de Macedonia (356–323 a. C.), discípulo de Aristóteles, que conquistó el Imperio persa y formó uno de los mayores imperios de la Antigüedad.",
    "oficial": {
-    "resumen": "Alejandro III de Macedonia nació en Pela en 356 a. C. y murió en Babilonia en 323 a. C. Sucedió a su padre, Filipo II, en 336 a. C., con veinte años, y dedicó casi todo su reinado a una campaña militar por Asia y Egipto. A los treinta años dominaba desde el mar Jónico hasta el noroeste de la India. Recibió enseñanzas de Aristóteles hasta los dieciséis.",
+    "resumen": "Alejandro III de Macedonia nació en Pela en 356 a. C. y murió en Babilonia en 323 a. C. Sucedió a su padre, Filipo II, en 336 a. C., con veinte años, y dedicó casi todo su reinado a una campaña militar por Asia y Egipto. A los treinta años dominaba desde el mar Jónico hasta el noroeste de la India. Recibió enseñanzas de Aristóteles desde los trece años hasta los quince o dieciséis, según la fuente.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Alejandro Magno",
@@ -72254,6 +72269,26 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Alexander the Great",
       "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Livius: Alexander the Great",
+      "url": "https://www.livius.org/articles/person/alexander-the-great/",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Plutarco, Vida de Alejandro, parte 1 (Loeb, 1919, LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/3.html",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Plutarco, Vida de Alejandro, parte 7 (Loeb, 1919, LacusCurtius)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Alexander*/10.html",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Aristotle",
+      "url": "https://plato.stanford.edu/entries/aristotle/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -72276,7 +72311,7 @@ window.CRONO = {
     {
      "titulo": "La muerte",
      "nivel": "hipotesis",
-     "texto": "Murió en Babilonia cuando preparaba nuevas campañas. Algunos relatos hablan de un complot instigado por Antípatro, y fuentes tardías llegan a implicar a Aristóteles; Plutarco rechazaba la conspiración como una invención. No está probada."
+     "texto": "Murió en Babilonia cuando preparaba nuevas campañas. Algunos relatos hablan de un complot instigado por Antípatro, y fuentes tardías llegan a implicar a Aristóteles; Plutarco cuenta que la sospecha surgió años después y que la mayoría de los autores tenían el envenenamiento por inventado. No está probada."
     }
    ],
    "segun": [],
