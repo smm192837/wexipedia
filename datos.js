@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-11-29",
+ "generado": "2026-12-01",
  "publica": false,
  "carriles": [
   {
@@ -4954,7 +4954,7 @@ window.CRONO = {
    "resumen": "Banco central común de ocho países de África Occidental, emisor del franco CFA, moneda ligada primero al franco francés y luego al euro.",
    "segun": [],
    "oficial": {
-    "resumen": "El BCEAO es el banco central común de la Unión Económica y Monetaria de África Occidental: Benín, Burkina Faso, Costa de Marfil, Guinea-Bisáu, Malí, Níger, Senegal y Togo. La lista de bancos centrales lo fecha en 1959 y la Wikipedia en español dice que se creó en 1962 por el tratado de la unión monetaria. Emite el franco CFA.",
+    "resumen": "El BCEAO es el banco central común de la Unión Económica y Monetaria de África Occidental: Benín, Burkina Faso, Costa de Marfil, Guinea-Bisáu, Malí, Níger, Senegal y Togo. Según la cronología del propio banco, existe con ese nombre desde 1959 y pasó a ser un organismo público internacional tras el tratado del 12 de mayo de 1962, que creó la unión monetaria. Emite el franco CFA.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Banco Central de los Estados de África Occidental",
@@ -4965,6 +4965,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "BCEAO: Chronologie des évènements marquants de la BCEAO et de l’UMOA",
+      "url": "https://www.bceao.int/fr/publications/chronologie-des-evenements-marquants-de-lhistoire-de-la-bceao-et-de-lumoa",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5016,6 +5021,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Saudi Central Bank (SAMA): Our History",
+      "url": "https://www.sama.gov.sa/en-us/about/pages/samahistory.aspx",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Saudipedia: Timeline of the Development of the Saudi Central Bank",
+      "url": "https://saudipedia.com/en/timeline-of-the-development-of-the-saudi-central-bank",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5063,6 +5078,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "BCRA: History and architectural heritage",
+      "url": "https://www.bcra.gob.ar/en/historia-y-patrimonio-arquitectonico/",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "BCRA: 84º aniversario del BCRA, una mirada histórica",
+      "url": "https://www.bcra.gob.ar/noticias/84-aniversario-del-bcra-una-mirada-historica/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5110,6 +5135,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Senado Federal de Brasil: Na origem, Banco Central seria instituição autônoma",
+      "url": "https://www12.senado.leg.br/noticias/materias/2020/02/21/na-origem-banco-central-seria-instituicao-autonoma-em-relacao-ao-governo",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Agência Brasil: Brazil’s Central Bank now an autonomous institution",
+      "url": "https://agenciabrasil.ebc.com.br/en/politica/noticia/2021-02/brazils-central-bank-now-autonomous-institution",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5157,6 +5192,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Biblioteca del Ministerio de Hacienda de Chile: 1925-1973",
+      "url": "https://biblio.hacienda.cl/200-anos-del-ministerio-de-hacienda-de-la-republica-de-chile/capitulo-iii-1925-1973-el-ministerio-de-hacienda-desde-la-reforma-del-estado",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Memoria Chilena: Banco Central de Chile (1925-2009)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-100577.html",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5193,7 +5238,7 @@ window.CRONO = {
    "resumen": "Banco central iraní, que asumió las funciones que antes ejercía el Banco Melli.",
    "segun": [],
    "oficial": {
-    "resumen": "El Banco Central de Irán se estableció en 1960, separando las funciones de banca central del Banco Melli, estatal y creado en 1927. Tras la revolución de 1979 pasó a llamarse Banco Central de la República Islámica de Irán.",
+    "resumen": "El Banco Central de Irán se estableció en 1960, separando las funciones de banca central del Banco Melli, estatal, creado por una ley de 1927 y abierto en 1928. Tras la revolución de 1979 pasó a llamarse Banco Central de la República Islámica de Irán.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Banco Central de la República Islámica de Irán",
@@ -5204,6 +5249,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Encyclopaedia Iranica: Bank-e Markazi-e Iran",
+      "url": "https://www.iranicaonline.org/articles/bank-e-markazi-e-iran-central-bank-of-iran-a-bank-established-under-the-iranian-banking-and-monetary-act-of-7-kordad/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5251,6 +5301,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "El Peruano: BCRP, 100 años trabajando por la estabilidad económica",
+      "url": "https://www.elperuano.pe/noticia/141233-bcrp-100-anos-trabajando-por-la-estabilidad-economica-del-pais",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5287,7 +5342,7 @@ window.CRONO = {
    "resumen": "Banco central de la República de Turquía, constituido como sociedad anónima.",
    "segun": [],
    "oficial": {
-    "resumen": "El Banco Central de Turquía se fundó como sociedad anónima en 1930; la misma fuente dice que la organización se estableció en 1931 y se inauguró en 1932, tras preparativos iniciados en 1926. Recibió el privilegio de emitir billetes por 30 años, hoy indefinido.",
+    "resumen": "El Banco Central de Turquía se constituyó como sociedad anónima por una ley aprobada y publicada en junio de 1930 y, según el propio banco, empezó a funcionar el 3 de octubre de 1931. La Wikipedia en español habla de establecimiento en 1931 e inauguración en 1932, tras preparativos iniciados en 1926. Recibió el privilegio de emitir billetes por 30 años, hoy indefinido.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Banco Central de la República de Turquía",
@@ -5298,6 +5353,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Banco Central de la República de Turquía: Our History",
+      "url": "https://tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/About+the+Bank/History",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5447,6 +5507,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Bank of Canada: Our history",
+      "url": "https://www.bankofcanada.ca/about/our-history/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5494,6 +5559,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Bank of Korea: Currency Timeline 1950-1953",
+      "url": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400116",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5541,6 +5611,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Banco de España: Historia del Banco de España",
+      "url": "https://www.bde.es/wbe/es/sobre-banco/mision/historia-del-banco/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5586,7 +5661,7 @@ window.CRONO = {
    "resumen": "Banco central de Finlandia, creado bajo dominio ruso a comienzos del siglo XIX.",
    "segun": [],
    "oficial": {
-    "resumen": "El Banco de Finlandia se estableció en 1812 en Turku por decisión del zar Alejandro I y se trasladó a Helsinki en 1819. Es la autoridad monetaria del país y miembro del Sistema Europeo de Bancos Centrales. Pertenece a la República y lo supervisa el Parlamento.",
+    "resumen": "El Banco de Finlandia nació en Turku por decisión del zar Alejandro I: su carta es del 12 de diciembre de 1811, fecha desde la que el banco cuenta su historia, y suele fecharse su establecimiento en 1812. Se trasladó a Helsinki en 1819. Es la autoridad monetaria del país y miembro del Sistema Europeo de Bancos Centrales. Pertenece a la República y lo supervisa el Parlamento.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Banco de Finlandia",
@@ -5597,6 +5672,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "BIS: Honkapohja, Bank of Finland’s 200 years",
+      "url": "https://www.bis.org/speeches/20141114-bank-finlands-200-years",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "BIS: Honkapohja, The first hundred years of the Bank of Finland",
+      "url": "https://www.bis.org/speeches/20150216-1st-hundred-years-bank-finland",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5699,7 +5784,7 @@ window.CRONO = {
    "resumen": "Banco público de la ciudad libre de Hamburgo, que funcionó desde 1619 hasta integrarse en el banco central alemán en 1875.",
    "segun": [],
    "oficial": {
-    "resumen": "La ciudad libre de Hamburgo creó en 1619 una entidad pública de crédito que emitía una moneda de cuenta respaldada en plata, el marco banco, para dar estabilidad al comercio frente a la moneda rebajada. Su modelo fue el Banco de Ámsterdam. Funcionó por su cuenta hasta el 31 de diciembre de 1875, cuando pasó a formar parte del nuevo Reichsbank.",
+    "resumen": "La ciudad libre de Hamburgo creó en 1619 una entidad pública de crédito que emitía una moneda de cuenta respaldada en plata, el marco banco, para dar estabilidad al comercio frente a la moneda rebajada. Sus modelos fueron los bancos de Venecia y de Ámsterdam. Funcionó por su cuenta hasta el 31 de diciembre de 1875, cuando pasó a formar parte del nuevo Reichsbank.",
     "fuentes": [
      {
       "titulo": "Wikipedia (en): Bank of Hamburg",
@@ -5710,6 +5795,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Künker: Die Hamburger Girobank und ihre Portugalöser",
+      "url": "https://www.kuenker.de/blog/auktionen/fachartikel/die-hamburger-girobank-und-ihre-portugaloeser/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -5876,6 +5966,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Bank of Israel: About the Bank of Israel",
+      "url": "https://boi.org.il/en/bank-of-israel/about-the-bank-of-israel/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6010,6 +6105,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Bank of Japan: History",
+      "url": "https://www.boj.or.jp/en/about/outline/history/index.htm",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6057,6 +6157,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Banrepcultural, Enciclopedia: Historia del Banco de la República",
+      "url": "https://enciclopedia.banrepcultural.org/index.php?title=Historia_del_Banco_de_la_Rep%C3%BAblica",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6108,6 +6213,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "NOS: 200 jr DNB, gulden tot kredietcrisis",
+      "url": "https://nos.nl/artikel/639493-200-jr-dnb-gulden-tot-kredietcrisis",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6163,6 +6273,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Expansión: Banxico cumple 100 años de historia",
+      "url": "https://expansion.mx/economia/2025/09/01/banxico-cumple-100-anos-historia",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6199,7 +6314,7 @@ window.CRONO = {
    "resumen": "Banco central de Noruega, creado por ley del Parlamento; hoy administra además el fondo soberano del país.",
    "segun": [],
    "oficial": {
-    "resumen": "El Banco de Noruega es el banco central noruego: emite la corona, vela por la estabilidad y administra el fondo soberano de pensiones. Lo creó el Parlamento en 1816, dos años después de la separación de Dinamarca. La Wikipedia en español escribe 1814 en la fecha del acta, lo que no encaja con ese plazo ni con la lista de bancos centrales.",
+    "resumen": "El Banco de Noruega es el banco central noruego: emite la corona, vela por la estabilidad y administra el fondo soberano de pensiones. Lo creó el Parlamento en 1816, dos años después de la separación de Dinamarca. El propio banco fecha la ley el 14 de junio de 1816; la Wikipedia en español escribe 1814.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Banco de Noruega",
@@ -6210,6 +6325,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Norges Bank: History of Norges Bank",
+      "url": "https://www.norges-bank.no/en/topics/about/History/history-of-norges-bank/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6257,6 +6377,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Observador: el archivo del Banco de Portugal",
+      "url": "https://observador.pt/especiais/sapataria-no-chiado-escondeu-reservas-do-banco-de-portugal-na-ii-guerra-mundial-com-medo-de-bombardeamentos-uma-viagem-ao-arquivo-virtual/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6309,6 +6434,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Berlin-Brandenburgisches Wirtschaftsarchiv: Berlins Geschichte als Bankenstadt",
+      "url": "https://www.archivspiegel.de/wirtschaftsgeschichte/berlins-geschichte-als-bankenstadt-teil-1-1710-1870/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6365,6 +6495,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Reserve Bank of Australia: A Brief History",
+      "url": "https://www.rba.gov.au/about-rba/history/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6412,6 +6547,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Reserve Bank of India: Milestones",
+      "url": "https://www.rbi.org.in/Scripts/briefhistory.aspx",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6459,6 +6599,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "South African Reserve Bank: History",
+      "url": "https://www.resbank.co.za/en/home/about-us/history",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6510,6 +6655,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Russian History (Brill): Rupprecht, Destructively Independent",
+      "url": "https://brill.com/view/journals/ruhi/50/1-2/article-p68_4.xml?language=en",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -6828,6 +6978,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Journal of Economic History: Suesse y Grigoriadis, Financing Late Industrialization",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/financing-late-industrialization-evidence-from-the-state-bank-of-the-russian-empire/F7AB6F2E7D24458D031531BF01610F0E",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -7007,6 +7162,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "BIS: Central bank policies, past challenges and future perspectives (2016)",
+      "url": "https://www.bis.org/speeches/20160603-central-bank-policies-past-challenges-and-future-perspectives-session-1",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Austria-Forum, AEIOU: Oesterreichische Nationalbank",
+      "url": "https://austria-forum.org/af/AEIOU/Nationalbank,_Oesterreichische,_OeNB",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -7063,6 +7228,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "FRASER (Reserva Federal de San Luis): The National Bank of Belgium, 1910",
+      "url": "https://fraser.stlouisfed.org/title/national-bank-belgium-643/fulltext",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -7114,6 +7284,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Danmarks Nationalbank: history and monetary history",
+      "url": "https://www.nationalbanken.dk/en/about-us/danmarks-nationalbank-s-history-and-monetary-history",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Lex (enciclopedia danesa): Danmarks Nationalbank",
+      "url": "https://lex.dk/Danmarks_Nationalbank",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -7161,6 +7341,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Departamento de Estado de EE. UU.: Eizenstat, sesión sobre el oro nazi (1998)",
+      "url": "https://1997-2001.state.gov/policy_remarks/1998/980602_eizenstat_nazigld.html",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -7451,6 +7636,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Federal Reserve Bank of Minneapolis: A Brief Timeline of the People’s Bank of China",
+      "url": "https://www.minneapolisfed.org/article/2003/a-brief-timeline-of-the-peoples-bank-of-china",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -10415,6 +10605,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "bpb: Vor 60 Jahren, Gründung der Bundesbank",
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/252159/vor-60-jahren-gruendung-der-bundesbank/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -30668,6 +30863,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of central banks",
       "url": "https://en.wikipedia.org/wiki/List_of_central_banks",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Encyclopedia.com: Gosbank",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/gosbank",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -50773,6 +50973,16 @@ window.CRONO = {
       "titulo": "Federal Reserve History: Roosevelt's Gold Program",
       "url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "The American Presidency Project: Executive Order 6102",
+      "url": "https://www.presidency.ucsb.edu/documents/executive-order-6102-forbidding-the-hoarding-gold-coin-gold-bullion-and-gold-certificates",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Federal Reserve History: Gold Reserve Act of 1934",
+      "url": "https://www.federalreservehistory.org/essays/gold-reserve-act",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -54846,12 +55056,17 @@ window.CRONO = {
    "resumen": "Primer ensayo republicano en España, breve e inestable.",
    "segun": [],
    "oficial": {
-    "resumen": "Las Cortes la proclamaron el 11 de febrero de 1873 y acabó el 29 de diciembre de 1874 con el pronunciamiento de Martínez Campos, que devolvió el trono a los Borbones. En sus primeros once meses hubo cuatro presidentes.",
+    "resumen": "Las Cortes la proclamaron el 11 de febrero de 1873 y acabó el 29 de diciembre de 1874 con el pronunciamiento de Martínez Campos, que devolvió el trono a los Borbones. En sus primeros once meses hubo cuatro presidentes. El Congreso de los Diputados da por terminada la experiencia republicana el 3 de enero de 1874, con el golpe del general Pavía.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Primera República española",
       "url": "https://es.wikipedia.org/wiki/Primera_Rep%C3%BAblica_espa%C3%B1ola",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Sexenio Revolucionario 1868-1874",
+      "url": "https://www.congreso.es/es/cem/sexrevol",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -57903,12 +58118,27 @@ window.CRONO = {
    "resumen": "Golpe militar en Portugal que acabó con la dictadura del Estado Nuevo y abrió el paso a la democracia.",
    "segun": [],
    "oficial": {
-    "resumen": "El 25 de abril de 1974 el Movimiento de las Fuerzas Armadas derribó la dictadura del Estado Nuevo, en el poder desde 1926. Un año después hubo las primeras elecciones libres y antes de acabar 1975 se había concedido la independencia a la mayor parte de las colonias.",
+    "resumen": "El 25 de abril de 1974 el Movimiento de las Fuerzas Armadas derribó la dictadura nacida del golpe militar de 1926 y organizada desde 1933 como Estado Nuevo. Un año después hubo las primeras elecciones libres y antes de acabar 1975 se había concedido la independencia a la mayor parte de las colonias.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Revolución de los Claveles",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_los_Claveles",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Portugal Grants Independence to Its African Colonies",
+      "url": "https://www.ebsco.com/research-starters/history/portugal-grants-independence-its-african-colonies/",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters: António de Oliveira Salazar",
+      "url": "https://www.ebsco.com/research-starters/history/antonio-de-oliveira-salazar/",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "ADST: The Carnation Revolution",
+      "url": "https://adst.org/2015/04/the-carnation-revolution-a-peaceful-coup-in-portugal/",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -67349,6 +67579,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Unificación alemana",
       "url": "https://es.wikipedia.org/wiki/Unificaci%C3%B3n_alemana",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Château de Versailles: Proclamation of the German Empire, 1871",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/proclamation-german-empire-1871",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Deutschlandmuseum: Imperial proclamation in Versailles",
+      "url": "https://www.deutschlandmuseum.de/en/history/calendar/1871-01-18-imperial-proclamation-in-versailles/",
+      "consultado": "2026-12-01"
      }
     ]
    },
