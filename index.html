@@ -1508,6 +1508,7 @@ function cieloAnio(f) {
     <p class="nota">1 de julio, 12:00 UTC. Calculado, no lo dice ningún autor. Las sinergias por signo son una lectura de cualidad (elemento y modalidad), no un orbe.</p></section>`;
 }
 function cieloDia(f) {
+  return "";   // oculto (2026-12-01): el cielo del día ya está en la pestaña Eje astrológico
   const c = CIELO && CIELO.dias[f.id]; if (!c) return "";
   if (c.fuera) return `<section class="bloque cielo-dia"><h3>Cielo ese día · calculado</h3><p class="nota">${fechaLarga(c.fecha)}: fuera del rango fiable del cálculo (${CIELO.rango.planetas[0]}–${CIELO.rango.planetas[1]}). No se calcula.</p></section>`;
   return `<section class="bloque cielo-dia"><h3>Cielo ese día · calculado</h3>

@@ -712,6 +712,61 @@ window.CRONO = {
  ],
  "fichas": [
   {
+   "id": "18-brumario-1799",
+   "tipo": "hecho",
+   "titulo": "El golpe del 18 de brumario (1799)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1799,
+    "texto": "1799",
+    "fuente": "oficial"
+   },
+   "resumen": "Golpe de Estado del 9 de noviembre de 1799 que acabó con el Directorio e inició el Consulado con Napoleón Bonaparte.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El golpe de Estado del 18 de brumario en Francia hace referencia al golpe dado en esa fecha del calendario republicano francés, correspondiente al 9 de noviembre de 1799 del calendario gregoriano, que acabó con el Directorio, última forma de gobierno de la Revolución francesa, e inició el Consulado con Napoleón Bonaparte asumiendo todo el poder. Según Jeremy D. Popkin, la ausencia de reacción popular al derrocamiento del Directorio demostró el poco apoyo que tenía el régimen creado en 1795; sin embargo, el régimen había ido mejorando su administración y las condiciones del país eran mejores que en 1795, por lo que no tenía por qué haberse derrumbado si no hubiera sido por la acción deliberada de sus propios líderes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado del 18 de brumario",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_del_18_de_brumario",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "directorio",
+     "nota": "Régimen que derribó."
+    },
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Su protagonista."
+    },
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Cierre de la Revolución."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El final de la Revolución y el arranque del poder personal de Napoleón; el término «18 de brumario» se hizo sinónimo de golpe de Estado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "185-anos-extra-calendario-gregoriano-1725",
    "tipo": "hecho",
    "titulo": "Se añaden 185 años a la historia (1725 = año 540 del calendario juliano)",
@@ -1465,6 +1520,61 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La fuente es muy breve: falta el contexto (el divorcio de Enrique VIII, los bienes de los monasterios) y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "acta-de-uniformidad-1662",
+   "tipo": "hecho",
+   "titulo": "El Acta de Uniformidad de 1662",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1662,
+    "texto": "1662",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley del Parlamento inglés que impuso el Libro de Oración Común de 1662 y la ordenación episcopal, y expulsó a los clérigos puritanos de la Iglesia de Inglaterra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Acta de Uniformidad de 1662 es una ley del Parlamento de Inglaterra. Prescribía la forma de la oración pública, la administración de los sacramentos y otros ritos de la Iglesia de Inglaterra, según los ritos y ceremonias del Libro de Oración Común de 1662. Exigía adherirse a ella para ocupar cualquier cargo en el gobierno o en la Iglesia. También exigía la ordenación episcopal para todos los ministros, que tuvo que reintroducirse porque los puritanos habían abolido muchas características de la Iglesia durante la guerra civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Act of Uniformity 1662",
+      "url": "https://en.wikipedia.org/wiki/Act_of_Uniformity_1662",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "restauracion-inglesa-1660",
+     "nota": "Ley de la Restauración."
+    },
+    {
+     "id": "puritanismo",
+     "nota": "A quienes excluyó."
+    },
+    {
+     "id": "anglicanismo",
+     "nota": "Identidad que fijó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La ley que fijó la identidad anglicana tras la Restauración y cerró el paso a los puritanos: unos dos mil clérigos abandonaron sus parroquias."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "religion"
@@ -5804,6 +5914,61 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "auctorem-fidei-1794",
+   "tipo": "hecho",
+   "titulo": "La bula Auctorem fidei (1794)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1794,
+    "texto": "1794",
+    "fuente": "oficial"
+   },
+   "resumen": "Bula de Pío VI que condenó 85 proposiciones del Sínodo de Pistoya y frenó el reformismo galicano y jansenista.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Auctorem fidei es una bula papal emitida por Pío VI el 28 de agosto de 1794 para condenar la tendencia al galicanismo y las reformas de tinte jansenista del Sínodo de Pistoya (1786). La bula catalogó y condenó 85 artículos del sínodo. Tras su publicación, Scipione de' Ricci se sometió; en 1805 aprovechó la presencia de Pío VII en Florencia para pedirle perdón y reconciliación en persona. El documento se ha citado como fuente de ortodoxia doctrinal cuando papas posteriores combatieron errores en los siglos XIX y XX.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Auctorem fidei",
+      "url": "https://en.wikipedia.org/wiki/Auctorem_fidei",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "sinodo-de-pistoya",
+     "nota": "Sínodo que condenó."
+    },
+    {
+     "id": "jansenismo-1640",
+     "nota": "Corriente que frenó."
+    },
+    {
+     "id": "galicanismo",
+     "nota": "Tendencia que condenó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El cierre romano del reformismo católico ilustrado: la condena del sínodo toscano y, con él, de buena parte del jansenismo y del galicanismo del XVIII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "banco-barings",
    "tipo": "hecho",
    "titulo": "Barings, el banco mercantil británico (1762-1995)",
@@ -9662,6 +9827,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "batalla-de-viena-1683",
+   "tipo": "hecho",
+   "titulo": "El sitio y la batalla de Viena (1683)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1683,
+    "texto": "1683",
+    "fuente": "oficial"
+   },
+   "resumen": "Segundo sitio de Viena por el Imperio otomano, levantado el 12 de septiembre de 1683 por las fuerzas del Imperio, Polonia-Lituania y la Liga Santa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La batalla de Kahlenberg, o segundo sitio de Viena, tuvo lugar en Viena los días 11 y 12 de septiembre de 1683, tras dos meses de asedio por tropas del Imperio otomano. Se libró en la montaña de Kahlenberg, en las afueras de Viena, entre las fuerzas combinadas del Sacro Imperio y la Mancomunidad de Polonia-Lituania (Liga Santa) contra el Imperio otomano y sus vasallos europeos. La batalla ayudó a la hegemonía de los Habsburgo en Europa Central y el Sacro Imperio y al comienzo del declive del Imperio otomano en Europa. La desencadenó el gran visir Kara Mustafá, que necesitaba un éxito militar. Los turcos sitiaron la ciudad el 16 de julio, pero su falta de artillería de asedio y la resistencia de la ciudad permitieron a Leopoldo pedir al papa un ejército; la mayor ayuda vino de polacos y alemanes, que vencieron el 12 de septiembre.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Kahlenberg",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Kahlenberg",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-karlowitz-1699",
+     "nota": "Paz que culminó la guerra."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Leopoldo I y la hegemonía austríaca."
+    },
+    {
+     "id": "leopoldo-i-habsburgo",
+     "nota": "Emperador sitiado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El freno definitivo al avance otomano sobre Europa central y el arranque de la reconquista habsbúrgica de Hungría."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "bateria-niquel-hierro",
    "tipo": "hecho",
    "titulo": "La batería de níquel-hierro de Edison",
@@ -10055,6 +10275,65 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "bill-of-rights-1689",
+   "tipo": "hecho",
+   "titulo": "La Declaración de Derechos de 1689",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1689,
+    "texto": "1689",
+    "fuente": "oficial"
+   },
+   "resumen": "Acta del Parlamento inglés de 1689 impuesta a Guillermo de Orange como condición para acceder al trono, que limitó el poder del monarca.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Carta de Derechos o Declaración de Derechos de 1689 (Bill of Rights) es un acta de 1689 que el Parlamento inglés impuso al príncipe Guillermo de Orange para poder suceder al rey Jacobo II. Firmada por Guillermo como condición para acceder al trono, limitaba en gran medida el poder del monarca: separaba los poderes y creaba la posición de primer ministro, elegido por el Parlamento, entre otras medidas. Su propósito principal era recuperar y fortalecer facultades parlamentarias desaparecidas o mermadas durante el reinado absolutista de los Estuardo (Carlos II y Jacobo II). Es uno de los precedentes inmediatos de las modernas declaraciones de derechos, como el preámbulo de la Declaración de Independencia de Estados Unidos (1776), la Declaración de los Derechos del Hombre y del Ciudadano (1789) y la Declaración Universal de Derechos Humanos (1948).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Declaración de Derechos de 1689",
+      "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Derechos_de_1689",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Marco en que se aprobó."
+    },
+    {
+     "id": "guillermo-iii-de-inglaterra",
+     "nota": "Tuvo que firmarla para reinar."
+    },
+    {
+     "id": "acta-de-establecimiento-1701",
+     "nota": "Continuación constitucional."
+    },
+    {
+     "id": "declaracion-de-derechos-1789",
+     "nota": "Uno de sus herederos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La ley que convirtió la monarquía inglesa en parlamentaria: sin consentimiento del Parlamento no había impuestos, ejército permanente ni leyes suspendidas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "biofotones",
@@ -13513,6 +13792,107 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-alba",
+   "tipo": "hecho",
+   "titulo": "La casa de Alba (desde el siglo XIV)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1301,
+    "aprox": true,
+    "margen": 50,
+    "texto": "desde el siglo XIV",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa nobiliaria española originaria de Castilla, una de las principales estirpes de la nobleza española, con el ducado de Alba de Tormes y una gran colección de arte.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Alba de Tormes, conocida simplemente como casa de Alba, es una casa nobiliaria española originaria de la corona de Castilla que se remonta al siglo XIV. Su nombre proviene del ducado de Alba de Tormes, título de nobleza con Grandeza de España otorgado a los Álvarez de Toledo, del linaje de la casa de Toledo. Tradicionalmente el heredero del ducado ostenta el ducado de Huéscar. La casa correspondió a los Álvarez de Toledo durante trescientos años hasta que, a la muerte sin descendencia de la XIII duquesa, pasó al linaje de los Fitz-James Stuart. A lo largo de su historia entroncó con la dinastía portuguesa y con importantes casas nobiliarias españolas, teniendo como ancestro al conde-duque de Olivares. Es la principal estirpe de la nobleza del Reino de España y posee una de las mejores colecciones privadas de arte de la península.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Alba",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Alba",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-medina-sidonia",
+     "nota": "Otra gran casa nobiliaria castellana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las grandes casas de la nobleza castellana, con el ducado de Alba de Tormes, una enorme acumulación de títulos y un patrimonio artístico excepcional."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-baden",
+   "tipo": "hecho",
+   "titulo": "La casa de Baden y el margraviato (1112-1806)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1112,
+    "hasta": 1806,
+    "texto": "1112 – 1806",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa de la nobleza suaba que gobernó el margraviato de Baden, dividido en 1535 y reunificado en 1771, y que dio origen al gran ducado en 1806.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Margraviato de Baden fue un territorio histórico del Sacro Imperio. Se extendía por la orilla derecha del Alto Rin, en el suroeste de Alemania, recibió el título de margraviato en 1112 y existió hasta 1535, cuando se dividió en los margraviatos de Baden-Durlach y Baden-Baden. Las dos partes se reunificaron en 1771 bajo el margrave Carlos Federico. El margraviato restaurado fue elevado a electorado en 1803 y en 1806, con añadidos territoriales, se convirtió en el Gran Ducado de Baden. Sus gobernantes, conocidos como la Casa de Baden, eran una línea de la casa suaba de Zähringen.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Margraviate of Baden",
+      "url": "https://en.wikipedia.org/wiki/Margraviate_of_Baden",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-furstenberg",
+     "nota": "Vecina en el suroeste alemán."
+    },
+    {
+     "id": "casa-de-hohenzollern",
+     "nota": "Vecina en Suabia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un margraviato del suroeste alemán, dividido durante más de dos siglos y reunificado en 1771; su casa pasó de margrave a elector y a gran duque en apenas tres años."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-borbon",
    "tipo": "hecho",
    "titulo": "La casa de Borbón (siglo XVIII)",
@@ -13841,6 +14221,59 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-furstenberg",
+   "tipo": "hecho",
+   "titulo": "La casa de Fürstenberg",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1200,
+    "aprox": true,
+    "margen": 100,
+    "texto": "desde la Edad Media",
+    "fuente": "oficial"
+   },
+   "resumen": "Antigua e influyente familia noble suaba del sur de Alemania, con militares, eclesiásticos, diplomáticos y académicos a lo largo de los siglos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Fürstenberg es una antigua e influyente familia noble suaba de Alemania, con base sobre todo en el sur de Baden-Wurtemberg, cerca del nacimiento del Danubio. Numerosos miembros de la familia alcanzaron relieve a lo largo de los siglos como militares, eclesiásticos, diplomáticos y académicos. A veces el nombre se transcribe como von Fürstenberg.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): House of Fürstenberg (Swabia)",
+      "url": "https://en.wikipedia.org/wiki/House_of_F%C3%BCrstenberg_(Swabia)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-baden",
+     "nota": "Vecina en el suroeste alemán."
+    },
+    {
+     "id": "casa-de-wittelsbach",
+     "nota": "Otra casa del sur de Alemania."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa de la alta nobleza del suroeste alemán, con un papel relevante en la Iglesia, la diplomacia y el ejército del Imperio."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-habsburgo-lorena",
    "tipo": "hecho",
    "titulo": "La casa de Habsburgo-Lorena (siglo XVIII)",
@@ -14161,6 +14594,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-hohenlohe",
+   "tipo": "hecho",
+   "titulo": "La casa de Hohenlohe (desde 1450)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1450,
+    "texto": "desde 1450 (condes imperiales; príncipes desde 1744)",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía principesca alemana que gobernó un territorio inmediato del Sacro Imperio, condes desde 1450 y príncipes desde 1744.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Hohenlohe es una dinastía principesca alemana que gobernó un territorio inmediato dentro del Sacro Imperio, dividido entre varias ramas. En 1806 el área de Hohenlohe era de 1.760 km² y su población estimada, de 108.000 habitantes. El lema de la casa es Ex flammis orior («de las llamas me alzo»). Los señores de Hohenlohe fueron elevados al rango de condes imperiales en 1450 y, desde 1744, el territorio y sus gobernantes fueron principescos. En 1825 la Confederación Germánica reconoció el derecho de todos los miembros de la casa al tratamiento de Alteza Serenísima. Por su linaje continuo hasta hoy, se considera una de las familias nobles más longevas de Alemania y Europa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): House of Hohenlohe",
+      "url": "https://en.wikipedia.org/wiki/House_of_Hohenlohe",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-wittelsbach",
+     "nota": "Vecina en el sur de Alemania."
+    },
+    {
+     "id": "casa-de-baden",
+     "nota": "Otra casa del suroeste alemán."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa principesca del sur de Alemania, con un territorio inmediato en el Imperio y varias ramas; su continuidad la convierte en una de las familias nobles más antiguas de Europa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-hohenzollern",
    "tipo": "hecho",
    "titulo": "La casa de Hohenzollern (1061-1918)",
@@ -14218,6 +14702,62 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; faltan la organización del Estado prusiano, el papel de la nobleza y de la banca en su financiación y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-holstein-gottorp",
+   "tipo": "hecho",
+   "titulo": "La casa de Holstein-Gottorp (1544-1773)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1544,
+    "hasta": 1773,
+    "texto": "1544 – 1773",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa ducal que gobernó las partes de Schleswig y Holstein conocidas como Holstein ducal entre 1544 y 1773 y que llegó a tronos de Suecia y Rusia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Holstein-Gottorp o Schleswig-Holstein-Gottorp es el nombre historiográfico y abreviado de las partes de los ducados de Schleswig y Holstein, también conocidas como «Holstein ducal», que fueron gobernadas por los duques de Schleswig-Holstein-Gottorp desde 1544 hasta 1773. Formó parte de Dinamarca y del Sacro Imperio, pero fue virtualmente un Estado independiente durante buena parte de su historia. A pesar de sus orígenes daneses, fue a veces enemigo de Dinamarca, aliado importante de Suecia y, hacia el final, entabló una alianza dinástica con el Imperio ruso.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Holstein-Gottorp",
+      "url": "https://es.wikipedia.org/wiki/Holstein-Gottorp",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-oldemburgo",
+     "nota": "Rama de la casa de Oldemburgo."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "La rama Holstein-Gottorp reinó en Rusia."
+    },
+    {
+     "id": "casa-de-mecklenburg",
+     "nota": "Vecina en el norte de Alemania."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un ducado de frontera entre Dinamarca y el Imperio, con una casa que se proyectó a los tronos de Suecia y Rusia. Su nombre se usa también para las dinastías relacionadas de otros países."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -14289,6 +14829,57 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "casa-de-liechtenstein",
+   "tipo": "hecho",
+   "titulo": "La casa de Liechtenstein (desde 1719)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1719,
+    "texto": "desde 1719 (principado)",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa dinástica que reina en el principado de Liechtenstein, definida por una ley de familia que solo permite heredar el trono a sus miembros dinásticos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Liechtenstein, de donde el principado toma su nombre, es la familia que reina por derecho constitucional y hereditario en Liechtenstein. Solo los miembros dinásticos de la casa son elegidos para heredar el trono, y sus derechos y responsabilidades se definen por una ley de familia impuesta por el príncipe reinante, que puede modificarse por votación entre los miembros dinásticos pero no por el Gobierno ni el Parlamento de Liechtenstein.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Liechtenstein",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Liechtenstein",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Casa de la que fue vasalla en el Imperio."
+    },
+    {
+     "id": "casa-de-wittelsbach",
+     "nota": "Vecina en el sur de Alemania."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa nobiliaria centroeuropea que compró y reunió los señoríos de Schellenberg y Vaduz y los convirtió en un principado imperial; la familia sigue reinando."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-lorena",
    "tipo": "hecho",
    "titulo": "La casa de Lorena (siglo XI-1736)",
@@ -14346,6 +14937,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-mecklenburg",
+   "tipo": "hecho",
+   "titulo": "La casa de Mecklemburgo (1131-1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1131,
+    "hasta": 1918,
+    "texto": "1131 – 1918",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía del norte de Alemania de origen eslavo occidental que gobernó desde su fundación en 1131 hasta 1918.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Mecklemburgo es una dinastía del norte de Alemania de origen eslavo occidental que gobernó desde su fundación en 1131 hasta 1918.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Mecklemburgo",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Mecklemburgo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-oldemburgo",
+     "nota": "Vecina y emparentada en el norte de Alemania."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "Emparentada con la realeza europea."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las dinastías más duraderas del norte de Alemania, de origen eslavo, que conservó el ducado de Mecklemburgo hasta la caída de las monarquías alemanas en 1918."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-medici",
    "tipo": "hecho",
    "titulo": "Los Médici y la extinción de la dinastía (1737)",
@@ -14389,6 +15032,57 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; faltan el ascenso de la familia y el reparto de la Toscana tras 1737 y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-medina-sidonia",
+   "tipo": "hecho",
+   "titulo": "La casa de Medina Sidonia (desde 1445)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1445,
+    "texto": "desde 1445",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa nobiliaria española de Castilla, con el ducado hereditario más antiguo de España, concedido en 1445 a Juan Alonso Pérez de Guzmán.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Medina Sidonia es una casa nobiliaria española originaria de la corona de Castilla, cuyo nombre proviene del ducado de Medina Sidonia, título hereditario que Juan II de Castilla otorgó a Juan Alonso Pérez de Guzmán, III conde de Niebla, el 17 de febrero de 1445, como premio por sus servicios a la corona. El ducado de Medina Sidonia es el ducado hereditario más antiguo del reino de España. El fundador de la casa fue Guzmán el Bueno, y sus descendientes fueron acumulando posesiones y títulos. La casa reunió también el señorío de Sanlúcar, el condado de Niebla, el marquesado de Gibraltar, el de Cazaza y el de Valverde. Estuvo en manos de los Pérez de Guzmán hasta 1779, cuando pasó a los Álvarez de Toledo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Medina Sidonia",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Medina_Sidonia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-alba",
+     "nota": "Otra gran casa nobiliaria castellana."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Sirvió a la corona de los Austrias."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las casas nobiliarias más antiguas de España, con el ducado hereditario más antiguo y un poder territorial ligado a Sanlúcar y al comercio atlántico."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -14702,6 +15396,111 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-sayn-wittgenstein",
+   "tipo": "hecho",
+   "titulo": "El condado de Sayn-Wittgenstein (1345-1607)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1345,
+    "hasta": 1607,
+    "texto": "1345 – 1607",
+    "fuente": "oficial"
+   },
+   "resumen": "Condado medieval alemán del Sauerland, formado en 1345 por el matrimonio de Salentín de Sayn-Homburg con la condesa heredera Adelaida de Wittgenstein.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sayn-Wittgenstein fue un condado de la Alemania medieval, situado en el Sauerland, en la parte oriental de Renania del Norte-Westfalia. Se creó cuando el conde Salentín de Sayn-Homburg, miembro de la Casa de Sponheim, se casó en 1345 con la condesa heredera Adelaida de Wittgenstein. La unión de los condados se conoció entonces como Sayn-Wittgenstein, aunque oficialmente solo recibió ese nombre durante el reinado de su sucesor, el conde Juan. El territorio se dividió a menudo entre el norte, con base en Berleburg, y el sur, con base en Bad Laasphe. En 1607 se dividió en Sayn-Wittgenstein-Berleburg, Sayn-Wittgenstein-Sayn y Sayn-Wittgenstein-Wittgenstein.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sayn-Wittgenstein",
+      "url": "https://es.wikipedia.org/wiki/Sayn-Wittgenstein",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-hesse",
+     "nota": "Casa vecina del mismo ámbito alemán."
+    },
+    {
+     "id": "casa-de-nassau",
+     "nota": "Otra casa condal alemana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un condado pequeño pero bien documentado del Imperio, ejemplo de cómo los matrimonios y las herencias construían y dividían territorios nobiliarios."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-thurn-und-taxis",
+   "tipo": "hecho",
+   "titulo": "La casa de Thurn y Taxis y el correo europeo (siglo XVI)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1500,
+    "aprox": true,
+    "margen": 30,
+    "texto": "siglo XVI",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia aristócrata alemana que organizó el servicio postal en Europa en el siglo XVI y sigue siendo una de las mayores fortunas de Alemania.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa Principesca de Thurn y Taxis es una familia aristócrata alemana que desempeñó un gran papel en el servicio postal en Europa durante el siglo XVI. Hoy es conocida por ser propietaria de numerosas cervecerías y por haber construido un gran número de castillos, además de ser una de las mayores fortunas de Alemania.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Thurn y Taxis",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Thurn_y_Taxis",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Su red postal sirvió al Imperio."
+    },
+    {
+     "id": "casa-de-wittelsbach",
+     "nota": "Sus territorios estaban en el sur de Alemania."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La familia que convirtió el correo en un monopolio europeo: su red de postas conectó las cortes del Imperio y fue una pieza básica de la logística y de la información de la época."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "casa-de-wettin",
    "tipo": "hecho",
    "titulo": "La casa de Wettin (1089-1918)",
@@ -14804,6 +15603,59 @@ window.CRONO = {
      "titulo": "Qué fue",
      "nivel": "hecho",
      "texto": "La gran casa del sur de Alemania, con Baviera como núcleo y una proyección enorme: el Palatinado, Colonia, Suecia y Grecia. Conservó el trono bávaro hasta 1918."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-esterhazy",
+   "tipo": "hecho",
+   "titulo": "La casa Esterházy (desde el siglo XVII)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1601,
+    "aprox": true,
+    "margen": 30,
+    "texto": "desde el siglo XVII",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia magiar de la nobleza húngara que desde el siglo XVII fue una de las mayores terratenientes del Reino de Hungría y mecenas de Haydn.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de los Esterházy ha sido una familia magiar de nobleza en Hungría desde la Edad Media. A partir del siglo XVII se convirtieron en parte de los más grandes magnates terratenientes de los territorios del Reino de Hungría que estaban en manos de los germanos. En 1686 los ejércitos cristianos expulsaron a los otomanos y reunificaron el reino, que quedó bajo la influencia de los Habsburgo, y la familia Esterházy adquirió poder y riqueza. Varios miembros obtuvieron el título de príncipe imperial germánico y alcanzaron gran influencia durante la monarquía austrohúngara de 1867. El músico Joseph Haydn trabajó para la familia unas tres décadas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Esterházy",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Esterh%C3%A1zy",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Su poder creció con el dominio habsbúrgico de Hungría."
+    },
+    {
+     "id": "casa-de-habsburgo-lorena",
+     "nota": "Sirvió a la monarquía austríaca."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las grandes casas magnaticias de Hungría, con enormes propiedades y una corte musical propia. Su ascenso va unido a la expulsión otomana y a la consolidación del poder de los Habsburgo."
     },
     {
      "titulo": "Qué queda abierto",
@@ -15325,6 +16177,59 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-lobkowicz",
+   "tipo": "hecho",
+   "titulo": "La casa Lobkowicz (desde el siglo XIV)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1301,
+    "aprox": true,
+    "margen": 50,
+    "texto": "desde el siglo XIV",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia nobiliaria centroeuropea originaria de Bohemia, príncipes del Imperio desde el siglo XVII y protagonista de la historia del Sacro Imperio y de Austria-Hungría.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa Lobkowitz es una ilustre familia nobiliaria centroeuropea cuyos miembros fueron personajes relevantes de la historia del Sacro Imperio Romano Germánico y del Imperio austrohúngaro. Es originaria de Bohemia, hacia el siglo XIV, y fueron príncipes del Imperio alemán desde el siglo XVII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Lobkowitz",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Lobkowitz",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-schwarzenberg",
+     "nota": "Otra casa bohemia de la alta nobleza."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Sirvió a la monarquía habsbúrgica."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa bohemia de la alta nobleza, con príncipes del Imperio y una larga presencia en la corte de Viena y en la política de los Habsburgo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-massimo",
    "tipo": "hecho",
    "titulo": "La familia Massimo",
@@ -15753,6 +16658,59 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "casa-schwarzenberg",
+   "tipo": "hecho",
+   "titulo": "La casa Schwarzenberg",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1400,
+    "aprox": true,
+    "margen": 100,
+    "texto": "desde la Edad Media",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia aristócrata alemana y checa, una de las casas nobles más destacadas de Europa, que llegó al rango de príncipes del Sacro Imperio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de Schwarzenberg es una familia aristócrata alemana (francona) y checa (bohemia), antiguamente una de las casas nobles más destacadas de Europa. Los Schwarzenberg pertenecen a la nobleza alemana y checa y ostentaron el rango de príncipes del Sacro Imperio Romano Germánico. La familia forma parte de la alta nobleza y remonta sus raíces a los señores de Seinsheim durante la Edad Media. Su jefe actual es el príncipe Johannes, hijo de Karel, XII príncipe de Schwarzenberg, político checo que fue ministro de Asuntos Exteriores. La familia posee propiedades en Austria, la República Checa, Alemania y Suiza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): House of Schwarzenberg",
+      "url": "https://en.wikipedia.org/wiki/House_of_Schwarzenberg",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Familia de la nobleza del Imperio y de Bohemia."
+    },
+    {
+     "id": "casa-lobkowicz",
+     "nota": "Otra casa bohemia de la alta nobleza."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa de la alta nobleza con base en Franconia y Bohemia, con príncipes del Imperio, propiedades en varios países y un peso político que llega hasta el siglo XX."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -22182,6 +23140,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "constitucion-de-eeuu-1787",
+   "tipo": "hecho",
+   "titulo": "La Constitución de Estados Unidos (1787)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1787,
+    "texto": "1787",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley suprema de Estados Unidos, adoptada el 17 de septiembre de 1787 por la Convención de Filadelfia y ratificada por los estados.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Constitución de los Estados Unidos es la ley suprema de Estados Unidos de América. Fue adoptada en su forma original el 17 de septiembre de 1787 por la Convención de Filadelfia y luego ratificada por el pueblo en convenciones en cada estado federado en nombre de «Nosotros, el Pueblo». No se trataba de referendos populares, sino de asambleas estatales. Los primeros nueve estados que la aprobaron tardaron diez meses; el primero fue Delaware, el 7 de diciembre de 1787, con voto unánime de 30-0. Es la constitución federal más antigua en vigor en el mundo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución de los Estados Unidos",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_de_los_Estados_Unidos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "declaracion-de-independencia-eeuu-1776",
+     "nota": "Antecedente."
+    },
+    {
+     "id": "guerra-independencia-estados-unidos",
+     "nota": "Conflicto previo."
+    },
+    {
+     "id": "bill-of-rights-1689",
+     "nota": "Tradición constitucional inglesa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El primer diseño moderno de un Estado federal con separación de poderes, que sirvió de modelo a muchas constituciones posteriores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "constitucion-espanola-de-1978",
    "tipo": "hecho",
    "titulo": "La Constitución española de 1978",
@@ -25104,6 +26117,61 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "cum-occasione-1653",
+   "tipo": "hecho",
+   "titulo": "La bula Cum occasione (1653)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1653,
+    "texto": "1653",
+    "fuente": "oficial"
+   },
+   "resumen": "Bula de Inocencio X que condenó como heréticas cinco proposiciones del Augustinus de Jansenio sobre la gracia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Cum occasione es una constitución apostólica en forma de bula papal promulgada por el papa Inocencio X en 1653 que condenó como heréticas cinco proposiciones que se decía estaban en el Augustinus de Cornelio Jansenio. Las cinco proposiciones tratan de la gracia y de la libertad: que algunos mandamientos de Dios son imposibles para los justos, que en el estado de naturaleza caída nadie resiste la gracia interior, que para merecer o desmerecer basta la libertad de coacción externa, que es semipelagiano decir que la gracia puede seguirse o resistirse, y que es semipelagiano decir que Cristo murió por todos los hombres.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Cum occasione",
+      "url": "https://en.wikipedia.org/wiki/Cum_occasione",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jansenismo-1640",
+     "nota": "Doctrina que condenó."
+    },
+    {
+     "id": "port-royal",
+     "nota": "Foco jansenista."
+    },
+    {
+     "id": "inocencio-x",
+     "nota": "El papa que la promulgó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La primera gran condena romana del jansenismo, que abrió la disputa sobre si las proposiciones estaban realmente en el libro y sobre la autoridad del papa frente a los obispos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "curso-agricultura-koberwitz-1924",
    "tipo": "hecho",
    "titulo": "Curso de agricultura de Steiner (Koberwitz, 1924)",
@@ -25555,6 +26623,176 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "declaracion-de-derechos-1789",
+   "tipo": "hecho",
+   "titulo": "La Declaración de los Derechos del Hombre y del Ciudadano (1789)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1789,
+    "texto": "1789",
+    "fuente": "oficial"
+   },
+   "resumen": "Declaración aprobada por la Asamblea Nacional Constituyente francesa el 26 de agosto de 1789, que definió los derechos naturales y universales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Declaración de los Derechos del Hombre y del Ciudadano de 1789, aprobada por la Asamblea Nacional Constituyente francesa el 26 de agosto de 1789, es uno de los documentos fundamentales de la Revolución francesa en cuanto a definir los derechos personales y los de la comunidad, además de los universales. Influida por la doctrina de los derechos naturales, entiende los derechos del hombre como universales. Aunque establece los derechos fundamentales de los ciudadanos franceses y de todos los hombres sin excepción, no se refiere a la condición de las mujeres ni a la esclavitud, aunque esta sería abolida por la Convención Nacional el 4 de febrero de 1794. Se considera un documento precursor de los derechos humanos. Fue el prefacio a la Constitución de 1791.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Declaración de los Derechos del Hombre y del Ciudadano",
+      "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_los_Derechos_del_Hombre_y_del_Ciudadano",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Documento central de la Revolución."
+    },
+    {
+     "id": "bill-of-rights-1689",
+     "nota": "Precedente inglés."
+    },
+    {
+     "id": "declaracion-de-independencia-eeuu-1776",
+     "nota": "Precedente americano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El texto que convirtió los derechos naturales en programa político de la Revolución y en referencia de las declaraciones posteriores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "declaracion-de-independencia-eeuu-1776",
+   "tipo": "hecho",
+   "titulo": "La Declaración de Independencia de Estados Unidos (1776)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1776,
+    "texto": "1776",
+    "fuente": "oficial"
+   },
+   "resumen": "Documento redactado por el Segundo Congreso Continental y aprobado el 4 de julio de 1776, que proclamó la independencia de las Trece Colonias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Declaración de Independencia de los Estados Unidos es un documento redactado por el Segundo Congreso Continental en la Cámara Estatal de Pensilvania, en Filadelfia, el 4 de julio de 1776, que proclamó que las Trece Colonias norteamericanas, entonces en guerra con Gran Bretaña, se habían autodefinido como trece nuevos Estados soberanos e independientes y ya no reconocían el dominio británico; en su lugar formaron una nueva nación, los Estados Unidos. John Adams emprendió el proceso, aprobado el 2 de julio por el Congreso sin oposición. Un comité, el Comité de los Cinco, se encargó de redactar la declaración formal; Adams persuadió al comité para que Thomas Jefferson dirigiera el borrador, que el Congreso editó. El documento enumeraba los agravios contra el rey Jorge III y afirmaba derechos naturales y legales, incluido el derecho de revolución.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Declaración de Independencia de los Estados Unidos",
+      "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Independencia_de_los_Estados_Unidos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-independencia-estados-unidos",
+     "nota": "Conflicto en el que se inscribe."
+    },
+    {
+     "id": "constitucion-de-eeuu-1787",
+     "nota": "Marco posterior."
+    },
+    {
+     "id": "tratado-de-paris-1783",
+     "nota": "Paz que consumó la independencia."
+    },
+    {
+     "id": "declaracion-de-derechos-1789",
+     "nota": "Influyó en la francesa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La declaración que justificó la ruptura con la metrópoli y se convirtió en referencia mundial de los derechos naturales y del derecho de revolución."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "declaracion-de-indulgencia-1687",
+   "tipo": "hecho",
+   "titulo": "La Declaración de Indulgencia de Jacobo II (1687)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1687,
+    "hasta": 1688,
+    "texto": "1687 – 1688",
+    "fuente": "oficial"
+   },
+   "resumen": "Declaración del rey Jacobo II del 4 de abril de 1687 para establecer la libertad de culto en Inglaterra, anulada con la Revolución Gloriosa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Declaración de Indulgencia, o Declaración por la libertad de conciencia, fue una declaración promovida por el rey Jacobo II de Inglaterra el 4 de abril de 1687. Constituyó un primer paso para establecer la libertad de culto en Inglaterra. El texto fue revisado el 27 de abril de 1688 por el propio Jacobo para ampliarlo. La declaración fue anulada ese mismo año, cuando Jacobo fue depuesto durante la Revolución Gloriosa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Declaración de Indulgencia",
+      "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Indulgencia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "La anuló y depuso a Jacobo."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía de Jacobo II."
+    },
+    {
+     "id": "ley-de-tolerancia-1689",
+     "nota": "Solución parlamentaria posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El intento de Jacobo II de imponer la tolerancia por decreto real, que chocó con el Parlamento y con la Iglesia de Inglaterra y precipitó su caída."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "declaracion-derechos-humanos",
@@ -28403,6 +29641,66 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "edicto-de-restitucion-1629",
+   "tipo": "hecho",
+   "titulo": "El Edicto de Restitución (1629)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1629,
+    "hasta": 1648,
+    "texto": "1629 – 1648",
+    "fuente": "oficial"
+   },
+   "resumen": "Edicto de Fernando II del 6 de marzo de 1629 que declaró ilegal la secularización de bienes eclesiásticos posterior a 1552 y los reclamó para la Iglesia católica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fernando II, no satisfecho con las ganancias territoriales de los católicos tras sus victorias en las primeras fases de la guerra de los Treinta Años, deseaba un retorno a la situación religiosa y territorial inmediatamente posterior a la Paz de Augsburgo. El 6 de marzo de 1629, sin la ratificación de los príncipes alemanes, promulgó el Edicto de la Restitución: declaró ilegal la secularización de tierras eclesiásticas después de 1552 y reclamó las ya secularizadas para la Iglesia católica, además de dejar a los calvinistas fuera de la protección de la ley. Suponía la restitución de los arzobispados de Bremen y Magdeburgo, siete obispados y más de 500 monasterios y abadías imperiales. En gran parte del norte del Imperio nunca se pudo aplicar por la intervención de Gustavo Adolfo II de Suecia desde julio de 1630. En 1635, con la Paz de Praga, el emperador tuvo que suspenderlo cuarenta años, y fue derogado en 1648 por la Paz de Westfalia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Edicto de Restitución",
+      "url": "https://es.wikipedia.org/wiki/Edicto_de_Restituci%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Medida central del conflicto."
+    },
+    {
+     "id": "paz-de-praga-1635",
+     "nota": "Lo suspendió."
+    },
+    {
+     "id": "paz-de-westfalia-1648",
+     "nota": "Lo derogó."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Fernando II, su autor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El intento de revertir la Reforma por la fuerza en el Imperio, que unificó a los protestantes contra el emperador y prolongó la guerra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "edicto-de-tolerancia-1781",
@@ -38355,6 +39653,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-la-oreja-de-jenkins-1739",
+   "tipo": "hecho",
+   "titulo": "La guerra del Asiento o de la Oreja de Jenkins (1739-1748)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1739,
+    "hasta": 1748,
+    "texto": "1739 – 1748",
+    "fuente": "oficial"
+   },
+   "resumen": "Conflicto entre Gran Bretaña y España en el Caribe por el comercio colonial, desde 1739, que se integró en la guerra de sucesión austríaca.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra del Asiento fue un conflicto bélico de 1739 a 1748 entre las flotas y tropas de Gran Bretaña y del Imperio español, principalmente en el Caribe. Por el volumen de medios, la enormidad del escenario y la magnitud de los planes estratégicos de ambos, puede considerarse una verdadera guerra moderna. A partir de 1742 se transformó en un episodio de la guerra de sucesión austríaca, cuyo resultado en el teatro americano terminaría con la derrota británica y el retorno al statu quo previo. La acción más significativa fue el sitio de Cartagena de Indias en 1741, en el que fue derrotada una flota británica de 186 naves y casi 27.000 hombres por una guarnición española de unos 4.000 hombres y seis navíos. Se conoce también como guerra de la Oreja de Jenkins por el episodio del corsario español que, en 1731, apresó el navío de Robert Jenkins y le cortó una oreja; Jenkins lo denunció ante la Cámara de los Comunes en 1738 y la oposición forzó al Gobierno a declarar la guerra a España el 23 de octubre de 1739.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra del Asiento",
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_Asiento",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asiento-de-negros",
+     "nota": "Origen comercial del conflicto."
+    },
+    {
+     "id": "guerra-de-sucesion-austriaca",
+     "nota": "Se integró en ella desde 1742."
+    },
+    {
+     "id": "paz-de-aquisgran-1748",
+     "nota": "Paz que lo cerró."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una guerra comercial y colonial por el monopolio del asiento y el contrabando en la América española, famosa por la derrota británica en Cartagena de Indias."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-la-triple-alianza-1864",
    "tipo": "hecho",
    "titulo": "La guerra de la Triple Alianza (1864-1870)",
@@ -38518,6 +39872,62 @@ window.CRONO = {
      "titulo": "La campaña",
      "nivel": "hecho",
      "texto": "Londres envió 10.000 soldados y 44 buques de guerra; Estados Unidos intentó mediar sin éxito. La fuente ve en la guerra un punto de inflexión para el gobierno de Thatcher."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-las-reuniones-1683",
+   "tipo": "hecho",
+   "titulo": "La Guerra de las Reuniones (1683-1684)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1683,
+    "hasta": 1684,
+    "texto": "1683 – 1684",
+    "fuente": "oficial"
+   },
+   "resumen": "Conflicto corto entre Francia y España por la política de Luis XIV de anexionar territorios en los Países Bajos españoles y el Rin.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de las Reuniones (1683-1684) fue un conflicto de corta duración que enfrentó a Francia con España y sus aliados, motivado por el deseo de Luis XIV de aumentar sus territorios hacia el este, sobre todo a costa de los Países Bajos españoles. Puede considerarse continuación de la guerra de Devolución y de la guerra franco-neerlandesa, y manifestación de la política territorial y dinástica de Luis XIV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de las Reuniones",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_las_Reuniones",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "luis-xiv",
+     "nota": "Su protagonista."
+    },
+    {
+     "id": "tregua-de-ratisbona-1684",
+     "nota": "Tregua que la cerró."
+    },
+    {
+     "id": "guerra-de-los-nueve-anos",
+     "nota": "Continuación del expansionismo francés."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La aplicación práctica de las «cámaras de reunión»: tribunales franceses que dictaminaban qué territorios dependían de los cedidos por los tratados, y el ejército los ocupaba."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -41592,6 +43002,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "habeas-corpus-act-1679",
+   "tipo": "hecho",
+   "titulo": "El Habeas Corpus Act (1679)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1679,
+    "texto": "1679",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley del Parlamento inglés de 1679 que reforzó el recurso de habeas corpus y protegió contra la detención arbitraria.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Habeas Corpus Act de 1679 es una ley del Parlamento de Inglaterra aprobada durante el reinado de Carlos II. La aprobó el llamado Parlamento del Habeas Corpus para definir y reforzar el antiguo recurso de prerrogativa del habeas corpus, que obligaba a un tribunal a examinar la legalidad de la detención de un preso y así impedir el encarcelamiento ilegal o arbitrario.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Habeas Corpus Act 1679",
+      "url": "https://en.wikipedia.org/wiki/Habeas_Corpus_Act_1679",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía bajo la que se aprobó."
+    },
+    {
+     "id": "bill-of-rights-1689",
+     "nota": "Otra pieza constitucional."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La garantía procesal que obliga al Estado a justificar ante un juez la detención de una persona; una de las bases del constitucionalismo inglés."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "hambruna-bengala-1943",
    "tipo": "hecho",
    "titulo": "Hambruna de Bengala (1942-1944)",
@@ -41746,6 +43207,57 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; faltan sus figuras y la emancipación política y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "hermanos-moravos",
+   "tipo": "hecho",
+   "titulo": "La Hermandad de Moravia (desde 1415)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1415,
+    "texto": "desde 1415",
+    "fuente": "oficial"
+   },
+   "resumen": "Iglesia evangélica preluterana, la más antigua de Europa después de la valdense, formada por el movimiento husita en Bohemia a partir de 1415.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Hermandad de Moravia o Iglesia de Moravia es la iglesia evangélica preluterana más antigua de Europa después de la Iglesia evangélica valdense, cuyos orígenes se remontan al siglo XV. La Iglesia de Moravia fue formada por el movimiento husita en el Reino de Bohemia a partir del año 1415. Tiene aproximadamente 825.000 miembros en todo el mundo, especialmente en países protestantes como Estados Unidos, aunque también está presente en América Central. Lleva el nombre de la región de Moravia, en la actual República Checa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Hermandad de Moravia",
+      "url": "https://es.wikipedia.org/wiki/Hermandad_de_Moravia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "puritanismo",
+     "nota": "Otra disidencia protestante."
+    },
+    {
+     "id": "metodismo",
+     "nota": "Movimiento evangélico posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una iglesia nacida del husitismo antes de Lutero, con una tradición propia y una gran expansión misionera posterior, sobre todo en América."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "religion"
@@ -49108,6 +50620,61 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "ley-de-tolerancia-1689",
+   "tipo": "hecho",
+   "titulo": "La Ley de Tolerancia inglesa (1689)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1689,
+    "texto": "1689",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley del Parlamento inglés de 1689 que permitió el culto a los protestantes disidentes que juraran lealtad y rechazaran la transustanciación, pero no a los católicos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Ley de Tolerancia de 1688 o 1689 fue una ley del Parlamento de Inglaterra aprobada tras la Revolución Gloriosa y redactada por Daniel Finch, segundo conde de Nottingham; recibió el asentimiento real el 24 de mayo de 1689. Permitía la libertad de culto a los inconformistas que hubieran jurado lealtad y supremacía y rechazado la transustanciación, es decir, a los protestantes disidentes de la Iglesia de Inglaterra como bautistas, congregacionalistas o presbiterianos ingleses, pero no a los católicos. Los inconformistas podían tener sus propios lugares de culto y maestros, siempre que aceptaran ciertos juramentos. La ley no se aplicó a católicos, judíos, antitrinitarios ni ateos, y mantuvo las incapacidades políticas y sociales de los disidentes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Toleration Act 1688",
+      "url": "https://en.wikipedia.org/wiki/Toleration_Act_1688",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Ley posterior a la Revolución."
+    },
+    {
+     "id": "acta-de-uniformidad-1662",
+     "nota": "Marco anterior que relajó."
+    },
+    {
+     "id": "test-act-1673",
+     "nota": "Otra ley penal contra disidentes y católicos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una tolerancia limitada: libertad de culto para los protestantes disidentes, con juramentos y registro de locales, pero sin derechos políticos plenos ni libertad para católicos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "ley-distrito-columbia-1871",
@@ -62374,6 +63941,116 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "paz-de-passarowitz-1718",
+   "tipo": "hecho",
+   "titulo": "La Paz de Passarowitz (1718)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1718,
+    "texto": "1718",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado del 21 de julio de 1718 que puso fin a la guerra austro-turca y confirmó la preponderancia de Austria en los Balcanes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado o Paz de Passarowitz se firmó el 21 de julio de 1718 y supuso el fin de la guerra austro-turca (1716-1718). Bajo la mediación de Gran Bretaña y las Provincias Unidas, los representantes del emperador (Austria), de la República de Venecia y del Imperio otomano se reunieron en Passarowitz en mayo de 1718. Venecia confirmaba la posesión de Dalmacia, las islas Jónicas, Préveza y Arta, pero perdía Morea, sus últimas posesiones en Creta y las islas de Tenos y Egina. El emperador retenía el Banato de Temesvar, el oeste de Valaquia y un extenso territorio en torno a Belgrado. Se confirmó la preponderancia de Austria en los Balcanes y el Danubio, y se fijó un equilibrio que no se rompió hasta el siglo XIX.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Passarowitz",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Passarowitz",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-belgrado-1739",
+     "nota": "Revisó parte de lo acordado."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Austria, la gran beneficiada."
+    },
+    {
+     "id": "tratado-de-karlowitz-1699",
+     "nota": "Antecedente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El máximo territorial austríaco en los Balcanes, que se perdió en parte en 1739 con el Tratado de Belgrado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "paz-de-praga-1635",
+   "tipo": "hecho",
+   "titulo": "La Paz de Praga (1635)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1635,
+    "texto": "1635",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado del 30 de mayo de 1635 entre el emperador Fernando II y la mayoría de los Estados protestantes del Imperio, que puso fin en la práctica a la guerra civil alemana.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Paz de Praga del 30 de mayo de 1635 fue un tratado entre el emperador del Sacro Imperio, Fernando II, y la mayoría de los Estados protestantes del Imperio. Puso fin en la práctica a la contienda civil alemana de la guerra de los Treinta Años (1618-1648), que sin embargo continuó por la intervención de España desde el inicio de la guerra, de Suecia desde el 20 de julio de 1630 y de Francia desde el 19 de mayo de 1635. Las negociaciones las instigó el elector de Sajonia, Juan Jorge I, que aunque era príncipe luterano no fue enemigo del emperador hasta el saqueo de Magdeburgo en 1631. El Electorado de Sajonia recibiría del emperador la Alta y la Baja Lusacia a cambio de luchar contra suecos y franceses.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Paz de Praga",
+      "url": "https://es.wikipedia.org/wiki/Paz_de_Praga",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Conflicto en el que se inscribe."
+    },
+    {
+     "id": "edicto-de-restitucion-1629",
+     "nota": "Medida imperial que la paz matizó."
+    },
+    {
+     "id": "paz-de-westfalia-1648",
+     "nota": "Solución final."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El intento de cerrar el conflicto interno alemán con concesiones a los luteranos; no detuvo la guerra, que siguió como conflicto europeo hasta 1648."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "paz-de-rastatt-1714",
    "tipo": "hecho",
    "titulo": "La Paz de Rastatt (1714)",
@@ -70418,6 +72095,63 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "ritos-malabares",
+   "tipo": "hecho",
+   "titulo": "Los ritos malabares (siglo XVII)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1601,
+    "aprox": true,
+    "margen": 20,
+    "texto": "siglo XVII",
+    "fuente": "oficial"
+   },
+   "resumen": "Costumbres de los indios del sur de la India que los jesuitas permitieron conservar a sus conversos en el siglo XVII y que Roma acabó prohibiendo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ritos malabares es un término convencional para ciertas costumbres o prácticas de los naturales del sur de la India, especialmente de Madurai, Mysore y el Carnático, que los misioneros jesuitas de principios del siglo XVII permitieron a sus neófitos indios conservar después de la conversión. Estos ritos fueron controvertidos entre los católicos: algunas figuras los criticaron por idolátricos o supersticiosos y otras defendieron el carácter de los misioneros que los establecieron. Finalmente fueron prohibidos por Roma.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Malabar rites",
+      "url": "https://en.wikipedia.org/wiki/Malabar_rites",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "querella-de-los-ritos",
+     "nota": "Disputa paralela en China."
+    },
+    {
+     "id": "compania-de-jesus",
+     "nota": "Los jesuitas que los permitieron."
+    },
+    {
+     "id": "propaganda-fide",
+     "nota": "Congregación que los prohibió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La versión india de la querella de los ritos: la adaptación jesuita a las costumbres locales frente a la rigidez de otras órdenes, resuelta por Roma con la prohibición."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "rockefeller-monopolio-petroquimica-medicina",
    "tipo": "hecho",
    "titulo": "Rockefeller y el plan de controlar petróleo, química y medicina",
@@ -72013,6 +73747,62 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "santo-sinodo-ruso",
+   "tipo": "hecho",
+   "titulo": "El Santísimo Sínodo Gobernante de Rusia (1721-1917)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1721,
+    "hasta": 1917,
+    "texto": "1721 – 1917",
+    "fuente": "oficial"
+   },
+   "resumen": "Órgano colegiado que gobernó la Iglesia ortodoxa rusa entre 1721 y 1917, tras la abolición del patriarcado por Pedro el Grande.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Santo Sínodo, en la cristiandad oriental, es el nombre del órgano de gobierno de muchas Iglesias ortodoxas, ortodoxas orientales y católicas orientales, conformado por los obispos de la Iglesia autónoma o autocéfala respectiva. Es convocado por el patriarca, arzobispo o metropolitano que la preside y tiene poder legislativo, judicial y, en ciertos casos, administrativo. En Rusia, al ser abolida la institución del patriarcado por el zar Pedro el Grande en 1701, la dirección de la Iglesia ortodoxa rusa durante los años 1721-1917 correspondió al llamado Santísimo Sínodo Gobernante. Tras la Revolución de Octubre de 1917, el patriarcado fue restituido a principios de 1918.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Santo Sínodo",
+      "url": "https://es.wikipedia.org/wiki/Santo_S%C3%ADnodo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "viejos-creyentes",
+     "nota": "Disidentes de la reforma anterior."
+    },
+    {
+     "id": "reforma-de-nikon-1654",
+     "nota": "Antecedente de la modernización religiosa rusa."
+    },
+    {
+     "id": "pedro-i-de-rusia",
+     "nota": "Su impulsor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La pieza central de la reforma eclesiástica de Pedro el Grande: la Iglesia rusa pasó a ser gobernada por un colegio dependiente del zar, no por un patriarca."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "sayops-jumilla-torre-pacheco-2025",
    "tipo": "hecho",
    "titulo": "Jumilla y Torre Pacheco: dos «sayops» (verano de 2025)",
@@ -73202,6 +74992,57 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; falta el lado político (el conflicto entre Mauricio de Nassau y Oldenbarnevelt) y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "sinodo-de-jerusalen-1672",
+   "tipo": "hecho",
+   "titulo": "El Sínodo de Jerusalén de 1672",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1672,
+    "texto": "1672",
+    "fuente": "oficial"
+   },
+   "resumen": "Concilio de la Iglesia ortodoxa celebrado en marzo de 1672 en Jerusalén, convocado por el patriarca Dositeo II, de gran importancia dogmática.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Concilio de Jerusalén, conocido también como Sínodo de Belén, fue un concilio de gran relevancia dogmática dentro de la Iglesia ortodoxa, celebrado en marzo de 1672. Fue convocado y presidido por el patriarca Dositeo II (Notaras) de Jerusalén con motivo de la consagración de la Basílica de la Natividad en Belén.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Concilio de Jerusalén (1672)",
+      "url": "https://es.wikipedia.org/wiki/Concilio_de_Jerusal%C3%A9n_(1672)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "santo-sinodo-ruso",
+     "nota": "Iglesia ortodoxa del mismo siglo."
+    },
+    {
+     "id": "viejos-creyentes",
+     "nota": "Disidencia ortodoxa rusa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El concilio que fijó la posición ortodoxa frente a las confesiones protestantes y calvinistas, en plena disputa teológica con Occidente."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "religion"
@@ -76252,6 +78093,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "test-act-1673",
+   "tipo": "hecho",
+   "titulo": "Las Test Acts inglesas (1673-1829)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1673,
+    "hasta": 1829,
+    "texto": "1673 – 1829",
+    "fuente": "oficial"
+   },
+   "resumen": "Leyes penales inglesas del siglo XVII que exigían juramentos y comunión anglicana para ocupar cargos públicos y excluían a católicos y disidentes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Se conocen como Test Acts a una serie de leyes penales inglesas del siglo XVII que instauraban la revocación de diversos derechos cívicos, civiles o de familia para los católicos y otros disidentes religiosos no anglicanos. Instauraron principios discriminatorios, como la exclusividad del acceso a los cargos públicos para los anglicanos, e instituyeron el delito de recusación de la fe en la Iglesia de Inglaterra. La primera Test Act fue seguida por la de 1673, que imponía que toda persona que ocupara un empleo público, civil o militar, prestara juramento de lealtad a la Iglesia de Inglaterra y firmara una declaración rechazando la transustanciación, además de recibir los sacramentos en los tres meses siguientes. El texto se extendió en 1678 a toda la nobleza. Las medidas discriminatorias quedaron abolidas en 1829 con el Acta de Ayuda Católica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Test Act",
+      "url": "https://es.wikipedia.org/wiki/Test_Act",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ley-de-tolerancia-1689",
+     "nota": "Tolerancia limitada que no las derogó."
+    },
+    {
+     "id": "anglicanismo",
+     "nota": "Confesión privilegiada."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía bajo la que se aprobaron."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El marco legal que durante siglo y medio apartó a católicos y disidentes de los cargos públicos y de las universidades."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "testamento-hitler",
    "tipo": "hecho",
    "titulo": "El testamento de Hitler",
@@ -77745,6 +79642,61 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "tratado-de-belgrado-1739",
+   "tipo": "hecho",
+   "titulo": "El Tratado de Belgrado (1739)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1739,
+    "texto": "1739",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado del 18 de septiembre de 1739 entre el Imperio otomano y los Habsburgo que cerró la guerra austro-turca y devolvió Belgrado a los turcos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Belgrado fue sellado el 18 de septiembre de 1739 en Belgrado entre el Imperio otomano y el Imperio Habsburgo. Terminó con las hostilidades de dos años de la guerra austro-turca (1737-1739), en la que los Habsburgo se unieron al Imperio ruso, que desde 1735 estaba en guerra contra los otomanos. Por el tratado, los Habsburgo cedieron parte de los territorios ganados en Passarowitz: el norte de Serbia con Belgrado, que pasó a los otomanos y se unió al sanjacado de Smederevo, y Oltenia, cedida a Valaquia. Austria forzó a Rusia a aceptar la paz con los turcos con el Tratado de Niš (1739), que permitió a Rusia construir un puerto en Azov.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Belgrado",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Belgrado",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "paz-de-passarowitz-1718",
+     "nota": "Tratado que revisó."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Austria, la perdedora."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "Rusia, aliada y luego firma aparte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El retroceso austríaco en los Balcanes frente a la expansión rusa: Viena perdió Belgrado y Oltenia mientras San Petersburgo ganaba posición en el mar de Azov."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "tratado-de-brest-litovsk-1918",
    "tipo": "hecho",
    "titulo": "El tratado de Brest-Litovsk (1918)",
@@ -77796,6 +79748,61 @@ window.CRONO = {
      "titulo": "El texto",
      "nivel": "hecho",
      "texto": "Rusia debía retirarse también de Ardahan, Kars y Batum. El artículo 9 renunciaba mutuamente a indemnizaciones por gastos y daños de guerra."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-de-karlowitz-1699",
+   "tipo": "hecho",
+   "titulo": "La Paz de Karlowitz (1699)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1699,
+    "texto": "1699",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado del 26 de enero de 1699 entre la Santa Liga (Austria, Venecia y Polonia) y el Imperio otomano que ratificó la expulsión de los turcos del Reino de Hungría.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Paz de Karlowitz fue acordada el 26 de enero de 1699 en la ciudad serbia de Karlowitz entre la Santa Liga de países católicos (Austria, Venecia y Polonia) y el Imperio otomano para ratificar la expulsión de los turcos del Reino de Hungría. Rusia participó en las negociaciones, pero hasta un año después no suscribió el Tratado de Constantinopla, por el que conservaba Azov, conquistado a los turcos en la época de Pedro I (1696). En representación del Imperio otomano negoció Huseín Köprülü, gran visir de Mustafá II, que tuvo que aceptar la mediación de Inglaterra y las Provincias Unidas. La paz puso fin a las guerras libradas entre 1683 y 1697 entre la Liga Santa y el Imperio otomano.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Paz de Karlowitz",
+      "url": "https://es.wikipedia.org/wiki/Paz_de_Karlowitz",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-viena-1683",
+     "nota": "Inicio de la guerra que cerró."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Austria, la gran beneficiada."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "Rusia firmó aparte en 1700."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El tratado que confirmó el retroceso otomano en Europa central y el ascenso de Austria como potencia danubiana."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -77908,6 +79915,57 @@ window.CRONO = {
      "titulo": "Cambios",
      "nivel": "hecho",
      "texto": "La Comunidad Económica Europea pasó a llamarse Comunidad Europea y el Parlamento ganó poder con la codecisión."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-de-madrid-1750",
+   "tipo": "hecho",
+   "titulo": "El Tratado de Madrid de 1750",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1750,
+    "texto": "1750",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado firmado por Fernando VI y Juan V de Portugal el 13 de enero de 1750 para definir los límites de sus territorios en América del Sur.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Madrid, denominado por muchos historiógrafos Tratado de Permuta, fue un documento firmado por Fernando VI de España y Juan V de Portugal el 13 de enero de 1750 para definir los límites entre sus respectivos territorios en América del Sur. Se enmarca en la sucesión de tratados de límites firmados entre España y Portugal desde el Tratado de Alcáçovas (1479-1480). Basado en el principio del derecho romano Uti possidetis, ita possideatis («quien posee de hecho, debe poseer de derecho»), amplió los dominios de Portugal y dejó los límites del Brasil prácticamente en su estado actual.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Madrid (1750)",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Madrid_(1750)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asiento-de-negros",
+     "nota": "El tratado también cerró el asiento británico."
+    },
+    {
+     "id": "casa-de-borbon",
+     "nota": "Fernando VI, firmante español."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El reparto que dibujó el Brasil moderno: Portugal ganó el interior amazónico y España aseguró la cuenca del Plata, con intercambios de territorios."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -78639,6 +80697,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "tregua-de-ratisbona-1684",
+   "tipo": "hecho",
+   "titulo": "La Tregua de Ratisbona (1684)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1684,
+    "texto": "1684",
+    "fuente": "oficial"
+   },
+   "resumen": "Tregua de veinte años firmada el 15 de agosto de 1684 entre Francia, España y el Sacro Imperio, que puso fin a la Guerra de las Reuniones.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La tregua de Ratisbona o de Regensburg fue un tratado firmado entre Francia, España y el Sacro Imperio Romano Germánico el 15 de agosto de 1684 en la ciudad de Ratisbona, que puso fin a la Guerra de las Reuniones. No se acordó una paz definitiva, sino una tregua de veinte años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tregua de Ratisbona",
+      "url": "https://es.wikipedia.org/wiki/Tregua_de_Ratisbona",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-las-reuniones-1683",
+     "nota": "Conflicto que cerró."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Su beneficiario."
+    },
+    {
+     "id": "guerra-de-los-nueve-anos",
+     "nota": "La tregua no duró: la guerra volvió en 1688."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una pausa que consolidó de facto las anexiones de Luis XIV en Alsacia y el Rin, sin resolver el fondo del conflicto."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "tribunal-constitucional-espana-1979",
@@ -81396,6 +83509,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "viejos-creyentes",
+   "tipo": "hecho",
+   "titulo": "Los viejos creyentes rusos (desde 1654)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1654,
+    "texto": "desde 1654",
+    "fuente": "oficial"
+   },
+   "resumen": "Denominación cristiana escindida de la Iglesia ortodoxa rusa por rechazar la reforma de Nikon de 1654, perseguida desde entonces.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los viejos creyentes o raskólniki, también conocidos como viejos ritualistas y oficialmente llamados Iglesia Ortodoxa del Viejo Rito, son una denominación cristiana escindida del cristianismo ortodoxo por ser partidarios de la vieja liturgia y cánones eclesiásticos. Rechazaron la reforma de Nikon de 1654, fecha en la que se separaron de la Iglesia ortodoxa rusa y a partir de la cual fueron perseguidos y diezmados. Su líder principal fue el protopapa y escritor Avvakum (1620-1682).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Viejos creyentes",
+      "url": "https://es.wikipedia.org/wiki/Viejos_creyentes",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reforma-de-nikon-1654",
+     "nota": "La reforma que rechazaron."
+    },
+    {
+     "id": "santo-sinodo-ruso",
+     "nota": "Gobierno posterior de la Iglesia oficial."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "Dinastía que los persiguió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El cisma ruso del siglo XVII: los que no aceptaron los cambios en los libros y ritos se separaron de la Iglesia oficial y sobrevivieron en comunidades perseguidas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "vigilancia-masiva-china",
