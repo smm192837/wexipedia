@@ -62,7 +62,7 @@
   const actual = pk => V(pk).find(v => v.ini <= HOYA && (v.fin === null || v.fin > HOYA));
 
   function nav(pk) {
-    return `<nav class="t-nav"><a href="#/transitos" class="${pk ? "" : "on"}">Mapa de color</a>` +
+    return `<nav class="t-nav"><a href="#/transitos" class="${pk === "ano" ? "" : "on"}">Mapa de color</a>` +
       `<a href="#/transitos/ano/${HOY.getFullYear()}" class="${pk === "ano" ? "on" : ""}">Un año</a>` +
       `<a href="#/eje" class="t-eje">Eje cronológico →</a></nav>`;
   }
@@ -108,7 +108,7 @@
 
   function mapa() {
     const Y = x => (MAPA_B - x) * PX, H = Y(MAPA_A);
-    const h = cabecera(null, "Mapa de color: Júpiter, Saturno, Urano, Neptuno y Plutón por los signos",
+    const h = cabecera(null, "MAPA",
       `Una columna por planeta y el tiempo en vertical, como en el eje: ${MAPA_B} arriba y ${MAPA_A} abajo. ` +
       `Cada bloque es un signo con lo que dura el tránsito. La línea roja marca hoy. Pulsa un bloque para ver los hechos de Wexipedia de esa ventana. ` +
       `<a href="#" id="m-hoy">Ir a hoy</a>`) +
@@ -263,7 +263,7 @@
 
   function ano(y, q) {
     const de = q.get("de"), marca = (q.get("dia") || "").split("-").map(Number);
-    let h = cabecera("ano", `El cielo de ${y}, día a día`, "");
+    let h = cabecera("ano", "AÑOS", "");
     h += `<div class="a-barra"><button type="button" class="chip" data-ano="${y - 1}"${y <= ANO_A ? " disabled" : ""} aria-label="Año anterior">‹ ${y - 1}</button>` +
       `<form id="a-form"><label>Año <input id="a-num" type="number" min="${ANO_A}" max="${ANO_B}" value="${y}"></label></form>` +
       `<button type="button" class="chip" data-ano="${y + 1}"${y >= ANO_B ? " disabled" : ""} aria-label="Año siguiente">${y + 1} ›</button>` +
@@ -299,9 +299,9 @@
     return h + `</main>`;
   }
 
-  function cabecera(pk, titulo, sub) {
-    return `<header class="t-cab"><div class="t-marca"><h1>Wexipedia · Tránsitos</h1><span>${titulo || "El cielo calculado, sin autor"}</span></div>${nav(pk)}</header>` +
-      `<main class="t-main">${sub ? `<p class="t-sub">${sub}</p>` : ""}`;
+  function cabecera(pk, titulo, sub, h2) {
+    return `<header class="t-cab"><div class="t-marca"><h1>Wexipedia ·</h1><span>${titulo}</span></div>${nav(pk)}</header>` +
+      `<main class="t-main">${h2 ? `<h2>${h2}</h2>` : ""}${sub ? `<p class="t-sub">${sub}</p>` : ""}`;
   }
 
   function leyenda() {
@@ -311,7 +311,7 @@
   }
 
   function portada() {
-    const h = cabecera(null, "Los planetas lentos por los 12 signos",
+    const h = cabecera(null, "MAPA",
       `Cada casilla dice cuántas veces ha recorrido el planeta ese signo desde ${DESDE} y los años de la última vuelta. ` +
       `El recuadro marca el signo de hoy. Pulsa un signo para ver todas sus vueltas con los hechos de Wexipedia.`);
     let s = `<div class="t-scroll"><table class="t-tabla t-portada"><thead><tr><th></th>` +
@@ -381,8 +381,9 @@
 
   function planeta(pk) {
     const vv = V(pk), hoy = actual(pk);
-    let h = cabecera(pk, `${PL[pk].g} ${PL[pk].n} por los 12 signos`,
-      `Vuelta completa: ${PL[pk].per}. Cada fila es un signo y cada barra una vuelta: al bajar por la escalera se ve todo el ciclo. La línea de puntos marca hoy.`);
+    let h = cabecera(pk, "MAPA",
+      `Vuelta completa: ${PL[pk].per}. Cada fila es un signo y cada barra una vuelta: al bajar por la escalera se ve todo el ciclo. La línea de puntos marca hoy.`,
+      `${PL[pk].g} ${PL[pk].n} por los 12 signos`);
     if (hoy) {
       h += `<p class="t-ahora-chip">Ahora: <b>${PL[pk].g} ${PL[pk].n} en ${GLIFO[hoy.s]} ${esc(SIG[hoy.s])}</b> · ${anyos(hoy)} · ` +
         `<a href="#/transitos/${pk}/${slug(SIG[hoy.s])}">ver sus hechos →</a></p>`;
@@ -413,8 +414,9 @@
     if (i < 0) return planeta(pk);
     const per = q.get("personas") === "1";
     const vv = V(pk).filter(v => v.s === i);
-    let h = cabecera(pk, `${PL[pk].g} ${PL[pk].n} en ${GLIFO[i]} ${SIG[i]}`,
-      `${flag(i)} ${vv.length} vueltas desde ${DESDE}, una al lado de otra y alineadas por el año dentro de la ventana. Cada hecho abre su ficha en el eje. ${casa(i)}.`);
+    let h = cabecera(pk, "MAPA",
+      `${flag(i)} ${vv.length} vueltas desde ${DESDE}, una al lado de otra y alineadas por el año dentro de la ventana. Cada hecho abre su ficha en el eje. ${casa(i)}.`,
+      `${PL[pk].g} ${PL[pk].n} en ${GLIFO[i]} ${SIG[i]}`);
     h += `<div class="t-filtros"><label><input type="checkbox" id="t-per" ${per ? "checked" : ""}> Incluir personas nacidas en la ventana</label>` +
       `<span>${SIG.map((x, j) => `<a href="#/transitos/${pk}/${slug(x)}${per ? "?personas=1" : ""}" style="color:var(--el-${ELEM[j % 4]});${j === i ? "font-weight:700" : ""}">${GLIFO[j]}</a>`).join(" ")}</span></div>`;
     if (!vv.length) {
