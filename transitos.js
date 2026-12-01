@@ -58,9 +58,94 @@
   const actual = pk => V(pk).find(v => v.ini <= HOYA && (v.fin === null || v.fin > HOYA));
 
   function nav(pk) {
-    return `<nav class="t-nav"><a href="#/transitos" class="${pk ? "" : "on"}">Todos</a>` +
-      Object.keys(PL).map(k => `<a href="#/transitos/${k}" class="${k === pk ? "on" : ""}">${PL[k].g} ${PL[k].n}</a>`).join("") +
+    return `<nav class="t-nav"><a href="#/transitos" class="${pk ? "" : "on"}">Mapa de color</a>` +
       `<a href="#/eje" class="t-eje">Eje cronológico →</a></nav>`;
+  }
+
+  /* Mapa de color (2026-12-01): una columna por planeta (Saturno a Plutón) y el
+     tiempo en vertical, como el eje: el pasado arriba. Cada bloque es un signo,
+     con su color y lo que dura el tránsito. Duración = de la primera entrada en
+     el signo a la salida definitiva (las vueltas atrás por retrogradación de
+     menos de 3 años cuentan dentro de la misma ventana, como en ventanas()). */
+  const MAPA_A = 1600, MAPA_B = 2100, PX = 14;
+  const dec1 = x => x.toFixed(1).replace(".", ",");
+  function ventanasTodas(pk) {
+    const ing = D.ingresos[PL[pk].n] || [];
+    if (!ing.length) return [];
+    const P = [{ s: SIG.indexOf(ing[0][3]), ini: null, fi: null }];
+    ing.forEach(e => {
+      const tt = t(e), u = P[P.length - 1];
+      u.fin = tt; u.ff = fmt(e);
+      P.push({ s: SIG.indexOf(e[4]), ini: tt, fi: fmt(e) });
+    });
+    P[P.length - 1].fin = null;
+    const W = [];
+    P.forEach(p => {
+      let w = null;
+      for (let i = W.length - 1; i >= Math.max(0, W.length - 3); i--) if (W[i].s === p.s) { w = W[i]; break; }
+      if (w && w.fin !== null && p.ini !== null && p.ini - w.fin < 3) {
+        w.idas.push(`sale ${w.ff} · vuelve ${p.fi}`);
+        w.pz.push(p); w.fin = p.fin; w.ff = p.ff;
+      } else {
+        W.push({ s: p.s, ini: p.ini, fi: p.fi, fin: p.fin, ff: p.ff, pz: [p], idas: [] });
+      }
+    });
+    return W;
+  }
+
+  function mapa() {
+    const Y = x => (x - MAPA_A) * PX, H = Y(MAPA_B);
+    const h = cabecera(null, "Mapa de color: Saturno, Urano, Neptuno y Plutón por los signos",
+      `Una columna por planeta y el tiempo hacia abajo, como en el eje, de ${MAPA_A} a ${MAPA_B}. ` +
+      `Cada bloque es un signo con lo que dura el tránsito. La línea roja marca hoy. Pulsa un bloque para ver los hechos de Wexipedia de esa ventana. ` +
+      `<a href="#" id="m-hoy">Ir a hoy ↓</a>`);
+    let ley = `<div class="m-ley">` + SIG.map((x, i) =>
+      `<span><i style="background:var(--s${i})"></i>${GLIFO[i]} ${esc(x)}</span>`).join("") + `</div>` +
+      `<p class="t-nota">Color por elemento (rojo fuego, verde tierra, amarillo aire, azul agua); el tono, por modalidad (cardinal claro, fijo oscuro, mutable medio).</p>`;
+    let cab = `<div class="m-cab" id="m-cab"><div></div>`;
+    let cols = "";
+    for (const k in PL) {
+      const W = ventanasTodas(k);
+      const hoy = W.find(w => (w.ini === null || w.ini <= HOYA) && (w.fin === null || w.fin > HOYA));
+      cab += `<div class="m-pl"><b>${PL[k].g} ${PL[k].n}</b><span>${PL[k].per}</span>` +
+        (hoy ? `<span>Ahora: ${GLIFO[hoy.s]} ${esc(SIG[hoy.s])}${hoy.ini !== null ? ` desde ${Math.floor(hoy.ini)}` : ""}</span>` : "") + `</div>`;
+      let c = `<div class="m-col">`;
+      W.forEach(w => {
+        const ini = w.ini === null ? -Infinity : w.ini, fin = w.fin === null ? Infinity : w.fin;
+        if (fin <= MAPA_A || ini >= MAPA_B) return;
+        const dur = w.ini !== null && w.fin !== null ? `${dec1(w.fin - w.ini)} años` : (w.ini === null ? "empieza antes de los datos" : "sigue después de los datos");
+        const tit = `${PL[k].n} en ${SIG[w.s]} · ${dur}` + (w.fi ? ` · entra ${w.fi}` : "") + (w.ff ? ` · sale ${w.ff}` : "") +
+          (w.idas.length ? ` · retrogradación: ${w.idas.join("; ")}` : "");
+        const largo = w.pz.reduce((m, p) => ((p.fin ?? Infinity) - (p.ini ?? -Infinity)) > ((m.fin ?? Infinity) - (m.ini ?? -Infinity)) ? p : m, w.pz[0]);
+        w.pz.forEach(p => {
+          const y0 = Y(Math.max(p.ini === null ? MAPA_A : p.ini, MAPA_A)), y1 = Y(Math.min(p.fin === null ? MAPA_B : p.fin, MAPA_B));
+          if (y1 - y0 < 0.5) return;
+          const alto = y1 - y0;
+          let txt = "";
+          if (p === largo && alto >= 15) {
+            txt = `<span class="m-t"><b>${GLIFO[w.s]} ${esc(SIG[w.s])}</b> · ${w.ini !== null && w.fin !== null ? `${dec1(w.fin - w.ini)} años` : "…"}</span>`;
+            if (alto >= 32 && w.ini !== null) txt += `<span class="m-t2">${Math.floor(w.ini)}–${w.fin !== null ? Math.floor(w.fin) : "…"}</span>`;
+          } else if (p === largo && alto >= 9) txt = `<span class="m-t">${GLIFO[w.s]}</span>`;
+          c += `<a class="m-b${w === hoy ? " m-ahora" : ""}" href="#/transitos/${k}/${slug(SIG[w.s])}" style="top:${y0.toFixed(1)}px;height:${alto.toFixed(1)}px;background:var(--s${w.s})"` +
+            ` title="${esc(tit)}" aria-label="${esc(tit)}">${txt}</a>`;
+        });
+      });
+      cols += c + `</div>`;
+    }
+    cab += `</div>`;
+    let eje = `<div class="m-eje">`;
+    for (let a = MAPA_A; a <= MAPA_B; a += 10) {
+      const s = a % 100 === 0, m = a % 50 === 0;
+      eje += `<span class="m-tk${s ? " m-s" : m ? " m-m" : ""}" style="top:${Y(a)}px">${a}</span>`;
+    }
+    eje += `</div>`;
+    let guias = "";
+    for (let a = MAPA_A; a <= MAPA_B; a += 50) guias += `<i class="m-g${a % 100 === 0 ? " m-gs" : ""}" style="top:${Y(a)}px"></i>`;
+    const plot = `<div class="m-plot" style="height:${H}px">${guias}${eje}${cols}<i class="m-hoy" id="m-hoyl" style="top:${Y(HOYA)}px" title="Hoy"></i></div>`;
+    const nota = `<p class="t-nota">Ingresos calculados con el motor de la capa Cielo (VSOP87D; Plutón con la tabla de JPL Horizons hasta 1890, que empieza en 1606), en UT y al día. ` +
+      `La duración va de la primera entrada en el signo a la salida definitiva: las vueltas atrás por retrogradación de menos de 3 años quedan dentro y se ven como franjas finas del otro color. ` +
+      `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`;
+    return h + ley + `<div class="m-wrap">${cab}${plot}</div>` + nota + `</main>`;
   }
 
   function cabecera(pk, titulo, sub) {
@@ -219,16 +304,29 @@
     const r = p.split("/").filter(Boolean);
     const cont = document.getElementById("transitos");
     if (!cont) return;
-    if (r[0] !== "transitos" || !r[1] || !PL[r[1]]) {
-      cont.innerHTML = portada();
+    if (r[0] !== "transitos" || !r[1] || !PL[r[1]] || !r[2]) {
+      cont.innerHTML = mapa();
+      const cabT = cont.querySelector(".t-cab"), mc = document.getElementById("m-cab");
+      if (cabT && mc) {
+        const fija = () => { mc.style.top = `${cabT.offsetHeight}px`; };
+        fija();
+        new ResizeObserver(fija).observe(cabT);
+      }
+      const ir = document.getElementById("m-hoy");
+      if (ir) ir.onclick = e => {
+        e.preventDefault();
+        const l = document.getElementById("m-hoyl");
+        if (l) cont.scrollTo({ top: l.getBoundingClientRect().top - cont.getBoundingClientRect().top + cont.scrollTop - 260 });
+      };
+      cont.scrollTo(0, 0);
       return;
     }
-    cont.innerHTML = r[2] ? signo(r[1], r[2], q) : planeta(r[1]);
+    cont.innerHTML = signo(r[1], r[2], q);
     const per = document.getElementById("t-per");
     if (per) per.onchange = e => {
       location.hash = `#/transitos/${r[1]}/${r[2]}${e.target.checked ? "?personas=1" : ""}`;
     };
-    window.scrollTo(0, 0);
+    cont.scrollTo(0, 0);
   }
 
   window.TRANSITOS_APP = { render, ventanas: V, actual };

@@ -557,6 +557,30 @@ button, input, select { font: inherit; color: inherit; }
 .t-seg { position: absolute; top: 0; bottom: 0; border-radius: 2px; opacity: .92; }
 .t-seg:hover, .t-seg:focus-visible { opacity: 1; outline: 2px solid var(--tinta); outline-offset: 1px; }
 .t-seg-ahora { box-shadow: 0 0 0 2px var(--acento); z-index: 2; }
+/* Mapa de color de los tránsitos (2026-12-01): una columna por planeta y el tiempo en vertical. */
+.m-ley { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 2px; font-size: 12px; }
+.m-ley span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.m-ley i { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+.m-wrap { --m-cols: 64px repeat(4, minmax(150px, 250px)); margin-top: 10px; }
+.m-cab { position: sticky; top: 0; z-index: 2; display: grid; grid-template-columns: var(--m-cols); gap: 0 8px; background: var(--bg); padding: 8px 0 6px; border-bottom: 1px solid var(--linea); }
+.m-pl { display: flex; flex-direction: column; font-size: 11.5px; color: var(--tenue); line-height: 1.3; }
+.m-pl b { font-size: 15px; color: var(--tinta); font-weight: 600; }
+.m-plot { position: relative; display: grid; grid-template-columns: var(--m-cols); gap: 0 8px; margin-top: 6px; }
+.m-eje, .m-col { position: relative; }
+.m-col { background: var(--banda); border-radius: 3px; }
+.m-tk { position: absolute; right: 8px; transform: translateY(-50%); font: 11px var(--f-num); color: var(--tenue); }
+.m-tk.m-m { color: var(--tinta); }
+.m-tk.m-s { color: var(--tinta); font-weight: 700; font-size: 13px; }
+.m-g { position: absolute; left: 0; right: 0; border-top: 1px dashed var(--linea); pointer-events: none; z-index: 1; }
+.m-g.m-gs { border-top: 1px solid var(--tenue); opacity: .6; }
+.m-b { position: absolute; left: 0; right: 0; box-sizing: border-box; border-top: 1px solid var(--bg); overflow: hidden; color: #fff; text-decoration: none; text-shadow: 0 0 3px rgba(0,0,0,.75); padding: 1px 6px; display: flex; flex-direction: column; justify-content: center; font-size: 12px; line-height: 1.25; }
+.m-b:hover, .m-b:focus-visible { outline: 2px solid var(--tinta); outline-offset: -2px; z-index: 3; }
+.m-b b { font-weight: 600; }
+.m-t, .m-t2 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.m-t2 { font: 11px var(--f-num); opacity: .95; }
+.m-ahora { box-shadow: inset 0 0 0 3px var(--tinta); }
+.m-hoy { position: absolute; left: 0; right: 0; border-top: 2px solid #d0342c; z-index: 4; pointer-events: none; }
+.m-hoy::before { content: "hoy"; position: absolute; left: 6px; top: -16px; font: 600 11px var(--f-ui); color: #d0342c; }
 .t-seg-vac { position: absolute; inset: 0; border-radius: 3px; background: repeating-linear-gradient(45deg, transparent 0 6px, color-mix(in srgb, var(--linea) 55%, transparent) 6px 7px); }
 .t-axis { position: relative; height: 26px; font: 10.5px var(--f-num); color: var(--tenue); }
 .t-axis span { position: absolute; top: 7px; transform: translateX(-50%); }
@@ -616,6 +640,9 @@ button, input, select { font: inherit; color: inherit; }
       <div class="seg" role="group" aria-label="Tamaño de las tarjetas">
         <button type="button" data-modo="detalle">Detalle</button>
         <button type="button" data-modo="compacto">Compacto</button>
+      </div>
+      <div class="seg" role="group" aria-label="Vistas">
+        <button type="button" id="tr-b" title="Mapa de color de los tránsitos de Saturno, Urano, Neptuno y Plutón por los signos, en un eje vertical">Tránsitos</button>
       </div>
       <div class="seg" role="group" aria-label="Cielo" hidden style="display:none">
         <button type="button" id="cielo-b" title="Mostrar u ocultar los cinco ciclos y las sinergias en las tarjetas y en las cabeceras de década (calculado)">Cielo</button>
@@ -816,7 +843,8 @@ document.querySelectorAll("[data-modo]").forEach(b => b.onclick = () => { st.mod
 // Capa «Cielo»: franja de ciclos y panel de paralelos (solo si datos.js trae D.cielo)
 const CIELO = D.cielo || null;
 if (!CIELO) $("cielo-b").parentElement.hidden = true;
-$("cielo-b").onclick = () => { st.cielo = !st.cielo; guardar("crono.cielo", st.cielo); maquetar(true); };
+$("tr-b").onclick = () => { location.hash = "#/transitos"; };
+$("cielo-b").onclick =() => { st.cielo = !st.cielo; guardar("crono.cielo", st.cielo); maquetar(true); };
 $("epocas-b").onclick = () => { st.epocas = !st.epocas; guardar("crono.epocas", st.epocas); maquetar(true); };
 $("rueda-b").onclick = () => abrirRueda();
 $("paral-b").onclick = () => abrirParalelos();
@@ -1022,8 +1050,8 @@ function maquetar(conservar) {
 
   // Personas (REGLAS §8, 2026-11-12): sin barras ni tarjetas. El eje de años hace de lupa: al pasar el ratón
   // o tocarlo salen quienes vivían ese año; al elegir una persona, su vida se marca sobre el eje.
-  const ejeW = estrecho ? 58 : 168, gap = estrecho ? 0 : 10, derecha = estrecho ? 8 : 14;
-  const RAIL = estrecho ? 0 : 90;   // franja de tránsitos a la izquierda (2026-11-22)
+  const ejeW = estrecho ? 58 : 78, gap = estrecho ? 0 : 10, derecha = estrecho ? 8 : 14;
+  const RAIL = 0;   // la franja de tránsitos sale del eje y pasa a la pestaña «Tránsitos» (2026-12-01)
   const zonas = [{ x: RAIL, w: ejeW - RAIL }];
   // La columna «Cielo» ya no se dibuja (2026-11-20): el cielo va en la cabecera de la década
   // (chips de los cinco ciclos y de las sinergias) y en la etiqueta de cada tarjeta.
@@ -1041,15 +1069,13 @@ function maquetar(conservar) {
 
   // Décadas (cabecera de década + tarjetas)
   const GAP = 6, CAB = estrecho || !verCielo ? 44 : medio ? 86 : 78;
-  const minY = Math.min(...fichas.map(f => f.ini)), maxY = Math.max(HOY, estrecho ? 0 : 2049, ...fichas.map(f => f.fin));   // el cielo llega hasta 2050 (2026-11-22)
+  const minY = Math.min(...fichas.map(f => f.ini)), maxY = Math.max(HOY, ...fichas.map(f => f.fin));
   const dec0 = Math.floor(minY / 10) - 1, dec1 = Math.floor(maxY / 10) + 1, nd = dec1 - dec0 + 1;
   const suma = Array.from({ length: nd }, () => new Array(cols.length).fill(0));
   const hayVida = new Array(nd).fill(false);
   for (const f of visT) { const d = Math.floor(f.ini / 10) - dec0; suma[d][colDe[vistaDe(f)]] += alto[f.id] + GAP; }
   for (const p of personas) for (let d = Math.floor(p.ini / 10); d <= Math.floor(p.fin / 10); d++) hayVida[d - dec0] = true;
   const alturas = suma.map((s, i) => { const m = Math.max(...s); return m ? Math.max(30, m + 14 + CAB) : (hayVida[i] ? 7 : 3); });
-  // Décadas futuras hasta 2050: sin fichas, pero con altura para leer la franja y las marcas del cielo
-  if (!estrecho) for (let i = 0; i < nd; i++) if ((dec0 + i) * 10 > HOY && (dec0 + i) * 10 < 2060) alturas[i] = Math.max(alturas[i], 200);
   // Comprimir tramos vacíos largos (sin tarjetas ni vidas)
   const huecos = [];
   for (let i = 0; i < nd;) {
@@ -1084,7 +1110,6 @@ function maquetar(conservar) {
     if (i % 2 === 0) h += `<div class="banda" style="top:${a}px;height:${b - a}px"></div>`;
     if (b - a > 40) h += `<div class="era-n" style="top:${a + 6}px">${e.n}</div>`; });
   h += `<div class="eje-l" style="left:${ejeW}px"></div>`;
-  if (!estrecho) h += franjaTransitos(T, dec0 * 10, dec1 * 10 + 9);
   const enHueco = d => huecos.some(([i, j]) => d - dec0 >= i && d - dec0 < j);
 
   // Épocas (banda vertical) y cabeceras de década (2026-11-20)
@@ -1955,9 +1980,9 @@ function mostrarEje(desde) {
 }
 function alCambiarHash() {
   const h = location.hash || "";
-  if (h.startsWith("#/transitos")) {   // vista aparte retirada (2026-11-22): los tránsitos van en la franja del eje
-    history.replaceState(null, "", "#/eje");
-    mostrarEje();
+  if (h.startsWith("#/transitos")) {   // pestaña aparte otra vez (2026-12-01): mapa de color de los tránsitos
+    mostrarTransitos();
+    if (window.TRANSITOS_APP) window.TRANSITOS_APP.render(h);
     return;
   }
   if (h.startsWith("#/eje")) {
