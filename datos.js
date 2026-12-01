@@ -12955,6 +12955,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-braganza",
+   "tipo": "hecho",
+   "titulo": "La casa de Braganza reina en Portugal (1640-1853)",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1640,
+    "hasta": 1853,
+    "texto": "1640 – 1853 (en Brasil hasta 1889)",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa reinante en Portugal desde 1640 y en Brasil hasta 1889.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Braganza, oficialmente Serenísima Casa de Braganza, fue la casa reinante en Portugal desde 1640 hasta 1853 y en Brasil hasta 1889.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Braganza",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Braganza",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Dinastía que reinaba en Portugal antes de 1640."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Los Braganza reinan en Portugal desde 1640 hasta 1853, y en Brasil hasta 1889."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el levantamiento de 1640 y el comercio colonial y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-contratacion-1503",
    "tipo": "hecho",
    "titulo": "La Casa de Contratación de Indias (1503)",
@@ -13013,6 +13060,112 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "casa-de-estuardo",
+   "tipo": "hecho",
+   "titulo": "La casa de Estuardo en Inglaterra, Escocia e Irlanda (1603-1714)",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1603,
+    "hasta": 1714,
+    "texto": "1603 – 1714 (salvo la República, 1649-1660)",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía que reinó en Escocia, Inglaterra e Irlanda, con el paréntesis de la República.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Estuardo fue la dinastía reinante en Escocia desde 1371 hasta 1603 y, desde entonces, en el conjunto formado por Escocia, Inglaterra e Irlanda hasta 1714, salvo durante la República (1649-1660).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Estuardo",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Estuardo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jacobo-i",
+     "nota": "Primer Estuardo en el trono inglés."
+    },
+    {
+     "id": "revolucion-inglesa-1642",
+     "nota": "Su guerra con el Parlamento y la República."
+    },
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Fin del reinado de Jacobo II."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Reinan en Escocia desde 1371; en 1603 reúnen las tres coronas y la dinastía acaba en 1714. En medio hay once años de República (1649-1660)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan cada reinado y los motivos económicos de los conflictos con el Parlamento y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-habsburgo-lorena",
+   "tipo": "hecho",
+   "titulo": "La casa de Habsburgo-Lorena (siglo XVIII)",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1736,
+    "texto": "hacia 1736 (matrimonio de María Teresa y Francisco de Lorena)",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Única rama legítima de los Habsburgo y los Lorena que subsiste, nacida del matrimonio de María Teresa y Francisco de Lorena.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Habsburgo-Lorena es la única rama legítima actualmente subsistente de las casas de Habsburgo y de Lorena. Procede del matrimonio del duque Francisco III de Lorena y Bar (1708-1765) con María Teresa de Habsburgo (1717-1780), reina de Hungría y de Bohemia y archiduquesa soberana de Austria.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Habsburgo-Lorena",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Habsburgo-Lorena",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Línea original de la que procede."
+    },
+    {
+     "id": "pragmatica-sancion-1713",
+     "nota": "Hizo posible que heredara una mujer."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Con el matrimonio de María Teresa y Francisco de Lorena, la dinastía pasa a llamarse Habsburgo-Lorena."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta la fecha exacta del matrimonio y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "casa-de-habsburgo",
@@ -13128,6 +13281,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-hannover",
+   "tipo": "hecho",
+   "titulo": "La casa de Hannover en Gran Bretaña (1714-1901)",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1714,
+    "hasta": 1901,
+    "texto": "1714 – 1901",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía alemana que reinó en Gran Bretaña desde 1714 y gobernó con el consentimiento del Parlamento.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Hannover fue la dinastía alemana reinante en Gran Bretaña desde 1714 hasta 1801, año de la fundación del Reino Unido, y desde entonces hasta 1901, cuando murió la reina Victoria y subió al trono su hijo Eduardo VII, de la casa de Sajonia-Coburgo y Gotha. Por la Declaración de Derechos de 1689, en los siglos XVIII y XIX solo podía gobernar con el consentimiento del Parlamento y el poder real lo ejercía el primer ministro. Es una rama joven de la casa de los Welf, que a su vez es la mayor de la casa de Este.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Hannover",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Hannover",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-estuardo",
+     "nota": "La dinastía a la que sucedió en 1714."
+    },
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Origen de la Declaración de Derechos de 1689."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Llega al trono en 1714, cuando acaba la línea Estuardo, y reina hasta la muerte de Victoria en 1901. El primer ministro ejerce el poder real."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan la sucesión de 1714 y las finanzas de la corona y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-hesse",
    "tipo": "hecho",
    "titulo": "La casa de Hesse",
@@ -13230,6 +13434,54 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-medici",
+   "tipo": "hecho",
+   "titulo": "Los Médici y la extinción de la dinastía (1737)",
+   "carril": "politica-economia",
+   "temas": [
+    "religion"
+   ],
+   "fecha": {
+    "desde": 1737,
+    "texto": "1737 (extinción de la dinastía)",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia florentina que gobernó la Toscana durante más de tres siglos y se extinguió en 1737.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los Médici fueron una poderosa familia de Florencia, influyente en la política y el gobierno de la Toscana desde el Renacimiento hasta el siglo XVIII. Dieron cuatro papas y dos reinas de Francia y fueron mecenas de artistas y científicos. La dinastía que rigió Florencia más de tres siglos se extinguió en 1737, al morir sin hijos Juan Gastón de Médici, último gran duque de Toscana.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Médici",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_M%C3%A9dici",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-medici",
+     "nota": "Su banco, base de la influencia de la familia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "La línea de gobernantes de Toscana termina en 1737 con la muerte sin descendencia de Juan Gastón. La familia había dado cuatro papas y reinas a Francia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el ascenso de la familia y el reparto de la Toscana tras 1737 y una segunda fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -14033,6 +14285,59 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "casa-pamphili",
+   "tipo": "hecho",
+   "titulo": "La casa Pamphili y el papa Inocencio X (1644)",
+   "carril": "politica-economia",
+   "temas": [
+    "religion"
+   ],
+   "fecha": {
+    "desde": 1644,
+    "hasta": 1655,
+    "texto": "papado de Inocencio X (1644-1655)",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia noble romana ligada a la política pontificia en los siglos XVI y XVII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los Pamphili fueron una familia noble romana estrechamente relacionada con la política pontificia durante los siglos XVI y XVII. De ella salió el papa Inocencio X (1644-1655).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pamphili",
+      "url": "https://es.wikipedia.org/wiki/Pamphili",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "inocencio-x",
+     "nota": "Papa de la familia."
+    },
+    {
+     "id": "casa-borghese",
+     "nota": "Otra familia romana con papa propio, en 1605."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "La familia llega al papado con Inocencio X, que gobierna de 1644 a 1655."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su riqueza, sus palacios y el nepotismo del pontificado y una segunda fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -38799,6 +39104,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "haskala",
+   "tipo": "hecho",
+   "titulo": "La Haskalá o Ilustración judía (finales del siglo XVIII)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1780,
+    "hasta": 1899,
+    "texto": "finales del siglo XVIII y siglo XIX",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Movimiento de la Ilustración dentro de la comunidad judía europea, que buscó integrarse con el entorno y ampliar la educación.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Haskalá, o Ilustración judía, fue un movimiento de la comunidad judía europea desarrollado a finales del siglo XVIII y a lo largo del XIX. Adoptó los valores del Siglo de las Luces para integrarse mejor con el entorno y para ampliar la educación en hebreo, historia judía y otros saberes seculares fuera de la escuela religiosa o yeshivá.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Haskalá",
+      "url": "https://es.wikipedia.org/wiki/Haskal%C3%A1",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jasidismo",
+     "nota": "Movimiento contemporáneo con otra orientación."
+    },
+    {
+     "id": "napoleon-proclama-judios-1799",
+     "nota": "Otro paso en la situación de los judíos europeos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Desde finales del siglo XVIII busca la integración y la educación secular de los judíos europeos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan sus figuras y la emancipación política y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "hiperinflacion-alemana-1923",
    "tipo": "hecho",
    "titulo": "La hiperinflación de la República de Weimar (1921–1923)",
@@ -43435,6 +43792,54 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "La presencia cristiana en Japón consta desde 1549, no antes. No se ha hallado apoyo a la identificación de Ezo con Jesús ni al origen de los samuráis en la Horda. No se han examinado los mapas que cita."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "jasidismo",
+   "tipo": "hecho",
+   "titulo": "El jasidismo (siglo XVIII)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1700,
+    "hasta": 1799,
+    "texto": "siglo XVIII",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Movimiento de renacimiento espiritual judío surgido en el oeste de la actual Ucrania, entonces Polonia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El jasidismo, o judaísmo jasídico, es un movimiento religioso del judaísmo surgido como renacimiento espiritual en el oeste de la actual Ucrania, entonces Polonia, en el siglo XVIII, y extendido deprisa por Europa oriental. Hoy la mayoría de sus miembros, los jasidim, vive en Israel y Estados Unidos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Judaísmo jasídico",
+      "url": "https://es.wikipedia.org/wiki/Juda%C3%ADsmo_jas%C3%ADdico",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jabad-lubavitch",
+     "nota": "Una de sus corrientes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Nace en el siglo XVIII en la Polonia de entonces, hoy Ucrania, y se extiende por Europa oriental."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan sus fundadores y su enfrentamiento con los rabinos tradicionales y una segunda fuente."
     }
    ],
    "vista": "religion"
@@ -60400,6 +60805,56 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "pragmatica-sancion-1713",
+   "tipo": "hecho",
+   "titulo": "La Pragmática Sanción de 1713",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1713,
+    "texto": "19-04-1713",
+    "fuente": "oficial"
+   },
+   "resumen": "Edicto de Carlos VI para que los dominios de los Habsburgo fueran indivisibles y los heredara también una mujer.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Pragmática Sanción de 1713 fue un edicto promulgado por Carlos VI el 19 de abril de 1713. Quería asegurar que las posesiones hereditarias de la casa de Habsburgo (Austria, Hungría, Croacia, Bohemia, Milán, Nápoles, Sicilia y los Países Bajos austriacos) pudieran heredarlas mujeres y que no se dividieran. No afectaba al cargo de emperador del Sacro Imperio, que seguía siendo electivo y no hereditario.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pragmática Sanción de 1713",
+      "url": "https://es.wikipedia.org/wiki/Pragm%C3%A1tica_Sanci%C3%B3n_de_1713",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo-lorena",
+     "nota": "Permitió la herencia de María Teresa."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "La dinastía a la que se aplicaba."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Carlos VI la promulga el 19-04-1713; no cambia la elección imperial."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el contexto de la guerra de Sucesión Española y cómo se logró que las potencias la aceptaran y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "prestamo-rothschild-1832",
    "tipo": "hecho",
    "titulo": "Préstamo Rothschild a los Estados Pontificios",
@@ -60697,6 +61152,57 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "primer-gran-despertar",
+   "tipo": "hecho",
+   "titulo": "El Primer Gran Despertar (décadas de 1730 y 1740)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1730,
+    "hasta": 1749,
+    "texto": "décadas de 1730 y 1740",
+    "fuente": "oficial"
+   },
+   "resumen": "Reavivamiento protestante que recorrió Europa y las colonias americanas y dio origen al evangelicalismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Primer Gran Despertar, o Reavivamiento Evangélico, fue un movimiento de reavivamiento cristiano protestante extendido por la Europa protestante, el Reino Unido y sus colonias de América en las décadas de 1730 y 1740, con un impacto duradero en la religión norteamericana. Los fieles se esforzaron por renovar la piedad individual y la devoción, y de él surgió el evangelicalismo angloamericano como movimiento transconfesional dentro de las iglesias protestantes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primer Gran Despertar",
+      "url": "https://es.wikipedia.org/wiki/Primer_Gran_Despertar",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pietismo",
+     "nota": "Corriente anterior de renovación de la piedad."
+    },
+    {
+     "id": "juicios-de-salem-1692",
+     "nota": "Otro episodio religioso de la América colonial."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Entre 1730 y 1749 el avivamiento recorre la Europa protestante, el Reino Unido y las colonias, y renueva la piedad individual."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan sus figuras y su relación con el metodismo y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "primer-imperio-egipto-medieval",
@@ -62046,6 +62552,53 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "quietismo-molinos-1675",
+   "tipo": "hecho",
+   "titulo": "El quietismo de Molinos (1675-1687)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1675,
+    "hasta": 1687,
+    "texto": "1675 – 1687",
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento místico del siglo XVII condenado como herejía por Inocencio XI.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El quietismo o molinosismo fue un nombre despectivo que se dio a un movimiento místico surgido en el siglo XVII dentro de la Iglesia católica, sobre todo en España, Francia e Italia. Lo propuso el sacerdote y místico español Miguel de Molinos en su «Guía espiritual», publicada en 1675. Sus ideas fueron condenadas como heréticas por el papa Inocencio XI en la bula «Coelestis Pastor» de 1687.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Quietismo",
+      "url": "https://es.wikipedia.org/wiki/Quietismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jansenismo-1640",
+     "nota": "Otra corriente espiritual condenada en el siglo XVII."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Molinos publica en 1675 su guía y Inocencio XI condena sus ideas en 1687."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el proceso a Molinos y su relación con los jesuitas y la Inquisición y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "ratio-studiorum-1599",
@@ -80251,6 +80804,55 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "alejandro-vii",
+   "tipo": "persona",
+   "titulo": "Alejandro VII",
+   "carril": "religion",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": {
+    "desde": 1655,
+    "hasta": 1667,
+    "texto": "papa de 1655 a 1667",
+    "fuente": "oficial"
+   },
+   "resumen": "Papa 237.º de la Iglesia católica entre 1655 y 1667.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alejandro VII fue el 237.º papa de la Iglesia católica entre 1655 y 1667.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alejandro VII",
+      "url": "https://es.wikipedia.org/wiki/Alejandro_VII",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "inocencio-x",
+     "nota": "Su predecesor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Fue papa entre 1655 y 1667."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su familia y su política y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "alessandro-torlonia",
    "tipo": "persona",
    "titulo": "Alessandro Torlonia",
@@ -83620,6 +84222,61 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "catalina-ii-de-rusia",
+   "tipo": "persona",
+   "titulo": "Catalina II la Grande de Rusia",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1762,
+    "hasta": 1796,
+    "texto": "emperatriz de 1762 a 1796",
+    "fuente": "oficial"
+   },
+   "resumen": "Emperatriz de Rusia durante 34 años; llegó al poder derrocando a su marido, Pedro III.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Catalina II de Rusia, llamada la Grande, fue emperatriz reinante durante 34 años, desde el 28 de junio de 1762 hasta su muerte, a los 67. Llegó al poder tras derrocar a su marido, Pedro III. Su reinado, inspirado por las ideas de la Ilustración, trajo un renacimiento cultural y científico, nuevas ciudades, universidades y teatros, inmigración desde Europa y el reconocimiento de Rusia como gran potencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Catalina II de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Catalina_II_de_Rusia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "repartos-de-polonia-1772",
+     "nota": "Rusia participó en los repartos."
+    },
+    {
+     "id": "guerra-pugachov-1773",
+     "nota": "La mayor revuelta de su reinado."
+    },
+    {
+     "id": "diderot-voltaire-biblioteca-catalina",
+     "nota": "Su relación con los ilustrados."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Toma el poder el 28-06-1762 y reina hasta 1796."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan la servidumbre, los repartos de Polonia y las finanzas del imperio y una segunda fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -87424,6 +88081,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "federico-ii-de-prusia",
+   "tipo": "persona",
+   "titulo": "Federico II el Grande de Prusia",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1740,
+    "hasta": 1786,
+    "texto": "rey de 1740 a 1786",
+    "fuente": "oficial"
+   },
+   "resumen": "Tercer rey de Prusia, figura del despotismo ilustrado y superviviente de la guerra de los Siete Años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Federico II de Prusia, llamado el Grande, fue el tercer rey de Prusia (1740-1786). De la casa de Hohenzollern, hijo de Federico Guillermo I y Sofía Dorotea de Hannover, fue uno de los máximos representantes del despotismo ilustrado del siglo XVIII. Se le conoce por sus victorias militares, por reorganizar el ejército prusiano y por su éxito en la guerra de los Siete Años pese a una situación casi desesperada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Federico II el Grande",
+      "url": "https://es.wikipedia.org/wiki/Federico_II_el_Grande",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-los-siete-anos",
+     "nota": "Su mayor guerra."
+    },
+    {
+     "id": "banco-de-prusia-1765",
+     "nota": "Banco fundado en su reinado, en 1765."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Reina de 1740 a 1786 y sale airoso de la guerra de los Siete Años."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su vida, su relación con Voltaire y su política económica y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "federico-v-palatinado",
    "tipo": "persona",
    "titulo": "Federico V del Palatinado",
@@ -91212,6 +91920,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guillermo-iii-de-inglaterra",
+   "tipo": "persona",
+   "titulo": "Guillermo III de Inglaterra",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1689,
+    "hasta": 1702,
+    "texto": "rey de 1689 a 1702 (príncipe de Orange 1650-1702)",
+    "fuente": "oficial"
+   },
+   "resumen": "Príncipe de Orange y rey de Inglaterra, Escocia e Irlanda tras la Revolución Gloriosa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Guillermo III de Inglaterra y II de Escocia fue rey de Inglaterra, Escocia e Irlanda de 1689 a 1702, y gobernó junto a su esposa y prima, María II, hasta 1694. De 1650 a 1702 fue príncipe de Orange y, de 1672 a 1702, estatúder de Holanda, Zelanda, Utrecht, Güeldres y Overijssel.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guillermo III de Inglaterra",
+      "url": "https://es.wikipedia.org/wiki/Guillermo_III_de_Inglaterra",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Le dio la corona."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Fundado en su reinado, en 1694."
+    },
+    {
+     "id": "mauricio-de-nassau",
+     "nota": "Estatúder anterior de la casa de Orange."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Es estatúder holandés desde 1672 y rey de Inglaterra desde 1689; reina con María II hasta 1694 y solo hasta 1702."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan la financiación de la invasión de 1688 y el papel de la banca de Ámsterdam y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guillermo-ix-hesse-kassel",
    "tipo": "persona",
    "titulo": "Guillermo IX de Hesse-Kassel",
@@ -93552,6 +94315,63 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
+  },
+  {
+   "id": "inocencio-x",
+   "tipo": "persona",
+   "titulo": "Inocencio X",
+   "carril": "religion",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": {
+    "desde": 1644,
+    "hasta": 1655,
+    "texto": "papa de 1644 a 1655",
+    "fuente": "oficial"
+   },
+   "resumen": "Papa 236.º de la Iglesia católica entre 1644 y 1655; condenó las tesis de Jansenio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Inocencio X fue el papa 236.º de la Iglesia católica entre 1644 y 1655. Condenó las tesis del obispo Cornelio Jansenio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Inocencio X",
+      "url": "https://es.wikipedia.org/wiki/Inocencio_X",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jansenismo-1640",
+     "nota": "Condenó las tesis de Jansenio."
+    },
+    {
+     "id": "casa-pamphili",
+     "nota": "Su familia."
+    },
+    {
+     "id": "paz-de-westfalia-1648",
+     "nota": "Se firma durante su pontificado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Fue papa de 1644 a 1655 y condenó las tesis de Jansenio."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan la bula contra el jansenismo y su postura ante Westfalia y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "irving-langmuir",
@@ -100803,6 +101623,61 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "luis-xiv",
+   "tipo": "persona",
+   "titulo": "Luis XIV de Francia",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1643,
+    "hasta": 1715,
+    "texto": "rey de 1643 a 1715",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Francia durante 72 años, el reinado más largo entre los de fechas verificables.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Luis XIV, apodado el Grande o el Rey Sol, fue rey de Francia desde 1643 hasta su muerte en 1715. Su reinado, de 72 años y 110 días, es el más largo de la historia entre los reyes cuyas fechas se pueden comprobar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Luis XIV de Francia",
+      "url": "https://es.wikipedia.org/wiki/Luis_XIV_de_Francia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "colbertismo",
+     "nota": "La política económica de su ministro Colbert."
+    },
+    {
+     "id": "revocacion-edicto-nantes-1685",
+     "nota": "Revocó el edicto de Nantes."
+    },
+    {
+     "id": "guerra-sucesion-espanola-linajes-bizantinos",
+     "nota": "Guerra por la sucesión española, en su reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Reina de 1643 a 1715, 72 años y 110 días."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan las guerras, las finanzas de la corona y la relación con el papado y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "luisa-de-hesse-kassel",
    "tipo": "persona",
    "titulo": "Luisa de Hesse-Kassel",
@@ -101501,6 +102376,61 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "maria-teresa-de-austria",
+   "tipo": "persona",
+   "titulo": "María Teresa de Austria",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1717,
+    "hasta": 1780,
+    "texto": "1717 – 1780",
+    "fuente": "oficial"
+   },
+   "resumen": "Única mujer que gobernó los dominios de los Habsburgo; con ella la dinastía pasa a ser Habsburgo-Lorena.",
+   "segun": [],
+   "oficial": {
+    "resumen": "María Teresa de Austria (1717-1780) fue la primera y única mujer que gobernó los dominios de los Habsburgo y la última jefa de la línea original de la casa, pues a partir de su matrimonio la dinastía pasó a llamarse casa de Habsburgo-Lorena. Fue reina de Hungría y de Bohemia y archiduquesa soberana de Austria.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): María Teresa I de Austria",
+      "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Teresa_I_de_Austria",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo-lorena",
+     "nota": "La dinastía que inicia."
+    },
+    {
+     "id": "pragmatica-sancion-1713",
+     "nota": "Lo que le permitió heredar."
+    },
+    {
+     "id": "guerra-de-los-siete-anos",
+     "nota": "Guerra de su reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Gobierna los dominios de los Habsburgo hasta su muerte en 1780."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan sus reformas fiscales y la guerra de Sucesión de Austria y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "maria-thun",
    "tipo": "persona",
    "titulo": "Maria Thun",
@@ -101661,6 +102591,55 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "marques-de-pombal",
+   "tipo": "persona",
+   "titulo": "Marqués de Pombal",
+   "carril": "politica-economia",
+   "temas": [
+    "religion"
+   ],
+   "fecha": {
+    "desde": 1750,
+    "hasta": 1777,
+    "texto": "primer ministro de 1750 a 1777",
+    "fuente": "oficial"
+   },
+   "resumen": "Primer ministro de José I de Portugal, ilustrado, reformista y enemigo de los autos de fe.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sebastião José de Carvalho e Mello, marqués de Pombal o conde de Oeiras, fue un estadista portugués. Primer ministro del rey José I (1750-1777) y representante del despotismo ilustrado en Portugal, acercó el país a la realidad económica y social del norte de Europa con varias reformas. Controló el tribunal del Santo Oficio, acabó en la práctica con los autos de fe en Portugal y con la discriminación de los cristianos nuevos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Marqués de Pombal",
+      "url": "https://es.wikipedia.org/wiki/Marqu%C3%A9s_de_Pombal",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "expulsion-jesuitas-1767",
+     "nota": "Episodio de la misma época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Gobierna con José I de 1750 a 1777, reforma la economía y reduce el poder de la Inquisición."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su choque con los jesuitas, la reconstrucción de Lisboa y el papel de los comerciantes británicos y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "martin-bormann",
@@ -104130,6 +105109,57 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "oliver-cromwell",
+   "tipo": "persona",
+   "titulo": "Oliver Cromwell",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1653,
+    "hasta": 1658,
+    "texto": "lord protector de 1653 a 1658",
+    "fuente": "oficial"
+   },
+   "resumen": "Líder político y militar inglés, lord protector de Inglaterra, Escocia e Irlanda de 1653 a 1658.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Oliver Cromwell fue un líder político, militar y lord protector inglés, considerado una de las figuras más importantes de la historia británica. Destacó en las guerras de los Tres Reinos, primero como comandante del ejército parlamentario y después como político. Fue uno de los principales partidarios de la ejecución de Carlos I en enero de 1649, tras la cual Inglaterra se convirtió en república, y gobernó Inglaterra, Escocia e Irlanda como lord protector desde el 16 de diciembre de 1653 hasta su muerte en septiembre de 1658.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Oliver Cromwell",
+      "url": "https://es.wikipedia.org/wiki/Oliver_Cromwell",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-inglesa-1642",
+     "nota": "La guerra y la República en que gobernó."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "La dinastía derribada en 1649."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Tras la ejecución de Carlos I en 1649 Inglaterra pasa a ser república; Cromwell gobierna como lord protector del 16-12-1653 a septiembre de 1658."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su financiación y su política exterior y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "orson-welles",
@@ -107899,6 +108929,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "richelieu",
+   "tipo": "persona",
+   "titulo": "Cardenal Richelieu",
+   "carril": "politica-economia",
+   "temas": [
+    "religion"
+   ],
+   "fecha": {
+    "desde": 1624,
+    "hasta": 1642,
+    "texto": "primer ministro de 1624 a 1642",
+    "fuente": "oficial"
+   },
+   "resumen": "Cardenal y estadista francés, ministro principal de Luis XIII de 1624 a 1642.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Armand Jean du Plessis, duque de Richelieu, fue cardenal y estadista francés. Ejerció una enorme influencia en asuntos civiles y religiosos y se le conoció como la Eminencia Roja. Fue ministro principal de Luis XIII de 1624 a 1642. Sus objetivos principales, cumplidos en gran medida, fueron establecer el absolutismo real en Francia y acabar con la hegemonía hispano-habsburga en Europa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cardenal Richelieu",
+      "url": "https://es.wikipedia.org/wiki/Cardenal_Richelieu",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Su política contra la hegemonía Habsburgo se juega en ella."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Reinado posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Gobierna Francia como primer ministro de 1624 a 1642 y refuerza el poder del rey."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su política con los protestantes y sus alianzas en la guerra de los Treinta Años y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "robert-ader",
    "tipo": "persona",
    "titulo": "Robert Ader",
@@ -111534,6 +112617,59 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "urbano-viii",
+   "tipo": "persona",
+   "titulo": "Urbano VIII",
+   "carril": "religion",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": {
+    "desde": 1623,
+    "hasta": 1644,
+    "texto": "papa de 1623 a 1644",
+    "fuente": "oficial"
+   },
+   "resumen": "Papa 235.º de la Iglesia católica entre 1623 y 1644.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Urbano VIII fue el papa 235.º de la Iglesia católica entre 1623 y 1644.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Urbano VIII",
+      "url": "https://es.wikipedia.org/wiki/Urbano_VIII",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Su pontificado coincide con casi toda la guerra."
+    },
+    {
+     "id": "inocencio-x",
+     "nota": "Su sucesor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "Fue papa entre 1623 y 1644."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su familia y su política en la guerra y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "victor-manuel-ii",

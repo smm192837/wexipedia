@@ -676,7 +676,7 @@ button, input, select { font: inherit; color: inherit; }
         <button type="button" data-modo="compacto">Compacto</button>
       </div>
       <div class="seg" role="group" aria-label="Vistas">
-        <button type="button" id="tr-b" title="Mapa de color de los tránsitos de Júpiter, Saturno, Urano, Neptuno y Plutón por los signos, en un eje vertical">Tránsitos</button>
+        <button type="button" id="tr-b" title="Mapa de color de los tránsitos de Júpiter, Saturno, Urano, Neptuno y Plutón por los signos, en un eje vertical">Eje astrología</button>
       </div>
       <div class="seg" role="group" aria-label="Cielo" hidden style="display:none">
         <button type="button" id="cielo-b" title="Mostrar u ocultar los cinco ciclos y las sinergias en las tarjetas y en las cabeceras de década (calculado)">Cielo</button>
@@ -809,7 +809,7 @@ const EPOCAS = D.epocas || [];
 const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const leer = (k, def) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } };
 // Los carriles ocultos guardados que ya no existen (antes de los tres carriles) se descartan
-const st = { ocultos: new Set(leer("crono.ocultos", []).filter(id => VISTAS.some(v => v.id === id))), autor: "", nat: "", q: "", sel: null, modo: leer("crono.modo", "detalle"), atras: [], cielo: leer("crono.cielo", true), epocas: leer("crono.epocas", true) };
+const st = { ocultos: new Set(leer("crono.ocultos", []).filter(id => VISTAS.some(v => v.id === id))), autor: "", nat: "", q: "", sel: null, modo: leer("crono.modo", "detalle"), atras: [], cielo: false /* ciclos y sinergias fuera de tarjetas y fichas: viven en la pestaña Tránsitos (2026-12-01) */, epocas: leer("crono.epocas", true) };
 
 const $ = id => document.getElementById(id);
 const app = document.querySelector(".app"), transitosEl = $("transitos");
@@ -1491,6 +1491,7 @@ function abrirCiclo(k) {
   pintar();
 }
 function cieloAnio(f) {
+  return "";   // oculto (2026-12-01): ya está en la pestaña Tránsitos
   if (!CIELO || !CIELO.anios) return "";
   const a = CIELO.anios[String(f.ini)];
   if (!a) return "";
