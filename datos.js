@@ -438,7 +438,7 @@ window.CRONO = {
      "url": null,
      "estado": "procesada",
      "fecha": "2026-11-16",
-     "resumen": "Texto de Rubén (Nuevo Desorden Mundial) titulado «Historia». Sostiene que la historia la escriben los vencedores y recorre, con la «Nueva cronología» de Fomenko, la tesis de que la historia anterior al siglo XVII se alargó artificialmente: la Roma medieval nace en Egipto y se traslada a Constantinopla, Andrónico I Comneno sería el Cristo histórico y la Horda rusa (Gengis Kan, Batu, Iván Kalitá) habría gobernado Eurasia y América hasta que los Romanov y las élites occidentales la dividieron entre los siglos XVI y XVIII. Atribuye a jesuitas, Scaliger, Petavio, los Alba y los linajes bizantinos (Láscaris-Comneno, Ángelus) la reescritura de la cronología, con una larga lista de fechas «dobles» (p. ej. 1677=1307). Mezcla hechos comprobables con identificaciones sin pruebas y con generalizaciones sobre grupos étnico-religiosos."
+     "resumen": "Texto de Rubén (Nuevo Desorden Mundial) titulado «Historia». Sostiene que la historia la escriben los vencedores y recorre una cronología alternativa: la tesis de que la historia anterior al siglo XVII se alargó artificialmente: la Roma medieval nace en Egipto y se traslada a Constantinopla, Andrónico I Comneno sería el Cristo histórico y la Horda rusa (Gengis Kan, Batu, Iván Kalitá) habría gobernado Eurasia y América hasta que los Romanov y las élites occidentales la dividieron entre los siglos XVI y XVIII. Atribuye a jesuitas, Scaliger, Petavio, los Alba y los linajes bizantinos (Láscaris-Comneno, Ángelus) la reescritura de la cronología, con una larga lista de fechas «dobles» (p. ej. 1677=1307). Mezcla hechos comprobables con identificaciones sin pruebas y con generalizaciones sobre grupos étnico-religiosos."
     },
     {
      "id": "video-casa-imperial-bonaparte",
@@ -1107,6 +1107,63 @@ window.CRONO = {
    "estado": "aprobado",
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "academia-de-atenas",
+   "tipo": "hecho",
+   "titulo": "La Academia de Atenas (387 a. C. – 529)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -386,
+    "hasta": 529,
+    "aprox": true,
+    "texto": "387 a. C. – 529",
+    "fuente": "oficial"
+   },
+   "resumen": "Escuela filosófica que fundó Platón hacia 387 a. C. en Atenas, considerada la primera universidad de Occidente, cerrada por Justiniano en 529.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Academia fue la escuela fundada por Platón hacia el 387 a. C. en los jardines de Academo, fuera de las murallas de Atenas. Destruida en la primera guerra mitridática y refundada en 410, el emperador Justiniano la clausuró definitivamente en 529. Se dedicaba a investigar; en ella se desarrolló casi todo el trabajo matemático de la época y se enseñaron también medicina, retórica y astronomía. Según una tradición discutida, en su entrada decía que no entrara quien no supiera geometría. Puede considerarse la primera universidad de Occidente. Sus miembros vivían como iguales que investigaban en común y Platón no cobraba a los alumnos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia de Atenas",
+      "url": "https://es.wikipedia.org/wiki/Academia_de_Atenas",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Fundador."
+    },
+    {
+     "id": "aristoteles",
+     "nota": "Fue discípulo suyo en ella."
+    },
+    {
+     "id": "escuela-peripatetica",
+     "nota": "Escuela fundada por su alumno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una comunidad de estudio sin jerarquía formal, con la dialéctica como disciplina clave."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: faltan sus etapas posteriores (Academia media y nueva) y su fin."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "academia-historia-rusa-1720",
@@ -26076,97 +26133,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "crucifixion-andronico-comneno-1185",
-   "tipo": "hecho",
-   "titulo": "Crucifixión de Andrónico I Comneno («Cristo»)",
-   "carril": "religion",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": {
-    "desde": 1185
-   },
-   "resumen": "Andrónico I Comneno (h. 1118-1185) fue emperador bizantino entre 1183 y 1185; depuesto tras un motín popular, murió en Constantinopla en septiembre de 1185.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 111-113",
-     "url": null,
-     "resumen": "Según el autor, Jesucristo fue en realidad Andrónico I Comneno, emperador depuesto y crucificado en 1185 en Beykoz (Gólgota), junto al Bósforo; sus reformas contra la corrupción levantaron el odio de la nobleza y acabaron con la dinastía Comneno y el inicio de los Ángelos.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 512",
-     "url": null,
-     "resumen": "Según el autor, el mito de la Magdalena está ligado a un cambio de era en la segunda mitad del siglo XVI, cuando el cristianismo adopta una visión imperialista y militarizada y la mujer es estigmatizada pública y simbólicamente.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Andrónico I Comneno (h. 1118-1185) fue emperador bizantino entre 1183 y 1185; depuesto tras un motín popular, murió en Constantinopla en septiembre de 1185. Jesús de Nazaret es una figura histórica del siglo I, crucificado en Judea bajo el prefecto romano Poncio Pilato (26-36), y la investigación académica no lo identifica con ningún emperador bizantino.",
-    "fuentes": [
-     {
-      "titulo": "Andronikos I Komnenos (Oxford Reference)",
-      "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110810104348481?rskey=vm0EFX&result=2",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Andronicus I Comnenus (Encyclopaedia Britannica)",
-      "url": "https://www.britannica.com/biography/Andronicus-I-Comnenus",
-      "consultado": "2026-11-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Andronikos I Komnenos",
-      "url": "https://en.wikipedia.org/wiki/Andronikos_I_Komnenos",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (es): Andrónico I Comneno",
-      "url": "https://es.wikipedia.org/wiki/Andr%C3%B3nico_I_Comneno",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "gran-imperio-mongol-horda-rusa",
-     "nota": ""
-    },
-    {
-     "id": "andronico-i-comneno",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Quién era",
-     "nivel": "hecho",
-     "texto": "Andrónico Comneno, nacido hacia 1118-1120, sobrino de Juan II, llegó al trono bizantino en 1183 tras la muerte de Manuel I y las luchas por el poder, y reprimió con dureza a la aristocracia."
-    },
-    {
-     "titulo": "La caída y la muerte",
-     "nivel": "hecho",
-     "texto": "Sus medidas favorecieron al pueblo llano, pero la toma de Tesalónica por Guillermo II de Sicilia en 1185 volvió a la capital contra él. Isaac Ángelo fue proclamado emperador; Andrónico, apresado al huir, fue torturado y colgado por los pies en el hipódromo, donde murió el 12 de septiembre de 1185."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Jesucristo fue en realidad Andrónico, crucificado en 1185 en Beykoz, junto al Bósforo, por el odio de la nobleza a sus reformas; el mito de la Magdalena se liga a un cambio de era en el siglo XVI."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La política contra la aristocracia consta; la muerte descrita no es una crucifixión. La identificación con Jesús es la tesis de la Nueva Cronología de Fomenko, que la Wikipedia en inglés califica de teoría conspirativa pseudohistórica."
-    }
-   ],
-   "vista": "religion"
-  },
-  {
    "id": "cruzadas-siglo-xiv-con-mongoles",
    "tipo": "hecho",
    "titulo": "Cruzadas del siglo XIV con participación mongola",
@@ -26550,6 +26516,62 @@ window.CRONO = {
    ],
    "naturaleza": "conflictos-belicos",
    "vista": "politica"
+  },
+  {
+   "id": "cuestion-homerica",
+   "tipo": "hecho",
+   "titulo": "La cuestión homérica",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -322,
+    "aprox": true,
+    "texto": "desde el período helenístico",
+    "fuente": "oficial"
+   },
+   "resumen": "Debate sobre si existió Homero y quién compuso en realidad la Ilíada y la Odisea.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La cuestión homérica es el debate sobre la existencia del poeta Homero y, con él, sobre la verdadera identidad del autor de la Ilíada y la Odisea y sobre cómo se formaron las obras que se le atribuyen. La duda de que una sola persona escribiera ambas aparece desde el período helenístico; antes, ambas se consideraban relatos históricos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cuestión homérica",
+      "url": "https://es.wikipedia.org/wiki/Cuestión_homérica",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "homero",
+     "nota": "El poeta cuya existencia se discute."
+    },
+    {
+     "id": "iliada",
+     "nota": ""
+    },
+    {
+     "id": "odisea",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una discusión abierta de la filología clásica, no un hecho con fecha."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "No se ha leído más que la introducción: faltan las posturas concretas (unitarios, analistas, tradición oral)."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "culto-de-la-razon",
@@ -32111,6 +32133,62 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "escuela-peripatetica",
+   "tipo": "hecho",
+   "titulo": "La escuela peripatética o Liceo (desde 335 a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -334,
+    "aprox": true,
+    "texto": "desde 335 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Círculo filosófico fundado por Aristóteles en Atenas, junto al templo de Apolo Licio, que tras su muerte se orientó a la investigación natural.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La escuela peripatética fue un círculo filosófico de la Grecia antigua que seguía las enseñanzas de Aristóteles, su fundador. Sus seguidores se llamaban peripatéticos, porque la escuela estaba junto al templo de Apolo Licio, con un jardín por el que, según la tradición, Aristóteles paseaba con sus discípulos (peripatêín, «dar vueltas»). Tras su muerte se ocupó más de investigaciones naturalistas y científicas que de cuestiones estrictamente filosóficas. Aristóteles fundó su escuela en Atenas en el 335 a. C.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Escuela peripatética",
+      "url": "https://es.wikipedia.org/wiki/Escuela_peripatética",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Fundador."
+    },
+    {
+     "id": "academia-de-atenas",
+     "nota": "Escuela en la que se formó Aristóteles."
+    },
+    {
+     "id": "poetica-aristoteles",
+     "nota": "Obra escrita en ese periodo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La escuela de los que enseñan paseando."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: faltan sus escolarcas y su fin."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "escuela-prusiana",
@@ -48394,87 +48472,6 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
-  },
-  {
-   "id": "intervencion-orden-del-templo-1677",
-   "tipo": "hecho",
-   "titulo": "Intervención de la Orden del Templo por el rey de Francia (1677 = 1307)",
-   "carril": "religion",
-   "naturaleza": "logias",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": {
-    "desde": 1677
-   },
-   "fecha_autor": "12-13 de octubre de 1677 (=1307 en la cronología oficial)",
-   "resumen": "Felipe IV de Francia hizo arrestar a los templarios el viernes 13-10-1307 y el papa Clemente V disolvió la orden en 1312; Jacques de Molay fue quemado en 1314.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 460, 635",
-     "url": null,
-     "resumen": "Según el autor, en octubre de 1677 (cifra oficial: 1307; días 12-13) el rey de Francia interviene la Orden del Templo y nace la Alianza del Templo de Salomón, que une Crimea (Trebisonda) con Aviñón; se crean órdenes complementarias (Calatrava, 1528=1158; Teutónica, 1568=1198; Montesa, 1687=1317; Cristo, 1689=1319), que luego serán las naciones europeas; el Tratado de Tordesillas sería 1679=1494.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "lascaris-comneno-habsburgo",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Felipe IV de Francia hizo arrestar a los templarios el viernes 13-10-1307 y el papa Clemente V disolvió la orden en 1312; Jacques de Molay fue quemado en 1314. La cifra «1677» es la reescritura de la Nueva Cronología, no una fecha de las fuentes consultadas.",
-    "fuentes": [
-     {
-      "titulo": "Templars at the Tower, Historic Royal Palaces",
-      "url": "https://www.hrp.org.uk/blog/templars-at-the-tower/",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Knights Templar, History Today",
-      "url": "https://www.historytoday.com/node/47232",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia (en): Trials of the Knights Templar",
-      "url": "https://en.wikipedia.org/wiki/Trials_of_the_Knights_Templar",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Felipe IV de Francia estaba muy endeudado por sus guerras y gastos, venía de un duro conflicto con Bonifacio VIII y veía en el Temple, dependiente directo de la Iglesia y con red internacional, un rival difícil de controlar. La pérdida de Tortosa en Siria (1302) había dejado a la orden expuesta a las críticas."
-    },
-    {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 14 de septiembre de 1307 el rey envió órdenes secretas y al amanecer del viernes 13 de octubre sus hombres detuvieron a los templarios, acusados de herejía. En noviembre Clemente V ordenó arrestos en toda Europa y en 1312, en el concilio de Vienne, disolvió la orden con la bula Vox in excelso, aunque muchas acusaciones no pudieron probarse."
-    },
-    {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La deuda del rey es el móvil que señala la fuente; Felipe ya había confiscado bienes a lombardos (1291) y judíos (1306) cuando le convino."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la intervención fue en octubre de 1677 (la cifra oficial 1307 sería otra datación) y dio lugar a una Alianza del Templo de Salomón y a órdenes que luego serían las naciones europeas."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha de 1677 procede de la llamada Nueva Cronología y choca con la documentación de 1307-1312. Las dos páginas que citaba la ficha no se pudieron abrir y se usó la Wikipedia en inglés."
-    }
-   ],
-   "vista": "religion"
   },
   {
    "id": "invasion-de-bahia-de-cochinos-1961",
@@ -71717,52 +71714,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "reunion-royal-society-1972",
-   "tipo": "hecho",
-   "titulo": "Reunión de la Royal Society de 1972 sobre la aceleración lunar",
-   "carril": "ciencia-saber",
-   "naturaleza": "institutos",
-   "temas": [],
-   "fecha": {
-    "desde": 1972
-   },
-   "resumen": "Una reunión de la Royal Society de Londres en 1972 sobre la aceleración de la Luna, que un autor cuenta como un debate sin solución. La aceleración secular de la Luna se estudia con eclipses antiguos (Morrison, Stephenson, Newton) y con ocultaciones modernas; esos análisis dan valores del orden de −30″/siglo², y existe literatura previa y posterior al 1972 (Morrison presentó resultados en 1971-72).",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 27",
-     "url": null,
-     "resumen": "Según el autor, en 1972 se reunió la Royal Society de Londres para debatir las incoherencias en el cálculo de la aceleración de la Luna, con un salto cerca del siglo X que no encajaba en ninguna fórmula razonable, y no se llegó a un resultado definitivo.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: una reunión de la Royal Society de Londres en 1972 sobre la aceleración de la Luna, que un autor cuenta como un debate sin solución. La aceleración secular de la Luna se estudia con eclipses antiguos (Morrison, Stephenson, Newton) y con ocultaciones modernas; esos análisis dan valores del orden de −30″/siglo², y existe literatura previa y posterior al 1972 (Morrison presentó resultados en 1971-72). La reunión de la Royal Society de 1972 la cita el propio Fomenko, pero que dejara «incoherencias» en el siglo X no figura en las fuentes consultadas. Época y lugar: Londres (Reino Unido), en la Guerra Fría (1972).",
-    "fuentes": [
-     {
-      "titulo": "Morrison: The secular accelerations of the Moon (1972)",
-      "url": "https://link.springer.com/article/10.1007/BF00563082",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Morrison: Rotation of the Earth AD 1663-1972 (Nature, 1973)",
-      "url": "https://www.nature.com/articles/241519a0",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Fomenko, Celestial Mechanics 25 (1981)",
-      "url": "https://www.pereplet.ru/gorm/fomenko/dsec.htm",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "revista-nature",
    "tipo": "hecho",
    "titulo": "Nace la revista Nature",
@@ -83134,7 +83085,7 @@ window.CRONO = {
      "obra": "historia-ndm",
      "ubicacion": "párr. 29-33",
      "url": null,
-     "resumen": "Según el autor, en 1973 Robert Newton contactó con el matemático Anatoli Fomenko, que supo que la datación de la aceleración lunar se basaba en los eclipses registrados por Tucídides (uno solar total, uno solar parcial y uno lunar), que fechan la guerra del Peloponeso entre 431 y 404 a. C. Newton resolvió su problema, pero Fomenko siguió dudando.",
+     "resumen": "Según el autor, la datación de la aceleración lunar se basa en los eclipses registrados por Tucídides (uno solar total, uno solar parcial y uno lunar), que fechan la guerra del Peloponeso entre 431 y 404 a. C.",
      "contradice": []
     }
    ],
@@ -83142,7 +83093,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Qué es: los eclipses que cita el historiador Tucídides en su relato de la guerra del Peloponeso, que sirven para fechar esa guerra con cálculo astronómico. Tucídides (II.28) registra un eclipse solar en el verano del primer año de la guerra del Peloponeso, identificado con el eclipse anular del 3 de agosto del 431 a. C.; los astrónomos lo toman como fiable. Que Newton contactara con Fomenko en 1973 y que la datación esté en duda es relato del autor, sin respaldo en las fuentes consultadas. Época y lugar: Grecia, en la Edad Antigua (guerra del Peloponeso, 431-404 a. C.).",
+    "resumen": "Qué es: los eclipses que cita el historiador Tucídides en su relato de la guerra del Peloponeso, que sirven para fechar esa guerra con cálculo astronómico. Tucídides (II.28) registra un eclipse solar en el verano del primer año de la guerra del Peloponeso, identificado con el eclipse anular del 3 de agosto del 431 a. C.; los astrónomos lo toman como fiable. Época y lugar: Grecia, en la Edad Antigua (guerra del Peloponeso, 431-404 a. C.).",
     "fuentes": [
      {
       "titulo": "Classical Quarterly: Thucydides on the Third of August, 431 B.C.",
@@ -89850,12 +89801,7 @@ window.CRONO = {
     }
    ],
    "citas": [],
-   "conexiones": [
-    {
-     "id": "crucifixion-andronico-comneno-1185",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "oficial": {
     "resumen": "Andrónico I Comneno nació hacia 1118 y fue emperador bizantino de 1183 a 1185, el último de la dinastía Comneno; fue derrocado y asesinado en Constantinopla en septiembre de 1185. Las fuentes académicas lo presentan como un reformista de gobierno enfrentado a la aristocracia, pero no lo identifican con Jesucristo ni sitúan su muerte en Beykoz como crucifixión del Gólgota: esa identificación es solo del autor.",
@@ -90486,6 +90432,54 @@ window.CRONO = {
     {
      "id": "aristoteles-preceptor-de-alejandro-magno",
      "nota": "Los años en que lo educó."
+    },
+    {
+     "id": "escuela-peripatetica",
+     "nota": "Escuela que fundó."
+    },
+    {
+     "id": "metafisica-aristoteles",
+     "nota": ""
+    },
+    {
+     "id": "fisica-aristoteles",
+     "nota": ""
+    },
+    {
+     "id": "organon-aristoteles",
+     "nota": ""
+    },
+    {
+     "id": "silogismo",
+     "nota": ""
+    },
+    {
+     "id": "etica-a-nicomaco",
+     "nota": ""
+    },
+    {
+     "id": "politica-aristoteles",
+     "nota": ""
+    },
+    {
+     "id": "poetica-aristoteles",
+     "nota": ""
+    },
+    {
+     "id": "retorica-aristoteles",
+     "nota": ""
+    },
+    {
+     "id": "historia-de-los-animales",
+     "nota": ""
+    },
+    {
+     "id": "claudio-ptolomeo",
+     "nota": "Su cosmología geocéntrica fue la base del sistema ptolemaico."
+    },
+    {
+     "id": "academia-de-atenas",
+     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -92705,6 +92699,75 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "claudio-ptolomeo",
+   "tipo": "persona",
+   "titulo": "Claudio Ptolomeo (c. 100 – c. 170)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 100,
+    "hasta": 170,
+    "aprox": true,
+    "texto": "c. 100 – c. 170",
+    "fuente": "oficial"
+   },
+   "resumen": "Astrónomo, astrólogo, geógrafo y matemático alejandrino del siglo II, autor del Almagesto, la Geografía y el Tetrabiblos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Claudio Ptolomeo (Ptolemaida Hermia, hacia 100 – Canopo, hacia 170) fue un astrónomo, astrólogo, químico, geógrafo, teórico musical y matemático alejandrino de ascendencia griega. Escribió una docena de tratados científicos; tres marcaron la ciencia bizantina, islámica y europea posterior: el Almagesto (astronomía), la Geografía (mapas y conocimiento geográfico del mundo grecorromano) y el Tetrabiblos (astrología, que intentó adaptar a la filosofía natural aristotélica). Fue el principal responsable de la cosmología geocéntrica que dominó el mundo islámico y la Europa medieval, más por un tratado posterior, las Hipótesis planetarias, que por el Almagesto: en él propuso el sistema ptolemaico, con esferas anidadas desde la Tierra hasta la esfera celeste. Sus tablas numéricas permitían calcular posiciones planetarias para fechas arbitrarias, y enseñó a usar observaciones fechadas para revisar modelos del cosmos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Claudio Ptolomeo",
+      "url": "https://es.wikipedia.org/wiki/Claudio_Ptolomeo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "almagesto",
+     "nota": "Su tratado de astronomía."
+    },
+    {
+     "id": "tetrabiblos",
+     "nota": "Su tratado de astrología."
+    },
+    {
+     "id": "geografia-ptolomeo",
+     "nota": "Su tratado de geografía."
+    },
+    {
+     "id": "sistema-geocentrico-ptolemaico",
+     "nota": "El modelo del cosmos que se le asocia."
+    },
+    {
+     "id": "aristoteles",
+     "nota": "Su astrología pretendía encajar en la filosofía natural aristotélica."
+    },
+    {
+     "id": "epiciclo",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La misma persona firma la astronomía, la geografía y la astrología que durante siglos fueron de referencia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción de la fuente; faltan su vida (casi nada se sabe de ella), sus obras menores y el contraste con fuentes primarias."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "clay-shaw",
    "tipo": "persona",
    "titulo": "Clay Shaw",
@@ -93571,10 +93634,6 @@ window.CRONO = {
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "cronologia-escaligero-petavio",
-     "nota": ""
-    },
     {
      "id": "compania-de-jesus",
      "nota": ""
@@ -101597,6 +101656,55 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "hesiodo",
+   "tipo": "persona",
+   "titulo": "Hesíodo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -749,
+    "hasta": -650,
+    "aprox": true,
+    "texto": "hacia 700 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Poeta de la antigua Grecia, hacia 700 a. C., que algunos consideran el primer filósofo griego.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Hesíodo fue un poeta de la antigua Grecia. Su datación hacia el año 700 a. C. se discute. Algunos autores lo han considerado también el primer filósofo griego.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Hesíodo",
+      "url": "https://es.wikipedia.org/wiki/Hesíodo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "homero",
+     "nota": "Poeta de la misma época arcaica."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Contemporáneo aproximado de Homero; la fuente consultada es muy breve."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: faltan sus obras y su relación con Homero."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "hillary-clinton",
    "tipo": "persona",
    "titulo": "Hillary Clinton",
@@ -101849,6 +101957,67 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "homero",
+   "tipo": "persona",
+   "titulo": "Homero",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -799,
+    "hasta": -700,
+    "aprox": true,
+    "texto": "siglo VIII a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Aedo al que la tradición atribuye la Ilíada y la Odisea, las obras literarias más antiguas de Europa de las que se tiene constancia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Homero es el nombre dado al aedo, hacia el siglo VIII a. C., al que tradicionalmente se atribuyen la Ilíada y la Odisea. Desde el período helenístico se ha puesto en duda que ambas obras fueran del mismo autor; antes ni siquiera existía esa duda, y los dos poemas se tenían por relatos históricos reales. Son las obras literarias más antiguas de Europa de las que hay constancia y el pilar de la épica grecolatina y de la literatura occidental.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Homero",
+      "url": "https://es.wikipedia.org/wiki/Homero",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "iliada",
+     "nota": "Obra que se le atribuye."
+    },
+    {
+     "id": "odisea",
+     "nota": "Obra que se le atribuye."
+    },
+    {
+     "id": "cuestion-homerica",
+     "nota": "El debate sobre su existencia y autoría."
+    },
+    {
+     "id": "hesiodo",
+     "nota": "El otro gran poeta griego arcaico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una figura más tradicional que documentada: de él se sabe sobre todo lo que se le atribuye."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Si fue una persona, varias o una tradición oral reunida después sigue en discusión (ver la cuestión homérica); la ficha solo recoge lo que dice la introducción de la fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "howard-hughes",
@@ -106397,10 +106566,6 @@ window.CRONO = {
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "cronologia-escaligero-petavio",
-     "nota": ""
-    },
     {
      "id": "dionisio-petavio",
      "nota": ""
@@ -116088,6 +116253,50 @@ window.CRONO = {
     {
      "id": "cimatica-hans-jenny",
      "nota": "El autor ve los sólidos platónicos en la cimática en 3D."
+    },
+    {
+     "id": "academia-de-atenas",
+     "nota": "Escuela que fundó."
+    },
+    {
+     "id": "la-republica-platon",
+     "nota": "Su obra más conocida."
+    },
+    {
+     "id": "timeo-platon",
+     "nota": "Su diálogo sobre el cosmos."
+    },
+    {
+     "id": "critias-platon",
+     "nota": "Diálogo sobre la Atlántida."
+    },
+    {
+     "id": "teoria-de-las-ideas",
+     "nota": "Su teoría central."
+    },
+    {
+     "id": "alegoria-de-la-caverna",
+     "nota": ""
+    },
+    {
+     "id": "el-banquete-platon",
+     "nota": ""
+    },
+    {
+     "id": "fedon-platon",
+     "nota": ""
+    },
+    {
+     "id": "apologia-de-socrates",
+     "nota": ""
+    },
+    {
+     "id": "solidos-platonicos",
+     "nota": ""
+    },
+    {
+     "id": "retorica-aristoteles",
+     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -117013,61 +117222,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
-   "id": "robert-baldauf",
-   "tipo": "persona",
-   "titulo": "Robert Baldauf",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1881,
-    "hasta": 1918,
-    "aprox": false,
-    "fuente": "oficial"
-   },
-   "resumen": "Robert Baldauf (Waldenburg, 22-4-1881 – Fráncfort, 26-5-1918) estudió filología clásica en Basilea y fue redactor del «Frankfurter Zeitung» desde 1904.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 72",
-     "url": null,
-     "resumen": "Según el autor, el filólogo alemán Robert Baldauf (hacia 1900) concluyó por motivos filológicos que las obras «antiguas» son medievales.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "precursores-critica-cronologia",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "fecha_autor": "segunda mitad del siglo XIX hasta principios del XX",
-   "oficial": {
-    "resumen": "Robert Baldauf (Waldenburg, 22-4-1881 – Fráncfort, 26-5-1918) estudió filología clásica en Basilea y fue redactor del «Frankfurter Zeitung» desde 1904. Publicó en 1902-1903 dos volúmenes de «Historie und Kritik» sosteniendo que gran parte de la literatura antigua era medieval; los historiadores de su tiempo rechazaron sus conclusiones.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (de): Robert Baldauf",
-      "url": "https://de.wikipedia.org/wiki/Robert_Baldauf",
-      "consultado": "2026-11-19"
-     },
-     {
-      "titulo": "Rainer Schmidt: Nachlese zu Robert Baldauf (2023), con la confirmación del Registro Civil de Basilea-Campiña",
-      "url": "https://chronologiekritik.de/wp-content/uploads/2023/11/Rainer%20Schmidt%20-%20Nachlese%20zu%20Robert%20Baldauf.pdf",
-      "consultado": "2026-11-19"
-     },
-     {
-      "titulo": "Geschichte der Frankfurter Zeitung 1856–1906 (1906), p. 919-920",
-      "url": "https://archive.org/details/geschichtederfra00franuoft",
-      "consultado": "2026-11-19"
-     }
-    ]
-   },
    "vista": "ciencia"
   },
   {
@@ -118911,6 +119065,22 @@ window.CRONO = {
     },
     {
      "id": "parmenides",
+     "nota": ""
+    },
+    {
+     "id": "apologia-de-socrates",
+     "nota": ""
+    },
+    {
+     "id": "el-banquete-platon",
+     "nota": ""
+    },
+    {
+     "id": "fedon-platon",
+     "nota": ""
+    },
+    {
+     "id": "la-republica-platon",
      "nota": ""
     }
    ],
@@ -121079,50 +121249,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "wilhelm-kammeyer",
-   "tipo": "persona",
-   "titulo": "Wilhelm Kammeyer",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1889,
-    "hasta": 1959,
-    "fuente": "oficial",
-    "aprox": false
-   },
-   "resumen": "Wilhelm Kammeier (Nienstädt, 3-10-1889 – Arnstadt, 3-6-1959) fue maestro e historiador aficionado en Schaumburg-Lippe; la bibliografía académica lo cataloga como pseudocientífico.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 78",
-     "url": null,
-     "resumen": "Según el autor, el abogado alemán Wilhelm Kammeyer (hasta 1959) ideó un método para identificar documentos antiguos y concluyó que casi todos los de la Antigüedad y la Edad Media temprana son falsificaciones o copias posteriores.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "precursores-critica-cronologia",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "El autor escribe Kammeyer, pero la grafía alemana es Wilhelm Kammeier: nació el 3 de octubre de 1889 en Nienstädt y murió el 3 de junio de 1959 en Arnstadt; fue maestro e historiador aficionado en Schaumburg-Lippe y la bibliografía académica lo cataloga como pseudocientífico (Horst Fuhrmann, «Der Fall Kammeier»). La fecha de muerte coincide con la del autor (1959); el nacimiento provisional de 1859 queda corregido.",
-    "fuentes": [
-     {
-      "titulo": "Niedersächsische Personen: Kammeier, Wilhelm",
-      "url": "https://personen.niedersaechsische-bibliographie.de/person/export/104311890X/",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "wilhelm-reich",
    "tipo": "persona",
    "titulo": "Wilhelm Reich",
@@ -122885,6 +123011,124 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "alegoria-de-la-caverna",
+   "tipo": "saber",
+   "titulo": "La alegoría de la caverna (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Alegoría de Platón, al comienzo del libro VII de la República, sobre la situación del ser humano ante el conocimiento.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La alegoría de la caverna, también llamada mito de la caverna aunque propiamente es una alegoría, es la más célebre de la historia de la filosofía junto con la del carro alado. La expone Platón al principio del libro VII de la República como explicación metafórica de la situación humana ante el conocimiento, y con ella explica cómo se captan dos mundos: el sensible, conocido por los sentidos, y el inteligible, de puro conocimiento sin intervención de los sentidos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alegoría de la caverna",
+      "url": "https://es.wikipedia.org/wiki/Alegoría_de_la_caverna",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "la-republica-platon",
+     "nota": "Aparece en ella."
+    },
+    {
+     "id": "teoria-de-las-ideas",
+     "nota": "La ilustra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una imagen para enseñar la diferencia entre lo que se ve y lo que se comprende."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta el desarrollo de la imagen."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "almagesto",
+   "tipo": "saber",
+   "titulo": "El Almagesto de Ptolomeo (siglo II)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 101,
+    "hasta": 200,
+    "aprox": true,
+    "texto": "siglo II",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado de astronomía de Ptolomeo con el catálogo estelar más completo de la antigüedad y la descripción del sistema geocéntrico.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Almagesto es el nombre común del tratado astronómico que Claudio Ptolomeo escribió en el siglo II en Alejandría con el título griego Mathēmatikē Syntaxis (Tratado matemático). Su nombre viene del árabe al-Majisti, «el más grande». Contiene el catálogo estelar más completo de la antigüedad, que usaron mucho los árabes y luego los europeos hasta la alta Edad Media, y describe el sistema geocéntrico y el movimiento aparente de estrellas y planetas. Sus tablas permitían calcular las posiciones de los planetas para cualquier fecha.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Almagesto",
+      "url": "https://es.wikipedia.org/wiki/Almagesto",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "claudio-ptolomeo",
+     "nota": "Autor."
+    },
+    {
+     "id": "sistema-geocentrico-ptolemaico",
+     "nota": "El modelo que describe."
+    },
+    {
+     "id": "epiciclo",
+     "nota": "Recurso geométrico que usa el modelo."
+    },
+    {
+     "id": "tetrabiblos",
+     "nota": "Obra complementaria de astrología."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un tratado de cálculo astronómico con tablas, más que una descripción filosófica del cosmos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: faltan su estructura por libros y cuánto del catálogo estelar es propio y cuánto viene de Hiparco."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "alquimia-origen-quimica",
    "tipo": "saber",
    "titulo": "Alquimia, origen de la química y la medicina",
@@ -123005,6 +123249,63 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
+   "id": "apologia-de-socrates",
+   "tipo": "saber",
+   "titulo": "La Apología de Sócrates de Platón (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Obra de Platón con su versión del discurso de defensa de Sócrates ante el tribunal ateniense que lo juzgó.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Apología de Sócrates es una obra de Platón que da su versión del discurso de defensa que pronunció Sócrates ante los tribunales atenienses cuando se le acusó de corromper a la juventud y no creer en los dioses de la ciudad. Su fecha exacta es incierta; por el tema pertenece al ciclo de las primeras obras «socráticas» y se piensa que podría ser la primera que escribió Platón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Apología de Sócrates",
+      "url": "https://es.wikipedia.org/wiki/Apología_de_Sócrates",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "socrates",
+     "nota": "Protagonista."
+    },
+    {
+     "id": "fedon-platon",
+     "nota": "Escena posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La versión de un discípulo del juicio, no un acta."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta contrastar con la Apología de Jenofonte y con los hechos del juicio."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -124209,83 +124510,56 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "cronologia-escaligero-petavio",
+   "id": "critias-platon",
    "tipo": "saber",
-   "titulo": "La cronología de Escalígero y Petavio",
+   "titulo": "El Critias o La Atlántida de Platón (siglo IV a. C.)",
    "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [
-    "religion"
-   ],
+   "naturaleza": "filosofia",
+   "temas": [],
    "fecha": {
-    "desde": 1583,
-    "hasta": 1627,
-    "texto": "1583–1627",
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
     "fuente": "oficial"
    },
-   "resumen": "Las bases de la cronología histórica.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 18:40",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1120s",
-     "resumen": "Joseph Escalígero, junto al jesuita Petavio, habría recibido el encargo de rehacer y falsear la historia previa a su época para cuadrarla con la Biblia; sobre esa cronología se apoyaría hoy la enseñanza universitaria.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 45-49",
-     "url": null,
-     "resumen": "Según el autor, la historia actual se reescribió varias veces y fueron clérigos de Roma, entre los siglos XIII y XVII, quienes crearon la ciencia cronológica sobre pasajes manipulados de la Biblia; los fundadores fueron Joseph Scaliger (1540-1609), cuyos trabajos reúnen la historia griega, romana, persa, babilónica, egipcia y judía y son la base de la que se enseña, y el jesuita Dionisio Petavio (1583-1652).",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 55-57",
-     "url": null,
-     "resumen": "Según el autor, Petavio inventó el sistema BC/AD (antes de Cristo / año del Señor) y, apoyado en la cronología bíblico-escaligeriana, calculó que la Tierra tenía 6000 años; recuerda que los métodos matemáticos y astronómicos de entonces eran muy imperfectos.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 61",
-     "url": null,
-     "resumen": "Según el autor, citando «Historia: ficción o ciencia» de Fomenko y Nosovsky, toda la historia del Sacro Imperio se desplazó al menos 1050 años y gran parte ocurrió en la Edad Media, hasta el siglo XII, y no en el siglo I.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 454-458",
-     "url": null,
-     "resumen": "Según el autor, los usurpadores de Europa occidental y los Romanov reescribieron la historia para fundamentar sus derechos, eliminando al Imperio Mongol y trasladando a la antigüedad hechos de los siglos XV y XVI; encarga la tarea a Scaliger y los jesuitas.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 600, 653",
-     "url": null,
-     "resumen": "Según el autor, la obra de Scaliger «De emendatione temporum» (1768 =1583) fue el primer compendio que alinea en el tiempo la Biblia con las civilizaciones antiguas, y se sigue empleando.",
-     "contradice": []
-    }
-   ],
+   "resumen": "Diálogo inconcluso de Platón que describe la guerra entre la Atenas prehelénica y la Atlántida, isla que se habría hundido en el mar.",
+   "segun": [],
    "oficial": {
-    "resumen": "Qué es: la cronología histórica que fijaron Joseph Scaliger (1583) y Denis Petau (1627), base de las fechas que se enseñan hoy. Escalígero publicó De emendatione temporum en 1583 y Petavio De doctrina temporum en 1627; unificaron las cronologías antiguas con datos astronómicos (eclipses) y fuentes de varias culturas. Su trabajo se ha revisado y confirmado con métodos posteriores, como el radiocarbono y la dendrocronología.",
+    "resumen": "El Critias, o La Atlántida, es uno de los últimos diálogos de Platón y parece continuar la República y el Timeo. Quedó inconcluso. Describe la guerra entre la Atenas prehelénica y la Atlántida, un imperio y una isla situados «más allá de las columnas de Heracles» que el sofista Critias sostiene que existieron en una época remota; la isla habría sido tragada por el mar.",
     "fuentes": [
      {
-      "titulo": "Wikipedia: Joseph Justus Scaliger",
-      "url": "https://es.wikipedia.org/wiki/Joseph_Justus_Scaliger"
+      "titulo": "Wikipedia (es): Critias (diálogo)",
+      "url": "https://es.wikipedia.org/wiki/Critias_(diálogo)",
+      "consultado": "2026-12-01"
      }
     ]
    },
    "citas": [],
-   "conexiones": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "timeo-platon",
+     "nota": "Lo precede."
+    }
+   ],
    "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La fuente de la que parte toda la tradición sobre la Atlántida, presentada como relato de un personaje."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta la discusión de si Platón la inventó o la recogió de otra tradición."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -125083,6 +125357,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "el-banquete-platon",
+   "tipo": "saber",
+   "titulo": "El Banquete de Platón (hacia 385–370 a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -384,
+    "hasta": -369,
+    "aprox": true,
+    "texto": "hacia 385–370 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Diálogo de Platón sobre Eros, el amor, que dio origen a la idea del «amor platónico», nunca nombrado por él.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Banquete, o Simposio, es un diálogo platónico escrito hacia 385–370 a. C., apreciado por su contenido filosófico y literario. Trata sobre Eros, el amor. Recuerda una cena en la que los comensales pronuncian discursos sobre Eros entre música, bebida, baile y recitales. Junto con el Fedro forma la idea de «amor platónico», que Platón nunca menciona en sus obras.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): El banquete",
+      "url": "https://es.wikipedia.org/wiki/El_banquete",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "socrates",
+     "nota": "Participa en la cena."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un diálogo en forma de banquete donde cada invitado define el amor a su manera."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta el contenido de cada discurso."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "electricidad-longitudinal",
    "tipo": "saber",
    "titulo": "Electricidad longitudinal",
@@ -125286,6 +125613,63 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "epiciclo",
+   "tipo": "saber",
+   "titulo": "El epiciclo (finales del siglo III a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -249,
+    "hasta": -200,
+    "aprox": true,
+    "texto": "finales del siglo III a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Modelo geométrico griego de círculos sobre círculos para explicar el movimiento aparente de la Luna, el Sol y los planetas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El epiciclo fue la base de un modelo geométrico ideado por los antiguos griegos para explicar las variaciones de velocidad y dirección del movimiento aparente de la Luna, el Sol y los planetas. Lo propuso por primera vez Apolonio de Perga a finales del siglo III a. C., lo usó ampliamente Hiparco de Nicea en el siglo II a. C. y casi tres siglos después Ptolomeo se basó en él para su versión de la teoría geocéntrica. Un planeta observado noche tras noche avanza, retrocede y vuelve a avanzar; el modelo lo explica haciéndole describir un círculo mientras orbita la Tierra. Con el heliocentrismo de Copérnico y las órbitas elípticas de Kepler quedó obsoleto.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Epiciclo",
+      "url": "https://es.wikipedia.org/wiki/Epiciclo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "claudio-ptolomeo",
+     "nota": "Lo usó para su sistema."
+    },
+    {
+     "id": "sistema-geocentrico-ptolemaico",
+     "nota": "Modelo al que sirve."
+    },
+    {
+     "id": "almagesto",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una herramienta de cálculo que reproducía bien lo observado antes de que se cambiara de modelo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción de la fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -125803,6 +126187,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "etica-a-nicomaco",
+   "tipo": "saber",
+   "titulo": "La Ética a Nicómaco de Aristóteles (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Obra principal de Aristóteles sobre ética, de diez libros, uno de los primeros tratados conservados de moral de la filosofía occidental.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Ética nicomáquea es la obra más conocida de Aristóteles sobre ética, escrita en el siglo IV a. C., y uno de los primeros tratados conservados sobre ética y moral de la filosofía occidental. Tiene diez libros, originalmente pergaminos, y se basa en notas de sus lecciones en el Liceo. Se supone a veces que el título alude a su hijo Nicómaco.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ética nicomáquea",
+      "url": "https://es.wikipedia.org/wiki/Ética_nicomáquea",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    },
+    {
+     "id": "politica-aristoteles",
+     "nota": "Va unida a ella en un tratado más amplio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El tratado que define la ética aristotélica, hecho a partir de notas de clase."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta su contenido (virtud, felicidad, amistad)."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "fascia-meridianos-somatizacion",
    "tipo": "saber",
    "titulo": "Tensión en la fascia y meridianos como mecanismo de somatización",
@@ -125854,6 +126291,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "fedon-platon",
+   "tipo": "saber",
+   "titulo": "El Fedón de Platón (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Diálogo de Platón ambientado en las últimas horas de Sócrates, que discute la inmortalidad del alma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Fedón, o Sobre el alma, es un diálogo platónico ambientado en las últimas horas de vida de Sócrates antes de su ejecución. Platón lo usa para exponer ideas de su madurez —la teoría de las formas, la reminiscencia y la metempsicosis— en una discusión sobre la inmortalidad del alma.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fedón",
+      "url": "https://es.wikipedia.org/wiki/Fedón",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "socrates",
+     "nota": "Protagonista."
+    },
+    {
+     "id": "teoria-de-las-ideas",
+     "nota": "Una de las teorías que expone."
+    },
+    {
+     "id": "apologia-de-socrates",
+     "nota": "Antes del juicio que cuenta la Apología."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La muerte de Sócrates como marco de la discusión sobre el alma."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta el contenido de los argumentos."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -125971,6 +126469,59 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
+   "id": "fisica-aristoteles",
+   "tipo": "saber",
+   "titulo": "La Física de Aristóteles (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado de filosofía natural de Aristóteles en ocho libros, reconstruido por Andrónico de Rodas a partir de fragmentos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Física, o Lecciones orales sobre la naturaleza, es un tratado de ocho libros de filosofía natural de Aristóteles, hacia el siglo IV a. C. Como el resto del Corpus Aristotelicum, es fruto de una reconstrucción probablemente hecha por Andrónico de Rodas, hacia el siglo I a. C., a partir de fragmentos escritos en épocas y sobre asuntos distintos, siempre en torno a la física.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Física (Aristóteles)",
+      "url": "https://es.wikipedia.org/wiki/Física_(Aristóteles)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    },
+    {
+     "id": "metafisica-aristoteles",
+     "nota": "Tratado que sigue a la física en el orden editorial."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La base de la ciencia de la naturaleza que se enseñó durante siglos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta su contenido (movimiento, lugar, tiempo)."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -126103,6 +126654,55 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "geografia-ptolomeo",
+   "tipo": "saber",
+   "titulo": "La Geografía de Ptolomeo (siglo II)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 101,
+    "hasta": 200,
+    "aprox": true,
+    "texto": "siglo II",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado de Ptolomeo con la metodología cartográfica, unos 8000 lugares con coordenadas y veintisiete mapas del mundo conocido.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Geografía de Claudio Ptolomeo, llamada Cosmografía en el siglo XV, consta de tres partes en ocho libros. El primero es introductorio y fija el método para hacer mapas y proyecciones. Los libros segundo a séptimo catalogan unos 8000 lugares del mundo conocido con latitud y longitud; las latitudes son bastante exactas, pero las longitudes fallan porque Ptolomeo usó dimensiones de la Tierra menores que las reales, apoyándose en Posidonio y Marino de Tiro en vez de Eratóstenes, mucho más cercano. El último libro trae veintisiete mapas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Geografía (Ptolomeo)",
+      "url": "https://es.wikipedia.org/wiki/Geografía_(Ptolomeo)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "claudio-ptolomeo",
+     "nota": "Autor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un catálogo de coordenadas con un error sistemático de longitud por el tamaño de la Tierra que tomó como base."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta su influencia en la cartografía medieval y renacentista."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -126394,6 +126994,54 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "historia-de-los-animales",
+   "tipo": "saber",
+   "titulo": "La Historia de los animales de Aristóteles (hacia 343 a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -342,
+    "aprox": true,
+    "texto": "hacia 343 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado de zoología de Aristóteles en nueve libros, hacia 343 a. C., que estudia con método las características de los animales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Historia de los animales, o Investigaciones sobre los animales, es un texto de zoología escrito en griego hacia el 343 a. C. por Aristóteles. Es un tratado de historia natural de los animales en nueve libros; el décimo se considera apócrifo. Llegó a Occidente a través de la adaptación árabe Kitāb al-hayawān, que incluía también sus otras obras zoológicas. Aristóteles estudió con cierta precisión y método científico las características biológicas de los animales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de los animales",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_los_animales",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Uno de los primeros tratados de biología descriptiva."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta contrastar qué observaciones eran correctas."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "hormus-hudson-ziegler",
    "tipo": "saber",
    "titulo": "El Hormus: Hudson frente a Ziegler",
@@ -126483,6 +127131,63 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "iliada",
+   "tipo": "saber",
+   "titulo": "La Ilíada (siglo VIII a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -799,
+    "hasta": -700,
+    "aprox": true,
+    "texto": "siglo VIII a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Epopeya griega atribuida a Homero sobre la cólera de Aquiles en el último año de la guerra de Troya.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Ilíada es una epopeya griega atribuida tradicionalmente a Homero, compuesta en hexámetros dactílicos. Tiene 15 693 versos, divididos ya en la antigüedad en 24 cantos, y su trama es la cólera de Aquiles. Narra 51 días del décimo y último año de la guerra de Troya; el título viene de Ilión, otro nombre de Troya. Los griegos clásicos y sus herederos la tuvieron por una de las composiciones más importantes de su literatura y la usaron como base de la educación. Forma parte del ciclo troyano, del que solo se conservan fragmentos de los demás poemas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ilíada",
+      "url": "https://es.wikipedia.org/wiki/Ilíada",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "homero",
+     "nota": "Autor al que se atribuye."
+    },
+    {
+     "id": "odisea",
+     "nota": "Su continuación en el tiempo del relato."
+    },
+    {
+     "id": "cuestion-homerica",
+     "nota": "Discusión sobre quién la compuso."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un poema sobre un momento de la guerra de Troya, no sobre toda ella; el resto del ciclo troyano se perdió, salvo fragmentos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "De la fuente solo se ha leído la introducción: faltan la fecha de composición, la transmisión del texto y el contraste con la arqueología de Troya."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "jano",
    "tipo": "saber",
    "titulo": "Jano, dios bifronte",
@@ -126560,6 +127265,67 @@ window.CRONO = {
    ],
    "naturaleza": "ocultismo",
    "vista": "religion"
+  },
+  {
+   "id": "la-republica-platon",
+   "tipo": "saber",
+   "titulo": "La República de Platón (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Diálogo de Platón sobre la justicia que reúne sus doctrinas centrales, como la alegoría de la caverna y la doctrina de las ideas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La República (Politeia) es la obra más conocida e influyente de Platón y el compendio de las ideas de su filosofía. Es un diálogo de Sócrates con otros personajes, en diez libros, que gira en torno a la justicia pero contiene doctrinas fundamentales: la alegoría de la caverna, la doctrina de las ideas o formas y la concepción de la filosofía como dialéctica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): República (Platón)",
+      "url": "https://es.wikipedia.org/wiki/República_(Platón)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "socrates",
+     "nota": "Protagonista del diálogo."
+    },
+    {
+     "id": "alegoria-de-la-caverna",
+     "nota": "Aparece en su libro VII."
+    },
+    {
+     "id": "teoria-de-las-ideas",
+     "nota": "Una de sus doctrinas centrales."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El diálogo en que Platón junta su teoría del conocimiento con su idea de la ciudad justa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta la fecha y el contenido por libros."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "limpieza-renal-hepatica-hierbas",
@@ -127376,6 +128142,67 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "metafisica-aristoteles",
+   "tipo": "saber",
+   "titulo": "La Metafísica de Aristóteles (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Conjunto de tratados de Aristóteles sobre la «primera filosofía», la ciencia de los primeros principios.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Metafísica es una de las obras más estudiadas de Aristóteles. Trata de lo que él llamó «primera filosofía», la ciencia de los primeros principios. El nombre es posterior a él: lo puso Andrónico de Rodas a un conjunto de tratados dispersos colocados después de los de física. Tiene un aspecto ontológico y otro teológico, analiza los tipos de causa, la forma y la materia y la existencia de los objetos matemáticos, y trata de Dios como principio y causa. Es poco sistemática; algunos estudiosos, como Pierre Aubenque, la ven como una investigación que el propio Aristóteles no concluyó.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Metafísica (Aristóteles)",
+      "url": "https://es.wikipedia.org/wiki/Metafísica_(Aristóteles)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    },
+    {
+     "id": "fisica-aristoteles",
+     "nota": "Sigue a la física en el orden de los tratados."
+    },
+    {
+     "id": "organon-aristoteles",
+     "nota": ""
+    },
+    {
+     "id": "teoria-de-las-ideas",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un corpus heterogéneo reunido por un editor, que se convirtió siglos después en programa de investigación."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta contrastar el orden de los libros y la edición de Andrónico."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "metamorfosis-de-las-plantas-goethe",
    "tipo": "saber",
    "titulo": "La metamorfosis de las plantas (Goethe)",
@@ -128064,6 +128891,63 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "odisea",
+   "tipo": "saber",
+   "titulo": "La Odisea (siglo VIII a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -799,
+    "hasta": -700,
+    "aprox": true,
+    "texto": "siglo VIII a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Poema épico griego atribuido a Homero sobre el regreso de Odiseo a Ítaca tras la guerra de Troya.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Odisea es un poema épico griego de 24 cantos, atribuido a Homero y compuesto, según se cree, en el siglo VIII a. C. en las colonias griegas de la costa oeste de Asia Menor; otros autores la dan por completada en el siglo VII a. C. a partir de poemas que solo cubrían partes. Fue un texto oral antes de escribirse en el llamado dialecto homérico. Cuenta cómo Odiseo, el Ulises latino, tarda diez años en volver a Ítaca tras otros diez de guerra, mientras su hijo Telémaco y su esposa Penélope soportan a los pretendientes. Marca el paso de las hazañas de guerra al nostos, el viaje de regreso, y su héroe se vale sobre todo de la astucia (mētis).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Odisea",
+      "url": "https://es.wikipedia.org/wiki/Odisea",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "homero",
+     "nota": "Autor al que se atribuye."
+    },
+    {
+     "id": "iliada",
+     "nota": "Cuenta lo que ocurre antes."
+    },
+    {
+     "id": "cuestion-homerica",
+     "nota": "Discusión sobre la autoría común."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un relato de vuelta a casa, con la astucia como arma principal del héroe."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción de la fuente; la fecha exacta y la relación con la Ilíada siguen discutidas."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "oligoelementos-agua-de-mar-energia",
    "tipo": "saber",
    "titulo": "Oligoelementos del agua de mar: ¿química o energía?",
@@ -128177,6 +129061,63 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "organon-aristoteles",
+   "tipo": "saber",
+   "titulo": "El Órganon de Aristóteles (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Conjunto de seis obras de Aristóteles sobre lógica y dialéctica, origen de la lógica aristotélica y del silogismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Órganon («instrumento») es un conjunto de obras de Aristóteles sobre lógica y dialéctica, compiladas siglos después por Andrónico de Rodas; el nombre se le dio en la Edad Media. Escritas a lo largo de un periodo amplio, son el nacimiento de la lógica aristotélica como disciplina académica, capaz de analizar argumentos y determinar su validez con las reglas formales del silogismo. Lo forman seis obras: Categorías, Sobre la interpretación, Refutaciones sofísticas, Primeros analíticos, Segundos analíticos y Tópicos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Órganon",
+      "url": "https://es.wikipedia.org/wiki/Órganon",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    },
+    {
+     "id": "silogismo",
+     "nota": "Su noción central."
+    },
+    {
+     "id": "metafisica-aristoteles",
+     "nota": "Obra vinculada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La caja de herramientas lógica del aristotelismo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128435,6 +129376,112 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "poetica-aristoteles",
+   "tipo": "saber",
+   "titulo": "La Poética de Aristóteles (335–323 a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -334,
+    "hasta": -322,
+    "aprox": true,
+    "texto": "335–323 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Obra de Aristóteles sobre estética que describe y caracteriza la tragedia, escrita entre 335 y 323 a. C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Poética, o Sobre la poética, es una obra de Aristóteles escrita entre la fundación de su escuela en Atenas, en el 335 a. C., y su partida definitiva de la ciudad en el 323 a. C. Su tema principal es la reflexión estética a través de la caracterización y descripción de la tragedia. Aristóteles se propone tratar el arte poético y sus formas, y cómo componer las tramas para que la obra sea bella. Parece que originalmente tenía dos partes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Poética (Aristóteles)",
+      "url": "https://es.wikipedia.org/wiki/Poética_(Aristóteles)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    },
+    {
+     "id": "escuela-peripatetica",
+     "nota": "Escrita durante su enseñanza en ella."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un tratado sobre cómo se hace bien una tragedia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta lo que se conserva y lo que se perdió."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "politica-aristoteles",
+   "tipo": "saber",
+   "titulo": "La Política de Aristóteles (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Obra de Aristóteles sobre la ciudad, que sigue a la Ética y con la que suele leerse como un solo tratado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Política es una obra de Aristóteles. Al final de la Ética nicomáquea él mismo dice que la investigación sobre la ética desemboca en la política, por lo que las dos obras suelen considerarse partes de un tratado amplio. El título significa literalmente «las cosas referentes a la polis».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Política (Aristóteles)",
+      "url": "https://es.wikipedia.org/wiki/Política_(Aristóteles)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    },
+    {
+     "id": "etica-a-nicomaco",
+     "nota": "Tratado hermano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La política entendida como la manera de mantener ordenada la sociedad con normas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta el análisis de los regímenes."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "prana",
    "tipo": "saber",
    "titulo": "Prana",
@@ -128490,110 +129537,6 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
-   "vista": "ciencia"
-  },
-  {
-   "id": "precursores-critica-cronologia",
-   "tipo": "saber",
-   "titulo": "Precursores de la crítica a la cronología oficial",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": null,
-   "resumen": "Los precursores de la crítica a la cronología convencional son los autores anteriores a Fomenko que ya cuestionaron la cronología aceptada, como Isaac Newton (1728) o Jean Hardouin (1646-1729). La historiografía académica rechaza la «nueva cronología» de Fomenko como pseudociencia.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 63",
-     "url": null,
-     "resumen": "Según el autor, un profesor de Salamanca del siglo XVI llamado Alonso de Ercilla sostuvo que la «historia antigua» se inventó en la Edad Media, aunque su obra no se ha encontrado y Salamanca no guarda datos.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 65-66",
-     "url": null,
-     "resumen": "Según el autor, Newton dedicó muchos años a la cronología y en «La cronología corregida de los reinos antiguos» sostuvo que los pueblos antiguos exageraron su antigüedad; acercó a Egipto 1800 años; remite a una traducción al español de la Universidad de Málaga.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 68",
-     "url": null,
-     "resumen": "Según el autor, el jesuita Jean Hardouin (1646-1729), director de la Biblioteca Real francesa, concluyó que la historia antigua se hizo mucho más tarde o era una falsificación.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 70",
-     "url": null,
-     "resumen": "Según el autor, Krekshin (1684-1763), secretario de Pedro el Grande, criticó en un libro la versión aceptada de la historia romana, entonces «bastante reciente».",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 72",
-     "url": null,
-     "resumen": "Según el autor, el filólogo alemán Robert Baldauf (hacia 1900) concluyó por motivos filológicos que las obras «antiguas» son medievales.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 74",
-     "url": null,
-     "resumen": "Según el autor, el historiador inglés Edwin Johnson (1842-1901) criticó seriamente la cronología de Scaliger y la acortó mucho.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 76",
-     "url": null,
-     "resumen": "Según el autor, Morozov (1854-1946), que pasó 25 años preso por motivos políticos, criticó con detalle la cronología de Scaliger y propuso métodos de las ciencias naturales para analizarla, convirtiendo la cronología en una ciencia.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 78",
-     "url": null,
-     "resumen": "Según el autor, el abogado alemán Wilhelm Kammeyer (hasta 1959) ideó un método para identificar documentos antiguos y concluyó que casi todos los de la Antigüedad y la Edad Media temprana son falsificaciones o copias posteriores.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Los precursores de la crítica a la cronología convencional son los autores anteriores a Fomenko que ya cuestionaron la cronología aceptada: Isaac Newton, en The Chronology of Ancient Kingdoms Amended (1728), acortó las cronologías antiguas, y el jesuita Jean Hardouin (1646-1729) sostuvo que casi todos los textos clásicos eran falsificaciones medievales. En los siglos XIX y XX continuaron esa línea Edwin Johnson y Nikolái Morózov; ya en la actualidad, Anatoli Foménko, cuya «nueva cronología» reduce la historia antigua a un duplicado de la medieval y es rechazada por la historiografía académica como pseudociencia. La atribución de una crítica semejante a un profesor salmantino del siglo XVI llamado Alonso de Ercilla no tiene respaldo documental: el Ercilla conocido es el poeta de La Araucana.",
-    "fuentes": [
-     {
-      "titulo": "New Chronology (Fomenko) - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/New_Chronology_(Fomenko)?oldid=714748419",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Jean Hardouin, Enrico Noris and Numismatic Chronology in the Republic of Letters (Journal of the Warburg and Courtauld Institutes)",
-      "url": "https://www.journals.uchicago.edu/doi/10.1086/736034",
-      "consultado": "2026-11-18"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "robert-baldauf",
-     "nota": ""
-    },
-    {
-     "id": "wilhelm-kammeyer",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -129405,6 +130348,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "retorica-aristoteles",
+   "tipo": "saber",
+   "titulo": "La Retórica de Aristóteles (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado griego de Aristóteles sobre el arte de la persuasión, de gran influencia histórica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Retórica es un antiguo tratado griego sobre el arte de la persuasión, escrito en el siglo IV a. C. por Aristóteles y de enorme influencia histórica. Como sus demás obras conservadas, no parece pensada para publicarse, sino una colección de apuntes de sus estudiantes. Refleja el desarrollo de su pensamiento durante sus dos periodos en Atenas y su estudio de la retórica a partir de la crítica platónica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Retórica (Aristóteles)",
+      "url": "https://es.wikipedia.org/wiki/Retórica_(Aristóteles)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Autor."
+    },
+    {
+     "id": "platon",
+     "nota": "Su crítica de la retórica está en el origen."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Apuntes de clase sobre cómo persuadir, a partir de la crítica de Platón."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "sat-chit-ananda",
    "tipo": "saber",
    "titulo": "Sat-Chit-Ananda",
@@ -129699,6 +130695,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "silogismo",
+   "tipo": "saber",
+   "titulo": "El silogismo aristotélico (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Razonamiento deductivo de dos premisas y una conclusión que Aristóteles formuló por primera vez, base de la lógica clásica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El silogismo es un tipo de razonamiento deductivo de origen griego: dos proposiciones como premisas y otra como conclusión, que se infiere necesariamente de las anteriores. Lo formuló por primera vez Aristóteles, que lo trató en sus Primeros analíticos, dentro del Órganon. Es la noción central de la lógica aristotélica, pilar del pensamiento científico y filosófico durante más de dos milenios.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Silogismo",
+      "url": "https://es.wikipedia.org/wiki/Silogismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "aristoteles",
+     "nota": "Lo formuló."
+    },
+    {
+     "id": "organon-aristoteles",
+     "nota": "Obra en que lo trata."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El esquema de deducción más antiguo y más repetido de la lógica occidental."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: faltan las figuras y modos."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "simbolos-dos-vortices",
    "tipo": "saber",
    "titulo": "Símbolos de los dos vórtices",
@@ -129915,6 +130964,63 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sistema-geocentrico-ptolemaico",
+   "tipo": "saber",
+   "titulo": "El sistema geocéntrico de Ptolomeo (siglo II)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 101,
+    "hasta": 200,
+    "aprox": true,
+    "texto": "siglo II",
+    "fuente": "oficial"
+   },
+   "resumen": "Modelo astronómico que sitúa la Tierra en el centro del universo, con el Sol y los astros girando a su alrededor, vigente hasta el siglo XVI.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La teoría geocéntrica, también llamada modelo ptolemaico, sitúa a la Tierra en el centro del universo, con los astros, el Sol incluido, girando alrededor de ella. Fue la visión dominante en muchas civilizaciones antiguas, entre ellas la babilónica. En el siglo II Claudio Ptolomeo introdujo en el Almagesto un sistema geocéntrico con epiciclos, deferentes y ecuantes que tuvo una aceptación amplia y estuvo en vigor hasta el siglo XVI, cuando lo sustituyó la teoría heliocéntrica de Copérnico.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Teoría geocéntrica",
+      "url": "https://es.wikipedia.org/wiki/Teoría_geocéntrica",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "claudio-ptolomeo",
+     "nota": "Autor del sistema."
+    },
+    {
+     "id": "almagesto",
+     "nota": "Donde lo describe."
+    },
+    {
+     "id": "epiciclo",
+     "nota": "Pieza clave del modelo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El marco con el que se explicó el cielo durante unos catorce siglos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: faltan los argumentos de sus defensores y el proceso de su sustitución."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "sistema-nervioso-divisiones",
    "tipo": "saber",
    "titulo": "El sistema nervioso y sus divisiones",
@@ -129976,6 +131082,55 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "solidos-platonicos",
+   "tipo": "saber",
+   "titulo": "Los sólidos platónicos (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Poliedros convexos con todas las caras polígonos regulares iguales, llamados así por Platón, que los habría estudiado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los sólidos platónicos, o poliedros regulares, son poliedros convexos con todas las caras polígonos regulares iguales entre sí y todos los ángulos sólidos iguales. Reciben su nombre de Platón, a quien se atribuye haberlos estudiado antes que nadie; la formulación de la teoría general se atribuye a Teeteto, matemático contemporáneo suyo. También se llaman cuerpos cósmicos o sólidos pitagóricos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sólido platónico",
+      "url": "https://es.wikipedia.org/wiki/Sólido_platónico",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Da nombre a los sólidos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un resultado de geometría ligado al nombre de Platón."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta cuántos son, su uso en el Timeo y la atribución a Teeteto."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "teoria-de-las-eras-astrologicas",
    "tipo": "saber",
    "titulo": "Teoría de las eras astrológicas (según Trallero)",
@@ -130020,6 +131175,71 @@ window.CRONO = {
      }
     ]
    },
+   "vista": "ciencia"
+  },
+  {
+   "id": "teoria-de-las-ideas",
+   "tipo": "saber",
+   "titulo": "La teoría de las ideas de Platón (siglo IV a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -399,
+    "hasta": -300,
+    "aprox": true,
+    "texto": "siglo IV a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Teoría atribuida a Platón según la cual las formas o ideas son entidades inmutables, y las cosas físicas, copias imperfectas de ellas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La teoría de las formas, o de las ideas, es una teoría filosófica atribuida a Platón. Distingue con fuerza lo que percibimos con los sentidos de lo que se conoce razonando sobre las «formas»; combinadas con el método dialéctico, estas deben ser la base del conocimiento científico y explicar el mundo sensible, sujeto a cambio constante. Las formas son entidades inmutables y eternas, en un plano distinto del mundo observable; cada una es la esencia perfecta de una cosa, y las cosas físicas son imitaciones imperfectas. En el Sofista Platón cuenta entre los géneros supremos el movimiento y el reposo, lo idéntico y lo diferente y el ser; cómo interpretar el no ser es tema de debate.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Teoría de las formas",
+      "url": "https://es.wikipedia.org/wiki/Teoría_de_las_formas",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "alegoria-de-la-caverna",
+     "nota": "La ilustra."
+    },
+    {
+     "id": "la-republica-platon",
+     "nota": "Aparece en ella."
+    },
+    {
+     "id": "metafisica-aristoteles",
+     "nota": "Aristóteles la discutió."
+    },
+    {
+     "id": "fedon-platon",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El centro de la filosofía platónica: lo real es lo que no cambia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta la crítica de Aristóteles y la discusión entre intérpretes."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -130462,6 +131682,112 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "tetrabiblos",
+   "tipo": "saber",
+   "titulo": "El Tetrabiblos de Ptolomeo (siglo II)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 101,
+    "hasta": 200,
+    "aprox": true,
+    "texto": "siglo II",
+    "fuente": "oficial"
+   },
+   "resumen": "Libro de astrología de Ptolomeo, complemento del Almagesto, que defiende la astrología como estudio de la naturaleza.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tetrabiblos («Cuatro libros»; también Apotelesmatiká, «Efectos», o Quadripartitum en latín) es un libro sobre filosofía y práctica de la astrología escrito en el siglo II por Claudio Ptolomeo, volumen complementario del Almagesto. Ptolomeo defendió la astrología como estudio de la naturaleza y expuso sus técnicas, lo que ayudó a que se tolerara teológicamente en Europa central durante la Edad Media y a que sus enseñanzas entraran en las universidades del Renacimiento, con efecto en la medicina y en la literatura. Su autoridad intelectual se derrumbó a finales del siglo XVII, cuando cambiaron los principios en que se apoyaba.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tetrabiblos",
+      "url": "https://es.wikipedia.org/wiki/Tetrabiblos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "claudio-ptolomeo",
+     "nota": "Autor."
+    },
+    {
+     "id": "almagesto",
+     "nota": "Su volumen complementario de astronomía."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El texto que dio a la astrología una justificación como ciencia de la naturaleza, hasta el siglo XVII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta el contenido concreto del tratado y cómo se contrasta con la astronomía actual."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "timeo-platon",
+   "tipo": "saber",
+   "titulo": "El Timeo de Platón (hacia 360 a. C.)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -359,
+    "aprox": true,
+    "margen": 15,
+    "texto": "hacia 360 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Diálogo de Platón sobre el origen del universo, la estructura de la materia y la naturaleza humana.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Timeo es un diálogo de Platón escrito hacia el 360 a. C. que precede al Critias o La Atlántida. Muchos lo consideran el más influyente de toda la filosofía y la ciencia posteriores. Trata tres problemas: el cosmogónico (origen del universo), el físico (estructura de la materia) y el antropológico (naturaleza humana).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Timeo (diálogo)",
+      "url": "https://es.wikipedia.org/wiki/Timeo_(diálogo)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "platon",
+     "nota": "Autor."
+    },
+    {
+     "id": "critias-platon",
+     "nota": "Le sigue."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El diálogo de Platón con más peso en la física y la cosmología posteriores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído la introducción: falta su doctrina concreta y su lectura en la Edad Media."
+    }
+   ],
    "vista": "ciencia"
   },
   {
