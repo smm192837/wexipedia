@@ -302,7 +302,7 @@
   }
 
   function cabecera(pk, titulo, sub, h2) {
-    return `<header class="t-cab"><div class="t-marca"><h1>Wexipedia ·</h1><span>${titulo}</span></div>${nav(pk)}</header>` +
+    return `<header class="t-cab"><div class="t-marca"><h1>Wexipedia ·</h1><span>EJE ASTROLÓGICO · ${titulo}</span></div>${nav(pk)}</header>` +
       `<main class="t-main">${h2 ? `<h2>${h2}</h2>` : ""}${sub ? `<p class="t-sub">${sub}</p>` : ""}`;
   }
 
