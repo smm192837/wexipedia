@@ -24420,7 +24420,7 @@ window.CRONO = {
     "texto": "convocadas el 5-10-2026 para el 29-11-2026"
    },
    "fecha_autor": "convocatoria de esa semana (directo de octubre de 2026)",
-   "resumen": "Adelanto electoral en España.",
+   "resumen": "Adelanto electoral en España: según el recuento provisional, el PP quedó primero y suma con Vox mayoría absoluta de escaños.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -24456,7 +24456,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Real Decreto 806/2026, de 5 de octubre, publicado en el BOE el día 6, disolvió el Congreso y el Senado y convocó elecciones generales para el domingo 29 de noviembre de 2026. Pablo Iglesias propuso el 22 de enero de 2016, en rueda de prensa tras reunirse con el Rey, un gobierno de coalición con el PSOE en el que él sería vicepresidente. La prensa que rastreó el dinero de las protestas de vivienda en Madrid no encontró transferencias de Soros ni de Open Society al Sindicato de Inquilinas: la única conexión documentada es indirecta, a través de una coalición europea financiada por una fundación que colabora con Open Society. No hay una versión oficial sobre los motivos que el autor atribuye al Gobierno, a Rufián, al entorno de Iglesias o al CNI.",
+    "resumen": "El Real Decreto 806/2026, de 5 de octubre, publicado en el BOE el día 6, disolvió el Congreso y el Senado y convocó elecciones generales para el domingo 29 de noviembre de 2026. En el recuento provisional, con el 99,99 % escrutado, el PP obtuvo 132 diputados (más 2 de la coalición UPN-PP), el PSOE 116 y Vox 52, con una participación del 79,52 % entre los residentes en España. Ningún partido alcanza los 176 de la mayoría absoluta; PP y Vox suman 184, y 186 con UPN-PP. El 30 de noviembre Pedro Sánchez dimitió como secretario general del PSOE. Pablo Iglesias propuso el 22 de enero de 2016, en rueda de prensa tras reunirse con el Rey, un gobierno de coalición con el PSOE en el que él sería vicepresidente. La prensa que rastreó el dinero de las protestas de vivienda en Madrid no encontró transferencias de Soros ni de Open Society al Sindicato de Inquilinas: la única conexión documentada es indirecta, a través de una coalición europea financiada por una fundación que colabora con Open Society. No hay una versión oficial sobre los motivos que el autor atribuye al Gobierno, a Rufián, al entorno de Iglesias o al CNI.",
     "fuentes": [
      {
       "titulo": "La Moncloa: referencia del Consejo de Ministros del 5-10-2026 (disolución y convocatoria)",
@@ -24497,6 +24497,26 @@ window.CRONO = {
       "titulo": "¿Quién está detrás de la acampada en Sol? El financiador de la izquierda internacional mete su mano",
       "url": "https://www.esdiario.com/nacional/261004/199375/detras-acampada-sol-financiador-izquierda-internacional-mete-mano.html",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "The Objective: resultados de las elecciones generales del 29-N (recuento provisional)",
+      "url": "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "PolíticaElectoral: Spain general election 2026 results (cita al Ministerio del Interior)",
+      "url": "https://www.politicaelectoral.com/en/espana/generales-2026/resultados",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Orain (EITB): Pedro Sánchez dimite como secretario general del PSOE",
+      "url": "https://orain.eus/es/politica/2026/11/30/pedro-sanchez-dimite/",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "La Moncloa: 29N, guía básica sobre las elecciones generales y el proceso electoral",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx",
+      "consultado": "2026-12-01"
      }
     ]
    },
@@ -24519,6 +24539,11 @@ window.CRONO = {
      "texto": "El Real Decreto 806/2026, de 5 de octubre, publicado el 6 en el BOE, disolvió el Congreso y el Senado a propuesta del presidente del Gobierno y convocó elecciones para el domingo 29 de noviembre de 2026, con campaña del 13 al 27 y nuevas Cámaras el 23 de diciembre."
     },
     {
+     "titulo": "El resultado (provisional)",
+     "nivel": "hecho",
+     "texto": "Con el 99,99 % escrutado: PP 132 diputados (9.203.551 votos, 32,53 %), PSOE 116 (8.168.941, 28,87 %), Vox 52 (4.555.225, 16,10 %), ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, BNG 3, EAJ-PNV 3, Coalición Canaria 2 y UPN-PP 2. La participación de los residentes en España fue del 79,52 %, 9,11 puntos más que en 2023. El PP pierde 5 escaños, el PSOE 5 y Vox gana 19. Sánchez anunció el 30 de noviembre que dejaba la secretaría general del PSOE y que no recogería su acta; una gestora dirigirá el partido hasta después de las elecciones de mayo."
+    },
+    {
      "titulo": "Seguir el dinero",
      "nivel": "hecho",
      "texto": "Un reportaje sobre la financiación de la acampada halló solo una conexión indirecta con el entorno de Soros: una coalición europea, que coorganizó un encuentro con el sindicato de inquilinos, financiada por una fundación que colabora con Open Society. La versión oficial no encontró transferencias directas."
@@ -24531,7 +24556,7 @@ window.CRONO = {
     {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "La convocatoria y sus fechas constan. Las intenciones atribuidas al Gobierno, a personas concretas y al CNI no tienen respaldo en las fuentes. El resultado no se conoce a la fecha de esta redacción."
+     "texto": "La convocatoria y sus fechas constan. Las intenciones atribuidas al Gobierno, a personas concretas y al CNI no tienen respaldo en las fuentes. A 1 de diciembre de 2026 faltan el escrutinio definitivo (del 4 al 7, con el voto exterior), la constitución de las Cámaras el 23 y la investidura. El autor anticipó un gobierno de PP y Vox: el recuento provisional les da mayoría conjunta, pero todavía no hay gobierno, y el resultado no demuestra las intenciones que atribuye."
     }
    ],
    "naturaleza": "gobiernos",
