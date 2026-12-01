@@ -7,13 +7,15 @@
   const D = window.TRANSITOS;
   if (!D) return;
   const SIG = D.signos;
-  const GLIFO = ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"];
+  // Símbolo como texto (U+FE0E) sobre fondo negro (.sg en index.html): sin él, Windows lo pinta como emoji lila.
+  const GLIFO = ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"].map(g => `<span class="sg">${g}︎</span>`);
   const ELEM = ["fuego", "tierra", "aire", "agua"];
   const MOD = ["cardinal", "fijo", "mutable"];
   const REGENTE = ["Marte", "Venus", "Mercurio", "Luna", "Sol", "Mercurio", "Venus", "Marte · Plutón", "Júpiter", "Saturno", "Saturno · Urano", "Júpiter · Neptuno"];
   const flag = i => `<span class="t-flag"><i class="el-${ELEM[i % 4]}"></i><i class="mod-${MOD[i % 3]}"></i></span>`;
   const casa = i => `Casa ${i + 1} · ${REGENTE[i]}`;
   const PL = {
+    jupiter: { n: "Júpiter", g: "♃", per: "11,9 años; alrededor de 1 por signo" },   // en el mapa desde el 2026-12-01
     saturno: { n: "Saturno", g: "♄", per: "29,5 años; unos 2,5 por signo" },
     urano: { n: "Urano", g: "♅", per: "84 años; unos 7 por signo" },
     neptuno: { n: "Neptuno", g: "♆", per: "165 años; unos 14 por signo" },
@@ -28,11 +30,13 @@
   const fmt = e => `${e[2]}-${e[1]}-${e[0]}`;
   const anyos = v => `${Math.floor(v.ini)}–${v.fin ? Math.floor(v.fin) : "…"}`;
 
+  // Ingresos de un planeta: los lentos están en D.ingresos; Júpiter, en D.extra.eventos (mismo formato).
+  const ING = pk => (D.ingresos[PL[pk].n] || (D.extra && D.extra.eventos && D.extra.eventos[PL[pk].n]) || []);
   /* Un tramo de signo va de un ingreso al siguiente. Si el planeta vuelve al
      mismo signo en menos de 3 años (retrogradación), es la misma ventana: de la
      primera entrada a la salida definitiva. Misma regla que el prototipo. */
   function ventanas(pk) {
-    const ev = (D.ingresos[PL[pk].n] || []).map(e => ({ t: t(e), f: fmt(e), a: SIG.indexOf(e[4]) }));
+    const ev = ING(pk).map(e => ({ t: t(e), f: fmt(e), a: SIG.indexOf(e[4]) }));
     const tr = [];
     ev.forEach((e, i) => {
       const n = ev[i + 1];
@@ -63,14 +67,19 @@
   }
 
   /* Mapa de color (2026-12-01): una columna por planeta (Saturno a Plutón) y el
-     tiempo en vertical, como el eje: el pasado arriba. Cada bloque es un signo,
+     tiempo en vertical, como el eje: desde el 2026-12-01, la actualidad arriba. Cada bloque es un signo,
      con su color y lo que dura el tránsito. Duración = de la primera entrada en
      el signo a la salida definitiva (las vueltas atrás por retrogradación de
      menos de 3 años cuentan dentro de la misma ventana, como en ventanas()). */
   const MAPA_A = 1600, MAPA_B = 2100, PX = 14;
   const dec1 = x => x.toFixed(1).replace(".", ",");
+  /* Signos que se pueden desmarcar, como los carriles del eje (2026-12-01). Se
+     recuerdan en este navegador; si el almacenamiento falla, todos encendidos. */
+  let OCULTOS;
+  try { OCULTOS = new Set(JSON.parse(localStorage.getItem("crono.signosOcultos") || "[]")); } catch (e) { OCULTOS = new Set(); }
+  const guardarOcultos = () => { try { localStorage.setItem("crono.signosOcultos", JSON.stringify([...OCULTOS])); } catch (e) { /* sin almacenamiento */ } };
   function ventanasTodas(pk) {
-    const ing = D.ingresos[PL[pk].n] || [];
+    const ing = ING(pk);
     if (!ing.length) return [];
     const P = [{ s: SIG.indexOf(ing[0][3]), ini: null, fi: null }];
     ing.forEach(e => {
@@ -94,14 +103,15 @@
   }
 
   function mapa() {
-    const Y = x => (x - MAPA_A) * PX, H = Y(MAPA_B);
-    const h = cabecera(null, "Mapa de color: Saturno, Urano, Neptuno y Plutón por los signos",
-      `Una columna por planeta y el tiempo hacia abajo, como en el eje, de ${MAPA_A} a ${MAPA_B}. ` +
+    const Y = x => (MAPA_B - x) * PX, H = Y(MAPA_A);
+    const h = cabecera(null, "Mapa de color: Júpiter, Saturno, Urano, Neptuno y Plutón por los signos",
+      `Una columna por planeta y el tiempo en vertical, como en el eje: ${MAPA_B} arriba y ${MAPA_A} abajo. ` +
       `Cada bloque es un signo con lo que dura el tránsito. La línea roja marca hoy. Pulsa un bloque para ver los hechos de Wexipedia de esa ventana. ` +
-      `<a href="#" id="m-hoy">Ir a hoy ↓</a>`);
-    let ley = `<div class="m-ley">` + SIG.map((x, i) =>
-      `<span><i style="background:var(--s${i})"></i>${GLIFO[i]} ${esc(x)}</span>`).join("") + `</div>` +
-      `<p class="t-nota">Color por elemento (rojo fuego, verde tierra, amarillo aire, azul agua); el tono, por modalidad (cardinal claro, fijo oscuro, mutable medio).</p>`;
+      `<a href="#" id="m-hoy">Ir a hoy</a>`);
+    let ley = `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
+      `<button type="button" class="chip" data-s="${i}" style="--c:var(--s${i})" aria-pressed="${!OCULTOS.has(i)}"><i></i>${GLIFO[i]} ${esc(x)}</button>`).join("") +
+      `<button type="button" class="chip m-todos" data-todos="1">Todos</button></div>` +
+      `<p class="t-nota">Pulsa un signo para desmarcarlo o volver a marcarlo. Color por elemento (rojos fuego, verdes tierra, amarillos aire, azules agua); el tono, por modalidad: cardinal hacia morado, fijo el color puro, mutable pastel.</p>`;
     let cab = `<div class="m-cab" id="m-cab"><div></div>`;
     let cols = "";
     for (const k in PL) {
@@ -118,15 +128,15 @@
           (w.idas.length ? ` · retrogradación: ${w.idas.join("; ")}` : "");
         const largo = w.pz.reduce((m, p) => ((p.fin ?? Infinity) - (p.ini ?? -Infinity)) > ((m.fin ?? Infinity) - (m.ini ?? -Infinity)) ? p : m, w.pz[0]);
         w.pz.forEach(p => {
-          const y0 = Y(Math.max(p.ini === null ? MAPA_A : p.ini, MAPA_A)), y1 = Y(Math.min(p.fin === null ? MAPA_B : p.fin, MAPA_B));
+          const y0 = Y(Math.min(p.fin === null ? MAPA_B : p.fin, MAPA_B)), y1 = Y(Math.max(p.ini === null ? MAPA_A : p.ini, MAPA_A));
           if (y1 - y0 < 0.5) return;
           const alto = y1 - y0;
           let txt = "";
           if (p === largo && alto >= 15) {
             txt = `<span class="m-t"><b>${GLIFO[w.s]} ${esc(SIG[w.s])}</b> · ${w.ini !== null && w.fin !== null ? `${dec1(w.fin - w.ini)} años` : "…"}</span>`;
             if (alto >= 32 && w.ini !== null) txt += `<span class="m-t2">${Math.floor(w.ini)}–${w.fin !== null ? Math.floor(w.fin) : "…"}</span>`;
-          } else if (p === largo && alto >= 9) txt = `<span class="m-t">${GLIFO[w.s]}</span>`;
-          c += `<a class="m-b${w === hoy ? " m-ahora" : ""}" href="#/transitos/${k}/${slug(SIG[w.s])}" style="top:${y0.toFixed(1)}px;height:${alto.toFixed(1)}px;background:var(--s${w.s})"` +
+          } else if (p === largo && alto >= 9) txt = `<span class="m-t">${GLIFO[w.s]}${w.ini !== null && w.fin !== null ? ` ${dec1(w.fin - w.ini)}` : ""}</span>`;
+          c += `<a class="m-b${w === hoy ? " m-ahora" : ""}${OCULTOS.has(w.s) ? " m-off" : ""}" data-s="${w.s}" href="#/transitos/${k}/${slug(SIG[w.s])}" style="top:${y0.toFixed(1)}px;height:${alto.toFixed(1)}px;background:var(--s${w.s})"` +
             ` title="${esc(tit)}" aria-label="${esc(tit)}">${txt}</a>`;
         });
       });
@@ -149,7 +159,7 @@
   }
 
   function cabecera(pk, titulo, sub) {
-    return `<header class="t-cab"><div class="t-marca"><h1>Wexipedia · Tránsitos</h1><span>${esc(titulo || "El cielo calculado, sin autor")}</span></div>${nav(pk)}</header>` +
+    return `<header class="t-cab"><div class="t-marca"><h1>Wexipedia · Tránsitos</h1><span>${titulo || "El cielo calculado, sin autor"}</span></div>${nav(pk)}</header>` +
       `<main class="t-main">${sub ? `<p class="t-sub">${sub}</p>` : ""}`;
   }
 
@@ -318,6 +328,13 @@
         const l = document.getElementById("m-hoyl");
         if (l) cont.scrollTo({ top: l.getBoundingClientRect().top - cont.getBoundingClientRect().top + cont.scrollTop - 260 });
       };
+      cont.querySelectorAll(".m-ley .chip").forEach(b => b.onclick = () => {
+        if (b.dataset.todos) OCULTOS.clear();
+        else { const i = +b.dataset.s; OCULTOS.has(i) ? OCULTOS.delete(i) : OCULTOS.add(i); }
+        guardarOcultos();
+        cont.querySelectorAll(".m-ley .chip[data-s]").forEach(x => x.setAttribute("aria-pressed", String(!OCULTOS.has(+x.dataset.s))));
+        cont.querySelectorAll(".m-b").forEach(x => x.classList.toggle("m-off", OCULTOS.has(+x.dataset.s)));
+      });
       cont.scrollTo(0, 0);
       return;
     }

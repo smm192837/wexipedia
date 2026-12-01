@@ -1370,6 +1370,47 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "acta-de-supremacia-1534",
+   "tipo": "hecho",
+   "titulo": "El Acta de Supremacía (1534)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1534,
+    "fuente": "oficial",
+    "texto": "1534 (nueva acta en 1558)"
+   },
+   "resumen": "Ley del Parlamento inglés que hizo al rey jefe supremo de la Iglesia de Inglaterra en lugar del papa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Las Actas de Supremacía son dos leyes del Parlamento de Inglaterra del siglo XVI. La de 1534 declaró a Enrique VIII y a sus sucesores jefes supremos de la Iglesia de Inglaterra, en sustitución del papa. María I la derogó, y en 1558 una nueva acta dio a Isabel I y sus sucesores el título de supremo gobernador de la Iglesia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Acta de Supremacía",
+      "url": "https://es.wikipedia.org/wiki/Acta_de_Supremac%C3%ADa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "regnans-in-excelsis-1570",
+     "nota": "La respuesta papal a Isabel I, gobernadora de la Iglesia por la segunda acta."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente es muy breve: falta el contexto (el divorcio de Enrique VIII, los bienes de los monasterios) y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "acuerdo-del-plaza-1985",
    "tipo": "hecho",
    "titulo": "El acuerdo del Plaza (1985)",
@@ -6182,6 +6223,67 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "banco-de-escocia-1695",
+   "tipo": "hecho",
+   "titulo": "El Banco de Escocia (1695)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1695,
+    "fuente": "oficial",
+    "texto": "1695"
+   },
+   "resumen": "Banco creado por el Parlamento de Escocia en 1695 para fomentar el comercio exterior escocés.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Bank of Scotland lo creó el Parlamento de Escocia en 1695 para desarrollar el comercio de Escocia con otros países y dar al país un sistema bancario estable. Fue el primer banco de Escocia y sigue funcionando, hoy dentro del Lloyds Banking Group.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Bank of Scotland",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_Scotland",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Bank of Scotland",
+      "url": "https://es.wikipedia.org/wiki/Bank_of_Scotland",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Fundado un año antes."
+    },
+    {
+     "id": "proyecto-darien-1698",
+     "nota": "La gran inversión escocesa de esos años (relación a documentar)."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Primeros",
+     "nivel": "hecho",
+     "texto": "Según las fuentes, fue el primer banco de Europa que imprimió con éxito sus propios billetes y es el emisor continuo de billetes más antiguo del mundo; aún emite libras esterlinas escocesas."
+    },
+    {
+     "titulo": "Un año después que el de Inglaterra",
+     "nivel": "hecho",
+     "texto": "Es el quinto banco más antiguo del Reino Unido que sigue existiendo; el Banco de Inglaterra se fundó un año antes, en 1694."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leídas solo las introducciones; falta su relación con el proyecto Darién, de la misma Escocia y los mismos años."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "banco-de-espana-1782",
    "tipo": "hecho",
    "titulo": "Banco de España (1782)",
@@ -9351,6 +9453,53 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "biblia-rey-jacobo-1611",
+   "tipo": "hecho",
+   "titulo": "La Biblia del rey Jacobo (1611)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1611,
+    "fuente": "oficial",
+    "texto": "1611"
+   },
+   "resumen": "Traducción inglesa de la Biblia encargada por Jacobo I para la Iglesia de Inglaterra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Biblia del rey Jacobo, o Versión Autorizada, es una traducción al inglés de la Biblia patrocinada por Jacobo I de Inglaterra y VI de Escocia y publicada en 1611 para la Iglesia de Inglaterra. Ha influido mucho en las traducciones inglesas posteriores y en la literatura en inglés.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Biblia del rey Jacobo",
+      "url": "https://es.wikipedia.org/wiki/Biblia_del_rey_Jacobo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jacobo-i",
+     "nota": "La patrocinó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Influencia",
+     "nivel": "hecho",
+     "texto": "Autores como John Bunyan, John Milton, Herman Melville, John Dryden y William Wordsworth muestran su huella en el vocabulario y la sintaxis."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan los traductores, los textos de partida y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "biblioteca-alejandria-scaliger",
    "tipo": "hecho",
    "titulo": "La biblioteca de Alejandría enviada a Scaliger",
@@ -10582,6 +10731,58 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "bolsa-de-amberes-1531",
+   "tipo": "hecho",
+   "titulo": "La Bolsa de Amberes (1531)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1531,
+    "fuente": "oficial",
+    "texto": "1531"
+   },
+   "resumen": "El primer edificio construido a propósito como lonja de mercancías, abierto en Amberes en 1531.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Bolsa de Amberes (Handelsbeurs) es un edificio de Amberes, en la actual Bélgica, que abrió en 1531 como la primera lonja de mercancías construida para ese fin. Inspiró el diseño de la Royal Exchange de Londres.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Stock Exchange, Antwerp",
+      "url": "https://en.wikipedia.org/wiki/Stock_Exchange,_Antwerp",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-amsterdam",
+     "nota": "Ámsterdam toma el relevo comercial de Amberes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Decadencia",
+     "nivel": "hecho",
+     "texto": "Dejó de usarse en el siglo XVII: tras la caída de Amberes (1584-1585), Ámsterdam la sustituyó como gran centro comercial de los Países Bajos."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Tras un incendio en 1858 se reconstruyó y desde 1872 volvió a albergar una bolsa de valores, que en 1997 se fusionó con la de Bruselas (hoy Euronext)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y qué se negociaba en ella en el siglo XVI."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "bombardeo-dresde-1945",
@@ -12211,6 +12412,47 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "capuchinos-1525",
+   "tipo": "hecho",
+   "titulo": "Los capuchinos (1525)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1525,
+    "fuente": "oficial",
+    "texto": "1525"
+   },
+   "resumen": "Reforma franciscana que buscó volver al hábito y a la regla estricta de san Francisco.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Orden de Hermanos Menores Capuchinos es una orden franciscana de la Iglesia católica. Nació en 1525 como reforma de los franciscanos observantes, para recuperar el hábito original de san Francisco de Asís y cumplir más estrictamente la regla que él fijó en 1209.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Order of Friars Minor Capuchin",
+      "url": "https://en.wikipedia.org/wiki/Order_of_Friars_Minor_Capuchin",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Otra orden nueva de la Reforma católica."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su fundador, su aprobación papal y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "carbonari",
    "tipo": "hecho",
    "titulo": "Los Carbonari",
@@ -12711,6 +12953,66 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "casa-de-contratacion-1503",
+   "tipo": "hecho",
+   "titulo": "La Casa de Contratación de Indias (1503)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1503,
+    "fuente": "oficial",
+    "texto": "1503"
+   },
+   "resumen": "Institución de la Corona de Castilla, con sede en Sevilla, que controlaba el comercio con las Indias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Casa de la Contratación de Indias fue una institución de la Corona de Castilla creada en Sevilla en 1503. Fiscalizaba el comercio con las Indias, Canarias y Berbería, era escuela de pilotos y tenía funciones judiciales. Entre 1717 y 1790 tuvo su sede en Cádiz.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de la Contratación de Indias",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_la_Contrataci%C3%B3n_de_Indias",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "inter-caetera-1493",
+     "nota": "Las bulas que dan a Castilla las Indias, cuyo comercio controla la Casa."
+    },
+    {
+     "id": "galeon-de-manila-1565",
+     "nota": "Otra ruta del mismo comercio de Indias."
+    },
+    {
+     "id": "cerro-rico-de-potosi-1545",
+     "nota": "La plata de Potosí llegaba por este sistema."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué hacía",
+     "nivel": "hecho",
+     "texto": "Organizaba las flotas, revisaba si los barcos podían navegar, llevaba lo que tocaba a la hacienda real, registraba navíos y licencias de embarque, administraba los bienes de quienes morían en las Indias y hacía la cartografía del Nuevo Mundo."
+    },
+    {
+     "titulo": "La avería",
+     "nivel": "hecho",
+     "texto": "En el siglo XVI gestionó el dinero para proteger a los buques mercantes, llamado avería. Entre finales del XVI y la primera mitad del XVII, ese cobro lo controló un consulado de mercaderes."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente, la fecha de su supresión y quién se beneficiaba del monopolio sevillano."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "casa-de-habsburgo",
@@ -14729,6 +15031,62 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "cerro-rico-de-potosi-1545",
+   "tipo": "hecho",
+   "titulo": "El Cerro Rico de Potosí (1545)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1545,
+    "fuente": "oficial",
+    "texto": "1545 (mina de Pailaviri en explotación desde ese año)"
+   },
+   "resumen": "Montaña de los Andes, en la actual Bolivia, que tuvo las vetas de plata más importantes del mundo colonial.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Cerro Rico, o cerro de Potosí, es una montaña de los Andes junto a la ciudad de Potosí (Bolivia), de unos 4800 metros. En la época colonial española tuvo las vetas de plata más importantes del mundo; la fuente afirma que entre los siglos XVI y XVII salió de él el 80 % de la plata extraída en el mundo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cerro Rico",
+      "url": "https://es.wikipedia.org/wiki/Cerro_Rico",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-de-los-precios",
+     "nota": "La llegada de plata americana es una de las causas que se discuten."
+    },
+    {
+     "id": "galeon-de-manila-1565",
+     "nota": "Parte de la plata americana cruzaba el Pacífico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La plata y el dinero",
+     "nivel": "hecho",
+     "texto": "Según la fuente, su plata aumentó la masa monetaria de plata en todo el planeta y financió ciudades e imperios."
+    },
+    {
+     "titulo": "La mina",
+     "nivel": "hecho",
+     "texto": "La mina de Pailaviri, hoy del Estado, se trabaja sin interrupción desde 1545."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La cifra del 80 % viene de una sola fuente de divulgación y hay que contrastarla; faltan las condiciones de trabajo en la mina y quién se quedaba la plata."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "checa-policia-secreta-sovietica",
    "tipo": "hecho",
    "titulo": "La Checa, policía secreta soviética",
@@ -16003,6 +16361,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "colbertismo",
+   "tipo": "hecho",
+   "titulo": "El colbertismo (1661-1683)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1661,
+    "hasta": 1683,
+    "fuente": "oficial",
+    "texto": "1661 – 1683"
+   },
+   "resumen": "Política económica de Jean-Baptiste Colbert, ministro de Finanzas de Luis XIV: una variante del mercantilismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El colbertismo es la doctrina económica del siglo XVII asociada a Jean-Baptiste Colbert, controlador general de Finanzas de Luis XIV. Es una variante del mercantilismo, más un conjunto de prácticas políticas que una teoría, y se aplicó en Francia de 1661 a 1683, año de la muerte de Colbert.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Colbertismo",
+      "url": "https://es.wikipedia.org/wiki/Colbertismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-francesa-indias-orientales-1664",
+     "nota": "Una de las compañías de su época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La idea",
+     "nivel": "hecho",
+     "texto": "Una de las funciones principales del Estado es fomentar la producción de riqueza del país para pagar sus gastos."
+    },
+    {
+     "titulo": "Qué vino después",
+     "nivel": "hecho",
+     "texto": "Sus sucesores la mantuvieron con cambios; en el siglo XVIII la sustituyeron la fisiocracia y, después, el liberalismo económico."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan sus medidas concretas (manufacturas, compañías, aranceles) y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "college-holy-cross-1843",
    "tipo": "hecho",
    "titulo": "Colegio de la Santa Cruz, Worcester (1843)",
@@ -16681,6 +17092,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "compania-bahia-de-hudson-1670",
+   "tipo": "hecho",
+   "titulo": "La Compañía de la Bahía de Hudson (1670)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1670,
+    "fuente": "oficial",
+    "texto": "1670"
+   },
+   "resumen": "Compañía inglesa con el monopolio del comercio en la cuenca de la bahía de Hudson, en Norteamérica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía de la Bahía de Hudson se fundó en 1670 como compañía privilegiada por el rey Carlos II, con el monopolio del comercio en las tierras cuyos ríos desembocan en la bahía de Hudson. Ese territorio, la Tierra de Rupert, ocupaba más de un tercio del actual Canadá.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía de la Bahía de Hudson",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_la_Bah%C3%ADa_de_Hudson",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-moscovia-1555",
+     "nota": "Otra compañía inglesa con monopolio por carta real."
+    },
+    {
+     "id": "east-india-company-1600",
+     "nota": "Mismo modelo de compañía privilegiada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Gobierno de hecho",
+     "nivel": "hecho",
+     "texto": "Durante siglos ejerció el monopolio y gobernó de hecho buena parte del norte de Norteamérica; con el declive del comercio de pieles vendió la Tierra de Rupert a Canadá."
+    },
+    {
+     "titulo": "Longevidad",
+     "nivel": "hecho",
+     "texto": "La fuente la presenta como la empresa más antigua de Canadá y una de las más antiguas del mundo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y quiénes fueron sus socios fundadores."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "compania-de-jesus",
    "tipo": "hecho",
    "titulo": "La Compañía de Jesús",
@@ -17125,6 +17592,108 @@ window.CRONO = {
    ],
    "naturaleza": "logias",
    "vista": "religion"
+  },
+  {
+   "id": "compania-de-moscovia-1555",
+   "tipo": "hecho",
+   "titulo": "La Compañía de Moscovia (1555)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1555,
+    "fuente": "oficial",
+    "texto": "fundada en 1551; carta real en 1555"
+   },
+   "resumen": "Compañía comercial inglesa por acciones, con el monopolio del comercio entre Inglaterra y Moscovia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía de Moscovia fue una compañía comercial inglesa fundada en Londres en 1551 y con carta real desde 1555. Fue la primera gran empresa organizada como asociación por acciones, antecedente de las sociedades anónimas, y tuvo el monopolio del comercio entre Inglaterra y Moscovia hasta 1698.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía de Moscovia",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Moscovia",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "east-india-company-1600",
+     "nota": "Mismo modelo de compañía por acciones con monopolio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Exploración",
+     "nivel": "hecho",
+     "texto": "Se asocia a navegantes como Henry Hudson y William Baffin y a la búsqueda de una ruta por el norte para llegar a Oriente."
+    },
+    {
+     "titulo": "Hasta hoy",
+     "nivel": "hecho",
+     "texto": "Siguió como empresa comercial hasta la Revolución rusa de 1917; desde entonces funciona como organización benéfica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y quiénes fueron sus accionistas."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "compania-francesa-indias-orientales-1664",
+   "tipo": "hecho",
+   "titulo": "La Compañía Francesa de las Indias Orientales (1664)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1664,
+    "fuente": "oficial",
+    "texto": "27 de agosto de 1664"
+   },
+   "resumen": "Compañía francesa con cincuenta años de monopolio en el comercio de Oriente, para competir con ingleses y neerlandeses.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía Francesa de las Indias Orientales se fundó por cartas patentes del 27 de agosto de 1664 para navegar y comerciar desde el cabo de Buena Esperanza por los mares orientales y casi toda la India, con cincuenta años de monopolio. Se creó para competir con las compañías inglesa y neerlandesa de las Indias Orientales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía Francesa de las Indias Orientales",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Francesa_de_las_Indias_Orientales",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "east-india-company-1600",
+     "nota": "Competidora inglesa."
+    },
+    {
+     "id": "voc-1602",
+     "nota": "Competidora neerlandesa."
+    },
+    {
+     "id": "colbertismo",
+     "nota": "Fruto de la política de Colbert (a confirmar con fuente)."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan sus resultados y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "compra-de-alaska-1867",
@@ -18184,6 +18753,66 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "confesion-de-augsburgo-1530",
+   "tipo": "hecho",
+   "titulo": "La Confesión de Augsburgo (1530)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1530,
+    "fuente": "oficial",
+    "texto": "1530"
+   },
+   "resumen": "Primera exposición oficial de la fe luterana, presentada a Carlos V en la Dieta de Augsburgo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Confesión de Augsburgo (Confessio Augustana) es la primera exposición oficial de los principios del luteranismo. La redactó Philipp Melanchthon en 1530 para presentarla ante el emperador Carlos V en la Dieta de Augsburgo, y sigue siendo uno de los textos básicos de las Iglesias luteranas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Confesión de fe de Augsburgo",
+      "url": "https://es.wikipedia.org/wiki/Confesi%C3%B3n_de_fe_de_Augsburgo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reforma-protestante-1517",
+     "nota": "Primer texto oficial de la Reforma luterana."
+    },
+    {
+     "id": "paz-de-augsburgo-1555",
+     "nota": "Reconoce más tarde la confesión luterana en el Imperio."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "Se le presentó a él."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo es",
+     "nivel": "hecho",
+     "texto": "Los artículos 1 a 21 exponen la doctrina; los 22 a 28 tratan las prácticas que los reformadores tenían por abusos y los cambios que hicieron en sus comunidades."
+    },
+    {
+     "titulo": "La respuesta católica",
+     "nivel": "hecho",
+     "texto": "Los teólogos católicos respondieron con la Confutatio Pontificia, presentada el 3 de agosto de 1530, que aceptaba unos artículos y rechazaba o matizaba otros."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "congregacion-de-auxiliis",
@@ -23939,6 +24568,69 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "dieta-de-worms-1521",
+   "tipo": "hecho",
+   "titulo": "La Dieta de Worms (1521)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1521,
+    "fuente": "oficial",
+    "texto": "28 de enero – 25 de mayo de 1521"
+   },
+   "resumen": "Asamblea de los príncipes del Sacro Imperio en la que Lutero se negó a retractarse.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Dieta de Worms fue una asamblea de los príncipes del Sacro Imperio Romano Germánico celebrada en Worms del 28 de enero al 25 de mayo de 1521 y presidida por el nuevo emperador Carlos V. Lo más recordado es la comparecencia de Martín Lutero, que del 16 al 18 de abril defendió sus tesis en vez de retractarse.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dieta de Worms",
+      "url": "https://es.wikipedia.org/wiki/Dieta_de_Worms",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "exsurge-domine-1520",
+     "nota": "La bula que pedía la retractación."
+    },
+    {
+     "id": "decet-romanum-pontificem-1521",
+     "nota": "La excomunión previa."
+    },
+    {
+     "id": "martin-lutero",
+     "nota": "Su protagonista."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "Presidió la Dieta."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antes de Worms",
+     "nivel": "hecho",
+     "texto": "En 1520 el papa León X le exigió con la bula Exsurge Domine que se retractara, y el 3 de enero de 1521 lo excomulgó con la bula Decet Romanum Pontificem."
+    },
+    {
+     "titulo": "El salvoconducto",
+     "nivel": "hecho",
+     "texto": "Federico III, elector de Sajonia, consiguió que Lutero tuviera salvoconducto para ir y volver, una garantía importante después de lo ocurrido con Jan Hus en el Concilio de Constanza (1415)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta el edicto que siguió a la Dieta y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "dimensiones-de-lo-real",
    "tipo": "hecho",
    "titulo": "«Dimensiones de lo real», de Sergio Trallero (2014)",
@@ -23987,6 +24679,57 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "din-i-ilahi-1582",
+   "tipo": "hecho",
+   "titulo": "El Din-i Ilahi de Akbar (1582)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1582,
+    "fuente": "oficial",
+    "texto": "1582"
+   },
+   "resumen": "Doctrina religiosa sincrética del emperador mogol Akbar; tuvo muy pocos seguidores y duró unos veinte años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Din-i Ilahi («religión divina») fue una teología sincrética, de vida corta, propuesta por el emperador mogol Akbar en 1582. Mezclaba elementos del islam y otras religiones abrahámicas con otros de religiones indias y del zoroastrismo, con la idea de tratar todas las religiones como una.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Din-i Ilahi",
+      "url": "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "khalsa-1699",
+     "nota": "Misma India mogola, un siglo después."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Recepción",
+     "nivel": "hecho",
+     "texto": "Tuvo el apoyo del Estado mientras reinó Akbar, pero muchos ulemas la tacharon de blasfemia; solo la adoptaron unos pocos miembros de la élite (la fuente habla de 19 seguidores identificados)."
+    },
+    {
+     "titulo": "Fin",
+     "nivel": "hecho",
+     "texto": "Su hijo Jahangir la abandonó y su bisnieto Aurangzeb la abolió del todo y restableció la ley islámica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente sobre qué era exactamente y cuántos la siguieron."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "dinero-digital",
@@ -25461,6 +26204,61 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Es la acusación del papa; solo se ha leído un artículo breve y no la versión de los carbonarios."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "edicto-de-nantes-1598",
+   "tipo": "hecho",
+   "titulo": "El Edicto de Nantes (1598)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1598,
+    "fuente": "oficial",
+    "texto": "abril de 1598"
+   },
+   "resumen": "Decreto de Enrique IV que dio libertad de conciencia y una libertad de culto limitada a los protestantes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Edicto de Nantes, firmado en abril de 1598 por Enrique IV de Francia, autorizó la libertad de conciencia y una libertad de culto limitada a los protestantes calvinistas, y puso fin a las guerras de religión que habían sacudido Francia en el siglo XVI. Enrique IV, que había sido protestante, se convirtió al catolicismo para llegar al trono.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Edicto de Nantes",
+      "url": "https://es.wikipedia.org/wiki/Edicto_de_Nantes",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "enrique-iv-francia",
+     "nota": "Lo firmó."
+    },
+    {
+     "id": "matanza-san-bartolome-1572",
+     "nota": "Punto culminante de las guerras a las que pone fin."
+    },
+    {
+     "id": "revocacion-edicto-nantes-1685",
+     "nota": "Su revocación."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo se llamaba",
+     "nivel": "hecho",
+     "texto": "En los siglos XVI y XVII se le conocía como edicto de pacificación; su primer artículo era una amnistía."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan las plazas de seguridad concedidas a los hugonotes y una segunda fuente."
     }
    ],
    "vista": "religion"
@@ -29829,6 +30627,58 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "expulsion-moriscos-1609",
+   "tipo": "hecho",
+   "titulo": "La expulsión de los moriscos (1609-1613)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1609,
+    "hasta": 1613,
+    "fuente": "oficial",
+    "texto": "1609 – 1613"
+   },
+   "resumen": "Felipe III ordenó expulsar de España a los moriscos; salieron unas 350 000 personas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La expulsión de los moriscos de España la ordenó Felipe III y se hizo por etapas entre 1609 y 1613. Empezó por el Reino de Valencia (decreto público el 22 de septiembre de 1609) y terminó con los moriscos del Reino de Murcia en 1613. Fueron expulsadas unas 350 000 personas, sobre todo de Valencia y Aragón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Expulsión de los moriscos",
+      "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_moriscos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "inquisicion-espanola",
+     "nota": "Vigilaba a los conversos, moriscos incluidos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El calendario",
+     "nivel": "hecho",
+     "texto": "Tras Valencia, Andalucía (10 de enero de 1610), Extremadura y las dos Castillas (10 de julio de 1610), la Corona de Aragón (29 de mayo de 1610) y Murcia (1610 y 1613)."
+    },
+    {
+     "titulo": "El efecto",
+     "nivel": "hecho",
+     "texto": "Valencia perdió un tercio de su población y Aragón un sexto, según la fuente."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan las razones que se dieron, el efecto económico y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "exsurge-domine-1520",
    "tipo": "hecho",
    "titulo": "Bula Exsurge Domine (1520)",
@@ -30970,6 +31820,62 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "flota-de-indias-1522",
+   "tipo": "hecho",
+   "titulo": "La Flota de Indias (1522-1778)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1522,
+    "hasta": 1778,
+    "fuente": "oficial",
+    "texto": "1522 – 1778"
+   },
+   "resumen": "Convoy español que unía Sevilla, y luego Cádiz, con Veracruz, escoltado por la Armada.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Flota de Indias, o Flota del Tesoro, era el convoy español que iba al virreinato de Nueva España; la que iba al Perú se llamaba Flota de los Galeones. La formaban barcos de la Real Armada y del monopolio del Consulado de Cargadores a Indias que escoltaban a los mercantes. Se impuso en 1522 por orden de Carlos V y desapareció en 1778 con el Decreto de Libre Comercio de Carlos III.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Flota de Indias",
+      "url": "https://es.wikipedia.org/wiki/Flota_de_Indias",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-contratacion-1503",
+     "nota": "Organizaba las flotas."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "La impuso."
+    },
+    {
+     "id": "cerro-rico-de-potosi-1545",
+     "nota": "La plata que se traía de América."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La ruta",
+     "nivel": "hecho",
+     "texto": "Salía de Sevilla (desde 1717, de Cádiz, por decreto de Felipe V), hacía escala en La Habana y terminaba en Veracruz."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan cuánta plata transportaba y los ataques que sufrió, con otra fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "foro-davos",
    "tipo": "hecho",
    "titulo": "Foro de Davos",
@@ -31513,6 +32419,62 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
+  },
+  {
+   "id": "galeon-de-manila-1565",
+   "tipo": "hecho",
+   "titulo": "El Galeón de Manila (1565)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1565,
+    "fuente": "oficial",
+    "texto": "1565"
+   },
+   "resumen": "Línea de naves que cruzaba el Pacífico entre Manila y Nueva España, sobre todo Acapulco, desde 1565.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Galeón de Manila, o Nao de China, fue la serie de naves que cruzaban el Pacífico una o dos veces al año entre Manila (Filipinas) y los puertos de Nueva España, sobre todo Acapulco. El servicio empezó en 1565, después de que Andrés de Urdaneta encontrara la ruta de vuelta (el tornaviaje) siguiendo la corriente de Kuroshio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Galeón de Manila",
+      "url": "https://es.wikipedia.org/wiki/Gale%C3%B3n_de_Manila",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-contratacion-1503",
+     "nota": "El otro gran sistema del comercio de Indias."
+    },
+    {
+     "id": "cerro-rico-de-potosi-1545",
+     "nota": "La plata americana que viajaba a Asia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El viaje",
+     "nivel": "hecho",
+     "texto": "De Acapulco a Filipinas, con escala en Guam, se tardaba unos tres meses; la vuelta, de cuatro a cinco, por el rodeo hacia el norte."
+    },
+    {
+     "titulo": "Su peso",
+     "nivel": "hecho",
+     "texto": "Funcionó con regularidad unos dos siglos y medio y fue una de las rutas comerciales más largas de la historia, con un gran intercambio de dinero, mercancías y cultura entre Asia y América."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y qué mercancías y cuánta plata movía."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "garduna",
@@ -32230,6 +33192,54 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "genova-centro-financiero-xvi-xvii",
+   "tipo": "hecho",
+   "titulo": "Génova, centro financiero de Europa (siglos XVI y XVII)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1501,
+    "hasta": 1700,
+    "aprox": true,
+    "fuente": "oficial",
+    "texto": "siglos XVI y XVII"
+   },
+   "resumen": "La República de Génova, tras perder sus colonias, se volcó en la banca y fue socia del Imperio español.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La República de Génova fue una república marítima de la costa de Liguria (1099-1797). Entre los siglos XVI y XVII fue uno de los grandes centros financieros de Europa: al empezar la Edad Moderna había perdido muchas colonias y se volcó en la banca, con bancos y compañías comerciales muy desarrollados, y fue socia duradera del Imperio español.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Republic of Genoa",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Genoa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cerro-rico-de-potosi-1545",
+     "nota": "La plata americana con la que se pagaban los préstamos (a documentar)."
+    },
+    {
+     "id": "felipe-ii",
+     "nota": "Rey del que fueron prestamistas (a documentar)."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente solo lo enuncia: faltan los préstamos (asientos) a la Corona española, las bancarrotas de esta y una fuente específica."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "georgetown-universidad",
@@ -40548,6 +41558,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "indice-libros-prohibidos-1564",
+   "tipo": "hecho",
+   "titulo": "El Índice de libros prohibidos (1564)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1564,
+    "fuente": "oficial",
+    "texto": "24 de marzo de 1564"
+   },
+   "resumen": "Lista de libros que la Iglesia católica prohibía leer, promulgada por Pío IV a petición del Concilio de Trento.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Index librorum prohibitorum fue la lista de publicaciones que la Iglesia católica consideraba heréticas, inmorales o perniciosas y que los católicos no podían leer; fijaba además sus normas de censura. Lo promulgó por primera vez el papa Pío IV el 24 de marzo de 1564, a petición del Concilio de Trento, y lo imprimió en Venecia Paolo Manuzio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Index librorum prohibitorum",
+      "url": "https://es.wikipedia.org/wiki/Index_librorum_prohibitorum",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "concilio-trento",
+     "nota": "Lo pidió el Concilio."
+    },
+    {
+     "id": "inquisicion-romana-1542",
+     "nota": "La otra pieza de la censura romana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su historia",
+     "nivel": "hecho",
+     "texto": "Tuvo más de cuarenta ediciones, a cargo de la Congregación del Índice que creó Pío V en 1571. La última es de 1948 y Pablo VI lo suprimió el 8 de febrero de 1966."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente da 1564 como primera promulgación tridentina; falta aclarar con otra fuente el índice anterior de Paulo IV (1559)."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "infalibilidad-papal-1870",
    "tipo": "hecho",
    "titulo": "Infalibilidad papal (1870)",
@@ -40971,6 +42032,65 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "inquisicion-romana-1542",
+   "tipo": "hecho",
+   "titulo": "La Inquisición romana (1542)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1542,
+    "fuente": "oficial",
+    "texto": "1542"
+   },
+   "resumen": "Paulo III creó la Congregación del Santo Oficio para perseguir el protestantismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Inquisición romana, o Congregación del Santo Oficio, fue un organismo de la Curia romana creado en 1542 por el papa Paulo III con la bula Licet ab initio para perseguir el protestantismo. Era una congregación permanente de seis cardenales y otros prelados, independiente de los obispos, con jurisdicción sobre toda la Iglesia católica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Inquisición romana",
+      "url": "https://es.wikipedia.org/wiki/Inquisici%C3%B3n_romana",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "inquisicion-espanola",
+     "nota": "La otra Inquisición de la época, dependiente de la Corona."
+    },
+    {
+     "id": "indice-libros-prohibidos-1564",
+     "nota": "La censura de libros."
+    },
+    {
+     "id": "reforma-protestante-1517",
+     "nota": "Lo que nació para combatir."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué hacía",
+     "nivel": "hecho",
+     "texto": "Perseguía a las organizaciones y corrientes que consideraba contrarias a la fe católica y examinaba y prohibía libros."
+    },
+    {
+     "titulo": "Ampliación",
+     "nivel": "hecho",
+     "texto": "En 1550 Julio III la extendió a las órdenes religiosas de Italia; con Pablo IV (1555) pasó a perseguir también otras conductas, como la sodomía, la prostitución o la simonía."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan sus procesos más conocidos y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "inscripciones-obreros-piramide-keops",
    "tipo": "hecho",
    "titulo": "Las pintadas de las cuadrillas en la Gran Pirámide",
@@ -41021,6 +42141,62 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "institucion-religion-cristiana-1536",
+   "tipo": "hecho",
+   "titulo": "La Institución de la religión cristiana, de Calvino (1536)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1536,
+    "fuente": "oficial",
+    "texto": "1536 (en francés, 1541)"
+   },
+   "resumen": "Tratado de teología de Juan Calvino que expone de forma sistemática su doctrina de la Reforma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Institución de la religión cristiana es un tratado de teología de Juan Calvino, publicado en latín en 1536 y traducido por él mismo al francés en 1541. Expone de forma sistemática la doctrina de la Reforma tal como la entendía Calvino.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Institución de la religión cristiana",
+      "url": "https://es.wikipedia.org/wiki/Instituci%C3%B3n_de_la_religi%C3%B3n_cristiana",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reforma-protestante-1517",
+     "nota": "La Reforma que sistematiza."
+    },
+    {
+     "id": "sinodo-de-dort-1618",
+     "nota": "Fija después la doctrina reformada de la predestinación."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué sostiene",
+     "nivel": "hecho",
+     "texto": "Contrapone el poder total de Dios a la pequeñez del hombre, corrompido por el pecado original y sin libre albedrío; la salvación depende de la gracia, cuyos beneficiarios están predestinados."
+    },
+    {
+     "titulo": "Lengua",
+     "nivel": "hecho",
+     "texto": "Fue uno de los primeros tratados de teología escritos en una lengua distinta del latín; Cipriano de Valera la tradujo al español en 1597."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta la Ginebra de Calvino y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "instituto-tavistock",
@@ -42131,6 +43307,62 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "jansenismo-1640",
+   "tipo": "hecho",
+   "titulo": "El jansenismo (desde 1640)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1640,
+    "fuente": "oficial",
+    "texto": "1640 (Augustinus)"
+   },
+   "resumen": "Movimiento católico rigorista surgido del Augustinus de Jansenio, condenado como herético por Roma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El jansenismo fue un movimiento religioso y teológico católico de los siglos XVII y XVIII, iniciado por el obispo neerlandés Cornelio Jansenio con su Augustinus, publicado tras su muerte en 1640. Subrayaba la necesidad de la gracia divina y limitaba el papel del libre albedrío en la salvación. Fue condenado como herético por la Iglesia católica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jansenismo",
+      "url": "https://es.wikipedia.org/wiki/Jansenismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Su gran adversaria."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contra quién",
+     "nivel": "hecho",
+     "texto": "Nació en Francia y los Países Bajos como reacción rigorista contra la laxitud moral que veía en la Compañía de Jesús."
+    },
+    {
+     "titulo": "La condena",
+     "nivel": "hecho",
+     "texto": "En 1653 el papa Inocencio X condenó cinco proposiciones en la bula Cum occasione."
+    },
+    {
+     "titulo": "Política",
+     "nivel": "hecho",
+     "texto": "Los jansenistas acabaron vinculados a la oposición a la monarquía francesa y al galicanismo, lo que los enfrentó con Luis XIV y con el papa Clemente XI."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta Port-Royal y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "japon-cristiano-samurai-horda",
    "tipo": "hecho",
    "titulo": "Japón cristiano y samuráis de la Horda (siglo XVII)",
@@ -43132,6 +44364,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "juicios-de-salem-1692",
+   "tipo": "hecho",
+   "titulo": "Los juicios por brujería de Salem (1692-1693)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1692,
+    "hasta": 1693,
+    "fuente": "oficial",
+    "texto": "enero de 1692 – mayo de 1693"
+   },
+   "resumen": "Procesos por brujería en la colonia de Massachusetts: unas 200 personas juzgadas y 19 ahorcadas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los juicios de Salem fueron audiencias y procesos por brujería celebrados entre enero de 1692 y mayo de 1693 en los condados de Essex, Suffolk y Middlesex, en la colonia inglesa de Massachusetts. Se juzgó a unas 200 personas: 19 fueron ahorcadas y otra murió por tortura. No se quemó a nadie.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juicios de Salem",
+      "url": "https://es.wikipedia.org/wiki/Juicios_de_Salem",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "padres-peregrinos-1620",
+     "nota": "La Nueva Inglaterra puritana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Su uso posterior",
+     "nivel": "hecho",
+     "texto": "Se citan a menudo como advertencia contra el extremismo religioso, las acusaciones falsas y los procesos sin garantías."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan las causas que se discuten y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "juramento-hipocratico",
    "tipo": "hecho",
    "titulo": "Juramento hipocrático",
@@ -43340,6 +44619,52 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "khalsa-1699",
+   "tipo": "hecho",
+   "titulo": "La fundación de la Khalsa (1699)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1699,
+    "fuente": "oficial",
+    "texto": "1699"
+   },
+   "resumen": "Gurú Gobind Singh, décimo gurú del sijismo, fundó la Khalsa, la comunidad de iniciados sijs.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Khalsa es a la vez la comunidad sij y un grupo de iniciados sijs. La fundó en 1699 Gurú Gobind Singh, décimo gurú del sijismo, y fue un hecho clave en la historia de esa religión; los sijs lo celebran en la fiesta de Vaisakhi.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Khalsa",
+      "url": "https://es.wikipedia.org/wiki/Khalsa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Por qué",
+     "nivel": "hecho",
+     "texto": "La fundó después de que su padre, Gurú Tegh Bahadur, fuera decapitado bajo el emperador mogol Aurangzeb, como cuerpo de guerreros obligados a proteger a los inocentes de la persecución religiosa."
+    },
+    {
+     "titulo": "Qué cambió",
+     "nivel": "hecho",
+     "texto": "Creó una ceremonia de iniciación (amrit sanskar), normas de conducta y una nueva forma de liderazgo temporal en lugar del sistema de los masand. Los iniciados recibían el nombre de Singh (hombres) o Kaur (mujeres)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "kolkhoz-modelo-reducciones-jesuitas",
@@ -45117,6 +46442,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "leyes-de-navegacion-1651",
+   "tipo": "hecho",
+   "titulo": "Las Leyes de Navegación inglesas (1651)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1651,
+    "fuente": "oficial",
+    "texto": "9 de octubre de 1651"
+   },
+   "resumen": "Leyes que restringían el uso de barcos extranjeros en el comercio de Inglaterra y sus colonias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Las Leyes de Navegación de Inglaterra fueron una serie de leyes, la primera aprobada el 9 de octubre de 1651, que restringían el uso de barcos extranjeros en el comercio de Inglaterra, y después de Gran Bretaña y sus colonias. El rechazo que provocaron fue una de las causas de las guerras anglo-neerlandesas y de la Guerra de Independencia de los Estados Unidos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leyes de navegación",
+      "url": "https://es.wikipedia.org/wiki/Leyes_de_navegaci%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "voc-1602",
+     "nota": "Iban contra el comercio neerlandés."
+    },
+    {
+     "id": "colbertismo",
+     "nota": "Otra política mercantilista de la época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Valoración",
+     "nivel": "hecho",
+     "texto": "Adam Smith la llamó quizá la más sabia de las regulaciones comerciales de Inglaterra; la fuente la ve como el primer paso hacia el poder naval inglés."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente las relaciona con la «Revolución de 1648»; hay que precisar ese contexto (la Inglaterra de Cromwell) con otra fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "leyes-raciales-fascistas-1938",
    "tipo": "hecho",
    "titulo": "Las leyes raciales fascistas y la intercesión de Tacchi Venturi",
@@ -45667,6 +47043,54 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "lloyds-de-londres-1689",
+   "tipo": "hecho",
+   "titulo": "Lloyd's de Londres: el café de Edward Lloyd (hacia 1689)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1689,
+    "aprox": true,
+    "fuente": "oficial",
+    "texto": "hacia 1689"
+   },
+   "resumen": "Mercado de seguros londinense nacido en el café de Edward Lloyd, centrado al principio en el seguro marítimo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Lloyd's de Londres es un mercado de seguros y reaseguros, no una compañía de seguros: en él, inversores agrupados en sindicatos reparten los riesgos. Tiene su origen en el seguro marítimo y en el café que Edward Lloyd abrió en Tower Street hacia 1689, lo que lo hace una de las instituciones de seguros más antiguas del mundo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Lloyd's of London",
+      "url": "https://en.wikipedia.org/wiki/Lloyd%27s_of_London",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Misma revolución financiera londinense de finales del XVII."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo funciona",
+     "nivel": "hecho",
+     "texto": "Se rige por la Lloyd's Act de 1871 y leyes posteriores. Sus miembros, empresas y particulares (los «Names»), suscriben riesgos; durante casi 150 años tuvo su sede en la Royal Exchange."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fecha del café es aproximada; falta una segunda fuente sobre sus primeros años."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "lock-step-rockefeller-2010",
@@ -47694,6 +49118,47 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "matanza-san-bartolome-1572",
+   "tipo": "hecho",
+   "titulo": "La matanza de San Bartolomé (1572)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1572,
+    "fuente": "oficial",
+    "texto": "noche del 23 al 24 de agosto de 1572"
+   },
+   "resumen": "Asesinato en masa de hugonotes en París durante las guerras de religión de Francia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La matanza de San Bartolomé fue el asesinato en masa de hugonotes (protestantes calvinistas franceses) durante las guerras de religión de Francia. Empezó en París en la noche del 23 al 24 de agosto de 1572 y se extendió durante meses por todo el país.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Matanza de San Bartolomé",
+      "url": "https://es.wikipedia.org/wiki/Matanza_de_San_Bartolom%C3%A9",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "edicto-de-nantes-1598",
+     "nota": "Pone fin a las guerras de religión de las que forma parte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es muy breve: faltan quién la ordenó, las cifras de muertos (discutidas) y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "mayer-aprendiz-oppenheim-1757",
    "tipo": "hecho",
    "titulo": "Mayer Rothschild, aprendiz en la banca Oppenheim (1757–1763)",
@@ -48370,6 +49835,56 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Cuánto fue presión de las cortes y cuánto convicción doctrinal admite discusión."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "misiones-catolicas-japon-1549",
+   "tipo": "hecho",
+   "titulo": "Las misiones católicas en Japón (desde 1549)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1549,
+    "fuente": "oficial",
+    "texto": "desde 1549"
+   },
+   "resumen": "Desde 1549 los jesuitas, con apoyo portugués, empezaron a predicar el catolicismo en Japón.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los barcos portugueses llegaron a Japón en 1543 y la misión católica empezó en serio hacia 1549, sobre todo con jesuitas apoyados por Portugal, entre ellos Francisco Javier; después llegaron franciscanos y dominicos con apoyo español. A los católicos japoneses de los siglos XVI y XVII se les llama kirishitan. En el periodo Edo el cristianismo quedó prohibido.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Kirishitan",
+      "url": "https://en.wikipedia.org/wiki/Kirishitan",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "La orden que llevó la misión."
+    },
+    {
+     "id": "japon-cristiano-samurai-horda",
+     "nota": "Otra ficha sobre el Japón cristiano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los misioneros",
+     "nivel": "hecho",
+     "texto": "De los 95 jesuitas que trabajaron en Japón hasta 1600, 57 eran portugueses, 20 españoles y 18 italianos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente no da la fecha ni el texto de la prohibición; falta documentarla con otra fuente."
     }
    ],
    "vista": "religion"
@@ -55841,6 +57356,57 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "padres-peregrinos-1620",
+   "tipo": "hecho",
+   "titulo": "Los Padres Peregrinos y el Mayflower (1620)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1620,
+    "fuente": "oficial",
+    "texto": "1620"
+   },
+   "resumen": "Grupo religioso inglés de cuño puritano que emigró a Norteamérica en el Mayflower y fundó Plymouth.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los Padres Peregrinos fueron un grupo religioso inglés, descontento con el ambiente político y religioso de su país, que emigró primero a Leiden (Países Bajos) en 1609 y después al Nuevo Mundo. Salieron de Plymouth en el Mayflower en 1620 y, desviados por las tormentas, llegaron al cabo Cod el 9 de noviembre, donde fundaron Plymouth.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Padres peregrinos",
+      "url": "https://es.wikipedia.org/wiki/Padres_peregrinos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "biblia-rey-jacobo-1611",
+     "nota": "La Inglaterra religiosa de la que salen."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quiénes eran",
+     "nivel": "hecho",
+     "texto": "Pertenecían a la iglesia puritana de cuño calvinista y huían de las persecuciones religiosas, entre ellas las de la Iglesia anglicana oficial."
+    },
+    {
+     "titulo": "La colonia",
+     "nivel": "hecho",
+     "texto": "La colonia de Plymouth existió hasta 1691, cuando se unió a la de la bahía de Massachusetts. El nombre Pilgrim Fathers es del siglo XIX."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta el pacto del Mayflower, quién financió el viaje y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "palantir",
    "tipo": "hecho",
    "titulo": "Palantir",
@@ -57293,6 +58859,57 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "patriarcado-de-moscu-1589",
+   "tipo": "hecho",
+   "titulo": "El patriarcado de Moscú (1589)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1589,
+    "fuente": "oficial",
+    "texto": "1589"
+   },
+   "resumen": "Creación del patriarcado de Moscú, cabeza de la Iglesia ortodoxa rusa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El patriarcado de Moscú es el nombre oficial alternativo de la Iglesia ortodoxa rusa, cuyo jefe es el patriarca de Moscú y toda la Rus. Se creó en 1589, según la fuente sobre la Unión de Brest.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Patriarcado de Moscú",
+      "url": "https://es.wikipedia.org/wiki/Patriarcado_de_Mosc%C3%BA",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Unión de Brest",
+      "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_de_Brest",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "union-de-brest-1596",
+     "nota": "Reacción en Kiev."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Una consecuencia",
+     "nivel": "hecho",
+     "texto": "Parte de la Iglesia ortodoxa de Kiev se unió a Roma en 1596 para no quedar bajo el nuevo patriarcado de Moscú."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Ninguna de las dos introducciones explica cómo se creó (quién lo concedió y por qué); falta una fuente que lo cuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "patron-oro-1870",
    "tipo": "hecho",
    "titulo": "El patrón oro internacional (1870-1913)",
@@ -57979,6 +59596,64 @@ window.CRONO = {
    "estado": "aprobado",
    "solo_oficial": true,
    "vista": "ciencia"
+  },
+  {
+   "id": "pietismo",
+   "tipo": "hecho",
+   "titulo": "El pietismo (finales del siglo XVII)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1670,
+    "hasta": 1700,
+    "aprox": true,
+    "fuente": "oficial",
+    "texto": "finales del siglo XVII"
+   },
+   "resumen": "Movimiento luterano alemán que puso el acento en la piedad personal y la vida cristiana santa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El pietismo es un movimiento dentro del luteranismo que une la doctrina bíblica con la piedad individual y la vida cristiana santa. Nació en Alemania a finales del siglo XVII con la obra del teólogo luterano Philipp Spener, que insistió en la transformación personal por el renacimiento espiritual y la devoción individual.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Pietism",
+      "url": "https://en.wikipedia.org/wiki/Pietism",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Pietismo",
+      "url": "https://es.wikipedia.org/wiki/Pietismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "confesion-de-augsburgo-1530",
+     "nota": "El luteranismo del que sale."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Expansión",
+     "nivel": "hecho",
+     "texto": "Se extendió por Suiza, el resto de la Europa de lengua alemana, Escandinavia y el Báltico, donde marcó el luteranismo, y los emigrantes alemanes y escandinavos lo llevaron a Norteamérica."
+    },
+    {
+     "titulo": "Influencia",
+     "nivel": "hecho",
+     "texto": "Según la fuente en español, marcó a autores como Kant, Hamann, Lessing y Hölderlin."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las dos fuentes no coinciden en dónde empezaron las reuniones (collegia pietatis): la española dice Leipzig en la década de 1680; hay que contrastarlo. Fecha aproximada."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "pistola-de-gavrilo-princip",
@@ -59982,6 +61657,48 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "proyecto-darien-1698",
+   "tipo": "hecho",
+   "titulo": "El proyecto Darién (1698)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1698,
+    "fuente": "oficial",
+    "texto": "finales de la década de 1690"
+   },
+   "resumen": "Intento fallido, pagado sobre todo por inversores escoceses, de fundar una colonia en el Darién (Panamá).",
+   "segun": [],
+   "oficial": {
+    "resumen": "El proyecto Darién fue un intento fracasado, financiado sobre todo por inversores del Reino de Escocia, de fundar una colonia, Nueva Caledonia, en el golfo del Darién (actuales Panamá y norte de Colombia) a finales de la década de 1690. Quería abrir una ruta por tierra entre el Pacífico y el Atlántico. Más del 80 % de los participantes murió en un año y el asentamiento se abandonó dos veces.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Darien scheme",
+      "url": "https://en.wikipedia.org/wiki/Darien_scheme",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Por qué fracasó",
+     "nivel": "hecho",
+     "texto": "La fuente recoge varias explicaciones: mala planificación y avituallamiento, mando dividido, falta de comercio con los indígenas y con las colonias vecinas, enfermedades tropicales, la oposición de intereses comerciales ingleses y no prever la respuesta militar del Imperio español, que reclamaba la zona."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y su efecto en la economía escocesa."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "proyecto-genoma-humano",
    "tipo": "hecho",
    "titulo": "Proyecto Genoma Humano",
@@ -60512,6 +62229,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "rebelion-de-munster-1534",
+   "tipo": "hecho",
+   "titulo": "La rebelión anabaptista de Münster (1534-1535)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1534,
+    "hasta": 1535,
+    "fuente": "oficial",
+    "texto": "febrero de 1534 – junio de 1535"
+   },
+   "resumen": "Los anabaptistas tomaron la ciudad alemana de Münster y la gobernaron hasta que fue sitiada y tomada.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La rebelión de Münster fue un movimiento anabaptista que, en plena Reforma, estableció un gobierno propio en la ciudad alemana de Münster, contra la ley del Sacro Imperio y la autoridad del obispo. La ciudad estuvo bajo su control de febrero de 1534 a junio de 1535.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rebelión de Münster",
+      "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_M%C3%BCnster",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "reforma-protestante-1517",
+     "nota": "Ala radical de la Reforma."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué querían",
+     "nivel": "hecho",
+     "texto": "Seguían el milenarismo de Melchor Hoffman, que anunciaba la segunda venida de Cristo, y organizaron la ciudad imitando la comunidad de bienes de los primeros cristianos, sin los derechos feudales sobre la tierra."
+    },
+    {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "Una alianza de nobles y clérigos protestantes y católicos, al mando del obispo Franz von Waldeck, sitió la ciudad; hubo hambre y la situación derivó en una teocracia radical antes de la caída."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el número de víctimas."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "rebelion-donghak-1894",
    "tipo": "hecho",
    "titulo": "La rebelión campesina Donghak en Corea (1894)",
@@ -61031,6 +62800,52 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "reforma-de-nikon-1654",
+   "tipo": "hecho",
+   "titulo": "La reforma de Nikon y el cisma de los viejos creyentes (desde 1654)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1654,
+    "fuente": "oficial",
+    "texto": "desde 1654"
+   },
+   "resumen": "Reforma litúrgica de la Iglesia ortodoxa rusa que provocó el cisma (raskol) de los viejos creyentes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La reforma de Nikon fue la reforma litúrgica de la Iglesia ortodoxa rusa iniciada en 1654 por el patriarca Nikon. Corrigió los libros litúrgicos para acercarlos a los de la Iglesia ortodoxa griega. Parte de los fieles y del clero la rechazó y nació el cisma (raskol) de los viejos creyentes, encabezados por el arcipreste Avvakum.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reforma de Nikon",
+      "url": "https://es.wikipedia.org/wiki/Reforma_de_Nikon",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "patriarcado-de-moscu-1589",
+     "nota": "La Iglesia que se divide."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué buscaba",
+     "nivel": "hecho",
+     "texto": "Según la fuente, simplificar el culto, inspirar una devoción menos formal y dar a la Iglesia autonomía frente a un Estado cada vez más absolutista."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta el concilio de 1666-1667 y la persecución de los viejos creyentes, con otra fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "reforma-economica-china-1978",
@@ -62643,6 +64458,58 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "revocacion-edicto-nantes-1685",
+   "tipo": "hecho",
+   "titulo": "La revocación del Edicto de Nantes (1685)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1685,
+    "fuente": "oficial",
+    "texto": "18 de octubre de 1685"
+   },
+   "resumen": "Luis XIV prohibió en Francia toda religión salvo la católica con el Edicto de Fontainebleau.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Edicto de Fontainebleau, o revocación del Edicto de Nantes, lo promulgó Luis XIV el 18 de octubre de 1685: desde entonces solo era legal en Francia la religión católica. Ordenó destruir o convertir los templos hugonotes y cerrar las escuelas protestantes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Edicto de Fontainebleau",
+      "url": "https://es.wikipedia.org/wiki/Edicto_de_Fontainebleau",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "edicto-de-nantes-1598",
+     "nota": "El edicto que revoca."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antes",
+     "nivel": "hecho",
+     "texto": "Oficializó una persecución que había empezado en 1681 con las dragonadas, que forzaban a los hugonotes a convertirse."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "El 29 de octubre el elector Federico Guillermo de Brandeburgo acogió a los expulsados con el Edicto de Potsdam. En Francia provocó revueltas como la de los camisardos (1702-1715). Luis XVI lo derogó en 1787."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta cuántos hugonotes salieron y el efecto económico, con otra fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "revolucion-belga-1830",
    "tipo": "hecho",
    "titulo": "La Revolución belga (1830)",
@@ -62950,6 +64817,55 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "revolucion-de-los-precios",
+   "tipo": "hecho",
+   "titulo": "La revolución de los precios (siglos XVI y XVII)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1550,
+    "hasta": 1650,
+    "aprox": true,
+    "fuente": "oficial",
+    "texto": "segunda mitad del siglo XVI – primera mitad del XVII"
+   },
+   "resumen": "Larga inflación en Europa occidental: en unos 150 años los precios se multiplicaron por seis.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Se llama revolución de los precios al proceso de inflación en Europa occidental durante la segunda mitad del siglo XVI y la primera del XVII. En unos 150 años los precios se multiplicaron por seis, una inflación media de alrededor del 1,2 % anual. El término lo acuñó el historiador Earl J. Hamilton en 1934.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución de los precios",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_los_precios",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cerro-rico-de-potosi-1545",
+     "nota": "La plata americana, una de las causas propuestas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "De dónde sale el nombre",
+     "nivel": "hecho",
+     "texto": "Earl J. Hamilton lo usó en su obra de 1934 sobre el tesoro americano y la revolución de los precios en España (1501-1650)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente solo da la definición; faltan las causas que se discuten (plata americana, población, moneda) y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "revolucion-de-noviembre-1918",
@@ -67198,6 +69114,49 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "sinodo-de-dort-1618",
+   "tipo": "hecho",
+   "titulo": "El Sínodo de Dort (1618-1619)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1618,
+    "hasta": 1619,
+    "fuente": "oficial",
+    "texto": "1618 – 1619"
+   },
+   "resumen": "Sínodo de la Iglesia reformada neerlandesa que resolvió la controversia arminiana con los Cánones de Dort.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Sínodo Nacional de Dort se celebró en Dordrecht entre 1618 y 1619 para responder a la controversia arminiana en las iglesias reformadas neerlandesas. Sus Cánones de Dort exponen la doctrina reformada de la salvación frente a las enseñanzas de los seguidores de Jacobo Arminio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sínodo de Dort",
+      "url": "https://es.wikipedia.org/wiki/S%C3%ADnodo_de_Dort",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Para qué sirven los Cánones",
+     "nivel": "hecho",
+     "texto": "Como otros textos confesionales, se redactaron para zanjar una disputa doctrinal concreta y fijar la postura que esa tradición tiene por ortodoxa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta el lado político (el conflicto entre Mauricio de Nassau y Oldenbarnevelt) y una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "sistema-reserva-federal",
@@ -73575,6 +75534,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "union-de-brest-1596",
+   "tipo": "hecho",
+   "titulo": "La Unión de Brest (1596)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1596,
+    "fuente": "oficial",
+    "texto": "1596"
+   },
+   "resumen": "Parte de la Iglesia ortodoxa de Kiev rompió con Constantinopla y se unió a Roma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Unión de Brest fue la decisión que tomó en 1596 la metrópoli de Kiev, Galitzia y toda la Rus, de la Iglesia ortodoxa, de romper con el patriarcado de Constantinopla y entrar en comunión con la Iglesia católica bajo la autoridad de Roma, para no quedar bajo el patriarcado de Moscú, creado en 1589. Se formalizó en Brest, en la República de las Dos Naciones (actual Bielorrusia).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Unión de Brest",
+      "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_de_Brest",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "patriarcado-de-moscu-1589",
+     "nota": "Lo que se quería evitar."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que salió de ella",
+     "nivel": "hecho",
+     "texto": "Nació la Iglesia uniata rutena, origen de las actuales Iglesias grecocatólicas ucraniana y bielorrusa."
+    },
+    {
+     "titulo": "División",
+     "nivel": "hecho",
+     "texto": "El rey Segismundo III Vasa la apoyó, pero algunos obispos, nobles y el movimiento cosaco la rechazaron; la Iglesia de la Rus quedó dividida entre grecocatólicos y ortodoxos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "union-de-rusia-1318",
    "tipo": "hecho",
    "titulo": "Gengis Kan (Georgiy Danilovich) inicia la unión de Rusia (1318)",
@@ -75187,6 +77197,57 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "virgen-de-guadalupe-1531",
+   "tipo": "hecho",
+   "titulo": "La Virgen de Guadalupe (1531, según la tradición)",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1531,
+    "fuente": "oficial",
+    "texto": "diciembre de 1531 (apariciones según la tradición)"
+   },
+   "resumen": "Advocación mariana mexicana ligada a las apariciones que la tradición sitúa en el Tepeyac en diciembre de 1531.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Nuestra Señora de Guadalupe es una advocación de la Virgen María de la Iglesia católica, asociada a cuatro apariciones al indígena Juan Diego y una a su tío Juan Bernardino que, según la tradición, ocurrieron en el cerro del Tepeyac en diciembre de 1531, cuando México formaba parte del Imperio español. Su imagen, sobre una tilma, se venera en la Basílica de Guadalupe de la Ciudad de México.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Our Lady of Guadalupe",
+      "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe",
+      "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (es): Nuestra Señora de Guadalupe (México)",
+      "url": "https://es.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Guadalupe_(M%C3%A9xico)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El relato",
+     "nivel": "hecho",
+     "texto": "La fuente en español cita el Nican mopohua (1556) y otros documentos: la Virgen pidió a Juan Diego que el obispo fray Juan de Zumárraga le construyera un templo; como prueba, Juan Diego llevó rosas en su ayate y al desplegarlo apareció la imagen."
+    },
+    {
+     "titulo": "Hoy",
+     "nivel": "hecho",
+     "texto": "León XIII decretó su coronación canónica en 1887 y es el santuario católico más visitado del mundo, según la fuente."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las apariciones son una tradición de fe: los documentos más antiguos que se citan son posteriores a 1531 (1548 y 1556). Falta una fuente académica sobre el origen del culto."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "virginia-company",
    "tipo": "hecho",
    "titulo": "Virginia Company of London",
@@ -75779,6 +77840,71 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "voc-1602",
+   "tipo": "hecho",
+   "titulo": "La Compañía Neerlandesa de las Indias Orientales (VOC, 1602)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1602,
+    "fuente": "oficial",
+    "texto": "20 de marzo de 1602"
+   },
+   "resumen": "Compañía privilegiada neerlandesa, la primera sociedad por acciones, con monopolio del comercio en Asia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía Neerlandesa de las Indias Orientales (VOC) se creó el 20 de marzo de 1602, cuando los Estados Generales de los Países Bajos unieron varias compañías en una sociedad por acciones, según la fuente la primera del mundo, con un monopolio de 21 años para comerciar en Asia. Cualquier residente de las Provincias Unidas podía comprar acciones, que luego se vendían en mercados secundarios; uno de ellos acabó siendo la bolsa de Ámsterdam.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía Neerlandesa de las Indias Orientales",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Neerlandesa_de_las_Indias_Orientales",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "east-india-company-1600",
+     "nota": "Su competidora inglesa."
+    },
+    {
+     "id": "banco-de-amsterdam",
+     "nota": "La plaza financiera de Ámsterdam."
+    },
+    {
+     "id": "tulipomania-1637",
+     "nota": "Misma Ámsterdam del siglo de oro."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Poderes de Estado",
+     "nivel": "hecho",
+     "texto": "Podía declarar la guerra, encarcelar y ejecutar, negociar tratados, acuñar moneda y fundar colonias."
+    },
+    {
+     "titulo": "Asia",
+     "nivel": "hecho",
+     "texto": "Nació para el comercio de especias de las Molucas y en 1609 puso su capital en Jayakarta."
+    },
+    {
+     "titulo": "Primeras",
+     "nivel": "hecho",
+     "texto": "A veces se la considera la primera multinacional y la primera empresa que publicaba sus beneficios."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan su final, quiénes eran los grandes accionistas y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "volksempfaenger-1933",
@@ -76486,6 +78612,63 @@ window.CRONO = {
     }
    ],
    "naturaleza": "banca",
+   "vista": "economia"
+  },
+  {
+   "id": "wic-1621",
+   "tipo": "hecho",
+   "titulo": "La Compañía Neerlandesa de las Indias Occidentales (WIC, 1621)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1621,
+    "fuente": "oficial",
+    "texto": "3 de junio de 1621"
+   },
+   "resumen": "Compañía neerlandesa con monopolio en el Atlántico: África occidental, América y el comercio de esclavos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía Neerlandesa de las Indias Occidentales (WIC) fue una compañía mercantil de los siglos XVII y XVIII con accionistas neerlandeses y extranjeros. El 3 de junio de 1621 la República de las Provincias Unidas le dio carta de monopolio en África occidental y América y jurisdicción sobre la participación neerlandesa en la trata atlántica de esclavos, en Brasil, el Caribe y Norteamérica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía Neerlandesa de las Indias Occidentales",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Neerlandesa_de_las_Indias_Occidentales",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "voc-1602",
+     "nota": "Su compañía hermana de Oriente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Para qué",
+     "nivel": "hecho",
+     "texto": "La carta buscaba eliminar la competencia, sobre todo española y portuguesa, entre los puestos comerciales neerlandeses."
+    },
+    {
+     "titulo": "Colonias",
+     "nivel": "hecho",
+     "texto": "Fue clave en la colonización neerlandesa de América, en gran parte efímera (incluida Nueva Holanda), y de 1624 a 1654 ocupó el noreste de Brasil, que era portugués."
+    },
+    {
+     "titulo": "Fundadores",
+     "nivel": "hecho",
+     "texto": "Entre ellos, Willem Usselincx y Jessé de Forest."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; falta cuantificar su papel en la trata de esclavos con una segunda fuente."
+    }
+   ],
    "vista": "economia"
   },
   {
@@ -123326,6 +125509,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "compania-francesa-indias-orientales-1664": {
+    "fecha": "1664-08-27",
+    "pos": {
+     "Sol": "4°Vir",
+     "Mercurio": "4°Vir",
+     "Venus": "0°Vir",
+     "Marte": "24°Lib",
+     "Júpiter": "7°Cap",
+     "Saturno": "21°Sag",
+     "Urano": "13°Acu",
+     "Neptuno": "15°Cap",
+     "Plutón": "26°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "23°Esc",
+     "oposiciones": []
+    }
+   },
    "comuna-de-paris-1871": {
     "fecha": "1871-03-18",
     "pos": {
@@ -124441,6 +126651,25 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "25°Lib",
+     "oposiciones": []
+    }
+   },
+   "dieta-de-worms-1521": {
+    "fecha": "1521-05-25",
+    "pos": {
+     "Sol": "12°Gem",
+     "Mercurio": "22°Gem",
+     "Venus": "28°Can",
+     "Marte": "26°Leo",
+     "Júpiter": "19°Sag",
+     "Saturno": "15°Acu",
+     "Urano": "22°Tau",
+     "Neptuno": "3°Pis"
+    },
+    "aspectos": [],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "27°Cap",
      "oposiciones": []
     }
    },
@@ -126319,6 +128548,38 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "indice-libros-prohibidos-1564": {
+    "fecha": "1564-03-24",
+    "pos": {
+     "Sol": "13°Ari",
+     "Mercurio": "9°Ari",
+     "Venus": "7°Tau",
+     "Marte": "20°Gem",
+     "Júpiter": "28°Can",
+     "Saturno": "26°Can",
+     "Urano": "7°Sag",
+     "Neptuno": "5°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 1.7
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "7°Vir",
+     "oposiciones": []
+    }
+   },
    "inter-caetera-1493": {
     "fecha": "1493-05-04",
     "pos": {
@@ -126800,6 +129061,45 @@ window.CRONO = {
      ]
     }
    },
+   "leyes-de-navegacion-1651": {
+    "fecha": "1651-10-09",
+    "pos": {
+     "Sol": "16°Lib",
+     "Mercurio": "10°Esc",
+     "Venus": "3°Lib",
+     "Marte": "16°Sag",
+     "Júpiter": "7°Sag",
+     "Saturno": "27°Can",
+     "Urano": "18°Sag",
+     "Neptuno": "17°Sag",
+     "Plutón": "12°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 2.9
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 1.0
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Leo",
+     "oposiciones": []
+    }
+   },
    "liga-de-naciones-1919": {
     "fecha": "1919-06-28",
     "pos": {
@@ -126994,6 +129294,38 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "24°Ari",
+     "oposiciones": []
+    }
+   },
+   "matanza-san-bartolome-1572": {
+    "fecha": "1572-08-24",
+    "pos": {
+     "Sol": "10°Vir",
+     "Mercurio": "17°Vir",
+     "Venus": "20°Lib",
+     "Marte": "19°Esc",
+     "Júpiter": "29°Ari",
+     "Saturno": "11°Esc",
+     "Urano": "8°Cap",
+     "Neptuno": "27°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.9
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 2.7
+     }
+    ],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "25°Pis",
      "oposiciones": []
     }
    },
@@ -128692,6 +131024,33 @@ window.CRONO = {
        "orbe": 2.3
       }
      ]
+    }
+   },
+   "revocacion-edicto-nantes-1685": {
+    "fecha": "1685-10-18",
+    "pos": {
+     "Sol": "25°Lib",
+     "Mercurio": "19°Lib",
+     "Venus": "25°Esc",
+     "Marte": "18°Cap",
+     "Júpiter": "1°Esc",
+     "Saturno": "24°Vir",
+     "Urano": "8°Tau",
+     "Neptuno": "1°Pis",
+     "Plutón": "21°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Can",
+     "oposiciones": []
     }
    },
    "revolucion-cubana": {
@@ -130660,6 +133019,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "voc-1602": {
+    "fecha": "1602-03-20",
+    "pos": {
+     "Sol": "29°Pis",
+     "Mercurio": "5°Ari",
+     "Venus": "15°Pis",
+     "Marte": "6°Vir",
+     "Júpiter": "19°Lib",
+     "Saturno": "21°Esc",
+     "Urano": "7°Tau",
+     "Neptuno": "0°Vir",
+     "Plutón": "24°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Acu",
+     "oposiciones": []
+    }
+   },
    "volksempfaenger-1933": {
     "fecha": "1933-08-18",
     "pos": {
@@ -130716,6 +133102,38 @@ window.CRONO = {
     "luna": {
      "pos": "21°Vir",
      "oposiciones": []
+    }
+   },
+   "wic-1621": {
+    "fecha": "1621-06-03",
+    "pos": {
+     "Sol": "12°Gem",
+     "Mercurio": "21°Tau",
+     "Venus": "1°Gem",
+     "Marte": "6°Esc",
+     "Júpiter": "5°Gem",
+     "Saturno": "6°Can",
+     "Urano": "0°Leo",
+     "Neptuno": "11°Lib",
+     "Plutón": "13°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Sag",
+     "oposiciones": [
+      {
+       "planeta": "Júpiter",
+       "orbe": 2.6
+      }
+     ]
     }
    },
    "wwf-fundacion-1961": {
@@ -131005,10 +133423,10 @@ window.CRONO = {
     "id": "PAR-003",
     "titulo": "Naturaleza de las estrellas y hechos con día exacto",
     "pregunta": "¿Tienen los hechos fechados al día, más a menudo que un día cualquiera, un planeta a menos de 1° de una estrella fija de su misma naturaleza, según Robson?",
-    "n": 268,
-    "aciertos": 100,
-    "esperado": 98.5,
-    "porc_hechos": 37.3,
+    "n": 276,
+    "aciertos": 104,
+    "esperado": 101.4,
+    "porc_hechos": 37.7,
     "porc_azar": 36.7,
     "hechos": [
      "omne-datum-optimum-1139",
@@ -131017,9 +133435,13 @@ window.CRONO = {
      "summis-desiderantes-1484",
      "colon-1492-colonizacion-hordiana",
      "exsurge-domine-1520",
+     "dieta-de-worms-1521",
      "sublimis-deus-1537",
      "toma-de-kazan-1552",
      "regnans-in-excelsis-1570",
+     "voc-1602",
+     "leyes-de-navegacion-1651",
+     "revocacion-edicto-nantes-1685",
      "sitio-jativa-1522-1707",
      "vix-pervenit-1745",
      "providas-romanorum-1751",
@@ -131117,7 +133539,7 @@ window.CRONO = {
      "ventana_azar": "1885-2026",
      "dias_azar": 20000,
      "dias_azar_con_coincidencia": 7349,
-     "p_una_cola": 0.446,
+     "p_una_cola": 0.395,
      "desde_1885": {
       "nombre": "hechos de 1885 a 2026",
       "n": 167,
@@ -131128,7 +133550,7 @@ window.CRONO = {
      }
     },
     "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 65 de 167 (38,9 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
-    "razon": 1.02
+    "razon": 1.03
    }
   ],
   "anios": {
@@ -142501,6 +144923,45 @@ window.CRONO = {
      }
     ]
    },
+   "1503": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Can",
+     "Urano": "Pis",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Gem",
+     "Saturno": "8°Can",
+     "Urano": "11°Pis",
+     "Neptuno": "22°Cap",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1506": {
     "pos": {
      "Júpiter": "Vir",
@@ -142907,6 +145368,52 @@ window.CRONO = {
      }
     ]
    },
+   "1522": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Acu",
+     "Urano": "Tau",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "22°Cap",
+     "Saturno": "26°Acu",
+     "Urano": "27°Tau",
+     "Neptuno": "5°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 1.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1524": {
     "pos": {
      "Júpiter": "Ari",
@@ -142945,6 +145452,53 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1525": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Ari",
+     "Urano": "Gem",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "11°Tau",
+     "Saturno": "4°Ari",
+     "Urano": "10°Gem",
+     "Neptuno": "12°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.3
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
      },
      {
       "a": "Urano",
@@ -143156,6 +145710,101 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "1531": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Gem",
+     "Urano": "Can",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "17°Lib",
+     "Saturno": "20°Gem",
+     "Urano": "5°Can",
+     "Neptuno": "25°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1534": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Can",
+     "Urano": "Can",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Cap",
+     "Saturno": "27°Can",
+     "Urano": "18°Can",
+     "Neptuno": "2°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 0.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
      }
     ]
    },
@@ -143421,6 +146070,47 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1542": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Esc",
+     "Urano": "Leo",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "24°Vir",
+     "Saturno": "2°Esc",
+     "Urano": "23°Leo",
+     "Neptuno": "20°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
      },
      {
       "a": "Urano",
@@ -144117,6 +146807,63 @@ window.CRONO = {
      }
     ]
    },
+   "1565": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Leo",
+     "Urano": "Sag",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "6°Vir",
+     "Saturno": "16°Leo",
+     "Urano": "8°Sag",
+     "Neptuno": "11°Gem",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
    "1566": {
     "pos": {
      "Júpiter": "Lib",
@@ -144415,6 +147162,53 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "1572": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Esc",
+     "Urano": "Cap",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "27°Ari",
+     "Saturno": "9°Esc",
+     "Urano": "9°Cap",
+     "Neptuno": "26°Gem",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 0.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
      }
     ]
    },
@@ -145011,6 +147805,47 @@ window.CRONO = {
      }
     ]
    },
+   "1598": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Vir",
+     "Urano": "Ari",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "0°Can",
+     "Saturno": "28°Vir",
+     "Urano": "26°Ari",
+     "Neptuno": "21°Leo",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 2.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1599": {
     "pos": {
      "Júpiter": "Can",
@@ -145592,6 +148427,78 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Plutón",
       "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1611": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Pis",
+     "Urano": "Gem",
+     "Neptuno": "Vir",
+     "Plutón": "Tau"
+    },
+    "grados": {
+     "Júpiter": "29°Can",
+     "Saturno": "5°Pis",
+     "Urano": "19°Gem",
+     "Neptuno": "19°Vir",
+     "Plutón": "4°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.6
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
      },
      {
       "a": "Urano",
@@ -147009,6 +149916,124 @@ window.CRONO = {
      }
     ]
    },
+   "1651": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Can",
+     "Urano": "Sag",
+     "Neptuno": "Sag",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "1°Sag",
+     "Saturno": "16°Can",
+     "Urano": "19°Sag",
+     "Neptuno": "17°Sag",
+     "Plutón": "12°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 2.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "1654": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Leo",
+     "Urano": "Cap",
+     "Neptuno": "Sag",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "23°Pis",
+     "Saturno": "23°Leo",
+     "Urano": "2°Cap",
+     "Neptuno": "24°Sag",
+     "Plutón": "15°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.8
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     }
+    ]
+   },
    "1659": {
     "pos": {
      "Júpiter": "Leo",
@@ -147132,6 +150157,62 @@ window.CRONO = {
      }
     ]
    },
+   "1661": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Esc",
+     "Urano": "Acu",
+     "Neptuno": "Cap",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "5°Lib",
+     "Saturno": "17°Esc",
+     "Urano": "3°Acu",
+     "Neptuno": "9°Cap",
+     "Plutón": "22°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1663": {
     "pos": {
      "Júpiter": "Sag",
@@ -147170,6 +150251,52 @@ window.CRONO = {
       "a": "Júpiter",
       "b": "Plutón",
       "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1664": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Sag",
+     "Urano": "Acu",
+     "Neptuno": "Cap",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "13°Cap",
+     "Saturno": "23°Sag",
+     "Urano": "15°Acu",
+     "Neptuno": "16°Cap",
+     "Plutón": "25°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
      },
      {
       "a": "Saturno",
@@ -147746,6 +150873,67 @@ window.CRONO = {
      }
     ]
    },
+   "1685": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Vir",
+     "Urano": "Tau",
+     "Neptuno": "Pis",
+     "Plutón": "Can"
+    },
+    "grados": {
+     "Júpiter": "13°Lib",
+     "Saturno": "12°Vir",
+     "Urano": "9°Tau",
+     "Neptuno": "4°Pis",
+     "Plutón": "19°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1688": {
     "pos": {
      "Júpiter": "Cap",
@@ -148088,6 +151276,117 @@ window.CRONO = {
       "a": "Urano",
       "b": "Plutón",
       "aspecto": "sextil"
+     }
+    ]
+   },
+   "1695": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Cap",
+     "Urano": "Gem",
+     "Neptuno": "Pis",
+     "Plutón": "Leo"
+    },
+    "grados": {
+     "Júpiter": "24°Leo",
+     "Saturno": "12°Cap",
+     "Urano": "20°Gem",
+     "Neptuno": "26°Pis",
+     "Plutón": "2°Leo"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1698": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Acu",
+     "Urano": "Can",
+     "Neptuno": "Ari",
+     "Plutón": "Leo"
+    },
+    "grados": {
+     "Júpiter": "17°Esc",
+     "Saturno": "19°Acu",
+     "Urano": "2°Can",
+     "Neptuno": "3°Ari",
+     "Plutón": "6°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 2.0
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
      }
     ]
    },
