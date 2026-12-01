@@ -1318,6 +1318,65 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "acta-de-establecimiento-1701",
+   "tipo": "hecho",
+   "titulo": "El Acta de Establecimiento (1701)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1701,
+    "texto": "1701",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley del Parlamento inglés de 1701 que fijó la sucesión en Sofía de Hannover y sus herederos no católicos, y excluyó a los católicos del trono.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Acta de Establecimiento es una ley del Parlamento de Inglaterra aprobada en 1701 que fijó la sucesión a las coronas de Inglaterra e Irlanda en Sofía de Hannover en caso de que la reina Ana muriera sin descendencia. Reafirmó la exclusión de los católicos y de quienes se casaran con un católico de la sucesión, y el requisito de que el monarca estuviera en comunión con la Iglesia de Inglaterra, ya contenido en la Bill of Rights de 1689. Su efecto fue deponer a los descendientes restantes de Carlos I distintos de Ana, ya que Sofía era la siguiente protestante en la línea. Sofía murió dos meses antes que Ana y su hijo subió al trono como Jorge I, iniciando la dinastía de Hannover en Gran Bretaña e Irlanda.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Act of Settlement 1701",
+      "url": "https://en.wikipedia.org/wiki/Act_of_Settlement_1701",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-hannover",
+     "nota": "Dinastía que llevó al trono."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Casa excluida por su catolicismo."
+    },
+    {
+     "id": "acta-de-union-1707",
+     "nota": "Ley paralela que creó Gran Bretaña."
+    },
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Antecedente constitucional."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La ley que garantizó un trono protestante y abrió paso a los Hannover. Sigue siendo una de las leyes constitucionales que regulan la sucesión británica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "acta-de-helsinki-1975",
    "tipo": "hecho",
    "titulo": "El Acta final de Helsinki (1975)",
@@ -1409,6 +1468,61 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "acta-de-union-1707",
+   "tipo": "hecho",
+   "titulo": "El Acta de Unión de 1707",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1707,
+    "texto": "1707",
+    "fuente": "oficial"
+   },
+   "resumen": "Leyes de los parlamentos de Inglaterra y Escocia que aplicaron el Tratado de Unión y crearon el Reino de Gran Bretaña el 1 de mayo de 1707.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Acta de Unión de 1707 fue una serie de leyes aprobadas por los parlamentos de los reinos de Inglaterra y Escocia para implementar el Tratado de Unión entre ambos países. Dichas leyes entraron en vigor el 1 de mayo de 1707 y resultaron en la creación del Reino de Gran Bretaña.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Acta de Unión (1707)",
+      "url": "https://es.wikipedia.org/wiki/Acta_de_Uni%C3%B3n_(1707)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "acta-de-establecimiento-1701",
+     "nota": "Ley sucesoria paralela que impulsó la unión."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía de la que se separó Escocia."
+    },
+    {
+     "id": "presbiterianismo",
+     "nota": "Sistema religioso garantizado a Escocia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La fusión de los parlamentos y de los reinos de Inglaterra y Escocia, que llevaba aparejada la garantía del sistema presbiteriano escocés. Es el acta fundacional del Reino Unido."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "acuerdo-del-plaza-1985",
@@ -2975,6 +3089,63 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "anglicanismo",
+   "tipo": "hecho",
+   "titulo": "El anglicanismo (desde el siglo XVI)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1534,
+    "aprox": true,
+    "margen": 20,
+    "texto": "desde el siglo XVI",
+    "fuente": "oficial"
+   },
+   "resumen": "Rama del cristianismo nacida de la Reforma inglesa del siglo XVI, definida por la Biblia, los Treinta y nueve artículos y el Libro de Oración Común, en comunión con el arzobispo de Canterbury.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El anglicanismo es la rama del cristianismo surgida de la Reforma anglicana en la Inglaterra del siglo XVI. Puede definirse como la fe, práctica y espíritu de las Iglesias que forman la Comunión anglicana, es decir, las Iglesias en plena comunión con el arzobispo de Canterbury. El núcleo de la fe anglicana está en la Biblia, los Treinta y nueve artículos de la fe cristiana y el Libro de Oración Común, que resumen la enseñanza de la Iglesia de los primeros cinco siglos y rechazan tanto la evolución posterior de la Iglesia católica como las simplificaciones del unitarismo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Anglicanismo",
+      "url": "https://es.wikipedia.org/wiki/Anglicanismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "metodismo",
+     "nota": "Nació dentro del anglicanismo."
+    },
+    {
+     "id": "presbiterianismo",
+     "nota": "Iglesia reformada vecina."
+    },
+    {
+     "id": "acta-de-establecimiento-1701",
+     "nota": "Exigió al monarca estar en comunión con la Iglesia de Inglaterra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La Iglesia de Inglaterra, separada de Roma bajo Enrique VIII y consolidada bajo Isabel I, con una vía media entre el catolicismo y el calvinismo. Es la matriz del metodismo y de muchas iglesias de la Commonwealth."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "anschluss-1938",
    "tipo": "hecho",
    "titulo": "La anexión de Austria (1938)",
@@ -4492,6 +4663,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "asiento-de-negros",
+   "tipo": "hecho",
+   "titulo": "El asiento de negros (1479-1750)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1479,
+    "hasta": 1750,
+    "texto": "1479 – 1750",
+    "fuente": "oficial"
+   },
+   "resumen": "Contrato de monopolio de la Corona española para suministrar esclavos africanos a la América española, adjudicado a comerciantes y bancos extranjeros.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El asiento de negros era un contrato de monopolio entre la Corona española y varios comerciantes por el derecho a proporcionar esclavos africanos a las colonias de la América española. El Imperio español rara vez participó directamente en el comercio atlántico de esclavos desde África y optó por subcontratar la importación a comerciantes extranjeros, típicamente portugueses y genoveses, y más tarde holandeses, franceses y británicos. El asiento no concernía al Caribe francés o británico, sino a la América española. El Tratado de Alcazobas de 1479 dividió el Atlántico en zonas española y portuguesa; los españoles se quedaron el oeste y dependían de traficantes portugueses para la mano de obra. El contrato lo obtenían normalmente bancos comerciales extranjeros que cooperaban con comerciantes locales o extranjeros. Tras el Tratado de Münster de 1648 los comerciantes holandeses entraron en el asiento; en 1713 los británicos obtuvieron el derecho en el Tratado de Utrecht y el gobierno lo cedió a la Compañía del Mar del Sur. El asiento británico terminó con el Tratado de Madrid de 1750.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asiento de negros",
+      "url": "https://es.wikipedia.org/wiki/Asiento_de_negros",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-utrecht-1713",
+     "nota": "Dio el asiento a Gran Bretaña."
+    },
+    {
+     "id": "compania-del-mar-del-sur",
+     "nota": "Recibió el asiento británico."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Corona española de los Austrias."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un contrato de monopolio que externalizaba el suministro de esclavos a la América española. Fue una pieza clave de la diplomacia y de las finanzas atlánticas: Holanda lo tuvo tras 1648 y Gran Bretaña tras Utrecht."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan las cifras del tráfico, los beneficiarios concretos y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "astronomos-chinos-eclipse-xi-he",
    "tipo": "hecho",
    "titulo": "Los astrónomos chinos ejecutados por un eclipse (leyenda de Xi y He)",
@@ -5575,6 +5802,114 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "banco-barings",
+   "tipo": "hecho",
+   "titulo": "Barings, el banco mercantil británico (1762-1995)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1762,
+    "hasta": 1995,
+    "texto": "1762 – 1995",
+    "fuente": "oficial"
+   },
+   "resumen": "Banco mercantil británico fundado en 1762 por Francis Baring que financió la compra de Luisiana y llegó a ser llamado «la sexta gran potencia europea»; quebró en 1995 por las pérdidas de Nick Leeson.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Barings Bank fue un banco mercantil británico con sede en Londres, uno de los más antiguos de Inglaterra después del Berenberg. Lo fundó en 1762 Francis Baring, miembro de la familia Baring de comerciantes y banqueros germano-británicos. En 1802 Barings y Hope & Co. facilitaron la mayor compra de tierras de la historia, la compra de Luisiana, que duplicó el tamaño de Estados Unidos. También ayudó a financiar al gobierno estadounidense durante la guerra de 1812. Hacia 1818 se decía que Barings era «la sexta gran potencia europea», después de Inglaterra, Francia, Prusia, Austria y Rusia. En la década de 1820 cedió la primacía en la City a N M Rothschild & Sons, pero siguió muy implicado en la economía esclavista a través de inversiones en algodón e hipotecas sobre esclavos. El banco quebró en 1995 tras perder 827 millones de libras por inversiones fraudulentas de su empleado Nick Leeson en Singapur.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Barings Bank",
+      "url": "https://en.wikipedia.org/wiki/Barings_Bank",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-hope",
+     "nota": "Socio en la compra de Luisiana."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Banco central de su plaza."
+    },
+    {
+     "id": "familia-rothschild",
+     "nota": "Le arrebató la primacía en la City."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Uno de los grandes bancos mercantiles de Londres, pieza de la financiación de guerras, deuda pública y compras de territorio en el siglo XIX. Su quiebra de 1995 es un caso clásico de riesgo operativo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "banco-bethmann",
+   "tipo": "hecho",
+   "titulo": "El banco Bethmann de Fráncfort (1748-1976)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1748,
+    "hasta": 1976,
+    "texto": "1748 – 1976",
+    "fuente": "oficial"
+   },
+   "resumen": "Banco fundado en 1748 en Fráncfort por Johann Philipp y Simon Moritz Bethmann, que en poco tiempo se situó entre los primeros de Alemania y Europa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La familia Bethmann ha destacado por la alta proporción de sus varones que triunfaron en el comercio o las finanzas, una tradición que viene del norte de Alemania medieval y continuó con el banco Bethmann, fundado en 1748 por Johann Philipp Bethmann (1715-1793) y Simon Moritz Bethmann (1721-1782), que pronto lo llevaron a la primera fila de la banca alemana y europea. Incluso después de su venta en 1976 hay Bethmanns dedicados al sector inmobiliario comercial y a la silvicultura. El más conocido fue Simon Moritz von Bethmann (1768-1826), banquero, diplomático, político, filántropo y mecenas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Bethmann family",
+      "url": "https://en.wikipedia.org/wiki/Bethmann_family",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "familia-rothschild",
+     "nota": "Vecinos y competidores en Fráncfort."
+    },
+    {
+     "id": "banco-de-prusia-1765",
+     "nota": "Banco de la misma época en Prusia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa bancaria de Fráncfort que se codeó con los Rothschild y financió a príncipes y Estados alemanes. La familia emparentó con la alta burguesía y la política alemana."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "banco-central-de-africa-occidental-1959",
@@ -7711,6 +8046,57 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "banco-hoare",
+   "tipo": "hecho",
+   "titulo": "C. Hoare & Co., el banco privado de Londres (desde 1672)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1672,
+    "texto": "desde 1672",
+    "fuente": "oficial"
+   },
+   "resumen": "Banco privado británico fundado en 1672 por Richard Hoare, el más antiguo del Reino Unido y el segundo familiar más antiguo del mundo tras el Berenberg.",
+   "segun": [],
+   "oficial": {
+    "resumen": "C. Hoare & Co., conocido como Hoares, es un banco privado británico fundado en 1672 por Sir Richard Hoare. Es un negocio familiar de duodécima generación, propiedad de ocho descendientes directos de Sir Richard. Es el banco privado más antiguo del Reino Unido y, según la fuente, el cuarto más antiguo en funcionamiento continuo del mundo, y el segundo banco familiar más antiguo después del Berenberg. Ofrece banca privada (préstamos, hipotecas y cuentas de ahorro); entre sus clientes han estado Samuel Pepys, John Dryden, Jane Austen y numerosos aristócratas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): C. Hoare & Co",
+      "url": "https://en.wikipedia.org/wiki/C._Hoare_%26_Co",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Banco central de su plaza."
+    },
+    {
+     "id": "casa-de-hope",
+     "nota": "Otro banco privado de la época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un banco privado londinense que ha sobrevivido más de tres siglos en manos de la misma familia, especializado en clientes acomodados."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "banco-medici",
    "tipo": "hecho",
    "titulo": "Banco Medici (1397-1494)",
@@ -8356,6 +8742,66 @@ window.CRONO = {
      "titulo": "Tamaño",
      "nivel": "hecho",
      "texto": "La fuente le atribuye activos financieros de 2,13 billones de dólares, más que ninguna otra institución pública de finanzas, sin dar el año de la cifra."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "banco-real-de-francia",
+   "tipo": "hecho",
+   "titulo": "El Banco Real de John Law (1716-1720)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1716,
+    "hasta": 1720,
+    "texto": "1716 – 1720",
+    "fuente": "oficial"
+   },
+   "resumen": "Banco emisor creado por John Law en Francia en 1716, nacionalizado en 1718 y absorbido por su Compañía de las Indias en 1720.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Banco de John Law fue una institución financiera francesa de vida corta pero muy influyente. Law lo puso en marcha en mayo de 1716 como sociedad anónima privada, fue nacionalizado en diciembre de 1718 y lo adquirió su Compañía de las Indias en febrero de 1720. Fue el primer banco emisor de Francia y se le ha llamado su primer banco central.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): John Law's Bank",
+      "url": "https://en.wikipedia.org/wiki/John_Law%27s_Bank",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "john-law",
+     "nota": "Su fundador."
+    },
+    {
+     "id": "compania-francesa-indias-orientales-1664",
+     "nota": "La Compañía de las Indias lo absorbió."
+    },
+    {
+     "id": "burbuja-de-los-mares-del-sur-1720",
+     "nota": "Burbuja paralela en Londres."
+    },
+    {
+     "id": "banco-de-francia-1800",
+     "nota": "Banco central posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El primer banco emisor francés, pieza central del sistema de Law, que combinó emisión de billetes, deuda pública y el monopolio comercial de la Compañía de las Indias. Su colapso en 1720 dejó una huella duradera en las finanzas francesas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "economia"
@@ -12827,6 +13273,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-barberini",
+   "tipo": "hecho",
+   "titulo": "La casa Barberini (desde 1623)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1623,
+    "texto": "1623 (Urbano VIII)",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia de la nobleza italiana que alcanzó su cénit con la elección de Maffeo Barberini como papa Urbano VIII en 1623 y construyó el palacio Barberini.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa Barberini es una familia de la nobleza italiana que alcanzó relieve en la Roma del siglo XVII. Su influencia llegó a su punto máximo con la elección del cardenal Maffeo Barberini como papa Urbano VIII en 1623. Su palacio urbano, el Palazzo Barberini, terminado en 1633 con intervención de Bernini, alberga hoy la Galería Nacional de Arte Antiguo de Italia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Barberini family",
+      "url": "https://en.wikipedia.org/wiki/Barberini_family",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "urbano-viii",
+     "nota": "El papa que llevó a la familia a la cima."
+    },
+    {
+     "id": "casa-pamphili",
+     "nota": "Otra familia papal del siglo XVII."
+    },
+    {
+     "id": "casa-chigi",
+     "nota": "Familia papal rival y aliada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una familia romana que se proyectó a partir del pontificado de Urbano VIII (1623-1644), como otras familias papales del siglo XVII. El palacio Barberini se convirtió en una de las grandes obras del barroco romano."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-borghese",
    "tipo": "hecho",
    "titulo": "La casa Borghese",
@@ -12955,6 +13456,120 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-chigi",
+   "tipo": "hecho",
+   "titulo": "La casa Chigi (desde el siglo XIII)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1201,
+    "hasta": 1300,
+    "texto": "desde el siglo XIII",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Familia principesca italiana de origen sienés, con castillos en la Maremma, que se instaló en Roma y dio un papa, Alejandro VII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa Chigi es una familia principesca italiana de origen sienés, descendiente de los condes de Ardenghesca, que poseía castillos en la Maremma, en el sur de la Toscana. Más tarde se instaló en Roma. Su primera mención auténtica es del siglo XIII, con un Alemanno, consejero de la República de Siena.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Chigi family",
+      "url": "https://en.wikipedia.org/wiki/Chigi_family",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "alejandro-vii",
+     "nota": "El papa de la familia."
+    },
+    {
+     "id": "casa-barberini",
+     "nota": "Otra familia papal del XVII."
+    },
+    {
+     "id": "casa-pamphili",
+     "nota": "Otra familia papal del XVII."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una familia sienesa que se trasladó a Roma y se integró en la nobleza papal. Su miembro más conocido es Fabio Chigi, papa Alejandro VII (1655-1667)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-borbon",
+   "tipo": "hecho",
+   "titulo": "La casa de Borbón (siglo XVIII)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1700,
+    "aprox": true,
+    "margen": 20,
+    "texto": "siglo XVIII (España y Dos Sicilias)",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa real de origen francés que en el siglo XVIII llegó a los tronos de España y del sur de Italia y que hoy reina en España y Luxemburgo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Borbón es una casa real de origen francés, aunque la primera corona a la que accedió fue la de Navarra, y actual casa reinante en España y Luxemburgo. El apellido procede del castillo de Borbón-l'Archambault, en el departamento francés de Allier, casa matriz de la estirpe, que según los genealogistas desciende de una rama secundaria de los Capetos. Los Borbones gobernaron primero en Navarra y Francia; para el siglo XVIII sus miembros llegaron a los tronos de España y del sur de Italia, en particular el Reino de las Dos Sicilias, además de varios ducados y condados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Borbón",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Borb%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-utrecht-1713",
+     "nota": "Reconoció a Felipe V en el trono español."
+    },
+    {
+     "id": "guerra-sucesion-espanola-linajes-bizantinos",
+     "nota": "Conflicto que llevó a los Borbones a España."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Rival en las guerras de sucesión del XVIII."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una rama de los Capetos que en el siglo XVI llegó al trono francés y en el XVIII se extendió a España y al sur de Italia. La rama española reinó desde 1700, con la guerra de sucesión como conflicto fundacional."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-braganza",
    "tipo": "hecho",
    "titulo": "La casa de Braganza reina en Portugal (1640-1853)",
@@ -12997,6 +13612,63 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; faltan el levantamiento de 1640 y el comercio colonial y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-colonna",
+   "tipo": "hecho",
+   "titulo": "La casa Colonna (nobleza papal)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1101,
+    "aprox": true,
+    "margen": 100,
+    "texto": "desde la Edad Media",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia italiana de la nobleza papal que tuvo un papel central en la Roma medieval y renacentista, dio un papa y veintitrés cardenales y mantuvo una larga enemistad con los Orsini.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa Colonna es una destacada familia italiana, parte de la nobleza papal. Tuvo un papel central en la Roma medieval y renacentista: dio un papa, Martín V, veintitrés cardenales y muchos otros cargos eclesiásticos y políticos. Entre sus miembros figuran Vittoria Colonna, amiga de Miguel Ángel, Marcantonio II Colonna, jefe de la flota papal en Lepanto (1571), y Costanza Colonna, protectora de Caravaggio. La familia fue famosa por su enemistad con los Orsini por la influencia en Roma, zanjada con la bula Pax Romana de Julio II en 1511. En 1571 los jefes de ambas familias se casaron con sobrinas de Sixto V.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Colonna family",
+      "url": "https://en.wikipedia.org/wiki/Colonna_family",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-orsini",
+     "nota": "Rival histórica en Roma."
+    },
+    {
+     "id": "casa-barberini",
+     "nota": "Otra familia de la nobleza papal."
+    },
+    {
+     "id": "casa-pamphili",
+     "nota": "Otra familia de la nobleza papal."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las grandes familias de la nobleza romana, con un papa y una larga lista de cardenales y militares. Su rivalidad con los Orsini estructuró la política romana durante siglos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -13060,6 +13732,58 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "casa-de-este",
+   "tipo": "hecho",
+   "titulo": "La casa de Este (1240-1860)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1240,
+    "hasta": 1860,
+    "texto": "1240 – 1860",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia noble italiana que gobernó Ferrara hasta 1597 y Módena hasta 1860 y fue mecenas de las artes del Renacimiento.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Este fue una familia noble italiana, soberana del ducado de Ferrara (1240-1597) y del ducado de Módena (1288-1860), e importante mecenas de las artes durante el Renacimiento. De probable origen lombardo, tomó su nombre de la ciudad de Este, donde se asentó.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Este",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Este",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-gonzaga",
+     "nota": "Casa ducal vecina."
+    },
+    {
+     "id": "casa-de-saboya",
+     "nota": "Protagonista de la unificación italiana que acabó con su trono."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa del norte de Italia con dos núcleos: Ferrara, que perdió en 1597 al no dejar herederos legítimos, y Módena, que conservó hasta la unificación italiana en 1860."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "casa-de-estuardo",
@@ -13437,6 +14161,191 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-hohenzollern",
+   "tipo": "hecho",
+   "titulo": "La casa de Hohenzollern (1061-1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1061,
+    "hasta": 1918,
+    "texto": "1061 – 1918 (documentada; monarquía hasta 1918)",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Dinastía alemana documentada desde 1061 que pasó de condes de Suabia a margraves de Brandeburgo, duques de Prusia y emperadores de Alemania; cayó con la abdicación de Guillermo II en 1918.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Hohenzollern es una dinastía alemana cuyos primeros antepasados aparecen en la crónica de un monje en 1061. Toma el nombre del castillo de Zollern, en Suabia, del siglo XIII. Se dividió en una rama católica suaba y otra protestante francona; esta última gobernó el burgraviato de Núremberg y después Brandeburgo. Sus miembros fueron margraves de Brandeburgo desde 1415 y duques de Prusia desde 1525; en 1618 unieron ambos territorios y en 1701 crearon el reino de Prusia. Con Federico II el Grande Prusia se afirmó entre las potencias alemanas y en 1871 Guillermo I fue proclamado emperador de Alemania tras la guerra franco-prusiana. La derrota en la Primera Guerra Mundial y la abdicación de Guillermo II dieron paso a la República de Weimar en 1918; la rama suaba reinó en Rumanía hasta 1947.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Hohenzollern",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Hohenzollern",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "federico-ii-de-prusia",
+     "nota": "Su rey más conocido."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Rival en el Sacro Imperio y en Alemania."
+    },
+    {
+     "id": "guerra-franco-prusiana",
+     "nota": "De su victoria nace el Imperio alemán en 1871."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa condal suaba que se convirtió en una de las grandes dinastías del norte de Alemania: Brandeburgo, Prusia y, desde 1871, el Imperio alemán. La rama suaba siguió gobernando los principados de Hohenzollern-Hechingen y Hohenzollern-Sigmaringen hasta 1849 y Rumanía desde 1866 hasta 1947."
+    },
+    {
+     "titulo": "Cómo se hizo potencia",
+     "nivel": "hecho",
+     "texto": "Los Hohenzollern francones recibieron Brandeburgo en 1415 y Prusia en 1525. La unión personal de ambos territorios desde 1618 creó Brandeburgo-Prusia; en 1701 se convirtió en reino. Federico II el Grande amplió su poder dentro de los Estados alemanes y Guillermo I culminó el proceso con la creación del Imperio alemán en 1871, con los Hohenzollern como emperadores hereditarios y reyes de Prusia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan la organización del Estado prusiano, el papel de la nobleza y de la banca en su financiación y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-hope",
+   "tipo": "hecho",
+   "titulo": "La casa Hope y su banco (siglo XVIII)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1760,
+    "aprox": true,
+    "margen": 15,
+    "texto": "segunda mitad del siglo XVIII",
+    "fuente": "oficial"
+   },
+   "resumen": "Banco holandés con sede en Ámsterdam que en la segunda mitad del siglo XVIII fue el más poderoso de Europa y financió a la Compañía de las Indias y a monarcas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Hope & Co. fue un banco holandés que existió durante dos siglos y medio. Estuvo en Ámsterdam hasta 1795 y al principio se centró en Gran Bretaña. En la segunda mitad del siglo XVIII fue el banco mercantil más poderoso de Ámsterdam y, por tanto, de Europa, porque Ámsterdam era entonces el principal centro financiero europeo. Desde 1750 tuvo un gran papel en las finanzas de la Compañía Inglesa de las Indias Orientales y de la VOC a través de Thomas Hope y su hermano Adrian. Durante la guerra de los Siete Años (1756-1763) los hermanos Hope se beneficiaron de la neutralidad holandesa y se enriquecieron. Se especializaron en préstamos a plantaciones y financiaron a monarcas y gobiernos de Dinamarca, Suecia, Polonia, Rusia, Portugal, España, Francia y América; Catalina la Grande fue clienta del banco.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Hope & Co.",
+      "url": "https://en.wikipedia.org/wiki/Hope_%26_Co.",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-barings",
+     "nota": "Socio en la compra de Luisiana."
+    },
+    {
+     "id": "banco-de-amsterdam",
+     "nota": "Plaza en la que operaba."
+    },
+    {
+     "id": "voc-1602",
+     "nota": "Financió a la compañía neerlandesa."
+    },
+    {
+     "id": "east-india-company-1600",
+     "nota": "Financió a la compañía inglesa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa bancaria de Ámsterdam que, en la segunda mitad del siglo XVIII, actuó como banquero de compañías de las Indias y de gobiernos europeos, y que participó junto a Barings en la compra de Luisiana en 1803."
+    },
+    {
+     "titulo": "El negocio de plantaciones",
+     "nivel": "hecho",
+     "texto": "Los Hope se especializaron en préstamos a plantaciones: el producto entero de la plantación se remitía al prestamista, que supervisaba su venta para asegurar el cobro. Así ayudaron a integrar la economía de plantación en una red global de financieros y consumidores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "casa-de-lorena",
+   "tipo": "hecho",
+   "titulo": "La casa de Lorena (siglo XI-1736)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1043,
+    "hasta": 1736,
+    "aprox": true,
+    "texto": "siglo XI – 1736",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía de la nobleza europea fundada en el siglo XI por los condes de Metz y de Alsacia, que dio duques de Lorena y, por el matrimonio de Francisco III con María Teresa, la casa de Habsburgo-Lorena.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Lorena es una dinastía de la nobleza europea fundada en el siglo XI por los condes de Metz y los condes de Alsacia, los hermanos Adalberto y Gerardo de Alsacia, que recibieron del emperador Enrique III el ducado de Lorena.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Lorena",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Lorena",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-habsburgo-lorena",
+     "nota": "Continuación de la casa tras el matrimonio de 1736."
+    },
+    {
+     "id": "maria-teresa-de-austria",
+     "nota": "Se casó con Francisco III de Lorena."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Casa a la que se unió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa ducal de frontera entre Francia y el Imperio, que conservó el ducado de Lorena y en 1736 se unió a los Habsburgo por el matrimonio de Francisco III con María Teresa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-de-medici",
    "tipo": "hecho",
    "titulo": "Los Médici y la extinción de la dinastía (1737)",
@@ -13480,6 +14389,177 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; faltan el ascenso de la familia y el reparto de la Toscana tras 1737 y una segunda fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-nassau",
+   "tipo": "hecho",
+   "titulo": "La casa de Nassau (desde 1100)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1100,
+    "aprox": true,
+    "texto": "desde hacia 1100",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia nobiliaria alemana originada hacia 1100 en el castillo de Nassau, dividida desde 1255 en las líneas de Walram y de Otón, de las que salen los Orange-Nassau y la casa reinante de Luxemburgo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Nassau es una familia nobiliaria de Alemania descendiente de los condes de Laurenburgo, originada hacia 1100, cuando esos nobles construyeron el castillo de Nassau y adquirieron posesiones al este del Rin. Desde 1255 se dividió en dos líneas, la de Walram y la de Otón. A la primera perteneció Adolfo de Nassau, rey de Romanos, y su descendencia incluye la actual familia reinante de Luxemburgo. A la línea de Otón perteneció Guillermo de Orange, fundador de la rama Orange-Nassau, y de la rama Nassau-Dietz salen Guillermo IV de Orange-Nassau y Guillermo I de los Países Bajos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Nassau",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Nassau",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-orange-nassau",
+     "nota": "Rama que dirigió los Países Bajos."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Adolfo de Nassau fue rey de Romanos frente a los Habsburgo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El tronco común de varias casas reinantes: los Orange-Nassau neerlandeses y la casa de Luxemburgo. Se dividió en 1255 en las líneas de Walram y de Otón."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-oldemburgo",
+   "tipo": "hecho",
+   "titulo": "La casa de Oldemburgo (desde 1448)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1448,
+    "texto": "desde 1448 (Cristián I en Dinamarca)",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia noble del norte de Alemania que desde 1448 ocupó el trono de Dinamarca y luego reinó en Noruega, Rusia, Grecia, Suecia y el Reino Unido.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Oldemburgo es una familia noble alemana originaria del condado de Oldemburgo, en el norte de Baja Sajonia. Tras establecerse en Schleswig-Holstein, se convirtió en real cuando el conde Cristián I fue elegido rey de Dinamarca en 1448 y también rey de Noruega en 1450. Desde entonces ocupó ininterrumpidamente el trono danés y fue una de las dinastías más influyentes de Europa: reinó en Dinamarca, Noruega, el Reino Unido desde 2022, el Imperio ruso (1762-1917), Grecia (1863-1973) y Suecia (1751-1818). El primer conde, Egilmar I, dominó sobre todo la región de Wildeshausen; Oldemburgo no se convirtió en el centro del poder hasta Cristián el Pendenciero, hacia 1143.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Oldemburgo",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Oldemburgo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-wettin",
+     "nota": "Emparentada en el Reino Unido, Portugal y Bulgaria."
+    },
+    {
+     "id": "casa-romanov",
+     "nota": "La rama Holstein-Gottorp reinó en Rusia."
+    },
+    {
+     "id": "casa-de-hannover",
+     "nota": "Antecesora en el trono británico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una casa del norte de Alemania que se hizo con Dinamarca en 1448 y desde allí se extendió a Noruega, Suecia, Rusia, Grecia y el Reino Unido. Es el tronco de los Glücksburg, la familia real danesa actual."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-orange-nassau",
+   "tipo": "hecho",
+   "titulo": "La casa de Orange-Nassau (desde 1544)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1544,
+    "texto": "desde 1544 (René de Châlon); monarquía neerlandesa desde 1815",
+    "fuente": "oficial"
+   },
+   "resumen": "Rama de la casa de Nassau que dirigió la revuelta de los Países Bajos contra España y que reina en los Países Bajos desde 1815.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Orange-Nassau es una rama de la casa de Nassau que ha tenido un papel central en la historia de los Países Bajos. Guillermo de Orange, llamado el Taciturno y «Padre de la Patria», organizó la revuelta de los holandeses contra el dominio español, que tras más de ochenta años de guerra llevó a la creación de las Provincias Unidas. Varios miembros de la casa ejercieron como estatúderes durante la guerra y la independencia. La dinastía nació del matrimonio entre Enrique III de Nassau-Breda y Claudia de Châlon; su hijo René de Châlon fue el primero en adoptar el apellido Orange-Nassau. En 1815, tras un largo periodo republicano, los Países Bajos se convirtieron en una monarquía gobernada por la casa. A finales del siglo XVII un miembro de la familia, Guillermo III, fue además rey de Inglaterra tras la Revolución Gloriosa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Orange-Nassau",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Orange-Nassau",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-nassau",
+     "nota": "Rama madre."
+    },
+    {
+     "id": "guillermo-iii-de-inglaterra",
+     "nota": "Miembro de la casa y rey de Inglaterra."
+    },
+    {
+     "id": "guerra-de-los-ochenta-anos-1568",
+     "nota": "La revuelta que dirigió la casa."
+    },
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Llevó a Guillermo III al trono inglés."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La casa que encabezó la independencia de las Provincias Unidas y que después se convirtió en la familia real neerlandesa. Guillermo el Taciturno organizó la revuelta contra España; sus descendientes alternaron el poder como estatúderes con periodos republicanos."
+    },
+    {
+     "titulo": "Dos coronas",
+     "nivel": "hecho",
+     "texto": "En 1689 Guillermo III de Orange-Nassau fue rey de Inglaterra junto a María II tras la Revolución Gloriosa, y en 1815 la casa pasó a reinar en los Países Bajos. La rama Orange-Nassau se extinguió con Guillermo III de Inglaterra en 1702; la línea Nassau-Dietz continuó y dio a Guillermo I de los Países Bajos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el funcionamiento del estatuderato, la relación con la VOC y la banca de Ámsterdam y una segunda fuente."
     }
    ],
    "vista": "politica"
@@ -13622,6 +14702,118 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "casa-de-wettin",
+   "tipo": "hecho",
+   "titulo": "La casa de Wettin (1089-1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1089,
+    "hasta": 1918,
+    "texto": "1089 – 1918",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía alemana originaria de Wettin que gobernó Sajonia más de 800 años y dio reyes a Polonia, Portugal, Bulgaria, Bélgica y el Reino Unido.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Wettin es una dinastía de condes, duques, príncipes electores y monarcas originaria del Sacro Imperio, que gobernó el territorio de la actual Sajonia durante más de 800 años, una de las dinastías más antiguas de Europa. Sus orígenes están en Wettin, en Sajonia-Anhalt. Sus descendientes reinaron en Sajonia, Sajonia-Weimar, Sajonia-Coburgo y Gotha, Sajonia-Meiningen y Sajonia-Altenburgo, y también en el Reino Unido, Bulgaria, Portugal, Polonia e India. Fueron margraves de Meißen en 1089, langraves de Turingia en 1263 y duques de Sajonia en 1423. Desde 1485 la casa se dividió en las líneas ernestina y albertina; la ernestina tuvo un papel principal en la Reforma protestante.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Wettin",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Wettin",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-wittelsbach",
+     "nota": "Otra gran dinastía alemana."
+    },
+    {
+     "id": "casa-de-oldemburgo",
+     "nota": "Emparentada en el Reino Unido y Portugal."
+    },
+    {
+     "id": "casa-de-hannover",
+     "nota": "Sucesora en el trono británico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una de las dinastías más antiguas de Europa, con Sajonia como base y una descendencia que llegó a tronos de media Europa. La rama ernestina se identificó con la Reforma; la albertina gobernó Sajonia y Polonia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "casa-de-wittelsbach",
+   "tipo": "hecho",
+   "titulo": "La casa de Wittelsbach (1180-1918)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1180,
+    "hasta": 1918,
+    "texto": "1180 – 1918",
+    "fuente": "oficial"
+   },
+   "resumen": "Casa real alemana originaria de Baviera, duques y reyes de Baviera entre 1180 y 1918, que también dio condes palatinos del Rin, reyes de Suecia y reyes de Grecia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa de Wittelsbach es una casa real europea y una dinastía alemana originaria de Baviera, de las más antiguas de la alta nobleza alemana. Sus miembros fueron duques, electores y reyes de Baviera (1180-1918), condes palatinos del Rin, margraves de Brandeburgo, condes de Holanda, Henao y Zelanda, arzobispos-electores de Colonia, duques de Jülich y Berg, reyes de Suecia (1654-1720) y duques de Bremen-Verden. Dio dos emperadores del Sacro Imperio, un rey de Romanos, dos antirreyes de Bohemia, un rey de Hungría, un rey de Dinamarca y Noruega y un rey de Grecia (1832-1862).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de Wittelsbach",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Wittelsbach",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-wettin",
+     "nota": "Otra gran dinastía alemana."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Rival y aliada en el Sacro Imperio."
+    },
+    {
+     "id": "casa-de-borbon",
+     "nota": "Emparentada en el siglo XVIII."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La gran casa del sur de Alemania, con Baviera como núcleo y una proyección enorme: el Palatinado, Colonia, Suecia y Grecia. Conservó el trono bávaro hasta 1918."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "casa-farnese",
    "tipo": "hecho",
    "titulo": "La casa Farnese",
@@ -13753,6 +14945,124 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "casa-fugger",
+   "tipo": "hecho",
+   "titulo": "La casa Fugger (siglos XV-XVII)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1401,
+    "hasta": 1657,
+    "aprox": true,
+    "texto": "siglos XV-XVI (compañía hasta 1657)",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia de banqueros y comerciantes de Augsburgo que dominó la economía europea del siglo XVI junto a los Welser, financió a los Habsburgo y mantuvo casi el monopolio del cobre.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La casa Fugger es una familia alemana que fue un grupo destacado de banqueros europeos, miembros del patriciado mercantil de Augsburgo de los siglos XV y XVI, banqueros internacionales y capitalistas de riesgo. Junto a los Welser controló buena parte de la economía europea del siglo XVI y acumuló una enorme riqueza; tuvo casi el monopolio del cobre europeo. Sustituyó a los Médici como la gran casa bancaria de Europa y estuvo muy vinculada a los Habsburgo, cuyo ascenso financió. A diferencia de otros patricios de Augsburgo, nunca se pasó al luteranismo y siguió en la Iglesia católica, cerca de los emperadores. Jakob Fugger «el Rico» fue elevado a la nobleza imperial en 1511 y recibió el título de conde imperial de Kirchberg y Weissenhorn en 1514; está considerado una de las personas más ricas de la historia. La compañía se disolvió en 1657, pero los Fugger siguieron siendo grandes terratenientes y gobernaron el condado de Kirchberg y Weissenhorn.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Fugger family",
+      "url": "https://en.wikipedia.org/wiki/Fugger",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-welser",
+     "nota": "La otra gran casa de Augsburgo."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Financió su ascenso."
+    },
+    {
+     "id": "banco-medici",
+     "nota": "Casa a la que sustituyó como primer banco de Europa."
+    },
+    {
+     "id": "casa-de-medici",
+     "nota": "Los Médici, referencia de la banca renacentista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La gran casa bancaria del Renacimiento alemán, con centro en Augsburgo y brazos en Amberes, Lyon, Madrid, Sevilla, Lisboa y Venecia. Financió la elección imperial de Carlos V y el ascenso de los Habsburgo."
+    },
+    {
+     "titulo": "Cómo se hizo la fortuna",
+     "nivel": "hecho",
+     "texto": "Con el comercio de textiles, la minería y el crédito a príncipes. Jakob Fugger el Rico acumuló un patrimonio que, ajustado al PIB de la época, se ha estimado en más de 400.000 millones de dólares actuales, cerca del 2 % del PIB europeo de entonces. La compañía se disolvió en 1657; las ramas de Babenhausen y Glött recibieron títulos principescos en 1803 y 1914."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan los libros de cuentas, el mecanismo exacto del crédito a los Habsburgo y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "casa-gonzaga",
+   "tipo": "hecho",
+   "titulo": "La casa Gonzaga (1328-1708)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1328,
+    "hasta": 1708,
+    "texto": "1328 – 1708",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia noble italiana que gobernó Mantua, primero como ciudad-estado y luego como ducado, entre 1328 y 1708.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los Gonzaga fueron una familia noble italiana que gobernó la ciudad-estado y después el ducado de Mantua desde 1328 hasta 1708.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Familia Gonzaga",
+      "url": "https://es.wikipedia.org/wiki/Familia_Gonzaga",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-este",
+     "nota": "Vecina y emparentada en el norte de Italia."
+    },
+    {
+     "id": "casa-farnese",
+     "nota": "Otra casa ducal italiana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La familia que dominó Mantua durante casi cuatro siglos, primero como señores de la ciudad y luego como duques. Su corte fue uno de los centros artísticos del Renacimiento."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -14742,6 +16052,68 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "casa-welser",
+   "tipo": "hecho",
+   "titulo": "La casa Welser (siglos XIII-XVI)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1301,
+    "hasta": 1546,
+    "aprox": true,
+    "texto": "siglos XIII-XVI (Venezuela 1528-1546)",
+    "fuente": "oficial"
+   },
+   "resumen": "Familia de banqueros y comerciantes de Augsburgo y Núremberg que en el siglo XVI financió a Carlos V, compartió con los Fugger el control de la economía europea y gobernó Venezuela entre 1528 y 1546.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los Welser fueron una familia de banqueros y mercaderes alemana, originariamente patricia, con sede en Augsburgo y Núremberg, que alcanzó gran prominencia en las altas finanzas internacionales del siglo XVI como banquera de los Habsburgo y financiera de Carlos V. Junto con los Fugger controlaba grandes sectores de la economía europea y acumuló una enorme riqueza mediante el comercio y la colonización alemana de América, incluido el comercio de esclavos. Carlos V les concedió en 1528 los derechos coloniales de la provincia de Venezuela, y se convirtieron en propietarios y gobernantes de Klein-Venedig; perdieron el gobierno en 1546. Afirmaban descender del general bizantino Belisario y se les conoce desde el siglo XIII; tenían puestos comerciales en Amberes, Lyon, Madrid, Núremberg, Sevilla, Lisboa, Venecia, Roma y Santo Domingo. Tras la Reforma siguieron en la Iglesia católica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Familia Welser",
+      "url": "https://es.wikipedia.org/wiki/Familia_Welser",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-fugger",
+     "nota": "La otra gran casa de Augsburgo."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Financió a Carlos V."
+    },
+    {
+     "id": "asiento-de-negros",
+     "nota": "Participó en el comercio de esclavos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La otra gran casa de Augsburgo, socia y rival de los Fugger. Su rasgo más singular fue la concesión colonial de Venezuela, un caso raro de señorío alemán en América."
+    },
+    {
+     "titulo": "Venezuela",
+     "nivel": "hecho",
+     "texto": "Carlos V les cedió en 1528 la gobernación de la provincia de Venezuela, que explotaron como Klein-Venedig («pequeña Venecia») con factorías y colonos alemanes. Perdieron el gobierno en 1546."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
   },
   {
    "id": "casco-nevski-inscripcion-coranica",
@@ -15854,6 +17226,63 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "cisma-de-utrecht",
+   "tipo": "hecho",
+   "titulo": "El cisma de Utrecht (siglo XVIII)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1701,
+    "hasta": 1730,
+    "aprox": true,
+    "texto": "siglo XVIII (hacia 1723)",
+    "fuente": "oficial"
+   },
+   "resumen": "Separación de la Iglesia de Utrecht de Roma en el siglo XVIII, origen de la Iglesia católica antigua y de la Unión de Utrecht.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Iglesia católica antigua de los Países Bajos, a veces llamada Iglesia jansenista de Holanda, es una jurisdicción católica antigua que procede de la archidiócesis de Utrecht (695-1580). Es la iglesia madre de la Unión de Utrecht de las Iglesias Católicas Antiguas. Los grupos de católicos antiguos se separaron de la Iglesia católica romana por doctrinas relativas sobre todo a la autoridad y la infalibilidad papal; algunos, especialmente en los Países Bajos, existían mucho antes de que se acuñara el término. Los dos grupos principales remontan su inicio al siglo XVIII, cuando miembros de la sede de Utrecht se negaron a obedecer la autoridad papal y fueron excomulgados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Old Catholic Church of the Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Old_Catholic_Church_of_the_Netherlands",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jansenismo-1640",
+     "nota": "Influjo en la Iglesia de Utrecht."
+    },
+    {
+     "id": "concilio-vaticano-i-1869",
+     "nota": "La infalibilidad papal de 1870 redefinió el movimiento."
+    },
+    {
+     "id": "compania-de-jesus",
+     "nota": "Los jesuitas fueron el blanco del jansenismo holandés."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La negativa de la sede de Utrecht a aceptar la autoridad papal, que llevó a la excomunión y a la creación de una jerarquía propia. En 1723 se eligió obispo a Cornelio Steenoven sin confirmación de Roma, fecha que suele darse como inicio del cisma."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción no detalla el proceso de 1723; queda comprobarlo con una fuente específica sobre la Iglesia de Utrecht y añadir una segunda fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "city-de-londres",
@@ -17951,6 +19380,131 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "compania-de-ostende",
+   "tipo": "hecho",
+   "titulo": "La Compañía de Ostende (1717-1731)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1717,
+    "hasta": 1731,
+    "texto": "1717 – 1731",
+    "fuente": "oficial"
+   },
+   "resumen": "Compañía privilegiada creada en 1717 en los Países Bajos Austríacos para comerciar con las Indias Orientales, cancelada por la presión de Francia, Inglaterra y Holanda.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía General Imperial y Real de las Indias, conocida como Compañía de Ostende, fue una compañía privilegiada creada en 1717 en los Países Bajos Austríacos para comerciar con las Indias Orientales. El éxito de las compañías neerlandesa, inglesa y francesa llevó a los comerciantes y navieros de Ostende a buscar relaciones directas con esas regiones; formaron una compañía privada en 1717 y en 1715 habían comenzado las actividades con la India, China, Bengala y Moca. El emperador Carlos VI animó a sus súbditos a comprar acciones. El éxito despertó recelos: en 1719 una nave neerlandesa apresó un mercante de Ostende con rica carga en la costa de África y una inglesa hizo lo mismo cerca de Madagascar. Los comerciantes perseveraron y obtuvieron grandes beneficios hasta que las presiones de Francia, Inglaterra y Holanda obligaron al emperador a cancelar la compañía entre 1727 y 1731.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía de Ostende",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Ostende",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "voc-1602",
+     "nota": "Compañía a la que quiso hacer competencia."
+    },
+    {
+     "id": "east-india-company-1600",
+     "nota": "Compañía a la que quiso hacer competencia."
+    },
+    {
+     "id": "compania-francesa-indias-orientales-1664",
+     "nota": "Modelo de compañía privilegiada."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Carlos VI la impulsó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un intento de los Países Bajos Austríacos de entrar en el comercio de las Indias Orientales, que chocó con los intereses de las potencias marítimas y acabó cancelado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "compania-del-mar-del-sur",
+   "tipo": "hecho",
+   "titulo": "La Compañía del Mar del Sur (1711-1850)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1711,
+    "hasta": 1850,
+    "texto": "1711 – hacia 1850",
+    "fuente": "oficial"
+   },
+   "resumen": "Compañía británica creada en 1711 para financiar la deuda pública con acciones y comerciar con América del Sur, protagonista de la burbuja de 1720.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Compañía del Mar del Sur fue una organización comercial privada de comerciantes de Gran Bretaña dedicada al comercio con los Mares del Sur y otras partes de América, al fomento de la pesca y al pago de la deuda pública. La formaron en 1711 el ministro de Hacienda británico Robert Harley y ricos comerciantes de Londres. Nació para financiar al gobierno: los titulares de deuda pública la cambiaban por acciones de la nueva empresa y el gobierno le concedía una renta perpetua de 576.534 libras al año. Recibió el monopolio del comercio con América del Sur y Central, pero casi toda América estaba controlada por España, en guerra con Gran Bretaña, así que el negocio no arrancó hasta 1713 y se limitó al suministro de esclavos y a un barco anual. En 1720 la especulación llevó sus acciones de 100 a 1000 libras y luego se desplomaron: fue la burbuja del Mar del Sur. La compañía sobrevivió gestionando la deuda pública hasta su disolución en la década de 1850.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía del Mar del Sur",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_del_Mar_del_Sur",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "burbuja-de-los-mares-del-sur-1720",
+     "nota": "La burbuja que protagonizó."
+    },
+    {
+     "id": "asiento-de-negros",
+     "nota": "Recibió el asiento británico de esclavos."
+    },
+    {
+     "id": "tratado-de-utrecht-1713",
+     "nota": "Le dio el asiento y abrió el comercio."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "La otra gran institución financiera del momento."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una compañía privilegiada que funcionó sobre todo como vehículo de deuda pública. Su monopolio comercial americano fue en la práctica un negocio de esclavos y un barco anual, lastrado por la guerra con España."
+    },
+    {
+     "titulo": "La burbuja",
+     "nivel": "hecho",
+     "texto": "En el primer semestre de 1720 las acciones pasaron de 100 a 1000 libras y después volvieron a unas 100. La crisis se conoce como burbuja del Mar del Sur y fue una de las más devastadoras de la historia financiera."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan los balances, la relación con el asiento de esclavos y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "compania-francesa-indias-orientales-1664",
    "tipo": "hecho",
    "titulo": "La Compañía Francesa de las Indias Orientales (1664)",
@@ -18662,6 +20216,61 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "El patrocinio imperial de concilios consta. Qué concilios son ecuménicos depende de cada Iglesia, y el grado de control tendría que verse concilio por concilio."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "concordato-1801",
+   "tipo": "hecho",
+   "titulo": "El Concordato de 1801",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1801,
+    "texto": "1801",
+    "fuente": "oficial"
+   },
+   "resumen": "Acuerdo firmado en París el 15 de julio de 1801 entre Napoleón y Pío VII que reorganizó la Iglesia de Francia tras la Revolución.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Concordato de 1801 fue el acuerdo entre la Francia revolucionaria, dirigida en ese momento por Napoleón Bonaparte, y la Santa Sede, ocupada por el papa Pío VII, firmado en París el 15 de julio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Concordato de 1801",
+      "url": "https://es.wikipedia.org/wiki/Concordato_de_1801",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Lo firmó por Francia."
+    },
+    {
+     "id": "constitucion-civil-del-clero",
+     "nota": "Sustituyó su marco."
+    },
+    {
+     "id": "culto-de-la-razon",
+     "nota": "Puso fin a la religión civil revolucionaria."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La paz entre la Revolución y la Iglesia: el Estado reconocía el catolicismo como religión de la mayoría, nombraba obispos y pagaba al clero, y Roma aceptaba la venta de bienes eclesiásticos. Siguió vigente hasta 1905."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "religion"
@@ -20451,6 +22060,61 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "constitucion-civil-del-clero",
+   "tipo": "hecho",
+   "titulo": "La Constitución civil del clero (1790)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1790,
+    "texto": "1790",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley de la Asamblea Constituyente francesa, votada el 12 de julio de 1790, que reorganizó la Iglesia de Francia y convirtió a los sacerdotes en funcionarios públicos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La ley sobre la constitución civil del clero, votada el 12 de julio de 1790 por la Asamblea Constituyente, estaba llamada a sustituir el Concordato de 1516. Su objetivo era reorganizar en profundidad la Iglesia de Francia, transformando a los sacerdotes católicos parroquiales en «funcionarios públicos eclesiásticos».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución civil del clero",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_civil_del_clero",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "La ley nace de la Asamblea revolucionaria."
+    },
+    {
+     "id": "culto-de-la-razon",
+     "nota": "Sustitución simbólica del catolicismo."
+    },
+    {
+     "id": "concordato-1801",
+     "nota": "Napoleón rehízo el marco con Roma."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La reforma revolucionaria que sometió la Iglesia francesa al Estado: los obispos y párrocos pasaron a ser elegidos y remunerados por la nación. Provocó el cisma de los sacerdotes refractarios y la división religiosa de la Revolución."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "constitucion-de-cadiz-1812",
@@ -23262,6 +24926,122 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "culto-de-la-razon",
+   "tipo": "hecho",
+   "titulo": "El Culto de la Razón (1793-1794)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1793,
+    "hasta": 1794,
+    "texto": "1793 – 1794",
+    "fuente": "oficial"
+   },
+   "resumen": "Religión civil establecida por la Revolución francesa para sustituir al catolicismo, reemplazada en 1794 por el culto del Ser Supremo y prohibida por Napoleón en 1802.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Culto de la Razón fue la primera religión establecida y patrocinada por el Estado francés destinada a reemplazar al catolicismo durante la Revolución francesa. Después de mantener su influencia apenas un año, en 1794 fue oficialmente reemplazada por el rival Culto del Ser Supremo, promovido por Maximilien Robespierre. Ambos cultos fueron oficialmente prohibidos en 1802 por Napoleón Bonaparte con su Ley de Cultos del 18 Germinal del Año X.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Culto de la Razón",
+      "url": "https://es.wikipedia.org/wiki/Culto_de_la_Raz%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Religión civil de la Revolución."
+    },
+    {
+     "id": "el-terror",
+     "nota": "Periodo en que se desarrolló."
+    },
+    {
+     "id": "culto-del-ser-supremo",
+     "nota": "Lo sustituyó."
+    },
+    {
+     "id": "constitucion-civil-del-clero",
+     "nota": "Marco de descristianización."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una religión cívica revolucionaria, con fiestas de la Razón y culto a la diosa Razón, que intentó ocupar el lugar del catolicismo. Duró poco y fue sustituida por el culto del Ser Supremo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "culto-del-ser-supremo",
+   "tipo": "hecho",
+   "titulo": "El Culto del Ser Supremo (1794)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1794,
+    "hasta": 1794,
+    "texto": "1794",
+    "fuente": "oficial"
+   },
+   "resumen": "Conjunto de fiestas cívicas religiosas del Terror jacobino, promovidas por Robespierre como derivación sincrética de la Ilustración, la masonería y el neoclasicismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Culto de la Razón y el Culto del Ser Supremo fueron un conjunto de fiestas cívicas religiosas que se celebraron durante el Terror, la fase de la Revolución francesa dominada por el jacobinismo radical (años II y III de la Primera República, 1793-1794). Ideológicamente era una derivación sincrética de distintas influencias presentes en los intelectuales franceses de la Ilustración (philosophes y enciclopedistas, especialmente Voltaire y Rousseau), en las logias masónicas y en los clubes políticos, junto con la iconografía del neoclasicismo y de la moda del Antiguo Egipto.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Culto de la Razón y del Ser Supremo",
+      "url": "https://es.wikipedia.org/wiki/Culto_de_la_Raz%C3%B3n_y_del_Ser_Supremo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "culto-de-la-razon",
+     "nota": "Lo sustituyó."
+    },
+    {
+     "id": "el-terror",
+     "nota": "Periodo en que se celebró."
+    },
+    {
+     "id": "robespierre",
+     "nota": "Su promotor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La religión civil que Robespierre opuso al ateísmo militante y al Culto de la Razón, con la Festividad del Ser Supremo de junio de 1794. Cayó con él."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "cum-nimis-absurdum-1555",
    "tipo": "hecho",
    "titulo": "Bula Cum nimis absurdum (1555)",
@@ -25122,6 +26902,62 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "directorio",
+   "tipo": "hecho",
+   "titulo": "El Directorio (1795-1799)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1795,
+    "hasta": 1799,
+    "texto": "1795 – 1799",
+    "fuente": "oficial"
+   },
+   "resumen": "Último gobierno de la Primera República francesa, regido por la Constitución del Año III, desde octubre de 1795 hasta el golpe del 18 de brumario de 1799.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Directorio fue la penúltima forma de gobierno adoptada por la Primera República francesa y constituye el último periodo de la Revolución francesa. Regido por la Constitución del Año III que aprobó la Convención termidoriana, se inició el 26 de octubre de 1795 y terminó con el golpe de Estado del 18 de brumario (9 de noviembre de 1799) que instauró el Consulado. Tras el periodo del Terror impuesto por el ala más radical de los jacobinos, se produjo un retorno hacia posiciones más moderadas. Uno de los rasgos característicos fue el creciente protagonismo del ejército en la vida política francesa, que se convirtió en el último garante del nuevo orden.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Directorio (Francia)",
+      "url": "https://es.wikipedia.org/wiki/Directorio_(Francia)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "el-terror",
+     "nota": "Régimen al que sucedió."
+    },
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Lo derribó con el 18 de brumario."
+    },
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Última fase de la Revolución."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un régimen de cinco directores acosado por la guerra, la bancarrota y los golpes de Estado, que acabó entregando el poder a Napoleón. La conquista se convirtió en un medio para financiar la Hacienda."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "discurso-bush-nuevo-orden-mundial-1990",
    "tipo": "hecho",
    "titulo": "Discurso de Bush padre sobre el nuevo orden mundial (11-9-1990)",
@@ -26569,6 +28405,58 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "edicto-de-tolerancia-1781",
+   "tipo": "hecho",
+   "titulo": "El Edicto de Tolerancia de José II (1781)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1781,
+    "hasta": 1782,
+    "texto": "1781 – 1782",
+    "fuente": "oficial"
+   },
+   "resumen": "Edicto del emperador José II, del 13 de octubre de 1781, que permitió el culto privado a luteranos, calvinistas y ortodoxos en los territorios de los Habsburgo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Edicto de Tolerancia fue un edicto promulgado el 13 de octubre de 1781 por el emperador de los Habsburgo José II. Formaba parte de las reformas josefinistas y extendió la libertad religiosa a los cristianos no católicos de los territorios de la monarquía, incluidos luteranos, calvinistas y ortodoxos. En concreto, a estos miembros de minorías religiosas se les permitió legalmente celebrar «ejercicios religiosos privados» en iglesias clandestinas. Por primera vez tras la Contrarreforma, el edicto garantizó la práctica de la religión de la Iglesia evangélica luterana y de la reformada en Austria. El culto quedó muy regulado: las bodas siguieron reservadas a la Iglesia católica y los protestantes solo podían levantar «casas de oración» que no se parecieran a iglesias. En 1782 le siguió un edicto de tolerancia para los judíos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Patent of Toleration",
+      "url": "https://en.wikipedia.org/wiki/Patent_of_Toleration",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "josefinismo",
+     "nota": "Forma parte de sus reformas."
+    },
+    {
+     "id": "regalismo",
+     "nota": "Control del Estado sobre la religión."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una medida de tolerancia limitada, no de libertad plena: permitía el culto privado y ciertos derechos civiles, pero mantenía el catolicismo como religión del Estado y regulaba el culto minoritario."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "educacion-jesuita-lideres-eeuu",
    "tipo": "hecho",
    "titulo": "La formación jesuita de los dirigentes de EE. UU.",
@@ -26989,6 +28877,70 @@ window.CRONO = {
     }
    ],
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "el-terror",
+   "tipo": "hecho",
+   "titulo": "El Terror (1793-1794)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1793,
+    "hasta": 1794,
+    "texto": "1793 – 1794",
+    "fuente": "oficial"
+   },
+   "resumen": "Período de excepción de la Revolución francesa entre 1793 y 1794, con ejecuciones masivas y persecución religiosa, que cesó con la caída de Robespierre.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Terror fue un periodo caracterizado por un estado de excepción de la Revolución francesa, entre 1793 y 1794, aunque hay desacuerdo entre los historiadores sobre la fecha exacta de comienzo. Algunos lo sitúan en junio de 1793, cuando los jacobinos se hicieron con el poder en la Convención Nacional; otros el 5 de septiembre de 1793, cuando la Convención anunció la necesidad de instaurar un régimen de terror, o marzo de 1793, cuando se creó el Tribunal Criminal Extraordinario. Se produjo una serie de masacres y numerosas ejecuciones públicas en respuesta al fervor revolucionario, el sentimiento anticlerical y las acusaciones de traición del Comité de Salvación Pública. Cesó con la caída de Robespierre.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): El Terror",
+      "url": "https://es.wikipedia.org/wiki/El_Terror",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Fase radical de la Revolución."
+    },
+    {
+     "id": "robespierre",
+     "nota": "Su figura central."
+    },
+    {
+     "id": "culto-de-la-razon",
+     "nota": "Religión civil del periodo."
+    },
+    {
+     "id": "culto-del-ser-supremo",
+     "nota": "Religión civil del periodo."
+    },
+    {
+     "id": "directorio",
+     "nota": "Régimen posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El gobierno revolucionario de excepción, con el Comité de Salvación Pública al frente, que suspendió la Constitución del Año I y respondió a la revuelta federalista, la guerra de la Vendée y la guerra exterior con la represión."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -31519,6 +33471,76 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "familia-rothschild",
+   "tipo": "hecho",
+   "titulo": "La familia Rothschild (desde finales del siglo XVIII)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1780,
+    "aprox": true,
+    "margen": 20,
+    "texto": "desde finales del siglo XVIII",
+    "fuente": "oficial"
+   },
+   "resumen": "Dinastía europea de origen judeoalemán cuyos miembros fundaron bancos a finales del siglo XVIII y se convirtieron en uno de los linajes de banqueros más influyentes del mundo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La familia Rothschild, también llamada Casa Rothschild o «los Rothschild», es una dinastía europea de origen judeoalemán. Algunos de sus miembros fundaron bancos e instituciones financieras a finales del siglo XVIII y, a partir del siglo XIX, la casa se convirtió en uno de los linajes de banqueros y financieros más influyentes del mundo. En 1816 el emperador Francisco I de Austria concedió baronías hereditarias a cinco hermanos de la rama austríaca, y la rama británica fue elevada a la nobleza por la reina Victoria. Durante más de dos siglos la familia ha sido objeto frecuente de teorías conspirativas, a menudo de origen antisemita.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Familia Rothschild",
+      "url": "https://es.wikipedia.org/wiki/Familia_Rothschild",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "mayer-amschel-rothschild",
+     "nota": "Fundador de la casa de Fráncfort."
+    },
+    {
+     "id": "jacob-rothschild",
+     "nota": "Banquero de la rama británica."
+    },
+    {
+     "id": "fortuna-rothschild",
+     "nota": "Relato sobre el origen de su fortuna."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Plaza en la que actuó la rama británica."
+    },
+    {
+     "id": "prestamo-rothschild-1832",
+     "nota": "Préstamo citado en las fichas del Vaticano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una familia de banqueros de Fráncfort que, desde finales del siglo XVIII, abrió casas en Londres, París, Viena, Nápoles y otras plazas, y financió a gobiernos y empresas de toda Europa."
+    },
+    {
+     "titulo": "Las teorías",
+     "nivel": "hecho",
+     "texto": "La propia fuente documenta que la familia ha sido blanco habitual de teorías conspirativas, muchas de ellas antisemitas. Es un hecho comprobable que esas teorías existen; su contenido no es un hecho."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan la historia de cada casa nacional, el papel en las finanzas del siglo XIX y una segunda fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "familia-warburg",
    "tipo": "hecho",
    "titulo": "Los Warburg",
@@ -31721,6 +33743,62 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "febronianismo",
+   "tipo": "hecho",
+   "titulo": "El febronianismo (1763-1764)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1763,
+    "hasta": 1764,
+    "texto": "1763 – 1764",
+    "fuente": "oficial"
+   },
+   "resumen": "Doctrina del canónigo alemán Hontheim, que con el seudónimo Febronio defendió en 1763 reducir la autoridad del papa y aumentarla en los obispos; Roma la condenó.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El febronianismo fue una doctrina y un movimiento cristiano creado por el canónigo alemán de Tréveris Johann Nikolaus von Hontheim, que usaba el seudónimo Justinus Febronius, en el siglo XVIII. Pretendía disminuir la autoridad y los derechos del papa y aumentar los de los obispos, con el argumento de que la institución de la Iglesia que había hecho Jesucristo no era monárquica. Febronio buscaba la reunificación del catolicismo con el resto de las ramas del cristianismo y una nacionalización de las iglesias, por lo que su escuela puede considerarse un equivalente del galicanismo francés. Fue condenado como cismático. La controversia la abrió su obra de 1763, condenada por Roma el 5 de febrero de 1764; el papa Clemente XIII ordenó su supresión a todos los obispos de Alemania el 21 de mayo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Febronianismo",
+      "url": "https://es.wikipedia.org/wiki/Febronianismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "regalismo",
+     "nota": "Doctrina paralela de control del príncipe sobre la Iglesia."
+    },
+    {
+     "id": "josefinismo",
+     "nota": "Reformismo que recogió sus ideas."
+    },
+    {
+     "id": "sinodo-de-pistoya",
+     "nota": "Reformismo católico de la misma época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una doctrina episcopalista alemana que quería rebajar el papado y reforzar a los obispos y a los príncipes. Influyó en el josefinismo y en las reformas eclesiásticas del XVIII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "festival-altamont-1969",
@@ -32780,6 +34858,67 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "galicanismo",
+   "tipo": "hecho",
+   "titulo": "El galicanismo (siglos XVII-XIX)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1601,
+    "hasta": 1905,
+    "aprox": true,
+    "texto": "siglos XVII-XIX (hasta 1905)",
+    "fuente": "oficial"
+   },
+   "resumen": "Doctrina eclesiástica y política francesa que defendía limitar el poder del papa y dar a la Iglesia de Francia autonomía frente a Roma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El galicanismo es una doctrina eclesiástica y política que aboga por restringir el poder papal y que caracterizó la vida de la Iglesia católica en Francia durante ciertos periodos. Surgió en Francia durante el periodo monárquico y defendía que la Iglesia católica francesa se estructurara y desarrollara de forma autónoma, sin estar subordinada al papa, sino a la misma altura que el Vaticano. Aunque hubo varias versiones, tenía tres ideas básicas: la independencia del rey de Francia en el orden temporal, la superioridad de un concilio ecuménico sobre el papa y la unión del clero y el rey para limitar la intervención papal en el reino. En el siglo XVII surgió como reacción el ultramontanismo, que buscaba la infalibilidad papal; esa corriente se intensificó en el XIX y debilitó al galicanismo, que dejó de ser relevante con la secularización del Estado francés en 1905.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Galicanismo",
+      "url": "https://es.wikipedia.org/wiki/Galicanismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jansenismo-1640",
+     "nota": "Corriente afín y aliada en Francia."
+    },
+    {
+     "id": "regalismo",
+     "nota": "Doctrina paralela en las monarquías católicas."
+    },
+    {
+     "id": "febronianismo",
+     "nota": "Equivalente alemán del galicanismo."
+    },
+    {
+     "id": "constitucion-civil-del-clero",
+     "nota": "Culminación revolucionaria del control del Estado sobre la Iglesia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una corriente que subordinaba al papa al concilio y al rey en Francia. Su momento clásico es la Declaración del clero galicano de 1682, y su declive llega con la Revolución y la separación de Iglesia y Estado de 1905."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "garduna",
@@ -34333,6 +36472,58 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "gran-logia-de-inglaterra-1717",
+   "tipo": "hecho",
+   "titulo": "La Gran Logia de Inglaterra (1717-1813)",
+   "carril": "religion",
+   "naturaleza": "logias",
+   "temas": [],
+   "fecha": {
+    "desde": 1717,
+    "hasta": 1813,
+    "texto": "1717 – 1813",
+    "fuente": "oficial"
+   },
+   "resumen": "Primera gran logia masónica, fundada en Londres el 24 de junio de 1717; en 1813 se unió a la Gran Logia de los Antiguos para formar la Gran Logia Unida de Inglaterra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Gran Logia Premier de Inglaterra, antes conocida como Gran Logia de Londres y Westminster, fue una gran logia masónica formada el 24 de junio de 1717 en Londres. Se ocupó al principio de la práctica de la masonería en Londres y Westminster y pronto se conoció como Gran Logia de Inglaterra. Por ser la primera gran logia masónica creada, la convención moderna la llama Gran Logia Premier de Inglaterra para distinguirla de la Gran Logia de los Antiguos y de la Gran Logia de toda Inglaterra con sede en York. Existió hasta 1813, cuando se unió a la Gran Logia de los Antiguos para crear la Gran Logia Unida de Inglaterra. Sus principios básicos se inspiraron en el ideal de tolerancia y entendimiento universal de la Ilustración y en la revolución científica del siglo XVII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Premier Grand Lodge of England",
+      "url": "https://en.wikipedia.org/wiki/Premier_Grand_Lodge_of_England",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "illuminati-de-baviera-1776",
+     "nota": "Otra organización iniciática del siglo XVIII."
+    },
+    {
+     "id": "rosacruces",
+     "nota": "Corriente esotérica anterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La primera estructura nacional de la masonería especulativa, nacida en el Londres de la Ilustración. Su fundación marca el inicio de la masonería moderna organizada."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "gran-purga-urss",
    "tipo": "hecho",
    "titulo": "La Gran Purga en la Unión Soviética (finales de los años 1930)",
@@ -35171,6 +37362,66 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-civil-inglesa",
+   "tipo": "hecho",
+   "titulo": "La guerra civil inglesa (1642-1651)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1642,
+    "hasta": 1651,
+    "texto": "1642 – 1651",
+    "fuente": "oficial"
+   },
+   "resumen": "Serie de conflictos armados entre realistas y parlamentarios en Inglaterra entre 1642 y 1651, con la victoria de Cromwell y la derrota y ejecución de Carlos I.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Revolución inglesa incluye la guerra civil inglesa (1642-1651) y otros acontecimientos, y abarca desde 1640 hasta 1660 según algunos historiadores. Se extiende durante el reinado de Carlos I, pasa por el periodo republicano y el Protectorado de Oliver Cromwell y termina con la restauración de los Estuardo con Carlos II. Incluye una serie de conflictos armados entre realistas y parlamentarios entre 1642 y 1651, con una gran victoria de Cromwell y la derrota de Carlos I de Inglaterra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución inglesa",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_inglesa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "oliver-cromwell",
+     "nota": "Jefe parlamentario y luego lord protector."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía derrotada."
+    },
+    {
+     "id": "restauracion-inglesa-1660",
+     "nota": "Final del proceso."
+    },
+    {
+     "id": "puritanismo",
+     "nota": "Fuerza religiosa del bando parlamentario."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La guerra entre el rey y el Parlamento que acabó con la ejecución de Carlos I en 1649 y con la república de Cromwell. Es el primer gran conflicto constitucional europeo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-civil-rusa-1917",
    "tipo": "hecho",
    "titulo": "La guerra civil rusa (1917–1923)",
@@ -35685,6 +37936,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-devolucion",
+   "tipo": "hecho",
+   "titulo": "La guerra de Devolución (1667-1668)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1667,
+    "hasta": 1668,
+    "texto": "1667 – 1668",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra entre España y Francia iniciada por Luis XIV con el pretexto de la dote impagada de su esposa, que terminó con el tratado de Aquisgrán de 1668 y la cesión de plazas flamencas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de Devolución (1667-1668) fue un conflicto bélico entre España y Francia que ganó esta última. Se inició con la invasión de Luis XIV de los Países Bajos españoles, bajo el pretexto de que la dote de su esposa María Teresa no había sido pagada. En realidad seguía la política de Richelieu de alejar la frontera de París a costa de los Países Bajos españoles. Las plazas fuertes cayeron en una serie de maniobras brillantes; con gran ventaja numérica, los franceses se apoderaron de varias plazas, la principal Lille. El príncipe de Condé ocupó el Franco Condado con 72.000 hombres en febrero de 1668. Holanda, Inglaterra y Suecia formaron la Triple Alianza y Luis XIV prefirió tratar en condiciones moderadas. Por el Tratado de Aquisgrán de mayo de 1668, España recuperó el Franco Condado y cedió Lille, Tournai, Charleroi y otras plazas flamencas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de Devolución",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Devoluci%C3%B3n",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "luis-xiv",
+     "nota": "La inició."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "España, la perdedora."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La primera guerra de Luis XIV, que le dio plazas flamencas y mostró la debilidad española. La Triple Alianza frenó una expansión mayor."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-etiopia-1935",
    "tipo": "hecho",
    "titulo": "La guerra de Etiopía y la «trampa» de la Sociedad de Naciones",
@@ -35991,6 +38294,62 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-la-cuadruple-alianza",
+   "tipo": "hecho",
+   "titulo": "La guerra de la Cuádruple Alianza (1717-1720)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1717,
+    "hasta": 1720,
+    "texto": "1717 – 1720",
+    "fuente": "oficial"
+   },
+   "resumen": "Conflicto entre la España de Felipe V y la Cuádruple Alianza (Imperio, Francia, Gran Bretaña y Provincias Unidas) por el control del Mediterráneo y de Italia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de la Cuádruple Alianza fue un conflicto bélico que tuvo lugar entre 1717 y 1720 en Europa y que enfrentó a la Monarquía de España de Felipe V con la Cuádruple Alianza, una coalición formada por el Sacro Imperio Romano Germánico, la Monarquía de Francia, el Reino de Gran Bretaña y las Provincias Unidas de los Países Bajos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de la Cuádruple Alianza",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_la_Cu%C3%A1druple_Alianza",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-utrecht-1713",
+     "nota": "Acuerdo que España quería revisar."
+    },
+    {
+     "id": "casa-de-borbon",
+     "nota": "Felipe V, su protagonista."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "El Imperio, en la coalición."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El intento de Felipe V de revisar Utrecht en Italia, frenado por las potencias. España perdió sus posiciones italianas y se confirmó el equilibrio de Utrecht."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -36516,6 +38875,66 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-de-los-nueve-anos",
+   "tipo": "hecho",
+   "titulo": "La guerra de los Nueve Años (1688-1697)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1688,
+    "hasta": 1697,
+    "texto": "1688 – 1697",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra entre Francia y la Gran Alianza (Liga de Augsburgo más Inglaterra) para frenar la expansión francesa en el Rin, que terminó con el tratado de Rijswijk.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de los Nueve Años, también llamada guerra de la Liga de Augsburgo, de la Gran Alianza o del Palatinado, fue una guerra entre potencias europeas entre 1688 y 1697 que enfrentó a Francia con la Liga de Augsburgo, conocida desde 1689, con el ingreso de Inglaterra, como Gran Alianza. El conflicto terminó con el Tratado de Rijswijk. Aunque se libró en gran medida en Europa, los combates se extendieron a posesiones coloniales en América, la India y África occidental. Se luchó para intentar frenar la expansión francesa en el Rin; la Inglaterra de Guillermo III participó para evitar el apoyo francés a una restauración de Jacobo II. Luis XIV emergió de la guerra franco-neerlandesa en 1678 como el monarca más poderoso de Europa y siguió ampliando sus conquistas. En septiembre de 1688 llevó un ejército a través del Rin; Leopoldo I y los príncipes alemanes apoyaron a los neerlandeses y la Revolución Gloriosa de noviembre de 1688 aseguró el apoyo inglés a la Alianza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de los Nueve Años",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Nueve_A%C3%B1os",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-ryswick-1697",
+     "nota": "Tratado que la cerró."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Su protagonista."
+    },
+    {
+     "id": "guillermo-iii-de-inglaterra",
+     "nota": "Lideró la Gran Alianza."
+    },
+    {
+     "id": "revolucion-gloriosa-1688",
+     "nota": "Aseguró el apoyo inglés a la Alianza."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La primera guerra europea de escala continental contra Luis XIV, con frentes en los Países Bajos, Renania, Saboya y Cataluña. Terminó sin ventajas decisivas y dejó abierta la sucesión española."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-de-los-ochenta-anos-1568",
    "tipo": "hecho",
    "titulo": "La guerra de los Ochenta Años o de Flandes (1568-1648)",
@@ -36866,6 +39285,126 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. Lo comprobado es que la disputa sobre la expansión de la esclavitud estaba en el centro, que siete estados con economías basadas en el algodón y la mayor proporción de esclavos fueron los primeros en separarse, y que los confederados esperaban que Europa interviniera por el algodón sin que ocurriera. Siguiendo la regla de seguir el dinero y el poder, queda abierto el papel de la banca y del comercio, de Nueva York, Londres y otros centros, en la financiación y el comercio del algodón y de cada bando, que esta fuente no recoge. Es una hipótesis de Nexus sobre lo que falta documentar, no un dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-sucesion-austriaca",
+   "tipo": "hecho",
+   "titulo": "La guerra de sucesión austríaca (1740-1748)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1740,
+    "hasta": 1748,
+    "texto": "1740 – 1748",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra europea por la sucesión de María Teresa en la Monarquía de los Habsburgo, desde la invasión prusiana de Silesia en 1740 hasta el tratado de Aquisgrán en 1748.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de sucesión austríaca, también llamada guerra de la Pragmática, fue un conflicto bélico que involucró a la mayoría de las potencias europeas sobre la sucesión de la archiduquesa María Teresa en la Monarquía de los Habsburgo. Incluyó episodios periféricos como la guerra del rey Jorge en América, la guerra del Asiento, la Primera Guerra Carnática en la India, la rebelión jacobita de 1745 en Escocia y las guerras de Silesia. La causa fue la alegada inelegibilidad de María Teresa para suceder a su padre Carlos VI porque la ley sálica impedía heredar a una mujer; Francia, Prusia y Baviera usaron ese argumento para desafiar a los Habsburgo. Comenzó el 16 de diciembre de 1740, cuando Federico II de Prusia invadió Silesia. Terminó con el Tratado de Aquisgrán en 1748.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de sucesión austríaca",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_Austr%C3%ADaca",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "maria-teresa-de-austria",
+     "nota": "Su sucesión fue el casus belli."
+    },
+    {
+     "id": "federico-ii-de-prusia",
+     "nota": "Invadió Silesia."
+    },
+    {
+     "id": "paz-de-aquisgran-1748",
+     "nota": "Tratado que la cerró."
+    },
+    {
+     "id": "guerra-de-los-siete-anos",
+     "nota": "Continuación del conflicto por Silesia."
+    },
+    {
+     "id": "pragmatica-sancion-1713",
+     "nota": "Base legal de la sucesión de María Teresa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La primera gran guerra de la Prusia de Federico II, que arrebató Silesia a Austria y desencadenó un realineamiento europeo. María Teresa conservó sus Estados, pero Prusia se consolidó como potencia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-de-sucesion-polaca",
+   "tipo": "hecho",
+   "titulo": "La guerra de sucesión polaca (1733-1738)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1733,
+    "hasta": 1738,
+    "texto": "1733 – 1738",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra europea y civil polaca por la sucesión de Augusto II, entre los partidarios de Augusto III (Rusia y Austria) y los de Estanislao I (Francia y España), que enfrentó de nuevo a los Borbones con los Habsburgo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra de sucesión polaca, que tuvo lugar entre 1733 y 1738, fue una guerra de alcance europeo y a la vez una guerra civil polaca, con considerable interferencia de otros países. Su objetivo inicial era determinar quién sucedería a Augusto II como rey de Polonia y Lituania, pero en realidad supuso también un nuevo enfrentamiento de los Borbones con los Habsburgo en Europa occidental, como continuación de la guerra de sucesión española. Enfrentó a los partidarios de Federico Augusto II, elector de Sajonia, que reinaría como Augusto III, y a los de Estanislao Leszczynski, que ya había reinado y volvería a reinar como Estanislao I. Augusto III recibió ayuda del Imperio ruso y del Sacro Imperio, con Austria y Sajonia; Estanislao I fue apoyado por Francia, Baviera, el ducado de Saboya, Cerdeña y España.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de sucesión polaca",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_Polaca",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-borbon",
+     "nota": "Apoyó a Estanislao I."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Apoyó a Augusto III."
+    },
+    {
+     "id": "guerra-de-sucesion-austriaca",
+     "nota": "Continuación del mismo duelo dinástico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una guerra dinástica polaca que se convirtió en un nuevo capítulo del duelo Borbón-Habsburgo. Terminó con el tratado de Viena de 1738: Augusto III se quedó Polonia y Estanislao recibió Lorena."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -37257,6 +39796,62 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerra-franco-holandesa",
+   "tipo": "hecho",
+   "titulo": "La guerra franco-neerlandesa (1672-1678)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1672,
+    "hasta": 1678,
+    "texto": "1672 – 1678",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra entre Francia, Münster, Colonia e Inglaterra contra las Provincias Unidas, que terminó con los tratados de Nimega y dejó a Francia como primera potencia militar y comercial de Europa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La guerra franco-neerlandesa, también conocida como guerra franco-holandesa o guerra de Holanda (1672-1678), fue un conflicto bélico entre Francia, Münster, Colonia e Inglaterra contra las Provincias Unidas de los Países Bajos, a la que posteriormente se unieron España, el Sacro Imperio y el elector de Brandeburgo para formar la Cuádruple Alianza. La guerra terminó con los Tratados de Nimega (1678), por los que Francia obtuvo el Franco Condado de España y se convirtió definitivamente en la primera potencia militar, marítima y comercial de Europa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra franco-neerlandesa",
+      "url": "https://es.wikipedia.org/wiki/Guerra_franco-neerlandesa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-nimega-1678",
+     "nota": "Tratado que la cerró."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "La dirigió."
+    },
+    {
+     "id": "casa-de-orange-nassau",
+     "nota": "Guillermo III defendió las Provincias Unidas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El gran intento de Luis XIV de doblegar a las Provincias Unidas, que acabó con ganancias territoriales francesas pero también con una coalición europea en su contra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -44372,6 +46967,62 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "josefinismo",
+   "tipo": "hecho",
+   "titulo": "El josefinismo (1780-1790)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1780,
+    "hasta": 1790,
+    "texto": "1780 – 1790",
+    "fuente": "oficial"
+   },
+   "resumen": "Conjunto de reformas domésticas del emperador José II, que reorganizó la Iglesia de sus Estados según el modelo del Estado ilustrado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El josefinismo es el nombre que recibe en conjunto la política interior de José II, emperador del Sacro Imperio (1765-1790). Durante los diez años en que fue único gobernante de la monarquía de los Habsburgo (1780-1790) intentó legislar una serie de reformas drásticas para remodelar Austria como un Estado ilustrado, lo que provocó una fuerte resistencia dentro y fuera de su imperio, pero le aseguró el recuerdo de «gobernante ilustrado».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Josephinism",
+      "url": "https://en.wikipedia.org/wiki/Josephinism",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "edicto-de-tolerancia-1781",
+     "nota": "Su medida religiosa más conocida."
+    },
+    {
+     "id": "febronianismo",
+     "nota": "Base doctrinal episcopalista."
+    },
+    {
+     "id": "regalismo",
+     "nota": "Control del Estado sobre la Iglesia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La aplicación del reformismo ilustrado al gobierno de la Iglesia: supresión de conventos contemplativos, reorganización de parroquias, tolerancia religiosa y control estatal de la formación del clero."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "joven-bosnia",
    "tipo": "hecho",
    "titulo": "La Joven Bosnia",
@@ -50001,6 +52652,63 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "metodismo",
+   "tipo": "hecho",
+   "titulo": "El metodismo (desde el siglo XVIII)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1730,
+    "aprox": true,
+    "margen": 15,
+    "texto": "siglo XVIII",
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento protestante surgido en la Gran Bretaña del siglo XVIII en el avivamiento evangélico, con teología arminiana y liturgia sencilla, extendido por la misión a todo el Imperio británico y Estados Unidos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El metodismo, movimiento metodista o wesleyano es el nombre habitual de un grupo numeroso y diverso de denominaciones cristianas de la rama del protestantismo. Se originó durante un avivamiento evangélico en Gran Bretaña en el siglo XVIII y, gracias a su vigorosa actividad misionera, se extendió rápidamente por el Imperio británico, Estados Unidos y más allá. Originalmente se dirigió sobre todo a trabajadores, granjeros pobres y esclavos. Su teología es claramente arminiana, con énfasis en que la salvación es para todo el que acepte a Cristo como Salvador; su liturgia es muy sencilla. Se calculan unos 80 millones de metodistas en el mundo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Metodismo",
+      "url": "https://es.wikipedia.org/wiki/Metodismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primer-gran-despertar",
+     "nota": "Avivamiento paralelo en América."
+    },
+    {
+     "id": "anglicanismo",
+     "nota": "Dentro del cual nació."
+    },
+    {
+     "id": "pietismo",
+     "nota": "Corriente evangélica contemporánea."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un avivamiento dentro del anglicanismo que acabó en denominaciones propias, con predicación itinerante y organización en sociedades. Su expansión americana fue enorme."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "mil-anos-extra-pax-romana-1650",
@@ -59377,6 +62085,61 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "paz-de-aquisgran-1748",
+   "tipo": "hecho",
+   "titulo": "La Paz de Aquisgrán (1748)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1748,
+    "texto": "1748",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado firmado el 18 de octubre de 1748 en Aquisgrán que puso fin a la guerra de sucesión austríaca y confirmó a María Teresa, pero dejó sin resolver las tensiones que llevaron a la guerra de los Siete Años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Aquisgrán de 1748, a veces llamado Tratado de Aachen, terminó la guerra de sucesión austríaca tras un congreso reunido el 24 de abril de 1748 en la ciudad imperial libre de Aquisgrán. Los dos antagonistas principales, Gran Bretaña y Francia, abrieron conversaciones en Breda en 1746; el acuerdo se retrasó por las esperanzas británicas de mejorar su posición y, cuando fracasaron, se acordó un borrador el 30 de abril de 1748. La versión final la firmaron el 18 de octubre de 1748 Gran Bretaña, Francia y las Provincias Unidas. Austria, España y Cerdeña tuvieron que aceptar. El tratado no resolvió los problemas que causaron la guerra y la mayoría de los firmantes quedaron descontentos, lo que llevó a la Revolución diplomática y a la guerra de los Siete Años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Treaty of Aix-la-Chapelle (1748)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_(1748)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-sucesion-austriaca",
+     "nota": "Conflicto que cerró."
+    },
+    {
+     "id": "maria-teresa-de-austria",
+     "nota": "Confirmada como archiduquesa."
+    },
+    {
+     "id": "guerra-de-los-siete-anos",
+     "nota": "La paz no resolvió las tensiones."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Una paz de compromiso que confirmó a María Teresa pero dejó Silesia en manos prusianas y a Austria resentida con Gran Bretaña. España obtuvo Parma, Piacenza y Guastalla."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "paz-de-augsburgo-1555",
    "tipo": "hecho",
    "titulo": "La Paz de Augsburgo (1555)",
@@ -59437,6 +62200,230 @@ window.CRONO = {
      "titulo": "Los excluidos",
      "nivel": "hecho",
      "texto": "Quedaron fuera otros grupos protestantes, como zuinglianos y anabaptistas, sin apoyo político suficiente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "paz-de-hubertsburgo-1763",
+   "tipo": "hecho",
+   "titulo": "La Paz de Hubertusburgo (1763)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1763,
+    "texto": "1763",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado firmado el 15 de febrero de 1763 en el castillo de Hubertusburgo por Prusia, Austria y Sajonia, que cerró el frente continental de la guerra de los Siete Años y confirmó Silesia a Prusia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Hubertusburgo fue firmado el 15 de febrero de 1763 en el castillo de Hubertusburgo por Prusia, Austria y Sajonia. Junto con el Tratado de París, firmado cinco días antes, marca el fin de la guerra de los Siete Años. El tratado acabó el conflicto continental sin cambios significativos de las fronteras previas a la guerra. Austria y Sajonia renunciaron a todas las reclamaciones sobre Silesia, cedida a Prusia en 1742 por los tratados de Breslavia y Berlín y en 1745 por la Paz de Dresde. Confirmó Silesia como posesión prusiana y convirtió a Prusia en potencia europea bajo Federico II el Grande, aunque agravó la rivalidad austro-prusiana.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Hubertusburgo",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Hubertusburgo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-los-siete-anos",
+     "nota": "Conflicto que cerró en el continente."
+    },
+    {
+     "id": "paz-de-paris-1763",
+     "nota": "Tratado paralelo, firmado cinco días antes."
+    },
+    {
+     "id": "federico-ii-de-prusia",
+     "nota": "Consolidó su triunfo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El cierre continental de la guerra de los Siete Años: Prusia conservó Silesia y Austria renunció a recuperarla. Marcó el ascenso definitivo de Prusia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "paz-de-los-pirineos-1659",
+   "tipo": "hecho",
+   "titulo": "La Paz de los Pirineos (1659)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1659,
+    "texto": "1659",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado firmado el 7 de noviembre de 1659 en la isla de los Faisanes por Luis de Haro y Mazarino, que puso fin a la guerra entre España y Francia iniciada en 1635.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de los Pirineos fue un tratado internacional suscrito el 7 de noviembre de 1659 por Luis de Haro y Mazarino, plenipotenciarios de los reyes español y francés, en la isla de los Faisanes, para poner fin a las hostilidades iniciadas el 19 de mayo de 1635, durante la guerra de los Treinta Años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de los Pirineos",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_los_Pirineos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "mazarino",
+     "nota": "Negoció el tratado por Francia."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Se casó con María Teresa como parte de la paz."
+    },
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Conflicto en el que se inscribe."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Corona española que firmó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La paz que cerró el frente hispano-francés de la guerra de los Treinta Años y consagró la hegemonía francesa. Se selló con el matrimonio de Luis XIV con María Teresa de Austria."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "paz-de-paris-1763",
+   "tipo": "hecho",
+   "titulo": "La Paz de París (1763)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1763,
+    "texto": "1763",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado firmado el 10 de febrero de 1763 por Gran Bretaña, Francia y España que, con la paz de Hubertusburgo, cerró la guerra de los Siete Años y selló la primacía británica fuera de Europa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de París, también llamado Tratado de 1763, fue firmado el 10 de febrero de 1763 por los reinos de Gran Bretaña, Francia y España, con el acuerdo de Portugal, tras la victoria de Gran Bretaña y Prusia sobre Francia y España en la guerra de los Siete Años. La firma terminó formalmente el conflicto entre Francia y Gran Bretaña por el control de América del Norte y marcó el comienzo de una era de dominio británico fuera de Europa. Gran Bretaña y Francia se devolvieron buena parte del territorio capturado, pero Gran Bretaña se quedó con gran parte de las posesiones francesas en América del Norte; además, aceptó no tratar de erradicar el catolicismo en el Nuevo Mundo. El tratado no involucró a Prusia y Austria, que firmaron por separado la paz de Hubertusburgo cinco días después.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Treaty of Paris (1763)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-los-siete-anos",
+     "nota": "Conflicto que cerró."
+    },
+    {
+     "id": "paz-de-hubertsburgo-1763",
+     "nota": "Tratado paralelo continental."
+    },
+    {
+     "id": "guerra-independencia-estados-unidos",
+     "nota": "La revancha francesa llegó con esta guerra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El reparto colonial que dejó a Gran Bretaña como primera potencia ultramarina: Canadá y la India francesa pasaron a su órbita, y España cedió Florida. Francia quedó humillada y preparó la revancha."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "paz-de-rastatt-1714",
+   "tipo": "hecho",
+   "titulo": "La Paz de Rastatt (1714)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1714,
+    "texto": "1714",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado entre Francia y Austria firmado el 7 de marzo de 1714 en Rastatt que completó la paz de Utrecht y terminó la guerra de sucesión española entre ambas potencias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Rastatt fue un tratado de paz entre Francia y Austria concluido el 7 de marzo de 1714 en la ciudad de Rastatt para terminar la guerra de sucesión española entre ambos países. Siguió al Tratado de Utrecht del 11 de abril de 1713, que había terminado las hostilidades entre Francia y España, por un lado, y Gran Bretaña y las Provincias Unidas, por otro. Fue necesario un tercer tratado en Baden, Suiza, para acabar con las hostilidades entre Francia y el Sacro Imperio. Lo negociaron el mariscal Villars y el príncipe Eugenio de Saboya.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Treaty of Rastatt",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Rastatt",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-utrecht-1713",
+     "nota": "Tratado que completó."
+    },
+    {
+     "id": "guerra-sucesion-espanola-linajes-bizantinos",
+     "nota": "Conflicto que terminó."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "Austria firmante."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La pieza que faltaba para cerrar la guerra de sucesión española: Francia y Austria ajustaron sus diferencias después de Utrecht. Se asocia al equilibrio de poder europeo del XVIII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -60580,6 +63567,62 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "port-royal",
+   "tipo": "hecho",
+   "titulo": "Port-Royal des Champs (1634-1708)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1634,
+    "hasta": 1708,
+    "texto": "1634 – 1708",
+    "fuente": "oficial"
+   },
+   "resumen": "Convento cisterciense femenino al suroeste de París, célebre por la comunidad jansenista que se desarrolló allí entre 1634 y 1708.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Port-Royal des Champs fue un convento cisterciense femenino situado en el valle de Chevreuse, al suroeste de París, célebre por la comunidad religiosa de orientación jansenista que se desarrolló allí desde 1634 hasta 1708.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Port-Royal des Champs",
+      "url": "https://es.wikipedia.org/wiki/Port-Royal-des-Champs",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jansenismo-1640",
+     "nota": "La comunidad que lo hizo célebre."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Ordenó su destrucción."
+    },
+    {
+     "id": "probabilismo",
+     "nota": "Doctrina que combatieron los jansenistas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El centro espiritual del jansenismo francés, ligado a las Petites écoles y a Pascal. Luis XIV lo mandó destruir en 1710 tras años de conflicto con Roma y con la corona."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "positivismo",
    "tipo": "hecho",
    "titulo": "El positivismo de Comte",
@@ -60853,6 +63896,63 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "presbiterianismo",
+   "tipo": "hecho",
+   "titulo": "El presbiterianismo (desde el siglo XVI)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1560,
+    "aprox": true,
+    "margen": 20,
+    "texto": "desde el siglo XVI",
+    "fuente": "oficial"
+   },
+   "resumen": "Rama reformada del protestantismo con gobierno por asambleas de ancianos, originada en Escocia y extendida a Inglaterra y América del Norte.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El presbiterianismo es una parte de la tradición reformada dentro del protestantismo que remonta sus orígenes a Gran Bretaña, particularmente a Escocia. Las iglesias presbiterianas derivan su nombre de la forma presbiteriana de gobierno, regida por asambleas representativas de ancianos. Un gran número de iglesias reformadas se organizan así, pero el término «presbiteriano» se aplica a menudo a las iglesias con raíces en la Iglesia de Escocia y a varios grupos disidentes ingleses de la guerra civil. La teología presbiteriana enfatiza la soberanía de Dios, la autoridad de las Escrituras y la necesidad de la gracia mediante la fe en Cristo. El gobierno presbiteriano quedó asegurado en Escocia por las Actas de la Unión de 1707.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Presbiterianismo",
+      "url": "https://es.wikipedia.org/wiki/Presbiterianismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "puritanismo",
+     "nota": "Aliado en la guerra civil inglesa."
+    },
+    {
+     "id": "anglicanismo",
+     "nota": "Iglesia establecida frente a la que se definió."
+    },
+    {
+     "id": "acta-de-union-1707",
+     "nota": "Aseguró su posición en Escocia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El sistema de gobierno eclesiástico por ancianos y asambleas, nacido de Calvino y desarrollado en Escocia. Fue la confesión dominante en Escocia y una fuerza política en la guerra civil inglesa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "prestamo-rothschild-1832",
@@ -61860,6 +64960,63 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "probabilismo",
+   "tipo": "hecho",
+   "titulo": "El probabilismo (fines del XVI-fines del XVII)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1575,
+    "hasta": 1700,
+    "aprox": true,
+    "texto": "fines del XVI – fines del XVII",
+    "fuente": "oficial"
+   },
+   "resumen": "Doctrina de teología moral que permite obrar con libertad si hay una posibilidad, aunque sea pequeña, de que el resultado sea bueno; defendida por jesuitas y criticada por los jansenistas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El probabilismo es una doctrina de teología y filosofía moral cristiana basada en la idea de que es justificado realizar una acción, aun en contra de la opinión general o del consenso social, si hay una posibilidad, aunque sea pequeña, de que sus resultados posteriores sean buenos, optando así por la libertad. Se desarrolló en el ambiente escolástico español de la Escuela de Salamanca entre finales del siglo XVI y finales del XVII, y lo defendieron sobre todo teólogos jesuitas, que lo propagaron por Europa y América. Su decadencia definitiva llegó en el siglo XVIII, cuando lo criticaron duramente los jansenistas y Blaise Pascal en sus Cartas provinciales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Probabilismo",
+      "url": "https://es.wikipedia.org/wiki/Probabilismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Sus principales defensores."
+    },
+    {
+     "id": "jansenismo-1640",
+     "nota": "Su gran adversario."
+    },
+    {
+     "id": "port-royal",
+     "nota": "Foco jansenista desde el que se combatió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un método de moral práctica que daba peso a la libertad del sujeto frente a la norma probable. La disputa con el jansenismo y Pascal lo convirtió en un debate central del catolicismo del XVII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "proclamacion-de-la-republica-en-brasil-1889",
    "tipo": "hecho",
    "titulo": "Brasil proclama la República (1889)",
@@ -61909,6 +65066,62 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "propaganda-fide",
+   "tipo": "hecho",
+   "titulo": "Propaganda Fide (1622-2022)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1622,
+    "hasta": 2022,
+    "texto": "1622 – 2022",
+    "fuente": "oficial"
+   },
+   "resumen": "Congregación de la Curia romana creada en 1622 por Gregorio XV para organizar las misiones; en 2022 se fusionó en el Dicasterio para la Evangelización.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Congregación para la Evangelización de los Pueblos fue una congregación de la Curia romana responsable del trabajo misionero y sus actividades relacionadas. Se la conocía por su antiguo título de Sagrada Congregación para la Propagación de la Fe, o simplemente Propaganda Fide. La fundó el papa Gregorio XV en 1622 para organizar el trabajo misionero de las distintas instituciones religiosas, y en 1627 Urbano VIII estableció dentro de ella un colegio de formación para misioneros, el Pontificio Colegio Urbano. El término moderno «propaganda» deriva del nombre de la congregación. En 1967 Pablo VI la renombró Congregación para la Evangelización de los Pueblos y en 2022 se fusionó con el Pontificio Consejo para la Promoción de la Nueva Evangelización en el Dicasterio para la Evangelización.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Congregation for the Evangelization of Peoples",
+      "url": "https://en.wikipedia.org/wiki/Congregation_for_the_Evangelization_of_Peoples",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "querella-de-los-ritos",
+     "nota": "Intervino en la disputa china."
+    },
+    {
+     "id": "compania-de-jesus",
+     "nota": "Brazo misionero principal."
+    },
+    {
+     "id": "urbano-viii",
+     "nota": "Fundó su colegio de misiones en 1627."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El organismo que centralizó las misiones católicas en la época de la expansión europea. Su sede, en el Palazzo Ferratini, contó con Bernini y Borromini."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "protestas-de-tiananmen-1989",
@@ -62376,6 +65589,67 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "puritanismo",
+   "tipo": "hecho",
+   "titulo": "El puritanismo (siglos XVI-XVII)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1560,
+    "aprox": true,
+    "margen": 20,
+    "texto": "siglos XVI-XVII",
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento religioso inglés que buscaba purificar la Iglesia de Inglaterra de las prácticas católicas, de teología calvinista, que llegó al poder en la guerra civil y se fragmentó tras 1660.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los puritanos no estaban de acuerdo con la limitada extensión de la Reforma inglesa y con la tolerancia de la Iglesia de Inglaterra hacia prácticas asociadas con la Iglesia católica. Se formaron e identificaron con varios grupos religiosos que abogaban por una mayor pureza de adoración y doctrina, así como por la piedad personal y colectiva. Adoptaron una teología reformada en la tradición calvinista. Algunos defendieron la conversión de todo el cristianismo en iglesias autónomas; estos separatistas e independientes se hicieron prominentes en la década de 1640. A finales de la década de 1630 los puritanos estaban aliados con el creciente mundo comercial, con la oposición parlamentaria a la prerrogativa real y con los presbiterianos escoceses, y se convirtieron en una fuerza política importante; llegaron al poder como resultado de la primera guerra civil inglesa (1642-1646). Casi todo el clero puritano abandonó la Iglesia de Inglaterra tras la restauración de 1660 y la Ley de Uniformidad de 1662.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Puritanismo",
+      "url": "https://es.wikipedia.org/wiki/Puritanismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-civil-inglesa",
+     "nota": "Fuerza del bando parlamentario."
+    },
+    {
+     "id": "presbiterianismo",
+     "nota": "Aliado escocés."
+    },
+    {
+     "id": "anglicanismo",
+     "nota": "Iglesia que querían purificar."
+    },
+    {
+     "id": "padres-peregrinos-1620",
+     "nota": "Puritanos separatistas en América."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El ala radical del protestantismo inglés, calvinista y hostil al ceremonial católico, que dominó la política durante la guerra civil y el Protectorado y luego se refugió en las denominaciones inconformistas y en Nueva Inglaterra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "putsch-de-munich-1923",
    "tipo": "hecho",
    "titulo": "El Putsch de Múnich (1923)",
@@ -62552,6 +65826,62 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "querella-de-los-ritos",
+   "tipo": "hecho",
+   "titulo": "La querella de los ritos en China (1645-1742)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1645,
+    "hasta": 1742,
+    "texto": "1645 – 1742 (revisada en 1939)",
+    "fuente": "oficial"
+   },
+   "resumen": "Disputa entre misioneros católicos en China sobre si los ritos confucianos y el culto a los antepasados eran compatibles con el cristianismo; Roma prohibió los ritos en 1704 y reafirmó la prohibición en 1742.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La querella de los ritos chinos fue una disputa entre misioneros católicos sobre el carácter religioso del confucianismo y de los ritos chinos durante los siglos XVII y XVIII. Se discutía si las prácticas chinas de veneración de los antepasados y otros ritos formales eran religiosas y, por tanto, incompatibles con la fe católica. Los jesuitas sostenían que eran ritos seculares compatibles con el cristianismo, dentro de ciertos límites, y que debían tolerarse; los dominicos y franciscanos no estaban de acuerdo y lo denunciaron a Roma. La Congregación de Propaganda Fide dio la razón a los dominicos en 1645 y a los jesuitas en 1656. Clemente XI prohibió los ritos en 1704 y Benedicto XIV reafirmó la prohibición en 1742 y prohibió debatir. En 1939 Pío XII autorizó a los católicos chinos a observar los ritos ancestrales y a participar en ceremonias en honor de Confucio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Chinese Rites controversy",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Rites_controversy",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Defendía la compatibilidad de los ritos."
+    },
+    {
+     "id": "propaganda-fide",
+     "nota": "Congregación que intervino en la disputa."
+    },
+    {
+     "id": "urbano-viii",
+     "nota": "Papa en los primeros años del conflicto."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Uno de los grandes conflictos misioneros de la época moderna: la adaptación jesuita al contexto chino frente a la rigidez de otras órdenes. Roma acabó prohibiendo los ritos y la decisión no se revisó hasta 1939."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "quietismo-molinos-1675",
@@ -63534,6 +66864,57 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "regalismo",
+   "tipo": "hecho",
+   "titulo": "El regalismo",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Conjunto de teorías y prácticas que defendían el derecho de los reyes a controlar la Iglesia en sus reinos frente al papa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El regalismo es el conjunto de teorías y prácticas que sustentaban el derecho privativo o privilegio de los reyes sobre determinadas regalías, derechos y prerrogativas inherentes a su soberanía, con la finalidad de controlar la acción de la Iglesia, especialmente en los asuntos que podían entrar en conflicto con los privilegios, derechos y prerrogativas del papa. Por eso es un concepto aplicable a las monarquías de la cristiandad latina u occidental y, tras la Reforma protestante, únicamente a los países católicos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Regalismo",
+      "url": "https://es.wikipedia.org/wiki/Regalismo",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "galicanismo",
+     "nota": "Versión francesa del control del rey sobre la Iglesia."
+    },
+    {
+     "id": "febronianismo",
+     "nota": "Corriente episcopalista alemana."
+    },
+    {
+     "id": "josefinismo",
+     "nota": "Reformismo religioso del emperador José II."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La doctrina que justificaba el control regio de la Iglesia: nombramientos, rentas, tribunales y comunicaciones con Roma. Se aplicó en España, Francia, Austria y Nápoles, y culminó en el reformismo ilustrado del XVIII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "regnans-in-excelsis-1570",
    "tipo": "hecho",
    "titulo": "Bula Regnans in excelsis (1570)",
@@ -64432,6 +67813,65 @@ window.CRONO = {
      "titulo": "La Constitución",
      "nivel": "hecho",
      "texto": "Parlamento de dos cámaras, monarquía limitada y voto ligado a la propiedad; la fuente señala el peso del ejército en el orden público."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "restauracion-inglesa-1660",
+   "tipo": "hecho",
+   "titulo": "La Restauración inglesa (1660)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1660,
+    "texto": "1660",
+    "fuente": "oficial"
+   },
+   "resumen": "Restablecimiento de la monarquía inglesa en Carlos II en 1660, tras la caída de la república de Cromwell.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Restauración inglesa o Restauración de los Estuardo es el nombre del periodo de la historia de Inglaterra que comenzó en 1660, cuando se restableció la monarquía en la figura de Carlos II tras la Revolución inglesa. El término se aplica tanto a los hechos que provocaron la caída de la república establecida por Oliver Cromwell y la recuperación de la monarquía como forma de gobierno, como al periodo inmediato a la subida al trono de Carlos II.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Restauración inglesa",
+      "url": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_inglesa",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "oliver-cromwell",
+     "nota": "Su república cayó."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía restaurada."
+    },
+    {
+     "id": "guerra-civil-inglesa",
+     "nota": "Conflicto previo."
+    },
+    {
+     "id": "revolucion-inglesa-1642",
+     "nota": "Proceso que la precedió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El regreso de los Estuardo y del teatro, la corte y la Iglesia de Inglaterra, con un rey que ya no pudo gobernar sin el Parlamento. Abrió el camino a la Revolución Gloriosa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -67304,6 +70744,61 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "royal-exchange",
+   "tipo": "hecho",
+   "titulo": "El Royal Exchange de Londres (desde 1571)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1571,
+    "texto": "desde 1571",
+    "fuente": "oficial"
+   },
+   "resumen": "Edificio del centro de Londres creado por Thomas Gresham como centro de comercio de la City y sede histórica de la Bolsa de Londres y del mercado de seguros Lloyd's.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Royal Exchange es un edificio del centro de Londres, construido para albergar la Bolsa de Londres, que hoy opera en otro lugar. Lo fundó en el siglo XVI el comerciante Sir Thomas Gresham, a sugerencia de su factor Richard Clough, como centro de comercio de la City. El solar lo aportaron la City of London Corporation y la Worshipful Company of Mercers, que aún comparten la propiedad. La fundación la inauguró la reina Isabel I, que le concedió el título «real». Reconstruido en la década de 1840, el edificio neoclásico actual tiene planta trapezoidal y lo flanquean Cornhill y Threadneedle Street. El edificio ha sido destruido por el fuego dos veces y reconstruido; el actual lo diseñó William Tite. El solar albergó también el mercado de seguros Lloyd's durante casi 150 años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Royal Exchange, London",
+      "url": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "lloyds-de-londres-1689",
+     "nota": "Tuvo su mercado en el mismo solar."
+    },
+    {
+     "id": "banco-de-inglaterra",
+     "nota": "Institución vecina de la City."
+    },
+    {
+     "id": "bolsa-de-amberes-1531",
+     "nota": "Bolsa anterior y modelo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El centro comercial de la City londinense y la sede de la Bolsa hasta que esta se trasladó. En sus escalones se leen todavía proclamas reales."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "royal-society",
    "tipo": "hecho",
    "titulo": "Royal Society",
@@ -69712,6 +73207,62 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "sinodo-de-pistoya",
+   "tipo": "hecho",
+   "titulo": "El Sínodo de Pistoya (1786-1794)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1786,
+    "hasta": 1794,
+    "texto": "1786 – 1794",
+    "fuente": "oficial"
+   },
+   "resumen": "Sínodo diocesano convocado en 1786 por el obispo Scipione de Ricci, de inspiración jansenista, condenado por Pío VI en 1794.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Sínodo de Pistoya fue un sínodo diocesano convocado en 1786 por el obispo Scipione de Ricci y animado por el teólogo Pietro Tamburini, con la intención de reformar la Iglesia católica basándose en las teorías doctrinales del jansenismo. Fue condenado por el papa Pío VI mediante la bula Auctorem Fidei de 1794.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sínodo de Pistoya",
+      "url": "https://es.wikipedia.org/wiki/S%C3%ADnodo_de_Pistoya",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jansenismo-1640",
+     "nota": "Base doctrinal del sínodo."
+    },
+    {
+     "id": "josefinismo",
+     "nota": "Reformismo católico ilustrado de la época."
+    },
+    {
+     "id": "febronianismo",
+     "nota": "Corriente reformista paralela."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un intento de reforma de la Iglesia desde dentro, con apoyo del gran duque de Toscana, que Roma condenó. Es una de las últimas expresiones del jansenismo y del reformismo católico del XVIII."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "sistema-reserva-federal",
    "tipo": "hecho",
    "titulo": "Sistema de la Reserva Federal, EE. UU. (1913)",
@@ -70176,6 +73727,63 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "La primera fundación fue en Colonia, no en Dornach, según la fuente; Dornach es la sede y el lugar de la refundación."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
+   "id": "sociedad-de-los-amigos",
+   "tipo": "hecho",
+   "titulo": "La Sociedad Religiosa de los Amigos (cuáqueros, desde el siglo XVII)",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1650,
+    "aprox": true,
+    "margen": 10,
+    "texto": "mediados del siglo XVII",
+    "fuente": "oficial"
+   },
+   "resumen": "Comunidad cristiana disidente fundada en Inglaterra por George Fox a mediados del siglo XVII, pacifista, sin credo ni jerarquía y extendida a América por William Penn.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Sociedad Religiosa de los Amigos, cuyos miembros son conocidos como cuáqueros, es una comunidad cristiana disidente con características teológicas y prácticas cercanas a la reforma radical, fundada en Inglaterra por George Fox (1624-1691). Se llamaron «amigos»; el pueblo los llamó quakers o «tembladores», quizá por la instrucción de Fox de «temblar en el nombre del Señor». Se extendieron a Estados Unidos por la actividad de William Penn, sobre todo en Pensilvania. No tienen credo oficial, dogmas, ritos ni líder incuestionable, y son considerados una de las iglesias históricamente pacifistas. Creen en la capacidad de cada persona de experimentar la luz interior. Algunos cuáqueros fundaron bancos e instituciones financieras, como Barclays y Lloyds.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sociedad Religiosa de los Amigos",
+      "url": "https://es.wikipedia.org/wiki/Sociedad_Religiosa_de_los_Amigos",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "padres-peregrinos-1620",
+     "nota": "Otro grupo disidente inglés en América."
+    },
+    {
+     "id": "puritanismo",
+     "nota": "Comparte el radicalismo reformado inglés."
+    },
+    {
+     "id": "banco-barings",
+     "nota": "La banca británica y sus redes disidentes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "Un movimiento religioso radical que rechazaba la jerarquía, el juramento y la guerra, y que tuvo un peso desproporcionado en el comercio y la banca británicos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "religion"
@@ -73524,6 +77132,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "toma-de-la-bastilla",
+   "tipo": "hecho",
+   "titulo": "La toma de la Bastilla (1789)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1789,
+    "texto": "1789",
+    "fuente": "oficial"
+   },
+   "resumen": "Asalto a la fortaleza de la Bastilla en París el 14 de julio de 1789, símbolo del fin del Antiguo Régimen y punto de partida de la Revolución francesa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La toma de la Bastilla se produjo en París el martes 14 de julio de 1789. A pesar de que la fortaleza medieval conocida como la Bastilla solo custodiaba a siete prisioneros, su caída en manos de los revolucionarios parisinos supuso simbólicamente el fin del Antiguo Régimen y el punto inicial de la Revolución francesa. La rendición de la prisión, símbolo del despotismo de la monarquía francesa, provocó un seísmo social tanto en Francia como en el resto de Europa. Desde 1880 el 14 de julio es el Día Nacional de Francia, pero no para celebrar la toma de la Bastilla en sí, sino para recordar la Fiesta de la Federación de 1790.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Toma de la Bastilla",
+      "url": "https://es.wikipedia.org/wiki/Toma_de_la_Bastilla",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Punto de partida simbólico."
+    },
+    {
+     "id": "jacques-necker",
+     "nota": "Su destitución fue uno de los detonantes."
+    },
+    {
+     "id": "el-terror",
+     "nota": "Fase posterior del proceso."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El asalto a una prisión casi vacía que se convirtió en el símbolo de la Revolución. La destitución de Necker el 11 de julio fue uno de los detonantes."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "torches-of-freedom-1929",
    "tipo": "hecho",
    "titulo": "Torches of Freedom (1929)",
@@ -74297,6 +77960,61 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "tratado-de-nimega-1678",
+   "tipo": "hecho",
+   "titulo": "Los Tratados de Nimega (1678)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1678,
+    "texto": "1678",
+    "fuente": "oficial"
+   },
+   "resumen": "Conjunto de tratados firmados en 1678 en Nimega que pusieron fin a la guerra franco-neerlandesa y acercaron la frontera norte de Francia a su trazado moderno.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Nimega fue un tratado de paz firmado el 20 de agosto de 1678 en Nimega, entre España y las Provincias Unidas, por un lado, y el reino de Francia, por otro, que puso fin a la guerra franco-neerlandesa. El más importante de los tratados fue el primero, que estableció la paz entre Francia y las Provincias Unidas y colocó la frontera norte de Francia muy cerca de su posición moderna.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratados de Nimega",
+      "url": "https://es.wikipedia.org/wiki/Tratados_de_Nimega",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-franco-holandesa",
+     "nota": "Conflicto que cerró."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Su gran beneficiario."
+    },
+    {
+     "id": "casa-de-habsburgo",
+     "nota": "España cedió el Franco Condado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La paz que consolidó las conquistas de Luis XIV en el norte y el este, y que dejó a Francia como primera potencia militar y comercial de Europa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "tratado-de-paris-1783",
    "tipo": "hecho",
    "titulo": "Tratado de París de 1783",
@@ -74380,6 +78098,61 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo breve de una enciclopedia abierta; no copia el texto de los artículos 4 y 5 y no discute la lectura de Nocera de esos artículos. Siguiendo la regla de seguir el dinero y el poder, queda abierto cómo se pagaron en la práctica las deudas del artículo 4, quiénes eran los acreedores británicos y qué peso tuvieron los intereses de los bancos y de los comerciantes en la negociación. No consta aquí y queda como tema abierto, no como dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-de-ryswick-1697",
+   "tipo": "hecho",
+   "titulo": "El Tratado de Rijswijk (1697)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1697,
+    "texto": "1697",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado de paz firmado en dos partes en 1697 en Rijswijk que terminó la guerra de los Nueve Años entre Francia y la Gran Alianza.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Tratado de Rijswijk, también llamado de Ryswick, es el tratado de paz que da fin a la guerra de los Nueve Años, que enfrentó a Francia con España, Inglaterra, las Provincias Unidas y el Sacro Imperio. Se firmó en Rijswijk, en Holanda Meridional, en dos partes: la primera el 20 de septiembre de 1697 entre Francia, España, Inglaterra y las Provincias Unidas, y la segunda el 30 de octubre de 1697 entre Francia y el Sacro Imperio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Rijswijk",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Rijswijk",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-los-nueve-anos",
+     "nota": "Conflicto que cerró."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "Firmó la paz."
+    },
+    {
+     "id": "guillermo-iii-de-inglaterra",
+     "nota": "Su legitimidad quedó reconocida."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El tratado que reconoció a Guillermo III como rey de Inglaterra y devolvió a Lorena y las ganancias del Rin, aunque mantuvo Alsacia en manos francesas. No resolvió la sucesión española."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
     }
    ],
    "vista": "politica"
@@ -95844,6 +99617,62 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "jacques-necker",
+   "tipo": "persona",
+   "titulo": "Jacques Necker (1732-1804)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1732,
+    "hasta": 1804,
+    "texto": "1732 – 1804",
+    "fuente": "oficial"
+   },
+   "resumen": "Banquero ginebrino que fue ministro de Hacienda de Luis XVI, publicó por primera vez el presupuesto del Estado y cayó poco antes de la toma de la Bastilla.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Jacques Necker (Ginebra, 30 de septiembre de 1732-Coppet, 9 de abril de 1804) fue un banquero ginebrino que se desempeñó como ministro de Hacienda de Luis XVI y desempeñó un papel clave en la historia francesa antes y durante el primer periodo de la Revolución francesa. Ocupó el cargo de finanzas entre 1777 y 1781 y es recordado por dar en 1781 el paso sin precedentes de hacer público el presupuesto del país, una novedad en una monarquía absoluta donde las finanzas se mantenían en secreto. En 1788, la acumulación de intereses de la deuda nacional llevó a Francia a una crisis fiscal y Necker fue llamado. Cuando fue destituido el 11 de julio de 1789, fue un factor que provocó el asalto a la Bastilla; en dos días el rey y la asamblea lo llamaron. Entró triunfante e intentó acelerar la reforma fiscal, pero ante la oposición de la Asamblea Constituyente dimitió en septiembre de 1790.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jacques Necker",
+      "url": "https://es.wikipedia.org/wiki/Jacques_Necker",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "toma-de-la-bastilla",
+     "nota": "Su destitución fue uno de los detonantes."
+    },
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": "Vivió su primera fase como ministro."
+    },
+    {
+     "id": "banco-real-de-francia",
+     "nota": "Antecedente de las finanzas públicas francesas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El banquero que intentó ordenar las cuentas de la monarquía francesa y hacerlas públicas. Su destitución el 11 de julio de 1789 encendió París y precipitó la toma de la Bastilla."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "jaime-caruana",
    "tipo": "persona",
    "titulo": "Jaime Caruana",
@@ -103593,6 +107422,62 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "mazarino",
+   "tipo": "persona",
+   "titulo": "El cardenal Mazarino (1602-1661)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1602,
+    "hasta": 1661,
+    "texto": "1602 – 1661",
+    "fuente": "oficial"
+   },
+   "resumen": "Cardenal y diplomático italiano que sucedió a Richelieu como ministro principal de Francia y gobernó de hecho durante la minoría de Luis XIV.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Jules Raymond Mazarin, conocido como el cardenal Mazarino (Pescina, Abruzos, 14 de julio de 1602-Vincennes, 9 de marzo de 1661), fue un hábil diplomático, cardenal y político italiano, primero al servicio del papa y más tarde al servicio de los reyes de Francia Luis XIII y Luis XIV. Fue el sucesor del cardenal Richelieu como ministro principal de Francia. Mazarino, que no era sacerdote, obtuvo el nombramiento de cardenal a propuesta del rey Luis XIII por los servicios prestados a la monarquía.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cardenal Mazarino",
+      "url": "https://es.wikipedia.org/wiki/Cardenal_Mazarino",
+      "consultado": "2026-12-01"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "richelieu",
+     "nota": "Su antecesor."
+    },
+    {
+     "id": "luis-xiv",
+     "nota": "A quien sirvió y educó."
+    },
+    {
+     "id": "paz-de-los-pirineos-1659",
+     "nota": "Negoció el tratado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "El hombre fuerte de Francia entre 1642 y 1661: dirigió la guerra de los Treinta Años en su fase final, negoció la Paz de los Pirineos y consolidó la monarquía absoluta que heredaría Luis XIV."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "menachem-mendel-schneerson",
