@@ -296,6 +296,12 @@
     return salida.sort((a, b) => a.orbe - b.orbe);
   }
 
+  /* Luna en UT: [longitud, latitud, distancia en km]. La latitud sirve para los eclipses. */
+  function lunaUt(jdUtc) {
+    const [y, m] = fechaDesdeJd(jdUtc);
+    return luna(julianoTT(jdUtc, y, m));
+  }
+
   window.MOTOR = { posiciones, longitudCuerpo, jdDesdeFecha, fechaDesdeJd, signo, estrellasCerca, longitudEstrella, robsonDe,
-                   ESTRELLAS, deltaT, nutacionLon };
+                   ESTRELLAS, deltaT, nutacionLon, lunaUt };
 })();

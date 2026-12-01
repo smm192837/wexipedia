@@ -63,6 +63,7 @@
 
   function nav(pk) {
     return `<nav class="t-nav"><a href="#/transitos" class="${pk ? "" : "on"}">Mapa de color</a>` +
+      `<a href="#/transitos/ano/${HOY.getFullYear()}" class="${pk === "ano" ? "on" : ""}">Un año</a>` +
       `<a href="#/eje" class="t-eje">Eje cronológico →</a></nav>`;
   }
 
@@ -117,7 +118,9 @@
     const h = cabecera(null, "Mapa de color: Júpiter, Saturno, Urano, Neptuno y Plutón por los signos",
       `Una columna por planeta y el tiempo en vertical, como en el eje: ${MAPA_B} arriba y ${MAPA_A} abajo. ` +
       `Cada bloque es un signo con lo que dura el tránsito. La línea roja marca hoy. Pulsa un bloque para ver los hechos de Wexipedia de esa ventana. ` +
-      `<a href="#" id="m-hoy">Ir a hoy</a>`);
+      `<a href="#" id="m-hoy">Ir a hoy</a>`) +
+      `<form class="a-barra" id="m-ano"><label>Ver un año día a día (cruces y eclipses): <input type="number" min="${ANO_A}" max="${ANO_B}" value="${HOY.getFullYear()}"></label>` +
+      `<button type="submit" class="chip">Abrir</button><span class="t-nota">También pulsando en la regla de años.</span></form>`;
     let ley = `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
       `<button type="button" class="chip" data-s="${i}" style="--c:var(--s${i})" aria-pressed="${!OCULTOS.has(i)}"><i></i>${GLIFO[i]} ${esc(x)}</button>`).join("") +
       `<button type="button" class="chip m-todos" data-todos="1">Todos</button></div>` +
@@ -168,6 +171,144 @@
       `La duración va de la primera entrada en el signo a la salida definitiva: las vueltas atrás por retrogradación de menos de 3 años quedan dentro y se ven como franjas finas del otro color. ` +
       `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`;
     return h + ley + `<div class="m-wrap">${cab}${plot}</div>` + nota + `</main>`;
+  }
+
+  /* Vista de un año (2026-12-01): cruces exactos y eclipses calculados en el
+     navegador, al lado de los hechos de Wexipedia con día conocido. Sin autor.
+     Marte solo entra aquí, como cruce suelto: no tiene columna en el mapa. */
+  const ANO_A = 1600, ANO_B = 2099;   // Plutón no se calcula después de 2099
+  const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  const CUERPOS_ANO = ["Marte", "Júpiter", "Saturno", "Urano", "Neptuno", "Plutón"];
+  const SIMB = { Marte: "♂", "Júpiter": "♃", Saturno: "♄", Urano: "♅", Neptuno: "♆", "Plutón": "♇" };
+  const ASP = [[0, "☌", "conjunción"], [90, "□", "cuadratura"], [-90, "□", "cuadratura"], [180, "☍", "oposición"]];
+  const FILTROS = { marte: "♂︎ Marte", lentos: "Planetas lentos", eclipses: "Eclipses" };
+  let APAGADOS;
+  try { APAGADOS = new Set(JSON.parse(localStorage.getItem("crono.anoOcultos") || "[]")); } catch (e) { APAGADOS = new Set(); }
+
+  const dif = (a, b) => ((((a - b + 180) % 360) + 360) % 360) - 180;
+  /* Instante en que f pasa por cero entre a y b (f cambia de signo). */
+  function raiz(f, a, b) {
+    let fa = f(a);
+    for (let i = 0; i < 22; i++) {
+      const c = (a + b) / 2, fc = f(c);
+      if ((fc >= 0) === (fa >= 0)) { a = c; fa = fc; } else b = c;
+    }
+    return (a + b) / 2;
+  }
+
+  /* Eclipse en una luna nueva o llena: la separación mínima frente a los radios
+     aparentes (sombra de la Tierra ampliada un 2 %, regla de Danjon). */
+  function eclipse(M, jd, llena) {
+    const R = Math.PI / 180;
+    const [, lat, dist] = M.lunaUt(jd);
+    const par = Math.asin(6378.14 / dist) / R;                       // paralaje de la Luna
+    const sl = Math.asin(0.272481 * Math.sin(par * R)) / R;          // radio aparente de la Luna
+    const ps = 8.794 / 3600, ss = 959.63 / 3600;                     // Sol a 1 UA
+    const d = Math.abs(lat) * 0.9955;                                // inclinación relativa de la órbita
+    if (!llena) {
+      if (d >= par - ps + sl + ss) return null;
+      return { n: "Eclipse solar", det: d < par - ps ? "central (total, anular o mixto)" : "parcial" };
+    }
+    const u = 1.02 * (0.99834 * par - ss + ps), pen = 1.02 * (0.99834 * par + ss + ps);
+    if (d < u - sl) return { n: "Eclipse lunar", det: "total" };
+    if (d < u + sl) return { n: "Eclipse lunar", det: "parcial" };
+    return d < pen + sl ? { n: "Eclipse lunar", det: "penumbral" } : null;
+  }
+
+  const CIELO_ANO = {};
+  function cieloDelAno(y) {
+    if (CIELO_ANO[y]) return CIELO_ANO[y];
+    const M = window.MOTOR;
+    const jd0 = M.jdDesdeFecha(y, 1, 1), jd1 = M.jdDesdeFecha(y + 1, 1, 1), n = Math.round(jd1 - jd0);
+    const lon = (c, jd) => { const f = M.fechaDesdeJd(jd); return M.longitudCuerpo(c, jd, f[0], f[1]); };
+    const dias = {};
+    CUERPOS_ANO.forEach(c => { dias[c] = Array.from({ length: n + 1 }, (_, i) => lon(c, jd0 + i)); });
+    const ev = [];
+    CUERPOS_ANO.forEach((a, i) => CUERPOS_ANO.slice(i + 1).forEach(b => {
+      ASP.forEach(([ang, g, nom]) => {
+        for (let k = 0; k < n; k++) {
+          if (dias[a][k] == null || dias[b][k] == null || dias[a][k + 1] == null || dias[b][k + 1] == null) continue;
+          const v0 = dif(dias[a][k] - dias[b][k], ang), v1 = dif(dias[a][k + 1] - dias[b][k + 1], ang);
+          if ((v0 >= 0) === (v1 >= 0) || Math.abs(v1 - v0) > 90) continue;
+          const jd = raiz(x => dif(lon(a, x) - lon(b, x), ang), jd0 + k, jd0 + k + 1);
+          ev.push({ jd, tipo: a === "Marte" ? "marte" : "lentos", g: `${SIMB[a]}︎ ${g} ${SIMB[b]}︎`,
+            txt: `${a} ${nom} ${b}`, det: `${a} ${M.signo(lon(a, jd))} · ${b} ${M.signo(lon(b, jd))}` });
+        }
+      });
+    }));
+    const elong = jd => dif(M.lunaUt(jd)[0], lon("Sol", jd));
+    let v0 = [elong(jd0), dif(elong(jd0), 180)];
+    for (let k = 0; k < n; k++) {
+      const e = elong(jd0 + k + 1), v1 = [e, dif(e, 180)];
+      [0, 1].forEach(i => {
+        if (v0[i] < 0 && v1[i] >= 0 && v1[i] - v0[i] < 90) {
+          const jd = raiz(x => i ? dif(elong(x), 180) : elong(x), jd0 + k, jd0 + k + 1);
+          const ec = eclipse(M, jd, i === 1);
+          if (ec) ev.push({ jd, tipo: "eclipses", g: i ? "☾" : "☉", txt: `${ec.n} ${ec.det}`,
+            det: i ? `Luna ${M.signo(M.lunaUt(jd)[0])}` : `Sol ${M.signo(lon("Sol", jd))}` });
+        }
+      });
+      v0 = v1;
+    }
+    ev.forEach(x => {
+      const f = M.fechaDesdeJd(x.jd), h = Math.round((f[2] % 1) * 24 * 60);
+      x.m = f[1]; x.d = Math.floor(f[2]);
+      x.hora = `${String(Math.floor(h / 60) % 24).padStart(2, "0")}:${String(h % 60).padStart(2, "0")}`;
+    });
+    return (CIELO_ANO[y] = ev);
+  }
+
+  /* Hechos con día exacto: los mismos que usa «Cielo ese día» (datos.js). */
+  function hechosDelAno(y) {
+    const C = window.CRONO && window.CRONO.cielo;
+    const titulo = {};
+    D.fichas.forEach(f => { titulo[f[0]] = f; });
+    return Object.entries((C && C.dias) || {}).map(([id, v]) => {
+      const p = String(v.fecha).split("-").map(Number);
+      return p[0] === y && titulo[id] ? { id, m: p[1], d: p[2], t: titulo[id][1] } : null;
+    }).filter(Boolean);
+  }
+
+  function irAno(y, extra) { location.hash = `#/transitos/ano/${Math.max(ANO_A, Math.min(ANO_B, y))}${extra || ""}`; }
+
+  function ano(y, q) {
+    const de = q.get("de"), marca = (q.get("dia") || "").split("-").map(Number);
+    let h = cabecera("ano", `El cielo de ${y}, día a día`, "");
+    h += `<div class="a-barra"><button type="button" class="chip" data-ano="${y - 1}"${y <= ANO_A ? " disabled" : ""} aria-label="Año anterior">‹ ${y - 1}</button>` +
+      `<form id="a-form"><label>Año <input id="a-num" type="number" min="${ANO_A}" max="${ANO_B}" value="${y}"></label></form>` +
+      `<button type="button" class="chip" data-ano="${y + 1}"${y >= ANO_B ? " disabled" : ""} aria-label="Año siguiente">${y + 1} ›</button>` +
+      (de ? `<a class="a-volver" href="#${esc(de)}">← Volver a la ficha</a>` : "") +
+      `<span class="a-filtros" role="group" aria-label="Qué se enseña">` + Object.keys(FILTROS).map(k =>
+        `<button type="button" class="chip" data-f="${k}" aria-pressed="${!APAGADOS.has(k)}">${FILTROS[k]}</button>`).join("") + `</span></div>`;
+    if (!window.MOTOR || !window.MOTOR.lunaUt) return h + `<p class="t-vacio">El motor del cielo no está cargado.</p></main>`;
+    const cielo = cieloDelAno(y).filter(x => !APAGADOS.has(x.tipo)), hechos = hechosDelAno(y);
+    h += `<div class="a-tabla"><div class="a-fila a-th"><span>Día</span><span>Cielo calculado · hora UT</span><span>Wexipedia · hechos con día</span></div>`;
+    let vacios = [];
+    const volcar = () => {
+      if (!vacios.length) return;
+      const n = vacios.length > 1 ? `${vacios[vacios.length - 1]} a ${vacios[0]}` : vacios[0];
+      h += `<div class="a-hueco">${n[0].toUpperCase() + n.slice(1)}: nada que enseñar</div>`;
+      vacios = [];
+    };
+    for (let m = 12; m >= 1; m--) {   // diciembre arriba, como el eje
+      const c = cielo.filter(x => x.m === m), w = hechos.filter(x => x.m === m);
+      if (!c.length && !w.length) { vacios.push(MESES[m - 1]); continue; }
+      volcar();
+      h += `<h3 class="a-mes">${MESES[m - 1]}</h3>`;
+      [...new Set([...c, ...w].map(x => x.d))].sort((a, b) => b - a).forEach(d => {
+        const marcado = marca[0] === y && marca[1] === m && marca[2] === d;
+        h += `<div class="a-fila${marcado ? " a-marca" : ""}"><span class="a-d">${d}</span><div>` +
+          c.filter(x => x.d === d).sort((a, b) => b.jd - a.jd).map(x =>
+            `<div class="a-ev a-${x.tipo}"><span class="a-g">${x.g}</span><span><b>${esc(x.txt)}</b> <small>${x.hora} · ${esc(x.det)}</small></span></div>`).join("") +
+          `</div><div>` + w.filter(x => x.d === d).map(x =>
+            `<a class="a-h" style="--c:${window.colorDeFicha ? window.colorDeFicha(x.id) : "var(--linea)"}" href="#${esc(x.id)}">${esc(x.t)}</a>`).join("") + `</div></div>`;
+      });
+    }
+    volcar();
+    h += `</div><p class="t-nota">Cruces: solo el instante exacto de conjunción, cuadratura y oposición entre Marte, Júpiter, Saturno, Urano, Neptuno y Plutón. ` +
+      `Eclipses: calculados con la latitud y la distancia de la Luna; la visibilidad desde un lugar no se calcula. ` +
+      `Hechos: solo los que tienen día conocido en la ficha. Que caigan cerca no indica relación. El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`;
+    return h + `</main>`;
   }
 
   function cabecera(pk, titulo, sub) {
@@ -326,8 +467,30 @@
     const r = p.split("/").filter(Boolean);
     const cont = document.getElementById("transitos");
     if (!cont) return;
+    if (r[0] === "transitos" && r[1] === "ano") {
+      const y = Math.max(ANO_A, Math.min(ANO_B, parseInt(r[2], 10) || HOY.getFullYear()));
+      cont.innerHTML = ano(y, q);
+      cont.scrollTo(0, 0);
+      const m = cont.querySelector(".a-marca");
+      if (m) cont.scrollTo({ top: m.getBoundingClientRect().top - cont.getBoundingClientRect().top - 220 });
+      const extra = qs ? `?${qs}` : "";
+      cont.querySelectorAll("[data-ano]").forEach(b => b.onclick = () => irAno(+b.dataset.ano, q.get("de") ? `?de=${encodeURIComponent(q.get("de"))}` : ""));
+      const form = document.getElementById("a-form");
+      if (form) form.onsubmit = e => { e.preventDefault(); irAno(parseInt(document.getElementById("a-num").value, 10) || y, ""); };
+      cont.querySelectorAll(".a-filtros .chip").forEach(b => b.onclick = () => {
+        const k = b.dataset.f;
+        APAGADOS.has(k) ? APAGADOS.delete(k) : APAGADOS.add(k);
+        try { localStorage.setItem("crono.anoOcultos", JSON.stringify([...APAGADOS])); } catch (e) { /* sin almacenamiento */ }
+        render(`#/transitos/ano/${y}${extra}`);
+      });
+      return;
+    }
     if (r[0] !== "transitos" || !r[1] || !PL[r[1]] || !r[2]) {
       cont.innerHTML = mapa();
+      const eje = cont.querySelector(".m-eje");
+      if (eje) eje.onclick = e => irAno(Math.floor(MAPA_B - (e.clientY - eje.getBoundingClientRect().top) / PX));
+      const fa = document.getElementById("m-ano");
+      if (fa) fa.onsubmit = e => { e.preventDefault(); irAno(parseInt(fa.querySelector("input").value, 10) || HOY.getFullYear()); };
       const cabT = cont.querySelector(".t-cab"), mc = document.getElementById("m-cab");
       if (cabT && mc) {
         const fija = () => { mc.style.top = `${cabT.offsetHeight}px`; };
