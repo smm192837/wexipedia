@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-01",
+ "generado": "2026-12-02",
  "publica": false,
  "carriles": [
   {
@@ -89658,6 +89658,146 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "anaxagoras",
+   "tipo": "persona",
+   "titulo": "Anaxágoras",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -499,
+    "aprox": true,
+    "texto": "500 - 428 a. C.",
+    "fuente": "oficial",
+    "hasta": -427
+   },
+   "resumen": "Filósofo presocrático que introdujo la noción de nous, la mente.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Anaxágoras fue un filósofo presocrático que introdujo el nous, mente o pensamiento, como elemento fundamental de su filosofía.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Anaxágoras",
+      "url": "https://es.wikipedia.org/wiki/Anaxágoras",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "filosofia-presocratica",
+     "nota": "Relacionado: La filosofía presocrática."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "anaximandro",
+   "tipo": "persona",
+   "titulo": "Anaximandro",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -609,
+    "aprox": true,
+    "texto": "c. 610 - c. 546 a. C.",
+    "fuente": "oficial",
+    "hasta": -545
+   },
+   "resumen": "Filósofo de Mileto, discípulo de Tales, que puso el principio de todas las cosas en lo ápeiron.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Anaximandro fue filósofo y geógrafo, discípulo y sucesor de Tales. Sostuvo que el principio de todo era lo ápeiron. Su libro Sobre la naturaleza se perdió y se le conoce por comentarios posteriores. Se le atribuyen un mapa de la Tierra y mediciones de solsticios y equinoccios con un gnomon.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Anaximandro",
+      "url": "https://es.wikipedia.org/wiki/Anaximandro",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tales-de-mileto",
+     "nota": "Relacionado: Tales de Mileto."
+    },
+    {
+     "id": "anaximenes-de-mileto",
+     "nota": "Relacionado: Anaxímenes de Mileto."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "anaximenes-de-mileto",
+   "tipo": "persona",
+   "titulo": "Anaxímenes de Mileto",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -589,
+    "aprox": true,
+    "texto": "c. 590 - c. 525 a. C.",
+    "fuente": "oficial",
+    "hasta": -524
+   },
+   "resumen": "Filósofo de Mileto que puso en el aire el principio de todas las cosas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Anaxímenes, discípulo de Tales y compañero de Anaximandro, sostuvo que el principio de todo era el aire, que por rarefacción y condensación se transforma en las demás cosas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Anaxímenes de Mileto",
+      "url": "https://es.wikipedia.org/wiki/Anaxímenes_de_Mileto",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tales-de-mileto",
+     "nota": "Relacionado: Tales de Mileto."
+    },
+    {
+     "id": "anaximandro",
+     "nota": "Relacionado: Anaximandro."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "andre-dupin",
    "tipo": "persona",
    "titulo": "André Dupin",
@@ -90369,6 +90509,102 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "aristarco-de-samos",
+   "tipo": "persona",
+   "titulo": "Aristarco de Samos",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -309,
+    "aprox": true,
+    "texto": "c. 310 - c. 230 a. C.",
+    "fuente": "oficial",
+    "hasta": -229
+   },
+   "resumen": "Astrónomo griego, la primera persona conocida que propuso un modelo con el Sol en el centro.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Aristarco de Samos propuso el primer modelo heliocéntrico conocido, tras estudiar la distancia y el tamaño del Sol. Sus trabajos sobre ese modelo se perdieron y solo quedan citas de Arquímedes y Plutarco.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Aristarco de Samos",
+      "url": "https://es.wikipedia.org/wiki/Aristarco_de_Samos",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "arquimedes",
+     "nota": "Relacionado: Arquímedes."
+    },
+    {
+     "id": "sistema-geocentrico-ptolemaico",
+     "nota": "Relacionado: sistema geocentrico ptolemaico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "aristofanes",
+   "tipo": "persona",
+   "titulo": "Aristófanes",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -444,
+    "aprox": true,
+    "texto": "c. 445 - c. 385 a. C.",
+    "fuente": "oficial",
+    "hasta": -384
+   },
+   "resumen": "Comediógrafo ateniense, principal figura de la Comedia Antigua.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Aristófanes fue el principal comediógrafo griego. De cuarenta obras sobreviven once casi completas, que a menudo tratan de personajes y sucesos reales de su tiempo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Aristófanes",
+      "url": "https://es.wikipedia.org/wiki/Aristófanes",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "euripides",
+     "nota": "Relacionado: Eurípides."
+    },
+    {
+     "id": "socrates",
+     "nota": "Relacionado: socrates."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "aristoteles",
    "tipo": "persona",
    "titulo": "Aristóteles",
@@ -90484,6 +90720,54 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "vista": "ciencia"
+  },
+  {
+   "id": "arquimedes",
+   "tipo": "persona",
+   "titulo": "Arquímedes",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -286,
+    "aprox": true,
+    "texto": "c. 287 - c. 212 a. C.",
+    "fuente": "oficial",
+    "hasta": -211
+   },
+   "resumen": "Físico, ingeniero y matemático de Siracusa, uno de los grandes científicos de la Antigüedad.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Arquímedes de Siracusa fue físico, ingeniero, inventor, astrónomo y matemático. Sentó bases de la hidrostática y la estática, explicó la palanca y diseñó máquinas, entre ellas armas de asedio y el tornillo que lleva su nombre.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Arquímedes",
+      "url": "https://es.wikipedia.org/wiki/Arquímedes",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "principio-de-arquimedes",
+     "nota": "Relacionado: El principio de Arquímedes."
+    },
+    {
+     "id": "euclides",
+     "nota": "Relacionado: Euclides."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -95448,6 +95732,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "empedocles",
+   "tipo": "persona",
+   "titulo": "Empédocles",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -494,
+    "aprox": true,
+    "texto": "495 - 435 a. C.",
+    "fuente": "oficial",
+    "hasta": -434
+   },
+   "resumen": "Filósofo y político de Agrigento que explicó la realidad con cuatro principios movidos por el amor y el odio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Empédocles de Agrigento fue filósofo y político. Partiendo de Parménides, sostuvo que nada nace de la nada y que la realidad se compone de cuatro principios (agua, aire, fuego y tierra) que el Amor y el Odio mezclan y separan.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Empédocles",
+      "url": "https://es.wikipedia.org/wiki/Empédocles",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "parmenides",
+     "nota": "Relacionado: parmenides."
+    },
+    {
+     "id": "filosofia-presocratica",
+     "nota": "Relacionado: La filosofía presocrática."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "enrique-iv-francia",
    "tipo": "persona",
    "titulo": "Enrique IV de Francia",
@@ -95529,6 +95861,150 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "epicteto",
+   "tipo": "persona",
+   "titulo": "Epicteto",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 55,
+    "aprox": true,
+    "texto": "55 - 135",
+    "fuente": "oficial",
+    "hasta": 135
+   },
+   "resumen": "Filósofo estoico que vivió parte de su vida como esclavo en Roma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Epicteto fue un filósofo estoico, esclavo durante parte de su vida. No se le conoce obra escrita: sus enseñanzas se conservan en el Manual y las Disertaciones de su discípulo Arriano.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Epicteto",
+      "url": "https://es.wikipedia.org/wiki/Epicteto",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "estoicismo",
+     "nota": "Relacionado: El estoicismo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "epicuro",
+   "tipo": "persona",
+   "titulo": "Epicuro",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -340,
+    "aprox": true,
+    "texto": "341 - 271/270 a. C.",
+    "fuente": "oficial",
+    "hasta": -270
+   },
+   "resumen": "Filósofo de Samos, fundador en Atenas de la escuela del Jardín.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Epicuro defendió un hedonismo racional y el atomismo, y confiaba en los sentidos como fuente del conocimiento. En su Jardín admitió a mujeres y esclavos. De sus muchas obras quedan pocas, entre ellas tres cartas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Epicuro",
+      "url": "https://es.wikipedia.org/wiki/Epicuro",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "epicureismo",
+     "nota": "Relacionado: El epicureísmo."
+    },
+    {
+     "id": "atomismo-griego",
+     "nota": "Relacionado: El atomismo antiguo."
+    },
+    {
+     "id": "democrito",
+     "nota": "Relacionado: democrito."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "eratostenes",
+   "tipo": "persona",
+   "titulo": "Eratóstenes",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -275,
+    "aprox": true,
+    "texto": "276 - 194 a. C.",
+    "fuente": "oficial",
+    "hasta": -193
+   },
+   "resumen": "Polímata de Cirene que calculó la circunferencia de la Tierra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Eratóstenes de Cirene fue matemático, astrónomo y geógrafo. Se le conoce por calcular la circunferencia terrestre comparando la altura del Sol a mediodía en dos lugares, y por la criba de los números primos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Eratóstenes",
+      "url": "https://es.wikipedia.org/wiki/Eratóstenes",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "biblioteca-de-alejandria",
+     "nota": "Relacionado: La Biblioteca de Alejandría."
+    },
+    {
+     "id": "geografia-ptolomeo",
+     "nota": "Relacionado: geografia ptolomeo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "erich-priebke",
@@ -95740,6 +96216,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "esquilo",
+   "tipo": "persona",
+   "titulo": "Esquilo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -524,
+    "aprox": true,
+    "texto": "c. 525 - c. 456 a. C.",
+    "fuente": "oficial",
+    "hasta": -455
+   },
+   "resumen": "Dramaturgo griego, primer gran representante de la tragedia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Esquilo, nacido en Eleusis, fue un dramaturgo anterior a Sófocles y Eurípides, considerado el primer gran representante de la tragedia griega.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Esquilo",
+      "url": "https://es.wikipedia.org/wiki/Esquilo",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tragedia-griega",
+     "nota": "Relacionado: La tragedia griega."
+    },
+    {
+     "id": "sofocles",
+     "nota": "Relacionado: Sófocles."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "esteban-schaumburg-lippe",
    "tipo": "persona",
    "titulo": "Esteban de Schaumburg-Lippe",
@@ -95850,6 +96374,102 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "vista": "ciencia"
+  },
+  {
+   "id": "euclides",
+   "tipo": "persona",
+   "titulo": "Euclides",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -324,
+    "aprox": true,
+    "texto": "c. 325 - c. 265 a. C.",
+    "fuente": "oficial",
+    "hasta": -264
+   },
+   "resumen": "Matemático griego activo en Alejandría, autor de los Elementos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Euclides fue un matemático y geómetra griego que trabajó en Alejandría en tiempos de Ptolomeo I. Fundó allí una escuela de matemáticas y se le llama padre de la geometría.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Euclides",
+      "url": "https://es.wikipedia.org/wiki/Euclides",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "elementos-de-euclides",
+     "nota": "Relacionado: Los Elementos de Euclides."
+    },
+    {
+     "id": "biblioteca-de-alejandria",
+     "nota": "Relacionado: La Biblioteca de Alejandría."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "euripides",
+   "tipo": "persona",
+   "titulo": "Eurípides",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -483,
+    "aprox": true,
+    "texto": "c. 484/480 - 406 a. C.",
+    "fuente": "oficial",
+    "hasta": -405
+   },
+   "resumen": "Uno de los tres grandes poetas trágicos griegos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Eurípides fue, con Esquilo y Sófocles, uno de los tres grandes trágicos. Se conservan diecinueve obras que se le atribuyen, aunque a menudo se duda de una de ellas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Eurípides",
+      "url": "https://es.wikipedia.org/wiki/Eurípides",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tragedia-griega",
+     "nota": "Relacionado: La tragedia griega."
+    },
+    {
+     "id": "aristofanes",
+     "nota": "Relacionado: Aristófanes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -97922,6 +98542,54 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "galeno",
+   "tipo": "persona",
+   "titulo": "Galeno",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 129,
+    "aprox": true,
+    "texto": "129 - c. 201/216",
+    "fuente": "oficial",
+    "hasta": 216
+   },
+   "resumen": "Médico griego del Imperio romano cuyas ideas dominaron la medicina europea más de mil años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Galeno de Pérgamo fue médico, cirujano y filósofo. Atendió a gladiadores en Roma y fue médico de Marco Aurelio. Sus ideas sobre anatomía, fisiología y farmacología dominaron la medicina europea durante más de un milenio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Galeno",
+      "url": "https://es.wikipedia.org/wiki/Galeno",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "hipocrates",
+     "nota": "Relacionado: hipocrates."
+    },
+    {
+     "id": "teoria-de-los-cuatro-humores",
+     "nota": "Relacionado: La teoría de los cuatro humores."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "galileo-galilei",
@@ -101344,6 +102012,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "heraclito",
+   "tipo": "persona",
+   "titulo": "Heráclito de Éfeso",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -534,
+    "aprox": true,
+    "texto": "c. 535 - c. 480 a. C.",
+    "fuente": "oficial",
+    "hasta": -479
+   },
+   "resumen": "Filósofo presocrático de Éfeso, de estilo aforístico, conocido como el Oscuro.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Heráclito de Éfeso fue un filósofo presocrático. Su obra, aforística, solo se conoce por fragmentos y testimonios posteriores, y lo principal de su biografía llega por Diógenes Laercio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Heráclito",
+      "url": "https://es.wikipedia.org/wiki/Heráclito",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "filosofia-presocratica",
+     "nota": "Relacionado: La filosofía presocrática."
+    },
+    {
+     "id": "parmenides",
+     "nota": "Relacionado: parmenides."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "herbert-spencer",
    "tipo": "persona",
    "titulo": "Herbert Spencer",
@@ -101779,6 +102495,54 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "hiparco-de-nicea",
+   "tipo": "persona",
+   "titulo": "Hiparco de Nicea",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -189,
+    "aprox": true,
+    "texto": "c. 190 - c. 120 a. C.",
+    "fuente": "oficial",
+    "hasta": -119
+   },
+   "resumen": "Astrónomo griego al que se atribuyen un catálogo de estrellas y el descubrimiento de la precesión de los equinoccios.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Hiparco de Nicea fue astrónomo, geógrafo y matemático. Se le atribuyen el primer catálogo de estrellas, el descubrimiento de la precesión de los equinoccios, la distinción entre año sidéreo y trópico y el origen de la trigonometría.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Hiparco de Nicea",
+      "url": "https://es.wikipedia.org/wiki/Hiparco_de_Nicea",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "precesion-de-los-equinoccios",
+     "nota": "Relacionado: La precesión de los equinoccios."
+    },
+    {
+     "id": "claudio-ptolomeo",
+     "nota": "Relacionado: claudio ptolomeo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "hipocrates",
@@ -116196,6 +116960,102 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "pirron",
+   "tipo": "persona",
+   "titulo": "Pirrón de Elis",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -359,
+    "aprox": true,
+    "texto": "c. 360 - 270 a. C.",
+    "fuente": "oficial",
+    "hasta": -269
+   },
+   "resumen": "Filósofo griego reconocido como el primer escéptico.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pirrón de Elis fue un filósofo griego reconocido como el primer escéptico y figura inspiradora del pirronismo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pirrón",
+      "url": "https://es.wikipedia.org/wiki/Pirrón",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "escepticismo-antiguo",
+     "nota": "Relacionado: El escepticismo antiguo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "pitagoras",
+   "tipo": "persona",
+   "titulo": "Pitágoras",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -569,
+    "aprox": true,
+    "texto": "c. 570 - c. 490 a. C.",
+    "fuente": "oficial",
+    "hasta": -489
+   },
+   "resumen": "Filósofo de Samos que fundó en Crotona una escuela de carácter ético, político y religioso.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pitágoras de Samos fue filósofo y polímata. Su vida está envuelta en leyenda. Los estudiosos coinciden en que hacia el 530 a. C. viajó a Crotona y fundó una escuela con juramento de secreto y vida en común. Influyó en Platón y Aristóteles.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pitágoras",
+      "url": "https://es.wikipedia.org/wiki/Pitágoras",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "escuela-pitagorica",
+     "nota": "Relacionado: El pitagorismo."
+    },
+    {
+     "id": "teorema-de-pitagoras",
+     "nota": "Relacionado: El teorema de Pitágoras."
+    },
+    {
+     "id": "platon",
+     "nota": "Relacionado: platon."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "platon",
    "tipo": "persona",
    "titulo": "Platón",
@@ -118906,6 +119766,50 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "seneca",
+   "tipo": "persona",
+   "titulo": "Séneca",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -3,
+    "aprox": true,
+    "texto": "4 a. C. - 65",
+    "fuente": "oficial",
+    "hasta": 65
+   },
+   "resumen": "Filósofo, político y escritor romano nacido en Córdoba, tutor y consejero de Nerón.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Lucio Anneo Séneca fue filósofo, político, orador y escritor de obras morales. Ocupó cargos bajo Tiberio, Calígula, Claudio y Nerón, de quien fue tutor y consejero.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Séneca",
+      "url": "https://es.wikipedia.org/wiki/Séneca",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "estoicismo",
+     "nota": "Relacionado: El estoicismo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "sigmund-freud",
    "tipo": "persona",
    "titulo": "Sigmund Freud",
@@ -119163,6 +120067,54 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "sofocles",
+   "tipo": "persona",
+   "titulo": "Sófocles",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -495,
+    "aprox": true,
+    "texto": "496 - 406 a. C.",
+    "fuente": "oficial",
+    "hasta": -405
+   },
+   "resumen": "Poeta trágico griego, autor de Antígona y Edipo rey.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sófocles fue uno de los grandes trágicos griegos, autor de Antígona y Edipo rey. De su producción solo se conservan siete tragedias completas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sófocles",
+      "url": "https://es.wikipedia.org/wiki/Sófocles",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tragedia-griega",
+     "nota": "Relacionado: La tragedia griega."
+    },
+    {
+     "id": "euripides",
+     "nota": "Relacionado: Eurípides."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "stalin",
@@ -119566,6 +120518,58 @@ window.CRONO = {
    ],
    "naturaleza": "logias",
    "vista": "religion"
+  },
+  {
+   "id": "tales-de-mileto",
+   "tipo": "persona",
+   "titulo": "Tales de Mileto",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -623,
+    "aprox": true,
+    "texto": "c. 624 - c. 546 a. C.",
+    "fuente": "oficial",
+    "hasta": -545
+   },
+   "resumen": "Filósofo y matemático griego de Mileto al que se considera iniciador de la especulación filosófica y científica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tales fue filósofo, matemático y legislador de Mileto. Aristóteles lo tuvo por iniciador de la escuela de Mileto y la Antigüedad lo contó entre los Siete Sabios. No se conserva ningún escrito suyo. Se le reconoce haber buscado explicaciones naturales en lugar de mitológicas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tales de Mileto",
+      "url": "https://es.wikipedia.org/wiki/Tales_de_Mileto",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "anaximandro",
+     "nota": "Relacionado: Anaximandro."
+    },
+    {
+     "id": "anaximenes-de-mileto",
+     "nota": "Relacionado: Anaxímenes de Mileto."
+    },
+    {
+     "id": "filosofia-presocratica",
+     "nota": "Relacionado: La filosofía presocrática."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "teilhard-de-chardin",
@@ -122275,6 +123279,98 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "zenon-de-citio",
+   "tipo": "persona",
+   "titulo": "Zenón de Citio",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -333,
+    "aprox": true,
+    "texto": "334 - 262 a. C.",
+    "fuente": "oficial",
+    "hasta": -261
+   },
+   "resumen": "Filósofo de Chipre, fundador del estoicismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Zenón de Citio, nacido en Chipre y de origen fenicio, fundó hacia el 300 a. C. en Atenas la escuela estoica. Partió de la moral de los cínicos y defendió la vida virtuosa conforme a la naturaleza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Zenón de Citio",
+      "url": "https://es.wikipedia.org/wiki/Zenón_de_Citio",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "estoicismo",
+     "nota": "Relacionado: El estoicismo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "zenon-de-elea",
+   "tipo": "persona",
+   "titulo": "Zenón de Elea",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -489,
+    "aprox": true,
+    "texto": "c. 490 - 430 a. C.",
+    "fuente": "oficial",
+    "hasta": -429
+   },
+   "resumen": "Discípulo de Parménides, famoso por sus paradojas sobre la pluralidad y el movimiento.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Zenón de Elea perteneció a la escuela eleática y fue discípulo directo de Parménides. Es conocido por sus paradojas contra la pluralidad y el movimiento. Aristóteles lo llamó inventor de la dialéctica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Zenón de Elea",
+      "url": "https://es.wikipedia.org/wiki/Zenón_de_Elea",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "parmenides",
+     "nota": "Relacionado: parmenides."
+    },
+    {
+     "id": "filosofia-presocratica",
+     "nota": "Relacionado: La filosofía presocrática."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "zhou-xiaochuan",
    "tipo": "persona",
    "titulo": "Zhou Xiaochuan",
@@ -123416,6 +124512,58 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "biblioteca-de-alejandria",
+   "tipo": "saber",
+   "titulo": "La Biblioteca de Alejandría",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -299,
+    "aprox": true,
+    "texto": "siglo III a. C.",
+    "fuente": "oficial",
+    "hasta": -200
+   },
+   "resumen": "Gran biblioteca y centro de saber de la Antigüedad, creada en la Alejandría de los Ptolomeos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Biblioteca de Alejandría fue uno de los mayores centros de saber antiguos y formaba parte del Museion. La idea pudo partir de Demetrio de Falero ante Ptolomeo I, aunque probablemente se construyó con Ptolomeo II.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Biblioteca de Alejandría",
+      "url": "https://es.wikipedia.org/wiki/Biblioteca_de_Alejandría",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "euclides",
+     "nota": "Relacionado: Euclides."
+    },
+    {
+     "id": "eratostenes",
+     "nota": "Relacionado: Eratóstenes."
+    },
+    {
+     "id": "alejandro-magno",
+     "nota": "Relacionado: alejandro magno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "biodinamica-dinamizacion-agua",
    "tipo": "saber",
    "titulo": "Dinamización del agua en la agricultura biodinámica",
@@ -124384,6 +125532,54 @@ window.CRONO = {
      }
     ]
    },
+   "vista": "ciencia"
+  },
+  {
+   "id": "corpus-hipocratico",
+   "tipo": "saber",
+   "titulo": "Los tratados hipocráticos",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -499,
+    "aprox": true,
+    "texto": "siglos V-IV a. C.",
+    "fuente": "oficial",
+    "hasta": -300
+   },
+   "resumen": "Conjunto de escritos médicos atribuidos tradicionalmente a Hipócrates, probablemente de toda una escuela.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Corpus hippocraticum reúne unos cincuenta escritos médicos en dialecto jónico, redactados en su mayoría entre los siglos V y IV a. C. La diversidad de estilos y teorías lleva a pensar que son obra de una escuela y no de un solo autor.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratados hipocráticos",
+      "url": "https://es.wikipedia.org/wiki/Tratados_hipocráticos",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "hipocrates",
+     "nota": "Relacionado: hipocrates."
+    },
+    {
+     "id": "galeno",
+     "nota": "Relacionado: Galeno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: la propia introducción da dos cifras de escritos (cincuenta y setenta); falta aclararlo."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -125482,6 +126678,53 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "elementos-de-euclides",
+   "tipo": "saber",
+   "titulo": "Los Elementos de Euclides",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -299,
+    "aprox": true,
+    "texto": "hacia 300 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratado de geometría y aritmética en trece libros que deduce sus resultados de unos pocos axiomas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los Elementos son un tratado en trece libros compuesto por Euclides en Alejandría. Deduce las propiedades de figuras y números a partir de un pequeño conjunto de axiomas y ha tenido centenares de ediciones.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Elementos de Euclides",
+      "url": "https://es.wikipedia.org/wiki/Elementos_de_Euclides",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "euclides",
+     "nota": "Relacionado: Euclides."
+    },
+    {
+     "id": "teorema-de-pitagoras",
+     "nota": "Relacionado: El teorema de Pitágoras."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: la fecha sale de las fechas de vida de Euclides; faltan los libros uno a uno."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "empirismo",
    "tipo": "saber",
    "titulo": "El empirismo según Jorge Guerra",
@@ -125673,6 +126916,49 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "epicureismo",
+   "tipo": "saber",
+   "titulo": "El epicureísmo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -306,
+    "aprox": true,
+    "texto": "hacia 307 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Escuela filosófica basada en las enseñanzas de Epicuro.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El epicureísmo se fundó hacia el 307 a. C. sobre las enseñanzas de Epicuro. Su escuela, el Jardín, cultivó la amistad y admitió mujeres. El poema De rerum natura de Lucrecio inmortalizó su pensamiento.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Epicureísmo",
+      "url": "https://es.wikipedia.org/wiki/Epicureísmo",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "epicuro",
+     "nota": "Relacionado: Epicuro."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "epistemologia-steiner-pensamiento-activo",
    "tipo": "saber",
    "titulo": "La epistemología de Steiner: el pensamiento activo",
@@ -125763,6 +127049,94 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "escepticismo-antiguo",
+   "tipo": "saber",
+   "titulo": "El escepticismo antiguo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -359,
+    "aprox": true,
+    "texto": "siglos IV-III a. C.",
+    "fuente": "oficial",
+    "hasta": -269
+   },
+   "resumen": "Corriente filosófica basada en la duda, representada en la Antigüedad por Pirrón.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El escepticismo es la postura que niega que haya verdad o que el ser humano pueda conocerla. En la filosofía clásica designó una corriente basada en la duda, representada por Pirrón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Escepticismo filosófico",
+      "url": "https://es.wikipedia.org/wiki/Escepticismo_filosófico",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pirron",
+     "nota": "Relacionado: Pirrón de Elis."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: la fecha sale de la vida de Pirrón; falta la escuela posterior."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "escuela-pitagorica",
+   "tipo": "saber",
+   "titulo": "El pitagorismo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -599,
+    "aprox": true,
+    "texto": "mediados del siglo VI a. C.",
+    "fuente": "oficial",
+    "hasta": -500
+   },
+   "resumen": "Movimiento filosófico y religioso fundado por Pitágoras, para el que todas las cosas son en esencia números.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El pitagorismo fue un movimiento filosófico y religioso de mediados del siglo VI a. C. Reunió a matemáticos, músicos y filósofos convencidos de que todo es en esencia número. Se le atribuye el hallazgo de los números irracionales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pitagóricos",
+      "url": "https://es.wikipedia.org/wiki/Pitagóricos",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pitagoras",
+     "nota": "Relacionado: Pitágoras."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -125965,6 +127339,57 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "estoicismo",
+   "tipo": "saber",
+   "titulo": "El estoicismo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -299,
+    "aprox": true,
+    "texto": "principios del siglo III a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Escuela filosófica fundada en Atenas por Zenón de Citio, centrada en la razón y el dominio de las pasiones.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El estoicismo es una escuela fundada por Zenón de Citio en Atenas a principios del siglo III a. C. Concebía un universo racional regido por causa y efecto y proponía alcanzar la felicidad con autodominio y razón ante lo que no se controla.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Estoicismo",
+      "url": "https://es.wikipedia.org/wiki/Estoicismo",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "zenon-de-citio",
+     "nota": "Relacionado: Zenón de Citio."
+    },
+    {
+     "id": "seneca",
+     "nota": "Relacionado: Séneca."
+    },
+    {
+     "id": "epicteto",
+     "nota": "Relacionado: Epicteto."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -126469,6 +127894,58 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
+   "id": "filosofia-presocratica",
+   "tipo": "saber",
+   "titulo": "La filosofía presocrática",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -599,
+    "aprox": true,
+    "texto": "siglos VI-V a. C.",
+    "fuente": "oficial",
+    "hasta": -399
+   },
+   "resumen": "Filosofía griega anterior a Sócrates o no influida por él, centrada en buscar con la razón el principio del universo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Se llama presocrática a la filosofía griega anterior a Sócrates o aún no influida por él. Buscaba los principios del mundo mediante la indagación racional y no por el mito o la revelación. Empezó en el siglo VI a. C. con la escuela de Mileto. Sus obras casi se han perdido y se conocen por testimonios.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Filosofía presocrática",
+      "url": "https://es.wikipedia.org/wiki/Filosofía_presocrática",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tales-de-mileto",
+     "nota": "Relacionado: Tales de Mileto."
+    },
+    {
+     "id": "socrates",
+     "nota": "Relacionado: socrates."
+    },
+    {
+     "id": "heraclito",
+     "nota": "Relacionado: Heráclito de Éfeso."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -129540,6 +131017,49 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "precesion-de-los-equinoccios",
+   "tipo": "saber",
+   "titulo": "La precesión de los equinoccios",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -149,
+    "aprox": true,
+    "texto": "descubrimiento atribuido a Hiparco, siglo II a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Cambio lento en la orientación del eje de la Tierra, que completa un ciclo en unos 25.776 años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La precesión de los equinoccios es el giro lento del eje de la Tierra, comparable al bamboleo de una peonza. Completa una vuelta en unos 25.776 años, cerca de un grado cada 71,6 años. Su descubrimiento se atribuye a Hiparco.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Precesión de los equinoccios",
+      "url": "https://es.wikipedia.org/wiki/Precesión_de_los_equinoccios",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "hiparco-de-nicea",
+     "nota": "Relacionado: Hiparco de Nicea."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "precursores-transmutacion-siglo-xix",
    "tipo": "saber",
    "titulo": "Precursores del efecto Kervran (siglos XVIII–XIX)",
@@ -129773,6 +131293,49 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "principio-de-arquimedes",
+   "tipo": "saber",
+   "titulo": "El principio de Arquímedes",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -249,
+    "aprox": true,
+    "texto": "siglo III a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Un cuerpo sumergido en un fluido recibe un empuje hacia arriba igual al peso del fluido desalojado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El principio de Arquímedes afirma que un cuerpo total o parcialmente sumergido en un fluido en reposo recibe un empuje vertical hacia arriba igual al peso del fluido que desaloja.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Principio de Arquímedes",
+      "url": "https://es.wikipedia.org/wiki/Principio_de_Arquímedes",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "arquimedes",
+     "nota": "Relacionado: Arquímedes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: la fecha sale de la época de Arquímedes; falta cómo lo formuló."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "programacion-predictiva-cine-11s",
@@ -131082,6 +132645,54 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sofistas",
+   "tipo": "saber",
+   "titulo": "Los sofistas",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -499,
+    "aprox": true,
+    "texto": "siglos V-IV a. C.",
+    "fuente": "oficial",
+    "hasta": -300
+   },
+   "resumen": "Maestros de retórica de la Atenas democrática que pusieron al ser humano y la sociedad en el centro de la reflexión.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los sofistas fueron maestros de retórica activos en la Atenas de los siglos V y IV a. C. Con ellos y con Sócrates la reflexión pasó de la naturaleza al ser humano y la sociedad. Platón y Aristóteles les reprocharon buscar la persuasión y no la verdad.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sofista",
+      "url": "https://es.wikipedia.org/wiki/Sofista",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "socrates",
+     "nota": "Relacionado: socrates."
+    },
+    {
+     "id": "platon",
+     "nota": "Relacionado: platon."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "solidos-platonicos",
    "tipo": "saber",
    "titulo": "Los sólidos platónicos (siglo IV a. C.)",
@@ -131126,6 +132737,48 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Solo se ha leído la introducción: falta cuántos son, su uso en el Timeo y la atribución a Teeteto."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "teorema-de-pitagoras",
+   "tipo": "saber",
+   "titulo": "El teorema de Pitágoras",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "En un triángulo rectángulo, el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El teorema de Pitágoras es una relación de la geometría euclidiana: en todo triángulo rectángulo, el área del cuadrado construido sobre la hipotenusa iguala la suma de las de los cuadrados sobre los catetos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Teorema de Pitágoras",
+      "url": "https://es.wikipedia.org/wiki/Teorema_de_Pitágoras",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pitagoras",
+     "nota": "Relacionado: Pitágoras."
+    },
+    {
+     "id": "elementos-de-euclides",
+     "nota": "Relacionado: Los Elementos de Euclides."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: la parte consultada no da fecha ni aclara quién lo demostró primero."
     }
    ],
    "vista": "ciencia"
@@ -131238,6 +132891,48 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Solo se ha leído la introducción: falta la crítica de Aristóteles y la discusión entre intérpretes."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "teoria-de-los-cuatro-humores",
+   "tipo": "saber",
+   "titulo": "La teoría de los cuatro humores",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Antiguo sistema médico que explicaba el cuerpo por la interacción de sangre, flema, bilis amarilla y bilis negra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La teoría de los cuatro humores fue un sistema médico adoptado por médicos y filósofos griegos y romanos, basado en cuatro supuestos humores. Perdió peso desde la década de 1850 con la teoría de los gérmenes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Teoría de los cuatro humores",
+      "url": "https://es.wikipedia.org/wiki/Teoría_de_los_cuatro_humores",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "galeno",
+     "nota": "Relacionado: Galeno."
+    },
+    {
+     "id": "hipocrates",
+     "nota": "Relacionado: hipocrates."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: la parte consultada no da fecha de origen."
     }
    ],
    "vista": "ciencia"
@@ -131786,6 +133481,62 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Solo se ha leído la introducción: falta su doctrina concreta y su lectura en la Edad Media."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "tragedia-griega",
+   "tipo": "saber",
+   "titulo": "La tragedia griega",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -499,
+    "aprox": true,
+    "texto": "apogeo en el siglo V a. C.",
+    "fuente": "oficial",
+    "hasta": -400
+   },
+   "resumen": "Género teatral de la antigua Grecia, inspirado en el mito, con apogeo en la Atenas del siglo V a. C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La tragedia griega es un género teatral inspirado en mitos y representaciones sagradas que alcanzó su apogeo en la Atenas del siglo V a. C. Trata de la caída de un personaje importante.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tragedia griega",
+      "url": "https://es.wikipedia.org/wiki/Tragedia_griega",
+      "consultado": "2026-12-02"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "esquilo",
+     "nota": "Relacionado: Esquilo."
+    },
+    {
+     "id": "sofocles",
+     "nota": "Relacionado: Sófocles."
+    },
+    {
+     "id": "euripides",
+     "nota": "Relacionado: Eurípides."
+    },
+    {
+     "id": "poetica-aristoteles",
+     "nota": "Relacionado: poetica aristoteles."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
     }
    ],
    "vista": "ciencia"
