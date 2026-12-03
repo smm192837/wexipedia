@@ -4742,6 +4742,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Asiento de negros",
       "url": "https://es.wikipedia.org/wiki/Asiento_de_negros",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica, «asiento de negros»",
+      "url": "https://www.britannica.com/topic/asiento-de-negros",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -4769,9 +4774,14 @@ window.CRONO = {
      "texto": "Un contrato de monopolio que externalizaba el suministro de esclavos a la América española. Fue una pieza clave de la diplomacia y de las finanzas atlánticas: Holanda lo tuvo tras 1648 y Gran Bretaña tras Utrecht."
     },
     {
+     "titulo": "Contratistas y cifras",
+     "nivel": "hecho",
+     "texto": "El primer contratista fue una compañía genovesa, en 1517 (1.000 esclavos en ocho años); en 1528 lo tuvo una firma alemana (4.000, a cambio de 20.000 ducados anuales a la Corona). El de 1713 daba a la Compañía del Mar del Sur 4.800 al año durante 30 años y un barco de comercio; no le resultó rentable. Entre 1600 y 1750 se calculan unos 450.000 africanos enviados a la América española bajo este sistema."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan las cifras del tráfico, los beneficiarios concretos y una segunda fuente."
+     "texto": "Britannica lo sitúa desde principios del siglo XVI; la ficha arranca en 1479 (tratado de Alcazobas). Beneficiarios concretos."
     }
    ],
    "vista": "economia"
@@ -11466,6 +11476,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Stock Exchange, Antwerp",
       "url": "https://en.wikipedia.org/wiki/Stock_Exchange,_Antwerp",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "the low countries, Derek Blyth, «The Handelsbeurs in Antwerp» (artículo divulgativo, 2021)",
+      "url": "https://www.the-low-countries.com/article/the-handelsbeurs-in-antwerp-the-worlds-first-stock-exchange/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -11490,9 +11505,14 @@ window.CRONO = {
      "texto": "Tras un incendio en 1858 se reconstruyó y desde 1872 volvió a albergar una bolsa de valores, que en 1997 se fusionó con la de Bruselas (hoy Euronext)."
     },
     {
+     "titulo": "El edificio",
+     "nivel": "hecho",
+     "texto": "La construyó en 1531 Domien de Waghemakere; el nombre viene de la posada Ter Buerze de Brujas, donde comerciaban los mercaderes extranjeros. Thomas Gresham la frecuentaba y la tomó de modelo en Londres."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y qué se negociaba en ella en el siglo XVI."
+     "texto": "El artículo dice que ardió en 1583 y se reconstruyó; no confirma el abandono en el siglo XVII. Es divulgativo y breve. Qué se negociaba en el siglo XVI."
     }
    ],
    "vista": "economia"
@@ -13795,6 +13815,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Coutts",
       "url": "https://es.wikipedia.org/wiki/Coutts",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "NatWest Group Heritage Hub, «Coutts & Co» (historia de la propia casa matriz)",
+      "url": "https://www.natwestgroup.com/heritage/companies/coutts-and-co.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -13818,9 +13843,14 @@ window.CRONO = {
      "texto": "Un banco privado londinense que durante tres siglos ha gestionado el dinero de la aristocracia y de la casa real británica."
     },
     {
+     "titulo": "Del orfebre a la banca",
+     "nivel": "hecho",
+     "texto": "John Campbell, orfebre escocés, la fundó en 1692 en el Strand, bajo el signo de las Tres Coronas. George Middleton, socio desde 1708, suspendió pagos temporalmente en la crisis de 1720. En 1755 pasó a llamarse Campbell & Coutts y en 1822, Coutts & Co. Ya entonces era banquero de la realeza británica y extranjera."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fuente es de la propia casa. No confirma el puesto de séptimo banco más antiguo del mundo."
     }
    ],
    "vista": "economia"
@@ -14211,6 +14241,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de la Contratación de Indias",
       "url": "https://es.wikipedia.org/wiki/Casa_de_la_Contrataci%C3%B3n_de_Indias",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica, «Casa de Contratación»",
+      "url": "https://www.britannica.com/topic/Casa-de-Contratacion",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14243,9 +14278,14 @@ window.CRONO = {
      "texto": "En el siglo XVI gestionó el dinero para proteger a los buques mercantes, llamado avería. Entre finales del XVI y la primera mitad del XVII, ese cobro lo controló un consulado de mercaderes."
     },
     {
+     "titulo": "Quién la mandaba y cuándo acabó",
+     "nivel": "hecho",
+     "texto": "La organizó Isabel I en 1503 y la dirigió primero Juan Rodríguez de Fonseca, su capellán. En el siglo XVI pasó a controlar también la trata de esclavos africanos. Se trasladó a Cádiz en 1717 y se suprimió en 1790."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente, la fecha de su supresión y quién se beneficiaba del monopolio sevillano."
+     "texto": "Quién se beneficiaba del monopolio sevillano."
     }
    ],
    "vista": "economia"
@@ -17605,6 +17645,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Familia Welser",
       "url": "https://es.wikipedia.org/wiki/Familia_Welser",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica Money, «Welser»",
+      "url": "https://www.britannica.com/money/Welser-family",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -17637,9 +17682,14 @@ window.CRONO = {
      "texto": "Carlos V les cedió en 1528 la gobernación de la provincia de Venezuela, que explotaron como Klein-Venedig («pequeña Venecia») con factorías y colonos alemanes. Perdieron el gobierno en 1546."
     },
     {
+     "titulo": "Préstamos y quiebra",
+     "nivel": "hecho",
+     "texto": "Bartolomé Welser (1488-1561) prestó grandes sumas a Carlos V. La firma quebró en 1614."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Discrepancia: Britannica dice que retuvieron la provincia (que llama de Caracas) hasta 1555; la primera fuente, que perdieron el gobierno en 1546."
     }
    ],
    "vista": "economia"
@@ -20958,6 +21008,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía de Moscovia",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Moscovia",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica, «Muscovy Company»",
+      "url": "https://www.britannica.com/topic/Muscovy-Company",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -20982,9 +21037,14 @@ window.CRONO = {
      "texto": "Siguió como empresa comercial hasta la Revolución rusa de 1917; desde entonces funciona como organización benéfica."
     },
     {
+     "titulo": "Capital y privilegios",
+     "nivel": "hecho",
+     "texto": "Según Britannica fue la primera compañía inglesa por acciones cuyo capital quedaba invertido en vez de repartirse tras cada viaje. Hacia 1630 dejó de funcionar así y pasó a ser una compañía regulada. El zar Alejo suprimió sus privilegios en 1649 y en 1698 perdió el monopolio en Inglaterra."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y quiénes fueron sus accionistas."
+     "texto": "Britannica la fecha en 1555 (Sebastián Caboto y mercaderes de Londres) y la primera fuente en 1551. Quiénes fueron sus accionistas."
     }
    ],
    "vista": "economia"
@@ -21011,6 +21071,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía de Ostende",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Ostende",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica, «Ostend Company»",
+      "url": "https://www.britannica.com/topic/Ostend-Company",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -21042,9 +21107,14 @@ window.CRONO = {
      "texto": "Un intento de los Países Bajos Austríacos de entrar en el comercio de las Indias Orientales, que chocó con los intereses de las potencias marítimas y acabó cancelado."
     },
     {
+     "titulo": "Carta y final",
+     "nivel": "hecho",
+     "texto": "Britannica la da operando de 1722 a 1731, con una carta inicial de 30 años y entre un 3 y un 6 % de los beneficios para el tesoro imperial. Carlos VI la suspendió en 1727 por siete años y el tratado de Viena de 1731 la disolvió a cambio del reconocimiento de la Pragmática Sanción. El comercio no oficial siguió hasta 1744."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Discrepancia de inicio: la ficha empieza en 1717 (compañía privada, según la primera fuente) y Britannica en 1722."
     }
    ],
    "vista": "economia"
@@ -52599,6 +52669,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Leyes de navegación",
       "url": "https://es.wikipedia.org/wiki/Leyes_de_navegaci%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica, «Navigation Acts»",
+      "url": "https://www.britannica.com/event/Navigation-Acts",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -52622,9 +52697,19 @@ window.CRONO = {
      "texto": "Adam Smith la llamó quizá la más sabia de las regulaciones comerciales de Inglaterra; la fuente la ve como el primer paso hacia el poder naval inglés."
     },
     {
+     "titulo": "Contra los neerlandeses y hasta su fin",
+     "nivel": "hecho",
+     "texto": "La ley de 1651, del gobierno de la Commonwealth, iba contra los neerlandeses. Se volvió a aprobar en 1660. El endurecimiento de 1764 contribuyó al malestar en las colonias americanas. Se derogaron en 1849 y 1854."
+    },
+    {
+     "titulo": "Si sirvieron",
+     "nivel": "hecho",
+     "texto": "Britannica recoge críticas: el comercio inglés habría crecido igual y las leyes encarecieron los fletes."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fuente las relaciona con la «Revolución de 1648»; hay que precisar ese contexto (la Inglaterra de Cromwell) con otra fuente."
+     "texto": "Cuánto debe el poder naval inglés a estas leyes."
     }
    ],
    "vista": "economia"
@@ -64097,6 +64182,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pánico de 1825",
       "url": "https://es.wikipedia.org/wiki/Pánico_de_1825",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "David Gordon Scott, «Policing the First Global Financial Crisis» (blog académico de la Open University)",
+      "url": "https://university.open.ac.uk/research-centres/herc/blog/policing-first-global-financial-crisis-remembering-1825-panic",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -64120,9 +64210,14 @@ window.CRONO = {
      "texto": "Se le considera la primera crisis económica moderna no provocada por un suceso externo como una guerra."
     },
     {
+     "titulo": "Quiebras y quién lo pagó",
+     "nivel": "hecho",
+     "texto": "Quebró más del 10 % de los bancos rurales ingleses y varios de Londres; el PIB cayó un 4,2 % en 1825. El autor subraya el paro, el hambre y las revueltas de 1826, reprimidas por el ejército, y la política de no intervención del gobierno."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Es un blog académico con enfoque propio, leído en parte. Detalle de actores e intereses."
     }
    ],
    "vista": "economia"
@@ -64195,6 +64290,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pánico de 1857",
       "url": "https://es.wikipedia.org/wiki/Pánico_de_1857",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia.com, «Panics of the Late Nineteenth Century» (Gale)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/panics-late-nineteenth-century",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -64218,9 +64318,14 @@ window.CRONO = {
      "texto": "En el Reino Unido el gobierno de Palmerston eludió la exigencia de reservas de la ley bancaria de 1844. El hundimiento del Central America, con oro esperado por los bancos de Nueva York, agravó el pánico."
     },
     {
+     "titulo": "En Estados Unidos",
+     "nivel": "hecho",
+     "texto": "La primera señal fue la quiebra de la Ohio Life Insurance, de Cincinnati, en agosto de 1857. Golpeó a la industria del Este y al cinturón del trigo; el Sur algodonero siguió prosperando."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "La ficha empieza en septiembre; esta fuente pone la primera quiebra en agosto."
     }
    ],
    "vista": "economia"
@@ -64308,6 +64413,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pánico de 1893",
       "url": "https://es.wikipedia.org/wiki/Pánico_de_1893",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia.com, «Panics of the Late Nineteenth Century» (Gale)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/panics-late-nineteenth-century",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -64331,9 +64441,14 @@ window.CRONO = {
      "texto": "El autor del atentado contra McKinley había perdido su trabajo en esta crisis."
     },
     {
+     "titulo": "Oro, quiebras y banqueros",
+     "nivel": "hecho",
+     "texto": "A principios de 1893 las reservas de oro bajaron del mínimo de 100 millones de dólares y quebraron el ferrocarril Philadelphia and Reading y National Cordage. Al acabar el año habían caído 4.000 bancos y 14.000 empresas. El presidente Cleveland recurrió a banqueros del Este, J. P. Morgan entre ellos, para reponer el oro."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "La fuente sitúa la recuperación en 1898; la ficha termina en 1897."
     }
    ],
    "vista": "economia"
@@ -68727,6 +68842,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Darien scheme",
       "url": "https://en.wikipedia.org/wiki/Darien_scheme",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "NatWest Group Heritage Hub, «The Company of Scotland Trading to Africa and the Indies»",
+      "url": "https://www.natwestgroup.com/heritage/companies/company-of-scotland-trading-to-africa-and-the-indies.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -68741,9 +68861,19 @@ window.CRONO = {
      "texto": "La fuente recoge varias explicaciones: mala planificación y avituallamiento, mando dividido, falta de comercio con los indígenas y con las colonias vecinas, enfermedades tropicales, la oposición de intereses comerciales ingleses y no prever la respuesta militar del Imperio español, que reclamaba la zona."
     },
     {
+     "titulo": "El dinero",
+     "nivel": "hecho",
+     "texto": "La Compañía de Escocia nació por ley del 26 de junio de 1695, idea de William Paterson. La Compañía inglesa de las Indias Orientales presionó y los inversores ingleses se retiraron. En agosto de 1696 se habían suscrito 400.000 libras en Escocia, cerca de la mitad del capital disponible del país; buena parte se desfalcó."
+    },
+    {
+     "titulo": "Dos expediciones y la Unión",
+     "nivel": "hecho",
+     "texto": "La primera salió en julio de 1698 y abandonó la colonia en julio de 1699; la segunda se rindió ante los españoles y se marchó en abril de 1700. El Acta de Unión de 1707 incluyó 398.000 libras (el «Equivalente»); de los tenedores de esa deuda salió en 1727 el Royal Bank of Scotland."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y su efecto en la economía escocesa."
+     "texto": "La fuente no confirma la cifra de más del 80 % de muertos. Cuánto pesó Darién en la Unión frente a otras causas."
     }
    ],
    "vista": "economia"
@@ -74498,6 +74628,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Royal Exchange, London",
       "url": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "London Museum, «A history of the Royal Exchange»",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/history-royal-exchange/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -74525,9 +74660,19 @@ window.CRONO = {
      "texto": "El centro comercial de la City londinense y la sede de la Bolsa hasta que esta se trasladó. En sus escalones se leen todavía proclamas reales."
     },
     {
+     "titulo": "El modelo de Amberes",
+     "nivel": "hecho",
+     "texto": "Gresham tomó la idea de la lonja de Amberes. Isabel I la inauguró el 23 de enero de 1571. Ardió en 1666 y en 1838."
+    },
+    {
+     "titulo": "La trata",
+     "nivel": "hecho",
+     "texto": "Según el museo, la trata británica de esclavos era inseparable de la actividad diaria del edificio: en el siglo XVIII tenían allí sede aseguradoras, como Lloyd's y Royal Exchange Assurance, que cubrían ese transporte."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuánto pesó el negocio de la trata en el conjunto."
     }
    ],
    "vista": "economia"
@@ -78497,6 +78642,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Standard Oil",
       "url": "https://es.wikipedia.org/wiki/Standard_Oil",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica Money, «Standard Oil»",
+      "url": "https://www.britannica.com/money/Standard-Oil",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -78520,9 +78670,14 @@ window.CRONO = {
      "texto": "Creció gracias a acuerdos secretos con las compañías ferroviarias para abaratar el transporte a cambio de un volumen constante; los precios bajaron mucho. La fuente recoge también los abusos posteriores."
     },
     {
+     "titulo": "Control, trust y disolución",
+     "nivel": "hecho",
+     "texto": "Hacia 1880, eliminando competidores, fusionando y con rebajas de los ferrocarriles, controlaba el refino del 90-95 % del petróleo producido en Estados Unidos. En 1882 se formó el trust con nueve fideicomisarios. En 1911, por la ley Sherman, tuvo que desprenderse de 33 compañías, de las que salen Exxon, Mobil, Chevron o Amoco."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Quién conservó la propiedad tras la disolución de 1911."
     }
    ],
    "vista": "economia"
