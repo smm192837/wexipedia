@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-02",
+ "generado": "2026-12-03",
  "publica": false,
  "carriles": [
   {
@@ -89674,12 +89674,17 @@ window.CRONO = {
    "resumen": "Filósofo presocrático que introdujo la noción de nous, la mente.",
    "segun": [],
    "oficial": {
-    "resumen": "Anaxágoras fue un filósofo presocrático que introdujo el nous, mente o pensamiento, como elemento fundamental de su filosofía.",
+    "resumen": "Anaxágoras de Clazómenas fue un filósofo presocrático que vivió en Atenas unos treinta años y estuvo cerca de Pericles. Sostuvo que en cada cosa hay parte de todas y que el nous, la mente, puso en marcha el cosmos. Acusado de impiedad, acabó sus días en Lámpsaco.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Anaxágoras",
       "url": "https://es.wikipedia.org/wiki/Anaxágoras",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Anaxagoras",
+      "url": "https://iep.utm.edu/anaxagoras/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -89694,9 +89699,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Astros y proceso",
+     "nivel": "hecho",
+     "texto": "Afirmó que el Sol era una masa incandescente y la Luna una roca que recibe la luz del Sol, y explicó los eclipses. Esas opiniones sostuvieron la acusación de impiedad; la Internet Encyclopedia of Philosophy añade el motivo político de atacar a Pericles a través de él. De su libro quedan fragmentos, la mayoría por Simplicio."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "La fecha del juicio no está clara (unas fuentes antiguas lo ponen hacia 431 a. C. y otras mucho antes). Algunos autores proponen que vivió c. 534-467; lo más aceptado es 500-428. La condena a muerte la recoge la Internet Encyclopedia of Philosophy; Wikipedia (es) habla de exilio."
     }
    ],
    "vista": "ciencia"
@@ -89723,7 +89733,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Anaximandro",
       "url": "https://es.wikipedia.org/wiki/Anaximandro",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Anaximander",
+      "url": "https://iep.utm.edu/anaximander/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -89742,9 +89757,19 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su pensamiento",
+     "nivel": "hecho",
+     "texto": "De su libro solo queda un fragmento, transmitido por Simplicio. Puso como principio lo ápeiron (lo ilimitado o indeterminado). Sostuvo que la Tierra tiene forma de cilindro y flota sin apoyo en el centro, que los astros describen círculos completos, también por debajo de ella, y están a distintas distancias, y que los primeros seres vivos surgieron en lo húmedo y los humanos proceden de animales parecidos a peces."
+    },
+    {
+     "titulo": "Obras y viajes atribuidos",
+     "nivel": "hecho",
+     "texto": "Se le atribuyen el primer mapa del mundo habitado, el uso del gnomon en Esparta para marcar solsticios y equinoccios y la dirección de una colonia en Apolonia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Qué entendía exactamente por ápeiron y cómo leer el fragmento conservado se discute. Las dos fuentes no dan la misma cifra para el anillo de la Luna (18 en Wikipedia, 19 en la Internet Encyclopedia of Philosophy)."
     }
    ],
    "vista": "ciencia"
@@ -89766,12 +89791,17 @@ window.CRONO = {
    "resumen": "Filósofo de Mileto que puso en el aire el principio de todas las cosas.",
    "segun": [],
    "oficial": {
-    "resumen": "Anaxímenes, discípulo de Tales y compañero de Anaximandro, sostuvo que el principio de todo era el aire, que por rarefacción y condensación se transforma en las demás cosas.",
+    "resumen": "Anaxímenes de Mileto, el tercero de los filósofos milesios y compañero, quizá discípulo, de Anaximandro, sostuvo que el principio de todo era el aire, que por rarefacción y condensación se transforma en las demás cosas.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Anaxímenes de Mileto",
       "url": "https://es.wikipedia.org/wiki/Anaxímenes_de_Mileto",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Anaximenes",
+      "url": "https://iep.utm.edu/anaximenes/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -89790,9 +89820,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su teoría del cambio",
+     "nivel": "hecho",
+     "texto": "El aire enrarecido se vuelve fuego; condensado, viento, nube, agua, tierra y piedra. Lo apoyaba en una observación: el aliento sale caliente con la boca abierta y frío con los labios apretados. Imaginó la Tierra plana, sostenida por el aire, y los astros girando a su alrededor."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Wikipedia (es) lo llama discípulo de Tales; la Internet Encyclopedia of Philosophy lo da como compañero y posible discípulo de Anaximandro. Esa enciclopedia discute además la lectura habitual, desde Aristóteles, de que para él solo existía realmente el aire. La muerte hacia 528 a. C. coincide en las dos; el nacimiento hacia 590 solo se ha visto en Wikipedia."
     }
    ],
    "vista": "ciencia"
@@ -90530,7 +90565,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Aristarco de Samos",
       "url": "https://es.wikipedia.org/wiki/Aristarco_de_Samos",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Aristarchus",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aristarchus/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -90549,9 +90589,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Sol en el centro",
+     "nivel": "hecho",
+     "texto": "Arquímedes cuenta en el Arenario que Aristarco supuso fijos el Sol y las estrellas y a la Tierra girando alrededor del Sol, con las estrellas inmensamente lejos. El libro se perdió. La única obra conservada, Sobre los tamaños y distancias del Sol y de la Luna, no usa esa hipótesis: calcula que el Sol está unas 20 veces más lejos que la Luna (la cifra real es de unas 400); el método era correcto y las mediciones no."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "De dónde sacó la idea no se sabe. Wikipedia (es) recoge la tesis de Lucio Russo de que un pasaje de Plutarco se tradujo al revés y que no se pidió juzgar a Aristarco por impiedad, sino al contrario."
     }
    ],
    "vista": "ciencia"
@@ -90578,7 +90623,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Aristófanes",
       "url": "https://es.wikipedia.org/wiki/Aristófanes",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Encyclopedia of World Biography): Aristophanes",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/classical-literature-biographies/aristophanes",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -90597,9 +90647,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Vida",
+     "nivel": "hecho",
+     "texto": "Ciudadano de Atenas, se sabe poco de él fuera de su carrera teatral, y buena parte procede de sus propias obras. Su hijo Araros también escribió comedias."
+    },
+    {
+     "titulo": "Obra",
+     "nivel": "hecho",
+     "texto": "Es el único autor de la Comedia Antigua del que quedan obras completas: once, entre ellas Los acarnienses (425 a. C.), Las nubes (423), Las aves (414), Lisístrata (411), Las ranas (405) y Pluto (388)."
+    },
+    {
+     "titulo": "Estilo",
+     "nivel": "hecho",
+     "texto": "Mezcla fantasía, sátira política y personal, farsa, obscenidad y poesía lírica. Atacó al político Cleón, que lo había denunciado por Los babilonios, y parodió a Sócrates y a Eurípides."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Wikipedia lo sitúa hacia 445-385 a. C.; la Encyclopedia of World Biography da el nacimiento entre 450 y 445 y la muerte después de 388. Escribió cuarenta comedias según la primera y al menos treinta y seis según la segunda. Se discute cuánto tenía de conservador. Platón señaló Las nubes como parte del descrédito que llevó a la condena de Sócrates, pero la otra fuente observa que El banquete sugiere que siguieron en buenos términos."
     }
    ],
    "vista": "ciencia"
@@ -90744,7 +90809,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Arquímedes",
       "url": "https://es.wikipedia.org/wiki/Arquímedes",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Archimedes",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -90763,9 +90833,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su obra",
+     "nivel": "hecho",
+     "texto": "Calculó áreas y volúmenes con el método de exhaustión, acotó el número pi con polígonos de 96 lados y demostró que la esfera tiene dos tercios del volumen del cilindro que la envuelve. Estudió los centros de gravedad y la hidrostática (principio de Arquímedes) e ideó un sistema para escribir números muy grandes. El Método se recuperó en 1906. Se relacionó por carta con los matemáticos de Alejandría y murió en 212 a. C., en la toma de Siracusa por los romanos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Plutarco cuenta tres versiones de su muerte. La historia de la corona de oro y el «¡Eureka!» no aparece en sus obras conocidas. Los espejos que habrían incendiado barcos solo constan en fuentes tardías y los ensayos modernos dan resultados dispares, aunque la introducción de Wikipedia (es) los da por probados."
     }
    ],
    "vista": "ciencia"
@@ -92999,12 +93074,17 @@ window.CRONO = {
    "resumen": "Astrónomo, astrólogo, geógrafo y matemático alejandrino del siglo II, autor del Almagesto, la Geografía y el Tetrabiblos.",
    "segun": [],
    "oficial": {
-    "resumen": "Claudio Ptolomeo (Ptolemaida Hermia, hacia 100 – Canopo, hacia 170) fue un astrónomo, astrólogo, químico, geógrafo, teórico musical y matemático alejandrino de ascendencia griega. Escribió una docena de tratados científicos; tres marcaron la ciencia bizantina, islámica y europea posterior: el Almagesto (astronomía), la Geografía (mapas y conocimiento geográfico del mundo grecorromano) y el Tetrabiblos (astrología, que intentó adaptar a la filosofía natural aristotélica). Fue el principal responsable de la cosmología geocéntrica que dominó el mundo islámico y la Europa medieval, más por un tratado posterior, las Hipótesis planetarias, que por el Almagesto: en él propuso el sistema ptolemaico, con esferas anidadas desde la Tierra hasta la esfera celeste. Sus tablas numéricas permitían calcular posiciones planetarias para fechas arbitrarias, y enseñó a usar observaciones fechadas para revisar modelos del cosmos.",
+    "resumen": "Claudio Ptolomeo (hacia 100 – hacia 170) fue un astrónomo, astrólogo, químico, geógrafo, teórico musical y matemático alejandrino de ascendencia griega. Escribió una docena de tratados científicos; tres marcaron la ciencia bizantina, islámica y europea posterior: el Almagesto (astronomía), la Geografía (mapas y conocimiento geográfico del mundo grecorromano) y el Tetrabiblos (astrología, que intentó adaptar a la filosofía natural aristotélica). Fue el principal responsable de la cosmología geocéntrica que dominó el mundo islámico y la Europa medieval, más por un tratado posterior, las Hipótesis planetarias, que por el Almagesto: en él propuso el sistema ptolemaico, con esferas anidadas desde la Tierra hasta la esfera celeste. Sus tablas numéricas permitían calcular posiciones planetarias para fechas arbitrarias, y enseñó a usar observaciones fechadas para revisar modelos del cosmos.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Claudio Ptolomeo",
       "url": "https://es.wikipedia.org/wiki/Claudio_Ptolomeo",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (St Andrews), «Claudius Ptolemy», J. J. O'Connor y E. F. Robertson",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -93039,14 +93119,34 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Qué se sabe de su vida",
      "nivel": "hecho",
-     "texto": "La misma persona firma la astronomía, la geografía y la astrología que durante siglos fueron de referencia."
+     "texto": "Muy poco. Observó el cielo desde Alejandría; MacTutor fecha sus observaciones entre 127 y 141. Su nombre apunta a una familia griega de Egipto con ciudadanía romana."
+    },
+    {
+     "titulo": "Fechas y nacimiento",
+     "nivel": "tesis",
+     "texto": "MacTutor lo sitúa hacia 85–165 y Wikipedia hacia 100–170. La noticia de que nació en Ptolemaida Hermia aparece más de mil años después y MacTutor la considera poco probable; no halla prueba de que estuviera fuera de Alejandría."
+    },
+    {
+     "titulo": "Obras",
+     "nivel": "hecho",
+     "texto": "El Almagesto, la Geografía y el Tetrabiblos, además de las Tablas prácticas, las Hipótesis planetarias, una Óptica, un tratado de armonía y obras sobre relojes de sol y proyección de la esfera."
+    },
+    {
+     "titulo": "Aportación",
+     "nivel": "hecho",
+     "texto": "Llevó la astronomía geocéntrica a una forma que prevaleció unos 1400 años, con una teoría de los planetas que añade el ecuante a epiciclos y excéntricas."
+    },
+    {
+     "titulo": "La acusación de fraude",
+     "nivel": "tesis",
+     "texto": "Brahe, Delambre y R. R. Newton le acusaron de apropiarse de datos de Hiparco o de inventar observaciones. MacTutor reconoce que sus errores no son aleatorios pero rechaza la acusación de fraude, apoyándose en Grasshoff."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción de la fuente; faltan su vida (casi nada se sabe de ella), sus obras menores y el contraste con fuentes primarias."
+     "texto": "Sus maestros, quizá Teón de Esmirna, y cuánto de su catálogo estelar viene de Hiparco."
     }
    ],
    "vista": "ciencia"
@@ -95753,7 +95853,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Empédocles",
       "url": "https://es.wikipedia.org/wiki/Empédocles",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Empedocles",
+      "url": "https://iep.utm.edu/empedocles/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -95772,9 +95877,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su pensamiento",
+     "nivel": "hecho",
+     "texto": "Cuatro raíces eternas (tierra, aire, fuego y agua) se unen y separan por el Amor y el Odio en un ciclo cósmico. Explicó el origen de los seres vivos por combinaciones de miembros de las que solo sobreviven las viables, la percepción por efluvios que entran en poros, y sostuvo la transmigración de las almas y el rechazo de la carne. Fue político favorable a la democracia y tuvo fama de médico. En 1999 se publicaron fragmentos suyos hallados en un papiro de Estrasburgo."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Las fechas varían: la Internet Encyclopedia of Philosophy lo hace nacer hacia 492 a. C. y vivir sesenta años; Wikipedia (es) recoge 495-435 y también 484-424. No está claro si sus fragmentos son de uno o de dos poemas. El relato de que se arrojó al Etna es una de varias leyendas."
     }
    ],
    "vista": "ciencia"
@@ -95884,7 +95994,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Epicteto",
       "url": "https://es.wikipedia.org/wiki/Epicteto",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Epictetus",
+      "url": "https://iep.utm.edu/epictetu/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -95899,9 +96014,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Vida y enseñanza",
+     "nivel": "hecho",
+     "texto": "Nació en Hierápolis de Frigia, llegó a Roma como esclavo de Epafrodito, estudió con Musonio Rufo y, ya libre, fue expulsado por Domiciano y abrió escuela en Nicópolis. Enseñó que hay cosas que dependen de nosotros (opiniones, deseos, aversiones) y otras que no, que solo la virtud es buena y que perturban los juicios sobre los hechos, no los hechos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "La expulsión de Roma se fecha hacia el 89 (Internet Encyclopedia of Philosophy) o hacia el 93 (Wikipedia). Lo habitual es que Arriano escribiera las Disertaciones y el Manual; Dobbin sostiene que los redactó el propio Epicteto. El origen de su cojera se cuenta de dos maneras."
     }
    ],
    "vista": "ciencia"
@@ -95928,7 +96048,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Epicuro",
       "url": "https://es.wikipedia.org/wiki/Epicuro",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Epicurus",
+      "url": "https://iep.utm.edu/epicur/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -95951,9 +96076,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Física y vida",
+     "nivel": "hecho",
+     "texto": "Todo son átomos y vacío; el universo es infinito y sin principio, y una desviación espontánea de los átomos deja sitio a la libertad. La mente es corporal y la muerte es el fin de la sensación. Los dioses existen pero no se ocupan de nosotros. Fundó el Jardín en Atenas hacia el 306 a. C. De su obra quedan tres cartas y colecciones de máximas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Muchos detalles se discuten por la falta de textos; parte de lo que se sabe viene de autores hostiles como Cicerón y Plutarco. Hay quien lee sus dioses como ideales construidos por la mente. Se discute cómo la desviación de los átomos sostiene la libertad. Sobre el problema del mal, la IEP lo cuenta entre los primeros en plantearlo; Wikipedia (es) advierte que ningún escrito suyo conservado contiene el famoso argumento, transmitido por Lactancio."
     }
    ],
    "vista": "ciencia"
@@ -95980,7 +96110,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Eratóstenes",
       "url": "https://es.wikipedia.org/wiki/Eratóstenes",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Eratosthenes",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -95999,9 +96134,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "La medida de la Tierra y otras obras",
+     "nivel": "hecho",
+     "texto": "Comparó la sombra del mediodía del solsticio de verano en Siena (Asuán) y en Alejandría y obtuvo una circunferencia de 250 000 estadios; su tratado se perdió y el método se conoce por Cleomedes y otros. Dirigió la Biblioteca de Alejandría. Ideó la criba de los números primos, escribió una Geografía, trabajó en una cronología sistemática y en un calendario con años bisiestos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Cuánto acertó depende de la longitud del estadio que usara, que se discute: el error de menos del 1 % que da Wikipedia (es) supone una unidad concreta. También se discute si el valor de 11/83 para la inclinación de la eclíptica es suyo o de Ptolomeo; la opinión quizá más común, según MacTutor, es que es de Ptolomeo. La muerte por inanición se cuenta, sin certeza."
     }
    ],
    "vista": "ciencia"
@@ -96237,7 +96377,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Esquilo",
       "url": "https://es.wikipedia.org/wiki/Esquilo",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Encyclopedia of World Biography): Aeschylus",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/classical-literature-biographies/aeschylus",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -96256,9 +96401,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Vida",
+     "nivel": "hecho",
+     "texto": "Nació en Eleusis, en una familia noble, y combatió en Maratón. Pasó sus últimos años en Sicilia y murió en Gela. Su epitafio recuerda al soldado y no al poeta."
+    },
+    {
+     "titulo": "Obra",
+     "nivel": "hecho",
+     "texto": "Escribió varias decenas de tragedias y dramas satíricos, de los que se conservan siete tragedias. Los persas (472 a. C.) trata un hecho histórico reciente, y la Orestíada (458 a. C.) es la única trilogía que ha llegado completa."
+    },
+    {
+     "titulo": "Aportación",
+     "nivel": "hecho",
+     "texto": "Amplió el número de actores, con lo que el diálogo y el conflicto ganaron peso frente al coro, y agrupó obras en trilogías de asunto enlazado. Tras su muerte se permitió volver a representarlas."
+    },
+    {
+     "titulo": "Temas",
+     "nivel": "hecho",
+     "texto": "La justicia de Zeus, el aprendizaje a través del sufrimiento y la culpa que pasa de una generación a otra."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "El nacimiento se sitúa hacia 525 (Wikipedia) o en 524 a. C. (Encyclopedia of World Biography). Wikipedia dice que introdujo el segundo actor; la otra fuente, que añadió el segundo y el tercero. Wikipedia presenta como discutida la autoría de Prometeo encadenado, que la otra fuente trata como suya. La muerte por una tortuga caída del cielo es leyenda, y el juicio por revelar los misterios de Eleusis puede serlo también."
     }
    ],
    "vista": "ciencia"
@@ -96393,12 +96558,17 @@ window.CRONO = {
    "resumen": "Matemático griego activo en Alejandría, autor de los Elementos.",
    "segun": [],
    "oficial": {
-    "resumen": "Euclides fue un matemático y geómetra griego que trabajó en Alejandría en tiempos de Ptolomeo I. Fundó allí una escuela de matemáticas y se le llama padre de la geometría.",
+    "resumen": "Euclides fue un matemático griego que enseñó en Alejandría, hacia el 300 a. C. Es el autor de los Elementos, trece libros que ordenan y demuestran la matemática de su época; de su vida casi nada se sabe.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Euclides",
       "url": "https://es.wikipedia.org/wiki/Euclides",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Euclid",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -96417,9 +96587,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Los Elementos",
+     "nivel": "hecho",
+     "texto": "Parten de definiciones, postulados y nociones comunes y tratan geometría plana, teoría de números, irracionales y sólidos. Probablemente ningún resultado fue demostrado allí por primera vez: lo propio es la organización; usa trabajo de Eudoxo y Teeteto. El quinto postulado, el de las paralelas, dio lugar en el siglo XIX a las geometrías no euclidianas. Se conservan también Datos, Óptica, Fenómenos y Sobre las divisiones."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Las fechas c. 325 - c. 265 a. C. son aproximadas y la cronología depende de Proclo, que escribió siete siglos después. Se han planteado tres hipótesis: un autor real, el jefe de un equipo, o un nombre colectivo."
     }
    ],
    "vista": "ciencia"
@@ -96446,7 +96621,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Eurípides",
       "url": "https://es.wikipedia.org/wiki/Eurípides",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Encyclopedia of World Biography): Euripides",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/classical-literature-biographies/euripides",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -96465,9 +96645,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Vida",
+     "nivel": "hecho",
+     "texto": "Su familia tenía propiedades en Salamina, tuvo dos matrimonios y se le recuerda como hombre de estudio, con biblioteca propia, cercano al movimiento sofista. Hacia el final de su vida se marchó a la corte del rey Arquelao de Macedonia, donde murió."
+    },
+    {
+     "titulo": "Obra",
+     "nivel": "hecho",
+     "texto": "La tradición le atribuye unas noventa obras; se conservan diecinueve, entre ellas Medea (431 a. C.), Hipólito (428), Las troyanas (415) y Las bacantes, estrenada tras su muerte. El Cíclope es su único drama satírico completo."
+    },
+    {
+     "titulo": "Aportación",
+     "nivel": "hecho",
+     "texto": "Presentó a los héroes del mito como personas corrientes, dio voz compleja a mujeres y esclavos, usó un lenguaje más llano que sus predecesores y recurrió a menudo al prólogo y al deus ex machina, la aparición final de un dios que resuelve el conflicto."
+    },
+    {
+     "titulo": "Temas",
+     "nivel": "hecho",
+     "texto": "La guerra y sus víctimas, la condición de las mujeres y la crítica a la imagen tradicional de los dioses. Aristófanes lo ridiculizó repetidamente en sus comedias."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "El nacimiento se sitúa entre 484 y 480 a. C., en Flía o en Salamina. La Encyclopedia of World Biography dice que solo ganó cinco premios; Wikipedia afirma de Hipólito que fue su única obra premiada en primer lugar y a la vez da primeros premios a obras póstumas. Varias obras conservadas tienen fechas distintas según la fuente, y se discute si Reso es suya. Se debate si fue ateo o racionalista (Las bacantes muestra piedad tradicional) y si fue misógino, como decían en su época, o defensor de las mujeres."
     }
    ],
    "vista": "ciencia"
@@ -98560,12 +98760,17 @@ window.CRONO = {
    "resumen": "Médico griego del Imperio romano cuyas ideas dominaron la medicina europea más de mil años.",
    "segun": [],
    "oficial": {
-    "resumen": "Galeno de Pérgamo fue médico, cirujano y filósofo. Atendió a gladiadores en Roma y fue médico de Marco Aurelio. Sus ideas sobre anatomía, fisiología y farmacología dominaron la medicina europea durante más de un milenio.",
+    "resumen": "Galeno de Pérgamo fue médico, cirujano y filósofo. Fue cirujano de gladiadores en su ciudad natal y, ya en Roma, médico en la corte de Marco Aurelio. Sus ideas sobre anatomía, fisiología y farmacología dominaron la medicina europea durante más de un milenio.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Galeno",
       "url": "https://es.wikipedia.org/wiki/Galeno",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Galen",
+      "url": "https://iep.utm.edu/galen/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -98584,9 +98789,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su medicina",
+     "nivel": "hecho",
+     "texto": "Estudió filosofía y después medicina en Pérgamo, Esmirna, Corinto y Alejandría. Diseccionó animales, entre ellos monos y cerdos, y unió la observación con la teoría: partió de Hipócrates, Platón y Aristóteles y de la teoría de los cuatro humores. Sostuvo que las arterias llevan sangre y no solo aire. Se conservan muchas obras suyas, algunas solo en árabe, y otras se perdieron, varias en el incendio del año 191."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "La fecha de su muerte: la tradición, apoyada en la Suda, la pone hacia 200, y estudios recientes (Nutton, según la IEP) hacia 216. Wikipedia (es) afirma que nunca diseccionó un cuerpo humano; la IEP señala que elogia las autopsias de Alejandría y que no está claro si estudió así la anatomía."
     }
    ],
    "vista": "ciencia"
@@ -102033,7 +102243,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Heráclito",
       "url": "https://es.wikipedia.org/wiki/Heráclito",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Heraclitus",
+      "url": "https://iep.utm.edu/heraclit/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -102052,9 +102267,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su pensamiento",
+     "nivel": "hecho",
+     "texto": "Sostuvo que todo ocurre conforme a un logos que la mayoría no entiende, que los opuestos forman una unidad y se transforman unos en otros, que el conflicto es necesario y que el mundo es un fuego siempre vivo que ningún dios ni hombre creó. Su estilo es deliberadamente enigmático."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Las fechas son inciertas: Wikipedia (es) da c. 535 - c. 480 a. C. y en el mismo artículo una muerte hacia 470; la Internet Encyclopedia of Philosophy solo lo sitúa hacia 500 y considera que las biografías antiguas son inferencias a partir de sus frases. Platón y Aristóteles le atribuyeron que todo fluye y que los opuestos son idénticos; el autor de la entrada de esa enciclopedia (Daniel W. Graham) sostiene que no defendió ninguna de las dos cosas."
     }
    ],
    "vista": "ciencia"
@@ -102393,7 +102613,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Hesíodo",
       "url": "https://es.wikipedia.org/wiki/Hesíodo",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Encyclopedia of World Biography): Hesiod",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/classical-literature-biographies/hesiod",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -102408,14 +102633,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Vida",
      "nivel": "hecho",
-     "texto": "Contemporáneo aproximado de Homero; la fuente consultada es muy breve."
+     "texto": "Lo seguro procede de sus propios versos: su padre, comerciante arruinado, dejó Cime, en Asia Menor, y se estableció en Ascra (Beocia); Hesíodo cuenta que las Musas se le aparecieron mientras pastoreaba, que disputó la herencia con su hermano Perses y que ganó un certamen poético en Calcis."
+    },
+    {
+     "titulo": "Obra",
+     "nivel": "hecho",
+     "texto": "La Teogonía narra el origen del mundo y de los dioses hasta el dominio de Zeus. Los Trabajos y días, dirigido a su hermano, reúne consejos para el campesino e insiste en la justicia y el trabajo; incluye los mitos de Pandora y de las edades de la humanidad."
+    },
+    {
+     "titulo": "Obras atribuidas",
+     "nivel": "hecho",
+     "texto": "El Catálogo de mujeres y el Escudo circularon con su nombre; su autoría se discute, sobre todo la del Escudo."
+    },
+    {
+     "titulo": "Leyenda",
+     "nivel": "hecho",
+     "texto": "El certamen contra Homero y el relato de su asesinato en Lócride son tradiciones posteriores, no hechos comprobados."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: faltan sus obras y su relación con Homero."
+     "texto": "La fecha se discute: los antiguos lo ponían antes, a la par o después de Homero. Hoy se suele situar poco después de los poemas homéricos; la Encyclopedia of World Biography lo da activo hacia 700 a. C. y Wikipedia recoge también una cronología en el siglo VII. Se discute además la autenticidad de partes de los Trabajos y días, en especial los Días finales."
     }
    ],
    "vista": "ciencia"
@@ -102518,7 +102758,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Hiparco de Nicea",
       "url": "https://es.wikipedia.org/wiki/Hiparco_de_Nicea",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Hipparchus",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hipparchus/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -102537,9 +102782,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su astronomía",
+     "nivel": "hecho",
+     "texto": "Solo se conserva su comentario a Arato y Eudoxo; lo demás se conoce sobre todo por el Almagesto de Ptolomeo. Descubrió la precesión de los equinoccios comparando posiciones de estrellas con observaciones anteriores, distinguió año trópico y sidéreo, construyó una tabla de cuerdas, antecedente de la trigonometría, estudió el movimiento de la Luna con epiciclos y calculó su distancia, y usó datos babilónicos. Hizo observaciones en Rodas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Se discute cuánto del catálogo de estrellas de Ptolomeo procede del suyo: Wikipedia (es) dice que se reconstruye casi perfectamente a partir de él, y MacTutor recoge el estudio de Vogt que concluye que no pudo salir de sus posiciones. Wikipedia afirma además que llegó a calcular un sistema heliocéntrico y lo abandonó; MacTutor no lo menciona. Las fechas de nacimiento y muerte son aproximadas."
     }
    ],
    "vista": "ciencia"
@@ -102744,7 +102994,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Homero",
       "url": "https://es.wikipedia.org/wiki/Homero",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Encyclopedia of World Biography): Homer",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/classical-literature-biographies/homer",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -102771,14 +103026,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Qué se sabe",
      "nivel": "hecho",
-     "texto": "Una figura más tradicional que documentada: de él se sabe sobre todo lo que se le atribuye."
+     "texto": "No hay noticia fiable de quién fue, dónde ni cuándo nació. Las biografías antiguas se consideran invenciones, y la tradición de que era ciego o las ciudades que lo reclamaban no son datos comprobados. Los rasgos de la lengua y de los poemas apuntan a la costa jonia de Asia Menor."
+    },
+    {
+     "titulo": "Obra",
+     "nivel": "hecho",
+     "texto": "Se le atribuyen la Ilíada y la Odisea. La Antigüedad le adjudicó además himnos y otros poemas, que la investigación considera en su mayoría posteriores o ajenos."
+    },
+    {
+     "titulo": "Tradición oral",
+     "nivel": "hecho",
+     "texto": "Los poemas repiten fórmulas y versos propios de una poesía compuesta para recitarse, transmitida durante generaciones. Están en hexámetros y en una lengua literaria que mezcla dialectos, sobre todo jónico y eolio."
+    },
+    {
+     "titulo": "Influencia",
+     "nivel": "hecho",
+     "texto": "Fueron la base de la enseñanza griega y dejaron huella en la lírica, el teatro y toda la épica posterior."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Si fue una persona, varias o una tradición oral reunida después sigue en discusión (ver la cuestión homérica); la ficha solo recoge lo que dice la introducción de la fuente."
+     "texto": "Se discute si fue una persona o varias y si los dos poemas son del mismo autor. La Encyclopedia of World Biography cree probable que fueran dos poetas y da por seguro que se compusieron sin escritura; Wikipedia recoge que hay especialistas que defienden una redacción escrita desde el principio. La fecha de la puesta por escrito se sitúa, según quién, entre el siglo VIII y el VI a. C. También se debate qué época histórica reflejan los poemas."
     }
    ],
    "vista": "ciencia"
@@ -112577,7 +112847,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Cardenal Mazarino",
       "url": "https://es.wikipedia.org/wiki/Cardenal_Mazarino",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com, «Mazarin, Jules» (S. E. Chapman; P. Blet; Encyclopedia of World Biography)",
+      "url": "https://www.encyclopedia.com/people/history/french-history-biographies/jules-mazarin",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -112600,14 +112875,44 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Origen y carrera",
      "nivel": "hecho",
-     "texto": "El hombre fuerte de Francia entre 1642 y 1661: dirigió la guerra de los Treinta Años en su fase final, negoció la Paz de los Pirineos y consolidó la monarquía absoluta que heredaría Luis XIV."
+     "texto": "Nacido en Pescina en 1602 y formado con los jesuitas en Roma, fue militar y diplomático del papa. Su tregua ante Casale (1630) y el Tratado de Cherasco (1631) le dieron el aprecio de Richelieu; se instaló en París en enero de 1640."
+    },
+    {
+     "titulo": "Cardenal sin ser sacerdote",
+     "nivel": "hecho",
+     "texto": "Luis XIII lo propuso y recibió el capelo el 16 de diciembre de 1641. Nunca llegó a ordenarse sacerdote."
+    },
+    {
+     "titulo": "Ministro principal",
+     "nivel": "hecho",
+     "texto": "Muertos Richelieu (1642) y Luis XIII (1643), la regente Ana de Austria lo puso al frente del gobierno. Sobre si Richelieu lo designó sucesor, la Encyclopedia of World Biography dice que lo recomendó; Wikipedia, que no lo nombró, aunque aconsejó emplearlo."
+    },
+    {
+     "titulo": "La Fronda",
+     "nivel": "hecho",
+     "texto": "Entre 1648 y 1653 se alzaron el Parlamento de París, nobles y provincias, contra los impuestos y contra él; hubo de salir de Francia y volvió vencedor en 1653."
+    },
+    {
+     "titulo": "Paz exterior",
+     "nivel": "hecho",
+     "texto": "Participó en la Paz de Westfalia (1648), se alió con príncipes alemanes y con Cromwell, y firmó la Paz de los Pirineos (1659), sellada con la boda de Luis XIV y María Teresa."
+    },
+    {
+     "titulo": "Fortuna",
+     "nivel": "hecho",
+     "texto": "Reunió una fortuna colosal; Wikipedia la cifra en 35 millones de libras y dice que se supone obtenida sobre todo especulando con fondos del Estado y con comisiones de suministros militares."
+    },
+    {
+     "titulo": "Balance",
+     "nivel": "tesis",
+     "texto": "La Encyclopedia of World Biography le atribuye haber mantenido la autoridad real con menos sangre que Richelieu, pero sin interés por la economía, que quedó estancada."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Su relación con Ana de Austria: se rumoreó un matrimonio secreto del que no hay prueba (Blet lo da por infundado). Las fuentes sitúan su muerte en Vincennes y una en París, y no coinciden en si la fortuna pasó al rey, que la devolvió, o a sus parientes."
     }
    ],
    "vista": "politica"
@@ -114092,7 +114397,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Oliver Cromwell",
       "url": "https://es.wikipedia.org/wiki/Oliver_Cromwell",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com, «Cromwell, Oliver» (I. Gentles; J. R. Jones; Encyclopedia of World Biography y su edición juvenil)",
+      "url": "https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/oliver-cromwell",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -114111,14 +114421,44 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué pasó",
+     "titulo": "Antes de la guerra",
      "nivel": "hecho",
-     "texto": "Tras la ejecución de Carlos I en 1649 Inglaterra pasa a ser república; Cromwell gobierna como lord protector del 16-12-1653 a septiembre de 1658."
+     "texto": "Hacendado modesto de Huntingdon, pasó una crisis espiritual que lo convirtió en puritano convencido. Fue diputado en 1628 y, por Cambridge, en 1640."
+    },
+    {
+     "titulo": "El militar",
+     "nivel": "hecho",
+     "texto": "Sin experiencia previa, formó una caballería disciplinada, decisiva en Marston Moor (1644) y Naseby (1645) dentro del Nuevo Ejército Modelo; venció después en Preston, Dunbar y Worcester."
+    },
+    {
+     "titulo": "El regicidio",
+     "nivel": "hecho",
+     "texto": "Apoyó la purga del Parlamento y el juicio del rey, y firmó su sentencia; Carlos I fue decapitado el 30 de enero de 1649."
+    },
+    {
+     "titulo": "Irlanda",
+     "nivel": "hecho",
+     "texto": "La campaña de 1649–1650 incluyó las matanzas de Drogheda y Wexford, que él presentó como represalia por 1641. Su nombre quedó maldito en Irlanda."
+    },
+    {
+     "titulo": "El gobierno",
+     "nivel": "hecho",
+     "texto": "Disolvió por la fuerza el Parlamento Rabadilla en 1653 y fue lord protector con el Instrumento de gobierno; probó el gobierno de mayores generales, rechazó la corona en 1657 y readmitió a los judíos."
+    },
+    {
+     "titulo": "Muerte",
+     "nivel": "hecho",
+     "texto": "Murió el 3 de septiembre de 1658. Le sucedió su hijo Richard, derribado en 1659; tras la Restauración su cadáver fue desenterrado y ejecutado."
+    },
+    {
+     "titulo": "Valoraciones",
+     "nivel": "tesis",
+     "texto": "Gentles lo ve como genio militar e íntegro pero estadista mediocre; J. R. Jones subraya que su obra fue efímera; la Encyclopedia of World Biography sostiene que pocos con tanto poder abusaron menos de él; sus críticos lo consideran un ambicioso y un dictador militar."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su financiación y su política exterior y una segunda fuente."
+     "texto": "Discrepan los datos: siete hijos (Wikipedia) o nueve (Gentles); la disolución de 1655 en enero o en junio; murió de malaria con cálculo renal o con neumonía. La financiación y el alcance de su responsabilidad en Irlanda siguen sin contrastar aquí con estudios específicos."
     }
    ],
    "vista": "politica"
@@ -116981,7 +117321,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pirrón",
       "url": "https://es.wikipedia.org/wiki/Pirrón",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Pyrrho",
+      "url": "https://plato.stanford.edu/entries/pyrrho/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -116996,9 +117341,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Vida y pensamiento",
+     "nivel": "hecho",
+     "texto": "Se dice que acompañó a Anaxarco en la expedición de Alejandro a la India. No escribió doctrina; se le conoce sobre todo por su seguidor Timón. El testimonio central es un resumen de Aristocles, conservado por Eusebio: las cosas son indiferenciadas o indiscernibles, no hay que fiarse de sensaciones ni opiniones, y de esa actitud viene la imperturbabilidad. El pirronismo como tradición continuada aparece en el siglo I a. C."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Si Pirrón fue un escéptico como los posteriores o sostenía una tesis sobre la naturaleza misma de las cosas; también cuánto del resumen es de Pirrón y cuánto de Timón. La influencia india es discutida. Según una de las lecturas, solo la tesis sobre la naturaleza de las cosas sería de Pirrón, quizá referida a los valores, y el resto de Timón."
     }
    ],
    "vista": "ciencia"
@@ -117025,7 +117375,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pitágoras",
       "url": "https://es.wikipedia.org/wiki/Pitágoras",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Pythagoras",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -117048,9 +117403,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "La escuela y lo que se le atribuye",
+     "nivel": "hecho",
+     "texto": "Hacia el 530 a. C. fundó en Crotona una comunidad religiosa y de estudio, con secreto y vida en común. La enseñanza que con más seguridad se le atribuye es la transmigración de las almas. Se le adscriben además las proporciones de los intervalos musicales y el teorema que lleva su nombre, cuyo resultado ya conocían los babilonios. En torno a 508 a. C. la comunidad de Crotona fue atacada; según la versión más aceptada, murió en Metaponto."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "No dejó escritos, las biografías extensas son de siglos después y no se separa lo suyo de lo de sus seguidores. Se discute cuánto aportó a las matemáticas, si es que aportó: Wikipedia (es) recoge esa duda; MacTutor considera que quizá fue el primero en demostrar el teorema."
     }
    ],
    "vista": "ciencia"
@@ -119787,7 +120147,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Séneca",
       "url": "https://es.wikipedia.org/wiki/Séneca",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Seneca",
+      "url": "https://iep.utm.edu/seneca/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -119802,9 +120167,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su filosofía",
+     "nivel": "hecho",
+     "texto": "Se declaró estoico, aunque tomaba argumentos de otras escuelas, como la de Epicuro, cuando le parecían mejores. Se ocupó sobre todo de la ética práctica: la virtud basta para ser feliz y las emociones, como la ira, descansan en juicios falsos. Escribió en latín las Cartas a Lucilio (se conservan 124), diálogos y consolaciones, las Cuestiones naturales, ocho tragedias y una sátira contra Claudio. Exiliado a Córcega entre 41 y 49, fue luego tutor y consejero de Nerón, quien en 65 le obligó a suicidarse."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "El año de nacimiento: lo más aceptado es 4 a. C.; la IEP lo sitúa entre 8 y 1 a. C. y el cuerpo del artículo de Wikipedia (es) baraja 1, 4 o 5 d. C. Sobre la conjura de Pisón, Wikipedia habla de una acusación quizá falsa y la IEP admite que bien pudo participar. Desde su época se le reprochó que su riqueza y su vida política contradecían lo que enseñaba; los estudiosos lo valoran de modos distintos. La correspondencia con san Pablo es falsa."
     }
    ],
    "vista": "ciencia"
@@ -120090,7 +120460,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sófocles",
       "url": "https://es.wikipedia.org/wiki/Sófocles",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Encyclopedia of World Biography): Sophocles",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/classical-literature-biographies/sophocles",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -120109,9 +120484,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Vida",
+     "nivel": "hecho",
+     "texto": "Nacido en Colono, junto a Atenas, participó en la vida pública: fue tesorero de la Liga de Delos y estratego, y tuvo un papel religioso ligado al culto de Asclepio, tras el cual fue honrado como héroe."
+    },
+    {
+     "titulo": "Obra",
+     "nivel": "hecho",
+     "texto": "Se le atribuyen más de ciento veinte piezas y se conservan siete tragedias completas, entre ellas Antígona, Edipo rey, Filoctetes (409 a. C.) y Edipo en Colono, estrenada después de su muerte. En 468 a. C. venció a Esquilo."
+    },
+    {
+     "titulo": "Aportación",
+     "nivel": "hecho",
+     "texto": "Aumentó el coro de doce a quince miembros, se le atribuyen el tercer actor y la pintura de decorados, y dejó de enlazar las obras de cada concurso en una misma historia. Su tragedia se centra en el carácter de los personajes y emplea la ironía trágica."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "El nacimiento se fecha en 497/496 o en 495 a. C., y la muerte en 406 o 405. Sobre su padre, Wikipedia dice que fue un poeta de la comedia media (dato dudoso por las fechas) y la Encyclopedia of World Biography que fue un industrial acomodado. Para Wikipedia, Teoris era una cortesana; para la otra fuente, su segunda esposa. Varias de sus obras no tienen fecha segura. El tercer actor se atribuye a Sófocles, aunque la biografía de Esquilo en la misma enciclopedia se lo atribuye a Esquilo."
     }
    ],
    "vista": "ciencia"
@@ -120541,7 +120931,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Tales de Mileto",
       "url": "https://es.wikipedia.org/wiki/Tales_de_Mileto",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Thales of Miletus",
+      "url": "https://iep.utm.edu/thales/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -120564,9 +120959,19 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Qué se sabe y por quién",
+     "nivel": "hecho",
+     "texto": "No se conserva ningún texto suyo; ya en la Antigüedad se dudaba de que escribiera. La fuente principal de su pensamiento es Aristóteles, que le atribuye que el principio de las cosas es el agua y que la Tierra flota sobre ella; con eso último explicaba los terremotos. Se le atribuyen cinco proposiciones geométricas de las que recoge Euclides y haber medido la altura de las pirámides por su sombra."
+    },
+    {
+     "titulo": "El eclipse del 585 a. C.",
+     "nivel": "hecho",
+     "texto": "Heródoto cuenta que Tales anunció el año de un eclipse de Sol que interrumpió una batalla entre medos y lidios; el eclipse del 28 de mayo de 585 a. C. ocurrió."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Cómo pudo predecirlo, o si lo hizo. Wikipedia (es) dice que se sabe que usó un ciclo babilónico; la Internet Encyclopedia of Philosophy sostiene que los ciclos Saros y Exeligmos no servían entonces para predecir eclipses de Sol. La misma enciclopedia da su nacimiento hacia 620 a. C. (Wikipedia, hacia 624) y su autora defiende, contra la opinión habitual, que Tales pensaba una Tierra esférica. Wikipedia advierte de que ningún documento respalda que iniciara la geometría deductiva."
     }
    ],
    "vista": "ciencia"
@@ -123300,7 +123705,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Zenón de Citio",
       "url": "https://es.wikipedia.org/wiki/Zenón_de_Citio",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Stoicism",
+      "url": "https://iep.utm.edu/stoicism/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -123315,9 +123725,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Su filosofía",
+     "nivel": "hecho",
+     "texto": "Estudió con el cínico Crates, con Polemón, de la Academia, y con Estilpón, de la escuela de Mégara. Dividió la filosofía en lógica, física y ética, y puso el bien supremo en la virtud, vivir de acuerdo con la naturaleza. De sus escritos solo quedan fragmentos y noticias de autores posteriores."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Sus sucesores interpretaron de modo distinto sus enseñanzas, por ejemplo sobre la unidad de las virtudes. La formulación original del fin parece haber sido «vivir coherentemente», y «con la naturaleza» lo habría añadido Cleantes. Wikipedia (es) da 262 a. C. como año de muerte y a la vez recoge que algunos sitúan su muerte voluntaria en 264."
     }
    ],
    "vista": "ciencia"
@@ -123344,7 +123759,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Zenón de Elea",
       "url": "https://es.wikipedia.org/wiki/Zenón_de_Elea",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Zeno's Paradoxes",
+      "url": "https://iep.utm.edu/zenos-paradoxes/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -123363,9 +123783,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Las paradojas",
+     "nivel": "hecho",
+     "texto": "Su libro, que según Proclo tenía cuarenta argumentos, se perdió; se le conoce sobre todo por Aristóteles, Platón, Proclo y Simplicio. Las más conocidas (la dicotomía, Aquiles y la tortuga, la flecha) atacan el movimiento y la pluralidad. Hoy suelen darse por resueltas con el cálculo y la teoría moderna del continuo."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Qué pretendía demostrar se discute: defender a Parménides, como dijo Platón, u otra cosa. No hay acuerdo completo sobre si la solución matemática cierra el problema filosófico. El encuentro con Sócrates en Atenas es probablemente una invención de Platón, según la Internet Encyclopedia of Philosophy, que además niega que fuera matemático."
     }
    ],
    "vista": "ciencia"
@@ -124128,7 +124553,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Alegoría de la caverna",
       "url": "https://es.wikipedia.org/wiki/Alegoría_de_la_caverna",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Plato, The Republic",
+      "url": "https://iep.utm.edu/republic/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -124151,14 +124581,19 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "La imagen",
      "nivel": "hecho",
-     "texto": "Una imagen para enseñar la diferencia entre lo que se ve y lo que se comprende."
+     "texto": "Unos prisioneros encadenados desde niños solo ven en el fondo de una cueva las sombras de objetos que otros portan ante un fuego, y las toman por la realidad. Uno es liberado, sube a la fuerza, se deslumbra, se acostumbra y acaba mirando el sol. Al volver, sus compañeros se burlan y, si pudieran, lo matarían."
+    },
+    {
+     "titulo": "Qué enseña",
+     "nivel": "hecho",
+     "texto": "Es la tercera imagen de una serie, tras el sol y la línea. Representa la educación del filósofo desde la ignorancia hasta el conocimiento de las Formas; el sol figura la Forma del Bien. Educar es volver el alma de las sombras hacia la comprensión. El filósofo preferiría quedarse contemplando, pero debe ser obligado a bajar y gobernar."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta el desarrollo de la imagen."
+     "texto": "La correspondencia exacta entre la cueva y los grados de la línea admite matices, y se discute si Platón separa dos mundos hasta el punto de negar todo conocimiento de lo sensible. Wikipedia ve las consecuencias políticas como secundarias y advierte que la alegoría no encaja del todo con su pedagogía, que no quiere forzar al que aprende."
     }
    ],
    "vista": "ciencia"
@@ -124185,7 +124620,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Almagesto",
       "url": "https://es.wikipedia.org/wiki/Almagesto",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (St Andrews), «Claudius Ptolemy», J. J. O'Connor y E. F. Robertson",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -124214,12 +124654,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Un tratado de cálculo astronómico con tablas, más que una descripción filosófica del cosmos."
+     "texto": "Tratado de astronomía matemática en trece libros, escrito por Ptolomeo en Alejandría. El título griego significa «compilación matemática»; Almagesto viene del árabe al-Majisti, «el más grande»."
+    },
+    {
+     "titulo": "Contenido",
+     "nivel": "hecho",
+     "texto": "Parte de un universo con la Tierra fija en el centro y expone la trigonometría de cuerdas que usará. Trata después el Sol (libro 3), la Luna (4 y 5), los eclipses (6), las estrellas fijas, con un catálogo de más de mil (7 y 8), y los cinco planetas (9 a 13)."
+    },
+    {
+     "titulo": "Aportación",
+     "nivel": "hecho",
+     "texto": "Su teoría planetaria combina epiciclo, excéntrica y el ecuante, un punto respecto al cual el movimiento es uniforme. MacTutor la considera su mayor contribución original y recoge que Toomer ve en el libro una obra en buena parte original."
+    },
+    {
+     "titulo": "Transmisión y vigencia",
+     "nivel": "hecho",
+     "texto": "Se tradujo al árabe hacia el siglo IX y Gerardo de Cremona lo pasó del árabe al latín en Toledo en 1175; en el siglo XV llegó una versión griega de Bizancio. Según MacTutor no fue superado hasta un siglo después de la obra de Copérnico de 1543."
+    },
+    {
+     "titulo": "La polémica del catálogo",
+     "nivel": "tesis",
+     "texto": "Tycho Brahe, Delambre y, en 1977, R. R. Newton acusaron a Ptolomeo de apropiarse de datos de Hiparco o de fabricar observaciones. Vogt sostuvo que el catálogo es casi todo propio; Grasshoff, que buena parte procede de Hiparco y que las observaciones propias no pueden pasar de la mitad, sin que deba hablarse de plagio."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: faltan su estructura por libros y cuánto del catálogo estelar es propio y cuánto viene de Hiparco."
+     "texto": "La proporción del catálogo estelar que viene de Hiparco, cuyo catálogo se ha perdido: los especialistas citados no coinciden. La biografía de MacTutor es de 1999 y no se han consultado trabajos posteriores."
     }
    ],
    "vista": "ciencia"
@@ -124369,7 +124829,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Apología de Sócrates",
       "url": "https://es.wikipedia.org/wiki/Apología_de_Sócrates",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Socrates",
+      "url": "https://iep.utm.edu/socrates/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -124392,14 +124857,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "El juicio",
      "nivel": "hecho",
-     "texto": "La versión de un discípulo del juicio, no un acta."
+     "texto": "En 399 a. C. Meleto, Ánito y Licón acusaron a Sócrates de no reconocer a los dioses de la ciudad, introducir divinidades nuevas y corromper a los jóvenes. Fue condenado a muerte."
+    },
+    {
+     "titulo": "Contexto",
+     "nivel": "hecho",
+     "texto": "Atenas salía de la guerra del Peloponeso y del gobierno de los Treinta, en el que figuraban conocidos de Sócrates. Una amnistía impedía acusaciones políticas, y los cargos se plantearon en términos religiosos."
+    },
+    {
+     "titulo": "La defensa según Platón",
+     "nivel": "tesis",
+     "texto": "Sócrates responde primero a la fama que le dio, entre otros, Aristófanes con Las nubes; cuenta que el oráculo de Delfos dijo que nadie era más sabio que él y que lo entendió al ver que otros creían saber lo que no sabían; refuta a Meleto, se compara con un tábano para la ciudad y, ya condenado, afirma que una vida sin examen no merece vivirse."
+    },
+    {
+     "titulo": "No es un acta",
+     "nivel": "hecho",
+     "texto": "Es la versión de un discípulo. La Internet Encyclopedia of Philosophy la considera lo más cercano a un relato de lo que dijo; Jenofonte, que no asistió, escribió otra Apología distinta."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta contrastar con la Apología de Jenofonte y con los hechos del juicio."
+     "texto": "Reconstruir al Sócrates histórico es el llamado problema socrático: no escribió nada y las fuentes no coinciden. La fecha de la obra es incierta. Las cifras de votos que da Wikipedia (281 a 275 en la culpabilidad y 280 a 220 en la pena) no suman el mismo número de jurados y no se recogen como dato seguro."
     }
    ],
    "vista": "ciencia"
@@ -124533,7 +125013,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Biblioteca de Alejandría",
       "url": "https://es.wikipedia.org/wiki/Biblioteca_de_Alejandría",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopaedia Romana (University of Chicago): The Great Library of Alexandria",
+      "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/greece/paganism/library.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -124556,9 +125041,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Qué era",
+     "nivel": "hecho",
+     "texto": "Parte del Museion, una institución de investigación junto al palacio real, cuyos sabios recibían comida y alojamiento. No se sabe si la biblioteca ocupaba un edificio propio. Los reyes ptolemaicos reunieron rollos de papiro con una política de adquisiciones muy agresiva, y hubo una biblioteca filial en el templo de Serapis."
+    },
+    {
+     "titulo": "Quiénes trabajaron",
+     "nivel": "hecho",
+     "texto": "Entre sus responsables y eruditos figuran Zenódoto, Apolonio de Rodas, Eratóstenes, Aristófanes de Bizancio y Aristarco de Samotracia; Calímaco compiló los Pinakes, un gran catálogo de autores y obras."
+    },
+    {
+     "titulo": "Declive",
+     "nivel": "hecho",
+     "texto": "La expulsión de eruditos por Ptolomeo VIII (145 a. C.), el incendio provocado en la guerra de César (48 a. C.), la destrucción del barrio del palacio en tiempos de Aureliano (hacia 272-273) y la demolición del Serapeum (391) son los episodios principales. El relato de que la quemaron los árabes en el siglo VII aparece siglos después y los historiadores lo ponen en duda."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "No se sabe cuándo ni cómo desapareció. Wikipedia sostiene que decayó poco a poco y que el fuego de César no la destruyó del todo; la Encyclopaedia Romana da mucho peso a la posibilidad de que se perdiera entonces y advierte que el silencio de los contemporáneos no prueba lo contrario. Las cifras antiguas de rollos, de 40 000 a 700 000, no son fiables."
     }
    ],
    "vista": "ciencia"
@@ -125556,7 +126056,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Tratados hipocráticos",
       "url": "https://es.wikipedia.org/wiki/Tratados_hipocráticos",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Hippocrates",
+      "url": "https://iep.utm.edu/hippocra/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -125575,9 +126080,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Contenido",
+     "nivel": "hecho",
+     "texto": "Reúne textos sobre anatomía, clínica, tratamiento, ginecología y la conducta del médico; entre los más conocidos están Epidemias, Sobre la enfermedad sagrada, Aires, aguas y lugares y el Juramento."
+    },
+    {
+     "titulo": "Los cuatro humores",
+     "nivel": "hecho",
+     "texto": "Una de sus teorías explica la salud como equilibrio de sangre, flema, bilis negra y bilis amarilla, y la enfermedad como desequilibrio que el médico debía corregir. Es una teoría histórica, no vigente en la medicina actual."
+    },
+    {
+     "titulo": "Dos maneras de trabajar",
+     "nivel": "hipotesis",
+     "texto": "La Internet Encyclopedia of Philosophy contrapone autores que buscaban causas generales, asociados a Cos, con otros pegados a la observación de cada caso, que algunos asocian a Cnido; advierte que esa división es discutida."
+    },
+    {
+     "titulo": "Influencia",
+     "nivel": "hecho",
+     "texto": "Fue punto de partida de las escuelas médicas helenísticas y de Galeno, y el Juramento es un modelo de los códigos profesionales."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: la propia introducción da dos cifras de escritos (cincuenta y setenta); falta aclararlo."
+     "texto": "No se sabe qué textos escribió Hipócrates. El artículo de Wikipedia habla de unos cincuenta escritos y a la vez de setenta, y contiene una frase sobre su pérdida que no casa con el resto. La segunda fuente no da cifra y se ocupa sobre todo del método y la ética."
     }
    ],
    "vista": "ciencia"
@@ -126574,7 +127099,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): El banquete",
       "url": "https://es.wikipedia.org/wiki/El_banquete",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy, entrada sobre Platón, la amistad y el eros (plato-friendship)",
+      "url": "https://plato.stanford.edu/entries/plato-friendship/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -126595,12 +127125,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Un diálogo en forma de banquete donde cada invitado define el amor a su manera."
+     "texto": "Diálogo en el que Apolodoro cuenta de segunda mano la cena en casa del poeta Agatón, que celebraba su victoria del 416 a. C.; los invitados pronuncian por turno elogios de Eros."
+    },
+    {
+     "titulo": "Los discursos",
+     "nivel": "hecho",
+     "texto": "Hablan, entre otros, Fedro, Pausanias, Erixímaco, Aristófanes, Agatón y Sócrates. Al final irrumpe Alcibíades, ebrio, y en vez de elogiar al amor elogia a Sócrates y cuenta cómo intentó seducirlo sin éxito."
+    },
+    {
+     "titulo": "Diotima",
+     "nivel": "hecho",
+     "texto": "Sócrates dice haber aprendido del amor de Diotima: se desea poseer siempre el bien y se asciende de la belleza de un cuerpo a la de todos, a la de las almas, las leyes y las ciencias, hasta la belleza en sí."
+    },
+    {
+     "titulo": "Lectura",
+     "nivel": "tesis",
+     "texto": "La SEP sostiene que cada discurso retrata los amores de quien lo pronuncia y que Diotima enseña a Sócrates, en suma, la teoría platónica de las Formas. Recoge la objeción de que así las personas amadas valdrían solo como escalón, y argumenta que el amante no deja de quererlas, sino que las valora de otro modo."
+    },
+    {
+     "titulo": "Contexto",
+     "nivel": "hecho",
+     "texto": "El diálogo se mueve dentro de la institución ateniense de la paiderastia, la relación regulada entre un hombre adulto y un adolescente, que Sócrates trastoca."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta el contenido de cada discurso."
+     "texto": "Si Diotima existió y cuánto hay de Sócrates y cuánto de Platón en lo que dice: ninguna de las partes leídas lo resuelve."
     }
    ],
    "vista": "ciencia"
@@ -126698,7 +127248,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Elementos de Euclides",
       "url": "https://es.wikipedia.org/wiki/Elementos_de_Euclides",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Euclid",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -126717,9 +127272,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "El tratado",
+     "nivel": "hecho",
+     "texto": "Parte de definiciones, postulados y nociones comunes y deduce de ellos los resultados. Trata de geometría plana, proporciones, teoría de números, irracionales y cuerpos sólidos, y acaba con los cinco poliedros regulares. Recoge en buena parte obra de matemáticos anteriores, como Eudoxo y Teeteto. Se imprimió por primera vez en 1482 y se han hecho más de mil ediciones."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: la fecha sale de las fechas de vida de Euclides; faltan los libros uno a uno."
+     "texto": "Se sabe muy poco de Euclides: MacTutor expone tres hipótesis (autor real, jefe de un equipo o nombre colectivo) y da por buena la primera. Qué parte es original también se discute. Zenón de Sidón ya señaló que no todo se deducía solo de los postulados."
     }
    ],
    "vista": "ciencia"
@@ -126875,12 +127435,17 @@ window.CRONO = {
    "resumen": "Modelo geométrico griego de círculos sobre círculos para explicar el movimiento aparente de la Luna, el Sol y los planetas.",
    "segun": [],
    "oficial": {
-    "resumen": "El epiciclo fue la base de un modelo geométrico ideado por los antiguos griegos para explicar las variaciones de velocidad y dirección del movimiento aparente de la Luna, el Sol y los planetas. Lo propuso por primera vez Apolonio de Perga a finales del siglo III a. C., lo usó ampliamente Hiparco de Nicea en el siglo II a. C. y casi tres siglos después Ptolomeo se basó en él para su versión de la teoría geocéntrica. Un planeta observado noche tras noche avanza, retrocede y vuelve a avanzar; el modelo lo explica haciéndole describir un círculo mientras orbita la Tierra. Con el heliocentrismo de Copérnico y las órbitas elípticas de Kepler quedó obsoleto.",
+    "resumen": "El epiciclo fue la base de un modelo geométrico ideado por los antiguos griegos para explicar las variaciones de velocidad y dirección del movimiento aparente de la Luna, el Sol y los planetas. Se suele atribuir a Apolonio de Perga, a finales del siglo III a. C., aunque MacTutor sostiene que la teoría es anterior. Lo usó ampliamente Hiparco de Nicea en el siglo II a. C. y casi tres siglos después Ptolomeo se basó en él para su versión de la teoría geocéntrica. Un planeta observado noche tras noche avanza, retrocede y vuelve a avanzar; el modelo lo explica haciéndole describir un círculo mientras orbita la Tierra. Con el heliocentrismo de Copérnico y las órbitas elípticas de Kepler quedó obsoleto.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Epiciclo",
       "url": "https://es.wikipedia.org/wiki/Epiciclo",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (St Andrews), «Apollonius of Perga», J. J. O'Connor y E. F. Robertson",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -126905,12 +127470,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Una herramienta de cálculo que reproducía bien lo observado antes de que se cambiara de modelo."
+     "texto": "Círculo pequeño en el que se mueve un planeta y cuyo centro recorre a su vez un círculo mayor, el deferente. Servía para reproducir los cambios de velocidad y los retrocesos aparentes."
+    },
+    {
+     "titulo": "Origen",
+     "nivel": "tesis",
+     "texto": "Wikipedia dice que lo propuso primero Apolonio de Perga. MacTutor recoge que así lo cuenta Ptolomeo, pero sostiene que no es del todo cierto porque la teoría es anterior; sí reconoce a Apolonio aportaciones importantes, como el estudio de los puntos en que un planeta parece detenerse."
+    },
+    {
+     "titulo": "De Hiparco a Ptolomeo",
+     "nivel": "hecho",
+     "texto": "Hiparco lo usó ampliamente con círculos excéntricos y Ptolomeo añadió el ecuante. El método era muy preciso para su época y seguía en uso en tiempos de Copérnico y Kepler."
+    },
+    {
+     "titulo": "Los epiciclos de epiciclos",
+     "nivel": "tesis",
+     "texto": "Es común contar que se fueron apilando epiciclos hasta hacer el sistema impracticable. Según la discusión que recoge Wikipedia, no se ha hallado rastro de varios epiciclos por planeta en la astronomía medieval y renacentista, y el propio Copérnico usó epiciclos."
+    },
+    {
+     "titulo": "Su final",
+     "nivel": "hecho",
+     "texto": "Desaparecieron en Europa en el siglo XVII, cuando las órbitas elípticas de Kepler sustituyeron a los círculos. Matemáticamente, con suficientes epiciclos se puede reproducir casi cualquier trayectoria."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción de la fuente."
+     "texto": "Quién ideó el epiciclo antes de Apolonio: ninguna de las dos fuentes lo dice."
     }
    ],
    "vista": "ciencia"
@@ -126936,7 +127521,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Epicureísmo",
       "url": "https://es.wikipedia.org/wiki/Epicureísmo",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Epicurus",
+      "url": "https://iep.utm.edu/epicur/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -126951,9 +127541,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "La escuela y su doctrina",
+     "nivel": "hecho",
+     "texto": "Reúne una física de átomos y vacío, una teoría del conocimiento basada en los sentidos y una ética del placer entendido como ausencia de dolor y de turbación. Aconsejaba apartarse de la política y daba gran valor a la amistad. Se extendió por el mundo helenístico y Roma, con Lucrecio y Filodemo, y decayó ante el estoicismo y el cristianismo; en el Renacimiento y la Edad Moderna se recuperó, entre otros con Gassendi."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Se discute si sus dioses existen fuera de la mente o solo como ideales. Sobre el final de la escuela, Wikipedia (es) dice en un lugar que casi desapareció a fines del siglo III y en otro que estaba prácticamente extinta a principios del V. Cicerón y Plutarco, fuentes importantes, le eran muy hostiles."
     }
    ],
    "vista": "ciencia"
@@ -127068,12 +127663,17 @@ window.CRONO = {
    "resumen": "Corriente filosófica basada en la duda, representada en la Antigüedad por Pirrón.",
    "segun": [],
    "oficial": {
-    "resumen": "El escepticismo es la postura que niega que haya verdad o que el ser humano pueda conocerla. En la filosofía clásica designó una corriente basada en la duda, representada por Pirrón.",
+    "resumen": "En la filosofía antigua, el escepticismo fue una corriente basada en la duda, con dos grandes tradiciones: la pirroniana, que tomó su nombre de Pirrón de Elis, y la de la Academia de Platón. Como teoría general del conocimiento, se llama escepticismo a la postura que duda de que la verdad exista o pueda conocerse.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Escepticismo filosófico",
       "url": "https://es.wikipedia.org/wiki/Escepticismo_filosófico",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Pyrrho",
+      "url": "https://plato.stanford.edu/entries/pyrrho/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -127088,9 +127688,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Corrientes",
+     "nivel": "hecho",
+     "texto": "Los académicos Arcesilao y Carnéades discutieron sobre todo las certezas de los estoicos. El pirronismo se asentó como tradición en el siglo I a. C., con Enesidemo, y su principal testimonio posterior es Sexto Empírico; buscaba la suspensión del juicio y, con ella, la imperturbabilidad. La corriente se apagó en el Imperio romano tardío y se recuperó en el Renacimiento y la Edad Moderna."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: la fecha sale de la vida de Pirrón; falta la escuela posterior."
+     "texto": "Cuánto debe el pirronismo posterior al propio Pirrón, y si este era escéptico en el mismo sentido. Wikipedia (es) dice que Timón continuó la tradición; la SEP no ve motivos para creer que hubiera un movimiento más allá de sus seguidores inmediatos. Wikipedia atribuye a los escépticos que no hay verdad objetiva, cuando los pirrónicos posteriores evitaban afirmar cómo son las cosas."
     }
    ],
    "vista": "ciencia"
@@ -127117,7 +127722,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pitagóricos",
       "url": "https://es.wikipedia.org/wiki/Pitagóricos",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor History of Mathematics: Pythagoras of Samos",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -127132,9 +127742,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "La comunidad",
+     "nivel": "hecho",
+     "texto": "Pitágoras de Samos fundó en Crotona, en el sur de Italia, una sociedad a la vez filosófica y religiosa, con reglas de vida estrictas y secreto. Se distinguían los matemáticos, el círculo interior, y los acusmáticos, centrados en los preceptos. Admitía hombres y mujeres."
+    },
+    {
+     "titulo": "Números y armonía",
+     "nivel": "hecho",
+     "texto": "Sostenían que la realidad es en el fondo matemática. Un apoyo fue que los sonidos armónicos de las cuerdas corresponden a razones entre números enteros. Tenían por especial el diez, suma de los cuatro primeros números."
+    },
+    {
+     "titulo": "Alma",
+     "nivel": "hecho",
+     "texto": "Creían en la transmigración del alma y en la purificación mediante un modo de vida que incluía el estudio."
+    },
+    {
+     "titulo": "Persecución",
+     "nivel": "hecho",
+     "texto": "La sociedad se metió en política y sufrió ataques violentos en Crotona y otras ciudades; los supervivientes se dispersaron."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "No se conserva nada escrito por Pitágoras y es difícil separar lo suyo de lo de sus seguidores. El descubrimiento de los irracionales se atribuye a la escuela, pero MacTutor ve improbable que fuera obra del propio Pitágoras; la historia de Hípaso ahogado por revelarlo es una leyenda. Las fechas se discuten. En astronomía, Wikipedia describe una Tierra que gira en torno a un fuego central y MacTutor atribuye a Pitágoras una Tierra esférica en el centro del universo."
     }
    ],
    "vista": "ciencia"
@@ -127362,7 +127992,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Estoicismo",
       "url": "https://es.wikipedia.org/wiki/Estoicismo",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Stoicism",
+      "url": "https://iep.utm.edu/stoicism/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -127385,9 +128020,34 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Fundación y nombre",
+     "nivel": "hecho",
+     "texto": "Zenón de Citio fundó la escuela en Atenas hacia el 300 a. C. (Wikipedia da el 301 como inicio de sus lecciones). El nombre viene de la Stoa Poikile, el pórtico pintado del ágora donde se reunían. Antes de crear su escuela, Zenón estudió con el cínico Crates y con filósofos de otras escuelas."
+    },
+    {
+     "titulo": "Tres etapas",
+     "nivel": "hecho",
+     "texto": "Se distinguen un estoicismo antiguo (de Zenón a Crisipo, que sistematizó la doctrina), uno medio (con Panecio y Posidonio, siglos II y I a. C.) y uno romano o nuevo (Séneca, Musonio Rufo, Epicteto y Marco Aurelio, siglos I y II). De los primeros autores solo quedan fragmentos y noticias de otros."
+    },
+    {
+     "titulo": "Lógica, física y ética",
+     "nivel": "hecho",
+     "texto": "Dividían la filosofía en tres partes. La lógica incluía la teoría del conocimiento y un sistema de proposiciones desarrollado sobre todo por Crisipo. La física describía un universo material, atravesado por un principio activo racional (logos, identificado con Dios) y otro pasivo (la materia), ligado todo por causas. La ética sostenía que la virtud es el único bien y basta para la felicidad."
+    },
+    {
+     "titulo": "Indiferentes y pasiones",
+     "nivel": "hecho",
+     "texto": "Salud, riqueza o educación no son bienes en sí, aunque es razonable preferirlas; enfermedad o pobreza, evitarlas. Las pasiones dañinas nacen de juicios erróneos a los que se da asentimiento. Según la Internet Encyclopedia of Philosophy es un error decir que buscaban una vida sin emociones: distinguían pasiones dañinas de otras sanas, y no negaban las reacciones involuntarias."
+    },
+    {
+     "titulo": "Influencia",
+     "nivel": "hecho",
+     "texto": "Influyó en autores cristianos, que aprovecharon parte de su ética y rechazaron su materialismo y panteísmo; en el neoestoicismo del Renacimiento, con Justo Lipsio; en filósofos modernos como Descartes, Spinoza o Kant, y en el estoicismo moderno del siglo XXI."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Sobre el final de la escuela, Wikipedia dice a la vez que declinó tras Marco Aurelio y que siguió hasta que Justiniano cerró las escuelas de Atenas en 529; la Internet Encyclopedia of Philosophy da el 529 como cierre formal de las escuelas antiguas, pero advierte que no hay pruebas de que la Stoa continuara como escuela en Atenas después de Panecio. Sobre quién dirigió la escuela tras Crisipo, Wikipedia nombra a Diógenes de Babilonia y Antípater de Tarso, y la otra fuente a Zenón de Tarso y Diógenes de Babilonia. Sigue discutido cuánto depende la ética estoica de su idea de un cosmos regido por la providencia."
     }
    ],
    "vista": "ciencia"
@@ -127633,7 +128293,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Ética nicomáquea",
       "url": "https://es.wikipedia.org/wiki/Ética_nicomáquea",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy, «Aristotle's Ethics»",
+      "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -127654,12 +128319,27 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "El tratado que define la ética aristotélica, hecho a partir de notas de clase."
+     "texto": "La obra de ética más conocida de Aristóteles, en diez libros. Es uno de sus dos tratados de ética, junto a la Ética eudemia, con la que comparte tres libros; se suele considerar la nicomáquea una versión posterior y mejorada. La autoría de la Magna moralia se discute."
+    },
+    {
+     "titulo": "La felicidad",
+     "nivel": "hecho",
+     "texto": "El bien más alto es la eudaimonía (felicidad o vida lograda), que consiste en una actividad del alma racional conforme a la virtud a lo largo de una vida completa. Hacen falta además bienes como amigos y recursos."
+    },
+    {
+     "titulo": "Las virtudes",
+     "nivel": "hecho",
+     "texto": "Distingue virtudes del carácter, adquiridas por el hábito, y virtudes intelectuales. La virtud del carácter es una disposición que acierta con un término medio entre exceso y defecto, determinado según las circunstancias; no es una regla de cálculo. La prudencia es la virtud intelectual que guía la deliberación. Trata también la justicia, la incontinencia, el placer y la amistad, que divide según se base en la virtud, la utilidad o el placer."
+    },
+    {
+     "titulo": "La vida contemplativa",
+     "nivel": "hecho",
+     "texto": "El libro X sostiene que la vida más feliz es la dedicada a la contemplación, y que la vida política es feliz en un segundo grado. El último capítulo enlaza con el estudio de la legislación y las constituciones."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta su contenido (virtud, felicidad, amistad)."
+     "texto": "El título no está claro: Wikipedia cree probable que lo pusiera alguien muy posterior, quizá Andrónico de Rodas, y que su hijo Nicómaco quizá corrigió o editó la obra; la Stanford Encyclopedia dice que los nombres se añadieron después, quizá porque Nicómaco la editó. Se discute además si los capítulos 7-8 del libro X casan con el resto de la obra."
     }
    ],
    "vista": "ciencia"
@@ -127740,7 +128420,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Fedón",
       "url": "https://es.wikipedia.org/wiki/Fedón",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Plato: Phaedo",
+      "url": "https://iep.utm.edu/phaedo/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -127767,14 +128452,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "La escena",
      "nivel": "hecho",
-     "texto": "La muerte de Sócrates como marco de la discusión sobre el alma."
+     "texto": "Fedón de Elis cuenta a Equécrates las últimas horas de Sócrates en la cárcel (399 a. C.). Los principales interlocutores son Simmias y Cebes. Termina con Sócrates bebiendo la cicuta."
+    },
+    {
+     "titulo": "Los argumentos",
+     "nivel": "tesis",
+     "texto": "Platón pone en boca de Sócrates varias pruebas de la inmortalidad del alma: que lo vivo y lo muerto nacen el uno del otro; que aprender es recordar lo sabido antes de nacer; que el alma se parece a lo invisible e inmutable; y que, al llevar consigo la vida, no puede admitir la muerte."
+    },
+    {
+     "titulo": "Objeciones",
+     "nivel": "tesis",
+     "texto": "Simmias compara el alma con la afinación de una lira, que no sobrevive al instrumento; Cebes, con un tejedor que gasta muchos mantos y al final muere. Sócrates responde a ambos y cierra con un mito sobre el destino de las almas."
+    },
+    {
+     "titulo": "Lugar en la obra",
+     "nivel": "hecho",
+     "texto": "Se cuenta entre los diálogos de madurez y es probablemente la primera exposición de conjunto de la filosofía de Platón, con la teoría de las formas en primer plano. No es un acta: el propio texto dice que Platón no estuvo presente."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta el contenido de los argumentos."
+     "texto": "No hay fecha exacta de composición: Wikipedia lo relaciona con los años en torno a 387 a. C. La Internet Encyclopedia of Philosophy advierte que los cuatro argumentos parecen necesitar más defensa incluso a lectores favorables, y señala debates sobre la fidelidad de la descripción de la muerte por cicuta y sobre el sentido de las últimas palabras (un gallo para Asclepio)."
     }
    ],
    "vista": "ciencia"
@@ -127918,7 +128618,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Filosofía presocrática",
       "url": "https://es.wikipedia.org/wiki/Filosofía_presocrática",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Presocratic Philosophy",
+      "url": "https://plato.stanford.edu/entries/presocratics/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -127941,9 +128646,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "El nombre",
+     "nivel": "hecho",
+     "texto": "«Presocrático» es una etiqueta moderna, difundida por el filólogo Hermann Diels. No es estrictamente cronológica: algunos de ellos fueron contemporáneos de Sócrates o de Platón, y tampoco se limitaron a la naturaleza, pues también trataron la ética, la religión y el conocimiento."
+    },
+    {
+     "titulo": "Qué cambió",
+     "nivel": "hecho",
+     "texto": "Frente a relatos como la Teogonía de Hesíodo, donde los dioses intervienen en todo, trataron el mundo como un orden que puede entenderse por sus propios principios, sin intervención sobrenatural."
+    },
+    {
+     "titulo": "Corrientes",
+     "nivel": "hecho",
+     "texto": "Los milesios (Tales, Anaximandro, Anaxímenes); Jenófanes y Heráclito; Parménides y sus seguidores Zenón y Meliso; los pitagóricos; los pluralistas Anaxágoras y Empédocles; los atomistas Leucipo y Demócrito, y Diógenes de Apolonia. A la misma época pertenecen los sofistas."
+    },
+    {
+     "titulo": "Cómo se conocen",
+     "nivel": "hecho",
+     "texto": "No se conserva completa ninguna de sus obras: quedan citas (fragmentos) y noticias de autores posteriores, como Aristóteles, Teofrasto o Simplicio. La referencia habitual es la colección de Diels y Kranz."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Se discute dónde empieza y acaba el periodo y cuánto rompe con el mito. La Stanford Encyclopedia of Philosophy duda de que los tres milesios fueran maestro y discípulo, da casi por seguro que Tales no predijo el eclipse que le atribuye la tradición, discute que los milesios creyeran en una única materia permanente, como los presenta Aristóteles, y considera dudoso que la cosmología numérica sea del propio Pitágoras."
     }
    ],
    "vista": "ciencia"
@@ -127970,7 +128695,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Física (Aristóteles)",
       "url": "https://es.wikipedia.org/wiki/Física_(Aristóteles)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy, «Aristotle's Natural Philosophy»",
+      "url": "https://plato.stanford.edu/entries/aristotle-natphil/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -127991,12 +128721,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "La base de la ciencia de la naturaleza que se enseñó durante siglos."
+     "texto": "Tratado de filosofía natural en ocho libros. No es una física en el sentido actual: busca los principios y causas generales del cambio en las cosas naturales, vivas y no vivas."
+    },
+    {
+     "titulo": "Naturaleza y causas",
+     "nivel": "hecho",
+     "texto": "La naturaleza es un principio interno de movimiento y de reposo. Explicar algo exige cuatro causas: material, formal, eficiente y final; la forma y el fin a menudo coinciden."
+    },
+    {
+     "titulo": "El cambio",
+     "nivel": "hecho",
+     "texto": "El cambio es la actualización de lo que está en potencia, en cuanto está en potencia. Se da en la sustancia, la cualidad, la cantidad y el lugar, y el movimiento local tiene prioridad sobre los demás."
+    },
+    {
+     "titulo": "Infinito, lugar, vacío y tiempo",
+     "nivel": "hecho",
+     "texto": "Según Wikipedia, solo admite el infinito en potencia, niega el vacío, define el lugar como el límite del cuerpo que contiene y el tiempo como el número del movimiento según el antes y el después."
+    },
+    {
+     "titulo": "El primer motor",
+     "nivel": "hecho",
+     "texto": "El libro VIII sostiene que el movimiento no tiene principio ni fin y que las revoluciones eternas de los cielos dependen de uno o varios motores inmóviles, sin extensión ni partes."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta su contenido (movimiento, lugar, tiempo)."
+     "texto": "Sigue en discusión si el motor inmóvil como causa que mueve, en la Física, casa con el que mueve como objeto de amor en la Metafísica; la autoría de la entrada de la Stanford Encyclopedia opina que son dos descripciones compatibles. Los juicios modernos difieren: según las citas que recoge Wikipedia, Russell veía casi inaceptable cada frase a la luz de la ciencia moderna y Rovelli la considera una buena teoría para el movimiento en fluidos."
     }
    ],
    "vista": "ciencia"
@@ -128155,7 +128905,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Geografía (Ptolomeo)",
       "url": "https://es.wikipedia.org/wiki/Geografía_(Ptolomeo)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "LacusCurtius, «Ptolemy: the Geography», presentación de Bill Thayer",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Periods/Roman/_Texts/Ptolemy/home.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -128172,12 +128927,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Un catálogo de coordenadas con un error sistemático de longitud por el tamaño de la Tierra que tomó como base."
+     "texto": "Obra de Ptolomeo en ocho libros para cartografiar el mundo conocido: el primero explica el método, los siguientes dan coordenadas de unos 8000 lugares y el último trata los mapas, veintisiete."
+    },
+    {
+     "titulo": "Las coordenadas",
+     "nivel": "hecho",
+     "texto": "Usa grados y minutos; las latitudes se miden desde el ecuador y las longitudes hacia el este desde un punto al oeste del lugar más occidental catalogado, tradicionalmente las islas Afortunadas."
+    },
+    {
+     "titulo": "Los mapas",
+     "nivel": "hecho",
+     "texto": "No se conserva ningún mapa original. Ptolomeo sabía que copiar mapas a mano era poco fiable y explicó en el libro I cómo volver a dibujarlos a partir de sus datos, cosa que se hizo después varias veces."
+    },
+    {
+     "titulo": "Errores",
+     "nivel": "hecho",
+     "texto": "Contiene muchos errores, probablemente agravados por los copistas. Las longitudes fallan sobre todo porque tomó un tamaño de la Tierra menor que el real, siguiendo a Posidonio y Marino de Tiro y no a Eratóstenes (según Wikipedia). MacTutor añade que los datos de fuera del Imperio romano eran muy malos."
+    },
+    {
+     "titulo": "Ediciones",
+     "nivel": "hecho",
+     "texto": "Thayer advierte de que la traducción inglesa completa de Stevenson (1932) es muy defectuosa y no debe citarse; Berggren y Jones tradujeron en 2000 solo los capítulos teóricos."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta su influencia en la cartografía medieval y renacentista."
+     "texto": "Su influencia en la cartografía medieval y renacentista: solo consta aquí que el manuscrito se redescubrió hacia 1300. No se ha consultado una fuente sobre ese recorrido."
     }
    ],
    "vista": "ciencia"
@@ -128491,7 +129266,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Historia de los animales",
       "url": "https://es.wikipedia.org/wiki/Historia_de_los_animales",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy, «Aristotle's Biology»",
+      "url": "https://plato.stanford.edu/entries/aristotle-biology/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -128508,12 +129288,27 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Uno de los primeros tratados de biología descriptiva."
+     "texto": "Obra en que Aristóteles reúne y ordena hechos sobre las diferencias entre los animales: sus partes, su reproducción, sus formas de vida y sus caracteres. Wikipedia cuenta nueve libros y un décimo apócrifo."
+    },
+    {
+     "titulo": "Método",
+     "nivel": "hecho",
+     "texto": "Es una investigación de los hechos previa a buscar sus causas, que se tratan en obras como Partes de los animales y Generación de los animales. Agrupa a los animales por rasgos que van juntos y usa el cuerpo humano como referencia. Se apoya en disecciones y en informes de apicultores, pescadores y buceadores de esponjas."
+    },
+    {
+     "titulo": "Un ejemplo",
+     "nivel": "hecho",
+     "texto": "Describe el desarrollo del embrión de pollo: a los tres días el corazón aparece como una mancha de sangre que late. La Stanford Encyclopedia destaca la precisión de ese pasaje."
+    },
+    {
+     "titulo": "Transmisión",
+     "nivel": "hecho",
+     "texto": "Llegó al Occidente latino a través de una versión árabe, traducida al latín por Miguel Escoto; en el siglo XIII Guillermo de Moerbeke tradujo directamente del griego."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta contrastar qué observaciones eran correctas."
+     "texto": "Se discute si la obra buscaba definiciones de las clases de animales. Los tratados que conservamos se compilaron probablemente mucho después de la muerte de Aristóteles. La entrada leída de Wikipedia es muy breve y no se ha contrastado qué observaciones concretas eran erróneas."
     }
    ],
    "vista": "ciencia"
@@ -128629,7 +129424,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Ilíada",
       "url": "https://es.wikipedia.org/wiki/Ilíada",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Literature and Its Times): Iliad",
+      "url": "https://www.encyclopedia.com/literature-and-arts/classical-literature-mythology-and-folklore/classical-literature/iliad",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -128652,14 +129452,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "De qué trata",
      "nivel": "hecho",
-     "texto": "Un poema sobre un momento de la guerra de Troya, no sobre toda ella; el resto del ciclo troyano se perdió, salvo fragmentos."
+     "texto": "Agamenón le quita a Aquiles su cautiva Briseida y el héroe, ofendido, deja de combatir. Los troyanos llegan hasta las naves griegas; Patroclo sale con las armas de Aquiles y muere a manos de Héctor. Aquiles vuelve, mata a Héctor y al final entrega el cadáver a su padre, Príamo. Ni el origen de la guerra ni la caída de Troya se narran."
+    },
+    {
+     "titulo": "Temas",
+     "nivel": "hecho",
+     "texto": "La cólera, la gloria que se gana en combate frente a la vida larga, el honor, el destino y la intervención de los dioses."
+    },
+    {
+     "titulo": "Tradición",
+     "nivel": "hecho",
+     "texto": "Surgió de una cultura oral y probablemente se recitaba cantada. Es la obra más antigua conservada de la literatura griega. De los ocho poemas del ciclo troyano solo quedan enteros la Ilíada y la Odisea."
+    },
+    {
+     "titulo": "Troya y la historia",
+     "nivel": "hipotesis",
+     "texto": "Las excavaciones de Schliemann en Hisarlik hallaron varias ciudades superpuestas; la llamada Troya VII, destruida con violencia hacia 1220 a. C., es el modelo más probable. No hay más pruebas arqueológicas de la guerra que cuenta la leyenda, y el poema mezcla rasgos micénicos con otros posteriores."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "De la fuente solo se ha leído la introducción: faltan la fecha de composición, la transmisión del texto y el contraste con la arqueología de Troya."
+     "texto": "La mayoría sitúa la composición en la segunda mitad del siglo VIII a. C. (la segunda fuente, hacia 750), pero hay quien la lleva al VI o cree que partes como el catálogo de las naves son muy anteriores. Se discute la autoría y si el canto X es un añadido posterior."
     }
    ],
    "vista": "ciencia"
@@ -128765,7 +129580,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): República (Platón)",
       "url": "https://es.wikipedia.org/wiki/República_(Platón)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Plato's Ethics and Politics in The Republic",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -128792,14 +129612,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "La pregunta",
      "nivel": "hecho",
-     "texto": "El diálogo en que Platón junta su teoría del conocimiento con su idea de la ciudad justa."
+     "texto": "¿Qué es la justicia, y vive mejor el justo que el injusto? Frente a Trasímaco, que la presenta como lo que conviene al más fuerte, y ante el reto de Glaucón y Adimanto, Sócrates construye de palabra una ciudad para ver en ella la justicia y buscarla después en el alma."
+    },
+    {
+     "titulo": "La respuesta",
+     "nivel": "hecho",
+     "texto": "La ciudad tiene gobernantes, auxiliares y productores; el alma, razón, ánimo y apetito. La justicia consiste en que cada parte cumpla su función. Los gobernantes han de ser filósofos; los guardianes no tienen propiedad ni familia privadas; las mujeres pueden gobernar. Después examina cuatro regímenes defectuosos: timocracia, oligarquía, democracia y tiranía."
+    },
+    {
+     "titulo": "Debates",
+     "nivel": "tesis",
+     "texto": "Se discute si es sobre todo un libro de ética o de política. Karl Popper la acusó de totalitaria; la Stanford Encyclopedia concede rasgos de ese tipo (poder concentrado, control de la cultura, la «mentira noble») pero no ve evidente que sus fines lo sean. David Sachs objetó que Sócrates defiende la salud del alma más que la justicia hacia los demás. Su feminismo también se discute, y lectores como Leo Strauss niegan que la ciudad ideal sea una propuesta seria."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta la fecha y el contenido por libros."
+     "texto": "No se ha fijado un año de composición: la ficha mantiene el siglo. Wikipedia trae noticias antiguas sobre su edición (por partes, con acusación de plagio) que la segunda fuente no trata."
     }
    ],
    "vista": "ciencia"
@@ -129640,7 +130470,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Metafísica (Aristóteles)",
       "url": "https://es.wikipedia.org/wiki/Metafísica_(Aristóteles)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy, «Aristotle's Metaphysics»",
+      "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -129669,12 +130504,27 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Un corpus heterogéneo reunido por un editor, que se convirtió siglos después en programa de investigación."
+     "texto": "Obra de Aristóteles sobre lo que él llamó «filosofía primera», estudio de las primeras causas y principios, también «sabiduría», «teología» y estudio del ser en cuanto ser. El título es posterior: según Wikipedia lo puso Andrónico de Rodas a tratados dispersos colocados tras los de física. La Stanford Encyclopedia señala además que esos temas se estudian después de la naturaleza, por lo que encaja decir que vienen «después de la Física»."
+    },
+    {
+     "titulo": "El ser se dice de muchas maneras",
+     "nivel": "hecho",
+     "texto": "El libro Γ sostiene que «ser» tiene varios sentidos referidos a uno central, como «sano» se refiere a la salud. El sentido primero es el de la sustancia; cualidades y cantidades existen por referencia a ella. En el mismo libro presenta el principio de no contradicción como el más seguro de todos, que no puede demostrarse porque toda demostración lo supone."
+    },
+    {
+     "titulo": "Sustancia, materia y forma",
+     "nivel": "hecho",
+     "texto": "El libro Ζ examina como candidatos a sustancia la esencia, el universal, el género y el sustrato. Rechaza que sea la sola materia, porque la sustancia debe ser separable y algo determinado, y da la primacía a la forma. Los libros Η y Θ la ponen en relación con el acto y la materia con la potencia, y sostienen que el acto es anterior."
+    },
+    {
+     "titulo": "Teología",
+     "nivel": "hecho",
+     "texto": "El libro Λ argumenta que ha de existir una sustancia inmóvil, sin materia y que es pura actividad: un primer motor que mueve como lo deseado y cuya actividad es entenderse a sí misma."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta contrastar el orden de los libros y la edición de Andrónico."
+     "texto": "Los especialistas discuten si en el libro Ζ las formas sustanciales son universales o particulares; la autoría de la entrada de la Stanford Encyclopedia opina que son universales y presenta la disputa como no resuelta. También es problemático cómo la ciencia del ser en cuanto ser puede ser a la vez teología. Según Wikipedia, Pierre Aubenque sostiene que la obra es una investigación que Aristóteles no concluyó."
     }
    ],
    "vista": "ciencia"
@@ -130389,7 +131239,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Odisea",
       "url": "https://es.wikipedia.org/wiki/Odisea",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Encyclopedia.com (Literature and Its Times): Odyssey",
+      "url": "https://www.encyclopedia.com/literature-and-arts/classical-literature-mythology-and-folklore/classical-literature/odyssey",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -130412,14 +131267,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "De qué trata",
      "nivel": "hecho",
-     "texto": "Un relato de vuelta a casa, con la astucia como arma principal del héroe."
+     "texto": "Mientras Odiseo está retenido por la ninfa Calipso, su hijo Telémaco sale a buscar noticias. El héroe cuenta a los feacios sus aventuras (el cíclope, Circe, el mundo de los muertos, las sirenas), llega a Ítaca disfrazado de mendigo, mata a los pretendientes y Penélope lo reconoce."
+    },
+    {
+     "titulo": "Estructura",
+     "nivel": "hecho",
+     "texto": "Empieza en mitad de la historia y recupera lo anterior con relatos. Suele dividirse en tres partes: la de Telémaco, el regreso y la venganza. La división en 24 cantos es posterior, obra de los filólogos de Alejandría."
+    },
+    {
+     "titulo": "Temas",
+     "nivel": "hecho",
+     "texto": "El regreso a casa, la astucia, la hospitalidad, la familia y la relación entre el destino, los dioses y la responsabilidad humana. Las mujeres y los esclavos tienen más peso que en la Ilíada."
+    },
+    {
+     "titulo": "Fondo histórico",
+     "nivel": "hipotesis",
+     "texto": "Se ambienta hacia 1200 a. C. y puede conservar recuerdos de la navegación micénica, pero la ruta de Odiseo no se ha podido fijar con seguridad."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción de la fuente; la fecha exacta y la relación con la Ilíada siguen discutidas."
+     "texto": "La mayoría la fecha en el siglo VIII a. C. (la segunda fuente, entre 750 y 700); otros la dan por completada en el VII. Se discute si su autor es el de la Ilíada, y si la puso por escrito él mismo o solo creó la versión oral. Heródoto situaba a Homero hacia 850 a. C."
     }
    ],
    "vista": "ciencia"
@@ -130562,7 +131432,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Órganon",
       "url": "https://es.wikipedia.org/wiki/Órganon",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Aristotle's Logic",
+      "url": "https://plato.stanford.edu/entries/aristotle-logic/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -130585,14 +131460,19 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Qué reúne",
      "nivel": "hecho",
-     "texto": "La caja de herramientas lógica del aristotelismo."
+     "texto": "Seis tratados: Categorías (los géneros de lo que se predica), Sobre la interpretación (las proposiciones y la contradicción), Primeros analíticos (la deducción), Segundos analíticos (la demostración científica), Tópicos (la argumentación dialéctica) y Refutaciones sofísticas (los argumentos solo aparentes)."
+    },
+    {
+     "titulo": "Un conjunto posterior",
+     "nivel": "hecho",
+     "texto": "La Stanford Encyclopedia señala que Aristóteles nunca llama «Órganon» a estas obras ni las presenta claramente como un grupo, aunque Tópicos y Analíticos se remiten entre sí y las Refutaciones son un apéndice de los Tópicos. El título toma partido en una discusión posterior: si la lógica es parte de la filosofía, como sostenían los estoicos, o instrumento suyo, como pensaron los peripatéticos tardíos. A los seis habría que sumar, por su dependencia de los Tópicos, la Retórica."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción."
+     "texto": "No coinciden en cuándo recibió el nombre: Wikipedia dice que en la Edad Media; la Stanford Encyclopedia atribuye la agrupación bajo ese título a los comentaristas antiguos. La ficha mantiene el texto anterior hasta contrastarlo con una tercera fuente. Wikipedia menciona además que la tradición árabe incluía la Retórica y la Poética en el aparato lógico."
     }
    ],
    "vista": "ciencia"
@@ -130874,7 +131754,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Poética (Aristóteles)",
       "url": "https://es.wikipedia.org/wiki/Poética_(Aristóteles)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Aristotle, Poetics (Joe Sachs)",
+      "url": "https://iep.utm.edu/aris-poe/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -130893,14 +131778,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Qué trata",
      "nivel": "hecho",
-     "texto": "Un tratado sobre cómo se hace bien una tragedia."
+     "texto": "La obra, de 26 capítulos, entiende las artes poéticas como imitación y se centra en la tragedia: la define como imitación de una acción seria y completa, representada y no narrada, que mediante la compasión y el temor produce la catarsis de esas pasiones. Distingue seis elementos (trama, caracteres, pensamiento, elocución, música y espectáculo) y da la primacía a la trama, que ha de tener unidad y encadenar los hechos de forma verosímil o necesaria. Considera la poesía más filosófica que la historia, porque trata de lo que podría suceder."
+    },
+    {
+     "titulo": "Texto y fortuna",
+     "nivel": "hecho",
+     "texto": "Según Wikipedia, serían apuntes para la enseñanza; el libro dedicado a la comedia se perdió; el códice más antiguo citado es del siglo XII; circuló en versiones árabes (siglo X en adelante) y su gran influencia en Europa llegó en el siglo XVI."
+    },
+    {
+     "titulo": "Cómo leer la catarsis",
+     "nivel": "tesis",
+     "texto": "Joe Sachs sostiene que la catarsis no es un término técnico de purga ni de purificación, sino una metáfora del placer propio de la tragedia; que el asombro ocupa después su lugar (capítulos 9, 24 y 25), y que atribuir a Aristóteles la teoría del «defecto fatal» del héroe es una mala traducción. Es una lectura personal: Wikipedia habla de purgación y de un yerro que lleva al personaje de la dicha al infortunio."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta lo que se conserva y lo que se perdió."
+     "texto": "El sentido de la catarsis se discute. Del libro perdido, Wikipedia dice que nada se conoce y a la vez recoge que el Tractatus Coislinianus quizá lo resuma. El artículo de Sachs es un ensayo interpretativo y no trata la historia del texto, así que lo dicho sobre ella descansa solo en Wikipedia."
     }
    ],
    "vista": "ciencia"
@@ -130927,7 +131822,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Política (Aristóteles)",
       "url": "https://es.wikipedia.org/wiki/Política_(Aristóteles)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy, «Aristotle's Political Theory»",
+      "url": "https://plato.stanford.edu/entries/aristotle-politics/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -130948,12 +131848,22 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "La política entendida como la manera de mantener ordenada la sociedad con normas."
+     "texto": "Tratado de Aristóteles en ocho libros sobre la polis o ciudad-estado. La ciencia política es para él una ciencia práctica y normativa, y la Ética a Nicómaco la prepara. El título significa «las cosas referentes a la polis»."
+    },
+    {
+     "titulo": "La ciudad y el ciudadano",
+     "nivel": "hecho",
+     "texto": "Sostiene que el ser humano es por naturaleza un animal político y que la ciudad existe para vivir bien. Define al ciudadano como quien puede participar en cargos deliberativos o judiciales. Defiende la esclavitud de quienes llama esclavos por naturaleza y la autoridad del varón sobre la mujer; la Stanford Encyclopedia señala que no prueba sus premisas."
+    },
+    {
+     "titulo": "Las constituciones",
+     "nivel": "hecho",
+     "texto": "Clasifica los regímenes según gobiernen uno, pocos o muchos y según miren al bien común o al de quienes gobiernan: monarquía, aristocracia y república (politeia) son correctos; tiranía, oligarquía y democracia, desviados. Critica la comunidad de hijos y bienes de la República de Platón. Para las ciudades que no alcanzan el ideal propone un régimen mixto apoyado en una clase media numerosa, y estudia las causas de las revoluciones."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta el análisis de los regímenes."
+     "texto": "Los especialistas discuten cómo se relacionan los libros IV-VI con los VII-VIII: cuáles se escribieron antes, en qué orden deben leerse y si son coherentes entre sí."
     }
    ],
    "vista": "ciencia"
@@ -131037,7 +131947,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Precesión de los equinoccios",
       "url": "https://es.wikipedia.org/wiki/Precesión_de_los_equinoccios",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Hipparchus",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hipparchus/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -131052,9 +131967,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "El descubrimiento",
+     "nivel": "hecho",
+     "texto": "Hiparco llegó a ella al comparar el año trópico (de equinoccio a equinoccio) con el sidéreo (respecto a las estrellas), con ayuda de datos babilónicos y observaciones anteriores. Hoy se explica por el par que ejercen el Sol y la Luna sobre el abultamiento ecuatorial de la Tierra; el ritmo actual es de unos 50,29 segundos de arco al año."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Algunos historiadores sostienen que el astrónomo babilonio Cidenas ya la había advertido, al menos en parte, hacia 340 a. C. El valor de Hiparco no queda claro: MacTutor da 46 segundos al año y a la vez 1° por siglo, que son 36."
     }
    ],
    "vista": "ciencia"
@@ -131315,7 +132235,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Principio de Arquímedes",
       "url": "https://es.wikipedia.org/wiki/Principio_de_Arquímedes",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Archimedes",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -131330,9 +132255,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "En su obra",
+     "nivel": "hecho",
+     "texto": "Arquímedes lo expuso en su tratado Sobre los cuerpos flotantes, donde también estudia el equilibrio de cuerpos de distintas formas y pesos específicos. De él se sigue que un cuerpo que flota desaloja un peso de fluido igual al suyo."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: la fecha sale de la época de Arquímedes; falta cómo lo formuló."
+     "texto": "La historia de la corona de Hierón y el «¡Eureka!» no aparece en las obras conocidas de Arquímedes. Según Wikipedia (es), el principio no recoge la tensión superficial, falla en fluidos complejos y no se cumple igual si el cuerpo apoya en el fondo sin que entre líquido por debajo."
     }
    ],
    "vista": "ciencia"
@@ -131932,7 +132862,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Retórica (Aristóteles)",
       "url": "https://es.wikipedia.org/wiki/Retórica_(Aristóteles)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy, «Aristotle's Rhetoric»",
+      "url": "https://plato.stanford.edu/entries/aristotle-rhetoric/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -131953,12 +132888,27 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Apuntes de clase sobre cómo persuadir, a partir de la crítica de Platón."
+     "texto": "Tratado en tres libros sobre la persuasión. Presenta la retórica como contrapartida de la dialéctica y la define como la capacidad de ver en cada caso lo que puede persuadir."
+    },
+    {
+     "titulo": "Tres medios y tres géneros",
+     "nivel": "hecho",
+     "texto": "Se persuade por el carácter que muestra quien habla, por la emoción de quien escucha y por el argumento. Los discursos son deliberativos (sobre lo que conviene hacer), judiciales (sobre lo ya ocurrido) y epidícticos (de elogio o censura)."
+    },
+    {
+     "titulo": "El entimema",
+     "nivel": "hecho",
+     "texto": "La prueba propia de la retórica es el entimema, un argumento deductivo que parte de opiniones que el público ya acepta; su equivalente inductivo es el ejemplo."
+    },
+    {
+     "titulo": "Estilo y orden",
+     "nivel": "hecho",
+     "texto": "El libro III trata el estilo y las partes del discurso. La virtud de la prosa es la claridad sin vulgaridad ni exceso, y destaca el valor de la metáfora para aprender."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción."
+     "texto": "No está claro que el libro III formara desde el principio una obra con los dos primeros; quizá los unió Andrónico de Rodas. La datación es discutida, aunque el núcleo de los libros I y II parece temprano. Se debate la aparente contradicción sobre las emociones entre los capítulos I.1 y I.2. Wikipedia la describe como apuntes de sus estudiantes; la entrada de la Stanford Encyclopedia no lo dice."
     }
    ],
    "vista": "ciencia"
@@ -132279,7 +133229,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Silogismo",
       "url": "https://es.wikipedia.org/wiki/Silogismo",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Aristotle's Logic",
+      "url": "https://plato.stanford.edu/entries/aristotle-logic/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -132298,14 +133253,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Cómo funciona",
      "nivel": "hecho",
-     "texto": "El esquema de deducción más antiguo y más repetido de la lógica occidental."
+     "texto": "Dos premisas categóricas comparten un término, el término medio, y la conclusión une los otros dos. Según la posición del término medio hay figuras; Aristóteles estudia tres, toma como perfectas las deducciones de la primera y demuestra las demás mediante conversión o reducción al absurdo. La Stanford Encyclopedia recoge catorce formas válidas en esas tres figuras."
+    },
+    {
+     "titulo": "Qué significa la palabra",
+     "nivel": "hecho",
+     "texto": "El «syllogismos» de Aristóteles es más amplio que el silogismo escolar: lo define como un discurso en el que, puestas ciertas cosas, se sigue necesariamente otra distinta. Por eso la Stanford Encyclopedia lo traduce por «deducción». El nombre de «silogística» para la teoría no es de Aristóteles."
+    },
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "La teoría supone que los términos no están vacíos. La lógica formal moderna, desde Frege y Russell, mostró sus límites, y hoy casi nadie la considera base suficiente para la ciencia o las matemáticas, aunque los estudiosos aprecian su parecido de planteamiento con la lógica actual."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: faltan las figuras y modos."
+     "texto": "Las cifras de modos válidos no son comparables sin más: Wikipedia da 19 (más algunos subalternos), contando la tradición posterior y una cuarta figura; la Stanford Encyclopedia lista catorce en las tres figuras de Aristóteles. La silogística modal, con «necesario» y «posible», es mucho más difícil y sigue sin interpretación acordada."
     }
    ],
    "vista": "ciencia"
@@ -132540,15 +133505,20 @@ window.CRONO = {
     "texto": "siglo II",
     "fuente": "oficial"
    },
-   "resumen": "Modelo astronómico que sitúa la Tierra en el centro del universo, con el Sol y los astros girando a su alrededor, vigente hasta el siglo XVI.",
+   "resumen": "Modelo astronómico que sitúa la Tierra en el centro del universo, con el Sol y los astros girando a su alrededor, dominante hasta que, a partir de 1543, lo fue desplazando el heliocentrismo.",
    "segun": [],
    "oficial": {
-    "resumen": "La teoría geocéntrica, también llamada modelo ptolemaico, sitúa a la Tierra en el centro del universo, con los astros, el Sol incluido, girando alrededor de ella. Fue la visión dominante en muchas civilizaciones antiguas, entre ellas la babilónica. En el siglo II Claudio Ptolomeo introdujo en el Almagesto un sistema geocéntrico con epiciclos, deferentes y ecuantes que tuvo una aceptación amplia y estuvo en vigor hasta el siglo XVI, cuando lo sustituyó la teoría heliocéntrica de Copérnico.",
+    "resumen": "La teoría geocéntrica, también llamada modelo ptolemaico, sitúa a la Tierra en el centro del universo, con los astros, el Sol incluido, girando alrededor de ella. Fue la visión dominante en muchas civilizaciones antiguas, entre ellas la babilónica. En el siglo II Claudio Ptolomeo introdujo en el Almagesto un sistema geocéntrico con epiciclos, deferentes y ecuantes que tuvo una aceptación amplia y fue dominante hasta que la teoría heliocéntrica de Copérnico, publicada en 1543, lo fue sustituyendo a lo largo de más de un siglo.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Teoría geocéntrica",
       "url": "https://es.wikipedia.org/wiki/Teoría_geocéntrica",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "NASA Earth Observatory, «Planetary Motion: The History of an Idea…», Holli Riebeek",
+      "url": "https://earthobservatory.nasa.gov/features/OrbitsHistory",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -132573,12 +133543,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "El marco con el que se explicó el cielo durante unos catorce siglos."
+     "texto": "Modelo con la Tierra quieta en el centro y los astros girando a su alrededor. La idea es anterior a Ptolomeo: Platón y Aristóteles ya la usaron y Eudoxo la explicó con esferas concéntricas."
+    },
+    {
+     "titulo": "Cómo funcionaba",
+     "nivel": "hecho",
+     "texto": "Cada planeta gira en un círculo pequeño, el epiciclo, cuyo centro recorre otro mayor, el deferente; con la excéntrica y el ecuante, Ptolomeo explicaba que los planetas parezcan frenar, retroceder y cambiar de brillo."
+    },
+    {
+     "titulo": "Por qué se aceptó",
+     "nivel": "hecho",
+     "texto": "No se notaba movimiento de la Tierra y no se veía que las estrellas cambiaran de posición a lo largo del año (paralaje), que no se detectó hasta el siglo XIX. Aristóteles argumentaba también que no hay un viento perpetuo y que lo lanzado hacia arriba no cae detrás."
+    },
+    {
+     "titulo": "Críticas y alternativas",
+     "nivel": "hecho",
+     "texto": "Aristarco de Samos propuso que la Tierra giraba en torno al Sol, sin apenas seguidores. Astrónomos del mundo islámico criticaron detalles del modelo y varios construyeron alternativas, casi siempre sin abandonar el geocentrismo."
+    },
+    {
+     "titulo": "La sustitución",
+     "nivel": "hecho",
+     "texto": "Copérnico publicó el modelo heliocéntrico en 1543; según la NASA tardó más de un siglo en aceptarse. Pesaron las lunas de Júpiter y las fases de Venus observadas por Galileo en 1610, las órbitas elípticas de Kepler y la gravitación de Newton (1687)."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: faltan los argumentos de sus defensores y el proceso de su sustitución."
+     "texto": "Cuánto debió Copérnico a los astrónomos de Maraga e Ibn al-Shatir: Wikipedia señala que sus modelos coinciden pero que no hay prueba documental de la transmisión."
     }
    ],
    "vista": "ciencia"
@@ -132666,7 +133656,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sofista",
       "url": "https://es.wikipedia.org/wiki/Sofista",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: The Sophists",
+      "url": "https://iep.utm.edu/sophists/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -132685,9 +133680,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Quiénes eran",
+     "nivel": "hecho",
+     "texto": "Maestros que cobraban por enseñar la areté, entendida como la capacidad de abrirse paso en la vida pública hablando de forma persuasiva. La retórica era el centro de su enseñanza, útil en una democracia donde había que defenderse en asambleas y juicios, aunque muchos enseñaban además gramática, poesía, matemáticas o astronomía."
+    },
+    {
+     "titulo": "Principales figuras",
+     "nivel": "hecho",
+     "texto": "Protágoras de Abdera, con su frase de que el ser humano es la medida de todas las cosas y su duda sobre los dioses; Gorgias de Leontinos, que sostuvo que nada existe y que, si existiera, no podría conocerse ni comunicarse; además Hipias, Pródico, Antifonte y Trasímaco."
+    },
+    {
+     "titulo": "Temas",
+     "nivel": "hecho",
+     "texto": "Contraponían la naturaleza (physis) a la convención o la ley (nomos), discutieron si la verdad y los valores son relativos y estudiaron el lenguaje y su poder para persuadir."
+    },
+    {
+     "titulo": "Mala fama",
+     "nivel": "hecho",
+     "texto": "El recelo hacia ellos es anterior a Platón: Aristófanes ya los ridiculiza en Las nubes, donde presenta a Sócrates como uno más. Platón les reprochó sobre todo cobrar y exagerar el poder de la palabra. Desde el siglo XIX varios autores han reivindicado su valor filosófico."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "Las fechas varían: Wikipedia sitúa a Protágoras hacia 485-411 y a Gorgias en 483-375 a. C.; la Internet Encyclopedia of Philosophy da hacia 490-420 y 485-390. Wikipedia cuenta a Calicles entre los sofistas, mientras la otra fuente dice que no lo era y que quizá sea un personaje de Platón. Se discute cómo interpretar la frase de Protágoras y qué separa en rigor a un sofista de un filósofo."
     }
    ],
    "vista": "ciencia"
@@ -132706,15 +133721,20 @@ window.CRONO = {
     "texto": "siglo IV a. C.",
     "fuente": "oficial"
    },
-   "resumen": "Poliedros convexos con todas las caras polígonos regulares iguales, llamados así por Platón, que los habría estudiado.",
+   "resumen": "Poliedros convexos con todas las caras polígonos regulares iguales, que llevan el nombre de Platón aunque no fue su descubridor.",
    "segun": [],
    "oficial": {
-    "resumen": "Los sólidos platónicos, o poliedros regulares, son poliedros convexos con todas las caras polígonos regulares iguales entre sí y todos los ángulos sólidos iguales. Reciben su nombre de Platón, a quien se atribuye haberlos estudiado antes que nadie; la formulación de la teoría general se atribuye a Teeteto, matemático contemporáneo suyo. También se llaman cuerpos cósmicos o sólidos pitagóricos.",
+    "resumen": "Los sólidos platónicos, o poliedros regulares, son poliedros convexos con todas las caras polígonos regulares iguales entre sí y todos los ángulos sólidos iguales. Llevan el nombre de Platón, que los usó en el Timeo, pero no los descubrió: las noticias antiguas los atribuyen a los pitagóricos y a Teeteto, matemático contemporáneo suyo, a quien se debe su descripción matemática. También se llaman cuerpos cósmicos o sólidos pitagóricos.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Sólido platónico",
       "url": "https://es.wikipedia.org/wiki/Sólido_platónico",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (St Andrews), «Theaetetus of Athens», J. J. O'Connor y E. F. Robertson",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Theaetetus/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -132731,12 +133751,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "Un resultado de geometría ligado al nombre de Platón."
+     "texto": "Los cinco poliedros regulares: tetraedro, cubo, octaedro, dodecaedro e icosaedro. Todas sus caras son polígonos regulares iguales y en cada vértice concurren las mismas."
+    },
+    {
+     "titulo": "Solo cinco",
+     "nivel": "hecho",
+     "texto": "Los Elementos de Euclides (XIII.18) comparan los cinco y demuestran que no puede haber otro, porque los ángulos que se juntan en un vértice han de sumar menos de cuatro rectos."
+    },
+    {
+     "titulo": "Quién los descubrió",
+     "nivel": "tesis",
+     "texto": "No fue Platón. Un comentario antiguo, atribuido a Gémino, asigna cubo, pirámide y dodecaedro a los pitagóricos, y octaedro e icosaedro a Teeteto; la Suda dice que Teeteto fue el primero en construir los cinco, y Proclo, según Wikipedia, los remonta a Pitágoras."
+    },
+    {
+     "titulo": "Teeteto y Euclides",
+     "nivel": "hipotesis",
+     "texto": "Ningún escrito de Teeteto se conserva; se cree que el libro XIII de los Elementos se basa en su obra."
+    },
+    {
+     "titulo": "En el Timeo",
+     "nivel": "hecho",
+     "texto": "Platón asocia el fuego al tetraedro, el aire al octaedro, el agua al icosaedro y la tierra al cubo; el dodecaedro queda para el universo."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta cuántos son, su uso en el Timeo y la atribución a Teeteto."
+     "texto": "El reparto del descubrimiento: las noticias antiguas no coinciden. No se ha comprobado la fuente sobre las bolas neolíticas de Escocia que menciona Wikipedia."
     }
    ],
    "vista": "ciencia"
@@ -132757,7 +133797,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Teorema de Pitágoras",
       "url": "https://es.wikipedia.org/wiki/Teorema_de_Pitágoras",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "MacTutor (Universidad de St Andrews): Pythagoras's theorem in Babylonian mathematics",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -132776,9 +133821,14 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Antes de Pitágoras",
+     "nivel": "hecho",
+     "texto": "La regla se conocía en Mesopotamia en la época paleobabilónica (hacia 1900-1600 a. C.), más de mil años antes de Pitágoras: tablillas como la de Susa o la de Tell Dhibayi resuelven problemas con ella. Hay muchísimas demostraciones distintas; una muy conocida es la proposición I.47 de los Elementos de Euclides."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: la parte consultada no da fecha ni aclara quién lo demostró primero."
+     "texto": "Quién lo demostró primero y si se descubrió una o varias veces. Tampoco está claro si la demostración atribuida a Pitágoras es suya o de sus discípulos. Sobre la tablilla Plimpton 322, MacTutor la lee como relacionada con ternas pitagóricas, pero recoge que hay historiadores que lo niegan."
     }
    ],
    "vista": "ciencia"
@@ -132852,7 +133902,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Teoría de las formas",
       "url": "https://es.wikipedia.org/wiki/Teoría_de_las_formas",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Plato's Middle Period Metaphysics and Epistemology",
+      "url": "https://plato.stanford.edu/entries/plato-metaphysics/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -132883,14 +133938,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "De dónde sale",
      "nivel": "hecho",
-     "texto": "El centro de la filosofía platónica: lo real es lo que no cambia."
+     "texto": "La entrada señala como antecedentes a Heráclito, Parménides y Sócrates. Según Aristóteles, Platón unió la búsqueda socrática de definiciones universales con la idea del cambio constante de lo sensible y separó los universales de las cosas: son las Formas. Aparecen sobre todo en el Fedón, la República y otros diálogos del periodo medio."
+    },
+    {
+     "titulo": "Una reconstrucción",
+     "nivel": "hecho",
+     "texto": "Ningún diálogo describe con detalle qué son las Formas ni cómo se relacionan con las cosas, así que la «teoría» es una reconstrucción de los estudiosos. En el Fedón las cosas son bellas, iguales o grandes porque participan de lo Bello, lo Igual o lo Grande; las Formas son objeto de conocimiento y las cosas sensibles, de opinión; aprender sería recordar."
+    },
+    {
+     "titulo": "La crítica de Aristóteles",
+     "nivel": "tesis",
+     "texto": "Según Wikipedia, Aristóteles rechazó la separación: la forma está en las cosas mismas; reprochó que dos mundos duplican la realidad y usó el argumento del «tercer hombre», que el propio Platón había planteado en el Parménides."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta la crítica de Aristóteles y la discusión entre intérpretes."
+     "texto": "Se discute cómo debe entenderse que la Belleza sea bella, de qué propiedades hay Formas, si cabe conocer el mundo sensible y cuánto cambió Platón de opinión. La Stanford Encyclopedia consultada no trata la crítica del tercer hombre, que descansa aquí en Wikipedia."
     }
    ],
    "vista": "ciencia"
@@ -132911,7 +133976,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Teoría de los cuatro humores",
       "url": "https://es.wikipedia.org/wiki/Teoría_de_los_cuatro_humores",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "National Library of Medicine (EE. UU.): And there's the humor of it. Shakespeare and the Four Humors",
+      "url": "https://www.nlm.nih.gov/exhibition/shakespeare-and-the-four-humors/index.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -132930,9 +134000,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "La teoría",
+     "nivel": "hecho",
+     "texto": "Atribuía la salud al equilibrio de cuatro fluidos, sangre, flema, bilis amarilla y bilis negra, y la enfermedad a su exceso o falta. Se relacionaban con cualidades (caliente, frío, húmedo, seco), estaciones, edades y temperamentos. No es válida para la medicina actual."
+    },
+    {
+     "titulo": "Origen y desarrollo",
+     "nivel": "hecho",
+     "texto": "Se suele atribuir a Hipócrates y los suyos; el tratado Sobre la naturaleza del hombre la expone, aunque otros textos hipocráticos hablan de dos humores o no la usan. Galeno la desarrolló y gracias a él perduró siglos, también en la medicina islámica y europea."
+    },
+    {
+     "titulo": "Tratamientos",
+     "nivel": "hecho",
+     "texto": "De ella salían prácticas como la sangría, las purgas y los vómitos provocados, además de dietas para compensar el humor sobrante."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: la parte consultada no da fecha de origen."
+     "texto": "El fin se fecha de formas distintas según lo que se mida: la exposición de la Biblioteca Nacional de Medicina dice que sostuvo la medicina europea al menos hasta el siglo XVIII, y Wikipedia sitúa la refutación definitiva hacia 1858. Wikipedia niega que Hipócrates o Galeno unieran los humores a los cuatro elementos; la otra fuente presenta ambas cosas como parte de la herencia de Aristóteles, Hipócrates y Galeno."
     }
    ],
    "vista": "ciencia"
@@ -133401,7 +134486,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Tetrabiblos",
       "url": "https://es.wikipedia.org/wiki/Tetrabiblos",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "F. E. Robbins, introducción a Ptolomeo, Tetrabiblos (Loeb, 1940), en LacusCurtius",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/Introduction*.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -133422,12 +134512,32 @@ window.CRONO = {
     {
      "titulo": "Qué fue",
      "nivel": "hecho",
-     "texto": "El texto que dio a la astrología una justificación como ciencia de la naturaleza, hasta el siglo XVII."
+     "texto": "Tratado de astrología en cuatro libros, que Ptolomeo escribió después del Almagesto como complemento de este. El título más probable es «Tratado matemático en cuatro libros»; muchos manuscritos lo llaman «Pronósticos dirigidos a Siro»."
+    },
+    {
+     "titulo": "Contenido",
+     "nivel": "hecho",
+     "texto": "El libro I defiende la astrología y expone sus principios; el II trata de pueblos, países, eclipses y tiempo atmosférico; el III y el IV, de los horóscopos individuales. Explica los efectos de los astros con las cualidades de caliente, frío, húmedo y seco."
+    },
+    {
+     "titulo": "Autoría",
+     "nivel": "tesis",
+     "texto": "Algunos estudiosos dudaron de que fuera suyo porque les parecía impropio de un astrónomo. Robbins, siguiendo a Boll, lo da por auténtico: la astrología era creencia general y el libro concuerda en ideas, lengua y astronomía con sus obras seguras."
+    },
+    {
+     "titulo": "Transmisión",
+     "nivel": "hecho",
+     "texto": "Ishaq ben Hunain (Hunayn ibn Ishaq según Wikipedia) lo tradujo al árabe en el siglo IX y Platón de Tívoli al latín en 1138; el texto griego se imprimió en 1535. El manuscrito griego más antiguo es del siglo XIII y el final de la obra presenta dos versiones."
+    },
+    {
+     "titulo": "Influencia",
+     "nivel": "hecho",
+     "texto": "Gozó entre los astrólogos de una autoridad que Robbins compara con la de una Biblia durante mil años o más. Se enseñó en universidades europeas y su prestigio intelectual se hundió a finales del siglo XVII."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta el contenido concreto del tratado y cómo se contrasta con la astronomía actual."
+     "texto": "No se ha consultado una fuente que examine sus afirmaciones con la ciencia actual. La fecha de la edición crítica de Hübner aparece en Wikipedia como 1988 y como 1998."
     }
    ],
    "vista": "ciencia"
@@ -133454,7 +134564,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Timeo (diálogo)",
       "url": "https://es.wikipedia.org/wiki/Timeo_(diálogo)",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Plato's Timaeus",
+      "url": "https://plato.stanford.edu/entries/plato-timaeus/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -133473,14 +134588,34 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
+     "titulo": "Forma",
      "nivel": "hecho",
-     "texto": "El diálogo de Platón con más peso en la física y la cosmología posteriores."
+     "texto": "Tras un diálogo inicial entre Sócrates, Timeo, Critias y Hermócrates, que incluye el relato de la Atlántida, casi todo es un largo discurso de Timeo. El relato de la Atlántida continúa en el Critias."
+    },
+    {
+     "titulo": "El cosmos",
+     "nivel": "tesis",
+     "texto": "Un artesano divino (demiurgo), bueno, ordena un caos previo imitando un modelo eterno. El resultado es un ser vivo, único y esférico, con alma e inteligencia; el tiempo nace con los movimientos de los astros."
+    },
+    {
+     "titulo": "La materia",
+     "nivel": "tesis",
+     "texto": "Además de la inteligencia actúa la «necesidad». Hay un receptáculo o espacio donde todo aparece, y los cuatro elementos se componen de sólidos regulares hechos de triángulos: tetraedro el fuego, octaedro el aire, icosaedro el agua y cubo la tierra."
+    },
+    {
+     "titulo": "El ser humano",
+     "nivel": "tesis",
+     "texto": "El alma racional se aloja en la cabeza y las partes mortales en el tronco. Vivir bien consiste en reordenar los movimientos del alma estudiando la armonía del universo."
+    },
+    {
+     "titulo": "Influencia",
+     "nivel": "hecho",
+     "texto": "Tuvo mucho peso en la Antigüedad y en la Edad Media, en parte a través de la traducción parcial de Calcidio."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta su doctrina concreta y su lectura en la Edad Media."
+     "texto": "Se discute desde la Antigüedad si la creación debe leerse al pie de la letra o como imagen. También su fecha: lo habitual es ponerlo entre los diálogos tardíos, pero G. E. L. Owen propuso en 1953 que era anterior; según la Stanford Encyclopedia of Philosophy la postura tradicional ha resistido. El propio Timeo presenta su relato solo como verosímil."
     }
    ],
    "vista": "ciencia"
@@ -133507,7 +134642,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Tragedia griega",
       "url": "https://es.wikipedia.org/wiki/Tragedia_griega",
-      "consultado": "2026-12-02"
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Aristotle: Poetics",
+      "url": "https://iep.utm.edu/aris-poe/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -133534,9 +134674,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "Forma",
+     "nivel": "hecho",
+     "texto": "Alternaba un prólogo, la entrada cantada del coro, episodios dialogados separados por cantos corales y una salida final. En Atenas se representaba en concurso en las Grandes Dionisias, con la ciudad organizando y ciudadanos ricos pagando el coro."
+    },
+    {
+     "titulo": "Autores",
+     "nivel": "hecho",
+     "texto": "Solo se conservan tragedias completas de Esquilo, Sófocles y Eurípides, aunque hubo muchos otros. Esquilo dio peso al diálogo con un segundo actor, a Sófocles se le atribuyen el tercero y un coro de quince, y Eurípides acercó los personajes a la gente corriente."
+    },
+    {
+     "titulo": "Según Aristóteles",
+     "nivel": "tesis",
+     "texto": "En la Poética, la tragedia imita una acción completa, mueve a compasión y temor y culmina en la catarsis de esas pasiones. Joe Sachs, en la Internet Encyclopedia of Philosophy, entiende la catarsis como metáfora del placer propio de la tragedia, ligado al asombro, y rechaza leerla como búsqueda del «defecto fatal» del héroe."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído parte de la introducción: faltan el resto del artículo y una segunda fuente."
+     "texto": "El origen es un problema sin resolver: se ha explicado desde el ditirambo en honor de Dioniso, desde cultos a héroes o como creación no religiosa, y también se discute el nombre, «canto del macho cabrío». La catarsis se ha leído como purga, purificación o aprendizaje. La segunda fuente solo cubre a Aristóteles, así que la historia del género se apoya en Wikipedia, algunas de cuyas fechas de obras no coinciden con las de las biografías de los autores."
     }
    ],
    "vista": "ciencia"
