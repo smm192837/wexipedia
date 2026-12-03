@@ -14029,6 +14029,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Berenberg Bank",
       "url": "https://es.wikipedia.org/wiki/Berenberg_Bank",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Berenberg, «History» (página del propio banco)",
+      "url": "https://www.berenberg.de/en/about-us/history/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14052,9 +14057,14 @@ window.CRONO = {
      "texto": "Una casa bancaria hanseática que ha sobrevivido más de cuatro siglos en manos de la misma familia, especializada en banca privada y de inversión."
     },
     {
+     "titulo": "Del paño a la banca",
+     "nivel": "hecho",
+     "texto": "Según el propio banco, Hans y Paul Berenberg fundaron la firma en Hamburgo en 1590, dedicada al comercio de paños y a la importación y exportación; pasó a ser banco en 1711."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente de la propia casa; falta una independiente."
     }
    ],
    "vista": "economia"
@@ -14962,6 +14972,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Hope & Co.",
       "url": "https://en.wikipedia.org/wiki/Hope_%26_Co.",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "UCL, Legacies of British Slavery, ficha de Henry Hope",
+      "url": "https://lbs.ucl.ac.uk/lbs/commercial/view/2146007501",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14998,9 +15013,14 @@ window.CRONO = {
      "texto": "Los Hope se especializaron en préstamos a plantaciones: el producto entero de la plantación se remitía al prestamista, que supervisaba su venta para asegurar el cobro. Así ayudaron a integrar la economía de plantación en una red global de financieros y consumidores."
     },
     {
+     "titulo": "Barings",
+     "nivel": "hecho",
+     "texto": "La base de la UCL presenta a Henry Hope como socio principal de Hope & Co., banqueros de Ámsterdam, y dice que se fusionaron con Barings en 1811."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente solo confirma Ámsterdam y el vínculo con Barings, no el peso en el siglo XVIII. La fusión de 1811 no casa sin más con los dos siglos y medio de existencia: falta aclararlo."
     }
    ],
    "vista": "economia"
@@ -18368,6 +18388,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Cerro Rico",
       "url": "https://es.wikipedia.org/wiki/Cerro_Rico",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "NASA Earth Observatory, «Potosí and Cerro Rico» (2023)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/potosi-and-cerro-rico-151059/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -18396,9 +18421,14 @@ window.CRONO = {
      "texto": "La mina de Pailaviri, hoy del Estado, se trabaja sin interrupción desde 1545."
     },
     {
+     "titulo": "El auge",
+     "nivel": "hecho",
+     "texto": "La NASA sitúa el inicio de la extracción de plata en el siglo XVI y el máximo a finales de ese siglo, con más de 600 minas en el cerro."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La cifra del 80 % viene de una sola fuente de divulgación y hay que contrastarla; faltan las condiciones de trabajo en la mina y quién se quedaba la plata."
+     "texto": "La segunda fuente no da el año 1545 ni respalda la cifra del 80 % (dice que suministró la mayor parte de la plata del mundo); condiciones de trabajo y quién se quedaba la plata."
     }
    ],
    "vista": "economia"
@@ -19756,6 +19786,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Colbertismo",
       "url": "https://es.wikipedia.org/wiki/Colbertismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Jack Carter, «Development of Mercantilism» (2022)",
+      "url": "https://www.ebsco.com/research-starters/business-and-management/development-mercantilism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -19780,9 +19815,14 @@ window.CRONO = {
      "texto": "Sus sucesores la mantuvieron con cambios; en el siglo XVIII la sustituyeron la fisiocracia y, después, el liberalismo económico."
     },
     {
+     "titulo": "Cargo y periodo",
+     "nivel": "hecho",
+     "texto": "Colbert fue controlador general con Luis XIV (la fuente da 1665-1683) y recibió poder efectivo sobre las finanzas en 1661; el artículo sitúa su declive hacia 1672."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan sus medidas concretas (manufacturas, compañías, aranceles) y una segunda fuente."
+     "texto": "Medidas concretas (manufacturas, compañías, aranceles)."
     }
    ],
    "vista": "economia"
@@ -52432,6 +52472,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ley Sherman Antitrust",
       "url": "https://es.wikipedia.org/wiki/Ley_Sherman_Antitrust",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Archives (EE. UU.), «Sherman Anti-Trust Act» (documento y transcripción)",
+      "url": "https://www.archives.gov/milestone-documents/sherman-anti-trust-act",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -52451,9 +52496,14 @@ window.CRONO = {
      "texto": "No prohíbe el monopolio por sí mismo, sino las prácticas para crearlo o mantenerlo artificialmente."
     },
     {
+     "titulo": "La votación",
+     "nivel": "hecho",
+     "texto": "El Senado la aprobó por 51 a 1 (8 de abril de 1890) y la Cámara por 242 a 0 (20 de junio); la firmó Benjamin Harrison el 2 de julio. La sentencia E. C. Knight (1895) la debilitó."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Actores e intereses económicos; aplicación posterior."
     }
    ],
    "vista": "economia"
@@ -64243,6 +64293,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pánico de 1837",
       "url": "https://es.wikipedia.org/wiki/Pánico_de_1837",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Federal Reserve Bank of New York, Liberty Street Economics, Klitgaard y Narron (blog, 2015)",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2015/05/crisis-chronicles-the-man-on-the-twenty-dollar-bill-and-the-panic-of-1837/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -64262,9 +64317,14 @@ window.CRONO = {
      "texto": "La fuente lo atribuye a la especulación previa."
     },
     {
+     "titulo": "Una discrepancia",
+     "nivel": "hecho",
+     "texto": "El blog de la Reserva Federal de Nueva York dice que los bancos de la ciudad rechazaron las retiradas en metálico el 9 de mayo de 1837 y que la depresión duró hasta 1843."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Día exacto (9 o 10 de mayo) y duración (cinco años o hasta 1843); actores e intereses económicos."
     }
    ],
    "vista": "economia"
@@ -67612,6 +67672,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Primer ferrocarril transcontinental de Estados Unidos",
       "url": "https://es.wikipedia.org/wiki/Primer_ferrocarril_transcontinental_de_Estados_Unidos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Park Service, «Utah: Golden Spike National Historic Site»",
+      "url": "https://www.nps.gov/articles/goldenspike.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -67635,9 +67700,14 @@ window.CRONO = {
      "texto": "Dejó obsoletas las caravanas de carretas y transformó la población y la economía del Oeste."
     },
     {
+     "titulo": "Las obras",
+     "nivel": "hecho",
+     "texto": "La ley de 1862 abrió el proyecto; la Central Pacific empezó en Sacramento el 8 de enero de 1863 y la Union Pacific en Omaha el 2 de diciembre de 1863. El último clavo se puso en Promontory Summit el 10 de mayo de 1869."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Financiación, beneficiarios y condiciones de los trabajadores."
     }
    ],
    "vista": "economia"
@@ -81882,6 +81952,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado Cobden-Chevalier",
       "url": "https://es.wikipedia.org/wiki/Tratado_Cobden-Chevalier",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia.com, Rachel Chrastil, «Cobden-Chevalier Treaty» (Encyclopedia of Modern Europe)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cobden-chevalier-treaty",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -81901,9 +81976,14 @@ window.CRONO = {
      "texto": "La fuente consultada solo da fecha, partes e inspiradores en su introducción."
     },
     {
+     "titulo": "Aranceles y duración",
+     "nivel": "hecho",
+     "texto": "Las negociaciones empezaron en octubre de 1859. El tratado del 23 de enero de 1860 fijó la rebaja de aranceles con un máximo del 30 %; el Parlamento británico lo aprobó en marzo y los convenios de otoño concretaron las tarifas. Se mantuvo hasta 1882."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Quién ganó y quién perdió con él."
     }
    ],
    "vista": "economia"
@@ -84581,6 +84661,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Unión Monetaria Latina",
       "url": "https://es.wikipedia.org/wiki/Unión_Monetaria_Latina",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Jacopo Timini, «Latin Monetary Union and Trade» (preprint en arXiv, 2025)",
+      "url": "https://arxiv.org/html/2510.25487v1",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -84600,9 +84685,14 @@ window.CRONO = {
      "texto": "Duró más de sesenta años."
     },
     {
+     "titulo": "Quiénes y cómo",
+     "nivel": "hecho",
+     "texto": "La formaron en 1865 Francia, Bélgica, Italia y Suiza; Grecia entró en 1868. Relación oro-plata de 15,5 a 1. La acuñación de plata se limitó desde 1873-1874 y se detuvo en 1876 (Francia) y 1878 (todos). Disolución formal en 1927. Según el autor, su efecto sobre el comercio se había desvanecido a finales de los años 1870."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "El preprint no está revisado por pares; actores e intereses económicos."
     }
    ],
    "vista": "economia"
