@@ -5929,15 +5929,20 @@ window.CRONO = {
     "texto": "1762 – 1995",
     "fuente": "oficial"
    },
-   "resumen": "Banco mercantil británico fundado en 1762 por Francis Baring que financió la compra de Luisiana y llegó a ser llamado «la sexta gran potencia europea»; quebró en 1995 por las pérdidas de Nick Leeson.",
+   "resumen": "Banco mercantil británico fundado en 1762 por los hijos de John Baring que financió la compra de Luisiana y llegó a ser llamado «la sexta gran potencia europea»; quebró en 1995 por las pérdidas de Nick Leeson.",
    "segun": [],
    "oficial": {
-    "resumen": "Barings Bank fue un banco mercantil británico con sede en Londres, uno de los más antiguos de Inglaterra después del Berenberg. Lo fundó en 1762 Francis Baring, miembro de la familia Baring de comerciantes y banqueros germano-británicos. En 1802 Barings y Hope & Co. facilitaron la mayor compra de tierras de la historia, la compra de Luisiana, que duplicó el tamaño de Estados Unidos. También ayudó a financiar al gobierno estadounidense durante la guerra de 1812. Hacia 1818 se decía que Barings era «la sexta gran potencia europea», después de Inglaterra, Francia, Prusia, Austria y Rusia. En la década de 1820 cedió la primacía en la City a N M Rothschild & Sons, pero siguió muy implicado en la economía esclavista a través de inversiones en algodón e hipotecas sobre esclavos. El banco quebró en 1995 tras perder 827 millones de libras por inversiones fraudulentas de su empleado Nick Leeson en Singapur.",
+    "resumen": "Barings Bank fue un banco mercantil británico con sede en Londres, uno de los más antiguos de Inglaterra después del Berenberg. Nació en 1762 como John & Francis Baring & Co., de la familia Baring de comerciantes y banqueros germano-británicos. En 1802 Barings y Hope & Co. facilitaron la mayor compra de tierras de la historia, la compra de Luisiana, que duplicó el tamaño de Estados Unidos. También ayudó a financiar al gobierno estadounidense durante la guerra de 1812. Hacia 1818 se decía que Barings era «la sexta gran potencia europea», después de Inglaterra, Francia, Prusia, Austria y Rusia. En la década de 1820 cedió la primacía en la City a N M Rothschild & Sons, pero siguió muy implicado en la economía esclavista a través de inversiones en algodón e hipotecas sobre esclavos. El banco quebró en 1995 tras perder 827 millones de libras por inversiones fraudulentas de su empleado Nick Leeson en Singapur.",
     "fuentes": [
      {
       "titulo": "Wikipedia (en): Barings Bank",
       "url": "https://en.wikipedia.org/wiki/Barings_Bank",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Baring Archive, «A Brief History of Barings» (archivo de la propia casa)",
+      "url": "https://baringarchive.org.uk/history/a-brief-history-of-barings/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -5965,9 +5970,24 @@ window.CRONO = {
      "texto": "Uno de los grandes bancos mercantiles de Londres, pieza de la financiación de guerras, deuda pública y compras de territorio en el siglo XIX. Su quiebra de 1995 es un caso clásico de riesgo operativo."
     },
     {
+     "titulo": "Origen",
+     "nivel": "hecho",
+     "texto": "John Baring, de Bremen, se estableció en Exeter en 1717; en 1762 sus tres hijos abrieron en Londres John & Francis Baring & Co."
+    },
+    {
+     "titulo": "Deuda y guerra",
+     "nivel": "hecho",
+     "texto": "Desde los años 1770 colocó deuda del gobierno británico para la guerra de Norteamérica; durante las guerras con Francia (1793-1815) fue el banco mercantil más poderoso de Europa. Fue agente de pagos de Argentina, Estados Unidos, Canadá y Rusia, y compitió con Rothschild por la primacía en Londres."
+    },
+    {
+     "titulo": "Final",
+     "nivel": "hecho",
+     "texto": "Tras la insolvencia de 1995 su negocio lo adquirió la neerlandesa ING."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La crisis de 1890 y quién rescató al banco, que esta página no cuenta."
     }
    ],
    "vista": "economia"
@@ -8179,6 +8199,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): C. Hoare & Co",
       "url": "https://en.wikipedia.org/wiki/C._Hoare_%26_Co",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia.com, «C. Hoare & Co.» (International Directory of Company Histories)",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/c-hoare-co",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -8202,9 +8227,24 @@ window.CRONO = {
      "texto": "Un banco privado londinense que ha sobrevivido más de tres siglos en manos de la misma familia, especializado en clientes acomodados."
     },
     {
+     "titulo": "De orfebre a banquero",
+     "nivel": "hecho",
+     "texto": "Richard Hoare abrió en 1672 su taller de orfebre en Cheapside, bajo el signo de la Botella de Oro; aceptaba depósitos, emitía recibos y prestaba. En 1690 se trasladó a Fleet Street y en 1712 fue alcalde de Londres."
+    },
+    {
+     "titulo": "La burbuja de 1720",
+     "nivel": "hecho",
+     "texto": "Los Hoare compraron barato acciones de la Compañía del Mar del Sur y vendieron cuando se dispararon."
+    },
+    {
+     "titulo": "Crisis",
+     "nivel": "hecho",
+     "texto": "En el siglo XIX la dirección partida entre dos primos y malas inversiones llevaron al banco al borde de la insolvencia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuánto ganaron en 1720. La web del banco no se pudo leer en su apartado de historia."
     }
    ],
    "vista": "economia"
@@ -8881,6 +8921,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): John Law's Bank",
       "url": "https://en.wikipedia.org/wiki/John_Law%27s_Bank",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, «Financial Collapse of the John Law System» (Zoë A. Schneider, 2023)",
+      "url": "https://www.ebsco.com/research-starters/history/financial-collapse-john-law-system/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -8912,9 +8957,24 @@ window.CRONO = {
      "texto": "El primer banco emisor francés, pieza central del sistema de Law, que combinó emisión de billetes, deuda pública y el monopolio comercial de la Compañía de las Indias. Su colapso en 1720 dejó una huella duradera en las finanzas francesas."
     },
     {
+     "titulo": "Deuda, impuestos y monopolios",
+     "nivel": "hecho",
+     "texto": "La Banque Générale se fundó por edicto en 1716 con privilegio de emitir billetes; en 1717 se aceptaron para pagar impuestos y en 1718 pasó a ser la Banque Royale. En 1719 el sistema reunió la acuñación, la recaudación, las compañías coloniales y la deuda pública."
+    },
+    {
+     "titulo": "La emisión",
+     "nivel": "hecho",
+     "texto": "La banca privada había emitido 60 millones de libras en billetes; en 1718 el regente ordenó imprimir 1.000 millones. Law proponía 50.000 acciones de la compañía y el regente insistió en 300.000."
+    },
+    {
+     "titulo": "Quién se opuso y quién ganó",
+     "nivel": "tesis",
+     "texto": "Según Schneider se opusieron el Parlamento de París, el canciller y los financieros que hasta entonces recaudaban y prestaban al Estado. El mayor ganador a corto plazo fue el propio gobierno, que borró mucha deuda; también ganaron pequeños deudores."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuánto perdieron los tenedores de billetes y acciones y quién salió a tiempo. La absorción del banco por la Compañía de las Indias (febrero de 1720) sale solo de Wikipedia."
     }
    ],
    "vista": "economia"
@@ -16265,6 +16325,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Fugger family",
       "url": "https://en.wikipedia.org/wiki/Fugger",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica Money, «Fugger family» (Friedrich Blendinger)",
+      "url": "https://www.britannica.com/money/Fugger-family",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16301,9 +16366,19 @@ window.CRONO = {
      "texto": "Con el comercio de textiles, la minería y el crédito a príncipes. Jakob Fugger el Rico acumuló un patrimonio que, ajustado al PIB de la época, se ha estimado en más de 400.000 millones de dólares actuales, cerca del 2 % del PIB europeo de entonces. La compañía se disolvió en 1657; las ramas de Babenhausen y Glött recibieron títulos principescos en 1803 y 1914."
     },
     {
+     "titulo": "De tejedores a banqueros",
+     "nivel": "hecho",
+     "texto": "Hans Fugger, tejedor, se estableció en Augsburgo en 1367. La familia gestionó envíos a la corte papal por indulgencias y beneficios, y Jakob II entró en las minas del Tirol prestando con garantía de cobre y plata."
+    },
+    {
+     "titulo": "La elección de 1519",
+     "nivel": "hecho",
+     "texto": "De los 852.000 florines gastados para elegir emperador a Carlos V frente a Francisco I, Jakob Fugger reunió casi 544.000. Se cobró con el arriendo de los maestrazgos de las órdenes militares españolas, en parte con las minas de Almadén y Guadalcanal."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan los libros de cuentas, el mecanismo exacto del crédito a los Habsburgo y una segunda fuente."
+     "texto": "Los libros de cuentas y el declive de la casa. Britannica habla del propósito de monopolizar el cobre y fecha la compra de los condados en 1507; Wikipedia habla de casi monopolio y del título de conde en 1514."
     }
    ],
    "vista": "economia"
@@ -20361,6 +20436,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía de la Bahía de Hudson",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_la_Bah%C3%ADa_de_Hudson",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Canadian Encyclopedia, «Hudson’s Bay Company» (Arthur J. Ray y otros)",
+      "url": "https://thecanadianencyclopedia.ca/en/article/hudsons-bay-company",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -20389,9 +20469,24 @@ window.CRONO = {
      "texto": "La fuente la presenta como la empresa más antigua de Canadá y una de las más antiguas del mundo."
     },
     {
+     "titulo": "Quién la impulsó",
+     "nivel": "hecho",
+     "texto": "La propusieron los comerciantes franceses Radisson y des Groseilliers; sin apoyo francés en sus condiciones, pasaron a Inglaterra en 1665 y el príncipe Rupert reunió al rey, comerciantes y nobles. La carta es del 2 de mayo de 1670."
+    },
+    {
+     "titulo": "El dinero después",
+     "nivel": "hecho",
+     "texto": "En 1863 la International Financial Society compró el control, con accionistas más interesados en el suelo que en las pieles. En 1870 Rupert’s Land pasó a Canadá por 300.000 libras y una veinteava parte de las tierras fértiles."
+    },
+    {
+     "titulo": "Liquidación",
+     "nivel": "hecho",
+     "texto": "En marzo de 2025 pidió protección frente a acreedores y liquidó sus tiendas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y quiénes fueron sus socios fundadores."
+     "texto": "Cuánto capital puso cada socio fundador."
     }
    ],
    "vista": "economia"
@@ -20976,6 +21071,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía del Mar del Sur",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_del_Mar_del_Sur",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Royal Museums Greenwich, «South Sea Bubble»",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/south-sea-bubble",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -21012,9 +21112,19 @@ window.CRONO = {
      "texto": "En el primer semestre de 1720 las acciones pasaron de 100 a 1000 libras y después volvieron a unas 100. La crisis se conoce como burbuja del Mar del Sur y fue una de las más devastadoras de la historia financiera."
     },
     {
+     "titulo": "El contrato de esclavos",
+     "nivel": "hecho",
+     "texto": "El Tratado de Utrecht (1713) dio a Gran Bretaña el derecho de suministrar esclavos a la América española y la compañía compró ese contrato al gobierno por 9,5 millones de libras. Los beneficios esperados de la trata no llegaron."
+    },
+    {
+     "titulo": "Investigación",
+     "nivel": "hecho",
+     "texto": "La investigación parlamentaria posterior halló que muchos se habían lucrado ilegalmente y les confiscó bienes."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan los balances, la relación con el asiento de esclavos y una segunda fuente."
+     "texto": "El museo presenta la compañía como creada para suministrar esclavos (4.800 al año durante 30 años); Wikipedia pone en primer plano la financiación de la deuda pública. Faltan los balances y los nombres de los beneficiados."
     }
    ],
    "vista": "economia"
@@ -21040,6 +21150,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía Francesa de las Indias Orientales",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Francesa_de_las_Indias_Orientales",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica, «French East India Company»",
+      "url": "https://www.britannica.com/topic/French-East-India-Company",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -21062,9 +21177,19 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
+     "titulo": "El dinero",
+     "nivel": "hecho",
+     "texto": "La impulsó Colbert, que tuvo dificultades para que los comerciantes franceses la financiaran; en 1668 el rey era ya el mayor inversor y la compañía quedó bajo su control."
+    },
+    {
+     "titulo": "Resultados",
+     "nivel": "hecho",
+     "texto": "Solo prosperó brevemente entre 1670 y 1675. En 1719 la absorbió la Compañía de las Indias, arrastrada por el sistema de John Law; reorganizada, perdió el monopolio en 1769 y desapareció en la Revolución."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan sus resultados y una segunda fuente."
+     "texto": "Las cifras de capital y quiénes suscribieron."
     }
    ],
    "vista": "economia"
@@ -35649,6 +35774,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Familia Rothschild",
       "url": "https://es.wikipedia.org/wiki/Familia_Rothschild",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Britannica Money, «Rothschild family» (Jean Bouvier y editores)",
+      "url": "https://www.britannica.com/money/Rothschild-family",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -35689,9 +35819,29 @@ window.CRONO = {
      "texto": "La propia fuente documenta que la familia ha sido blanco habitual de teorías conspirativas, muchas de ellas antisemitas. Es un hecho comprobable que esas teorías existen; su contenido no es un hecho."
     },
     {
+     "titulo": "El método",
+     "nivel": "hecho",
+     "texto": "Mayer Amschel (1744-1812) entró en la corte de Guillermo IX de Hesse-Kassel y fijó la pauta: negociar de preferencia con casas reinantes. Nathan se instaló en Londres en 1804, James en París en 1811 y Salomon y Karl en Viena y Nápoles en los años 1820."
+    },
+    {
+     "titulo": "Las guerras y la deuda",
+     "nivel": "hecho",
+     "texto": "Las guerras de 1792-1815 fueron su oportunidad: préstamos a príncipes, contrabando y comercio legal (también de armas) y pagos entre las islas británicas y el continente. En la paz pasaron a colocar deuda pública y a invertir en ferrocarril, carbón y metalurgia."
+    },
+    {
+     "titulo": "Francia y Suez",
+     "nivel": "hecho",
+     "texto": "Alphonse encabezó el sindicato que colocó los préstamos de liberación franceses de 1871-1872; en 1875 Lionel adelantó en horas los 4 millones de libras con los que el gobierno británico pasó a ser el principal accionista de la Compañía del Canal de Suez."
+    },
+    {
+     "titulo": "Hasta dónde llegó",
+     "nivel": "hecho",
+     "texto": "Según la fuente, en el último cuarto del XIX ya no era el primer grupo bancario. Esa influencia dio pie a teorías conspirativas falsas, en parte antisemitas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan la historia de cada casa nacional, el papel en las finanzas del siglo XIX y una segunda fuente."
+     "texto": "La historia de cada casa nacional. El archivo de la familia no se pudo abrir (en mantenimiento el 3-12)."
     }
    ],
    "vista": "economia"
@@ -53047,12 +53197,17 @@ window.CRONO = {
    "resumen": "Mercado de seguros londinense nacido en el café de Edward Lloyd, centrado al principio en el seguro marítimo.",
    "segun": [],
    "oficial": {
-    "resumen": "Lloyd's de Londres es un mercado de seguros y reaseguros, no una compañía de seguros: en él, inversores agrupados en sindicatos reparten los riesgos. Tiene su origen en el seguro marítimo y en el café que Edward Lloyd abrió en Tower Street hacia 1689, lo que lo hace una de las instituciones de seguros más antiguas del mundo.",
+    "resumen": "Lloyd's de Londres es un mercado de seguros y reaseguros, no una compañía de seguros: en él, inversores agrupados en sindicatos reparten los riesgos. Tiene su origen en el seguro marítimo y en el café de Edward Lloyd en Tower Street, mencionado ya en 1688, lo que lo hace una de las instituciones de seguros más antiguas del mundo.",
     "fuentes": [
      {
       "titulo": "Wikipedia (en): Lloyd's of London",
       "url": "https://en.wikipedia.org/wiki/Lloyd%27s_of_London",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Lloyd’s, «Coffee and commerce 1652-1811» (historia de la propia institución)",
+      "url": "https://www.lloyds.com/about-lloyds/history/coffee-and-commerce",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -53072,9 +53227,19 @@ window.CRONO = {
      "texto": "Se rige por la Lloyd's Act de 1871 y leyes posteriores. Sus miembros, empresas y particulares (los «Names»), suscriben riesgos; durante casi 150 años tuvo su sede en la Royal Exchange."
     },
     {
+     "titulo": "Primeros años",
+     "nivel": "hecho",
+     "texto": "La primera mención del café de Edward Lloyd, en Tower Street, está en la London Gazette en 1688. Se especializó en noticias navales y en 1691 pasó a Lombard Street. En 1771 se formalizó el New Lloyd’s."
+    },
+    {
+     "titulo": "Imperio y esclavitud",
+     "nivel": "hecho",
+     "texto": "La propia institución reconoce que muchos ligados a Lloyd’s amasaron fortunas con la economía del imperio y de la esclavitud."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fecha del café es aproximada; falta una segunda fuente sobre sus primeros años."
+     "texto": "El año en que abrió el café: la mención de 1688 es anterior al «hacia 1689» con que está fechada la ficha. Falta una fuente independiente y decidir si se cambia la fecha."
     }
    ],
    "vista": "economia"
@@ -72331,6 +72496,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución de los precios",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_los_precios",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Jacques Melitz y Anthony Edo, «Does the inflow of precious metals from the New World really explain the Great Inflation…?» (CEPR VoxEU, 2019)",
+      "url": "https://cepr.org/voxeu/columns/does-inflow-precious-metals-new-world-really-explain-great-inflation-renaissance",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -72350,9 +72520,19 @@ window.CRONO = {
      "texto": "Earl J. Hamilton lo usó en su obra de 1934 sobre el tesoro americano y la revolución de los precios en España (1501-1650)."
     },
     {
+     "titulo": "La disputa",
+     "nivel": "hecho",
+     "texto": "La mayoría de los economistas la atribuye a la entrada de plata; muchos historiadores, al crecimiento de la población. La inflación empezó 15 o 20 años antes de que llegara en cantidad el metal americano."
+    },
+    {
+     "titulo": "Una respuesta",
+     "nivel": "tesis",
+     "texto": "Con datos de Inglaterra (1500-1700), Melitz y Edo concluyen que población y plata pesaron más o menos por igual, contando también la plata de las minas europeas, en auge desde 1470."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fuente solo da la definición; faltan las causas que se discuten (plata americana, población, moneda) y una segunda fuente."
+     "texto": "Si el resultado inglés vale para el resto de Europa, que los autores suponen."
     }
    ],
    "vista": "economia"
@@ -86397,6 +86577,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía Neerlandesa de las Indias Orientales",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Neerlandesa_de_las_Indias_Orientales",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "World History Encyclopedia, «Dutch East India Company» (Kim Martins, 2023)",
+      "url": "https://www.worldhistory.org/Dutch_East_India_Company/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -86426,7 +86611,7 @@ window.CRONO = {
     {
      "titulo": "Asia",
      "nivel": "hecho",
-     "texto": "Nació para el comercio de especias de las Molucas y en 1609 puso su capital en Jayakarta."
+     "texto": "Nació para el comercio de especias de las Molucas y desde 1619 tuvo su centro en Batavia, la actual Yakarta."
     },
     {
      "titulo": "Primeras",
@@ -86434,9 +86619,24 @@ window.CRONO = {
      "texto": "A veces se la considera la primera multinacional y la primera empresa que publicaba sus beneficios."
     },
     {
+     "titulo": "Capital y accionistas",
+     "nivel": "hecho",
+     "texto": "Fusionó seis compañías anteriores, con 6,4 millones de florines. En la emisión de agosto de 1602 hubo 1.143 inversores; Ámsterdam aportó el 57 % del capital y dominaba la dirección central de 17 miembros."
+    },
+    {
+     "titulo": "Banda",
+     "nivel": "hecho",
+     "texto": "En 1621, bajo Jan Pieterszoon Coen, la compañía mató a más de 10.000 habitantes de las islas Banda, más del 90 % según la fuente (las cifras varían), y se hizo con el monopolio de la nuez moscada."
+    },
+    {
+     "titulo": "Final",
+     "nivel": "hecho",
+     "texto": "Acabó en quiebra y el gobierno la disolvió el 31 de diciembre de 1799. La fuente señala costes militares, corrupción, rivalidad con los ingleses y la caída de la demanda de especias."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su final, quiénes eran los grandes accionistas y una segunda fuente."
+     "texto": "Los nombres de los grandes accionistas. La ficha decía que puso su capital en Jayakarta en 1609; la segunda fuente sitúa el centro en Batavia desde 1619 (antes, Ambon), y se ha corregido."
     }
    ],
    "vista": "economia"
@@ -87170,6 +87370,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía Neerlandesa de las Indias Occidentales",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Neerlandesa_de_las_Indias_Occidentales",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Ramona Negrón, «Approved by the Bible. The Slave Trade of the Dutch West India Company» (The Low Countries, 2021)",
+      "url": "https://www.the-low-countries.com/article/approved-by-the-bible-the-slave-trade-of-the-dutch-west-india-company/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -87199,9 +87404,24 @@ window.CRONO = {
      "texto": "Entre ellos, Willem Usselincx y Jessé de Forest."
     },
     {
+     "titulo": "La trata",
+     "nivel": "hecho",
+     "texto": "Al principio sus administradores la juzgaron inmoral; en 1635, tras conquistar Brasil, decidieron practicarla y buscaron textos bíblicos que la justificaran. En 1637 tomaron el fuerte de Elmina."
+    },
+    {
+     "titulo": "Cuántas personas",
+     "nivel": "tesis",
+     "texto": "Negrón estima unas 300.000 personas transportadas por la compañía (al menos 85.000 antes de 1674 y 180.000 después), cerca de la mitad de las que traficaron los neerlandeses."
+    },
+    {
+     "titulo": "Corso y final",
+     "nivel": "hecho",
+     "texto": "En 1628 Piet Hein capturó la flota española de la plata, con bienes por 11,5 millones de florines. La compañía se disolvió en 1791."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta cuantificar su papel en la trata de esclavos con una segunda fuente."
+     "texto": "Las cifras de la trata son estimaciones: los archivos se conservan solo en parte."
     }
    ],
    "vista": "economia"
