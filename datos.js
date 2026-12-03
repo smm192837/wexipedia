@@ -6094,6 +6094,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Bethmann family",
       "url": "https://en.wikipedia.org/wiki/Bethmann_family",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Bethmann, Simon Moritz von», Neue Deutsche Biographie 2 (1955) y Allgemeine Deutsche Biographie 2 (1875)",
+      "url": "https://www.deutsche-biographie.de/sfz4256.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -6117,9 +6122,14 @@ window.CRONO = {
      "texto": "Una casa bancaria de Fráncfort que se codeó con los Rothschild y financió a príncipes y Estados alemanes. La familia emparentó con la alta burguesía y la política alemana."
     },
     {
+     "titulo": "Los hermanos y el negocio",
+     "nivel": "hecho",
+     "texto": "Los tres hermanos Bethmann, hijos de un Amtmann de Nassau muerto en 1725, se criaron en Fráncfort; Johann Jakob se instaló en Burdeos y los otros dos obtuvieron la ciudadanía de Fráncfort en 1746 y fundaron el «Bankhaus Gebrüder Bethmann». Ya en 1770 era el primer banco de Fráncfort y era conocido en Europa. Simon Moritz von Bethmann (1768-1826) fue hombre de confianza de diplomáticos rusos y austriacos (Metternich entre ellos), cónsul ruso desde 1802 y ennoblecido con carácter hereditario por Austria en 1808."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fecha de fundación discrepa: 1748 en la ficha, 1746 en la ADB. La venta de 1976 que da la ficha no aparece en la NDB. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "economia"
@@ -13998,6 +14008,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Alba",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Alba",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Alba de Tormes, condes de», Censo-Guía de Archivos (PARES, Ministerio de Cultura)",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/67739/imprimir",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14017,9 +14032,14 @@ window.CRONO = {
      "texto": "Una de las grandes casas de la nobleza castellana, con el ducado de Alba de Tormes, una enorme acumulación de títulos y un patrimonio artístico excepcional."
     },
     {
+     "titulo": "Señorío, condado y ducado",
+     "nivel": "hecho",
+     "texto": "Fernando Álvarez de Toledo y Sarmiento, IV señor de Valdecorneja, heredó el señorío de Alba de Tormes de su tío Gutierre Álvarez de Toledo, obispo de Palencia. El señorío fue elevado a condado por real cédula de 1439, con Fernando como I conde, y en 1472 Enrique IV elevó el condado a ducado en García Álvarez de Toledo y Carrillo, II conde y I duque de Alba de Tormes."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La ficha fecha el linaje «desde el siglo XIV»; el título condal es de 1439 y el ducal de 1472. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -14108,6 +14128,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Margraviate of Baden",
       "url": "https://en.wikipedia.org/wiki/Margraviate_of_Baden",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Texto sobre la casa de Baden depositado en la Deutsche Nationalbibliothek («Das Haus Baden», sin título de artículo)",
+      "url": "https://deposit.dnb.de/cgi-bin/dokserv?dok_ext=htm&id=0329c23d7b684c5ab8bd85c5d30f524a&prov=M",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14131,9 +14156,14 @@ window.CRONO = {
      "texto": "Un margraviato del suroeste alemán, dividido durante más de dos siglos y reunificado en 1771; su casa pasó de margrave a elector y a gran duque en apenas tres años."
     },
     {
+     "titulo": "Raíces, ramas y derecho de acuñación",
+     "nivel": "hecho",
+     "texto": "La casa procede de los derechos condales de los antepasados comunes de los Zähringen y de los Baden en el Breisgau, la Ortenau, la Baar, el Hegau y el Thurgau. Desde 1190 hubo una rama de Hachberg, recomprada en 1415 por el margrave Bernardo I, aunque el señorío de Sausenberg no pasó a la línea principal hasta 1503. En 1535 la partición hereditaria separó Baden-Baden y Baden-Durlach. El derecho de acuñación se apoyaba en los derechos zähringios y solo está documentado en el siglo XIV, con monedas del sistema de los heller suabios. El Baden moderno nació entre 1803 y 1810 bajo protección napoleónica, con ganancias territoriales varias veces mayores que el territorio anterior."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quedan sin confirmar en esta fuente el año 1112 y la reunificación de 1771 que da la ficha; falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -14610,6 +14640,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): House of Fürstenberg (Swabia)",
       "url": "https://en.wikipedia.org/wiki/House_of_F%C3%BCrstenberg_(Swabia)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Historie — Haus Fürstenberg (web de la casa)",
+      "url": "https://haus-fuerstenberg.com/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14633,9 +14668,14 @@ window.CRONO = {
      "texto": "Una casa de la alta nobleza del suroeste alemán, con un papel relevante en la Iglesia, la diplomacia y el ejército del Imperio."
     },
     {
+     "titulo": "Origen, títulos y mediatización",
+     "nivel": "hecho",
+     "texto": "La web de la casa la hace descender, «con cierta probabilidad», de los Unruochinger carolingios y la documenta con seguridad en el siglo XI como condes de Urach; la herencia de los Zähringen llegó por Agnes de Zähringen. En 1488 la casa compró Donaueschingen y en 1534, por el matrimonio con Anna von Werdenberg, nació la línea de Heiligenberg. En 1664 Franz Egon, Hermann Egon y Wilhelm Egon recibieron la dignidad hereditaria de príncipes del Imperio; en 1723 la corte se trasladó a Donaueschingen y en 1806 el principado fue mediatizado e incorporado a Baden, Württemberg y Hohenzollern."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La cronología de la propia casa da fechas concretas, pero es fuente de parte y mezcla algún epígrafe con su fecha. Falta una historia académica de la casa y la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -15001,6 +15041,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): House of Hohenlohe",
       "url": "https://en.wikipedia.org/wiki/House_of_Hohenlohe",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Karl Schumm, «Hohenlohe, Grafen und Fürsten zu», Neue Deutsche Biographie 9 (1972)",
+      "url": "https://www.deutsche-biographie.de/sfz35105.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15024,9 +15069,14 @@ window.CRONO = {
      "texto": "Una casa principesca del sur de Alemania, con un territorio inmediato en el Imperio y varias ramas; su continuidad la convierte en una de las familias nobles más antiguas de Europa."
     },
     {
+     "titulo": "Del Tauber a la mediatización",
+     "nivel": "hecho",
+     "texto": "La familia está documentada desde 1153, con bienes en el valle medio del Tauber y en el Gollachgau franconio; tomó el nombre de Hohenlohe a comienzos del siglo XIII, por el castillo hoy en ruinas junto a Uffenheim. Las particiones desde mediados del siglo XIII (unas veinte) debilitaron al linaje; la gran división territorial fue en 1511. Hacia 1200 los Staufer le confiaron la advocación del cabildo de Öhringen, base de su señorío. Tras la Reforma (1566), los condes de Waldenburg se pasaron al catolicismo en 1667; la rama católica recibió la dignidad principesca en 1757 y la evangélica de Neuenstein en 1764. La mediatización de 1806 le hizo perder la independencia: la mayor parte pasó a Württemberg y Schillingsfürst a Baviera."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fecha de la dignidad principesca discrepa: 1744 en la ficha, 1757 y 1764 en la NDB. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -15125,6 +15175,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Holstein-Gottorp",
       "url": "https://es.wikipedia.org/wiki/Holstein-Gottorp",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Holstein-Gottorp», Enciclopedia on line (Treccani)",
+      "url": "https://www.treccani.it/enciclopedia/holstein-gottorp/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15152,9 +15207,14 @@ window.CRONO = {
      "texto": "Un ducado de frontera entre Dinamarca y el Imperio, con una casa que se proyectó a los tronos de Suecia y Rusia. Su nombre se usa también para las dinastías relacionadas de otros países."
     },
     {
+     "titulo": "Dos ramas y tres tronos",
+     "nivel": "hecho",
+     "texto": "La rama la fundó en 1544 Adolfo I (1526-1586), hermano menor del rey Cristián III de Dinamarca. Se emparentó repetidamente con la casa real sueca: Cristina casó con Carlos IX, Eduviges Leonor con Carlos X y Federico IV con Eduviges Sofía, hermana de Carlos XII. Con ayuda sueca, Federico III consiguió en 1658 (tratado de Copenhague) un ducado soberano; tras la gran guerra del Norte la casa cedió su parte de Schleswig a Dinamarca y solo recuperó Holstein por intervención del emperador Carlos VI. Desde 1694 hubo dos ramas: la mayor subió al trono ruso en 1762 con Pedro III y la menor conservó la corona sueca de 1751 a 1818 y Oldemburgo de 1777 a 1918."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Treccani no cierra la casa en 1773; el final que da la ficha sigue solo en Wikipedia. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -15381,6 +15441,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Lorena",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Lorena",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Otto Hartig, «Lorraine», The Catholic Encyclopedia (1910)",
+      "url": "https://www.newadvent.org/cathen/09362a.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15408,9 +15473,14 @@ window.CRONO = {
      "texto": "Una casa ducal de frontera entre Francia y el Imperio, que conservó el ducado de Lorena y en 1736 se unió a los Habsburgo por el matrimonio de Francisco III con María Teresa."
     },
     {
+     "titulo": "Los duques y la pérdida del ducado",
+     "nivel": "hecho",
+     "texto": "En 1048 el emperador Enrique III confió el poder secular sobre la Alta Lorena al conde Gerhard de Alsacia, cuyos descendientes reinaron allí setecientos años. En 1473 pasó a la línea de Vaudemont con René II, que defendió el ducado frente a Carlos el Temerario. En 1552 Enrique II de Francia se anexionó Metz, Toul y Verdún, ocupación que duró hasta 1559, y la Paz de Westfalia (1648) cedió formalmente los tres obispados a Francia. La Paz de Ryswick (1697) dio el ducado a Leopold Joseph y la Paz de Viena (1738) al exrey de Polonia Stanislas Leczinski; a su muerte, en 1766, revirtió a Francia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La ficha cierra la casa en 1736 (boda con María Teresa); la fuente sitúa la cesión del ducado en 1738 y la reversión a Francia en 1766. Además atribuye la concesión de 1048 solo a Gerhard, no a los hermanos Adalberto y Gerardo. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -15437,6 +15507,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Mecklemburgo",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Mecklemburgo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Mecklenburg», Encyclopaedia Britannica (artículo histórico)",
+      "url": "https://www.britannica.com/place/Mecklenburg-historical-region-Germany",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15460,9 +15535,14 @@ window.CRONO = {
      "texto": "Una de las dinastías más duraderas del norte de Alemania, de origen eslavo, que conservó el ducado de Mecklemburgo hasta la caída de las monarquías alemanas en 1918."
     },
     {
+     "titulo": "De los obodritas a los grandes ducados",
+     "nivel": "hecho",
+     "texto": "Hacia el siglo VII los eslavos obodritas sustituyeron a la población germánica anterior; en 1160, bajo Enrique el León, se introdujeron el cristianismo y el dominio alemán. Pribislao, hijo del caudillo Niklot, se hizo vasallo de Enrique y fundó la dinastía. En el siglo XIII sus bisnietos crearon cuatro líneas, reunificadas en 1436; en 1348 Carlos IV los convirtió en duques y príncipes del Imperio. En 1627-1631 Wallenstein despojó a los duques y la paz de Westfalia (1648) dejó Wismar a Suecia. El tratado de Hamburgo (1701) dividió el territorio entre Mecklenburg-Schwerin y Mecklenburg-Strelitz, reconocidos como grandes ducados en 1815; el régimen gran ducal se abolió tras la Primera Guerra Mundial."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Britannica no da 1131 como fecha de fundación y sitúa el título ducal en 1348; se anota sin cambiar la ficha. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -15546,6 +15626,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Medina Sidonia",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Medina_Sidonia",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Patrick Williams, «Alonso Pérez de Guzmán», Real Academia de la Historia (Historia Hispánica)",
+      "url": "https://historia-hispanica.rah.es/biografias/35415-undefined",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15569,9 +15654,14 @@ window.CRONO = {
      "texto": "Una de las casas nobiliarias más antiguas de España, con el ducado hereditario más antiguo y un poder territorial ligado a Sanlúcar y al comercio atlántico."
     },
     {
+     "titulo": "Renta y poder del VII duque",
+     "nivel": "hecho",
+     "texto": "Alonso Pérez de Guzmán (Sanlúcar, 1549-1615) heredó el ducado en 1558, con nueve años, al morir su abuelo. En 1558 la casa ingresaba unos 50.000 ducados y era la sexta entre unas ochenta casas nobles; a finales de los años setenta del siglo XVI sus ingresos se habían triplicado, hasta unos 150.000 ducados, y el duque era el aristócrata más rico de España. El salto se apoyó en la demografía del XVI y en el comercio con Indias tras el hallazgo de las minas de plata a mediados de la década de 1540. Fue capitán general de Andalucía y del Mar Océano, almirante, grande de España y caballero del Toisón."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La condición del ducado como «el más antiguo de España» solo consta en la fuente de Wikipedia; la RAH habla de «uno de los más prestigiosos». Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -15659,6 +15749,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Nassau",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Nassau",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Rouven Pons, catálogo de la exposición «Nassau 1866» (Hessisches Hauptstaatsarchiv, Wiesbaden, 2016)",
+      "url": "https://landesarchiv.hessen.de/sites/landesarchiv.hessen.de/files/2023-01/katalog_nassau_1866.pdf",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15682,9 +15777,14 @@ window.CRONO = {
      "texto": "El tronco común de varias casas reinantes: los Orange-Nassau neerlandeses y la casa de Luxemburgo. Se dividió en 1255 en las líneas de Walram y de Otón."
     },
     {
+     "titulo": "El ducado de 1806 y el final de 1866",
+     "nivel": "hecho",
+     "texto": "La casa gobernó durante más de 700 años territorios entre el Rin, el Meno, el Lahn y el Dill. El ducado de Nassau existió sesenta años, de 1806 a 1866: se formó con los territorios de las líneas de Usingen y Weilburg y en 1814 tuvo una de las primeras constituciones alemanas. En 1866 unos 6000 soldados nassauianos combatieron en el 8.º Cuerpo federal; tras Königgrätz y la paz de Praga, Prusia se anexionó Nassau: las tropas entraron en Wiesbaden el 18 de julio, la cámara prusiana aprobó la anexión el 7 de septiembre y el 9 de octubre hubo fiesta de incorporación en la Schillerplatz. El 7 de diciembre de 1868 el distrito de Wiesbaden se unió al de Kassel en la provincia de Hesse-Nassau. El duque Adolfo pasó en 1890 al trono de Luxemburgo."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Falta la lectura completa de la fuente original. El detalle del combate de Zorn (12 de julio de 1866) y la cifra de 6000 soldados proceden de un solo catálogo de archivo."
     }
    ],
    "vista": "politica"
@@ -15911,6 +16011,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Pomerania",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Pomerania",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Roderich Schmidt, «Greifen», Neue Deutsche Biographie 7 (1966), pp. 29-33",
+      "url": "https://www.bavarikon.de/object/bav:HKO-NDB-00000000SFZ23601",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15938,9 +16043,14 @@ window.CRONO = {
      "texto": "La dinastía que dominó la Pomerania medieval y moderna temprana, con proyección escandinava (Erico de Pomerania) y un final ligado a la guerra de los Treinta Años."
     },
     {
+     "titulo": "Del grifo a la extinción",
+     "nivel": "hecho",
+     "texto": "El grifo figura en los sellos probablemente ya en 1194 y con seguridad desde 1214; el nombre lo transmitió el cronista polaco Godzisław Baszko. Wartislaw I murió hacia 1135. En 1181 Bogislaw I fue investido en Lübeck por Federico Barbarroja y en 1236 y 1250 los duques reconocieron la soberanía askania; el 12 de julio de 1295 el dominio se dividió en las líneas de Wolgast y Stettin, y en 1325 Wartislaw IV ganó Rügen. En 1534 la Dieta de Treptow introdujo la Reforma. En 1625 Bogislaw XIV reunificó Pomerania y en 1630 cedió el poder efectivo a los suecos; murió en 1637 y con él se extinguió la casa."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La NDB de 1966 no recoge el año 1397 para Erico como rey de la Unión de Kalmar ni el vasallaje de Wartislaw I respecto a Boleslao III; ambos datos siguen solo en la fuente de Wikipedia. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -15967,6 +16077,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Principality of Reuss-Gera",
       "url": "https://en.wikipedia.org/wiki/Principality_of_Reuss-Gera",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Hans Körner, «Familie der Heinrich (später Reuß)», Neue Deutsche Biographie 8 (1969)",
+      "url": "https://www.deutsche-biographie.de/sfz31310.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15990,9 +16105,14 @@ window.CRONO = {
      "texto": "Una casa condal y principesca de Turingia, con la particularidad de que todos sus varones se llamaban Heinrich con un número romano. Sus Estados desaparecieron en 1918."
     },
     {
+     "titulo": "Los Heinrich y la escalera de títulos",
+     "nivel": "hecho",
+     "texto": "El linaje se documenta por primera vez en 1122 con Erkenbert von Weida, en el Vogtland; de ahí salieron las líneas de Weida (extinta en 1531), Gera (1550) y Plauen. Todos los varones llevan el nombre de Heinrich desde Heinrich el Rico († 1209); la numeración se fijó en 1668. En 1673 todas las líneas fueron elevadas al rango condal y en 1778 Heinrich XI fue hecho príncipe del Imperio; en 1806 Heinrich XLII recibió también el título y su hijo Heinrich LXII unió las ramas restantes en 1848. En 1815 la casa fue la única casa principesca alemana surgida del estado ministerial que alcanzó la plena soberanía."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La ficha se queda con el tramo 1806-1918; la NDB añade el principado de 1778 en la línea mayor y recuerda que esa línea no se extinguió hasta 1927. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -16217,6 +16337,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Sayn-Wittgenstein",
       "url": "https://es.wikipedia.org/wiki/Sayn-Wittgenstein",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Hans-Bernd Spies, «Sayn-Wittgenstein», Neue Deutsche Biographie 22 (2005)",
+      "url": "https://www.deutsche-biographie.de/sfz110432.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16240,9 +16365,14 @@ window.CRONO = {
      "texto": "Un condado pequeño pero bien documentado del Imperio, ejemplo de cómo los matrimonios y las herencias construían y dividían territorios nobiliarios."
     },
     {
+     "titulo": "Ramas, feudo hesiano y título principesco",
+     "nivel": "hecho",
+     "texto": "La NDB precisa la genealogía: la rama joven de Sayn se escindió en 1294; Salentín se casó en 1345 con Adelheid de Wittgenstein; en 1493 el condado pasó a ser feudo de Hesse, vínculo que duró hasta 1806. Luis el Viejo (1532-1605) introdujo la confesión reformada y en 1603 repartió sus bienes entre sus tres hijos mayores, origen de las líneas Berleburg, Sayn y Wittgenstein (la ficha data el reparto en 1607). Christian Heinrich fue en 1792 el primer miembro de la casa elevado a príncipe del Imperio."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fecha del reparto (1603 en la NDB, 1607 en la ficha) queda anotada sin cambiar. Falta la lectura completa de la fuente original y una historia académica de la casa."
     }
    ],
    "vista": "politica"
@@ -17631,6 +17761,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): House of Schwarzenberg",
       "url": "https://en.wikipedia.org/wiki/House_of_Schwarzenberg",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Zdeněk Bezecný, «Schwarzenberg», Neue Deutsche Biographie 24 (2010)",
+      "url": "https://www.deutsche-biographie.de/sfz79675.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -17654,9 +17789,14 @@ window.CRONO = {
      "texto": "Una casa de la alta nobleza con base en Franconia y Bohemia, con príncipes del Imperio, propiedades en varios países y un peso político que llega hasta el siglo XX."
     },
     {
+     "titulo": "De Seinsheim a príncipes del Imperio",
+     "nivel": "hecho",
+     "texto": "Los antepasados, aún llamados por la fortaleza de Seinsheim, aparecen a mediados del siglo XII. Erkinger (1362-1437), partidario de Segismundo en las guerras husitas, fue barón del Imperio en 1429 y tomó el nombre del señorío de Schwarzenberg, adquirido entre 1405 y 1421; sus hijos fundaron las líneas de Hohenlandsberg y Stephansberg. Johann fue conde del Imperio en 1566 y Johann Adolf I príncipe en 1670; en 1719 Adam Franz heredó el patrimonio de los Eggenberg en el sur de Bohemia, elevado en parte a ducado de Krumau en 1723. En 1802 la casa se dividió en dos mayorazgos y en el siglo XX los nazis confiscaron los bienes de Adolph (1940) y la expropiación se consumó en 1947."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "El reparto en dos líneas de 1802 y el papel de Karl VII tras 1989 proceden de la NDB y no se han contrastado con otra fuente. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "politica"
@@ -47425,6 +47565,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ilustración católica",
       "url": "https://es.wikipedia.org/wiki/Ilustraci%C3%B3n_cat%C3%B3lica",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Francisco Juan Martínez Rojas, «El deán Mazas como Gobernador Eclesiástico (1784-1794). La aplicación de los principios de la Ilustración Católica en Jaén» (Instituto de Estudios Giennenses, 2004)",
+      "url": "https://www.dipujaen.es/publicacionesieg/high.raw?id=0001071271&name=00000001.original.pdf&attachment=0001071271.pdf",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -47452,9 +47597,14 @@ window.CRONO = {
      "texto": "La vía católica de la Ilustración: reformismo, ciencia y razón dentro de la Iglesia, visible en el josefinismo, el febronianismo y el Sínodo de Pistoya."
     },
     {
+     "titulo": "Origen del concepto y reformas",
+     "nivel": "hecho",
+     "texto": "El término lo acuñó el historiador de la Iglesia Sebastian Merkle (muerto en 1945) en el Congreso Internacional de Ciencias Históricas de Berlín de 1908, distinguiendo entre una Ilustración hostil a la fe y una Ilustración católica creyente. Los ilustrados católicos fueron también propagadores del regalismo estatal y del jansenismo tardío, y pedían reformas en las relaciones papa-obispos, en la pastoral, en la liturgia (con uso de la lengua vernácula), en la predicación y en la formación del clero. Su figura más destacada fue Benedicto XIV (1740-1758). En España floreció en la segunda mitad del siglo XVIII, con Carlos III y Carlos IV."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fuente no respalda que sea «precedente del catolicismo liberal» ni que abarque todo el siglo XVIII español. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "religion"
@@ -71660,6 +71810,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Regalismo",
       "url": "https://es.wikipedia.org/wiki/Regalismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Andoni Artola Renedo, «Reflexiones sobre la práctica del regalismo: gracia regia y alta carrera eclesiástica durante el reinado de Carlos III (1759-1788)», Hispania Sacra (2013)",
+      "url": "https://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/article/download/374/375/0",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -71687,9 +71842,14 @@ window.CRONO = {
      "texto": "La doctrina que justificaba el control regio de la Iglesia: nombramientos, rentas, tribunales y comunicaciones con Roma. Se aplicó en España, Francia, Austria y Nápoles, y culminó en el reformismo ilustrado del XVIII."
     },
     {
+     "titulo": "Cómo se aplicaba en la España de Carlos III",
+     "nivel": "hecho",
+     "texto": "Desde los Borbones se implantó una política de control estatal de la Iglesia cuyos hitos fueron el Concordato de 1753 y la expulsión de los jesuitas en 1767. Tras el Concordato el rey presentaba la inmensa mayoría de los beneficios eclesiásticos, cenit de la recuperación de regalías. Con Carlos III (1759-1788) la carrera eclesiástica pivotaba sobre la gracia real y el clero debía hacer méritos con escritos o servicios políticos; los canales eran el confesor regio, la Secretaría de Gracia y Justicia, la Cámara de Castilla y el episcopado. Manuel Roda (1765-1782) y Floridablanca (1782-1790) filtraron los asuntos eclesiásticos y desde 1766 se prefirió a magistrados «amantes de la regalía»."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "El artículo solo documenta el caso español; el marco general de la cristiandad latina y los casos austriaco y napolitano siguen apoyados en la fuente de Wikipedia. Falta la lectura completa de la fuente original."
     }
    ],
    "vista": "religion"
