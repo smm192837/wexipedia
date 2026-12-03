@@ -15692,6 +15692,11 @@ window.CRONO = {
       "titulo": "Revista ¡HOLA!, «Los Medinaceli» (2016)",
       "url": "https://www.hola.com/actualidad/2016081987852/medinaceli-aristocracia/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "«Archivo de los Duques de Medinaceli», Censo-Guía de Archivos (PARES, Ministerio de Cultura)",
+      "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1121484",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15720,9 +15725,14 @@ window.CRONO = {
      "texto": "La Fundación Casa Ducal de Medinaceli se creó en 1978 para gestionar el patrimonio; la casa reúne más de cincuenta títulos."
     },
     {
+     "titulo": "El ducado de 1479 y el archivo",
+     "nivel": "hecho",
+     "texto": "El título de duque de Medinaceli lo concedieron en 1479 los Reyes Católicos a Luis de la Cerda y de la Vega, V conde de Medinaceli, señor de Medinaceli, Cogolludo, Arcos de Jalón y otros lugares. El fondo documental de la casa se custodia en el Archivo Histórico de la Nobleza (Toledo), adonde llegó en 1937 desde el Archivo Histórico Nacional; lo conservado son documentos de la administración de los Estados de Tarifa, y el resto está en el Archivo de la Casa Ducal (Casa de Pilatos, Sevilla)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fuente muy floja (revista de sociedad); falta una académica."
+     "texto": "El registro de archivo confirma el ducado de 1479, pero no el condado de 1368 ni la grandeza de 1520; la fuente de revista sigue siendo floja. Falta una historia académica de la casa."
     }
    ],
    "vista": "politica"
@@ -15954,6 +15964,11 @@ window.CRONO = {
       "titulo": "Tomás Ponce León, «El duque de Osuna», blog La Casa Mundo (2015, parte I)",
       "url": "https://www.lacasamundo.com/2015/03/el-duque-de-osuna-riqueza-despilfarro-y.html",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "«Archivo de los Duques de Osuna», Censo-Guía de Archivos (PARES, Ministerio de Cultura)",
+      "url": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=1106613",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15982,9 +15997,14 @@ window.CRONO = {
      "texto": "En 1861 el XII duque hipotecó unas 1.500 fincas con el banquero Estanislao de Urquijo; al morir en 1882 dejó 44 millones de pesetas de deudas."
     },
     {
+     "titulo": "Títulos y quiebra",
+     "nivel": "hecho",
+     "texto": "La casa arranca con Pedro Girón, maestre de Calatrava, favorecido por Enrique IV con Ureña, Tiedra y Peñafiel; luego se sumaron Olvera, Morón, El Arahal, Archidona y Osuna. En 1562 Pedro Girón de la Cueva, V conde de Ureña, recibió el título de duque de Osuna, y en 1568 su hijo el de marqués de Peñafiel, reservado a los primogénitos. En 1771 el IX duque incorporó Arcos, Béjar, Benavente y Gandía, y en 1836 el XI duque sumó Medina de Rioseco y el Infantado. A finales del siglo XIX la casa quebró: una Comisión de Obligacionistas se incautó de las propiedades por sentencia de 1894 y el archivo pasó al Estado (comprado en 1927)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fuente floja (blog personal); falta una académica y la historia anterior de la casa."
+     "texto": "La ruina del XII duque solo consta en un blog: da 1861 para el préstamo con Urquijo y 44 millones de deudas en 1882, mientras otros estudios fechan el empréstito en 1863. Falta un estudio académico de la casa."
     }
    ],
    "vista": "politica"
@@ -16660,8 +16680,8 @@ window.CRONO = {
       "consultado": "2026-12-01"
      },
      {
-      "titulo": "Blog «From Hungary with Love», «Esterházy, the Most Powerful Family in Hungary» (2019)",
-      "url": "https://fromhungarywithlove.wordpress.com/2019/02/22/esterhazy-the-most-powerful-family-in-hungary/",
+      "titulo": "«Esterházy family», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Esterhazy-family",
       "consultado": "2026-12-03"
      }
     ]
@@ -16691,9 +16711,14 @@ window.CRONO = {
      "texto": "Miklós Esterházy fue palatino en 1625 tras dos matrimonios con nobles ricas; la corte acogió a Haydn tres décadas."
     },
     {
+     "titulo": "De Galántha a «la Versalles húngara»",
+     "nivel": "hecho",
+     "texto": "Ferenc Zerházy (1563-1594), vicegobernador de Pozsony, tomó el nombre Esterházy al ser nombrado barón de Galántha, finca que la familia había adquirido en 1421; sus hijos dividieron la casa en las líneas de Fraknó, Csesznek y Zólyom. Miklós (1582-1645), fundador de la línea principal, fue palatino de Hungría en la Dieta de Sopron de 1625. Su hijo Pál (1635-1713) fue creado príncipe del Imperio en 1687. En el siglo XVIII eran los mayores terratenientes de Hungría, con una fortuna privada superior a la de los propios Habsburgo. Miklós József (m. 1790) reconstruyó Esterháza como «la Versalles húngara» y tuvo a Haydn treinta años como director de orquesta. En 1809 el príncipe Miklós rechazó la oferta de Napoleón de ser rey de los magiares."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fuente floja (blog sin autor); falta una académica sobre tierras y rentas."
+     "texto": "Britannica no confirma el arranque en 1601 ni la fecha de 1686; sitúa la liberación de Viena en 1683. Falta un estudio académico sobre tierras y rentas."
     }
    ],
    "vista": "politica"
@@ -39623,8 +39648,8 @@ window.CRONO = {
       "consultado": "2026-12-01"
      },
      {
-      "titulo": "Gale Encyclopedia of the Unusual and Unexplained, «The Freemasons», en Encyclopedia.com",
-      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/freemasons",
+      "titulo": "Andrew Prescott y Susan Mitchell Sommers, «En busca del Apple Tree: una revisión de los primeros años de la masonería inglesa», REHMLAC vol. 9, núm. 2 (2017)",
+      "url": "https://www.redalyc.org/journal/3695/369556476003/html/",
       "consultado": "2026-12-03"
      }
     ]
@@ -39654,9 +39679,14 @@ window.CRONO = {
      "texto": "En 1717 se unieron cuatro logias de Londres; hay menciones a la masonería desde 1390."
     },
     {
+     "titulo": "La fecha en discusión",
+     "nivel": "tesis",
+     "texto": "Según Prescott y Sommers (2017), el relato del 24 de junio de 1717 procede solo de la segunda edición de las Constituciones de James Anderson (1738), más de veinte años posterior; ni la edición de 1723 ni la prensa de la época mencionan la fundación ni a Anthony Sayer como gran maestro. El relato habla de cuatro logias londinenses: Goose and Gridiron, Crown, Apple Tree y Rummer and Grapes. Los autores sostienen que la Gran Logia nació el 24 de junio de 1721, en el banquete de Stationers' Hall, al ser elegido gran maestro el duque de Montagu; la primera mención pública sería una nota del Post Boy de finales de junio de 1721 y el primer libro de minutas empieza en 1723. La escisión de los «Antients» se produjo el 17 de julio de 1751 y la unión con los «Moderns», el 27 de diciembre de 1813."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La segunda fuente es de divulgación; falta una académica y quiénes la dirigían."
+     "texto": "La fecha de 1717 es tradición masónica, no hecho probado: la investigación académica la discute. La mención de una masonería «desde 1390» no aparece en las fuentes leídas (la UGLE da 1646, con la iniciación de Elias Ashmole). Falta una historia académica de la masonería inglesa del XVIII."
     }
    ],
    "vista": "religion"
@@ -41863,8 +41893,8 @@ window.CRONO = {
       "consultado": "2026-12-01"
      },
      {
-      "titulo": "EBSCO Research Starters, T. T. Lewis, «Early Wars of the French Revolution» (2023)",
-      "url": "https://www.ebsco.com/research-starters/history/early-wars-french-revolution/",
+      "titulo": "«Wars of the Vendée (1793-96)», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Wars-of-the-Vendee",
       "consultado": "2026-12-03"
      }
     ]
@@ -41898,9 +41928,14 @@ window.CRONO = {
      "texto": "Las revueltas campesinas y realistas de la Vendée y Bretaña fueron aplastadas en Savenay el 23 de diciembre de 1793, en el año de la leva en masa."
     },
     {
+     "titulo": "Cronología y cifras",
+     "nivel": "hecho",
+     "texto": "El descontento arranca de la Constitución Civil del Clero (julio de 1790) y estalla con las leyes de reclutamiento de febrero de 1793: disturbios en Cholet el 4 de marzo y sublevación el 13 de marzo. Dirigieron la revuelta jefes campesinos (Cathelineau, Stofflet) y nobles realistas (Bonchamps, d'Elbée, Charette, La Rochejaquelein); en mayo unos 30.000 rebeldes tomaron Thouars, Parthenay y Fontenay y el 9 de junio Saumur, pero fracasaron ante Nantes. El 17 de octubre de 1793 unos 65.000 vandeanos fueron derrotados en Cholet; tras el fracaso ante Angers (3 de diciembre) fueron batidos en Le Mans (12 de diciembre, con quizá 15.000 muertos) y destruidos en Savenay el 23 de diciembre. La amnistía de diciembre de 1794 y el acuerdo de La Jaunaye (17 de febrero de 1795) dieron exención de reclutamiento, libertad de culto e indemnizaciones; la guerra se reanudó en junio de 1795 y se cerró con las ejecuciones de Stofflet y Charette en 1796."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La segunda fuente solo la menciona de pasada; víctimas y causas."
+     "texto": "Britannica no califica el conflicto como «la mayor guerra civil de la Revolución» ni describe atrocidades rebeldes equivalentes a las republicanas; ese juicio de la ficha sigue sin fuente. Falta una historia académica de la Vendée."
     }
    ],
    "vista": "politica"
@@ -42044,8 +42079,8 @@ window.CRONO = {
       "consultado": "2026-12-01"
      },
      {
-      "titulo": "Deutschlandmuseum (Berlín), «Standstill in Regensburg» (efeméride)",
-      "url": "https://www.deutschlandmuseum.de/en/history/calendar/1684-08-15-standstill-in-regensburg/",
+      "titulo": "Randall Lesaffer, «The Wars of Louis XIV in Treaties (Part VI): The Truce of Regensburg (1684)», Oxford Public International Law",
+      "url": "https://opil.ouplaw.com/page/wars-louis-xiv-treaties-6/the-wars-of-louis-xiv-in-treaties-part-vi-the-truce-of-regensburg-1684",
       "consultado": "2026-12-03"
      }
     ]
@@ -42079,9 +42114,14 @@ window.CRONO = {
      "texto": "Francia atacó el oeste del Imperio en 1683, con el emperador ocupado por el sitio otomano de Viena; acabó en la tregua de 1684."
     },
     {
+     "titulo": "Las cámaras de reunión y la campaña",
+     "nivel": "hecho",
+     "texto": "Tras la paz con el Imperio (5 de febrero de 1679), Luis XIV creó tres tribunales, las Chambres de Réunion, en Metz, Breisach y Besançon, para examinar sus pretensiones en Alsacia, Lorena y el Franco Condado, invocando la regla de que la cesión de una plaza incluía las tierras que de ella dependían. Entre 1681 y 1684 Francia ocupó amplias zonas de Flandes y Brabante, tomó Luxemburgo en junio de 1684, ocupó Estrasburgo en septiembre de 1681 y Casale, e invadió Cataluña. Leopoldo I no pudo intervenir en el oeste por el sitio otomano de Viena y fue España quien declaró la guerra a finales de 1683; la tregua del 15 de agosto de 1684 consolidó lo ganado."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La segunda fuente es una efeméride breve; campañas y coste."
+     "texto": "El estudio no presenta la guerra como continuación de la de Devolución y la franco-neerlandesa, ni dice que Francia atacara el oeste del Imperio en 1683; esos encuadres siguen solo en la fuente de Wikipedia."
     }
    ],
    "vista": "politica"
@@ -73877,8 +73917,8 @@ window.CRONO = {
       "consultado": "2026-12-01"
      },
      {
-      "titulo": "Éric Toussaint, «Liège Revolution: 1789-1794» (CADTM)",
-      "url": "https://www.cadtm.org/Liege-Revolution-1789-1794",
+      "titulo": "Carl Havelange, «Les Figures de la guérison (XVIIIe-XIXe siècles)», Presses universitaires de Liège (1990), cap. «La fin de l'ancien régime médical»",
+      "url": "https://books.openedition.org/pulg/395",
       "consultado": "2026-12-03"
      }
     ]
@@ -73908,9 +73948,14 @@ window.CRONO = {
      "texto": "El 18 de agosto de 1789 se tomaron el ayuntamiento y la ciudadela; el príncipe-obispo huyó a Tréveris; la intervención del Imperio acabó con ella en enero de 1791."
     },
     {
+     "titulo": "La cronología de la revolución",
+     "nivel": "hecho",
+     "texto": "El 18 de agosto de 1789 el príncipe-obispo César-Constantin de Hoensbroeck fue traído desde su castillo de Seraing y firmó esa misma tarde la abrogación del reglamento municipal de 1684, ratificando un consejo comunal encabezado por Fabry y Chestret; los contemporáneos la llamaron la «heureuse révolution» porque no costó ninguna vida. Asustado por la radicalización, huyó a una abadía próxima a Tréveris. El 12 de enero de 1791 los austríacos entraron en Lieja y restauraron al príncipe; el 27 de noviembre de 1792 Dumouriez instaló una administración central provisional, y el 5 de marzo de 1793 volvieron los austríacos. El ejército de Jourdan entró el 27 de julio de 1794 y el país fue anexionado a Francia el 1 de octubre de 1795, dentro del departamento del Ourthe."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fuente de una organización militante (CADTM); anexión a Francia y contribuciones (no leídas)."
+     "texto": "La fuente académica no menciona la toma del ayuntamiento ni de la ciudadela, ni los «ocho siglos», y describe la revolución como restauración de la antigua democracia comunal más que como revuelta antiepiscopal. Falta la historia social del conflicto."
     }
    ],
    "vista": "politica"
@@ -84712,8 +84757,8 @@ window.CRONO = {
       "consultado": "2026-12-01"
      },
      {
-      "titulo": "Deutschlandmuseum (Berlín), «Standstill in Regensburg» (efeméride)",
-      "url": "https://www.deutschlandmuseum.de/en/history/calendar/1684-08-15-standstill-in-regensburg/",
+      "titulo": "Randall Lesaffer, «The Wars of Louis XIV in Treaties (Part VI): The Truce of Regensburg (1684)», Oxford Public International Law",
+      "url": "https://opil.ouplaw.com/page/wars-louis-xiv-treaties-6/the-wars-of-louis-xiv-in-treaties-part-vi-the-truce-of-regensburg-1684",
       "consultado": "2026-12-03"
      }
     ]
@@ -84747,9 +84792,14 @@ window.CRONO = {
      "texto": "El 15 de agosto de 1684 se firmó una tregua de veinte años; el Imperio no reconoció los cambios territoriales, pero aceptó la administración francesa de Alsacia, Estrasburgo incluida, y Lorena."
     },
     {
+     "titulo": "Qué cedió cada parte",
+     "nivel": "hecho",
+     "texto": "El 15 de agosto de 1684 los plenipotenciarios españoles firmaron en Ratisbona una tregua de veinte años con Francia (17 CTS 151) e igual hicieron los imperiales (17 CTS 127). Francia conservaba Estrasburgo, Luxemburgo y otras plazas, y devolvía Cortrique y Dixmuda. No fue paz definitiva: al ser temporal, las concesiones valían solo mientras durase y todas las partes se reservaron derechos. Leopoldo I la aceptó para concentrarse en la guerra contra los otomanos, y España cedió sin apoyo de La Haya ni de Viena y bajo amenaza de una nueva ofensiva."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La segunda fuente es una efeméride breve."
+     "texto": "El estudio no menciona Lorena entre lo comprendido en la tregua ni que el Imperio aceptara la administración francesa de Alsacia; esos extremos siguen solo en la fuente de Wikipedia."
     }
    ],
    "vista": "politica"
