@@ -732,6 +732,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Golpe de Estado del 18 de brumario",
       "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_del_18_de_brumario",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, I. Halfond, «Emmanuel-Joseph Sieyès» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/emmanuel-joseph-sieyes/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -759,9 +764,14 @@ window.CRONO = {
      "texto": "El final de la Revolución y el arranque del poder personal de Napoleón; el término «18 de brumario» se hizo sinónimo de golpe de Estado."
     },
     {
+     "titulo": "Sieyès",
+     "nivel": "hecho",
+     "texto": "Director desde mayo de 1799, Sieyès apoyó con Talleyrand el golpe de Bonaparte de noviembre."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quién financió el golpe."
     }
    ],
    "vista": "politica"
@@ -1131,6 +1141,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Academia de Atenas",
       "url": "https://es.wikipedia.org/wiki/Academia_de_Atenas",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Luc Brisson, «Plato», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/philosophy-and-religion/philosophy-biographies/plato",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -1158,9 +1173,14 @@ window.CRONO = {
      "texto": "Una comunidad de estudio sin jerarquía formal, con la dialéctica como disciplina clave."
     },
     {
+     "titulo": "El comienzo",
+     "nivel": "hecho",
+     "texto": "Platón volvió a Atenas hacia el 387 a. C. y reunió a colegas y alumnos en su casa junto al bosque de Academo."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: faltan sus etapas posteriores (Academia media y nueva) y su fin."
+     "texto": "Financiación y cierre."
     }
    ],
    "vista": "ciencia"
@@ -1396,6 +1416,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Act of Settlement 1701",
       "url": "https://en.wikipedia.org/wiki/Act_of_Settlement_1701",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. M. Haas y M. C. Diana, «Act of Settlement» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/act-settlement/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -1427,9 +1452,14 @@ window.CRONO = {
      "texto": "La ley que garantizó un trono protestante y abrió paso a los Hannover. Sigue siendo una de las leyes constitucionales que regulan la sucesión británica."
     },
     {
+     "titulo": "Límites a la Corona",
+     "nivel": "hecho",
+     "texto": "Se aprobó el 12 de junio de 1701. El monarca necesitaba al Parlamento para ir a la guerra por territorios no británicos y los jueces pasaron a tener salario fijo y permanencia mientras tuvieran buena conducta. Los Hannover llegaron en 1714."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses de quienes la impulsaron."
     }
    ],
    "vista": "politica"
@@ -1548,6 +1578,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Act of Uniformity 1662",
       "url": "https://en.wikipedia.org/wiki/Act_of_Uniformity_1662",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, C. E. Garrett, «England’s Act of Uniformity» (2022)",
+      "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/englands-act-uniformity/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -1575,9 +1610,14 @@ window.CRONO = {
      "texto": "La ley que fijó la identidad anglicana tras la Restauración y cerró el paso a los puritanos: unos dos mil clérigos abandonaron sus parroquias."
     },
     {
+     "titulo": "Expulsiones",
+     "nivel": "hecho",
+     "texto": "Sancionada el 19 de mayo de 1662, exigía aceptar el Libro de Oración Común revisado; más de mil ministros fueron expulsados tras el 24 de agosto."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Bienes y rentas de los expulsados."
     }
    ],
    "vista": "religion"
@@ -1603,6 +1643,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acta de Unión (1707)",
       "url": "https://es.wikipedia.org/wiki/Acta_de_Uni%C3%B3n_(1707)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "legislation.gov.uk (The National Archives), «Union with Scotland Act 1706»",
+      "url": "https://www.legislation.gov.uk/aep/Ann/6/11/contents",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -1630,9 +1675,14 @@ window.CRONO = {
      "texto": "La fusión de los parlamentos y de los reinos de Inglaterra y Escocia, que llevaba aparejada la garantía del sistema presbiteriano escocés. Es el acta fundacional del Reino Unido."
     },
     {
+     "titulo": "Lo que regula",
+     "nivel": "hecho",
+     "texto": "El Acta regula Parlamento, comercio y aduanas, impuestos especiales y moneda, y fija para Escocia 16 pares y 45 diputados."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Compensaciones económicas e intereses de cada parte."
     }
    ],
    "vista": "politica"
@@ -3169,6 +3219,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Anglicanismo",
       "url": "https://es.wikipedia.org/wiki/Anglicanismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, «Anglicanism»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/anglicanism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -3196,9 +3251,14 @@ window.CRONO = {
      "texto": "La Iglesia de Inglaterra, separada de Roma bajo Enrique VIII y consolidada bajo Isabel I, con una vía media entre el catolicismo y el calvinismo. Es la matriz del metodismo y de muchas iglesias de la Commonwealth."
     },
     {
+     "titulo": "Establecimiento",
+     "nivel": "hecho",
+     "texto": "La Corona y el Parlamento establecieron la Iglesia de Inglaterra en 1559; los Treinta y nueve artículos (1563) se exigieron a ordenandos y graduados de Oxford y Cambridge hasta 1871."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Bienes eclesiásticos; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -5892,6 +5952,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Auctorem fidei",
       "url": "https://en.wikipedia.org/wiki/Auctorem_fidei",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, «Auctorem Fidei»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/auctorem-fidei",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -5919,9 +5984,14 @@ window.CRONO = {
      "texto": "El cierre romano del reformismo católico ilustrado: la condena del sínodo toscano y, con él, de buena parte del jansenismo y del galicanismo del XVIII."
     },
     {
+     "titulo": "La condena",
+     "nivel": "hecho",
+     "texto": "Bula de Pío VI del 28 de agosto de 1794 que condena 85 proposiciones de las actas del sínodo de Pistoia (1786)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses políticos; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -9865,6 +9935,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Kahlenberg",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Kahlenberg",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, D. C. Baxter, «Defeat of the Ottomans at Vienna» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/defeat-ottomans-vienna",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -9892,9 +9967,14 @@ window.CRONO = {
      "texto": "El freno definitivo al avance otomano sobre Europa central y el arranque de la reconquista habsbúrgica de Hungría."
     },
     {
+     "titulo": "Dinero papal y refuerzo",
+     "nivel": "hecho",
+     "texto": "El sitio duró del 14 de julio al 12 de septiembre de 1683. Inocencio XI dio dinero a Leopoldo I, que logró el apoyo de Baviera, Sajonia y Polonia. Sobieski aportó unos 21.000 de unos 65.000 aliados (estimación)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuantías de los subsidios."
     }
    ],
    "vista": "politica"
@@ -9967,6 +10047,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Iglesias bautistas",
       "url": "https://es.wikipedia.org/wiki/Iglesias_bautistas",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, «Baptists»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/baptists",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -9994,9 +10079,14 @@ window.CRONO = {
      "texto": "Una de las grandes familias protestantes, nacida del ala radical de la Reforma inglesa y extendida por todo el mundo, con el bautismo de adultos como señal de identidad."
     },
     {
+     "titulo": "Orígenes y escisión",
+     "nivel": "hecho",
+     "texto": "Hacia 1609 John Smyth rebautizó a su congregación de Ámsterdam; en 1845 se fundó la Convención Bautista del Sur por la división sobre la esclavitud."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses económicos; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -10295,6 +10385,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Declaración de Derechos de 1689",
       "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Derechos_de_1689",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Randy P. Schiff, «Declaration of Rights» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/declaration-rights/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -10326,9 +10421,14 @@ window.CRONO = {
      "texto": "La ley que convirtió la monarquía inglesa en parlamentaria: sin consentimiento del Parlamento no había impuestos, ejército permanente ni leyes suspendidas."
     },
     {
+     "titulo": "Impuestos y ejército",
+     "nivel": "hecho",
+     "texto": "La Declaración (febrero de 1689) pasó a ley el 16 de diciembre. Los ingresos de la Corona y el ejército permanente requerían consentimiento del Parlamento, que debía reunirse con frecuencia; se prohibió suspender leyes y se excluyó a los católicos del trono."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quién ganó poder económico con el nuevo reparto."
     }
    ],
    "vista": "politica"
@@ -13575,6 +13675,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Barberini family",
       "url": "https://en.wikipedia.org/wiki/Barberini_family",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, V. Ponko Jr., «Barberini», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/barberini",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -13602,9 +13707,14 @@ window.CRONO = {
      "texto": "Una familia romana que se proyectó a partir del pontificado de Urbano VIII (1623-1644), como otras familias papales del siglo XVII. El palacio Barberini se convirtió en una de las grandes obras del barroco romano."
     },
     {
+     "titulo": "El nepotismo",
+     "nivel": "hecho",
+     "texto": "Urbano VIII, elegido el 6 de agosto de 1623, colocó a su familia en cargos de la Iglesia y del Estado Pontificio, con una riqueza enorme gastada en gran parte en arte. Con Inocencio X los sobrinos huyeron a Francia; fueron perdonados tras investigar su fortuna."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuantía de la fortuna."
     }
    ],
    "vista": "politica"
@@ -13760,6 +13870,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Chigi family",
       "url": "https://en.wikipedia.org/wiki/Chigi_family",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, L. Ceyssens, «Chigi», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/chigi",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -13787,9 +13902,14 @@ window.CRONO = {
      "texto": "Una familia sienesa que se trasladó a Roma y se integró en la nobleza papal. Su miembro más conocido es Fabio Chigi, papa Alejandro VII (1655-1667)."
     },
     {
+     "titulo": "Banca y papado",
+     "nivel": "hecho",
+     "texto": "Mariano Chigi fue banquero en Siena; Agostino «el Magnífico» (1464-1520) tuvo monopolios de grano, sal y alumbre, y sus empresas se liquidaron al morir. En 1655 Fabio Chigi fue Alejandro VII y favoreció a su familia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Patrimonio tras Alejandro VII."
     }
    ],
    "vista": "politica"
@@ -13926,6 +14046,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Anhalt",
       "url": "https://es.wikipedia.org/wiki/Anhalt",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "A. Schreiber, A. Herz y A. Zirr, introducción a la edición digital de los diarios de Cristián II de Anhalt-Bernburg (Biblioteca Herzog August)",
+      "url": "http://diglib.hab.de/content.php?dir=edoc/ed000228&distype=optional&metsID=edoc_ed000228_introduction_dynasty_sm&xml=introduction/introduction_dynasty.xml&xsl=introduction/introduction.xsl",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -13949,9 +14074,14 @@ window.CRONO = {
      "texto": "Una casa condal y luego ducal del centro de Alemania, con una larga continuidad y varias ramas, que desapareció con las monarquías alemanas en 1918."
     },
     {
+     "titulo": "El reparto",
+     "nivel": "hecho",
+     "texto": "En 1603 se acordó un nuevo reparto de la herencia, con 300.000 táleros para Augusto a cambio de no tener territorio propio; desde 1606 hubo cuatro principados."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Resto de la historia de la casa."
     }
    ],
    "vista": "politica"
@@ -14092,6 +14222,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Borbón",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Borb%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Martínez-Shaw y Dewald, «Bourbon Dynasty», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/ancient-history-middle-ages-and-feudalism/bourbon-dynasty",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14119,9 +14254,14 @@ window.CRONO = {
      "texto": "Una rama de los Capetos que en el siglo XVI llegó al trono francés y en el XVIII se extendió a España y al sur de Italia. La rama española reinó desde 1700, con la guerra de sucesión como conflicto fundacional."
     },
     {
+     "titulo": "Francia y España",
+     "nivel": "hecho",
+     "texto": "Reinaron en Francia de 1589 a 1792; la guerra de Sucesión Española casi vació el tesoro francés. Los pactos de familia dieron Nápoles (1734) y Parma (1748) a infantes españoles."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Patrimonio de la casa."
     }
    ],
    "vista": "politica"
@@ -14147,6 +14287,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Braganza",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Braganza",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Lydia M. Garner, «Bragança, House of», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/braganca-house",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14166,9 +14311,14 @@ window.CRONO = {
      "texto": "Los Braganza reinan en Portugal desde 1640 hasta 1853, y en Brasil hasta 1889."
     },
     {
+     "titulo": "Bienes y oro",
+     "nivel": "hecho",
+     "texto": "El ducado se formó con donaciones desde 1401; Juan II ejecutó al duque Fernando II y repartió sus bienes, restituidos en 1497. Juan IV fue rey en 1640; con Juan V el oro de Brasil sostuvo una edad de oro."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el levantamiento de 1640 y el comercio colonial y una segunda fuente."
+     "texto": "Quién se quedaba el oro."
     }
    ],
    "vista": "politica"
@@ -14196,6 +14346,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Colonna family",
       "url": "https://en.wikipedia.org/wiki/Colonna_family",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, M. L. Shay, «Colonna», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/colonna",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14223,9 +14378,14 @@ window.CRONO = {
      "texto": "Una de las grandes familias de la nobleza romana, con un papa y una larga lista de cardenales y militares. Su rivalidad con los Orsini estructuró la política romana durante siglos."
     },
     {
+     "titulo": "Propiedades y papado",
+     "nivel": "hecho",
+     "texto": "Martín V (1417-1431) dio propiedades a su familia, sobre todo Paliano, y aumentó su riqueza. En 1501 César Borgia los derrotó, con confiscaciones y destierro; en 1526 saquearon el Vaticano."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Rentas y patrimonio posteriores."
     }
    ],
    "vista": "politica"
@@ -14322,6 +14482,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Este",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Este",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Columbia Encyclopedia, en Encyclopedia.com, «Este»",
+      "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/este-italian-noble-family",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14345,9 +14510,14 @@ window.CRONO = {
      "texto": "Una casa del norte de Italia con dos núcleos: Ferrara, que perdió en 1597 al no dejar herederos legítimos, y Módena, que conservó hasta la unificación italiana en 1860."
     },
     {
+     "titulo": "Títulos y pérdidas",
+     "nivel": "hecho",
+     "texto": "Gobernaron Ferrara desde 1240 y Módena desde 1288. Borso recibió del emperador el ducado de Módena y Reggio (1452) y del papa el de Ferrara (1471). Ferrara pasó a los Estados Pontificios en 1598."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuentes de su riqueza. Discrepancia: la ficha lleva Módena hasta 1860; la entrada de Encyclopedia.com «d’Este» vista en la búsqueda la da hasta 1796 (la línea posterior hay que comprobarla)."
     }
    ],
    "vista": "politica"
@@ -14373,6 +14543,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Estuardo",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Estuardo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Renaissance: An Encyclopedia for Students, en Encyclopedia.com, «Stuart Dynasty»",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/stuart-dynasty",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14400,9 +14575,14 @@ window.CRONO = {
      "texto": "Reinan en Escocia desde 1371; en 1603 reúnen las tres coronas y la dinastía acaba en 1714. En medio hay once años de República (1649-1660)."
     },
     {
+     "titulo": "Del trono escocés al británico",
+     "nivel": "hecho",
+     "texto": "Roberto II reinó en Escocia desde 1371; Carlos I fue ejecutado por empeñarse en gobernar sin Parlamento; la monarquía se restauró en 1660 y Jacobo II fue desplazado en 1688."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan cada reinado y los motivos económicos de los conflictos con el Parlamento y una segunda fuente."
+     "texto": "Finanzas de la corona."
     }
    ],
    "vista": "politica"
@@ -14481,6 +14661,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Habsburgo-Lorena",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Habsburgo-Lorena",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, W. B. Slottman, «Hapsburg (Habsburg), House of», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hapsburg-habsburg-house",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14504,9 +14689,14 @@ window.CRONO = {
      "texto": "Con el matrimonio de María Teresa y Francisco de Lorena, la dinastía pasa a llamarse Habsburgo-Lorena."
     },
     {
+     "titulo": "Línea larga de la casa",
+     "nivel": "hecho",
+     "texto": "Rodolfo I fue elegido rey en 1273; la Pragmática Sanción de 1713 fijó la sucesión indivisa; Carlos I dejó los asuntos de Estado el 11 de noviembre de 1918."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta la fecha exacta del matrimonio y una segunda fuente."
+     "texto": "Patrimonio y finanzas de la rama Habsburgo-Lorena."
     }
    ],
    "vista": "politica"
@@ -14645,6 +14835,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Hannover",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Hannover",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Peter H. Wilson y otros, «Hanover», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/hanover",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14668,9 +14863,14 @@ window.CRONO = {
      "texto": "Llega al trono en 1714, cuando acaba la línea Estuardo, y reina hasta la muerte de Victoria en 1901. El primer ministro ejerce el poder real."
     },
     {
+     "titulo": "Cómo subieron",
+     "nivel": "hecho",
+     "texto": "Juan Federico tomó el ducado en 1665 y amplió el ejército con tropas alquiladas; electorado en 1692; en 1705 heredaron Celle y en 1714 Jorge I el trono británico."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan la sucesión de 1714 y las finanzas de la corona y una segunda fuente."
+     "texto": "Ingresos por alquiler de tropas."
     }
    ],
    "vista": "politica"
@@ -14854,6 +15054,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Hohenzollern",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Hohenzollern",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "K. A. Roider, «Hohenzollern Dynasty», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hohenzollern-dynasty",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -14886,9 +15091,14 @@ window.CRONO = {
      "texto": "Los Hohenzollern francones recibieron Brandeburgo en 1415 y Prusia en 1525. La unión personal de ambos territorios desde 1618 creó Brandeburgo-Prusia; en 1701 se convirtió en reino. Federico II el Grande amplió su poder dentro de los Estados alemanes y Guillermo I culminó el proceso con la creación del Imperio alemán en 1871, con los Hohenzollern como emperadores hereditarios y reyes de Prusia."
     },
     {
+     "titulo": "Cómo crecieron",
+     "nivel": "hecho",
+     "texto": "Segismundo concedió Brandeburgo a Federico de Hohenzollern en 1417; en 1511 un miembro de la familia, gran maestre teutónico, acabó como duque de Prusia; en 1618 Juan Segismundo reunió los territorios."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan la organización del Estado prusiano, el papel de la nobleza y de la banca en su financiación y una segunda fuente ajena a Wikipedia."
+     "texto": "Bases económicas."
     }
    ],
    "vista": "politica"
@@ -15046,6 +15256,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Liechtenstein",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Liechtenstein",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Compilación Gale, «Liechtenstein», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/austria-political-geography/liechtenstein",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15069,9 +15284,14 @@ window.CRONO = {
      "texto": "Una casa nobiliaria centroeuropea que compró y reunió los señoríos de Schellenberg y Vaduz y los convirtió en un principado imperial; la familia sigue reinando."
     },
     {
+     "titulo": "Compra del principado y riqueza",
+     "nivel": "hecho",
+     "texto": "Juan Adán compró Schellenberg (1699) y Vaduz (1712); Carlos VI creó el principado en 1719. La página recoge que en 1999 la familia figuraba como la más rica de Europa, que el banco LGT es suyo y que un referéndum de 2003 amplió los poderes del príncipe."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Origen del patrimonio fuera del principado."
     }
    ],
    "vista": "politica"
@@ -15098,6 +15318,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Principality of Lippe",
       "url": "https://en.wikipedia.org/wiki/Principality_of_Lippe",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Columbia Encyclopedia, «Lippe», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/lippe",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15121,9 +15346,14 @@ window.CRONO = {
      "texto": "Un principado pequeño del norte de Alemania, agrario y con una casa que pasó del luteranismo al calvinismo, ejemplo de la fragmentación territorial del Imperio."
     },
     {
+     "titulo": "El estado",
+     "nivel": "hecho",
+     "texto": "Condado en 1529; se dividió en 1613 en Lippe-Detmold y Schaumburg-Lippe; principado en 1720."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La entrada trata del estado y no dice nada de dinero."
     }
    ],
    "vista": "politica"
@@ -15259,6 +15489,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Médici",
       "url": "https://es.wikipedia.org/wiki/Casa_de_M%C3%A9dici",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Carol M. Bresnahan, «Medici Family», en Encyclopedia.com (Europe, 1450 to 1789)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/medici-family",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15278,9 +15513,14 @@ window.CRONO = {
      "texto": "La línea de gobernantes de Toscana termina en 1737 con la muerte sin descendencia de Juan Gastón. La familia había dado cuatro papas y reinas a Francia."
     },
     {
+     "titulo": "Banco, papas y ducado",
+     "nivel": "hecho",
+     "texto": "En 1434 Cosme el Viejo, banquero, pasó a mandar en Florencia desde detrás. El banco familiar quebró en 1494. En 1569 Cosme I obtuvo del papa el título hereditario de gran duque de Toscana, que la familia conservó hasta 1737. Hubo papas Médici en 1513-1521 (León X) y 1523-1534 (Clemente VII). María de Médicis llevó a Enrique IV una dote de 600.000 florines."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el ascenso de la familia y el reparto de la Toscana tras 1737 y una segunda fuente."
+     "texto": "Funcionamiento y sucursales del banco."
     }
    ],
    "vista": "politica"
@@ -15357,6 +15597,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Medinaceli",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Medinaceli",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Revista ¡HOLA!, «Los Medinaceli» (2016)",
+      "url": "https://www.hola.com/actualidad/2016081987852/medinaceli-aristocracia/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15380,9 +15625,14 @@ window.CRONO = {
      "texto": "Una casa nobiliaria castellana con raíces en la casa real de Castilla, un ducado de 1479 y una enorme acumulación de títulos y patrimonios."
     },
     {
+     "titulo": "Patrimonio actual",
+     "nivel": "hecho",
+     "texto": "La Fundación Casa Ducal de Medinaceli se creó en 1978 para gestionar el patrimonio; la casa reúne más de cincuenta títulos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente muy floja (revista de sociedad); falta una académica."
     }
    ],
    "vista": "politica"
@@ -15460,6 +15710,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Oldemburgo",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Oldemburgo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Columbia Encyclopedia, «Oldenburg», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/oldenburg",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15487,9 +15742,14 @@ window.CRONO = {
      "texto": "Una casa del norte de Alemania que se hizo con Dinamarca en 1448 y desde allí se extendió a Noruega, Suecia, Rusia, Grecia y el Reino Unido. Es el tronco de los Glücksburg, la familia real danesa actual."
     },
     {
+     "titulo": "Tronos y canjes",
+     "nivel": "hecho",
+     "texto": "En 1448 el conde Cristián pasó a ser rey de Dinamarca; en 1667 se extinguió la línea alemana; en 1773 Oldenburgo se canjeó con Pablo I de Rusia por Holstein; el último gran duque abdicó en 1918."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Rentas."
     }
    ],
    "vista": "politica"
@@ -15515,6 +15775,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Orange-Nassau",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Orange-Nassau",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "World Encyclopedia (Oxford), en Encyclopedia.com, «Orange, House of»",
+      "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/orange-house",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15551,9 +15816,14 @@ window.CRONO = {
      "texto": "En 1689 Guillermo III de Orange-Nassau fue rey de Inglaterra junto a María II tras la Revolución Gloriosa, y en 1815 la casa pasó a reinar en los Países Bajos. La rama Orange-Nassau se extinguió con Guillermo III de Inglaterra en 1702; la línea Nassau-Dietz continuó y dio a Guillermo I de los Países Bajos."
     },
     {
+     "titulo": "Hitos",
+     "nivel": "hecho",
+     "texto": "Guillermo el Taciturno heredó Orange en 1544 y dirigió la revuelta contra España; Guillermo III fue rey de Inglaterra en 1689; en 1815 empieza el reino de los Países Bajos con Guillermo I."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el funcionamiento del estatuderato, la relación con la VOC y la banca de Ámsterdam y una segunda fuente."
+     "texto": "Patrimonio; la entrada es muy breve."
     }
    ],
    "vista": "politica"
@@ -15579,6 +15849,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Osuna",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Osuna",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Tomás Ponce León, «El duque de Osuna», blog La Casa Mundo (2015, parte I)",
+      "url": "https://www.lacasamundo.com/2015/03/el-duque-de-osuna-riqueza-despilfarro-y.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15602,9 +15877,14 @@ window.CRONO = {
      "texto": "Una de las grandes casas nobiliarias andaluzas, con un ducado de 1562, un señorío urbano y una fuerte presencia en la corte y el ejército."
     },
     {
+     "titulo": "La ruina del XII duque",
+     "nivel": "hecho",
+     "texto": "En 1861 el XII duque hipotecó unas 1.500 fincas con el banquero Estanislao de Urquijo; al morir en 1882 dejó 44 millones de pesetas de deudas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente floja (blog personal); falta una académica y la historia anterior de la casa."
     }
    ],
    "vista": "politica"
@@ -15875,6 +16155,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Sajonia-Coburgo y Gotha",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Sajonia-Coburgo_y_Gotha",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Diccionarios de Oxford, «Saxe-Coburg», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/german-history/saxe-coburg",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -15898,9 +16183,14 @@ window.CRONO = {
      "texto": "Una rama de los Wettin que, en el siglo XIX, se convirtió en la casa real de Bélgica y del Reino Unido. Su nombre británico pasó a ser Windsor en 1917."
     },
     {
+     "titulo": "El nombre británico",
+     "nivel": "hecho",
+     "texto": "Fue el nombre de la casa real británica desde Eduardo VII (1901) hasta que Jorge V lo cambió a Windsor en 1917."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente muy breve; ducado, matrimonios y dinero."
     }
    ],
    "vista": "politica"
@@ -15980,6 +16270,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): House of Schwarzburg",
       "url": "https://en.wikipedia.org/wiki/House_of_Schwarzburg",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Regionalmuseum de Bad Frankenhausen, «Schwarzburg: Land & Herrscherhaus»",
+      "url": "https://www.regionalmuseum-bfh.de/schwarzburg-land-u-herrscherhaus",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16003,9 +16298,14 @@ window.CRONO = {
      "texto": "Una casa condal de Turingia con casi nueve siglos de presencia, dividida en dos líneas y con un final dinástico en el siglo XX."
     },
     {
+     "titulo": "Territorio",
+     "nivel": "hecho",
+     "texto": "Adquirieron Schlotheim, Greußen y Frankenhausen (1338-1340) y Sondershausen (1356); en 1599 se dividieron en Rudolstadt y Sondershausen; en 1920 entraron en Turingia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Rentas."
     }
    ],
    "vista": "politica"
@@ -16033,6 +16333,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Thurn y Taxis",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Thurn_y_Taxis",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Thurn und Taxis, «History of the Thurn und Taxis Family» (web de la propia familia)",
+      "url": "https://www.thurnundtaxis.com/information/the-family/history-of-the-thurn-und-taxis-family",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16056,9 +16361,14 @@ window.CRONO = {
      "texto": "La familia que convirtió el correo en un monopolio europeo: su red de postas conectó las cortes del Imperio y fue una pieza básica de la logística y de la información de la época."
     },
     {
+     "titulo": "El correo",
+     "nivel": "hecho",
+     "texto": "Franz von Taxis organizó hacia 1490 el correo Innsbruck-Bruselas; en 1615 el cargo imperial de correos se hizo hereditario; de 1748 a 1806 fueron representantes del emperador en la Dieta."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente de la propia familia; ingresos del correo."
     }
    ],
    "vista": "economia"
@@ -16085,6 +16395,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Wettin",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Wettin",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Columbia Encyclopedia, en Encyclopedia.com, «Wettin»",
+      "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/wettin",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16112,9 +16427,14 @@ window.CRONO = {
      "texto": "Una de las dinastías más antiguas de Europa, con Sajonia como base y una descendencia que llegó a tronos de media Europa. La rama ernestina se identificó con la Reforma; la albertina gobernó Sajonia y Polonia."
     },
     {
+     "titulo": "Electorado",
+     "nivel": "hecho",
+     "texto": "Sajonia en 1423 y electorado en 1425; división en dos líneas en 1485; la albertina recibió el electorado en 1547, reinó en Polonia de 1697 a 1763 y fue real en Sajonia desde 1806."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Minas y rentas."
     }
    ],
    "vista": "politica"
@@ -16141,6 +16461,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Wittelsbach",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Wittelsbach",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wolfgang Behringer, «Wittelsbach Dynasty», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/history/german-history-biographies/wittelsbach",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16168,9 +16493,14 @@ window.CRONO = {
      "texto": "La gran casa del sur de Alemania, con Baviera como núcleo y una proyección enorme: el Palatinado, Colonia, Suecia y Grecia. Conservó el trono bávaro hasta 1918."
     },
     {
+     "titulo": "Poder y deuda",
+     "nivel": "hecho",
+     "texto": "Gobernaron Baviera de 1180 a 1918. Guillermo V dejó el territorio casi en bancarrota y abdicó; Maximiliano I logró la dignidad electoral (1623) y el Alto Palatinado (1628)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Acreedores."
     }
    ],
    "vista": "politica"
@@ -16198,6 +16528,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Esterházy",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Esterh%C3%A1zy",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Blog «From Hungary with Love», «Esterházy, the Most Powerful Family in Hungary» (2019)",
+      "url": "https://fromhungarywithlove.wordpress.com/2019/02/22/esterhazy-the-most-powerful-family-in-hungary/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16221,9 +16556,14 @@ window.CRONO = {
      "texto": "Una de las grandes casas magnaticias de Hungría, con enormes propiedades y una corte musical propia. Su ascenso va unido a la expulsión otomana y a la consolidación del poder de los Habsburgo."
     },
     {
+     "titulo": "Ascenso",
+     "nivel": "hecho",
+     "texto": "Miklós Esterházy fue palatino en 1625 tras dos matrimonios con nobles ricas; la corte acogió a Haydn tres décadas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente floja (blog sin autor); falta una académica sobre tierras y rentas."
     }
    ],
    "vista": "politica"
@@ -16465,6 +16805,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Familia Gonzaga",
       "url": "https://es.wikipedia.org/wiki/Familia_Gonzaga",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Renaissance: An Encyclopedia for Students, en Encyclopedia.com, «Gonzaga, House of»",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gonzaga-house",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16488,9 +16833,14 @@ window.CRONO = {
      "texto": "La familia que dominó Mantua durante casi cuatro siglos, primero como señores de la ciudad y luego como duques. Su corte fue uno de los centros artísticos del Renacimiento."
     },
     {
+     "titulo": "Mantua",
+     "nivel": "hecho",
+     "texto": "Luis I tomó Mantua en 1328; fueron marqueses desde 1433. Francisco II alquilaba sus servicios militares a Venecia y al papa. La extinción de la línea principal (1627) trajo una guerra; su dominio acabó en 1707."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Hacienda y patrimonio. Discrepancia: la ficha da 1708 como final y la segunda fuente 1707."
     }
    ],
    "vista": "politica"
@@ -16777,6 +17127,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Casa de Lobkowitz",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Lobkowitz",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Baker’s Biographical Dictionary of Musicians, «Lobkowitz», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lobkowitz",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -16800,9 +17155,14 @@ window.CRONO = {
      "texto": "Una casa bohemia de la alta nobleza, con príncipes del Imperio y una larga presencia en la corte de Viena y en la política de los Habsburgo."
     },
     {
+     "titulo": "Mecenazgo musical",
+     "nivel": "hecho",
+     "texto": "Varios miembros patrocinaron la música en Viena; José Francisco Maximiliano (1772-1816) dirigió los teatros de la corte (1807-1814)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente centrada en música; falta una sobre la familia, sus tierras y su dinero."
     }
    ],
    "vista": "politica"
@@ -17103,6 +17463,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pamphili",
       "url": "https://es.wikipedia.org/wiki/Pamphili",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Treccani, «Pamphili»",
+      "url": "https://www.treccani.it/enciclopedia/pamphili/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -17126,9 +17491,14 @@ window.CRONO = {
      "texto": "La familia llega al papado con Inocencio X, que gobierna de 1644 a 1655."
     },
     {
+     "titulo": "Papado, matrimonio y herencia",
+     "nivel": "hecho",
+     "texto": "Con Inocencio X (1644) la familia ganó una posición preeminente; el matrimonio de Camillo con Olimpia Aldobrandini (1647) sumó feudos y riquezas. Al extinguirse (1760), la primogenitura pasó a los Doria y la segundogenitura a los Borghese."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su riqueza, sus palacios y el nepotismo del pontificado y una segunda fuente."
+     "texto": "Cuantía del patrimonio."
     }
    ],
    "vista": "politica"
@@ -17314,6 +17684,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): House of Spinola",
       "url": "https://en.wikipedia.org/wiki/House_of_Spinola",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "V. A. Vitale, «Spinola», Enciclopedia Italiana (1936), en Treccani",
+      "url": "https://www.treccani.it/enciclopedia/spinola_(Enciclopedia-Italiana)/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -17337,9 +17712,14 @@ window.CRONO = {
      "texto": "Una de las grandes familias patricias de Génova, con peso político y militar en la república y en la financiación de la monarquía española."
     },
     {
+     "titulo": "Poder en Génova",
+     "nivel": "hecho",
+     "texto": "En 1339 una revolución les quitó, junto a los Doria, el gobierno casi patrimonial de Génova; en 1378 pactaron con la república ayuda contra los Visconti a cambio de franquicia y del derecho al anzianato."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Banca y préstamos a la monarquía española."
     }
    ],
    "vista": "economia"
@@ -18042,6 +18422,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Cautiverio de Babilonia",
       "url": "https://es.wikipedia.org/wiki/Cautiverio_de_Babilonia",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. R. Rosenbloom, «Jews Return from the Babylonian Captivity» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/jews-return-babylonian-captivity/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -18073,9 +18458,14 @@ window.CRONO = {
      "texto": "El exilio que transformó el judaísmo: sin Templo ni reino, la fe se reorganizó en torno a la Ley, la sinagoga y la memoria. Parte de la población se quedó en Mesopotamia (la «golah»)."
     },
     {
+     "titulo": "El regreso",
+     "nivel": "hecho",
+     "texto": "El edicto de Ciro del 538 a. C. permitió volver; la cifra bíblica de 42.360 retornados se considera exagerada."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las fechas, el número de deportaciones y el de exiliados varían en los relatos bíblicos."
+     "texto": "La segunda fuente trata del regreso y apenas del cautiverio."
     }
    ],
    "vista": "religion"
@@ -18920,6 +19310,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Old Catholic Church of the Netherlands",
       "url": "https://en.wikipedia.org/wiki/Old_Catholic_Church_of_the_Netherlands",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, A. G. Weiler, «Utrecht, Schism of»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/utrecht-schism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -18947,9 +19342,14 @@ window.CRONO = {
      "texto": "La negativa de la sede de Utrecht a aceptar la autoridad papal, que llevó a la excomunión y a la creación de una jerarquía propia. En 1723 se eligió obispo a Cornelio Steenoven sin confirmación de Roma, fecha que suele darse como inicio del cisma."
     },
     {
+     "titulo": "La ruptura",
+     "nivel": "hecho",
+     "texto": "Codde fue suspendido en 1702 y destituido en 1704 por jansenismo; en 1724 Steenoven fue consagrado por el obispo suspendido Varlet."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción no detalla el proceso de 1723; queda comprobarlo con una fuente específica sobre la Iglesia de Utrecht y añadir una segunda fuente."
+     "texto": "Apoyos civiles; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -21991,6 +22391,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Concordato de 1801",
       "url": "https://es.wikipedia.org/wiki/Concordato_de_1801",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, J. Leflon, «Concordat of 1801»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/concordat-1801-france",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -22018,9 +22423,14 @@ window.CRONO = {
      "texto": "La paz entre la Revolución y la Iglesia: el Estado reconocía el catolicismo como religión de la mayoría, nombraba obispos y pagaba al clero, y Roma aceptaba la venta de bienes eclesiásticos. Siguió vigente hasta 1905."
     },
     {
+     "titulo": "Sueldos y bienes",
+     "nivel": "hecho",
+     "texto": "Firmado el 15 de julio de 1801. La Iglesia renunció a los bienes vendidos y el Estado asignó sueldos; el Primer Cónsul nombraba obispos y el papa los instituía. Vigente en Francia hasta 1905."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Coste total para el Estado."
     }
    ],
    "vista": "religion"
@@ -22586,6 +22996,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Congregacionalismo",
       "url": "https://es.wikipedia.org/wiki/Congregacionalismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Compilación Gale, «Congregationalism», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/congregationalism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -22613,9 +23028,14 @@ window.CRONO = {
      "texto": "La versión organizativa del puritanismo: cada iglesia se gobierna sola, sin obispos ni sínodos superiores. Fue la base religiosa de Nueva Inglaterra."
     },
     {
+     "titulo": "Instituciones",
+     "nivel": "hecho",
+     "texto": "Plataforma de Cambridge (1648); congregacionalistas fundaron Harvard (1636) y Yale (1701); en 1957 se formó la United Church of Christ."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Orígenes ingleses y dinero."
     }
    ],
    "vista": "religion"
@@ -23716,6 +24136,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conspiración de los Iguales",
       "url": "https://es.wikipedia.org/wiki/Conspiraci%C3%B3n_de_los_Iguales",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Elizabeth L. Eisenstein, «Buonarroti, Filippo», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/buonarroti-filippo",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -23739,9 +24164,14 @@ window.CRONO = {
      "texto": "El primer intento revolucionario explícitamente igualitario y comunista, aplastado por el Directorio."
     },
     {
+     "titulo": "El testimonio",
+     "nivel": "hecho",
+     "texto": "Buonarroti y Babeuf conspiraron contra el Directorio; Buonarroti publicó su relato en Bruselas en 1828, en dos volúmenes."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente es la biografía de un participante y da pocos detalles."
     }
    ],
    "vista": "politica"
@@ -23940,6 +24370,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución civil del clero",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_civil_del_clero",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, A. Latreille, «Civil Constitution of the Clergy»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/civil-constitution-clergy",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -23967,9 +24402,14 @@ window.CRONO = {
      "texto": "La reforma revolucionaria que sometió la Iglesia francesa al Estado: los obispos y párrocos pasaron a ser elegidos y remunerados por la nación. Provocó el cisma de los sacerdotes refractarios y la división religiosa de la Revolución."
     },
     {
+     "titulo": "Bienes y juramento",
+     "nivel": "hecho",
+     "texto": "Los bienes eclesiásticos se confiscaron (noviembre de 1789) para cubrir el déficit. La ley se aprobó el 12 de julio de 1790, redujo las diócesis de 135 a 85 y exigió juramento; Pío VI la condenó en 1791."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Compradores de los bienes."
     }
    ],
    "vista": "religion"
@@ -24060,6 +24500,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución de los Estados Unidos",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_de_los_Estados_Unidos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. R. Rink, «Constitutional Convention» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/constitutional-convention",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -24087,9 +24532,14 @@ window.CRONO = {
      "texto": "El primer diseño moderno de un Estado federal con separación de poderes, que sirvió de modelo a muchas constituciones posteriores."
     },
     {
+     "titulo": "La convención",
+     "nivel": "hecho",
+     "texto": "Del 25 de mayo al 17 de septiembre de 1787, con 55 delegados de 12 estados. El Gran Compromiso repartió la Cámara por población y dio dos senadores por estado; la esclavitud se mantuvo mediante compromisos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses económicos de los delegados y deuda."
     }
    ],
    "vista": "politica"
@@ -24171,6 +24621,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución francesa de 1791",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_francesa_de_1791",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Columbia Encyclopedia, «French Revolution», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/french-revolution",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -24198,9 +24653,14 @@ window.CRONO = {
      "texto": "El primer intento de ordenar la Revolución con una monarquía limitada y una ciudadanía censataria; duró menos de un año."
     },
     {
+     "titulo": "El voto censitario",
+     "nivel": "hecho",
+     "texto": "Creó una monarquía limitada con una asamblea de una sola cámara elegida con requisitos de propiedad."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cifras del censo electoral."
     }
    ],
    "vista": "politica"
@@ -24352,6 +24812,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Consulado (Francia)",
       "url": "https://es.wikipedia.org/wiki/Consulado_(Francia)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Columbia Encyclopedia, «French Revolution», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/french-revolution",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -24379,9 +24844,14 @@ window.CRONO = {
      "texto": "El régimen que consolidó el poder personal de Napoleón y cerró la República, con reformas administrativas y jurídicas duraderas."
     },
     {
+     "titulo": "Origen",
+     "nivel": "hecho",
+     "texto": "Bonaparte derrocó al Directorio el 9 de noviembre de 1799 y estableció el Consulado."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente solo da el origen."
     }
    ],
    "vista": "politica"
@@ -24719,6 +25189,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): National Convention",
       "url": "https://en.wikipedia.org/wiki/National_Convention",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, M. Issitt, «French Revolution (1787-99)» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/french-revolution-1787-99",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -24746,9 +25221,14 @@ window.CRONO = {
      "texto": "La asamblea que proclamó la república, juzgó y ejecutó a Luis XVI y dio paso al Terror y al Directorio."
     },
     {
+     "titulo": "Rey, impuestos y girondinos",
+     "nivel": "hecho",
+     "texto": "La Convención se abrió en septiembre de 1792; Luis XVI fue ejecutado el 21 de enero de 1793. Los montañeses impusieron tasas extraordinarias a las clases media y alta y expulsaron a los girondinos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Venta de bienes nacionales y compradores."
     }
    ],
    "vista": "politica"
@@ -26774,6 +27254,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Cuestión homérica",
       "url": "https://es.wikipedia.org/wiki/Cuestión_homérica",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Gale y otros, «Homer», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/classical-literature-biographies/homer",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -26801,9 +27286,14 @@ window.CRONO = {
      "texto": "Una discusión abierta de la filología clásica, no un hecho con fecha."
     },
     {
+     "titulo": "El debate",
+     "nivel": "hecho",
+     "texto": "En los siglos XVIII y XIX se discutió si un solo autor compuso los dos poemas; en los años 1920 Milman Parry defendió la composición oral por fórmulas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "No se ha leído más que la introducción: faltan las posturas concretas (unitarios, analistas, tradición oral)."
+     "texto": "Estado actual del debate."
     }
    ],
    "vista": "ciencia"
@@ -26830,6 +27320,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Culto de la Razón",
       "url": "https://es.wikipedia.org/wiki/Culto_de_la_Raz%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, M. Lawlor, en Encyclopedia.com, «Reason, Cult of Goddess of»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/reason-cult-goddess",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -26861,9 +27356,14 @@ window.CRONO = {
      "texto": "Una religión cívica revolucionaria, con fiestas de la Razón y culto a la diosa Razón, que intentó ocupar el lugar del catolicismo. Duró poco y fue sustituida por el culto del Ser Supremo."
     },
     {
+     "titulo": "Del estreno al final",
+     "nivel": "hecho",
+     "texto": "Ceremonia en Notre Dame el 10 de noviembre de 1793; la Comuna convirtió las iglesias de París en templos de la Razón. Desapareció tras guillotinar a Hébert y Chaumette."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fuente es católica; destino de los bienes de las iglesias."
     }
    ],
    "vista": "religion"
@@ -26890,6 +27390,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Culto de la Razón y del Ser Supremo",
       "url": "https://es.wikipedia.org/wiki/Culto_de_la_Raz%C3%B3n_y_del_Ser_Supremo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, M. Lawlor, en Encyclopedia.com, «Supreme Being, Cult of the»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/supreme-being-cult",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -26917,9 +27422,14 @@ window.CRONO = {
      "texto": "La religión civil que Robespierre opuso al ateísmo militante y al Culto de la Razón, con la Festividad del Ser Supremo de junio de 1794. Cayó con él."
     },
     {
+     "titulo": "Decreto y fiesta",
+     "nivel": "hecho",
+     "texto": "Decreto de la Convención del 7 de mayo de 1794; fiesta en las Tullerías el 8 de junio, presidida por Robespierre. Desapareció tras su caída."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fuente es católica."
     }
    ],
    "vista": "religion"
@@ -27007,6 +27517,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Cum occasione",
       "url": "https://en.wikipedia.org/wiki/Cum_occasione",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, J. S. Brusher, «Innocent X»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/innocent-x-pope",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -27034,9 +27549,14 @@ window.CRONO = {
      "texto": "La primera gran condena romana del jansenismo, que abrió la disputa sobre si las proposiciones estaban realmente en el libro y sobre la autoridad del papa frente a los obispos."
     },
     {
+     "titulo": "La condena",
+     "nivel": "hecho",
+     "texto": "El 9 de junio de 1653 Inocencio X condenó las cinco proposiciones atribuidas a Jansenio, tras dos años de estudio por cardenales."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Presiones de la corona francesa."
     }
    ],
    "vista": "religion"
@@ -27515,6 +28035,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Declaración de los Derechos del Hombre y del Ciudadano",
       "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_los_Derechos_del_Hombre_y_del_Ciudadano",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, M. Issitt, «French Revolution (1787-99)» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/french-revolution-1787-99",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -27542,9 +28067,14 @@ window.CRONO = {
      "texto": "El texto que convirtió los derechos naturales en programa político de la Revolución y en referencia de las declaraciones posteriores."
     },
     {
+     "titulo": "Contexto",
+     "nivel": "hecho",
+     "texto": "La aprobó la Asamblea Constituyente en agosto de 1789, en una crisis financiera del Estado; en los Estados Generales el Tercer Estado tenía casi 600 diputados frente a unos 300 de clero y nobleza."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Redactores e intereses; la fuente es un panorama general."
     }
    ],
    "vista": "politica"
@@ -27570,6 +28100,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Declaración de Independencia de los Estados Unidos",
       "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Independencia_de_los_Estados_Unidos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, W. H. Burnside, «Declaration of Independence» (2022)",
+      "url": "https://www.ebsco.com/research-starters/military-history-and-science/declaration-independence",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -27601,9 +28136,14 @@ window.CRONO = {
      "texto": "La declaración que justificó la ruptura con la metrópoli y se convirtió en referencia mundial de los derechos naturales y del derecho de revolución."
     },
     {
+     "titulo": "Qué afirmaba",
+     "nivel": "hecho",
+     "texto": "Aprobada el 4 de julio de 1776, funda el poder en el consentimiento de los gobernados; los firmantes comprometieron vidas y fortunas. Los británicos no la reconocían como documento legal."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Impuestos, comercio y deudas detrás de la ruptura."
     }
    ],
    "vista": "politica"
@@ -27630,6 +28170,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Declaración de Indulgencia",
       "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Indulgencia",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, E. P. Keleher y W. Sacket, «Glorious Revolution» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/glorious-revolution/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -27657,9 +28202,14 @@ window.CRONO = {
      "texto": "El intento de Jacobo II de imponer la tolerancia por decreto real, que chocó con el Parlamento y con la Iglesia de Inglaterra y precipitó su caída."
     },
     {
+     "titulo": "La Declaración",
+     "nivel": "hecho",
+     "texto": "En abril de 1687 Jacobo II suspendió leyes penales contra disidentes y católicos; en abril de 1688 una segunda ordenaba leerla en las iglesias y siete obispos fueron juzgados."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Apoyos económicos del rey."
     }
    ],
    "vista": "religion"
@@ -28078,6 +28628,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Asedio de Jerusalén (587 a. C.)",
       "url": "https://es.wikipedia.org/wiki/Asedio_de_Jerusal%C3%A9n_(587_a._C.)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, K. J. Udd, «Temple of Jerusalem» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/temple-jerusalem/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -28105,9 +28660,14 @@ window.CRONO = {
      "texto": "El final del reino de Judá y del Primer Templo, y el inicio del exilio. Es el hecho que estructura la memoria religiosa judía y buena parte de la Biblia."
     },
     {
+     "titulo": "La fecha",
+     "nivel": "hecho",
+     "texto": "Nabucodonosor II lo destruyó en 587 o 586 a. C."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fecha exacta oscila entre 587 y 586 a.C.; las fuentes bíblicas y las crónicas babilónicas no coinciden en todos los detalles."
+     "texto": "Desarrollo del asedio."
     }
    ],
    "vista": "religion"
@@ -28133,6 +28693,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Sitio de Jerusalén (70)",
       "url": "https://es.wikipedia.org/wiki/Sitio_de_Jerusal%C3%A9n_(70)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, K. J. Udd, «Temple of Jerusalem» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/temple-jerusalem/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -28160,9 +28725,14 @@ window.CRONO = {
      "texto": "El final del Segundo Templo y de Jerusalén como centro del judaísmo sacrificial; a partir de ahí se impone el judaísmo rabínico y se consolida la diáspora."
     },
     {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "Terminado en el 516 a. C., saqueado por Antíoco IV en el 168 y renovado por Herodes, fue destruido por Tito en el año 70."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Destino del tesoro del templo."
     }
    ],
    "vista": "religion"
@@ -28484,6 +29054,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Diáspora judía",
       "url": "https://es.wikipedia.org/wiki/Di%C3%A1spora_jud%C3%ADa",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia.com, «Diaspora» (varias obras)",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/diaspora",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -28511,9 +29086,14 @@ window.CRONO = {
      "texto": "La dispersión en varias oleadas: la deportación asiria del norte, el exilio babilónico del sur y, sobre todo, las revueltas contra Roma de los años 66-70 y 132-135."
     },
     {
+     "titulo": "Episodios antiguos",
+     "nivel": "hecho",
+     "texto": "La página recoge la expulsión de judíos de Roma en el 139 a. C. y la revuelta de 115-117 d. C. en Cirenaica, Egipto y Chipre."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Resto de la historia."
     }
    ],
    "vista": "religion"
@@ -29198,6 +29778,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Directorio (Francia)",
       "url": "https://es.wikipedia.org/wiki/Directorio_(Francia)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Alan Forrest, «Directory», en Encyclopedia.com (Encyclopedia of Modern Europe)",
+      "url": "https://www.encyclopedia.com/history/modern-europe/french-history/directory",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -29225,9 +29810,14 @@ window.CRONO = {
      "texto": "Un régimen de cinco directores acosado por la guerra, la bancarrota y los golpes de Estado, que acabó entregando el poder a Napoleón. La conquista se convirtió en un medio para financiar la Hacienda."
     },
     {
+     "titulo": "Moneda y saqueo",
+     "nivel": "hecho",
+     "texto": "El asignado estaba desacreditado hacia 1795; se probaron los «mandats territoriaux» y se volvió al metal, con deflación. En 1798 se intentó equilibrar el presupuesto y consolidar la deuda. De Italia se sacaron dinero y obras de arte, y en Bélgica se confiscó un tercio del grano. Hubo golpes cada año entre 1797 y 1800."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quiénes se lucraron con los suministros y los bienes nacionales."
     }
    ],
    "vista": "politica"
@@ -30701,6 +31291,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Edicto de Restitución",
       "url": "https://es.wikipedia.org/wiki/Edicto_de_Restituci%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, E. P. Keleher y W. C. Schrader, «Edict of Restitution» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/edict-restitution",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -30732,9 +31327,14 @@ window.CRONO = {
      "texto": "El intento de revertir la Reforma por la fuerza en el Imperio, que unificó a los protestantes contra el emperador y prolongó la guerra."
     },
     {
+     "titulo": "Qué había que devolver",
+     "nivel": "hecho",
+     "texto": "Exigía devolver lo adquirido por los protestantes desde Passau (1552): los arzobispados de Magdeburgo y Bremen, doce obispados y numerosas abadías. Dejaba fuera de la protección a los calvinistas. Se aplicó con los ejércitos de Wallenstein y de Tilly."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Valor de los bienes y quién llegó a recibirlos."
     }
    ],
    "vista": "politica"
@@ -30761,6 +31361,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Patent of Toleration",
       "url": "https://en.wikipedia.org/wiki/Patent_of_Toleration",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopaedia Judaica, «Toleranzpatent», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/toleranzpatent",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -30784,9 +31389,14 @@ window.CRONO = {
      "texto": "Una medida de tolerancia limitada, no de libertad plena: permitía el culto privado y ciertos derechos civiles, pero mantenía el catolicismo como religión del Estado y regulaba el culto minoritario."
     },
     {
+     "titulo": "La patente para los judíos",
+     "nivel": "hecho",
+     "texto": "El 2 de enero de 1782 se dictó la de Viena y Baja Austria para los judíos, extendida después; fue menos liberal que los borradores y mantuvo el límite de judíos tolerados."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente trata de la patente judía de 1782, no del edicto de 1781 para otros cristianos."
     }
    ],
    "vista": "religion"
@@ -31236,6 +31846,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): El Terror",
       "url": "https://es.wikipedia.org/wiki/El_Terror",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, M. Issitt, «French Revolution (1787-99)» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/french-revolution-1787-99",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -31271,9 +31886,14 @@ window.CRONO = {
      "texto": "El gobierno revolucionario de excepción, con el Comité de Salvación Pública al frente, que suspendió la Constitución del Año I y respondió a la revuelta federalista, la guerra de la Vendée y la guerra exterior con la represión."
     },
     {
+     "titulo": "Cifras",
+     "nivel": "hecho",
+     "texto": "Desde septiembre de 1793 hubo decenas de miles de detenidos y, según el artículo, más de 30.000 ejecutados. Robespierre fue ejecutado el 28 de julio de 1794."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Las cifras varían según la fuente; quién se benefició de las confiscaciones."
     }
    ],
    "vista": "politica"
@@ -32391,6 +33011,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Escuela peripatética",
       "url": "https://es.wikipedia.org/wiki/Escuela_peripatética",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "J. J. Glanville y otros, «Aristotelianism», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/ancient-history-middle-ages-and-feudalism/aristotelianism",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -32418,9 +33043,14 @@ window.CRONO = {
      "texto": "La escuela de los que enseñan paseando."
     },
     {
+     "titulo": "Sucesores",
+     "nivel": "hecho",
+     "texto": "A la muerte de Aristóteles (322 a. C.) Teofrasto dirigió la escuela hasta cerca del 288 a. C.; Alejandro de Afrodisias fue un gran comentarista."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: faltan sus escolarcas y su fin."
+     "texto": "Fundación y sostenimiento."
     }
    ],
    "vista": "ciencia"
@@ -36182,6 +36812,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Febronianismo",
       "url": "https://es.wikipedia.org/wiki/Febronianismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, M. O’Callaghan, «Febronianism»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/febronianism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -36209,9 +36844,14 @@ window.CRONO = {
      "texto": "Una doctrina episcopalista alemana que quería rebajar el papado y reforzar a los obispos y a los príncipes. Influyó en el josefinismo y en las reformas eclesiásticas del XVIII."
     },
     {
+     "titulo": "El libro",
+     "nivel": "hecho",
+     "texto": "Hontheim, obispo auxiliar de Tréveris, publicó como «Febronio» en 1763; entró en el Índice en 1764 y se retractó en 1778."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses económicos de los electores."
     }
    ],
    "vista": "religion"
@@ -37220,6 +37860,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Galicanismo",
       "url": "https://es.wikipedia.org/wiki/Galicanismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Jacques M. Gres-Gayer, «Gallicanism», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/roman-catholic-and-orthodox-churches-branches-schisms-and-heresies/gallicanism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -37251,9 +37896,14 @@ window.CRONO = {
      "texto": "Una corriente que subordinaba al papa al concilio y al rey en Francia. Su momento clásico es la Declaración del clero galicano de 1682, y su declive llega con la Revolución y la separación de Iglesia y Estado de 1905."
     },
     {
+     "titulo": "Beneficios y dinero",
+     "nivel": "hecho",
+     "texto": "El Concordato de Bolonia (1516) dio al rey el control de la mayoría de obispados y abadías. El clero aprobó los cuatro artículos el 19 de marzo de 1682. Ya en 1465 el Parlamento de París advertía que derogar la Pragmática de Bourges sacaría dinero del reino."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Rentas concretas y desenlace de los artículos."
     }
    ],
    "vista": "religion"
@@ -38831,6 +39481,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Premier Grand Lodge of England",
       "url": "https://en.wikipedia.org/wiki/Premier_Grand_Lodge_of_England",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Gale Encyclopedia of the Unusual and Unexplained, «The Freemasons», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/freemasons",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -38854,9 +39509,14 @@ window.CRONO = {
      "texto": "La primera estructura nacional de la masonería especulativa, nacida en el Londres de la Ilustración. Su fundación marca el inicio de la masonería moderna organizada."
     },
     {
+     "titulo": "La fundación",
+     "nivel": "hecho",
+     "texto": "En 1717 se unieron cuatro logias de Londres; hay menciones a la masonería desde 1390."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente es de divulgación; falta una académica y quiénes la dirigían."
     }
    ],
    "vista": "religion"
@@ -39536,6 +40196,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra austro-turca (1716-1718)",
       "url": "https://es.wikipedia.org/wiki/Guerra_austro-turca_(1716-1718)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. D. Windhausen, «Austro-Turkish Wars» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/austro-turkish-wars",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -39563,9 +40228,14 @@ window.CRONO = {
      "texto": "La última gran expansión austríaca en los Balcanes, que se perdió en parte veinte años después."
     },
     {
+     "titulo": "Campañas",
+     "nivel": "hecho",
+     "texto": "Eugenio de Saboya venció en Peterwardein y Temesvár (1716) y tomó Belgrado (1717)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Coste y financiación."
     }
    ],
    "vista": "politica"
@@ -39777,6 +40447,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución inglesa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_inglesa",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, G. L. Swygart, «English Civil Wars» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/english-civil-wars",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -39808,9 +40483,14 @@ window.CRONO = {
      "texto": "La guerra entre el rey y el Parlamento que acabó con la ejecución de Carlos I en 1649 y con la república de Cromwell. Es el primer gran conflicto constitucional europeo."
     },
     {
+     "titulo": "El dinero del conflicto",
+     "nivel": "hecho",
+     "texto": "El rey no podía imponer nuevos impuestos sin el Parlamento y recurría a préstamos forzosos. Gobernó sin él de 1629 a 1640 y lo convocó al necesitar fondos contra Escocia. El Parlamento controlaba la marina; creó el Ejército Nuevo en 1645. Carlos I fue ejecutado el 30 de enero de 1649."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quién financió a cada bando."
     }
    ],
    "vista": "politica"
@@ -40351,6 +41031,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de Devolución",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Devoluci%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, P. Hylton, «War of Devolution» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/war-devolution/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -40374,9 +41059,14 @@ window.CRONO = {
      "texto": "La primera guerra de Luis XIV, que le dio plazas flamencas y mostró la debilidad española. La Triple Alianza frenó una expansión mayor."
     },
     {
+     "titulo": "Subsidio secreto y paz",
+     "nivel": "hecho",
+     "texto": "Turenne invadió los Países Bajos españoles en mayo de 1667. Luis XIV pagó en secreto a Carlos II de Inglaterra para que no interviniera. En Aquisgrán (2 de mayo de 1668) conservó Lille, Tournai y otras plazas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuantía del subsidio."
     }
    ],
    "vista": "politica"
@@ -40714,6 +41404,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de la Cuádruple Alianza",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_la_Cu%C3%A1druple_Alianza",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Ken MacLennan, «War of the Quadruple Alliance» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/war-quadruple-alliance/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -40741,9 +41436,14 @@ window.CRONO = {
      "texto": "El intento de Felipe V de revisar Utrecht en Italia, frenado por las potencias. España perdió sus posiciones italianas y se confirmó el equilibrio de Utrecht."
     },
     {
+     "titulo": "Campaña y paz",
+     "nivel": "hecho",
+     "texto": "España desembarcó en Cerdeña en 1717 buscando principados para los hijos de Isabel de Farnesio; la flota británica destruyó la española en Passaro (1718). En La Haya (1720) Saboya cambió Sicilia por Cerdeña."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Coste."
     }
    ],
    "vista": "politica"
@@ -40770,6 +41470,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra del Asiento",
       "url": "https://es.wikipedia.org/wiki/Guerra_del_Asiento",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, R. M. Canfield Reisman, «War of Jenkins’s Ear» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/war-jenkinss-ear/",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -40797,9 +41502,14 @@ window.CRONO = {
      "texto": "Una guerra comercial y colonial por el monopolio del asiento y el contrabando en la América española, famosa por la derrota británica en Cartagena de Indias."
     },
     {
+     "titulo": "El asiento de por medio",
+     "nivel": "hecho",
+     "texto": "El incidente fue en 1731 y la guerra se declaró en 1739, después de que España suspendiera el asiento de esclavos. Vernon tomó Portobelo (1739) y fracasó en Cartagena (1741)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses de los comerciantes británicos."
     }
    ],
    "vista": "politica"
@@ -40826,6 +41536,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Primera Coalición",
       "url": "https://es.wikipedia.org/wiki/Primera_Coalici%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, P. Hylton, «French Revolutionary Wars» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/french-revolutionary-wars/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -40853,9 +41568,14 @@ window.CRONO = {
      "texto": "La primera de las guerras revolucionarias francesas, que llevó a la expansión de Francia y a la creación de repúblicas satélite."
     },
     {
+     "titulo": "Entradas, salidas y dinero",
+     "nivel": "hecho",
+     "texto": "Francia declaró la guerra a Austria el 20 de abril de 1792; Gran Bretaña y las Provincias Unidas se unieron en 1793; Prusia y España hicieron la paz en 1795. Gran Bretaña mantuvo la ayuda financiera."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuantía de los subsidios. La fecha de la paz de Basilea con Prusia varía (5 o 6 de abril)."
     }
    ],
    "vista": "politica"
@@ -40882,6 +41602,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Segunda Coalición",
       "url": "https://es.wikipedia.org/wiki/Segunda_Coalici%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, P. Hylton, «French Revolutionary Wars» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/french-revolutionary-wars/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -40909,9 +41634,14 @@ window.CRONO = {
      "texto": "La guerra que deshizo buena parte de las conquistas francesas en Italia y llevó a Napoleón a Egipto y luego al 18 de brumario."
     },
     {
+     "titulo": "La coalición",
+     "nivel": "hecho",
+     "texto": "Formada en diciembre de 1798 (Gran Bretaña, Portugal, Nápoles, otomanos, Austria y Rusia); Rusia salió en 1799; Lunéville (1801) y Amiens (1802) cerraron la guerra."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Subsidios y coste."
     }
    ],
    "vista": "politica"
@@ -40991,6 +41721,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de la Vendée",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_la_Vend%C3%A9e",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, T. T. Lewis, «Early Wars of the French Revolution» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/early-wars-french-revolution/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -41018,9 +41753,14 @@ window.CRONO = {
      "texto": "La mayor guerra civil de la Revolución: campesinos católicos y realistas contra la República, con una represión brutal por ambos bandos."
     },
     {
+     "titulo": "Represión",
+     "nivel": "hecho",
+     "texto": "Las revueltas campesinas y realistas de la Vendée y Bretaña fueron aplastadas en Savenay el 23 de diciembre de 1793, en el año de la leva en masa."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente solo la menciona de pasada; víctimas y causas."
     }
    ],
    "vista": "politica"
@@ -41162,6 +41902,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de las Reuniones",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_las_Reuniones",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Deutschlandmuseum (Berlín), «Standstill in Regensburg» (efeméride)",
+      "url": "https://www.deutschlandmuseum.de/en/history/calendar/1684-08-15-standstill-in-regensburg/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -41189,9 +41934,14 @@ window.CRONO = {
      "texto": "La aplicación práctica de las «cámaras de reunión»: tribunales franceses que dictaminaban qué territorios dependían de los cedidos por los tratados, y el ejército los ocupaba."
     },
     {
+     "titulo": "El momento elegido",
+     "nivel": "hecho",
+     "texto": "Francia atacó el oeste del Imperio en 1683, con el emperador ocupado por el sitio otomano de Viena; acabó en la tregua de 1684."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente es una efeméride breve; campañas y coste."
     }
    ],
    "vista": "politica"
@@ -41570,6 +42320,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de los Nueve Años",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Nueve_A%C3%B1os",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Mark C. Herman, «War of the Grand Alliance» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/war-grand-alliance/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -41601,9 +42356,14 @@ window.CRONO = {
      "texto": "La primera guerra europea de escala continental contra Luis XIV, con frentes en los Países Bajos, Renania, Saboya y Cataluña. Terminó sin ventajas decisivas y dejó abierta la sucesión española."
     },
     {
+     "titulo": "La paz de Rijswijk",
+     "nivel": "hecho",
+     "texto": "Francia evacuó Cataluña y conservó Alsacia; Luis XIV reconoció a Guillermo III y los neerlandeses obtuvieron concesiones comerciales. El aumento de tropas disparó el gasto militar."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cifras de gasto y quién lo financió."
     }
    ],
    "vista": "politica"
@@ -41985,6 +42745,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de sucesión austríaca",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_Austr%C3%ADaca",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Guy Rowlands, «Austrian Succession, War of the», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/war-austrian-succession",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -42020,9 +42785,14 @@ window.CRONO = {
      "texto": "La primera gran guerra de la Prusia de Federico II, que arrebató Silesia a Austria y desencadenó un realineamiento europeo. María Teresa conservó sus Estados, pero Prusia se consolidó como potencia."
     },
     {
+     "titulo": "Deuda y final",
+     "nivel": "hecho",
+     "texto": "Austria llegó con la deuda disparada por la guerra anterior contra los otomanos. Prusia conservó Silesia (tratado de Dresde, 1745). En Aquisgrán (1748) Francia devolvió sus conquistas en los Países Bajos, Parma pasó a Don Felipe y María Teresa cedió el oeste del Milanesado a Cerdeña."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Subsidios británicos y cifras de coste."
     }
    ],
    "vista": "politica"
@@ -42049,6 +42819,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de sucesión española",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_espa%C3%B1ola",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Mark C. Herman, «War of the Spanish Succession» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/war-spanish-succession",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -42080,9 +42855,14 @@ window.CRONO = {
      "texto": "La guerra que repartió el Imperio español: Felipe V se quedó España y América, pero perdió los Países Bajos e Italia; Gran Bretaña ganó Gibraltar y Menorca."
     },
     {
+     "titulo": "Tratados y coste",
+     "nivel": "hecho",
+     "texto": "La Gran Alianza se formó en septiembre de 1701 y declaró la guerra a Francia en mayo de 1702. Utrecht se firmó en abril de 1713 y Baden en septiembre de 1714. Gran Bretaña obtuvo Gibraltar, Menorca y el asiento de negros; Austria, los Países Bajos españoles, Nápoles, Milán y Cerdeña. Según el autor, Francia quedó cerca de la bancarrota en 1715."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Financiación de cada bando."
     }
    ],
    "vista": "politica"
@@ -42109,6 +42889,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de sucesión polaca",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_Polaca",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, M. Daigle-Williamson, «War of the Polish Succession» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/war-polish-succession/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -42136,9 +42921,14 @@ window.CRONO = {
      "texto": "Una guerra dinástica polaca que se convirtió en un nuevo capítulo del duelo Borbón-Habsburgo. Terminó con el tratado de Viena de 1738: Augusto III se quedó Polonia y Estanislao recibió Lorena."
     },
     {
+     "titulo": "La disputa",
+     "nivel": "hecho",
+     "texto": "Estanislao fue elegido el 10 de septiembre de 1733 y una minoría, con tropas rusas, eligió a Augusto III el 5 de octubre; Francia declaró la guerra el 10 de octubre."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Dinero gastado en la elección."
     }
    ],
    "vista": "politica"
@@ -42556,6 +43346,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra franco-neerlandesa",
       "url": "https://es.wikipedia.org/wiki/Guerra_franco-neerlandesa",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. P. Byrne, «French-Dutch War» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/french-dutch-war/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -42583,9 +43378,14 @@ window.CRONO = {
      "texto": "El gran intento de Luis XIV de doblegar a las Provincias Unidas, que acabó con ganancias territoriales francesas pero también con una coalición europea en su contra."
     },
     {
+     "titulo": "Dinero",
+     "nivel": "hecho",
+     "texto": "Muchos comerciantes sacaron su capital de Ámsterdam, que perdió fuerza como centro financiero, y los impuestos holandeses siguieron altos. Johan de Witt fue asesinado en 1672 y Guillermo de Orange quedó como líder. Las ganancias francesas fueron pequeñas para su gasto."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cifras de gasto de cada bando."
     }
    ],
    "vista": "politica"
@@ -43585,6 +44385,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra ruso-turca (1735-1739)",
       "url": "https://es.wikipedia.org/wiki/Guerra_ruso-turca_(1735-1739)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, G. R. G. Hambly, «Russo-Austrian War Against the Ottoman Empire» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/russo-austrian-war-against-ottoman-empire/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -43612,9 +44417,14 @@ window.CRONO = {
      "texto": "La guerra que llevó a Rusia a Azov y a Austria a perder Belgrado en 1739; el reparto de influencia en el mar Negro y los Balcanes quedó pendiente."
     },
     {
+     "titulo": "El resultado",
+     "nivel": "hecho",
+     "texto": "Rusia tomó Azov (1736) y Austria entró en 1737. En Belgrado (septiembre de 1739) Austria cedió Belgrado y Rusia aceptó demoler Azov y no tener barcos en el mar Negro. Medió Francia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fuente fecha la declaración rusa en 1736; la ficha la abre en 1735."
     }
    ],
    "vista": "politica"
@@ -44402,6 +45212,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Habeas Corpus Act 1679",
       "url": "https://en.wikipedia.org/wiki/Habeas_Corpus_Act_1679",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "legislation.gov.uk (The National Archives), «Habeas Corpus Act 1679»",
+      "url": "https://www.legislation.gov.uk/aep/Cha2/31/2/contents",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -44425,9 +45240,14 @@ window.CRONO = {
      "texto": "La garantía procesal que obliga al Estado a justificar ante un juez la detención de una persona; una de las bases del constitucionalismo inglés."
     },
     {
+     "titulo": "Plazos y multas",
+     "nivel": "hecho",
+     "texto": "El texto fija un plazo de tres días para presentar al preso ante el juez (con excepciones) y multas al que incumpla: 100 libras la primera vez y 200 con inhabilitación al reincidir."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Contexto político y aplicación real."
     }
    ],
    "vista": "politica"
@@ -44561,6 +45381,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Haskalá",
       "url": "https://es.wikipedia.org/wiki/Haskal%C3%A1",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopaedia Judaica y otras, «Haskalah», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/philosophy-and-religion/judaism/judaism/haskalah",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -44584,9 +45409,14 @@ window.CRONO = {
      "texto": "Desde finales del siglo XVIII busca la integración y la educación secular de los judíos europeos."
     },
     {
+     "titulo": "Escuelas",
+     "nivel": "hecho",
+     "texto": "Surgió en los años 1770 en el judaísmo alemán; la Freischule de Berlín es de 1778 y los edictos de José II obligaron a abrir escuelas desde 1781."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan sus figuras y la emancipación política y una segunda fuente."
+     "texto": "Economía e intereses de los Estados."
     }
    ],
    "vista": "religion"
@@ -44612,6 +45442,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Hermandad de Moravia",
       "url": "https://es.wikipedia.org/wiki/Hermandad_de_Moravia",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, «Moravian Church»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moravian-church",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -44635,9 +45470,14 @@ window.CRONO = {
      "texto": "Una iglesia nacida del husitismo antes de Lutero, con una tradición propia y una gran expansión misionera posterior, sobre todo en América."
     },
     {
+     "titulo": "Nombre y América",
+     "nivel": "hecho",
+     "texto": "En 1735 adoptaron el nombre Unitas Fratrum y en 1740 fundaron un asentamiento en Filadelfia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Economía de las comunidades."
     }
    ],
    "vista": "religion"
@@ -44861,6 +45701,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia del antiguo Israel",
       "url": "https://es.wikipedia.org/wiki/Historia_del_antiguo_Israel",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopaedia Judaica, «History: Beginning until the Monarchy», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/history-beginning-until-monarchy",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -44901,9 +45746,14 @@ window.CRONO = {
      "texto": "El relato bíblico es la fuente principal, pero está escrito siglos después. La arqueología y las inscripciones asirias y babilónicas permiten contrastarlo, y en varios puntos lo corrigen o lo matizan."
     },
     {
+     "titulo": "Qué se comprueba",
+     "nivel": "hecho",
+     "texto": "La estela de Merneptah (hacia 1220 a. C.) es la primera mención extrabíblica de Israel. Según el artículo, muchos estudiosos consideran legendarios los relatos de los patriarcas y no histórica la conquista unificada de Josué; el asentamiento en las tierras altas (siglos XIII-XI) fue de población cananea."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Épocas posteriores a la monarquía."
     }
    ],
    "vista": "religion"
@@ -46038,6 +46888,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Iglesia de Irlanda",
       "url": "https://es.wikipedia.org/wiki/Iglesia_de_Irlanda",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Josephine Campbell, «Church of Ireland» (2022)",
+      "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/church-ireland/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -46061,9 +46916,14 @@ window.CRONO = {
      "texto": "La Iglesia anglicana de Irlanda, minoritaria pero dueña de los templos y rentas medievales, desestablecida en 1869."
     },
     {
+     "titulo": "Iglesia del Estado",
+     "nivel": "hecho",
+     "texto": "La Ley de Supremacía irlandesa de 1537 hizo del monarca su cabeza; la ley de 1869 la separó del Estado desde 1871."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Diezmos y propiedades."
     }
    ],
    "vista": "religion"
@@ -46266,6 +47126,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Iglesia episcopal en los Estados Unidos",
       "url": "https://es.wikipedia.org/wiki/Iglesia_episcopal_en_los_Estados_Unidos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, R. Matzerath y C. E. Simcox, «Episcopal Church, U.S.»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/episcopal-church-us",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -46289,9 +47154,14 @@ window.CRONO = {
      "texto": "La rama anglicana que se organizó en Estados Unidos tras la independencia, separada de la Iglesia de Inglaterra y con una estructura diocesana propia."
     },
     {
+     "titulo": "Organización",
+     "nivel": "hecho",
+     "texto": "Seabury fue consagrado en Aberdeen en 1784; la convención general de 1789 aprobó constitución y libro de oración."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Bienes y composición social."
     }
    ],
    "vista": "religion"
@@ -46313,6 +47183,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Iglesia greco-católica",
       "url": "https://es.wikipedia.org/wiki/Iglesia_greco-cat%C3%B3lica",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Thomas F. Sable, «Uniate Churches», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/uniate-churches",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -46336,9 +47211,14 @@ window.CRONO = {
      "texto": "La fórmula de unión con Roma que conserva la liturgia bizantina: una de las formas de incorporar a los ortodoxos a la obediencia papal sin borrar su rito."
     },
     {
+     "titulo": "Uniones",
+     "nivel": "hecho",
+     "texto": "La Unión de Brest (1595) dio origen a la Iglesia greco-católica de Galitzia; el sínodo de Zamość (1720) introdujo usos latinos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Presiones políticas y bienes."
     }
    ],
    "vista": "religion"
@@ -46360,6 +47240,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Iglesia ortodoxa rusa",
       "url": "https://es.wikipedia.org/wiki/Iglesia_ortodoxa_rusa",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Tyler Biscontini, «Russian Orthodox Church»",
+      "url": "https://www.ebsco.com/research-starters/history/russian-orthodox-church/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -46387,9 +47272,14 @@ window.CRONO = {
      "texto": "La Iglesia nacional rusa, con una historia marcada por el cisma de los viejos creyentes, la abolición del patriarcado por Pedro el Grande y su restauración en 1917."
     },
     {
+     "titulo": "Autonomía",
+     "nivel": "hecho",
+     "texto": "La sede pasó de Kiev a Vladímir y a Moscú; en 1448 dejó de depender de Constantinopla, lo que se reconoció en 1589."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente da cifras de fieles contradictorias; bienes y relación con el Estado."
     }
    ],
    "vista": "religion"
@@ -49549,6 +50439,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Judaísmo jasídico",
       "url": "https://es.wikipedia.org/wiki/Juda%C3%ADsmo_jas%C3%ADdico",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopaedia Judaica, «Hasidism», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hasidism",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -49568,9 +50463,14 @@ window.CRONO = {
      "texto": "Nace en el siglo XVIII en la Polonia de entonces, hoy Ucrania, y se extiende por Europa oriental."
     },
     {
+     "titulo": "Hitos",
+     "nivel": "hecho",
+     "texto": "El Baal Shem Tov murió en 1760; en 1772 se dictó el primer anatema contra los jasidim; el código ruso de 1804 permitió a cada secta sus sinagogas y rabinos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan sus fundadores y su enfrentamiento con los rabinos tradicionales y una segunda fuente."
+     "texto": "Economía de las cortes jasídicas (no leída)."
     }
    ],
    "vista": "religion"
@@ -50124,6 +51024,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Josephinism",
       "url": "https://en.wikipedia.org/wiki/Josephinism",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Franz A. J. Szabo, «Josephinism», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/josephinism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -50151,9 +51056,14 @@ window.CRONO = {
      "texto": "La aplicación del reformismo ilustrado al gobierno de la Iglesia: supresión de conventos contemplativos, reorganización de parroquias, tolerancia religiosa y control estatal de la formación del clero."
     },
     {
+     "titulo": "Iglesia y Estado",
+     "nivel": "hecho",
+     "texto": "Se disolvió cerca de un tercio de las casas monásticas con confiscación de bienes; hubo tolerancia para protestantes y judíos y control estatal de los seminarios."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Destino del dinero."
     }
    ],
    "vista": "religion"
@@ -52266,6 +53176,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Toleration Act 1688",
       "url": "https://en.wikipedia.org/wiki/Toleration_Act_1688",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "John Cannon y otros, «Toleration Act», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/toleration-act",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -52293,9 +53208,14 @@ window.CRONO = {
      "texto": "Una tolerancia limitada: libertad de culto para los protestantes disidentes, con juramentos y registro de locales, pero sin derechos políticos plenos ni libertad para católicos."
     },
     {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "Dio libertad de culto condicionada a los disidentes, sin católicos ni unitarios; las incapacidades civiles siguieron hasta 1828."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses políticos y económicos."
     }
    ],
    "vista": "religion"
@@ -55907,6 +56827,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Metodismo",
       "url": "https://es.wikipedia.org/wiki/Metodismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "C. Yrigoyen y otros, «Methodism», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/methodism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -55934,9 +56859,14 @@ window.CRONO = {
      "texto": "Un avivamiento dentro del anglicanismo que acabó en denominaciones propias, con predicación itinerante y organización en sociedades. Su expansión americana fue enorme."
     },
     {
+     "titulo": "Organización",
+     "nivel": "hecho",
+     "texto": "Primera conferencia anual en Londres (1744); en 1784 se fundó en Baltimore la Iglesia Metodista Episcopal; hubo escisión por la esclavitud en 1844."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Finanzas."
     }
    ],
    "vista": "religion"
@@ -56209,6 +57139,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Jesuit China missions",
       "url": "https://en.wikipedia.org/wiki/Jesuit_China_missions",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia of Western Colonialism since 1450, «Missions, China», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/missions-china",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -56236,9 +57171,14 @@ window.CRONO = {
      "texto": "La gran aventura intelectual jesuita en China: cartógrafos, astrónomos y matemáticos en la corte Ming y Qing, y un diálogo con el confucianismo que acabó en la querella de los ritos."
     },
     {
+     "titulo": "Misioneros y poder",
+     "nivel": "hecho",
+     "texto": "Macao (hacia 1557) fue la base; entre 1552 y 1800 sirvieron en China 920 jesuitas. La enciclopedia señala que colonialismo, poder y beneficio se mezclaron con la evangelización."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Financiación de las misiones."
     }
    ],
    "vista": "religion"
@@ -56433,6 +57373,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reino de Israel (monarquía unida)",
       "url": "https://es.wikipedia.org/wiki/Reino_de_Israel_(monarqu%C3%ADa_unida)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, R. D. Haak, «Israel in the Ancient World» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/israel-ancient-world",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -56460,9 +57405,14 @@ window.CRONO = {
      "texto": "El reino de Saúl, David y Salomón tal como lo cuenta la Biblia, con Jerusalén como capital y el Primer Templo como centro. Su historicidad está discutida."
     },
     {
+     "titulo": "Qué evidencia hay",
+     "nivel": "hecho",
+     "texto": "El artículo la sitúa hacia 1000-922 a. C. (Saúl, David y Salomón) y advierte que hay poca evidencia directa: las fuentes principales son bíblicas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La existencia y la extensión de la monarquía unida siguen siendo un tema abierto entre arqueólogos e historiadores; la ficha no toma partido."
+     "texto": "Evidencia arqueológica; existencia y alcance del reino unido, tema abierto. Discrepancia de fechas: la ficha da c. 1030-930 a. C. y la segunda fuente c. 1000-922."
     }
    ],
    "vista": "politica"
@@ -65444,6 +66394,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Treaty of Aix-la-Chapelle (1748)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_(1748)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Guy Rowlands, «Austrian Succession, War of the», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/war-austrian-succession",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -65471,9 +66426,14 @@ window.CRONO = {
      "texto": "Una paz de compromiso que confirmó a María Teresa pero dejó Silesia en manos prusianas y a Austria resentida con Gran Bretaña. España obtuvo Parma, Piacenza y Guastalla."
     },
     {
+     "titulo": "Cláusulas",
+     "nivel": "hecho",
+     "texto": "Francia devolvió sus conquistas en los Países Bajos y recuperó Luisburgo; Parma pasó a Don Felipe y María Teresa cedió a Cerdeña el oeste del Milanesado."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Coste y subsidios."
     }
    ],
    "vista": "politica"
@@ -65564,6 +66524,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Hubertusburgo",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Hubertusburgo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. H. Grill, «Seven Years’ War» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/seven-years-war/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -65591,9 +66556,14 @@ window.CRONO = {
      "texto": "El cierre continental de la guerra de los Siete Años: Prusia conservó Silesia y Austria renunció a recuperarla. Marcó el ascenso definitivo de Prusia."
     },
     {
+     "titulo": "Statu quo y subsidios",
+     "nivel": "hecho",
+     "texto": "El 15 de febrero de 1763 se volvió al statu quo de 1756. Gran Bretaña dejó de subsidiar a Prusia tras la salida de Pitt y Francia había reducido a la mitad sus subsidios en 1758."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La fuente dedica una sola frase al tratado."
     }
    ],
    "vista": "politica"
@@ -65619,6 +66589,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de los Pirineos",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_los_Pirineos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Jeremy Black, «Pyrenees, Peace of the (1659)», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/peace-pyrenees",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -65650,9 +66625,14 @@ window.CRONO = {
      "texto": "La paz que cerró el frente hispano-francés de la guerra de los Treinta Años y consagró la hegemonía francesa. Se selló con el matrimonio de Luis XIV con María Teresa de Austria."
     },
     {
+     "titulo": "Cesiones y dote",
+     "nivel": "hecho",
+     "texto": "España cedió Artois y el Rosellón. La renuncia de María Teresa al trono iba ligada a una dote que España no pudo pagar, argumento que Francia usó para la guerra de Devolución. Black da peso a la derrota española de las Dunas (1658), con apoyo inglés a Francia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuantía de la dote y coste de la guerra."
     }
    ],
    "vista": "politica"
@@ -65678,6 +66658,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Treaty of Paris (1763)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Office of the Historian, Departamento de Estado de EE. UU., «Treaty of Paris, 1763» (serie retirada, sin mantenimiento)",
+      "url": "https://history.state.gov/milestones/1750-1775/treaty-of-paris",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -65705,9 +66690,14 @@ window.CRONO = {
      "texto": "El reparto colonial que dejó a Gran Bretaña como primera potencia ultramarina: Canadá y la India francesa pasaron a su órbita, y España cedió Florida. Francia quedó humillada y preparó la revancha."
     },
     {
+     "titulo": "Azúcar y deuda",
+     "nivel": "hecho",
+     "texto": "El Parlamento británico aprobó el tratado por 319 votos a 64. Francia recuperó Martinica, Guadalupe y Santa Lucía, preferidas por Choiseul por el azúcar; España recibió la Luisiana al oeste del Misisipi y cedió Florida a cambio de Cuba. Gran Bretaña había financiado la guerra con deuda."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quiénes eran los acreedores y qué intereses azucareros pesaron."
     }
    ],
    "vista": "politica"
@@ -65733,6 +66723,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Passarowitz",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Passarowitz",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. D. Windhausen, «Austro-Turkish Wars» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/austro-turkish-wars",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -65760,9 +66755,14 @@ window.CRONO = {
      "texto": "El máximo territorial austríaco en los Balcanes, que se perdió en parte en 1739 con el Tratado de Belgrado."
     },
     {
+     "titulo": "Ganancias austriacas",
+     "nivel": "hecho",
+     "texto": "Austria obtuvo el Banato, partes de Bosnia y Valaquia, el norte de Serbia y Belgrado."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cláusulas comerciales."
     }
    ],
    "vista": "politica"
@@ -65788,6 +66788,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Paz de Praga",
       "url": "https://es.wikipedia.org/wiki/Paz_de_Praga",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, R. F. Erickson y W. C. Schrader, «Peace of Prague» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/peace-prague",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -65815,9 +66820,14 @@ window.CRONO = {
      "texto": "El intento de cerrar el conflicto interno alemán con concesiones a los luteranos; no detuvo la guerra, que siguió como conflicto europeo hasta 1648."
     },
     {
+     "titulo": "Condiciones",
+     "nivel": "hecho",
+     "texto": "Compromiso entre Juan Jorge I de Sajonia y Fernando II: los bienes eclesiásticos disputados quedaban por 40 años en manos de quien los tenía el 12 de noviembre de 1627, en sustitución del Edicto de Restitución. Preveía un ejército imperial único y daba a Maximiliano de Baviera la dignidad electoral y la mayor parte del Palatinado. No trajo la paz: la guerra siguió trece años."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses económicos de los firmantes."
     }
    ],
    "vista": "politica"
@@ -65843,6 +66853,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Treaty of Rastatt",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Rastatt",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Mark C. Herman, «Treaties of Rastatt and Baden» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/treaties-rastatt-and-baden/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -65870,9 +66885,14 @@ window.CRONO = {
      "texto": "La pieza que faltaba para cerrar la guerra de sucesión española: Francia y Austria ajustaron sus diferencias después de Utrecht. Se asocia al equilibrio de poder europeo del XVIII."
     },
     {
+     "titulo": "El reparto",
+     "nivel": "hecho",
+     "texto": "Francia conservó Estrasburgo y Landau y devolvió Friburgo, Breisach y Kehl. Carlos VI recibió los Países Bajos españoles (con excepciones), Nápoles, Milán, Mantua, Cerdeña y los puertos toscanos. La falta de fondos había limitado las operaciones de Eugenio de Saboya."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses económicos en la negociación."
     }
    ],
    "vista": "politica"
@@ -67037,6 +68057,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Port-Royal des Champs",
       "url": "https://es.wikipedia.org/wiki/Port-Royal-des-Champs",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, L. Cognet y J. M. Gres-Gayer, «Port-Royal»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/port-royal",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -67064,9 +68089,14 @@ window.CRONO = {
      "texto": "El centro espiritual del jansenismo francés, ligado a las Petites écoles y a Pascal. Luis XIV lo mandó destruir en 1710 tras años de conflicto con Roma y con la corona."
     },
     {
+     "titulo": "Reforma y destrucción",
+     "nivel": "hecho",
+     "texto": "Mère Angélique impuso la reforma el 25 de septiembre de 1609; en 1709 se deportó a las últimas monjas y en 1711 Luis XIV mandó destruir los edificios."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Bienes de la abadía; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -67316,6 +68346,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pragmática Sanción de 1713",
       "url": "https://es.wikipedia.org/wiki/Pragm%C3%A1tica_Sanci%C3%B3n_de_1713",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. H. Grill, «Charles VI» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/charles-vi/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -67339,9 +68374,14 @@ window.CRONO = {
      "texto": "Carlos VI la promulga el 19-04-1713; no cambia la elección imperial."
     },
     {
+     "titulo": "El precio de las garantías",
+     "nivel": "hecho",
+     "texto": "Se anunció el 19 de abril de 1713. Para lograr apoyos, Carlos VI sacrificó la compañía comercial de Oriente (1731) ante ingleses y neerlandeses y cambió Nápoles y Sicilia por Parma y Piacenza para obtener la aprobación española, según el autor. Murió el 20 de octubre de 1740."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el contexto de la guerra de Sucesión Española y cómo se logró que las potencias la aceptaran y una segunda fuente."
+     "texto": "Comprobar el canje de territorios y la compañía con una fuente específica."
     }
    ],
    "vista": "politica"
@@ -67369,6 +68409,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Presbiterianismo",
       "url": "https://es.wikipedia.org/wiki/Presbiterianismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Reformed-Presbyterian Family», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/reformed-presbyterian-family",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -67396,9 +68441,14 @@ window.CRONO = {
      "texto": "El sistema de gobierno eclesiástico por ancianos y asambleas, nacido de Calvino y desarrollado en Escocia. Fue la confesión dominante en Escocia y una fuerza política en la guerra civil inglesa."
     },
     {
+     "titulo": "De Ginebra a Escocia",
+     "nivel": "hecho",
+     "texto": "Calvino publicó la Institución en 1536; Knox estableció el presbiterianismo en Escocia en 1560; la Confesión de Westminster es de 1647-1648."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Bienes y poder en Escocia."
     }
    ],
    "vista": "religion"
@@ -67733,6 +68783,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Primer Gran Despertar",
       "url": "https://es.wikipedia.org/wiki/Primer_Gran_Despertar",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, K. S. Latourette, «Great Awakening»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/great-awakening",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -67756,9 +68811,14 @@ window.CRONO = {
      "texto": "Entre 1730 y 1749 el avivamiento recorre la Europa protestante, el Reino Unido y las colonias, y renueva la piedad individual."
     },
     {
+     "titulo": "Predicadores",
+     "nivel": "hecho",
+     "texto": "Jonathan Edwards predicó un despertar en Northampton en 1734 y George Whitefield recorrió las colonias en 1739-1740."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan sus figuras y su relación con el metodismo y una segunda fuente."
+     "texto": "Efectos sociales y económicos."
     }
    ],
    "vista": "religion"
@@ -67867,6 +68927,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Templo de Salomón",
       "url": "https://es.wikipedia.org/wiki/Templo_de_Salom%C3%B3n",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, K. J. Udd, «Temple of Jerusalem» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/temple-jerusalem/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -67894,9 +68959,14 @@ window.CRONO = {
      "texto": "El centro del culto de Israel según la Biblia: el edificio del Arca, el Sanctasanctórum y el sacrificio del Día de la Expiación. Su destrucción marcó el inicio del exilio."
     },
     {
+     "titulo": "Construcción y fin",
+     "nivel": "hecho",
+     "texto": "El artículo fecha la construcción por Salomón entre 966 y 959 a. C. y la destrucción por Nabucodonosor II en 587 o 586."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La arqueología no ha confirmado el templo de Salomón; se acepta que había una estructura ritual en el Monte del Templo en época del asedio babilónico, pero no su autoría ni su tamaño."
+     "texto": "La fuente sigue el relato bíblico para la construcción; evidencia arqueológica."
     }
    ],
    "vista": "religion"
@@ -68489,15 +69559,20 @@ window.CRONO = {
     "texto": "fines del XVI – fines del XVII",
     "fuente": "oficial"
    },
-   "resumen": "Doctrina de teología moral que permite obrar con libertad si hay una posibilidad, aunque sea pequeña, de que el resultado sea bueno; defendida por jesuitas y criticada por los jansenistas.",
+   "resumen": "Doctrina de teología moral según la cual, ante una duda de conciencia, se puede seguir una opinión verdaderamente probable a favor de la libertad, aunque la contraria lo sea más; defendida sobre todo por jesuitas y criticada por los jansenistas.",
    "segun": [],
    "oficial": {
-    "resumen": "El probabilismo es una doctrina de teología y filosofía moral cristiana basada en la idea de que es justificado realizar una acción, aun en contra de la opinión general o del consenso social, si hay una posibilidad, aunque sea pequeña, de que sus resultados posteriores sean buenos, optando así por la libertad. Se desarrolló en el ambiente escolástico español de la Escuela de Salamanca entre finales del siglo XVI y finales del XVII, y lo defendieron sobre todo teólogos jesuitas, que lo propagaron por Europa y América. Su decadencia definitiva llegó en el siglo XVIII, cuando lo criticaron duramente los jansenistas y Blaise Pascal en sus Cartas provinciales.",
+    "resumen": "El probabilismo es una doctrina de teología y filosofía moral cristiana según la cual, ante una duda de conciencia, se puede seguir una opinión verdaderamente probable a favor de la libertad, aunque la opinión contraria sea más probable. Se desarrolló en el ambiente escolástico español de la Escuela de Salamanca entre finales del siglo XVI y finales del XVII, y lo defendieron sobre todo teólogos jesuitas, que lo propagaron por Europa y América. Su decadencia definitiva llegó en el siglo XVIII, cuando lo criticaron duramente los jansenistas y Blaise Pascal en sus Cartas provinciales.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Probabilismo",
       "url": "https://es.wikipedia.org/wiki/Probabilismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, F. J. Connell, «Probabilism»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/probabilism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -68525,9 +69600,14 @@ window.CRONO = {
      "texto": "Un método de moral práctica que daba peso a la libertad del sujeto frente a la norma probable. La disputa con el jansenismo y Pascal lo convirtió en un debate central del catolicismo del XVII."
     },
     {
+     "titulo": "La regla",
+     "nivel": "hecho",
+     "texto": "Ante una duda de conciencia permite seguir una opinión verdaderamente probable a favor de la libertad aunque la contraria lo sea más; sus principales exponentes fueron teólogos jesuitas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente es doctrinal y no da fechas: el periodo descansa solo en la primera."
     }
    ],
    "vista": "religion"
@@ -68605,6 +69685,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Congregation for the Evangelization of Peoples",
       "url": "https://en.wikipedia.org/wiki/Congregation_for_the_Evangelization_of_Peoples",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, «China, Christianity in», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/china-christianity",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -68632,9 +69717,14 @@ window.CRONO = {
      "texto": "El organismo que centralizó las misiones católicas en la época de la expansión europea. Su sede, en el Palazzo Ferratini, contó con Bernini y Borromini."
     },
     {
+     "titulo": "En China",
+     "nivel": "hecho",
+     "texto": "Creada por Gregorio XV en 1622, desde el siglo XVII intervino en China frente al patronato portugués: envió vicarios apostólicos (1660) y nombró al primer obispo chino, consagrado en 1685."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Rentas de la congregación; fuente católica."
     }
    ],
    "vista": "religion"
@@ -69142,6 +70232,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Puritanismo",
       "url": "https://es.wikipedia.org/wiki/Puritanismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, M. J. Havran y otros, «Puritans», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/puritans",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -69173,9 +70268,14 @@ window.CRONO = {
      "texto": "El ala radical del protestantismo inglés, calvinista y hostil al ceremonial católico, que dominó la política durante la guerra civil y el Protectorado y luego se refugió en las denominaciones inconformistas y en Nueva Inglaterra."
     },
     {
+     "titulo": "Quiénes eran",
+     "nivel": "hecho",
+     "texto": "Jacobo I destituyó a unos 300 clérigos; unos 20.000 emigraron a Nueva Inglaterra en los años 1630. Muchos eran de la clase mercantil y profesional."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Financiación de las compañías colonizadoras."
     }
    ],
    "vista": "religion"
@@ -69380,6 +70480,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Chinese Rites controversy",
       "url": "https://en.wikipedia.org/wiki/Chinese_Rites_controversy",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, P. D. T. Vo, «Chinese Rites Controversy»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/chinese-rites-controversy",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -69407,9 +70512,14 @@ window.CRONO = {
      "texto": "Uno de los grandes conflictos misioneros de la época moderna: la adaptación jesuita al contexto chino frente a la rigidez de otras órdenes. Roma acabó prohibiendo los ritos y la decisión no se revisó hasta 1939."
     },
     {
+     "titulo": "Cronología",
+     "nivel": "hecho",
+     "texto": "Decreto aprobado por Inocencio X en 1645, decreto de Clemente XI en 1704 y bulas de 1715 y 1742; Kangxi expulsó en 1706 a los misioneros contrarios a los ritos; Pío XII cerró la cuestión en 1939."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses comerciales y de las órdenes; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -69435,6 +70545,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Quietismo",
       "url": "https://es.wikipedia.org/wiki/Quietismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, T. K. Connolly, «Quietism»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/quietism",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -69454,9 +70569,14 @@ window.CRONO = {
      "texto": "Molinos publica en 1675 su guía y Inocencio XI condena sus ideas en 1687."
     },
     {
+     "titulo": "La condena",
+     "nivel": "hecho",
+     "texto": "La doctrina de Molinos fue condenada por el Santo Oficio y por la constitución «Caelestis Pastor» de Inocencio XI (20 de noviembre de 1687)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el proceso a Molinos y su relación con los jesuitas y la Inquisición y una segunda fuente."
+     "texto": "Proceso y apoyos; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -69716,6 +70836,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Rebelión de Túpac Amaru II",
       "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_T%C3%BApac_Amaru_II",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia of Western Colonialism since 1450 (Gale), en Encyclopedia.com, «Túpac Amaru, Rebellion of»",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/tupac-amaru-rebellion",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -69739,9 +70864,14 @@ window.CRONO = {
      "texto": "La mayor insurrección indígena de la América colonial, detonada por las reformas fiscales borbónicas y reprimida con una dureza ejemplar."
     },
     {
+     "titulo": "Impuestos y reparto",
+     "nivel": "hecho",
+     "texto": "El 10 de noviembre de 1780 se ejecutó al corregidor Antonio de Arriaga. Pesaban dos subidas de la alcabala en los años 1770, nuevas aduanas (Arequipa, La Paz, Cochabamba), el reparto forzoso de mercancías, a veces al doble o triple de la cuota legal, y la mita de Potosí. Las estimaciones que recoge hablan de unos cien mil muertos en el conjunto de las sublevaciones (Túpac Amaru, Túpac Katari y los Katari)."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quién cobraba el reparto y desarrollo de la represión."
     }
    ],
    "vista": "politica"
@@ -70014,6 +71144,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Recusación (religión)",
       "url": "https://es.wikipedia.org/wiki/Recusaci%C3%B3n_(religi%C3%B3n)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia y diccionarios Oxford, «Recusants», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/recusants",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -70041,9 +71176,14 @@ window.CRONO = {
      "texto": "El mecanismo legal que convirtió la fidelidad católica en delito: multas, incapacidades y persecución durante los siglos XVI a XVIII."
     },
     {
+     "titulo": "Las multas",
+     "nivel": "hecho",
+     "texto": "La ley de 1559 obligó a asistir a la Iglesia de Inglaterra; en 1581 la multa subió a 20 libras por mes lunar; el delito se abolió en 1791."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cuánto recaudó la Corona."
     }
    ],
    "vista": "religion"
@@ -70781,6 +71921,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reino de Israel",
       "url": "https://es.wikipedia.org/wiki/Reino_de_Israel",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, R. D. Haak, «Israel in the Ancient World» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/israel-ancient-world",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -70808,9 +71953,14 @@ window.CRONO = {
      "texto": "El reino del norte, con capital en Samaria, más rico y poblado que Judá. Su conquista por Asiria en 722 a.C. dio lugar a la primera gran deportación."
     },
     {
+     "titulo": "Comercio y poder",
+     "nivel": "hecho",
+     "texto": "Más rico que Judá, estaba en las rutas entre Egipto y Mesopotamia; el control del comercio daba riqueza y los omridas sellaban alianzas con matrimonios. Ajab combatió en Qarqar (853 a. C.). Asiria lo anexionó hacia el 722-721 a. C."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Tributos pagados a Asiria."
     }
    ],
    "vista": "politica"
@@ -70838,6 +71988,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reino de Judá",
       "url": "https://es.wikipedia.org/wiki/Reino_de_Jud%C3%A1",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, R. D. Haak, «Israel in the Ancient World» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/israel-ancient-world",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -70865,9 +72020,14 @@ window.CRONO = {
      "texto": "El reino del sur, con Jerusalén y el Templo, que sobrevivió a Asiria pero cayó ante Babilonia en 587/586 a.C."
     },
     {
+     "titulo": "El reino del sur",
+     "nivel": "hecho",
+     "texto": "Más aislado y con menos recursos que Israel. Ezequías reinó hacia 715-701 a. C. Jerusalén cayó ante Babilonia en 598 y en 587/586 a. C.; el regreso de exiliados empezó hacia el 538."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su origen, extensión e identidad cultural siguen debatiéndose; la ficha recoge las dos posiciones."
+     "texto": "Economía y tributos."
     }
    ],
    "vista": "politica"
@@ -71592,6 +72752,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Restauración inglesa",
       "url": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_inglesa",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, H. L. Stansell y C. W. Potter Jr., «Restoration of Charles II» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/restoration-charles-ii",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -71623,9 +72788,14 @@ window.CRONO = {
      "texto": "El regreso de los Estuardo y del teatro, la corte y la Iglesia de Inglaterra, con un rey que ya no pudo gobernar sin el Parlamento. Abrió el camino a la Revolución Gloriosa."
     },
     {
+     "titulo": "Las promesas de Breda",
+     "nivel": "hecho",
+     "texto": "Monck restauró el Parlamento Largo y Carlos II entró en Londres el 29 de mayo de 1660. La Declaración de Breda dejaba al Parlamento los atrasos a los soldados, las reclamaciones de propiedades realistas y la tolerancia religiosa. Monck fue hecho duque de Albemarle."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Reparto efectivo de tierras e ingresos de la Corona."
     }
    ],
    "vista": "politica"
@@ -72278,6 +73448,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución brabanzona",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_brabanzona",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Peter Pierson, «Netherlands, Southern», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/netherlands-southern",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -72305,9 +73480,14 @@ window.CRONO = {
      "texto": "Una revolución conservadora y católica contra el reformismo ilustrado de Viena, que creó un Estado belga efímero."
     },
     {
+     "titulo": "El subsidio",
+     "nivel": "hecho",
+     "texto": "En 1788 los Estados de Brabante y Henao negaron el subsidio anual a José II; en 1789 el emperador los suprimió y estalló la revuelta; Austria recuperó el poder por la fuerza a finales de 1790."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quién financió a los insurrectos."
     }
    ],
    "vista": "politica"
@@ -72535,6 +73715,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución liejense",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_liejense",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Éric Toussaint, «Liège Revolution: 1789-1794» (CADTM)",
+      "url": "https://www.cadtm.org/Liege-Revolution-1789-1794",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -72558,9 +73743,14 @@ window.CRONO = {
      "texto": "Una revolución urbana y antiepiscopal que abolió el principado y lo integró en la órbita francesa."
     },
     {
+     "titulo": "Los hechos",
+     "nivel": "hecho",
+     "texto": "El 18 de agosto de 1789 se tomaron el ayuntamiento y la ciudadela; el príncipe-obispo huyó a Tréveris; la intervención del Imperio acabó con ella en enero de 1791."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Fuente de una organización militante (CADTM); anexión a Francia y contribuciones (no leídas)."
     }
    ],
    "vista": "politica"
@@ -72643,6 +73833,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Revolt of the Comuneros (New Granada)",
       "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros_(New_Granada)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Lifeder, Joaquín Montano, «Revolución de los comuneros» (divulgación)",
+      "url": "https://www.lifeder.com/revolucion-de-los-comuneros/",
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Richard Stoller, «Comunero Revolt (New Granada)», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/comunero-revolt-new-granada",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -72666,9 +73866,19 @@ window.CRONO = {
      "texto": "Una revuelta fiscal y antimonárquica que mostró el descontento criollo y popular con el reformismo borbónico en América."
     },
     {
+     "titulo": "Levantamiento y capitulaciones",
+     "nivel": "hecho",
+     "texto": "Empezó el 16 de marzo de 1781 en El Socorro, contra las nuevas tasas del estanco. El artículo habla de unas 20.000 personas camino de Bogotá y de 36 condiciones, entre ellas rebajar impuestos y liberar el tabaco; se firmaron las Capitulaciones de Zipaquirá, que el virreinato anuló. José Antonio Galán fue ahorcado en 1782."
+    },
+    {
+     "titulo": "Las capitulaciones, según una fuente académica",
+     "nivel": "hecho",
+     "texto": "El 5 de junio de 1781 se firmaron en Zipaquirá 34 artículos sobre alcabala, tributos, estancos de tabaco y aguardiente y el envío de dinero público a Bogotá. Galán fue capturado en octubre y ejecutado en febrero de 1782."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La cifra de artículos varía según la fuente (34, 35 o 36)."
     }
    ],
    "vista": "politica"
@@ -74317,6 +75527,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Malabar rites",
       "url": "https://en.wikipedia.org/wiki/Malabar_rites",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, «Indian Rites Controversy», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/indian-rites-controversy",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -74344,9 +75559,14 @@ window.CRONO = {
      "texto": "La versión india de la querella de los ritos: la adaptación jesuita a las costumbres locales frente a la rigidez de otras órdenes, resuelta por Roma con la prohibición."
     },
     {
+     "titulo": "Decretos",
+     "nivel": "hecho",
+     "texto": "Gregorio XV falló a favor de Nobili en 1623; Tournon condenó 16 puntos en 1704; Benedicto XIV exigió juramento en 1744, dispensado en 1940."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Intereses de las órdenes y del patronato; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -75983,6 +77203,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Santo Sínodo",
       "url": "https://es.wikipedia.org/wiki/Santo_S%C3%ADnodo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, J. Papin, «Holy Synod»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/holy-synod",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -76010,9 +77235,14 @@ window.CRONO = {
      "texto": "La pieza central de la reforma eclesiástica de Pedro el Grande: la Iglesia rusa pasó a ser gobernada por un colegio dependiente del zar, no por un patriarca."
     },
     {
+     "titulo": "Sustituir al patriarca",
+     "nivel": "hecho",
+     "texto": "Pedro el Grande lo instituyó el 25 de enero de 1721 en lugar del patriarcado, restaurado en noviembre de 1917 con Tijón."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Bienes de la Iglesia rusa."
     }
    ],
    "vista": "religion"
@@ -76927,6 +78157,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Segundo Gran Despertar",
       "url": "https://es.wikipedia.org/wiki/Segundo_Gran_Despertar",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Leo P. Hirrel, «Awakening, Second», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/awakening-second",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -76954,9 +78189,14 @@ window.CRONO = {
      "texto": "La segunda ola de avivamiento americano, que transformó el paisaje religioso de Estados Unidos y vinculó la evangelización con la reforma social."
     },
     {
+     "titulo": "Hitos",
+     "nivel": "hecho",
+     "texto": "Primeros indicios en Connecticut en los años 1790; reunión campestre de Cane Ridge en 1801; Finney tuvo gran éxito en Rochester en 1830-1831."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Financiación y efectos sociales."
     }
    ],
    "vista": "religion"
@@ -77035,6 +78275,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Segundo Templo",
       "url": "https://es.wikipedia.org/wiki/Segundo_Templo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. R. Rosenbloom, «Jews Return from the Babylonian Captivity» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/jews-return-babylonian-captivity/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -77062,9 +78307,14 @@ window.CRONO = {
      "texto": "El centro del judaísmo durante Medio Milenio: reconstruido por los repatriados, ampliado por Herodes y destruido por Tito. Su pérdida dio paso al judaísmo rabínico."
     },
     {
+     "titulo": "Del regreso a la destrucción",
+     "nivel": "hecho",
+     "texto": "El templo se terminó hacia el 516 a. C. y los romanos lo destruyeron en el 70 d. C."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Economía del templo."
     }
    ],
    "vista": "religion"
@@ -77344,6 +78594,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Concilio de Jerusalén (1672)",
       "url": "https://es.wikipedia.org/wiki/Concilio_de_Jerusal%C3%A9n_(1672)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Concise Oxford Dictionary of World Religions, «Jerusalem, Synod of»",
+      "url": "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/jerusalem-synod",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -77367,9 +78622,14 @@ window.CRONO = {
      "texto": "El concilio que fijó la posición ortodoxa frente a las confesiones protestantes y calvinistas, en plena disputa teológica con Occidente."
     },
     {
+     "titulo": "Contra el calvinismo",
+     "nivel": "hecho",
+     "texto": "Lo convocó en 1672 el patriarca Dositeo para rechazar las simpatías calvinistas de Cirilo Lucar."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La entrada es muy breve."
     }
    ],
    "vista": "religion"
@@ -77396,6 +78656,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Sínodo de Pistoya",
       "url": "https://es.wikipedia.org/wiki/S%C3%ADnodo_de_Pistoya",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, B. Matteucci, «Ricci, Scipione de’»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ricci-scipione-de",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -77423,9 +78688,14 @@ window.CRONO = {
      "texto": "Un intento de reforma de la Iglesia desde dentro, con apoyo del gran duque de Toscana, que Roma condenó. Es una de las últimas expresiones del jansenismo y del reformismo católico del XVIII."
     },
     {
+     "titulo": "Ricci y el gran duque",
+     "nivel": "hecho",
+     "texto": "Los decretos del sínodo de 1786 fueron desautorizados por los obispos toscanos en Florencia (1787); Ricci, apoyado por el gran duque Leopoldo, dimitió en 1791."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Bienes y rentas afectados; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -77922,6 +79192,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Sociedad Religiosa de los Amigos",
       "url": "https://es.wikipedia.org/wiki/Sociedad_Religiosa_de_los_Amigos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Compilación Gale, «Quakers», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/quakers",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -77949,9 +79224,14 @@ window.CRONO = {
      "texto": "Un movimiento religioso radical que rechazaba la jerarquía, el juramento y la guerra, y que tuvo un peso desproporcionado en el comercio y la banca británicos."
     },
     {
+     "titulo": "Pensilvania y comercio",
+     "nivel": "hecho",
+     "texto": "William Penn fundó Filadelfia en 1682 como refugio. Desde 1756 dejaron de tener la mayoría en la asamblea de Pensilvania. Según la página, redes familiares cuáqueras dominaban el comercio y el transporte marítimo de Filadelfia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Orígenes ingleses (no leídos en la parte consultada)."
     }
    ],
    "vista": "religion"
@@ -80451,6 +81731,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Test Act",
       "url": "https://es.wikipedia.org/wiki/Test_Act",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, E. P. Keleher y W. Sacket, «Glorious Revolution» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/glorious-revolution/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -80478,9 +81763,14 @@ window.CRONO = {
      "texto": "El marco legal que durante siglo y medio apartó a católicos y disidentes de los cargos públicos y de las universidades."
     },
     {
+     "titulo": "Qué exigían",
+     "nivel": "hecho",
+     "texto": "Las Test Acts de 1673 y 1678 obligaban a quien ocupara un cargo a comulgar según el rito anglicano; Jacobo II, sin lograr derogarlas, dispensó de sus penas mediante un fallo judicial."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Efecto sobre cargos y rentas."
     }
    ],
    "vista": "religion"
@@ -81386,6 +82676,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Toma de la Bastilla",
       "url": "https://es.wikipedia.org/wiki/Toma_de_la_Bastilla",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, M. Issitt, «French Revolution (1787-99)» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/french-revolution-1787-99",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -81413,9 +82708,14 @@ window.CRONO = {
      "texto": "El asalto a una prisión casi vacía que se convirtió en el símbolo de la Revolución. La destitución de Necker el 11 de julio fue uno de los detonantes."
     },
     {
+     "titulo": "El asalto",
+     "nivel": "hecho",
+     "texto": "Un grupo armado tomó el 14 de julio de 1789 la fortaleza, símbolo de la monarquía. Antes, las guerras de los Siete Años y de independencia americana habían dejado al Estado en apuros y subido los impuestos."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Quién armó y financió a los asaltantes. La fuente es un panorama general."
     }
    ],
    "vista": "politica"
@@ -82009,6 +83309,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Belgrado",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Belgrado",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. D. Windhausen, «Austro-Turkish Wars» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/austro-turkish-wars",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -82036,9 +83341,14 @@ window.CRONO = {
      "texto": "El retroceso austríaco en los Balcanes frente a la expansión rusa: Viena perdió Belgrado y Oltenia mientras San Petersburgo ganaba posición en el mar de Azov."
     },
     {
+     "titulo": "La pérdida",
+     "nivel": "hecho",
+     "texto": "Tras la derrota de Krotzka (julio de 1739), Austria devolvió a los turcos Belgrado y la Valaquia menor."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Papel de la mediación francesa y de Rusia."
     }
    ],
    "vista": "politica"
@@ -82120,6 +83430,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Campo Formio",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Campo_Formio",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, T. T. Lewis, «Early Wars of the French Revolution» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/early-wars-french-revolution/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -82147,9 +83462,14 @@ window.CRONO = {
      "texto": "La paz que consagró las conquistas francesas en Italia y Bélgica, y el reparto de Venecia que dejó a Austria una cabeza de puente en Italia."
     },
     {
+     "titulo": "El reparto",
+     "nivel": "hecho",
+     "texto": "Bonaparte firmó en octubre de 1797 sin seguir al Directorio; Francia obtuvo Bélgica, Saboya, Niza y la orilla izquierda del Rin, y Austria tierras en el norte de Italia y los Balcanes."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Indemnizaciones y botín."
     }
    ],
    "vista": "politica"
@@ -82175,6 +83495,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Paz de Karlowitz",
       "url": "https://es.wikipedia.org/wiki/Paz_de_Karlowitz",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Gavin R. G. Hambly, «Holy League of 1684-1699» (2022)",
+      "url": "https://ebsco.com/research-starters/history/holy-league-1684-1699",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -82202,9 +83527,14 @@ window.CRONO = {
      "texto": "El tratado que confirmó el retroceso otomano en Europa central y el ascenso de Austria como potencia danubiana."
     },
     {
+     "titulo": "La Liga y el reparto",
+     "nivel": "hecho",
+     "texto": "La Liga Santa nació en 1684 (emperador, Polonia y Venecia; Moscovia en 1686); en 1683 Inocencio XI había enviado fondos para el ejército polaco de Sobieski. En Karlowitz los Habsburgo obtuvieron Hungría y Transilvania, salvo el Banato de Temesvár; Venecia, partes de Dalmacia y por poco tiempo el Peloponeso; Polonia, Podolia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Coste y financiación de la guerra."
     }
    ],
    "vista": "politica"
@@ -82342,6 +83672,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Madrid (1750)",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Madrid_(1750)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "S. H. Burkholder, «Madrid, Treaty of (1750)», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/madrid-treaty-1750",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -82365,9 +83700,14 @@ window.CRONO = {
      "texto": "El reparto que dibujó el Brasil moderno: Portugal ganó el interior amazónico y España aseguró la cuenca del Plata, con intercambios de territorios."
     },
     {
+     "titulo": "El canje",
+     "nivel": "hecho",
+     "texto": "Portugal cedió Colonia, centro de contrabando, a cambio de otros territorios y del traslado de siete misiones jesuíticas con unos 30.000 guaraníes, que resistieron. Se anuló en 1761."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Valor económico de lo canjeado. La fuente da la firma el 3 de enero y otra el 13."
     }
    ],
    "vista": "politica"
@@ -82440,6 +83780,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratados de Nimega",
       "url": "https://es.wikipedia.org/wiki/Tratados_de_Nimega",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, M. C. Herman, «Treaties of Nijmegen» (2022)",
+      "url": "https://www.ebsco.com/research-starters/military-history-and-science/treaties-nijmegen/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -82467,9 +83812,14 @@ window.CRONO = {
      "texto": "La paz que consolidó las conquistas de Luis XIV en el norte y el este, y que dejó a Francia como primera potencia militar y comercial de Europa."
     },
     {
+     "titulo": "Varios tratados y aranceles",
+     "nivel": "hecho",
+     "texto": "Paz con los neerlandeses el 10 de agosto de 1678, con España el 17 de septiembre y con el emperador en febrero de 1679. Francia revocó los aranceles de 1664 y 1667 a favor de los neerlandeses, muy endeudados, y obtuvo el Franco Condado."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cifras de deuda."
     }
    ],
    "vista": "politica"
@@ -82583,6 +83933,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Rijswijk",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Rijswijk",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Mark C. Herman, «War of the Grand Alliance» (2019)",
+      "url": "https://www.ebsco.com/research-starters/history/war-grand-alliance/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -82610,9 +83965,14 @@ window.CRONO = {
      "texto": "El tratado que reconoció a Guillermo III como rey de Inglaterra y devolvió a Lorena y las ganancias del Rin, aunque mantuvo Alsacia en manos francesas. No resolvió la sucesión española."
     },
     {
+     "titulo": "Cláusulas",
+     "nivel": "hecho",
+     "texto": "Francia evacuó Cataluña y conservó Alsacia; Luis XIV reconoció a Guillermo III y los neerlandeses obtuvieron concesiones comerciales."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Detalle de las concesiones."
     }
    ],
    "vista": "politica"
@@ -82922,6 +84282,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tratado de Viena (1738)",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Viena_(1738)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, M. Daigle-Williamson, «War of the Polish Succession» (2023)",
+      "url": "https://www.ebsco.com/research-starters/history/war-polish-succession/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -82953,9 +84318,14 @@ window.CRONO = {
      "texto": "El reparto dinástico que llevó Lorena a Francia, Toscana a los Habsburgo-Lorena y Nápoles y Sicilia a los Borbones españoles."
     },
     {
+     "titulo": "El canje",
+     "nivel": "hecho",
+     "texto": "Firmado el 18 de noviembre de 1738: Estanislao renunció al trono a cambio de Lorena, que pasaría a Francia a su muerte, y el duque de Lorena recibió Toscana."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cláusulas económicas."
     }
    ],
    "vista": "politica"
@@ -83180,6 +84550,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tregua de Ratisbona",
       "url": "https://es.wikipedia.org/wiki/Tregua_de_Ratisbona",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Deutschlandmuseum (Berlín), «Standstill in Regensburg» (efeméride)",
+      "url": "https://www.deutschlandmuseum.de/en/history/calendar/1684-08-15-standstill-in-regensburg/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -83207,9 +84582,14 @@ window.CRONO = {
      "texto": "Una pausa que consolidó de facto las anexiones de Luis XIV en Alsacia y el Rin, sin resolver el fondo del conflicto."
     },
     {
+     "titulo": "La tregua",
+     "nivel": "hecho",
+     "texto": "El 15 de agosto de 1684 se firmó una tregua de veinte años; el Imperio no reconoció los cambios territoriales, pero aceptó la administración francesa de Alsacia, Estrasburgo incluida, y Lorena."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "La segunda fuente es una efeméride breve."
     }
    ],
    "vista": "politica"
@@ -85997,6 +87377,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Viejos creyentes",
       "url": "https://es.wikipedia.org/wiki/Viejos_creyentes",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "J. Eugene Clay y otros, «Old Believers», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/christianity-general/old-believers",
+      "consultado": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/"
      }
     ]
    },
@@ -86024,9 +87409,14 @@ window.CRONO = {
      "texto": "El cisma ruso del siglo XVII: los que no aceptaron los cambios en los libros y ritos se separaron de la Iglesia oficial y sobrevivieron en comunidades perseguidas."
     },
     {
+     "titulo": "Del cisma al levantamiento del anatema",
+     "nivel": "hecho",
+     "texto": "Nikon empezó a revisar la liturgia en 1653; el concilio de 1666-1667 anatematizó a los disidentes; la Iglesia rusa levantó los anatemas en 1971."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Impuestos especiales contra ellos (no leídos). Discrepancia: la ficha da la reforma de Nikon en 1654 y la segunda fuente la inicia en 1653."
     }
    ],
    "vista": "religion"
@@ -89273,6 +90663,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alejandro VII",
       "url": "https://es.wikipedia.org/wiki/Alejandro_VII",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, J. S. Brusher, «Alexander VII»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alexander-vii-pope",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -89292,9 +90687,14 @@ window.CRONO = {
      "texto": "Fue papa entre 1655 y 1667."
     },
     {
+     "titulo": "Pontificado",
+     "nivel": "hecho",
+     "texto": "Papa de 1655 a 1667 (Fabio Chigi, de Siena), antes nuncio en Colonia y presente en las negociaciones de Münster; reforzó Propaganda Fide y encargó la columnata de Bernini."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su familia y su política y una segunda fuente."
+     "texto": "Nepotismo y finanzas; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -93030,6 +94430,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Catalina II de Rusia",
       "url": "https://es.wikipedia.org/wiki/Catalina_II_de_Rusia",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, C. D. Akerley, «Catherine the Great» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/catherine-great/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -93057,9 +94462,14 @@ window.CRONO = {
      "texto": "Toma el poder el 28-06-1762 y reina hasta 1796."
     },
     {
+     "titulo": "Economía y siervos",
+     "nivel": "hecho",
+     "texto": "Abolió la mayoría de los monopolios estatales, autorizó exportar grano y creó en 1765 la Sociedad Económica Libre. Se apoyó en la nobleza y no cambió la situación de los siervos; a finales de siglo el campesinado era el 90 % de la población."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan la servidumbre, los repartos de Polonia y las finanzas del imperio y una segunda fuente."
+     "texto": "Hacienda, deuda y guerras."
     }
    ],
    "vista": "politica"
@@ -93492,6 +94902,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ciro el Grande",
       "url": "https://es.wikipedia.org/wiki/Ciro_el_Grande",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, J. M. Lawrence, «Cyrus the Great» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/cyrus-great",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -93515,9 +94930,14 @@ window.CRONO = {
      "texto": "El fundador del Imperio persa que acabó con Babilonia y devolvió a los judíos a su tierra, con el edicto que permitió reconstruir el Templo."
     },
     {
+     "titulo": "Conquistas",
+     "nivel": "hecho",
+     "texto": "Gobernaba a los persas hacia el 559 a. C., tomó Media hacia el 550, venció a Creso en el 546 y tomó Babilonia en el 539. El artículo destaca la restauración de cultos locales."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Tributos y tesoro: la fuente no da cifras."
     }
    ],
    "vista": "politica"
@@ -97418,6 +98838,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Federico II el Grande",
       "url": "https://es.wikipedia.org/wiki/Federico_II_el_Grande",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "James D. Hardy Jr., «Frederick II (Prussia)», en Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/history/german-history-biographies/frederick-ii-prussia",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -97441,9 +98866,14 @@ window.CRONO = {
      "texto": "Reina de 1740 a 1786 y sale airoso de la guerra de los Siete Años."
     },
     {
+     "titulo": "Silesia y hacienda",
+     "nivel": "hecho",
+     "texto": "Ocupó Silesia en 1740 y la conservó en 1748 y 1763. Creó un banco estatal en 1766 y reorganizó el sistema fiscal en 1776; los fondos estatales invertidos llegaron a 60 millones de táleros en 1786. El código legal protegía la propiedad y mantenía la servidumbre."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su vida, su relación con Voltaire y su política económica y una segunda fuente."
+     "texto": "Financiación de las guerras (subsidios, moneda)."
     }
    ],
    "vista": "politica"
@@ -101315,6 +102745,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guillermo III de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Guillermo_III_de_Inglaterra",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, W. R. Stacy, «William III» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/william-iii/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -101342,9 +102777,14 @@ window.CRONO = {
      "texto": "Es estatúder holandés desde 1672 y rey de Inglaterra desde 1689; reina con María II hasta 1694 y solo hasta 1702."
     },
     {
+     "titulo": "Crédito público y Parlamento",
+     "nivel": "hecho",
+     "texto": "Con él se creó un nuevo sistema de crédito público y creció la burocracia; el coste de la guerra de los Nueve Años obligó a reunir el Parlamento cada año, lo que limitó a la Corona. Murió el 19 de marzo de 1702."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan la financiación de la invasión de 1688 y el papel de la banca de Ámsterdam y una segunda fuente."
+     "texto": "El Banco de Inglaterra y quiénes prestaron."
     }
    ],
    "vista": "politica"
@@ -103026,6 +104466,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Herodes I el Grande",
       "url": "https://es.wikipedia.org/wiki/Herodes_I_el_Grande",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, L. J. Greenspoon, «Herod the Great» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/herod-great",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -103049,9 +104494,14 @@ window.CRONO = {
      "texto": "El rey cliente de Roma que reconstruyó el Templo y convirtió Judea en un Estado próspero y vigilado, con obras públicas enormes y una reputación de crueldad."
     },
     {
+     "titulo": "Dinero y Roma",
+     "nivel": "hecho",
+     "texto": "El Senado romano lo proclamó rey en el 40 a. C. y recuperó Jerusalén hacia el 37. Aseguraba a Roma impuestos y tributos; sus años prósperos (28-13 a. C.) trajeron grandes obras como Cesarea. Augusto fue beneficiario principal de su testamento. Murió en el 4 a. C."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Cifras de ingresos."
     }
    ],
    "vista": "politica"
@@ -104032,6 +105482,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Inocencio X",
       "url": "https://es.wikipedia.org/wiki/Inocencio_X",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, J. S. Brusher, «Innocent X»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/innocent-x-pope",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -104059,9 +105514,14 @@ window.CRONO = {
      "texto": "Fue papa de 1644 a 1655 y condenó las tesis de Jansenio."
     },
     {
+     "titulo": "Pontificado",
+     "nivel": "hecho",
+     "texto": "Papa de 1644 a 1655 (Pamfili); condenó las cinco proposiciones jansenistas (1653) y rechazó la paz de Westfalia. Su cuñada Olimpia tuvo gran influencia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan la bula contra el jansenismo y su postura ante Westfalia y una segunda fuente."
+     "texto": "Fortuna de la familia; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -105558,6 +107018,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Jacques Necker",
       "url": "https://es.wikipedia.org/wiki/Jacques_Necker",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Frederic M. Crawford, «Jacques Necker» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/jacques-necker",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -105585,9 +107050,14 @@ window.CRONO = {
      "texto": "El banquero que intentó ordenar las cuentas de la monarquía francesa y hacerlas públicas. Su destitución el 11 de julio de 1789 encendió París y precipitó la toma de la Bastilla."
     },
     {
+     "titulo": "Cargos y caídas",
+     "nivel": "hecho",
+     "texto": "Director del Tesoro en 1776 y ministro de Finanzas en 1777; publicó el «Compte rendu au roi» en 1781 y dimitió. Volvió en agosto de 1788, fue destituido en julio de 1789 y regresó tras la toma de la Bastilla. Aconsejó no gastar los asignados antes de vender las tierras de la Iglesia; no le hicieron caso y dimitió en septiembre de 1790."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan el desarrollo completo y una segunda fuente ajena a Wikipedia."
+     "texto": "Sus préstamos y los banqueros que los colocaron."
     }
    ],
    "vista": "economia"
@@ -111340,6 +112810,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Luis XIV de Francia",
       "url": "https://es.wikipedia.org/wiki/Luis_XIV_de_Francia",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia of World Biography (Gale), en Encyclopedia.com, «Louis XIV»",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/louis-xiv",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -111367,9 +112842,14 @@ window.CRONO = {
      "texto": "Reina de 1643 a 1715, 72 años y 110 días."
     },
     {
+     "titulo": "Hacienda y guerras",
+     "nivel": "hecho",
+     "texto": "Gobernó en persona desde la muerte de Mazarino (marzo de 1661). Puso a Colbert al frente de la economía, la marina y las colonias; Fouquet, superintendente de finanzas, fue condenado por malversación. Según la enciclopedia, la guerra contra los holandeses (1672) frenó las reformas, y la de Sucesión dejó una carga fiscal sin precedentes sobre los campesinos, hambre y comercio paralizado. El gobierno estuvo en Versalles desde 1682."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan las guerras, las finanzas de la corona y la relación con el papado y una segunda fuente."
+     "texto": "Cifras de deuda y quién prestaba a la corona."
     }
    ],
    "vista": "politica"
@@ -112093,6 +113573,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): María Teresa I de Austria",
       "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Teresa_I_de_Austria",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Clifton W. Potter Jr., «Maria Theresa» (2024)",
+      "url": "https://www.ebsco.com/research-starters/history/maria-theresa",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -112120,9 +113605,14 @@ window.CRONO = {
      "texto": "Gobierna los dominios de los Habsburgo hasta su muerte en 1780."
     },
     {
+     "titulo": "La herencia y las reformas",
+     "nivel": "hecho",
+     "texto": "Heredó un Estado casi en bancarrota, con ingresos hipotecados. Federico II invadió Silesia en diciembre de 1740 y ella no la recuperó. Hizo que la nobleza pagara impuestos, creó una burocracia central y un ejército permanente, y en 1749 separó administración y justicia."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan sus reformas fiscales y la guerra de Sucesión de Austria y una segunda fuente."
+     "texto": "Deuda, acreedores y cifras de las reformas."
     }
    ],
    "vista": "politica"
@@ -112312,6 +113802,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Marqués de Pombal",
       "url": "https://es.wikipedia.org/wiki/Marqu%C3%A9s_de_Pombal",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopedia of World Biography (Gale), en Encyclopedia.com, «Marquês de Pombal»",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/marques-de-pombal",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -112331,9 +113826,14 @@ window.CRONO = {
      "texto": "Gobierna con José I de 1750 a 1777, reforma la economía y reduce el poder de la Inquisición."
     },
     {
+     "titulo": "Monopolios y jesuitas",
+     "nivel": "hecho",
+     "texto": "Tras el terremoto de Lisboa (1755) concentró casi todo el poder. Después del atentado contra José I (3 de septiembre de 1758) hubo ejecuciones de nobles y en 1759 la expulsión de los jesuitas. Creó compañías monopolistas, entre ellas la de Grão-Pará (1755), y en 1771 el Estado tomó el comercio de diamantes de Brasil. Según el artículo, no acabó con la dependencia de Inglaterra ni con los problemas financieros. Cayó en 1777."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su choque con los jesuitas, la reconstrucción de Lisboa y el papel de los comerciantes británicos y una segunda fuente."
+     "texto": "Los comerciantes británicos y los beneficiarios de las compañías."
     }
    ],
    "vista": "politica"
@@ -118830,6 +120330,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Cardenal Richelieu",
       "url": "https://es.wikipedia.org/wiki/Cardenal_Richelieu",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The Columbia Encyclopedia (6.ª ed.), en Encyclopedia.com, «Richelieu»",
+      "url": "http://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/richelieu-armand-jean-du-plessis-duc-de",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -118853,9 +120358,14 @@ window.CRONO = {
      "texto": "Gobierna Francia como primer ministro de 1624 a 1642 y refuerza el poder del rey."
     },
     {
+     "titulo": "Protestantes, guerra y hacienda",
+     "nivel": "hecho",
+     "texto": "Tras la toma de La Rochelle (1628) y la paz de Alais (1629) los hugonotes perdieron privilegios políticos y conservaron la tolerancia religiosa. Richelieu subvencionó a Gustavo II de Suecia y Francia entró en la guerra de los Treinta Años en 1635. Impulsó compañías comerciales, ejército y marina. Según la enciclopedia, la presión fiscal de la guerra y una mala gestión vaciaron el tesoro y causaron descontento."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su política con los protestantes y sus alianzas en la guerra de los Treinta Años y una segunda fuente."
+     "texto": "Cifras de la hacienda y quién se enriqueció (incluida la fortuna del propio Richelieu)."
     }
    ],
    "vista": "politica"
@@ -122670,6 +124180,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Urbano VIII",
       "url": "https://es.wikipedia.org/wiki/Urbano_VIII",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "New Catholic Encyclopedia, en Encyclopedia.com, V. Ponko Jr., «Urban VIII»",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/urban-viii-pope",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -122693,9 +124208,14 @@ window.CRONO = {
      "texto": "Fue papa entre 1623 y 1644."
     },
     {
+     "titulo": "Dinero y armas",
+     "nivel": "hecho",
+     "texto": "Papa de 1623 a 1644 (Maffeo Barberini). Sus sobrinos acumularon gran riqueza, gastó mucho en armamento, perdió la guerra contra Parma y en 1639 prohibió esclavizar a indígenas en Brasil, Paraguay y las Antillas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su familia y su política en la guerra y una segunda fuente."
+     "texto": "Cifras; la fuente es católica."
     }
    ],
    "vista": "religion"
@@ -126718,6 +128238,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Critias (diálogo)",
       "url": "https://es.wikipedia.org/wiki/Critias_(diálogo)",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "William Morison, «Critias», Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/critias/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -126741,9 +128266,14 @@ window.CRONO = {
      "texto": "La fuente de la que parte toda la tradición sobre la Atlántida, presentada como relato de un personaje."
     },
     {
+     "titulo": "Los Treinta",
+     "nivel": "hecho",
+     "texto": "Aparece en el asunto de las hermas (415 a. C.), encabezó a los Treinta (404-403 a. C.) y murió en 403 luchando contra los demócratas exiliados; según Aristóteles, la represión costó al menos 1.500 vidas."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído la introducción: falta la discusión de si Platón la inventó o la recogió de otra tradición."
+     "texto": "Intereses económicos de la oligarquía."
     }
    ],
    "vista": "ciencia"
