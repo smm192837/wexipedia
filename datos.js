@@ -4039,6 +4039,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Armisticio del 11 de noviembre de 1918",
       "url": "https://es.wikipedia.org/wiki/Armisticio_del_11_de_noviembre_de_1918",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Ashley Ekins, «The Armistice of 11 November 1918», Australian War Memorial",
+      "url": "https://wm.awm.gov.au/read/armistice",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -4080,9 +4085,14 @@ window.CRONO = {
      "texto": "Jorge Guerra dice que Alemania, derrotada y asediada por la revolución, pidió un armisticio que sus enemigos aceptaron, y que Foch recibió la petición el 11 de noviembre."
     },
     {
+     "titulo": "Los tres días de Compiègne",
+     "nivel": "hecho",
+     "texto": "En la tarde del 7 de noviembre una delegación alemana cruzó el frente y, antes del amanecer, subió a un tren que la llevó a un apartadero en el bosque de Compiègne. Durante tres días los alemanes intentaron negociar; los mandos franceses y británicos exigieron el desarme completo. El 11 de noviembre a las 5:10 la delegación firmó y a las 11:00 callaron los cañones tras 1.567 días de guerra continua. Los aliados de Alemania habían caído antes: Bulgaria el 29 de septiembre, Turquía el 30 de octubre y Austria-Hungría el 3 de noviembre; el 10 de noviembre abdicó el káiser y huyó a Holanda."
+    },
+    {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "La petición alemana consta, pero se inició semanas antes; el 11 fue la firma."
+     "texto": "La petición alemana consta, pero se inició semanas antes; el 11 fue la firma. Discrepa la hora: 5:10 en el Australian War Memorial y 5:45 en la ficha. Falta una historia académica de las negociaciones."
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -5070,6 +5080,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Atentado de Sarajevo",
       "url": "https://es.wikipedia.org/wiki/Atentado_de_Sarajevo",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "«Gavrilo Princip», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Gavrilo-Princip",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -5103,9 +5118,14 @@ window.CRONO = {
      "texto": "Jorge Guerra sostiene que el ejecutor pertenecía a la «Joven Serbia», una organización mazziniana, que la bomba hirió a otros del cortejo y que Princip disparó cuando el coche se detuvo."
     },
     {
+     "titulo": "Quién lo preparó",
+     "nivel": "hecho",
+     "texto": "Según Britannica, Princip, serbobosnio nacido en Obljaj el 25 de julio de 1894, fue adiestrado en el terrorismo por la sociedad secreta serbia Mano Negra (Ujedinjenje ili Smrt, «Unión o Muerte»). El 28 de junio de 1914 esperó el cortejo con otros cinco revolucionarios; Čabrinović lanzó una bomba que rebotó en el coche del archiduque y estalló bajo el vehículo siguiente, y más tarde, camino del hospital, Princip disparó contra Francisco Fernando y Sofía. Declaró que apuntaba al general Potiorek. Fue condenado el 28 de octubre de 1914 a veinte años, el máximo por ser menor el día del crimen, y murió de tuberculosis en Theresienstadt el 28 de abril de 1918."
+    },
+    {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "El relato del día coincide. La organización se llamaba Joven Bosnia y en lo leído su apoyo vino de oficiales serbios, no de una red de Mazzini.\n\nAbierto: cuánto sabía el gobierno serbio."
+     "texto": "El relato del día coincide. Britannica no usa el nombre «Joven Bosnia» para el grupo y atribuye el entrenamiento a la Mano Negra; la ficha mantiene la filiación política y anota la doble conexión. Tampoco confirma la pistola FN, el calado del coche ni la declaración de guerra del 28 de julio, que sí da.\n\nAbierto: cuánto sabía el gobierno serbio."
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -28424,6 +28444,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Declaración Universal de los Derechos Humanos",
       "url": "https://es.wikipedia.org/wiki/Declaración_Universal_de_los_Derechos_Humanos"
+     },
+     {
+      "titulo": "«Universal Declaration of Human Rights» y «History of the Declaration», Naciones Unidas",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -28454,6 +28479,11 @@ window.CRONO = {
      "titulo": "Qué dicen los autores",
      "nivel": "tesis",
      "texto": "La ficha recoge en «Según los autores» las tesis sobre fabianos y Huxley."
+    },
+    {
+     "titulo": "Quién la redactó y cómo se aprobó",
+     "nivel": "hecho",
+     "texto": "La proclamó la Asamblea General reunida en París el 10 de diciembre de 1948, resolución 217 A (III); está traducida a más de 500 lenguas. La redactaron representantes de todas las regiones: la Comisión de Derechos Humanos tenía 18 miembros; Eleanor Roosevelt presidió el comité de redacción, René Cassin compuso el primer borrador, Charles Malik fue relator, Peng Chun Chang vicepresidente y John Humphrey preparó el esqueleto del texto. Se aprobó con ocho abstenciones y ningún voto en contra, con más de 50 Estados en la redacción final. Tiene 30 artículos; Hansa Mehta es reconocida por cambiar «todos los hombres» por «todos los seres humanos». Inspiró más de 80 tratados y declaraciones; los que obligan jurídicamente son los tratados: el Pacto de Derechos Civiles y Políticos y el de Derechos Económicos, Sociales y Culturales se adoptaron en 1966 y entraron en vigor en 1976, y con la Declaración forman la Carta Internacional de Derechos Humanos."
     },
     {
      "titulo": "Lo que queda abierto",
@@ -43325,6 +43355,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra del Golfo",
       "url": "https://es.wikipedia.org/wiki/Guerra_del_Golfo",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "«Persian Gulf War», Encyclopaedia Britannica (resumen y datos)",
+      "url": "https://www.britannica.com/summary/Persian-Gulf-War",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -43357,6 +43392,11 @@ window.CRONO = {
      "titulo": "La guerra: aire y tierra",
      "nivel": "hecho",
      "texto": "Los bombardeos aéreos y navales de Irak empezaron el 17 de enero y duraron cinco semanas. Sadam llamó a la guerra «la madre de todas las batallas». Mientras su ejército sufría los ataques de la coalición, Irak disparó misiles contra Israel para provocar una respuesta militar israelí, con la expectativa de que eso llevara a países de mayoría musulmana a retirarse de la coalición; no tuvo éxito: Israel no tomó represalias. Los misiles iraquíes contra objetivos de la coalición en Arabia Saudí también fracasaron en gran medida. El 24 de febrero de 1991 la coalición lanzó un gran asalto terrestre sobre Kuwait, que fue una victoria decisiva: liberó Kuwait y avanzó más allá de la frontera hacia territorio iraquí. A las cien horas del inicio de la campaña terrestre cesó el avance y declaró un alto el fuego. Los combates se limitaron a Irak, Kuwait y las zonas a ambos lados de la frontera entre Irak y Arabia Saudí.\n\nLa guerra introdujo la transmisión de noticias en directo desde el frente, sobre todo por la cadena estadounidense CNN, y se ganó el apodo de «guerra de videojuegos» por la emisión diaria de imágenes de cámaras a bordo de aviones militares estadounidenses. También destacó por algunas de las mayores batallas de tanques de la historia militar de EE. UU.: Medina Ridge, Norfolk y 73 Easting."
+    },
+    {
+     "titulo": "Lo que añade Britannica",
+     "nivel": "hecho",
+     "texto": "Britannica presenta la guerra como conflicto internacional provocado por la invasión iraquí de Kuwait en agosto de 1990: Sadam Husein la justificó diciendo que Kuwait era históricamente parte de Irak, aunque el móvil era apoderarse de sus campos de petróleo. Estados Unidos, actuando bajo el paraguas de la ONU, formó una amplia coalición con países árabes y concentró tropas en el norte de Arabia Saudí. Irak ignoró el plazo del Consejo de Seguridad y la coalición lanzó una gran ofensiva aérea el 16-17 de enero de 1991; Sadam respondió con misiles contra vecinos e Israel. La ofensiva terrestre (24-28 de febrero) logró la victoria con rapidez. Las bajas estimadas llegan a 100.000 militares iraquíes muertos y unos 300 soldados de la coalición, con daños ambientales extensos; tras la guerra hubo revueltas reprimidas y el embargo de la ONU siguió hasta 2003."
     },
     {
      "titulo": "Qué queda abierto",
@@ -45315,6 +45355,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerras yugoslavas",
       "url": "https://es.wikipedia.org/wiki/Guerras_yugoslavas",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "«The Conflicts», Tribunal Penal Internacional para la ex Yugoslavia (ICTY, ONU)",
+      "url": "https://www.icty.org/en/about/what-former-yugoslavia/conflicts",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -45362,6 +45407,11 @@ window.CRONO = {
      "titulo": "Kosovo, el sur de Serbia y Macedonia (1998-2001)",
      "nivel": "hecho",
      "texto": "En Kosovo, en el sur de Serbia y en Macedonia los conflictos enfrentaron a los gobiernos eslavos con minorías albanesas que buscaban autonomía o independencia. En Kosovo, el Ejército de Liberación de Kosovo combatía desde hacía años a las fuerzas de seguridad yugoslavas y el conflicto estalló como guerra a gran escala en 1999. Terminó con los bombardeos de la OTAN contra la República Federal de Yugoslavia (operación Fuerza Aliada); la fuente cifra en unos 2.500 los civiles serbios muertos en esa ofensiva aérea. En febrero de 2008 el Parlamento de Kosovo declaró unilateralmente la independencia de Serbia, que hoy tiene reconocimiento internacional solo parcial. En el sur de Serbia y en Macedonia, los choques entre fuerzas del Estado y guerrillas albanesas acabaron con tratados de paz bajo supervisión internacional, pero la situación sigue siendo frágil."
+    },
+    {
+     "titulo": "El relato del tribunal",
+     "nivel": "hecho",
+     "texto": "Según el ICTY, Yugoslavia tenía seis repúblicas y dos provincias autónomas (Kosovo y Vojvodina); Eslovenia y Croacia declararon la independencia el mismo día, el 25 de junio de 1991. En Eslovenia la guerra de los Diez Días la ganó la república. En Croacia, la minoría serbia, con apoyo del JNA, declaró independiente casi un tercio del territorio y expulsó a croatas; hubo bombardeo de Dubrovnik y asedio de Vukovar; dos ofensivas croatas de 1995 recuperaron casi todo. Bosnia, con un 43 % de musulmanes, 33 % de serbios y 17 % de croatas, fue el conflicto más mortífero: más de 100.000 muertos y dos millones de desplazados, con campos de detención y violaciones sistemáticas; Srebrenica cayó en julio de 1995 y más de 8.000 hombres y niños fueron ejecutados. En Kosovo, tras Rambouillet, la OTAN bombardeó 78 días; volvieron unos 750.000 refugiados albaneses y huyeron unos 100.000 serbios."
     },
     {
      "titulo": "Qué queda abierto",
@@ -62265,6 +62315,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Organización de las Naciones Unidas",
       "url": "https://es.wikipedia.org/wiki/Organización_de_las_Naciones_Unidas"
+     },
+     {
+      "titulo": "«United Nations», Encyclopaedia Britannica (introducción y resumen)",
+      "url": "https://www.britannica.com/topic/United-Nations",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -62299,6 +62354,11 @@ window.CRONO = {
      "titulo": "Qué dicen los autores",
      "nivel": "tesis",
      "texto": "La ficha recoge en «Según los autores» las tesis sobre su papel."
+    },
+    {
+     "titulo": "Lo que añade Britannica",
+     "nivel": "hecho",
+     "texto": "Britannica fecha el comienzo el 24 de octubre de 1945 y recuerda que el nombre designaba al principio a los países que se oponían al Eje; se discutió en Yalta (febrero de 1945) y la Carta se redactó en la Conferencia de San Francisco. Describe seis órganos principales (Asamblea General, Consejo de Seguridad, Consejo Económico y Social, Secretaría, Consejo de Administración Fiduciaria y Corte Internacional de Justicia), más agencias especializadas y programas como ACNUR o UNICEF. El Consejo de Seguridad tiene cinco permanentes con veto (China, Francia, Reino Unido, Estados Unidos y la URSS, sustituida por Rusia en 1991) y seis no permanentes, diez desde 1965; hacen falta nueve votos, incluidos los cinco permanentes, para decidir. Los miembros aceptan acatar sus resoluciones, que pueden imponer sanciones o autorizar el uso de la fuerza. La ONU compartió el Nobel de la Paz de 2001 con Kofi Annan."
     },
     {
      "titulo": "Lo que queda abierto",
@@ -62498,6 +62558,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Operación Cóndor",
       "url": "https://es.wikipedia.org/wiki/Operación_Cóndor",
       "consultado": "2026-11-02"
+     },
+     {
+      "titulo": "Peter Kornbluh y John Dinges (eds.), «Operation Condor: A Network of Transnational Repression 50 Years Later», National Security Archive (2025)",
+      "url": "https://nsarchive.gwu.edu/briefing-book/southern-cone/2025-11-26/operation-condor-network-transnational-repression-50-years",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -62528,6 +62593,11 @@ window.CRONO = {
      "titulo": "Juicios",
      "nivel": "hecho",
      "texto": "En Argentina el juicio empezó el 5 de marzo de 2013 contra 18 acusados (17 llegaron a sentencia) por delitos de lesa humanidad contra 105 víctimas. El 27 de mayo de 2016 el Tribunal Oral Federal n.º 1 condenó a quince, con penas de hasta 25 años (Riveros, Furci y el uruguayo Cordero) y 20 a Bignone; definió el Plan Cóndor como «una asociación ilícita» regional y registró la participación activa de Estados Unidos. El juez Oyarbide ordenó en 2012 la captura del peruano Morales Bermúdez. En Italia, el juicio empezó en 2015 contra 33 acusados por delitos contra 23 ciudadanos italianos: en 2017 se condenó a cadena perpetua a ocho, entre ellos el boliviano García Meza, el peruano Morales Bermúdez y el excanciller uruguayo Juan Carlos Blanco, y en 2019, en apelación, a cadena perpetua a 24 represores en ausencia."
+    },
+    {
+     "titulo": "Lo que añaden los documentos desclasificados",
+     "nivel": "hecho",
+     "texto": "El 25 de noviembre de 1975 cuatro delegaciones de jefes de policía secreta del Cono Sur se reunieron en Santiago invitadas por la DINA, en la Escuela de Guerra de la Alameda, con una agenda que hablaba de crear algo «similar a INTERPOL, pero dedicado a la subversión». Argentina, Bolivia, Chile, Paraguay y Uruguay acordaron un «sistema de colaboración» para identificar, seguir, capturar y eliminar opositores; al cerrar, el 28 de noviembre, la delegación uruguaya propuso el nombre del ave nacional chilena, aprobado «por unanimidad». El acta fundacional la firmaron cinco altos mandos en enero de 1976; Brasil fue miembro formal en 1976 y Perú y Ecuador se sumaron en 1978. El primer documento desclasificado que nombra «Condor» es un cable de la CIA del 25 de junio de 1976. La subdivisión «Teseo», con base en Buenos Aires, lanzó 21 operaciones en Europa. Shlaudeman informó a Kissinger el 3 de agosto de 1976 de que los regímenes «han establecido la Operación Cóndor para encontrar y matar terroristas… en Europa»; John Dinges documenta 654 víctimas entre 1976 y 1980."
     },
     {
      "titulo": "Qué queda abierto",
@@ -75175,6 +75245,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Revolución rusa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_rusa",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "«Russian Revolution of 1917», Encyclopaedia Britannica (resumen)",
+      "url": "https://www.britannica.com/summary/Russian-Revolution",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -75243,6 +75318,11 @@ window.CRONO = {
      "titulo": "El dinero: la deuda, los bancos y el «oro alemán»",
      "nivel": "hecho",
      "texto": "Rusia era un país endeudado y dependiente del capital extranjero, que poseía casi la mitad de las acciones. La guerra se financió con emisión y deuda y ya antes de febrero los campesinos habían dejado de vender grano a las ciudades. Al llegar al poder, los bolcheviques nacionalizaron la banca el 14 de diciembre de 1917 y a comienzos de 1918 Lenin dejó de reconocer el empréstito ruso, lo que arruinó a miles de rentistas franceses y alimentó el anticomunismo de la clase media europea.\n\nAlemania facilitó el regreso de Lenin desde Suiza atravesando su territorio, con la esperanza de que el pacifismo sacara a Rusia de la guerra. Desde entonces circuló en Rusia y en Occidente la acusación de que Lenin era «agente alemán» y de que los bolcheviques se financiaban con «oro alemán». La fuente recoge la acusación como lo que circulaba, no como un hecho establecido: el alcance real de esa financiación no lo fija el artículo."
+    },
+    {
+     "titulo": "El relato de Britannica",
+     "nivel": "hecho",
+     "texto": "Britannica atribuye el estallido a la corrupción gubernamental, la política reaccionaria de Nicolás II y las pérdidas rusas en la Gran Guerra. En febrero de 1917 hubo disturbios por falta de comida en Petrogrado y el 23 de febrero (8 de marzo) no menos de 130.000 hombres estaban en piquetes; cuando el ejército se unió a los rebeldes, el zar abdicó. El Gobierno provisional de Lvov (marzo) quiso seguir la guerra y chocó con el Sóviet de Petrogrado; se reorganizó cuatro veces, con Kerensky desde julio y un intento de golpe de Kornílov. En septiembre los bolcheviques tenían mayoría en los sóviets de Petrogrado y Moscú y en octubre dieron un golpe «casi incruento»: ocuparon edificios y puntos estratégicos, Kerensky huyó y el congreso de sóviets aprobó un Gobierno mayoritariamente bolchevique."
     },
     {
      "titulo": "Qué queda abierto",
@@ -79614,6 +79694,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Sociedad de Naciones",
       "url": "https://es.wikipedia.org/wiki/Sociedad_de_Naciones",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "«League of Nations», Encyclopaedia Britannica (resumen)",
+      "url": "https://www.britannica.com/summary/League-of-Nations",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -79653,6 +79738,11 @@ window.CRONO = {
      "titulo": "Por qué fracasó",
      "nivel": "hecho",
      "texto": "La fuente señala varias razones: el Senado de Estados Unidos rechazó el Tratado y el país nunca ingresó; se excluyó a Alemania y Turquía (castigo a los vencidos, tras declararse la «responsabilidad exclusiva» alemana) y durante años a la Unión Soviética (ingresó en 1934 y fue expulsada en 1939); la Sociedad nunca tuvo autoridad para imponer sus resoluciones: Paraguay salió y ganó la guerra del Chaco pese a un fallo favorable a Bolivia; Alemania y Japón la abandonaron en 1933 e Italia en 1937. Francia y el Reino Unido prefirieron una política de apaciguamiento y asuntos como la reocupación alemana de Renania no llegaron a la Sociedad, que en la guerra civil española fue sustituida en parte por el Comité de No Intervención. Se disolvió el 18 de abril de 1946 y, según la fuente, ni siquiera fue mencionada por los redactores de la Carta de la ONU, ya que los vencedores prefirieron crear una organización enteramente nueva."
+    },
+    {
+     "titulo": "Lo que añade Britannica",
+     "nivel": "hecho",
+     "texto": "Britannica la define como organización de cooperación internacional establecida por las potencias aliadas al terminar la Primera Guerra Mundial. Su Pacto, con los principios de seguridad colectiva, se redactó en la Conferencia de Paz de París (1919) y quedó incorporado al Tratado de Versalles; preveía asamblea, consejo y secretaría, y creó un sistema de mandatos coloniales, con sede en Ginebra. Quedó debilitada porque Estados Unidos, que no ratificó Versalles, no ingresó, y se desacreditó al no impedir la expansión japonesa en China, la conquista italiana de Etiopía y la anexión alemana de Austria. Cesó sus actividades en la Segunda Guerra Mundial y fue sustituida en 1946 por la ONU."
     },
     {
      "titulo": "Qué queda abierto",
@@ -84393,6 +84483,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Tratado de Versalles (1919)",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Versalles_(1919)",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "«Treaty of Versailles», Encyclopaedia Britannica (resumen)",
+      "url": "https://www.britannica.com/summary/Treaty-of-Versailles-1919",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -84436,6 +84531,11 @@ window.CRONO = {
      "titulo": "La crítica: Keynes y el ascenso de Hitler",
      "nivel": "hecho",
      "texto": "La crítica más citada es la del economista británico John Maynard Keynes, que participó en las negociaciones y llamó al tratado «paz cartaginesa»: lo consideraba económicamente impagable y contraproducente. Desde entonces se discute cuánto contribuyó Versalles al ascenso del nazismo. Hitler se opuso al tratado desde el comienzo de su carrera política y lo usó como bandera, y las condiciones —la culpa, las reparaciones, los territorios perdidos— alimentaron el discurso nacionalista.\n\nLos historiadores no lo tienen por causa única: lo sitúan entre las causas, junto a la hiperinflación, la crisis de 1929 y la debilidad de la República de Weimar. Lo que sí consta es que el tratado fue violado abiertamente en los años treinta y que nadie lo impidió."
+    },
+    {
+     "titulo": "Lo que añade Britannica",
+     "nivel": "hecho",
+     "texto": "Britannica fecha la firma el 28 de junio de 1919 y precisa que lo negociaron sobre todo Estados Unidos, Gran Bretaña y Francia, sin participación de los vencidos. Alemania fue obligada a aceptar la culpa de las pérdidas aliadas y a pagar grandes reparaciones; su territorio europeo se redujo cerca de un 10 %, sus posesiones de ultramar fueron confiscadas y su ejército quedó recortado. El tratado creó la Sociedad de Naciones, la Organización Internacional del Trabajo y el Tribunal Permanente de Justicia Internacional, y la amargura que generó contribuyó al ambiente que llevó al fascismo en Italia y al ascenso del partido nazi en Alemania."
     },
     {
      "titulo": "Qué queda abierto",
@@ -85577,6 +85677,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Unicef",
       "url": "https://es.wikipedia.org/wiki/Unicef",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«UNICEF», Naciones Unidas (página oficial del sistema)",
+      "url": "https://www.un.org/en/ccoi/unicef-united-nations-childrens-fund",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -85608,6 +85713,11 @@ window.CRONO = {
      "titulo": "Qué hace hoy",
      "nivel": "hecho",
      "texto": "Trabaja en unos 190 países y territorios con programas de cooperación con los gobiernos y comités nacionales, guiada por la Convención sobre los Derechos del Niño, y se centra en cinco áreas: supervivencia y desarrollo infantil, educación e igualdad de género, infancia y VIH/sida, protección infantil y promoción de políticas y alianzas. Recopila y analiza datos sobre niños, niñas y mujeres, tiene un Centro de Investigaciones (Innocenti) y compra suministros para programas de desarrollo y emergencias. Según la fuente es el mayor proveedor de vacunas para los países en desarrollo. Cifras que da la fuente (de 2011-2013): las muertes de menores de cinco años bajaron de 12 millones en 1990 a algo menos de 6,9 millones en 2011; seguían muriendo unos 19.000 al día por causas evitables; unos 57 millones de niños no estaban escolarizados. Se financia en su totalidad con contribuciones voluntarias de particulares, empresas, fundaciones y gobiernos."
+    },
+    {
+     "titulo": "Lo que confirma la ONU",
+     "nivel": "hecho",
+     "texto": "La Asamblea General creó UNICEF el 11 de diciembre de 1946 con el nombre de Fondo Internacional de Emergencia de las Naciones Unidas para la Infancia, para dar alimentos y atención médica de emergencia a niños y madres de países devastados por la Segunda Guerra Mundial. En 1950 su mandato se amplió para atender necesidades de largo plazo de niños y mujeres de países en desarrollo, y en 1953 pasó a ser parte permanente del sistema de la ONU: entonces perdió las palabras «international» y «emergency» del nombre, pero conservó las siglas."
     },
     {
      "titulo": "Qué queda abierto",
