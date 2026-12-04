@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-03",
+ "generado": "2026-12-04",
  "publica": false,
  "carriles": [
   {
@@ -1536,6 +1536,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Acta de Supremacía",
       "url": "https://es.wikipedia.org/wiki/Acta_de_Supremac%C3%ADa",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Act of Supremacy», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Act-of-Supremacy-England-1534",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -1552,7 +1557,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fuente es muy breve: falta el contexto (el divorcio de Enrique VIII, los bienes de los monasterios) y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) confirma el Acta de 1534, el juramento de lealtad y la derogación de 1555, y da 1559 (no 1558) para la nueva acta de Isabel I; no menciona el título de «supremo gobernador» ni que la de 1534 se extendiera a los sucesores. Sigue faltando el contexto del divorcio y de los bienes de los monasterios."
     }
    ],
    "vista": "religion"
@@ -2175,6 +2180,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Ad abolendam",
       "url": "https://en.wikipedia.org/wiki/Ad_abolendam",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«Ad abolendum», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Ad-abolendum",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -2206,7 +2216,7 @@ window.CRONO = {
     {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído una fuente; no se detalla aquí su aplicación."
+     "texto": "La segunda fuente (Britannica) sitúa la bula en el Sínodo de Verona de 1184 y confirma que con ella se prohibió a los valdenses; no confirma el día 4 de noviembre, el carácter de decretal ni el conflicto con Federico I. Sigue sin detallarse su aplicación."
     }
    ],
    "vista": "religion"
@@ -4441,6 +4451,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Asesinato de William McKinley",
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_William_McKinley",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Miller Center (Universidad de Virginia): Death of the President",
+      "url": "https://millercenter.org/president/mckinley/death-of-the-president",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -5466,6 +5481,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Atentados del 11 de septiembre de 2001",
       "url": "https://es.wikipedia.org/wiki/Atentados_del_11_de_septiembre_de_2001",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Comisión del 11S: Executive Summary del informe final",
+      "url": "https://www.9-11commission.gov/report/911Report_Exec.htm",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -10257,6 +10277,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Biblia del rey Jacobo",
       "url": "https://es.wikipedia.org/wiki/Biblia_del_rey_Jacobo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«King James Version», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/King-James-Version",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -10278,7 +10303,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan los traductores, los textos de partida y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) confirma la publicación en 1611, el patrocinio de Jacobo I y los 47 eruditos en seis compañías en Westminster, Oxford y Cambridge; no confirma la nómina de escritores influidos. Siguen faltando los textos de partida."
     }
    ],
    "vista": "religion"
@@ -13289,6 +13314,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Order of Friars Minor Capuchin",
       "url": "https://en.wikipedia.org/wiki/Order_of_Friars_Minor_Capuchin",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Capuchin Friars Minor», The Catholic Encyclopedia (New Advent)",
+      "url": "https://www.newadvent.org/cathen/03320b.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -13305,7 +13335,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan su fundador, su aprobación papal y una segunda fuente."
+     "texto": "La segunda fuente (Catholic Encyclopedia) fecha la reforma en 1525 en las Marcas, nombra a Matteo di Bassi y da la bula «Religionis zellus» de 1528 como constitución en familia distinta; no confirma que la regla de san Francisco se fijara en 1209."
     }
    ],
    "vista": "religion"
@@ -18893,6 +18923,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Kabbalah Centre",
       "url": "https://en.wikipedia.org/wiki/Kabbalah_Centre",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "«The Kabbalah Centre», The Database of Religious History (Simon Dein, INFORM)",
+      "url": "https://zenodo.org/records/22640512",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -18936,7 +18971,7 @@ window.CRONO = {
     {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "No consta el resultado final de la investigación en lo leído ni apoyo a la lectura del cine como magia."
+     "texto": "La segunda fuente (Dein, Database of Religious History) confirma la fundación en 1965 por Philip Berg, Karen Berg y Levi Isaac Krakovsky, la sede de Los Ángeles y las 50 sedes, y las críticas por explotación financiera y prácticas sectarias; no confirma el nombre «Centro Internacional de Cábala», la investigación del fisco y el FBI ni la afirmación sobre el agua contra el cáncer. Sigue sin constar el resultado final de la investigación."
     }
    ],
    "naturaleza": "ocultismo",
@@ -20224,6 +20259,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Códice de Dresde",
       "url": "https://es.wikipedia.org/wiki/Códice_de_Dresde",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "«Dresden Codex», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Dresden-Codex",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -20432,6 +20472,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): College of the Holy Cross",
       "url": "https://en.wikipedia.org/wiki/College_of_the_Holy_Cross",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Thomas Worcester, S. J., «The Ignatian Legacy in Worcester and at Holy Cross», fósforo (College of the Holy Cross), vol. 3 (2006)",
+      "url": "https://college.holycross.edu/fosforo/3/legacy.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -22339,6 +22384,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Concilio Vaticano I",
       "url": "https://es.wikipedia.org/wiki/Concilio_Vaticano_I",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Vatican Council», The Catholic Encyclopedia (New Advent)",
+      "url": "https://www.newadvent.org/cathen/15303a.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -22368,7 +22418,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "La segunda fuente (Catholic Encyclopedia) confirma la apertura el 8-12-1869, la convocatoria por la bula «Æterni Patris» (1868) y la definición de la infalibilidad; da el aplazamiento el 20-10-1870 (la ficha dice 20-09-1870, fecha de la toma de Roma). Sigue pendiente el detalle de actores e intereses económicos."
     }
    ],
    "vista": "religion"
@@ -23034,6 +23084,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Confesión de fe de Augsburgo",
       "url": "https://es.wikipedia.org/wiki/Confesi%C3%B3n_de_fe_de_Augsburgo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Augsburg Confession», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Augsburg-Confession",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -23068,7 +23123,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente."
+     "texto": "La segunda fuente (Britannica) confirma la presentación el 25-06-1530, los 28 artículos y la autoría principal de Melanchthon, y concreta la «Confutatio» del 3 de agosto (13 artículos condenados, 9 aceptados y 6 con matices); no usa la expresión «primera exposición oficial»."
     }
    ],
    "vista": "religion"
@@ -26670,6 +26725,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Crisis financiera de 2008",
       "url": "https://es.wikipedia.org/wiki/Crisis_financiera_de_2008",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Federal Reserve History: The Great Recession and Its Aftermath",
+      "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -27135,6 +27195,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Consejo Superior de Investigaciones Científicas",
       "url": "https://es.wikipedia.org/wiki/Consejo_Superior_de_Investigaciones_Científicas",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "CSIC: Historia",
+      "url": "https://www.csic.es/es/el-csic/sobre-el-csic/historia",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -27640,6 +27705,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Cum nimis absurdum",
       "url": "https://en.wikipedia.org/wiki/Cum_nimis_absurdum",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Kenneth Stow, «Il ghetto di Roma nel Cinquecento» (sinopsis de Viella)",
+      "url": "https://www.viella.it/libro/9788883349423",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -27676,7 +27746,7 @@ window.CRONO = {
     {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "El texto de la bula declara como fin incentivar la conversión; no se ha leído un estudio sobre cuántas conversiones produjo."
+     "texto": "La segunda fuente (Stow) confirma la bula de julio de 1555, el gueto y el fin de acelerar la conversión, y añade el comercio limitado a trapos y ropa usada y el sombrero o pañuelo amarillo; no confirma el día 14, los 2.000 judíos, las tres puertas, los sermones de sábado ni la prohibición de médicos. Sigue sin leerse un estudio sobre cuántas conversiones produjo."
     }
    ],
    "vista": "religion"
@@ -29722,6 +29792,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Dieta de Worms",
       "url": "https://es.wikipedia.org/wiki/Dieta_de_Worms",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Diet of Worms», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Diet-of-Worms-Germany-1521",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -29760,7 +29835,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta el edicto que siguió a la Dieta y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) fija la comparecencia de Lutero el 17-04-1521 y su negativa al día siguiente, la excomunión del 3 de enero y el Edicto de Worms de mayo, que no se aplicó; no da el arco del 28 de enero al 25 de mayo ni el intervalo del 16 al 18 de abril. El edicto, que la ficha echaba en falta, queda así cubierto."
     }
    ],
    "vista": "religion"
@@ -29835,6 +29910,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Din-i Ilahi",
       "url": "https://en.wikipedia.org/wiki/Din-i_Ilahi",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Dīn-i Ilāhī», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Din-i-Ilahi",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -29861,7 +29941,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente sobre qué era exactamente y cuántos la siguieron."
+     "texto": "La segunda fuente (Britannica) define el Din-i Ilahi como sistema ético de élite, sin escrituras ni jerarquía, con préstamos del sufismo, el catolicismo, el jainismo, el zoroastrismo y el hinduismo, y confirma que nunca tuvo más de 19 adeptos; no confirma el año 1582 ni la duración de unos veinte años y lo presenta como culto a la personalidad más que como teología sincrética."
     }
    ],
    "vista": "religion"
@@ -30649,6 +30729,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Inmaculada Concepción",
       "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepción",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Immaculate Conception», The Catholic Encyclopedia (New Advent)",
+      "url": "https://www.newadvent.org/cathen/07674d.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -30670,7 +30755,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "La segunda fuente (Catholic Encyclopedia) reproduce la definición de la bula «Ineffabilis Deus» del 8-12-1854 y precisa que la inmunidad se refiere al momento de la creación e infusión del alma, no a la concepción activa de los padres, y que no alcanzó a las penas temporales. Sigue pendiente el detalle de actores e intereses económicos."
     }
    ],
    "vista": "religion"
@@ -31364,6 +31449,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Ecclesiam a Jesu Christo",
       "url": "https://en.wikipedia.org/wiki/Ecclesiam_a_Jesu_Christo",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«Carbonari», The Catholic Encyclopedia (New Advent)",
+      "url": "https://www.newadvent.org/cathen/03330c.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -31404,7 +31494,7 @@ window.CRONO = {
     {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "Es la acusación del papa; solo se ha leído un artículo breve y no la versión de los carbonarios."
+     "texto": "La segunda fuente (Catholic Encyclopedia) describe a los carbonarios, su juramento y su iniciación, y confirma la condena de Pío VII del 13-09-1821 tras los motines de Nápoles de 1820; no menciona el título «Ecclesiam a Jesu Christo» ni que impusiera formalmente la excomunión, y sigue sin recoger la versión de los carbonarios."
     }
    ],
    "vista": "religion"
@@ -31430,6 +31520,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Edicto de Nantes",
       "url": "https://es.wikipedia.org/wiki/Edicto_de_Nantes",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Edict of Nantes», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Edict-of-Nantes",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -31459,7 +31554,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan las plazas de seguridad concedidas a los hugonotes y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) fecha el edicto el 13-04-1598 y detalla la libertad de conciencia, el culto público salvo en París, los derechos civiles, los sueldos a los pastores y las plazas de seguridad durante ocho años, que la ficha echaba en falta; no confirma que Enrique IV se convirtiera «para llegar al trono»."
     }
    ],
    "vista": "religion"
@@ -36120,6 +36215,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Expulsión de los moriscos",
       "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_moriscos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Morisco», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Morisco",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -36146,7 +36246,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan las razones que se dieron, el efecto económico y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) fecha la orden real de deportación el 22-09-1609 y calcula unos 300.000 moriscos, sobre todo a Argelia, Túnez y Marruecos; no confirma los 350.000 de la ficha, ni el final en 1613, ni el reparto por Valencia y Aragón. Sigue pendiente el efecto económico."
     }
    ],
    "vista": "religion"
@@ -41110,6 +41210,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de Corea",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Corea",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "«Korean War», Encyclopaedia Britannica (resumen)",
+      "url": "https://www.britannica.com/summary/Korean-War",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -41146,7 +41251,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados. Lo comprobado es el curso de la guerra y el armisticio. Hay una cuestión que la fuente deja sin explicar: por qué faltaba el representante soviético en el Consejo de Seguridad cuando la ONU condenó el ataque. Siguiendo la regla de seguir el dinero y el poder, tampoco consta aquí cuánto costó la guerra a cada potencia, quién la financió ni quién se benefició; queda como tema abierto, a documentar con fuentes específicas, no como dato."
+     "texto": "La ficha no tiene autores registrados. Lo comprobado es el curso de la guerra y el armisticio. Hay una cuestión que la fuente deja sin explicar: por qué faltaba el representante soviético en el Consejo de Seguridad cuando la ONU condenó el ataque. Siguiendo la regla de seguir el dinero y el poder, tampoco consta aquí cuánto costó la guerra a cada potencia, quién la financió ni quién se benefició; queda como tema abierto, a documentar con fuentes específicas, no como dato. La segunda fuente (Britannica) tampoco explica la ausencia soviética y sus cifras de muertos no coinciden con el resumen: da 2.000.000 de coreanos, 600.000 chinos, 37.000 estadounidenses y 3.000 de otros países de la ONU muertos (unos 2,64 millones de militares) y no desglosa los civiles, frente a «más de un millón de militares y entre dos y tres millones de civiles» de la ficha."
     }
    ],
    "vista": "politica"
@@ -43292,6 +43397,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de Vietnam",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Vietnam",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "«Causes and Effects of the Vietnam War», Encyclopaedia Britannica (resumen)",
+      "url": "https://www.britannica.com/summary/Causes-and-Effects-of-the-Vietnam-War",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -43328,7 +43438,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados. Los hechos que constan son la cronología, las cifras de despliegue y de bajas y la ruptura del referéndum de reunificación. Siguiendo la regla de seguir el dinero y el poder, hay dos datos que la fuente deja en pie: que Estados Unidos financió la mayor parte del esfuerzo de guerra francés en Indochina y que después puso sus propias tropas. Qué industrias y bancos se beneficiaron de la guerra, y cómo afectó el gasto bélico a la economía estadounidense, no consta aquí y queda como tema abierto, no como dato; la ficha del shock de Nixon recoge que la deuda por Vietnam fue una de las causas de la presión sobre el dólar."
+     "texto": "La ficha no tiene autores registrados. Los hechos que constan son la cronología, las cifras de despliegue y de bajas y la ruptura del referéndum de reunificación. Siguiendo la regla de seguir el dinero y el poder, hay dos datos que la fuente deja en pie: que Estados Unidos financió la mayor parte del esfuerzo de guerra francés en Indochina y que después puso sus propias tropas. Qué industrias y bancos se beneficiaron de la guerra, y cómo afectó el gasto bélico a la economía estadounidense, no consta aquí y queda como tema abierto, no como dato; la ficha del shock de Nixon recoge que la deuda por Vietnam fue una de las causas de la presión sobre el dólar. La segunda fuente (Britannica) confirma la cronología y da hasta 2.000.000 de civiles, 1.100.000 soldados norvietnamitas, 250.000 survietnamitas y 58.000 estadounidenses muertos; sus cifras son más bajas que el arco de 966.000 a 3.010.000 vietnamitas de la ficha y redondean las 58.159 bajas estadounidenses. Añade 1.500.000 camboyanos muertos con los Jemeres Rojos y 2.000.000 de refugiados, que la ficha no recoge."
     }
    ],
    "vista": "politica"
@@ -44547,6 +44657,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra ruso-japonesa",
       "url": "https://es.wikipedia.org/wiki/Guerra_ruso-japonesa",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "US Department of State, Office of the Historian: The Treaty of Portsmouth",
+      "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -48877,6 +48992,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Index librorum prohibitorum",
       "url": "https://es.wikipedia.org/wiki/Index_librorum_prohibitorum",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Censorship of Books», The Catholic Encyclopedia (New Advent)",
+      "url": "https://www.newadvent.org/cathen/03519d.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -48902,7 +49022,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fuente da 1564 como primera promulgación tridentina; falta aclarar con otra fuente el índice anterior de Paulo IV (1559)."
+     "texto": "La segunda fuente (Catholic Encyclopedia) aclara que el índice romano anterior es el de Paulo IV (1559), «la primera lista romana destinada al mundo entero», y que el de 1564 es el tridentino, publicado por orden del Concilio de Trento y con un breve de Pío IV; contradice que Pío IV lo promulgara «por primera vez» y no da la fecha del 24 de marzo ni a Manuzio."
     }
    ],
    "vista": "religion"
@@ -49350,6 +49470,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Inquisición romana",
       "url": "https://es.wikipedia.org/wiki/Inquisici%C3%B3n_romana",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«History», Dicasterio para la Doctrina de la Fe (Santa Sede)",
+      "url": "https://www.doctrinafidei.va/en/profilo/storia.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -49384,7 +49509,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan sus procesos más conocidos y una segunda fuente."
+     "texto": "La segunda fuente (Dicasterio para la Doctrina de la Fe) fecha la creación en 1542 por la bula «Licet ab initio» del 21-07-1542, como tribunal de herejía y cisma, y señala la ampliación de Pablo IV desde 1555 a cuestiones morales; no confirma que se creara para perseguir el protestantismo ni la independencia de los obispos. Siguen faltando sus procesos más conocidos."
     }
    ],
    "vista": "religion"
@@ -49462,6 +49587,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Institución de la religión cristiana",
       "url": "https://es.wikipedia.org/wiki/Instituci%C3%B3n_de_la_religi%C3%B3n_cristiana",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Institutes of the Christian Religion», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Institutes-of-the-Christian-Religion",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -49492,7 +49622,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta la Ginebra de Calvino y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) precisa que la primera edición, en latín y en Basilea, es de 1536, y la primera francesa de 1541 (la ficha fechaba «1536 (en francés, 1541)»); describe las seis materias de 1536 y la edición definitiva de 1559 en cuatro libros. Sigue faltando la Ginebra de Calvino, y no confirma la traducción de Cipriano de Valera (1597)."
     }
    ],
    "vista": "religion"
@@ -50544,6 +50674,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Jansenismo",
       "url": "https://es.wikipedia.org/wiki/Jansenismo",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Jansenius and Jansenism», Catholic Encyclopedia (newadvent)",
+      "url": "https://www.newadvent.org/cathen/08285a.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -50575,7 +50710,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta Port-Royal y una segunda fuente."
+     "texto": "La segunda fuente (Catholic Encyclopedia) sitúa el «Augustinus» en 1640, la condena del Santo Oficio en 1641, las cinco proposiciones y la bula «Cum occasione» del 31-05-1653, y enlaza el movimiento con Port-Royal, Arnauld, el galicanismo y la «Unigenitus» (1713); no contradice la ficha y cubre Port-Royal."
     }
    ],
    "vista": "religion"
@@ -51726,6 +51861,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juicios de Salem",
       "url": "https://es.wikipedia.org/wiki/Juicios_de_Salem",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Salem witch trials», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Salem-witch-trials",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -51747,7 +51887,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; faltan las causas que se discuten y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) fija el tribunal el 27-05-1692 y cuenta 25 muertos (19 ahorcados, uno prensado y cinco en prisión), frente a los 20 de la ficha; no confirma las «unas 200 personas juzgadas» ni las causas, que siguen abiertas."
     }
    ],
    "vista": "religion"
@@ -51916,6 +52056,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juventudes Hitlerianas",
       "url": "https://es.wikipedia.org/wiki/Juventudes_Hitlerianas",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "USHMM, Holocaust Encyclopedia: Hitler Youth",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/hitler-youth-2",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -51982,6 +52127,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Khalsa",
       "url": "https://es.wikipedia.org/wiki/Khalsa",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Khalsa», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Khalsa",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -52003,7 +52153,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente."
+     "texto": "La segunda fuente (Britannica) fecha la Khalsa en 1699, en Baisakhi en Anandpur, con los cinco «panj pyare», el «khande ki pahul» y las cinco k; no confirma el día exacto ni la decapitación de Tegh Bahadur, y sitúa los apellidos Singh y Kaur como norma posterior."
     }
    ],
    "vista": "religion"
@@ -52478,6 +52628,11 @@ window.CRONO = {
       "titulo": "Laudate Deum: Exhortación Apostólica sobre la crisis climática (4 de octubre de 2023)",
       "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/20231004-laudate-deum.html",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "M. Mazzoleni, «Pope Francis and the environment, act 2. Time for decisive climate action», Environmental Politics 34:1 (2025)",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/09644016.2024.2416372",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -52522,7 +52677,7 @@ window.CRONO = {
     {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "El texto rechaza la lectura de un poder mundial concentrado; la «nueva religión» es interpretación del autor."
+     "texto": "El texto rechaza la lectura de un poder mundial concentrado; la «nueva religión» es interpretación del autor. La segunda fuente (Mazzoleni, 2025) la presenta como segunda entrega sobre el medio ambiente y subraya la llamada a instrumentos vinculantes; es un resumen de un artículo de pago, no el texto completo."
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -56584,6 +56739,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Matanza de San Bartolomé",
       "url": "https://es.wikipedia.org/wiki/Matanza_de_San_Bartolom%C3%A9",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Massacre of St. Bartholomew's Day», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Massacre-of-Saint-Bartholomews-Day",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -56600,7 +56760,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es muy breve: faltan quién la ordenó, las cifras de muertos (discutidas) y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) atribuye la trama a Catalina de Médicis y da 3.000 muertos solo en París, en la noche del 24 al 25 de agosto de 1572; no da cifra global ni confirma que se prolongara durante meses por todo el país."
     }
    ],
    "vista": "religion"
@@ -57327,6 +57487,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Kirishitan",
       "url": "https://en.wikipedia.org/wiki/Kirishitan",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«History 1543-1944», Catholic Bishops' Conference of Japan",
+      "url": "https://www.cbcj.catholic.jp/english/japan/history/1543-1944/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -57352,7 +57517,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fuente no da la fecha ni el texto de la prohibición; falta documentarla con otra fuente."
+     "texto": "La segunda fuente (Conferencia Episcopal Japonesa) fecha la llegada de Javier a Kagoshima el 15-08-1549 y las prohibiciones de Hideyoshi (1587) y Tokugawa (1612-1614), y los 26 mártires de Nagasaki (1597); no da el texto de la prohibición ni confirma las cifras de jesuitas."
     }
    ],
    "vista": "religion"
@@ -58392,6 +58557,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Escultismo",
       "url": "https://es.wikipedia.org/wiki/Escultismo",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Organización Mundial del Movimiento Scout: Scouting’s history",
+      "url": "https://www.scout.org/who-we-are/scout-movement/scoutings-history",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -62878,6 +63048,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Operación Mangosta",
       "url": "https://es.wikipedia.org/wiki/Operación_Mangosta",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Kennedy and Cuba: Operation Mongoose», National Security Archive (3-10-2019)",
+      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2019-10-03/kennedy-cuba-operation-mongoose",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -62909,9 +63084,14 @@ window.CRONO = {
      "texto": "El nombre se acordó en una reunión en la Casa Blanca el 4 de noviembre de 1961."
     },
     {
+     "titulo": "Cómo se organizó",
+     "nivel": "hecho",
+     "texto": "Kennedy aprobó la operación el 30 de noviembre de 1961, creó el Special Group (Augmented) y puso al frente a Edward Lansdale, del Pentágono, como jefe de operaciones; su hermano Robert Kennedy tuvo un papel director. El plan de Lansdale, presentado en febrero de 1962, dividía la campaña en seis fases hasta octubre de 1962: inteligencia, propaganda y guerra psicológica, sabotaje y, al final, guerrilla y revuelta abierta. La CIA aportaba la mayor parte de los medios: la estación JM/WAVE de Miami, lanchas, infiltraciones y sabotajes. En 1962 se infiltraron equipos como el Cobra en Pinar del Río y el AM/Torrid en Oriente. El programa se revisó en julio y agosto de 1962 y se fue apagando tras la crisis de los misiles; desde mayo de 1964 Johnson lo recortó."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fuente leída es solo la introducción; el detalle de las acciones queda por documentar."
+     "texto": "El dosier del National Security Archive documenta la organización y parte de las acciones; falta el detalle de los atentados contra Castro y de la financiación. La ficha dice que la campaña la dirigía la CIA; el dosier precisa que fue una operación de mando con Lansdale al frente y la CIA en la ejecución."
     }
    ],
    "vista": "politica"
@@ -62937,6 +63117,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Operación Northwoods",
       "url": "https://es.wikipedia.org/wiki/Operación_Northwoods",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Memorando de la Junta de Jefes de Estado Mayor, «Justification for US Military Intervention in Cuba» (13-03-1962)",
+      "url": "https://archive.org/stream/OperationNorthwoods/operation_northwoods_djvu.txt",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -62960,9 +63145,14 @@ window.CRONO = {
      "texto": "Formaba parte de la Operación Mangosta, la iniciativa general contra Castro, y es del mandato de Kennedy."
     },
     {
+     "titulo": "El memorando del 13 de marzo de 1962",
+     "nivel": "hecho",
+     "texto": "El documento es un memorando de la Junta de Jefes de Estado Mayor al secretario de Defensa, firmado por su presidente, L. L. Lemnitzer, que responde a la petición del jefe de Operaciones del Proyecto Cuba (la Operación Mangosta) de «pretextos» para justificar una intervención militar. Recomienda remitirlo como propuesta preliminar para planificación y enumera, entre otras acciones: incidentes simulados en la base de Guantánamo; un «Remember the Maine» con el hundimiento de un barco estadounidense o de un barco no tripulado; una campaña de terror atribuida a Cuba en Miami y otras ciudades; un filibusterismo «cubano» contra un país vecino; aviones MIG falsos; secuestros aéreos; el derribo de un avión civil con estudiantes y el derribo simulado de un F-101 estadounidense. No consta que el plan se ejecutara."
+    },
+    {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La ficha recoge un plan propuesto y no ejecutado; no prueba nada sobre otros sucesos."
+     "texto": "La ficha recoge un plan propuesto y no ejecutado; no prueba nada sobre otros sucesos. El memorando es un documento de planificación: recomienda remitir las propuestas como base para un plan y no consta ni su aprobación ni su ejecución."
     }
    ],
    "vista": "politica"
@@ -63933,6 +64123,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Orden Ejecutiva 11110",
       "url": "https://es.wikipedia.org/wiki/Orden_Ejecutiva_11110",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "The American Presidency Project (UC Santa Barbara): Executive Order 11110",
+      "url": "https://www.presidency.ucsb.edu/documents/executive-order-11110-amendment-executive-order-no-10289-amended-relating-the-performance",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -64997,6 +65192,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Padres peregrinos",
       "url": "https://es.wikipedia.org/wiki/Padres_peregrinos",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Pilgrim Fathers», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Pilgrim-Fathers",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -65023,7 +65223,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta el pacto del Mayflower, quién financió el viaje y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) confirma los 102 colonos, los 35 separatistas, la financiación por una compañía de Londres, la salida del Mayflower el 16-09-1620 y el Pacto del Mayflower (21-11-1620); no confirma la llegada al cabo Cod el 9 de noviembre ni Leiden en 1609."
     }
    ],
    "vista": "religion"
@@ -66090,6 +66290,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Partido Comunista de China",
       "url": "https://es.wikipedia.org/wiki/Partido_Comunista_de_China",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "US Department of State, Office of the Historian: The Chinese Revolution of 1949",
+      "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -67704,6 +67909,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Phi Beta Kappa",
       "url": "https://es.wikipedia.org/wiki/Phi_Beta_Kappa",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«The History of Phi Beta Kappa», Phi Beta Kappa",
+      "url": "https://www.pbk.org/about/history",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -68888,6 +69098,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Cable telegráfico transatlántico",
       "url": "https://es.wikipedia.org/wiki/Cable_telegráfico_transatlántico",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Today in History—August 16: The First Official Transatlantic Telegraph», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/today-in-history/August-16-The-First-Official-Transatlantic-Telegraph",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -68909,7 +69124,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "La segunda fuente (Britannica) confirma el mensaje oficial del 16-08-1858 entre la reina Victoria y Buchanan, los cables del 10 y 12 de agosto, los 23 días de funcionamiento y el cable duradero del 27-07-1866; corrige «tres semanas» y el 28 de julio. Sigue pendiente el detalle de actores e intereses económicos."
     }
    ],
    "vista": "ciencia"
@@ -70196,6 +70411,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Providas Romanorum",
       "url": "https://en.wikipedia.org/wiki/Providas_Romanorum",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Bula «Providas Romanorum» (18-03-1751), Santa Sede (vatican.va)",
+      "url": "https://www.vatican.va/content/benedictus-xiv/en/documents/bolla--i-providas-romanorum--i---18-marzo-1751--il-pontefice-con.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -70236,7 +70456,7 @@ window.CRONO = {
     {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
-     "texto": "Solo se ha leído un artículo breve; no se detalla por qué hizo falta repetir la condena trece años después."
+     "texto": "El texto oficial vaticano confirma la fecha (18-03-1751) y reproduce íntegra la bula «In eminenti» de 1738, que renueva a perpetuidad; no explica por qué hizo falta repetir la condena trece años después ni usa el término «naturalismo». La ficha tampoco ve confirmados por esta fuente a Pío VII ni a «Ecclesiam a Jesu Christo» (1821), posteriores."
     }
    ],
    "vista": "religion"
@@ -70861,6 +71081,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Ratio Studiorum",
       "url": "https://en.wikipedia.org/wiki/Ratio_Studiorum",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«Ratio Studiorum», The Catholic Encyclopedia (1911)",
+      "url": "https://www.newadvent.org/cathen/12654a.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -71043,6 +71268,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Rebelión de Münster",
       "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_M%C3%BCnster",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Münster», Catholic Encyclopedia (newadvent)",
+      "url": "https://www.newadvent.org/cathen/10634b.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -71069,7 +71299,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el número de víctimas."
+     "texto": "La segunda fuente (Catholic Encyclopedia) fecha el control anabaptista en febrero de 1534, la toma de la ciudad el 25-06-1535 tras dieciséis meses de asedio y la ejecución de los líderes; no da cifra de víctimas ni confirma el «Sacro Imperio», el hambre o los derechos feudales sobre la tierra."
     }
    ],
    "vista": "religion"
@@ -71744,6 +71974,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reforma de Nikon",
       "url": "https://es.wikipedia.org/wiki/Reforma_de_Nikon",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Nikon», Catholic Encyclopedia (newadvent)",
+      "url": "https://www.newadvent.org/cathen/11077b.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -71765,7 +72000,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta el concilio de 1666-1667 y la persecución de los viejos creyentes, con otra fuente."
+     "texto": "La segunda fuente (Catholic Encyclopedia) sitúa a Nikon como patriarca de Moscú en 1652-1658, las reformas desde la orden publicada al acceder al patriarcado (1652) y los sínodos de 1654-1656, y el sínodo de 1667 que lo depuso; no nombra a Avvakum ni confirma que el inicio fuera 1654 ni la lectura de «simplificar el culto». Queda por documentar la persecución de los viejos creyentes."
     }
    ],
    "vista": "religion"
@@ -73614,6 +73849,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Edicto de Fontainebleau",
       "url": "https://es.wikipedia.org/wiki/Edicto_de_Fontainebleau",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Edict of Nantes», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Edict-of-Nantes",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -73640,7 +73880,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta cuántos hugonotes salieron y el efecto económico, con otra fuente."
+     "texto": "La segunda fuente (Britannica) fecha la revocación el 18-10-1685 y da más de 400.000 hugonotes emigrados en pocos años a Inglaterra, Prusia, Holanda y América, con la pérdida de la clase comercial más industriosa: cubre las dos preguntas. No menciona las «dragonadas» de 1681 ni la destrucción de templos, que siguen sin fuente."
     }
    ],
    "vista": "religion"
@@ -73782,6 +74022,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Revolución china de 1949",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_china_de_1949",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "«Chinese Civil War», Encyclopaedia Britannica (resumen)",
+      "url": "https://www.britannica.com/summary/Chinese-Civil-War",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -73824,7 +74069,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quedan abiertas las cifras humanas del proceso: la guerra civil y el reparto de tierras produjeron un número de muertos que la fuente no totaliza, y hay episodios con cifras propias, como el sitio de Changchun, donde se calcula que murieron cien mil personas de hambre.\n\nTambién falta documentar con fuente primaria el peso exacto del apoyo soviético (material japonés, entrega de ciudades, retirada de maquinaria y oro de Manchuria) frente al apoyo estadounidense a Chiang, y el detalle del dinero: quién financió a cada bando y cómo la hiperinflación acabó con la base social del Kuomintang. Seguir el dinero aquí exige los archivos financieros de la República de China y los papeles soviéticos de 1945-1949, que esta ficha no tiene."
+     "texto": "Quedan abiertas las cifras humanas del proceso: la guerra civil y el reparto de tierras produjeron un número de muertos que la fuente no totaliza, y hay episodios con cifras propias, como el sitio de Changchun, donde se calcula que murieron cien mil personas de hambre.\n\nTambién falta documentar con fuente primaria el peso exacto del apoyo soviético (material japonés, entrega de ciudades, retirada de maquinaria y oro de Manchuria) frente al apoyo estadounidense a Chiang, y el detalle del dinero: quién financió a cada bando y cómo la hiperinflación acabó con la base social del Kuomintang. Seguir el dinero aquí exige los archivos financieros de la República de China y los papeles soviéticos de 1945-1949, que esta ficha no tiene. La segunda fuente (Britannica) sí totaliza las víctimas: más de dos millones de soldados muertos o heridos en combate y unos cinco millones de civiles muertos por el combate, el hambre y la enfermedad; no desglosa el reparto de tierras. Discrepa en la fecha de la caída de Nankín: el 24 de abril en Britannica y el 23 en la ficha."
     }
    ],
    "citas": [],
@@ -77651,6 +77896,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Schutzstaffel",
       "url": "https://es.wikipedia.org/wiki/Schutzstaffel",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "USHMM, Holocaust Encyclopedia: SS",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/ss",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -78837,6 +79087,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Sínodo de Dort",
       "url": "https://es.wikipedia.org/wiki/S%C3%ADnodo_de_Dort",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Synod of Dort», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Synod-of-Dort",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -78853,7 +79108,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta el lado político (el conflicto entre Mauricio de Nassau y Oldenbarnevelt) y una segunda fuente."
+     "texto": "La segunda fuente (Britannica) fija el sínodo del 13-11-1618 al 9-05-1619 y explica la disputa arminiana y los Cánones de Dort; no trata el conflicto político entre Mauricio de Nassau y Oldenbarnevelt, que sigue pendiente. La propia voz alterna el 9 y el 19 de mayo de 1619 como fecha final."
     }
    ],
    "vista": "religion"
@@ -81042,6 +81297,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Syllabus of Errors",
       "url": "https://en.wikipedia.org/wiki/Syllabus_of_Errors",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Syllabus», Catholic Encyclopedia (newadvent)",
+      "url": "https://www.newadvent.org/cathen/14368b.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -81067,7 +81327,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "La segunda fuente (Catholic Encyclopedia) detalla la encíclica «Quanta cura» y las ochenta tesis del 8-12-1864, sus diez cabeceras y la preparación de doce años desde 1852; reserva «modernismo» para el Syllabus de Pío X (1907), dato que la ficha mezcla. Sigue pendiente el detalle de actores e intereses económicos."
     }
    ],
    "vista": "religion"
@@ -84925,6 +85185,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Tribunal Constitucional (España)",
       "url": "https://es.wikipedia.org/wiki/Tribunal_Constitucional_(España)",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Tribunal Constitucional de España: Historia",
+      "url": "https://www.tribunalconstitucional.es/es/tribunal/historia/Paginas/default.aspx",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -86148,6 +86413,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Unión de Brest",
       "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_de_Brest",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "«Union of Brest», Catholic Encyclopedia (newadvent)",
+      "url": "https://www.newadvent.org/cathen/15130a.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -86174,7 +86444,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente."
+     "texto": "La segunda fuente (Catholic Encyclopedia) fecha la unión el 9-10-1596 en la iglesia de San Nicolás de Brest y detalla la abjuración en Roma (25-11-1595), la bula «Magnus Dominus et laudabilis» y la oposición de Lemberg y Przemysl; no confirma que el motivo fuera no quedar bajo el patriarcado de Moscú ni menciona a los cosacos."
     }
    ],
    "vista": "religion"
@@ -86634,6 +86904,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Universidad de Padua",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Padua"
+     },
+     {
+      "titulo": "«University of Padua», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/University-of-Padua",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -86672,6 +86947,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad de Salamanca",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Salamanca",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«University of Salamanca», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/University-of-Salamanca",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -86710,6 +86990,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Fordham University",
       "url": "https://en.wikipedia.org/wiki/Fordham_University",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«Fordham: A Story of Transformation», Fordham University",
+      "url": "https://www.fordham.edu/commencement/events/university-commencement/fordham-a-story-of-transformation/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -86748,6 +87033,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad Harvard",
       "url": "https://es.wikipedia.org/wiki/Universidad_Harvard",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«Harvard University», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Harvard-University",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -86854,6 +87144,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad Yale",
       "url": "https://es.wikipedia.org/wiki/Universidad_Yale",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "«Traditions & History», Yale University",
+      "url": "https://www.yale.edu/about-yale/traditions-history",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -93404,6 +93699,11 @@ window.CRONO = {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Baldassarre_Capra",
       "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "«Baldassarre Capra», Museo Galileo",
+      "url": "https://catalogo.museogalileo.it/biografia/BaldassarreCapra.html",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -95133,6 +95433,11 @@ window.CRONO = {
       "titulo": "Britannica: Charles Proteus Steinmetz",
       "url": "https://www.britannica.com/summary/Charles-Proteus-Steinmetz",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "«Charles Proteus Steinmetz», Engineering and Technology History Wiki (IEEE)",
+      "url": "https://ethw.org/Charles_Proteus_Steinmetz",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -96218,6 +96523,11 @@ window.CRONO = {
       "titulo": "Lírio Católico (Enciclopedia Católica)",
       "url": "https://www.liriocatolico.com.br/enciclopedia/palavra/petau_denis/",
       "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "«Petau, Denis», Enciclopedia Italiana (Treccani, 1935)",
+      "url": "https://www.treccani.it/enciclopedia/denis-petau_(Enciclopedia-Italiana)/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -97286,6 +97596,11 @@ window.CRONO = {
       "titulo": "Britannica: Edward Jenner",
       "url": "https://www.britannica.com/biography/Edward-Jenner",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Riedel, «Edward Jenner and the history of smallpox and vaccination», Proceedings (Baylor University Medical Center), 2005",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -100043,6 +100358,11 @@ window.CRONO = {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Francesco_Giorgi",
       "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "«Zorzi, Francesco», Dizionario Biografico degli Italiani (Treccani)",
+      "url": "https://www.treccani.it/enciclopedia/francesco-zorzi_(Dizionario-Biografico)/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -100101,6 +100421,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Francis Bacon",
       "url": "https://es.wikipedia.org/wiki/Francis_Bacon"
+     },
+     {
+      "titulo": "«Francis Bacon», Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -102321,6 +102646,11 @@ window.CRONO = {
       "titulo": "Wikipedia",
       "url": "https://wikipedia.com/wiki/Giovanni_Francesco_Sagredo",
       "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "«Sagredo, Giovan Francesco», Dizionario Biografico degli Italiani (Treccani)",
+      "url": "https://www.treccani.it/enciclopedia/giovan-francesco-sagredo_%28Dizionario-Biografico%29/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -105984,6 +106314,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia de prueba, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Isaac_Newton"
+     },
+     {
+      "titulo": "«Isaac Newton», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Isaac-Newton",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -106965,6 +107300,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Jack Ruby",
       "url": "https://es.wikipedia.org/wiki/Jack_Ruby",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Archives: informe de la Comisión Warren, capítulo 5",
+      "url": "https://www.archives.gov/research/jfk/warren-commission-report/chapter-5.html",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -108617,6 +108957,11 @@ window.CRONO = {
       "titulo": "Wikipedia",
       "url": "https://www.wikipedia.org/wiki/J.G._Herder",
       "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "«Johann Gottfried von Herder», Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/herder/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -109240,6 +109585,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: John Locke",
       "url": "https://es.wikipedia.org/wiki/John_Locke"
+     },
+     {
+      "titulo": "«John Locke», Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -113259,6 +113609,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Lyndon B. Johnson",
       "url": "https://es.wikipedia.org/wiki/Lyndon_B._Johnson",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Miller Center (Universidad de Virginia): Lyndon B. Johnson, Life in Brief",
+      "url": "https://millercenter.org/president/lbjohnson/life-in-brief",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -113641,6 +113996,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Malcolm X",
       "url": "https://es.wikipedia.org/wiki/Malcolm_X",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Stanford, Martin Luther King Jr. Research and Education Institute: Malcolm X",
+      "url": "https://kinginstitute.stanford.edu/malcolm-x",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -114211,6 +114571,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Martin Bormann",
       "url": "https://es.wikipedia.org/wiki/Martin_Bormann",
       "consultado": "2026-11-02"
+     },
+     {
+      "titulo": "USHMM, Holocaust Encyclopedia: Martin Bormann",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/martin-bormann",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -114506,6 +114871,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Martin Luther King",
       "url": "https://es.wikipedia.org/wiki/Martin_Luther_King",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Premio Nobel: Martin Luther King Jr., biografía",
+      "url": "https://www.nobelprize.org/prizes/peace/1964/king/biographical/",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -116431,6 +116801,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Nicolás de Cusa",
       "url": "https://es.wikipedia.org/wiki/Nicolás_de_Cusa"
+     },
+     {
+      "titulo": "«Cusanus, Nicolaus [Nicolas of Cusa]», Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/cusanus/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -119838,6 +120213,11 @@ window.CRONO = {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Plotino",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "«Plotinus», Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plotinus/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -122512,6 +122892,11 @@ window.CRONO = {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Sigmund_Freud",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "«Sigmund Freud», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Sigmund-Freud",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -122619,6 +123004,11 @@ window.CRONO = {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Sócrates",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "«Socrates», Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -123775,6 +124165,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Thomas Henry Huxley",
       "url": "https://es.wikipedia.org/wiki/Thomas_Henry_Huxley",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "«Thomas Henry Huxley», Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Thomas-Henry-Huxley",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -123823,6 +124218,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Thomas Hobbes",
       "url": "https://es.wikipedia.org/wiki/Thomas_Hobbes"
+     },
+     {
+      "titulo": "«Thomas Hobbes», Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes/",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -136426,6 +136826,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Theory of Colours (Goethe)",
       "url": "https://en.wikipedia.org/wiki/Theory_of_Colours",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "«Göttingen und Goethes Farbenlehre», Biblioteca Estatal y Universitaria de Göttingen",
+      "url": "https://webdoc.sub.gwdg.de/ebook/aw/2006/gbs_35/CIMELIEN%20(D)/05/05_043/05-043.htm",
+      "consultado": "2026-12-03"
      }
     ]
    },
@@ -137427,6 +137832,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Paracelsus (en)",
       "url": "https://en.wikipedia.org/wiki/Paracelsus",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Michaleas, Laios, Tsoucalas y Androutsos, «Theophrastus Bombastus Von Hohenheim (Paracelsus) (1493–1541)», Toxicology Reports (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7920879/",
+      "consultado": "2026-12-03"
      }
     ]
    },
