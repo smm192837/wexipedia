@@ -1778,6 +1778,11 @@ window.CRONO = {
       "titulo": "Haavara Agreement",
       "url": "https://en.wikipedia.org/wiki/Haavara_Agreement",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Encyclopedia.com: Haavara",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haavara",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -4339,6 +4344,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Assassination of Malcolm X",
       "url": "https://en.wikipedia.org/wiki/Assassination_of_Malcolm_X",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Stanford, King Institute: Malcolm X",
+      "url": "https://kinginstitute.stanford.edu/malcolm-x",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -10215,6 +10225,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Banco Central Europeo",
       "url": "https://es.wikipedia.org/wiki/Banco_Central_Europeo",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Unión Europea: Banco Central Europeo (BCE)",
+      "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-central-bank-ecb_es",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -13229,6 +13244,11 @@ window.CRONO = {
       "titulo": "Schauberger, canal de troncos de Steyrling",
       "url": "https://pks.or.at/?p=189",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Patente AT113772B de Viktor Schauberger (Google Patents)",
+      "url": "https://patents.google.com/patent/AT113772B/en",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -23722,6 +23742,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Great conjunction (en)",
       "url": "https://en.wikipedia.org/wiki/Great_conjunction",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "EarthSky: 2020’s great conjunction of Jupiter and Saturn",
+      "url": "https://earthsky.org/astronomy-essentials/great-jupiter-saturn-conjunction-dec-21-2020/",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -29453,6 +29478,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Dictadura de Francisco Franco",
       "url": "https://es.wikipedia.org/wiki/Dictadura_de_Francisco_Franco",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "BOE: Ley 52/2007, de memoria histórica",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2007-22296",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -31412,6 +31442,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Energy Catalyzer",
       "url": "https://en.wikipedia.org/wiki/Energy_Catalyzer",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Physics Today: Well-known media outlets confer credibility on new cold-fusion claim (2011)",
+      "url": "https://physicstoday.aip.org/opinion/well-known-media-outlets-confer-credibility-on-new-cold-fusion-claim",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -32209,6 +32244,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Elecciones presidenciales de Estados Unidos de 1960",
       "url": "https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Estados_Unidos_de_1960",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Archives: resultados del Colegio Electoral de 1960",
+      "url": "https://www.archives.gov/electoral-college/1960",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -33989,6 +34029,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Estado Nuevo (Portugal)",
       "url": "https://es.wikipedia.org/wiki/Estado_Nuevo_(Portugal)",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Biografías y Vidas: Antonio de Oliveira Salazar",
+      "url": "https://www.biografiasyvidas.com/biografia/s/salazar.htm",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -35859,6 +35904,11 @@ window.CRONO = {
       "titulo": "U.S. Army MERADCOM, Informe 2247 (Goldfein, mayo 1978)",
       "url": "https://apps.dtic.mil/sti/tr/pdf/ADA056906.pdf",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Nelson: Transmutación biológica (alchemywebsite.com)",
+      "url": "https://www.alchemywebsite.com/nelson2_8.html",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -37866,6 +37916,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Fundación Bill y Melinda Gates",
       "url": "https://es.wikipedia.org/wiki/Fundación_Bill_y_Melinda_Gates",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Gates Foundation: Our story",
+      "url": "https://www.gatesfoundation.org/about/our-story",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -38727,6 +38782,11 @@ window.CRONO = {
       "titulo": "Kook Science: Lester Hendershot (recopila la prensa de 1928–1935)",
       "url": "https://hatch.kookscience.com/wiki/Lester_Hendershot",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Rex Research: Lester Hendershot (recortes de prensa)",
+      "url": "https://www.rexresearch.com/hendershot/hendershot.htm",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -41594,6 +41654,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Guerra de Irak",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Irak"
+     },
+     {
+      "titulo": "PBS NewsHour: Iraq Report Shows Saddam Had No WMD (6-10-2004)",
+      "url": "https://www.pbs.org/newshour/nation/military-july-dec04-iraq_report_10-06",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -46560,6 +46625,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Horizonte 2020",
       "url": "https://es.wikipedia.org/wiki/Horizonte_2020",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Comisión Europea: Horizon 2020",
+      "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-2020_en",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -51473,6 +51543,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Joven Bosnia",
       "url": "https://es.wikipedia.org/wiki/Joven_Bosnia",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Origins (Ohio State University): Gavrilo Princip",
+      "url": "https://origins.osu.edu/milestones/june-2014-assassin-s-shadow-beginning-world-war-i-and-legacy-gavrilo-princip",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -53107,6 +53182,11 @@ window.CRONO = {
       "titulo": "critiquesLibres: Savants maudits, chercheurs exclus",
       "url": "https://www.critiqueslibres.com/livre/73105-savants-maudits-chercheurs-exclus-lance-pierre",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "SIDE (distribuidor): Savants maudits, chercheurs exclus, tomo 1",
+      "url": "https://export.side.fr/en/9782813235800-savants-maudits-chercheurs-exclus-t1",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -57298,6 +57378,11 @@ window.CRONO = {
       "titulo": "Wikipedia: 1984 (novela)",
       "url": "https://es.wikipedia.org/wiki/1984_(novela)",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "The Orwell Foundation: Nineteen Eighty-Four",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -59288,6 +59373,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Un mundo feliz",
       "url": "https://es.wikipedia.org/wiki/Un_mundo_feliz",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Spartacus Educational: Aldous Huxley",
+      "url": "https://spartacus-educational.com/Jhuxley.htm",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -60366,6 +60456,11 @@ window.CRONO = {
       "titulo": "Wikipedia: H. G. Wells",
       "url": "https://es.wikipedia.org/wiki/H._G._Wells",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Project Gutenberg Australia: H. G. Wells, The New World Order (texto)",
+      "url": "https://gutenberg.net.au/ebooks04/0400671h.html",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -64418,6 +64513,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Mano Negra (Serbia)",
       "url": "https://es.wikipedia.org/wiki/Mano_Negra_(Serbia)",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Spartacus Educational: Black Hand",
+      "url": "https://spartacus-educational.com/FWWblackhand.htm",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -67786,6 +67886,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Rupert Sheldrake",
       "url": "https://en.wikipedia.org/wiki/Rupert_Sheldrake",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Rupert Sheldrake: A dog that seems to know when his owner is coming home",
+      "url": "https://www.sheldrake.org/research/animal-powers/a-dog-that-seems-to-know-when-his-owner-is-coming-home-videotaped-experiments-and-observations",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -79861,6 +79966,11 @@ window.CRONO = {
       "titulo": "Wikipedia — Pilgrims Society",
       "url": "https://en.wikipedia.org/wiki/Pilgrims_Society",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "The Pilgrims of Great Britain: Timeline",
+      "url": "https://www.pilgrimsociety.org/timeline",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -80276,6 +80386,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Schutzstaffel",
       "url": "https://es.wikipedia.org/wiki/Schutzstaffel",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "USHMM: The SS (Schutzstaffel)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/ss",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -90189,6 +90304,11 @@ window.CRONO = {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Abraham_Maslow",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "Simply Psychology: Maslow's Hierarchy of Needs",
+      "url": "https://www.simplypsychology.org/maslow.html",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -98257,6 +98377,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Emilio Del Giudice",
       "url": "https://en.wikipedia.org/wiki/Emilio_Del_Giudice",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Pressenza: È morto il fisico Emilio Del Giudice (2014)",
+      "url": "https://www.pressenza.com/it/2014/02/e-morto-il-fisico-emilio-del-giudice/",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -101195,6 +101320,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Frater Albertus",
       "url": "https://en.wikipedia.org/wiki/Frater_Albertus",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Alchemy Journal vol. 4, n.º 2 (alchemylab.com)",
+      "url": "https://www.alchemylab.com/aj4-2.htm",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -103005,6 +103135,11 @@ window.CRONO = {
       "titulo": "Wikipedia",
       "url": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Gregg_Braden.html",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "Web de Gregg Braden: About Gregg",
+      "url": "https://greggbraden.com/about-gregg-braden/",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -103967,6 +104102,11 @@ window.CRONO = {
       "titulo": "Diccionario Histórico de Suiza",
       "url": "https://hls-dhs-dss.ch/fr/articles/027531",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Hans Jenny (cymatics)",
+      "url": "https://en.wikipedia.org/wiki/Hans_Jenny_(cymatics)",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -104473,6 +104613,11 @@ window.CRONO = {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Operation_Damocles",
       "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "OU Life: The Nazi Who Became a Mossad Hitman",
+      "url": "https://www.ou.org/life/history/the-nazi-who-became-a-mossad-hitman/",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -107451,6 +107596,11 @@ window.CRONO = {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Jacobo_Grinberg",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "México Desconocido: Jacobo Grinberg",
+      "url": "https://www.mexicodesconocido.com.mx/jacobo-grinberg-el-cientifico-que-investigo-el-chamanismo-y-desaparecio-misteriosamente.html",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -108528,6 +108678,11 @@ window.CRONO = {
       "titulo": "EcuRed",
       "url": "https://www.ecured.cu/La_fuerza_de_lo_invisible",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "CASYS (Universidad de Lieja): Garnier-Malet, The Doubling Theory (2000)",
+      "url": "https://popups.uliege.be/3041-539x/index.php?id=743",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -108819,6 +108974,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Jim Garrison",
       "url": "https://es.wikipedia.org/wiki/Jim_Garrison",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "National Archives: HSCA, conclusiones (parte 1C)",
+      "url": "https://www.archives.gov/research/jfk/select-committee-report/part-1c.html",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -109935,6 +110095,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Jordi Pigem",
       "url": "https://es.wikipedia.org/wiki/Jordi_Pigem",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Editorial Kairós: Jordi Pigem",
+      "url": "https://www.editorialkairos.com/autores/jordi-pigem",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -114122,6 +114287,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Marcello Truzzi",
       "url": "https://en.wikipedia.org/wiki/Marcello_Truzzi",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Encyclopedia.com: Truzzi, Marcello",
+      "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/truzzi-marcello-1935",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -121225,6 +121395,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Robert F. Kennedy",
       "url": "https://es.wikipedia.org/wiki/Robert_F._Kennedy",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Departamento de Justicia de EE. UU.: Robert F. Kennedy",
+      "url": "https://www.justice.gov/ag/bio/kennedy-robert-francis",
+      "consultado": "2026-12-04"
      }
     ]
    },
@@ -129635,6 +129810,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Mars effect (en)",
       "url": "https://en.wikipedia.org/wiki/Mars_effect",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "J. W. Nienhuys, The Mars Effect in Retrospect (Skepsis; Skeptical Inquirer 1997)",
+      "url": "https://skepsis.nl/mars-effect/",
+      "consultado": "2026-12-04"
      }
     ]
    },
