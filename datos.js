@@ -25532,7 +25532,7 @@ window.CRONO = {
      "nota": "Libro de Strick sobre Reich, y el autor cita su libro anterior sobre la generación espontánea."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [
     {
      "resumen": "Pasteur habría reconocido antes de morir que Bernard tenía razón: el germen no es nada y el terreno lo es todo",
@@ -27558,7 +27558,7 @@ window.CRONO = {
      "nota": "Según Artur Sala, los cuadernos darían la razón a Béchamp (él mismo no ha visto la prueba)."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [],
    "detalle": [
     {
@@ -49561,7 +49561,7 @@ window.CRONO = {
      "nota": "Según Jorge Guerra, el informe encaja en el plan de Rockefeller."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [],
    "detalle": [
     {
@@ -69087,7 +69087,7 @@ window.CRONO = {
      "nota": "(propuesta del cronista)"
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "detalle": [
     {
      "titulo": "El experimento de partida: el carbunco",
@@ -95630,7 +95630,7 @@ window.CRONO = {
      "nota": "Artur Sala lo menciona en «El X Club»."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
   },
@@ -108750,7 +108750,7 @@ window.CRONO = {
      "nota": "Artur Sala lo menciona en «El catastrofismo de Cuvier»."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
   },
@@ -135579,7 +135579,7 @@ window.CRONO = {
     {
      "autor": "ignacio-roman",
      "obra": "entrevista-sergio-virus-terreno",
-     "ubicacion": "min. 30:53–31:19 y 35:42–35:51",
+     "ubicacion": "min. 29:45–33:46, 35:42–35:51 y 39:14–39:29",
      "url": null,
      "resumen": "Según Román, el pleomorfismo (descubierto por Enderlein) es el cambio de forma de bacterias y células para metabolizar y eliminar tóxicos como el arsénico, y lo aplica a la tuberculosis, la cándida y el cáncer.",
      "contradice": [],
@@ -135643,7 +135643,7 @@ window.CRONO = {
      "nota": "Epígrafe atribuido a Blavatsky en el pasaje donde el autor propone el pleomorfismo como origen de la vida"
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [
     {
      "resumen": "La vida como única forma de existencia, que se manifiesta como Espíritu, Alma y Materia, con la materia como vehículo del alma y el alma del espíritu",
@@ -138594,7 +138594,7 @@ window.CRONO = {
      "nota": "Según Artur Sala y Jorge Guerra, el informe Flexner afianzó la medicina pasteuriana."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [],
    "detalle": [
     {
