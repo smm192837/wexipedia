@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-04",
+ "generado": "2026-12-06",
  "publica": false,
  "carriles": [
   {
@@ -707,6 +707,27 @@ window.CRONO = {
      "resumen": "Según Trallero, astrología y alquimia son ciencias herméticas hermanas: la alquimia aporta el mapa iniciático del alma. Expone la tria prima (azufre, mercurio, sal) y su correlación con Sol, Luna y Ascendente, la correspondencia entre los siete planetas y los siete metales, las tres fases de la obra (negro, blanco, rojo), y la piedra filosofal como integración de Sol, Luna y Ascendente. Propone llamar «astrología sacra» a esta astrología alquímica.",
      "estado": "procesada"
     }
+   ]
+  },
+  {
+   "id": "ignacio-roman",
+   "nombre": "Ignacio Román",
+   "obras": [
+    {
+     "id": "entrevista-sergio-virus-terreno",
+     "titulo": "Entrevista de Sergio a Ignacio Román (virus, terreno y toxicidad)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "54 min 38 s",
+     "url": null,
+     "referencia": "Entrevista en el canal de YouTube de «Sergio» (médico; apellido y canal sin indicar). Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 06-12-2026. Guardada en entrada/ignacio-roman__entrevista-sergio-virus-terreno__2026-12-06.txt. Sin URL ni fecha de publicación (se habla de «los últimos 6 años» del covid, así que es posterior a 2025).",
+     "resumen": "Según Román: los virus existen pero son exosomas, mensajeros que la célula forma para sacar tóxicos, y la virología nunca los habría aislado desde un paciente; la enfermedad sería casi siempre intoxicación (arsénico, glifosato, metales pesados) y no contagio; Pasteur y Koch habrían sido tramposos y el informe Flexner de 1910 habría pervertido la medicina; el cáncer sería un incinerador de tóxicos, las enfermedades autoinmunes no existirían y las vacunas, el ácido fólico, la vitamina K y el paracetamol dañarían el desarrollo infantil. Habla también del sida, la tuberculosis, la sífilis, la cándida, la sepsis, el Lyme y el moho.",
+     "estado": "procesada",
+     "con": []
+    }
+   ],
+   "ambito": [
+    "ciencia"
    ]
   }
  ],
@@ -23736,7 +23757,7 @@ window.CRONO = {
    ],
    "estado": "borrador",
    "oficial": {
-    "resumen": "Qué es: la conjunción de Júpiter y Saturno del 21 de diciembre de 2020, el momento en que ambos planetas se ven más cerca en el cielo, que ocurre más o menos cada 20 años. Una gran conjunción es la conjunción de Júpiter y Saturno, cuando ambos planetas se ven más cerca en el cielo; ocurre aproximadamente cada 20 años, cuando Júpiter adelanta a Saturno. La más reciente fue el 21 de diciembre de 2020, con los planetas separados 6 minutos de arco, la menor distancia entre ellos desde 1623. La siguiente será el 4 de noviembre de 2040.",
+    "resumen": "Qué es: la conjunción de Júpiter y Saturno del 21 de diciembre de 2020, el momento en que ambos planetas se ven más cerca en el cielo, que ocurre más o menos cada 20 años. Una gran conjunción es la conjunción de Júpiter y Saturno, cuando ambos planetas se ven más cerca en el cielo; ocurre aproximadamente cada 20 años, cuando Júpiter adelanta a Saturno. La más reciente fue el 21 de diciembre de 2020, con los planetas separados 6 minutos de arco, la menor distancia entre ellos desde 1623. La siguiente será el 31 de octubre de 2040 (en longitud eclíptica).",
     "fuentes": [
      {
       "titulo": "Wikipedia: Great conjunction (en)",
@@ -25226,6 +25247,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=FYyzxF9F_Zk&t=1168s",
      "resumen": "El autor vuelve a tratar la controversia Béchamp-Pasteur en su libro 2, «El verdadero origen de la vida», junto a la obra de Reich, y cita el libro de James Strick sobre el debate victoriano de la generación espontánea: según él, los experimentos del cuello de cisne tuvieron trampas y la historia falseó datos para enterrar la teoría humoral.",
      "contradice": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 6:58–8:06",
+     "url": null,
+     "resumen": "Según Román, Claude Bernard dio la razón a Béchamp frente a Pasteur; Pasteur y Koch fueron «tramposos» que usaron recursos de otros investigadores e inventaron resultados (cita el diario de Pasteur), y Pasteur habría reconocido en su lecho de muerte que el terreno lo es todo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -25287,7 +25317,7 @@ window.CRONO = {
      "nota": "Libro de Strick sobre Reich, y el autor cita su libro anterior sobre la generación espontánea."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "citas": [
     {
      "resumen": "Pasteur habría reconocido antes de morir que Bernard tenía razón: el germen no es nada y el terreno lo es todo",
@@ -27267,6 +27297,15 @@ window.CRONO = {
      "coincide": [
       "artur-sala"
      ]
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 7:35–7:59",
+     "url": null,
+     "resumen": "Según Román, en su diario Pasteur se ve que mintió en muchos de los resultados y experimentos que realizó.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -27304,7 +27343,7 @@ window.CRONO = {
      "nota": "Según Artur Sala, los cuadernos darían la razón a Béchamp (él mismo no ha visto la prueba)."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "citas": [],
    "detalle": [
     {
@@ -49243,6 +49282,15 @@ window.CRONO = {
      "coincide": [
       "artur-sala"
      ]
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 2:20–2:29 y 8:06–8:46",
+     "url": null,
+     "resumen": "Según Román, el informe Flexner de 1910, encargado por las fundaciones Rockefeller y Carnegie, cambió los estudios de medicina en Estados Unidos, Canadá y luego en el resto del mundo, eliminando el estudio del ambiente, la alimentación y el ejercicio a favor de la visión microbiana de la enfermedad.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -49298,7 +49346,7 @@ window.CRONO = {
      "nota": "Según Jorge Guerra, el informe encaja en el plan de Rockefeller."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "citas": [],
    "detalle": [
     {
@@ -68762,6 +68810,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Explica los postulados de Koch y sostiene que, como los microbios están en todos los humanos, el primero se invalida y con él los demás.",
      "contradice": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 28:38–29:38",
+     "url": null,
+     "resumen": "Según Román, los cuatro postulados de Koch no se cumplen nunca; pone el ejemplo de Mycobacterium tuberculosis, que daría positivo en más del 20 % de la población sin enfermedad, lo que rompe el primer postulado.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -68815,7 +68872,7 @@ window.CRONO = {
      "nota": "(propuesta del cronista)"
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "detalle": [
     {
      "titulo": "El experimento de partida: el carbunco",
@@ -95317,6 +95374,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=1970s",
      "resumen": "Un aficionado al que se eligió para revestir de ciencia el darwinismo social.",
      "contradice": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 8:53–9:27",
+     "url": null,
+     "resumen": "Según Román, la teoría de la evolución de Darwin es falsa porque presenta una lucha constante y la supervivencia del más apto, frente a la biología real, que es cooperación y adaptación.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -95349,7 +95415,7 @@ window.CRONO = {
      "nota": "Artur Sala lo menciona en «El X Club»."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "citas": [],
    "vista": "ciencia"
   },
@@ -108432,6 +108498,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2036s",
      "resumen": "Uno de los grandes biólogos franceses cuyo trabajo se pisoteó con Darwin.",
      "contradice": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 9:01–9:17",
+     "url": null,
+     "resumen": "Según Román, Lamarck defendió que los seres vivos viven en cooperación y adaptación al medio, frente a la competencia de Darwin.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -108460,7 +108535,7 @@ window.CRONO = {
      "nota": "Artur Sala lo menciona en «El catastrofismo de Cuvier»."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "citas": [],
    "vista": "ciencia"
   },
@@ -108672,7 +108747,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Nacido en 1940 en la Vienne (Francia); doctor en mecánica de fluidos y autor de The Doubling Theory (1988). No consta fecha de fallecimiento en las fuentes consultadas.",
+    "resumen": "Nacido en 1940 en la Vienne (Francia); doctor en mecánica de fluidos y autor de The Doubling Theory (2000, según CASYS). No consta fecha de fallecimiento en las fuentes consultadas.",
     "fuentes": [
      {
       "titulo": "EcuRed",
@@ -128072,6 +128147,42 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "caida-infecciosas-antes-de-las-vacunas",
+   "tipo": "saber",
+   "titulo": "La caída de las enfermedades infecciosas antes de las vacunas (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1901,
+    "hasta": 2000,
+    "aprox": true,
+    "texto": "siglo XX",
+    "fuente": "oficial"
+   },
+   "resumen": "La mortalidad por muchas enfermedades infecciosas descendió durante el siglo XX gracias, en buena parte, al saneamiento, la nutrición y la higiene; las vacunas se introdujeron después para varias de ellas y la versión oficial les atribuye reducciones adicionales de casos y muertes.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 18:22–19:42",
+     "url": null,
+     "resumen": "Según Román, antes de la introducción masiva de las vacunas en el siglo XX la mortalidad y la incidencia de las enfermedades infecciosas ya habían bajado entre un 91 y un 98 %, como mostrarían informes oficiales de Estados Unidos, Reino Unido, Alemania y un informe del Instituto de Salud Carlos III; después, dice, subieron de forma exponencial las enfermedades crónicas y las llamadas autoinmunes.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Ficha sobre seguridad y eficacia de las vacunas."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
    "id": "calendario-biodinamico-siembra",
    "tipo": "saber",
    "titulo": "Calendario biodinámico de siembra",
@@ -128236,6 +128347,78 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "vista": "ciencia"
+  },
+  {
+   "id": "cancer-incinerador-de-toxicos",
+   "tipo": "saber",
+   "titulo": "El cáncer como «incinerador de tóxicos» (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El cáncer es un conjunto de enfermedades en las que células con alteraciones genéticas se multiplican sin control. La ciencia aceptada no lo considera un mecanismo de desintoxicación del cuerpo.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 12:29–13:37 y 37:53–39:57",
+     "url": null,
+     "resumen": "Según Román, el cáncer es el mayor grado de intoxicación: el cuerpo, tras agotar otros recursos, sacrifica un tejido y lo convierte en una «caldera de incineración». Sostiene que no se ha demostrado que un virus cause tumores, que el cáncer devora glucosa y glutamina para eliminar glucosa y amoníaco, y que su metabolismo anaeróbico es un cambio pleomórfico como el de las bacterias del colon; concluye que no es una enfermedad sino una adaptación para volver al equilibrio.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "acidificacion-medio-cancer",
+     "nota": "Otra tesis sobre el medio interno y el cáncer."
+    },
+    {
+     "id": "biopatia-del-cancer-1948",
+     "nota": "Reich: otra explicación no convencional."
+    },
+    {
+     "id": "pleomorfismo",
+     "nota": "Usa el pleomorfismo para explicar el metabolismo tumoral."
+    },
+    {
+     "id": "tratamientos-oficiales-cancer-critica",
+     "nota": "Crítica a los tratamientos oficiales."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
+   "id": "candida-desintoxicacion-metales-glucosa",
+   "tipo": "saber",
+   "titulo": "La cándida como desintoxicante (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Candida es un género de levaduras que forman parte de la microbiota normal de la boca, el intestino y la piel y que pueden causar infecciones (candidiasis) cuando se desequilibra la flora o hay inmunodepresión.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 35:12–37:31",
+     "url": null,
+     "resumen": "Según Román, la cándida es parte de la microbiota humana y elimina mercurio y metales pesados, además de consumir la glucosa de la luz intestinal para que no entre en el cuerpo; su residuo, el amoníaco, se elimina con glutamina. Los parásitos en general serían cambios pleomórficos que colaboran en mantener el equilibrio del terreno.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pleomorfismo",
+     "nota": "Usa el pleomorfismo como explicación."
+    }
+   ],
+   "estado": "borrador",
    "vista": "ciencia"
   },
   {
@@ -131928,6 +132111,36 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "glifosato-glicina-autoinmunes",
+   "tipo": "saber",
+   "titulo": "El glifosato y las enfermedades «autoinmunes» (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El glifosato es un herbicida de amplio uso, análogo de la glicina. Las enfermedades autoinmunes son aquellas en que el sistema inmune ataca tejidos propios; la ciencia aceptada no las atribuye al glifosato.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 47:55–50:37 y 19:49–20:08",
+     "url": null,
+     "resumen": "Según Román, el glifosato es una glicina modificada que sustituye a la glicina en proteínas como la tiroglobulina, las peroxidasas, la insulina o la vaina de mielina; los anticuerpos serían «pegatinas» para sacarlo, no ataques al propio cuerpo, de modo que no habría enfermedades autoinmunes sino por intoxicación. Dice también que el glifosato va en el vial de una vacuna.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Misma tesis: la enfermedad como intoxicación."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
    "id": "hemisferios-cerebrales-sincronizacion",
    "tipo": "saber",
    "titulo": "Hemisferios cerebrales, educación y sincronización",
@@ -132576,6 +132789,36 @@ window.CRONO = {
     {
      "id": "mms-quelacion-kalcker",
      "nota": ""
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
+   "id": "lyme-toxicos-no-borrelia",
+   "tipo": "saber",
+   "titulo": "La enfermedad de Lyme y la Borrelia (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La enfermedad de Lyme es una infección transmitida por garrapatas y causada por bacterias del género Borrelia (sobre todo Borrelia burgdorferi); se diagnostica por clínica y pruebas serológicas y se trata con antibióticos.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 44:03–47:23",
+     "url": null,
+     "resumen": "Según Román, la Borrelia no causa Lyme: la enfermedad sería una acumulación de tóxicos (metales pesados, agroquímicos) en personas con dificultad genética para desintoxicar, y la picadura de garrapata, con su cóctel de anestésicos y anticoagulantes, la dispararía. Afirma que solo el 5 % de los diagnosticados tiene Borrelia y que el 95 % no tiene anticuerpos.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Misma tesis: causa tóxica y no microbiana."
     }
    ],
    "estado": "borrador",
@@ -133778,6 +134021,36 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "moho-micotoxinas-materiales-construccion",
+   "tipo": "saber",
+   "titulo": "Moho, micotoxinas y materiales de construcción (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El moho es un grupo de hongos que crece en ambientes húmedos y libera esporas; algunos producen micotoxinas, toxinas que pueden dañar la salud al inhalarse o ingerirse.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 47:41–52:41",
+     "url": null,
+     "resumen": "Según Román, las micotoxinas no son la causa principal de la «enfermedad del moho»: el daño vendría de sustancias tóxicas liberadas por pladur, resinas, barnices y madera, que se unen a las micotoxinas y sobrecargan la desintoxicación del hígado; atribuir la enfermedad al moho sería «otra cortina de humo».",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Misma idea: tóxicos y no microbios."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
    "id": "monumento-yonaguni",
    "tipo": "saber",
    "titulo": "Monumento de Yonaguni",
@@ -133821,6 +134094,36 @@ window.CRONO = {
    },
    "conexiones": [],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "neurodesarrollo-vacunas-acido-folico",
+   "tipo": "saber",
+   "titulo": "Vacunas, ácido fólico y neurodesarrollo (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La barrera hematoencefálica es la capa de células que regula lo que pasa de la sangre al cerebro y madura tras el nacimiento. El ácido fólico es la forma sintética de la vitamina B9 (folato) y se añade a alimentos y suplementos para prevenir defectos del tubo neural; las agencias sanitarias no consideran que las vacunas ni el ácido fólico causen autismo.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 20:16–24:34",
+     "url": null,
+     "resumen": "Según Román, el niño nace con la barrera hematoencefálica inmadura y las microondas la hacen más permeable; las vacunas llevarían mercurio, aluminio, polisorbato 80, fenol, ADN de células fetales y un fragmento SV40, que causarían neuroinflamación, recombinación con el ADN del niño y trastornos como dislexia, retraso del habla y autismo. Añade que el ácido fólico sintético bloquea el receptor alfa del folato e impide que el folato natural llegue al cerebro y al feto.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Ficha sobre seguridad y eficacia de las vacunas."
+    }
+   ],
+   "estado": "borrador",
    "vista": "ciencia"
   },
   {
@@ -134515,6 +134818,15 @@ window.CRONO = {
      "resumen": "Según el autor, el origen de la vida se halla probablemente en las partículas de la teoría pleomórfica (microzimas de Béchamp, biones de Reich, somatides de Naessens, protitos de Enderlein), teoría que, dice, la ciencia relegó a hipótesis descartada. Presenta el cuerpo como ecosistema y vehículo de la Conciencia.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 30:53–31:19 y 35:42–35:51",
+     "url": null,
+     "resumen": "Según Román, el pleomorfismo (descubierto por Enderlein) es el cambio de forma de bacterias y células para metabolizar y eliminar tóxicos como el arsénico, y lo aplica a la tuberculosis, la cándida y el cáncer.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -134574,7 +134886,7 @@ window.CRONO = {
      "nota": "Epígrafe atribuido a Blavatsky en el pasaje donde el autor propone el pleomorfismo como origen de la vida"
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "citas": [
     {
      "resumen": "La vida como única forma de existencia, que se manifiesta como Espíritu, Alma y Materia, con la materia como vehículo del alma y el alma del espíritu",
@@ -136005,6 +136317,36 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sepsis-intoxicacion-vitamina-c",
+   "tipo": "saber",
+   "titulo": "La sepsis como intoxicación y la vitamina C intravenosa (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La sepsis es una disfunción orgánica grave causada por una respuesta desregulada del organismo a una infección; se trata con antibióticos, líquidos y soporte de órganos, y su mortalidad depende de la gravedad.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 40:37–42:32",
+     "url": null,
+     "resumen": "Según Román, la sepsis no es una infección sino una intoxicación masiva; afirma que con antibióticos sobreviven 14 o 15 de cada 100 y con vitamina C intravenosa más de 80 (dice que está en PubMed, sin citar estudio), y que los antibióticos solo deben usarse en casos extremos por el daño a la microbiota.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Misma idea: tratar el terreno y no el microbio."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
    "id": "shiva-nataraja",
    "tipo": "saber",
    "titulo": "Shiva Nataraja, la danza de Shiva",
@@ -136055,6 +136397,42 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sida-intoxicacion-retrovirus-endogeno",
+   "tipo": "saber",
+   "titulo": "El sida como intoxicación (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1981,
+    "hasta": 1989,
+    "aprox": true,
+    "texto": "años 80",
+    "fuente": "oficial"
+   },
+   "resumen": "El sida es la etapa avanzada de la infección por el virus de la inmunodeficiencia humana (VIH), un retrovirus que infecta los linfocitos CD4 y debilita el sistema inmune; la ciencia aceptada lo describe por primera vez en 1981 y atribuye la enfermedad al VIH.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 15:19–17:30",
+     "url": null,
+     "resumen": "Según Román, los primeros diagnosticados eran personas que tomaban antibióticos y drogas de diseño, que bajan la respuesta inmune. Afirma que el virus se une al receptor CD4 para levantar la respuesta de limpieza y no para matar al linfocito, que es un retrovirus endógeno que salta de genoma, y que los CDC culparon a un virus de una enfermedad producida por intoxicación.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Misma idea del virus como mensajero."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
    "id": "siete-metales-y-siete-planetas",
    "tipo": "saber",
    "titulo": "Siete metales y siete planetas (según Trallero)",
@@ -136100,6 +136478,39 @@ window.CRONO = {
      }
     ]
    },
+   "vista": "ciencia"
+  },
+  {
+   "id": "sifilis-salvarsan-arsenico",
+   "tipo": "saber",
+   "titulo": "La sífilis, el Salvarsán y el arsénico (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1910,
+    "fuente": "oficial"
+   },
+   "resumen": "La sífilis es una infección de transmisión sexual causada por la bacteria Treponema pallidum. El Salvarsán, un compuesto de arsénico sintetizado por Paul Ehrlich y su equipo y comercializado en 1910, fue el primer tratamiento eficaz y se considera un hito de la quimioterapia.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 33:52–35:06",
+     "url": null,
+     "resumen": "Según Román, el Salvarsán se basaba en arsénico y mataba a muchos pacientes (cree que la mitad); la transmisión de la sífilis sería en realidad transmisión del arsénico del medicamento por los fluidos, no un contagio, y añade un factor de conflicto emocional en las relaciones forzadas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tuberculosis-arsenico",
+     "nota": "Misma tesis del arsénico."
+    }
+   ],
+   "estado": "borrador",
    "vista": "ciencia"
   },
   {
@@ -137058,6 +137469,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=4356s",
      "resumen": "Jorge Guerra subraya que, sin el triunfo de Pasteur sobre Béchamp, no existiría la industria farmacéutica, que crecía junto a la del petróleo.",
      "contradice": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 6:58–10:07 y 9:27–10:07",
+     "url": null,
+     "resumen": "Según Román, la teoría del terreno lo explica todo: la enfermedad es casi siempre intoxicación y los microbios no están para matarnos; hay 5 a 10 veces más bacterias que células humanas y unas 100 veces más virus, y juegan un papel esencial en la vida (incluso en la formación de las nubes). Rechaza que el sistema inmune sea de defensa: lo describe como de limpieza y mantenimiento del equilibrio.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -137119,7 +137539,7 @@ window.CRONO = {
      "nota": "Según Artur Sala y Jorge Guerra, el informe Flexner afianzó la medicina pasteuriana."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "citas": [],
    "detalle": [
     {
@@ -138122,6 +138542,50 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "tuberculosis-arsenico",
+   "tipo": "saber",
+   "titulo": "La tuberculosis como intoxicación por arsénico (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1801,
+    "hasta": 1900,
+    "aprox": true,
+    "texto": "siglo XIX",
+    "fuente": "oficial"
+   },
+   "resumen": "La tuberculosis es una enfermedad infecciosa causada por la bacteria Mycobacterium tuberculosis, que afecta sobre todo a los pulmones; fue una de las principales causas de muerte en el siglo XIX, y la versión oficial la atribuye al contagio y a las condiciones de vida.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 29:45–33:46",
+     "url": null,
+     "resumen": "Según Román, la «peste blanca» del siglo XIX fue una intoxicación por arsénico (carbón, pinturas, tintes de ropa y batas, y hoy insecticidas, arroz y estelas de aviones) y no un contagio: las bacterias, entre ellas Mycobacterium tuberculosis, cambian de forma (pleomorfismo) para ayudar a eliminarlo, y serían «el bombero que acude al incendio».",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "postulados-de-koch-1884",
+     "nota": "Román niega que se cumplan los postulados con la tuberculosis."
+    },
+    {
+     "id": "pleomorfismo",
+     "nota": "Usa el pleomorfismo de Enderlein."
+    },
+    {
+     "id": "robert-koch",
+     "nota": "Koch y el bacilo de la tuberculosis."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
    "id": "vaciar-subconsciente-testigo-voluntad",
    "tipo": "saber",
    "titulo": "Vaciar el subconsciente: observarse como testigo, voluntad y habilidad que faltó",
@@ -138231,6 +138695,44 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "virus-exosomas-mensajeros",
+   "tipo": "saber",
+   "titulo": "Los virus como exosomas y mensajeros (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Los virus son agentes infecciosos que solo se multiplican dentro de una célula; los exosomas son vesículas con las que las células se comunican e intercambian material. La virología aísla, secuencia y estudia virus a partir de muestras de pacientes, y la ciencia aceptada no los considera simples mensajeros de desintoxicación.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 2:36–6:23",
+     "url": null,
+     "resumen": "Según Román, los virus existen pero son exosomas: partículas que la célula forma para sacar tóxicos y mandar instrucciones, por lo que propone llamarlos «mensajeros». Afirma que la virología nunca ha aislado, purificado y secuenciado un virus a partir de una muestra directa de un paciente, que las secuencias vienen de cultivos celulares intoxicados y de errores informáticos, y que las «variantes» son en realidad tóxicos distintos.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Mismo marco: el terreno intoxicado como origen de la enfermedad."
+    },
+    {
+     "id": "virus-observados-secos-sala",
+     "nota": "Otro planteamiento alternativo sobre los virus."
+    },
+    {
+     "id": "sida-intoxicacion-retrovirus-endogeno",
+     "nota": "Aplica la tesis al VIH."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
    "id": "vitalismo-medico",
    "tipo": "saber",
    "titulo": "La medicina vitalista",
@@ -138295,6 +138797,66 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "vista": "ciencia"
+  },
+  {
+   "id": "vitamina-k-paracetamol-fiebre",
+   "tipo": "saber",
+   "titulo": "Vitamina K al nacer, paracetamol y fiebre (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "A los recién nacidos se les administra vitamina K para prevenir la enfermedad hemorrágica del recién nacido. El paracetamol es un analgésico y antitérmico de uso habitual; la fiebre es una respuesta del organismo a la infección y otras causas.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 24:43–27:35",
+     "url": null,
+     "resumen": "Según Román, la sangre fluida del recién nacido tiene sentido biológico, la especie lleva 300 000 años sin vitamina K inyectada y su administración sería intencionadamente dañina. Sostiene que el paracetamol, también en el embarazo, daña el hígado y el glutatión, y que la fiebre abre «ventanas» para eliminar tóxicos, por lo que bajarla impide la desintoxicación.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Mismo ámbito: intervenciones en la infancia."
+    }
+   ],
+   "estado": "borrador",
+   "vista": "ciencia"
+  },
+  {
+   "id": "vph-sincitina-fertilidad",
+   "tipo": "saber",
+   "titulo": "El VPH, la sincitina y la fertilidad (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El virus del papiloma humano (VPH) es un grupo de virus de transmisión sexual que causa verrugas y varios cánceres, sobre todo el de cuello uterino; hay vacunas contra los tipos de mayor riesgo. La sincitina es una proteína de origen retroviral endógeno implicada en la formación de la placenta.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 10:07–12:10",
+     "url": null,
+     "resumen": "Según Román, el VPH interviene en reparar el tejido del cuello uterino y activa un virus endógeno (que llama «RV3») que produce sincitina, base del trofoblasto y de la placenta. Por eso sostiene que la vacuna del VPH, al bloquear el virus con anticuerpos, dificulta la fertilidad y pone en peligro la permanencia de la especie, y critica vacunar también a los varones.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Otra ficha sobre la seguridad de las vacunas."
+    }
+   ],
+   "estado": "borrador",
    "vista": "ciencia"
   },
   {
