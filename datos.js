@@ -129035,9 +129035,9 @@ window.CRONO = {
      "nota": "Tema relacionado."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "Según la teoría microbiana, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra. La proporción de bacterias por célula humana se revisó en 2016: ronda 1:1 (unos 38 billones de bacterias y 30 de células humanas) y no 10:1. Los retrovirus endógenos suponen alrededor del 8 % del genoma humano, no más del 50 %.",
+    "resumen": "Según la teoría microbiana, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra. La proporción de bacterias por célula humana se revisó en 2016: ronda 1:1 (unos 38 billones de bacterias y 30 de células humanas) y no 10:1. Los retrovirus endógenos suponen alrededor del 8 % del genoma humano, no más del 50 %. La revisión de Liang y Bushman estima el viroma humano en unos 10^13 partículas por persona, con una proporción virus/bacterias de 0,1 a 10, es decir, del orden del número de células humanas y bacterianas (~10^13), y no de «más de 100 virus por célula»; la mayoría son bacteriófagos, que infectan bacterias. Sobre el contagio: las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra, y esa transmisión se ha demostrado en numerosos casos; ninguna fuente respalda que no exista el contagio.",
     "fuentes": [
      {
       "titulo": "Sender, Fuchs y Milo (2016): Revised Estimates for the Number of Human and Bacteria Cells (PubMed)",
@@ -129047,6 +129047,11 @@ window.CRONO = {
      {
       "titulo": "NIGMS: Our complicated relationship with viruses (2016)",
       "url": "https://nigms.nih.gov/biobeat/2016/11/our-complicated-relationship-with-viruses",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Liang y Bushman: el viroma humano (Nature Reviews Microbiology, 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008777",
       "consultado": "2026-12-06"
      }
     ]
@@ -130955,9 +130960,9 @@ window.CRONO = {
      "nota": "Tema relacionado."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "La escarlatina es una infección por estreptococo del grupo A, normalmente leve y muy contagiosa, con fiebre y exantema, que se trata con antibióticos. La meningitis meningocócica la causa Neisseria meningitidis (alrededor del 10 % de la población la lleva en la garganta sin enfermar) y la previenen vacunas. El arsénico inorgánico es un carcinógeno confirmado; el arroz capta más arsénico que otros cereales y los organismos sanitarios aconsejan no dar bebida de arroz a menores de cinco años, pero no lo asocian a la escarlatina.",
+    "resumen": "La escarlatina es una infección por estreptococo del grupo A, normalmente leve y muy contagiosa, con fiebre y exantema, que se trata con antibióticos. La meningitis meningocócica la causa Neisseria meningitidis (alrededor del 10 % de la población la lleva en la garganta sin enfermar) y la previenen vacunas. El arsénico inorgánico es un carcinógeno confirmado; el arroz capta más arsénico que otros cereales y los organismos sanitarios aconsejan no dar bebida de arroz a menores de cinco años, pero no lo asocian a la escarlatina. La Agencia de Seguridad Sanitaria del Reino Unido (UKHSA) describe la escarlatina como una infección por Streptococcus pyogenes (estreptococo del grupo A), que se contagia por saliva y moco, normalmente leve con antibióticos (penicilina oral, 10 días); no la relaciona con el arsénico.",
     "fuentes": [
      {
       "titulo": "OMS: Meningitis meningocócica",
@@ -130977,6 +130982,11 @@ window.CRONO = {
      {
       "titulo": "Agencia de Normas Alimentarias del Reino Unido: arsénico en el arroz",
       "url": "https://www.food.gov.uk/safety-hygiene/arsenic-in-rice",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "UKHSA: escarlatina, guía y datos (GOV.UK)",
+      "url": "https://www.gov.uk/government/collections/scarlet-fever-guidance-and-data",
       "consultado": "2026-12-06"
      }
     ]
@@ -131716,13 +131726,28 @@ window.CRONO = {
      "nota": "Tema relacionado."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "La teoría de Darwin explica la evolución por selección natural, y la síntesis moderna la unió a la genética; Darwin extendió a toda la naturaleza la idea de lucha por la existencia que tomó de Malthus, y sus formulaciones son distintas de las de Herbert Spencer. No hay una fuente aquí sobre los genes Hox y la evo-devo.",
+    "resumen": "La teoría de Darwin explica la evolución por selección natural, y la síntesis moderna la unió a la genética; Darwin extendió a toda la naturaleza la idea de lucha por la existencia que tomó de Malthus, y sus formulaciones son distintas de las de Herbert Spencer. Las revisiones de evo-devo describen los genes Hox como factores de transcripción muy conservados que organizan el eje del cuerpo en los animales, y los cambios en su expresión han ayudado a modelar nuevos planes corporales; cómo cambiaron para originar la diversidad sigue siendo una cuestión central del campo. Esto no apoya que la evolución avance «a saltos tras cataclismos» frente a la selección natural: se trata de un mecanismo del desarrollo compatible con la teoría. Sobre eugenismo: Francis Galton, primo de Darwin, acuñó «eugenesia» en 1883 influido por la selección natural, y el darwinismo social popularizó la «supervivencia del más apto»; Darwin no compartía las actitudes elitistas de Galton, según la bibliografía.",
     "fuentes": [
      {
       "titulo": "Stanford Encyclopedia of Philosophy: Darwin, del Origen de las especies al Descenso del hombre",
       "url": "https://plato.stanford.edu/entries/origin-descent/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Hox genes and evolution (F1000Research, 2016)",
+      "url": "https://f1000research.com/articles/5-859",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Británica: Francis Galton",
+      "url": "https://www.britannica.com/biography/Francis-Galton",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Victorian Web: Darwin y Galton",
+      "url": "https://victorianweb.org/victorian/science/darwin/darwingalton.html",
       "consultado": "2026-12-06"
      }
     ]
@@ -132453,9 +132478,9 @@ window.CRONO = {
      "nota": "Misma tesis: la enfermedad como intoxicación."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "La IARC clasificó en 2015 el glifosato como «probablemente carcinógeno para humanos» (evaluación de peligro), y la EFSA concluyó que es poco probable que suponga un peligro cancerígeno; la diferencia se debe en parte a que la EFSA consideró estudios que la IARC no evaluó. Las enfermedades autoinmunes son enfermedades en las que el sistema inmunitario reconoce estructuras propias; esta ficha no recoge aún una fuente sobre la sustitución de glicina por glifosato en proteínas ni sobre su relación con alergias o celiaquía.",
+    "resumen": "La IARC clasificó en 2015 el glifosato como «probablemente carcinógeno para humanos» (evaluación de peligro), y la EFSA concluyó que es poco probable que suponga un peligro cancerígeno; la diferencia se debe en parte a que la EFSA consideró estudios que la IARC no evaluó. Las enfermedades autoinmunes son enfermedades en las que el sistema inmunitario reconoce estructuras propias; esta ficha no recoge aún una fuente sobre la sustitución de glicina por glifosato en proteínas ni sobre su relación con alergias o celiaquía. La hipótesis de que el glifosato sustituye a la glicina en las proteínas (propuesta por Stephanie Seneff) se puso a prueba en 2019 con proteómica en células de mama: los candidatos resultaron falsos positivos y los autores (Antoniou y otros) concluyeron que no hay sustitución; eso no dice que el glifosato no se acumule en tejidos. Sobre el glifosato en vacunas, las comprobaciones de verificadores (Full Fact) señalan que los análisis citados (2016, de una asociación de activistas, con ELISA) no están validados para vacunas, y la agencia británica MHRA indica que no ha analizado vacunas en busca de glifosato; no hay confirmación independiente revisada por pares.",
     "fuentes": [
      {
       "titulo": "EFSA: Glifosato, actualización del perfil toxicológico",
@@ -132465,6 +132490,16 @@ window.CRONO = {
      {
       "titulo": "Arch. Toxicol. (2017): glifosato, IARC y evaluaciones de la UE y la OMS/FAO",
       "url": "https://link.springer.com/article/10.1007%2Fs00204-017-1962-5",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Glyphosate does not substitute for glycine in proteins of actively dividing mammalian cells (BMC Research Notes, 2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686468",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Full Fact: glifosato, vacunas y cáncer (afirmaciones engañosas)",
+      "url": "https://fullfact.org/online/monsanto-glyphosate-cancer-vaccines/",
       "consultado": "2026-12-06"
      }
     ]
@@ -132502,9 +132537,9 @@ window.CRONO = {
      "nota": "Tema relacionado."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "La pandemia de 1918 la causó un virus de la gripe A (H1N1) de origen probablemente aviar. Su genoma se recuperó de tejidos de víctimas conservados (1996-1997) y el CDC reconstruyó el virus completo en 2005 (Science, 7 de octubre de 2005). No consta ninguna prueba de que las ondas de radio causaran la pandemia.",
+    "resumen": "La pandemia de 1918 la causó un virus de la gripe A (H1N1) de origen probablemente aviar. Su genoma se recuperó de tejidos de víctimas conservados (1996-1997) y el CDC reconstruyó el virus completo en 2005 (Science, 7 de octubre de 2005). No consta ninguna prueba de que las ondas de radio causaran la pandemia. Sobre las vacunas de 1918: se produjeron y probaron muchas vacunas bacterianas (neumococo, estreptococo, estafilococo, bacilo de Pfeiffer), porque se creía que la mayoría de las muertes se debían a neumonía bacteriana secundaria, incluidas pruebas en campamentos del ejército; los ensayos eran de mala calidad y dieron resultados contradictorios. El virus de la gripe no se aisló hasta 1933, así que no existía vacuna antigripal. Son vacunas contra bacterias, no contra el virus, y ninguna fuente atribuye la pandemia a ellas.",
     "fuentes": [
      {
       "titulo": "CDC: The Deadliest Flu (reconstrucción del virus de 1918)",
@@ -132514,6 +132549,16 @@ window.CRONO = {
      {
       "titulo": "Taubenberger et al., mBio (2012): retrospectiva sobre el virus de 1918 (PMC)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3448162",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "History of Vaccines (Colegio de Médicos de Filadelfia): la pandemia de gripe de 1918-19 y el desarrollo de vacunas",
+      "url": "https://historyofvaccines.org/blog/the-1918-19-spanish-influenza-pandemic-and-vaccine-development",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Yale Medicine: las vacunas y el virus de la gripe de 1918-1919",
+      "url": "https://medicine.yale.edu/news/yale-medicine-magazine/article/vaccines-and-the-flu-virus-of-19181919",
       "consultado": "2026-12-06"
      }
     ]
@@ -134592,9 +134637,9 @@ window.CRONO = {
      "nota": "Ficha sobre seguridad y eficacia de las vacunas."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "Los CDC recomiendan que toda mujer que pueda quedarse embarazada tome 400 microgramos diarios de ácido fólico, desde al menos un mes antes del embarazo, porque reduce el riesgo de defectos del tubo neural; la fortificación de alimentos evita cerca de 1300 casos al año en EE. UU. La EMA y la AEMPS (septiembre de 2025) no hallaron pruebas de que el paracetamol en el embarazo cause autismo.",
+    "resumen": "Los CDC recomiendan que toda mujer que pueda quedarse embarazada tome 400 microgramos diarios de ácido fólico, desde al menos un mes antes del embarazo, porque reduce el riesgo de defectos del tubo neural; la fortificación de alimentos evita cerca de 1300 casos al año en EE. UU. La EMA y la AEMPS (septiembre de 2025) no hallaron pruebas de que el paracetamol en el embarazo cause autismo. Sobre las vacunas: el Instituto de Medicina de EE. UU. (informe de 2004) concluyó que las pruebas epidemiológicas favorecen rechazar una relación causal entre la vacuna triple vírica o las vacunas con timerosal (un compuesto de mercurio) y el autismo. Las sales de aluminio se usan como adyuvante en varias vacunas (DTaP, neumocócica conjugada, VPH, hepatitis B), con décadas de seguimiento de seguridad; la normativa de EE. UU. limita el aluminio a 0,85 mg por dosis y los CDC señalan que los adyuvantes pueden causar más reacciones locales y sistémicas. Sobre el ácido fólico: las revisiones describen como plausible que el ácido fólico sintético sin metabolizar compita con el folato natural por el receptor alfa, pero no lo han demostrado, y consideran la cuestión abierta; el ácido fólico periconcepcional sigue recomendado por su papel en prevenir defectos del tubo neural.",
     "fuentes": [
      {
       "titulo": "CDC: Ácido fólico y defectos del tubo neural",
@@ -134609,6 +134654,26 @@ window.CRONO = {
      {
       "titulo": "EMA: el uso de paracetamol en el embarazo no cambia en la UE (2025)",
       "url": "https://www.ema.europa.eu/en/news/use-paracetamol-during-pregnancy-unchanged-eu",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Instituto de Medicina (2004): Immunization Safety Review, vacunas y autismo",
+      "url": "https://www.nationalacademies.org/read/10997/chapter/2",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "FDA: ingredientes comunes de las vacunas autorizadas en EE. UU.",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/common-ingredients-us-licensed-vaccines",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "CDC: adyuvantes y vacunas",
+      "url": "https://www.cdc.gov/vaccine-safety/about/adjuvants.html",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Revisión: ¿es la ingesta alta de ácido fólico un factor de riesgo de autismo? (pubmed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29125540/",
       "consultado": "2026-12-06"
      }
     ]
@@ -135531,9 +135596,9 @@ window.CRONO = {
      "nota": "Tema relacionado."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "La poliomielitis la causa el poliovirus. Desde 1988 la Iniciativa Mundial de Erradicación de la Polio, con vacunas oral (OPV) e inactivada (IPV), ha reducido los casos más de un 99 %; queda solo el poliovirus salvaje de tipo 1. La OPV puede causar, muy raramente (1 de cada 2,7 millones de dosis), polio paralítica asociada a la vacuna.",
+    "resumen": "La poliomielitis la causa el poliovirus. Desde 1988 la Iniciativa Mundial de Erradicación de la Polio, con vacunas oral (OPV) e inactivada (IPV), ha reducido los casos más de un 99 %; queda solo el poliovirus salvaje de tipo 1. La OPV puede causar, muy raramente (1 de cada 2,7 millones de dosis), polio paralítica asociada a la vacuna. La cronología no encaja con la tesis: la polio existe desde la antigüedad y hubo brotes y epidemias a finales del siglo XIX y principios del XX, antes de que el DDT se usara como insecticida (años cuarenta). En 1908 se transmitió la enfermedad a monos con líquido de médula espinal filtrado de un niño fallecido. El DDT se rociaba contra la polio en los años cuarenta y cincuenta sin efecto, y la caída de casos (de unos 15 000 de parálisis anuales en los cincuenta a 10 en los setenta, según los CDC) coincidió con la vacuna, no con la retirada del DDT.",
     "fuentes": [
      {
       "titulo": "OMS: Poliomielitis, preguntas y respuestas",
@@ -135548,6 +135613,16 @@ window.CRONO = {
      {
       "titulo": "ECDC: Ficha sobre poliomielitis",
       "url": "https://ecdc.europa.eu/en/poliomyelitis/facts",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "FactCheck.org: la eliminación de la polio se debe a la vacunación, no al fin de los pesticidas (2023)",
+      "url": "https://www.factcheck.org/2023/01/scicheck-polio-elimination-due-to-vaccination-not-end-of-pesticide-use/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "PolitiFact: la prohibición del DDT no detuvo la epidemia de polio; las vacunas sí (2023)",
+      "url": "https://www.politifact.com/factchecks/2023/jan/25/instagram-posts/ddt-ban-didnt-stop-us-polio-epidemic-vaccines-did",
       "consultado": "2026-12-06"
      }
     ]
@@ -139548,9 +139623,9 @@ window.CRONO = {
      "nota": "Aplica la tesis al VIH."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "Los exosomas son el subtipo más pequeño de vesículas extracelulares (de unos 40 a 160 nm), que se forman dentro de la célula en cuerpos multivesiculares y se liberan al exterior para comunicarse con otras células. Los virus son partículas distintas: contienen su propio genoma y se replican en células huésped. La virología identifica un virus por su aislamiento, secuenciación y estudio de su replicación; esta ficha todavía no recoge la fuente específica sobre el aislamiento de virus a partir de muestras clínicas.",
+    "resumen": "Los exosomas son el subtipo más pequeño de vesículas extracelulares (de unos 40 a 160 nm), que se forman dentro de la célula en cuerpos multivesiculares y se liberan al exterior para comunicarse con otras células. Los virus son partículas distintas: contienen su propio genoma y se replican en células huésped. La virología identifica un virus por su aislamiento, secuenciación y estudio de su replicación. Las revisiones coinciden en que los exosomas son vesículas de la propia célula (50-150 nm) formadas en cuerpos multivesiculares, sin cápside y con carga de proteínas y ARN del huésped, mientras que el virión es una partícula con genoma propio y cápside definida por su capacidad de replicarse. También reconocen que la frontera es difusa en algunas partículas (virus envueltos, defectuosos o «cuasi-envueltos»), que algunos virus se forman por vías de tipo exosomal y que usan la maquinaria celular de los exosomas; ninguna dice que los virus sean solo exosomas ni que no causen enfermedad.",
     "fuentes": [
      {
       "titulo": "Revisión sobre vesículas extracelulares y exosomas (PMC)",
@@ -139560,6 +139635,16 @@ window.CRONO = {
      {
       "titulo": "Guías ISEV sobre vesículas extracelulares (PMC)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10974137",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Extracellular Vesicles and Their Membranes: Exosomes vs. Virus-Related Particles (Membranes, 2023)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10146078/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "The Role of Extracellular Vesicles as Allies of HIV, HCV and SARS Viruses (Viruses, 2020)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7291340/",
       "consultado": "2026-12-06"
      }
     ]
@@ -139660,13 +139745,23 @@ window.CRONO = {
      "nota": "Mismo ámbito: intervenciones en la infancia."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "La EMA y la AEMPS (23 de septiembre de 2025) no hallaron pruebas de que tomar paracetamol en el embarazo cause autismo y mantienen que puede usarse si es necesario, a la dosis más baja y el menor tiempo posible; en enero de 2026 la EMA añadió que no hay pruebas nuevas que exijan cambios. Esta ficha no recoge aún una fuente sobre la vitamina K en recién nacidos ni sobre la fiebre.",
+    "resumen": "La EMA y la AEMPS (23 de septiembre de 2025) no hallaron pruebas de que tomar paracetamol en el embarazo cause autismo y mantienen que puede usarse si es necesario, a la dosis más baja y el menor tiempo posible; en enero de 2026 la EMA añadió que no hay pruebas nuevas que exijan cambios. Sobre la vitamina K, la Academia Americana de Pediatría (declaración de política de 2022) recomienda una dosis intramuscular única de 1 mg en las seis primeras horas de vida a todo recién nacido de más de 1500 g, para prevenir la enfermedad hemorrágica por déficit de vitamina K; la forma tardía se ve sobre todo en lactantes exclusivamente amamantados sin profilaxis. La recomendación existe desde 1961; la sospecha de una relación con el cáncer infantil se investigó y no se confirmó, y la vía oral es menos eficaz según la Sociedad Canadiense de Pediatría.",
     "fuentes": [
      {
       "titulo": "EMA: el uso de paracetamol en el embarazo no cambia en la UE",
       "url": "https://www.ema.europa.eu/en/news/use-paracetamol-during-pregnancy-unchanged-eu",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "AAP: los recién nacidos necesitan vitamina K poco después del nacimiento (declaración de política, 2022)",
+      "url": "https://aap.org/en/news-room/news-releases/aap/2022/american-academy-of-pediatrics-policy-statement-newborns-require-vitamin-k-shortly-after-birth-to-prevent-bleeding-disease",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Sociedad Canadiense de Pediatría: profilaxis con vitamina K en recién nacidos",
+      "url": "https://cps.ca/documents/position/vitamin-k-prophylaxis-in-newborns",
       "consultado": "2026-12-06"
      }
     ]
@@ -139709,9 +139804,9 @@ window.CRONO = {
      "nota": "Otra ficha sobre la seguridad de las vacunas."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
-    "resumen": "Según la OMS, el cáncer de cuello uterino lo causa la infección persistente por tipos oncogénicos del VPH; suele tardar entre 15 y 20 años en aparecer. Las vacunas protegen contra los tipos 16 y 18 (alrededor del 70-76 % de los casos), no contienen virus vivo ni ADN viral, y la OMS las recomienda sobre todo a niñas de 9 a 14 años; el cribado sigue siendo necesario. Esta ficha no recoge aún una fuente sobre la sincitina y la placenta ni sobre fertilidad tras la vacuna.",
+    "resumen": "Según la OMS, el cáncer de cuello uterino lo causa la infección persistente por tipos oncogénicos del VPH; suele tardar entre 15 y 20 años en aparecer. Las vacunas protegen contra los tipos 16 y 18 (alrededor del 70-76 % de los casos), no contienen virus vivo ni ADN viral, y la OMS las recomienda sobre todo a niñas de 9 a 14 años; el cribado sigue siendo necesario. Las sincitinas (sincitina-1 y -2) son proteínas de origen retroviral endógeno, fijadas en el genoma humano hace millones de años, que producen la fusión de células del trofoblasto para formar el sinciciotrofoblasto de la placenta; son genes del propio genoma, no un virus que el VPH active. El Comité Asesor Mundial sobre Seguridad de las Vacunas (OMS, diciembre de 2019) concluyó que los datos no apoyan una relación entre la vacuna del VPH y la infertilidad o la insuficiencia ovárica primaria, y una cohorte danesa de casi un millón de mujeres tampoco la halló; un estudio de notificaciones espontáneas (VAERS, 2021) planteó una señal que no prueba causalidad.",
     "fuentes": [
      {
       "titulo": "OMS: Virus del papiloma humano y cáncer",
@@ -139721,6 +139816,21 @@ window.CRONO = {
      {
       "titulo": "OMS: Vacunas contra el VPH, documento de posición (diciembre 2022)",
       "url": "https://who.int/publications/i/item/who-wer9750-645-672",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Revisión sobre proteínas de envoltura de retrovirus endógenos humanos en la placenta (Viruses, 2014)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4246240",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "OMS (GACVS): vacunas contra el VPH e infertilidad",
+      "url": "https://www.who.int/groups/global-advisory-committee-on-vaccine-safety/topics/human-papillomavirus-vaccines/infertility",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Vacunación contra el VPH e insuficiencia ovárica primaria en una cohorte nacional (JAMA Netw Open, 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8391101/",
       "consultado": "2026-12-06"
      }
     ]
