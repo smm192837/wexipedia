@@ -724,6 +724,18 @@ window.CRONO = {
      "resumen": "Según Román: los virus existen pero son exosomas, mensajeros que la célula forma para sacar tóxicos, y la virología nunca los habría aislado desde un paciente; la enfermedad sería casi siempre intoxicación (arsénico, glifosato, metales pesados) y no contagio; Pasteur y Koch habrían sido tramposos y el informe Flexner de 1910 habría pervertido la medicina; el cáncer sería un incinerador de tóxicos, las enfermedades autoinmunes no existirían y las vacunas, el ácido fólico, la vitamina K y el paracetamol dañarían el desarrollo infantil. Habla también del sida, la tuberculosis, la sífilis, la cándida, la sepsis, el Lyme y el moho.",
      "estado": "procesada",
      "con": []
+    },
+    {
+     "id": "entrevista-elena-virus-terreno-cancer",
+     "titulo": "Entrevista de Elena a Ignacio Román (virus, terreno y cáncer)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "1 h 16 min 48 s",
+     "url": null,
+     "referencia": "Entrevista de «Elena» (bióloga, de Toro, Zamora; apellido y canal sin indicar). Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 06-12-2026. Guardada en entrada/ignacio-roman__entrevista-elena-virus-terreno-cancer__2026-12-06.txt. Sin URL ni fecha de publicación.",
+     "resumen": "Según Román: repite que los virus son exosomas-mensaje y la enfermedad casi siempre intoxicación; añade que la COVID-19 fue irradiación por microondas más intoxicación química, que la gripe de 1918 vino de vacunas y ondas de radio, que no hay contagio, que la polio fue DDT, que el SV40 de las vacunas causa cáncer, que la metástasis no existe y que alergias y autoinmunes son glifosato.",
+     "estado": "procesada",
+     "con": []
     }
    ],
    "ambito": [
@@ -128179,7 +128191,27 @@ window.CRONO = {
      "nota": "Ficha sobre seguridad y eficacia de las vacunas."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La mortalidad por enfermedades infecciosas en EE. UU. cayó de 797 muertes por 100 000 habitantes en 1900 a 36 en 1980, y buena parte de la caída precedió a vacunas y antibióticos. McKinlay y McKinlay (1977) estimaron que las medidas médicas explicaron solo una parte pequeña (alrededor del 3,5 % en las cinco enfermedades con efecto visible) y aceptaron que las vacunas son útiles para contener la enfermedad cuando ya es poco frecuente. Los CDC atribuyen el control de enfermedades a la mejora del saneamiento y la higiene, los antibióticos y la vacunación infantil universal.",
+    "fuentes": [
+     {
+      "titulo": "McKinlay y McKinlay: contribución de las medidas médicas al descenso de la mortalidad (Milbank Quarterly, 1977)",
+      "url": "https://www.milbank.org/wp-content/uploads/mq/volume-55/issue-03/55-3-The-Questionable-Contribution-of-Medical-Measures-to-the-Decline-of-Mortality-in-the-United-States-in-the-Twentieth-Century.pdf",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Milbank Quarterly: la contribución aún limitada de las medidas médicas",
+      "url": "https://www.milbank.org/quarterly/articles/the-still-limited-contribution-of-medical-measures-to-declines-in-mortality/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "NBER: por qué descienden las tasas de mortalidad",
+      "url": "https://www.nber.org/digest/mar02/why-do-death-rates-decline",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -128367,6 +128399,24 @@ window.CRONO = {
      "resumen": "Según Román, el cáncer es el mayor grado de intoxicación: el cuerpo, tras agotar otros recursos, sacrifica un tejido y lo convierte en una «caldera de incineración». Sostiene que no se ha demostrado que un virus cause tumores, que el cáncer devora glucosa y glutamina para eliminar glucosa y amoníaco, y que su metabolismo anaeróbico es un cambio pleomórfico como el de las bacterias del colon; concluye que no es una enfermedad sino una adaptación para volver al equilibrio.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 1:00:14–1:04:36",
+     "url": null,
+     "resumen": "Según Román (segunda entrevista), el cáncer es un incinerador de tóxicos que exige intoxicación alta y conflicto emocional; critica la quimio, inmuno y radioterapia y también «matar el cáncer» de la medicina alternativa; los parásitos serían otra colaboración del terreno; vincula el aumento de cáncer con la vacuna de 2021.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 1:07:22–1:08:52",
+     "url": null,
+     "resumen": "Añade que la metástasis no existe (serían tumores primarios nuevos) y que muchos diagnósticos de cáncer de mama no son cánceres.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -128388,7 +128438,22 @@ window.CRONO = {
      "nota": "Crítica a los tratamientos oficiales."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "El Instituto Nacional del Cáncer de EE. UU. explica que el cáncer puede deberse a la exposición a sustancias cancerígenas, a ciertos comportamientos, a la edad y a mutaciones genéticas heredadas, y que se han identificado cientos de cambios genéticos que ayudan a que el cáncer se forme, crezca y se extienda. Heredar una mutación aumenta el riesgo pero no garantiza el cáncer. La medicina oncológica trata el cáncer como una enfermedad en la que participan alteraciones genéticas y exposiciones, no como un mecanismo de eliminación de tóxicos; la quimioterapia, la radioterapia y la inmunoterapia son tratamientos de eficacia demostrada en muchos tumores.",
+    "fuentes": [
+     {
+      "titulo": "NCI: Genética del cáncer y causas",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/genetics",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "American Cancer Society: Genes y cáncer",
+      "url": "https://www.cancer.org/cancer/understanding-cancer/genes-and-cancer.html",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -128418,7 +128483,22 @@ window.CRONO = {
      "nota": "Usa el pleomorfismo como explicación."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Los CDC describen la candidiasis como una infección por sobrecrecimiento del hongo Candida, que causa picor y flujo vaginal, placas blancas en la boca o fiebre en casos invasivos; el riesgo aumenta con un sistema inmunitario débil y con antibióticos, y se trata con antifúngicos. No hay una versión oficial que vincule la Candida con la eliminación de metales pesados ni con protocolos de «desintoxicación».",
+    "fuentes": [
+     {
+      "titulo": "CDC: Candidiasis, información básica",
+      "url": "https://www.cdc.gov/candidiasis/about/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "OMS: Candidiasis (infección por levaduras)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/candidiasis-(yeast-infection)",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -128921,6 +129001,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "contagio-transmision-informacion",
+   "tipo": "saber",
+   "titulo": "El contagio como transmisión de información (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Según la teoría microbiana de la enfermedad, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra por contacto, aire, agua o vectores.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 32:58–36:43",
+     "url": null,
+     "resumen": "Según Román, el contagio no existe: lo que alguien exhala al toser son exosomas o virus que solo transmiten un mensaje; quien está sano lo analiza y lo elimina, y solo se activa la reparación en quien ya está dañado. Cita 10 bacterias por célula humana, más de 100 virus por célula, más del 50 % del genoma de origen vírico y entre 8 y 15 % de retrovirus endógenos.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "pleomorfismo",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "borrador",
+   "oficial": {
+    "resumen": "Según la teoría microbiana, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra. La proporción de bacterias por célula humana se revisó en 2016: ronda 1:1 (unos 38 billones de bacterias y 30 de células humanas) y no 10:1. Los retrovirus endógenos suponen alrededor del 8 % del genoma humano, no más del 50 %.",
+    "fuentes": [
+     {
+      "titulo": "Sender, Fuchs y Milo (2016): Revised Estimates for the Number of Human and Bacteria Cells (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27541692/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "NIGMS: Our complicated relationship with viruses (2016)",
+      "url": "https://nigms.nih.gov/biobeat/2016/11/our-complicated-relationship-with-viruses",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "contrainiciacion",
    "tipo": "saber",
    "titulo": "La contrainiciación",
@@ -129219,6 +129352,69 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "covid-microondas-5g-coagulacion",
+   "tipo": "saber",
+   "titulo": "La COVID-19 como intoxicación por microondas y química (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La COVID-19 es una enfermedad causada por el coronavirus SARS-CoV-2, detectado a finales de 2019 en Wuhan (China) y declarada pandemia por la OMS el 11 de marzo de 2020. Puede cursar con neumonía y alteraciones de la coagulación.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 20:41–24:52",
+     "url": null,
+     "resumen": "Según Román, la COVID-19 no la causó ningún coronavirus: fue un síndrome de irradiación por microondas (paso de 4G a 5G, que sitúa primero en Wuhan) sumado a la intoxicación de la vacuna antigripal; la inflamación aguda agotaría el glutatión y provocaría coagulación intravascular diseminada y neumonía por trombos. Añade que la pandemia estaba organizada desde 2007-2008.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pandemia-covid-19",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La OMS incluye entre sus mitos que las redes móviles 5G propagan la COVID-19: el virus se transmite por gotículas respiratorias y la enfermedad se extiende también en países sin 5G; la UIT y el Gobierno británico llegan a la misma conclusión. El SARS-CoV-2 fue identificado como causa a partir de muestras clínicas. No consta ninguna prueba de que las microondas de la telefonía móvil causen la enfermedad.",
+    "fuentes": [
+     {
+      "titulo": "Naciones Unidas: la OMS y la UIT sobre el mito 5G y COVID-19 (2020)",
+      "url": "https://news.un.org/en/story/2020/04/1062362",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "UIT: declaración sobre 5G y COVID-19",
+      "url": "https://www.itu.int/en/Pages/COVID-19/5g-covid-19-statement.aspx",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Gobierno del Reino Unido: 5G y coronavirus (COVID-19)",
+      "url": "https://www.gov.uk/guidance/5g-and-coronavirus-covid-19",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Universidad de Boston: 5G no causa COVID-19, pero el rumor se propagó como un virus",
+      "url": "https://www.bu.edu/hic/2021/01/04/5g-doesnt-cause-covid-19-but-the-rumor-it-does-spread-like-a-virus/",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -130725,6 +130921,69 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "escarlatina-meningitis-arsenico",
+   "tipo": "saber",
+   "titulo": "Escarlatina y meningitis como intoxicación por arsénico y metales (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La escarlatina es una infección por Streptococcus pyogenes (grupo A) con fiebre y exantema, tratable con antibióticos. La meningitis meningocócica la causa Neisseria meningitidis y existen vacunas contra varios serogrupos.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 46:05–49:15",
+     "url": null,
+     "resumen": "Según Román, la escarlatina viene del arsénico del arroz (dice que el 80 % del arroz europeo es del delta del Ganges) y la bacteria cambia de forma para eliminarlo; la caída de la meningitis en Asturias se debería al fin de la minería y no a la vacunación.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tuberculosis-arsenico",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "pleomorfismo",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "borrador",
+   "oficial": {
+    "resumen": "La escarlatina es una infección por estreptococo del grupo A, normalmente leve y muy contagiosa, con fiebre y exantema, que se trata con antibióticos. La meningitis meningocócica la causa Neisseria meningitidis (alrededor del 10 % de la población la lleva en la garganta sin enfermar) y la previenen vacunas. El arsénico inorgánico es un carcinógeno confirmado; el arroz capta más arsénico que otros cereales y los organismos sanitarios aconsejan no dar bebida de arroz a menores de cinco años, pero no lo asocian a la escarlatina.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Meningitis meningocócica",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/meningococcal-meningitis",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "UKHSA: Enfermedad meningocócica, información general",
+      "url": "https://www.gov.uk/guidance/meningococcal-disease-background-information",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "OMS: Arsénico (ficha descriptiva)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/arsenic",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Agencia de Normas Alimentarias del Reino Unido: arsénico en el arroz",
+      "url": "https://www.food.gov.uk/safety-hygiene/arsenic-in-rice",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "escepticismo-antiguo",
    "tipo": "saber",
    "titulo": "El escepticismo antiguo",
@@ -131420,6 +131679,54 @@ window.CRONO = {
      "texto": "El título no está claro: Wikipedia cree probable que lo pusiera alguien muy posterior, quizá Andrónico de Rodas, y que su hijo Nicómaco quizá corrigió o editó la obra; la Stanford Encyclopedia dice que los nombres se añadieron después, quizá porque Nicómaco la editó. Se discute además si los capítulos 7-8 del libro X casan con el resto de la obra."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "evolucion-por-saltos-genes-hox",
+   "tipo": "saber",
+   "titulo": "Evolución por saltos, Lamarck y Darwin (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La teoría de la evolución por selección natural, formulada por Charles Darwin en 1859 y ampliada en la síntesis moderna, explica el origen de las especies por variación heredable y selección. La biología evolutiva del desarrollo estudia cómo los genes Hox y otros regulan el plan corporal embrionario.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 27:57–32:02",
+     "url": null,
+     "resumen": "Según Román, Darwin impuso azar y competencia en la Inglaterra colonialista, mientras que Lamarck vio adaptación y colaboración. Para él la evolución avanza a saltos tras cataclismos e intoxicaciones, por reordenamiento de genes Hox en el desarrollo embrionario, y asocia el darwinismo con el eugenismo, el nazismo y el «postcapitalismo». Los microzimas y los virus habrían originado las primeras bacterias y las cianobacterias.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "jean-baptiste-lamarck",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "borrador",
+   "oficial": {
+    "resumen": "La teoría de Darwin explica la evolución por selección natural, y la síntesis moderna la unió a la genética; Darwin extendió a toda la naturaleza la idea de lucha por la existencia que tomó de Malthus, y sus formulaciones son distintas de las de Herbert Spencer. No hay una fuente aquí sobre los genes Hox y la evo-devo.",
+    "fuentes": [
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Darwin, del Origen de las especies al Descenso del hombre",
+      "url": "https://plato.stanford.edu/entries/origin-descent/",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -132128,6 +132435,15 @@ window.CRONO = {
      "resumen": "Según Román, el glifosato es una glicina modificada que sustituye a la glicina en proteínas como la tiroglobulina, las peroxidasas, la insulina o la vaina de mielina; los anticuerpos serían «pegatinas» para sacarlo, no ataques al propio cuerpo, de modo que no habría enfermedades autoinmunes sino por intoxicación. Dice también que el glifosato va en el vial de una vacuna.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 1:08:52–1:10:01 y 1:12:22–1:14:42",
+     "url": null,
+     "resumen": "Según Román (segunda entrevista), alergias y celiaquía serían reacciones al glifosato, y las enfermedades autoinmunes tiroideas y hepática vendrían de que el glifosato sustituye a la glicina en tiroglobulina y peroxidasas; los anticuerpos serían «pegatinas» de limpieza.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -132138,6 +132454,70 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "oficial": {
+    "resumen": "La IARC clasificó en 2015 el glifosato como «probablemente carcinógeno para humanos» (evaluación de peligro), y la EFSA concluyó que es poco probable que suponga un peligro cancerígeno; la diferencia se debe en parte a que la EFSA consideró estudios que la IARC no evaluó. Las enfermedades autoinmunes son enfermedades en las que el sistema inmunitario reconoce estructuras propias; esta ficha no recoge aún una fuente sobre la sustitución de glicina por glifosato en proteínas ni sobre su relación con alergias o celiaquía.",
+    "fuentes": [
+     {
+      "titulo": "EFSA: Glifosato, actualización del perfil toxicológico",
+      "url": "https://www.efsa.europa.eu/en/press/news/151112",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Arch. Toxicol. (2017): glifosato, IARC y evaluaciones de la UE y la OMS/FAO",
+      "url": "https://link.springer.com/article/10.1007%2Fs00204-017-1962-5",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
+   "id": "gripe-espanola-radio-vacunas",
+   "tipo": "saber",
+   "titulo": "La gripe de 1918 como intoxicación por vacunas y radio (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La mal llamada «gripe española» fue una pandemia de gripe causada por un virus influenza A (H1N1) entre 1918 y 1920, con decenas de millones de muertos según las estimaciones; el virus fue reconstruido a partir de muestras de la época.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 25:29–27:44",
+     "url": null,
+     "resumen": "Según Román, la gripe de 1918 no fue gripe ni virus influenza: la causaron la vacunación masiva del ejército estadounidense (neumococo e influenza) y la implantación de la radio, en un invierno duro y de hambruna. Al decirlo habla de «Segunda Guerra Mundial» por un lapsus. Extiende el patrón al radar y a las gripes posteriores.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "experimentos-boston-gripe-1918",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "borrador",
+   "oficial": {
+    "resumen": "La pandemia de 1918 la causó un virus de la gripe A (H1N1) de origen probablemente aviar. Su genoma se recuperó de tejidos de víctimas conservados (1996-1997) y el CDC reconstruyó el virus completo en 2005 (Science, 7 de octubre de 2005). No consta ninguna prueba de que las ondas de radio causaran la pandemia.",
+    "fuentes": [
+     {
+      "titulo": "CDC: The Deadliest Flu (reconstrucción del virus de 1918)",
+      "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/reconstruction-1918-virus.html",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Taubenberger et al., mBio (2012): retrospectiva sobre el virus de 1918 (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3448162",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -132821,7 +133201,22 @@ window.CRONO = {
      "nota": "Misma tesis: causa tóxica y no microbiana."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Según los CDC, la enfermedad de Lyme la causa Borrelia burgdorferi (y B. mayonii) y la transmiten garrapatas Ixodes; retirarlas antes de 24 horas ayuda a evitar la infección. Se diagnostica por clínica (eritema migratorio) y por serología en dos pasos; las pruebas pueden dar falsos negativos en las primeras 4-6 semanas y falsos positivos con otras enfermedades. El diagnóstico y tratamiento antibiótico precoces previenen complicaciones.",
+    "fuentes": [
+     {
+      "titulo": "CDC: Lyme disease",
+      "url": "https://www.cdc.gov/lyme/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "CDC: Pruebas y diagnóstico clínico de la enfermedad de Lyme",
+      "url": "https://www.cdc.gov/lyme/hcp/diagnosis-testing/index.html",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -134047,7 +134442,22 @@ window.CRONO = {
      "nota": "Misma idea: tóxicos y no microbios."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La OMS (2009) concluye que los efectos más importantes de la humedad y el moho en interiores son más síntomas respiratorios, alergias y asma, y alteraciones del sistema inmunitario. La humedad permite el crecimiento de microbios que emiten esporas y compuestos orgánicos volátiles, y degrada los materiales de construcción, que a su vez añaden contaminantes. La recomendación central es prevenir la humedad persistente y el crecimiento microbiano.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Guías de calidad del aire interior, humedad y moho (2009)",
+      "url": "https://www.who.int/publications/i/item/9789289041683",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "OMS: resumen ejecutivo de las guías",
+      "url": "https://www.who.int/publications/i/item/WHO-EURO-2009-4256-44019-62079-eng",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -134097,6 +134507,65 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "neuraminidasa-endogena-mielina",
+   "tipo": "saber",
+   "titulo": "La neuraminidasa endógena y la vacuna de la gripe (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La neuraminidasa es una enzima de la superficie del virus de la gripe que facilita la liberación de nuevos virus (la inhiben antivirales como el oseltamivir). Las vacunas antigripales inducen anticuerpos sobre todo contra la hemaglutinina y, en menor medida, la neuraminidasa.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 57:43–59:45",
+     "url": null,
+     "resumen": "Según Román, el virus de la gripe nos insertó hace miles de años un gen de neuraminidasa que regenera la vaina de mielina; la vacuna crearía anticuerpos contra ella y llevaría a Parkinson, Alzheimer, esclerosis múltiple o ELA.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La neuraminidasa del virus de la gripe es una proteína de superficie, junto con la hemaglutinina, que corta ácidos siálicos y permite liberar los virus nuevos de la célula; es la diana de antivirales como el oseltamivir. Los humanos tenemos neuraminidasas propias (NEU1 a NEU4), enzimas de otra familia que el organismo codifica por su cuenta. No consta que el genoma humano contenga un gen de neuraminidasa procedente del virus de la gripe ni que la vacuna antigripal cause enfermedades neurodegenerativas.",
+    "fuentes": [
+     {
+      "titulo": "Frontiers in Microbiology: neuraminidasa viral, función (revisión, 2019)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmicb.2019.00039/full",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Frontiers in Microbiology: neuraminidasas humanas (revisión, 2023)",
+      "url": "https://frontiersin.org/articles/10.3389/fmicb.2023.1137336/full",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "CDC: Entender los virus de la gripe",
+      "url": "https://www.cdc.gov/flu/php/viruses/index.html",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "OMS: inhibidores de la neuraminidasa",
+      "url": "https://www.who.int/teams/global-influenza-programme/laboratory-network/quality-assurance/antiviral-susceptibility-influenza/neuraminidase-inhibitor",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "neurodesarrollo-vacunas-acido-folico",
    "tipo": "saber",
    "titulo": "Vacunas, ácido fólico y neurodesarrollo (tesis de Román)",
@@ -134124,6 +134593,26 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "oficial": {
+    "resumen": "Los CDC recomiendan que toda mujer que pueda quedarse embarazada tome 400 microgramos diarios de ácido fólico, desde al menos un mes antes del embarazo, porque reduce el riesgo de defectos del tubo neural; la fortificación de alimentos evita cerca de 1300 casos al año en EE. UU. La EMA y la AEMPS (septiembre de 2025) no hallaron pruebas de que el paracetamol en el embarazo cause autismo.",
+    "fuentes": [
+     {
+      "titulo": "CDC: Ácido fólico y defectos del tubo neural",
+      "url": "https://www.cdc.gov/ncbddd/folicacid/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "CDC: Ácido fólico, datos para clínicos",
+      "url": "https://cdc.gov/folic-acid/hcp/clinical-overview",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "EMA: el uso de paracetamol en el embarazo no cambia en la UE (2025)",
+      "url": "https://www.ema.europa.eu/en/news/use-paracetamol-during-pregnancy-unchanged-eu",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -135005,6 +135494,64 @@ window.CRONO = {
      "texto": "El sentido de la catarsis se discute. Del libro perdido, Wikipedia dice que nada se conoce y a la vez recoge que el Tractatus Coislinianus quizá lo resuma. El artículo de Sachs es un ensayo interpretativo y no trata la historia del texto, así que lo dicho sobre ella descansa solo en Wikipedia."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "polio-ddt-arseniato",
+   "tipo": "saber",
+   "titulo": "La polio como intoxicación por DDT y arseniatos (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La poliomielitis es una enfermedad causada por el poliovirus; las vacunas de Salk (1955) y Sabin (años sesenta) la han reducido hasta casi erradicarla.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 40:17–41:31",
+     "url": null,
+     "resumen": "Según Román, la polio fue una intoxicación por DDT y arseniatos de plomo y calcio, y la caída de casos se debió a prohibir el DDT y no a la vacuna, que habría causado rebrotes.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "sv40-vacunas-cancer",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "borrador",
+   "oficial": {
+    "resumen": "La poliomielitis la causa el poliovirus. Desde 1988 la Iniciativa Mundial de Erradicación de la Polio, con vacunas oral (OPV) e inactivada (IPV), ha reducido los casos más de un 99 %; queda solo el poliovirus salvaje de tipo 1. La OPV puede causar, muy raramente (1 de cada 2,7 millones de dosis), polio paralítica asociada a la vacuna.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Poliomielitis, preguntas y respuestas",
+      "url": "https://www.who.int/news-room/q-a-detail/poliomyelitis",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "OMS: Erradicación de la polio",
+      "url": "https://www.who.int/news-room/facts-in-pictures/detail/polio-eradication",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "ECDC: Ficha sobre poliomielitis",
+      "url": "https://ecdc.europa.eu/en/poliomyelitis/facts",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -136121,6 +136668,55 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sarampion-vitamina-a-escorbuto",
+   "tipo": "saber",
+   "titulo": "Sarampión y escorbuto como carencias (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El sarampión es una enfermedad muy contagiosa causada por el virus del sarampión; la OMS recomienda vitamina A como tratamiento de apoyo en niños, y la vacuna triple vírica la previene. El escorbuto es una carencia de vitamina C, estudiada por James Lind en 1747.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 36:55–38:41",
+     "url": null,
+     "resumen": "Según Román, el sarampión sería una pérdida de equilibrio por déficit de vitamina A y estrés emocional, con eliminación de tóxicos por la piel; lo compara con el escorbuto, que se creyó contagioso hasta que se curó con limón y lima.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "teoria-del-terreno",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La OMS recomienda dos dosis de vitamina A (al diagnóstico y al día siguiente) en todo caso sospechoso de sarampión en menores de 5 años: restaura los niveles bajos que aparecen incluso en niños bien nutridos y ayuda a evitar daño ocular. No hay tratamiento antiviral específico; el sarampión lo causa el virus del sarampión y lo previene la vacuna. Una revisión Cochrane no halló reducción global de la mortalidad, pero sí con dos dosis. El escorbuto, en cambio, sí es una carencia de vitamina C.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Sarampión (ficha descriptiva)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Cochrane: vitamina A para tratar el sarampión en niños (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16235283/",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "sat-chit-ananda",
    "tipo": "saber",
    "titulo": "Sat-Chit-Ananda",
@@ -136343,7 +136939,27 @@ window.CRONO = {
      "nota": "Misma idea: tratar el terreno y no el microbio."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La sepsis es una disfunción orgánica grave causada por la respuesta del organismo a una infección. Dos ensayos aleatorizados con vitamina C intravenosa no muestran un beneficio claro: en el ensayo VITAMINS (choque séptico, 216 pacientes) la combinación de vitamina C, tiamina e hidrocortisona no mejoró el resultado principal y la mortalidad a 90 días fue del 28,6 % frente al 24,5 % del grupo control; CITRIS-ALI (sepsis con SDRA, 167 pacientes) no mejoró su resultado principal y su señal de menor mortalidad se vio con escepticismo. Las revisiones concluyen que la evidencia es mixta.",
+    "fuentes": [
+     {
+      "titulo": "Ensayo VITAMINS, choque séptico (JAMA 2020, PubMed 31950979)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31950979/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Ensayo CITRIS-ALI, sepsis con SDRA (JAMA 2019, PubMed 31573637)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31573637/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Revisión narrativa de vitaminas en sepsis (Nature Pediatric Research, 2021)",
+      "url": "https://www.nature.com/articles/s41390-021-01673-6",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -136420,6 +137036,15 @@ window.CRONO = {
      "resumen": "Según Román, los primeros diagnosticados eran personas que tomaban antibióticos y drogas de diseño, que bajan la respuesta inmune. Afirma que el virus se une al receptor CD4 para levantar la respuesta de limpieza y no para matar al linfocito, que es un retrovirus endógeno que salta de genoma, y que los CDC culparon a un virus de una enfermedad producida por intoxicación.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 49:43–52:19",
+     "url": null,
+     "resumen": "Según Román (segunda entrevista), el sida vino de antibióticos profilácticos y drogas en un grupo de población; el VIH nunca se purificó y podría ser un retrovirus endógeno reparador. Llama veneno a los antirretrovirales y dice que el AZT se pensó como quimioterapia.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -136429,7 +137054,22 @@ window.CRONO = {
      "nota": "Misma idea del virus como mensajero."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La OMS explica que el sida lo causa la infección por el VIH; no tiene cura, pero el tratamiento antirretroviral diario, de por vida, suprime el virus y permite recuperar el sistema inmunitario, y con carga viral indetectable no hay riesgo de transmisión sexual. El AZT (zidovudina) se sintetizó en 1964 como fármaco contra el cáncer, se vio que inhibía el VIH y la FDA lo aprobó en 1987; la monoterapia generó resistencias y se pasó a combinaciones. No hay una versión oficial que apoye que el VIH sea un retrovirus endógeno.",
+    "fuentes": [
+     {
+      "titulo": "OMS: VIH y sida (ficha descriptiva)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "WebMD: Historia del VIH y su tratamiento (fuente secundaria)",
+      "url": "https://www.webmd.com/hiv-aids/hiv-treatment-history",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -136510,7 +137150,22 @@ window.CRONO = {
      "nota": "Misma tesis del arsénico."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La sífilis la causa la bacteria Treponema pallidum. El Salvarsán (arsfenamina, compuesto 606), sintetizado en 1907 y comercializado en 1910 por Ehrlich y Hata, fue el primer tratamiento químico eficaz contra la sífilis; sustituyó al mercurio y fue sustituido por la penicilina en los años cuarenta. Se usó por su toxicidad selectiva contra la espiroqueta, no porque la enfermedad fuera un envenenamiento por arsénico.",
+    "fuentes": [
+     {
+      "titulo": "Science History Institute: Early solution (Salvarsán)",
+      "url": "https://www.sciencehistory.org/stories/magazine/early-solution",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Britannica: Arsphenamine",
+      "url": "https://www.britannica.com/science/arsphenamine",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -136941,6 +137596,61 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sobrediagnostico-cancer-mama",
+   "tipo": "saber",
+   "titulo": "El sobrediagnóstico del cáncer de mama y la metástasis (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El sobrediagnóstico es la detección de cánceres que nunca habrían dado síntomas; es un problema reconocido del cribado mamográfico, con estimaciones muy variables. La metástasis es la diseminación de células tumorales a otros órganos y está demostrada en modelos y en pacientes.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 1:07:22–1:08:52",
+     "url": null,
+     "resumen": "Según Román, muchos diagnósticos de cáncer de mama no son cánceres, y biopsia, cirugía y tratamientos solo añaden intoxicación; el tumor reaparece si no se elimina la causa. La metástasis no existiría: serían tumores primarios nuevos en tejidos intoxicados. Teme que la IA, nutrida del «dogma», aumente el sobrediagnóstico.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cancer-incinerador-de-toxicos",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "El Instituto Nacional del Cáncer de EE. UU. define la metástasis como la diseminación de las células cancerosas a otras partes del cuerpo, por la sangre o el sistema linfático; los tumores metastásicos conservan el nombre del cáncer de origen. El sobrediagnóstico del cribado mamográfico es un problema reconocido pero muy debatido: el panel independiente británico estimó un 19 % de los cánceres diagnosticados durante el cribado (rango de 0 a 36 % en la revisión) y alrededor de tres mujeres sobrediagnosticadas por cada muerte evitada, y Cochrane (2013) estimó un 30 %. Ningún organismo sostiene que la metástasis no exista.",
+    "fuentes": [
+     {
+      "titulo": "NCI: Cáncer metastásico",
+      "url": "https://cancer.gov/types/metastatic-cancer",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "NCI: Investigación sobre metástasis tumoral",
+      "url": "https://www.cancer.gov/about-nci/organization/dcb/research-portfolio/tumor-metastasis",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Panel Independiente del Reino Unido sobre cribado de cáncer de mama (PMC, 2012)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/3693450/",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Cochrane: cribado de cáncer de mama con mamografía (PubMed, 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23737396/",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "sofistas",
    "tipo": "saber",
    "titulo": "Los sofistas",
@@ -137085,6 +137795,64 @@ window.CRONO = {
      "texto": "El reparto del descubrimiento: las noticias antiguas no coinciden. No se ha comprobado la fuente sobre las bolas neolíticas de Escocia que menciona Wikipedia."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "sv40-vacunas-cancer",
+   "tipo": "saber",
+   "titulo": "El fragmento SV40 en las vacunas y el cáncer (tesis de Román)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El SV40 es un poliomavirus de simio descubierto en 1960 como contaminante de vacunas antipoliomielíticas cultivadas en riñón de mono; las recibieron cientos de millones de personas entre 1955 y 1963 y los estudios epidemiológicos no han hallado un aumento de cáncer. Una secuencia promotora del SV40 se usa en biología molecular.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 41:23–43:05",
+     "url": null,
+     "resumen": "Según Román, un fragmento promotor del SV40 se usa en cultivos para fabricar vacunas, se integra en el cromosoma humano y causa tumores; estaría en las vacunas infantiles y entre cinco y diez veces más en la de la COVID, y se habría hallado en tumores y en espermatozoides y óvulos de vacunados de la mano de especialistas alemanes (no los cita).",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "cancer-incinerador-de-toxicos",
+     "nota": "Tema relacionado."
+    },
+    {
+     "id": "polio-ddt-arseniato",
+     "nota": "Tema relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Parte de la vacuna antipoliomielítica administrada entre 1955 y 1963 estuvo contaminada con SV40, procedente de los cultivos de riñón de mono; desde 1963 está libre de él. La mayoría de los estudios epidemiológicos no halla más cáncer en los vacunados, y una revisión del Instituto de Medicina de EE. UU. concluyó que la evidencia es insuficiente para afirmar o negar una relación causal. En animales de laboratorio el SV40 produce tumores. No se ha comprobado que un fragmento del SV40 esté en las vacunas actuales ni integrado en células germinales; esa parte queda sin respaldo en estas fuentes.",
+    "fuentes": [
+     {
+      "titulo": "Academias Nacionales (IOM): contaminación de la vacuna antipolio de 1955-1963 y cáncer (resumen)",
+      "url": "https://www.nationalacademies.org/news/2011/10/more-data-needed-to-determine-if-contaminated-polio-vaccine-from-1955-1963-causes-cancer-in-adults-today",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Academias Nacionales: Immunization Safety Review, SV40 (2002)",
+      "url": "https://nap.nationalacademies.org/read/10534/chapter/3",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Meta-análisis: vacunas antipolio, SV40 y cáncer humano (PubMed, 2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15322523/",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -137476,6 +138244,15 @@ window.CRONO = {
      "ubicacion": "min. 6:58–10:07 y 9:27–10:07",
      "url": null,
      "resumen": "Según Román, la teoría del terreno lo explica todo: la enfermedad es casi siempre intoxicación y los microbios no están para matarnos; hay 5 a 10 veces más bacterias que células humanas y unas 100 veces más virus, y juegan un papel esencial en la vida (incluso en la formación de las nubes). Rechaza que el sistema inmune sea de defensa: lo describe como de limpieza y mantenimiento del equilibrio.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 18:55–20:08",
+     "url": null,
+     "resumen": "Según Román (segunda entrevista), que haya bacterias o virus en el lugar de la enfermedad no prueba que la causen: son «bomberos» que acuden al incendio de la intoxicación.",
      "contradice": [],
      "coincide": []
     }
@@ -138565,6 +139342,15 @@ window.CRONO = {
      "resumen": "Según Román, la «peste blanca» del siglo XIX fue una intoxicación por arsénico (carbón, pinturas, tintes de ropa y batas, y hoy insecticidas, arroz y estelas de aviones) y no un contagio: las bacterias, entre ellas Mycobacterium tuberculosis, cambian de forma (pleomorfismo) para ayudar a eliminarlo, y serían «el bombero que acude al incendio».",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 43:05–45:18",
+     "url": null,
+     "resumen": "Según Román (segunda entrevista), la micobacteria está en muchos sanos (Mantoux positivo) y solo cambia de forma ante el arsénico del carbón; lo mismo en la tuberculosis bovina por el arseniato del pienso y la paja.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -138582,7 +139368,22 @@ window.CRONO = {
      "nota": "Koch y el bacilo de la tuberculosis."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La tuberculosis la causa la bacteria Mycobacterium tuberculosis. Según la OMS, hasta un tercio de la población mundial está infectada y, de media, solo entre el 5 y el 10 % de los infectados llega a enfermar a lo largo de su vida; el riesgo depende sobre todo del estado inmunitario (VIH, desnutrición, diabetes, tabaco). La prueba de la tuberculina detecta la infección, no la enfermedad. No hay una versión oficial que atribuya la tuberculosis al arsénico.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Latent tuberculosis infection, guías de gestión programática",
+      "url": "https://www.who.int/publications/i/item/9789241550239",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "CDC: Latent TB infection y enfermedad tuberculosa",
+      "url": "https://www.cdc.gov/tb/publications/factsheets/general/ltbiandactivetb.htm",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -138712,6 +139513,24 @@ window.CRONO = {
      "resumen": "Según Román, los virus existen pero son exosomas: partículas que la célula forma para sacar tóxicos y mandar instrucciones, por lo que propone llamarlos «mensajeros». Afirma que la virología nunca ha aislado, purificado y secuenciado un virus a partir de una muestra directa de un paciente, que las secuencias vienen de cultivos celulares intoxicados y de errores informáticos, y que las «variantes» son en realidad tóxicos distintos.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 11:23–15:30",
+     "url": null,
+     "resumen": "Según Román (segunda entrevista), el virus es una vesícula con la que la célula intoxicada saca tóxicos o envía instrucciones; nunca causa enfermedad. Dice que el aislamiento viral se hace con un «caldo» tóxico de antibióticos y fungicidas sobre células Vero o tumorales, que sacarían exosomas confundidos con el virus del paciente.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 38:41–40:00",
+     "url": null,
+     "resumen": "Añade que el ébola y las «variantes» serían tóxicos distintos (aluminio, mercurio, plomo, cadmio, glifosato) que el cuerpo expulsa, y que las pruebas se hacen «a la carta».",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -138730,6 +139549,21 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "oficial": {
+    "resumen": "Los exosomas son el subtipo más pequeño de vesículas extracelulares (de unos 40 a 160 nm), que se forman dentro de la célula en cuerpos multivesiculares y se liberan al exterior para comunicarse con otras células. Los virus son partículas distintas: contienen su propio genoma y se replican en células huésped. La virología identifica un virus por su aislamiento, secuenciación y estudio de su replicación; esta ficha todavía no recoge la fuente específica sobre el aislamiento de virus a partir de muestras clínicas.",
+    "fuentes": [
+     {
+      "titulo": "Revisión sobre vesículas extracelulares y exosomas (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8232679",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Guías ISEV sobre vesículas extracelulares (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10974137",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -138827,6 +139661,16 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "oficial": {
+    "resumen": "La EMA y la AEMPS (23 de septiembre de 2025) no hallaron pruebas de que tomar paracetamol en el embarazo cause autismo y mantienen que puede usarse si es necesario, a la dosis más baja y el menor tiempo posible; en enero de 2026 la EMA añadió que no hay pruebas nuevas que exijan cambios. Esta ficha no recoge aún una fuente sobre la vitamina K en recién nacidos ni sobre la fiebre.",
+    "fuentes": [
+     {
+      "titulo": "EMA: el uso de paracetamol en el embarazo no cambia en la UE",
+      "url": "https://www.ema.europa.eu/en/news/use-paracetamol-during-pregnancy-unchanged-eu",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -138847,6 +139691,15 @@ window.CRONO = {
      "resumen": "Según Román, el VPH interviene en reparar el tejido del cuello uterino y activa un virus endógeno (que llama «RV3») que produce sincitina, base del trofoblasto y de la placenta. Por eso sostiene que la vacuna del VPH, al bloquear el virus con anticuerpos, dificulta la fertilidad y pone en peligro la permanencia de la especie, y critica vacunar también a los varones.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 52:19–57:01",
+     "url": null,
+     "resumen": "Según Román (segunda entrevista), el VPH activa un retrovirus endógeno («RV3») que forma el trofoblasto y la placenta; la vacuna bloquearía este proceso y vacunar a varones cortaría la transmisión. Atribuye el cáncer de cuello uterino a metales pesados de tampones y compresas, con el VPH como reparador.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -138857,6 +139710,21 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "oficial": {
+    "resumen": "Según la OMS, el cáncer de cuello uterino lo causa la infección persistente por tipos oncogénicos del VPH; suele tardar entre 15 y 20 años en aparecer. Las vacunas protegen contra los tipos 16 y 18 (alrededor del 70-76 % de los casos), no contienen virus vivo ni ADN viral, y la OMS las recomienda sobre todo a niñas de 9 a 14 años; el cribado sigue siendo necesario. Esta ficha no recoge aún una fuente sobre la sincitina y la placenta ni sobre fertilidad tras la vacuna.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Virus del papiloma humano y cáncer",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "OMS: Vacunas contra el VPH, documento de posición (diciembre 2022)",
+      "url": "https://who.int/publications/i/item/who-wer9750-645-672",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
