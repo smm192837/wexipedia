@@ -131,7 +131,8 @@ window.CRONO = {
       "louis-pasteur",
       "robert-koch",
       "postulados-de-koch-1884",
-      "pasteur-gusano-de-seda"
+      "pasteur-gusano-de-seda",
+      "joseph-lister"
      ]
     },
     {
@@ -197,7 +198,8 @@ window.CRONO = {
       "experimento-michelson-morley",
       "albert-michelson",
       "relatividad-especial",
-      "albert-einstein"
+      "albert-einstein",
+      "edward-morley"
      ]
     },
     {
@@ -210,7 +212,8 @@ window.CRONO = {
       "experimento-miller-viento-eter",
       "energia-radiante-tesla",
       "patente-tesla-787412",
-      "nikola-tesla"
+      "nikola-tesla",
+      "dayton-miller"
      ]
     }
    ],
@@ -241,7 +244,9 @@ window.CRONO = {
      "nivel": "hecho comprobado",
      "fichas": [
       "charles-darwin",
-      "origen-de-las-especies"
+      "origen-de-las-especies",
+      "thomas-henry-huxley",
+      "julian-huxley"
      ]
     },
     {
@@ -261,7 +266,9 @@ window.CRONO = {
      "texto": "El darwinismo social aplicó a la economía y la sociedad la «supervivencia del más apto»; Galton, primo de Darwin, acuñó «eugenesia» en 1883 influido por la selección natural. Darwin no compartía el elitismo de Galton, según la bibliografía.",
      "nivel": "hecho comprobado",
      "fichas": [
-      "darwinismo-social"
+      "darwinismo-social",
+      "francis-galton",
+      "herbert-spencer"
      ]
     },
     {
@@ -299,7 +306,8 @@ window.CRONO = {
       "transmutaciones-biologicas-kervran",
       "transmutaciones-geologicas-kervran",
       "colaboracion-kervran-komaki",
-      "precursores-transmutacion-siglo-xix"
+      "precursores-transmutacion-siglo-xix",
+      "louis-kervran"
      ]
     }
    ],
@@ -405,7 +413,8 @@ window.CRONO = {
       "cowan-cancer-potencial-agua",
       "cancer-incinerador-de-toxicos",
       "tratamientos-oficiales-cancer-critica",
-      "royal-raymond-rife"
+      "royal-raymond-rife",
+      "wilhelm-reich"
      ]
     }
    ],
@@ -101018,6 +101027,50 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "francis-galton",
+   "tipo": "persona",
+   "titulo": "Francis Galton",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1822,
+    "hasta": 1911,
+    "fuente": "oficial"
+   },
+   "resumen": "Explorador, antropólogo y eugenista inglés, primo de Darwin.",
+   "segun": [],
+   "solo_oficial": true,
+   "oficial": {
+    "resumen": "Explorador, antropólogo y eugenista inglés (cerca de Birmingham, 16-2-1822 – Haslemere, Surrey, 17-1-1911), pionero del estudio de la inteligencia humana y de los primeros en ver las implicaciones de la evolución de Darwin, su primo. En «Inquiries into Human Faculty and Its Development» (1883) acuñó el término «eugenesia». Britannica advierte que la eugenesia suele tratarse como expresión de prejuicio de clase. Armado caballero en 1909; en su testamento dejó fondos para una cátedra de eugenesia en el University College de Londres.",
+    "fuentes": [
+     {
+      "titulo": "Encyclopaedia Britannica: Francis Galton",
+      "url": "https://www.britannica.com/biography/Francis-Galton",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Science Museum Group: Francis Galton 1822-1911",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37299/francis-galton",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": ""
+    },
+    {
+     "id": "darwinismo-social",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "francis-parker-yockey",
    "tipo": "persona",
    "titulo": "Francis Parker Yockey",
@@ -110765,6 +110818,50 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "joseph-lister",
+   "tipo": "persona",
+   "titulo": "Joseph Lister",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1827,
+    "hasta": 1912,
+    "fuente": "oficial"
+   },
+   "resumen": "Cirujano británico, pionero de la antisepsia.",
+   "segun": [],
+   "solo_oficial": true,
+   "oficial": {
+    "resumen": "Cirujano y científico médico británico (Upton, Essex, 5-4-1827 – Walmer, Kent, 10-2-1912), después barón Lister de Lyme Regis. Entre 1861 y 1865, según él mismo informó, murió por sepsis entre el 45 y el 50 % de sus pacientes amputados en su sala de cirugía de hombres; allí empezó sus experimentos con antisepsia (ácido carbólico). Según Britannica, la oposición se centró más en la teoría de los gérmenes que en el tratamiento carbólico. No escribió libros sino artículos, recogidos en «The Collected Papers of Joseph, Baron Lister» (1909). Medalla Copley en 1902; presidió la Royal Society desde 1895.",
+    "fuentes": [
+     {
+      "titulo": "Encyclopaedia Britannica: Joseph Lister",
+      "url": "https://www.britannica.com/biography/Joseph-Lister-Baron-Lister-of-Lyme-Regis",
+      "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Science Museum Group: Joseph Lister 1827-1912",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37522/joseph-lister",
+      "consultado": "2026-12-06"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "louis-pasteur",
+     "nota": ""
+    },
+    {
+     "id": "teoria-del-terreno",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "joseph-scaliger",
