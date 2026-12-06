@@ -113,6 +113,209 @@ window.CRONO = {
    "pregunta_nivel": "hipótesis de Nexus"
   }
  ],
+ "controversias": [
+  {
+   "id": "terreno-germen",
+   "nombre": "Terreno frente a germen",
+   "desde": 1857,
+   "hasta": 1910,
+   "que_es": "Disputa sobre qué causa la enfermedad. La teoría microbiana, establecida por Pasteur, Lister y Koch, sostiene que ciertos microorganismos específicos causan enfermedades concretas; la teoría del terreno sostiene que la enfermedad depende del estado del organismo y no del microbio.",
+   "que_es_nivel": "hecho comprobado",
+   "bandos": [
+    {
+     "id": "germen",
+     "nombre": "Germen (versión oficial)",
+     "tesis": "Microbios específicos causan enfermedades concretas; se identifican, se aíslan y se combaten (higiene, vacunas, antibióticos).",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "louis-pasteur",
+      "robert-koch",
+      "postulados-de-koch-1884",
+      "pasteur-gusano-de-seda"
+     ]
+    },
+    {
+     "id": "terreno",
+     "nombre": "Terreno (autores de cabecera)",
+     "tesis": "El estado del organismo (nutrición, tóxicos, equilibrio) decide si hay enfermedad; los microbios aparecen como consecuencia o como parte del cambio del terreno. Béchamp, Enderlein y Naessens lo defendieron con microzimas y pleomorfismo; Román lo retoma en 2026.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "antoine-bechamp",
+      "microzimas-bechamp",
+      "teoria-del-terreno",
+      "pleomorfismo",
+      "gunther-enderlein",
+      "gaston-naessens",
+      "libro-bechamp-or-pasteur",
+      "controversia-bechamp-pasteur",
+      "cuadernos-pasteur"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "El informe Flexner (1910), financiado por la Fundación Carnegie, pidió que las escuelas de medicina de EE. UU. y Canadá se atuvieran a la ciencia convencional.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "informe-flexner",
+      "abraham-flexner"
+     ]
+    },
+    {
+     "texto": "Parte de la caída de las infecciosas en el siglo XX precedió a las vacunas y los antibióticos (saneamiento, nutrición, higiene); la propia versión oficial lo reconoce.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "caida-infecciosas-antes-de-las-vacunas"
+     ]
+    },
+    {
+     "texto": "¿Quién financió y quién ganó con que la medicina se organizara en torno al germen y no al terreno?",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "informe-flexner",
+      "sociedad-americana-del-cancer-1913"
+     ]
+    }
+   ],
+   "abierto": "Cuánto pesa el estado del organismo frente al microbio. Que Pasteur y Béchamp coincidieran en algunos hechos y discreparan en su lectura está en la ficha de la controversia; los cuadernos de Pasteur y la atribución de Román a Béchamp siguen sin contrastar del todo.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+  },
+  {
+   "id": "eter-relatividad",
+   "nombre": "Éter frente a relatividad",
+   "desde": 1887,
+   "hasta": 1926,
+   "que_es": "Disputa sobre si la luz necesita un medio para propagarse. El éter luminífero fue el medio supuesto en el siglo XIX; el experimento de Michelson y Morley (1887) no detectó el movimiento de la Tierra respecto a él, y la relatividad especial (1905) prescindió del éter. La física actual lo abandonó.",
+   "que_es_nivel": "hecho comprobado",
+   "bandos": [
+    {
+     "id": "relatividad",
+     "nombre": "Relatividad (versión oficial)",
+     "tesis": "No hace falta un éter: el resultado nulo de 1887 y la relatividad especial explican la propagación de la luz sin medio.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "experimento-michelson-morley",
+      "albert-michelson",
+      "relatividad-especial",
+      "albert-einstein"
+     ]
+    },
+    {
+     "id": "eter",
+     "nombre": "Éter (autores de cabecera)",
+     "tesis": "Existe un medio que llena el espacio: Dayton Miller creyó detectar un viento de éter en 1925-1926 y Tesla patentó en 1901 un aparato de «energía radiante».",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "eter-luminifero",
+      "experimento-miller-viento-eter",
+      "energia-radiante-tesla",
+      "patente-tesla-787412",
+      "nikola-tesla"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "En 1920, en Leiden, Einstein habló de un «éter» compatible con la relatividad general: el espacio con cualidades físicas, no un medio mecánico.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "einstein-eter-leiden"
+     ]
+    }
+   ],
+   "abierto": "Sobre el éter y el origen del universo se deja «no se sabe», sin llenarlo con ninguna teoría, ni la oficial ni la de enfrente (criterio de SMiguel1 del 20-11-2026).",
+   "abierto_nivel": "tesis de SMiguel1"
+  },
+  {
+   "id": "darwin-lamarck",
+   "nombre": "Darwin frente a Lamarck y la evolución a saltos",
+   "desde": 1809,
+   "hasta": 2006,
+   "que_es": "Disputa sobre cómo evolucionan las especies. Lamarck (1809) defendió que cambian por herencia de caracteres adquiridos; Darwin (1859) propuso la selección natural, que la síntesis moderna unió a la genética. La biología actual acepta la evolución por selección natural y descarta la herencia lamarckiana clásica.",
+   "que_es_nivel": "hecho comprobado",
+   "bandos": [
+    {
+     "id": "darwin",
+     "nombre": "Selección natural (versión oficial)",
+     "tesis": "La evolución avanza por variación y selección natural.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "charles-darwin",
+      "origen-de-las-especies"
+     ]
+    },
+    {
+     "id": "saltos",
+     "nombre": "Lamarck y evolución a saltos (autores de cabecera)",
+     "tesis": "Adaptación y colaboración antes que azar y competencia; Sandín y Román sostienen que la evolución avanza por saltos tras cataclismos e intoxicaciones, con reordenamiento de genes del desarrollo.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "jean-baptiste-lamarck",
+      "pensando-la-evolucion-sandin",
+      "evolucion-por-saltos-genes-hox"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "El darwinismo social aplicó a la economía y la sociedad la «supervivencia del más apto»; Galton, primo de Darwin, acuñó «eugenesia» en 1883 influido por la selección natural. Darwin no compartía el elitismo de Galton, según la bibliografía.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "darwinismo-social"
+     ]
+    },
+    {
+     "texto": "Dudas sobre Darwin y los dinosaurios, sin fuente por ahora.",
+     "nivel": "tesis de SMiguel1",
+     "fichas": []
+    }
+   ],
+   "abierto": "Qué pesa más en la innovación evolutiva: gradualismo, saltos o el desarrollo embrionario. Las revisiones de evo-devo ven los genes Hox como mecanismo compatible con la selección natural, no como alternativa.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+  },
+  {
+   "id": "transmutacion-biologica",
+   "nombre": "Transmutación biológica frente a conservación de los elementos",
+   "desde": 1799,
+   "hasta": 1983,
+   "que_es": "Disputa sobre si los seres vivos pueden transformar unos elementos en otros a baja temperatura. Kervran lo defendió desde 1962 (sodio en potasio, silicio en calcio); la ciencia actual no lo admite y considera su teoría desacreditada.",
+   "que_es_nivel": "hecho comprobado",
+   "bandos": [
+    {
+     "id": "conservacion",
+     "nombre": "Conservación (versión oficial)",
+     "tesis": "Un elemento no se transmuta en otro dentro de un ser vivo; solo hay reacciones químicas y nucleares en condiciones de alta energía.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "louis-kervran"
+     ]
+    },
+    {
+     "id": "kervran",
+     "nombre": "Transmutación (autores de cabecera)",
+     "tesis": "Los seres vivos y los procesos geológicos transmutan elementos a baja energía, con precursores en los siglos XVIII y XIX.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "transmutaciones-biologicas-kervran",
+      "transmutaciones-geologicas-kervran",
+      "colaboracion-kervran-komaki",
+      "precursores-transmutacion-siglo-xix"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "En 1993 Kervran recibió, a título póstumo, un Ig Nobel (premio humorístico) de Física.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "louis-kervran"
+     ]
+    }
+   ],
+   "abierto": "Los experimentos con levaduras de Kervran y Komaki no se han replicado de forma aceptada; queda abierto si hay algo que medir mejor antes de descartarlo.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+  }
+ ],
  "autores": [
   {
    "id": "jorge-guerra",

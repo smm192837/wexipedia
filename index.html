@@ -678,6 +678,7 @@ button, input, select { font: inherit; color: inherit; }
         <button type="button" data-modo="compacto">Compacto</button>
       </div>
       <div class="seg" role="group" aria-label="Vistas">
+        <button type="button" id="cv-b" title="Tercer eje: controversias de paradigma de ciencia (terreno y germen, éter y relatividad, Darwin y Lamarck, transmutación), con bandos, lo que estaba en juego y lo abierto">Controversias</button>
         <button type="button" id="tr-b" title="Mapa de color de los tránsitos de Júpiter, Saturno, Urano, Neptuno y Plutón por los signos, en un eje vertical">Eje astrológico</button>
       </div>
       <div class="seg" role="group" aria-label="Cielo" hidden style="display:none">
@@ -725,12 +726,14 @@ button, input, select { font: inherit; color: inherit; }
 </div>
 
 <div id="transitos" hidden></div>
+<div id="controversias" hidden></div>
 
 <script src="cielo-datos.js"></script>
 <script src="cielo.js"></script>
 <script src="datos.js"></script>
 <script src="transitos-datos.js"></script>
 <script src="transitos.js"></script>
+<script src="controversias.js"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -814,7 +817,7 @@ const leer = (k, def) => { try { const v = localStorage.getItem(k); return v ? J
 const st = { ocultos: new Set(leer("crono.ocultos", []).filter(id => VISTAS.some(v => v.id === id))), autor: "", nat: "", q: "", sel: null, modo: leer("crono.modo", "detalle"), atras: [], cielo: false /* ciclos y sinergias fuera de tarjetas y fichas: viven en la pestaña Tránsitos (2026-12-01) */, epocas: leer("crono.epocas", true) };
 
 const $ = id => document.getElementById(id);
-const app = document.querySelector(".app"), transitosEl = $("transitos");
+const app = document.querySelector(".app"), transitosEl = $("transitos"), controversiasEl = $("controversias");
 const escena = $("escena"), lienzo = $("lienzo"), cab = $("cab"), fondo = $("fondo"), vidaSel = $("vida-sel"), tarjEl = $("tarjetas"), svg = $("lineas"), ficha = $("ficha");
 function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 // Búsqueda sin distinguir mayúsculas ni acentos; todas las palabras, en cualquier orden, en título o resumen
@@ -888,6 +891,7 @@ document.querySelectorAll("[data-modo]").forEach(b => b.onclick = () => { st.mod
 // Capa «Cielo»: franja de ciclos y panel de paralelos (solo si datos.js trae D.cielo)
 const CIELO = D.cielo || null;
 if (!CIELO) $("cielo-b").parentElement.hidden = true;
+$("cv-b").onclick = () => { location.hash = "#/controversias"; };
 $("tr-b").onclick = () => { const h = location.hostname, loc = location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "[::1]"; location.hash = loc ? "#/transitos" : "#/transitos/ano/" + new Date().getFullYear(); };
 $("cielo-b").onclick =() => { st.cielo = !st.cielo; guardar("crono.cielo", st.cielo); maquetar(true); };
 $("epocas-b").onclick = () => { st.epocas = !st.epocas; guardar("crono.epocas", st.epocas); maquetar(true); };
@@ -2013,14 +2017,23 @@ new ResizeObserver(() => { if (app.hidden) return; const w = escena.clientWidth;
 document.fonts?.ready?.then(() => { if (!app.hidden) maquetar(true); });
 
 // ---------- Rutas: la portada son los tránsitos; el eje vive en #/eje ----------
+function mostrarControversias(h) {
+  app.hidden = true;
+  transitosEl.hidden = true;
+  controversiasEl.hidden = false;
+  if (!ficha.hidden) { ficha.hidden = true; st.sel = null; st.atras = []; }
+  if (window.CONTROVERSIAS_APP) window.CONTROVERSIAS_APP.render(h, controversiasEl);
+}
 function mostrarTransitos() {
   app.hidden = true;
+  controversiasEl.hidden = true;
   transitosEl.hidden = false;
   if (!ficha.hidden) { ficha.hidden = true; st.sel = null; st.atras = []; }
 }
 function mostrarEje(desde) {
   app.hidden = false;
   transitosEl.hidden = true;
+  controversiasEl.hidden = true;
   if (!ficha.hidden) { ficha.hidden = true; st.sel = null; st.atras = []; }
   if (desde !== undefined && desde !== null && desde !== "") {
     requestAnimationFrame(() => {
@@ -2032,6 +2045,7 @@ function mostrarEje(desde) {
 }
 function alCambiarHash() {
   const h = location.hash || "";
+  if (h.startsWith("#/controversias")) { mostrarControversias(h); return; }   // tercer eje (06-12-2026)
   if (h.startsWith("#/transitos")) {   // pestaña aparte otra vez (2026-12-01): mapa de color de los tránsitos
     mostrarTransitos();
     if (window.TRANSITOS_APP) window.TRANSITOS_APP.render(h);
