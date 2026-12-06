@@ -314,6 +314,170 @@ window.CRONO = {
    ],
    "abierto": "Los experimentos con levaduras de Kervran y Komaki no se han replicado de forma aceptada; queda abierto si hay algo que medir mejor antes de descartarlo.",
    "abierto_nivel": "hipótesis de Nexus / tema abierto"
+  },
+  {
+   "id": "vacunas",
+   "nombre": "Vacunas: eficacia frente a higiene y terreno",
+   "desde": 1796,
+   "hasta": 2021,
+   "que_es": "Disputa sobre cuánto deben las vacunas a la caída de las enfermedades infecciosas y qué riesgos tienen. La versión oficial sostiene que reducen de forma comprobada la mortalidad de las enfermedades que previenen, con efectos adversos graves raros. Los autores de cabecera sostienen que buena parte de la caída llegó antes por saneamiento y nutrición, y que las vacunas son inútiles o dañinas.",
+   "que_es_nivel": "hecho comprobado",
+   "bandos": [
+    {
+     "id": "vacuna",
+     "nombre": "Vacunas seguras y eficaces (versión oficial)",
+     "tesis": "Desde la viruela de Jenner (1796) las vacunas han reducido la enfermedad y la muerte; la covid se afrontó con vacunación masiva.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "edward-jenner",
+      "jenner-vacuna-viruela",
+      "lady-mary-wortley-montagu",
+      "pandemia-covid-19"
+     ]
+    },
+    {
+     "id": "higiene",
+     "nombre": "Higiene y terreno antes que vacuna (autores de cabecera)",
+     "tesis": "Las enfermedades cayeron por higiene y nutrición y las vacunas son inútiles o dañinas; Román añade tesis concretas (SV40, ácido fólico, gripe de 1918) que la versión oficial no respalda.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "vacunas-seguridad-eficacia-ndm",
+      "caida-infecciosas-antes-de-las-vacunas",
+      "sv40-vacunas-cancer",
+      "neurodesarrollo-vacunas-acido-folico",
+      "gripe-espanola-radio-vacunas"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "Parte de la caída de las infecciosas en el siglo XX precedió a las vacunas y los antibióticos; la propia versión oficial lo reconoce, y a la vez atribuye a las vacunas reducciones adicionales.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "caida-infecciosas-antes-de-las-vacunas"
+     ]
+    },
+    {
+     "texto": "En 2010, en una charla TED sobre emisiones de CO2, Gates dijo que mejor sanidad y vacunas podrían reducir el crecimiento de la población en un 10-15 %. Los verificadores (AFP, Africa Check, Snopes) consideran falsas las acusaciones de esterilización con vacunas en Kenia.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "gates-vacunas-poblacion-2010",
+      "gates-fundacion-vacunas-acusaciones"
+     ]
+    },
+    {
+     "texto": "La OMS se financia sobre todo con contribuciones voluntarias (en torno al 80 % del presupuesto), con la Fundación Gates entre sus mayores donantes; la OMS simplificó en 2013 su guía de fases de pandemia y la Fundación Rockefeller publicó en 2010 el escenario «Lock Step». Si esa financiación influye en cómo se decide y se gestiona una pandemia es una lectura de los autores.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "financiacion-privada-oms",
+      "oms-definicion-pandemia-2013",
+      "lock-step-rockefeller-2010"
+     ]
+    }
+   ],
+   "abierto": "Qué parte de cada caída se debe a la vacuna y qué parte al saneamiento, enfermedad por enfermedad. Las tesis de Román sobre SV40, ácido fólico y gripe de 1918 tienen aún pendientes en el historial de su ficha (la demostración directa que las respalde).",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+  },
+  {
+   "id": "cancer",
+   "nombre": "Cáncer: enfermedad genética o del terreno",
+   "desde": 1913,
+   "hasta": 2019,
+   "que_es": "Disputa sobre qué es el cáncer y cómo tratarlo. Según el Instituto Nacional del Cáncer de EE. UU. es una enfermedad genética: cambios en oncogenes, genes supresores y reparación del ADN descontrolan la división celular. Se trata con cirugía, quimioterapia, radioterapia e inmunoterapia.",
+   "que_es_nivel": "hecho comprobado",
+   "bandos": [
+    {
+     "id": "genetico",
+     "nombre": "Enfermedad genética y tratamiento convencional (versión oficial)",
+     "tesis": "Cambios en genes de una célula la hacen multiplicarse sin control; se trata de forma convencional.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "sociedad-americana-del-cancer-1913"
+     ]
+    },
+    {
+     "id": "terreno-cancer",
+     "nombre": "Desorden del terreno y de la célula (autores de cabecera)",
+     "tesis": "Reich lo tomó como biopatía (1948), Cowan como desorganización de la célula y del agua, y Román como «incinerador de tóxicos»; los tres critican la cirugía, la quimioterapia y la radiación.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "biopatia-del-cancer-1948",
+      "cowan-cancer-potencial-agua",
+      "cancer-incinerador-de-toxicos",
+      "tratamientos-oficiales-cancer-critica",
+      "royal-raymond-rife"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "La quimioterapia y la radiación dañan también células sanas de crecimiento rápido, como las sanguíneas, y pueden causar efectos secundarios: lo recoge la versión oficial.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "tratamientos-oficiales-cancer-critica"
+     ]
+    },
+    {
+     "texto": "El sobrediagnóstico (detectar cánceres que nunca darían síntomas) es un problema reconocido del cribado mamográfico, con estimaciones muy variables.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "sobrediagnostico-cancer-mama"
+     ]
+    },
+    {
+     "texto": "Rockefeller habría aprovechado la petroquímica y el auge de la medicina de laboratorio para dominar petróleo, química y fármacos, y con ellos la medicina del cáncer.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "rockefeller-monopolio-petroquimica-medicina",
+      "sociedad-americana-del-cancer-1913"
+     ]
+    }
+   ],
+   "abierto": "Si la lectura de terreno o de tóxicos explica algo que el modelo genético no explica; ninguna ficha aporta un ensayo que lo demuestre. Quién se beneficia del negocio de los tratamientos es una pregunta sin fuente que la resuelva.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+  },
+  {
+   "id": "reich-ciencia-justicia",
+   "nombre": "Reich frente a la ciencia y la justicia de su tiempo",
+   "desde": 1931,
+   "hasta": 1957,
+   "que_es": "Disputa sobre la obra de Wilhelm Reich (1897-1957): psicoanalista que pasó a los biones y al orgón. La ciencia no aceptó los biones y considera la teoría del orgón sin base; la FDA llevó sus acumuladores a juicio, fue condenado por desacato en 1956 y murió en prisión en 1957.",
+   "que_es_nivel": "hecho comprobado",
+   "bandos": [
+    {
+     "id": "oficial-reich",
+     "nombre": "Ciencia y justicia oficiales",
+     "tesis": "Los biones no son vida ni hay energía de orgón; se descarta la generación espontánea y los acumuladores se tratan como fraude sanitario.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "wilhelm-reich",
+      "biones-reich"
+     ]
+    },
+    {
+     "id": "reich",
+     "nombre": "Reich y quienes lo retoman (autores de cabecera)",
+     "tesis": "Los biones muestran cómo surge la vida y el orgón explica la biopatía del cáncer; El historiador Strick analiza los biones en un libro de 2015.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "biopatia-del-cancer-1948",
+      "experimento-xx-reich-1944",
+      "strick-wilhelm-reich-biologist-2015",
+      "ruptura-reich-psicoanalisis"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "Los libros de Reich se quemaron dos veces: por los nazis en 1933 y, por orden judicial en EE. UU., el 23 de agosto de 1956 (unas seis toneladas) tras la demanda de la FDA de 1954.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "quema-libros-reich"
+     ]
+    }
+   ],
+   "abierto": "Cuánto de su trabajo merecía una replicación seria antes de quemarlo y de descartarlo, y cuánto fue un juicio por la medicina y la política de la Guerra Fría. Sin fuente que decida.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto"
   }
  ],
  "autores": [
