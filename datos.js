@@ -184,28 +184,30 @@ window.CRONO = {
   {
    "id": "eter-relatividad",
    "nombre": "Éter frente a relatividad",
-   "desde": 1887,
-   "hasta": 1926,
+   "desde": 1851,
+   "hasta": 2009,
    "que_es": "Disputa sobre si la luz necesita un medio para propagarse. El éter luminífero fue el medio supuesto en el siglo XIX; el experimento de Michelson y Morley (1887) no detectó el movimiento de la Tierra respecto a él, y la relatividad especial (1905) prescindió del éter. La física actual lo abandonó.",
    "que_es_nivel": "hecho comprobado",
    "bandos": [
     {
      "id": "relatividad",
      "nombre": "Relatividad (versión oficial)",
-     "tesis": "No hace falta un éter: el resultado nulo de 1887 y la relatividad especial explican la propagación de la luz sin medio.",
+     "tesis": "No hace falta un éter: el resultado nulo de 1887, sus repeticiones (1926-1932) y los resonadores ópticos actuales no hallan viento de éter, y la relatividad explica la propagación de la luz sin medio.",
      "nivel": "hecho comprobado",
      "fichas": [
       "experimento-michelson-morley",
       "albert-michelson",
       "relatividad-especial",
       "albert-einstein",
-      "edward-morley"
+      "edward-morley",
+      "eclipse-1919-eddington",
+      "principia-newton-1687"
      ]
     },
     {
      "id": "eter",
      "nombre": "Éter (autores de cabecera)",
-     "tesis": "Existe un medio que llena el espacio: Dayton Miller creyó detectar un viento de éter en 1925-1926 y Tesla patentó en 1901 un aparato de «energía radiante».",
+     "tesis": "Según Sala, existe un medio que llena el espacio y sostiene la materia: Michelson y Morley lo buscaron mal, Miller midió su viento, con él sobra la dualidad onda-partícula y Tesla lo usó con pulsos longitudinales.",
      "nivel": "tesis de un autor",
      "fichas": [
       "eter-luminifero",
@@ -213,7 +215,14 @@ window.CRONO = {
       "energia-radiante-tesla",
       "patente-tesla-787412",
       "nikola-tesla",
-      "dayton-miller"
+      "dayton-miller",
+      "cuatro-elementos-tres-principios",
+      "efecto-allais",
+      "maurice-allais",
+      "stefan-marinov",
+      "mendeleiev-concepcion-quimica-del-eter",
+      "electricidad-longitudinal",
+      "gotas-andantes-couder"
      ]
     }
    ],
@@ -224,10 +233,369 @@ window.CRONO = {
      "fichas": [
       "einstein-eter-leiden"
      ]
+    },
+    {
+     "texto": "Morgan puso 150.000 dólares en Wardenclyffe (1901) a cambio del 51 % de la empresa y de las patentes, y se negó a pagar la ampliación para transmitir energía.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "nikola-tesla"
+     ]
+    },
+    {
+     "texto": "Que se frenara a Tesla porque transmitir con poco cobre dañaba los intereses de Morgan. Sala lo plantea y dice que no puede afirmarlo ni negarlo; no se ha encontrado fuente.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "nikola-tesla"
+     ]
     }
    ],
    "abierto": "Sobre el éter y el origen del universo se deja «no se sabe», sin llenarlo con ninguna teoría, ni la oficial ni la de enfrente (criterio de SMiguel1 del 20-11-2026).",
-   "abierto_nivel": "tesis de SMiguel1"
+   "abierto_nivel": "tesis de SMiguel1",
+   "cronologia": [
+    {
+     "anio": 1851,
+     "texto": "Antecedente: Fizeau mide un arrastre solo parcial de la luz en agua en movimiento, como preveía el éter casi en reposo de Fresnel.",
+     "nivel": "hecho comprobado",
+     "lado": "a favor del éter",
+     "fichas": [
+      "eter-luminifero"
+     ]
+    },
+    {
+     "anio": 1887,
+     "texto": "Michelson y Morley no hallan el viento de éter esperado (0,01 franjas frente a unas 0,4).",
+     "nivel": "hecho comprobado",
+     "lado": "contra el éter",
+     "fichas": [
+      "experimento-michelson-morley"
+     ]
+    },
+    {
+     "anio": 1892,
+     "texto": "Lorentz desarrolla un éter en reposo que acabará prediciendo lo mismo que la relatividad, a costa de no poder detectarse.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "eter-luminifero"
+     ]
+    },
+    {
+     "anio": 1901,
+     "texto": "Morgan firma 150.000 dólares con Tesla para Wardenclyffe, con el 51 % de la empresa y de las patentes.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "nikola-tesla"
+     ]
+    },
+    {
+     "anio": 1904,
+     "texto": "Mendeléyev propone un éter químico con elementos más ligeros que el hidrógeno; no existen.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "mendeleiev-concepcion-quimica-del-eter"
+     ]
+    },
+    {
+     "anio": 1905,
+     "texto": "Relatividad especial: prescinde del éter. El mismo año Tesla patenta la transmisión por la Tierra y declara unos 471.240 km/s, sin verificación.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "relatividad-especial",
+      "patente-tesla-787412"
+     ]
+    },
+    {
+     "anio": 1913,
+     "texto": "Sagnac cree probar el éter con un interferómetro giratorio; la relatividad predice el mismo resultado.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "eter-luminifero"
+     ]
+    },
+    {
+     "anio": 1919,
+     "texto": "El eclipse mide la desviación de la luz a favor de la relatividad general; la calidad de los datos se ha discutido.",
+     "nivel": "hecho comprobado",
+     "lado": "contra el éter",
+     "fichas": [
+      "eclipse-1919-eddington"
+     ]
+    },
+    {
+     "anio": 1920,
+     "texto": "Einstein, en Leiden, llama «éter» al espacio con propiedades físicas, que no es un medio mecánico.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "einstein-eter-leiden"
+     ]
+    },
+    {
+     "anio": 1925,
+     "texto": "Miller anuncia en Mount Wilson un viento de éter pequeño.",
+     "nivel": "hecho comprobado",
+     "lado": "a favor del éter",
+     "fichas": [
+      "experimento-miller-viento-eter",
+      "dayton-miller"
+     ]
+    },
+    {
+     "anio": 1925,
+     "texto": "Michelson, Gale y Pearson detectan la rotación terrestre; sirve igual a un éter en reposo que a la relatividad.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "experimento-michelson-gale-pearson"
+     ]
+    },
+    {
+     "anio": 1927,
+     "texto": "Quinta conferencia Solvay, sobre electrones y fotones y la nueva cuántica.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "congreso-solvay-1927"
+     ]
+    },
+    {
+     "anio": 1932,
+     "texto": "Tras Kennedy (1926), Illingworth (1927) y Joos (1930), Kennedy y Thorndike obtienen otro resultado nulo.",
+     "nivel": "hecho comprobado",
+     "lado": "contra el éter",
+     "fichas": [
+      "experimento-michelson-morley"
+     ]
+    },
+    {
+     "anio": 1954,
+     "texto": "Allais describe una anomalía del péndulo en un eclipse; mediciones posteriores no la confirman de forma clara.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "efecto-allais"
+     ]
+    },
+    {
+     "anio": 1955,
+     "texto": "Shankland atribuye la señal de Miller a fluctuaciones estadísticas y a la temperatura.",
+     "nivel": "hecho comprobado",
+     "lado": "contra el éter",
+     "fichas": [
+      "experimento-miller-viento-eter"
+     ]
+    },
+    {
+     "anio": 2005,
+     "texto": "Couder estudia gotas que imitan efectos cuánticos; en 2015 tres equipos no reproducen su doble rendija.",
+     "nivel": "hecho comprobado",
+     "lado": "neutro",
+     "fichas": [
+      "gotas-andantes-couder"
+     ]
+    },
+    {
+     "anio": 2009,
+     "texto": "Los resonadores ópticos no hallan viento de éter hasta una parte en 10¹⁷.",
+     "nivel": "hecho comprobado",
+     "lado": "contra el éter",
+     "fichas": [
+      "experimento-michelson-morley"
+     ]
+    }
+   ],
+   "comparacion": [
+    {
+     "punto": "El experimento de 1887 no cerró el debate",
+     "autor": "Siguió abierto décadas.",
+     "consta": "Miller siguió midiendo y anunció resultados positivos en los años 20.",
+     "veredicto": "se confirma",
+     "fichas": [
+      "experimento-michelson-morley",
+      "dayton-miller"
+     ]
+    },
+    {
+     "punto": "El experimento de 1887 estuvo mal hecho",
+     "autor": "Brazos de 16 m y pocas horas de medida.",
+     "consta": "El recorrido era de unos 11 m. Las repeticiones más precisas tampoco hallan nada.",
+     "veredicto": "no se sostiene",
+     "fichas": [
+      "experimento-michelson-morley"
+     ]
+    },
+    {
+     "punto": "Miller midió un viento de éter",
+     "autor": "Resultado positivo tras años de medidas.",
+     "consta": "Lo anunció, pero era mucho menor de lo esperado, no se ha reproducido y se atribuye a errores.",
+     "veredicto": "se confirma en parte",
+     "fichas": [
+      "experimento-miller-viento-eter"
+     ]
+    },
+    {
+     "punto": "Shankland lo desacreditó hacia 1940",
+     "autor": "Miller no tuvo tiempo de responder.",
+     "consta": "El análisis es de 1955; Miller había muerto en 1941.",
+     "veredicto": "se confirma en parte",
+     "fichas": [
+      "experimento-miller-viento-eter"
+     ]
+    },
+    {
+     "punto": "Michelson y Gale no publicaron",
+     "autor": "Copiaron a Miller en 1927-1929 y callaron.",
+     "consta": "El experimento y su publicación son de 1925 y medía la rotación.",
+     "veredicto": "no se sostiene",
+     "fichas": [
+      "experimento-michelson-gale-pearson"
+     ]
+    },
+    {
+     "punto": "Kennedy y Thorndike también lo detectaron",
+     "autor": "Los cita entre los resultados positivos.",
+     "consta": "Su resultado fue nulo.",
+     "veredicto": "no se sostiene",
+     "fichas": [
+      "experimento-michelson-morley"
+     ]
+    },
+    {
+     "punto": "Solvay 1927 enterró a Miller",
+     "autor": "Dice que son rumores que le han llegado.",
+     "consta": "La conferencia trató de la cuántica; no hay fuente de lo otro.",
+     "veredicto": "sin prueba",
+     "fichas": [
+      "congreso-solvay-1927"
+     ]
+    },
+    {
+     "punto": "Tesla declaró una velocidad mayor que la de la luz",
+     "autor": "Está en una patente de 1905.",
+     "consta": "La patente del 18 de abril de 1905 lo dice. Que ocurra no está verificado.",
+     "veredicto": "se confirma en parte",
+     "fichas": [
+      "patente-tesla-787412"
+     ]
+    },
+    {
+     "punto": "Las gotas explican la dualidad onda-partícula",
+     "autor": "Reproducen la doble rendija.",
+     "consta": "La imitación de la doble rendija falló en 2015 en tres laboratorios.",
+     "veredicto": "no se sostiene",
+     "fichas": [
+      "gotas-andantes-couder"
+     ]
+    }
+   ],
+   "conclusiones": [
+    {
+     "texto": "La historia que se suele contar, «en 1887 se acabó el éter», es demasiado simple: el debate siguió y Miller publicó datos positivos. En eso la charla acierta.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "experimento-michelson-morley",
+      "experimento-miller-viento-eter"
+     ]
+    },
+    {
+     "texto": "Pero los hechos posteriores pesan en contra: repeticiones nulas desde 1926 hasta hoy. Varios apoyos que da Sala (Gale, Kennedy-Thorndike, los 16 m) no coinciden con lo documentado.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "experimento-michelson-gale-pearson"
+     ]
+    },
+    {
+     "texto": "Que no se detecte un éter mecánico no resuelve qué es el espacio: el propio Einstein usó la palabra en 1920 con otro sentido.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "einstein-eter-leiden"
+     ]
+    }
+   ],
+   "razonamiento": [
+    {
+     "texto": "1. Se discuten cuatro cosas con el mismo nombre: un medio mecánico cuyo viento se puede medir; el éter indetectable de Lorentz; el «éter» de Einstein en 1920, que es el espacio con propiedades; y el quinto elemento de la tradición. Sala pasa de una a otra, y lo que apoya a una no apoya a las demás.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "eter-luminifero",
+      "einstein-eter-leiden",
+      "cuatro-elementos-tres-principios"
+     ]
+    },
+    {
+     "texto": "2. El medio con viento medible es el único que un experimento puede juzgar. Ahí se acumulan los resultados nulos desde 1926 hasta hoy, frente a la señal pequeña y no reproducida de Miller.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "experimento-michelson-morley",
+      "experimento-miller-viento-eter"
+     ]
+    },
+    {
+     "texto": "3. La salida de «la Tierra arrastra el éter» tiene un coste: el arrastre completo choca con lo que ya se sabía por Fizeau y por la aberración de las estrellas.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "eter-luminifero"
+     ]
+    },
+    {
+     "texto": "4. El éter de Lorentz no está refutado por ningún experimento, porque predice lo mismo que la relatividad especial. Se descarta por economía: añade un medio que no se puede detectar.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "eter-luminifero",
+      "relatividad-especial"
+     ]
+    },
+    {
+     "texto": "5. Por tanto, quien defienda el éter tiene que elegir. Si se puede medir, tiene que explicar los resultados nulos. Si no se puede medir, Miller deja de servirle de apoyo.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": [
+      "experimento-miller-viento-eter"
+     ]
+    }
+   ],
+   "provocaciones": [
+    {
+     "a": "A quien defiende el éter",
+     "texto": "Si Miller tenía razón, ¿por qué aparatos muchísimo más precisos no ven nada? Si la respuesta es que el éter no se deja medir, ¿en qué se diferencia de que no exista?",
+     "fichas": [
+      "experimento-miller-viento-eter"
+     ]
+    },
+    {
+     "a": "A la versión oficial",
+     "texto": "«Michelson y Morley demostraron que no hay éter» dice más de lo que demostraron. ¿Por qué no enseñar que el éter de Lorentz no se refutó, sino que se dejó por innecesario?",
+     "fichas": [
+      "experimento-michelson-morley",
+      "eter-luminifero"
+     ]
+    },
+    {
+     "a": "A la versión oficial",
+     "texto": "Einstein volvió a usar la palabra en 1920 y hoy el vacío tiene energía y efectos medibles. No es un viento de éter, pero ¿está tan vacío el vacío como suena?",
+     "fichas": [
+      "einstein-eter-leiden",
+      "efecto-casimir",
+      "energia-punto-cero"
+     ]
+    },
+    {
+     "a": "A SMiguel1",
+     "texto": "Tu método es seguir el dinero. El dinero documentado aquí va a la telegrafía sin cables de Tesla, no a decidir si existe el éter. Sin un pago o un documento, ¿qué queda de la tesis de que lo enterraron a propósito?",
+     "fichas": [
+      "nikola-tesla",
+      "congreso-solvay-1927"
+     ]
+    }
+   ],
+   "decidiria": [
+    "Repetir el aparato de Miller a la misma altura, con la temperatura controlada, lectura a ciegas y el criterio de éxito escrito antes de medir.",
+    "Que quienes defienden el éter den una predicción numérica distinta de la de la relatividad. Sin ella no hay experimento que lo apoye.",
+    "Para la tesis del entierro: un acta, carta o documento de 1927 donde se trate el trabajo de Miller o se desaconseje repetirlo."
+   ]
   },
   {
    "id": "darwin-lamarck",
@@ -257,7 +625,8 @@ window.CRONO = {
      "fichas": [
       "jean-baptiste-lamarck",
       "pensando-la-evolucion-sandin",
-      "evolucion-por-saltos-genes-hox"
+      "evolucion-por-saltos-genes-hox",
+      "simbiogenesis-margulis"
      ]
     }
    ],
@@ -275,10 +644,33 @@ window.CRONO = {
      "texto": "Dudas sobre Darwin y los dinosaurios, sin fuente por ahora.",
      "nivel": "tesis de SMiguel1",
      "fichas": []
+    },
+    {
+     "texto": "La simbiogénesis de Margulis, rechazada por unas quince revistas antes de publicarse en 1967, está hoy aceptada para mitocondrias y cloroplastos. Sala la usa contra la competencia como motor; que haya cooperación no elimina la selección natural.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "simbiogenesis-margulis"
+     ]
     }
    ],
    "abierto": "Qué pesa más en la innovación evolutiva: gradualismo, saltos o el desarrollo embrionario. Las revisiones de evo-devo ven los genes Hox como mecanismo compatible con la selección natural, no como alternativa.",
-   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "provocaciones": [
+    {
+     "a": "A quien opone simbiosis y competencia",
+     "texto": "Que dos células se unan, ¿sustituye a la selección o le da material nuevo sobre el que actuar? La unión también tuvo que sobrevivir.",
+     "fichas": [
+      "simbiogenesis-margulis"
+     ]
+    },
+    {
+     "a": "A la versión oficial",
+     "texto": "Una idea hoy de manual fue rechazada por unas quince revistas. ¿Cuántas de las que hoy se rechazan se miran de verdad?",
+     "fichas": [
+      "simbiogenesis-margulis"
+     ]
+    }
+   ]
   },
   {
    "id": "transmutacion-biologica",
@@ -693,6 +1085,18 @@ window.CRONO = {
      "fecha": "2026-11-25",
      "duracion": "no consta (transcripción .txt, sin tiempos)",
      "resumen": "Monólogo de Jorge Guerra que comenta, con hipótesis propias, un trabajo de la historiadora Florence Gauthier sobre Juan de Mariana como inspirador de las ideas de la Revolución Francesa: el nombre «Marianne», el derecho natural de Salamanca y la soberanía del pueblo frente a Bodin. Añade que ningún jesuita actuaría sin el visto bueno del general, relaciona a Mariana con Sarpi y la banca central veneciana, y repasa a Enrique IV, la supresión de 1773, los Illuminati, Mably, Montesquieu y Robespierre. Concluye que la Revolución fue el golpe de la nobleza negra veneciana para crear repúblicas con banca central y que los jesuitas jugaban «a dos caras»."
+    },
+    {
+     "id": "directo-artur-sala-eter",
+     "titulo": "Directo con Artur Sala: el éter",
+     "tipo": "video",
+     "referencia": "Directo en el canal de Jorge Guerra; transcripción pegada por smiguel1 el 07-12-2026. Fecha de emisión y URL por confirmar.",
+     "estado": "procesada",
+     "duracion": "2 h 15 min",
+     "resumen": "Jorge Guerra entrevista a Artur Sala sobre el éter. Su parte propia es la entradilla: desconfianza ante las elecciones españolas y lectura de la vuelta de González Urrutia a Venezuela como agenda de EE. UU.",
+     "con": [
+      "artur-sala"
+     ]
     }
    ]
   },
@@ -992,6 +1396,18 @@ window.CRONO = {
      "resumen": "Wilhelm Reich entre 1935 y 1944: su vida hasta 1935 y la ruptura con el psicoanálisis, los experimentos con biones en Noruega (partículas autoorganizadas a partir de musgo, césped y materia inerte, con el biólogo Roger Du Teil y el libro de James Strick), el artículo de 1942 sobre el orgón contra la segunda ley de la termodinámica, «La biopatía del cáncer» (1948), el efecto Warburg y el experimento XX.",
      "url": "https://www.youtube.com/watch?v=FYyzxF9F_Zk",
      "fecha": "2026-11-21"
+    },
+    {
+     "id": "directo-eter",
+     "titulo": "El éter (directo con Jorge Guerra)",
+     "tipo": "video",
+     "referencia": "Directo en el canal de Jorge Guerra; transcripción pegada por smiguel1 el 07-12-2026. Fecha de emisión y URL por confirmar.",
+     "estado": "procesada",
+     "duracion": "2 h 15 min",
+     "resumen": "Segundo directo de Artur Sala con Jorge Guerra, sobre el éter. Según el autor, el éter fue el quinto elemento de la tradición; el experimento de Michelson y Morley estuvo mal hecho, Dayton Miller sí midió un viento de éter y se enterró hacia 1927. Con éter sobraría la dualidad onda-partícula. Presenta la electricidad longitudinal de Tesla y la electroterapia, y cierra con simbiosis frente a competencia y preguntas del público (bombas atómicas, telepatía, parapsicología).",
+     "con": [
+      "jorge-guerra"
+     ]
     }
    ],
    "ambito": [
@@ -12234,9 +12650,19 @@ window.CRONO = {
     "texto": "6 de agosto de 1945"
    },
    "resumen": "Los dos únicos ataques nucleares de la historia, ordenados por Truman contra Japón.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 1:43:15",
+     "url": null,
+     "resumen": "Según el autor, es bastante plausible que las bombas existieran pero no fueran de naturaleza nuclear (cita a Colin Rivas); no sabe cuál sería entonces el mecanismo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
-    "resumen": "El 6 y el 9 de agosto de 1945 Estados Unidos lanzó bombas atómicas sobre Hiroshima y Nagasaki por orden del presidente Truman. Junto con la guerra soviético-japonesa, contribuyeron a la rendición de Japón y al final de la Segunda Guerra Mundial. La gran mayoría de las víctimas fueron civiles.",
+    "resumen": "El 6 y el 9 de agosto de 1945 Estados Unidos lanzó bombas atómicas sobre Hiroshima y Nagasaki por orden del presidente Truman. Junto con la guerra soviético-japonesa, contribuyeron a la rendición de Japón y al final de la Segunda Guerra Mundial. La gran mayoría de las víctimas fueron civiles. La naturaleza nuclear de las dos bombas está documentada; negarla no tiene respaldo.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Bombardeos atómicos de Hiroshima y Nagasaki",
@@ -19797,6 +20223,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3803s",
      "resumen": "Según el autor, en tres dimensiones (agua con sonido) aparecen la geometría sagrada y los sólidos platónicos: las formas con las que el tiempo genera la materia.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 38:26",
+     "url": null,
+     "resumen": "Según el autor, los patrones de la cimática y de los ferrofluidos muestran que el campo, es decir el éter, da forma a la materia según el número áureo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -23959,10 +24394,19 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, en el Solvay de 1927 los físicos cerraron filas en torno a una interpretación cuántica y enterraron el éter sin base experimental; no invitaron a Tesla, Lodge, Steinmetz ni Miller.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 29:03",
+     "url": null,
+     "resumen": "Según el autor, el éter se entierra en esta conferencia; dice que le han llegado rumores de que los datos de Miller estaban sobre la mesa y se sugirió no construir más interferómetros.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: los congresos Solvay son una serie de conferencias científicas celebradas desde 1911, que reúnen a los mayores científicos del momento y trataron problemas abiertos de la física y de la química. Los pagó el mecenazgo del químico e industrial belga Ernest Solvay. Se celebran cada tres años. El V Congreso Solvay se celebró en Bruselas del 24 al 29 de octubre de 1927, presidido por Lorentz, sobre «Electrones y fotones». Reunió a Einstein, Bohr, Curie, Planck, Heisenberg, Schrödinger o Dirac, y se recuerda por el comienzo del debate entre Einstein y Bohr sobre la mecánica cuántica. Las fuentes no recogen que allí se discutiera ni se votara el éter: la física lo había ido dejando desde la relatividad especial (1905), aunque Dayton Miller defendía en esos años resultados a su favor que nadie logró reproducir. Contexto: el primer congreso fue del 29 de octubre al 4 de noviembre de 1911 en el Hotel Metropole de Bruselas, presidido por Hendrik Lorentz, con el tema «Radiación y cuantos». Asistieron, entre otros, Einstein, Marie Curie, Henri Poincaré, Max Planck y Ernest Rutherford. Época y lugar: Bruselas (Bélgica), en el periodo de entreguerras (1918-1939).",
+    "resumen": "Qué es: los congresos Solvay son una serie de conferencias científicas celebradas desde 1911, que reúnen a los mayores científicos del momento y trataron problemas abiertos de la física y de la química. Los pagó el mecenazgo del químico e industrial belga Ernest Solvay. Se celebran cada tres años. El V Congreso Solvay se celebró en Bruselas del 24 al 29 de octubre de 1927, presidido por Lorentz, sobre «Electrones y fotones». Reunió a Einstein, Bohr, Curie, Planck, Heisenberg, Schrödinger o Dirac, y se recuerda por el comienzo del debate entre Einstein y Bohr sobre la mecánica cuántica. Las fuentes no recogen que allí se discutiera ni se votara el éter: la física lo había ido dejando desde la relatividad especial (1905), aunque Dayton Miller defendía en esos años resultados a su favor que nadie logró reproducir. Contexto: el primer congreso fue del 29 de octubre al 4 de noviembre de 1911 en el Hotel Metropole de Bruselas, presidido por Hendrik Lorentz, con el tema «Radiación y cuantos». Asistieron, entre otros, Einstein, Marie Curie, Henri Poincaré, Max Planck y Ernest Rutherford. Época y lugar: Bruselas (Bélgica), en el periodo de entreguerras (1918-1939). La quinta conferencia (24-29 de octubre de 1927) trató de «electrones y fotones» y de la nueva teoría cuántica. Lo de Miller es, según el propio autor, un rumor, y no se ha encontrado fuente que lo apoye.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Solvay Conference",
@@ -31962,6 +32406,48 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "eclipse-1919-eddington",
+   "tipo": "hecho",
+   "titulo": "Eclipse de 1919: la luz se desvía junto al Sol",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1919,
+    "fuente": "oficial"
+   },
+   "resumen": "Expediciones británicas a Príncipe y Sobral que midieron durante el eclipse del 29 de mayo de 1919 la desviación de la luz de las estrellas, para poner a prueba la relatividad general.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 23:18",
+     "url": null,
+     "resumen": "Según el autor, con este eclipse se dio por validada la relatividad general, y Einstein se movía según quién fuera ganando el debate.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Lo organizaron Frank Dyson y Arthur Eddington; los resultados se anunciaron en noviembre de 1919 y se publicaron en 1920, a favor de la predicción de Einstein. La calidad de los datos se ha discutido; Daniel Kennefick sostiene que sin las placas de Sobral no habrían sido concluyentes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Eddington experiment",
+      "url": "https://en.wikipedia.org/wiki/Eddington_experiment",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "albert-einstein",
+     "nota": "Se ponía a prueba su teoría."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "edicto-de-nantes-1598",
    "tipo": "hecho",
    "titulo": "El Edicto de Nantes (1598)",
@@ -32239,6 +32725,48 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "efecto-allais",
+   "tipo": "hecho",
+   "titulo": "Efecto Allais: el péndulo en los eclipses",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1954,
+    "fuente": "oficial"
+   },
+   "resumen": "Supuesta anomalía en el giro de un péndulo durante un eclipse de Sol, descrita por Maurice Allais en 1954.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 32:35",
+     "url": null,
+     "resumen": "Según el autor, en los eclipses el péndulo retrocede, como afectado por la Luna, y Allais lo comprobó en los años 50.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Allais lo observó el 30 de junio de 1954 y de nuevo en 1959. No está establecido: en 1990 y 2010 hubo mediciones sin anomalía y las revisiones señalan que no hay detecciones inequívocas con controles adecuados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Allais effect",
+      "url": "https://en.wikipedia.org/wiki/Allais_effect",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "maurice-allais",
+     "nota": "Quien lo describió."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "efecto-casimir",
@@ -32747,6 +33275,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=O6Kqwoe0LBQ&t=450s",
      "resumen": "El objetivo del CNI y del «Estado profundo» es que la izquierda vote al PSOE «con la nariz tapada» para frenar a una «ultraderecha» que en España casi no existe.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "directo-artur-sala-eter",
+     "ubicacion": "min. 1:11",
+     "url": null,
+     "resumen": "Según el autor, no hay que fiarse de nada de lo que se está viendo sobre estas elecciones.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -35709,6 +36246,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, unos experimentos de 2014 con bolas de silicona sobre un soporte desmontarían la dualidad onda-partícula: sería el éter, al tocar el soporte, el que genera a la vez la onda y la partícula. Conoció estos trabajos por Paco Vinagre y le resolvieron la extrañeza de la doble rendija.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 36:49",
+     "url": null,
+     "resumen": "Según el autor, la dualidad onda-partícula sobra si hay un éter que la materia hace vibrar: la onda es del medio y la partícula, la materia.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -35778,6 +36324,48 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "experimento-michelson-gale-pearson",
+   "tipo": "hecho",
+   "titulo": "Experimento de Michelson, Gale y Pearson",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1925,
+    "fuente": "oficial"
+   },
+   "resumen": "Gran interferómetro en anillo, de 1,9 km de perímetro, que en 1925 midió el efecto de la rotación de la Tierra sobre la luz.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 30:31",
+     "url": null,
+     "resumen": "Según el autor, Michelson y Gale copiaron con subvención el banco de Miller hacia 1927-1929, anunciaron que lo refutarían y nunca publicaron resultados claros.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "El experimento se hizo y se publicó en 1925, antes de las fechas que da el autor. Detectó el efecto Sagnac debido a la rotación terrestre; según Michelson y Gale, el resultado es compatible tanto con un éter estacionario como con la relatividad especial. Era un anillo para medir la rotación, no una copia del aparato de Miller.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Michelson–Gale–Pearson experiment",
+      "url": "https://en.wikipedia.org/wiki/Michelson–Gale–Pearson_experiment",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "experimento-michelson-morley",
+     "nota": "Versión modificada de su método."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "experimento-michelson-morley",
    "tipo": "hecho",
    "titulo": "Experimento de Michelson y Morley",
@@ -35815,10 +36403,19 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, atribuir al experimento de 1887 el fin del éter es rotundamente falso: el debate siguió vigente décadas, y sus dos días de trabajo y cuatro horas de medidas no se comparan con las más de 10.000 horas de Miller.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 19:02",
+     "url": null,
+     "resumen": "Según el autor, estuvo muy mal planteado: brazos cortos (da 16 m), sin considerar latitud, altura ni hora del día, y solo seis horas y media de medidas en cuatro días.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: fue un intento de medir el movimiento de la Tierra respecto al éter, el supuesto medio portador de la luz. Lo realizaron entre abril y julio de 1887 los estadounidenses Albert A. Michelson (Nobel de Física 1907) y Edward Morley, en la actual Universidad Case de la Reserva Occidental (Cleveland), y se publicó en noviembre. Su resultado fue luego la base experimental de la teoría de la relatividad. En 1887 Michelson y Morley intentaron medir la velocidad de la Tierra respecto al éter comparando haces de luz en distintas direcciones: esperaban un desplazamiento de unas 0,4 franjas y hallaron 0,01, un resultado nulo. No cerró el debate de golpe: Dayton Miller anunció en los años 20 resultados positivos, que otros no pudieron reproducir y que un análisis posterior atribuyó a cambios de temperatura. La relatividad especial (1905) explicó el resultado sin necesidad de éter. La velocidad de la luz, unos 300.000 km/s, ya se había medido antes por otros métodos (Fizeau en 1849, Foucault en 1862 y el propio Michelson en 1879). Contexto: el experimento comparaba la velocidad de la luz en dos direcciones perpendiculares para detectar el «viento de éter». No encontraron diferencia significativa, y el resultado se considera la primera evidencia sólida contra las teorías del éter. Einstein escribió que, sin ese resultado embarazoso, nadie habría visto la relatividad como una salida. Época y lugar: Cleveland (Estados Unidos), a finales del siglo XIX.",
+    "resumen": "Qué es: fue un intento de medir el movimiento de la Tierra respecto al éter, el supuesto medio portador de la luz. Lo realizaron entre abril y julio de 1887 los estadounidenses Albert A. Michelson (Nobel de Física 1907) y Edward Morley, en la actual Universidad Case de la Reserva Occidental (Cleveland), y se publicó en noviembre. Su resultado fue luego la base experimental de la teoría de la relatividad. En 1887 Michelson y Morley intentaron medir la velocidad de la Tierra respecto al éter comparando haces de luz en distintas direcciones: esperaban un desplazamiento de unas 0,4 franjas y hallaron 0,01, un resultado nulo. No cerró el debate de golpe: Dayton Miller anunció en los años 20 resultados positivos, que otros no pudieron reproducir y que un análisis posterior atribuyó a cambios de temperatura. La relatividad especial (1905) explicó el resultado sin necesidad de éter. La velocidad de la luz, unos 300.000 km/s, ya se había medido antes por otros métodos (Fizeau en 1849, Foucault en 1862 y el propio Michelson en 1879). Contexto: el experimento comparaba la velocidad de la luz en dos direcciones perpendiculares para detectar el «viento de éter». No encontraron diferencia significativa, y el resultado se considera la primera evidencia sólida contra las teorías del éter. Einstein escribió que, sin ese resultado embarazoso, nadie habría visto la relatividad como una salida. Época y lugar: Cleveland (Estados Unidos), a finales del siglo XIX. El recorrido de la luz era de unos 11 m, no 16. Repeticiones posteriores (Kennedy 1926, Illingworth 1927, Joos 1930, Kennedy-Thorndike 1932) y los resonadores ópticos actuales tampoco hallan viento de éter.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Luminiferous aether",
@@ -35839,6 +36436,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Experimento de Michelson y Morley",
       "url": "https://es.wikipedia.org/wiki/Experimento_de_Michelson_y_Morley",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia: Michelson–Morley experiment",
+      "url": "https://en.wikipedia.org/wiki/Michelson–Morley_experiment",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Kennedy–Thorndike experiment",
+      "url": "https://en.wikipedia.org/wiki/Kennedy–Thorndike_experiment",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -35916,10 +36523,28 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, Miller midió en 1925-1926, desde montañas de California y con un interferómetro mejor, dos vientos de éter: el de la rotación terrestre, con ciclo de doce horas y dependencia de la latitud, y el del sistema solar respecto de la galaxia, con oscilación anual. Acumuló más de 10.000 horas de observación y empleó el tiempo sideral.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 24:17",
+     "url": null,
+     "resumen": "Según el autor, Miller usó un recorrido de 64 m, controló temperatura y materiales, midió en Mount Wilson los veranos de 1924 y 1925 (da 10.000 horas) y obtuvo un resultado positivo que variaba con la hora.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 31:14",
+     "url": null,
+     "resumen": "Según el autor, hacia 1940 Shankland desacreditó el trabajo atribuyéndole errores que Miller ya había previsto, sin que este pudiera responder.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: una larga serie de mediciones con un interferómetro, hechas por Dayton Miller en los años 20, para detectar el movimiento de la Tierra respecto al éter. Dayton Miller realizó en 1925 y 1926, sobre todo en el observatorio de Mount Wilson (California), millones de lecturas con un interferómetro muy sensible y creyó medir una deriva del éter de unos 8-10 km/s, dependiente del tiempo sideral. Sus resultados no se han reproducido y el análisis de Shankland (1955) los atribuyó a errores sistemáticos, principalmente gradientes de temperatura. Hoy se consideran compatibles con un resultado nulo, y la relatividad especial no necesita el éter. Época y lugar: Observatorio de Mount Wilson (California, Estados Unidos), en el periodo de entreguerras (1918-1939).",
+    "resumen": "Qué es: una larga serie de mediciones con un interferómetro, hechas por Dayton Miller en los años 20, para detectar el movimiento de la Tierra respecto al éter. Dayton Miller realizó en 1925 y 1926, sobre todo en el observatorio de Mount Wilson (California), millones de lecturas con un interferómetro muy sensible y creyó medir una deriva del éter de unos 8-10 km/s, dependiente del tiempo sideral. Sus resultados no se han reproducido y el análisis de Shankland (1955) los atribuyó a errores sistemáticos, principalmente gradientes de temperatura. Hoy se consideran compatibles con un resultado nulo, y la relatividad especial no necesita el éter. Época y lugar: Observatorio de Mount Wilson (California, Estados Unidos), en el periodo de entreguerras (1918-1939). El análisis de Shankland no es de 1940: empezó en 1952 y se publicó en 1955, con Miller ya fallecido (1941). El efecto que Miller medía era mucho menor del esperado para un éter en reposo. Kennedy y Thorndike, que el autor cita entre los resultados positivos, obtuvieron un resultado nulo.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Dayton Miller",
@@ -35930,6 +36555,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Michelson–Morley experiment",
       "url": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Wikipedia: Robert S. Shankland",
+      "url": "https://en.wikipedia.org/wiki/Robert_S._Shankland",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Kennedy–Thorndike experiment",
+      "url": "https://en.wikipedia.org/wiki/Kennedy–Thorndike_experiment",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -40017,6 +40652,48 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "gotas-andantes-couder",
+   "tipo": "hecho",
+   "titulo": "Gotas que caminan: imitar la cuántica con un líquido",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 2005,
+    "fuente": "oficial"
+   },
+   "resumen": "Experimentos con gotas que rebotan sobre un líquido en vibración y se comportan de forma parecida a algunos sistemas cuánticos; Yves Couder los estudió desde 2005.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 44:26",
+     "url": null,
+     "resumen": "Según el autor, las gotas sobre glicerina reproducen la doble rendija y el efecto túnel, y muestran que basta un medio que vibre para explicar la dualidad onda-partícula.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Las analogías existen, pero la de la doble rendija está discutida: en 2015 tres equipos (entre ellos el de John Bush, del MIT) no reprodujeron el patrón que Couder y Fort publicaron en 2006. Una analogía mecánica no demuestra que exista un éter.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Hydrodynamic quantum analogs",
+      "url": "https://en.wikipedia.org/wiki/Hydrodynamic_quantum_analogs",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "experimento-doble-rendija",
+     "nota": "Lo que intentan imitar."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "gran-hambruna-irlandesa-1845",
@@ -57768,6 +58445,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "mendeleiev-concepcion-quimica-del-eter",
+   "tipo": "hecho",
+   "titulo": "Mendeléyev propone una concepción química del éter",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1904,
+    "fuente": "oficial"
+   },
+   "resumen": "Folleto de Dmitri Mendeléyev (1904) que trataba el éter como un gas formado por elementos más ligeros que el hidrógeno.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 42:18",
+     "url": null,
+     "resumen": "Según el autor, la periodicidad de los elementos responde a su vibración en el éter, y Mendeléyev ya lo entreveía al escribir la tabla periódica.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Mendeléyev publicó «A Chemical Conception of the Ether» en 1904, décadas después de su tabla (1869), con dos elementos hipotéticos más ligeros que el hidrógeno; uno lo identificó con el «coronio». Esos elementos no existen.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Mendeleev's predicted elements",
+      "url": "https://en.wikipedia.org/wiki/Mendeleev's_predicted_elements",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Dmitri Mendeleev",
+      "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "eter-luminifero",
+     "nota": "El medio que intentaba explicar."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "metodismo",
    "tipo": "hecho",
    "titulo": "El metodismo (desde el siglo XVIII)",
@@ -66691,6 +67415,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=6048s",
      "resumen": "La parapsicología, la «quinta ciencia», fue carrera universitaria en la URSS con figuras como Kaznachéyev, y se vio que las leyes físicas cambiaban con el tiempo por un campo de información modificado.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 2:04:55",
+     "url": null,
+     "resumen": "Según el autor, la parapsicología cumple el método científico y debería ser una quinta ciencia; en la URSS se estudiaba como carrera.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -67217,10 +67950,19 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, en la patente 787.412, fechada el 18 de abril de 1905, Tesla describe ondas que se propagan por la Tierra a π/2 veces la velocidad de la luz (unos 471.000 km/s), prueba de que manejaba otra forma de electricidad.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 56:23",
+     "url": null,
+     "resumen": "Según el autor, la patente (la fecha el 23 de abril de 1905) declara que la energía se propaga a 1,6 veces la velocidad de la luz, lo que desafía a Einstein.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la patente estadounidense 787.412 de Nikola Tesla (1905), que describe cómo transmitir energía eléctrica a través de la Tierra. La patente estadounidense 787.412, «Art of transmitting electrical energy through the natural mediums», fue solicitada por Nikola Tesla el 16 de mayo de 1900 y concedida el 18 de abril de 1905. Describe la producción de ondas estacionarias en la Tierra y menciona una velocidad media de propagación de unos 471.240 km/s (aproximadamente 1,57 veces la velocidad de la luz), un valor teórico del propio Tesla, no una medida experimental. La patente no demuestra ondas electromagnéticas longitudinales ni transmisión de energía sin pérdidas. Época y lugar: Estados Unidos, en la segunda revolución industrial (c. 1870-1914).",
+    "resumen": "Qué es: la patente estadounidense 787.412 de Nikola Tesla (1905), que describe cómo transmitir energía eléctrica a través de la Tierra. La patente estadounidense 787.412, «Art of transmitting electrical energy through the natural mediums», fue solicitada por Nikola Tesla el 16 de mayo de 1900 y concedida el 18 de abril de 1905. Describe la producción de ondas estacionarias en la Tierra y menciona una velocidad media de propagación de unos 471.240 km/s (aproximadamente 1,57 veces la velocidad de la luz), un valor teórico del propio Tesla, no una medida experimental. La patente no demuestra ondas electromagnéticas longitudinales ni transmisión de energía sin pérdidas. Época y lugar: Estados Unidos, en la segunda revolución industrial (c. 1870-1914). La patente es del 18 de abril de 1905 y sí declara una velocidad media de unos 471.240 km/s sobre la superficie terrestre. Es una afirmación del solicitante, no una medición verificada.",
     "fuentes": [
      {
       "titulo": "Google Patents: US787412A, Art of transmitting electrical energy through the natural mediums",
@@ -70520,6 +71262,48 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "principia-newton-1687",
+   "tipo": "hecho",
+   "titulo": "Newton publica los «Principia»",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1687,
+    "fuente": "oficial"
+   },
+   "resumen": "Libro de Isaac Newton de 1687, «Principios matemáticos de la filosofía natural», con las leyes del movimiento y la gravitación universal.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 7:02",
+     "url": null,
+     "resumen": "Según el autor, hay que separar a Newton, que escribió también obras esotéricas, del newtonianismo posterior; el libro intenta explicar con matemáticas la filosofía natural, que entonces era una rama de la filosofía.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Los «Principia» se publicaron en julio de 1687, en latín, costeados por Edmond Halley, con nuevas ediciones en 1713 y 1726. El autor dice que Newton tenía 25 o 26 años: tenía 44 (nació en enero de 1643 según el calendario actual).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Philosophiæ Naturalis Principia Mathematica",
+      "url": "https://en.wikipedia.org/wiki/Philosophiæ_Naturalis_Principia_Mathematica",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "isaac-newton",
+     "nota": "Su autor."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "privilegios-inmunidad-bpi",
    "tipo": "hecho",
    "titulo": "Inmunidad, privilegios y secreto del BPI (Acuerdo de Sede de 1987)",
@@ -72945,6 +73729,43 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "regreso-gonzalez-urrutia-2026",
+   "tipo": "hecho",
+   "titulo": "Edmundo González Urrutia regresa a Venezuela",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 2026,
+    "fuente": "oficial"
+   },
+   "resumen": "El 3 de diciembre de 2026 Edmundo González Urrutia volvió a Venezuela tras más de dos años de exilio en España y lo recibió María Corina Machado.",
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "directo-artur-sala-eter",
+     "ubicacion": "min. 1:28",
+     "url": null,
+     "resumen": "Según el autor, la vuelta de Machado y González confirma que EE. UU. tenía una agenda para llevar el país a una democracia a su medida.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Aterrizó la noche del jueves 3 de diciembre, procedente de Madrid, tras la captura de Maduro en una operación militar estadounidense el 3 de enero de 2026. La oposición pide elecciones en julio de 2027; no había fecha fijada.",
+    "fuentes": [
+     {
+      "titulo": "La República: Edmundo González regresa a Venezuela (4-12-2026)",
+      "url": "https://larepublica.pe/mundo/2026/12/04/edmundo-gonzalez-regresa-a-venezuela-tras-casi-dos-anos-en-el-exilio-y-es-recibido-por-maria-corina-machado-263868",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "reichsbank-1876",
@@ -84213,6 +85034,50 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "vista": "ciencia"
+  },
+  {
+   "id": "transmision-un-solo-hilo-avramenko",
+   "tipo": "hecho",
+   "titulo": "Transmisión de energía por un solo hilo (Avramenko)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1990,
+    "hasta": 1999,
+    "aprox": true,
+    "texto": "años 90"
+   },
+   "resumen": "Ensayos rusos de los años 90 para enviar energía eléctrica por un único conductor, inspirados en Tesla.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 1:01:04",
+     "url": null,
+     "resumen": "Según el autor, Stanislav Avramenko envió 25 kW por un hilo muy fino, hay artículos que lo recogen y el ministro de energía ruso desaconsejó seguir.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Transmitir por un solo conductor es posible mediante ondas de superficie (línea de Goubau, 1950), práctica a frecuencias muy altas. La fuente consultada no menciona a Avramenko ni su cifra de 25 kW.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Single-wire transmission line",
+      "url": "https://en.wikipedia.org/wiki/Single-wire_transmission_line",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "electricidad-longitudinal",
+     "nota": "El autor lo presenta como apoyo."
+    }
+   ],
+   "estado": "borrador",
    "vista": "ciencia"
   },
   {
@@ -97024,6 +97889,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, Miller presidió la sociedad astronómica y la sociedad acústica de Estados Unidos y llevó a cabo en 1925-1926 una serie de experimentos de interferometría para medir el viento de éter; sus resultados se desestimaron en 1927.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 24:17",
+     "url": null,
+     "resumen": "Según el autor, presidía la Sociedad Acústica y dedicó unos quince años a diseñar un interferómetro sin fuentes de error antes de medir.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -102987,6 +103861,49 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "georges-lakhovsky",
+   "tipo": "persona",
+   "titulo": "Georges Lakhovsky",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1869,
+    "fuente": "oficial",
+    "hasta": 1942
+   },
+   "resumen": "Ingeniero ruso-francés (1869-1942), inventor del oscilador de ondas múltiples.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 1:00:31",
+     "url": null,
+     "resumen": "Según el autor, explicó cómo actuaban en el cuerpo los trabajos de d'Arsonval; recomienda su libro «El secreto de la vida».",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Su oscilador de ondas múltiples, que usó en pacientes de cáncer, es un tratamiento controvertido sin eficacia demostrada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Georges Lakhovsky",
+      "url": "https://en.wikipedia.org/wiki/Georges_Lakhovsky",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "electroterapia-alta-frecuencia",
+     "nota": "Su campo de trabajo."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "georgi-zhukov",
    "tipo": "persona",
    "titulo": "Gueorgui Zhúkov",
@@ -105234,6 +106151,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Según Trallero, los teósofos hicieron con traducciones deficientes una mezcla poco rigurosa; Guénon la criticó con un análisis filológico preciso.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 47:20",
+     "url": null,
+     "resumen": "Según el autor, varios físicos de hacia 1900 (nombra a Einstein, Marie Curie y Crookes) estaban fascinados por sus ideas, que él considera contrainiciáticas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -115820,6 +116746,58 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "maurice-allais",
+   "tipo": "persona",
+   "titulo": "Maurice Allais",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1911,
+    "fuente": "oficial",
+    "hasta": 2010
+   },
+   "resumen": "Físico y economista francés (1911-2010), Premio Nobel de Economía de 1988.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 32:19",
+     "url": null,
+     "resumen": "Según el autor, Allais rescató los resultados de Dayton Miller y consideró sin base la refutación de Shankland.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Premiado en 1988 por sus aportaciones a la teoría de los mercados. También investigó con péndulos y defendió los datos de Miller frente al análisis de Shankland, posición que la física no comparte.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Maurice Allais",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Allais",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Robert S. Shankland",
+      "url": "https://en.wikipedia.org/wiki/Robert_S._Shankland",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "efecto-allais",
+     "nota": "Lleva su nombre."
+    },
+    {
+     "id": "dayton-miller",
+     "nota": "Defendió sus datos."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "mauricio-de-nassau",
    "tipo": "persona",
    "titulo": "Mauricio de Nassau",
@@ -117660,10 +118638,19 @@ window.CRONO = {
      "resumen": "Lo llama el científico más importante de la historia y repite como clave de su libro la frase que le atribuye sobre estudiar los fenómenos no físicos.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 1:05:07",
+     "url": null,
+     "resumen": "Según el autor, no se puede afirmar ni negar que Morgan frenara a Tesla: Morgan dominaba el cobre, pero no conoce ningún escrito en que Tesla se diga robado.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Inventor e ingeniero eléctrico (1856–1943), pionero de la corriente alterna. En sus últimos años rechazó la relatividad de Einstein, negó que el espacio pudiera curvarse y siguió defendiendo el éter, que la física ya había abandonado. Que esté detrás del 90 % de la tecnología actual es una estimación del autor que no recogen las fuentes consultadas.",
+    "resumen": "Inventor e ingeniero eléctrico (1856–1943), pionero de la corriente alterna. En sus últimos años rechazó la relatividad de Einstein, negó que el espacio pudiera curvarse y siguió defendiendo el éter, que la física ya había abandonado. Que esté detrás del 90 % de la tecnología actual es una estimación del autor que no recogen las fuentes consultadas. En marzo de 1901 J. P. Morgan firmó con Tesla 150.000 dólares para la estación de Wardenclyffe, a cambio del 51 % de la empresa y de las patentes del proyecto, y después se negó a financiar la ampliación para transmitir energía.",
     "fuentes": [
      {
       "titulo": "IFLScience: Nikola Tesla Was Brilliant, But He Got A Surprising Number Of Things Wrong (2026)",
@@ -117674,6 +118661,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Nikola Tesla",
       "url": "https://es.wikipedia.org/wiki/Nikola_Tesla",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia: Wardenclyffe Tower",
+      "url": "https://en.wikipedia.org/wiki/Wardenclyffe_Tower",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -121428,6 +122420,15 @@ window.CRONO = {
      "url": null,
      "resumen": "El autor lo cuenta entre los «tres pervertidores» de la filosofía del siglo XVII y le atribuye una frase sobre que, si te cortan un brazo, solo importan el ángulo, la presión y la fuerza.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 1:16:27",
+     "url": null,
+     "resumen": "Según el autor, al fundir alma y espíritu en la «sustancia pensante», Descartes rompió la tríada cuerpo, alma y espíritu de las tradiciones.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -124164,6 +125165,49 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "stefan-marinov",
+   "tipo": "persona",
+   "titulo": "Stefan Marinov",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1931,
+    "fuente": "oficial",
+    "hasta": 1997
+   },
+   "resumen": "Físico búlgaro (1931-1997) contrario a la relatividad, que al final de su vida defendió el movimiento perpetuo y la energía libre.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 33:41",
+     "url": null,
+     "resumen": "Según el autor, replicó el interferómetro, confirmó a Miller y, como no le publicaban, pagó 10.000 dólares por un anuncio de tres páginas en Nature; escribió al canciller Kohl y se quitó la vida en Graz.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Se enfrentó con el director de Nature, John Maddox, y pagó un anuncio a página completa en la revista. En 1997 publicó que una máquina que él mismo había construido no daba movimiento perpetuo. Murió en Graz el 15 de julio de 1997 por suicidio. La fuente consultada no recoge la carta a Kohl.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Stefan Marinov",
+      "url": "https://en.wikipedia.org/wiki/Stefan_Marinov",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "dayton-miller",
+     "nota": "El autor dice que confirmó sus resultados."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "stepan-razin",
@@ -128866,6 +129910,15 @@ window.CRONO = {
      "resumen": "Los explica como campos de forma que guían las proteínas y pone como indicio que el punto de ebullición de la aspirina habría subido 15 grados en 150 años y que fabricarla requeriría cada vez menos catalizadores.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 2:04:12",
+     "url": null,
+     "resumen": "Según el autor, son campos de información no electromagnéticos ni materiales; Sheldrake los popularizó, pero no es el único en estudiarlos.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -130196,6 +131249,15 @@ window.CRONO = {
      "resumen": "Añade que las doce constelaciones son doce porque resultan de cuatro elementos por tres, con tres signos de cada elemento.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 10:14",
+     "url": null,
+     "resumen": "Según el autor, un quinto elemento, el éter, regía el mundo sobre la Luna y se disociaba abajo en cuatro éteres ligados a tierra, agua, aire y fuego; ese saber pasó a las sociedades secretas tras la Revolución Francesa.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -131001,10 +132063,28 @@ window.CRONO = {
      "resumen": "Según el autor, unos rusos de una universidad agraria replicaron la transmisión longitudinal de energía de Tesla para abastecer granjas en Siberia y llegaron a 25 km; el ministro de energía ruso habría reconocido el éxito aunque dijo que no era rentable.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 53:06",
+     "url": null,
+     "resumen": "Según el autor, con alto voltaje y alta frecuencia Tesla reducía la energía a pulsos longitudinales que viajan por un hilo o por el suelo sin pérdida y sin repetidores.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 1:39:46",
+     "url": null,
+     "resumen": "Según el autor, con ondas longitudinales se explicarían la radiestesia, las líneas ley, el efecto pirámide y la telepatía; recomienda «Scalar Waves», de Konstantin Meyl.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: una supuesta forma de electricidad que, según sus defensores, atraviesa la materia y se propaga por la Tierra. No hay evidencia aceptada de una «electricidad longitudinal» distinta de la electromagnética ni de ondas electromagnéticas longitudinales en el vacío: las ecuaciones de Maxwell describen ondas transversales y la luz se comporta como tal. Las patentes de Tesla de 1892-1905 existen y describen transmisión de energía mediante ondas estacionarias en la Tierra, pero no demuestran una forma distinta de electricidad ni velocidades superlumínicas. El litigio de 1919 no fue de la RCA contra Tesla: la demanda de la Marconi Wireless Telegraph Co. contra el Gobierno de EE. UU. se resolvió en 1943 (320 U.S. 1) y versaba sobre patentes de radio, no sobre ondas longitudinales.",
+    "resumen": "Qué es: una supuesta forma de electricidad que, según sus defensores, atraviesa la materia y se propaga por la Tierra. No hay evidencia aceptada de una «electricidad longitudinal» distinta de la electromagnética ni de ondas electromagnéticas longitudinales en el vacío: las ecuaciones de Maxwell describen ondas transversales y la luz se comporta como tal. Las patentes de Tesla de 1892-1905 existen y describen transmisión de energía mediante ondas estacionarias en la Tierra, pero no demuestran una forma distinta de electricidad ni velocidades superlumínicas. El litigio de 1919 no fue de la RCA contra Tesla: la demanda de la Marconi Wireless Telegraph Co. contra el Gobierno de EE. UU. se resolvió en 1943 (320 U.S. 1) y versaba sobre patentes de radio, no sobre ondas longitudinales. No hay pruebas aceptadas de que expliquen la telepatía, la radiestesia ni las líneas ley.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Nikola Tesla",
@@ -131030,6 +132110,55 @@ window.CRONO = {
     {
      "id": "patente-tesla-787412",
      "nota": "La patente de 1905 describe la transmisión de esa electricidad."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "electroterapia-alta-frecuencia",
+   "tipo": "saber",
+   "titulo": "Electroterapia de alta frecuencia (darsonvalización)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1892,
+    "fuente": "oficial",
+    "hasta": 1940,
+    "aprox": true
+   },
+   "resumen": "Aplicación médica de corrientes de alta frecuencia y alta tensión, iniciada por Jacques-Arsène d'Arsonval a finales del siglo XIX.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 51:25",
+     "url": null,
+     "resumen": "Según el autor, fue un gran periodo de la medicina: estas corrientes eran inocuas y beneficiosas, se instalaron en hospitales de París y se exportaron.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "d'Arsonval fue pionero en aplicar al cuerpo corrientes de alta frecuencia (0,5 a 2 MHz) y Oudin modificó su aparato en 1893. Las bobinas de Oudin se usaron en diatermia y también en curanderismo hasta hacia 1940; hoy se consideran formas obsoletas de electroterapia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Jacques-Arsène d'Arsonval",
+      "url": "https://en.wikipedia.org/wiki/Jacques-Arsène_d'Arsonval",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Oudin coil",
+      "url": "https://en.wikipedia.org/wiki/Oudin_coil",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "nikola-tesla",
+     "nota": "Trabajó con corrientes del mismo tipo."
     }
    ],
    "estado": "aprobado",
@@ -132038,10 +133167,19 @@ window.CRONO = {
      "url": null,
      "resumen": "Según Trallero, el éter tradicional es un principio metafísico previo a los cuatro elementos, ligado al oído y al verbo en el esquema de los tattvas; no hay que confundirlo con el akasha de los registros akáshicos de la nueva era.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 15:54",
+     "url": null,
+     "resumen": "Según el autor, si las ondas electromagnéticas cruzan el vacío y este tiene propiedades eléctricas y magnéticas, el vacío tiene que ser un medio, inseparable del quinto elemento de los antiguos.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el éter luminífero («portador de luz») fue el medio postulado para explicar cómo la luz, que se entendía como onda, se propaga por el espacio vacío, algo que las ondas no deberían poder hacer. Suponer un espacio lleno de éter daba el medio que exigían las teorías ondulatorias de la luz. Su hipótesis fue muy debatida porque requería un material invisible e infinito sin interacción con los objetos. Fue el medio que la física supuso entre los siglos XVII y XIX para que la luz se propagara como una onda (Huygens, Young, Fresnel); Maxwell creyó en él y lo modeló de forma mecánica. Tras los resultados nulos de experimentos como el de Michelson-Morley, la relatividad especial (1905) explicó los mismos hechos sin éter y se abandonó; no consta ninguna decisión sobre él en 1927. Einstein dijo en 1920 que la relatividad no obliga a negar el éter, siempre que no se le atribuya movimiento, y hoy las fluctuaciones del vacío cuántico se describen a veces como una especie de vuelta del éter. Contexto: a fines del siglo XIX se cuestionaba la existencia del éter sin que hubiera una teoría que lo reemplazara. El resultado negativo del experimento de Michelson y Morley (1887) sugirió que no existía, y experimentos posteriores lo confirmaron hasta la década de 1920. La relatividad explicó por qué el experimento no lo veía y se interpretó que el éter no hacía falta. Ese experimento, junto con el radiador de cuerpo negro y el efecto fotoeléctrico, fue clave en la física moderna, relatividad y teoría cuántica.",
+    "resumen": "Qué es: el éter luminífero («portador de luz») fue el medio postulado para explicar cómo la luz, que se entendía como onda, se propaga por el espacio vacío, algo que las ondas no deberían poder hacer. Suponer un espacio lleno de éter daba el medio que exigían las teorías ondulatorias de la luz. Su hipótesis fue muy debatida porque requería un material invisible e infinito sin interacción con los objetos. Fue el medio que la física supuso entre los siglos XVII y XIX para que la luz se propagara como una onda (Huygens, Young, Fresnel); Maxwell creyó en él y lo modeló de forma mecánica. Tras los resultados nulos de experimentos como el de Michelson-Morley, la relatividad especial (1905) explicó los mismos hechos sin éter y se abandonó; no consta ninguna decisión sobre él en 1927. Einstein dijo en 1920 que la relatividad no obliga a negar el éter, siempre que no se le atribuya movimiento, y hoy las fluctuaciones del vacío cuántico se describen a veces como una especie de vuelta del éter. Contexto: a fines del siglo XIX se cuestionaba la existencia del éter sin que hubiera una teoría que lo reemplazara. El resultado negativo del experimento de Michelson y Morley (1887) sugirió que no existía, y experimentos posteriores lo confirmaron hasta la década de 1920. La relatividad explicó por qué el experimento no lo veía y se interpretó que el éter no hacía falta. Ese experimento, junto con el radiador de cuerpo negro y el efecto fotoeléctrico, fue clave en la física moderna, relatividad y teoría cuántica. El experimento de Fizeau (1851) halló solo un arrastre parcial de la luz, y un éter casi en reposo es compatible con la aberración estelar; un éter arrastrado por completo se considera descartado. Sagnac (1913) quiso probar el éter con un interferómetro giratorio, pero la relatividad predice el mismo resultado. La teoría del éter de Lorentz no se distingue experimentalmente de la relatividad especial, que se prefiere porque no necesita un medio indetectable.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Luminiferous aether",
@@ -132057,6 +133195,21 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Éter (física)",
       "url": "https://es.wikipedia.org/wiki/%C3%89ter_(f%C3%ADsica)",
       "consultado": "2026-11-26"
+     },
+     {
+      "titulo": "Wikipedia: Aether drag hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Aether_drag_hypothesis",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Sagnac effect",
+      "url": "https://en.wikipedia.org/wiki/Sagnac_effect",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Lorentz ether theory",
+      "url": "https://en.wikipedia.org/wiki/Lorentz_ether_theory",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -137944,6 +139097,53 @@ window.CRONO = {
      "texto": "Las cifras de modos válidos no son comparables sin más: Wikipedia da 19 (más algunos subalternos), contando la tradición posterior y una cuarta figura; la Stanford Encyclopedia lista catorce en las tres figuras de Aristóteles. La silogística modal, con «necesario» y «posible», es mucho más difícil y sigue sin interpretación acordada."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "simbiogenesis-margulis",
+   "tipo": "saber",
+   "titulo": "Simbiogénesis: la célula compleja nació de una alianza",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1967,
+    "fuente": "oficial"
+   },
+   "resumen": "Teoría de que las células con núcleo surgieron de la unión estable de bacterias; Lynn Margulis la impulsó desde 1967.",
+   "segun": [
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 1:30:09",
+     "url": null,
+     "resumen": "Según el autor, la célula actual solo pudo formarse por simbiosis y cooperación, lo que desmonta la idea de la competencia como motor de la naturaleza.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "El artículo de Margulis de 1967 fue rechazado por unas quince revistas; hoy el origen simbiótico de mitocondrias y cloroplastos está aceptado, con precursores como Mereschkowski y Wallin. Que la simbiosis explique ese paso no elimina la selección natural.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Lynn Margulis",
+      "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Simbiogénesis",
+      "url": "https://es.wikipedia.org/wiki/Simbiogénesis",
+      "consultado": "2026-12-07"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "El autor la opone al darwinismo."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {

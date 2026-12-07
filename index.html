@@ -1969,6 +1969,13 @@ function pintarTransitos(pasos, orbe, variasEstrellas, variosCuerpos) {
   pinta();
 }
 
+// Controversias en las que aparece la ficha, con enlace al tercer eje (07-12-2026)
+function enControversias(f) {
+  const usa = c => ["bandos", "en_juego", "cronologia", "comparacion", "razonamiento", "conclusiones", "provocaciones"]
+    .some(k => (c[k] || []).some(x => (x.fichas || []).includes(f.id)));
+  const l = (window.CRONO.controversias || []).filter(usa);
+  return l.length ? `<p class="nota">En controversia: ${l.map(c => `<a href="#/controversias/${esc(c.id)}">${esc(c.nombre)}</a>`).join(" · ")}</p>` : "";
+}
 function abrirFicha(f) {
   const persona = f.tipo === "persona";
   const segun = f.segun || [];
@@ -1995,7 +2002,7 @@ function abrirFicha(f) {
       <button type="button" class="cerrar" id="cerrar">Cerrar</button></div>
     <div><h2>${esc(f.titulo)}</h2><div class="fecha">${esc(fmtFecha(f, persona, f.vivo))}${f.fecha?.margen ? ` (± ${f.fecha.margen} años)` : ""}${f.fecha?.fuente === "oficial" ? " · fecha de la versión oficial" : ""}</div>${f.fecha_autor ? `<div class="fautor">Fecha que da el autor: ${esc(f.fecha_autor)}</div>` : ""}${enlaceAno(f)}</div>
     <p class="lead">${esc(f.resumen)}</p>
-    ${detalleHTML(f)}
+    ${enControversias(f)}${detalleHTML(f)}
     <div class="cols">
       <section class="col"><h3>Según los autores</h3>${discrepan(f) ? `<div class="discrepa grande">Estos autores discrepan: se muestran todas las versiones, sin elegir ganador.</div><div class="disputa">${segunHTML}</div>` : segunHTML}</section>
       <section class="col"><h3>Versión oficial ${of && of.resumen ? (ofFuente ? `<span class="pill of-ok">con fuente</span>` : `<span class="pill of-sin">sin fuente</span>`) : ""}</h3>${oficialHTML}</section>
@@ -2057,7 +2064,7 @@ function alCambiarHash() {
     return;
   }
   mostrarEje();
-  const id = h.slice(1);
+  const id = h.slice(1).replace(/^\//, "");   // los enlaces de Controversias llegan como #/<id>
   if (id && porId[id]) {
     if (id !== st.sel) seleccionar(id, true);
     return;

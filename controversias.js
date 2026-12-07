@@ -53,6 +53,17 @@
 .cv-tarj h2 { font-size: 17px; margin: 0 0 2px; }
 .cv-tarj p { font-family: var(--f-lectura); font-size: 14px; color: var(--tenue); margin: 6px 0 0; }
 .cv-vs { color: var(--tenue); font-size: 12.5px; margin-top: 6px; }
+.cv-linea { border-left: 3px solid var(--linea); margin-left: 6px; padding-left: 14px; }
+.cv-hito { display: grid; grid-template-columns: 52px 128px 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--linea); }
+.cv-hito b { font-family: var(--f-num); }
+.cv-hito p { font-family: var(--f-lectura); font-size: 15px; margin: 0; }
+.cv-lado { font-size: 12px; color: var(--tenue); }
+.cv-favor { color: #2b68ad; } .cv-contra { color: #a3472f; }
+.cv-tabla { width: 100%; border-collapse: collapse; background: var(--hoja); }
+.cv-tabla th, .cv-tabla td { border: 1px solid var(--linea); padding: 8px 10px; text-align: left; vertical-align: top; }
+.cv-tabla th { font-size: 12px; color: var(--tenue); }
+.v-si { color: #2f7a3f; } .v-parte { color: #9c7212; } .v-no { color: #a3472f; } .v-sin { color: var(--tenue); }
+.cv-reto { border-left: 5px solid #8a4670; }
 @media (max-width: 800px) { .cv-bandos { grid-template-columns: 1fr; } }`;
   document.head.appendChild(css);
 
@@ -69,12 +80,24 @@
         <div class="cv-vs">${c.bandos.map(b => esc(b.nombre)).join("  ·  ")}</div>
         <p>${esc(c.que_es)}</p></a>`).join("")}</div></div>`;
   }
+  const LADO = { "a favor del éter": "cv-favor", "contra el éter": "cv-contra" };
+  const VEREDICTO = { "se confirma": "v-si", "se confirma en parte": "v-parte", "no se sostiene": "v-no", "sin prueba": "v-sin" };
+  const seccion = (titulo, html) => `<div class="cv-sec"><h3>${titulo}</h3>${html}</div>`;
+  const items = lista => lista.map(e => `<div class="cv-item">${pildora(e.nivel)}<p>${esc(e.texto)}</p>${enlaces(e.fichas)}</div>`).join("");
+  const cronologia = l => seccion("Los hechos, en orden", `<div class="cv-linea">${[...l].sort((a, b) => a.anio - b.anio).map(h => `<div class="cv-hito"><b>${h.anio}</b><span class="cv-lado ${LADO[h.lado] || ""}">${esc(h.lado)}</span><div><p>${esc(h.texto)}</p>${enlaces(h.fichas)}</div></div>`).join("")}</div>`);
+  const comparacion = l => seccion("Lo que dice el autor, comparado", `<table class="cv-tabla"><tr><th>Punto</th><th>Dice el autor</th><th>Lo que consta</th><th>Resultado</th></tr>${l.map(k => `<tr><td><b>${esc(k.punto)}</b>${enlaces(k.fichas)}</td><td>${esc(k.autor)}</td><td>${esc(k.consta)}</td><td class="${VEREDICTO[k.veredicto] || ""}">${esc(k.veredicto)}</td></tr>`).join("")}</table>`);
   function detalle(c) {
     return `<div class="cv-cuerpo"><h1>${esc(c.nombre)}</h1>
       <div class="cv-anos">${c.desde}–${c.hasta}</div>
       <div class="cv-que">${pildora(c.que_es_nivel)}<br>${esc(c.que_es)}</div>
       <div class="cv-bandos">${c.bandos.map((b, i) => `<div class="cv-bando cv-b${i}"><h2>${esc(b.nombre)}</h2>${pildora(b.nivel)}<p>${esc(b.tesis)}</p>${enlaces(b.fichas)}</div>`).join("")}</div>
       ${(c.en_juego || []).length ? `<div class="cv-sec"><h3>Qué estaba en juego (dinero y poder)</h3>${c.en_juego.map(e => `<div class="cv-item">${pildora(e.nivel)}<p>${esc(e.texto)}</p>${enlaces(e.fichas)}</div>`).join("")}</div>` : ""}
+      ${(c.cronologia || []).length ? cronologia(c.cronologia) : ""}
+      ${(c.comparacion || []).length ? comparacion(c.comparacion) : ""}
+      ${(c.razonamiento || []).length ? seccion("El razonamiento, paso a paso", items(c.razonamiento)) : ""}
+      ${(c.conclusiones || []).length ? seccion("Conclusiones", items(c.conclusiones)) : ""}
+      ${(c.provocaciones || []).length ? seccion("Preguntas incómodas (de Nexus)", c.provocaciones.map(p => `<div class="cv-item cv-reto"><b>${esc(p.a)}</b><p>${esc(p.texto)}</p>${enlaces(p.fichas)}</div>`).join("")) : ""}
+      ${(c.decidiria || []).length ? seccion("Qué lo decidiría", `<div class="cv-item">${pildora("hipótesis de Nexus / tema abierto")}<ul>${c.decidiria.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>`) : ""}
       <div class="cv-sec"><h3>Lo que sigue abierto</h3><div class="cv-item">${pildora(c.abierto_nivel)}<p>${esc(c.abierto)}</p></div></div></div>`;
   }
   window.CONTROVERSIAS_APP = {
