@@ -129561,7 +129561,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Según la teoría microbiana, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra. La proporción de bacterias por célula humana se revisó en 2016: ronda 1:1 (unos 38 billones de bacterias y 30 de células humanas) y no 10:1. Los retrovirus endógenos suponen alrededor del 8 % del genoma humano, no más del 50 %. La revisión de Liang y Bushman estima el viroma humano en unos 10^13 partículas por persona, con una proporción virus/bacterias de 0,1 a 10, es decir, del orden del número de células humanas y bacterianas (~10^13), y no de «más de 100 virus por célula»; la mayoría son bacteriófagos, que infectan bacterias. Sobre el contagio: las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra, y esa transmisión se ha demostrado en numerosos casos; ninguna fuente respalda que no exista el contagio.",
+    "resumen": "Según la teoría microbiana, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra. La proporción de bacterias por célula humana se revisó en 2016: ronda 1:1 (unos 38 billones de bacterias y 30 de células humanas) y no 10:1. Los retrovirus endógenos suponen alrededor del 8 % del genoma humano, no más del 50 %. La revisión de Liang y Bushman estima el viroma humano en unos 10^13 partículas por persona, con una proporción virus/bacterias de 0,1 a 10, es decir, del orden del número de células humanas y bacterianas (~10^13), y no de «más de 100 virus por célula»; la mayoría son bacteriófagos, que infectan bacterias. Sobre el contagio: las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra, y esa transmisión se ha demostrado en numerosos casos; ninguna fuente respalda que no exista el contagio. En un ensayo de 2022, 36 voluntarios sanos de 18 a 29 años recibieron SARS-CoV-2 en la nariz, y se infectaron 18 de los 34 analizados; el ensayo prueba que inocular el virus produce infección, no mide el paso de una persona a otra.",
     "fuentes": [
      {
       "titulo": "Sender, Fuchs y Milo (2016): Revised Estimates for the Number of Human and Bacteria Cells (PubMed)",
@@ -129577,6 +129577,11 @@ window.CRONO = {
       "titulo": "Liang y Bushman: el viroma humano (Nature Reviews Microbiology, 2021)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008777",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Killingley y otros (2022): inoculación controlada de SARS-CoV-2 en adultos jóvenes (Nature Medicine, resumen en PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35361992/",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -133780,7 +133785,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Según los CDC, la enfermedad de Lyme la causa Borrelia burgdorferi (y B. mayonii) y la transmiten garrapatas Ixodes; retirarlas antes de 24 horas ayuda a evitar la infección. Se diagnostica por clínica (eritema migratorio) y por serología en dos pasos; las pruebas pueden dar falsos negativos en las primeras 4-6 semanas y falsos positivos con otras enfermedades. El diagnóstico y tratamiento antibiótico precoces previenen complicaciones.",
+    "resumen": "Según los CDC, la enfermedad de Lyme la causa Borrelia burgdorferi (y B. mayonii) y la transmiten garrapatas Ixodes; retirarlas antes de 24 horas ayuda a evitar la infección. Se diagnostica por clínica (eritema migratorio) y por serología en dos pasos; las pruebas pueden dar falsos negativos en las primeras 4-6 semanas y falsos positivos: la primera prueba tiene reacciones cruzadas y añadir la segunda sube la especificidad por encima del 98 %. El diagnóstico y tratamiento antibiótico precoces previenen complicaciones.",
     "fuentes": [
      {
       "titulo": "CDC: Lyme disease",
@@ -133795,6 +133800,11 @@ window.CRONO = {
      {
       "titulo": "Canadá, salud pública: Lyme disease, for health professionals",
       "url": "https://www.canada.ca/en/public-health/services/diseases/lyme-disease/health-professionals-lyme-disease.html",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Current guidelines, common clinical pitfalls, and future directions for laboratory diagnosis of Lyme disease (Emerging Infectious Diseases, 2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4918152/",
       "consultado": "2026-12-07"
      }
     ]
@@ -137757,6 +137767,11 @@ window.CRONO = {
       "titulo": "NIAID: Antiretroviral drug discovery and development",
       "url": "https://www.niaid.nih.gov/diseases-conditions/antiretroviral-drug-development",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Broder (2010): The development of antiretroviral therapy (Antiviral Research)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2815149/",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -138545,6 +138560,11 @@ window.CRONO = {
       "titulo": "Meta-análisis: vacunas antipolio, SV40 y cáncer humano (PubMed, 2004)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15322523/",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Simian virus 40 in humans (Infectious Agents and Cancer, 2007): cita literal de la conclusión del Instituto de Medicina",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941725/",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -140261,7 +140281,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Los exosomas son el subtipo más pequeño de vesículas extracelulares (de unos 40 a 160 nm), que se forman dentro de la célula en cuerpos multivesiculares y se liberan al exterior para comunicarse con otras células. Los virus son partículas distintas: contienen su propio genoma y se replican en células huésped. La virología identifica un virus por su aislamiento, secuenciación y estudio de su replicación. Las revisiones coinciden en que los exosomas son vesículas de la propia célula (50-150 nm) formadas en cuerpos multivesiculares, sin cápside y con carga de proteínas y ARN del huésped, mientras que el virión es una partícula con genoma propio y cápside definida por su capacidad de replicarse. También reconocen que la frontera es difusa en algunas partículas (virus envueltos, defectuosos o «cuasi-envueltos»), que algunos virus se forman por vías de tipo exosomal y que usan la maquinaria celular de los exosomas; ninguna dice que los virus sean solo exosomas ni que no causen enfermedad.",
+    "resumen": "Los exosomas son el subtipo más pequeño de vesículas extracelulares (de unos 40 a 160 nm), que se forman dentro de la célula en cuerpos multivesiculares y se liberan al exterior para comunicarse con otras células. Los virus son partículas distintas: contienen su propio genoma y se replican en células huésped. La virología identifica un virus por su aislamiento, secuenciación y estudio de su replicación. Las revisiones coinciden en que los exosomas son vesículas de la propia célula (50-150 nm) formadas en cuerpos multivesiculares, sin cápside y con carga de proteínas y ARN del huésped, mientras que el virión es una partícula con genoma propio y cápside definida por su capacidad de replicarse. También reconocen que la frontera es difusa en algunas partículas (virus envueltos, defectuosos o «cuasi-envueltos»), que algunos virus se forman por vías de tipo exosomal y que usan la maquinaria celular de los exosomas; ninguna dice que los virus sean solo exosomas ni que no causen enfermedad. Hay genomas víricos secuenciados directamente de muestras de pacientes, sin cultivo celular: en un estudio de 2018 con suero o plasma se obtuvieron genomas completos o casi completos de los virus del chikunguña y del dengue (secuenció el material genético extraído; no purificó partículas).",
     "fuentes": [
      {
       "titulo": "Revisión sobre vesículas extracelulares y exosomas (PMC)",
@@ -140282,6 +140302,11 @@ window.CRONO = {
       "titulo": "The Role of Extracellular Vesicles as Allies of HIV, HCV and SARS Viruses (Viruses, 2020)",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7291340/",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Kafetzopoulou y otros (2018): genomas de chikunguña y dengue secuenciados directamente de muestras clínicas (Eurosurveillance)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299504/",
+      "consultado": "2026-12-07"
      }
     ]
    },
