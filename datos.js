@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-06",
+ "generado": "2026-12-07",
  "publica": false,
  "carriles": [
   {
@@ -858,12 +858,12 @@ window.CRONO = {
      "id": "charla-teoria-del-todo-3",
      "titulo": "Teoría del Todo III (Microcosmos): Psincronología II — dinámica del alma humana",
      "tipo": "video",
-     "referencia": "Tercera charla de la serie, en directo en La Caja de Pandora; probablemente del jueves 13-10-2016. Sin transcripción: de momento solo la descripción del vídeo y 2 capturas de diapositivas.",
+     "referencia": "Tercera charla de la serie, en directo en La Caja de Pandora; probablemente del jueves 13-10-2016. Transcripción procesada el 07-12-2026.",
      "url": "https://www.youtube.com/watch?v=943nLeRB0mE",
-     "estado": "en-proceso",
+     "estado": "procesada",
      "fecha": "2016-10-13",
      "duracion": "1 h 41 min",
-     "resumen": "Tercera charla de la serie, sobre la dinámica de la psique. Según la descripción, la psincronología se apoya en el tiempo de Kozyrev, como sustancia de la psique, y en las estructuras disipativas de Prigogine, para explicar cómo la psique se reorganiza al superar puntos críticos y cómo nacen los trastornos. Las diapositivas muestran el «nudo de tiempo»: un trauma que, reactivado por un estímulo parecido, dispara de forma automática un complejo subconsciente. (Provisional: falta la transcripción.)"
+     "resumen": "Tercera charla de la serie, sobre la dinámica de la psique. El autor aplica las estructuras disipativas de Prigogine a la psique: según la carga de cada experiencia respecto a la capacidad psíquica, se integra, activa mecanismos de defensa que dejan un «nudo de tiempo» y un complejo subconsciente (neurosis), o lleva a una crisis que acaba en reorganización o en ruptura (psicosis). Sostiene que los síntomas psicóticos buscan sanar y que la medicación crónica produce la esquizofrenia, y advierte de que nadie la deje de golpe ni por su cuenta."
     },
     {
      "id": "charla-teoria-del-todo-4",
@@ -34230,10 +34230,34 @@ window.CRONO = {
      "resumen": "Según el autor, cuando una experiencia de carga energética intolerable supera el umbral crítico del sistema psíquico, este se rompe en un brote psicótico. Las alucinaciones y delirios serían contenidos traumáticos no integrados que buscan integrarse de forma simbólica, de modo que son «agentes de sanación» y no deben bloquearse: si no se bloquean, el brote es temporal; si se bloquean, se cronifica y da lugar a la esquizofrenia.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 1:04:57",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=3897s",
+     "resumen": "Según el autor, que toma de Jung la noción de metanoia, los delirios y alucinaciones de un brote buscan sanar la psique; opina que suprimirlos con medicación cronifica el brote y produce la esquizofrenia.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 1:08:03",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=4083s",
+     "resumen": "El autor apoya su opinión en un estudio de la OMS (mejor evolución en países en desarrollo, donde según él no se medicaba) y en el seguimiento de Martin Harrow a quince años (mejor recuperación en los no medicados).",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 1:09:49",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=4189s",
+     "resumen": "El autor advierte que nadie debe dejar la medicación de golpe ni por su cuenta, solo poco a poco y con un profesional; dice que hoy es necesaria porque no existen centros donde pasar un brote sin peligro, y que no pide a nadie que deje de medicarse.",
+     "contradice": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el debate sobre si la esquizofrenia debe tratarse con antipsicóticos o con enfoques de poca medicación. Según la OMS, la esquizofrenia es un trastorno mental grave. Los antipsicóticos, junto con el apoyo psicosocial, son el tratamiento de referencia y reducen las recaídas. Abandonar la medicación sin supervisión médica aumenta el riesgo de recaída. Existen enfoques alternativos con poca medicación (como Soteria o Diálogo Abierto), pero con evidencia limitada. La guía mhGAP de la OMS recomienda ofrecer antipsicóticos orales junto con intervenciones psicosociales y mantenerlos al menos 7–12 meses tras un primer episodio en remisión, retirándolos con supervisión; una revisión de relapso (Neura, 2022) halla que el riesgo de recaída y de reingreso es mayor tras suspender los antipsicóticos, aunque la medicación continua tiene efectos adversos (aumento de peso, trastornos del movimiento, sedación). La tesis de que medicar crónicamente genere la esquizofrenia no tiene respaldo en estas fuentes.",
+    "resumen": "Qué es: el debate sobre si la esquizofrenia debe tratarse con antipsicóticos o con enfoques de poca medicación. Según la OMS, la esquizofrenia es un trastorno mental grave. Los antipsicóticos, junto con el apoyo psicosocial, son el tratamiento de referencia y reducen las recaídas. Abandonar la medicación sin supervisión médica aumenta el riesgo de recaída. Existen enfoques alternativos con poca medicación (como Soteria o Diálogo Abierto), pero con evidencia limitada. La guía mhGAP de la OMS recomienda ofrecer antipsicóticos orales junto con intervenciones psicosociales y mantenerlos al menos 7–12 meses tras un primer episodio en remisión, retirándolos con supervisión; una revisión de relapso (Neura, 2022) halla que el riesgo de recaída y de reingreso es mayor tras suspender los antipsicóticos, aunque la medicación continua tiene efectos adversos (aumento de peso, trastornos del movimiento, sedación). La tesis de que medicar crónicamente genere la esquizofrenia no tiene respaldo en estas fuentes. Sobre los estudios que se suelen citar contra la medicación: el seguimiento de Harrow y Jobe (2007) halló más periodos de recuperación entre quienes no tomaban antipsicóticos, pero es observacional y sin asignación al azar, así que no permite saber si dejar la medicación mejora la evolución o si quienes mejoran son quienes la dejan. Los propios autores asocian esa mejor evolución a rasgos previos de esos pacientes, como un mejor desarrollo antes de enfermar y mayor resiliencia. Los estudios de la OMS observaron en promedio mejor evolución en países en desarrollo; una revisión posterior (Cohen y otros, 2008) cuestiona esa conclusión, y dos investigadores de aquellos estudios, Jablensky y Sartorius, la defienden.",
     "fuentes": [
      {
       "titulo": "OMS — Esquizofrenia, nota descriptiva",
@@ -34259,6 +34283,21 @@ window.CRONO = {
       "titulo": "Neura: Treatments for relapse prevention (hoja informativa)",
       "url": "https://library.neura.edu.au/wp-content/uploads/sites/3/2013/06/Factsheet_treatments-for-relapse-prevention-4.pdf",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Harrow y Jobe (2007): resumen en PubMed del seguimiento de 15 años",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17502806/",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Cohen y otros (2008): Questioning an axiom (LSHTM Research Online)",
+      "url": "https://researchonline.lshtm.ac.uk/id/eprint/7974",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Jablensky y Sartorius (2008): What did the WHO studies really find? Schizophrenia Bulletin 34(2)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2632391",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -34912,6 +34951,14 @@ window.CRONO = {
      "resumen": "Según el autor, la teoría de las estructuras disipativas explica el trauma: al superar un umbral crítico la psique entra en una crisis de bifurcación que conduce al desarrollo o a la ruptura.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 21:48",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=1308s",
+     "resumen": "Según el autor, ante un cambio pequeño actúan mecanismos que lo amortiguan; ante uno que supera el punto crítico el sistema lo amplifica y solo puede romperse o reorganizarse en una forma más compleja. Lo explica con un surfista y olas cada vez mayores y con la convección de Bénard.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -72851,6 +72898,14 @@ window.CRONO = {
      "ubicacion": "min. 1:46:15",
      "url": "https://www.youtube.com/watch?v=BLb4n-fe6Ek&t=6375s",
      "resumen": "Según el autor, que la ofrece en su consulta, todo trastorno se soluciona yendo a su raíz traumática en estado ampliado de consciencia.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 1:23:38",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=5018s",
+     "resumen": "Según el autor, un complejo se trabaja despierto (autoobservación y exposición voluntaria al miedo) o con hipnosis regresiva, que lleva a la experiencia raíz para descargar la emoción y sustituir el programa.",
      "contradice": []
     }
    ],
@@ -128673,6 +128728,11 @@ window.CRONO = {
       "titulo": "NBER: por qué descienden las tasas de mortalidad",
       "url": "https://www.nber.org/digest/mar02/why-do-death-rates-decline",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Armstrong y otros (1999): mortalidad por infecciosas en EE. UU. en el siglo XX, JAMA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9892452/",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -132236,6 +132296,14 @@ window.CRONO = {
      "resumen": "Según el autor, los complejos subconscientes se somatizan como tensiones musculares (coraza muscular de Reich) que estarían impresas en la fascia, que él identifica con los meridianos por donde circula energía vital. Cada meridiano se vincularía con una emoción, y la fascia tensa oprimiría vasos y linfáticos, dificultaría la llegada de oxígeno y la salida de desechos, y favorecería la mutación de las microzimas a formas patógenas, como mecanismo de somatización de la enfermedad.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 55:51",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=3351s",
+     "resumen": "Según el autor, los átomos raíz se somatizan como la coraza muscular de Reich, en fascias que identifica con los meridianos; la tensión crónica acidificaría el medio y dañaría órganos. Precisa que no toda enfermedad viene de lo psicológico, pero sí gran parte.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -133021,9 +133089,9 @@ window.CRONO = {
       "consultado": "2026-12-06"
      },
      {
-      "titulo": "Yale Medicine: las vacunas y el virus de la gripe de 1918-1919",
-      "url": "https://medicine.yale.edu/news/yale-medicine-magazine/article/vaccines-and-the-flu-virus-of-19181919",
-      "consultado": "2026-12-06"
+      "titulo": "OMS: History of influenza vaccination",
+      "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-influenza-vaccination",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -133723,6 +133791,11 @@ window.CRONO = {
       "titulo": "CDC: Pruebas y diagnóstico clínico de la enfermedad de Lyme",
       "url": "https://www.cdc.gov/lyme/hcp/diagnosis-testing/index.html",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Canadá, salud pública: Lyme disease, for health professionals",
+      "url": "https://www.canada.ca/en/public-health/services/diseases/lyme-disease/health-professionals-lyme-disease.html",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -135103,7 +135176,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Los CDC recomiendan que toda mujer que pueda quedarse embarazada tome 400 microgramos diarios de ácido fólico, desde al menos un mes antes del embarazo, porque reduce el riesgo de defectos del tubo neural; la fortificación de alimentos evita cerca de 1300 casos al año en EE. UU. La EMA y la AEMPS (septiembre de 2025) no hallaron pruebas de que el paracetamol en el embarazo cause autismo. Sobre las vacunas: el Instituto de Medicina de EE. UU. (informe de 2004) concluyó que las pruebas epidemiológicas favorecen rechazar una relación causal entre la vacuna triple vírica o las vacunas con timerosal (un compuesto de mercurio) y el autismo. Las sales de aluminio se usan como adyuvante en varias vacunas (DTaP, neumocócica conjugada, VPH, hepatitis B), con décadas de seguimiento de seguridad; la normativa de EE. UU. limita el aluminio a 0,85 mg por dosis y los CDC señalan que los adyuvantes pueden causar más reacciones locales y sistémicas. Sobre el ácido fólico: las revisiones describen como plausible que el ácido fólico sintético sin metabolizar compita con el folato natural por el receptor alfa, pero no lo han demostrado, y consideran la cuestión abierta; el ácido fólico periconcepcional sigue recomendado por su papel en prevenir defectos del tubo neural.",
+    "resumen": "Los CDC recomiendan que toda mujer que pueda quedarse embarazada tome 400 microgramos diarios de ácido fólico, desde al menos un mes antes del embarazo, porque reduce el riesgo de defectos del tubo neural; la fortificación de alimentos evita cerca de 1300 casos al año en EE. UU. La EMA y la AEMPS (septiembre de 2025) no hallaron pruebas de que el paracetamol en el embarazo cause autismo. Sobre las vacunas: el Instituto de Medicina de EE. UU. (informe de 2004) concluyó que las pruebas epidemiológicas favorecen rechazar una relación causal entre la vacuna triple vírica o las vacunas con timerosal (un compuesto de mercurio) y el autismo. Las sales de aluminio se usan como adyuvante en varias vacunas (DTaP, neumocócica conjugada, VPH, hepatitis B), con décadas de seguimiento de seguridad; la normativa de EE. UU. limita el aluminio por dosis a 0,85 mg si se mide por análisis, a 1,14 mg si se calcula por lo añadido y a 1,25 mg con autorización expresa y los CDC señalan que los adyuvantes pueden causar más reacciones locales y sistémicas. Sobre el ácido fólico: las revisiones describen como plausible que el ácido fólico sintético sin metabolizar compita con el folato natural por el receptor alfa, pero no lo han demostrado, y consideran la cuestión abierta; el ácido fólico periconcepcional sigue recomendado por su papel en prevenir defectos del tubo neural.",
     "fuentes": [
      {
       "titulo": "CDC: Ácido fólico y defectos del tubo neural",
@@ -135139,6 +135212,21 @@ window.CRONO = {
       "titulo": "Revisión: ¿es la ingesta alta de ácido fólico un factor de riesgo de autismo? (pubmed)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29125540/",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "CDC, MMWR (2015): defectos del tubo neural evitados por la fortificación con ácido fólico",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25590678/",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Instituto de Medicina de EE. UU. (2004): Immunization Safety Review, Vaccines and Autism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20669467/",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "21 CFR 610.15: Constituent materials (límites de aluminio)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/610.15",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -135236,10 +135324,42 @@ window.CRONO = {
      "resumen": "En el glosario del apéndice define nudo de tiempo, complejo subconsciente, átomo raíz, cadena raíz y carácter negativo, además de estímulo gatillo, jaula de miedos, vida automática-repetitiva frente a vida libre-creativa y mecanismos homeostáticos.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 38:55",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=2335s",
+     "resumen": "Según el autor, los mecanismos de defensa (negación, racionalización, disociación) son autoengaños automáticos que rebajan la carga de una experiencia; aceptarla no depende de la voluntad, sino de la capacidad de la psique, y la emoción no sentida queda congelada.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 45:23",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=2723s",
+     "resumen": "Según el autor, la experiencia sin distorsionar queda guardada entera en el subconsciente como «nudo de tiempo»; los trastornos propiamente psicológicos nacen de experiencias traumáticas y no de un fallo de los neurotransmisores, y no se curan sin liberar esa experiencia.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 47:52",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=2872s",
+     "resumen": "Según el autor, alrededor del nudo de tiempo se forma un complejo con cuatro factores (mental, emocional, fisiológico y conductual: lucha, huida o parálisis) que se dispara ante estímulos parecidos al trauma, como el miedo a hablar en público; ambos forman un «átomo raíz».",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 59:21",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=3561s",
+     "resumen": "Según el autor, las experiencias traumáticas se encadenan en un carácter negativo que automatiza la conducta (la «máquina» de Gurdjieff) y encierra a la persona en su zona de confort; sin trabajar ese carácter no hay camino de autorrealización.",
+     "contradice": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: un término del autor para una experiencia intolerable que queda encapsulada en el subconsciente y genera un complejo automático. «Nudo de tiempo», «átomo raíz», «cadena raíz» y «carácter negativo» son términos propios del autor, sin validación empírica publicada. Se apoyan en ideas reales: el complejo de Jung, surgido de sus pruebas de asociación de palabras en el Burghölzli hacia 1900-1908, y los mecanismos de defensa de Freud y de Anna Freud (1936). La base empírica de estos es desigual: hay apoyo para varios mecanismos, pero escaso para la represión de recuerdos. La coraza muscular es un concepto de Wilhelm Reich, cuya teoría general no acepta la ciencia.",
+    "resumen": "Qué es: un término del autor para una experiencia intolerable que queda encapsulada en el subconsciente y genera un complejo automático. «Nudo de tiempo», «átomo raíz», «cadena raíz» y «carácter negativo» son términos propios del autor, sin validación empírica publicada. Se apoyan en ideas reales: el complejo de Jung, surgido de sus pruebas de asociación de palabras en el Burghölzli hacia 1900-1908, y los mecanismos de defensa de Freud y de Anna Freud (1936). La base empírica de estos es desigual: hay apoyo para varios mecanismos, pero escaso para la represión de recuerdos. La coraza muscular es un concepto de Wilhelm Reich, cuya teoría general no acepta la ciencia. Que todo trastorno psicológico proceda de un trauma no es lo que recoge la OMS, que describe una combinación de factores individuales (psicológicos y biológicos, como la genética), familiares, sociales y estructurales.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Complex (psychology)",
@@ -135260,6 +135380,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Repressed memories",
       "url": "https://www.ebsco.com/research-starters/health-and-medicine/repressed-memories",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "OMS: Mental disorders, nota descriptiva",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -136800,6 +136925,22 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=943nLeRB0mE",
      "resumen": "Según el autor, la psincronología se apoya en Kozyrev y Prigogine para explicar la dinámica de la psique. Un estímulo parecido a un trauma original reactiva ese «nudo de tiempo», que dispara de forma automática un complejo subconsciente con efectos fisiológicos, emocionales, conductuales y mentales.",
      "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 6:50 y 25:00",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=410s",
+     "resumen": "Según el autor, la psique es un sistema abierto (recibe información por los sentidos), dinámico (aprende y se desarrolla) y caótico (pequeñas diferencias de partida dan resultados muy distintos), así que le aplica la termodinámica de los procesos irreversibles; una psique más compleja permite una experiencia interior más rica.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 1:29:44",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=5384s",
+     "resumen": "Según el autor, un brote psicótico no es un despertar espiritual: este es el resultado de un proceso largo de trabajo interior, no una vivencia que bloquea la vida, y critica el mercado «new age» que lo vende.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -137606,6 +137747,16 @@ window.CRONO = {
       "titulo": "WebMD: Historia del VIH y su tratamiento (fuente secundaria)",
       "url": "https://www.webmd.com/hiv-aids/hiv-treatment-history",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "FDA: The history of FDA’s role in preventing the spread of HIV/AIDS",
+      "url": "https://www.fda.gov/about-fda/fda-history-exhibits/history-fdas-role-preventing-spread-hivaids",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "NIAID: Antiretroviral drug discovery and development",
+      "url": "https://www.niaid.nih.gov/diseases-conditions/antiretroviral-drug-development",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -137702,6 +137853,11 @@ window.CRONO = {
       "titulo": "Britannica: Arsphenamine",
       "url": "https://www.britannica.com/science/arsphenamine",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (en): Arsphenamine",
+      "url": "https://en.wikipedia.org/wiki/Arsphenamine",
+      "consultado": "2026-12-07"
      }
     ]
    },
@@ -139601,6 +139757,22 @@ window.CRONO = {
      "resumen": "Según el autor, no hay situaciones traumáticas objetivas: el trauma surge cuando la carga energética supera lo que la psique puede soportar. Por debajo del umbral crítico actúan las defensas (neurosis, lo no digerido queda encapsulado); por encima hay una crisis de bifurcación que lleva al desarrollo o a la ruptura (psicosis). Subraya la infancia y la satisfacción de las necesidades del niño.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 31:11",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=1871s",
+     "resumen": "Según el autor, nadie observa sin filtrar (por los sentidos y por la propia identidad y memoria), y cada experiencia interior lleva una carga que depende de cuánto choca su información con la identidad y de la emoción que despierta.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-3",
+     "ubicacion": "min. 35:09",
+     "url": "https://www.youtube.com/watch?v=943nLeRB0mE&t=2109s",
+     "resumen": "Según el autor, si la carga de la experiencia es menor que la capacidad psíquica se integra sin problema; si la supera poco, actúan las defensas (de ahí las neurosis); si la supera mucho, hay una crisis que acaba en reorganización o en ruptura (psicosis).",
+     "contradice": []
     }
    ],
    "oficial": {
