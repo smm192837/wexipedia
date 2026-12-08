@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-07",
+ "generado": "2026-12-08",
  "publica": false,
  "carriles": [
   {

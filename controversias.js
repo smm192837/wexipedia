@@ -26,8 +26,6 @@
 #controversias[hidden] { display: none !important; }
 .cv-barra { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 10px 18px; background: var(--hoja); border-bottom: 1px solid var(--linea); }
 .cv-barra a { color: var(--acento); text-decoration: none; padding: 5px 10px; border: 1px solid var(--linea); border-radius: 6px; background: var(--bg); }
-.cv-barra a.cv-sel { background: var(--c-ciencia-saber); border-color: var(--c-ciencia-saber); color: #fff; }
-.cv-barra .cv-tit { font-weight: 600; margin-right: 8px; }
 .cv-cuerpo { max-width: 1180px; margin: 0 auto; padding: 22px 18px 60px; }
 .cv-cuerpo h1 { font-family: var(--f-lectura); font-size: 28px; margin: 0 0 4px; }
 .cv-anos { color: var(--tenue); font-family: var(--f-num); font-size: 13px; margin-bottom: 12px; }
@@ -67,13 +65,14 @@
 @media (max-width: 800px) { .cv-bandos { grid-template-columns: 1fr; } }`;
   document.head.appendChild(css);
 
-  function barra(sel) {
-    return `<div class="cv-barra"><a href="#/eje">← Eje cronológico</a><span class="cv-tit">Controversias de ciencia</span>`
-      + `<a href="#/controversias" class="${sel ? "" : "cv-sel"}">Todas</a>`
-      + C.map(c => `<a href="#/controversias/${esc(c.id)}" class="${sel === c.id ? "cv-sel" : ""}">${esc(c.nombre)}</a>`).join("") + `</div>`;
+  // Cabecera: solo los otros dos ejes (08-12-2026). El Eje astrológico se abre igual que desde la portada.
+  function barra() {
+    const h = location.hostname, loc = location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "[::1]";
+    const astro = loc ? "#/transitos" : "#/transitos/ano/" + new Date().getFullYear();
+    return `<div class="cv-barra"><a href="#/eje">← Eje cronológico</a><a href="${astro}">Eje astrológico →</a></div>`;
   }
   function lista() {
-    return `<div class="cv-cuerpo"><h1>Controversias de ciencia</h1>
+    return `<div class="cv-cuerpo"><h1>Eje científico</h1>
       <div class="cv-que">Tercer eje de Wexipedia. Cada controversia enfrenta a los bandos, dice qué estaba en juego y deja lo que sigue abierto. Cada afirmación lleva su nivel: ${pildora("hecho comprobado")} ${pildora("tesis de un autor")} ${pildora("tesis de SMiguel1")} ${pildora("hipótesis de Nexus / tema abierto")}</div>
       <div class="cv-lista">${C.map(c => `<a class="cv-tarj" href="#/controversias/${esc(c.id)}"><h2>${esc(c.nombre)}</h2>
         <div class="cv-anos">${c.desde}–${c.hasta}</div>
@@ -87,7 +86,7 @@
   const cronologia = l => seccion("Los hechos, en orden", `<div class="cv-linea">${[...l].sort((a, b) => a.anio - b.anio).map(h => `<div class="cv-hito"><b>${h.anio}</b><span class="cv-lado ${LADO[h.lado] || ""}">${esc(h.lado)}</span><div><p>${esc(h.texto)}</p>${enlaces(h.fichas)}</div></div>`).join("")}</div>`);
   const comparacion = l => seccion("Lo que dice el autor, comparado", `<table class="cv-tabla"><tr><th>Punto</th><th>Dice el autor</th><th>Lo que consta</th><th>Resultado</th></tr>${l.map(k => `<tr><td><b>${esc(k.punto)}</b>${enlaces(k.fichas)}</td><td>${esc(k.autor)}</td><td>${esc(k.consta)}</td><td class="${VEREDICTO[k.veredicto] || ""}">${esc(k.veredicto)}</td></tr>`).join("")}</table>`);
   function detalle(c) {
-    return `<div class="cv-cuerpo"><h1>${esc(c.nombre)}</h1>
+    return `<div class="cv-cuerpo"><a class="cv-f" href="#/controversias">← Todas las controversias</a><h1>${esc(c.nombre)}</h1>
       <div class="cv-anos">${c.desde}–${c.hasta}</div>
       <div class="cv-que">${pildora(c.que_es_nivel)}<br>${esc(c.que_es)}</div>
       <div class="cv-bandos">${c.bandos.map((b, i) => `<div class="cv-bando cv-b${i}"><h2>${esc(b.nombre)}</h2>${pildora(b.nivel)}<p>${esc(b.tesis)}</p>${enlaces(b.fichas)}</div>`).join("")}</div>
@@ -104,7 +103,7 @@
     render(hash, el) {
       const id = (hash || "").replace(/^#\/controversias\/?/, "").split("?")[0];
       const c = C.find(x => x.id === id);
-      el.innerHTML = barra(c ? c.id : "") + (c ? detalle(c) : lista());
+      el.innerHTML = barra() + (c ? detalle(c) : lista());
       el.scrollTop = 0;
     }
   };
