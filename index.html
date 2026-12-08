@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"></head><body>
+<html lang="es"><head><meta charset="utf-8"><meta name="color-scheme" content="dark">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"></head><body>
 <title>Wexipedia · Eje cronológico y astrológico</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,7 +45,7 @@
   --f-num: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --cab: 48px;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+ :root:not([data-theme="light"]) {
   --bg: #11171d; --hoja: #18212a; --tinta: #e3e9ee; --tenue: #93a1ad; --linea: #2c3944; --banda: #151d24;
   --acento: #8fbbe6; --aviso-bg: #3a3014; --aviso-tx: #f2d98c;
   --c-politica-economia: #ec8a70; --c-ciencia-saber: #77abe8;
@@ -52,7 +53,7 @@
   --c-economia: #7fc98a; --c-ciencia: #77abe8; --c-sociedad: #d9b158; --c-gris: #6b6b6b;
   --c-fisica: #77abe8; --c-quimica: #5cc6c2; --c-biologia: #86c97e; --c-salud: #a59af0; --c-filosofia: #b3a3d6; --c-literatura: #d6a493; --c-saberes: #c9bc5a;
   color-scheme: dark;
-}}
+}
 :root[data-theme="dark"] {
   --bg: #11171d; --hoja: #18212a; --tinta: #e3e9ee; --tenue: #93a1ad; --linea: #2c3944; --banda: #151d24;
   --acento: #8fbbe6; --aviso-bg: #3a3014; --aviso-tx: #f2d98c;
@@ -323,7 +324,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 /* Colores de los carriles (15-11-2026): política naranja oscuro, ciencia azul, religión amarillo */
 :root { --c-politica-economia: #c25a0a; --c-religion: #a87b00; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-politica-economia: #f08a3c; --c-religion: #e6c44a; } }
+ :root:not([data-theme="light"]) { --c-politica-economia: #f08a3c; --c-religion: #e6c44a; } 
 :root[data-theme="dark"] { --c-politica-economia: #f08a3c; --c-religion: #e6c44a; }
 .chip { letter-spacing: .05em; font-weight: 500; }
 /* Franja «feed» (15-11-2026): fondo difuminado con los tres colores y, encima, fichas reales que van pasando */
@@ -380,17 +381,17 @@ button, input, select { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) { .feed::before, .feed::after { animation: none; } .feed-i { transition: none; } }
 @media (prefers-reduced-motion: reduce) { .tj { transition: none; } .tj.destello, #vida-sel.destello { animation: none; } }
 /* Fondo marrón oscuro con textura fija (15-11-2026, tema oscuro): la trama solo va detrás de la línea de tiempo; tarjetas lisas */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #140d08; --hoja: #0d0c0f; --banda: #1b120b; --linea: #3d2d1f; --tinta: #f0e6d6; --tenue: #b3a08a; --acento: #e2bb7e; } }
+ :root:not([data-theme="light"]) {
+  --bg: #140d08; --hoja: #0d0c0f; --banda: #1b120b; --linea: #3d2d1f; --tinta: #f0e6d6; --tenue: #b3a08a; --acento: #e2bb7e; } 
 :root[data-theme="dark"] { --bg: #140d08; --hoja: #0d0c0f; --banda: #1b120b; --linea: #3d2d1f; --tinta: #f0e6d6; --tenue: #b3a08a; --acento: #e2bb7e; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .escena {
+ :root:not([data-theme="light"]) .escena {
   background-color: var(--bg);
   background-image:
     repeating-linear-gradient(45deg, rgba(226,187,126,.035) 0 1px, transparent 1px 9px),
     repeating-linear-gradient(-45deg, rgba(0,0,0,.35) 0 1px, transparent 1px 9px),
     radial-gradient(circle, rgba(226,187,126,.06) 1px, transparent 1.5px);
   background-size: auto, auto, 18px 18px;
-  background-attachment: local; } }
+  background-attachment: local; } 
 :root[data-theme="dark"] .escena {
   background-color: var(--bg);
   background-image:
@@ -423,7 +424,7 @@ button, input, select { font: inherit; color: inherit; }
 .feed-i small { font-size: 11.5px; }
 /* Capa «Cielo» (REGLAS §9, 2026-11-18): calculada, sin autor, nunca ficha */
 :root { --c-cielo: #3d6f8f; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-cielo: #8ec3e3; } }
+ :root:not([data-theme="light"]) { --c-cielo: #8ec3e3; } 
 :root[data-theme="dark"] { --c-cielo: #8ec3e3; }
 .cielo-dia { border-left: 3px solid var(--c-cielo); padding-left: 10px; }
 .cielo-dia .pos { display: flex; flex-wrap: wrap; gap: 4px 12px; font: 13px var(--f-num); margin: 6px 0; }
@@ -508,7 +509,7 @@ button, input, select { font: inherit; color: inherit; }
 /* Con la gama por elemento (única desde 2026-12-01), estos signos llevan texto oscuro sobre el bloque claro. */
 .m-b:is([data-s="6"], [data-s="8"], [data-s="9"], [data-s="10"], [data-s="11"]) { color: #1a1a1a; text-shadow: none; }
 :root { --el-fuego: #c0392b; --el-tierra: #6f8f3a; --el-aire: #c9a227; --el-agua: #2f6f9e; --mod-cardinal: #a03a5b; --mod-fijo: #5b4aa8; --mod-mutable: #1f7a7a; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --el-fuego: #e06a5a; --el-tierra: #b5c46a; --el-aire: #e6c44a; --el-agua: #6fb0d9; --mod-cardinal: #e07a9a; --mod-fijo: #a99af0; --mod-mutable: #5cc6c2; } }
+ :root:not([data-theme="light"]) { --el-fuego: #e06a5a; --el-tierra: #b5c46a; --el-aire: #e6c44a; --el-agua: #6fb0d9; --mod-cardinal: #e07a9a; --mod-fijo: #a99af0; --mod-mutable: #5cc6c2; } 
 :root[data-theme="dark"] { --el-fuego: #e06a5a; --el-tierra: #b5c46a; --el-aire: #e6c44a; --el-agua: #6fb0d9; --mod-cardinal: #e07a9a; --mod-fijo: #a99af0; --mod-mutable: #5cc6c2; }
 #transitos { position: fixed; inset: 0; z-index: 30; overflow-y: auto; background: var(--bg); color: var(--tinta); font-family: var(--f-ui); font-size: 14px; line-height: 1.4; }
 #transitos[hidden] { display: none !important; }
@@ -744,12 +745,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", anual: "#/transitos/ano/" + new Date
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje cronológico"], ["anual", "Hechos anuales"], ["mapa", "Mapa astrológico"], ["ciencia", "Controversias ciencia"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js"></script>
-<script src="cielo.js"></script>
-<script src="datos.js"></script>
-<script src="transitos-datos.js"></script>
-<script src="transitos.js"></script>
-<script src="controversias.js"></script>
+<script src="cielo-datos.js?v=20261208160831"></script>
+<script src="cielo.js?v=20261208160831"></script>
+<script src="datos.js?v=20261208160831"></script>
+<script src="transitos-datos.js?v=20261208160831"></script>
+<script src="transitos.js?v=20261208160831"></script>
+<script src="controversias.js?v=20261208160831"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -936,7 +937,7 @@ const nPrueba = todas.filter(f => f.estado === "prueba").length;
     nuevo.classList.add("on"); viejo.classList.remove("on"); id = f.id;
   };
   el.onclick = () => { if (id) ir(id); };
-  sig(); setInterval(sig, 5000);
+  sig(); setInterval(sig, 4000);
 })();
 
 const obras = [];
