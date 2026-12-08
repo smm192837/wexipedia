@@ -742,15 +742,15 @@ button, input, select { font: inherit; color: inherit; }
 <script>
 // Las cuatro pestañas, iguales en todas las pantallas (08-12-2026)
 window.PESTANA_RUTA = p => ({ eje: "#/eje", anual: "#/transitos/ano/" + new Date().getFullYear(), mapa: "#/transitos", ciencia: "#/controversias" })[p];
-window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["anual", "Calendario"], ["mapa", "Tránsitos"], ["ciencia", "Controversias"]]
+window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261208161404"></script>
-<script src="cielo.js?v=20261208161404"></script>
-<script src="datos.js?v=20261208161404"></script>
-<script src="transitos-datos.js?v=20261208161404"></script>
-<script src="transitos.js?v=20261208161404"></script>
-<script src="controversias.js?v=20261208161404"></script>
+<script src="cielo-datos.js?v=20261208162639"></script>
+<script src="cielo.js?v=20261208162639"></script>
+<script src="datos.js?v=20261208162639"></script>
+<script src="transitos-datos.js?v=20261208162639"></script>
+<script src="transitos.js?v=20261208162639"></script>
+<script src="controversias.js?v=20261208162639"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -2123,7 +2123,8 @@ addEventListener("hashchange", alCambiarHash);
 // ---------- Arranque ----------
 anchoPrev = escena.clientWidth;
 maquetar(false);
-if (!location.hash) history.replaceState(null, "", "#/eje");
+// Al abrir la web siempre se empieza en la Cronología (08-12-2026); solo se respeta un enlace directo a una ficha.
+if (!porId[location.hash.slice(1).replace(/^\//, "")]) history.replaceState(null, "", "#/eje");
 alCambiarHash();
 })();
 </script>
