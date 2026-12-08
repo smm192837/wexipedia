@@ -72,8 +72,8 @@
     return `<div class="cv-barra"><a href="#/eje">← Eje cronológico</a><a href="${astro}">Eje astrológico →</a></div>`;
   }
   function lista() {
-    return `<div class="cv-cuerpo"><h1>Eje científico</h1>
-      <div class="cv-que">Tercer eje de Wexipedia. Cada controversia enfrenta a los bandos, dice qué estaba en juego y deja lo que sigue abierto. Cada afirmación lleva su nivel: ${pildora("hecho comprobado")} ${pildora("tesis de un autor")} ${pildora("tesis de SMiguel1")} ${pildora("hipótesis de Nexus / tema abierto")}</div>
+    return `<div class="cv-cuerpo"><a class="cv-f" href="#/ciencia">← Eje científico</a><h1>Controversias</h1>
+      <div class="cv-que">Cada controversia enfrenta a los bandos, dice qué estaba en juego y deja lo que sigue abierto. Cada afirmación lleva su nivel: ${pildora("hecho comprobado")} ${pildora("tesis de un autor")} ${pildora("tesis de SMiguel1")} ${pildora("hipótesis de Nexus / tema abierto")}</div>
       <div class="cv-lista">${C.map(c => `<a class="cv-tarj" href="#/controversias/${esc(c.id)}"><h2>${esc(c.nombre)}</h2>
         <div class="cv-anos">${c.desde}–${c.hasta}</div>
         <div class="cv-vs">${c.bandos.map(b => esc(b.nombre)).join("  ·  ")}</div>

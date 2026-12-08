@@ -667,18 +667,25 @@ button, input, select { font: inherit; color: inherit; }
   .t-main h2 { font-size: 23px; }
   .t-cols { grid-auto-columns: minmax(240px, 85vw); }
 }
+/* Bandas de controversia en el eje científico (08-12-2026) */
+.cv-banda { position: absolute; z-index: 3; box-sizing: border-box; border: 1px solid var(--c-ciencia); border-top-width: 4px; border-radius: 8px; background: color-mix(in srgb, var(--c-ciencia) 12%, var(--bg)); color: var(--tinta); text-decoration: none; pointer-events: auto; }
+.cv-banda:hover { background: color-mix(in srgb, var(--c-ciencia) 28%, var(--bg)); }
+.cv-banda span { position: sticky; top: calc(var(--cab) + 8px); display: block; padding: 6px 7px; font: 600 12px/1.3 var(--f-ui); overflow-wrap: break-word; hyphens: auto; }
+.carriles-sw[hidden], .seg button[hidden] { display: none; }
+.cv-banda small { display: block; margin-top: 3px; font: 400 11px var(--f-num); color: var(--tenue); }
 </style>
 
 <div class="app">
   <header class="barra">
     <div class="fila1">
-      <div class="marca"><h1>WEXIPEDIA</h1><span>EJE CRONOLÓGICO</span></div>
+      <div class="marca"><h1>WEXIPEDIA</h1><span id="marca-eje">EJE CRONOLÓGICO</span></div>
       <div class="seg" role="group" aria-label="Tamaño de las tarjetas">
         <button type="button" data-modo="detalle">Detalle</button>
         <button type="button" data-modo="compacto">Compacto</button>
       </div>
       <div class="seg" role="group" aria-label="Vistas">
-        <button type="button" id="cv-b" title="Tercer eje: controversias de paradigma de ciencia (terreno y germen, éter y relatividad, Darwin y Lamarck, transmutación), con bandos, lo que estaba en juego y lo abierto">Eje científico</button>
+        <button type="button" id="cv-b" title="Hechos y saberes de ciencia en su propio eje, con las controversias al lado">Eje científico</button>
+        <button type="button" id="lc-b" hidden title="Las controversias de paradigma: bandos, lo que estaba en juego y lo abierto">Controversias</button>
         <button type="button" id="tr-b" title="Mapa de color de los tránsitos de Júpiter, Saturno, Urano, Neptuno y Plutón por los signos, en un eje vertical">Eje astrológico</button>
       </div>
       <div class="seg" role="group" aria-label="Cielo" hidden style="display:none">
@@ -816,6 +823,10 @@ const leer = (k, def) => { try { const v = localStorage.getItem(k); return v ? J
 // Los carriles ocultos guardados que ya no existen (antes de los tres carriles) se descartan
 const st = { ocultos: new Set(leer("crono.ocultos", []).filter(id => VISTAS.some(v => v.id === id))), autor: "", nat: "", q: "", sel: null, modo: leer("crono.modo", "detalle"), atras: [], cielo: false /* ciclos y sinergias fuera de tarjetas y fichas: viven en la pestaña Tránsitos (2026-12-01) */, epocas: leer("crono.epocas", true) };
 
+// Dos ejes con el mismo dibujo (08-12-2026): el cronológico sin ciencia y el científico (#/ciencia) solo con ella.
+st.ciencia = false;
+const oculta = v => st.ciencia ? v !== "ciencia" : (v === "ciencia" || st.ocultos.has(v));
+const rutaEje = () => st.ciencia ? "#/ciencia" : "#/eje";
 const $ = id => document.getElementById(id);
 const app = document.querySelector(".app"), transitosEl = $("transitos"), controversiasEl = $("controversias");
 const escena = $("escena"), lienzo = $("lienzo"), cab = $("cab"), fondo = $("fondo"), vidaSel = $("vida-sel"), tarjEl = $("tarjetas"), svg = $("lineas"), ficha = $("ficha");
@@ -830,7 +841,7 @@ const corto = (t, n = 26) => t.length > n ? t.slice(0, n - 1).trimEnd() + "…" 
 
 // ---------- Barra ----------
 const sw = $("sw");
-for (const c of VISTAS) {
+for (const c of VISTAS.filter(v => v.id !== "ciencia")) {
   const b = document.createElement("button");
   b.type = "button"; b.className = "chip"; b.style.setProperty("--c", color(c.id)); b.dataset.c = c.id;
   b.innerHTML = `<i></i>${esc(c.nombre)}`;
@@ -891,7 +902,8 @@ document.querySelectorAll("[data-modo]").forEach(b => b.onclick = () => { st.mod
 // Capa «Cielo»: franja de ciclos y panel de paralelos (solo si datos.js trae D.cielo)
 const CIELO = D.cielo || null;
 if (!CIELO) $("cielo-b").parentElement.hidden = true;
-$("cv-b").onclick = () => { location.hash = "#/controversias"; };
+$("cv-b").onclick = () => { location.hash = st.ciencia ? "#/eje" : "#/ciencia"; };
+$("lc-b").onclick = () => { location.hash = "#/controversias"; };
 $("tr-b").onclick = () => { const h = location.hostname, loc = location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "[::1]"; location.hash = loc ? "#/transitos" : "#/transitos/ano/" + new Date().getFullYear(); };
 $("cielo-b").onclick =() => { st.cielo = !st.cielo; guardar("crono.cielo", st.cielo); maquetar(true); };
 $("epocas-b").onclick = () => { st.epocas = !st.epocas; guardar("crono.epocas", st.epocas); maquetar(true); };
@@ -909,7 +921,8 @@ const nPrueba = todas.filter(f => f.estado === "prueba").length;
   const pool = fichas.filter(f => carrilDe[f.carril] && f.carril !== "personas" && f.titulo);
   if (!pool.length) { el.hidden = true; return; }
   const sig = () => {
-    const f = pool[Math.floor(Math.random() * pool.length)];
+    const deEje = pool.filter(x => (vistaDe(x) === "ciencia") === st.ciencia);
+    const f = deEje[Math.floor(Math.random() * deEje.length)];
     const nuevo = caps[k ^ 1], viejo = caps[k]; k ^= 1;
     const s0 = (f.segun || [])[0], au = s0 && autores[s0.autor] ? autores[s0.autor].nombre : "";
     nuevo.innerHTML = `<b>${esc(f.titulo.replace(/[.\s]+$/, ""))}. <span class="m">(${esc(fmtFecha(f))} · ${esc(nombreVista(vistaDe(f)))})</span></b>`;
@@ -1084,7 +1097,7 @@ function maquetar(conservar) {
 
   const W = escena.clientWidth;
   // Las personas no ocupan columna (REGLAS §8): van en la franja de vidas, con el color de su carril.
-  const vis = fichas.filter(f => !st.ocultos.has(vistaDe(f)));
+  const vis = fichas.filter(f => !oculta(vistaDe(f)));
   const visT = vis.filter(f => f.tipo !== "persona");
   const personas = vis.filter(f => f.tipo === "persona").sort((a, b) => a.ini - b.ini);
   // Cuatro columnas en escritorio; dos (Economía+Política / Ciencia+Religión) en tablet; una en móvil.
@@ -1108,13 +1121,13 @@ function maquetar(conservar) {
   // (chips de los cinco ciclos y de las sinergias) y en la etiqueta de cada tarjeta.
   const verCielo = !!(CIELO && st.cielo);
   const x0 = ejeW + 8;
-  const colW = Math.max(140, Math.min(estrecho ? 9999 : 820, (W - x0 - derecha - gap * (cols.length - 1)) / cols.length));
+  const colW = Math.max(140, Math.min(estrecho ? 9999 : st.ciencia ? 640 : 820, (W - x0 - derecha - gap * (cols.length - 1)) / cols.length));
   const xCol = cols.map((g, i) => x0 + i * (colW + gap));
 
   // Tarjetas: ancho, visibilidad y medida (las personas no tienen tarjeta en columna)
   // En columnas de un solo carril visible no hace falta repetir el nombre del carril en cada tarjeta
   const soloCol = cols.map(g => g.carr.length === 1);
-  for (const f of fichas) { const el = nodos[f.id]; const on = f.tipo !== "persona" && !st.ocultos.has(vistaDe(f)); el.hidden = !on;
+  for (const f of fichas) { const el = nodos[f.id]; const on = f.tipo !== "persona" && !oculta(vistaDe(f)); el.hidden = !on;
     if (on) { el.style.width = `${colW}px`; el.classList.toggle("solo", soloCol[colDe[vistaDe(f)]]); } }
   const alto = {}; for (const f of visT) alto[f.id] = nodos[f.id].offsetHeight;
 
@@ -1228,17 +1241,30 @@ function maquetar(conservar) {
     const años = (j - i) * 10;
     h += `<div class="hueco" style="top:${(ya + yb) / 2 - 9}px;left:${ejeW - 8}px">${años} años sin fichas · ${fmt((i + dec0) * 10)} – ${fmt((j + dec0) * 10)}</div>`;
   }
+  // Controversias (08-12-2026): una banda por controversia, de su primer a su último año; las que se solapan van en pistas.
+  const cvX = x0 + colW + 18, cvW = W - cvX - derecha;
+  let cabCv = "";
+  if (st.ciencia && cvW >= 200) {
+    const fin = [], puestas = [...(D.controversias || [])].sort((a, b) => a.desde - b.desde).map(k => {
+      let p = fin.findIndex(y => y < k.desde); if (p < 0) p = fin.length;
+      fin[p] = k.hasta; return [k, p]; });
+    const pw = Math.min(150, cvW / Math.max(1, fin.length));
+    for (const [k, p] of puestas) { const ya = T(k.hasta + 1), yb = T(k.desde);
+      h += `<a class="cv-banda" href="#/controversias/${esc(k.id)}" style="left:${cvX + p * pw}px;width:${pw - 6}px;top:${ya}px;height:${Math.max(60, yb - ya)}px" title="${esc(k.nombre)} · ${k.desde}–${k.hasta}"><span><b>${esc(k.nombre)}</b><small>${k.desde}–${k.hasta}</small></span></a>`; }
+    cabCv = `<div class="col-n" style="left:${cvX}px;width:${cvW}px"><span>Controversias</span></div>`;
+  }
   fondo.innerHTML = h;
 
   // Bandas del cielo (año fraccional con T())
   // Cabecera de columnas
   let c = "";
   if (estrecho) c += `<div class="col-n" style="left:${x0}px;width:${colW}px"><span>Todos los carriles</span></div>`;
-  else if (cols.length === 1) c += `<div class="col-n" style="left:${x0}px;width:${colW}px;--grad:linear-gradient(90deg, ${VISTAS.map((v, i) => `${color(v.id)} ${i * 25}% ${(i + 1) * 25}%`).join(", ")})">${VISTAS.map(v => `<i style="--c:${color(v.id)}"></i><span>${esc(v.nombre)}</span>`).join("")}</div>`;
+  else if (cols.length === 1) { const vs = VISTAS.filter(v => (v.id === "ciencia") === st.ciencia), p = 100 / vs.length;
+    c += `<div class="col-n" style="left:${x0}px;width:${colW}px;--grad:linear-gradient(90deg, ${vs.map((v, i) => `${color(v.id)} ${i * p}% ${(i + 1) * p}%`).join(", ")})">${vs.map(v => `<i style="--c:${color(v.id)}"></i><span>${esc(v.nombre)}</span>`).join("")}</div>`; }
   else cols.forEach((g, i) => {
     const cs = g.colores, grad = cs.length > 1 ? `linear-gradient(90deg, ${color(cs[0])} 50%, ${color(cs[1])} 50%)` : color(cs[0]);
     c += `<div class="col-n" style="left:${xCol[i]}px;width:${colW}px;--grad:${grad}">${cs.map(k => `<i style="--c:${color(k)}"></i>`).join("")}<span>${esc(g.nombre)}</span></div>`; });
-  cab.innerHTML = c;
+  cab.innerHTML = c + cabCv;
   $("vzonas").innerHTML = zonas.map(z => `<div class="vz" style="left:${z.x}px;width:${z.w}px;height:${Math.max(acc, ...fondoCol) + 90}px"></div>`).join("");
 
   svg.setAttribute("width", W); svg.setAttribute("height", altoTotal);
@@ -1301,7 +1327,7 @@ let vidaTemp = null;
 function marcarVida() {
   const id = vidaTemp || (st.sel && porId[st.sel]?.tipo === "persona" ? st.sel : null);
   const f = id && porId[id];
-  if (!f || !f.fecha || !L || st.ocultos.has(vistaDe(f))) { vidaSel.hidden = true; return; }
+  if (!f || !f.fecha || !L || oculta(vistaDe(f))) { vidaSel.hidden = true; return; }
   const ya = L.T(f.fin + 1), yb = L.T(f.ini);   // actualidad arriba: la muerte queda encima del nacimiento
   vidaSel.hidden = false;
   vidaSel.classList.toggle("aprox", !!f.fecha.aprox);
@@ -1345,7 +1371,7 @@ function mostrarLupa(x, y) {
   const z = zonaEn(x); if (!z) return;
   clearTimeout(lupaT);
   const año = Math.round(L.inv(y));
-  const vivos = fichas.filter(f => f.tipo === "persona" && !st.ocultos.has(vistaDe(f)) && f.ini <= año && año <= f.fin);
+  const vivos = fichas.filter(f => f.tipo === "persona" && !oculta(vistaDe(f)) && f.ini <= año && año <= f.fin);
   if (!vivos.length) { ocultarLupa(); return; }
   const porCarril = VISTAS.map(c => [c, vivos.filter(f => vistaDe(f) === c.id).sort((a, b) => a.ini - b.ini)]).filter(([, l]) => l.length);
   lupa.innerHTML = `<div class="lupa-t">Vivían en ${esc(fmt(año))} · ${vivos.length}</div><div class="lupa-a">Toca un nombre para abrir su ficha</div>` +
@@ -1407,6 +1433,7 @@ $("volver").onclick = () => { const id = st.atras.pop(); if (id) seleccionar(id,
 function seleccionar(id, centrar) {
   const f = porId[id]; if (!f) return;
   const v = vistaDe(f);
+  ponerEje(v === "ciencia");
   if (st.ocultos.has(v)) { st.ocultos.delete(v); guardar("crono.ocultos", [...st.ocultos]);
     const chip = sw.querySelector(`[data-c="${v}"]`); if (chip) chip.setAttribute("aria-pressed", "true"); maquetar(true); }
   st.sel = id;
@@ -1458,7 +1485,7 @@ function abrirFuentes() {
   </div>`);
   pintar();
 }
-function cerrarFicha() { st.sel = null; st.atras = []; ficha.hidden = true; history.replaceState(null, "", "#/eje"); maquetar(true); }
+function cerrarFicha() { st.sel = null; st.atras = []; ficha.hidden = true; history.replaceState(null, "", rutaEje()); maquetar(true); }
 
 // Personas de la cronología que vivían en la fecha de una ficha (o que coincidieron con una persona)
 function contemporaneos(f) {
@@ -1485,7 +1512,7 @@ const listaFichas = ids => `<ul class="conex">${ids.map(id => porId[id]).filter(
 function abrirCiclo(k) {
   st.sel = null; history.replaceState(null, "", location.pathname + location.search);
   const a = añoFrac(k.desde), b = añoFrac(k.hasta);
-  const dentro = fichas.filter(f => f.tipo !== "persona" && f.fecha && f.ini <= Math.floor(b) && f.fin >= Math.floor(a) && !st.ocultos.has(vistaDe(f))).sort((x, y) => x.ini - y.ini);
+  const dentro = fichas.filter(f => f.tipo !== "persona" && f.fecha && f.ini <= Math.floor(b) && f.fin >= Math.floor(a) && !oculta(vistaDe(f))).sort((x, y) => x.ini - y.ini);
   abrirPanel(`<div class="ficha-in bandeja">
     <div class="ficha-top"><span class="pill">Cielo · calculado</span><button type="button" class="cerrar" id="cerrar">Cerrar</button></div>
     <div><h2>${esc(k.par)} · ${esc(k.aspecto)}</h2><div class="fecha">${fechaLarga(k.desde)} – ${fechaLarga(k.hasta)} · orbe ${k.orbe}°</div>
@@ -1934,7 +1961,7 @@ function pintarTransitos(pasos, orbe, variasEstrellas, variosCuerpos) {
   if (!pasos.length) { $("t-estado").innerHTML = resumen; $("t-tabla").innerHTML = `<p class="vacio">Ningún paso en ese periodo.</p>`; return; }
   const filtro = variasEstrellas ? `<label class="nota"><input type="checkbox" id="t-solo"${pasos.length > TR_MAX_FILAS && conNat ? " checked" : ""}> solo los de la misma naturaleza</label>` : "";
   $("t-estado").innerHTML = resumen + " " + filtro;
-  const fichasDe = (ya, yb) => fichas.filter(f => f.tipo !== "persona" && f.fecha && f.ini <= yb && f.fin >= ya && !st.ocultos.has(vistaDe(f))).sort((x, y) => x.ini - y.ini).map(f => f.id);
+  const fichasDe = (ya, yb) => fichas.filter(f => f.tipo !== "persona" && f.fecha && f.ini <= yb && f.fin >= ya && !oculta(vistaDe(f))).sort((x, y) => x.ini - y.ini).map(f => f.id);
   const pinta = () => {
     const solo = variasEstrellas && $("t-solo") && $("t-solo").checked;
     const lista = solo ? pasos.filter(esMisma) : pasos;
@@ -2024,6 +2051,14 @@ new ResizeObserver(() => { if (app.hidden) return; const w = escena.clientWidth;
 document.fonts?.ready?.then(() => { if (!app.hidden) maquetar(true); });
 
 // ---------- Rutas: la portada son los tránsitos; el eje vive en #/eje ----------
+function ponerEje(ciencia) {
+  if (st.ciencia === ciencia) return;
+  st.ciencia = ciencia;
+  $("marca-eje").textContent = ciencia ? "EJE CIENTÍFICO" : "EJE CRONOLÓGICO";
+  $("cv-b").textContent = ciencia ? "Eje cronológico" : "Eje científico";
+  $("lc-b").hidden = !ciencia; sw.hidden = ciencia;
+  maquetar(false); escena.scrollTop = 0; pintar();
+}
 function mostrarControversias(h) {
   app.hidden = true;
   transitosEl.hidden = true;
@@ -2058,8 +2093,10 @@ function alCambiarHash() {
     if (window.TRANSITOS_APP) window.TRANSITOS_APP.render(h);
     return;
   }
+  if (h.startsWith("#/ciencia")) { mostrarEje(); ponerEje(true); return; }
   if (h.startsWith("#/eje")) {
     const qs = h.split("?")[1] || "";
+    mostrarEje(); ponerEje(false);
     mostrarEje(new URLSearchParams(qs).get("desde"));
     return;
   }
@@ -2071,7 +2108,7 @@ function alCambiarHash() {
   }
   // Sin ruta o ruta desconocida: el eje cronológico es la interfaz principal (decisión del 20-11-2026).
   history.replaceState(null, "", "#/eje");
-  mostrarEje();
+  mostrarEje(); ponerEje(false);
 }
 addEventListener("hashchange", alCambiarHash);
 
