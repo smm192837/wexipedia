@@ -163,6 +163,20 @@ window.CRONO = {
      ]
     },
     {
+     "texto": "Después del informe, John D. Rockefeller y su General Education Board financiaron la reforma, con Flexner al frente de su programa médico desde 1913. Más de la mitad de las escuelas de medicina de EE. UU. cerraron o se fusionaron entre 1910 y 1935.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "informe-flexner"
+     ]
+    },
+    {
+     "texto": "El Instituto Pasteur (1887) nació de una colecta internacional.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "louis-pasteur"
+     ]
+    },
+    {
      "texto": "Parte de la caída de las infecciosas en el siglo XX precedió a las vacunas y los antibióticos (saneamiento, nutrición, higiene); la propia versión oficial lo reconoce.",
      "nivel": "hecho comprobado",
      "fichas": [
@@ -235,7 +249,7 @@ window.CRONO = {
      ]
     },
     {
-     "texto": "Morgan puso 150.000 dólares en Wardenclyffe (1901) a cambio del 51 % de la empresa y de las patentes, y se negó a pagar la ampliación para transmitir energía.",
+     "texto": "Morgan puso 150.000 dólares en Wardenclyffe (1901) a cambio del 51 % de la empresa y de las patentes, y se negó a pagar la ampliación para transmitir energía. Las fuentes dan como motivos el cambio respecto a lo pactado, el coste, las dudas sobre su viabilidad y el éxito de Marconi.",
      "nivel": "hecho comprobado",
      "fichas": [
       "nikola-tesla"
@@ -641,6 +655,13 @@ window.CRONO = {
      ]
     },
     {
+     "texto": "La eugenesia tuvo dinero detrás: la Eugenics Record Office de EE. UU. (1910-1939) nació con una donación de Mary Harriman, recibió dinero de Rockefeller y desde 1917 la sostuvo sobre todo la Carnegie Institution. Es financiación de la eugenesia, no de la teoría de la evolución.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "darwinismo-social"
+     ]
+    },
+    {
      "texto": "Dudas sobre Darwin y los dinosaurios, sin fuente por ahora.",
      "nivel": "tesis de SMiguel1",
      "fichas": []
@@ -720,7 +741,7 @@ window.CRONO = {
    "nombre": "Vacunas: eficacia frente a higiene y terreno",
    "desde": 1796,
    "hasta": 2021,
-   "que_es": "Disputa sobre cuánto deben las vacunas a la caída de las enfermedades infecciosas y qué riesgos tienen. La versión oficial sostiene que reducen de forma comprobada la mortalidad de las enfermedades que previenen, con efectos adversos graves raros. Los autores de cabecera sostienen que buena parte de la caída llegó antes por saneamiento y nutrición, y que las vacunas son inútiles o dañinas.",
+   "que_es": "Disputa sobre cuánto deben las vacunas a la caída de las enfermedades infecciosas y qué riesgos tienen. La versión oficial sostiene que reducen de forma comprobada la mortalidad de las enfermedades que previenen, con efectos adversos graves raros. Los autores de cabecera sostienen que buena parte de la caída llegó antes por saneamiento y nutrición, y que las vacunas son inútiles o dañinas. La palabra «fármaco» viene del griego: phármakon es a la vez remedio y veneno, y pharmakós era la persona expulsada como chivo expiatorio.",
    "que_es_nivel": "hecho comprobado",
    "bandos": [
     {
@@ -766,24 +787,61 @@ window.CRONO = {
      ]
     },
     {
-     "texto": "La OMS se financia sobre todo con contribuciones voluntarias (en torno al 80 % del presupuesto), con la Fundación Gates entre sus mayores donantes; la OMS simplificó en 2013 su guía de fases de pandemia y la Fundación Rockefeller publicó en 2010 el escenario «Lock Step». Si esa financiación influye en cómo se decide y se gestiona una pandemia es una lectura de los autores.",
+     "texto": "La OMS depende sobre todo de contribuciones voluntarias (las cuotas cubren cerca de una cuarta parte del presupuesto base de 2026-2027) y en 2025 la Fundación Gates fue la primera contribuyente, con 321,7 millones de dólares; la OMS simplificó en 2013 su guía de fases de pandemia y la Fundación Rockefeller publicó en 2010 el escenario «Lock Step». Si esa financiación influye en cómo se decide y se gestiona una pandemia es una lectura de los autores.",
      "nivel": "hipótesis de Nexus / tema abierto",
      "fichas": [
       "financiacion-privada-oms",
       "oms-definicion-pandemia-2013",
       "lock-step-rockefeller-2010"
-     ]
+     ],
+     "grupo": "Quién paga a quién"
+    },
+    {
+     "texto": "En 2023 se compraron unos 7.000 millones de dosis por 78.000 millones de dólares, y diez fabricantes captaron el 85 % del valor.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "dinero-industria-medicamento"
+     ],
+     "grupo": "Quién ingresa"
+    },
+    {
+     "texto": "Fabricantes y OMS: en 2025 las farmacéuticas le aportaron directamente al menos 32 millones de dólares (cerca del 1,3 % del fondo general). En 2010 el BMJ publicó que tres expertos de su guía de pandemia habían trabajado para fabricantes sin que se hiciera público; la OMS negó la influencia.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "financiacion-privada-oms",
+      "oms-pandemias-gripe-a-ebola-zika"
+     ],
+     "grupo": "Quién paga a quién"
+    },
+    {
+     "texto": "Fabricantes y reguladores: la industria paga con sus tasas el 77 % del programa de fármacos de receta de la FDA (2025) y cerca del 91,5 % del presupuesto de la agencia europea (2026). Eso no demuestra que una decisión concreta esté comprada.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "dinero-industria-medicamento"
+     ],
+     "grupo": "Quién paga a quién"
+    },
+    {
+     "texto": "Pfizer (2009), Merck (2011) y Purdue (2020) admitieron delitos en la promoción o venta de medicamentos en EE. UU. Ninguno de esos casos trata de vacunas ni de fármacos contra el cáncer: dicen cómo puede actuar la industria, no qué pasó aquí.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "farmaceuticas-condenas-eeuu"
+     ],
+     "grupo": "Casos probados"
     }
    ],
    "abierto": "Qué parte de cada caída se debe a la vacuna y qué parte al saneamiento, enfermedad por enfermedad. Las tesis de Román sobre SV40, ácido fólico y gripe de 1918 tienen aún pendientes en el historial de su ficha (la demostración directa que las respalde).",
-   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "que_es_fichas": [
+    "farmakon-farmakos"
+   ]
   },
   {
    "id": "cancer",
    "nombre": "Cáncer: enfermedad genética o del terreno",
    "desde": 1913,
    "hasta": 2019,
-   "que_es": "Disputa sobre qué es el cáncer y cómo tratarlo. Según el Instituto Nacional del Cáncer de EE. UU. es una enfermedad genética: cambios en oncogenes, genes supresores y reparación del ADN descontrolan la división celular. Se trata con cirugía, quimioterapia, radioterapia e inmunoterapia.",
+   "que_es": "Disputa sobre qué es el cáncer y cómo tratarlo. Según el Instituto Nacional del Cáncer de EE. UU. es una enfermedad genética: cambios en oncogenes, genes supresores y reparación del ADN descontrolan la división celular. Se trata con cirugía, quimioterapia, radioterapia e inmunoterapia. La palabra «fármaco» viene del griego: phármakon es a la vez remedio y veneno, y pharmakós era la persona expulsada como chivo expiatorio.",
    "que_es_nivel": "hecho comprobado",
    "bandos": [
     {
@@ -826,16 +884,53 @@ window.CRONO = {
      ]
     },
     {
-     "texto": "Rockefeller habría aprovechado la petroquímica y el auge de la medicina de laboratorio para dominar petróleo, química y fármacos, y con ellos la medicina del cáncer.",
+     "texto": "John D. Rockefeller Jr. aportó los primeros fondos de la sociedad estadounidense contra el cáncer (1913), según una sola fuente (Philanthropy Roundtable); no consta como fundador.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "sociedad-americana-del-cancer-1913"
+     ],
+     "grupo": "Quién paga a quién"
+    },
+    {
+     "texto": "Rockefeller habría aprovechado la petroquímica y el auge de la medicina de laboratorio para dominar petróleo, química y fármacos, y con ellos la medicina del cáncer. Las fuentes consultadas no respaldan un plan unificado de monopolio médico.",
      "nivel": "tesis de un autor",
      "fichas": [
       "rockefeller-monopolio-petroquimica-medicina",
       "sociedad-americana-del-cancer-1913"
-     ]
+     ],
+     "grupo": "Quién paga a quién"
+    },
+    {
+     "texto": "El gasto mundial en fármacos contra el cáncer fue de 252.000 millones de dólares en 2024, a precio de lista; la FDA que los autoriza en EE. UU. cobra tasas a quienes los fabrican.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "dinero-industria-medicamento"
+     ],
+     "grupo": "Quién ingresa"
+    },
+    {
+     "texto": "El otro lado también cobra: en 2012 los estadounidenses gastaron de su bolsillo 30.200 millones de dólares en enfoques complementarios de salud (no solo contra el cáncer), y ha habido condenas por fraude a vendedores de los aparatos de Rife.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "dinero-industria-medicamento",
+      "royal-raymond-rife"
+     ],
+     "grupo": "Quién ingresa"
+    },
+    {
+     "texto": "Pfizer (2009), Merck (2011) y Purdue (2020) admitieron delitos en la promoción o venta de medicamentos en EE. UU. Ninguno de esos casos trata de vacunas ni de fármacos contra el cáncer: dicen cómo puede actuar la industria, no qué pasó aquí.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "farmaceuticas-condenas-eeuu"
+     ],
+     "grupo": "Casos probados"
     }
    ],
    "abierto": "Si la lectura de terreno o de tóxicos explica algo que el modelo genético no explica; ninguna ficha aporta un ensayo que lo demuestre. Quién se beneficia del negocio de los tratamientos es una pregunta sin fuente que la resuelva.",
-   "abierto_nivel": "hipótesis de Nexus / tema abierto"
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "que_es_fichas": [
+    "farmakon-farmakos"
+   ]
   },
   {
    "id": "reich-ciencia-justicia",
@@ -30489,6 +30584,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Dictadura de Primo de Rivera",
       "url": "https://es.wikipedia.org/wiki/Dictadura_de_Primo_de_Rivera",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Primo de Rivera",
+      "url": "https://www.congreso.es/es/cem/primoriv",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -30786,6 +30886,11 @@ window.CRONO = {
       "titulo": "Open Library: obras de Sergio Trallero",
       "url": "https://openlibrary.org/search?q=sergio+trallero",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Madrid Astrológico: Sergio Trallero",
+      "url": "https://www.madridastrologico.net/sergio-trallero",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -30930,6 +31035,91 @@ window.CRONO = {
     }
    ],
    "naturaleza": "banca",
+   "vista": "economia"
+  },
+  {
+   "id": "dinero-industria-medicamento",
+   "tipo": "hecho",
+   "titulo": "El dinero del medicamento: fabricantes, reguladores y OMS",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [
+    "ciencia-saber"
+   ],
+   "fecha": {
+    "desde": 2026
+   },
+   "resumen": "Cuánto se vende en vacunas y fármacos contra el cáncer, quién paga a las agencias que los autorizan y qué lazos documentados hay con la OMS y la FDA.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: un resumen de cifras publicadas sobre el negocio del medicamento y sus reguladores. En 2023 se compraron unos 7.000 millones de dosis de vacunas por 78.000 millones de dólares, y diez fabricantes captaron el 85 % del valor. El gasto mundial en fármacos contra el cáncer fue de 252.000 millones de dólares en 2024, a precio de lista. En EE. UU., las tasas que paga la industria cubrieron en 2025 el 77 % del coste del programa de evaluación de fármacos de receta de la FDA; la Agencia Europea de Medicamentos obtiene de tasas cerca del 91,5 % de su presupuesto de 2026. En 2024 el BMJ publicó que la FDA indicó a dos funcionarios que habían trabajado en vacunas contra la covid, y que se iban a Moderna, que aún podían influir en la agencia de forma indirecta; la FDA respondió que trabajar entre bastidores no equivale necesariamente a hacer presión. Del otro lado, en 2012 los estadounidenses gastaron de su bolsillo 30.200 millones de dólares en enfoques complementarios de salud (no solo contra el cáncer). Que las tasas o los cambios de empleo existan no demuestra que una decisión concreta esté comprada.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Global market landscape of vaccine manufacturing and procurement (2025)",
+      "url": "https://cdn.who.int/media/docs/default-source/immunization/mi4a/global-market-landscape-of-vaccine-manifacturing-and-procurement.pdf",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "OMS: Global vaccine market report 2024",
+      "url": "https://iris.who.int/server/api/core/bitstreams/fae2623c-0fa9-4784-a97f-40bc3b1ffdca/content",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "IQVIA: Global Oncology Trends 2025",
+      "url": "https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/global-oncology-trends-2025",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "CRS: FDA Human Medical Product User Fee Programs",
+      "url": "https://www.everycrsreport.com/reports/R44750.html",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "EMA: Funding",
+      "url": "https://www.ema.europa.eu/en/about-us/how-we-work/governance-and-reporting/funding",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "BMJ Group: la puerta giratoria entre la FDA y la industria (2024)",
+      "url": "https://bmjgroup.com/?p=7615",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "NCCIH: Americans spend billions on complementary health approaches",
+      "url": "https://nccih.nih.gov/research/results/spotlight/americans-spend-billions",
+      "consultado": "2026-12-08"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "financiacion-privada-oms",
+     "nota": "Quién paga a la OMS."
+    },
+    {
+     "id": "oms-pandemias-gripe-a-ebola-zika",
+     "nota": "Lazos de asesores de la OMS con fabricantes."
+    },
+    {
+     "id": "quema-libros-reich",
+     "nota": "La FDA frente a un vendedor de aparatos sin respaldo."
+    },
+    {
+     "id": "royal-raymond-rife",
+     "nota": "Condenas por fraude a vendedores de sus aparatos."
+    },
+    {
+     "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
+     "nota": "La crítica al modelo de negocio."
+    },
+    {
+     "id": "farmakon-farmakos",
+     "nota": "El origen griego de la palabra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "economia"
   },
   {
@@ -32435,6 +32625,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Eddington experiment",
       "url": "https://en.wikipedia.org/wiki/Eddington_experiment",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Physics Today (Kennefick): Testing relativity from the 1919 eclipse",
+      "url": "https://physicstoday.aip.org/features/testing-relativity-from-the-1919-eclipse-a-question-of-bias",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -32756,6 +32951,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Allais effect",
       "url": "https://en.wikipedia.org/wiki/Allais_effect",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Duif, A review of conventional explanations of anomalous observations during solar eclipses (arXiv)",
+      "url": "https://arxiv.org/abs/gr-qc/0408023",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -36353,6 +36553,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Michelson–Gale–Pearson experiment",
       "url": "https://en.wikipedia.org/wiki/Michelson–Gale–Pearson_experiment",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Michelson y Gale, Astrophysical Journal 61 (1925), p. 140",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1925ApJ....61..140M",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -38245,6 +38450,62 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "farmaceuticas-condenas-eeuu",
+   "tipo": "hecho",
+   "titulo": "Farmacéuticas que se declararon culpables en EE. UU.: Pfizer, Merck y Purdue",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [
+    "ciencia-saber"
+   ],
+   "fecha": {
+    "desde": 2009,
+    "hasta": 2020
+   },
+   "resumen": "Tres casos en los que una farmacéutica o su filial admitió un delito en la promoción o venta de un medicamento en Estados Unidos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: tres acuerdos con el Departamento de Justicia de EE. UU. con declaración de culpabilidad. En 2009 Pfizer aceptó pagar 2.300 millones de dólares y su filial Pharmacia & Upjohn se declaró culpable de promocionar Bextra para usos no autorizados. En 2011 Merck aceptó pagar 950 millones por Vioxx: se declaró culpable de un delito menor por promocionarlo para un uso aún no aprobado, y resolvió por vía civil, sin admitir responsabilidad, las acusaciones de declaraciones engañosas sobre su seguridad cardiovascular. En 2020 Purdue Pharma, fabricante de OxyContin, se declaró culpable de tres cargos, entre ellos conspirar para defraudar a Estados Unidos; la cifra anunciada fue de 8.300 millones, pero el pago directo al Gobierno se limitó a 225 millones dentro de su quiebra. Además, el revisor médico de la FDA que evaluó OxyContin pasó después a trabajar para Purdue. Ninguno de estos tres casos trata de vacunas ni de fármacos contra el cáncer.",
+    "fuentes": [
+     {
+      "titulo": "Departamento de Justicia de EE. UU.: Pfizer (2009)",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-announces-largest-health-care-fraud-settlement-its-history",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Departamento de Justicia de EE. UU.: Merck y Vioxx (2011)",
+      "url": "https://www.justice.gov/archives/opa/pr/us-pharmaceutical-company-merck-sharp-dohme-pay-nearly-one-billion-dollars-over-promotion",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "PBS/AP: Purdue Pharma se declara culpable (2020)",
+      "url": "https://www.pbs.org/newshour/nation/purdue-pharma-maker-of-oxycontin-pleads-guilty-in-criminal-case",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "ProMarket: Purdue y el regulador (2020)",
+      "url": "https://www.promarket.org/2020/01/06/purdue-circumvented-the-regulator-to-promote-oxycontin-hiding-its-real-risk-of-addiction/",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Merck: comunicado sobre el acuerdo de Vioxx (2011)",
+      "url": "https://www.merck.com/news/merck-resolves-previously-disclosed-seven-year-investigation-led-by-u-s-attorneys-office-for-the-district-of-massachusetts-related-to-vioxx/",
+      "consultado": "2026-12-08"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dinero-industria-medicamento",
+     "nota": "El dinero de la industria y sus reguladores."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "economia"
+  },
+  {
    "id": "febronianismo",
    "tipo": "hecho",
    "titulo": "El febronianismo (1763-1764)",
@@ -38642,7 +38903,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La OMS se financia con cuotas de sus 194 Estados miembros y con contribuciones voluntarias; estas últimas son ya en torno al 80 % de su presupuesto (en 2014: 2.002 millones de dólares voluntarios frente a 492 millones de cuotas). La Fundación Gates es desde hace años uno de sus mayores donantes: unos 256 millones de dólares en 2014 y el 9,5 % de los ingresos entre 2010 y 2023, según un análisis en BMJ Global Health; es el segundo financiador tras EE. UU. Sobre la OPS (oficina regional de la OMS para las Américas): según una investigación de Reuters del 19-10-2012, en 2012 aceptó 50.000 dólares de Coca-Cola y 150.000 de Nestlé y de Unilever (coincide con lo que cita el autor); en esa fuente no consta Pepsi. La OMS discrepó por los conflictos de interés y la OPS respondió que el sector privado no intervenía en sus decisiones. Los 185 millones de 2015 y el programa de Cobertura Universal siguen sin contrastar, y las fuentes consultadas no dicen que la mayor parte venga de la industria farmacéutica.",
+    "resumen": "La OMS se financia con cuotas de sus 194 Estados miembros y con contribuciones voluntarias; estas últimas han llegado a ser en torno al 80 % de su presupuesto (en 2014: 2.002 millones de dólares voluntarios frente a 492 millones de cuotas). La Fundación Gates es desde hace años uno de sus mayores donantes: unos 256 millones de dólares en 2014 y el 9,5 % de los ingresos entre 2010 y 2023, según un análisis en BMJ Global Health; en ese periodo fue el segundo financiador tras EE. UU. Sobre la OPS (oficina regional de la OMS para las Américas): según una investigación de Reuters del 19-10-2012, en 2012 aceptó 50.000 dólares de Coca-Cola y 150.000 de Nestlé y de Unilever (coincide con lo que cita el autor); en esa fuente no consta Pepsi. La OMS discrepó por los conflictos de interés y la OPS respondió que el sector privado no intervenía en sus decisiones. Los 185 millones de 2015 y el programa de Cobertura Universal siguen sin contrastar, y las fuentes consultadas no dicen que la mayor parte venga de la industria farmacéutica. En 2025 la Fundación Gates fue el mayor contribuyente voluntario, con 321,7 millones de dólares de los 2.455,8 del fondo general (cerca del 13 %), por delante de Gavi (295,8) y la Comisión Europea (250,8). En 2026-2027 las cuotas cubren cerca de una cuarta parte del presupuesto base. Ese año las farmacéuticas también aportaron directamente al menos 32 millones de dólares (cerca del 1,3 % del fondo general), sobre todo Sanofi, GSK y Seqirus.",
     "fuentes": [
      {
       "titulo": "KEI: WHO donors in 2014 (informe financiero de la OMS)",
@@ -38668,6 +38929,16 @@ window.CRONO = {
       "titulo": "WHO too reliant on funding from donor organizations, paper argues | CIDRAP",
       "url": "https://www.cidrap.umn.edu/public-health/who-too-reliant-funding-donor-organizations-paper-argues",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "OMS: Voluntary contributions by fund and by contributor, 2025 (A79/INF./4)",
+      "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_INF4-en.pdf",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "OMS Europa: Member States, partners in sustainable financing (28-10-2026)",
+      "url": "https://www.who.int/europe/news/item/28-10-2026-who-member-states---partners-in-sustainable-financing",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -40683,6 +40954,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Hydrodynamic quantum analogs",
       "url": "https://en.wikipedia.org/wiki/Hydrodynamic_quantum_analogs",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Quanta Magazine (2018): Famous experiment dooms pilot-wave alternative",
+      "url": "https://www.quantamagazine.org/famous-experiment-dooms-pilot-wave-alternative-to-quantum-weirdness-20181011/",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -56419,6 +56695,11 @@ window.CRONO = {
       "titulo": "Open Library: obras de Sergio Trallero",
       "url": "https://openlibrary.org/search?q=sergio+trallero",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Amazon: Los Planetas, funciones de la conciencia humana",
+      "url": "https://www.amazon.com/Los-Planetas-Funciones-Conciencia-Spanish/dp/1545226350",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -63598,7 +63879,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: las críticas a cómo la OMS gestionó la gripe A, el ébola y el zika, y la sospecha de que las farmacéuticas se beneficiaron. En 2010 el comité de salud de la Asamblea Parlamentaria del Consejo de Europa denunció «graves deficiencias» de transparencia en la gestión de la gripe A y la posible influencia de la industria; la OMS y los fabricantes lo negaron y expertos en salud pública lo rechazaron. La OMS declaró la pandemia de H1N1 el 11-6-2009; resultó menos grave de lo temido y varios países quedaron con excedentes de vacunas. En 2013 la OMS simplificó su sistema de alertas tras las críticas. Sobre el ébola (2014–2016) y el zika no se ha contrastado la acusación de inflar el pánico para vender reservas. Época y lugar: Ginebra (Suiza), sede de la OMS, y los países afectados (2009-2016).",
+    "resumen": "Qué es: las críticas a cómo la OMS gestionó la gripe A, el ébola y el zika, y la sospecha de que las farmacéuticas se beneficiaron. En 2010 el comité de salud de la Asamblea Parlamentaria del Consejo de Europa denunció «graves deficiencias» de transparencia en la gestión de la gripe A y la posible influencia de la industria; la OMS y los fabricantes lo negaron y expertos en salud pública lo rechazaron. La OMS declaró la pandemia de H1N1 el 11-6-2009; resultó menos grave de lo temido y varios países quedaron con excedentes de vacunas. En 2013 la OMS simplificó su sistema de alertas tras las críticas. Sobre el ébola (2014–2016) y el zika no se ha contrastado la acusación de inflar el pánico para vender reservas. Época y lugar: Ginebra (Suiza), sede de la OMS, y los países afectados (2009-2016). En junio de 2010 el BMJ publicó que tres expertos que ayudaron a redactar la guía de pandemia de la OMS de 2004 habían trabajado para fabricantes de antivirales o vacunas, y que la OMS no lo hizo público; la OMS negó la influencia de la industria.",
     "fuentes": [
      {
       "titulo": "Consejo de Europa (PACE): Swine flu, unjustified scare, waste of public money",
@@ -63614,6 +63895,11 @@ window.CRONO = {
       "titulo": "Sowetan/AFP (2013): WHO simplifies pandemic alert system after criticism",
       "url": "https://www.sowetanlive.co.za/amp/news/world/2013-06-12-who-simplifies-pandemic-alert-system-after-criticism/",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "CIDRAP: BMJ, European group criticize WHO pandemic actions (2010)",
+      "url": "https://www.cidrap.umn.edu/h1n1-2009-pandemic-influenza/bmj-european-group-criticize-who-pandemic-actions",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -71929,6 +72215,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Human Genome Project",
       "url": "https://en.wikipedia.org/wiki/Human_Genome_Project",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "NHGRI: International Consortium Completes Human Genome Project (2003)",
+      "url": "https://www.genome.gov/11006929/2003-release-international-consortium-completes-hgp",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -73760,6 +74051,11 @@ window.CRONO = {
       "titulo": "La República: Edmundo González regresa a Venezuela (4-12-2026)",
       "url": "https://larepublica.pe/mundo/2026/12/04/edmundo-gonzalez-regresa-a-venezuela-tras-casi-dos-anos-en-el-exilio-y-es-recibido-por-maria-corina-machado-263868",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Infobae: González Urrutia regresó a Venezuela (4-12-2026)",
+      "url": "https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -78941,12 +79237,22 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Banco di Roma, en dificultades desde la guerra de Libia, fue saneado en 1923 con un consorcio bancario y el apoyo del Estado y del Banco de Italia. El Vaticano tenía intereses en la entidad. La operación se inscribe en la consolidación del régimen fascista, que buscaba el respaldo católico.",
+    "resumen": "El Banco di Roma, en dificultades desde la guerra de Libia, fue saneado en 1923 con un consorcio bancario y el apoyo del Estado y del Banco de Italia. El Vaticano tenía intereses en la entidad. La operación se inscribe en la consolidación del régimen fascista, que buscaba el respaldo católico. La Santa Sede tenía el 25 % del banco en 1914, pero en 1916 ya no controlaba un paquete significativo de acciones.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Banco di Roma",
       "url": "https://it.wikipedia.org/wiki/Banco_di_Roma",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank of Italy",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_Italy",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): Ernesto Pacelli",
+      "url": "https://en.wikipedia.org/wiki/Ernesto_Pacelli",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -85062,12 +85368,17 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Transmitir por un solo conductor es posible mediante ondas de superficie (línea de Goubau, 1950), práctica a frecuencias muy altas. La fuente consultada no menciona a Avramenko ni su cifra de 25 kW.",
+    "resumen": "Transmitir por un solo conductor es posible mediante ondas de superficie (línea de Goubau, 1950), práctica a frecuencias muy altas. S. V. Avramenko figura con una patente rusa de 1998 sobre este asunto, citada en patentes posteriores; la cifra de 25 kW no se ha comprobado.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Single-wire transmission line",
       "url": "https://en.wikipedia.org/wiki/Single-wire_transmission_line",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Patente RU2409883C1 (Strebkov y otros), que cita la de Avramenko",
+      "url": "https://patents.google.com/patent/RU2409883C1/en",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -97309,6 +97620,11 @@ window.CRONO = {
       "titulo": "Macrolibrarsi (ficha de autor)",
       "url": "https://www.macrolibrarsi.it/autori/_corrado_malanga.php",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "Università di Pisa, repositorio ARPI: Malanga, Corrado",
+      "url": "https://arpi.unipi.it/cris/rp/rp11598",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -106559,6 +106875,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Phantom time conspiracy theory / Heribert Illig",
       "url": "https://www.wikipedia.org/wiki/Heribert_Illig",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Mental Floss: phantom time hypothesis",
+      "url": "https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -114711,7 +115032,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Químico y microbiólogo francés (1822–1895): fermentación, refutación de la generación espontánea, pasteurización y primeras vacunas del carbunco y la rabia. Geison (1995), con sus cuadernos, documentó diferencias entre lo publicado y lo anotado, y que trató muy mal a Béchamp, pero no un plagio en sentido significativo. Recibió la Legión de Honor: caballero en 1853, gran oficial en 1878 y gran cruz en 1881.",
+    "resumen": "Químico y microbiólogo francés (1822–1895): fermentación, refutación de la generación espontánea, pasteurización y primeras vacunas del carbunco y la rabia. Geison (1995), con sus cuadernos, documentó diferencias entre lo publicado y lo anotado, y que trató muy mal a Béchamp, pero no un plagio en sentido significativo. Recibió la Legión de Honor: caballero en 1853, gran oficial en 1878 y gran cruz en 1881. El Instituto Pasteur, fundación privada creada en 1887, nació de una colecta internacional.",
     "fuentes": [
      {
       "titulo": "Huntington Library: Louis Pasteur Collection",
@@ -114737,6 +115058,11 @@ window.CRONO = {
       "titulo": "Wikipedia (fr): Louis Pasteur",
       "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Institut Pasteur: history",
+      "url": "https://www.pasteur.fr/en/about-us/our-dna/history",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -115523,6 +115849,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Mae-Wan Ho",
       "url": "https://en.wikipedia.org/wiki/Mae-Wan_Ho",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Times Higher Education: Objector on the road to gene hell",
+      "url": "https://www.timeshighereducation.com/node/95907",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -118449,6 +118780,11 @@ window.CRONO = {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Nicholas_Goodrick-Clarke",
       "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "The Blavatsky Trust: Nicholas Goodrick-Clarke",
+      "url": "https://blavatskytrust.org.uk/html/trustees/nicholas_goodrick-clarke.htm",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -118650,7 +118986,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Inventor e ingeniero eléctrico (1856–1943), pionero de la corriente alterna. En sus últimos años rechazó la relatividad de Einstein, negó que el espacio pudiera curvarse y siguió defendiendo el éter, que la física ya había abandonado. Que esté detrás del 90 % de la tecnología actual es una estimación del autor que no recogen las fuentes consultadas. En marzo de 1901 J. P. Morgan firmó con Tesla 150.000 dólares para la estación de Wardenclyffe, a cambio del 51 % de la empresa y de las patentes del proyecto, y después se negó a financiar la ampliación para transmitir energía.",
+    "resumen": "Inventor e ingeniero eléctrico (1856–1943), pionero de la corriente alterna. En sus últimos años rechazó la relatividad de Einstein, negó que el espacio pudiera curvarse y siguió defendiendo el éter, que la física ya había abandonado. Que esté detrás del 90 % de la tecnología actual es una estimación del autor que no recogen las fuentes consultadas. En marzo de 1901 J. P. Morgan firmó con Tesla 150.000 dólares para la estación de Wardenclyffe, a cambio del 51 % de la empresa y de las patentes del proyecto, y después se negó a financiar la ampliación para transmitir energía. Sobre los motivos, las fuentes citan el cambio respecto a lo pactado, el coste de la ampliación, las dudas sobre su viabilidad y sus patentes, y el éxito de Marconi.",
     "fuentes": [
      {
       "titulo": "IFLScience: Nikola Tesla Was Brilliant, But He Got A Surprising Number Of Things Wrong (2026)",
@@ -118666,6 +119002,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Wardenclyffe Tower",
       "url": "https://en.wikipedia.org/wiki/Wardenclyffe_Tower",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "PBS: Tesla, tower of dreams",
+      "url": "https://www.pbs.org/tesla/ll/ll_todre.html",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -121715,6 +122056,11 @@ window.CRONO = {
       "titulo": "Wikipedia (ru): Piotr Petróvich Gariáyev",
       "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D1%8F%D0%B5%D0%B2%2C_%D0%9F%D1%91%D1%82%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Life.ru: sobre Piotr Gariáyev",
+      "url": "https://life.ru/p/1854208",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -125197,6 +125543,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Stefan Marinov",
       "url": "https://en.wikipedia.org/wiki/Stefan_Marinov",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Nature 316 (1985): Stefan Marinov wins friends",
+      "url": "https://www.nature.com/articles/316209a0",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -129443,6 +129794,11 @@ window.CRONO = {
       "titulo": "NASA Science",
       "url": "https://science.nasa.gov/",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "OpenStax Astronomy 2.3: Astrology and Astronomy",
+      "url": "https://openstax.org/books/astronomy/pages/2-3-astrology-and-astronomy",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -131456,7 +131812,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: darwinismo social designa un conjunto heterogéneo de ideas y corrientes pseudocientíficas que han intentado aplicar a los fenómenos sociales, políticos y económicos conceptos de la teoría de la evolución biológica, en particular la selección natural y la «supervivencia del más apto». Se asocia sobre todo con las ideas de Herbert Spencer y con reinterpretaciones posteriores de la teoría evolutiva. Spencer publicó sus primeras ideas sobre la evolución de la sociedad en «Social Statics» (1851), ocho años antes del «Origen» de Darwin, y acuñó en 1864 la expresión «supervivencia del más apto», que Darwin adoptó después. El darwinismo social sostiene que quien triunfa lo merece y quien fracasa también; se usó para justificar el imperialismo y hoy se considera un mal uso de la teoría de Darwin, aunque los historiadores discuten cuánto debe a Spencer. La eugenesia la impulsó Francis Galton, nieto, como Darwin, de Erasmus Darwin. Que Darwin construyera su teoría para justificar el libre mercado es una tesis del autor, no la versión aceptada. Contexto: la expresión apareció por primera vez en 1877 en un artículo del economista irlandés Joseph Fisher publicado en las Transactions of the Royal Historical Society. A finales del siglo XIX tomó una dimensión política y polémica, y la historiografía actual considera que el término no designa una doctrina unificada.",
+    "resumen": "Qué es: darwinismo social designa un conjunto heterogéneo de ideas y corrientes pseudocientíficas que han intentado aplicar a los fenómenos sociales, políticos y económicos conceptos de la teoría de la evolución biológica, en particular la selección natural y la «supervivencia del más apto». Se asocia sobre todo con las ideas de Herbert Spencer y con reinterpretaciones posteriores de la teoría evolutiva. Spencer publicó sus primeras ideas sobre la evolución de la sociedad en «Social Statics» (1851), ocho años antes del «Origen» de Darwin, y acuñó en 1864 la expresión «supervivencia del más apto», que Darwin adoptó después. El darwinismo social sostiene que quien triunfa lo merece y quien fracasa también; se usó para justificar el imperialismo y hoy se considera un mal uso de la teoría de Darwin, aunque los historiadores discuten cuánto debe a Spencer. La eugenesia la impulsó Francis Galton, nieto, como Darwin, de Erasmus Darwin. Que Darwin construyera su teoría para justificar el libre mercado es una tesis del autor, no la versión aceptada. Contexto: la expresión apareció por primera vez en 1877 en un artículo del economista irlandés Joseph Fisher publicado en las Transactions of the Royal Historical Society. A finales del siglo XIX tomó una dimensión política y polémica, y la historiografía actual considera que el término no designa una doctrina unificada. En EE. UU., la Eugenics Record Office (1910-1939) nació con una donación de Mary Harriman, recibió también dinero de John D. Rockefeller y desde 1917 la sostuvo sobre todo la Carnegie Institution.",
     "fuentes": [
      {
       "titulo": "Smithsonian: The Complicated Legacy of Herbert Spencer",
@@ -131477,6 +131833,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Darwinismo social",
       "url": "https://es.wikipedia.org/wiki/Darwinismo_social",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Embryo Project: Eugenics Record Office (1910-1939)",
+      "url": "https://embryo.asu.edu/pages/eugenics-record-office-cold-spring-harbor-laboratory-1910-1939",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -131686,6 +132047,11 @@ window.CRONO = {
       "titulo": "Preparata, Entropy 2014, 16(9)",
       "url": "https://mdpi.com/1099-4300/16/9/4874",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Collective dynamics of water in the living cell and in bulk liquid (arXiv)",
+      "url": "https://arxiv.org/pdf/0812.0275",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -133437,6 +133803,52 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "farmakon-farmakos",
+   "tipo": "saber",
+   "titulo": "Phármakon y pharmakós: remedio, veneno y chivo expiatorio",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Dos palabras griegas emparentadas: phármakon, que puede ser remedio o veneno, y pharmakós, la persona expulsada de la ciudad para purificarla.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: phármakon (φάρμακον) significa en griego antiguo remedio y también veneno. Pharmakós (φαρμακός) era el chivo expiatorio humano de algunos ritos de ciudades griegas; en las Targelias de Atenas se sacaba de la ciudad a dos personas como expiación. Algunos textos antiguos dicen que se las mataba, pero muchos especialistas lo rechazan. La relación entre las dos palabras se da por probable, aunque es discutida. Derrida usó la ambigüedad de phármakon en «La farmacia de Platón». La palabra castellana «fármaco» viene, a través del latín, de phármakon.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Pharmakon",
+      "url": "https://en.wikipedia.org/wiki/Pharmakon",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): Pharmakos",
+      "url": "https://en.wikipedia.org/wiki/Pharmakos",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Center for Hellenic Studies (Harvard): The Pharmakos in Archaic Greece",
+      "url": "https://www-current.chs.harvard.edu/?p=229359",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "RAE, Diccionario de la lengua española: fármaco",
+      "url": "https://dle.rae.es/f%C3%A1rmaco",
+      "consultado": "2026-12-08"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dinero-industria-medicamento",
+     "nota": "La palabra de la que viene «fármaco»."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "fascia-meridianos-somatizacion",
    "tipo": "saber",
    "titulo": "Tensión en la fascia y meridianos como mecanismo de somatización",
@@ -134938,7 +135350,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Según los CDC, la enfermedad de Lyme la causa Borrelia burgdorferi (y B. mayonii) y la transmiten garrapatas Ixodes; retirarlas antes de 24 horas ayuda a evitar la infección. Se diagnostica por clínica (eritema migratorio) y por serología en dos pasos; las pruebas pueden dar falsos negativos en las primeras 4-6 semanas y falsos positivos: la primera prueba tiene reacciones cruzadas y añadir la segunda sube la especificidad por encima del 98 %. El diagnóstico y tratamiento antibiótico precoces previenen complicaciones.",
+    "resumen": "Según los CDC, la enfermedad de Lyme la causa Borrelia burgdorferi (y B. mayonii) y la transmiten garrapatas Ixodes; retirarlas antes de 24 horas ayuda a evitar la infección. Se diagnostica por clínica (eritema migratorio) y por serología en dos pasos; las pruebas pueden dar falsos negativos en las primeras 4-6 semanas y falsos positivos: la primera prueba tiene reacciones cruzadas y añadir la segunda sube la especificidad por encima del 98 %. El diagnóstico y tratamiento antibiótico precoces previenen complicaciones. Sobre los anticuerpos: al principio muchos pacientes dan negativo (en algunos estudios, menos de la mitad de quienes tienen eritema migratorio dan positivo en la primera visita), pero un estudio europeo con 1.356 de ellos halló anticuerpos en el 70,1 % al inicio. No se ha encontrado fuente para que solo el 5 % de los diagnosticados tenga Borrelia o el 95 % carezca de anticuerpos.",
     "fuentes": [
      {
       "titulo": "CDC: Lyme disease",
@@ -134959,6 +135371,16 @@ window.CRONO = {
       "titulo": "Current guidelines, common clinical pitfalls, and future directions for laboratory diagnosis of Lyme disease (Emerging Infectious Diseases, 2016)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4918152/",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Dynamics of Borrelial Antibodies in European Lyme Borreliosis Patients with Erythema Migrans",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609033",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Laboratory Diagnosis of Lyme Disease: advances and challenges",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4441761/",
+      "consultado": "2026-12-08"
      }
     ]
    },
@@ -141481,7 +141903,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Los exosomas son el subtipo más pequeño de vesículas extracelulares (de unos 40 a 160 nm), que se forman dentro de la célula en cuerpos multivesiculares y se liberan al exterior para comunicarse con otras células. Los virus son partículas distintas: contienen su propio genoma y se replican en células huésped. La virología identifica un virus por su aislamiento, secuenciación y estudio de su replicación. Las revisiones coinciden en que los exosomas son vesículas de la propia célula (50-150 nm) formadas en cuerpos multivesiculares, sin cápside y con carga de proteínas y ARN del huésped, mientras que el virión es una partícula con genoma propio y cápside definida por su capacidad de replicarse. También reconocen que la frontera es difusa en algunas partículas (virus envueltos, defectuosos o «cuasi-envueltos»), que algunos virus se forman por vías de tipo exosomal y que usan la maquinaria celular de los exosomas; ninguna dice que los virus sean solo exosomas ni que no causen enfermedad. Hay genomas víricos secuenciados directamente de muestras de pacientes, sin cultivo celular: en un estudio de 2018 con suero o plasma se obtuvieron genomas completos o casi completos de los virus del chikunguña y del dengue (secuenció el material genético extraído; no purificó partículas).",
+    "resumen": "Los exosomas son el subtipo más pequeño de vesículas extracelulares (de unos 40 a 160 nm), que se forman dentro de la célula en cuerpos multivesiculares y se liberan al exterior para comunicarse con otras células. Los virus son partículas distintas: contienen su propio genoma y se replican en células huésped. La virología identifica un virus por su aislamiento, secuenciación y estudio de su replicación. Las revisiones coinciden en que los exosomas son vesículas de la propia célula (50-150 nm) formadas en cuerpos multivesiculares, sin cápside y con carga de proteínas y ARN del huésped, mientras que el virión es una partícula con genoma propio y cápside definida por su capacidad de replicarse. También reconocen que la frontera es difusa en algunas partículas (virus envueltos, defectuosos o «cuasi-envueltos»), que algunos virus se forman por vías de tipo exosomal y que usan la maquinaria celular de los exosomas; ninguna dice que los virus sean solo exosomas ni que no causen enfermedad. Hay genomas víricos secuenciados directamente de muestras de pacientes, sin cultivo celular: en un estudio de 2018 con suero o plasma se obtuvieron genomas completos o casi completos de los virus del chikunguña y del dengue (secuenció el material genético extraído; no purificó partículas). Sobre las pruebas PCR: un metanálisis les da para el SARS-CoV-2 una sensibilidad del 90,4 % y una especificidad del 98,1 %, y advierte de que algunos patrones de referencia pudieron inflar la especificidad. La prueba detecta material genético; un positivo no basta para saber si hay virus capaz de infectar: en un estudio de 2020 con nueve pacientes de covid, el virus se aisló con facilidad la primera semana y no se aisló de muestras posteriores al día 8, aunque seguían dando mucho material genético.",
     "fuentes": [
      {
       "titulo": "Revisión sobre vesículas extracelulares y exosomas (PMC)",
@@ -141507,6 +141929,16 @@ window.CRONO = {
       "titulo": "Kafetzopoulou y otros (2018): genomas de chikunguña y dengue secuenciados directamente de muestras clínicas (Eurosurveillance)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299504/",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Metanálisis de pruebas de amplificación de ácidos nucleicos para coronavirus (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7657614",
+      "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wölfel y otros (2020): Virological assessment of hospitalized patients with COVID-2019 (Nature)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32235945/",
+      "consultado": "2026-12-08"
      }
     ]
    },

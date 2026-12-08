@@ -36,6 +36,7 @@
 .cv-sec { margin-top: 22px; }
 .cv-sec h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--tenue); margin: 0 0 8px; }
 .cv-item { background: var(--hoja); border: 1px solid var(--linea); border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; }
+.cv-sec h4 { font-size: 14px; margin: 14px 0 8px; color: var(--acento); }
 .cv-item p { font-family: var(--f-lectura); font-size: 15px; margin: 0 0 6px; }
 .cv-n { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 10px; border: 1px solid currentColor; margin-bottom: 4px; }
 .n-hecho { color: #2f7a3f; } .n-autor { color: #2b68ad; } .n-smiguel { color: #9c7212; } .n-nexus { color: #8a4670; }
@@ -77,12 +78,17 @@
   const items = lista => lista.map(e => `<div class="cv-item">${pildora(e.nivel)}<p>${esc(e.texto)}</p>${enlaces(e.fichas)}</div>`).join("");
   const cronologia = l => seccion("Los hechos, en orden", `<div class="cv-linea">${[...l].sort((a, b) => a.anio - b.anio).map(h => `<div class="cv-hito"><b>${h.anio}</b><span class="cv-lado ${LADO[h.lado] || ""}">${esc(h.lado)}</span><div><p>${esc(h.texto)}</p>${enlaces(h.fichas)}</div></div>`).join("")}</div>`);
   const comparacion = l => seccion("Lo que dice el autor, comparado", `<table class="cv-tabla"><tr><th>Punto</th><th>Dice el autor</th><th>Lo que consta</th><th>Resultado</th></tr>${l.map(k => `<tr><td><b>${esc(k.punto)}</b>${enlaces(k.fichas)}</td><td>${esc(k.autor)}</td><td>${esc(k.consta)}</td><td class="${VEREDICTO[k.veredicto] || ""}">${esc(k.veredicto)}</td></tr>`).join("")}</table>`);
+  const GRUPOS = ["Quién ingresa", "Quién paga a quién", "Casos probados"];
+  const enJuego = l => items(l.filter(e => !e.grupo)) + GRUPOS.map(g => {
+    const suyos = l.filter(e => e.grupo === g);
+    return suyos.length ? `<h4>${g}</h4>${items(suyos)}` : "";
+  }).join("");
   function detalle(c) {
     return `<div class="cv-cuerpo"><a class="cv-f" href="#/controversias">← Todas las controversias</a><h1>${esc(c.nombre)}</h1>
       <div class="cv-anos">${c.desde}–${c.hasta}</div>
-      <div class="cv-que">${pildora(c.que_es_nivel)}<br>${esc(c.que_es)}</div>
+      <div class="cv-que">${pildora(c.que_es_nivel)}<br>${esc(c.que_es)}${enlaces(c.que_es_fichas)}</div>
       <div class="cv-bandos">${c.bandos.map((b, i) => `<div class="cv-bando cv-b${i}"><h2>${esc(b.nombre)}</h2>${pildora(b.nivel)}<p>${esc(b.tesis)}</p>${enlaces(b.fichas)}</div>`).join("")}</div>
-      ${(c.en_juego || []).length ? `<div class="cv-sec"><h3>Qué estaba en juego (dinero y poder)</h3>${c.en_juego.map(e => `<div class="cv-item">${pildora(e.nivel)}<p>${esc(e.texto)}</p>${enlaces(e.fichas)}</div>`).join("")}</div>` : ""}
+      ${(c.en_juego || []).length ? seccion("Qué estaba en juego (dinero y poder)", enJuego(c.en_juego)) : ""}
       ${(c.cronologia || []).length ? cronologia(c.cronologia) : ""}
       ${(c.comparacion || []).length ? comparacion(c.comparacion) : ""}
       ${(c.razonamiento || []).length ? seccion("El razonamiento, paso a paso", items(c.razonamiento)) : ""}
