@@ -684,9 +684,10 @@ button, input, select { font: inherit; color: inherit; }
         <button type="button" data-modo="compacto">Compacto</button>
       </div>
       <div class="seg" role="group" aria-label="Vistas">
-        <button type="button" id="cv-b" title="Hechos y saberes de ciencia en su propio eje, con las controversias al lado">Eje científico</button>
-        <button type="button" id="lc-b" hidden title="Las controversias de paradigma: bandos, lo que estaba en juego y lo abierto">Controversias</button>
-        <button type="button" id="tr-b" title="Mapa de color de los tránsitos de Júpiter, Saturno, Urano, Neptuno y Plutón por los signos, en un eje vertical">Eje astrológico</button>
+        <button type="button" data-pest="eje">Eje cronológico</button>
+        <button type="button" data-pest="anual">Hechos anuales</button>
+        <button type="button" data-pest="mapa">Mapa astrológico</button>
+        <button type="button" data-pest="ciencia">Controversias ciencia</button>
       </div>
       <div class="seg" role="group" aria-label="Cielo" hidden style="display:none">
         <button type="button" id="cielo-b" title="Mostrar u ocultar los cinco ciclos y las sinergias en las tarjetas y en las cabeceras de década (calculado)">Cielo</button>
@@ -735,6 +736,12 @@ button, input, select { font: inherit; color: inherit; }
 <div id="transitos" hidden></div>
 <div id="controversias" hidden></div>
 
+<script>
+// Las cuatro pestañas, iguales en todas las pantallas (08-12-2026)
+window.PESTANA_RUTA = p => ({ eje: "#/eje", anual: "#/transitos/ano/" + new Date().getFullYear(), mapa: "#/transitos", ciencia: "#/controversias" })[p];
+window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje cronológico"], ["anual", "Hechos anuales"], ["mapa", "Mapa astrológico"], ["ciencia", "Controversias ciencia"]]
+  .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
+</script>
 <script src="cielo-datos.js"></script>
 <script src="cielo.js"></script>
 <script src="datos.js"></script>
@@ -902,9 +909,9 @@ document.querySelectorAll("[data-modo]").forEach(b => b.onclick = () => { st.mod
 // Capa «Cielo»: franja de ciclos y panel de paralelos (solo si datos.js trae D.cielo)
 const CIELO = D.cielo || null;
 if (!CIELO) $("cielo-b").parentElement.hidden = true;
-$("cv-b").onclick = () => { location.hash = st.ciencia ? "#/eje" : "#/ciencia"; };
-$("lc-b").onclick = () => { location.hash = "#/controversias"; };
-$("tr-b").onclick = () => { const h = location.hostname, loc = location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "[::1]"; location.hash = loc ? "#/transitos" : "#/transitos/ano/" + new Date().getFullYear(); };
+document.querySelectorAll("[data-pest]").forEach(b => b.onclick = () => { location.hash = window.PESTANA_RUTA(b.dataset.pest); });
+const marcarPestana = () => document.querySelectorAll("[data-pest]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.pest === (st.ciencia ? "ciencia" : "eje"))));
+marcarPestana();
 $("cielo-b").onclick =() => { st.cielo = !st.cielo; guardar("crono.cielo", st.cielo); maquetar(true); };
 $("epocas-b").onclick = () => { st.epocas = !st.epocas; guardar("crono.epocas", st.epocas); maquetar(true); };
 $("rueda-b").onclick = () => abrirRueda();
@@ -2055,8 +2062,7 @@ function ponerEje(ciencia) {
   if (st.ciencia === ciencia) return;
   st.ciencia = ciencia;
   $("marca-eje").textContent = ciencia ? "EJE CIENTÍFICO" : "EJE CRONOLÓGICO";
-  $("cv-b").textContent = ciencia ? "Eje cronológico" : "Eje científico";
-  $("lc-b").hidden = !ciencia; sw.hidden = ciencia;
+  sw.hidden = ciencia; marcarPestana();
   maquetar(false); escena.scrollTop = 0; pintar();
 }
 function mostrarControversias(h) {

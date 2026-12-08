@@ -63,11 +63,7 @@
 
   /* Web pública (2026-12-01): sin indicaciones ni controles de ayuda; solo en local se ven. */
   const PUB = !(location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname));
-  function nav(pk) {
-    return `<nav class="t-nav"><a href="#/transitos" class="${pk === "ano" ? "" : "on"}">Mapa</a>` +
-      `<a href="#/transitos/ano/${HOY.getFullYear()}" class="${pk === "ano" ? "on" : ""}">Años</a>` +
-      `<a href="#/eje" class="t-eje">Eje cronológico →</a></nav>`;
-  }
+  const nav = pk => window.PESTANAS(pk === "ano" ? "anual" : "mapa");
 
   /* Mapa de color (2026-12-01): una columna por planeta (Saturno a Plutón) y el
      tiempo en vertical, como el eje: desde el 2026-12-01, la actualidad arriba. Cada bloque es un signo,

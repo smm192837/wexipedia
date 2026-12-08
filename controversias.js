@@ -25,7 +25,6 @@
 #controversias { position: fixed; inset: 0; z-index: 30; overflow-y: auto; background: var(--bg); color: var(--tinta); font-family: var(--f-ui); font-size: 14px; line-height: 1.45; }
 #controversias[hidden] { display: none !important; }
 .cv-barra { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 10px 18px; background: var(--hoja); border-bottom: 1px solid var(--linea); }
-.cv-barra a { color: var(--acento); text-decoration: none; padding: 5px 10px; border: 1px solid var(--linea); border-radius: 6px; background: var(--bg); }
 .cv-cuerpo { max-width: 1180px; margin: 0 auto; padding: 22px 18px 60px; }
 .cv-cuerpo h1 { font-family: var(--f-lectura); font-size: 28px; margin: 0 0 4px; }
 .cv-anos { color: var(--tenue); font-family: var(--f-num); font-size: 13px; margin-bottom: 12px; }
@@ -65,14 +64,12 @@
 @media (max-width: 800px) { .cv-bandos { grid-template-columns: 1fr; } }`;
   document.head.appendChild(css);
 
-  // Cabecera: solo los otros dos ejes (08-12-2026). El Eje astrológico se abre igual que desde la portada.
+  // Cabecera: las cuatro pestañas de la web (08-12-2026)
   function barra() {
-    const h = location.hostname, loc = location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "[::1]";
-    const astro = loc ? "#/transitos" : "#/transitos/ano/" + new Date().getFullYear();
-    return `<div class="cv-barra"><a href="#/eje">← Eje cronológico</a><a href="${astro}">Eje astrológico →</a></div>`;
+    return `<div class="cv-barra">${window.PESTANAS("ciencia")}</div>`;
   }
   function lista() {
-    return `<div class="cv-cuerpo"><a class="cv-f" href="#/ciencia">← Eje científico</a><h1>Controversias</h1>
+    return `<div class="cv-cuerpo"><h1>Controversias de ciencia</h1><a class="cv-f" href="#/ciencia">Verlas en el eje científico →</a>
       <div class="cv-que">Cada controversia enfrenta a los bandos, dice qué estaba en juego y deja lo que sigue abierto. Cada afirmación lleva su nivel: ${pildora("hecho comprobado")} ${pildora("tesis de un autor")} ${pildora("tesis de SMiguel1")} ${pildora("hipótesis de Nexus / tema abierto")}</div>
       <div class="cv-lista">${C.map(c => `<a class="cv-tarj" href="#/controversias/${esc(c.id)}"><h2>${esc(c.nombre)}</h2>
         <div class="cv-anos">${c.desde}–${c.hasta}</div>
