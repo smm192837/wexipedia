@@ -109,7 +109,7 @@
       `Una columna por planeta y el tiempo en vertical, como en el eje: ${MAPA_B} arriba y ${MAPA_A} abajo. ` +
       `Cada bloque es un signo con lo que dura el tránsito. La línea roja marca hoy. Pulsa un bloque para ver los hechos de Wexipedia de esa ventana. ` +
       `<a href="#" id="m-hoy">Ir a hoy</a>`) + (PUB ? "" :
-      `<form class="a-barra" id="m-ano"><label>Ver un año día a día (cruces y eclipses): <input type="number" min="${ANO_A}" max="${ANO_B}" value="${HOY.getFullYear()}"></label>` +
+      `<form class="a-barra" id="m-ano"><label>Ver un año día a día (cruces, lunas y eclipses): <input type="number" min="${ANO_A}" max="${ANO_B}" value="${HOY.getFullYear()}"></label>` +
       `<button type="submit" class="chip">Abrir</button><span class="t-nota">También pulsando en la regla de años.</span></form>`);
     let ley = PUB ? "" : `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
       `<button type="button" class="chip" data-s="${i}" style="--c:var(--s${i})" aria-pressed="${!OCULTOS.has(i)}"><i></i>${GLIFO[i]} ${esc(x)}</button>`).join("") +
@@ -230,9 +230,16 @@
       [0, 1].forEach(i => {
         if (v0[i] < 0 && v1[i] >= 0 && v1[i] - v0[i] < 90) {
           const jd = raiz(x => i ? dif(elong(x), 180) : elong(x), jd0 + k, jd0 + k + 1);
-          const ec = eclipse(M, jd, i === 1);
-          if (ec) ev.push({ jd, tipo: "eclipses", g: i ? "☾" : "☉", txt: `${ec.n} ${ec.det}`,
-            det: i ? `Luna ${M.signo(M.lunaUt(jd)[0])}` : `Sol ${M.signo(lon("Sol", jd))}` });
+          // Todas las lunas nuevas y llenas del año (08-12-2026); si hay eclipse, lo dice en la misma línea.
+          // Aspectos de la Luna en ese instante con Marte a Plutón (conjunción, cuadratura, trígono y oposición; orbe 5°).
+          const ec = eclipse(M, jd, i === 1), lL = M.lunaUt(jd)[0], luna = M.signo(lL);
+          const asps = CUERPOS_ANO.map(c => { const d = Math.abs(dif(lL, lon(c, jd)));
+            const a = [[0, "☌"], [90, "□"], [120, "△"], [180, "☍"]].find(([g]) => Math.abs(d - g) <= 5);
+            return a ? `${a[1]} ${SIMB[c]}︎ ${c}` : null; }).filter(Boolean);
+          const det = `Luna ${luna}${asps.length ? " · " + asps.join(", ") : ""}`;
+          ev.push(ec
+            ? { jd, tipo: "eclipses", g: i ? "○" : "●", txt: `${i ? "Luna llena" : "Luna nueva"} · ${ec.n.toLowerCase()} ${ec.det}`, det }
+            : { jd, tipo: "lunas", g: i ? "○" : "●", txt: i ? "Luna llena" : "Luna nueva", det });
         }
       });
       v0 = v1;
@@ -267,6 +274,14 @@
       (de ? `<a class="a-volver" href="#${esc(de)}">← Volver a la ficha</a>` : "") + `</div>`;
     if (!window.MOTOR || !window.MOTOR.lunaUt) return h + `<p class="t-vacio">El motor del cielo no está cargado.</p></main>`;
     const cielo = cieloDelAno(y), hechos = hechosDelAno(y);
+    // Resumen del año (08-12-2026): eclipses y cruces de los planetas lentos, lo que más pesa en el año.
+    const fe = x => `${x.d} ${MESES[x.m - 1].slice(0, 3)}`;
+    const ecl = cielo.filter(x => x.tipo === "eclipses").sort((a, b) => a.jd - b.jd);
+    const len = cielo.filter(x => x.tipo === "lentos").sort((a, b) => a.jd - b.jd);
+    h += `<section class="a-resumen"><h3>Lo más importante de ${y}</h3>` +
+      `<p><b>Lunas:</b> ${cielo.filter(x => x.txt.startsWith("Luna nueva")).length} nuevas y ${cielo.filter(x => x.txt.startsWith("Luna llena")).length} llenas.</p>` +
+      `<p><b>Eclipses:</b> ${ecl.length ? ecl.map(x => `${fe(x)}, ${esc(x.txt.split(" · ")[1])}`).join(" · ") : "ninguno"}.</p>` +
+      `<p><b>Cruces de planetas lentos:</b> ${len.length ? len.map(x => `${fe(x)}, ${esc(x.txt)}`).join(" · ") : "ninguno este año"}.</p></section>`;
     h += `<div class="a-tabla"><div class="a-fila a-th"><span>Día</span><span>Cielo calculado · hora UT</span><span>Wexipedia · hechos con día</span></div>`;
     let vacios = [];
     const volcar = () => {
@@ -291,7 +306,7 @@
     }
     volcar();
     h += `</div>` + (PUB ? "" : `<p class="t-nota">Cruces: solo el instante exacto de conjunción, cuadratura y oposición entre Marte, Júpiter, Saturno, Urano, Neptuno y Plutón. ` +
-      `Eclipses: calculados con la latitud y la distancia de la Luna; la visibilidad desde un lugar no se calcula. ` +
+      `Lunas: lunas nuevas y llenas al minuto, con los aspectos de la Luna a Marte, Júpiter, Saturno, Urano, Neptuno y Plutón (orbe de 5°). Eclipses: calculados con la latitud y la distancia de la Luna; la visibilidad desde un lugar no se calcula. ` +
       `Hechos: solo los que tienen día conocido en la ficha. Que caigan cerca no indica relación. El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`);
     return h + `</main>`;
   }
