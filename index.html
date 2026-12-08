@@ -671,23 +671,25 @@ button, input, select { font: inherit; color: inherit; }
 .cv-banda { position: absolute; z-index: 3; box-sizing: border-box; border: 1px solid var(--c-ciencia); border-top-width: 4px; border-radius: 8px; background: color-mix(in srgb, var(--c-ciencia) 12%, var(--bg)); color: var(--tinta); text-decoration: none; pointer-events: auto; }
 .cv-banda:hover { background: color-mix(in srgb, var(--c-ciencia) 28%, var(--bg)); }
 .cv-banda span { position: sticky; top: calc(var(--cab) + 8px); display: block; padding: 6px 7px; font: 600 12px/1.3 var(--f-ui); overflow-wrap: break-word; hyphens: auto; }
-.carriles-sw[hidden], .seg button[hidden] { display: none; }
+.carriles-sw[hidden] { display: none; }
+/* Barra única de la web (08-12-2026): marca y cuatro pestañas, igual en las cuatro pantallas */
+:root { --cima: 56px; }
+#cima { position: fixed; top: 0; left: 0; right: 0; height: var(--cima); box-sizing: border-box; z-index: 40; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 0 18px; background: var(--hoja); border-bottom: 2px solid var(--linea); }
+#cima h1 { margin: 0; font-family: var(--f-lectura); font-weight: 600; font-size: 26px; letter-spacing: .06em; }
+.app { margin-top: var(--cima); height: calc(100% - var(--cima)) !important; }
+#transitos, #controversias { top: var(--cima) !important; }
+#m-cab { top: 0 !important; }
 .cv-banda small { display: block; margin-top: 3px; font: 400 11px var(--f-num); color: var(--tenue); }
 </style>
+
+<header id="cima"><h1>WEXIPEDIA</h1><div id="cima-nav"></div></header>
 
 <div class="app">
   <header class="barra">
     <div class="fila1">
-      <div class="marca"><h1>WEXIPEDIA</h1><span id="marca-eje">EJE CRONOLÓGICO</span></div>
-      <div class="seg" role="group" aria-label="Tamaño de las tarjetas">
+            <div class="seg" role="group" aria-label="Tamaño de las tarjetas">
         <button type="button" data-modo="detalle">Detalle</button>
         <button type="button" data-modo="compacto">Compacto</button>
-      </div>
-      <div class="seg" role="group" aria-label="Vistas">
-        <button type="button" data-pest="eje">Eje cronológico</button>
-        <button type="button" data-pest="anual">Hechos anuales</button>
-        <button type="button" data-pest="mapa">Mapa astrológico</button>
-        <button type="button" data-pest="ciencia">Controversias ciencia</button>
       </div>
       <div class="seg" role="group" aria-label="Cielo" hidden style="display:none">
         <button type="button" id="cielo-b" title="Mostrar u ocultar los cinco ciclos y las sinergias en las tarjetas y en las cabeceras de década (calculado)">Cielo</button>
@@ -832,7 +834,7 @@ const st = { ocultos: new Set(leer("crono.ocultos", []).filter(id => VISTAS.some
 
 // Dos ejes con el mismo dibujo (08-12-2026): el cronológico sin ciencia y el científico (#/ciencia) solo con ella.
 st.ciencia = false;
-const oculta = v => st.ciencia ? v !== "ciencia" : (v === "ciencia" || st.ocultos.has(v));
+const oculta = v => st.ciencia ? v !== "ciencia" : st.ocultos.has(v);
 const rutaEje = () => st.ciencia ? "#/ciencia" : "#/eje";
 const $ = id => document.getElementById(id);
 const app = document.querySelector(".app"), transitosEl = $("transitos"), controversiasEl = $("controversias");
@@ -848,7 +850,7 @@ const corto = (t, n = 26) => t.length > n ? t.slice(0, n - 1).trimEnd() + "…" 
 
 // ---------- Barra ----------
 const sw = $("sw");
-for (const c of VISTAS.filter(v => v.id !== "ciencia")) {
+for (const c of VISTAS) {
   const b = document.createElement("button");
   b.type = "button"; b.className = "chip"; b.style.setProperty("--c", color(c.id)); b.dataset.c = c.id;
   b.innerHTML = `<i></i>${esc(c.nombre)}`;
@@ -909,9 +911,7 @@ document.querySelectorAll("[data-modo]").forEach(b => b.onclick = () => { st.mod
 // Capa «Cielo»: franja de ciclos y panel de paralelos (solo si datos.js trae D.cielo)
 const CIELO = D.cielo || null;
 if (!CIELO) $("cielo-b").parentElement.hidden = true;
-document.querySelectorAll("[data-pest]").forEach(b => b.onclick = () => { location.hash = window.PESTANA_RUTA(b.dataset.pest); });
-const marcarPestana = () => document.querySelectorAll("[data-pest]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.pest === (st.ciencia ? "ciencia" : "eje"))));
-marcarPestana();
+const marcarPestana = p => { $("cima-nav").innerHTML = window.PESTANAS(p); };
 $("cielo-b").onclick =() => { st.cielo = !st.cielo; guardar("crono.cielo", st.cielo); maquetar(true); };
 $("epocas-b").onclick = () => { st.epocas = !st.epocas; guardar("crono.epocas", st.epocas); maquetar(true); };
 $("rueda-b").onclick = () => abrirRueda();
@@ -928,7 +928,7 @@ const nPrueba = todas.filter(f => f.estado === "prueba").length;
   const pool = fichas.filter(f => carrilDe[f.carril] && f.carril !== "personas" && f.titulo);
   if (!pool.length) { el.hidden = true; return; }
   const sig = () => {
-    const deEje = pool.filter(x => (vistaDe(x) === "ciencia") === st.ciencia);
+    const deEje = pool.filter(x => !st.ciencia || vistaDe(x) === "ciencia");
     const f = deEje[Math.floor(Math.random() * deEje.length)];
     const nuevo = caps[k ^ 1], viejo = caps[k]; k ^= 1;
     const s0 = (f.segun || [])[0], au = s0 && autores[s0.autor] ? autores[s0.autor].nombre : "";
@@ -1266,7 +1266,7 @@ function maquetar(conservar) {
   // Cabecera de columnas
   let c = "";
   if (estrecho) c += `<div class="col-n" style="left:${x0}px;width:${colW}px"><span>Todos los carriles</span></div>`;
-  else if (cols.length === 1) { const vs = VISTAS.filter(v => (v.id === "ciencia") === st.ciencia), p = 100 / vs.length;
+  else if (cols.length === 1) { const vs = VISTAS.filter(v => !st.ciencia || v.id === "ciencia"), p = 100 / vs.length;
     c += `<div class="col-n" style="left:${x0}px;width:${colW}px;--grad:linear-gradient(90deg, ${vs.map((v, i) => `${color(v.id)} ${i * p}% ${(i + 1) * p}%`).join(", ")})">${vs.map(v => `<i style="--c:${color(v.id)}"></i><span>${esc(v.nombre)}</span>`).join("")}</div>`; }
   else cols.forEach((g, i) => {
     const cs = g.colores, grad = cs.length > 1 ? `linear-gradient(90deg, ${color(cs[0])} 50%, ${color(cs[1])} 50%)` : color(cs[0]);
@@ -1440,7 +1440,7 @@ $("volver").onclick = () => { const id = st.atras.pop(); if (id) seleccionar(id,
 function seleccionar(id, centrar) {
   const f = porId[id]; if (!f) return;
   const v = vistaDe(f);
-  ponerEje(v === "ciencia");
+  if (v !== "ciencia") ponerEje(false);
   if (st.ocultos.has(v)) { st.ocultos.delete(v); guardar("crono.ocultos", [...st.ocultos]);
     const chip = sw.querySelector(`[data-c="${v}"]`); if (chip) chip.setAttribute("aria-pressed", "true"); maquetar(true); }
   st.sel = id;
@@ -2061,8 +2061,7 @@ document.fonts?.ready?.then(() => { if (!app.hidden) maquetar(true); });
 function ponerEje(ciencia) {
   if (st.ciencia === ciencia) return;
   st.ciencia = ciencia;
-  $("marca-eje").textContent = ciencia ? "EJE CIENTÍFICO" : "EJE CRONOLÓGICO";
-  sw.hidden = ciencia; marcarPestana();
+  sw.hidden = ciencia; marcarPestana(ciencia ? "ciencia" : "eje");
   maquetar(false); escena.scrollTop = 0; pintar();
 }
 function mostrarControversias(h) {
@@ -2093,6 +2092,7 @@ function mostrarEje(desde) {
 }
 function alCambiarHash() {
   const h = location.hash || "";
+  marcarPestana(h.startsWith("#/transitos/ano") ? "anual" : h.startsWith("#/transitos") ? "mapa" : /^#\/(controversias|ciencia)/.test(h) ? "ciencia" : "eje");
   if (h.startsWith("#/controversias")) { mostrarControversias(h); return; }   // tercer eje (06-12-2026)
   if (h.startsWith("#/transitos")) {   // pestaña aparte otra vez (2026-12-01): mapa de color de los tránsitos
     mostrarTransitos();
@@ -2107,6 +2107,7 @@ function alCambiarHash() {
     return;
   }
   mostrarEje();
+  ponerEje(false);
   const id = h.slice(1).replace(/^\//, "");   // los enlaces de Controversias llegan como #/<id>
   if (id && porId[id]) {
     if (id !== st.sel) seleccionar(id, true);

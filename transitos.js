@@ -63,7 +63,6 @@
 
   /* Web pública (2026-12-01): sin indicaciones ni controles de ayuda; solo en local se ven. */
   const PUB = !(location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname));
-  const nav = pk => window.PESTANAS(pk === "ano" ? "anual" : "mapa");
 
   /* Mapa de color (2026-12-01): una columna por planeta (Saturno a Plutón) y el
      tiempo en vertical, como el eje: desde el 2026-12-01, la actualidad arriba. Cada bloque es un signo,
@@ -298,8 +297,7 @@
   }
 
   function cabecera(pk, titulo, sub, h2) {
-    return `<header class="t-cab"><div class="t-marca"><h1>Wexipedia ·</h1><span>EJE ASTROLÓGICO · ${titulo}</span></div>${nav(pk)}</header>` +
-      `<main class="t-main">${h2 ? `<h2>${h2}</h2>` : ""}${sub ? `<p class="t-sub">${sub}</p>` : ""}`;
+    return `<main class="t-main">${h2 ? `<h2>${h2}</h2>` : ""}${sub ? `<p class="t-sub">${sub}</p>` : ""}`;
   }
 
   function leyenda() {
