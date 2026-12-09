@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-08",
+ "generado": "2026-12-09",
  "publica": false,
  "carriles": [
   {
@@ -2155,6 +2155,109 @@ window.CRONO = {
      }
     ]
    },
+   "vista": "ciencia"
+  },
+  {
+   "id": "academia-nacional-ciencias-eeuu-1863",
+   "tipo": "hecho",
+   "titulo": "Se crea la Academia Nacional de Ciencias de Estados Unidos (1863)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1863,
+    "fuente": "oficial",
+    "texto": "3 de marzo de 1863"
+   },
+   "resumen": "Corporación estadounidense cuyos miembros asesoran a la nación en ciencia, ingeniería y medicina.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Corporación estadounidense cuyos miembros asesoran a la nación en ciencia, ingeniería y medicina. La ley que la creó la firmó Lincoln el 3 de marzo de 1863, con 50 miembros nombrados en el mismo acto.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia Nacional de Ciencias (Estados Unidos)",
+      "url": "https://es.wikipedia.org/wiki/Academia_Nacional_de_Ciencias_(Estados_Unidos)",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "abraham-lincoln",
+     "nota": "Firmó la ley de creación."
+    },
+    {
+     "id": "guerra-de-secesion",
+     "nota": "La necesidad de la academia surgió con la guerra civil."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Origen",
+     "nivel": "hecho",
+     "texto": "Según la fuente, la guerra civil estadounidense provocó la necesidad de una academia nacional de ciencias. Lincoln firmó la ley el 3 de marzo de 1863 y en el mismo acto nombró a 50 miembros, muchos de ellos de la llamada American Scientific Lazzaroni, red informal de científicos que trabajaban en Cambridge (Massachusetts)."
+    },
+    {
+     "titulo": "Cómo funciona",
+     "nivel": "hecho",
+     "texto": "Los nuevos miembros los eligen cada año los actuales por sus logros en investigación original y sirven pro bono como consejeros. Edita la revista Proceedings of the National Academy of Sciences y forma parte de las Academias Nacionales junto con la de Ingeniería, el Instituto de Medicina y el Consejo Nacional de Investigación. Tiene estatuto del Congreso."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Falta cómo se eligió a los 50 primeros y qué encargos recibió durante la guerra. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "academia-nacional-de-medicina-francia-1820",
+   "tipo": "hecho",
+   "titulo": "Luis XVIII crea la Academia Real de Medicina de Francia (1820)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1820,
+    "fuente": "oficial",
+    "texto": "1820"
+   },
+   "resumen": "La Académie nationale de médecine se creó en 1820 por el rey Luis XVIII a instancias del barón Antoine Portal, con el nombre de Académie royale de médecine.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Académie nationale de médecine se creó en 1820 por el rey Luis XVIII a instancias del barón Antoine Portal, con el nombre de Académie royale de médecine.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Académie Nationale de Médecine",
+      "url": "https://es.wikipedia.org/wiki/Académie_Nationale_de_Médecine",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "louis-pasteur",
+     "nota": "Pasteur fue una figura central de la medicina francesa posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Herencia institucional",
+     "nivel": "hecho",
+     "texto": "Heredó el estatuto legal de dos instituciones anteriores: la Académie royale de chirurgie (1731) y la Société royale de médecine (1776). Su biblioteca reunió los fondos de esas dos, de la Société de l’École de médecine y del Comité central de la vaccine. Publica desde 1836 el Bulletin de l’Académie nationale de médecine."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Fuente muy breve. Falta qué se discutió en ella en el siglo XIX; la conexión con Pasteur es solo contextual, no sale de la fuente. Una sola fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -4436,14 +4539,29 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Propiedad",
+     "titulo": "Qué es",
      "nivel": "hecho",
-     "texto": "Egipto nacionalizó en 1956 la compañía franco-británica que lo explotaba."
+     "texto": "Canal artificial de 193 km entre Puerto Saíd (Mediterráneo) y Suez (mar Rojo) que convirtió el Sinaí en una península y es la frontera entre África y Asia. Evita rodear África: reduce en unos 8 900 km la ruta del mar Arábigo a Londres. El canal original era de un solo carril, con zonas de paso en la circunvalación de Ballah y el Gran Lago Amargo, y sin esclusas, según el plan de Alois Negrelli."
     },
     {
-     "titulo": "Quién lo usó",
+     "titulo": "Quién lo hizo y de quién era",
      "nivel": "hecho",
-     "texto": "El Reino Unido, antes hostil al proyecto, fue su principal usuario desde la apertura hasta los años cincuenta."
+     "texto": "Lo impulsó Fernando de Lesseps entre 1859 y 1869, bajo la dirección del ingeniero Louis Maurice Adolphe Linant de Bellefonds, y se inauguró el 17 de noviembre de 1869. Era propiedad del gobierno egipcio, pero los accionistas de la empresa concesionaria, en su mayoría británicos y franceses, la explotaron hasta que Nasser la nacionalizó en julio de 1956 y provocó la crisis de Suez. La Convención de Constantinopla lo abre en paz y en guerra a todos los buques sin distinción de pabellón."
+    },
+    {
+     "titulo": "Precedentes antiguos",
+     "nivel": "hecho",
+     "texto": "La fuente recoge canales antiguos del Nilo al mar Rojo (atribuidos a Senusret II o Ramsés II, y a Necao II); el único completamente funcional fue el de Darío I."
+    },
+    {
+     "titulo": "Después de 1869",
+     "nivel": "hecho",
+     "texto": "Egipto cerró el canal tras la guerra de los Seis Días (5 de junio de 1967) y no lo reabrió hasta el 5 de junio de 1975. En 2015 se inauguró la ampliación («Nuevo Canal de Suez»: 35 km de ensanche de Ballah, de 49 a 97 barcos al día, unos 9 000 millones de dólares)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída la introducción y los precedentes; falta cómo se financió la compañía, la deuda egipcia y cómo entró el control británico. Una sola fuente."
     }
    ],
    "vista": "economia"
@@ -5800,6 +5918,58 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "asociacion-britanica-avance-ciencia-1831",
+   "tipo": "hecho",
+   "titulo": "Se funda la Asociación Británica para el Avance de la Ciencia (1831)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1831,
+    "fuente": "oficial",
+    "texto": "1831"
+   },
+   "resumen": "Sociedad de investigación del Reino Unido creada en 1831 para promover la ciencia y facilitar la interacción entre científicos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sociedad de investigación del Reino Unido creada en 1831 para promover la ciencia y facilitar la interacción entre científicos. Su primera reunión fue en York el 27 de septiembre de ese año.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asociación Británica para el Avance de la Ciencia",
+      "url": "https://es.wikipedia.org/wiki/Asociación_Británica_para_el_Avance_de_la_Ciencia",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "royal-society",
+     "nota": "Contrapunto de la Royal Society, que se la veía elitista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Fundación",
+     "nivel": "hecho",
+     "texto": "La fundó en 1831 William Vernon Harcourt, a sugerencia de Sir David Brewster, que era contrario a la actitud elitista y conservadora de la Royal Society. El primer encuentro se celebró en York el 27 de septiembre de 1831 y desde entonces las reuniones son anuales, en lugares elegidos en el encuentro anterior."
+    },
+    {
+     "titulo": "Evolución",
+     "nivel": "hecho",
+     "texto": "En las últimas décadas el mayor énfasis de la asociación está en el conocimiento público de la ciencia; su reunión anual, hoy llamada Festival de la Ciencia, es el mayor evento científico público del Reino Unido. Las memorias de las reuniones de 1877 a 1890 están digitalizadas en Gallica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente leída es breve. Faltan los debates científicos célebres de sus reuniones y su papel en la política científica. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "astronomos-chinos-eclipse-xi-he",
@@ -8626,9 +8796,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Seguir el dinero",
+     "titulo": "Fundación y naturaleza",
      "nivel": "hecho",
-     "texto": "Fue de capital privado hasta su nacionalización en 1974. Ha emitido el real, el escudo y, desde 1999, billetes de euro."
+     "texto": "Se fundó el 19 de noviembre de 1846 en Lisboa, de la fusión del Banco de Lisboa y la Companhia Confiança Nacional, como sociedad anónima. Fue de capital privado hasta su nacionalización en 1974."
+    },
+    {
+     "titulo": "Emisión y cargos",
+     "nivel": "hecho",
+     "texto": "Emitió los billetes oficiales: el real hasta 1911, el escudo hasta 1998 y el euro desde 1999; forma parte del Sistema Europeo de Bancos Centrales desde su creación en 1998. Antes de haber gobernadores había directores o presidentes de dirección, como Henrique de Barros Gomes y Libânio Ribeiro da Silva (1883-1886); el primer gobernador de la lista es António Augusto Pereira de Miranda (1887-1891)."
+    },
+    {
+     "titulo": "Funciones actuales",
+     "nivel": "hecho",
+     "texto": "Supervisión prudencial de las entidades de crédito, emisión de billetes de euro, regulación de los sistemas de pago y asesoramiento al gobierno."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Falta cómo se relacionó con el Estado y los bancos privados en el XIX y por qué se fusionaron los dos bancos. Una sola fuente."
     }
    ],
    "vista": "economia"
@@ -22928,14 +23113,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Superficie",
+     "titulo": "Por qué vendió Rusia",
      "nivel": "hecho",
-     "texto": "La fuente da 1 518 800 km². El precio y los motivos rusos no figuran en lo leído."
+     "texto": "Rusia pasaba por una situación financiera complicada y temía perder Alaska sin compensación en un conflicto con los británicos, que podrían tomar con facilidad una región tan difícil de defender. Alejandro II decidió vender; su ministro Eduard de Stoeckl negoció con Seward desde principios de marzo de 1867 y acabaron a las cuatro de la madrugada del 30 de marzo, por 7 200 000 dólares."
+    },
+    {
+     "titulo": "Argumentos en Estados Unidos",
+     "nivel": "hecho",
+     "texto": "La compra se llamó despectivamente «la locura de Seward», «la nevera de Seward» o «el parque de osos polares de Andrew Johnson». La impulsaron Seward y el presidente del Comité de Exteriores del Senado, Charles Sumner: Rusia había sido aliada de la Unión en la guerra civil y el Reino Unido, adversario abierto; además, con Alaska en manos estadounidenses, el territorio británico adyacente (hoy Canadá) quedaba flanqueado. Los diarios lo leyeron como un golpe a Inglaterra y Francia."
+    },
+    {
+     "titulo": "Ratificación y población",
+     "nivel": "hecho",
+     "texto": "El Senado ratificó el tratado el 9 de abril de 1867 por 37 votos a 2; el dinero tardó hasta julio de 1868 por la oposición de la Cámara (113 a 48). Sumner estimó unos 2 500 rusos y 8 000 aborígenes bajo la compañía rusa de pieles, repartidos en 23 puestos, y posiblemente 50 000 nativos fuera de su jurisdicción. Alaska celebra el Día de Seward el último lunes de marzo."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Leído solo hasta la ratificación; falta qué pasó después con la compañía de pieles y los intereses económicos en juego. La fuente da una fecha dudosa para el discurso de Sumner y no se usa. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -25914,14 +26109,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Su carácter",
+     "titulo": "Antecedentes",
      "nivel": "hecho",
-     "texto": "El orientalista Lionel Babicz la define como una unión de constitucionalismo y absolutismo para reforzar la unidad en torno al emperador."
+     "texto": "La Restauración Meiji restableció el poder político directo del emperador por primera vez en más de un milenio y abrió reformas basadas en modelos occidentales. Hasta entonces Japón no había tenido en la práctica ninguna constitución escrita: su sistema jurídico de inspiración china, el ritsuryō, databa del siglo VII."
+    },
+    {
+     "titulo": "Elaboración (1881-1889)",
+     "nivel": "hecho",
+     "texto": "Duró más de siete años y se hizo en el más estricto secreto; buscaba conciliar el régimen imperial de derecho divino con una monarquía constitucional. Itō Hirobumi presidió desde el 21 de octubre de 1881 la oficina que estudió los sistemas constitucionales y en 1882 encabezó una misión al extranjero. Según la fuente, descartaron la de Estados Unidos por demasiado liberal, la británica por dar demasiado poder al parlamento y la francesa por su tendencia al despotismo; les interesó la estructura legal alemana, sobre todo la prusiana. Se añadió el kokutai («política nacional») como justificación de la autoridad del emperador. El orientalista Lionel Babicz la define como «un matrimonio entre el constitucionalismo y el absolutismo» y su resultado como un texto ambiguo y contradictorio."
+    },
+    {
+     "titulo": "Promulgación y entrada en vigor",
+     "nivel": "hecho",
+     "texto": "Se promulgó el 11 de febrero de 1889 en una ceremonia presidida por el emperador Mutsuhito, el día en que desde 1873 se conmemoraba la ascensión del primer emperador, Jimmu, para enlazar la modernidad con los orígenes de la dinastía. Empezó con un acto privado ante los ancestros imperiales, descendientes de la diosa Amaterasu, y después en la Gran Sala del Palacio ante el cuerpo diplomático y la élite. La víspera fue apuñalado el ministro de Educación Mori Arinori, que murió al día siguiente. Rigió desde el 29 de noviembre de 1890 hasta el 2 de mayo de 1947."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Leída la parte hasta la promulgación; falta el contenido de los artículos, los poderes del emperador y la Dieta, y la reforma de 1947. Una sola fuente. La fecha de la ficha (1890) es la de entrada en vigor; la promulgación fue en 1889."
     }
    ],
    "vista": "politica"
@@ -44008,14 +44213,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Nombre",
+     "titulo": "Antecedentes",
      "nivel": "hecho",
-     "texto": "Se llama también segunda guerra de Schleswig."
+     "texto": "En 1863 la Confederación Germánica protestó porque el rey danés Cristián IX quiso incorporar a Dinamarca el ducado de Schleswig. El Protocolo de Londres de 1852 había dispuesto que Schleswig quedara unido a Holstein, ducado miembro de la Confederación. Bismarck, canciller de Prusia, convenció a Francisco José I de defender juntos el Protocolo: el acuerdo se firmó el 16 de enero de 1864. Después lanzó a Dinamarca un ultimátum para que aboliera en 48 horas la Constitución de noviembre; Copenhague lo rechazó y las tropas austriacas y prusianas cruzaron el Eider, frontera entre Schleswig y Holstein, el 1 de febrero de 1864."
+    },
+    {
+     "titulo": "La campaña",
+     "nivel": "hecho",
+     "texto": "Según la fuente, los daneses se fortificaron tras el Danevirke y Moltke, al obtener el mando supremo, conquistó Schleswig en cuatro días con una campaña relámpago que antes habían desoído los mandos operativos. En el mar la flota danesa logró una victoria táctica sobre los austriacos en Heligoland (9 de mayo de 1864), sin efecto en el resultado final."
+    },
+    {
+     "titulo": "El desenlace y sus consecuencias",
+     "nivel": "hecho",
+     "texto": "El Tratado de Viena del 30 de octubre de 1864 formalizó la cesión de Schleswig, Holstein y Lauenburgo. Por la Convención de Gastein (14 de agosto de 1865), Austria administró Holstein y Prusia, Schleswig y Lauenburgo. Unos 200 000 daneses pasaron a dominio alemán y la derrota dejó huella en la identidad danesa, que adoptó una política de neutralidad mantenida hasta la Primera Guerra Mundial. Bismarck entorpeció a propósito la administración austriaca de Holstein, y eso desembocó en la guerra austro-prusiana de 1866 (la «de las Siete Semanas»). La Paz de Praga prometió un plebiscito en el norte de Schleswig, que Prusia y Austria anularon en 1878. Hoy el territorio es el estado alemán de Schleswig-Holstein."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+     "texto": "Leído un solo artículo; las fechas de la guerra y del desenlace no cuadran del todo dentro de la propia fuente (derrota «en agosto», tratado en octubre). Falta una segunda fuente y el papel de las potencias que no intervinieron."
     }
    ],
    "vista": "politica"
@@ -51132,6 +51347,196 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "institucion-smithsonian-1846",
+   "tipo": "hecho",
+   "titulo": "Se crea la Institución Smithsonian (1846)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1846,
+    "fuente": "oficial",
+    "texto": "10 de agosto de 1846"
+   },
+   "resumen": "Organización estadounidense de investigación científica creada por el Gobierno de Estados Unidos el 10 de agosto de 1846, que reúne museos, bibliotecas, centros de investigación, monumentos y un zoológico, sobre todo en Washington D.C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Organización estadounidense de investigación científica creada por el Gobierno de Estados Unidos el 10 de agosto de 1846, que reúne museos, bibliotecas, centros de investigación, monumentos y un zoológico, sobre todo en Washington D.C.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Institución Smithsonian",
+      "url": "https://es.wikipedia.org/wiki/Institución_Smithsonian",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "academia-nacional-ciencias-eeuu-1863",
+     "nota": "Otra institución científica federal de Estados Unidos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El legado",
+     "nivel": "hecho",
+     "texto": "Se fundó para el «aumento y difusión» del conocimiento con fondos legados a Estados Unidos por el científico británico James Smithson (1765-1829), que nunca visitó el país. Su testamento decía que, si su sobrino Henry James Hungerford moría sin herederos, el patrimonio iría a Estados Unidos para crear una fundación con ese fin. El sobrino murió en 1835 sin herederos y el presidente Andrew Jackson informó al Congreso del legado: 104 960 soberanos de oro, unos 500 000 dólares de la época."
+    },
+    {
+     "titulo": "Fundación",
+     "nivel": "hecho",
+     "texto": "Tras un debate sobre si el Gobierno federal podía aceptar el legado, el Congreso lo aceptó y se comprometió a invertirlo; ocho años después aprobó el acta que constituía la institución, el 10 de agosto de 1846."
+    },
+    {
+     "titulo": "Hoy",
+     "nivel": "hecho",
+     "texto": "Tiene museos, bibliotecas, centros de investigación y zoológico, alianzas con más de 200 instituciones y presencia en 47 estados, Puerto Rico y Panamá; recibe unos 30 millones de visitantes al año y un presupuesto de unos 1 250 millones de dólares, de los que unos 800 vienen del Congreso."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída la introducción y el comienzo de la historia; falta el debate parlamentario y sus primeros directores. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "instituto-monroe-1978",
+   "tipo": "hecho",
+   "titulo": "Se funda el Instituto Monroe (1978)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1978,
+    "fuente": "oficial",
+    "texto": "1978"
+   },
+   "resumen": "Organización con sede en Faber (Virginia, EE. UU.), fundada por Robert Monroe en 1978, dedicada a la educación y la investigación de la conciencia humana, sobre todo las experiencias fuera del cuerpo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El Instituto Monroe (The Monroe Institute, TMI) es una organización con sede en Faber (Virginia, EE. UU.) dedicada a la divulgación, la educación y la investigación de la conciencia humana, en especial las experiencias fuera del cuerpo. Lo fundó Robert Monroe en 1978 y sigue funcionando: las dos fuentes consultadas lo describen en presente. Su técnica central es el Hemi-Sync, un audio con sonidos binaurales cuyos beneficios la comunidad científica no ha contrastado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Instituto Monroe",
+      "url": "https://es.wikipedia.org/wiki/Instituto_Monroe",
+      "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (en): Robert Monroe",
+      "url": "https://en.wikipedia.org/wiki/Robert_Monroe",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "robert-monroe",
+     "nota": "Su fundador."
+    },
+    {
+     "id": "jacobo-grinberg",
+     "nota": "Hipótesis de Nexus: mismo campo (estudio de la conciencia con registros de laboratorio y estados alterados). Las fuentes leídas no documentan contacto entre ambos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué es",
+     "nivel": "hecho",
+     "texto": "Se compone de varios edificios en 300 acres al sur de Charlottesville (Virginia). Más de 20 000 personas habían pasado por su programa residencial en sus primeros treinta años. Declara una política sin dogma religioso, político o social. La Wikipedia en español pone en duda con «cita requerida» que no tenga ánimo de lucro."
+    },
+    {
+     "titulo": "Hemi-Sync y programas",
+     "nivel": "hecho",
+     "texto": "Enseña técnicas basadas en audio para explorar estados de conciencia que normalmente no se alcanzan en vigilia. En su laboratorio los provoca con el Hemi-Sync, en un recinto blindado y con privación sensorial, midiendo temperatura y respuesta galvánica de la piel. Según la fuente en inglés, el Hemi-Sync parte de un hallazgo de 1839: al oír dos frecuencias, el cerebro produce una tercera, la diferencia; sus cintas «Gateway», «Guidelines» y «Lifeline» se basan en eso. Tiene un programa de afiliados profesionales."
+    },
+    {
+     "titulo": "Resultados y críticas",
+     "nivel": "hecho",
+     "texto": "La fuente dice que estudios controlados indican que sus técnicas sirven como analgésico y pueden acortar estancias hospitalarias. También recoge que hay quien ve connotaciones pseudocientíficas, en concreto en las ondas binaurales, cuyos beneficios no han sido contrastados por la comunidad científica."
+    },
+    {
+     "titulo": "Inteligencia militar de EE. UU.",
+     "nivel": "hecho",
+     "texto": "En 1994 The Wall Street Journal confirmó, por boca del ex director del Mando de Inteligencia y Seguridad del Ejército de EE. UU., que se envió personal al instituto para investigar en 1978 y 1983; la CIA elaboró después un informe con la información obtenida. La fuente no explica qué buscaban ni qué concluyeron."
+    },
+    {
+     "titulo": "Relación con Jacobo Grinberg",
+     "nivel": "hipotesis",
+     "texto": "Hipótesis de Nexus, no hecho: Grinberg y el Instituto Monroe trabajan el mismo terreno (conciencia, estados alterados, registro con aparatos). Ni el artículo del Instituto ni el de Robert Monroe nombran a Grinberg, y la ficha de Grinberg no cita a Monroe. Si hay contacto, colaboración o influencia entre ambos, falta la fuente; no se afirma."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Falta la web oficial del instituto (programas actuales, estado de su actividad en 2026) y la lectura del informe de la CIA. Una sola fuente principal."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "instituto-pasteur-1887",
+   "tipo": "hecho",
+   "titulo": "Se funda el Instituto Pasteur (1887)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1887,
+    "fuente": "oficial",
+    "texto": "4 de junio de 1887"
+   },
+   "resumen": "Fundación francesa sin ánimo de lucro para prevenir y tratar enfermedades, sobre todo infecciosas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fundación francesa sin ánimo de lucro para prevenir y tratar enfermedades, sobre todo infecciosas. Se fundó el 4 de junio de 1887 por suscripción nacional y se inauguró el 14 de noviembre de 1888, con Louis Pasteur como fundador y primer director.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Instituto Pasteur",
+      "url": "https://es.wikipedia.org/wiki/Instituto_Pasteur",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "louis-pasteur",
+     "nota": "Fundador y primer director."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Fundación",
+     "nivel": "hecho",
+     "texto": "Se financió con una suscripción nacional. Su nombre alude a Louis Pasteur, que desarrolló el suero antirrábico."
+    },
+    {
+     "titulo": "Resultados que cita la fuente",
+     "nivel": "hecho",
+     "texto": "Contribuyó al control de la difteria, el tétanos, la tuberculosis, la poliomielitis, la gripe y la fiebre amarilla, y fue el primer laboratorio que aisló el VIH. Diez de sus científicos recibieron el Nobel de Fisiología o Medicina, de Laveran (1907) a Montagnier y Barré-Sinoussi (2008)."
+    },
+    {
+     "titulo": "Red",
+     "nivel": "hecho",
+     "texto": "La Red Internacional de Institutos Pasteur agrupa 30 instituciones en 27 países."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Falta cómo se recaudaron los fondos y quién financió; para entender la controversia Béchamp frente a Pasteur ver [[controversia-bechamp-pasteur]]. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "instituto-tavistock",
@@ -72777,6 +73182,48 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "real-sociedad-astronomica-1820",
+   "tipo": "hecho",
+   "titulo": "Se funda la Sociedad Astronómica de Londres, luego Real Sociedad Astronómica (1820)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1820,
+    "fuente": "oficial",
+    "texto": "1820"
+   },
+   "resumen": "Nació en 1820 como Astronomical Society of London para apoyar la investigación astronómica y pasó a llamarse Royal Astronomical Society en 1831, cuando Guillermo IV la declaró «real».",
+   "segun": [],
+   "oficial": {
+    "resumen": "Nació en 1820 como Astronomical Society of London para apoyar la investigación astronómica y pasó a llamarse Royal Astronomical Society en 1831, cuando Guillermo IV la declaró «real».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Real Sociedad Astronómica",
+      "url": "https://es.wikipedia.org/wiki/Real_Sociedad_Astronómica",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Datos de la fuente",
+     "nivel": "hecho",
+     "texto": "La primera persona nombrada para presidirla fue William Herschel, descubridor de Urano, aunque nunca llegó a presidir una reunión. Se abrió a las mujeres por primera vez en 1915. Hoy es la organización británica adherida a la Unión Astronómica Internacional; sus socios son los «fellows» (FRAS) y organiza una reunión mensual en Londres."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Leída solo la introducción: faltan los motivos de su creación, sus primeros trabajos y su relación con la astrología, que en 1820 ya estaba apartada de la astronomía académica. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "rebelion-alemania-contra-imperio-xvi",
    "tipo": "hecho",
    "titulo": "Rebelión de gobernadores de Alemania contra el imperio (siglo XVI)",
@@ -73073,14 +73520,24 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "El detonante",
+     "titulo": "Origen",
      "nivel": "hecho",
-     "texto": "Obras forzosas, impuestos y multas para enriquecer al magistrado."
+     "texto": "Antes de 1894 la sociedad coreana vivía una cadena de revueltas campesinas: la Guerra de Gwanseo (1811-1812) y la de Imsul (1862), con 71 pueblos alzados a la vez y especial dureza en Jeolla. En 1894 el magistrado de Gobu, Jo Byeonggap, impuso leyes opresivas y obligó a los campesinos a construir embalses para enriquecerse con impuestos y multas. En marzo se alzaron bajo Jeon Bongjun y Kim Gaenam."
+    },
+    {
+     "titulo": "Desarrollo",
+     "nivel": "hecho",
+     "texto": "La revuelta de Gobu fue reprimida; en abril Jeon reunió un ejército, retomó Gobu, derrotó a las fuerzas del gobierno en el paso de Hwangto y el río Hwangryong y tomó Jeonju. En mayo firmaron una tregua y crearon agencias, los Jibgangso, que administraban las zonas rebeldes. El gobierno pidió ayuda a la dinastía Qing y envió más de 2 700 soldados; Japón, que no fue informado como prometía la Convención de Tientsin, intervino y estalló la primera guerra sino-japonesa."
+    },
+    {
+     "titulo": "Fin",
+     "nivel": "hecho",
+     "texto": "Ante el dominio japonés creciente, en octubre se formó un ejército de coalición del norte y el sur (de 25 000 a 200 000 según los registros) que atacó Gongju y fue derrotado en Ugeumchi y Taein. La lucha duró hasta la primavera de 1895 y la mayoría de los líderes fueron ahorcados en marzo."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "El desenlace no figura en lo leído; falta completarlo."
+     "texto": "Falta la doctrina Donghak (solo leída la introducción) y la lectura de la guerra sino-japonesa; la fuente da una horquilla enorme para el ejército rebelde. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -78220,6 +78677,58 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "royal-geographical-society-1830",
+   "tipo": "hecho",
+   "titulo": "Se funda la Sociedad Geográfica de Londres, luego Royal Geographical Society (1830)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1830,
+    "fuente": "oficial",
+    "texto": "1830"
+   },
+   "resumen": "Institución británica fundada en 1830 como Geographical Society of London para el desarrollo de la ciencia geográfica, bajo el patronazgo de Guillermo IV.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Institución británica fundada en 1830 como Geographical Society of London para el desarrollo de la ciencia geográfica, bajo el patronazgo de Guillermo IV. La reina Victoria le concedió el título de «real» en 1859.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Royal Geographical Society",
+      "url": "https://es.wikipedia.org/wiki/Royal_Geographical_Society",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "Miembro destacado según la fuente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Fundación y absorciones",
+     "nivel": "hecho",
+     "texto": "Absorbió la Association for Promoting the Discovery of the Interior Parts of Africa (la African Association, fundada por Sir Joseph Banks en 1788), el Raleigh Club y la Palestine Association, integrada en 1834. Entre los fundadores figuran Sir John Barrow, Sir John Franklin y Francis Beaufort."
+    },
+    {
+     "titulo": "Expediciones",
+     "nivel": "hecho",
+     "texto": "La fuente cita entre quienes apoyaron o participaron a Darwin, David Livingstone, Richard Francis Burton, John Hanning Speke, Henry Morton Stanley, Robert Falcon Scott, Ernest Shackleton y Edmund Hillary. Desde mediados del XIX hasta la Primera Guerra Mundial, las expediciones que patrocinó eran portada de los diarios y se buscaba la opinión de sus presidentes."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Falta cuánto del apoyo era científico y cuánto interés imperial o comercial: la fuente no lo trata. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "royal-society",
    "tipo": "hecho",
    "titulo": "Royal Society",
@@ -81744,6 +82253,105 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "sociedad-geologica-de-londres-1807",
+   "tipo": "hecho",
+   "titulo": "Se funda la Sociedad Geológica de Londres (1807)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1807,
+    "fuente": "oficial",
+    "texto": "1807"
+   },
+   "resumen": "Sociedad científica británica fundada en 1807, la sociedad geológica más antigua del mundo y la más extensa de Europa, con sede en Burlington House (Londres) desde 1874.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sociedad científica británica fundada en 1807, la sociedad geológica más antigua del mundo y la más extensa de Europa, con sede en Burlington House (Londres) desde 1874.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sociedad Geológica de Londres",
+      "url": "https://es.wikipedia.org/wiki/Sociedad_Geológica_de_Londres",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Origen",
+     "nivel": "hecho",
+     "texto": "Su precedente es la Sociedad Askesian, un club de debate para pensadores y científicos fundado en Londres en 1796. Entre los fundadores están William Babington, Humphry Davy y George Greenough. En 1831 creó la Medalla Wollaston, premio anual a quienes contribuyen al conocimiento científico."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente da una licencia real en 1805, anterior a la fundación, y no se usa. Falta su papel en los debates sobre catastrofismo y uniformismo. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "sociedad-investigacion-psiquica-1882",
+   "tipo": "hecho",
+   "titulo": "Se funda la Sociedad para la Investigación Psíquica (1882)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1882,
+    "fuente": "oficial",
+    "texto": "20 de febrero de 1882"
+   },
+   "resumen": "La Society for Psychical Research se constituyó formalmente en Londres el 20 de febrero de 1882, con el filósofo Henry Sidgwick como primer presidente, para estudiar con método académico fenómenos psíquicos o paranormales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Society for Psychical Research se constituyó formalmente en Londres el 20 de febrero de 1882, con el filósofo Henry Sidgwick como primer presidente, para estudiar con método académico fenómenos psíquicos o paranormales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Society for Psychical Research",
+      "url": "https://en.wikipedia.org/wiki/Society_for_Psychical_Research",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "helena-blavatsky",
+     "nota": "Coetánea de la Sociedad Teosófica (1875); la fuente no las relaciona."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Origen",
+     "nivel": "hecho",
+     "texto": "Salió de una conversación entre el periodista Edmund Rogers y el físico William F. Barrett en otoño de 1881. Una conferencia de los días 5 y 6 de enero de 1882, en la sede de la Asociación Nacional de Espiritistas británica, propuso la fundación. Formaron el comité Barrett, Rogers, Stainton Moses, Charles Massey, Edmund Gurney, Hensleigh Wedgwood y Frederic Myers."
+    },
+    {
+     "titulo": "Qué se propuso",
+     "nivel": "hecho",
+     "texto": "Se presenta como la primera organización de su tipo y afirma tratar estos problemas «sin prejuicio» y con el espíritu de investigación exacta de la ciencia; no sostiene opiniones corporativas. Estudió hipnotismo, disociación, transmisión del pensamiento, mediumnidad, fenómenos de Reichenbach, apariciones y sesiones. Myers acuñó el término «telepatía»."
+    },
+    {
+     "titulo": "Miembros",
+     "nivel": "hecho",
+     "texto": "Entre los primeros: Mary Everest Boole (la primera mujer, que dejó la sociedad a los seis meses), el químico William Crookes, el físico Oliver Lodge, Charles Richet y el psicólogo William James."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Es la propia descripción de la sociedad: falta cómo la recibió la ciencia de la época y qué se comprobó. No se entra en si los fenómenos existen: es tema abierto. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "society-for-scientific-exploration",
@@ -109390,7 +109998,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Jacobo Grinberg-Zylberbaum (Ciudad de México, 1946 – desaparecido en 1994), psicólogo mexicano, investigador de la UNAM. Estudió la relación entre cerebro y conciencia; desapareció en diciembre de 1994.",
+    "resumen": "Jacobo Grinberg-Zylberbaum (Ciudad de México, 12-12-1946 – desaparecido desde el 8-12-1994), neurofisiólogo y psicólogo mexicano, investigador de la UNAM. Estudió el chamanismo, la conciencia, la telepatía y la meditación, y formuló la teoría sintérgica; la comunidad científica lo criticó. Desapareció en diciembre de 1994 y el caso se cerró en 1996.",
     "fuentes": [
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
@@ -109409,9 +110017,50 @@ window.CRONO = {
     {
      "id": "potencial-transferido-grinberg",
      "nota": ""
+    },
+    {
+     "id": "instituto-monroe-1978",
+     "nota": "Hipótesis de Nexus: mismo campo de estudio; sin contacto documentado en las fuentes."
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Biografía",
+     "nivel": "hecho",
+     "texto": "Nació en Ciudad de México el 12 de diciembre de 1946, de familia judía de ascendencia europea. Según la fuente, decidió estudiar la mente a los doce años, cuando su madre murió de un tumor cerebral maligno. Estudió psicología en la UNAM; en 1963 pasó un año en un kibutz de Israel y conoció las enseñanzas cabalísticas en Safed. En 1970 fue a Nueva York a estudiar psicofisiología en el Brain Research Institute y se doctoró con una investigación sobre los efectos electrofisiológicos de los estímulos geométricos en el cerebro."
+    },
+    {
+     "titulo": "Laboratorios e instituto",
+     "nivel": "hecho",
+     "texto": "De vuelta en México fundó un laboratorio de psicofisiología en la Universidad Anáhuac y, a finales de los setenta, otro en la UNAM. En 1987 fundó el Instituto Nacional para el Estudio de la Conciencia (INPEC), financiado por la UNAM y el Conacyt, donde publicó varios de sus libros. Según la fuente escribió más de 50 artículos y 54 libros sobre actividad cerebral, brujería, chamanismo, telepatía y meditación."
+    },
+    {
+     "titulo": "Método y críticas",
+     "nivel": "hecho",
+     "texto": "Dijo aplicar el método científico al estudio del chamanismo para entender el «mundo mágico» e intentó cambiar la forma de entender la relación entre ciencia y conciencia. Su trabajo pretendía exhibir bases científicas para la telepatía y otras disciplinas esotéricas, y la comunidad científica lo criticó por ello."
+    },
+    {
+     "titulo": "La teoría sintérgica",
+     "nivel": "tesis",
+     "texto": "Tesis de Grinberg: existe un continuo espacio-energético del que el ser humano común solo percibe una parte, y esa parte es lo que llamamos «realidad»; con ella intenta responder a cómo se crea la experiencia. Nació de su trabajo con Bárbara Guerrero, «Pachita», curandera mexicana que hacía cirugía psíquica: tras seguirla alrededor de un año, concluyó que su capacidad de sanar venía de dos realidades, un campo neuronal que rodea el cerebro y una red espacio-temporal. Lo recogió en los libros «Pachita» y «Chamanes de México»; «El cerebro consciente» se tradujo a siete idiomas. Ver [[cirugias-psiquicas-pachita]] y [[potencial-transferido-grinberg]]."
+    },
+    {
+     "titulo": "La desaparición",
+     "nivel": "hecho",
+     "texto": "Desaparece desde el 8 de diciembre de 1994. El 12 de diciembre su familia preparó una fiesta por su cumpleaños 48 y no apareció; al principio no extrañó porque solía viajar sin avisar. La familia dio aviso a las autoridades en mayo de 1995 y se creó una fiscalía especial. Había anunciado un viaje al Tíbet, pero la investigación dijo que nunca había salido del país. En 1996 se cerró el caso. En 2023 circuló en redes que habría asumido otra identidad como el místico Shiva Shambho; su hermano Ari Telch lo descartó. Lo que pasó sigue sin saberse."
+    },
+    {
+     "titulo": "Legado",
+     "nivel": "hecho",
+     "texto": "Penguin Random House reeditó sus obras en 2024 y Netflix estrenó en 2020 el documental «El secreto del doctor Grinberg» sobre su desaparición."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Tema abierto: qué le ocurrió. La teoría sintérgica y las cirugías psíquicas no se dan por comprobadas; el potencial transferido (1994) se anota aparte. Falta una fuente primaria de sus libros y un segundo artículo sobre su trayectoria."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -123601,6 +124250,10 @@ window.CRONO = {
     {
      "id": "psincronologia",
      "nota": ""
+    },
+    {
+     "id": "instituto-monroe-1978",
+     "nota": "El instituto que fundó."
     }
    ],
    "estado": "aprobado",
