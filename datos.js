@@ -113,6 +113,263 @@ window.CRONO = {
    "pregunta_nivel": "hipótesis de Nexus"
   }
  ],
+ "epocas_espana": [
+  {
+   "id": "colonizaciones",
+   "nombre": "Pueblos prerromanos y colonizaciones",
+   "desde": -1103,
+   "hasta": -217,
+   "criterio": "De la fundación de Gadir, que la tradición data en 1104 a. C. (sin base arqueológica hasta siglos después), al desembarco romano en la segunda guerra púnica (218 a. C.).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Qué metales y rutas buscaban fenicios, griegos y cartagineses en la península?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "hispania-romana",
+   "nombre": "Hispania romana",
+   "desde": -217,
+   "hasta": 412,
+   "criterio": "De la segunda guerra púnica (218 a. C.) a la llegada de los visigodos (412).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién se quedó las minas y las tierras de Hispania?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "reino-visigodo",
+   "nombre": "Reino visigodo",
+   "desde": 412,
+   "hasta": 711,
+   "criterio": "De la llegada de los visigodos (412) a la conquista musulmana y Guadalete (711).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Qué papel tuvo la Iglesia en el poder visigodo?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "edad-media",
+   "nombre": "Al-Ándalus y reinos cristianos",
+   "desde": 711,
+   "hasta": 1469,
+   "criterio": "De la conquista musulmana (711) a la boda de Isabel y Fernando (1469); la Reconquista, desde Covadonga (hacia 722), culmina en Granada (1492).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién financió la Reconquista y quién se quedó la tierra ganada?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "reyes-catolicos",
+   "nombre": "Reyes Católicos",
+   "desde": 1469,
+   "hasta": 1516,
+   "criterio": "De la boda de Isabel y Fernando (1469) a la llegada de Carlos I (1516) (límite convencional: la fuente no lo fija en lo leído).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién pagó Granada y las Indias, y quién cobró?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "austrias-mayores",
+   "nombre": "Austrias mayores",
+   "desde": 1516,
+   "hasta": 1598,
+   "criterio": "De Carlos I (1516) a la muerte de Felipe II (1598) (límite convencional: la fuente no lo fija en lo leído); Felipe II une la península en 1580.",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿A dónde fue la plata de América?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "austrias-menores",
+   "nombre": "Austrias menores",
+   "desde": 1598,
+   "hasta": 1700,
+   "criterio": "De Felipe III (1598) (límite convencional: la fuente no lo fija en lo leído) a la muerte de Carlos II, con la que se extingue la casa de Austria (1700).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién se benefició de la decadencia de la Monarquía?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "borbones-ilustracion",
+   "nombre": "Borbones e Ilustración",
+   "desde": 1700,
+   "hasta": 1808,
+   "criterio": "De la llegada de los Borbones y la guerra de sucesión (1700) al levantamiento del 2 de mayo (1808).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Qué ganaron Francia e Inglaterra con el cambio de dinastía?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "independencia-fernando-vii",
+   "nombre": "Guerra de la Independencia y Fernando VII",
+   "desde": 1808,
+   "hasta": 1833,
+   "criterio": "Del 2 de mayo de 1808 a la muerte de Fernando VII (1833); la fuente da 1813 y 1814 para el final de la guerra.",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién pagó la guerra contra Napoleón y qué cobró después?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "isabel-ii",
+   "nombre": "Reinado de Isabel II",
+   "desde": 1833,
+   "hasta": 1868,
+   "criterio": "Título de la sección de la fuente: 1833-1868.",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién se quedó los bienes desamortizados?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "sexenio",
+   "nombre": "Sexenio Democrático",
+   "desde": 1868,
+   "hasta": 1874,
+   "criterio": "Título de la sección de la fuente: 1868-1874; termina con el pronunciamiento de Martínez Campos (1874).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién trajo a Amadeo y quién lo dejó caer?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "restauracion",
+   "nombre": "Restauración borbónica",
+   "desde": 1874,
+   "hasta": 1931,
+   "criterio": "Del pronunciamiento de Martínez Campos (1874) a la proclamación de la Segunda República (1931); dentro, la dictadura de Primo de Rivera (13-9-1923 a 1930).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Qué oligarquías sostenían el turno de partidos?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "segunda-republica",
+   "nombre": "Segunda República",
+   "desde": 1931,
+   "hasta": 1936,
+   "criterio": "Del 14 de abril de 1931 al comienzo de la guerra civil (17-7-1936).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Qué poderes perdían con la República?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "guerra-civil",
+   "nombre": "Guerra civil",
+   "desde": 1936,
+   "hasta": 1939,
+   "criterio": "Del 17 de julio de 1936 al 1 de abril de 1939.",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién financió cada bando?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "franquismo",
+   "nombre": "Franquismo",
+   "desde": 1939,
+   "hasta": 1975,
+   "criterio": "De la victoria de 1939 a la muerte de Franco (20-11-1975).",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Qué familias y bancos crecieron con la dictadura?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "transicion",
+   "nombre": "Transición",
+   "desde": 1975,
+   "hasta": 1982,
+   "criterio": "Título de la sección de la fuente: 1975-1982; la Constitución se aprueba en 1978.",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién diseñó la Transición y quién quedó fuera?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  },
+  {
+   "id": "democracia",
+   "nombre": "Historia reciente",
+   "desde": 1982,
+   "hasta": 2026,
+   "criterio": "Título de la sección de la fuente: 1982 hasta hoy.",
+   "nivel": "convención historiográfica",
+   "pregunta": "¿Quién decide hoy: Madrid, Bruselas o los mercados?",
+   "pregunta_nivel": "hipótesis de Nexus",
+   "fuente": {
+    "titulo": "Wikipedia (es): Historia de España",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+    "consultado": "2026-12-09"
+   }
+  }
+ ],
  "controversias": [
   {
    "id": "terreno-germen",
@@ -1852,6 +2109,78 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "abdicaciones-de-bayona-1808",
+   "tipo": "hecho",
+   "titulo": "Las abdicaciones de Bayona (1808)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1808,
+    "fuente": "oficial",
+    "texto": "5-6 de mayo de 1808"
+   },
+   "resumen": "Carlos IV y Fernando VII ceden la corona de España a Napoleón, que la da a su hermano José.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Renuncias de Fernando VII y de Carlos IV a la corona española ante Napoleón, en Bayona, los días 5 y 6 de mayo de 1808; después Napoleón nombró rey a su hermano José Bonaparte. Se consideran forzadas, aunque algunos historiadores señalan que ni el padre ni el hijo estuvieron a la altura de la presión.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Abdicaciones de Bayona",
+      "url": "https://es.wikipedia.org/wiki/Abdicaciones_de_Bayona",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Recibe la corona y la da a su hermano."
+    },
+    {
+     "id": "motin-de-aranjuez-1808",
+     "nota": "Crisis anterior."
+    },
+    {
+     "id": "dos-de-mayo-1808",
+     "nota": "Estalla mientras la familia real está en Bayona."
+    },
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Consecuencia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Napoleón desconfiaba de su aliado desde Trafalgar. El tratado de Fontainebleau (1807) le permitió meter tropas en España para conquistar Portugal; entre diciembre de 1807 y marzo de 1808 entraron más cuerpos y ocuparon Pamplona y Barcelona. Llegó a proponer quedarse con las provincias al norte del Ebro. Según Artola, citado por la fuente, el motín de Aranjuez le decidió a sustituir a los Borbones por su familia."
+    },
+    {
+     "titulo": "El viaje",
+     "nivel": "hecho",
+     "texto": "Fernando salió de Madrid el 10 de abril, dejando una Junta de Gobierno presidida por su tío Antonio Pascual. En el camino Urquijo le avisó de que Napoleón quería acabar con los Borbones, pero siguió y cruzó desde Vitoria el 19 de abril. Carlos IV, por su parte, había escrito a Napoleón que su abdicación en Aranjuez fue forzada. La Junta de Madrid se quejaba de que las tropas francesas agotaban el erario."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "José I dejó Madrid tras la derrota de Bailén. El Consejo de Castilla declaró nulas las renuncias y proclamó rey a Fernando el 24 de agosto de 1808."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo en la parte resumida: las pensiones y rentas que Napoleón prometió a Carlos IV, María Luisa, Godoy y Fernando, y si se pagaron. Las fechas exactas de cada renuncia varían dentro de la fuente. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "abolicion-de-la-esclavitud-en-brasil-1888",
    "tipo": "hecho",
    "titulo": "Brasil abole la esclavitud: la Ley Áurea (1888)",
@@ -3323,6 +3652,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1986,
     "fuente": "oficial",
@@ -3636,6 +3968,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1053,
     "aprox": true
@@ -5003,6 +5338,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1588,
     "fuente": "oficial",
@@ -5860,6 +6198,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1479,
     "hasta": 1750,
@@ -6911,6 +7252,9 @@ window.CRONO = {
    "titulo": "Atentados del 11M en Madrid (2004)",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 2004,
     "texto": "11 de marzo de 2004"
@@ -7988,6 +8332,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1782,
     "fuente": "oficial",
@@ -10230,6 +10577,9 @@ window.CRONO = {
    "titulo": "Banco Santander",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1857,
     "fuente": "oficial"
@@ -10791,6 +11141,9 @@ window.CRONO = {
    "titulo": "Barcelona pasa a los francos (801)",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 801,
     "fuente": "oficial"
@@ -10938,6 +11291,65 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "batalla-de-bailen-1808",
+   "tipo": "hecho",
+   "titulo": "La batalla de Bailén (1808)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1808,
+    "fuente": "oficial",
+    "texto": "19 de julio de 1808"
+   },
+   "resumen": "Primera derrota de un ejército napoleónico en campo abierto: el general Dupont capitula ante el ejército de Andalucía.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla librada en julio de 1808 cerca de Bailén (Jaén), en la que el ejército de Andalucía, con Castaños como general en jefe y Reding al mando en el campo, derrotó y obligó a capitular a la columna francesa del general Dupont. Fue la primera derrota de un ejército napoleónico en campo abierto.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Bailén",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Bail%C3%A9n",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Primera gran victoria española."
+    },
+    {
+     "id": "abdicaciones-de-bayona-1808",
+     "nota": "José I deja Madrid tras la batalla."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo se formó el ejército",
+     "nivel": "hecho",
+     "texto": "Las juntas de Sevilla y Granada, con Saavedra, reclutaron dos ejércitos para cerrar Sierra Morena; más de la mitad del ejército de Andalucía, unos 17 000 hombres, eran voluntarios. Dupont había bajado desde Madrid y saqueado Valdepeñas y Córdoba."
+    },
+    {
+     "titulo": "La batalla",
+     "nivel": "hecho",
+     "texto": "Reding atacó Mengíbar el 15 de julio y Dupont se replegó hacia Andújar y luego hacia Bailén para unirse a Vedel; allí chocó con las tropas españolas desplegadas en media luna. La ficha técnica da 22 000 franceses y 29 770 españoles, y 17 635 franceses prisioneros."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fecha varía dentro de la fuente (19 de julio en la entrada, 18 en el texto, 18-22 en la ficha técnica) y las fuerzas españolas también (unos 20 000 en el texto). Que muchos prisioneros acabaran en la isla de Cabrera pese a lo pactado solo se leyó resumido. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "batalla-de-kulikovo-1380",
@@ -11140,6 +11552,65 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Cuantías de los subsidios."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-vitoria-1813",
+   "tipo": "hecho",
+   "titulo": "La batalla de Vitoria (1813)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1813,
+    "fuente": "oficial",
+    "texto": "21 de junio de 1813"
+   },
+   "resumen": "Wellington derrota al ejército de José Bonaparte; los franceses se retiran de casi toda España.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla del 21 de junio de 1813 cerca de Vitoria (Álava), en la que las fuerzas aliadas de Wellington, con contingentes británicos, portugueses y españoles, derrotaron al ejército del rey José Bonaparte. Supuso la retirada francesa de la mayor parte de España.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Vitoria",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Vitoria",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Batalla decisiva."
+    },
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Derrota de su hermano José."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antes",
+     "nivel": "hecho",
+     "texto": "Tras Arapiles los aliados entraron en Madrid y volvieron a salir en 1812. En 1813 Wellington avanzó y los franceses abandonaron Toledo (13 de abril), Madrid (27 de mayo) y Valladolid (4 de junio), y se concentraron en la Llanada alavesa."
+    },
+    {
+     "titulo": "Fuerzas y bajas",
+     "nivel": "hecho",
+     "texto": "Según la ficha técnica, 60 000-65 000 franceses con 150 cañones frente a 80 000 aliados (35 000 británicos, 25 000 portugueses y 20 000 españoles). Los franceses perdieron unos 5 000 muertos o heridos, 3 000 prisioneros, 143 cañones y todo el tren de bagajes; los aliados, 5 158 muertos o heridos. Los suministros británicos llegaban por Santander."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las cifras de la ficha técnica no coinciden con otras de la misma página, que tiene una etiqueta de fuentes poco fiables. El destino del botín del rey José (cuadros regalados a Wellington) solo se leyó resumido. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -11483,6 +11954,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1724,
     "hasta": 1737
@@ -12488,6 +12962,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1838
    },
@@ -14209,6 +14686,9 @@ window.CRONO = {
    "titulo": "Campaña de Carlomagno en Hispania y Roncesvalles (778)",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 778,
     "fuente": "oficial"
@@ -15177,6 +15657,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1301,
     "aprox": true,
@@ -15421,6 +15904,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1700,
     "aprox": true,
@@ -15612,6 +16098,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1503,
     "fuente": "oficial",
@@ -16797,6 +17286,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1445,
     "texto": "desde 1445",
@@ -16858,6 +17350,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1368,
     "texto": "1368 (condado); ducado desde 1479",
@@ -17130,6 +17625,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1562,
     "texto": "desde 1562",
@@ -20119,6 +20617,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1545,
     "fuente": "oficial",
@@ -20430,6 +20931,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1823,
     "fuente": "oficial",
@@ -21646,6 +22150,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1492
    },
@@ -25829,6 +26336,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "ideales-sociales",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1812,
     "fuente": "oficial",
@@ -25959,6 +26469,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1978,
     "fuente": "oficial",
@@ -28369,6 +28882,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1939,
     "fuente": "oficial"
@@ -29812,6 +30328,66 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "decretos-de-nueva-planta-1707",
+   "tipo": "hecho",
+   "titulo": "Los decretos de Nueva Planta (1707-1716)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1707,
+    "hasta": 1716,
+    "fuente": "oficial",
+    "texto": "29 de junio de 1707 – 16 de enero de 1716"
+   },
+   "resumen": "Felipe V suprime los fueros de Valencia, Aragón, Mallorca y Cataluña y los somete a las leyes de Castilla.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Reales cédulas de Felipe V, promulgadas entre 1707 y 1716, que abolieron los fueros e instituciones propias de Valencia y Aragón (29-6-1707), Mallorca (28-11-1715) y Cataluña (16-1-1716), reinos que habían apoyado al archiduque Carlos en la guerra de sucesión. Sustituyeron la monarquía compuesta de los Austrias por un modelo basado en las leyes de Castilla.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Decretos de Nueva Planta",
+      "url": "https://es.wikipedia.org/wiki/Decretos_de_Nueva_Planta",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-v",
+     "nota": "Rey que los promulgó."
+    },
+    {
+     "id": "guerra-de-sucesion-espanola-1701",
+     "nota": "Se dictan como castigo a los reinos que apoyaron al archiduque."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "La fuente remonta la idea al memorial de Olivares a Felipe IV (1624), que pedía reducir los reinos a las leyes de Castilla. El testamento de Carlos II mandaba respetar los fueros. Cuando Barcelona se pasó al archiduque (1705), consejeros franceses como Amelot defendieron abolirlos, y Macanaz pidió aprovechar la ocasión; en mayo de 1707 Luis XIV se inclinó por lo mismo, pensando en la autoridad absoluta de su nieto."
+    },
+    {
+     "titulo": "Valencia y Aragón",
+     "nivel": "hecho",
+     "texto": "Tras la victoria de Almansa (25-4-1707) y la entrada de Berwick en Valencia (11 de mayo), el 29 de junio de 1707 Felipe V abolió los fueros de Aragón y Valencia y el 15 de julio suprimió el Consejo de Aragón en nombre de la uniformidad. El decreto se justificaba por la rebelión de esos reinos. Tres semanas después Luis XIV felicitó a su nieto por implantar allí las leyes de Castilla."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Lo que se cambió en Cataluña y Mallorca, quién se benefició (cargos, comercio con América) y las consecuencias no se leyeron de forma literal. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "decretos-proclericales-fascismo-1922",
    "tipo": "hecho",
    "titulo": "Los decretos proclericales del primer fascismo",
@@ -30020,6 +30596,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1836,
     "fuente": "oficial",
@@ -30634,6 +31213,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1939,
     "hasta": 1975,
@@ -30774,6 +31356,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1923,
     "hasta": 1930,
@@ -32298,6 +32883,65 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "dos-de-mayo-1808",
+   "tipo": "hecho",
+   "titulo": "El levantamiento del 2 de mayo en Madrid (1808)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1808,
+    "fuente": "oficial",
+    "texto": "2 de mayo de 1808"
+   },
+   "resumen": "Madrid se levanta contra las tropas francesas; se toma como inicio de la guerra de la Independencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Levantamiento de Madrid del 2 de mayo de 1808 contra la presencia militar francesa, después de que se intentara sacar del Palacio Real al infante Francisco de Paula para llevarlo a Bayona. Fue reprimido ese mismo día por las tropas de Murat y se considera el comienzo de la guerra de la Independencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Levantamiento del 2 de Mayo",
+      "url": "https://es.wikipedia.org/wiki/Levantamiento_del_2_de_Mayo",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "abdicaciones-de-bayona-1808",
+     "nota": "La familia real estaba en Bayona."
+    },
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Comienzo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Las tropas francesas habían entrado en España por el tratado de Fontainebleau (27-10-1807). Tras el motín de Aranjuez (17-3-1808), Murat ocupó Madrid el 23 de marzo y Fernando VII entró al día siguiente. El grueso de Murat, unos 30 000 hombres, estaba ya en la ciudad cuando el 27 de abril pidió que salieran los infantes."
+    },
+    {
+     "titulo": "La lucha",
+     "nivel": "hecho",
+     "texto": "Ante el Palacio Real la gente intentó impedir la salida del infante y chocó con una patrulla. Hubo lucha callejera contra mamelucos y lanceros, y resistencia en el Parque de Artillería de Monteleón, donde se pusieron al frente los oficiales Daoiz y Velarde, con Jacinto Ruiz."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las bajas no cuadran dentro de la fuente (150 y 400 muertos en la ficha técnica, sin decir de qué bando; 409 según Pérez Guzmán en otra parte). La represión de los días 2 y 3 y el bando de Móstoles solo se leyeron resumidos. La página tiene avisos de neutralidad y de falta de referencias. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "dos-ramas-cristianismo-1204",
    "tipo": "hecho",
    "titulo": "Dos ramas del cristianismo en el Zar Grad (real y apostólica)",
@@ -32446,6 +33090,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1296,
     "hasta": 1668
@@ -33641,6 +34288,9 @@ window.CRONO = {
    "titulo": "Elecciones generales anticipadas de 2026",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 2026,
     "fuente": "oficial",
@@ -34523,6 +35173,9 @@ window.CRONO = {
     "religion",
     "ciencia-saber"
    ],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1526,
     "hasta": 1617,
@@ -34853,6 +35506,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1663
    },
@@ -34904,6 +35560,9 @@ window.CRONO = {
    "titulo": "La España de Franco, refugio nazi",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1939,
     "hasta": 1975,
@@ -37532,6 +38191,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1492,
     "fuente": "oficial",
@@ -37592,6 +38254,9 @@ window.CRONO = {
    "titulo": "Expulsión de los jesuitas (1767)",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1767
    },
@@ -37769,6 +38434,9 @@ window.CRONO = {
    "titulo": "La expulsión de los moriscos (1609-1613)",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1609,
     "hasta": 1613,
@@ -39195,6 +39863,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1522,
     "hasta": 1778,
@@ -39723,6 +40394,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1565,
     "fuente": "oficial",
@@ -39850,6 +40524,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "temas": [
     "religion"
+   ],
+   "pais": [
+    "espana"
    ],
    "fecha": {
     "desde": 1401,
@@ -41023,6 +41700,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1981,
     "fuente": "oficial",
@@ -42348,6 +43028,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1936,
     "hasta": 1939,
@@ -42791,6 +43474,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1859,
     "hasta": 1860,
@@ -43013,6 +43699,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1667,
     "hasta": 1668,
@@ -43193,6 +43882,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1482,
     "fuente": "oficial",
@@ -43391,6 +44083,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1717,
     "hasta": 1720,
@@ -43457,6 +44152,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1739,
     "hasta": 1748,
@@ -43779,6 +44477,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1520,
     "fuente": "oficial",
@@ -44133,6 +44834,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1868,
     "hasta": 1878,
@@ -44397,6 +45101,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1568,
     "fuente": "oficial",
@@ -44826,6 +45533,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1701,
     "hasta": 1714,
@@ -45574,6 +46284,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1898,
     "fuente": "oficial",
@@ -45625,6 +46338,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1808,
     "hasta": 1814,
@@ -46530,6 +47246,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1705,
     "hasta": 1715
@@ -48473,6 +49192,9 @@ window.CRONO = {
    "titulo": "Hundimiento del USS Maine (15-2-1898)",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1898,
     "fuente": "autor",
@@ -48817,6 +49539,9 @@ window.CRONO = {
    "naturaleza": "banca",
    "temas": [
     "religion"
+   ],
+   "pais": [
+    "espana"
    ],
    "fecha": {
     "desde": 1958
@@ -49766,6 +50491,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1400,
     "hasta": 1999,
@@ -50624,6 +51352,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1809,
     "fuente": "oficial",
@@ -51090,6 +51821,9 @@ window.CRONO = {
    "carril": "religion",
    "temas": [
     "politica-economia"
+   ],
+   "pais": [
+    "espana"
    ],
    "fecha": {
     "desde": 1478,
@@ -51626,6 +52360,9 @@ window.CRONO = {
    "carril": "religion",
    "naturaleza": "tratados-y-escritos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1493,
     "texto": "4-5-1493 (probablemente redactada en junio)",
@@ -55810,6 +56547,9 @@ window.CRONO = {
    "titulo": "La leyenda negra antiespañola",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": null,
    "resumen": "Imagen negativa de España creada por la propaganda de sus rivales desde el siglo XVI; el nombre de «leyenda negra» lo popularizó Julián Juderías en 1914.",
    "segun": [
@@ -59323,6 +60063,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1812,
     "texto": "1812 (abolida definitivamente en la Restauración)",
@@ -59991,6 +60734,9 @@ window.CRONO = {
    "temas": [
     "ciencia-saber"
    ],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1563,
     "hasta": 1584,
@@ -60511,6 +61257,142 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Moscú era centro del principado desde el siglo XIV. Heródoto escribió unos mil ochocientos años antes; en lo buscado no aparece nada sobre las otras identificaciones."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "motin-de-aranjuez-1808",
+   "tipo": "hecho",
+   "titulo": "El motín de Aranjuez (1808)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1808,
+    "fuente": "oficial",
+    "texto": "18-19 de marzo de 1808"
+   },
+   "resumen": "Revuelta contra Godoy que termina con la abdicación de Carlos IV en su hijo Fernando.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Revuelta de los días 18 y 19 de marzo de 1808 en Aranjuez contra Manuel Godoy, que acabó con su detención y con la abdicación de Carlos IV en su hijo Fernando (Fernando VII). Tuvo apariencia popular, pero la fuente sostiene que el partido de Fernando tuvo buena parte de la iniciativa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Motín de Aranjuez",
+      "url": "https://es.wikipedia.org/wiki/Mot%C3%ADn_de_Aranjuez",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "manuel-godoy",
+     "nota": "Su caída."
+    },
+    {
+     "id": "carlos-iv",
+     "nota": "Abdica el 19 de marzo."
+    },
+    {
+     "id": "fernando-vii",
+     "nota": "Sube al trono."
+    },
+    {
+     "id": "abdicaciones-de-bayona-1808",
+     "nota": "Napoleón aprovecha la crisis dinástica."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Causas",
+     "nivel": "hecho",
+     "texto": "Godoy cargaba con la culpa de los males del país. Según el historiador La Parra, citado por la fuente, la Hacienda real estaba agotada por tres años de guerra con Inglaterra y por el dinero que pedía Napoleón; los sueldos se pagaban tarde, las cosechas de 1804 y 1805 fueron malas y los vales reales (deuda pública) habían perdido valor. Nobles, clérigos y cortesanos desplazados por el entorno de Godoy buscaban el apoyo del príncipe Fernando."
+    },
+    {
+     "titulo": "Desarrollo",
+     "nivel": "hecho",
+     "texto": "Godoy quiso trasladar la corte a Andalucía. En la madrugada del 18 de marzo un disparo dio la señal y la multitud saqueó la casa de Godoy y la del ministro Soler. El 19 por la mañana Godoy fue hallado escondido en su casa y casi linchado; esa misma tarde Carlos IV renunció al trono en favor de Fernando."
+    },
+    {
+     "titulo": "Dinero",
+     "nivel": "hecho",
+     "texto": "Según relatos de contemporáneos y La Parra, criados del infante Antonio Pascual, del duque del Infantado y de otros grandes repartieron dinero y vino entre la gente y reclutaron voluntarios en los pueblos de alrededor. Los historiadores coinciden, según la fuente, en que el motín tuvo poco de espontáneo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Carlos IV dijo después que su abdicación fue forzada. No se leyeron de forma literal las consecuencias ni el debate historiográfico. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "motin-de-esquilache-1766",
+   "tipo": "hecho",
+   "titulo": "El motín de Esquilache (1766)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1766,
+    "fuente": "oficial",
+    "texto": "23 de marzo de 1766"
+   },
+   "resumen": "Revuelta popular en Madrid contra el ministro Esquilache, en el reinado de Carlos III.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Revuelta popular de Madrid en marzo de 1766, en el reinado de Carlos III, contra el marqués de Esquilache, ministro de origen italiano. Empezó el Domingo de Ramos, 23 de marzo, y acabó con el destierro de Esquilache y un cambio de gobierno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Motín de Esquilache",
+      "url": "https://es.wikipedia.org/wiki/Mot%C3%ADn_de_Esquilache",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-iii",
+     "nota": "Rey contra cuyo ministro estalló el motín."
+    },
+    {
+     "id": "expulsion-jesuitas-1767",
+     "nota": "La pesquisa posterior culpó a los jesuitas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Causas",
+     "nivel": "hecho",
+     "texto": "De fondo, la carestía del pan: la libra pasó de siete cuartos en 1761 a doce en 1766 y llegó a catorce justo antes del motín. El decreto de 1765 que quitó la tasa de granos agravó la subida; la fuente sostiene que nobleza y clero, que cobraban en especie, retenían el trigo para venderlo más caro. El detonante fue el bando del 10 de marzo de 1766 que prohibía la capa larga y el sombrero chambergo; también molestaba que los vecinos pagaran los faroles."
+    },
+    {
+     "titulo": "Desarrollo",
+     "nivel": "hecho",
+     "texto": "El Domingo de Ramos por la tarde, en la plazuela de Antón Martín, unas dos mil personas asaltaron el cuartelillo de inválidos y tomaron sables y fusiles. Rompieron faroles, obligaron a deshacer sombreros de tres picos y asaltaron la casa de Esquilache, que había huido, y las de los ministros Grimaldi y Sabatini. El Lunes Santo la multitud se concentró ante Palacio."
+    },
+    {
+     "titulo": "Quién ganó",
+     "nivel": "hecho",
+     "texto": "Esquilache fue desterrado y el conde de Aranda pasó a tener el mayor poder. Se beneficiaron el partido aragonés de Aranda, ilustrados como Roda y Campomanes y los cercanos al duque de Alba. Una Pesquisa Secreta abierta en abril de 1766 atribuyó la planificación a los jesuitas y a afines como el marqués de la Ensenada."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente avisa de que las conclusiones de la Pesquisa Secreta tienen trasfondo político; que los jesuitas lo planearan es la versión de esa pesquisa, no un hecho probado. No se leyó de forma literal cómo terminó el motín ni las revueltas en otras ciudades. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -62593,6 +63475,9 @@ window.CRONO = {
    "titulo": "Nobleza española y nobleza negra",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": null,
    "resumen": "Vínculos entre la nobleza española y la italiana.",
    "segun": [
@@ -63505,6 +64390,9 @@ window.CRONO = {
    "titulo": "Creación de la OAS en Madrid",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1961,
     "texto": "enero–febrero de 1961",
@@ -65258,6 +66146,9 @@ window.CRONO = {
    "titulo": "Opus Dei",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1928,
     "fuente": "oficial"
@@ -69056,6 +69947,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1659,
     "texto": "1659",
@@ -70367,6 +71261,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1714,
     "hasta": 1721
@@ -71574,6 +72471,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1833,
     "fuente": "oficial",
@@ -71902,6 +72802,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1873,
     "fuente": "oficial",
@@ -75356,6 +76259,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1874,
     "fuente": "oficial",
@@ -76996,6 +77902,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1868,
     "fuente": "oficial",
@@ -80536,6 +81445,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1846,
     "hasta": 1849,
@@ -80857,6 +81769,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1931,
     "fuente": "oficial",
@@ -81569,6 +82484,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1707
    },
@@ -83689,6 +84607,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1400,
     "hasta": 1499,
@@ -83751,6 +84672,9 @@ window.CRONO = {
    "titulo": "Templarios en Aragón, Calatrava y Montesa, origen de los jesuitas",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1312,
     "hasta": 1317,
@@ -83994,6 +84918,9 @@ window.CRONO = {
    "carril": "religion",
    "temas": [
     "ciencia-saber"
+   ],
+   "pais": [
+    "espana"
    ],
    "fecha": {
     "desde": -1099,
@@ -84569,6 +85496,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1872,
     "hasta": 1876,
@@ -85042,6 +85972,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1277,
     "hasta": 1504,
@@ -86612,6 +87545,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1750,
     "texto": "1750",
@@ -86938,6 +87874,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1679
    },
@@ -87053,6 +87992,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1713,
     "fuente": "oficial",
@@ -87570,6 +88512,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1979,
     "texto": "1979 (ley orgánica; Constitución de 1978)",
@@ -87632,6 +88577,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1820,
     "fuente": "oficial",
@@ -89246,6 +90194,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1886,
     "fuente": "oficial"
@@ -89332,6 +90283,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1218,
     "texto": "1218 (estudio general); 1252 (título de universidad)",
@@ -89492,6 +90446,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1890,
     "fuente": "oficial"
@@ -90271,6 +91228,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1854,
     "fuente": "oficial",
@@ -90702,6 +91662,9 @@ window.CRONO = {
    "titulo": "Nueva España",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1535,
     "hasta": 1821,
@@ -93897,6 +94860,9 @@ window.CRONO = {
    "titulo": "Alfonso de Madrigal, el Tostado",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1400,
     "hasta": 1455,
@@ -94342,6 +95308,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1845,
     "hasta": 1890,
@@ -94393,6 +95362,9 @@ window.CRONO = {
    "titulo": "Amancio Ortega",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1936,
     "hasta": null,
@@ -95186,6 +96158,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "temas": [
     "ciencia-saber"
+   ],
+   "pais": [
+    "espana"
    ],
    "fecha": {
     "desde": 1927,
@@ -96306,6 +97281,9 @@ window.CRONO = {
    "titulo": "Benito Arias Montano",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1527,
     "fuente": "oficial",
@@ -97271,6 +98249,162 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "carlos-iii",
+   "tipo": "persona",
+   "titulo": "Carlos III",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1716,
+    "hasta": 1788,
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Nápoles y Sicilia (1734-1759) y de España (1759-1788), figura del despotismo ilustrado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Carlos III (Madrid, 20-1-1716 – Madrid, 14-12-1788), hijo de Felipe V e Isabel de Farnesio, fue rey de Nápoles y Sicilia de 1734 a 1759 y de España del 10 de agosto de 1759 a su muerte. Se le considera el máximo representante del despotismo ilustrado en España.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Carlos III de España",
+      "url": "https://es.wikipedia.org/wiki/Carlos_III_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-v",
+     "nota": "Su padre."
+    },
+    {
+     "id": "isabel-de-farnesio",
+     "nota": "Su madre."
+    },
+    {
+     "id": "motin-de-esquilache-1766",
+     "nota": "Motín contra su ministro."
+    },
+    {
+     "id": "expulsion-jesuitas-1767",
+     "nota": "Expulsa a los jesuitas."
+    },
+    {
+     "id": "banco-de-espana-1782",
+     "nota": "Banco de San Carlos."
+    },
+    {
+     "id": "carlos-iv",
+     "nota": "Su hijo y sucesor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Llegada al trono",
+     "nivel": "hecho",
+     "texto": "Era el primer hijo del segundo matrimonio de Felipe V. En 1734, tras la guerra de sucesión polaca, su padre le cedió Nápoles y Sicilia. Como sus hermanastros Luis I y Fernando VI no dejaron hijos, heredó España en 1759."
+    },
+    {
+     "titulo": "Nápoles",
+     "nivel": "hecho",
+     "texto": "Allí los barones y la Iglesia tenían más de la mitad de la tierra; limitó su influencia política, pero no su poder económico. En 1740 un consejero permitió volver a los judíos; el pueblo y la Iglesia se opusieron y el permiso se anuló. El arzobispo de Nápoles intentó introducir la Inquisición y desistió ante la oposición popular."
+    },
+    {
+     "titulo": "Política exterior",
+     "nivel": "hecho",
+     "texto": "Según la fuente, practicó un pacifismo defensivo que no evitó varias guerras: frenó temporalmente el corso berberisco, recuperó Menorca, adquirió la Luisiana y apoyó, con reticencia pero de forma decisiva, la independencia de las Trece Colonias."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo en la parte resumida: la Lotería Real (1763), los nuevos monopolios, la expulsión de los jesuitas vista desde su reinado y su supuesta relación con la masonería, que la propia fuente da por discutida. La fuente se contradice sobre los años en Parma. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "carlos-iv",
+   "tipo": "persona",
+   "titulo": "Carlos IV",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1748,
+    "hasta": 1819,
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de España (1788-1808); gobernó con Godoy y abdicó tras el motín de Aranjuez.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Carlos IV (Portici, Nápoles, 11-11-1748 – Nápoles, 19-1-1819), hijo de Carlos III, reinó en España del 14 de diciembre de 1788 al 19 de marzo de 1808, delegando buena parte del gobierno en Manuel Godoy. Abdicó tras el motín de Aranjuez y luego cedió sus derechos a Napoleón en Bayona.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Carlos IV de España",
+      "url": "https://es.wikipedia.org/wiki/Carlos_IV_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-iii",
+     "nota": "Su padre."
+    },
+    {
+     "id": "manuel-godoy",
+     "nota": "Su valido."
+    },
+    {
+     "id": "motin-de-aranjuez-1808",
+     "nota": "Abdica."
+    },
+    {
+     "id": "abdicaciones-de-bayona-1808",
+     "nota": "Cede la corona a Napoleón."
+    },
+    {
+     "id": "fernando-vii",
+     "nota": "Su hijo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Heredero",
+     "nivel": "hecho",
+     "texto": "Era el séptimo hijo de Carlos III; su hermano mayor quedó apartado por incapacidad y él fue jurado príncipe de Asturias en 1760."
+    },
+    {
+     "titulo": "De las reformas al miedo",
+     "nivel": "hecho",
+     "texto": "Al principio mantuvo a Floridablanca, que limitó el precio del pan, restringió los bienes de manos muertas y los mayorazgos. Tras la Revolución francesa (1789) se frenaron las reformas: se suspendieron los Pactos de Familia, la Inquisición vigiló la entrada de ideas y Jovellanos fue desterrado. En 1792 cayó Aranda y entró Godoy."
+    },
+    {
+     "titulo": "Guerras",
+     "nivel": "hecho",
+     "texto": "Guerra contra la Francia revolucionaria, paz de Basilea (1795), alianza con Francia en San Ildefonso (1796) y guerra de las Naranjas contra Portugal (1801)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente da su muerte en Nápoles, pero en la parte resumida aparece Roma, donde vivió exiliado. El supuesto romance de la reina con Godoy no está demostrado según la propia fuente. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "carlos-martel",
    "tipo": "persona",
    "titulo": "Carlos Martel",
@@ -97357,6 +98491,9 @@ window.CRONO = {
    "titulo": "Carlos V",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1500,
     "hasta": 1558,
@@ -102104,6 +103241,9 @@ window.CRONO = {
    "titulo": "Felipe II",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1527,
     "hasta": 1598,
@@ -102187,11 +103327,90 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "felipe-v",
+   "tipo": "persona",
+   "titulo": "Felipe V",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1683,
+    "hasta": 1746,
+    "fuente": "oficial"
+   },
+   "resumen": "Primer rey Borbón de España (1700-1746), nieto de Luis XIV.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Felipe V (Versalles, 19-12-1683 – Madrid, 9-7-1746), duque de Anjou y nieto de Luis XIV, fue el primer Borbón que reinó en España: del 16 de noviembre de 1700 al 15 de enero de 1724 y, tras la muerte de su hijo Luis I, del 6 de septiembre de 1724 a su muerte. Es el reinado más largo de la monarquía española.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Felipe V de España",
+      "url": "https://es.wikipedia.org/wiki/Felipe_V_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "casa-de-borbon",
+     "nota": "Primer Borbón en España."
+    },
+    {
+     "id": "guerra-de-sucesion-espanola-1701",
+     "nota": "Guerra por su trono."
+    },
+    {
+     "id": "decretos-de-nueva-planta-1707",
+     "nota": "Los promulga."
+    },
+    {
+     "id": "isabel-de-farnesio",
+     "nota": "Su segunda esposa."
+    },
+    {
+     "id": "carlos-iii",
+     "nota": "Su hijo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Llegada al trono",
+     "nivel": "hecho",
+     "texto": "Carlos II lo nombró heredero en su testamento, aunque los tratados de partición de 1698 y 1700 habían previsto otros repartos. Aceptó la corona en Versalles el 16 de noviembre de 1700, las Cortes de Castilla lo proclamaron el 8 de mayo de 1701 y juró los fueros de Aragón y las constituciones catalanas."
+    },
+    {
+     "titulo": "Guerras",
+     "nivel": "hecho",
+     "texto": "La guerra de sucesión terminó con su reconocimiento a cambio de casi todos los territorios europeos de la Monarquía; la Corona de Aragón se había alineado en gran parte con el archiduque. Después vinieron la guerra de la Cuádruple Alianza, la anglo-española de 1727-1729 y la del Asiento; en la de sucesión polaca recuperó Nápoles y Sicilia para su hijo Carlos."
+    },
+    {
+     "titulo": "Hacienda",
+     "nivel": "hecho",
+     "texto": "En junio de 1701 Luis XIV envió a Jean Orry para sanear la Hacienda y se formó un consejo de Despacho bajo influencia francesa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo en la parte resumida: los concordatos con Roma de 1717 y 1737 y lo que pagó la Iglesia, las intendencias y el aumento de ingresos, y su salud mental. La fuente se contradice sobre el día de la abdicación de 1724 (15 o 16 de enero). Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "felipe-vi",
    "tipo": "persona",
    "titulo": "Felipe VI",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1968,
     "fuente": "oficial"
@@ -102545,6 +103764,9 @@ window.CRONO = {
    "temas": [
     "ciencia-saber"
    ],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1512,
     "hasta": 1569,
@@ -102620,6 +103842,85 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "fernando-vii",
+   "tipo": "persona",
+   "titulo": "Fernando VII",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1784,
+    "hasta": 1833,
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de España en 1808 y de 1813 a 1833; restauró el absolutismo dos veces.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fernando VII (El Escorial, 14-10-1784 – Madrid, 29-9-1833), hijo de Carlos IV, reinó del 19 de marzo al 6 de mayo de 1808, fue rey nominal durante la guerra de la Independencia y volvió a reinar desde el 11 de diciembre de 1813 hasta su muerte. Gobernó como monarca absoluto y restauró el absolutismo tras el Trienio Liberal con la intervención de los Cien Mil Hijos de San Luis.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fernando VII de España",
+      "url": "https://es.wikipedia.org/wiki/Fernando_VII_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-iv",
+     "nota": "Su padre."
+    },
+    {
+     "id": "motin-de-aranjuez-1808",
+     "nota": "Sube al trono."
+    },
+    {
+     "id": "abdicaciones-de-bayona-1808",
+     "nota": "Renuncia ante Napoleón."
+    },
+    {
+     "id": "constitucion-de-cadiz-1812",
+     "nota": "La anula en 1814."
+    },
+    {
+     "id": "trienio-liberal-1820",
+     "nota": "Jura la Constitución en 1820."
+    },
+    {
+     "id": "cien-mil-hijos-de-san-luis-1823",
+     "nota": "Le devuelven el poder absoluto."
+    },
+    {
+     "id": "rafael-del-riego",
+     "nota": "Ejecutado en su reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Infancia",
+     "nivel": "hecho",
+     "texto": "Hijo de Carlos IV y María Luisa de Parma, fue jurado príncipe de Asturias por las Cortes el 23 de septiembre de 1789. Uno de sus preceptores lo propuso Godoy."
+    },
+    {
+     "titulo": "1808",
+     "nivel": "hecho",
+     "texto": "Subió al trono tras el motín de Aranjuez, que forzó la abdicación de su padre, y dos meses después renunció en Bayona en favor de Napoleón; pasó la guerra retenido en Francia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Solo se leyó resumido su reinado: el golpe de mayo de 1814 contra las Cortes, el Trienio, la Década Ominosa, la Hacienda arruinada, la devolución de bienes a la Iglesia y las pensiones de Napoleón. La fuente se contradice sobre el lugar de sepultura. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -103003,6 +104304,9 @@ window.CRONO = {
    "titulo": "Francisco de Borja",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1510,
     "fuente": "oficial",
@@ -103252,6 +104556,9 @@ window.CRONO = {
    "titulo": "Francisco Franco",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1892,
     "hasta": 1975,
@@ -103328,6 +104635,9 @@ window.CRONO = {
    "naturaleza": "filosofia",
    "temas": [
     "religion"
+   ],
+   "pais": [
+    "espana"
    ],
    "fecha": {
     "desde": 1548,
@@ -107574,6 +108884,9 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1485,
     "hasta": 1547,
@@ -108455,6 +109768,9 @@ window.CRONO = {
    "titulo": "Ignacio de Loyola",
    "carril": "religion",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1491,
     "hasta": 1556,
@@ -108982,6 +110298,9 @@ window.CRONO = {
    "temas": [
     "religion"
    ],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1692,
     "hasta": 1766,
@@ -109139,6 +110458,9 @@ window.CRONO = {
    "titulo": "Isabel II de España",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1830,
     "hasta": 1904,
@@ -109308,6 +110630,9 @@ window.CRONO = {
    "carril": "religion",
    "temas": [
     "ciencia-saber"
+   ],
+   "pais": [
+    "espana"
    ],
    "fecha": {
     "desde": 560,
@@ -110327,6 +111652,9 @@ window.CRONO = {
    "titulo": "Jaime Caruana",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1952,
     "fuente": "oficial"
@@ -110607,6 +111935,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Timeline of luminiferous aether",
       "url": "https://en.wikipedia.org/wiki/Timeline_of_luminiferous_aether",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): James Clerk Maxwell",
+      "url": "https://es.wikipedia.org/wiki/James_Clerk_Maxwell",
+      "consultado": "2026-12-09"
      }
     ]
    },
@@ -110618,6 +111951,38 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen y formación",
+     "nivel": "hecho",
+     "texto": "Nació en Edimburgo el 13 de junio de 1831, hijo de un abogado de familia terrateniente escocesa y de Frances Cay, que murió en 1839. Entró en la Academia de Edimburgo en 1841; a los 14 años escribió un trabajo sobre curvas ovaladas que presentó James Forbes por él. Estudió en la Universidad de Edimburgo (1847-1850) y después en Cambridge (Peterhouse y Trinity), donde se graduó en 1854 como segundo wrangler."
+    },
+    {
+     "titulo": "Cátedras",
+     "nivel": "hecho",
+     "texto": "Profesor de filosofía natural en el Marischal College de Aberdeen (1856-1860), hasta que la fusión con la Universidad de Aberdeen lo dejó sin plaza; catedrático en el King's College de Londres (1860-1865), su etapa más fecunda; y desde 1871 primer catedrático Cavendish de física en Cambridge, donde dirigió la construcción del laboratorio Cavendish."
+    },
+    {
+     "titulo": "Aportaciones",
+     "nivel": "hecho",
+     "texto": "Demostró que los anillos de Saturno tenían que estar formados por muchas partículas (premio Adams, 1859). Propuso en 1855 la síntesis de tres colores y en 1861 presentó la primera fotografía en color duradera. Entre 1859 y 1866 desarrolló la distribución de velocidades de las moléculas de un gas, que Boltzmann generalizó. En 1864 publicó «A Dynamical Theory of the Electromagnetic Field»: los campos eléctrico y magnético viajan como ondas a la velocidad de la luz y la luz es una perturbación electromagnética. El «Tratado de electricidad y magnetismo» (1873) recoge sus ecuaciones; eran unas veinte y Heaviside las redujo a cuatro en la década de 1880. Suyos son también el «demonio de Maxwell» y un estudio de 1868 sobre reguladores, base de la teoría del control."
+    },
+    {
+     "titulo": "El éter y la fe",
+     "nivel": "hecho",
+     "texto": "Su teoría de la luz necesitaba un medio para las ondas, el éter lumínico; después, resultados como el de Michelson y Morley lo hicieron innecesario para la física oficial y Einstein formuló la relatividad especial sin él. Era presbiteriano evangélico: tuvo una conversión en 1853 y en sus últimos años fue anciano de la Iglesia de Escocia."
+    },
+    {
+     "titulo": "Muerte y legado",
+     "nivel": "hecho",
+     "texto": "Murió en Cambridge el 5 de noviembre de 1879, a los 48 años, de cáncer abdominal. Lewis Campbell publicó su biografía en 1882 y sus trabajos se reunieron en 1890. Einstein dijo apoyarse en sus hombros. Llevan su nombre una unidad de flujo magnético, un cráter lunar y una estatua en Edimburgo (2008)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Lectura parcial de una sola fuente. Lo que pensaba Maxwell del éter más allá de lo que pedía su teoría lo recoge la versión oficial de esta ficha (modelos mecánicos, propuesta de 1879); la fuente de esta ampliación no lo trata."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -112956,6 +114321,9 @@ window.CRONO = {
    "titulo": "Juan Carlos I",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1938,
     "fuente": "oficial"
@@ -113041,6 +114409,9 @@ window.CRONO = {
    "titulo": "Juan de Borbón",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1913,
     "hasta": 1993,
@@ -116705,6 +118076,74 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "manuel-godoy",
+   "tipo": "persona",
+   "titulo": "Manuel Godoy",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1767,
+    "hasta": 1851,
+    "fuente": "oficial"
+   },
+   "resumen": "Valido de Carlos IV y su primer ministro (1792-1798); cayó en el motín de Aranjuez.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Manuel Godoy (Badajoz, 12-5-1767 – París, 4-10-1851), guardia de corps y favorito de Carlos IV, fue primer secretario de Estado del 15 de noviembre de 1792 al 28 de marzo de 1798 y mantuvo un poder decisivo hasta 1808. Basó su política exterior en la alianza con Francia; cayó en el motín de Aranjuez y murió exiliado en París.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Manuel Godoy",
+      "url": "https://es.wikipedia.org/wiki/Manuel_Godoy",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-iv",
+     "nota": "Su rey."
+    },
+    {
+     "id": "motin-de-aranjuez-1808",
+     "nota": "Su caída."
+    },
+    {
+     "id": "guerra-de-la-primera-coalicion",
+     "nota": "Guerra contra la Francia revolucionaria y paz de Basilea."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Ascenso",
+     "nivel": "hecho",
+     "texto": "Entró en la Guardia de Corps en 1784. El rey lo colmó de honores y lo casó con María Teresa de Borbón, prima suya; fue duque de la Alcudia (1793) y príncipe de la Paz tras la paz de Basilea (1795). Parte de la historiografía explica su ascenso porque la Revolución francesa dejó sin respuesta a los ministros anteriores, no por el favor de la reina, que es un rumor."
+    },
+    {
+     "titulo": "Política",
+     "nivel": "hecho",
+     "texto": "Tras la ejecución de Luis XVI se alió contra Francia (1793); la paz de Basilea (22-7-1795) costó la parte española de La Española y el tratado de San Ildefonso (18-8-1796) hizo a España aliada de Francia. En el interior, su desamortización afectó a bienes de hospitales, casas de misericordia y hospicios de comunidades religiosas."
+    },
+    {
+     "titulo": "Caída",
+     "nivel": "hecho",
+     "texto": "En el motín de Aranjuez se escondió en su casa; fue detenido el 19 de marzo de 1808 y casi linchado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente se contradice sobre su cese de 1798 (28 de marzo o mayo). Su exilio, la confiscación de sus bienes por Fernando VII y su devolución parcial por Isabel II solo se leyeron resumidos. Un diplomático francés acusaba a la reina de enriquecerlo con el tesoro público: la fuente lo cita con reservas. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "mao-zedong",
    "tipo": "persona",
    "titulo": "Mao Zedong",
@@ -117909,6 +119348,38 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen y formación",
+     "nivel": "hecho",
+     "texto": "Nació en Kiel el 23 de abril de 1858 en una familia de académicos: bisabuelo y abuelo teólogos en Gotinga y padre profesor de derecho en Kiel y Múnich. Estudió en el Maximiliansgymnasium de Múnich y desde 1874 física en la Universidad de Múnich; pasó por Berlín, con Helmholtz y Kirchhoff, y leyó por su cuenta a Clausius. Su tesis (1879) trató del segundo principio de la termodinámica."
+    },
+    {
+     "titulo": "Carrera",
+     "nivel": "hecho",
+     "texto": "Profesor en Múnich (1880-1885), Kiel (1885-1889) y la Universidad de Berlín (1889-1927), donde ocupó la cátedra de física teórica. Presidió la Sociedad Alemana de Física (1905-1909) y la Sociedad Kaiser Wilhelm (1930-1937)."
+    },
+    {
+     "titulo": "Los cuantos",
+     "nivel": "hecho",
+     "texto": "En 1900 dio una ley de la radiación del cuerpo negro que concilia las de Wien y Rayleigh-Jeans; el 14 de diciembre de ese año presentó la constante que lleva su nombre (h ≈ 6,626 × 10⁻³⁴ J·s): la energía se emite en paquetes, los cuantos. Recibió el Nobel de Física de 1918. Reconoció pronto el valor de Einstein (1905), aunque al principio rechazó el cuanto de luz; en 1911 organizó con Nernst la primera Conferencia Solvay."
+    },
+    {
+     "titulo": "Época nazi",
+     "nivel": "hecho",
+     "texto": "En mayo de 1933 se reunió con Hitler para pedir que los científicos judíos siguieran trabajando, sin éxito. Dejó sus cargos oficiales en 1938. En febrero de 1944 un bombardeo destruyó su casa de Berlín-Grunewald con su biblioteca. Su hijo Erwin fue ejecutado en Plötzensee en 1945 por su implicación en el complot del 20 de julio de 1944."
+    },
+    {
+     "titulo": "Fe y muerte",
+     "nivel": "hecho",
+     "texto": "Fue luterano toda su vida y defendió (por ejemplo en «Wissenschaft und Glaube», 1930) que ciencia y religión coinciden en un orden racional del cosmos. Murió en Gotinga el 4 de octubre de 1947 de un infarto y allí está enterrado. La Sociedad Kaiser Wilhelm pasó a llamarse Sociedad Max Planck."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fuente da dos días distintos de enero de 1945 para la ejecución de Erwin y no deja clara la fecha del cambio de nombre de la Sociedad; no se fijan. Tampoco confirma que la visita a Hitler tuviera que ver con Fritz Haber. Falta segunda fuente."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -123144,6 +124615,78 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "rafael-del-riego",
+   "tipo": "persona",
+   "titulo": "Rafael del Riego",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1784,
+    "hasta": 1823,
+    "fuente": "oficial"
+   },
+   "resumen": "Militar liberal asturiano; su pronunciamiento de 1820 abre el Trienio Liberal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Rafael del Riego (Tuña, Asturias, 7-4-1784 – Madrid, 7-11-1823), teniente coronel, se sublevó el 1 de enero de 1820 en Las Cabezas de San Juan con su batallón, destinado a la expedición a América, y proclamó la Constitución de 1812. Su pronunciamiento abrió el Trienio Liberal; fue ahorcado en Madrid tras la restauración absolutista.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rafael del Riego",
+      "url": "https://es.wikipedia.org/wiki/Rafael_del_Riego",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "trienio-liberal-1820",
+     "nota": "Lo abre su pronunciamiento."
+    },
+    {
+     "id": "constitucion-de-cadiz-1812",
+     "nota": "La proclama."
+    },
+    {
+     "id": "fernando-vii",
+     "nota": "Rey que lo hizo ejecutar."
+    },
+    {
+     "id": "cien-mil-hijos-de-san-luis-1823",
+     "nota": "Su derrota."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Vida",
+     "nivel": "hecho",
+     "texto": "Hidalgo asturiano, estudió en Oviedo y entró en la Guardia de Corps en 1807. En 1819 lo pusieron al frente del 2.º batallón del Regimiento de Asturias, que debía embarcar hacia América."
+    },
+    {
+     "titulo": "El pronunciamiento",
+     "nivel": "hecho",
+     "texto": "El 1 de enero de 1820 proclamó la Constitución y desde el 27 de enero recorrió Andalucía; su columna quedó en unos cincuenta hombres, pero otros se sumaron y el rey aceptó la Constitución el 10 de marzo de 1820."
+    },
+    {
+     "titulo": "Trienio",
+     "nivel": "hecho",
+     "texto": "Fue ascendido a general y capitán general de Galicia y luego de Aragón. Lo desterraron a Oviedo por un acto en Madrid en que se cantaron el Trágala y el himno que lleva su nombre."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su captura en 1823, el juicio y la retractación publicada tras su muerte solo se leyeron resumidos; la fuente duda de la autenticidad de la retractación y hay dos versiones de quién lo capturó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "raffaele-pilotti",
    "tipo": "persona",
    "titulo": "Raffaele Pilotti",
@@ -127552,6 +129095,9 @@ window.CRONO = {
    "titulo": "Torrebruno",
    "carril": "politica-economia",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1936,
     "hasta": 1998,
@@ -131094,6 +132640,9 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "teoria-alternativa",
    "temas": [],
+   "pais": [
+    "espana"
+   ],
    "fecha": {
     "desde": 1701,
     "hasta": 1900,
