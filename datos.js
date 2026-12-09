@@ -117,6 +117,7 @@ window.CRONO = {
   {
    "id": "colonizaciones",
    "nombre": "Pueblos prerromanos y colonizaciones",
+   "corto": "Colonizaciones",
    "desde": -1103,
    "hasta": -217,
    "criterio": "De la fundación de Gadir, que la tradición data en 1104 a. C. (sin base arqueológica hasta siglos después), al desembarco romano en la segunda guerra púnica (218 a. C.).",
@@ -127,11 +128,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "La tradición dice que Gadir, la actual Cádiz, se fundó en el año 1104 antes de Cristo. La arqueología no respalda esa fecha hasta varios siglos después, pero el nombre ya marca el rumbo: quienes llegan por mar son fenicios, y traen a Melkart, el dios protector de Tiro. Su santuario más famoso en la península, el {{templo-de-melkart|Herakleion de Gadir}}, lo sitúan las fuentes clásicas en el islote de Sancti Petri.",
+     "Tierra adentro viven pueblos muy distintos. En el norte, el oeste y el centro, la entrada de gentes y costumbres indoeuropeas desde el comienzo del primer milenio antes de Cristo deja pueblos de lengua celta; en el este y el sur están los iberos, los más desarrollados en lo económico; entre unos y otros, los que los autores clásicos llamaron celtíberos. Los vascones quedan aparte, como pueblo preindoeuropeo.",
+     "El imán es el metal. El sur, la zona de Tartessos con centro en el valle del Guadalquivir, es la tierra más rica en metales y la más desarrollada. Hacia el siglo VIII antes de Cristo ya hay un rosario de factorías fenicias en la costa: Malaka, Sexi, Abdera; hoy Málaga, Almuñécar y Adra. Más al norte se instalan los griegos, en Emporion, Rhodes, Akra Leuké y Hemeroskopion. Las fuentes griegas cuentan que un rey de Tartessos, Argantonio, les dio plata suficiente para amurallar su ciudad contra los persas; aquellos tratos no prosperaron, porque la ruta era fenicia.",
+     "Luego llega Cartago. Tras perder Sicilia, Cerdeña y Córcega en la primera guerra púnica, busca resarcirse en Iberia. Amílcar Barca, Aníbal y otros generales toman las viejas colonias fenicias y extienden su dominio sobre los pueblos indígenas. Fundan Qart Hadasht, Cartagena, que se convierte enseguida en una gran base naval: muy cerca están las minas de plata.",
+     "En el año 219 antes de Cristo Aníbal ataca Sagunto, una ciudad al sur de la frontera pactada del Ebro pero aliada de Roma. De ahí nace la segunda guerra púnica, y con ella Roma desembarca en la península para no irse."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "hispania-romana",
    "nombre": "Hispania romana",
+   "corto": "Hispania",
    "desde": -217,
    "hasta": 412,
    "criterio": "De la segunda guerra púnica (218 a. C.) a la llegada de los visigodos (412).",
@@ -142,11 +161,28 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "La segunda guerra púnica dura del 218 al 201 antes de Cristo. Cuando acaba, los cartagineses han salido de la península y Roma se queda con ella. La ocupación es rápida en la costa y lenta en el interior: Numancia resiste, y los cántabros aguantan hasta los tiempos de Augusto.",
+     "En el 197 antes de Cristo Roma divide el territorio en dos: Hispania Citerior y Hispania Ulterior. El sometimiento completo llega en el 19 antes de Cristo, al terminar las guerras cántabras. Entonces el mapa se rehace en tres provincias, Bética, Tarraconense y Lusitania; mucho después, en el Bajo Imperio, serán cinco.",
+     "La romanización, que trae la lengua, las costumbres y la economía de Roma, empieza hacia el 110 antes de Cristo y se mantiene con fuerza hasta mediados del siglo III. Hispania deja de ser una conquista para ser una cantera del Imperio. De aquí salen emperadores como Trajano, Adriano y Teodosio; el filósofo Séneca; el retórico Quintiliano; los poetas Marcial y Lucano; el agrónomo Columela; el geógrafo Pomponio Mela.",
+     "Desde el siglo III la autoridad de Roma se va debilitando. En el invierno del año 406 el Rin se hiela y vándalos, suevos y alanos lo cruzan; tres años después pasan los Pirineos y se reparten el oeste de la península. Detrás vienen los visigodos, que en el 410 habían tomado Roma."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "reino-visigodo",
    "nombre": "Reino visigodo",
+   "corto": "Visigodos",
    "desde": 412,
    "hasta": 711,
    "criterio": "De la llegada de los visigodos (412) a la conquista musulmana y Guadalete (711).",
@@ -157,11 +193,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "En el 412 los visigodos llegan a la región y fundan su reino con capital en Tolosa, la actual Toulouse. Desde allí se extienden poco a poco por la península y empujan a vándalos y alanos hacia el norte de África. Cuando los francos les quitan Tolosa y casi todo lo que tenían en la Galia, se llevan la capital a Toledo.",
+     "Son una élite pequeña sobre una población hispanorromana mucho mayor, y además de otra fe: la nobleza goda es arriana, el pueblo, católico. En el 587 el rey Recaredo, ya convertido al catolicismo, intenta conciliar a las dos jerarquías sin mucho éxito; al final se impone lo católico por la fuerza y la iglesia arriana pierde sus bienes.",
+     "Las guerras entre godos abren la puerta a otros. En la lucha entre Agila y Atanagildo, uno de los bandos llama en su ayuda al Imperio bizantino, que se queda una franja del sur, la provincia de Spania, con capital en Cartagena. En Sevilla, entretanto, {{isidoro-de-sevilla|Isidoro}} es obispo de 602 a 636 y escribe las «Etimologías», una enciclopedia de todo el saber de su tiempo, y un elogio de la tierra, la «Laus Spaniae».",
+     "El final llega por una sucesión. En 711, muerto el rey Witiza, nobles y obispos eligen a Rodrigo, duque de la Bética; los hijos de Witiza querían a Agila, duque de la Tarraconense, y pactan con los árabes por medio de don Julián, conde de Ceuta. Rodrigo está luchando contra los vascones cuando se entera de la invasión. Pierde en Guadalete, abandonado por los witizanos.",
+     "Táriq toma Toledo y llega hasta León; Muza toma Sevilla y Mérida en 712, y juntos entran en Zaragoza. En el 716 la conquista está completa salvo las montañas del norte. El reino visigodo ha durado tres siglos y cae en cinco años."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "edad-media",
    "nombre": "Al-Ándalus y reinos cristianos",
+   "corto": "Al-Ándalus",
    "desde": 711,
    "hasta": 1469,
    "criterio": "De la conquista musulmana (711) a la boda de Isabel y Fernando (1469); la Reconquista, desde Covadonga (hacia 722), culmina en Granada (1492).",
@@ -172,11 +226,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "Hacia el 722, en los bosques de Covadonga, un grupo de cristianos refugiados vence a un destacamento musulmán. Su jefe, Pelayo, probablemente un noble godo, es nombrado rey, con corte en Cangas de Onís. En el otro extremo, diez años después, los francos de Carlos Martel frenan en Poitiers el avance musulmán. Entre ambos queda una península que durante siete siglos tendrá dos mundos.",
+     "En el 756 Abderramán I proclama el emirato de Córdoba, independiente del resto del islam. Los francos tantean el norte: en 778 Carlomagno cruza los Pirineos llamado por gobernantes musulmanes de Zaragoza, Gerona, Barcelona y Huesca, fracasa ante Zaragoza y se retira por {{campana-roncesvalles-778|Roncesvalles}}. Su hijo Luis toma {{barcelona-franca-801|Barcelona}} en 801, tras dos años de asedio. Así nace la Marca Hispánica. En el 929 Abderramán III se proclama califa; en 985 Almanzor saquea Barcelona.",
+     "El califato se rompe en 1031 en reinos de taifas que compiten en la guerra y también en el mecenazgo. Al norte, en 1037, Fernando I une León y Castilla. En 1085 los cristianos toman Toledo, y los reyes de taifas, a regañadientes, llaman a los almorávides del norte de África. Después llegan los almohades, más rigoristas. En 1212 son derrotados en las Navas de Tolosa, la batalla decisiva.",
+     "El siglo XIII es el gran avance cristiano. En 1218 Alfonso IX instituye el estudio general de {{universidad-de-salamanca-1218|Salamanca}}. En 1229 Jaime I de Aragón conquista Mallorca y después Valencia; en 1230 Fernando III une para siempre León y Castilla y ocupa el valle del Guadalquivir. Su hijo Alfonso X hace del castellano la lengua oficial del reino. Solo queda Granada, el emirato nazarí, que durará hasta 1492. La Corona de Aragón, mientras, se extiende por el Mediterráneo: Baleares, Sicilia, Cerdeña, Nápoles.",
+     "El siglo XIV es de crisis en toda Europa: peor clima, la peste negra de 1348 y guerras civiles en todos los reinos. En Castilla, la guerra entre los partidarios de Pedro I y los de Enrique II trae una dinastía nueva, la Trastámara. En Aragón, sin heredero directo, el compromiso de Caspe de 1412 elige rey a Fernando de Antequera, un Trastámara castellano. Las dos coronas ya llevan la misma sangre; falta una boda."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "reyes-catolicos",
    "nombre": "Reyes Católicos",
+   "corto": "Reyes Católicos",
    "desde": 1469,
    "hasta": 1516,
    "criterio": "De la boda de Isabel y Fernando (1469) a la llegada de Carlos I (1516) (límite convencional: la fuente no lo fija en lo leído).",
@@ -187,11 +259,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "En 1469 Isabel, aspirante al trono de Castilla, se casa con Fernando, heredero de Aragón. Nada está asegurado: en 1474 muere Enrique IV de Castilla y empieza una guerra por la corona entre los partidarios de Isabel y los de Juana, llamada la Beltraneja, casada con el rey de Portugal. Si hubiera ganado Juana, Castilla se habría unido a Portugal. Gana Isabel, y en 1479 las dos coronas tienen los mismos reyes, aunque cada una conserva sus leyes e instituciones.",
+     "El mismo 1478 en que la Corona emprende la conquista de las islas Canarias que faltaban empieza a funcionar la {{inquisicion-espanola|Inquisición}}. En 1479 el tratado de Alcazobas reparte el Atlántico con Portugal. Desde 1482 los reyes hacen la {{guerra-de-granada-1482|guerra de Granada}}, y el 2 de enero de 1492 Boabdil entrega las llaves de la ciudad.",
+     "1492 es el año de todo. Con el Edicto de Granada, los reyes {{expulsion-de-los-judios-de-espana-1492|expulsan a los judíos}} de Castilla y Aragón. Nebrija publica su Gramática de la lengua castellana. Y una expedición de tres barcos al mando de Cristóbal Colón, pagada por la Corona, llega el 12 de octubre a una isla llamada Guanahani.",
+     "Al año siguiente el papa Alejandro VI, con la bula {{inter-caetera-1493|Inter caetera}}, traza un meridiano al oeste del cual todas las tierras «halladas y por hallar» serán de Castilla y Aragón. En 1496 cae Tenerife y Canarias queda entera en Castilla. En 1503 nace en Sevilla la {{casa-de-contratacion-1503|Casa de la Contratación}} para fiscalizar el comercio con las Indias.",
+     "Debajo de la gloria corre la lana. Desde comienzos del siglo XV la lana merina castellana es la materia prima de los tejidos de Flandes, y los mercaderes castellanos llevan a Europa letras de cambio y seguros marítimos. En 1516 la herencia de Castilla y Aragón pasa a un joven nacido en Gante: Carlos de Habsburgo."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "austrias-mayores",
    "nombre": "Austrias mayores",
+   "corto": "Austrias mayores",
    "desde": 1516,
    "hasta": 1598,
    "criterio": "De Carlos I (1516) a la muerte de Felipe II (1598) (límite convencional: la fuente no lo fija en lo leído); Felipe II une la península en 1580.",
@@ -202,11 +292,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "En 1516 {{carlos-v|Carlos}}, nacido en Gante, empieza a reinar en España; en 1519 es elegido emperador del Sacro Imperio. Castilla no lo recibe bien: entre 1520 y 1522 las ciudades se alzan en la {{guerra-de-las-comunidades-de-castilla-1520|guerra de las Comunidades}}. El 23 de abril de 1521 las tropas imperiales, con la alta nobleza, las derrotan en Villalar. Al día siguiente decapitan a Padilla, Bravo y Maldonado.",
+     "Ese mismo año, en el sitio de Pamplona, cae herido un soldado vasco, {{ignacio-de-loyola|Ignacio de Loyola}}; en 1534 fundará con sus compañeros la Compañía de Jesús. Al otro lado del mar, {{hernan-cortes|Hernán Cortés}} derrota entre 1519 y 1521 al imperio azteca. En 1522 el rey ordena que los barcos a Indias viajen en convoy: es la {{flota-de-indias-1522|Flota de Indias}}, que durará más de dos siglos y medio.",
+     "Llega la plata. En 1545 aparece el {{cerro-rico-de-potosi-1545|Cerro Rico de Potosí}}, con las vetas más importantes del mundo. En Salamanca, desde la cátedra que Francisco de Vitoria ocupa en 1526, la {{escuela-de-salamanca|Escuela de Salamanca}} discute qué son el valor, la moneda y los precios. En 1555 y 1556 Carlos abdica; muere en Yuste en 1558.",
+     "Su hijo {{felipe-ii|Felipe II}} reina desde 1556. Fija la corte en Madrid y entre 1563 y 1584 levanta {{monasterio-el-escorial|El Escorial}}. En 1565, cuando Urdaneta encuentra la ruta de vuelta por el Pacífico, empieza el {{galeon-de-manila-1565|Galeón de Manila}}, que une Asia con América. En 1568 se rebelan los Países Bajos: empieza la {{guerra-de-los-ochenta-anos-1568|guerra de Flandes}}. En 1580 se incorpora Portugal con su imperio.",
+     "Es la mayor potencia del mundo, y vive endeudada. La Hacienda real suspende pagos en 1557, 1560, 1575 y 1596, con banqueros genoveses como principales acreedores. En 1588 la {{armada-invencible-1588|Armada}} sale contra la Inglaterra de Isabel I; los temporales la deshacen y unos 87 barcos, dos tercios, vuelven sin cumplir la misión. Felipe II muere en El Escorial el 13 de septiembre de 1598."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "austrias-menores",
    "nombre": "Austrias menores",
+   "corto": "Austrias menores",
    "desde": 1598,
    "hasta": 1700,
    "criterio": "De Felipe III (1598) (límite convencional: la fuente no lo fija en lo leído) a la muerte de Carlos II, con la que se extingue la casa de Austria (1700).",
@@ -217,11 +325,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "En 1598 hereda Felipe III. En 1609 ordena la {{expulsion-moriscos-1609|expulsión de los moriscos}}: empieza en Valencia, con el decreto del 22 de septiembre, y acaba en Murcia en 1613. Salen unas 350.000 personas, sobre todo de Valencia y Aragón.",
+     "Felipe IV reina de 1621 a 1665. Es el tiempo del conde-duque de Olivares, su primer ministro, y de Velázquez, que los retrata a los dos. El Siglo de Oro de las letras y las artes, que va de la gramática de Nebrija a la muerte de Calderón en 1681, da a Cervantes, Lope, Quevedo, Góngora, El Greco, Zurbarán y Murillo.",
+     "Pero el poder empieza a irse. En 1648 la Paz de Westfalia reconoce la independencia de las Provincias Unidas y cierra ochenta años de guerra en Flandes; ese mismo año los comerciantes holandeses entran en el {{asiento-de-negros|asiento de negros}}, el contrato para llevar esclavos africanos a la América española. En 1659 la {{paz-de-los-pirineos-1659|Paz de los Pirineos}} termina la guerra con Francia empezada en 1635. Hacia 1650 España ya ha dejado de ser la primera potencia.",
+     "Con Carlos II, desde 1665, Francia sigue tirando de la frontera. En la {{guerra-de-devolucion|guerra de Devolución}} de 1667-1668 Luis XIV invade los Países Bajos españoles con el pretexto de una dote sin pagar. Por el tratado de Aquisgrán España recupera el Franco Condado y cede Lille, Tournai, Charleroi y otras plazas.",
+     "Carlos II muere en noviembre de 1700 sin hijos. Es el último Habsburgo de España, y media Europa se va a pelear por su herencia."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "borbones-ilustracion",
    "nombre": "Borbones e Ilustración",
+   "corto": "Borbones",
    "desde": 1700,
    "hasta": 1808,
    "criterio": "De la llegada de los Borbones y la guerra de sucesión (1700) al levantamiento del 2 de mayo (1808).",
@@ -232,11 +358,32 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "Noviembre de 1700. En Madrid muere Carlos II, el último Habsburgo de España, y no deja hijos. El heredero oficial es un muchacho de dieciséis años nacido en Versalles: Felipe, duque de Anjou, nieto de Luis XIV. Con él, {{felipe-v|Felipe V}}, empieza a reinar en España {{casa-de-borbon|la casa de Borbón}}.",
+     "Media Europa no lo acepta. Austria, las Provincias Unidas y Gran Bretaña forman la Gran Alianza y levantan otro rey, el archiduque Carlos de Austria. Desde 1701 la {{guerra-de-sucesion-espanola-1701|guerra de sucesión}} se libra fuera y dentro: en la península se vuelve guerra civil, con Castilla del lado borbónico y la mayoría de Aragón del lado austracista.",
+     "Felipe gana, y cobra la cuenta a los reinos que le dieron la espalda. Con los {{decretos-de-nueva-planta-1707|decretos de Nueva Planta}} suprime los fueros de Valencia y Aragón el 29 de junio de 1707, los de Mallorca en noviembre de 1715 y los de Cataluña en enero de 1716, y los pone bajo las leyes de Castilla. Navarra y las provincias vascas, que le habían sido fieles, conservan los suyos. Entre 1713 y 1715 los firmantes de {{tratado-de-utrecht-1713|Utrecht}} y Rastatt reparten el mapa de Europa; en España se combate hasta julio de 1715, cuando cae Mallorca.",
+     "En 1714 el rey se casa por segunda vez, con {{isabel-de-farnesio|Isabel de Farnesio}}, hija del duque de Parma. España vuelve a mirar al Mediterráneo y a Italia, y entre 1717 y 1720 se enfrenta a la {{guerra-de-la-cuadruple-alianza|Cuádruple Alianza}}: el Imperio, Francia, Gran Bretaña y las Provincias Unidas. En enero de 1724 Felipe abdica en su hijo Luis I; el hijo muere ese mismo año y en septiembre el padre vuelve al trono. Reinará hasta 1746: el reinado más largo de la monarquía española.",
+     "El mar es el otro frente. En 1731 un corsario español apresa el barco del británico Robert Jenkins y le corta una oreja; en 1738 Jenkins lo cuenta en la Cámara de los Comunes y, en octubre de 1739, Londres declara la guerra. Es la {{guerra-de-la-oreja-de-jenkins-1739|guerra del Asiento}}. Su momento decisivo llega en 1741 en Cartagena de Indias: unos 4.000 hombres y seis navíos españoles resisten a una flota de 186 naves y casi 27.000 hombres, y la vencen.",
+     "Tras el breve reinado de Fernando VI (1746-1759) llega de Nápoles otro hijo de Felipe e Isabel: {{carlos-iii|Carlos III}}, que llevaba veinticinco años reinando allí. Es la cara del despotismo ilustrado. El Domingo de Ramos de 1766, el 23 de marzo, Madrid se levanta contra su ministro italiano en el {{motin-de-esquilache-1766|motín de Esquilache}}; el ministro acaba desterrado y el gobierno cambia.",
+     "Un año después cae el golpe más callado del reinado. El 2 de abril de 1767, en secreto, se ejecuta la {{expulsion-jesuitas-1767|expulsión de los jesuitas}}: salen 2.641 de España y 2.630 de las Indias. El decreto solo habla de «gravísimas causas»; el gobierno los acusa de haber instigado los motines de 1766, sin que llegue a probarse. En 1782 el rey crea en Madrid el Banco Nacional de San Carlos, una sociedad por acciones de particulares bajo protección de la Corona: es el origen del {{banco-de-espana-1782|Banco de España}}.",
+     "El siglo, en conjunto, es mejor que el anterior: más productividad y menos hambres y epidemias. Pero en 1788 hereda {{carlos-iv|Carlos IV}}, y en 1792 pone el gobierno en manos de un guardia de corps de veinticinco años, {{manuel-godoy|Manuel Godoy}}, que ata la política exterior a la alianza con Francia. Esa alianza traerá la caída: la Ilustración española termina de golpe en 1808."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "independencia-fernando-vii",
    "nombre": "Guerra de la Independencia y Fernando VII",
+   "corto": "Independencia",
    "desde": 1808,
    "hasta": 1833,
    "criterio": "Del 2 de mayo de 1808 a la muerte de Fernando VII (1833); la fuente da 1813 y 1814 para el final de la guerra.",
@@ -247,11 +394,32 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "Aranjuez, 18 y 19 de marzo de 1808. Estalla una revuelta contra Godoy, que acaba detenido. Al día siguiente Carlos IV abdica en su hijo, que pasa a ser {{fernando-vii|Fernando VII}}. El {{motin-de-aranjuez-1808|motín}} parece popular, pero el partido del propio Fernando llevó buena parte de la iniciativa.",
+     "El nuevo rey dura siete semanas. Padre e hijo viajan a Bayona a encontrarse con Napoleón. En Madrid, el 2 de mayo, cuando intentan sacar del Palacio Real al infante Francisco de Paula para llevarlo también allí, la ciudad se levanta contra las tropas francesas; Murat lo aplasta ese mismo día. El {{dos-de-mayo-1808|Dos de Mayo}} se toma como el comienzo de la guerra. El 5 y el 6 de mayo, en las {{abdicaciones-de-bayona-1808|abdicaciones de Bayona}}, Fernando y Carlos renuncian a la corona ante Napoleón, que se la da a su hermano José.",
+     "Lo que sigue es la {{guerra-independencia-espanola|guerra de la Independencia}}: España, el Reino Unido y Portugal contra el Imperio francés. En julio de 1808, cerca de {{batalla-de-bailen-1808|Bailén}}, el ejército de Andalucía de Castaños, con Reding en el campo, obliga a capitular a la columna del general Dupont. Es la primera vez que un ejército napoleónico pierde en campo abierto. José I reina en Madrid; contra él gobiernan primero la Junta Suprema Central y, desde 1810, las Cortes reunidas en Cádiz.",
+     "En Cádiz, el 19 de marzo de 1812, las Cortes promulgan la {{constitucion-de-cadiz-1812|Constitución}}: la soberanía pasa del rey a la Nación, hay monarquía constitucional y separación de poderes, y la ley vale también para América. Al otro lado del océano, desde 1809, las {{independencias-hispanoamericanas-1809|guerras de independencia}} enfrentan a leales a la Corona y a independentistas; durarán veinte años y acabarán con nuevos Estados.",
+     "El 21 de junio de 1813, cerca de {{batalla-de-vitoria-1813|Vitoria}}, Wellington derrota al ejército de José Bonaparte con británicos, portugueses y españoles, y los franceses abandonan casi toda España. En diciembre Fernando VII vuelve a ser rey. Gobierna como monarca absoluto: el sexenio absolutista dura de 1814 a 1820.",
+     "El 1 de enero de 1820, en Las Cabezas de San Juan, el teniente coronel {{rafael-del-riego|Rafael del Riego}} subleva a su batallón, que esperaba embarcar hacia América, y proclama la Constitución de 1812. El rey tiene que jurarla: empieza el {{trienio-liberal-1820|Trienio Liberal}}.",
+     "Dura tres años. En abril de 1823 entra en España un ejército francés al mando del duque de Angulema, los {{cien-mil-hijos-de-san-luis-1823|Cien Mil Hijos de San Luis}}, con unos 30.000 realistas españoles a su lado. El 1 de octubre Fernando restaura el absolutismo; el 7 de noviembre Riego es ahorcado en Madrid.",
+     "Vienen diez años que la historiografía llama la Década Ominosa. Fernando VII muere el 29 de septiembre de 1833. Su heredera, {{isabel-ii-espana|Isabel}}, tiene dos años, y su tío Carlos María Isidro no la reconoce: con la {{primera-guerra-carlista-1833|primera guerra carlista}} empieza otra época."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "isabel-ii",
    "nombre": "Reinado de Isabel II",
+   "corto": "Isabel II",
    "desde": 1833,
    "hasta": 1868,
    "criterio": "Título de la sección de la fuente: 1833-1868.",
@@ -262,11 +430,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "Septiembre de 1833. Muere Fernando VII y la reina es una niña de dos años, {{isabel-ii-espana|Isabel II}}; gobierna por ella su madre, María Cristina. El hermano del rey muerto, Carlos María Isidro, no la reconoce. Empieza la {{primera-guerra-carlista-1833|primera guerra carlista}}: de un lado los partidarios de la monarquía tradicional, del otro el gobierno de la regente, que acaba haciéndose liberal. Durará hasta 1840.",
+     "En plena guerra, el gobierno de Juan Álvarez Mendizábal suprime en 1835 los monasterios de órdenes monacales y militares y, el 19 de febrero de 1836, ordena vender sus inmuebles: es la {{desamortizacion-de-mendizabal-1836|desamortización}}, una de las dos grandes del siglo.",
+     "Acabada la guerra, el general Baldomero Espartero sustituye a María Cristina como regente, de 1840 a 1843. Ese año Isabel empieza a reinar por sí misma. Su boda también es política: fracasa el proyecto de casarla con Carlos Luis de Borbón, se casa con su primo Francisco de Asís, y en Cataluña estalla entre 1846 y 1849 la {{segunda-guerra-carlista-1846|guerra de los Matiners}}.",
+     "En el verano de 1854 Leopoldo O'Donnell se pronuncia, choca con las tropas del gobierno junto a Vicálvaro y una insurrección popular hace el resto: la {{vicalvarada-1854|Vicalvarada}} cierra la década moderada y abre el bienio progresista. En octubre de 1859 España declara la {{guerra-de-africa-1859|guerra a Marruecos}} por los límites de Ceuta; tras la victoria de Tetuán, la paz se firma en Wad-Ras en abril de 1860.",
+     "En septiembre de 1868 la revolución llamada {{revolucion-gloriosa-en-espana-1868|la Gloriosa}} destrona a Isabel II y la manda al exilio. España se queda sin rey y con la pregunta de qué poner en su lugar."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "sexenio",
    "nombre": "Sexenio Democrático",
+   "corto": "Sexenio",
    "desde": 1868,
    "hasta": 1874,
    "criterio": "Título de la sección de la fuente: 1868-1874; termina con el pronunciamiento de Martínez Campos (1874).",
@@ -277,11 +463,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "La revolución de septiembre de 1868 abre seis años en los que España lo prueba todo. Apenas un mes después, la noche del 9 al 10 de octubre, Carlos Manuel de Céspedes lanza en su finca de Cuba el Grito de Yara: empieza la {{guerra-de-los-diez-anos-cuba-1868|guerra de los Diez Años}}, la primera de las tres guerras de independencia cubanas.",
+     "Las Cortes optan por una monarquía constitucional, y el problema es encontrar un rey que quiera el puesto. El 16 de noviembre de 1870, con el apoyo de los progresistas, eligen a un príncipe italiano, el duque de Aosta: {{amadeo-i-de-espana|Amadeo I}}. Reina desde el 2 de enero de 1871.",
+     "Le cae todo encima: políticos inestables, conspiraciones republicanas, el separatismo cubano, peleas entre sus propios aliados, algún intento de asesinarlo. Desde abril de 1872 los carlistas vuelven a las armas en la {{tercera-guerra-carlista-1872|tercera guerra carlista}}, sobre todo en las provincias vascas, Navarra y Cataluña. El 11 de febrero de 1873 Amadeo abdica por propia iniciativa.",
+     "Ese mismo día las Cortes proclaman la {{primera-republica-espanola-1873|Primera República}}. En once meses pasan por su presidencia cuatro hombres: Figueras, Pi y Margall, Salmerón y Castelar. El 3 de enero de 1874 el golpe del general Pavía pone fin a la experiencia republicana.",
+     "El 29 de diciembre de 1874 el general Martínez Campos se pronuncia y devuelve el trono a los Borbones. El experimento ha terminado: vuelven los Borbones."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "restauracion",
    "nombre": "Restauración borbónica",
+   "corto": "Restauración",
    "desde": 1874,
    "hasta": 1931,
    "criterio": "Del pronunciamiento de Martínez Campos (1874) a la proclamación de la Segunda República (1931); dentro, la dictadura de Primo de Rivera (13-9-1923 a 1930).",
@@ -292,11 +496,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "Isabel II había abdicado en 1870 en su hijo, y en el invierno de 1874 a 1875 el ejército jura lealtad al nuevo rey, Alfonso XII. El hombre de la {{restauracion-borbonica-en-espana-1874|Restauración}} es Antonio Cánovas del Castillo, nombrado jefe del gobierno la víspera de Año Nuevo de 1874. El 30 de junio de 1876 se promulga una Constitución nueva, y ese año acaba la guerra carlista.",
+     "Cánovas monta un sistema de turno: los conservadores, con él, y los liberales, con Práxedes Mateo Sagasta, se alternan en el gobierno. En Cuba, la Paz de Zanjón cierra la guerra de los Diez Años, y la abolición de la esclavitud en las colonias es uno de sus resultados. En 1885 Alfonso XII muere de tuberculosis; empieza la regencia de María Cristina de Habsburgo, a la espera de Alfonso XIII. En 1897 asesinan a Cánovas.",
+     "El 15 de febrero de 1898 el acorazado estadounidense {{hundimiento-del-maine-1898|Maine}} estalla en el puerto de La Habana, con unos 260 muertos. La prensa de Hearst y de Pulitzer culpa a España; la causa sigue discutida. De abril a agosto Estados Unidos hace la {{guerra-hispano-estadounidense-1898|guerra}}: España pierde Cuba, y Puerto Rico, Filipinas y Guam pasan a Estados Unidos por 20 millones de dólares. En 1899 vende a Alemania las islas que le quedaban en el Pacífico. Es el «Desastre», y de él sale la generación del 98.",
+     "El siglo XX empieza con fuerzas nuevas. En 1910 los sindicatos anarquistas fundan la CNT. En la Primera Guerra Mundial España es neutral y vende material a los dos bandos, lo que trae una burbuja económica. Después llegan la guerra del Rif, la gripe de 1918 y la crisis de posguerra. Desde 1917 el sistema de Cánovas se descompone; en 1921 nace el Partido Comunista. En 1928, en Madrid, Josemaría Escrivá funda el {{opus-dei|Opus Dei}}.",
+     "El 13 de septiembre de 1923 el capitán general de Cataluña, Miguel Primo de Rivera, da un golpe de Estado con el apoyo de casi todo el ejército y del rey: empieza la {{dictadura-primo-de-rivera|dictadura}}. Dimite el 28 de enero de 1930. En agosto de ese año toda la oposición se une en el Pacto de San Sebastián, y los gobiernos de la «dictablanda» del general Berenguer solo alargan la agonía. En abril de 1931 hay elecciones municipales."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "segunda-republica",
    "nombre": "Segunda República",
+   "corto": "II República",
    "desde": 1931,
    "hasta": 1936,
    "criterio": "Del 14 de abril de 1931 al comienzo de la guerra civil (17-7-1936).",
@@ -307,11 +529,28 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "Las elecciones municipales de abril de 1931 las ganan los republicanos en las ciudades. El 14 de abril se proclama la {{segunda-republica-espanola-1931|República}} en Madrid, Barcelona y otras capitales, sin derramar sangre. El conde de Romanones aconseja al rey que se vaya; cuando el general Sanjurjo, jefe de la Guardia Civil, le hace saber que sus hombres no lucharán por la monarquía, Alfonso XIII se marcha al exilio.",
+     "En diciembre de 1931 se aprueba una Constitución. Gobierna Azaña, en un primer bienio de reformas. En 1932 el general Sanjurjo se subleva en Sevilla; se aprueban la ley de reforma agraria y el Estatuto de Autonomía de Cataluña, con Francesc Macià al frente de la Generalidad. En 1933 hay una insurrección anarquista y se funda la Falange.",
+     "En noviembre de 1933 gana el centro derecha y gobierna Lerroux con el apoyo de la CEDA. En 1934 estalla la Revolución de Asturias y se rompe la relación con la Generalidad de Cataluña. La represión en Asturias la dirige un general llamado Francisco Franco.",
+     "El 16 de febrero de 1936 gana las elecciones el Frente Popular, la coalición de izquierdas. Cinco meses después, parte del ejército se levanta contra el gobierno."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "guerra-civil",
    "nombre": "Guerra civil",
+   "corto": "Guerra civil",
    "desde": 1936,
    "hasta": 1939,
    "criterio": "Del 17 de julio de 1936 al 1 de abril de 1939.",
@@ -322,11 +561,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "El 17 de julio de 1936 parte de las fuerzas armadas se alza contra el gobierno de la República. El golpe triunfa solo a medias. {{francisco-franco|Franco}} pasa el ejército de África a la península con un puente aéreo, con ayuda de la Alemania nazi y la Italia fascista, mientras el general Mola baja desde el norte. Pero Madrid, Barcelona, Valencia, Málaga y el País Vasco resisten, y el golpe se convierte en una {{guerra-civil-espanola|guerra civil}}.",
+     "Pronto el sur y el oeste son de los sublevados, que tienen la tropa más profesional. Los dos bandos reciben ayuda de fuera: los sublevados, de Alemania, Italia y el Portugal de la dictadura; la República, de la Unión Soviética, del México de Lázaro Cárdenas y de las Brigadas Internacionales.",
+     "El asedio del Alcázar de Toledo es un punto de inflexión en los primeros meses. En noviembre de 1936 Madrid aguanta el asalto, y en 1937 la República frena las ofensivas del Jarama y de Guadalajara. Ese año la Legión Cóndor alemana bombardea Guernica, el ataque aéreo contra civiles más cruel de la guerra. A finales de 1937 los sublevados ocupan el norte, y poco después se hunde el frente de Aragón.",
+     "La batalla del Ebro, entre julio y noviembre de 1938, es el último intento de la República por darle la vuelta. A comienzos de 1939 cae Barcelona; en marzo, Madrid. El 1 de abril termina la guerra.",
+     "Ha costado entre 300.000 y un millón de vidas. Los dos bandos asesinaron y fusilaron sin juicio a civiles, religiosos y prisioneros. Después, miles de republicanos acaban represaliados o en campos de concentración, y muchos otros se van al exilio."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "franquismo",
    "nombre": "Franquismo",
+   "corto": "Franquismo",
    "desde": 1939,
    "hasta": 1975,
    "criterio": "De la victoria de 1939 a la muerte de Franco (20-11-1975).",
@@ -337,11 +594,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "Desde abril de 1939 {{francisco-franco|Francisco Franco}} es jefe del Estado, y lo será hasta su muerte: la {{dictadura-franquista|dictadura}} se identifica tanto con él que se la llama también la era de Franco. Más de 400.000 presos políticos son usados como mano de obra esclava. En noviembre de 1939 una ley crea el {{csic-1939|CSIC}}, heredero material de la Junta para Ampliación de Estudios.",
+     "El régimen se da leyes: la de las Cortes en 1942, el Fuero de los Españoles en 1945, la Ley de Sucesión en 1947, el año en que se cierra el último campo de concentración, en Miranda de Ebro. España acoge a nazis como Skorzeny, que vive en Madrid desde 1950.",
+     "El aislamiento se va rompiendo: España entra en la FAO en 1950, en la Unesco en 1952, en la ONU en 1955 y en el FMI en 1958. En 1959 la visita el presidente Eisenhower. Llegan los años del llamado milagro español y nace la industria turística. Mientras, el imperio africano se deshace: Guinea Ecuatorial se independiza en 1968 e Ifni pasa a Marruecos en 1969. Ese año se cierra la verja de Gibraltar, que no se reabrirá del todo hasta 1985.",
+     "En 1969 Franco proclama ante las Cortes a {{juan-carlos-i|Juan Carlos de Borbón}} como su sucesor a título de rey. El 20 de diciembre de 1973 ETA asesina al presidente del gobierno, el almirante Carrero Blanco. En 1975 las últimas ejecuciones aíslan a España, y mientras el dictador agoniza, el rey de Marruecos lanza la Marcha Verde sobre el Sáhara.",
+     "Franco muere el 20 de noviembre de 1975."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "transicion",
    "nombre": "Transición",
+   "corto": "Transición",
    "desde": 1975,
    "hasta": 1982,
    "criterio": "Título de la sección de la fuente: 1975-1982; la Constitución se aprueba en 1978.",
@@ -352,11 +627,29 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "El 22 de noviembre de 1975, dos días después de la muerte de Franco, {{juan-carlos-i|Juan Carlos I}} es proclamado rey. En esas mismas semanas España firma con Marruecos y Mauritania el Acuerdo Tripartito de Madrid y deja el Sáhara Occidental, que ambos países ocupan.",
+     "El 15 de diciembre de 1976 un referéndum aprueba la reforma política que abre paso a la democracia. El 24 de enero de 1977 unos pistoleros de extrema derecha matan a cinco abogados laboralistas del PCE en la matanza de Atocha. Ese año se celebran las primeras elecciones generales desde la dictadura; las gana la UCD de Adolfo Suárez. Llegan los Pactos de la Moncloa.",
+     "Las Cortes aprueban la {{constitucion-espanola-de-1978|Constitución}} el 31 de octubre de 1978, el pueblo la ratifica el 6 de diciembre y entra en vigor el 29: Estado social y democrático de derecho, soberanía nacional, monarquía parlamentaria. En 1979 una ley orgánica pone en marcha el {{tribunal-constitucional-espana-1979|Tribunal Constitucional}}, y la UCD vuelve a ganar las elecciones.",
+     "En 1981 Suárez dimite. El 23 de febrero, durante la investidura de su sucesor, Leopoldo Calvo-Sotelo, guardias civiles al mando del teniente coronel Antonio Tejero asaltan el Congreso y secuestran a diputados y gobierno; en Valencia, Milans del Bosch saca los carros a la calle. De madrugada interviene el rey, y el {{golpe-del-23-f-1981|23-F}} fracasa. Dos días después Calvo-Sotelo es investido.",
+     "En 1982 España entra en la OTAN. El 28 de octubre el PSOE de Felipe González gana con mayoría absoluta. Con esa victoria se suele dar por cerrada la Transición."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   },
   {
    "id": "democracia",
    "nombre": "Historia reciente",
+   "corto": "Hoy",
    "desde": 1982,
    "hasta": 2026,
    "criterio": "Título de la sección de la fuente: 1982 hasta hoy.",
@@ -367,6 +660,24 @@ window.CRONO = {
     "titulo": "Wikipedia (es): Historia de España",
     "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
     "consultado": "2026-12-09"
+   },
+   "relato": {
+    "nivel": "hecho comprobado",
+    "parrafos": [
+     "El 1 de enero de 1986 España {{adhesion-de-espana-a-la-cee-1986|entra en la Comunidad Europea}}, a la vez que Portugal. Felipe González gobierna cuatro legislaturas. ETA golpea fuerte: en 1987 mata a 21 civiles en el Hipercor de Barcelona y a once personas, cinco de ellas niños, en la casa cuartel de Zaragoza. En 1992 llegan los Juegos de Barcelona, la Exposición de Sevilla y el primer AVE.",
+     "En 1996 gana el PP y José María Aznar forma gobierno. En julio de 1997 ETA secuestra y asesina al concejal de Ermua Miguel Ángel Blanco, y la calle se levanta contra el terrorismo. El 1 de enero de 2002 el euro sustituye a la peseta. En 2003 el apoyo del gobierno a la guerra de Irak provoca manifestaciones por todo el país.",
+     "El 11 de marzo de 2004, tres días antes de las elecciones, diez bombas estallan en cuatro trenes de cercanías de Madrid: es el {{atentados-madrid-11m-2004|11M}}, el peor atentado yihadista de Europa, con entre 191 y 193 muertos según el recuento. El 14 de marzo gana el PSOE y gobierna José Luis Rodríguez Zapatero, que retira las tropas de Irak.",
+     "En 2008 empieza una crisis económica grave. En 2011 el 15M llena las plazas de 58 ciudades, el Congreso reforma la Constitución para limitar el déficit y ETA anuncia el cese definitivo de su actividad armada. Gana Mariano Rajoy, y en 2012 la Unión Europea concede un rescate de hasta 100.000 millones para la banca. En junio de 2014 Juan Carlos I abdica y {{felipe-vi|Felipe VI}} es proclamado rey.",
+     "El 1 de octubre de 2017 la Generalidad organiza un referéndum de independencia declarado ilegal; el 27 el Parlamento catalán declara la independencia y el Senado aprueba aplicar el artículo 155. En 2018 ETA se disuelve y Pedro Sánchez llega al gobierno con la primera moción de censura aprobada en democracia. En 2020 la pandemia trae el estado de alarma, y Juan Carlos I se marcha de España.",
+     "El 29 de octubre de 2024 una riada en la Comunidad Valenciana deja 230 muertos. El 28 de abril de 2025 un apagón deja sin luz a toda España y Portugal. El 29 de noviembre de 2026 hay {{elecciones-generales-2026|elecciones generales}} anticipadas: el PP saca 132 diputados, más 2 con UPN; el PSOE, 116; Vox, 52. Ningún partido llega a la mayoría absoluta. Al día siguiente Pedro Sánchez dimite como secretario general del PSOE. La época sigue abierta."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Historia de España",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
    }
   }
  ],

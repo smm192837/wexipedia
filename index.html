@@ -151,6 +151,18 @@ button, input, select { font: inherit; color: inherit; }
 .dec-h .n { font: 600 22px var(--f-lectura); letter-spacing: .01em; }
 .dec-h .r { font: 11px var(--f-num); color: var(--tenue); }
 .dec-h .tag { font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--acento); border: 1px solid currentColor; border-radius: 999px; padding: 1px 7px; }
+/* Relato por época de la pestaña España (09-12-2026) */
+.dec-h .relato-btn { pointer-events: auto; cursor: pointer; background: none; font-family: var(--f-ui); }
+.dec-h .relato-btn.corto { letter-spacing: .04em; padding: 1px 6px; }
+.dec-h .relato-btn:hover { background: var(--acento); color: var(--bg); border-color: var(--acento); }
+.relato { max-width: 66ch; font-family: var(--f-lectura); font-size: 17px; line-height: 1.7; }
+.relato p { margin: 0 0 1em; }
+.relato p:first-of-type::first-letter { float: left; font-size: 3.2em; line-height: .9; padding: 4px 8px 0 0; color: var(--acento); }
+.relato .ir-f { font: inherit; color: inherit; background: none; border: 0; padding: 0; border-bottom: 1px dotted var(--acento); cursor: pointer; }
+.relato .ir-f:hover { color: var(--acento); }
+.relato-nav { display: flex; justify-content: space-between; gap: 10px; margin: 6px 0 14px; }
+.relato-nav .relato-btn { font: 600 11px var(--f-ui); text-transform: uppercase; letter-spacing: .08em; color: var(--acento); background: none; border: 1px solid currentColor; border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+.relato-nav .relato-btn:hover { background: var(--acento); color: var(--bg); }
 .dec-h .cielo { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; font: 11px var(--f-num); color: var(--tenue); }
 .dec-h .cielo .et { font: 600 9.5px var(--f-ui); text-transform: uppercase; letter-spacing: .1em; color: var(--tenue); margin-right: 2px; }
 .dec-h .cielo .ciclo { border: 1px solid var(--linea); border-radius: 999px; padding: 1px 6px; background: color-mix(in srgb, var(--hoja) 80%, transparent); color: var(--tinta); }
@@ -750,12 +762,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261209213242"></script>
-<script src="cielo.js?v=20261209213242"></script>
-<script src="datos.js?v=20261209213242"></script>
-<script src="transitos-datos.js?v=20261209213242"></script>
-<script src="transitos.js?v=20261209213242"></script>
-<script src="controversias.js?v=20261209213242"></script>
+<script src="cielo-datos.js?v=20261209220048"></script>
+<script src="cielo.js?v=20261209220048"></script>
+<script src="datos.js?v=20261209220048"></script>
+<script src="transitos-datos.js?v=20261209220048"></script>
+<script src="transitos.js?v=20261209220048"></script>
+<script src="controversias.js?v=20261209220048"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -1219,7 +1231,11 @@ function maquetar(conservar) {
     h += `<div class="dec" style="top:${y + 10}px;left:${ejeW + 6}px;right:${derecha}px"><div class="dec-h">
       <span class="n">${fmt(d * 10)}–${fmt(d * 10 + 9)}</span>
       <span class="r">${fsDec.length} ficha${fsDec.length === 1 ? "" : "s"}</span>
-      ${st.epocas && ep ? `<span class="tag">${esc(ep.nombre)}</span>` : ""}
+      ${st.epocas && st.espana ? ((eps, varias) => eps
+          .map(e => e.relato ? `<button type="button" class="tag relato-btn${varias ? " corto" : ""}" data-relato="${esc(e.id)}" title="Leer el relato: ${esc(e.nombre)}">${esc(varias ? e.corto || e.nombre : e.nombre)}${varias ? "" : " · leer relato"}</button>` : `<span class="tag">${esc(e.nombre)}</span>`).join(""))(
+          EPOCAS.filter(e => e.desde <= d * 10 + 9 && d * 10 <= e.hasta && !(e.hasta === d * 10 && EPOCAS.some(o => o !== e && o.desde === e.hasta))),
+          EPOCAS.filter(e => e.desde <= d * 10 + 9 && d * 10 <= e.hasta && !(e.hasta === d * 10 && EPOCAS.some(o => o !== e && o.desde === e.hasta))).length > 1)
+        : st.epocas && ep ? `<span class="tag">${esc(ep.nombre)}</span>` : ""}
       ${verCielo && !estrecho && cielo ? `<span class="cielo">${cielo}</span>` : ""}
     </div></div>`;
     cols.forEach((g, j) => {
@@ -2021,6 +2037,27 @@ function enControversias(f) {
   const l = (window.CRONO.controversias || []).filter(usa);
   return l.length ? `<p class="nota">En controversia: ${l.map(c => `<a href="#/controversias/${esc(c.id)}">${esc(c.nombre)}</a>`).join(" · ")}</p>` : "";
 }
+// Relato de una época de España (09-12-2026): prosa narrada con solo hechos con fuente; {{id|texto}} enlaza a la ficha.
+function abrirRelato(id) {
+  const e = EPOCAS_ESP.find(x => x.id === id);
+  if (!e || !e.relato) return;
+  const r = e.relato;
+  const par = t => esc(t).replace(/\{\{([^|}]+)\|([^}]+)\}\}/g, (m, fid, txt) => porId[fid] ? `<button type="button" class="ir-f" data-ir="${fid}">${txt}</button>` : txt);
+  const a = n => n < 1 ? `${1 - n} a.C.` : n;
+  abrirPanel(`<div class="ficha-in">
+    <div class="ficha-top"><span class="pill carr" style="--c:var(--acento)">España · relato</span><span class="pill">${esc(r.nivel)}</span>
+      <button type="button" class="cerrar" id="cerrar">Cerrar</button></div>
+    <div><h2>${esc(e.nombre)}</h2><div class="fecha">${a(e.desde)} – ${a(e.hasta)}</div></div>
+    <div class="relato">${r.parrafos.map(t => `<p>${par(t)}</p>`).join("")}</div>
+    <section class="bloque"><h3>Fuentes</h3><ul class="fuentes">${(r.fuentes || []).map(x =>
+      `<li>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}${x.consultado ? ` · consultado ${esc(x.consultado)}` : ""}</li>`).join("")}</ul>
+    <nav class="relato-nav">${[[EPOCAS_ESP.indexOf(e) - 1, "← "], [EPOCAS_ESP.indexOf(e) + 1, ""]].map(([i, f]) => { const o = EPOCAS_ESP[i];
+      return o && o.relato ? `<button type="button" class="tag relato-btn" data-relato="${esc(o.id)}">${f}${esc(o.nombre)}${f ? "" : " →"}</button>` : "<span></span>"; }).join("")}</nav>
+    <p class="nota">${esc(r.nota || "Relato de Nexus: cada hecho sale de las fuentes de arriba o de las fichas enlazadas. No hay diálogos ni escenas inventadas.")}</p></section>
+  </div>`);
+}
+fondo.addEventListener("click", ev => { const b = ev.target.closest("[data-relato]"); if (b) { ev.stopPropagation(); abrirRelato(b.dataset.relato); } });
+ficha.addEventListener("click", ev => { const b = ev.target.closest(".relato-nav [data-relato]"); if (b) abrirRelato(b.dataset.relato); });
 function abrirFicha(f) {
   const persona = f.tipo === "persona";
   const segun = f.segun || [];
