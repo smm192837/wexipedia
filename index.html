@@ -112,6 +112,8 @@ button, input, select { font: inherit; color: inherit; }
 .escena { flex: 1; min-width: 0; overflow-y: auto; overflow-x: hidden; position: relative; overscroll-behavior: contain; }
 .cab { position: sticky; top: 0; z-index: 6; height: var(--cab); background: color-mix(in srgb, var(--bg) 90%, transparent);
   backdrop-filter: blur(6px); border-bottom: 1px solid var(--linea); }
+.cab.fina { height: 6px; }
+.cab.fina .col-n { padding-bottom: 0; }
 .cab > * { position: absolute; top: 0; height: 100%; display: flex; align-items: center; }
 .cab .ahora { left: 0; padding-left: max(10px, env(safe-area-inset-left, 0px)); font: 500 12px var(--f-num); color: var(--tinta); white-space: nowrap; }
 .cab .ahora em { font: italic 15px var(--f-lectura); margin-right: 6px; }
@@ -762,12 +764,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261209220708"></script>
-<script src="cielo.js?v=20261209220708"></script>
-<script src="datos.js?v=20261209220708"></script>
-<script src="transitos-datos.js?v=20261209220708"></script>
-<script src="transitos.js?v=20261209220708"></script>
-<script src="controversias.js?v=20261209220708"></script>
+<script src="cielo-datos.js?v=20261209222748"></script>
+<script src="cielo.js?v=20261209222748"></script>
+<script src="datos.js?v=20261209222748"></script>
+<script src="transitos-datos.js?v=20261209222748"></script>
+<script src="transitos.js?v=20261209222748"></script>
+<script src="controversias.js?v=20261209222748"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -1294,11 +1296,13 @@ function maquetar(conservar) {
   let c = "";
   if (estrecho) c += `<div class="col-n" style="left:${x0}px;width:${colW}px"><span>Todos los carriles</span></div>`;
   else if (cols.length === 1) { const vs = VISTAS.filter(v => !st.ciencia || v.id === "ciencia"), p = 100 / vs.length;
-    c += `<div class="col-n" style="left:${x0}px;width:${colW}px;--grad:linear-gradient(90deg, ${vs.map((v, i) => `${color(v.id)} ${i * p}% ${(i + 1) * p}%`).join(", ")})">${vs.map(v => `<i style="--c:${color(v.id)}"></i><span>${esc(v.nombre)}</span>`).join("")}</div>`; }
+    // Una sola columna: los carriles ya salen en los botones de filtro; solo queda la línea de color (sin repetir los nombres).
+    c += `<div class="col-n" style="left:${x0}px;width:${colW}px;--grad:linear-gradient(90deg, ${vs.map((v, i) => `${color(v.id)} ${i * p}% ${(i + 1) * p}%`).join(", ")})"></div>`; }
   else cols.forEach((g, i) => {
     const cs = g.colores, grad = cs.length > 1 ? `linear-gradient(90deg, ${color(cs[0])} 50%, ${color(cs[1])} 50%)` : color(cs[0]);
     c += `<div class="col-n" style="left:${xCol[i]}px;width:${colW}px;--grad:${grad}">${cs.map(k => `<i style="--c:${color(k)}"></i>`).join("")}<span>${esc(g.nombre)}</span></div>`; });
   cab.innerHTML = c + cabCv;
+  cab.classList.toggle("fina", !estrecho && cols.length === 1 && !cabCv);
   $("vzonas").innerHTML = zonas.map(z => `<div class="vz" style="left:${z.x}px;width:${z.w}px;height:${Math.max(acc, ...fondoCol) + 90}px"></div>`).join("");
 
   svg.setAttribute("width", W); svg.setAttribute("height", altoTotal);

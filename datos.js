@@ -2420,6 +2420,59 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "abdicacion-de-juan-carlos-i-2014",
+   "tipo": "hecho",
+   "titulo": "La abdicación de Juan Carlos I (2014)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 2014,
+    "texto": "anunciada el 2-6-2014; efectiva el 19-6-2014",
+    "fuente": "oficial"
+   },
+   "resumen": "Juan Carlos I renuncia y su hijo pasa a reinar como Felipe VI.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Renuncia de Juan Carlos I al trono en favor de su hijo Felipe, anunciada el 2 de junio de 2014 y formalizada el 18 de junio con la Ley Orgánica 3/2014, que exigía el artículo 57.5 de la Constitución. Entró en vigor a las 0:00 del 19 de junio, cuando Felipe pasó a ser jefe del Estado como Felipe VI; Juan Carlos conservó el título honorífico de rey.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Abdicación de Juan Carlos I",
+      "url": "https://es.wikipedia.org/wiki/Abdicaci%C3%B3n_de_Juan_Carlos_I",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "juan-carlos-i",
+     "nota": "El rey que abdica."
+    },
+    {
+     "id": "felipe-vi",
+     "nota": "Le sucede."
+    },
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Artículo 57.5."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las razones de la abdicación no están en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "abdicaciones-de-bayona-1808",
    "tipo": "hecho",
    "titulo": "Las abdicaciones de Bayona (1808)",
@@ -2463,6 +2516,10 @@ window.CRONO = {
     {
      "id": "guerra-independencia-espanola",
      "nota": "Consecuencia."
+    },
+    {
+     "id": "jose-i-bonaparte",
+     "nota": "Recibe la corona."
     }
    ],
    "estado": "aprobado",
@@ -4001,6 +4058,18 @@ window.CRONO = {
     {
      "id": "tratado-de-maastricht-1992",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Presidente del Gobierno."
+    },
+    {
+     "id": "referendum-otan-1986",
+     "nota": "El mismo año."
+    },
+    {
+     "id": "jose-maria-aznar",
+     "nota": "Gobiernos siguientes."
     }
    ],
    "estado": "aprobado",
@@ -5895,6 +5964,60 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "asesinato-de-carrero-blanco-1973",
+   "tipo": "hecho",
+   "titulo": "El asesinato de Carrero Blanco (1973)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1973,
+    "texto": "20 de diciembre de 1973",
+    "fuente": "oficial"
+   },
+   "resumen": "ETA mata al presidente del Gobierno de Franco (Operación Ogro).",
+   "segun": [],
+   "oficial": {
+    "resumen": "Atentado de ETA del 20 de diciembre de 1973, llamado Operación Ogro, contra el almirante Luis Carrero Blanco, presidente del Gobierno durante la dictadura. Fue el mayor golpe contra el régimen desde 1939; el sector más inmovilista (el «búnker») salió reforzado y logró que Franco nombrara a Carlos Arias Navarro.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asesinato de Carrero Blanco",
+      "url": "https://es.wikipedia.org/wiki/Asesinato_de_Carrero_Blanco",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "eta",
+     "nota": "Autora del atentado."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Su presidente del Gobierno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Sin juicio",
+     "nivel": "hecho",
+     "texto": "La investigación se archivó al comienzo de la Transición y los autores no fueron juzgados: se beneficiaron de la amnistía de 1977."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las preguntas sobre ayuda o conocimiento previo de terceros no están en la introducción leída; no se tratan aquí. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "asesinato-de-garfield-1881",
    "tipo": "hecho",
    "titulo": "Asesinato del presidente Garfield (1881)",
@@ -7665,6 +7788,10 @@ window.CRONO = {
     {
      "id": "atentados-11s",
      "nota": "Distancia de 911 días, según el autor"
+    },
+    {
+     "id": "jose-luis-rodriguez-zapatero",
+     "nota": "Llega al Gobierno ese año."
     }
    ],
    "estado": "aprobado",
@@ -11604,6 +11731,171 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "batalla-de-alarcos-1195",
+   "tipo": "hecho",
+   "titulo": "La batalla de Alarcos (1195)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1195,
+    "texto": "19 de julio de 1195",
+    "fuente": "oficial"
+   },
+   "resumen": "Los almohades derrotan a Alfonso VIII de Castilla junto al Guadiana.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla del 19 de julio de 1195 junto al castillo de Alarcos, cerca de la actual Ciudad Real, entre las tropas de Alfonso VIII de Castilla y las almohades de Abu Yaqub Yusuf al-Mansur. La derrota cristiana desestabilizó Castilla y frenó la Reconquista unos años, hasta las Navas de Tolosa (1212).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Alarcos",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Alarcos",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-las-navas-de-tolosa-1212",
+     "nota": "La revancha de 1212."
+    },
+    {
+     "id": "alfonso-viii-de-castilla",
+     "nota": "Rey vencido."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cifras y desarrollo de la batalla no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-arapiles-1812",
+   "tipo": "hecho",
+   "titulo": "La batalla de los Arapiles (1812)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1812,
+    "texto": "22 de julio de 1812",
+    "fuente": "oficial"
+   },
+   "resumen": "Gran victoria de Wellington sobre Marmont cerca de Salamanca.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla de la guerra de la Independencia librada el 22 de julio de 1812 junto a los cerros Arapil Chico y Arapil Grande, al sur de Salamanca. El ejército anglo-luso-español de Wellington derrotó a los franceses del mariscal Marmont; fue la batalla con más soldados librada en España en el siglo XIX.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de los Arapiles",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_los_Arapiles",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Una de sus batallas decisivas."
+    },
+    {
+     "id": "jose-i-bonaparte",
+     "nota": "Golpe a la España josefina."
+    },
+    {
+     "id": "batalla-de-vitoria-1813",
+     "nota": "Un año antes de Vitoria."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Bajas",
+     "nivel": "hecho",
+     "texto": "Los aliados tuvieron 5220 bajas (3176 británicas, 2038 portuguesas y 6 españolas); los franceses, unas 12 500, contando prisioneros."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Desarrollo de la batalla y consecuencias inmediatas (entrada en Madrid) no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-ayacucho-1824",
+   "tipo": "hecho",
+   "titulo": "La batalla de Ayacucho (1824)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1824,
+    "texto": "9 de diciembre de 1824",
+    "fuente": "oficial"
+   },
+   "resumen": "Derrota realista que sella la independencia de Perú y de la América del Sur española.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla del 9 de diciembre de 1824 en la pampa de Quinua, cerca de Ayacucho (Perú), entre las repúblicas del Perú y la Gran Colombia y el ejército real del Perú. Fue el combate decisivo de las guerras de independencia hispanoamericanas: la capitulación del virrey selló la independencia del Perú y suele verse como el final de esas guerras en América del Sur.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Ayacucho",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Ayacucho",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "independencias-hispanoamericanas-1809",
+     "nota": "Su batalla final."
+    },
+    {
+     "id": "fernando-vii",
+     "nota": "Rey de España."
+    },
+    {
+     "id": "francisco-pizarro",
+     "nota": "Fin del Perú español que él empezó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Últimos bastiones",
+     "nivel": "hecho",
+     "texto": "El ejército real combatió desde una posición inadecuada, el cerro Condorcunca. Tras la batalla cayeron el Alto Perú (1825) y Chiloé y el Callao (1826), que resistió 718 días."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cifras de los ejércitos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "batalla-de-bailen-1808",
    "tipo": "hecho",
    "titulo": "La batalla de Bailén (1808)",
@@ -11658,6 +11950,121 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La fecha varía dentro de la fuente (19 de julio en la entrada, 18 en el texto, 18-22 en la ficha técnica) y las fuerzas españolas también (unos 20 000 en el texto). Que muchos prisioneros acabaran en la isla de Cabrera pese a lo pactado solo se leyó resumido. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-covadonga",
+   "tipo": "hecho",
+   "titulo": "La batalla de Covadonga (718 o 722)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 718,
+    "hasta": 722,
+    "aprox": true,
+    "texto": "718 o 722",
+    "fuente": "oficial"
+   },
+   "resumen": "Victoria de los astures sobre tropas omeyas cerca de Cangas de Onís; mito fundacional del reino de Asturias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Enfrentamiento ocurrido en el 718 o el 722 en Covadonga, cerca de Cangas de Onís (Asturias), en el que los astures de las montañas derrotaron a tropas omeyas. Lo recogen cronistas cristianos y musulmanes, aunque se discute la versión épica y la independencia de esas fuentes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Covadonga",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Covadonga",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-guadalete-711",
+     "nota": "Pocos años después de la caída del reino visigodo."
+    },
+    {
+     "id": "reino-de-asturias",
+     "nota": "Su episodio fundacional."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que se discute",
+     "nivel": "hecho",
+     "texto": "Muchos académicos no dudan del enfrentamiento, pero algunos historiadores han puesto en duda la batalla y hasta la existencia de don Pelayo. La falta de fuentes fiables es común en la Alta Edad Media."
+    },
+    {
+     "titulo": "Peso posterior",
+     "nivel": "hecho",
+     "texto": "Covadonga se convirtió en mito fundacional y el lugar, en centro de peregrinación."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Año (718 o 722), magnitud real y figura de Pelayo sin resolver. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-guadalete-711",
+   "tipo": "hecho",
+   "titulo": "La batalla de Guadalete (711)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 711,
+    "texto": "19-26 de julio de 711 (algunas fuentes, 712)",
+    "fuente": "oficial"
+   },
+   "resumen": "Derrota del rey visigodo Rodrigo ante las tropas omeyas de Táriq; empieza la caída del reino visigodo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla que, según la historiografía tradicional basada en crónicas árabes de los siglos X y XI, se libró entre el 19 y el 26 de julio de 711 cerca del río Guadalete. El rey visigodo Rodrigo fue derrotado, y probablemente murió, ante las fuerzas del califato omeya mandadas por Táriq ibn Ziyad; fue el comienzo de la rápida caída del Estado visigodo, debilitado por las luchas por el trono.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Guadalete",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Guadalete",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tercer-concilio-de-toledo-589",
+     "nota": "Fin del reino católico nacido en Toledo."
+    },
+    {
+     "id": "batalla-de-covadonga",
+     "nota": "Primera resistencia cristiana en el norte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Dónde fue",
+     "nivel": "hecho",
+     "texto": "Sánchez Albornoz defendió la ubicación tradicional, junto al Guadalete cerca de Arcos de la Frontera. Desde el siglo XIX muchos historiadores la sitúan entre Medina Sidonia y la laguna de La Janda; estudios recientes, cotejados con la Crónica mozárabe de 754, la llevan a la zona del río Almodóvar."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Lugar y año (711 o 712) discutidos; la fuente principal son crónicas árabes muy posteriores. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -11742,6 +12149,77 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "batalla-de-las-navas-de-tolosa-1212",
+   "tipo": "hecho",
+   "titulo": "La batalla de las Navas de Tolosa (1212)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1212,
+    "texto": "16 de julio de 1212",
+    "fuente": "oficial"
+   },
+   "resumen": "Victoria de una coalición cristiana, predicada como cruzada, sobre el califa almohade al-Nasir.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla del 16 de julio de 1212, cerca de Santa Elena (Jaén), en la que un ejército cristiano —castellanos de Alfonso VIII, aragoneses de Pedro II, navarros de Sancho VII y voluntarios de León y Portugal— venció al ejército, más numeroso, del califa almohade Muhammad al-Nasir. Se tiene por una de las batallas más importantes de la Reconquista.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de las Navas de Tolosa",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_las_Navas_de_Tolosa",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "califato-de-cordoba",
+     "nota": "Al-Ándalus, ya bajo los almohades."
+    },
+    {
+     "id": "fernando-iii-de-castilla",
+     "nota": "Conquistas posteriores."
+    },
+    {
+     "id": "conquista-de-sevilla-1248",
+     "nota": "Unas décadas después."
+    },
+    {
+     "id": "batalla-de-alarcos-1195",
+     "nota": "La derrota de 1195."
+    },
+    {
+     "id": "alfonso-viii-de-castilla",
+     "nota": "Rey vencedor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Una cruzada",
+     "nivel": "hecho",
+     "texto": "Alfonso VIII, derrotado en Alarcos en 1195, pidió apoyo al papa Inocencio III, con la mediación del arzobispo de Toledo Rodrigo Jiménez de Rada: se predicó como cruzada, con perdón de los pecados, y acudieron caballeros de toda Europa."
+    },
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "Las crónicas y buena parte de la historiografía la ven como el punto culminante de la Reconquista, pero sus efectos militares fueron limitados: la conquista del valle del Guadalquivir no empezó hasta unas tres décadas después."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cifras de los ejércitos no leídas. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "batalla-de-lepanto-1571",
    "tipo": "hecho",
    "titulo": "La batalla de Lepanto (1571)",
@@ -11779,6 +12257,10 @@ window.CRONO = {
     {
      "id": "caida-constantinopla-1453",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "juan-de-austria",
+     "nota": "Al mando de la flota."
     }
    ],
    "estado": "aprobado",
@@ -11798,6 +12280,227 @@ window.CRONO = {
      "titulo": "Las flotas",
      "nivel": "hecho",
      "texto": "Más de doscientas galeras cristianas se enfrentaron a casi trescientas otomanas; murió el almirante Alí Bajá. Los otomanos se rehicieron pronto."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-madrid-1936",
+   "tipo": "hecho",
+   "titulo": "La batalla de Madrid (1936-1937)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1936,
+    "hasta": 1939,
+    "texto": "otoño de 1936 – primavera de 1937 (Madrid cae el 28-3-1939)",
+    "fuente": "oficial"
+   },
+   "resumen": "Asedio de la capital por los sublevados; la ciudad resiste hasta 1939.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Conjunto de combates en torno a Madrid durante la guerra civil. Fracasada la sublevación en la capital (cuarteles de la Montaña y Campamento), Madrid quedó en manos de la República y fue objetivo de los sublevados: Mola la atacó desde el norte y después Franco desde el sudoeste. Los combates principales fueron del otoño de 1936 a la primavera de 1937; la ciudad cayó el 28 de marzo de 1939.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Madrid",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Madrid",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Una de sus grandes batallas."
+    },
+    {
+     "id": "brigadas-internacionales",
+     "nota": "Participan en la defensa."
+    },
+    {
+     "id": "golpe-de-estado-julio-1936",
+     "nota": "Fracasa en Madrid."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Ayuda exterior",
+     "nivel": "hecho",
+     "texto": "Entre julio y noviembre de 1936 los sublevados recibieron material y soldados de la Alemania nazi y la Italia fascista; la República no recibió ayuda soviética hasta el comienzo de la batalla."
+    },
+    {
+     "titulo": "El avance",
+     "nivel": "hecho",
+     "texto": "Las columnas de Pamplona, Valladolid y Burgos no pasaron la sierra de Guadarrama y el frente se estabilizó a principios de agosto; desde entonces tomó protagonismo el Ejército de África de Franco, que avanzaba por el sur."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Bajas no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-pavia-1525",
+   "tipo": "hecho",
+   "titulo": "La batalla de Pavía (1525)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1525,
+    "texto": "24 de febrero de 1525",
+    "fuente": "oficial"
+   },
+   "resumen": "Las tropas de Carlos V vencen a Francisco I de Francia en Italia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla librada el 24 de febrero de 1525 cerca de Pavía (Italia) entre el ejército francés del rey Francisco I y las tropas germano-españolas del emperador Carlos V, que vencieron.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Pavía",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Pav%C3%ADa",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-v",
+     "nota": "Victoria de sus tropas."
+    },
+    {
+     "id": "saco-de-roma-1527",
+     "nota": "Dos años después, en la misma guerra con Francia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es una sola frase: la captura de Francisco I no está en ella y no se afirma aquí. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-san-quintin-1557",
+   "tipo": "hecho",
+   "titulo": "La batalla de San Quintín (1557)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1557,
+    "texto": "10 de agosto de 1557",
+    "fuente": "oficial"
+   },
+   "resumen": "Victoria decisiva de Felipe II sobre Francia en las guerras italianas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla del 10 de agosto de 1557, en las guerras italianas, entre las tropas del Imperio español y Francia, con victoria decisiva española. Después de que los franceses del duque de Guisa invadieran Nápoles en 1556, Felipe II mandó a las tropas de los Países Bajos invadir Francia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de San Quintín (1557)",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_San_Quint%C3%ADn_%281557%29",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-ii",
+     "nota": "Su guerra con Enrique II de Francia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Tropas",
+     "nivel": "hecho",
+     "texto": "Parte de las tropas eran de los tercios viejos de Nápoles, soldados castellanos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El Escorial como recuerdo de la victoria no está en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-trafalgar-1805",
+   "tipo": "hecho",
+   "titulo": "La batalla de Trafalgar (1805)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1805,
+    "texto": "21 de octubre de 1805",
+    "fuente": "oficial"
+   },
+   "resumen": "Nelson derrota a la flota franco-española de Villeneuve y Gravina.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla naval del 21 de octubre de 1805, en la guerra de la Tercera Coalición, frente al cabo de Trafalgar (Barbate, Cádiz). La armada británica del vicealmirante Horatio Nelson venció a la flota aliada de Francia y España, al mando del francés Pierre Villeneuve, con Federico Gravina al frente de la parte española.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Trafalgar",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Trafalgar",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Su plan de invadir Inglaterra."
+    },
+    {
+     "id": "carlos-iv",
+     "nota": "Rey de España."
+    },
+    {
+     "id": "manuel-godoy",
+     "nota": "España aliada de Francia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Napoleón quería invadir las islas británicas; la flota franco-española debía alejar a la británica del canal de la Mancha hacia las Antillas. El plan fracasó, se perdió en Finisterre (22 de julio de 1805) y la flota se refugió en Cádiz, de donde salió el 19 de octubre."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Bajas y la muerte de Nelson y Gravina no se leyeron en la parte consultada. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -11903,6 +12606,10 @@ window.CRONO = {
     {
      "id": "napoleon-bonaparte",
      "nota": "Derrota de su hermano José."
+    },
+    {
+     "id": "jose-i-bonaparte",
+     "nota": "Derrota de José I."
     }
    ],
    "estado": "aprobado",
@@ -11922,6 +12629,60 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Las cifras de la ficha técnica no coinciden con otras de la misma página, que tiene una etiqueta de fuentes poco fiables. El destino del botín del rey José (cuadros regalados a Wellington) solo se leyó resumido. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-del-ebro-1938",
+   "tipo": "hecho",
+   "titulo": "La batalla del Ebro (1938)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1938,
+    "texto": "julio – noviembre de 1938",
+    "fuente": "oficial"
+   },
+   "resumen": "La batalla más larga de la guerra civil; decide su final.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Batalla de la guerra civil librada de julio a noviembre de 1938 en el curso bajo del Ebro, entre Terra Alta (Tarragona) y Mequinenza (Zaragoza). Fue la que reunió más combatientes, la más larga y una de las más sangrientas, y la que decidió el final de la guerra: tras un éxito inicial, los republicanos volvieron a cruzar el río y la ofensiva sublevada selló el destino de la República.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla del Ebro",
+      "url": "https://es.wikipedia.org/wiki/Batalla_del_Ebro",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "La batalla decisiva."
+    },
+    {
+     "id": "brigadas-internacionales",
+     "nota": "Su última batalla."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contexto europeo",
+     "nivel": "hecho",
+     "texto": "Coincidió con la crisis de los Sudetes, que parecía a punto de unir la guerra europea con la española."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Bajas no se leyeron. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -12323,6 +13084,60 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "bienio-progresista-1854",
+   "tipo": "hecho",
+   "titulo": "El Bienio Progresista (1854-1856)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1854,
+    "hasta": 1856,
+    "texto": "julio de 1854 – julio de 1856",
+    "fuente": "oficial"
+   },
+   "resumen": "Dos años de gobierno progresista en el reinado de Isabel II.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Periodo de julio de 1854 a julio de 1856 en el que el Partido Progresista intentó reformar el sistema del reinado de Isabel II, dominado por los moderados desde 1843. Empezó con la revolución de 1854, encabezada por el general O'Donnell, y acabó cuando Espartero dejó el Gobierno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Bienio Progresista",
+      "url": "https://es.wikipedia.org/wiki/Bienio_Progresista",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "baldomero-espartero",
+     "nota": "Lo cierra su salida."
+    },
+    {
+     "id": "antonio-canovas-del-castillo",
+     "nota": "Redactó el Manifiesto de Manzanares."
+    },
+    {
+     "id": "isabel-ii-espana",
+     "nota": "Durante su reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La desamortización de Madoz (1855) no está en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "bill-of-rights-1689",
@@ -13581,6 +14396,70 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "bombardeo-de-guernica-1937",
+   "tipo": "hecho",
+   "titulo": "El bombardeo de Guernica (1937)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1937,
+    "texto": "26 de abril de 1937",
+    "fuente": "oficial"
+   },
+   "resumen": "La Legión Cóndor y la aviación italiana arrasan la villa vasca; Franco ordena negarlo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ataque aéreo sobre la población civil de Guernica el 26 de abril de 1937, de 16:20 a 19:40, por la Legión Cóndor alemana y la Aviación Legionaria italiana, que luchaban con los sublevados. Al menos 27 bombarderos y 32 cazas lanzaron entre 31 y 46 toneladas de bombas y destruyeron el 85 % de los edificios; los muertos se estiman entre 126 y 2000.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Bombardeo de Guernica",
+      "url": "https://es.wikipedia.org/wiki/Bombardeo_de_Guernica",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Durante la campaña del norte."
+    },
+    {
+     "id": "francisco-franco",
+     "nota": "Ordenó negar el bombardeo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La negación",
+     "nivel": "hecho",
+     "texto": "En la madrugada del 27 de abril Franco ordenó negar el bombardeo y acusar a los «rojos» de haber dinamitado e incendiado la villa; esa versión se mantuvo durante la guerra y toda la dictadura."
+    },
+    {
+     "titulo": "Cómo lo valoran los historiadores",
+     "nivel": "tesis",
+     "texto": "Xabier Irujo lo llama icono de los bombardeos de terror; Paul Preston, la primera vez que un bombardeo arrasaba un objetivo civil indefenso en Europa; Michael Alpert, el mayor escándalo de la guerra."
+    },
+    {
+     "titulo": "Huella",
+     "nivel": "hecho",
+     "texto": "Inspiró el Guernica de Picasso, pintado para el pabellón de España en la Exposición de París de 1937, y poemas de Blas de Otero y Gabriela Mistral."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La cifra de muertos sigue muy discutida (126 a 2000). Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "bombardeo-dresde-1945",
    "tipo": "hecho",
    "titulo": "Bombardeo de Dresde",
@@ -14181,6 +15060,70 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "brigadas-internacionales",
+   "tipo": "hecho",
+   "titulo": "Las Brigadas Internacionales (1936-1938)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1936,
+    "hasta": 1938,
+    "texto": "1936 – retirada desde el 23-9-1938",
+    "fuente": "oficial"
+   },
+   "resumen": "Voluntarios extranjeros de más de cincuenta países que lucharon con la República.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Unidades militares de voluntarios extranjeros de más de cincuenta países que lucharon con el Ejército republicano en la guerra civil. Las cifras van de 59 380 brigadistas (Castells) a unos 35 000 (Lefebvre y Skoutelsky, con datos del archivo de la Komintern); nunca hubo más de 20 000 a la vez en el frente y murieron al menos 15 000. Se retiraron desde el 23 de septiembre de 1938.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Brigadas Internacionales",
+      "url": "https://es.wikipedia.org/wiki/Brigadas_Internacionales",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Luchan con la República."
+    },
+    {
+     "id": "batalla-de-madrid-1936",
+     "nota": "En la defensa de Madrid."
+    },
+    {
+     "id": "batalla-del-ebro-1938",
+     "nota": "Su última gran batalla."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quiénes eran",
+     "nivel": "hecho",
+     "texto": "La mayoría no eran soldados: eran trabajadores reclutados por los partidos comunistas (la Komintern) o veteranos de la Primera Guerra Mundial. La nacionalidad más numerosa fue la francesa, cerca de 10 000. Su base estaba en Albacete."
+    },
+    {
+     "titulo": "Batallas",
+     "nivel": "hecho",
+     "texto": "Madrid, Jarama, Guadalajara, Brunete, Belchite, Teruel, Aragón y el Ebro. Se retiraron para cambiar la postura del Comité de No Intervención."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La cifra total depende del estudio. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "bundesbank-1957",
@@ -14922,6 +15865,70 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "califato-de-cordoba",
+   "tipo": "hecho",
+   "titulo": "El califato de Córdoba (929-1031)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 929,
+    "hasta": 1031,
+    "texto": "929 (Abderramán III se proclama califa) – 1031 (división en taifas)",
+    "fuente": "oficial"
+   },
+   "resumen": "Estado omeya de al-Ándalus con capital en Córdoba; su máximo esplendor y su desintegración en taifas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estado musulmán andalusí de la dinastía omeya, nacido cuando el emir Abderramán III se proclamó califa en 929, con capital en Córdoba y territorio en la península y el norte de África. Sucedió al emirato independiente fundado por Abderramán I en 756 y se deshizo en la Fitna de comienzos del siglo XI hasta fragmentarse en reinos de taifas en 1031.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Califato de Córdoba",
+      "url": "https://es.wikipedia.org/wiki/Califato_de_C%C3%B3rdoba",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "almanzor",
+     "nota": "Gobierna de hecho con Hisham II."
+    },
+    {
+     "id": "conquista-de-toledo-1085",
+     "nota": "Las taifas empiezan a caer."
+    },
+    {
+     "id": "abderraman-iii",
+     "nota": "Su fundador en 929."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "La Fitna de al-Ándalus enfrentó a los descendientes del califa Hisham II con los sucesores de su háyib, Almanzor. En 1031 el califato quedó roto en reinos de taifas."
+    },
+    {
+     "titulo": "Esplendor",
+     "nivel": "hecho",
+     "texto": "La época califal se considera la de mayor esplendor político, cultural y comercial de al-Ándalus."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Economía, ejército y relación con los reinos cristianos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "cambridge-analytica-2013",
@@ -23954,6 +24961,60 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "compromiso-de-caspe-1412",
+   "tipo": "hecho",
+   "titulo": "El Compromiso de Caspe (1412)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1412,
+    "texto": "1412",
+    "fuente": "oficial"
+   },
+   "resumen": "La Corona de Aragón elige rey a Fernando de Antequera, un Trastámara castellano.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pacto de 1412 entre representantes de Aragón, Valencia y Cataluña para elegir rey tras la muerte sin descendencia, en 1410, de Martín I el Humano. Salió elegido Fernando de Antequera, regente de Castilla y de la casa de Trastámara, que pasó así a reinar en la Corona de Aragón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compromiso de Caspe",
+      "url": "https://es.wikipedia.org/wiki/Compromiso_de_Caspe",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "fernando-ii-de-aragon",
+     "nota": "Un Trastámara posterior en el trono de Aragón."
+    },
+    {
+     "id": "pedro-i-de-castilla",
+     "nota": "Los Trastámara venían de derrocarle en Castilla."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que muestra",
+     "nivel": "hecho",
+     "texto": "Según la fuente, refleja un rasgo de la Corona de Aragón: anteponer la legitimidad jurídica a los poderes políticos, principio que influyó en la monarquía española."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Los compromisarios y cómo votaron no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "compromiso-de-misuri-1820",
    "tipo": "hecho",
    "titulo": "El Compromiso de Misuri (1820)",
@@ -24758,6 +25819,68 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "confederacion-nacional-del-trabajo",
+   "tipo": "hecho",
+   "titulo": "La CNT (fundada en 1910)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1910,
+    "texto": "fundada el 1 de noviembre de 1910",
+    "fuente": "oficial"
+   },
+   "resumen": "Sindicato anarcosindicalista clave del movimiento obrero español.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Confederación Nacional del Trabajo (CNT) es una confederación de sindicatos de tradición sindicalista revolucionaria desde su fundación en Barcelona, el 1 de noviembre de 1910, y anarcosindicalista desde 1919. Ligada al movimiento anarquista, fue clave en su arraigo en España en el primer tercio del siglo XX; propone la colectivización democrática de la economía.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Confederación Nacional del Trabajo",
+      "url": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Nacional_del_Trabajo",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-internacional-1864",
+     "nota": "Heredera de su sección española."
+    },
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "Ilegal de 1923 a 1930."
+    },
+    {
+     "id": "revolucion-de-1934",
+     "nota": "Participó en Asturias."
+    },
+    {
+     "id": "pactos-de-la-moncloa-1977",
+     "nota": "Los rechazó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Origen",
+     "nivel": "hecho",
+     "texto": "Nació de Solidaridad Obrera y recogió la herencia de la Federación Regional Española, sucesora de la sección española de la Primera Internacional. En 1922 fundó la Asociación Internacional de los Trabajadores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su papel en la guerra civil no se leyó en la introducción. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -25761,6 +26884,109 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "conquista-de-sevilla-1248",
+   "tipo": "hecho",
+   "titulo": "La conquista de Sevilla (1248)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1247,
+    "hasta": 1248,
+    "texto": "agosto de 1247 – 23 de noviembre de 1248",
+    "fuente": "oficial"
+   },
+   "resumen": "Fernando III toma Sevilla al caíd Axataf tras un largo asedio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Conquista de Sevilla por las tropas castellanas de Fernando III, entre agosto de 1247 y el 23 de noviembre de 1248. La ciudad la gobernaba el caíd Axataf.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conquista de Sevilla (1248)",
+      "url": "https://es.wikipedia.org/wiki/Conquista_de_Sevilla_%281248%29",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "fernando-iii-de-castilla",
+     "nota": "La dirige."
+    },
+    {
+     "id": "batalla-de-las-navas-de-tolosa-1212",
+     "nota": "Unas décadas después de las Navas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es una sola frase: el asedio y el reparto de la ciudad no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "conquista-de-toledo-1085",
+   "tipo": "hecho",
+   "titulo": "La conquista de Toledo (1085)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1085,
+    "texto": "6 de mayo de 1085",
+    "fuente": "oficial"
+   },
+   "resumen": "Alfonso VI toma Toledo a la taifa de al-Qádir.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Toma de Toledo por el reino de León el 6 de mayo de 1085, bajo Alfonso VI, que desalojó definitivamente a las fuerzas del emir al-Qádir, de la taifa de Toledo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conquista de Toledo (1085)",
+      "url": "https://es.wikipedia.org/wiki/Conquista_de_Toledo_%281085%29",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "califato-de-cordoba",
+     "nota": "Una de las taifas nacidas de su caída."
+    },
+    {
+     "id": "rodrigo-diaz-de-vivar",
+     "nota": "Contemporáneo de Alfonso VI."
+    },
+    {
+     "id": "alfonso-vi-de-leon",
+     "nota": "La dirige."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es una sola frase: cómo se negoció la entrega y qué vino después (almorávides) no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "conquista-del-desierto-1878",
    "tipo": "hecho",
    "titulo": "La Conquista del Desierto en Argentina (1878-1885)",
@@ -25986,6 +27212,61 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "conquista-romana-de-hispania",
+   "tipo": "hecho",
+   "titulo": "La conquista romana de Hispania (218-19 a. C.)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": -217,
+    "hasta": -18,
+    "texto": "218 a. C. (desembarco en Ampurias) – 19 a. C. (fin de las guerras cántabras)",
+    "fuente": "oficial"
+   },
+   "resumen": "Dos siglos de guerras con los que Roma se hizo con toda la península ibérica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Periodo que va del desembarco romano en Ampurias, en el 218 a. C., al final de las guerras cántabras bajo César Augusto, en el 19 a. C., con el que la península ibérica quedó entera bajo dominio romano.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conquista de Hispania",
+      "url": "https://es.wikipedia.org/wiki/Conquista_de_Hispania",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-numantina",
+     "nota": "Último conflicto con los celtíberos."
+    },
+    {
+     "id": "guerra-sertoriana",
+     "nota": "Guerra civil romana en Hispania."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Límites",
+     "nivel": "hecho",
+     "texto": "Empieza con el desembarco en Ampurias (218 a. C.) y termina cuando Augusto cierra las guerras cántabras (19 a. C.)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción del artículo es una sola frase: las fases de la conquista (guerras púnicas, lusitanas, celtíberas, cántabras) no se leyeron. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -26774,6 +28055,296 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "constitucion-espanola-de-1837",
+   "tipo": "hecho",
+   "titulo": "La Constitución española de 1837",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1837,
+    "hasta": 1845,
+    "texto": "1837 – 1845",
+    "fuente": "oficial"
+   },
+   "resumen": "Constitución progresista pensada para el consenso con los moderados.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Constitución promulgada durante la regencia de María Cristina, a iniciativa del Partido Progresista, para tener un texto de consenso con el Partido Moderado que permitiera la alternancia sin cambiar de constitución con cada gobierno. Rigió hasta 1845, cuando los moderados impusieron la suya.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución española de 1837",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1837",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "constitucion-espanola-de-1845",
+     "nota": "La sustituye."
+    },
+    {
+     "id": "constitucion-de-cadiz-1812",
+     "nota": "Antecedente liberal."
+    },
+    {
+     "id": "isabel-ii-espana",
+     "nota": "Durante su minoría."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Contenido no leído. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "constitucion-espanola-de-1845",
+   "tipo": "hecho",
+   "titulo": "La Constitución española de 1845",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1845,
+    "hasta": 1869,
+    "texto": "1845 – 1869",
+    "fuente": "oficial"
+   },
+   "resumen": "Constitución moderada del reinado efectivo de Isabel II.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Norma suprema durante el reinado efectivo de Isabel II, que sustituyó a la de 1837 y rigió hasta la Constitución de 1869, pese a intentos de cambiarla en 1852 y en el Bienio Progresista. Fue la expresión constitucional del doctrinarismo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución española de 1845",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1845",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "constitucion-espanola-de-1837",
+     "nota": "La anterior."
+    },
+    {
+     "id": "constitucion-espanola-de-1869",
+     "nota": "La siguiente."
+    },
+    {
+     "id": "ramon-maria-narvaez",
+     "nota": "Los moderados en el poder."
+    },
+    {
+     "id": "bienio-progresista-1854",
+     "nota": "Intento de sustituirla."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Contenido no leído. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "constitucion-espanola-de-1869",
+   "tipo": "hecho",
+   "titulo": "La Constitución española de 1869",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1869,
+    "hasta": 1874,
+    "texto": "1869 – diciembre de 1874",
+    "fuente": "oficial"
+   },
+   "resumen": "Constitución del Sexenio, nacida de la Revolución de 1868.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Constitución aprobada bajo el Gobierno Provisional surgido de la Revolución de 1868, que acabó con el reinado de Isabel II. Rigió durante el reinado de Amadeo I; con la Primera República solo siguió en vigor su Título I, de derechos y libertades; se restableció en suspenso tras el golpe de Pavía y fue abolida con el pronunciamiento de Martínez Campos en diciembre de 1874.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución española de 1869",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1869",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Nace de ella."
+    },
+    {
+     "id": "amadeo-i-de-espana",
+     "nota": "Rige en su reinado."
+    },
+    {
+     "id": "primera-republica-espanola-1873",
+     "nota": "Solo queda el Título I."
+    },
+    {
+     "id": "golpe-de-pavia-1874",
+     "nota": "Restablecida en suspenso."
+    },
+    {
+     "id": "restauracion-borbonica-en-espana-1874",
+     "nota": "Abolida."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Fecha exacta de aprobación y contenido no están en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "constitucion-espanola-de-1876",
+   "tipo": "hecho",
+   "titulo": "La Constitución española de 1876",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1876,
+    "hasta": 1931,
+    "texto": "30-6-1876 – 14-4-1931 (suspendida de 1923 a 1930)",
+    "fuente": "oficial"
+   },
+   "resumen": "Base de la Restauración; la constitución más longeva de España hasta hoy.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Constitución promulgada el 30 de junio de 1876, al comienzo del reinado de Alfonso XII, base del régimen de la Restauración. Partió de un borrador de notables convocados por Cánovas y la redactó sobre todo Manuel Alonso Martínez. Rigió hasta el golpe de Primo de Rivera (1923) y, tras la dictadura, hasta el 14 de abril de 1931: 48 años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución española de 1876",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1876",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "antonio-canovas-del-castillo",
+     "nota": "La impulsó."
+    },
+    {
+     "id": "restauracion-borbonica-en-espana-1874",
+     "nota": "Su base."
+    },
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "La suspende."
+    },
+    {
+     "id": "constitucion-espanola-de-1869",
+     "nota": "La anterior."
+    },
+    {
+     "id": "constitucion-espanola-de-1931",
+     "nota": "La siguiente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Letra y realidad (José María Jover)",
+     "nivel": "tesis",
+     "texto": "Jover subraya que la vida política no funcionó como decía el texto, y que sus autores ya contaban con ese desajuste: los partidos usaban el poder para repartir presupuesto y empleos entre sus clientelas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su articulado no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "constitucion-espanola-de-1931",
+   "tipo": "hecho",
+   "titulo": "La Constitución española de 1931",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1931,
+    "texto": "9 de diciembre de 1931",
+    "fuente": "oficial"
+   },
+   "resumen": "Constitución de la Segunda República, vigente hasta 1939.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Constitución aprobada el 9 de diciembre de 1931 por las Cortes Constituyentes elegidas tras la proclamación de la Segunda República. Estuvo vigente hasta el final de la guerra civil en 1939; el exilio republicano la siguió reconociendo hasta 1977. Tenía 10 títulos, 125 artículos y dos disposiciones transitorias.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Constitución española de 1931",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1931",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Su constitución."
+    },
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "La siguiente constitución democrática."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Contenido (laicidad, voto femenino, autonomías) no se leyó en la fuente; no se afirma aquí. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "constitucion-espanola-de-1978",
    "tipo": "hecho",
    "titulo": "La Constitución española de 1978",
@@ -26814,6 +28385,14 @@ window.CRONO = {
     {
      "id": "titulo-rey-de-jerusalen-corona-espanola",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "ley-para-la-reforma-politica-1976",
+     "nota": "Abre el camino."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Cortes constituyentes."
     }
    ],
    "estado": "aprobado",
@@ -28416,6 +29995,59 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "crisis-de-1917",
+   "tipo": "hecho",
+   "titulo": "La crisis de 1917 en España",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1917,
+    "texto": "verano de 1917",
+    "fuente": "oficial"
+   },
+   "resumen": "Tres desafíos a la vez: Juntas de Defensa, Asamblea de Parlamentarios y huelga general.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Conjunto de sucesos del verano de 1917 en el que tres desafíos simultáneos pusieron en peligro al Gobierno y al sistema de la Restauración: uno militar (las Juntas de Defensa), uno político (la Asamblea de Parlamentarios de Barcelona, convocada por la Liga Regionalista) y uno social (la huelga general revolucionaria). España era neutral en la Gran Guerra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Crisis española de 1917",
+      "url": "https://es.wikipedia.org/wiki/Crisis_espa%C3%B1ola_de_1917",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-rusa-1917",
+     "nota": "El mismo año."
+    },
+    {
+     "id": "primera-guerra-mundial",
+     "nota": "España, neutral."
+    },
+    {
+     "id": "alfonso-xiii",
+     "nota": "Crisis de su reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cómo se resolvió cada desafío no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "crisis-de-la-deuda-latinoamericana-1982",
    "tipo": "hecho",
    "titulo": "La crisis de la deuda latinoamericana (años 1980)",
@@ -28786,7 +30418,12 @@ window.CRONO = {
      "texto": "Queda abierto el reparto exacto de responsabilidades entre bancos, reguladores, agencias de calificación y gobiernos, y cuánto de la crisis se debió al apalancamiento y cuánto a la política de tipos bajos. También el detalle de los rescates: a quién se rescató, con qué condiciones y cuánto se recuperó, que esta ficha resume con cifras globales.\n\nEl dinero negro es la pieza que esta ficha deja apuntada pero no resuelta: el informe de la ONU contra la droga de 2009 sostiene que dinero del narcotráfico dio liquidez a algunos bancos, sin nombrarlos. Comprobarlo exigiría los documentos de la investigación y las cifras de la DEA y de la ONUDD, que aquí no se han consultado."
     }
    ],
-   "conexiones": [],
+   "conexiones": [
+    {
+     "id": "movimiento-15-m-2011",
+     "nota": "Protestas en España."
+    }
+   ],
    "estado": "borrador",
    "naturaleza": "banca",
    "vista": "economia"
@@ -30938,6 +32575,10 @@ window.CRONO = {
     {
      "id": "primera-guerra-carlista-1833",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "desamortizacion-espanola",
+     "nota": "El proceso completo."
     }
    ],
    "estado": "aprobado",
@@ -30955,6 +32596,138 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "desamortizacion-espanola",
+   "tipo": "hecho",
+   "titulo": "La desamortización en España (1798-1924)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1798,
+    "hasta": 1924,
+    "texto": "1798 (Godoy) – 16-12-1924",
+    "fuente": "oficial"
+   },
+   "resumen": "Venta forzosa de bienes de la Iglesia y de los municipios para pagar deuda pública.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Largo proceso, de la desamortización de Godoy (1798) a 1924, en el que el Estado expropió y vendió en subasta tierras y bienes que no se podían vender, en manos de la Iglesia y las órdenes religiosas («manos muertas») y de los municipios (baldíos y tierras comunales). Su fin principal era amortizar la deuda pública; también quería crear una clase de labradores propietarios y condiciones capitalistas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Desamortización española",
+      "url": "https://es.wikipedia.org/wiki/Desamortizaci%C3%B3n_espa%C3%B1ola",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "manuel-godoy",
+     "nota": "La primera, de 1798."
+    },
+    {
+     "id": "desamortizacion-de-mendizabal-1836",
+     "nota": "La más conocida."
+    },
+    {
+     "id": "bienio-progresista-1854",
+     "nota": "Etapa progresista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Definición",
+     "nivel": "hecho",
+     "texto": "Francisco Tomás y Valiente la resume en apropiación unilateral por el Estado de bienes de manos muertas, venta y uso del dinero para amortizar títulos de deuda, sobre todo vales reales."
+    },
+    {
+     "titulo": "Sentido político",
+     "nivel": "hecho",
+     "texto": "Fue una de las armas con las que los liberales cambiaron la propiedad del Antiguo Régimen para implantar el Estado liberal."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Quién compró las tierras y qué pasó con los campesinos que usaban los comunales no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "desastre-de-annual-1921",
+   "tipo": "hecho",
+   "titulo": "El desastre de Annual (1921)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1921,
+    "texto": "22 de julio – 9 de agosto de 1921",
+    "fuente": "oficial"
+   },
+   "resumen": "Gran derrota española ante Abd el-Krim en el Rif; unos 11 500 muertos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Grave derrota del ejército español en la guerra del Rif, entre el 22 de julio y el 9 de agosto de 1921, cerca de Annual, entre Melilla y Alhucemas, ante los rifeños de Abd el-Krim. Murieron unos 11 500 soldados del ejército español, más de la mitad ejecutados tras rendirse. Provocó una crisis política que socavó la monarquía de Alfonso XIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Desastre de Annual",
+      "url": "https://es.wikipedia.org/wiki/Desastre_de_Annual",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "alfonso-xiii",
+     "nota": "Crisis de su monarquía."
+    },
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "El golpe archivó las responsabilidades."
+    },
+    {
+     "id": "semana-tragica-1909",
+     "nota": "La guerra de Marruecos antes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Responsabilidades",
+     "nivel": "hecho",
+     "texto": "El general Juan Picasso investigó y presentó en julio de 1922 el Expediente Picasso; las Cortes formaron una Comisión de Responsabilidades. El golpe de Primo de Rivera (septiembre de 1923) cerró ambos. Alfonso XIII amnistió en 1924 al único condenado, el general Berenguer."
+    },
+    {
+     "titulo": "El papel del rey",
+     "nivel": "tesis",
+     "texto": "Hubo acusaciones de que el rey había instigado el avance mal preparado, lo que explicaría su apoyo al golpe. Es una acusación recogida por la fuente, no un hecho probado."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "El desembarco de Alhucemas (septiembre de 1925) acabó la guerra; los combates siguieron hasta julio de 1927. El territorio fue español hasta la independencia de Marruecos en 1956."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las bajas rifeñas no se conocen. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "destruccion-del-primer-templo-587-ac",
@@ -31559,6 +33332,26 @@ window.CRONO = {
     {
      "id": "guerra-civil-espanola",
      "nota": "Su origen."
+    },
+    {
+     "id": "ley-de-sucesion-1947",
+     "nota": "Ley fundamental."
+    },
+    {
+     "id": "plan-de-estabilizacion-1959",
+     "nota": "Fin de la autarquía."
+    },
+    {
+     "id": "asesinato-de-carrero-blanco-1973",
+     "nota": "Mayor golpe al régimen."
+    },
+    {
+     "id": "pactos-de-madrid-1953",
+     "nota": "Acuerdo con EE. UU."
+    },
+    {
+     "id": "falange-espanola",
+     "nota": "Partido del régimen."
     }
    ],
    "estado": "aprobado",
@@ -31694,7 +33487,20 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [],
+   "conexiones": [
+    {
+     "id": "pacto-de-san-sebastian-1930",
+     "nota": "Los republicanos se organizan tras su caída."
+    },
+    {
+     "id": "alfonso-xiii",
+     "nota": "La aceptó el rey."
+    },
+    {
+     "id": "desastre-de-annual-1921",
+     "nota": "El golpe archivó las responsabilidades."
+    }
+   ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
@@ -34594,6 +36400,145 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "elecciones-generales-1936",
+   "tipo": "hecho",
+   "titulo": "Las elecciones de febrero de 1936 y el Frente Popular",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1936,
+    "texto": "16 de febrero y 1 de marzo de 1936",
+    "fuente": "oficial"
+   },
+   "resumen": "Últimas elecciones de la República: gana la coalición de izquierdas del Frente Popular.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Terceras y últimas elecciones generales de la Segunda República, celebradas el 16 de febrero y el 1 de marzo de 1936. Dieron la mayoría parlamentaria al Frente Popular, coalición de izquierdas creada en enero (PSOE, Izquierda Republicana, Unión Republicana, ERC, PCE, POUM y otros), con el 48,69 % de los votos y más del 60 % de los diputados. Azaña pasó a presidir el Gobierno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Elecciones generales de España de 1936",
+      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1936",
+      "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Frente Popular (España)",
+      "url": "https://es.wikipedia.org/wiki/Frente_Popular_%28Espa%C3%B1a%29",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "manuel-azana",
+     "nota": "Vuelve a la presidencia del Gobierno."
+    },
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Cinco meses antes del golpe."
+    },
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Sus últimas elecciones."
+    },
+    {
+     "id": "golpe-de-estado-julio-1936",
+     "nota": "Golpe contra el Gobierno salido de ellas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los resultados",
+     "nivel": "hecho",
+     "texto": "Con listas abiertas es difícil saber los votos de cada partido, y el Gobierno nunca publicó los resultados completos. Portela Valladares dimitió el 19 de febrero y Alcalá-Zamora adelantó el nombramiento de Azaña."
+    },
+    {
+     "titulo": "El Frente Popular",
+     "nivel": "hecho",
+     "texto": "No formó grupo parlamentario ni gobierno como tal: hasta septiembre de 1936 gobernaron solo los republicanos de izquierda (Azaña, Casares Quiroga, Giral); desde el Gobierno de Largo Caballero entraron los demás partidos y, en algunos periodos, la CNT y el PNV. En Cataluña y Valencia se llamó Front d'Esquerres."
+    },
+    {
+     "titulo": "Álvarez Tardío y Villa García (2017)",
+     "nivel": "tesis",
+     "texto": "Tras revisar todas las actas, estos historiadores publicaron en 2017 que la derecha sacó 700 000 votos más que la izquierda en el conjunto de España, y detallaron los casos más graves de fraude."
+    },
+    {
+     "titulo": "Febrero-julio de 1936",
+     "nivel": "tesis",
+     "texto": "Se ha presentado a menudo como prólogo inevitable de la guerra; la historiografía reciente discute tanto esa leyenda negra como la rosa. José Luis Ledesma: ni descenso inevitable a los infiernos ni edad de oro."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El recuento de 2017 es la tesis de dos autores; no se ha contrastado con otra revisión de las actas. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "elecciones-generales-1977",
+   "tipo": "hecho",
+   "titulo": "Las elecciones generales de 1977",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1977,
+    "texto": "15 de junio de 1977",
+    "fuente": "oficial"
+   },
+   "resumen": "Primeras elecciones libres desde 1936: gana la UCD de Suárez.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Elecciones del 15 de junio de 1977, convocadas por Adolfo Suárez, las primeras libres desde febrero de 1936 y tras la dictadura. Ganó la Unión de Centro Democrático de Suárez, a pocos escaños de la mayoría absoluta; el PSOE de Felipe González quedó segundo con casi 120 escaños; el PCE de Carrillo, tercero con 20, y la Alianza Popular de Fraga sacó 16. Esas Cortes aprobaron la Constitución de 1978.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Elecciones generales de España de 1977",
+      "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1977",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Las convoca y las gana."
+    },
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Segundo puesto."
+    },
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Cortes constituyentes."
+    },
+    {
+     "id": "elecciones-generales-1936",
+     "nota": "Las anteriores elecciones libres."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cifras exactas de escaños de UCD no están en la parte leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "elecciones-generales-2026",
    "tipo": "hecho",
    "titulo": "Elecciones generales anticipadas de 2026",
@@ -34721,6 +36666,10 @@ window.CRONO = {
     {
      "id": "caso-david-sanchez",
      "nota": ""
+    },
+    {
+     "id": "pedro-sanchez",
+     "nota": "Pierde el Gobierno."
     }
    ],
    "estado": "aprobado",
@@ -34757,6 +36706,55 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "elecciones-municipales-1931",
+   "tipo": "hecho",
+   "titulo": "Las elecciones municipales del 12 de abril de 1931",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1931,
+    "texto": "12 de abril de 1931",
+    "fuente": "oficial"
+   },
+   "resumen": "Elecciones que trajeron la Segunda República.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Elecciones municipales del 12 de abril de 1931 que determinaron la llegada de la Segunda República. No hubo resultados oficiales totales, pero las candidaturas republicano-socialistas ganaron en 42 de las 50 capitales de provincia y en la mayoría de las ciudades medianas y pequeñas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Elecciones municipales de España de 1931",
+      "url": "https://es.wikipedia.org/wiki/Elecciones_municipales_de_Espa%C3%B1a_de_1931",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Dos días después se proclama la República."
+    },
+    {
+     "id": "pacto-de-san-sebastian-1930",
+     "nota": "Estrategia republicana previa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Sin resultados oficiales totales; el voto en el campo no se leyó. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -35619,6 +37617,10 @@ window.CRONO = {
     {
      "id": "banco-de-amsterdam",
      "nota": ""
+    },
+    {
+     "id": "leyes-nuevas-1542",
+     "nota": "El debate sobre los indígenas."
     }
    ],
    "estado": "aprobado",
@@ -36991,6 +38993,66 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "eta",
+   "tipo": "hecho",
+   "titulo": "ETA (1958-2018)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1958,
+    "hasta": 2018,
+    "texto": "fundada en 1958; cese armado el 20-10-2011; disuelta el 3-5-2018",
+    "fuente": "oficial"
+   },
+   "resumen": "Organización terrorista nacionalista vasca; mató a 864 personas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Euskadi Ta Askatasuna (ETA) fue una organización terrorista nacionalista vasca, independentista y socialista, fundada en 1958 por miembros de Ekin, escindida de las juventudes del PNV. Desde finales de los sesenta usó el asesinato, el secuestro y la extorsión; se le atribuyen 864 asesinatos, entre ellos 22 niños. Anunció el fin de la violencia en 2011, entregó las armas en 2017 y se disolvió el 3 de mayo de 2018.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Euskadi Ta Askatasuna",
+      "url": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-de-carrero-blanco-1973",
+     "nota": "Su atentado más sonado bajo Franco."
+    },
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Caso GAL en su Gobierno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cronología",
+     "nivel": "hecho",
+     "texto": "Primera acción violenta el 18 de julio de 1961; primer asesinato el 7 de junio de 1968; último, el 16 de marzo de 2010. El 41 % de sus víctimas mortales fueron civiles."
+    },
+    {
+     "titulo": "Política",
+     "nivel": "hecho",
+     "texto": "Actuó también a través de partidos y asociaciones, sobre todo Herri Batasuna; la Ley de Partidos de 2002 llevó a ilegalizar Batasuna y otras formaciones, decisión avalada por el Constitucional y por el Tribunal de Estrasburgo. Hipercor (1987) y el asesinato de Miguel Ángel Blanco (1997) aumentaron el rechazo social."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Financiación total (la fuente da una cifra parcial) y las negociaciones con los Gobiernos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "europa-autosabotaje",
    "tipo": "hecho",
    "titulo": "El «autosabotaje» europeo (2022-2026)",
@@ -37495,6 +39557,66 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "expedicion-magallanes-elcano",
+   "tipo": "hecho",
+   "titulo": "La expedición de Magallanes y Elcano (1519-1522)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1519,
+    "hasta": 1522,
+    "texto": "20-9-1519 (Sanlúcar) – 6-9-1522 (regreso de la Victoria)",
+    "fuente": "oficial"
+   },
+   "resumen": "Primera vuelta al mundo: sale con Magallanes y vuelve con Elcano.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Expedición marítima española que dio la primera vuelta a la Tierra. Salió de Sanlúcar el 20 de septiembre de 1519 con cinco naves al mando de Fernando de Magallanes para llegar a las Molucas por occidente; cruzó el estrecho de Magallanes en noviembre de 1520; Magallanes murió en Mactán (Filipinas) el 27 de abril de 1521, y Juan Sebastián Elcano trajo de vuelta la Victoria, la única nave que quedaba, el 6 de septiembre de 1522.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Expedición de Magallanes y Elcano",
+      "url": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_de_Magallanes_y_Elcano",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-v",
+     "nota": "Expedición de su reinado."
+    },
+    {
+     "id": "galeon-de-manila-1565",
+     "nota": "Las Filipinas, luego ruta española."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo que se halló",
+     "nivel": "hecho",
+     "texto": "Para los europeos, el estrecho de Magallanes, las Filipinas, las Marianas, las islas Desventuradas y la isla Ámsterdam."
+    },
+    {
+     "titulo": "Regreso",
+     "nivel": "hecho",
+     "texto": "La Victoria volvió por el Índico y rodeando África; la remolcaron hasta Sevilla, adonde llegó el 8 de septiembre con su carga de especias."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Tripulantes que salieron y que volvieron no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "ciencia"
   },
   {
    "id": "experimento-aspect",
@@ -38496,6 +40618,63 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "expo-92-sevilla",
+   "tipo": "hecho",
+   "titulo": "La Exposición Universal de Sevilla (1992)",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1992,
+    "texto": "20 de abril – 12 de octubre de 1992",
+    "fuente": "oficial"
+   },
+   "resumen": "Exposición universal por el V Centenario del Descubrimiento de América.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Exposición universal celebrada en Sevilla del 20 de abril al 12 de octubre de 1992, regulada por la Oficina Internacional de Exposiciones, con el tema «La Era de los Descubrimientos» para conmemorar el V Centenario del Descubrimiento de América. Coincidió con los Juegos Olímpicos de Barcelona y con Madrid como Ciudad Europea de la Cultura.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Exposición Universal de Sevilla de 1992",
+      "url": "https://es.wikipedia.org/wiki/Exposici%C3%B3n_Universal_de_Sevilla_de_1992",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "juegos-olimpicos-barcelona-1992",
+     "nota": "El mismo año."
+    },
+    {
+     "id": "colon-1492-colonizacion-hordiana",
+     "nota": "Conmemora el V Centenario."
+    },
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Gobierno de entonces."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Parte de las instalaciones se derribó o trasladó (el monorraíl acabó en un centro comercial de Zaragoza); otras son hoy el Parque Científico y Tecnológico Cartuja e Isla Mágica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Coste y deuda no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "expulsion-de-los-judios-de-espana-1492",
    "tipo": "hecho",
    "titulo": "La expulsión de los judíos de España (1492)",
@@ -38536,6 +40715,10 @@ window.CRONO = {
     {
      "id": "inquisicion-espanola",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "isabel-i-de-castilla",
+     "nota": "Decretada por los Reyes Católicos."
     }
    ],
    "estado": "aprobado",
@@ -38776,6 +40959,10 @@ window.CRONO = {
     {
      "id": "inquisicion-espanola",
      "nota": "Vigilaba a los conversos, moriscos incluidos."
+    },
+    {
+     "id": "rebelion-de-las-alpujarras-1568",
+     "nota": "Antecedente."
     }
    ],
    "estado": "aprobado",
@@ -39136,6 +41323,64 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "falange-espanola",
+   "tipo": "hecho",
+   "titulo": "Falange Española (1933)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1933,
+    "texto": "fundada el 29 de octubre de 1933",
+    "fuente": "oficial"
+   },
+   "resumen": "Partido fascista fundado por José Antonio Primo de Rivera y otros; fusionado con las JONS.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Partido político de ideología fascista y sindicalista revolucionaria fundado el 29 de octubre de 1933 por Alfonso García Valdecasas, Julio Ruiz de Alda y José Antonio Primo de Rivera, hijo del dictador. El 15 de febrero de 1934 se fusionó con las JONS de Onésimo Redondo y Ramiro Ledesma: nació FE de las JONS.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Falange Española",
+      "url": "https://es.wikipedia.org/wiki/Falange_Espa%C3%B1ola",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "José Antonio, hijo del dictador."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Partido del régimen."
+    },
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Nace durante la República."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién la promovió",
+     "nivel": "tesis",
+     "texto": "Según la fuente, sectores financieros y empresariales de la derecha buscaron un partido fascista como el italiano para frenar a la izquierda, y en 1933 un líder carismático. Es la lectura del artículo; no se ha contrastado con otra fuente."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su paso a partido único (1937) no se leyó. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -42005,6 +44250,130 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "golpe-de-estado-julio-1936",
+   "tipo": "hecho",
+   "titulo": "El golpe de Estado de julio de 1936",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1936,
+    "texto": "17-18 de julio de 1936",
+    "fuente": "oficial"
+   },
+   "resumen": "Sublevación militar contra el Gobierno del Frente Popular; su éxito parcial desata la guerra civil.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sublevación militar contra el Gobierno constitucional de la Segunda República salido de las elecciones de febrero de 1936, lanzada el 17 y 18 de julio por oficiales y civiles conservadores, monárquicos y de extrema derecha. La planearon sobre todo los generales Mola y Sanjurjo, a los que se unió Franco. Empezó en Ceuta, Melilla, Tetuán y Canarias; su éxito solo parcial desembocó en la guerra civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado en España de julio de 1936",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Espa%C3%B1a_de_julio_de_1936",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "elecciones-generales-1936",
+     "nota": "Contra el Gobierno salido de ellas."
+    },
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "La desencadena."
+    },
+    {
+     "id": "francisco-franco",
+     "nota": "Se une al golpe."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Acaba en la dictadura."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Preparativos, financiación y apoyos exteriores antes del 17 de julio no están en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "golpe-de-pavia-1874",
+   "tipo": "hecho",
+   "titulo": "El golpe de Pavía (1874)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1874,
+    "texto": "3 de enero de 1874",
+    "fuente": "oficial"
+   },
+   "resumen": "Guardias civiles y soldados desalojan el Congreso; empieza la dictadura de Serrano.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Golpe de Estado del 3 de enero de 1874, durante la Primera República, encabezado por el general Manuel Pavía, capitán general de Castilla la Nueva: guardias civiles y soldados ocuparon el Congreso y desalojaron a los diputados mientras votaban un sustituto de Castelar, que acababa de perder una moción de censura. Abrió la «República unitaria» o dictadura de Serrano.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado de Pavía",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_de_Pav%C3%ADa",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-republica-espanola-1873",
+     "nota": "Pone fin a la República federal."
+    },
+    {
+     "id": "rebelion-cantonal-1873",
+     "nota": "Una semana antes de caer Cartagena."
+    },
+    {
+     "id": "constitucion-espanola-de-1869",
+     "nota": "Restablecida en suspenso."
+    },
+    {
+     "id": "restauracion-borbonica-en-espana-1874",
+     "nota": "Ese mismo año."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Para qué",
+     "nivel": "hecho",
+     "texto": "Quería impedir que Castelar fuera desalojado; como Castelar se negó a seguir por medios antidemocráticos, Pavía reunió a los partidos contrarios a la federal, que pusieron al frente al general Serrano. La moción la habían presentado Pi y Margall, Figueras y Salmerón."
+    },
+    {
+     "titulo": "Su versión",
+     "nivel": "hecho",
+     "texto": "Pavía explicó «el acto del 3 de enero» en el Parlamento el 13 de marzo de 1875 y lo publicó como folleto en 1878."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Qué pasó con los diputados después no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "golpe-del-23-f-1981",
    "tipo": "hecho",
    "titulo": "El golpe del 23-F (1981)",
@@ -42045,6 +44414,10 @@ window.CRONO = {
     {
      "id": "dictadura-franquista",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "adolfo-suarez",
+     "nota": "Año de su dimisión."
     }
    ],
    "estado": "aprobado",
@@ -43378,6 +45751,38 @@ window.CRONO = {
     {
      "id": "benito-mussolini",
      "nota": "La Italia fascista ayudó al bando sublevado."
+    },
+    {
+     "id": "elecciones-generales-1936",
+     "nota": "Cinco meses antes."
+    },
+    {
+     "id": "golpe-de-estado-julio-1936",
+     "nota": "La desencadena."
+    },
+    {
+     "id": "batalla-de-madrid-1936",
+     "nota": "Batalla."
+    },
+    {
+     "id": "bombardeo-de-guernica-1937",
+     "nota": "Bombardeo de la Legión Cóndor."
+    },
+    {
+     "id": "brigadas-internacionales",
+     "nota": "Voluntarios con la República."
+    },
+    {
+     "id": "batalla-del-ebro-1938",
+     "nota": "Batalla decisiva."
+    },
+    {
+     "id": "francisco-largo-caballero",
+     "nota": "Presidente del Gobierno 1936-1937."
+    },
+    {
+     "id": "juan-negrin",
+     "nota": "Presidente del Gobierno 1937-1939."
     }
    ],
    "estado": "aprobado",
@@ -44238,6 +46643,18 @@ window.CRONO = {
     {
      "id": "caida-constantinopla-1453",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "isabel-i-de-castilla",
+     "nota": "La dirigen los Reyes Católicos."
+    },
+    {
+     "id": "fernando-ii-de-aragon",
+     "nota": "La dirigen los Reyes Católicos."
+    },
+    {
+     "id": "reino-nazari-de-granada",
+     "nota": "El reino conquistado."
     }
    ],
    "estado": "aprobado",
@@ -44568,6 +46985,10 @@ window.CRONO = {
     {
      "id": "guerra-de-la-segunda-coalicion",
      "nota": "Continuación inmediata."
+    },
+    {
+     "id": "paz-de-basilea-1795",
+     "nota": "La cierra."
     }
    ],
    "estado": "aprobado",
@@ -44819,6 +47240,10 @@ window.CRONO = {
     {
      "id": "carlos-v",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "juana-i-de-castilla",
+     "nota": "Le pidieron encabezar la revuelta."
     }
    ],
    "estado": "aprobado",
@@ -45887,6 +48312,10 @@ window.CRONO = {
     {
      "id": "luis-xiv",
      "nota": "Impulsó a su nieto."
+    },
+    {
+     "id": "carlos-ii",
+     "nota": "Muere sin hijos."
     }
    ],
    "estado": "aprobado",
@@ -46624,6 +49053,10 @@ window.CRONO = {
     {
      "id": "guerra-de-los-diez-anos-cuba-1868",
      "nota": "Primera guerra cubana."
+    },
+    {
+     "id": "praxedes-mateo-sagasta",
+     "nota": "Presidía el Gobierno."
     }
    ],
    "estado": "aprobado",
@@ -46684,6 +49117,14 @@ window.CRONO = {
     {
      "id": "napoleon-bonaparte",
      "nota": "Su impulsor."
+    },
+    {
+     "id": "jose-i-bonaparte",
+     "nota": "Rey de la España ocupada."
+    },
+    {
+     "id": "batalla-de-arapiles-1812",
+     "nota": "Una de sus batallas."
     }
    ],
    "estado": "aprobado",
@@ -47202,6 +49643,67 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-numantina",
+   "tipo": "hecho",
+   "titulo": "La guerra numantina y la caída de Numancia (143-133 a. C.)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": -142,
+    "hasta": -132,
+    "texto": "143 a. C. – primeros meses del 133 a. C. (primera fase desde el 154 a. C.)",
+    "fuente": "oficial"
+   },
+   "resumen": "Último conflicto entre Roma y los celtíberos; acaba con el asedio y la caída de Numancia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Último conflicto en Hispania entre la República romana y las tribus celtíberas, epílogo de las guerras celtíberas. Tras una primera fase (154-151 a. C.), Numancia se alzó en el 143 a. C. y resistió a varios generales romanos hasta que el cónsul Escipión Emiliano la cercó y la tomó en los primeros meses del 133 a. C.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra numantina",
+      "url": "https://es.wikipedia.org/wiki/Guerra_numantina",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conquista-romana-de-hispania",
+     "nota": "Parte de la conquista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los generales que fracasaron",
+     "nivel": "hecho",
+     "texto": "Metelo no pudo tomar la ciudad; Quinto Pompeyo pactó en secreto una paz que su sucesor, Popilio Lenas, no respetó; Mancino fue rodeado y tuvo que firmar un tratado negociado por Tiberio Graco, que el Senado no ratificó, y Mancino fue entregado a los numantinos como prisionero."
+    },
+    {
+     "titulo": "El cerco de Escipión",
+     "nivel": "hecho",
+     "texto": "En el 134 a. C. Escipión Emiliano llegó con 20 000 hombres y 40 000 aliados, entre ellos caballería númida y doce elefantes al mando de Yugurta, y rodeó Numancia con siete fuertes. Tras el hambre y la enfermedad, la mayoría de los supervivientes se quitaron la vida antes que rendirse."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "La victoria abrió en Hispania un periodo de paz que duró hasta la guerra de Sertorio, más de medio siglo después. En la guerra estuvieron Tiberio Graco, Cayo Mario y Yugurta."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fecha exacta de la caída dentro del 133 a. C. no se conoce. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-pugachov-1773",
    "tipo": "hecho",
    "titulo": "Guerra de Pugachov y fin de la Gran Tartaria (1773-1775)",
@@ -47551,6 +50053,56 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-sertoriana",
+   "tipo": "hecho",
+   "titulo": "La guerra de Sertorio (82-72 a. C.)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": -81,
+    "hasta": -71,
+    "texto": "82 a. C. – 72 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Guerra civil romana librada en Hispania entre Sertorio y los optimates de Metelo y Pompeyo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Conflicto de los años 82 a 72 a. C. en la península ibérica, consecuencia de la primera guerra civil romana. Enfrentó a los populares de Quinto Sertorio, que se proclamó procónsul de la Hispania Citerior, con los optimates de Quinto Cecilio Metelo Pío y Cneo Pompeyo Magno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra de Sertorio",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Sertorio",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-numantina",
+     "nota": "Acabó la paz que siguió a Numancia."
+    },
+    {
+     "id": "conquista-romana-de-hispania",
+     "nota": "Hispania ya romana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es breve: el papel de los pueblos hispanos y la muerte de Sertorio no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "guerra-sucesion-espanola-linajes-bizantinos",
    "tipo": "hecho",
    "titulo": "Guerra de Sucesión Española como lucha entre linajes bizantinos (1705-1715)",
@@ -47847,6 +50399,57 @@ window.CRONO = {
     }
    ],
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "guerras-cantabras",
+   "tipo": "hecho",
+   "titulo": "Las guerras cántabras (29-19 a. C.)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": -28,
+    "hasta": -18,
+    "texto": "29 a. C. – 19 a. C.",
+    "fuente": "oficial"
+   },
+   "resumen": "Última fase de la conquista romana de la península, dirigida en persona por Augusto.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Guerras libradas del 29 al 19 a. C. entre Roma y los pueblos cántabros y astures del norte de la península (las actuales Cantabria y Asturias y partes de León, Palencia y Burgos). Cerraron la conquista romana de Hispania y fueron la única campaña dirigida en persona por el emperador Augusto.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerras cántabras",
+      "url": "https://es.wikipedia.org/wiki/Guerras_c%C3%A1ntabras",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conquista-romana-de-hispania",
+     "nota": "La cierran."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Por qué tuvieron tanto eco",
+     "nivel": "hecho",
+     "texto": "Más que por lo militar, por el valor político que se dio a la conquista del norte: Augusto abrió las puertas del templo de Jano, señal de guerra total, y viajó desde Roma hasta Cantabria. El historiador romano Floro las narra."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Campañas y bajas no se leyeron. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -51702,6 +54305,10 @@ window.CRONO = {
     {
      "id": "trienio-liberal-1820",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "batalla-de-ayacucho-1824",
+     "nota": "Batalla final."
     }
    ],
    "estado": "aprobado",
@@ -54680,6 +57287,64 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "juegos-olimpicos-barcelona-1992",
+   "tipo": "hecho",
+   "titulo": "Los Juegos Olímpicos de Barcelona (1992)",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1992,
+    "texto": "25 de julio – 9 de agosto de 1992",
+    "fuente": "oficial"
+   },
+   "resumen": "Primeros Juegos sin boicots desde 1972; escaparate de la España democrática.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Juegos de la XXV Olimpiada, celebrados en Barcelona del 25 de julio al 9 de agosto de 1992, con 9356 atletas de 169 comités. Fueron los primeros sin boicots desde 1972, transformaron la ciudad (anillo olímpico de Montjuïc, Villa Olímpica, apertura al mar) y sirvieron de presentación internacional de la España democrática.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juegos Olímpicos de Barcelona 1992",
+      "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Barcelona_1992",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "expo-92-sevilla",
+     "nota": "El mismo año."
+    },
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Gobierno de entonces."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Contexto",
+     "nivel": "hecho",
+     "texto": "Compitió el Equipo Unificado de la antigua URSS, Alemania unificada por primera vez desde 1964 y Sudáfrica tras el apartheid; Yugoslavia no, por las sanciones. Samaranch, presidente del COI y barcelonés, los llamó los mejores de la era moderna."
+    },
+    {
+     "titulo": "España",
+     "nivel": "hecho",
+     "texto": "Su mejor resultado hasta entonces: 22 medallas, 13 de oro."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Coste y financiación no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "juicio-de-clay-shaw-1969",
    "tipo": "hecho",
    "titulo": "El juicio de Clay Shaw (1969)",
@@ -56520,6 +59185,55 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "ley-de-sucesion-1947",
+   "tipo": "hecho",
+   "titulo": "La Ley de Sucesión en la Jefatura del Estado (1947)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1947,
+    "texto": "aprobada el 7-6-1947; referéndum el 6-7-1947; en vigor el 27-7-1947",
+    "fuente": "oficial"
+   },
+   "resumen": "España vuelve a ser reino y Franco elegirá a su sucesor.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Quinta de las ocho Leyes Fundamentales del franquismo. Declaró de nuevo a España reino, tras dieciséis años, y estableció que el sucesor de Franco, a título de rey o de regente, lo propondría el propio Franco y lo aprobarían las Cortes. Las Cortes la aprobaron el 7 de junio de 1947, se sometió a referéndum el 6 de julio y entró en vigor el 27 de julio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de Sucesión en la Jefatura del Estado",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_Sucesi%C3%B3n_en_la_Jefatura_del_Estado",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dictadura-franquista",
+     "nota": "Una de sus leyes fundamentales."
+    },
+    {
+     "id": "juan-carlos-i",
+     "nota": "Proclamado rey conforme a ella en 1975."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Resultado del referéndum no está en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "ley-de-tolerancia-1689",
    "tipo": "hecho",
    "titulo": "La Ley de Tolerancia inglesa (1689)",
@@ -56734,6 +59448,60 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "vista": "ciencia"
+  },
+  {
+   "id": "ley-para-la-reforma-politica-1976",
+   "tipo": "hecho",
+   "titulo": "La Ley para la Reforma Política (1976-1977)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1976,
+    "hasta": 1977,
+    "texto": "aprobada el 18-11-1976; referéndum el 15-12-1976; publicada el 5-1-1977",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley con la que las Cortes franquistas abrieron paso a la democracia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ley 1/1977, de 4 de enero, impulsada por el presidente Adolfo Suárez, que permitió desmontar jurídicamente las estructuras de la dictadura de Franco. Las Cortes franquistas la aprobaron el 18 de noviembre de 1976 (425 de 531 procuradores) y el referéndum del 15 de diciembre la respaldó con el 94,17 % de los votos y una participación del 77 %. Fue la última ley fundamental.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley para la Reforma Política",
+      "url": "https://es.wikipedia.org/wiki/Ley_para_la_Reforma_Pol%C3%ADtica",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "La impulsó."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Desmonta sus estructuras."
+    },
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Abre el camino a las Cortes constituyentes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Contenido de sus artículos y postura de la oposición no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "ley-sherman-antitrust-1890",
@@ -57050,6 +59818,59 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "leyes-nuevas-1542",
+   "tipo": "hecho",
+   "titulo": "Las Leyes Nuevas (1542)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1542,
+    "texto": "20 de noviembre de 1542",
+    "fuente": "oficial"
+   },
+   "resumen": "Leyes de Carlos V que prohíben esclavizar a los indígenas y suprimen la encomienda.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Leyes promulgadas por Carlos V en Barcelona el 20 de noviembre de 1542 para el gobierno de las Indias y el buen trato a los indígenas. Prohibieron esclavizar a los indios por ningún motivo y suprimieron la encomienda, sustituida por el repartimiento; se las considera precursoras del derecho internacional.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leyes Nuevas",
+      "url": "https://es.wikipedia.org/wiki/Leyes_Nuevas",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-v",
+     "nota": "Las promulga."
+    },
+    {
+     "id": "bartolome-de-las-casas",
+     "nota": "Su gran defensor."
+    },
+    {
+     "id": "escuela-de-salamanca",
+     "nota": "El debate sobre los indígenas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cuánto se cumplieron y la rebelión de los encomenderos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "leyes-raciales-fascistas-1938",
@@ -59558,6 +62379,65 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "matanza-de-atocha-1977",
+   "tipo": "hecho",
+   "titulo": "La matanza de Atocha (1977)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1977,
+    "texto": "24 de enero de 1977",
+    "fuente": "oficial"
+   },
+   "resumen": "Un comando ultraderechista mata a cinco personas en un despacho de abogados laboralistas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Atentado de un comando ultraderechista la noche del 24 de enero de 1977 en un despacho de abogados laboralistas de Comisiones Obreras y del PCE, en el número 55 de la calle de Atocha de Madrid. Mataron a cinco personas —los abogados Enrique Valdelvira, Luis Javier Benavides y Francisco Javier Sauquillo, el estudiante Serafín Holgado y el administrativo Ángel Rodríguez Leal— e hirieron a cuatro.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Matanza de Atocha de 1977",
+      "url": "https://es.wikipedia.org/wiki/Matanza_de_Atocha_de_1977",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ley-para-la-reforma-politica-1976",
+     "nota": "En plena Transición."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Meses antes de las elecciones."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Condenas",
+     "nivel": "hecho",
+     "texto": "José Fernández Cerrá y Carlos García Juliá fueron condenados a 193 años cada uno, y Francisco Albadalejo, vinculado a FET de las JONS, a 73."
+    },
+    {
+     "titulo": "La pista italiana",
+     "nivel": "tesis",
+     "texto": "Il Messaggero publicó en 1984 que neofascistas italianos participaron; un informe oficial italiano de 1990 dijo que Carlo Cicuttini, neofascista cercano a la red Gladio, había participado. Es lo que recoge la fuente; no se ha contrastado aparte."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La participación de Cicuttini y de Gladio queda como tema abierto. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "matanza-de-kansas-city-1933",
    "tipo": "hecho",
    "titulo": "Matanza de Kansas City (17-6-1933)",
@@ -60619,6 +63499,64 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "mocion-de-censura-2018",
+   "tipo": "hecho",
+   "titulo": "La moción de censura contra Rajoy (2018)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 2018,
+    "texto": "31 de mayo – 1 de junio de 2018",
+    "fuente": "oficial"
+   },
+   "resumen": "Primera moción de censura que prospera en democracia; Pedro Sánchez, presidente.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Moción de censura debatida en el Congreso el 31 de mayo y el 1 de junio de 2018. Su aprobación hizo caer al Gobierno de Mariano Rajoy y llevó a la investidura de Pedro Sánchez como séptimo presidente del Gobierno. Fue la cuarta desde la Transición y la primera en prosperar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Moción de censura contra Mariano Rajoy de 2018",
+      "url": "https://es.wikipedia.org/wiki/Moci%C3%B3n_de_censura_contra_Mariano_Rajoy_de_2018",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Artículo 114."
+    },
+    {
+     "id": "mariano-rajoy",
+     "nota": "Presidente censurado."
+    },
+    {
+     "id": "pedro-sanchez",
+     "nota": "Nuevo presidente."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lo inédito",
+     "nivel": "hecho",
+     "texto": "Fue la primera vez que un presidente dejaba el cargo contra su voluntad sin petición del rey, golpe de Estado ni elecciones. Era la segunda contra Rajoy, tras la de Unidos Podemos de 2017."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El motivo de la moción no está en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
@@ -61704,6 +64642,61 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La fuente avisa de que las conclusiones de la Pesquisa Secreta tienen trasfondo político; que los jesuitas lo planearan es la versión de esa pesquisa, no un hecho probado. No se leyó de forma literal cómo terminó el motín ni las revueltas en otras ciudades. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "movimiento-15-m-2011",
+   "tipo": "hecho",
+   "titulo": "El movimiento 15-M (2011)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 2011,
+    "texto": "15 de mayo de 2011",
+    "fuente": "oficial"
+   },
+   "resumen": "Protestas de «los indignados» contra el bipartidismo, los bancos y los recortes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Movimiento ciudadano surgido de la manifestación del 15 de mayo de 2011 y de las acampadas en plazas de toda España. Pedía una democracia más participativa, lejos del bipartidismo PSOE-PP y del dominio de bancos y grandes empresas, más separación de poderes y lucha contra la corrupción, y rechazaba la austeridad, el rescate financiero y los recortes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Movimiento 15-M",
+      "url": "https://es.wikipedia.org/wiki/Movimiento_15-M",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "crisis-financiera-2008",
+     "nota": "Nace de la gestión de la crisis."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Dio paso a colectivos (Marea Blanca, Stop Desahucios, Marea Verde, 15MpaRato) y a partidos como el Partido X (2013) y Podemos (2014), tercera fuerza del Congreso en 2015."
+    },
+    {
+     "titulo": "Influencias",
+     "nivel": "hecho",
+     "texto": "Tomó de Grecia y de la Primavera Árabe la ocupación de plazas y las redes sociales, e influyó en Occupy, YoSoy132 y Nuit debout. En su pico movilizó a más de seis millones de personas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Qué colectivos convocaron la primera manifestación no se leyó. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -68095,6 +71088,10 @@ window.CRONO = {
     {
      "id": "riia-chatham-house-1920",
      "nota": "Parte de la estructura global de control descrita por Nocera."
+    },
+    {
+     "id": "referendum-otan-1986",
+     "nota": "España vota quedarse en 1986."
     }
    ],
    "estado": "borrador",
@@ -68123,6 +71120,59 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo de una enciclopedia abierta con una marca «cita requerida» y pasajes de actualidad que no he comprobado. No he leído la lista de miembros ni los acuerdos con países ajenos. Siguiendo la regla de seguir el dinero y el poder, queda abierto cómo se reparte la financiación real (la fuente solo da el porcentaje conjunto del gasto militar), qué industrias de defensa se benefician de las ampliaciones y quién decidió en cada caso las ampliaciones al Este. No consta aquí y queda como tema abierto, no como dato."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "pacto-de-san-sebastian-1930",
+   "tipo": "hecho",
+   "titulo": "El Pacto de San Sebastián (1930)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1930,
+    "texto": "17 de agosto de 1930",
+    "fuente": "oficial"
+   },
+   "resumen": "Los republicanos acuerdan cómo acabar con la monarquía de Alfonso XIII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Reunión promovida por la Alianza Republicana en San Sebastián el 17 de agosto de 1930, con casi todos los partidos republicanos, en la que se acordó la estrategia para acabar con la monarquía de Alfonso XIII y proclamar la República. En octubre se sumaron en Madrid el PSOE y la UGT.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pacto de San Sebastián",
+      "url": "https://es.wikipedia.org/wiki/Pacto_de_San_Sebasti%C3%A1n",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "manuel-azana",
+     "nota": "Uno de los firmantes."
+    },
+    {
+     "id": "elecciones-municipales-1931",
+     "nota": "Desemboca en la República."
+    },
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "Tras la caída de la dictadura."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Asistentes y acuerdos concretos no se leyeron. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -68274,6 +71324,109 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "pactos-de-familia",
+   "tipo": "hecho",
+   "titulo": "Los Pactos de Familia (1733-1789)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1733,
+    "hasta": 1789,
+    "texto": "1733 – 1789",
+    "fuente": "oficial"
+   },
+   "resumen": "Alianzas de los Borbones de España y Francia contra Gran Bretaña y Austria.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tres acuerdos del siglo XVIII entre las monarquías de España y Francia contra Gran Bretaña y Austria, llamados así por el parentesco de sus firmantes, todos de la casa de Borbón. Los dos primeros se firmaron con Felipe V y el tercero con Carlos III.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pactos de Familia",
+      "url": "https://es.wikipedia.org/wiki/Pactos_de_Familia",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-v",
+     "nota": "Firma los dos primeros."
+    },
+    {
+     "id": "carlos-iii",
+     "nota": "Firma el tercero."
+    },
+    {
+     "id": "casa-de-borbon",
+     "nota": "La familia que los firma."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Fechas de cada pacto y guerras en que desembocaron no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "pactos-de-la-moncloa-1977",
+   "tipo": "hecho",
+   "titulo": "Los Pactos de la Moncloa (1977)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1977,
+    "texto": "25 de octubre de 1977",
+    "fuente": "oficial"
+   },
+   "resumen": "Acuerdos económicos y políticos de Gobierno y partidos ante una inflación del 26 %.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Dos acuerdos —uno de saneamiento y reforma de la economía y otro de actuación jurídica y política— firmados en el palacio de la Moncloa el 25 de octubre de 1977 entre el Gobierno de Suárez y los principales partidos del Congreso, con apoyo de los empresarios y de Comisiones Obreras; la UGT los rechazó al principio y la CNT, también. Buscaban estabilizar la Transición y frenar una inflación del 26,39 %.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pactos de la Moncloa",
+      "url": "https://es.wikipedia.org/wiki/Pactos_de_la_Moncloa",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Su Gobierno los firma."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Tras las elecciones."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Medidas concretas no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "pactos-de-letran",
    "tipo": "hecho",
    "titulo": "Pactos de Letrán",
@@ -68371,6 +71524,59 @@ window.CRONO = {
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
+  },
+  {
+   "id": "pactos-de-madrid-1953",
+   "tipo": "hecho",
+   "titulo": "Los Pactos de Madrid con Estados Unidos (1953)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1953,
+    "texto": "23 de septiembre de 1953",
+    "fuente": "oficial"
+   },
+   "resumen": "Bases militares de EE. UU. en España a cambio de ayuda; fin del aislamiento de Franco.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tres acuerdos ejecutivos firmados en Madrid el 23 de septiembre de 1953 entre Estados Unidos y la España de Franco: se instalarían cinco bases militares estadounidenses a cambio de ayuda económica y militar. Junto con el concordato con la Iglesia de un mes antes, integraron al régimen en el bloque occidental tras su aislamiento por su vínculo con el Eje.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pactos de Madrid de 1953",
+      "url": "https://es.wikipedia.org/wiki/Pactos_de_Madrid_de_1953",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dictadura-franquista",
+     "nota": "Fin del aislamiento."
+    },
+    {
+     "id": "plan-de-estabilizacion-1959",
+     "nota": "Antecede a la apertura económica."
+    },
+    {
+     "id": "otan-1949",
+     "nota": "El bloque occidental."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cláusulas secretas y cuantía de la «ayuda americana» no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "padres-peregrinos-1620",
@@ -69546,6 +72752,67 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "partido-comunista-de-espana",
+   "tipo": "hecho",
+   "titulo": "El Partido Comunista de España (1921) y su legalización (1977)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1921,
+    "texto": "fundado el 14-11-1921; legalizado el 9-4-1977",
+    "fuente": "oficial"
+   },
+   "resumen": "Partido comunista, clave en la oposición al franquismo; legalizado en 1977.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Partido comunista formado el 14 de noviembre de 1921 por la unión del Partido Comunista Español y el Partido Comunista Obrero Español. Destacó por su oposición clandestina al franquismo; fue legalizado el 9 de abril de 1977, tras la Ley para la Reforma Política del Gobierno de Suárez, y fue uno de los artífices de la Transición. Desde 1986 forma parte de Izquierda Unida.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Partido Comunista de España",
+      "url": "https://es.wikipedia.org/wiki/Partido_Comunista_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Su Gobierno lo legalizó."
+    },
+    {
+     "id": "ley-para-la-reforma-politica-1976",
+     "nota": "Base de la legalización."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Tercero con 20 diputados."
+    },
+    {
+     "id": "matanza-de-atocha-1977",
+     "nota": "Abogados del PCE asesinados."
+    },
+    {
+     "id": "revolucion-de-1934",
+     "nota": "Participó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su papel en la guerra civil no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "partido-renacimiento-nacional",
    "tipo": "hecho",
    "titulo": "National Renaissance Party",
@@ -70187,6 +73454,59 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "paz-de-basilea-1795",
+   "tipo": "hecho",
+   "titulo": "La Paz de Basilea (1795)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1795,
+    "texto": "22 de julio de 1795 (tratado entre España y Francia)",
+    "fuente": "oficial"
+   },
+   "resumen": "Tratados que cierran la guerra de la Primera Coalición; España firma la paz con la Francia revolucionaria.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Serie de tratados firmados en Basilea en 1795 que pusieron fin a la Primera Coalición contra la Francia revolucionaria: con Prusia (5 de abril), con España (22 de julio) y con Hesse-Kassel (28 de agosto).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Paz de Basilea",
+      "url": "https://es.wikipedia.org/wiki/Paz_de_Basilea",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-la-primera-coalicion",
+     "nota": "La cierra."
+    },
+    {
+     "id": "manuel-godoy",
+     "nota": "Gobernaba España."
+    },
+    {
+     "id": "carlos-iv",
+     "nota": "Rey de España."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Lo que España cedió en el tratado no está en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "paz-de-hubertsburgo-1763",
    "tipo": "hecho",
    "titulo": "La Paz de Hubertusburgo (1763)",
@@ -70300,6 +73620,14 @@ window.CRONO = {
     {
      "id": "casa-de-habsburgo",
      "nota": "Corona española que firmó."
+    },
+    {
+     "id": "felipe-iv",
+     "nota": "Firmada en su reinado."
+    },
+    {
+     "id": "sublevacion-de-cataluna-1640",
+     "nota": "Cierra la guerra de Cataluña."
     }
    ],
    "estado": "aprobado",
@@ -70625,6 +73953,10 @@ window.CRONO = {
     {
      "id": "paz-de-augsburgo-1555",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "felipe-iv",
+     "nota": "Firmada en su reinado."
     }
    ],
    "estado": "aprobado",
@@ -71417,6 +74749,51 @@ window.CRONO = {
      "titulo": "El callejón sin salida",
      "nivel": "hecho",
      "texto": "Ante un impago alemán en enero de 1923, Francia y Bélgica ocuparon el Ruhr y chocaron con la resistencia pasiva; la inflación se convirtió en hiperinflación. El plan rebajó las anualidades, crecientes según mejorara la economía, y dejó sin fijar el total."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
+   "id": "plan-de-estabilizacion-1959",
+   "tipo": "hecho",
+   "titulo": "El Plan de Estabilización (1959)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1959,
+    "texto": "1959",
+    "fuente": "oficial"
+   },
+   "resumen": "Fin de la autarquía franquista y comienzo del crecimiento de los sesenta.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Conjunto de medidas económicas aprobadas por el Gobierno de España en 1959 para estabilizar y liberalizar la economía. Rompió con la autarquía del franquismo y abrió el crecimiento económico de los años sesenta.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Plan de Estabilización de 1959",
+      "url": "https://es.wikipedia.org/wiki/Plan_de_Estabilizaci%C3%B3n_de_1959",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dictadura-franquista",
+     "nota": "Cambio de política económica."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Quién lo impulsó y qué papel tuvieron organismos como el FMI no están en la introducción leída, que es muy breve. Una sola fuente."
     }
    ],
    "vista": "economia"
@@ -72822,6 +76199,10 @@ window.CRONO = {
     {
      "id": "desamortizacion-de-mendizabal-1836",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "baldomero-espartero",
+     "nota": "General vencedor."
     }
    ],
    "estado": "aprobado",
@@ -73088,6 +76469,10 @@ window.CRONO = {
     {
      "id": "segunda-internacional-1889",
      "nota": "Su sucesora socialista."
+    },
+    {
+     "id": "confederacion-nacional-del-trabajo",
+     "nota": "Heredera de su sección española."
     }
    ],
    "estado": "aprobado",
@@ -73148,6 +76533,14 @@ window.CRONO = {
     {
      "id": "restauracion-borbonica-en-espana-1874",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "rebelion-cantonal-1873",
+     "nota": "Insurrección federal."
+    },
+    {
+     "id": "golpe-de-pavia-1874",
+     "nota": "Fin de la República federal."
     }
    ],
    "estado": "aprobado",
@@ -74519,6 +77912,66 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "rebelion-cantonal-1873",
+   "tipo": "hecho",
+   "titulo": "La rebelión cantonal (1873-1874)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1873,
+    "hasta": 1874,
+    "texto": "12 de julio de 1873 – 12 de enero de 1874",
+    "fuente": "oficial"
+   },
+   "resumen": "Insurrección de los republicanos federales «intransigentes»; Cartagena resiste hasta 1874.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Insurrección de la Primera República, de julio de 1873 a enero de 1874, dirigida sobre todo por republicanos federales «intransigentes» que querían implantar la República federal de abajo arriba sin esperar a la nueva Constitución. Empezó en Cartagena el 12 de julio, se extendió por Valencia, Murcia y Andalucía y terminó con la caída de Cartagena el 12 de enero de 1874, una semana después del golpe de Pavía.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rebelión cantonal",
+      "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_cantonal",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-republica-espanola-1873",
+     "nota": "Estalla en ella."
+    },
+    {
+     "id": "golpe-de-pavia-1874",
+     "nota": "Cartagena cae una semana después."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La represión",
+     "nivel": "hecho",
+     "texto": "Tras dimitir Pi y Margall, Salmerón usó el ejército con generales contrarios a la federal (Martínez Campos y Pavía); Castelar suspendió las Cortes y asedió y bombardeó Cartagena. Tres días antes del inicio había estallado en Alcoy la Revolución del Petróleo, impulsada por la Primera Internacional."
+    },
+    {
+     "titulo": "¿Separatista?",
+     "nivel": "tesis",
+     "texto": "El Gobierno de Castelar y las clases medias y altas la vieron como separatista; la historiografía actual, según la fuente, sostiene que solo quería reformar el Estado sin romper la unidad de España. Gloria Espigado y José María Jover señalan que la imagen de desorden viene de la Restauración."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Número de cantones y víctimas no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "rebelion-de-la-india-1857",
    "tipo": "hecho",
    "titulo": "La rebelión de la India (1857-1858)",
@@ -74579,6 +78032,64 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "rebelion-de-las-alpujarras-1568",
+   "tipo": "hecho",
+   "titulo": "La rebelión de las Alpujarras (1568-1571)",
+   "carril": "religion",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1568,
+    "hasta": 1571,
+    "texto": "1568 – 1571",
+    "fuente": "oficial"
+   },
+   "resumen": "Alzamiento morisco en Granada; acaba con la deportación de los moriscos por Castilla.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alzamiento de la población morisca del reino de Granada, de 1568 a 1571, bajo Felipe II, contra la Pragmática Sanción de 1567, que limitaba sus libertades culturales. Vencidos, los supervivientes fueron deportados a otras partes de Castilla, cuya población morisca pasó de veinte mil a cien mil personas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rebelión de las Alpujarras",
+      "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_las_Alpujarras",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-ii",
+     "nota": "Rey durante la rebelión."
+    },
+    {
+     "id": "expulsion-moriscos-1609",
+     "nota": "Cuarenta años después, la expulsión."
+    },
+    {
+     "id": "guerra-de-granada-1482",
+     "nota": "El reino conquistado en 1492."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Violencia",
+     "nivel": "hecho",
+     "texto": "Felipe II quedó sobrecogido por las matanzas de sacerdotes de los rebeldes. Además de muertes y deportaciones, miles de moriscos fueron vendidos como esclavos en España; en Córdoba había unos 1500 en 1573."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La represión y las cifras de muertos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "rebelion-de-munster-1534",
@@ -75123,6 +78634,119 @@ window.CRONO = {
    ],
    "naturaleza": "logias",
    "vista": "religion"
+  },
+  {
+   "id": "referendum-cataluna-2017",
+   "tipo": "hecho",
+   "titulo": "El referéndum de independencia de Cataluña del 1 de octubre de 2017",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 2017,
+    "texto": "1 de octubre de 2017",
+    "fuente": "oficial"
+   },
+   "resumen": "Referéndum convocado por la Generalitat y suspendido por el Tribunal Constitucional.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Referéndum de autodeterminación convocado por el Gobierno de Cataluña y celebrado el 1 de octubre de 2017 pese a que el Tribunal Constitucional lo había suspendido; la ley que lo amparaba se declaró inconstitucional por unanimidad el 17 de octubre. La Generalitat dio 2 020 144 votos por el sí y 176 565 por el no, con una participación del 43 %, resultados muy cuestionados; hubo cargas policiales y heridos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Referéndum de independencia de Cataluña de 2017",
+      "url": "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_de_independencia_de_Catalu%C3%B1a_de_2017",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Choque con la Constitución."
+    },
+    {
+     "id": "sublevacion-de-cataluna-1640",
+     "nota": "Otro conflicto entre Cataluña y la monarquía, siglos antes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La ley",
+     "nivel": "hecho",
+     "texto": "El Parlamento catalán la aprobó el 6 de septiembre con Junts pel Sí y la CUP; la oposición no votó salvo Catalunya Sí que es Pot, que se abstuvo. Establecía un referéndum vinculante sin participación mínima. El Consejo de Garantías Estatutarias ya había calificado de ilegal un referéndum unilateral."
+    },
+    {
+     "titulo": "El día",
+     "nivel": "hecho",
+     "texto": "La pregunta: «¿Quiere que Cataluña sea un Estado independiente en forma de república?». Unos 400 colegios fueron cerrados o intervenidos. La Generalitat habló de 893 atendidos; el juez fijó en 130 los heridos por las cargas; Interior, en 431 los agentes heridos."
+    },
+    {
+     "titulo": "Reacciones",
+     "nivel": "hecho",
+     "texto": "Los observadores internacionales dijeron que no cumplió los estándares; la Comisión Europea lo calificó de ilegal según la Constitución y pidió diálogo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Lo que siguió (declaración de independencia, artículo 155, juicio) no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "referendum-otan-1986",
+   "tipo": "hecho",
+   "titulo": "El referéndum sobre la permanencia en la OTAN (1986)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1986,
+    "texto": "12 de marzo de 1986",
+    "fuente": "oficial"
+   },
+   "resumen": "España vota quedarse en la OTAN, en la que estaba desde 1982.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Referéndum celebrado el 12 de marzo de 1986, convocado el 31 de enero por el Gobierno del PSOE de Felipe González, sobre la permanencia de España en la OTAN, a la que pertenecía desde el 30 de mayo de 1982. Ganó el sí con el 56,85 % de los votos válidos y una participación del 59,4 %.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Referéndum sobre la permanencia de España en la OTAN",
+      "url": "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_sobre_la_permanencia_de_Espa%C3%B1a_en_la_OTAN",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "otan-1949",
+     "nota": "La alianza."
+    },
+    {
+     "id": "adhesion-de-espana-a-la-cee-1986",
+     "nota": "El mismo año que la entrada en la CEE."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las condiciones de la permanencia y el cambio de postura del PSOE no están en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "reforma-corte-papal-pontificalis-domus",
@@ -75797,6 +79421,62 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "reino-de-asturias",
+   "tipo": "hecho",
+   "titulo": "El reino de Asturias (722-910)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 722,
+    "hasta": 910,
+    "aprox": true,
+    "texto": "c. 722 – 910",
+    "fuente": "oficial"
+   },
+   "resumen": "Primer reino cristiano peninsular tras la caída visigoda; nace con Pelayo en Covadonga.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Reino que existió del 722 al 910, primera entidad política cristiana de la península tras el colapso del reino visigodo en 711. Nació de la resistencia de aristócratas del norte y poderes locales, encabezados por Pelayo, que rechazó una expedición musulmana en Covadonga hacia el 722; la historiografía tradicional ve ahí el comienzo de la Reconquista.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino de Asturias",
+      "url": "https://es.wikipedia.org/wiki/Reino_de_Asturias",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-covadonga",
+     "nota": "Su episodio fundacional."
+    },
+    {
+     "id": "batalla-de-guadalete-711",
+     "nota": "Tras la caída del reino visigodo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Expansión",
+     "nivel": "hecho",
+     "texto": "Alfonso I, casado con Ermesinda, hija de Pelayo, unió las dos familias dirigentes y extendió el reino por la cornisa cantábrica hacia Galicia, Vizcaya y la Meseta norte."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El paso a reino de León en 910 no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "reino-de-israel",
    "tipo": "hecho",
    "titulo": "El reino de Israel (norte)",
@@ -76050,6 +79730,60 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "reino-nazari-de-granada",
+   "tipo": "hecho",
+   "titulo": "El reino nazarí de Granada (1238-1492)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1238,
+    "hasta": 1492,
+    "texto": "1238 – 2 de enero de 1492",
+    "fuente": "oficial"
+   },
+   "resumen": "Último Estado musulmán de la península; cae ante los Reyes Católicos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estado musulmán del sur peninsular con capital en Granada, fundado en 1238 por Mohamed ben Nazar, con centro primero en Jaén. Sobrevivió gracias a su posición defensiva y a un comercio diversificado con los reinos cristianos, el Magreb y los genoveses, pero fue perdiendo territorio frente a Castilla hasta desaparecer tras la guerra de Granada: Boabdil rindió la ciudad el 2 de enero de 1492.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino nazarí de Granada",
+      "url": "https://es.wikipedia.org/wiki/Reino_nazar%C3%AD_de_Granada",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-granada-1482",
+     "nota": "Su final."
+    },
+    {
+     "id": "fernando-iii-de-castilla",
+     "nota": "Granada queda como feudo castellano en su reinado."
+    },
+    {
+     "id": "rebelion-de-las-alpujarras-1568",
+     "nota": "Los moriscos del antiguo reino."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La Alhambra y la vida interna del reino no se leyeron. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -76609,6 +80343,22 @@ window.CRONO = {
     {
      "id": "segunda-republica-espanola-1931",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "golpe-de-pavia-1874",
+     "nota": "Ese mismo año."
+    },
+    {
+     "id": "antonio-canovas-del-castillo",
+     "nota": "Su artífice."
+    },
+    {
+     "id": "constitucion-espanola-de-1876",
+     "nota": "Su constitución."
+    },
+    {
+     "id": "alfonso-xii",
+     "nota": "Rey de la Restauración."
     }
    ],
    "estado": "aprobado",
@@ -77605,6 +81355,60 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "revolucion-de-1934",
+   "tipo": "hecho",
+   "titulo": "La Revolución de octubre de 1934",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1934,
+    "texto": "5-19 de octubre de 1934",
+    "fuente": "oficial"
+   },
+   "resumen": "Huelga general revolucionaria del PSOE y la UGT; grave sobre todo en Asturias y Cataluña.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Movimiento huelguístico revolucionario del 5 al 19 de octubre de 1934, en el segundo bienio de la Segunda República, organizado por el PSOE y la UGT con Largo Caballero e Indalecio Prieto al frente, con el PCE y, en Asturias, la CNT y la FAI. Los focos principales fueron Cataluña y sobre todo Asturias; también Ferrol, las cuencas mineras de Castilla y León y Valladolid.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución de 1934",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_1934",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Segundo bienio."
+    },
+    {
+     "id": "manuel-azana",
+     "nota": "Detenido después sin acusación."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo la juzgan los historiadores",
+     "nivel": "tesis",
+     "texto": "Julián Casanova dice que nada fue igual después. Gabriele Ranzato la ve como un golpe muy duro a la democracia dado por las mismas fuerzas que fundaron la República, sobre todo los socialistas. Álvarez Tardío y Villa García dicen que envenenó la vida política. José Luis Martín Ramos sostiene que, sin Asturias, habría sido un fiasco."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Cifras de muertos y represión posterior no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "revolucion-de-lieja",
    "tipo": "hecho",
    "titulo": "La Revolución de Lieja (1789-1795)",
@@ -78243,6 +82047,14 @@ window.CRONO = {
     {
      "id": "primera-republica-espanola-1873",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "juan-prim",
+     "nota": "Uno de sus protagonistas."
+    },
+    {
+     "id": "constitucion-espanola-de-1869",
+     "nota": "Su constitución."
     }
    ],
    "estado": "aprobado",
@@ -80618,6 +84430,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "saco-de-roma-1527",
+   "tipo": "hecho",
+   "titulo": "El Saco de Roma (1527)",
+   "carril": "religion",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1527,
+    "texto": "6 de mayo de 1527",
+    "fuente": "oficial"
+   },
+   "resumen": "Tropas amotinadas de Carlos V saquean Roma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Saqueo de Roma del 6 de mayo de 1527 por tropas alemanas y españolas amotinadas del emperador Carlos V. Fue una victoria imperial clave frente a la Liga de Cognac, alianza del Papado, Francia, Milán, Venecia y Florencia firmada el 2 de mayo de 1526.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Saco de Roma",
+      "url": "https://es.wikipedia.org/wiki/Saco_de_Roma",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-v",
+     "nota": "Sus tropas, amotinadas."
+    },
+    {
+     "id": "batalla-de-pavia-1525",
+     "nota": "Misma guerra contra Francia."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Papel del papa Clemente VII, víctimas y consecuencias no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "saeculum-obscurum-904",
    "tipo": "hecho",
    "titulo": "Saeculum obscurum y la «pornocracia» (904)",
@@ -82119,6 +85979,30 @@ window.CRONO = {
     {
      "id": "dictadura-primo-de-rivera",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "manuel-azana",
+     "nota": "Presidente del Gobierno y de la República."
+    },
+    {
+     "id": "constitucion-espanola-de-1931",
+     "nota": "Su constitución."
+    },
+    {
+     "id": "elecciones-municipales-1931",
+     "nota": "Elecciones que la traen."
+    },
+    {
+     "id": "elecciones-generales-1936",
+     "nota": "Sus últimas elecciones."
+    },
+    {
+     "id": "alfonso-xiii",
+     "nota": "El rey se marcha."
+    },
+    {
+     "id": "niceto-alcala-zamora",
+     "nota": "Su primer presidente."
     }
    ],
    "estado": "aprobado",
@@ -82448,6 +86332,55 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "La adopción del águila consta. En las fuentes leídas no aparece Federico III ni la comparación de sellos; compartir el emblema no identifica a las personas."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "semana-tragica-1909",
+   "tipo": "hecho",
+   "titulo": "La Semana Trágica de Barcelona (1909)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1909,
+    "texto": "26 de julio – 2 de agosto de 1909",
+    "fuente": "oficial"
+   },
+   "resumen": "Revuelta en Cataluña contra el envío de reservistas a Melilla, reprimida por el ejército.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sucesos de Barcelona y otras ciudades catalanas del 26 de julio al 2 de agosto de 1909. Los desencadenó el decreto del Gobierno de Antonio Maura de enviar reservistas, en su mayoría padres de familia obreros, a la guerra de Melilla; los sindicatos convocaron huelga general y el ejército reprimió duramente los disturbios.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Semana Trágica (España)",
+      "url": "https://es.wikipedia.org/wiki/Semana_Tr%C3%A1gica_%28Espa%C3%B1a%29",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "alfonso-xiii",
+     "nota": "Durante su reinado."
+    },
+    {
+     "id": "desastre-de-annual-1921",
+     "nota": "La guerra de Marruecos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Quema de conventos, cifras de muertos y la ejecución de Ferrer i Guàrdia no están en la introducción leída. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -84351,6 +88284,65 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sublevacion-de-cataluna-1640",
+   "tipo": "hecho",
+   "titulo": "La sublevación de Cataluña o guerra dels Segadors (1640-1652)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1640,
+    "hasta": 1652,
+    "texto": "7 de junio de 1640 (Corpus de Sangre) – 1652 (fin en 1659)",
+    "fuente": "oficial"
+   },
+   "resumen": "Revuelta catalana contra el ejército real; acaba con la cesión del Rosellón a Francia en 1659.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Revuelta que afectó a gran parte de Cataluña de 1640 a 1652 y terminó del todo en 1659. Empezó con el Corpus de Sangre (Barcelona, 7 de junio de 1640), en el que campesinos y segadores mataron al virrey, el conde de Santa Coloma, contra los abusos del ejército real desplegado por la guerra con Francia. Su efecto más duradero fue la paz de los Pirineos, que pasó el Rosellón y media Cerdaña a Francia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sublevación de Cataluña",
+      "url": "https://es.wikipedia.org/wiki/Sublevaci%C3%B3n_de_Catalu%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-iv",
+     "nota": "Rey durante la revuelta."
+    },
+    {
+     "id": "conde-duque-de-olivares",
+     "nota": "Valido del rey."
+    },
+    {
+     "id": "paz-de-los-pirineos-1659",
+     "nota": "Cierra el conflicto."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La justificación",
+     "nivel": "hecho",
+     "texto": "Los sublevados alegaron sobre todo motivos religiosos: acusaron a un tercio, el del napolitano Leonardo Molas, de robar y quemar la iglesia de Riudarenas. Quevedo y Calderón (que estuvo allí como soldado) lo negaron y atribuyeron el conflicto a la negativa a alojar a la tropa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La alianza con Francia y la fase de 1641-1652 no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "sublimis-deus-1537",
    "tipo": "hecho",
    "titulo": "Bula Sublimis Deus (1537)",
@@ -84485,6 +88477,60 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "sucesos-de-casas-viejas-1933",
+   "tipo": "hecho",
+   "titulo": "Los sucesos de Casas Viejas (1933)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1933,
+    "texto": "11-12 de enero de 1933",
+    "fuente": "oficial"
+   },
+   "resumen": "Levantamiento campesino en Cádiz reprimido con decenas de muertos; hunde al Gobierno de Azaña.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Intento de levantamiento campesino contra el cuartel de la Guardia Civil de Casas Viejas (hoy Benalup-Casas Viejas, Cádiz) el 11 y 12 de enero de 1933. Murieron veintiocho campesinos, dos guardias civiles y un guardia de asalto. Abrió una gran crisis política y fue el principio de la pérdida de apoyos que llevó a la caída del Gobierno de Azaña y al triunfo de las derechas en noviembre de 1933.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sucesos de Casas Viejas",
+      "url": "https://es.wikipedia.org/wiki/Sucesos_de_Casas_Viejas",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "manuel-azana",
+     "nota": "Su Gobierno cae ese año."
+    },
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Primer bienio."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Lectura de Ricardo Robledo",
+     "nivel": "tesis",
+     "texto": "Según el historiador Ricardo Robledo, los sucesos cristalizaron el desencuentro entre el campesinado más pobre y la República, con su promesa de reforma agraria."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Quién dio las órdenes de la represión no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "suiza-origen",
@@ -85603,6 +89649,60 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "tercer-concilio-de-toledo-589",
+   "tipo": "hecho",
+   "titulo": "III Concilio de Toledo: el reino visigodo se hace católico (589)",
+   "carril": "religion",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 589,
+    "texto": "8 de mayo de 589 (apertura)",
+    "fuente": "oficial"
+   },
+   "resumen": "Recaredo abjura del arrianismo y el reino visigodo pasa oficialmente al catolicismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Concilio convocado por el rey visigodo Recaredo y organizado por Leandro de Sevilla y Eutropio de Valencia, abierto en Toledo el 8 de mayo de 589. En él el reino visigodo dejó oficialmente el arrianismo y adoptó el catolicismo, la religión de los hispanorromanos; Recaredo hizo profesión de fe católica y condenó a Arrio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): III Concilio de Toledo",
+      "url": "https://es.wikipedia.org/wiki/III_Concilio_de_Toledo",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "isidoro-de-sevilla",
+     "nota": "La Hispania visigoda de la misma época."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué se decidió",
+     "nivel": "hecho",
+     "texto": "Recaredo profesó la fe católica, anatematizó a Arrio y se atribuyó la conversión de godos y suevos; varios obispos arrianos abjuraron. Los reyes siguientes protegieron la nueva religión oficial."
+    },
+    {
+     "titulo": "Cómo se ha leído después",
+     "nivel": "hecho",
+     "texto": "La historiografía española contemporánea lo tomó como inicio de la unidad católica de España, y hasta como nacimiento de la nación española."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las actas del concilio y el papel de Leandro no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "tercer-reich",
@@ -93731,6 +97831,61 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "abderraman-iii",
+   "tipo": "persona",
+   "titulo": "Abderramán III",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 891,
+    "hasta": 961,
+    "texto": "7-1-891 – 15-10-961",
+    "fuente": "oficial"
+   },
+   "resumen": "Último emir y primer califa omeya de Córdoba; fundó Medina Azahara.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Abderramán III (Córdoba, 7-1-891 – Medina Azahara, 15-10-961) fue el último emir independiente (912-929) y el primer califa omeya de Córdoba (929-961), con el sobrenombre de al-Nasir. Sometió un emirato desgarrado por rebeliones con persuasión, prebendas y fuerza, lo llevó al esplendor califal y fundó la ciudad palatina de Medina Azahara.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Abderramán III",
+      "url": "https://es.wikipedia.org/wiki/Abderram%C3%A1n_III",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "califato-de-cordoba",
+     "nota": "Lo funda en 929."
+    },
+    {
+     "id": "almanzor",
+     "nota": "Gobernó de hecho el califato después."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Córdoba",
+     "nivel": "hecho",
+     "texto": "Bajo su reinado Córdoba fue un gran foco de cultura; la abadesa sajona Hroswitha de Gandersheim la llamó «ornamento del mundo». Su madre fue una cautiva navarra, Muzna."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Sus guerras con los reinos cristianos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "abraham-flexner",
    "tipo": "persona",
    "titulo": "Abraham Flexner",
@@ -94110,6 +98265,90 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "adolfo-suarez",
+   "tipo": "persona",
+   "titulo": "Adolfo Suárez",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1932,
+    "hasta": 2014,
+    "texto": "25-9-1932 – 23-3-2014",
+    "fuente": "oficial"
+   },
+   "resumen": "Presidente del Gobierno de 1976 a 1981; figura clave de la Transición.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Adolfo Suárez (Cebreros, 25-9-1932 – Madrid, 23-3-2014) fue presidente del Gobierno de España de 1976 a 1981. Nombrado por Juan Carlos I tras ocupar cargos en el franquismo, dirigió el desmontaje de las instituciones de la dictadura, legalizó los partidos, entre ellos el Comunista, y ganó con UCD las elecciones de 1977, las primeras de la democracia. Dimitió en 1981.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Adolfo Suárez",
+      "url": "https://es.wikipedia.org/wiki/Adolfo_Su%C3%A1rez",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "juan-carlos-i",
+     "nota": "Le nombró presidente en 1976."
+    },
+    {
+     "id": "ley-para-la-reforma-politica-1976",
+     "nota": "La ley que impulsó."
+    },
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Legislatura constituyente."
+    },
+    {
+     "id": "golpe-del-23-f-1981",
+     "nota": "Golpe de 1981, el año de su dimisión."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Fue gobernador civil, procurador y director de RTVE."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Las gana."
+    },
+    {
+     "id": "pactos-de-la-moncloa-1977",
+     "nota": "Su Gobierno los firma."
+    },
+    {
+     "id": "partido-comunista-de-espana",
+     "nota": "Lo legalizó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "En el franquismo",
+     "nivel": "hecho",
+     "texto": "Gobernador civil de Segovia, procurador en Cortes y director general de Radiodifusión y Televisión; era poco conocido cuando el rey le nombró."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Dimitió en 1981 por el desmoronamiento de UCD, fundó el CDS y fue diputado hasta 1991. Se retiró en 2003 por alzhéimer. Tras su muerte el aeropuerto de Madrid-Barajas lleva su nombre."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La relación entre su dimisión y el 23-F no está en la introducción leída. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -95245,6 +99484,309 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "alfonso-vi-de-leon",
+   "tipo": "persona",
+   "titulo": "Alfonso VI de León",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1040,
+    "hasta": 1109,
+    "aprox": true,
+    "texto": "1040/1041 – 1-7-1109",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de León y Castilla, «emperador de toda España»; conquistó Toledo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alfonso VI, «el Bravo» (1040/1041 – Toledo, 1-7-1109), hijo de Fernando I, fue rey de León (1065-1072 y 1072-1109), de Galicia y de Castilla (desde 1072), y se tituló emperador de toda España. Conquistó Madrid (1079) y Toledo (1085); taifas y almorávides se aliaron y le vencieron en Sagrajas (1086), Consuegra (1097) y Uclés (1108), donde murió su heredero Sancho.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alfonso VI de León",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_VI_de_Le%C3%B3n",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conquista-de-toledo-1085",
+     "nota": "Su gran conquista."
+    },
+    {
+     "id": "rodrigo-diaz-de-vivar",
+     "nota": "El Cid, en su tiempo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su relación con el Cid no está en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "alfonso-viii-de-castilla",
+   "tipo": "persona",
+   "titulo": "Alfonso VIII de Castilla",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1155,
+    "hasta": 1214,
+    "texto": "11-11-1155 – 5/6-10-1214",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Castilla (1158-1214), vencido en Alarcos y vencedor en las Navas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alfonso VIII, «el de las Navas» o «el Noble» (Soria, 11-11-1155 – Gutierre-Muñoz, octubre de 1214), hijo de Sancho III, fue rey de Castilla de 1158 a 1214. Derrotó a los almohades en las Navas de Tolosa en 1212; le sucedió su hijo Enrique.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alfonso VIII de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_VIII_de_Castilla",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-las-navas-de-tolosa-1212",
+     "nota": "Su victoria."
+    },
+    {
+     "id": "batalla-de-alarcos-1195",
+     "nota": "Su derrota de 1195."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es breve: su reinado más allá de las Navas no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "alfonso-x-de-castilla",
+   "tipo": "persona",
+   "titulo": "Alfonso X de Castilla, el Sabio",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1221,
+    "hasta": 1284,
+    "texto": "23-11-1221 – 4-4-1284",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Castilla (1252-1284); su corte impulsó la prosa en castellano y la ciencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alfonso X, el Sabio (Toledo, 23-11-1221 – Sevilla, 4-4-1284), hijo de Fernando III, fue rey de Castilla de 1252 a 1284. Tomó Jerez y Cádiz, aspiró sin éxito al trono del Sacro Imperio, fundó el Concejo de la Mesta en 1273 y reformó moneda y hacienda. Con sabios latinos, hebreos y musulmanes impulsó una enorme obra literaria, científica, histórica y jurídica que inició en buena medida la prosa en castellano.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alfonso X de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_X_de_Castilla",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "fernando-iii-de-castilla",
+     "nota": "Su padre."
+    },
+    {
+     "id": "jaime-i-de-aragon",
+     "nota": "Su contemporáneo aragonés."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Final del reinado",
+     "nivel": "hecho",
+     "texto": "La muerte de su primogénito, Fernando de la Cerda, abrió un conflicto sucesorio; su hijo Sancho se rebeló con buena parte de la nobleza y las ciudades. Alfonso murió en Sevilla tras desheredarlo."
+    },
+    {
+     "titulo": "Obra",
+     "nivel": "hecho",
+     "texto": "Escribió las Cantigas de Santa María en galaicoportugués. En 1935 se dio su nombre al cráter lunar Alphonsus por su labor como astrónomo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las Tablas alfonsíes y las Siete Partidas no se nombran en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "alfonso-xii",
+   "tipo": "persona",
+   "titulo": "Alfonso XII",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1857,
+    "hasta": 1885,
+    "texto": "28-11-1857 – 25-11-1885",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de 1874 a 1885; con él empieza la Restauración.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alfonso XII, «el Pacificador» (Madrid, 28-11-1857 – El Pardo, 25-11-1885), hijo de Isabel II, fue rey de España de 1874 a 1885. Con su llegada terminó la Primera República y empezó la Restauración. Murió de tuberculosis a los veintisiete años; le sucedió su hijo póstumo Alfonso XIII, con la regencia de María Cristina de Habsburgo-Lorena.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alfonso XII de España",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_XII_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "isabel-ii-espana",
+     "nota": "Su madre."
+    },
+    {
+     "id": "restauracion-borbonica-en-espana-1874",
+     "nota": "Empieza con él."
+    },
+    {
+     "id": "antonio-canovas-del-castillo",
+     "nota": "Su gran valedor."
+    },
+    {
+     "id": "alfonso-xiii",
+     "nota": "Su hijo póstumo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es breve. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "alfonso-xiii",
+   "tipo": "persona",
+   "titulo": "Alfonso XIII",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1886,
+    "hasta": 1941,
+    "texto": "17-5-1886 – 28-2-1941",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey desde su nacimiento hasta 1931; aceptó la dictadura de Primo de Rivera.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alfonso XIII (Madrid, 17-5-1886 – Roma, 28-2-1941) fue rey de España desde que nació, hijo póstumo de Alfonso XII, hasta la proclamación de la Segunda República el 14 de abril de 1931; reinó en persona desde 1902. Su reinado sufrió la falta de representatividad, la miseria campesina, la guerra del Rif y el catalanismo; aceptó la dictadura de Primo de Rivera y se fue de España tras las municipales de 1931.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alfonso XIII de España",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_XIII_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "La aceptó."
+    },
+    {
+     "id": "elecciones-municipales-1931",
+     "nota": "Se marcha tras ellas."
+    },
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Fin de su reinado."
+    },
+    {
+     "id": "antonio-canovas-del-castillo",
+     "nota": "El sistema de la Restauración."
+    },
+    {
+     "id": "desastre-de-annual-1921",
+     "nota": "Crisis de su monarquía."
+    },
+    {
+     "id": "semana-tragica-1909",
+     "nota": "Durante su reinado."
+    },
+    {
+     "id": "crisis-de-1917",
+     "nota": "Durante su reinado."
+    },
+    {
+     "id": "alfonso-xii",
+     "nota": "Su padre."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Un rey antes de nacer",
+     "nivel": "hecho",
+     "texto": "Alfonso XII murió el 25 de noviembre de 1885 con la reina María Cristina embarazada; Sagasta detuvo la sucesión hasta el parto, y el niño fue reconocido rey al nacer, caso único."
+    },
+    {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "Tras la dictadura quiso volver a la normalidad, pero la clase política, que se sintió traicionada, lo abandonó. Murió en Roma; sus restos llegaron a El Escorial en 1980."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El desastre de Annual y su papel en él no están en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "alfred-pischinger",
    "tipo": "persona",
    "titulo": "Alfred Pischinger",
@@ -95378,6 +99920,71 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "almanzor",
+   "tipo": "persona",
+   "titulo": "Almanzor",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 939,
+    "hasta": 1002,
+    "aprox": true,
+    "texto": "c. 939 – 9-8-1002",
+    "fuente": "oficial"
+   },
+   "resumen": "Chambelán del califa Hisham II y gobernante de hecho de al-Ándalus; famoso por sus aceifas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Almanzor, «el Victorioso» (c. 939 – Medinaceli, 9-8-1002), fue un militar y político andalusí. Como hayib (chambelán) del califa Hisham II desde 978 gobernó de hecho al-Ándalus, mientras el califa quedaba en un papel casi simbólico. Hizo numerosas campañas victoriosas en el Magreb y contra los reinos cristianos (las aceifas), que solo frenaron temporalmente su avance.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Almanzor",
+      "url": "https://es.wikipedia.org/wiki/Almanzor",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "califato-de-cordoba",
+     "nota": "Lo gobierna de hecho."
+    },
+    {
+     "id": "rodrigo-diaz-de-vivar",
+     "nota": "La península del siglo siguiente."
+    },
+    {
+     "id": "abderraman-iii",
+     "nota": "El primer califa."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Ascenso",
+     "nivel": "hecho",
+     "texto": "De familia de origen yemení, se formó en Córdoba como alfaquí, entró en la administración y ganó la confianza de Subh, favorita del califa. Con Alhakén II dirigió la ceca (967) y fue intendente del ejército de Gálib (973). Sus hijos Abd al-Málik y Sanchuelo gobernaron hasta 1009."
+    },
+    {
+     "titulo": "Cómo se explica su poder",
+     "nivel": "tesis",
+     "texto": "Eduardo Manzano Moreno advierte que su ascenso debe entenderse dentro de las luchas internas de la administración omeya, no solo por ambición. Su imagen de paladín de la yihad justificó que gobernara sin ser califa."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Pese a sus victorias apenas ganó territorio; el saqueo de Santiago y otras campañas concretas no se leyeron. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -95649,6 +100256,14 @@ window.CRONO = {
     {
      "id": "primera-republica-espanola-1873",
      "nota": "Le sucedió."
+    },
+    {
+     "id": "juan-prim",
+     "nota": "Le llevó al trono."
+    },
+    {
+     "id": "constitucion-espanola-de-1869",
+     "nota": "Rige en su reinado."
     }
    ],
    "estado": "aprobado",
@@ -96461,6 +101076,78 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "antonio-canovas-del-castillo",
+   "tipo": "persona",
+   "titulo": "Antonio Cánovas del Castillo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1828,
+    "hasta": 1897,
+    "texto": "8-2-1828 – 8-8-1897",
+    "fuente": "oficial"
+   },
+   "resumen": "Artífice de la Restauración y del turno de partidos; asesinado en 1897.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Antonio Cánovas del Castillo (Málaga, 8-2-1828 – Mondragón, 8-8-1897) fue un político e historiador, principal valedor de Alfonso XII y artífice del sistema de la Restauración, que fundó y dirigió el Partido Conservador. Presidió el Consejo de Ministros seis veces, turnándose sobre todo con Sagasta; bajo su gobierno se aprobó la Constitución de 1876. Lo asesinó el anarquista Michele Angiolillo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Antonio Cánovas del Castillo",
+      "url": "https://es.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "restauracion-borbonica-en-espana-1874",
+     "nota": "Su obra."
+    },
+    {
+     "id": "bienio-progresista-1854",
+     "nota": "Redactó el Manifiesto de Manzanares."
+    },
+    {
+     "id": "alfonso-xiii",
+     "nota": "La Restauración que siguió."
+    },
+    {
+     "id": "praxedes-mateo-sagasta",
+     "nota": "Su rival en el turno."
+    },
+    {
+     "id": "constitucion-espanola-de-1876",
+     "nota": "La impulsó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El turno",
+     "nivel": "hecho",
+     "texto": "Creó un sistema de turno pacífico que daba apariencia de democracia; se afianzó en 1885 con el Pacto de El Pardo ante la muerte de Alfonso XII. El canovismo creía en el bipartidismo y la alternancia, apoyados en el caciquismo y la manipulación electoral."
+    },
+    {
+     "titulo": "Sus gobiernos",
+     "nivel": "hecho",
+     "texto": "Desarrollo del capitalismo, Código de Comercio, conflictos en Cuba que llevaron a su guerra de independencia y tensión creciente con anarquistas y obreros."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Los motivos de Angiolillo no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "antonio-garcia-trevijano",
@@ -97406,6 +102093,134 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "baldomero-espartero",
+   "tipo": "persona",
+   "titulo": "Baldomero Espartero",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1793,
+    "hasta": 1879,
+    "texto": "27-2-1793 – 8-1-1879",
+    "fuente": "oficial"
+   },
+   "resumen": "General vencedor de la primera guerra carlista, regente y presidente del Gobierno.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Baldomero Espartero (Granátula de Calatrava, 27-2-1793 – Logroño, 8-1-1879), príncipe de Vergara y duque de la Victoria, fue un militar y político liberal. Mandó el ejército isabelino en la primera guerra carlista, decisivo en la victoria; fue dos veces presidente del Consejo de Ministros y regente durante la minoría de edad de Isabel II. Rechazó la Corona de España.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Baldomero Espartero",
+      "url": "https://es.wikipedia.org/wiki/Baldomero_Espartero",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-guerra-carlista-1833",
+     "nota": "Su victoria."
+    },
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Combatió de joven."
+    },
+    {
+     "id": "bienio-progresista-1854",
+     "nota": "Lo cierra su salida del Gobierno."
+    },
+    {
+     "id": "isabel-ii-espana",
+     "nota": "Regente en su minoría."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Carrera",
+     "nivel": "hecho",
+     "texto": "Destinado al principio a la Iglesia, la guerra de la Independencia lo llevó al frente; fue oficial en la guerra de independencia del Perú. Herido ocho veces, duro y a veces sangriento en la disciplina."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su regencia (1840-1843) y su caída no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "bartolome-de-las-casas",
+   "tipo": "persona",
+   "titulo": "Bartolomé de las Casas",
+   "carril": "religion",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1474,
+    "hasta": 1566,
+    "aprox": true,
+    "texto": "1474 o 1484 – 18-7-1566",
+    "fuente": "oficial"
+   },
+   "resumen": "Fraile dominico que denunció los abusos de la conquista contra los indígenas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Bartolomé de las Casas (Sevilla, 1474 o 1484 – Madrid, 18-7-1566) fue un encomendero convertido en fraile dominico, primer obispo residente de Chiapas y primer «protector de los indios», conocido por sus escritos contra los crímenes de algunos conquistadores con los indígenas, como la Brevísima relación de la destrucción de las Indias (1552).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Bartolomé de las Casas",
+      "url": "https://es.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "leyes-nuevas-1542",
+     "nota": "Las leyes por las que se le recuerda."
+    },
+    {
+     "id": "fernando-ii-de-aragon",
+     "nota": "Defendió ante él a los indígenas en 1515."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Trayectoria",
+     "nivel": "hecho",
+     "texto": "Llegó a La Española como laico y participó en la conquista; en 1515 renunció a su encomienda y defendió ante Fernando el Católico los derechos de los nativos. Su Historia de las Indias se publicó en 1875."
+    },
+    {
+     "titulo": "Esclavos africanos",
+     "nivel": "hecho",
+     "texto": "En sus primeros escritos defendió usar esclavos africanos en lugar de indígenas; después se retractó."
+    },
+    {
+     "titulo": "Uso posterior",
+     "nivel": "hecho",
+     "texto": "Sus escritos circularon mucho por Europa, también entre las potencias rivales de la monarquía hispánica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "No hay certeza de que aprendiera alguna lengua indígena; la exactitud de sus cifras no se trata aquí. Una sola fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "ben-bernanke",
@@ -98560,6 +103375,84 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "carlos-ii",
+   "tipo": "persona",
+   "titulo": "Carlos II de España, el Hechizado",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1661,
+    "hasta": 1700,
+    "texto": "6-11-1661 – 1-11-1700",
+    "fuente": "oficial"
+   },
+   "resumen": "Último Habsburgo de España (1665-1700); su muerte sin hijos lleva a la guerra de Sucesión.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Carlos II, «el Hechizado» (Madrid, 6-11-1661 – Madrid, 1-11-1700), hijo de Felipe IV y Mariana de Austria, fue rey de España de 1665 a 1700 y el último de la casa de Habsburgo. Reinó desde los cuatro años bajo la regencia de su madre; enfermo toda la vida y sin hijos, nombró heredero a Felipe de Anjou poco antes de morir, y la disputa terminó en la guerra de Sucesión española.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Carlos II de España",
+      "url": "https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-iv",
+     "nota": "Su padre."
+    },
+    {
+     "id": "guerra-de-devolucion",
+     "nota": "Lucha contra Luis XIV en los Países Bajos."
+    },
+    {
+     "id": "felipe-v",
+     "nota": "Su heredero designado."
+    },
+    {
+     "id": "guerra-de-sucesion-espanola-1701",
+     "nota": "Consecuencia de su muerte sin hijos."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Regencia y corte",
+     "nivel": "hecho",
+     "texto": "Durante la regencia de su madre se enfrentó a Luis XIV en los Países Bajos y hubo intrigas en torno a la reina, su confesor jesuita Nithard, el valido Fernando de Valenzuela y el hermanastro del rey, Juan José de Austria."
+    },
+    {
+     "titulo": "Dos fases",
+     "nivel": "hecho",
+     "texto": "Resistencia a la expansión de Luis XIV hasta el tratado de Rijswijk (1697) y, en sus tres últimos años, la cuestión sucesoria entre el archiduque Carlos de Austria y Felipe de Anjou."
+    },
+    {
+     "titulo": "La salud",
+     "nivel": "hecho",
+     "texto": "Se atribuye a la consanguinidad de la familia; se han propuesto el síndrome de Klinefelter y el de X frágil. El apodo viene de que se achacó su estado a la brujería."
+    },
+    {
+     "titulo": "Revisión",
+     "nivel": "hecho",
+     "texto": "Parte de la historiografía del siglo XXI discute que fuera el comienzo de la decadencia: Ribot lo resume como «ni tan hechizado ni tan decadente», y se le atribuyen una gran deflación y la recuperación de las arcas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La valoración económica de su reinado es debate abierto entre historiadores. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "carlos-iii",
    "tipo": "persona",
    "titulo": "Carlos III",
@@ -98611,6 +103504,14 @@ window.CRONO = {
     {
      "id": "carlos-iv",
      "nota": "Su hijo y sucesor."
+    },
+    {
+     "id": "pactos-de-familia",
+     "nota": "Firma el tercero."
+    },
+    {
+     "id": "fernando-vi",
+     "nota": "Su medio hermano."
     }
    ],
    "estado": "aprobado",
@@ -98853,6 +103754,42 @@ window.CRONO = {
     {
      "id": "felipe-ii",
      "nota": "Hijo."
+    },
+    {
+     "id": "isabel-i-de-castilla",
+     "nota": "Su abuela."
+    },
+    {
+     "id": "fernando-ii-de-aragon",
+     "nota": "Su abuelo."
+    },
+    {
+     "id": "juana-i-de-castilla",
+     "nota": "Su madre."
+    },
+    {
+     "id": "batalla-de-pavia-1525",
+     "nota": "Victoria sobre Francisco I."
+    },
+    {
+     "id": "saco-de-roma-1527",
+     "nota": "Lo hacen sus tropas."
+    },
+    {
+     "id": "expedicion-magallanes-elcano",
+     "nota": "Primera vuelta al mundo."
+    },
+    {
+     "id": "leyes-nuevas-1542",
+     "nota": "Las promulga."
+    },
+    {
+     "id": "juan-de-austria",
+     "nota": "Su hijo ilegítimo."
+    },
+    {
+     "id": "francisco-pizarro",
+     "nota": "Conquista del Perú."
     }
    ],
    "estado": "aprobado",
@@ -99643,6 +104580,61 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "conde-duque-de-olivares",
+   "tipo": "persona",
+   "titulo": "El conde-duque de Olivares",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1587,
+    "hasta": 1645,
+    "texto": "6-1-1587 – 22-7-1645",
+    "fuente": "oficial"
+   },
+   "resumen": "Gaspar de Guzmán, valido de Felipe IV de 1622 a 1643.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Gaspar de Guzmán y Pimentel (Roma, 6-1-1587 – Toro, 22-7-1645), conde-duque de Olivares, fue un noble y político español, valido de Felipe IV. Según el artículo del rey, desde 1622 intentó sanear la economía y que todos los territorios colaboraran en la defensa; en 1643 le sustituyó Luis Méndez de Haro.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conde-duque de Olivares",
+      "url": "https://es.wikipedia.org/wiki/Conde-duque_de_Olivares",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-iv",
+     "nota": "Su rey."
+    },
+    {
+     "id": "sublevacion-de-cataluna-1640",
+     "nota": "Estalla durante su gobierno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Títulos",
+     "nivel": "hecho",
+     "texto": "III conde de Olivares, I duque de Sanlúcar la Mayor y de Medina de las Torres, entre otros."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción de su artículo es solo una frase; su programa (la Unión de Armas) y su caída se toman del artículo de Felipe IV o no se leyeron. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -103547,6 +108539,92 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "felipe-gonzalez",
+   "tipo": "persona",
+   "titulo": "Felipe González",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "vivo": true,
+   "fecha": {
+    "desde": 1942,
+    "texto": "5-3-1942",
+    "fuente": "oficial",
+    "hasta": null
+   },
+   "resumen": "Presidente del Gobierno de 1982 a 1996, el mandato democrático más largo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Felipe González (Sevilla, 5-3-1942), abogado y político, fue secretario general del PSOE de 1974 a 1997 y presidente del Gobierno de 1982 a 1996, el mandato más largo de un jefe de Gobierno democrático en España. Su etapa incluye la entrada en la CEE, el referéndum de la OTAN, la reconversión industrial, 1992 y, al final, los escándalos de corrupción y el caso GAL.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Felipe González",
+      "url": "https://es.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adhesion-de-espana-a-la-cee-1986",
+     "nota": "Entrada en la CEE."
+    },
+    {
+     "id": "referendum-otan-1986",
+     "nota": "Lo convocó su Gobierno."
+    },
+    {
+     "id": "expo-92-sevilla",
+     "nota": "Actos de 1992."
+    },
+    {
+     "id": "juegos-olimpicos-barcelona-1992",
+     "nota": "Actos de 1992."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Detenido en 1971."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Segundo con el PSOE."
+    },
+    {
+     "id": "jose-maria-aznar",
+     "nota": "Le sucede."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Ascenso",
+     "nivel": "hecho",
+     "texto": "Entró en las Juventudes Socialistas en 1962 y en el PSOE clandestino en 1964; fue detenido en Madrid en 1971. En Suresnes (1974) fue elegido secretario general. Mayorías absolutas en 1982 (202 escaños) y 1986 (184); 175 en 1989; en 1993 necesitó a CiU."
+    },
+    {
+     "titulo": "Gobierno",
+     "nivel": "hecho",
+     "texto": "Reconversión industrial y economía de servicios, con mucho paro juvenil y cuatro huelgas generales; Sistema Nacional de Salud, reformas educativas, regulación del aborto. Violencia de ETA, heroína y sida, expropiación de Rumasa, aceite de colza. Pacto de Toledo, tropas en la guerra del Golfo, Tratado de Maastricht, código penal de 1995."
+    },
+    {
+     "titulo": "El final",
+     "nivel": "hecho",
+     "texto": "Casos Filesa, Juan Guerra, Roldán y, sobre todo, GAL: entre 1983 y 1987 grupos paramilitares mataron a 27 personas en la «guerra sucia» contra ETA, con amparo del ministro de Interior. Perdió en 1996 frente a Aznar."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su papel personal en el caso GAL no está en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "felipe-ii",
    "tipo": "persona",
    "titulo": "Felipe II",
@@ -103609,6 +108687,22 @@ window.CRONO = {
     {
      "id": "carlos-v",
      "nota": "Padre."
+    },
+    {
+     "id": "felipe-iii",
+     "nota": "Su hijo y sucesor."
+    },
+    {
+     "id": "batalla-de-san-quintin-1557",
+     "nota": "Victoria sobre Francia."
+    },
+    {
+     "id": "rebelion-de-las-alpujarras-1568",
+     "nota": "Rebelión morisca."
+    },
+    {
+     "id": "juan-de-austria",
+     "nota": "Su medio hermano."
     }
    ],
    "estado": "aprobado",
@@ -103635,6 +108729,160 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "felipe-iii",
+   "tipo": "persona",
+   "titulo": "Felipe III de España",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1578,
+    "hasta": 1621,
+    "texto": "14-4-1578 – 31-3-1621",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de 1598 a 1621; gobierno en manos del duque de Lerma y expulsión de los moriscos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Felipe III, «el Piadoso» (Madrid, 14-4-1578 – Madrid, 31-3-1621), hijo de Felipe II, fue rey de España y de Portugal desde 1598 hasta su muerte. Dejó el gobierno en manos de su valido, el duque de Lerma; de su reinado destacan la expulsión de los moriscos, la tregua de los Doce Años en Flandes y la entrada en la guerra de los Treinta Años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Felipe III de España",
+      "url": "https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-ii",
+     "nota": "Su padre."
+    },
+    {
+     "id": "expulsion-moriscos-1609",
+     "nota": "Una de las pocas iniciativas propias del rey."
+    },
+    {
+     "id": "guerra-de-los-ochenta-anos-1568",
+     "nota": "Tregua de los Doce Años."
+    },
+    {
+     "id": "felipe-iv",
+     "nota": "Su hijo y sucesor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los validos",
+     "nivel": "hecho",
+     "texto": "Lerma delegó a su vez en Rodrigo Calderón; en 1618 cayó y le sustituyó el duque de Uceda, con menos poder. En las fronteras mandaban «procónsules» con mucha autonomía: Spínola, el duque de Osuna y el marqués de Villafranca."
+    },
+    {
+     "titulo": "Guerra y paz",
+     "nivel": "hecho",
+     "texto": "Spínola reactivó la guerra de Flandes hasta la tregua de los Doce Años; Osuna venció en el cabo Celidonia. Al final del reinado España entró en la guerra de los Treinta Años en apoyo del emperador Fernando II y vio la victoria de la Montaña Blanca."
+    },
+    {
+     "titulo": "Cómo se le ve",
+     "nivel": "hecho",
+     "texto": "Primero de los «Austrias menores», aunque en su reinado la monarquía alcanzó su máxima extensión territorial y un gran esplendor cultural (la llamada Pax Hispanica)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Hacienda, moneda y la crisis de los validos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "felipe-iv",
+   "tipo": "persona",
+   "titulo": "Felipe IV de España",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1605,
+    "hasta": 1665,
+    "texto": "8-4-1605 – 17-9-1665",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de 1621 a 1665; Olivares, la crisis de 1640, Westfalia y los Pirineos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Felipe IV, «el Grande» o «el Rey Planeta» (Valladolid, 8-4-1605 – Madrid, 17-9-1665), fue rey de la Monarquía Hispánica desde 1621 hasta su muerte y de Portugal hasta 1640. Con el conde-duque de Olivares como valido reanudó la guerra con las Provincias Unidas; su reinado vio la guerra con Francia desde 1635, las rebeliones de Cataluña y Portugal en 1640, la paz de Westfalia y la de los Pirineos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Felipe IV de España",
+      "url": "https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-iii",
+     "nota": "Su padre."
+    },
+    {
+     "id": "conde-duque-de-olivares",
+     "nota": "Su valido de 1622 a 1643."
+    },
+    {
+     "id": "sublevacion-de-cataluna-1640",
+     "nota": "Crisis de 1640."
+    },
+    {
+     "id": "paz-de-westfalia-1648",
+     "nota": "Reconoce la independencia de los Países Bajos."
+    },
+    {
+     "id": "paz-de-los-pirineos-1659",
+     "nota": "Cede el Rosellón y parte de la Cerdaña."
+    },
+    {
+     "id": "carlos-ii",
+     "nota": "Su hijo y sucesor."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Validos",
+     "nivel": "hecho",
+     "texto": "Baltasar de Zúñiga al principio; Olivares desde 1622, que intentó sanear la economía y que todos los reinos contribuyeran a la defensa; Luis Méndez de Haro desde 1643."
+    },
+    {
+     "titulo": "Pérdidas",
+     "nivel": "hecho",
+     "texto": "Westfalia (1648) reconoció la independencia de las Provincias Unidas; Cataluña se pacificó en 1652; los Pirineos (1659) cedieron el Rosellón y buena parte de la Cerdaña a Francia; Portugal logró la independencia en 1668."
+    },
+    {
+     "titulo": "Familia",
+     "nivel": "hecho",
+     "texto": "Casó en 1615 con Isabel de Borbón y en 1649 con su sobrina Mariana de Austria, madre de Carlos II."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su mecenazgo (Velázquez) y la Hacienda no se leyeron. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -103685,6 +108933,18 @@ window.CRONO = {
     {
      "id": "carlos-iii",
      "nota": "Su hijo."
+    },
+    {
+     "id": "carlos-ii",
+     "nota": "Le nombró heredero."
+    },
+    {
+     "id": "fernando-vi",
+     "nota": "Su hijo y sucesor."
+    },
+    {
+     "id": "pactos-de-familia",
+     "nota": "Firma los dos primeros."
     }
    ],
    "estado": "aprobado",
@@ -103811,6 +109071,10 @@ window.CRONO = {
     {
      "id": "juan-carlos-i",
      "nota": ""
+    },
+    {
+     "id": "abdicacion-de-juan-carlos-i-2014",
+     "nota": "Rey desde el 19-6-2014."
     }
    ],
    "estado": "aprobado",
@@ -104068,6 +109332,129 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "fernando-ii-de-aragon",
+   "tipo": "persona",
+   "titulo": "Fernando II de Aragón, el Católico",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1452,
+    "hasta": 1516,
+    "texto": "10-3-1452 – 23-1-1516",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Aragón y, con Isabel, de Castilla; regente de Castilla hasta su muerte.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fernando II (Sos, 10-3-1452 – Madrigalejo, 23-1-1516) fue rey de Aragón (1479-1516), de Castilla como Fernando V (1474-1504), de Sicilia, Nápoles, Cerdeña y Navarra (desde 1512), y regente de Castilla de 1507 a 1516 por la inhabilitación de su hija Juana. Con Isabel fueron los primeros llamados «Reyes Católicos» y, de forma simbólica, «Reyes de España».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fernando II de Aragón",
+      "url": "https://es.wikipedia.org/wiki/Fernando_II_de_Arag%C3%B3n",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "isabel-i-de-castilla",
+     "nota": "Su esposa."
+    },
+    {
+     "id": "guerra-de-granada-1482",
+     "nota": "Conquista de Granada con Isabel."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "Su nieto y heredero."
+    },
+    {
+     "id": "juana-i-de-castilla",
+     "nota": "Su hija; la encerró."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El título de reyes de España",
+     "nivel": "hecho",
+     "texto": "No era oficial: no existía aún un reino con ese nombre y solo se usaba a veces como símbolo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción es breve: la conquista de Navarra, las guerras de Italia y la política con Roma no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "fernando-iii-de-castilla",
+   "tipo": "persona",
+   "titulo": "Fernando III de Castilla, el Santo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1199,
+    "hasta": 1252,
+    "aprox": true,
+    "texto": "1199 o 24-6-1201 – 30-5-1252",
+    "fuente": "oficial"
+   },
+   "resumen": "Une Castilla y León y conquista Córdoba, Sevilla y Jaén.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fernando III, «el Santo» (Peleas de Arriba, 1199 o 1201 – Sevilla, 30-5-1252), fue rey de Castilla desde 1217 y de León desde 1230, y unió de forma dinástica los dos reinos, separados desde 1157. En su reinado se conquistaron las taifas de Baeza, Córdoba y Sevilla y lo que quedaba de Badajoz; Granada quedó como feudo castellano. Fue canonizado en 1671.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fernando III de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Fernando_III_de_Castilla",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conquista-de-sevilla-1248",
+     "nota": "Su gran conquista."
+    },
+    {
+     "id": "alfonso-x-de-castilla",
+     "nota": "Su hijo y sucesor."
+    },
+    {
+     "id": "batalla-de-las-navas-de-tolosa-1212",
+     "nota": "Las conquistas llegan tras las Navas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Extensión",
+     "nivel": "hecho",
+     "texto": "Al subir al trono su reino rondaba 150 000 km²; con León sumó otros 100 000 y con las conquistas, 120 000 más. Su hijo Alfonso obtuvo la capitulación de Murcia. El papa Gregorio IX le dio el título de Athleta Christi."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Año de nacimiento dudoso (1199 o 1201). Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "fernando-vazquez-de-menchaca",
    "tipo": "persona",
    "titulo": "Fernando Vázquez de Menchaca",
@@ -104153,6 +109540,65 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "fernando-vi",
+   "tipo": "persona",
+   "titulo": "Fernando VI de España",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1713,
+    "hasta": 1759,
+    "texto": "23-9-1713 – 10-8-1759",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de 1746 a 1759; reinado de paz y reformas moderadas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fernando VI, «el Prudente» o «el Justo» (Madrid, 23-9-1713 – Villaviciosa de Odón, 10-8-1759), hijo de Felipe V, fue rey de España de 1746 a su muerte. Mantuvo a España fuera de los conflictos europeos e hizo reformas moderadas de impuestos, comercio y marina; prohibió la masonería y ordenó el fallido encarcelamiento general de los gitanos, que afectó a 9000 personas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fernando VI de España",
+      "url": "https://es.wikipedia.org/wiki/Fernando_VI_de_Espa%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-v",
+     "nota": "Su padre."
+    },
+    {
+     "id": "carlos-iii",
+     "nota": "Su medio hermano y sucesor."
+    },
+    {
+     "id": "marques-de-la-ensenada",
+     "nota": "Su ministro."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Final",
+     "nivel": "hecho",
+     "texto": "Tras morir la reina Bárbara de Braganza en 1758 sufrió inestabilidad mental, como su padre; tras el «año sin rey» murió incapacitado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Fecha de la prohibición de la masonería no está en la introducción leída. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -104910,6 +110356,22 @@ window.CRONO = {
     {
      "id": "otto-skorzeny",
      "nota": ""
+    },
+    {
+     "id": "golpe-de-estado-julio-1936",
+     "nota": "Se une al golpe."
+    },
+    {
+     "id": "ley-de-sucesion-1947",
+     "nota": "Le deja elegir sucesor."
+    },
+    {
+     "id": "asesinato-de-carrero-blanco-1973",
+     "nota": "Su presidente del Gobierno, asesinado."
+    },
+    {
+     "id": "pactos-de-madrid-1953",
+     "nota": "Bases de EE. UU."
     }
    ],
    "estado": "aprobado",
@@ -104936,6 +110398,129 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "francisco-largo-caballero",
+   "tipo": "persona",
+   "titulo": "Francisco Largo Caballero",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1869,
+    "hasta": 1946,
+    "texto": "15-10-1869 – 23-3-1946",
+    "fuente": "oficial"
+   },
+   "resumen": "Dirigente del PSOE y la UGT; presidente del Gobierno en 1936-1937.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Francisco Largo Caballero (Madrid, 15-10-1869 – París, 23-3-1946), estuquista, sindicalista y político marxista, fue dirigente histórico del PSOE y la UGT y presidente del Consejo de Ministros de la República de septiembre de 1936 a mayo de 1937, al comienzo de la guerra civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Francisco Largo Caballero",
+      "url": "https://es.wikipedia.org/wiki/Francisco_Largo_Caballero",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-de-1934",
+     "nota": "La preconizó."
+    },
+    {
+     "id": "crisis-de-1917",
+     "nota": "Protagonista de la huelga general."
+    },
+    {
+     "id": "dictadura-primo-de-rivera",
+     "nota": "Consejero de Estado durante ella."
+    },
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Presidente del Gobierno."
+    },
+    {
+     "id": "pablo-iglesias-posse",
+     "nota": "El partido y sindicato que fundó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Trayectoria",
+     "nivel": "hecho",
+     "texto": "Entró en la UGT en 1890 y en el PSOE en 1893; concejal de Madrid en 1905. Aceptó colaborar con la dictadura de Primo de Rivera y fue ministro de Trabajo del Gobierno provisional. En 1933 radicalizó su discurso («el Lenin español») y preconizó la huelga revolucionaria de 1934."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su caída en mayo de 1937 y su exilio no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "francisco-pizarro",
+   "tipo": "persona",
+   "titulo": "Francisco Pizarro",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1478,
+    "hasta": 1541,
+    "aprox": true,
+    "texto": "c. 1478 – 26-6-1541",
+    "fuente": "oficial"
+   },
+   "resumen": "Conquistador que derrocó a Atahualpa e inició la conquista del imperio inca.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Francisco Pizarro (Trujillo, c. 1478 – Lima, 26-6-1541) fue un conquistador que encabezó la expedición que derrocó al inca Atahualpa e inició la conquista del imperio inca, con ayuda de rebeldes locales. Fue gobernador de Nueva Castilla, con sede en Lima, y recibió el título de marqués.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Francisco Pizarro",
+      "url": "https://es.wikipedia.org/wiki/Francisco_Pizarro",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "hernan-cortes",
+     "nota": "El otro gran conquistador de su tiempo."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "Conquista bajo su reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antes del Perú",
+     "nivel": "hecho",
+     "texto": "Estuvo en la expedición de Vasco Núñez de Balboa que llegó al mar del Sur (el Pacífico)."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su muerte en Lima y las guerras entre conquistadores no se leyeron. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -109219,6 +114804,10 @@ window.CRONO = {
     {
      "id": "lascaris-comneno-habsburgo",
      "nota": ""
+    },
+    {
+     "id": "francisco-pizarro",
+     "nota": "El otro gran conquistador."
     }
    ],
    "estado": "aprobado",
@@ -110764,6 +116353,87 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "isabel-i-de-castilla",
+   "tipo": "persona",
+   "titulo": "Isabel I de Castilla",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1451,
+    "hasta": 1504,
+    "texto": "22-4-1451 – 26-11-1504",
+    "fuente": "oficial"
+   },
+   "resumen": "Reina de Castilla de 1474 a 1504; con Fernando de Aragón, los Reyes Católicos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Isabel I (Madrigal de las Altas Torres, 22-4-1451 – Medina del Campo, 26-11-1504) fue reina de Castilla de 1474 a 1504 y reina consorte de Aragón desde 1479 por su matrimonio con Fernando. El papa Alejandro VI les dio el título de Reyes Católicos con la bula Si convenit (19-12-1496). Conquistaron Granada, expulsaron a los judíos y apoyaron el viaje de Colón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Isabel I de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Isabel_I_de_Castilla",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "fernando-ii-de-aragon",
+     "nota": "Su marido desde 1469."
+    },
+    {
+     "id": "guerra-de-granada-1482",
+     "nota": "Conquista del reino nazarí."
+    },
+    {
+     "id": "expulsion-de-los-judios-de-espana-1492",
+     "nota": "Tras la guerra de Granada."
+    },
+    {
+     "id": "colon-1492-colonizacion-hordiana",
+     "nota": "Apoyó a Colón."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "Su nieto heredó las dos coronas."
+    },
+    {
+     "id": "juana-i-de-castilla",
+     "nota": "Su hija y heredera."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Matrimonio y trono",
+     "nivel": "hecho",
+     "texto": "Se casó con Fernando el 19 de octubre de 1469; como primos segundos necesitaban dispensa papal, que llegó de Sixto IV en 1472 a través del cardenal Rodrigo Borgia. Ganó el trono tras pugnar con Enrique IV y, de 1475 a 1479, en la guerra de Sucesión castellana contra Juana."
+    },
+    {
+     "titulo": "Gobierno",
+     "nivel": "hecho",
+     "texto": "Centralizó competencias que tenían los nobles, reformó la seguridad y la economía para reducir la deuda heredada de Enrique IV. Las alianzas matrimoniales hicieron que su nieto Carlos V heredara Castilla y Aragón."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "La Iglesia católica la considera sierva de Dios desde 1974; su causa de beatificación está abierta."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Inquisición y decretos concretos de su reinado no están en la introducción. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "isabel-ii-espana",
    "tipo": "persona",
    "titulo": "Isabel II de España",
@@ -110812,6 +116482,34 @@ window.CRONO = {
     {
      "id": "nobleza-espanola",
      "nota": ""
+    },
+    {
+     "id": "baldomero-espartero",
+     "nota": "Regente."
+    },
+    {
+     "id": "ramon-maria-narvaez",
+     "nota": "Jefe moderado."
+    },
+    {
+     "id": "bienio-progresista-1854",
+     "nota": "Periodo progresista."
+    },
+    {
+     "id": "leopoldo-odonnell",
+     "nota": "Presidente del Gobierno."
+    },
+    {
+     "id": "constitucion-espanola-de-1837",
+     "nota": "Constitución de su minoría."
+    },
+    {
+     "id": "constitucion-espanola-de-1845",
+     "nota": "Constitución de su reinado."
+    },
+    {
+     "id": "alfonso-xii",
+     "nota": "Su hijo."
     }
    ],
    "estado": "borrador",
@@ -110983,6 +116681,10 @@ window.CRONO = {
     {
      "id": "cuatro-elementos-tres-principios",
      "nota": "El autor usa una lámina suya."
+    },
+    {
+     "id": "tercer-concilio-de-toledo-589",
+     "nota": "La Hispania visigoda de su época."
     }
    ],
    "estado": "aprobado",
@@ -112039,6 +117741,52 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "jaime-i-de-aragon",
+   "tipo": "persona",
+   "titulo": "Jaime I de Aragón, el Conquistador",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1208,
+    "hasta": 1276,
+    "texto": "2-2-1208 – 27-7-1276",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey de Aragón que conquistó Mallorca y Valencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Jaime I el Conquistador (Montpellier, 2-2-1208 – Valencia, 27-7-1276) fue rey de Aragón y conde de Barcelona desde 1213, rey de Mallorca desde 1229 y de Valencia desde 1238, además de señor de Montpellier y de otros feudos en Occitania.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jaime I de Aragón",
+      "url": "https://es.wikipedia.org/wiki/Jaime_I_de_Arag%C3%B3n",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "alfonso-x-de-castilla",
+     "nota": "Su contemporáneo castellano."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción solo da sus títulos: las conquistas, el Llibre dels fets y el tratado de Corbeil no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "jair-bolsonaro",
@@ -114296,6 +120044,206 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "jose-i-bonaparte",
+   "tipo": "persona",
+   "titulo": "José I Bonaparte",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1768,
+    "hasta": 1844,
+    "texto": "7-1-1768 – 28-7-1844",
+    "fuente": "oficial"
+   },
+   "resumen": "Hermano de Napoleón, rey de España de 1808 a 1813 bajo el Estatuto de Bayona.",
+   "segun": [],
+   "oficial": {
+    "resumen": "José Bonaparte (Corte, 7-1-1768 – Florencia, 28-7-1844), hermano mayor de Napoleón, fue rey de Nápoles (1806-1808) y de España del 6 de junio de 1808 al 11 de diciembre de 1813, como José I, rey constitucional bajo el Estatuto de Bayona. Napoleón le dio la corona tras las abdicaciones de Bayona, que las juntas surgidas del Dos de Mayo no reconocieron.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): José Bonaparte",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Bonaparte",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Su hermano, que le hizo rey."
+    },
+    {
+     "id": "abdicaciones-de-bayona-1808",
+     "nota": "Origen de su corona."
+    },
+    {
+     "id": "guerra-independencia-espanola",
+     "nota": "Reina en la España ocupada."
+    },
+    {
+     "id": "constitucion-de-cadiz-1812",
+     "nota": "La España patriota frente a la josefina."
+    },
+    {
+     "id": "batalla-de-arapiles-1812",
+     "nota": "Derrota francesa de 1812."
+    },
+    {
+     "id": "batalla-de-vitoria-1813",
+     "nota": "Fin de su reinado efectivo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Dos Españas",
+     "nivel": "hecho",
+     "texto": "Durante la guerra hubo una «España patriota», fiel a Fernando VII y regida desde 1812 por la Constitución de Cádiz, y una «España josefina», bajo el Estatuto de Bayona donde mandaba el ejército imperial. Los fernandinos le llamaron «Pepe Botella»."
+    },
+    {
+     "titulo": "Después",
+     "nivel": "hecho",
+     "texto": "Fernando VII derogó casi todas sus medidas; quedaron algunas mejoras urbanísticas."
+    },
+    {
+     "titulo": "Masonería",
+     "nivel": "hecho",
+     "texto": "Según la fuente, fundó la Gran Logia Nacional de España y fue gran maestro del Gran Oriente de Francia."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su vida tras 1813 (exilio en Estados Unidos) no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "jose-luis-rodriguez-zapatero",
+   "tipo": "persona",
+   "titulo": "José Luis Rodríguez Zapatero",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "vivo": true,
+   "fecha": {
+    "desde": 1960,
+    "texto": "4-8-1960",
+    "fuente": "oficial",
+    "hasta": null
+   },
+   "resumen": "Presidente del Gobierno de 2004 a 2011 con el PSOE.",
+   "segun": [],
+   "oficial": {
+    "resumen": "José Luis Rodríguez Zapatero (Valladolid, 4-8-1960) fue presidente del Gobierno de 2004 a 2011 y secretario general del PSOE de 2000 a 2012. Retiró las tropas de Irak, envió tropas a Afganistán y promovió la Alianza de Civilizaciones; en su primer mandato se aprobaron la ley de violencia de género, el matrimonio entre personas del mismo sexo, la ley de dependencia y la de memoria histórica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): José Luis Rodríguez Zapatero",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Rodr%C3%ADguez_Zapatero",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "atentados-madrid-11m-2004",
+     "nota": "Llega al Gobierno en 2004."
+    },
+    {
+     "id": "crisis-financiera-2008",
+     "nota": "Su segundo mandato."
+    },
+    {
+     "id": "movimiento-15-m-2011",
+     "nota": "Protestas al final de su mandato."
+    },
+    {
+     "id": "jose-maria-aznar",
+     "nota": "Le sucede."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La gestión de la crisis de 2008 no está en la parte leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "jose-maria-aznar",
+   "tipo": "persona",
+   "titulo": "José María Aznar",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "vivo": true,
+   "fecha": {
+    "desde": 1953,
+    "texto": "25-2-1953",
+    "fuente": "oficial",
+    "hasta": null
+   },
+   "resumen": "Presidente del Gobierno de 1996 a 2004 con el Partido Popular.",
+   "segun": [],
+   "oficial": {
+    "resumen": "José María Aznar (Madrid, 25-2-1953) fue presidente del Gobierno de 1996 a 2004 y presidente del Partido Popular de 1990 a 2004. Inspector de Hacienda, fue presidente de Castilla y León (1987-1989) y jefe de la oposición; sufrió un atentado de ETA en 1995. En 1996 gobernó con el apoyo de CiU (Pacto del Majestic), PNV y Coalición Canaria.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): José María Aznar",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Aznar",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Le sucede en 1996."
+    },
+    {
+     "id": "eta",
+     "nota": "Atentado de 1995."
+    },
+    {
+     "id": "atentados-madrid-11m-2004",
+     "nota": "Final de su mandato."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Origen",
+     "nivel": "hecho",
+     "texto": "De joven militó en el Frente de Estudiantes Sindicalistas, falangista y católico; su abuelo, Manuel Aznar Zubigaray, fue periodista y diplomático del franquismo."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su segunda legislatura (mayoría absoluta, guerra de Irak) no está en la parte leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "joseph-de-la-vega",
    "tipo": "persona",
    "titulo": "Joseph de la Vega",
@@ -114686,6 +120634,18 @@ window.CRONO = {
     {
      "id": "casa-torlonia",
      "nota": ""
+    },
+    {
+     "id": "adolfo-suarez",
+     "nota": "Le nombró presidente en 1976."
+    },
+    {
+     "id": "abdicacion-de-juan-carlos-i-2014",
+     "nota": "Abdica en 2014."
+    },
+    {
+     "id": "ley-de-sucesion-1947",
+     "nota": "Proclamado conforme a ella."
     }
    ],
    "estado": "aprobado",
@@ -114712,6 +120672,61 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "juan-de-austria",
+   "tipo": "persona",
+   "titulo": "Don Juan de Austria",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1545,
+    "hasta": 1578,
+    "aprox": true,
+    "texto": "24-2-1545 o 1547 – 1-10-1578",
+    "fuente": "oficial"
+   },
+   "resumen": "Hijo ilegítimo de Carlos V, militar y diplomático de su hermano Felipe II.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Don Juan de Austria (Ratisbona, 24-2-1545 o 1547 – Bouge, 1-10-1578), hijo ilegítimo de Carlos V y Bárbara Blomberg, fue militar y diplomático al servicio de su medio hermano Felipe II.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juan de Austria",
+      "url": "https://es.wikipedia.org/wiki/Juan_de_Austria",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "carlos-v",
+     "nota": "Su padre."
+    },
+    {
+     "id": "felipe-ii",
+     "nota": "Su medio hermano."
+    },
+    {
+     "id": "batalla-de-lepanto-1571",
+     "nota": "Su batalla más conocida."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La introducción de su artículo es breve: sus campañas (Alpujarras, Flandes) no se leyeron en ella. Su papel en Lepanto viene de la ficha de esa batalla. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -115017,6 +121032,65 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "juan-negrin",
+   "tipo": "persona",
+   "titulo": "Juan Negrín",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1892,
+    "hasta": 1956,
+    "texto": "3-2-1892 – 12-11-1956",
+    "fuente": "oficial"
+   },
+   "resumen": "Médico fisiólogo y presidente del Gobierno de la República de 1937 a 1939.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Juan Negrín (Las Palmas, 3-2-1892 – París, 12-11-1956) fue un médico y catedrático de fisiología que se afilió al PSOE en 1929 y presidió el Gobierno de la Segunda República de 1937 a 1939. Es una de las figuras más controvertidas de la guerra civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juan Negrín",
+      "url": "https://es.wikipedia.org/wiki/Juan_Negr%C3%ADn",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Presidente del Gobierno."
+    },
+    {
+     "id": "francisco-largo-caballero",
+     "nota": "Le sucedió."
+    },
+    {
+     "id": "manuel-azana",
+     "nota": "Presidente de la República en su tiempo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Un personaje discutido",
+     "nivel": "tesis",
+     "texto": "Según la fuente, se le ha visto como servidor de Moscú, como el político más leal a la República o como quien supo prever la guerra mundial con su «resistir es vencer». Stanley G. Payne dice que tras la guerra no había personaje más odiado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su política de guerra y su relación posterior con el PSOE no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "juan-pablo-ii",
    "tipo": "persona",
    "titulo": "Papa Juan Pablo II",
@@ -115096,6 +121170,64 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "juan-prim",
+   "tipo": "persona",
+   "titulo": "Juan Prim",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1814,
+    "hasta": 1870,
+    "texto": "6-12-1814 – 30-12-1870",
+    "fuente": "oficial"
+   },
+   "resumen": "General liberal, hombre fuerte tras 1868; trajo a Amadeo de Saboya y murió asesinado.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Juan Prim y Prats (Reus, 6-12-1814 – Madrid, 30-12-1870), conde de Reus y marqués de los Castillejos, fue un militar y político liberal que llegó a presidir el Consejo de Ministros. Combatió en la primera guerra carlista y en la guerra de África; tras la Revolución de 1868 fue uno de los hombres más influyentes de España y promovió la llegada al trono de Amadeo de Saboya. Murió asesinado poco después.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juan Prim",
+      "url": "https://es.wikipedia.org/wiki/Juan_Prim",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Uno de sus protagonistas."
+    },
+    {
+     "id": "amadeo-i-de-espana",
+     "nota": "Le llevó al trono."
+    },
+    {
+     "id": "primera-guerra-carlista-1833",
+     "nota": "Combatió en ella."
+    },
+    {
+     "id": "guerra-de-africa-1859",
+     "nota": "Donde se distinguió."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Quién le mató sigue sin aclarar; la introducción leída no lo trata. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "juan-sin-tierra",
    "tipo": "persona",
    "titulo": "Juan sin Tierra",
@@ -115168,6 +121300,74 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "juana-i-de-castilla",
+   "tipo": "persona",
+   "titulo": "Juana I de Castilla",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1479,
+    "hasta": 1555,
+    "texto": "6-11-1479 – 12-4-1555",
+    "fuente": "oficial"
+   },
+   "resumen": "Reina de Castilla (1504-1555) que nunca gobernó; encerrada en Tordesillas desde 1509.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Juana I (Toledo, 6-11-1479 – Tordesillas, 12-4-1555), hija de los Reyes Católicos y esposa de Felipe el Hermoso, fue reina de Castilla de 1504 a 1555 y de Aragón y Navarra desde 1516, pero desde 1506 no ejerció ningún poder: gobernaron regentes y luego su hijo Carlos, y desde 1509 vivió encerrada en Tordesillas por orden de su padre y después de su hijo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juana I de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Juana_I_de_Castilla",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "isabel-i-de-castilla",
+     "nota": "Su madre."
+    },
+    {
+     "id": "fernando-ii-de-aragon",
+     "nota": "Su padre, que la encerró."
+    },
+    {
+     "id": "carlos-v",
+     "nota": "Su hijo, que la mantuvo encerrada."
+    },
+    {
+     "id": "guerra-de-las-comunidades-de-castilla-1520",
+     "nota": "Los comuneros le pidieron encabezar la revuelta."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Los comuneros",
+     "nivel": "hecho",
+     "texto": "En 1520 los comuneros la sacaron de su encierro y le pidieron encabezar la revuelta; se negó. Vencidos, Carlos volvió a encerrarla y ordenó más tarde que la obligaran a recibir los sacramentos, aunque fuera con tortura."
+    },
+    {
+     "titulo": "¿Loca?",
+     "nivel": "tesis",
+     "texto": "El apodo viene de una enfermedad mental alegada por su padre y por su hijo para apartarla del trono. Bethany Aram, Segura Graíño y Zalama están revisando esa «locura» con datos nuevos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su estado mental real sigue en discusión. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -116508,6 +122708,64 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "leopoldo-odonnell",
+   "tipo": "persona",
+   "titulo": "Leopoldo O'Donnell",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1809,
+    "hasta": 1867,
+    "texto": "12-1-1809 – 5-11-1867",
+    "fuente": "oficial"
+   },
+   "resumen": "General y presidente del Gobierno varias veces con Isabel II; duque de Tetuán.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Leopoldo O'Donnell (Santa Cruz de Tenerife, 12-1-1809 – Biarritz, 5-11-1867), duque de Tetuán, fue un militar y político que presidió el Consejo de Ministros tras el Bienio Progresista en 1856, y de nuevo en 1858-1859, 1860-1863 y 1865-1866, durante el reinado de Isabel II.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leopoldo O'Donnell",
+      "url": "https://es.wikipedia.org/wiki/Leopoldo_O%27Donnell",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "bienio-progresista-1854",
+     "nota": "Encabezó la revolución de 1854."
+    },
+    {
+     "id": "isabel-ii-espana",
+     "nota": "Su reina."
+    },
+    {
+     "id": "guerra-de-africa-1859",
+     "nota": "El título de duque de Tetuán."
+    },
+    {
+     "id": "ramon-maria-narvaez",
+     "nota": "El otro espadón del reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La Unión Liberal y la guerra de África no se leyeron en su artículo; la conexión con Tetuán sale del título. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "leopoldo-torlonia",
    "tipo": "persona",
    "titulo": "Leopoldo Torlonia",
@@ -116589,6 +122847,61 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "leovigildo",
+   "tipo": "persona",
+   "titulo": "Leovigildo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 568,
+    "hasta": 586,
+    "texto": "rey del 568 o 569 al 586 (muere en Toledo, primavera de 586)",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey visigodo que extendió su poder a casi toda la península.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Leovigildo (muerto en Toledo en la primavera de 586) fue rey de los visigodos desde el 568 o 569 hasta su muerte. Por sus reformas, conquistas y reorganización del territorio se le tiene por uno de los reyes más importantes del reino visigodo de Toledo; su poder abarcó casi toda la península, salvo la provincia bizantina de Spania.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leovigildo",
+      "url": "https://es.wikipedia.org/wiki/Leovigildo",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "recaredo-i",
+     "nota": "Su hijo y sucesor."
+    },
+    {
+     "id": "tercer-concilio-de-toledo-589",
+     "nota": "Tres años después de su muerte."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Leyes",
+     "nivel": "hecho",
+     "texto": "Se sabe que legisló, pero su código (Codex Revisus) no se ha conservado."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Fecha de nacimiento desconocida; la ficha se dibuja por su reinado. Guerra con su hijo Hermenegildo no leída. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -118387,6 +124700,71 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "manuel-azana",
+   "tipo": "persona",
+   "titulo": "Manuel Azaña",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1880,
+    "hasta": 1940,
+    "texto": "10-1-1880 – 3-11-1940",
+    "fuente": "oficial"
+   },
+   "resumen": "Presidente del Gobierno (1931-1933) y de la Segunda República (1936-1939).",
+   "segun": [],
+   "oficial": {
+    "resumen": "Manuel Azaña (Alcalá de Henares, 10-1-1880 – Montauban, 3-11-1940), político, escritor y periodista, fue presidente del Consejo de Ministros de 1931 a 1933 y presidente de la Segunda República de 1936 a 1939. Impulsó la reforma agraria, la militar, el estatuto de Cataluña y la laicización del Estado, y fue el presidente republicano durante la guerra civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Manuel Azaña",
+      "url": "https://es.wikipedia.org/wiki/Manuel_Aza%C3%B1a",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Su gran protagonista."
+    },
+    {
+     "id": "guerra-civil-espanola",
+     "nota": "Presidente durante la guerra."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antes de la República",
+     "nivel": "hecho",
+     "texto": "Licenciado en Derecho, presidió el Ateneo de Madrid, colaboró con Ortega y Gasset, fundó Acción Republicana en 1926 (Premio Nacional de Literatura ese año) y firmó el pacto de San Sebastián en 1930."
+    },
+    {
+     "titulo": "En el poder",
+     "nivel": "hecho",
+     "texto": "Sus reformas, la Sanjurjada y los sucesos de Casas Viejas le llevaron a dimitir en septiembre de 1933. Fue detenido tras la revolución de 1934 sin poder acusársele de delito; refundó su partido como Izquierda Republicana, dentro del Frente Popular, que ganó en 1936. Fue jefe del Gobierno y luego presidente de la República en lugar de Alcalá-Zamora."
+    },
+    {
+     "titulo": "La guerra y el exilio",
+     "nivel": "hecho",
+     "texto": "Su papel se redujo frente a las milicias y el Partido Comunista; pidió la intervención franco-británica y la reconciliación («Paz, piedad y perdón», 1938). Cruzó a Francia en 1939 y dimitió el 28 de febrero, tras el reconocimiento de Franco por Francia y el Reino Unido."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su muerte en Montauban y la persecución en el exilio no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "manuel-godoy",
    "tipo": "persona",
    "titulo": "Manuel Godoy",
@@ -118426,6 +124804,18 @@ window.CRONO = {
     {
      "id": "guerra-de-la-primera-coalicion",
      "nota": "Guerra contra la Francia revolucionaria y paz de Basilea."
+    },
+    {
+     "id": "desamortizacion-espanola",
+     "nota": "La de 1798."
+    },
+    {
+     "id": "paz-de-basilea-1795",
+     "nota": "Paz con Francia."
+    },
+    {
+     "id": "batalla-de-trafalgar-1805",
+     "nota": "Alianza con Francia."
     }
    ],
    "estado": "aprobado",
@@ -118792,6 +125182,65 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "mariano-rajoy",
+   "tipo": "persona",
+   "titulo": "Mariano Rajoy",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "vivo": true,
+   "fecha": {
+    "desde": 1955,
+    "texto": "27-3-1955",
+    "fuente": "oficial",
+    "hasta": null
+   },
+   "resumen": "Presidente del Gobierno de 2011 a 2018; cae en la primera moción de censura que prospera.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Mariano Rajoy (Santiago de Compostela, 27-3-1955), registrador de la propiedad, fue presidente del Gobierno de 2011 a 2018 con el Partido Popular. Antes fue vicepresidente primero, portavoz y ministro con Aznar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Mariano Rajoy",
+      "url": "https://es.wikipedia.org/wiki/Mariano_Rajoy",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jose-maria-aznar",
+     "nota": "Su ministro y vicepresidente."
+    },
+    {
+     "id": "referendum-cataluna-2017",
+     "nota": "Durante su Gobierno."
+    },
+    {
+     "id": "mocion-de-censura-2018",
+     "nota": "Le aparta del Gobierno."
+    },
+    {
+     "id": "abdicacion-de-juan-carlos-i-2014",
+     "nota": "Refrendó la ley."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su gestión de la crisis y los rescates no está en la parte leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "mario-draghi",
    "tipo": "persona",
    "titulo": "Mario Draghi",
@@ -118890,6 +125339,60 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "marques-de-la-ensenada",
+   "tipo": "persona",
+   "titulo": "El marqués de la Ensenada",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1702,
+    "hasta": 1781,
+    "texto": "20-4-1702 – 2-12-1781",
+    "fuente": "oficial"
+   },
+   "resumen": "Ministro ilustrado de Hacienda, Guerra, Marina e Indias; figura clave de la Gran Redada de gitanos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Zenón de Somodevilla, marqués de la Ensenada (Hervías, 20-4-1702 – Medina del Campo, 2-12-1781), fue un estadista ilustrado, secretario de Hacienda, Guerra y Marina e Indias, y consejero de Estado con Felipe V, Fernando VI y Carlos III. Fue figura clave en la Gran Redada o prisión general de gitanos, que la fuente califica de intento de exterminio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Marqués de la Ensenada",
+      "url": "https://es.wikipedia.org/wiki/Marqu%C3%A9s_de_la_Ensenada",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "fernando-vi",
+     "nota": "Su rey."
+    },
+    {
+     "id": "felipe-v",
+     "nota": "Consejero en su reinado."
+    },
+    {
+     "id": "carlos-iii",
+     "nota": "Consejero en su reinado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su catastro y su caída no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "marques-de-pombal",
@@ -121035,6 +127538,14 @@ window.CRONO = {
     {
      "id": "charles-joseph-bonaparte",
      "nota": "Sobrino nieto."
+    },
+    {
+     "id": "jose-i-bonaparte",
+     "nota": "Su hermano mayor."
+    },
+    {
+     "id": "batalla-de-trafalgar-1805",
+     "nota": "Derrota naval."
     }
    ],
    "estado": "aprobado",
@@ -121177,6 +127688,60 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "niceto-alcala-zamora",
+   "tipo": "persona",
+   "titulo": "Niceto Alcalá-Zamora",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1877,
+    "hasta": 1949,
+    "texto": "6-7-1877 – 18-2-1949",
+    "fuente": "oficial"
+   },
+   "resumen": "Presidente del Gobierno provisional y de la Segunda República (1931-1936).",
+   "segun": [],
+   "oficial": {
+    "resumen": "Niceto Alcalá-Zamora (Priego de Córdoba, 6-7-1877 – Buenos Aires, 18-2-1949) fue un político y jurista, ministro con Alfonso XIII, presidente del Gobierno provisional de la Segunda República y presidente de la República de 1931 a 1936.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Niceto Alcalá-Zamora",
+      "url": "https://es.wikipedia.org/wiki/Niceto_Alcal%C3%A1-Zamora",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-republica-espanola-1931",
+     "nota": "Su primer presidente."
+    },
+    {
+     "id": "manuel-azana",
+     "nota": "Le sustituyó en 1936."
+    },
+    {
+     "id": "elecciones-generales-1936",
+     "nota": "Nombró a Azaña tras ellas."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su destitución en 1936 no está en la introducción leída. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -122235,6 +128800,56 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "pablo-iglesias-posse",
+   "tipo": "persona",
+   "titulo": "Pablo Iglesias Posse",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1850,
+    "hasta": 1925,
+    "texto": "17-10-1850 – 9-12-1925",
+    "fuente": "oficial"
+   },
+   "resumen": "Fundador del PSOE (1879) y de la UGT (1888).",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pablo Iglesias Posse (Ferrol, 17-10-1850 – Madrid, 9-12-1925) fue un político marxista que fundó el Partido Socialista Obrero Español en 1879 y la Unión General de Trabajadores en 1888. Se le considera el padre del socialismo en España.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pablo Iglesias Posse",
+      "url": "https://es.wikipedia.org/wiki/Pablo_Iglesias_Posse",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-internacional-1864",
+     "nota": "El movimiento obrero de su tiempo."
+    },
+    {
+     "id": "confederacion-nacional-del-trabajo",
+     "nota": "El sindicalismo rival, anarquista."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su papel como diputado y en 1909 y 1917 no se leyó. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -123309,6 +129924,52 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "pedro-i-de-castilla",
+   "tipo": "persona",
+   "titulo": "Pedro I de Castilla, el Cruel o el Justiciero",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1334,
+    "hasta": 1369,
+    "texto": "30-8-1334 – 23-3-1369",
+    "fuente": "oficial"
+   },
+   "resumen": "Último rey castellano de la casa de Borgoña, asesinado en Montiel.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pedro I (Burgos, 30-8-1334 – Montiel, 23-3-1369) fue rey de Castilla desde el 26 de marzo de 1350 hasta su asesinato en 1369, y el último rey castellano de la casa de Borgoña. Sus rivales de la casa de Trastámara y los nobles, que veían menguar sus privilegios, le llamaron «el Cruel»; sus partidarios, «el Justo» o «el Justiciero».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pedro I de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Pedro_I_de_Castilla",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compromiso-de-caspe-1412",
+     "nota": "Los Trastámara, que le sucedieron en Castilla, llegan a Aragón."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La guerra civil con Enrique de Trastámara y quién le mató no están en la introducción leída. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "pedro-i-de-rusia",
    "tipo": "persona",
    "titulo": "Pedro I el Grande",
@@ -123380,6 +130041,61 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "El cambio de calendario consta como cambio de la era desde la que se cuenta, no como borrado de años."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "pedro-sanchez",
+   "tipo": "persona",
+   "titulo": "Pedro Sánchez",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "vivo": true,
+   "fecha": {
+    "desde": 1972,
+    "texto": "29-2-1972",
+    "fuente": "oficial",
+    "hasta": null
+   },
+   "resumen": "Presidente del Gobierno desde 2018; tras perder las elecciones de noviembre de 2026 anuncia su retirada.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pedro Sánchez (Madrid, 29-2-1972), economista, es presidente del Gobierno desde 2018 (en funciones al consultar la fuente) tras la moción de censura contra Rajoy, reelegido en 2020 y 2023. Fue secretario general del PSOE en 2014-2016 y 2017-2026. Tras las elecciones generales del 29 de noviembre de 2026, en las que no revalidó el Gobierno, anunció su retirada de la política institucional.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pedro Sánchez",
+      "url": "https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "mocion-de-censura-2018",
+     "nota": "Llega al Gobierno."
+    },
+    {
+     "id": "elecciones-generales-2026",
+     "nota": "Pierde el Gobierno."
+    },
+    {
+     "id": "mariano-rajoy",
+     "nota": "Le sucede."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Dato reciente (diciembre de 2026): el artículo se actualiza a menudo; contrastar con prensa. Una sola fuente."
     }
    ],
    "vista": "politica"
@@ -124847,6 +131563,60 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "praxedes-mateo-sagasta",
+   "tipo": "persona",
+   "titulo": "Práxedes Mateo Sagasta",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1825,
+    "hasta": 1903,
+    "texto": "21-7-1825 – 5-1-1903",
+    "fuente": "oficial"
+   },
+   "resumen": "Jefe liberal, rival y socio de Cánovas en el turno; presidía en 1898.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Práxedes Mateo Sagasta (Torrecilla en Cameros, 21-7-1825 – Madrid, 5-1-1903), ingeniero de caminos y político progresista, constitucional y liberal, presidió el Consejo de Ministros siete veces entre 1870 y 1902, alternando desde 1874 con Cánovas. Fue con él artífice del turno pacífico; sus gobiernos trajeron el sufragio universal masculino y presidía en la crisis de 1898.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Práxedes Mateo-Sagasta",
+      "url": "https://es.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo-Sagasta",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "antonio-canovas-del-castillo",
+     "nota": "Su rival en el turno."
+    },
+    {
+     "id": "guerra-hispano-estadounidense-1898",
+     "nota": "Presidía el Gobierno."
+    },
+    {
+     "id": "alfonso-xiii",
+     "nota": "Paralizó la sucesión hasta su nacimiento."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su papel en el Sexenio no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "prescott-bush",
    "tipo": "persona",
    "titulo": "Prescott Bush",
@@ -125061,6 +131831,114 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "ramon-maria-narvaez",
+   "tipo": "persona",
+   "titulo": "Ramón María Narváez",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1799,
+    "hasta": 1868,
+    "texto": "5-8-1799 – 23-4-1868",
+    "fuente": "oficial"
+   },
+   "resumen": "«El Espadón de Loja», jefe del Partido Moderado y siete veces presidente del Gobierno.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ramón María Narváez (Loja, 5-8-1799 – Madrid, 23-4-1868), duque de Valencia, fue un militar y político, siete veces presidente del Consejo de Ministros entre 1844 y 1868. Jefe del Partido Moderado, fue con Espartero y O'Donnell uno de los hombres más influyentes del reinado de Isabel II y el principal defensor del sistema isabelino frente a la revolución.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ramón María Narváez",
+      "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Mar%C3%ADa_Narv%C3%A1ez",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "isabel-ii-espana",
+     "nota": "Su gran valedor."
+    },
+    {
+     "id": "baldomero-espartero",
+     "nota": "Su rival progresista."
+    },
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Muere meses antes."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Sus gobiernos concretos no se leyeron. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "recaredo-i",
+   "tipo": "persona",
+   "titulo": "Recaredo I",
+   "carril": "religion",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 559,
+    "hasta": 601,
+    "texto": "559 – 21-12-601 (rey desde 586)",
+    "fuente": "oficial"
+   },
+   "resumen": "Rey visigodo (586-601) que abjuró del arrianismo en el III Concilio de Toledo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Recaredo I (559 – Toledo, 21-12-601), hijo de Leovigildo, fue rey de los visigodos de 586 a 601. Luchó contra francos, bizantinos y vascones y sofocó revueltas nobiliarias; en 589 convocó el III Concilio de Toledo, donde abjuró del arrianismo y se hizo católico, y unió en la fe a visigodos e hispanorromanos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Recaredo I",
+      "url": "https://es.wikipedia.org/wiki/Recaredo_I",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "leovigildo",
+     "nota": "Su padre."
+    },
+    {
+     "id": "tercer-concilio-de-toledo-589",
+     "nota": "Lo convocó."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La unidad religiosa",
+     "nivel": "hecho",
+     "texto": "Su padre había buscado la unidad religiosa al revés, en torno al arrianismo; según la fuente, al parecer él mismo aconsejó a Recaredo la vía católica."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Ese consejo de Leovigildo es dudoso en la propia fuente («al parecer»). Una sola fuente."
+    }
+   ],
+   "vista": "religion"
   },
   {
    "id": "reinhard-gehlen",
@@ -126372,6 +133250,67 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "rodrigo-diaz-de-vivar",
+   "tipo": "persona",
+   "titulo": "Rodrigo Díaz de Vivar, el Cid",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1048,
+    "hasta": 1099,
+    "aprox": true,
+    "texto": "c. 1048 – 1099",
+    "fuente": "oficial"
+   },
+   "resumen": "Caudillo que dominó el Levante a fines del siglo XI y se hizo señor de Valencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Rodrigo Díaz de Vivar, el Cid Campeador (c. 1048 – Valencia, 1099), fue un caudillo militar que dominó con su propia mesnada el Levante peninsular a finales del siglo XI, sin depender de ningún rey. Conquistó Valencia y la tuvo como señorío independiente desde el 18 de junio de 1094 hasta su muerte; su viuda, Jimena, la mantuvo hasta 1102. Su vida inspiró el Cantar de mio Cid.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rodrigo Díaz de Vivar",
+      "url": "https://es.wikipedia.org/wiki/Rodrigo_D%C3%ADaz_de_Vivar",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conquista-de-toledo-1085",
+     "nota": "Contemporáneo de Alfonso VI."
+    },
+    {
+     "id": "alfonso-vi-de-leon",
+     "nota": "Su rey."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Héroe o mercenario",
+     "nivel": "hecho",
+     "texto": "La leyenda lo hizo héroe de Castilla y cruzado, pero sirvió a caudillos cristianos y musulmanes y luchó en su propio beneficio; algunos autores lo retratan como un soldado profesional a sueldo."
+    },
+    {
+     "titulo": "Nombre",
+     "nivel": "hecho",
+     "texto": "«Campeador» es experto en batallas campales; «Cid» viene del árabe dialectal sidi, señor. Fue abuelo del rey García Ramírez de Pamplona."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Su origen familiar y su lugar de nacimiento se discuten. Una sola fuente."
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -129802,6 +136741,67 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "viriato",
+   "tipo": "persona",
+   "titulo": "Viriato",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": -146,
+    "hasta": -138,
+    "aprox": true,
+    "texto": "activo del 147 al 139 a. C. (muere en el 139 a. C.)",
+    "fuente": "oficial"
+   },
+   "resumen": "Caudillo lusitano que venció varias veces a Roma entre el 147 y el 139 a. C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Viriato (muerto en el 139 a. C.) fue un caudillo lusitano que se enfrentó a la expansión romana en el suroeste de la península durante las guerras lusitanas. Su mando parece haber sido electivo, ganado por sus éxitos militares; venció varias veces a los romanos entre el 147 y el 139 a. C. hasta que fue traicionado y asesinado mientras dormía.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Viriato",
+      "url": "https://es.wikipedia.org/wiki/Viriato",
+      "consultado": "2026-12-09"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-numantina",
+     "nota": "Se alió con los arévacos."
+    },
+    {
+     "id": "conquista-romana-de-hispania",
+     "nota": "Resistencia lusitana."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Alianzas",
+     "nivel": "hecho",
+     "texto": "Sabiendo que los lusitanos solos no podían con Roma, buscó aliados celtas, como los celtíberos, para que se rebelaran; le apoyaron la mayoría de las tribus lusitanas y vetonas."
+    },
+    {
+     "titulo": "Fama",
+     "nivel": "hecho",
+     "texto": "Se le llamó «el terror de Roma»; Mommsen lo comparó con un héroe homérico."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Año de nacimiento desconocido: la ficha se dibuja por sus años de lucha. Quiénes le traicionaron y por qué no se leyó. Una sola fuente."
+    }
+   ],
+   "vista": "politica"
   },
   {
    "id": "vladimir-putin",
