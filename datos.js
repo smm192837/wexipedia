@@ -134,8 +134,8 @@ window.CRONO = {
     "parrafos": [
      "La tradición dice que Gadir, la actual Cádiz, se fundó en el año 1104 antes de Cristo. La arqueología no respalda esa fecha hasta varios siglos después, pero el nombre ya marca el rumbo: quienes llegan por mar son fenicios, y traen a Melkart, el dios protector de Tiro. Su santuario más famoso en la península, el {{templo-de-melkart|Herakleion de Gadir}}, lo sitúan las fuentes clásicas en el islote de Sancti Petri.",
      "Tierra adentro viven pueblos muy distintos. En el norte, el oeste y el centro, la entrada de gentes y costumbres indoeuropeas desde el comienzo del primer milenio antes de Cristo deja pueblos de lengua celta; en el este y el sur están los iberos, los más desarrollados en lo económico; entre unos y otros, los que los autores clásicos llamaron celtíberos. Los vascones quedan aparte, como pueblo preindoeuropeo.",
-     "El imán es el metal. El sur, la zona de Tartessos con centro en el valle del Guadalquivir, es la tierra más rica en metales y la más desarrollada. Hacia el siglo VIII antes de Cristo ya hay un rosario de factorías fenicias en la costa: Malaka, Sexi, Abdera; hoy Málaga, Almuñécar y Adra. Más al norte se instalan los griegos, en Emporion, Rhodes, Akra Leuké y Hemeroskopion. Las fuentes griegas cuentan que un rey de Tartessos, Argantonio, les dio plata suficiente para amurallar su ciudad contra los persas; aquellos tratos no prosperaron, porque la ruta era fenicia.",
-     "Luego llega Cartago. Tras perder Sicilia, Cerdeña y Córcega en la primera guerra púnica, busca resarcirse en Iberia. Amílcar Barca, Aníbal y otros generales toman las viejas colonias fenicias y extienden su dominio sobre los pueblos indígenas. Fundan Qart Hadasht, Cartagena, que se convierte enseguida en una gran base naval: muy cerca están las minas de plata.",
+     "El imán es el metal. El sur, la zona de Tartessos con centro en el valle del Guadalquivir, es la tierra más rica en metales y la más desarrollada. Hacia el siglo VIII antes de Cristo ya hay un rosario de factorías fenicias en la costa: Malaka, Sexi, Abdera; hoy Málaga, Almuñécar y Adra. Más al norte se instalan los griegos, en Emporion y Rhodes y, según los textos antiguos, en Hemeroskopion, de la que no hay restos seguros. Las fuentes griegas cuentan que un rey de Tartessos, Argantonio, les dio plata suficiente para amurallar su ciudad contra los persas; aquellos tratos no prosperaron, porque la ruta era fenicia.",
+     "Luego llega Cartago. Tras perder Sicilia, Cerdeña y Córcega en la primera guerra púnica, busca resarcirse en Iberia. Amílcar Barca, Aníbal y otros generales toman las viejas colonias fenicias y extienden su dominio sobre los pueblos indígenas. Amílcar funda en el 231 antes de Cristo Akra Leuké, que suele situarse en Alicante, y su yerno Asdrúbal, hacia el 227, Qart Hadasht, Cartagena, que se convierte enseguida en una gran base naval: muy cerca están las minas de plata.",
      "En el año 219 antes de Cristo Aníbal ataca Sagunto, una ciudad al sur de la frontera pactada del Ebro pero aliada de Roma. De ahí nace la segunda guerra púnica, y con ella Roma desembarca en la península para no irse."
     ],
     "fuentes": [
@@ -143,6 +143,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Akra Leuke",
+      "url": "https://es.wikipedia.org/wiki/Akra_Leuke",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Hemeroscopio",
+      "url": "https://es.wikipedia.org/wiki/Hemeroscopio",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Argantonio",
+      "url": "https://es.wikipedia.org/wiki/Argantonio",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Cartago Nova",
+      "url": "https://es.wikipedia.org/wiki/Cartago_Nova",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Sagunto",
+      "url": "https://es.wikipedia.org/wiki/Sagunto",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -167,14 +192,29 @@ window.CRONO = {
     "parrafos": [
      "La segunda guerra púnica dura del 218 al 201 antes de Cristo. Cuando acaba, los cartagineses han salido de la península y Roma se queda con ella. La ocupación es rápida en la costa y lenta en el interior: Numancia resiste, y los cántabros aguantan hasta los tiempos de Augusto.",
      "En el 197 antes de Cristo Roma divide el territorio en dos: Hispania Citerior y Hispania Ulterior. El sometimiento completo llega en el 19 antes de Cristo, al terminar las guerras cántabras. Entonces el mapa se rehace en tres provincias, Bética, Tarraconense y Lusitania; mucho después, en el Bajo Imperio, serán cinco.",
-     "La romanización, que trae la lengua, las costumbres y la economía de Roma, empieza hacia el 110 antes de Cristo y se mantiene con fuerza hasta mediados del siglo III. Hispania deja de ser una conquista para ser una cantera del Imperio. De aquí salen emperadores como Trajano, Adriano y Teodosio; el filósofo Séneca; el retórico Quintiliano; los poetas Marcial y Lucano; el agrónomo Columela; el geógrafo Pomponio Mela.",
-     "Desde el siglo III la autoridad de Roma se va debilitando. En el invierno del año 406 el Rin se hiela y vándalos, suevos y alanos lo cruzan; tres años después pasan los Pirineos y se reparten el oeste de la península. Detrás vienen los visigodos, que en el 410 habían tomado Roma."
+     "La romanización, que trae la lengua, las costumbres y la economía de Roma, empieza con la conquista, toma impulso hacia el 110 antes de Cristo y se mantiene con fuerza hasta mediados del siglo III. Hispania deja de ser una conquista para ser una cantera del Imperio. De aquí salen emperadores como Trajano, Adriano y Teodosio; el filósofo Séneca; el retórico Quintiliano; los poetas Marcial y Lucano; el agrónomo Columela; el geógrafo Pomponio Mela.",
+     "Desde el siglo III la autoridad de Roma se va debilitando. En el invierno del año 406 vándalos, suevos y alanos cruzan el Rin, quizá helado, aunque ningún autor antiguo lo dice; tres años después pasan los Pirineos y se reparten el oeste de la península. Detrás vienen los visigodos, que en el 410 habían tomado Roma."
     ],
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Cruce del Rin",
+      "url": "https://es.wikipedia.org/wiki/Cruce_del_Rin",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Romanización de Hispania",
+      "url": "https://es.wikipedia.org/wiki/Romanizaci%C3%B3n_de_Hispania",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Hispania romana",
+      "url": "https://es.wikipedia.org/wiki/Hispania_romana",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -197,17 +237,62 @@ window.CRONO = {
    "relato": {
     "nivel": "hecho comprobado",
     "parrafos": [
-     "En el 412 los visigodos llegan a la región y fundan su reino con capital en Tolosa, la actual Toulouse. Desde allí se extienden poco a poco por la península y empujan a vándalos y alanos hacia el norte de África. Cuando los francos les quitan Tolosa y casi todo lo que tenían en la Galia, se llevan la capital a Toledo.",
-     "Son una élite pequeña sobre una población hispanorromana mucho mayor, y además de otra fe: la nobleza goda es arriana, el pueblo, católico. En el 587 el rey Recaredo, ya convertido al catolicismo, intenta conciliar a las dos jerarquías sin mucho éxito; al final se impone lo católico por la fuerza y la iglesia arriana pierde sus bienes.",
+     "En el 412 los visigodos llegan al sur de la Galia y en el 418, por un pacto con Roma, fundan allí su reino, con capital en Tolosa, la actual Toulouse. Desde allí se extienden poco a poco por la península y empujan a vándalos y alanos hacia el norte de África. Cuando los francos les quitan Tolosa y casi todo lo que tenían en la Galia, se repliegan a Hispania; la capital acaba en Toledo a mediados del siglo VI.",
+     "Son una élite pequeña sobre una población hispanorromana mucho mayor, y además de otra fe: la nobleza goda es arriana, el pueblo, católico. En el 587 el rey Recaredo, ya convertido al catolicismo, intenta conciliar a las dos jerarquías sin mucho éxito; al final, con el III Concilio de Toledo del 589, se impone lo católico por la fuerza y la iglesia arriana pierde sus bienes.",
      "Las guerras entre godos abren la puerta a otros. En la lucha entre Agila y Atanagildo, uno de los bandos llama en su ayuda al Imperio bizantino, que se queda una franja del sur, la provincia de Spania, con capital en Cartagena. En Sevilla, entretanto, {{isidoro-de-sevilla|Isidoro}} es obispo de 602 a 636 y escribe las «Etimologías», una enciclopedia de todo el saber de su tiempo, y un elogio de la tierra, la «Laus Spaniae».",
-     "El final llega por una sucesión. En 711, muerto el rey Witiza, nobles y obispos eligen a Rodrigo, duque de la Bética; los hijos de Witiza querían a Agila, duque de la Tarraconense, y pactan con los árabes por medio de don Julián, conde de Ceuta. Rodrigo está luchando contra los vascones cuando se entera de la invasión. Pierde en Guadalete, abandonado por los witizanos.",
-     "Táriq toma Toledo y llega hasta León; Muza toma Sevilla y Mérida en 712, y juntos entran en Zaragoza. En el 716 la conquista está completa salvo las montañas del norte. El reino visigodo ha durado tres siglos y cae en cinco años."
+     "El final llega por una sucesión. Hacia el 710 muere el rey Witiza, y nobles y obispos eligen a Rodrigo, duque de la Bética; los hijos de Witiza querían a Agila, duque de la Tarraconense, y pactan con los árabes por medio de don Julián, conde de Ceuta. Rodrigo está luchando contra los vascones cuando se entera de la invasión, en 711. Pierde en Guadalete, abandonado por los witizanos.",
+     "Táriq toma Toledo; Muza toma Sevilla en 712 y Mérida en 713, tras un año de asedio. En 714 entran juntos en Zaragoza, y Muza sigue hasta León y Astorga. Entre el 716 y el 720, según la fuente, la conquista está completa salvo las montañas del norte. El reino visigodo ha durado tres siglos y cae en menos de diez años."
     ],
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): muerte de Witiza y elección de Rodrigo (710)",
+      "url": "https://historia-hispanica.rah.es/hechos/1434111-710",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Reino visigodo de Tolosa",
+      "url": "https://es.wikipedia.org/wiki/Reino_visigodo_de_Tolosa",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Reino visigodo de Toledo",
+      "url": "https://es.wikipedia.org/wiki/Reino_visigodo_de_Toledo",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Recaredo I",
+      "url": "https://es.wikipedia.org/wiki/Recaredo_I",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Provincia de Spania",
+      "url": "https://es.wikipedia.org/wiki/Provincia_de_Spania",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Conquista musulmana de la península ibérica",
+      "url": "https://es.wikipedia.org/wiki/Conquista_musulmana_de_la_pen%C3%ADnsula_ib%C3%A9rica",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Isidoro de Sevilla",
+      "url": "https://es.wikipedia.org/wiki/Isidoro_de_Sevilla",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Musa ibn Nusair",
+      "url": "https://es.wikipedia.org/wiki/Musa_ibn_Nusair",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Mérida (España)",
+      "url": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Espa%C3%B1a)",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -230,10 +315,10 @@ window.CRONO = {
    "relato": {
     "nivel": "hecho comprobado",
     "parrafos": [
-     "Hacia el 722, en los bosques de Covadonga, un grupo de cristianos refugiados vence a un destacamento musulmán. Su jefe, Pelayo, probablemente un noble godo, es nombrado rey, con corte en Cangas de Onís. En el otro extremo, diez años después, los francos de Carlos Martel frenan en Poitiers el avance musulmán. Entre ambos queda una península que durante siete siglos tendrá dos mundos.",
+     "Hacia el 722, o en el 718 según otros historiadores, en Covadonga, un grupo de cristianos refugiados vence a un destacamento musulmán. Su jefe, Pelayo, probablemente un noble godo, es nombrado rey, con corte en Cangas de Onís. En el otro extremo, diez años después, los francos de Carlos Martel frenan en Poitiers el avance musulmán. Entre ambos queda una península que durante siete siglos tendrá dos mundos.",
      "En el 756 Abderramán I proclama el emirato de Córdoba, independiente del resto del islam. Los francos tantean el norte: en 778 Carlomagno cruza los Pirineos llamado por gobernantes musulmanes de Zaragoza, Gerona, Barcelona y Huesca, fracasa ante Zaragoza y se retira por {{campana-roncesvalles-778|Roncesvalles}}. Su hijo Luis toma {{barcelona-franca-801|Barcelona}} en 801, tras dos años de asedio. Así nace la Marca Hispánica. En el 929 Abderramán III se proclama califa; en 985 Almanzor saquea Barcelona.",
      "El califato se rompe en 1031 en reinos de taifas que compiten en la guerra y también en el mecenazgo. Al norte, en 1037, Fernando I une León y Castilla. En 1085 los cristianos toman Toledo, y los reyes de taifas, a regañadientes, llaman a los almorávides del norte de África. Después llegan los almohades, más rigoristas. En 1212 son derrotados en las Navas de Tolosa, la batalla decisiva.",
-     "El siglo XIII es el gran avance cristiano. En 1218 Alfonso IX instituye el estudio general de {{universidad-de-salamanca-1218|Salamanca}}. En 1229 Jaime I de Aragón conquista Mallorca y después Valencia; en 1230 Fernando III une para siempre León y Castilla y ocupa el valle del Guadalquivir. Su hijo Alfonso X hace del castellano la lengua oficial del reino. Solo queda Granada, el emirato nazarí, que durará hasta 1492. La Corona de Aragón, mientras, se extiende por el Mediterráneo: Baleares, Sicilia, Cerdeña, Nápoles.",
+     "El siglo XIII es el gran avance cristiano. En 1218 Alfonso IX instituye el estudio general de {{universidad-de-salamanca-1218|Salamanca}}. En 1229 Jaime I de Aragón conquista Mallorca y después Valencia; en 1230 Fernando III une para siempre León y Castilla y ocupa el valle del Guadalquivir. Su hijo Alfonso X hace escribir en castellano, y no solo en latín, las grandes obras de leyes, historia y ciencia de su corte. Solo queda Granada, el emirato nazarí, que durará hasta 1492. La Corona de Aragón, mientras, se extiende por el Mediterráneo: Baleares, Sicilia, Cerdeña, Nápoles.",
      "El siglo XIV es de crisis en toda Europa: peor clima, la peste negra de 1348 y guerras civiles en todos los reinos. En Castilla, la guerra entre los partidarios de Pedro I y los de Enrique II trae una dinastía nueva, la Trastámara. En Aragón, sin heredero directo, el compromiso de Caspe de 1412 elige rey a Fernando de Antequera, un Trastámara castellano. Las dos coronas ya llevan la misma sangre; falta una boda."
     ],
     "fuentes": [
@@ -241,6 +326,41 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Covadonga",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Covadonga",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Emirato de Córdoba",
+      "url": "https://es.wikipedia.org/wiki/Emirato_de_C%C3%B3rdoba",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Fernando I de León",
+      "url": "https://es.wikipedia.org/wiki/Fernando_I_de_Le%C3%B3n",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Conquista de Valencia",
+      "url": "https://es.wikipedia.org/wiki/Conquista_de_Valencia",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Compromiso de Caspe",
+      "url": "https://es.wikipedia.org/wiki/Compromiso_de_Caspe",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Universidad de Salamanca",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Salamanca",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Historia del idioma español",
+      "url": "https://es.wikipedia.org/wiki/Historia_del_idioma_espa%C3%B1ol",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -264,9 +384,9 @@ window.CRONO = {
     "nivel": "hecho comprobado",
     "parrafos": [
      "En 1469 Isabel, aspirante al trono de Castilla, se casa con Fernando, heredero de Aragón. Nada está asegurado: en 1474 muere Enrique IV de Castilla y empieza una guerra por la corona entre los partidarios de Isabel y los de Juana, llamada la Beltraneja, casada con el rey de Portugal. Si hubiera ganado Juana, Castilla se habría unido a Portugal. Gana Isabel, y en 1479 las dos coronas tienen los mismos reyes, aunque cada una conserva sus leyes e instituciones.",
-     "El mismo 1478 en que la Corona emprende la conquista de las islas Canarias que faltaban empieza a funcionar la {{inquisicion-espanola|Inquisición}}. En 1479 el tratado de Alcazobas reparte el Atlántico con Portugal. Desde 1482 los reyes hacen la {{guerra-de-granada-1482|guerra de Granada}}, y el 2 de enero de 1492 Boabdil entrega las llaves de la ciudad.",
+     "El mismo 1478 en que la Corona emprende la conquista de las islas Canarias que faltaban el papa autoriza la {{inquisicion-espanola|Inquisición}}; los primeros inquisidores se nombran en septiembre de 1480. En 1479 el tratado de Alcazobas reparte el Atlántico con Portugal. Desde 1482 los reyes hacen la {{guerra-de-granada-1482|guerra de Granada}}, y el 2 de enero de 1492 Boabdil entrega las llaves de la ciudad.",
      "1492 es el año de todo. Con el Edicto de Granada, los reyes {{expulsion-de-los-judios-de-espana-1492|expulsan a los judíos}} de Castilla y Aragón. Nebrija publica su Gramática de la lengua castellana. Y una expedición de tres barcos al mando de Cristóbal Colón, pagada por la Corona, llega el 12 de octubre a una isla llamada Guanahani.",
-     "Al año siguiente el papa Alejandro VI, con la bula {{inter-caetera-1493|Inter caetera}}, traza un meridiano al oeste del cual todas las tierras «halladas y por hallar» serán de Castilla y Aragón. En 1496 cae Tenerife y Canarias queda entera en Castilla. En 1503 nace en Sevilla la {{casa-de-contratacion-1503|Casa de la Contratación}} para fiscalizar el comercio con las Indias.",
+     "Al año siguiente el papa Alejandro VI, con la bula {{inter-caetera-1493|Inter caetera}}, traza un meridiano al oeste del cual todas las tierras «halladas y por hallar» serán de los reyes de Castilla y León; Aragón queda fuera. En 1496 cae Tenerife y Canarias queda entera en Castilla. En 1503 nace en Sevilla la {{casa-de-contratacion-1503|Casa de la Contratación}} para fiscalizar el comercio con las Indias.",
      "Debajo de la gloria corre la lana. Desde comienzos del siglo XV la lana merina castellana es la materia prima de los tejidos de Flandes, y los mercaderes castellanos llevan a Europa letras de cambio y seguros marítimos. En 1516 la herencia de Castilla y Aragón pasa a un joven nacido en Gante: Carlos de Habsburgo."
     ],
     "fuentes": [
@@ -274,6 +394,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): primeros inquisidores (27-9-1480)",
+      "url": "https://historia-hispanica.rah.es/hechos/1444531-1480-27-ix",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Inquisición española",
+      "url": "https://es.wikipedia.org/wiki/Inquisici%C3%B3n_espa%C3%B1ola",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Bulas Alejandrinas",
+      "url": "https://es.wikipedia.org/wiki/Bulas_Alejandrinas",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Conquista de las islas Canarias",
+      "url": "https://es.wikipedia.org/wiki/Conquista_de_las_islas_Canarias",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerra de sucesión castellana",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_castellana",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -299,7 +444,7 @@ window.CRONO = {
      "En 1516 {{carlos-v|Carlos}}, nacido en Gante, empieza a reinar en España; en 1519 es elegido emperador del Sacro Imperio. Castilla no lo recibe bien: entre 1520 y 1522 las ciudades se alzan en la {{guerra-de-las-comunidades-de-castilla-1520|guerra de las Comunidades}}. El 23 de abril de 1521 las tropas imperiales, con la alta nobleza, las derrotan en Villalar. Al día siguiente decapitan a Padilla, Bravo y Maldonado.",
      "Ese mismo año, en el sitio de Pamplona, cae herido un soldado vasco, {{ignacio-de-loyola|Ignacio de Loyola}}; en 1534 fundará con sus compañeros la Compañía de Jesús. Al otro lado del mar, {{hernan-cortes|Hernán Cortés}} derrota entre 1519 y 1521 al imperio azteca. En 1522 el rey ordena que los barcos a Indias viajen en convoy: es la {{flota-de-indias-1522|Flota de Indias}}, que durará más de dos siglos y medio.",
      "Llega la plata. En 1545 aparece el {{cerro-rico-de-potosi-1545|Cerro Rico de Potosí}}, con las vetas más importantes del mundo. En Salamanca, desde la cátedra que Francisco de Vitoria ocupa en 1526, la {{escuela-de-salamanca|Escuela de Salamanca}} discute qué son el valor, la moneda y los precios. En 1555 y 1556 Carlos abdica; muere en Yuste en 1558.",
-     "Su hijo {{felipe-ii|Felipe II}} reina desde 1556. Fija la corte en Madrid y entre 1563 y 1584 levanta {{monasterio-el-escorial|El Escorial}}. En 1565, cuando Urdaneta encuentra la ruta de vuelta por el Pacífico, empieza el {{galeon-de-manila-1565|Galeón de Manila}}, que une Asia con América. En 1568 se rebelan los Países Bajos: empieza la {{guerra-de-los-ochenta-anos-1568|guerra de Flandes}}. En 1580 se incorpora Portugal con su imperio.",
+     "Su hijo {{felipe-ii|Felipe II}} reina desde 1556. Fija la corte en Madrid y entre 1563 y 1584 levanta {{monasterio-el-escorial|El Escorial}}. En 1565, cuando Urdaneta encuentra la ruta de vuelta por el Pacífico, empieza el {{galeon-de-manila-1565|Galeón de Manila}}, que une Asia con América. En 1568 se rebelan los Países Bajos: empieza la {{guerra-de-los-ochenta-anos-1568|guerra de Flandes}}. En 1580 se incorpora {{union-iberica-1580|Portugal con su imperio}}.",
      "Es la mayor potencia del mundo, y vive endeudada. La Hacienda real suspende pagos en 1557, 1560, 1575 y 1596, con banqueros genoveses como principales acreedores. En 1588 la {{armada-invencible-1588|Armada}} sale contra la Inglaterra de Isabel I; los temporales la deshacen y unos 87 barcos, dos tercios, vuelven sin cumplir la misión. Felipe II muere en El Escorial el 13 de septiembre de 1598."
     ],
     "fuentes": [
@@ -307,6 +452,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Felipe II de España",
+      "url": "https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Armada Invencible",
+      "url": "https://es.wikipedia.org/wiki/Armada_Invencible",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Flota de Indias",
+      "url": "https://es.wikipedia.org/wiki/Flota_de_Indias",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Compañía de Jesús",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -340,6 +505,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Expulsión de los moriscos",
+      "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_moriscos",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Asiento de negros",
+      "url": "https://es.wikipedia.org/wiki/Asiento_de_negros",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Tratado de Aquisgrán (1668)",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Aquisgr%C3%A1n_(1668)",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerra de Devolución",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Devoluci%C3%B3n",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -376,6 +561,46 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Decretos de Nueva Planta",
+      "url": "https://es.wikipedia.org/wiki/Decretos_de_Nueva_Planta",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerra del Asiento",
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_Asiento",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Sitio de Cartagena de Indias (1741)",
+      "url": "https://es.wikipedia.org/wiki/Sitio_de_Cartagena_de_Indias_(1741)",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Motín de Esquilache",
+      "url": "https://es.wikipedia.org/wiki/Mot%C3%ADn_de_Esquilache",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Expulsión de los jesuitas de España de 1767",
+      "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_jesuitas_de_Espa%C3%B1a_de_1767",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Banco de San Carlos",
+      "url": "https://es.wikipedia.org/wiki/Banco_de_San_Carlos",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Manuel Godoy",
+      "url": "https://es.wikipedia.org/wiki/Manuel_Godoy",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Luis I de España",
+      "url": "https://es.wikipedia.org/wiki/Luis_I_de_Espa%C3%B1a",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -398,7 +623,7 @@ window.CRONO = {
    "relato": {
     "nivel": "hecho comprobado",
     "parrafos": [
-     "Aranjuez, 18 y 19 de marzo de 1808. Estalla una revuelta contra Godoy, que acaba detenido. Al día siguiente Carlos IV abdica en su hijo, que pasa a ser {{fernando-vii|Fernando VII}}. El {{motin-de-aranjuez-1808|motín}} parece popular, pero el partido del propio Fernando llevó buena parte de la iniciativa.",
+     "Aranjuez, marzo de 1808. Entre el 17 y el 18 estalla una revuelta contra Godoy, que acaba detenido. El 19 Carlos IV abdica en su hijo, que pasa a ser {{fernando-vii|Fernando VII}}. El {{motin-de-aranjuez-1808|motín}} parece popular, pero el partido del propio Fernando llevó buena parte de la iniciativa.",
      "El nuevo rey dura siete semanas. Padre e hijo viajan a Bayona a encontrarse con Napoleón. En Madrid, el 2 de mayo, cuando intentan sacar del Palacio Real al infante Francisco de Paula para llevarlo también allí, la ciudad se levanta contra las tropas francesas; Murat lo aplasta ese mismo día. El {{dos-de-mayo-1808|Dos de Mayo}} se toma como el comienzo de la guerra. El 5 y el 6 de mayo, en las {{abdicaciones-de-bayona-1808|abdicaciones de Bayona}}, Fernando y Carlos renuncian a la corona ante Napoleón, que se la da a su hermano José.",
      "Lo que sigue es la {{guerra-independencia-espanola|guerra de la Independencia}}: España, el Reino Unido y Portugal contra el Imperio francés. En julio de 1808, cerca de {{batalla-de-bailen-1808|Bailén}}, el ejército de Andalucía de Castaños, con Reding en el campo, obliga a capitular a la columna del general Dupont. Es la primera vez que un ejército napoleónico pierde en campo abierto. José I reina en Madrid; contra él gobiernan primero la Junta Suprema Central y, desde 1810, las Cortes reunidas en Cádiz.",
      "En Cádiz, el 19 de marzo de 1812, las Cortes promulgan la {{constitucion-de-cadiz-1812|Constitución}}: la soberanía pasa del rey a la Nación, hay monarquía constitucional y separación de poderes, y la ley vale también para América. Al otro lado del océano, desde 1809, las {{independencias-hispanoamericanas-1809|guerras de independencia}} enfrentan a leales a la Corona y a independentistas; durarán veinte años y acabarán con nuevos Estados.",
@@ -412,6 +637,41 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): motín de Aranjuez (17-3-1808)",
+      "url": "https://historia-hispanica.rah.es/hechos/1388291-1808-17-iii",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Motín de Aranjuez",
+      "url": "https://es.wikipedia.org/wiki/Mot%C3%ADn_de_Aranjuez",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Abdicaciones de Bayona",
+      "url": "https://es.wikipedia.org/wiki/Abdicaciones_de_Bayona",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Bailén",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Bail%C3%A9n",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Tratado de Valençay",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Valen%C3%A7ay",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Rafael del Riego",
+      "url": "https://es.wikipedia.org/wiki/Rafael_del_Riego",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Cien Mil Hijos de San Luis",
+      "url": "https://es.wikipedia.org/wiki/Cien_Mil_Hijos_de_San_Luis",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -445,6 +705,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Primera guerra carlista",
+      "url": "https://es.wikipedia.org/wiki/Primera_guerra_carlista",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Regencia de Espartero",
+      "url": "https://es.wikipedia.org/wiki/Regencia_de_Espartero",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Segunda guerra carlista",
+      "url": "https://es.wikipedia.org/wiki/Segunda_guerra_carlista",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Vicalvarada",
+      "url": "https://es.wikipedia.org/wiki/Vicalvarada",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Tratado de Wad-Ras",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Wad-Ras",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -478,6 +763,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Grito de Yara",
+      "url": "https://es.wikipedia.org/wiki/Grito_de_Yara",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Amadeo I de España",
+      "url": "https://es.wikipedia.org/wiki/Amadeo_I_de_Espa%C3%B1a",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Tercera guerra carlista",
+      "url": "https://es.wikipedia.org/wiki/Tercera_guerra_carlista",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Primera República Española",
+      "url": "https://es.wikipedia.org/wiki/Primera_Rep%C3%BAblica_Espa%C3%B1ola",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Pronunciamiento de Sagunto",
+      "url": "https://es.wikipedia.org/wiki/Pronunciamiento_de_Sagunto",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -501,16 +811,51 @@ window.CRONO = {
     "nivel": "hecho comprobado",
     "parrafos": [
      "Isabel II había abdicado en 1870 en su hijo, y en el invierno de 1874 a 1875 el ejército jura lealtad al nuevo rey, Alfonso XII. El hombre de la {{restauracion-borbonica-en-espana-1874|Restauración}} es Antonio Cánovas del Castillo, nombrado jefe del gobierno la víspera de Año Nuevo de 1874. El 30 de junio de 1876 se promulga una Constitución nueva, y ese año acaba la guerra carlista.",
-     "Cánovas monta un sistema de turno: los conservadores, con él, y los liberales, con Práxedes Mateo Sagasta, se alternan en el gobierno. En Cuba, la Paz de Zanjón cierra la guerra de los Diez Años, y la abolición de la esclavitud en las colonias es uno de sus resultados. En 1885 Alfonso XII muere de tuberculosis; empieza la regencia de María Cristina de Habsburgo, a la espera de Alfonso XIII. En 1897 asesinan a Cánovas.",
-     "El 15 de febrero de 1898 el acorazado estadounidense {{hundimiento-del-maine-1898|Maine}} estalla en el puerto de La Habana, con unos 260 muertos. La prensa de Hearst y de Pulitzer culpa a España; la causa sigue discutida. De abril a agosto Estados Unidos hace la {{guerra-hispano-estadounidense-1898|guerra}}: España pierde Cuba, y Puerto Rico, Filipinas y Guam pasan a Estados Unidos por 20 millones de dólares. En 1899 vende a Alemania las islas que le quedaban en el Pacífico. Es el «Desastre», y de él sale la generación del 98.",
+     "Cánovas monta un sistema de turno: los conservadores, con él, y los liberales, con Práxedes Mateo Sagasta, se alternan en el gobierno. En Cuba, la Paz de Zanjón cierra la guerra de los Diez Años, y la abolición de la esclavitud, completa en Cuba en 1886, es uno de sus resultados. En 1885 Alfonso XII muere de tuberculosis; empieza la regencia de María Cristina de Habsburgo, a la espera de Alfonso XIII. En 1897 asesinan a Cánovas.",
+     "El 15 de febrero de 1898 el acorazado estadounidense {{hundimiento-del-maine-1898|Maine}} estalla en el puerto de La Habana, con unos 260 muertos. La prensa de Hearst y de Pulitzer culpa a España; la causa sigue discutida. De abril a agosto Estados Unidos hace la {{guerra-hispano-estadounidense-1898|guerra}}: España pierde Cuba, y Puerto Rico, Guam y Filipinas pasan a Estados Unidos, que paga por Filipinas 20 millones de dólares. En 1899 vende a Alemania las islas que le quedaban en el Pacífico. Es el «Desastre», y de él sale la generación del 98.",
      "El siglo XX empieza con fuerzas nuevas. En 1910 los sindicatos anarquistas fundan la CNT. En la Primera Guerra Mundial España es neutral y vende material a los dos bandos, lo que trae una burbuja económica. Después llegan la guerra del Rif, la gripe de 1918 y la crisis de posguerra. Desde 1917 el sistema de Cánovas se descompone; en 1921 nace el Partido Comunista. En 1928, en Madrid, Josemaría Escrivá funda el {{opus-dei|Opus Dei}}.",
-     "El 13 de septiembre de 1923 el capitán general de Cataluña, Miguel Primo de Rivera, da un golpe de Estado con el apoyo de casi todo el ejército y del rey: empieza la {{dictadura-primo-de-rivera|dictadura}}. Dimite el 28 de enero de 1930. En agosto de ese año toda la oposición se une en el Pacto de San Sebastián, y los gobiernos de la «dictablanda» del general Berenguer solo alargan la agonía. En abril de 1931 hay elecciones municipales."
+     "El 13 de septiembre de 1923 el capitán general de Cataluña, Miguel Primo de Rivera, da un golpe de Estado con el apoyo de casi todo el ejército y del rey: empieza la {{dictadura-primo-de-rivera|dictadura}}. Dimite el 28 de enero de 1930. En agosto de ese año casi todos los partidos republicanos se unen en el Pacto de San Sebastián, al que en octubre se suman los socialistas, y los gobiernos de la «dictablanda» del general Berenguer solo alargan la agonía. En abril de 1931 hay elecciones municipales."
     ],
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Constitución española de 1876",
+      "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1876",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Abolición de la esclavitud en España",
+      "url": "https://es.wikipedia.org/wiki/Abolici%C3%B3n_de_la_esclavitud_en_Espa%C3%B1a",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Tratado de París (1898)",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1898)",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Tratado germano-español (1899)",
+      "url": "https://es.wikipedia.org/wiki/Tratado_germano-espa%C3%B1ol_(1899)",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Miguel Primo de Rivera",
+      "url": "https://es.wikipedia.org/wiki/Miguel_Primo_de_Rivera",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Pacto de San Sebastián",
+      "url": "https://es.wikipedia.org/wiki/Pacto_de_San_Sebasti%C3%A1n",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Partido Comunista de España",
+      "url": "https://es.wikipedia.org/wiki/Partido_Comunista_de_Espa%C3%B1a",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -535,7 +880,7 @@ window.CRONO = {
     "parrafos": [
      "Las elecciones municipales de abril de 1931 las ganan los republicanos en las ciudades. El 14 de abril se proclama la {{segunda-republica-espanola-1931|República}} en Madrid, Barcelona y otras capitales, sin derramar sangre. El conde de Romanones aconseja al rey que se vaya; cuando el general Sanjurjo, jefe de la Guardia Civil, le hace saber que sus hombres no lucharán por la monarquía, Alfonso XIII se marcha al exilio.",
      "En diciembre de 1931 se aprueba una Constitución. Gobierna Azaña, en un primer bienio de reformas. En 1932 el general Sanjurjo se subleva en Sevilla; se aprueban la ley de reforma agraria y el Estatuto de Autonomía de Cataluña, con Francesc Macià al frente de la Generalidad. En 1933 hay una insurrección anarquista y se funda la Falange.",
-     "En noviembre de 1933 gana el centro derecha y gobierna Lerroux con el apoyo de la CEDA. En 1934 estalla la Revolución de Asturias y se rompe la relación con la Generalidad de Cataluña. La represión en Asturias la dirige un general llamado Francisco Franco.",
+     "En noviembre de 1933 gana el centro derecha y gobierna Lerroux con el apoyo de la CEDA. En 1934 estalla la Revolución de Asturias y se rompe la relación con la Generalidad de Cataluña. Las operaciones militares en Asturias las dirige desde Madrid un general llamado Francisco Franco.",
      "El 16 de febrero de 1936 gana las elecciones el Frente Popular, la coalición de izquierdas. Cinco meses después, parte del ejército se levanta contra el gobierno."
     ],
     "fuentes": [
@@ -543,6 +888,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Elecciones municipales de España de 1931",
+      "url": "https://es.wikipedia.org/wiki/Elecciones_municipales_de_Espa%C3%B1a_de_1931",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): José Sanjurjo",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Sanjurjo",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Estatuto de autonomía de Cataluña de 1932",
+      "url": "https://es.wikipedia.org/wiki/Estatuto_de_autonom%C3%ADa_de_Catalu%C3%B1a_de_1932",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Falange Española",
+      "url": "https://es.wikipedia.org/wiki/Falange_Espa%C3%B1ola",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Revolución de Asturias de 1934",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Asturias_de_1934",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -565,17 +935,52 @@ window.CRONO = {
    "relato": {
     "nivel": "hecho comprobado",
     "parrafos": [
-     "El 17 de julio de 1936 parte de las fuerzas armadas se alza contra el gobierno de la República. El golpe triunfa solo a medias. {{francisco-franco|Franco}} pasa el ejército de África a la península con un puente aéreo, con ayuda de la Alemania nazi y la Italia fascista, mientras el general Mola baja desde el norte. Pero Madrid, Barcelona, Valencia, Málaga y el País Vasco resisten, y el golpe se convierte en una {{guerra-civil-espanola|guerra civil}}.",
+     "El 17 de julio de 1936 parte de las fuerzas armadas se alza contra el gobierno de la República. El golpe triunfa solo a medias. {{francisco-franco|Franco}} pasa el ejército de África a la península con un puente aéreo, con ayuda de la Alemania nazi y la Italia fascista, mientras el general Mola baja desde el norte. Pero Madrid, Barcelona, Valencia, Málaga, Vizcaya y Guipúzcoa resisten, y el golpe se convierte en una {{guerra-civil-espanola|guerra civil}}.",
      "Pronto el sur y el oeste son de los sublevados, que tienen la tropa más profesional. Los dos bandos reciben ayuda de fuera: los sublevados, de Alemania, Italia y el Portugal de la dictadura; la República, de la Unión Soviética, del México de Lázaro Cárdenas y de las Brigadas Internacionales.",
-     "El asedio del Alcázar de Toledo es un punto de inflexión en los primeros meses. En noviembre de 1936 Madrid aguanta el asalto, y en 1937 la República frena las ofensivas del Jarama y de Guadalajara. Ese año la Legión Cóndor alemana bombardea Guernica, el ataque aéreo contra civiles más cruel de la guerra. A finales de 1937 los sublevados ocupan el norte, y poco después se hunde el frente de Aragón.",
+     "El asedio del Alcázar de Toledo es un punto de inflexión en los primeros meses. En noviembre de 1936 Madrid aguanta el asalto, y en 1937 la República frena las ofensivas del Jarama y de Guadalajara. Ese año la Legión Cóndor alemana bombardea Guernica, con entre 126 y 2.000 muertos según la estimación. En octubre los sublevados acaban de ocupar el norte, y en la primavera de 1938 se hunde el frente de Aragón. En marzo de ese año la aviación italiana bombardea Barcelona: entre 880 y 1.300 muertos.",
      "La batalla del Ebro, entre julio y noviembre de 1938, es el último intento de la República por darle la vuelta. A comienzos de 1939 cae Barcelona; en marzo, Madrid. El 1 de abril termina la guerra.",
-     "Ha costado entre 300.000 y un millón de vidas. Los dos bandos asesinaron y fusilaron sin juicio a civiles, religiosos y prisioneros. Después, miles de republicanos acaban represaliados o en campos de concentración, y muchos otros se van al exilio."
+     "Ha costado entre 380.000 y 735.000 vidas, según el historiador que haga la cuenta. Los dos bandos asesinaron y fusilaron sin juicio a civiles, religiosos y prisioneros. Después, miles de republicanos acaban represaliados o en campos de concentración, y muchos otros se van al exilio."
     ],
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado en España de julio de 1936",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Espa%C3%B1a_de_julio_de_1936",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Bombardeo de Guernica",
+      "url": "https://es.wikipedia.org/wiki/Bombardeo_de_Guernica",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Bombardeos aéreos de Barcelona en marzo de 1938",
+      "url": "https://es.wikipedia.org/wiki/Bombardeos_a%C3%A9reos_de_Barcelona_en_marzo_de_1938",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Ofensiva del Norte",
+      "url": "https://es.wikipedia.org/wiki/Ofensiva_del_Norte",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Ofensiva de Cataluña",
+      "url": "https://es.wikipedia.org/wiki/Ofensiva_de_Catalu%C3%B1a",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Víctimas de la guerra civil española",
+      "url": "https://es.wikipedia.org/wiki/V%C3%ADctimas_de_la_guerra_civil_espa%C3%B1ola",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Ofensiva de Aragón",
+      "url": "https://es.wikipedia.org/wiki/Ofensiva_de_Arag%C3%B3n",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -598,9 +1003,9 @@ window.CRONO = {
    "relato": {
     "nivel": "hecho comprobado",
     "parrafos": [
-     "Desde abril de 1939 {{francisco-franco|Francisco Franco}} es jefe del Estado, y lo será hasta su muerte: la {{dictadura-franquista|dictadura}} se identifica tanto con él que se la llama también la era de Franco. Más de 400.000 presos políticos son usados como mano de obra esclava. En noviembre de 1939 una ley crea el {{csic-1939|CSIC}}, heredero material de la Junta para Ampliación de Estudios.",
-     "El régimen se da leyes: la de las Cortes en 1942, el Fuero de los Españoles en 1945, la Ley de Sucesión en 1947, el año en que se cierra el último campo de concentración, en Miranda de Ebro. España acoge a nazis como Skorzeny, que vive en Madrid desde 1950.",
-     "El aislamiento se va rompiendo: España entra en la FAO en 1950, en la Unesco en 1952, en la ONU en 1955 y en el FMI en 1958. En 1959 la visita el presidente Eisenhower. Llegan los años del llamado milagro español y nace la industria turística. Mientras, el imperio africano se deshace: Guinea Ecuatorial se independiza en 1968 e Ifni pasa a Marruecos en 1969. Ese año se cierra la verja de Gibraltar, que no se reabrirá del todo hasta 1985.",
+     "Desde abril de 1939 {{francisco-franco|Francisco Franco}} es jefe del Estado, y lo será hasta su muerte: la {{dictadura-franquista|dictadura}} se identifica tanto con él que se la llama también la era de Franco. Los vencidos son usados como mano de obra forzada: en enero de 1940 hay 92.000 prisioneros de guerra en batallones de trabajadores y 18.700 presos que redimen pena trabajando. En noviembre de 1939 una ley crea el {{csic-1939|CSIC}}, heredero material de la Junta para Ampliación de Estudios.",
+     "El régimen se da leyes: la de las Cortes en 1942, el Fuero de los Españoles en 1945, la Ley de Sucesión en 1947, el año en que se cierra el último campo de concentración, en Miranda de Ebro. España acoge a nazis como Skorzeny, que se instala en Madrid tras fugarse en 1948 de un campo de reclusión.",
+     "El aislamiento se va rompiendo: España entra en la FAO en 1951, en la Unesco en 1953, {{ingreso-de-espana-en-la-onu-1955|en la ONU en 1955}} y en el FMI en 1958. En 1959 la visita el presidente Eisenhower. Llegan los años del llamado milagro español y nace la industria turística. Mientras, el imperio africano se deshace: Guinea Ecuatorial se independiza en 1968 e Ifni pasa a Marruecos en 1969. Ese año se cierra la verja de Gibraltar, que no se reabrirá del todo hasta 1985.",
      "En 1969 Franco proclama ante las Cortes a {{juan-carlos-i|Juan Carlos de Borbón}} como su sucesor a título de rey. El 20 de diciembre de 1973 ETA asesina al presidente del gobierno, el almirante Carrero Blanco. En 1975 las últimas ejecuciones aíslan a España, y mientras el dictador agoniza, el rey de Marruecos lanza la Marcha Verde sobre el Sáhara.",
      "Franco muere el 20 de noviembre de 1975."
     ],
@@ -609,6 +1014,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "FAO: lista oficial de miembros (España, 5-4-1951)",
+      "url": "https://www.fao.org/legal/home/Membership-of-FAO/es",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Ministerio de Asuntos Exteriores: España en la Unesco (30-1-1953)",
+      "url": "https://exteriores.gob.es/RepresentacionesPermanentes/unesco/es/Organismo/Paginas/Que-es.aspx",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Otto Skorzeny",
+      "url": "https://es.wikipedia.org/wiki/Otto_Skorzeny",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Todos los Nombres: El trabajo esclavo al servicio del franquismo, de Marta Borraz (cifras del historiador Juan Carlos García Funes)",
+      "url": "https://todoslosnombres.org/wp-content/uploads/2026/03/TLN-Materiales_El-trabajo-esclavo-al-servicio-del-franquismo_Marta-Borraz.pdf",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Banco de España: conferencia de Cavalieri, 2019 (España, admitida en el FMI el 15-9-1958)",
+      "url": "https://www.bde.es/f/webbde/INF/MenuHorizontal/SobreElBanco/Conferencias/2019/CAVALIERI.pdf",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -642,6 +1072,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Acuerdo Tripartito de Madrid",
+      "url": "https://es.wikipedia.org/wiki/Acuerdo_Tripartito_de_Madrid",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Ley para la Reforma Política",
+      "url": "https://es.wikipedia.org/wiki/Ley_para_la_Reforma_Pol%C3%ADtica",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Matanza de Atocha de 1977",
+      "url": "https://es.wikipedia.org/wiki/Matanza_de_Atocha_de_1977",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Tribunal Constitucional de España",
+      "url": "https://es.wikipedia.org/wiki/Tribunal_Constitucional_de_Espa%C3%B1a",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado en España de 1981",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Espa%C3%B1a_de_1981",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -669,13 +1124,58 @@ window.CRONO = {
      "El 11 de marzo de 2004, tres días antes de las elecciones, diez bombas estallan en cuatro trenes de cercanías de Madrid: es el {{atentados-madrid-11m-2004|11M}}, el peor atentado yihadista de Europa, con entre 191 y 193 muertos según el recuento. El 14 de marzo gana el PSOE y gobierna José Luis Rodríguez Zapatero, que retira las tropas de Irak.",
      "En 2008 empieza una crisis económica grave. En 2011 el 15M llena las plazas de 58 ciudades, el Congreso reforma la Constitución para limitar el déficit y ETA anuncia el cese definitivo de su actividad armada. Gana Mariano Rajoy, y en 2012 la Unión Europea concede un rescate de hasta 100.000 millones para la banca. En junio de 2014 Juan Carlos I abdica y {{felipe-vi|Felipe VI}} es proclamado rey.",
      "El 1 de octubre de 2017 la Generalidad organiza un referéndum de independencia declarado ilegal; el 27 el Parlamento catalán declara la independencia y el Senado aprueba aplicar el artículo 155. En 2018 ETA se disuelve y Pedro Sánchez llega al gobierno con la primera moción de censura aprobada en democracia. En 2020 la pandemia trae el estado de alarma, y Juan Carlos I se marcha de España.",
-     "El 29 de octubre de 2024 una riada en la Comunidad Valenciana deja 230 muertos. El 28 de abril de 2025 un apagón deja sin luz a toda España y Portugal. El 29 de noviembre de 2026 hay {{elecciones-generales-2026|elecciones generales}} anticipadas: el PP saca 132 diputados, más 2 con UPN; el PSOE, 116; Vox, 52. Ningún partido llega a la mayoría absoluta. Al día siguiente Pedro Sánchez dimite como secretario general del PSOE. La época sigue abierta."
+     "El 29 de octubre de 2024 una riada deja 229 muertos en la provincia de Valencia, y hay más en otras provincias. El 28 de abril de 2025 un apagón deja sin luz a la España peninsular y al Portugal continental. El 29 de noviembre de 2026 hay {{elecciones-generales-2026|elecciones generales}} anticipadas: el PP saca 132 diputados, más 2 con UPN; el PSOE, 116; Vox, 52. Ningún partido llega a la mayoría absoluta. Al día siguiente Pedro Sánchez dimite como secretario general del PSOE. La época sigue abierta."
     ],
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Historia de España",
       "url": "https://es.wikipedia.org/wiki/Historia_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (es): Atentado de Hipercor",
+      "url": "https://es.wikipedia.org/wiki/Atentado_de_Hipercor",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Atentado contra la casa cuartel de Zaragoza",
+      "url": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Miguel Ángel Blanco",
+      "url": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Blanco",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Atentados del 11 de marzo de 2004",
+      "url": "https://es.wikipedia.org/wiki/Atentados_del_11_de_marzo_de_2004",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Movimiento 15-M",
+      "url": "https://es.wikipedia.org/wiki/Movimiento_15-M",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Reforma constitucional española de 2011",
+      "url": "https://es.wikipedia.org/wiki/Reforma_constitucional_espa%C3%B1ola_de_2011",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Moción de censura contra Mariano Rajoy",
+      "url": "https://es.wikipedia.org/wiki/Moci%C3%B3n_de_censura_contra_Mariano_Rajoy",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Inundaciones en España de 2024",
+      "url": "https://es.wikipedia.org/wiki/Inundaciones_en_Espa%C3%B1a_de_2024",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Apagón en la península ibérica de 2025",
+      "url": "https://es.wikipedia.org/wiki/Apag%C3%B3n_en_la_pen%C3%ADnsula_ib%C3%A9rica_de_2025",
+      "consultado": "2026-12-12"
      }
     ]
    }
@@ -11769,6 +12269,16 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Battle of Alarcos",
       "url": "https://www.britannica.com/event/Battle-of-Alarcos",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "De Re Militari: crónica de al-Himyari sobre Alarcos (traducción inglesa)",
+      "url": "https://www.deremilitari.org/RESOURCES/SOURCES/alarcos.htm",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Alarcos (1195)",
+      "url": "https://historia-hispanica.rah.es/hechos/1438655-1195-18-vii",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -11789,7 +12299,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cifras y desarrollo de la batalla no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica da el 18-7-1195; la ficha, el 19-7-1195."
+     "texto": "Cifras y desarrollo de la batalla no se leyeron. Revisado el 12-12-2026. Se mantiene el 19 de julio: la crónica de al-Himyari dice «miércoles 9 de sha‘ban», y el 19 de julio de 1195 fue miércoles (calculado). Britannica y la RAH dan el 18; según Wikipedia, ese día los almohades no aceptaron el combate."
     }
    ],
    "vista": "politica"
@@ -12063,7 +12573,7 @@ window.CRONO = {
    "resumen": "Derrota del rey visigodo Rodrigo ante las tropas omeyas de Táriq; empieza la caída del reino visigodo.",
    "segun": [],
    "oficial": {
-    "resumen": "Batalla que, según la historiografía tradicional basada en crónicas árabes de los siglos X y XI, se libró entre el 19 y el 26 de julio de 711 cerca del río Guadalete. El rey visigodo Rodrigo fue derrotado, y probablemente murió, ante las fuerzas del califato omeya mandadas por Táriq ibn Ziyad; fue el comienzo de la rápida caída del Estado visigodo, debilitado por las luchas por el trono.",
+    "resumen": "Batalla que, según la historiografía tradicional basada en crónicas árabes de los siglos X y XI, se libró entre el 19 y el 26 de julio de 711 cerca del río Guadalete; la Real Academia de la Historia la sitúa más bien junto a la laguna de la Janda. El rey visigodo Rodrigo fue derrotado, y probablemente murió, ante las fuerzas del califato omeya mandadas por Táriq ibn Ziyad; fue el comienzo de la rápida caída del Estado visigodo, debilitado por las luchas por el trono.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Batalla de Guadalete",
@@ -12074,6 +12584,11 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Roderick",
       "url": "https://www.britannica.com/biography/Roderick",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): derrota de Rodrigo (711)",
+      "url": "https://historia-hispanica.rah.es/hechos/1434113-711-19-vii",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -12099,7 +12614,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Lugar y año (711 o 712) discutidos; la fuente principal son crónicas árabes muy posteriores. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica da el 19 y el 23 de julio según la página. National Geographic Historia y la RAH sitúan el choque en la laguna de la Janda, no en el Guadalete."
+     "texto": "Lugar y año (711 o 712) discutidos; la fuente principal son crónicas árabes muy posteriores. Revisado el 12-12-2026. Lugar: la RAH ve improbable el Guadalete y la sitúa en la comarca de Medina Sidonia, junto a la laguna de la Janda y el río Barbate, aunque avisa de que el sitio exacto no es fácil de precisar. Fecha: la RAH da el 19 de julio; la tradicional es del 19 al 26."
     }
    ],
    "vista": "politica"
@@ -12388,7 +12903,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Bajas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La cronología de Britannica da el 6-11-1936 como llegada a las puertas de Madrid."
+     "texto": "Bajas no se leyeron. Revisado el 12-12-2026. Sin contradicción: el 6 de noviembre las tropas llegan a las puertas de Madrid y el Gobierno sale hacia Valencia; el asalto se ordena el 8."
     }
    ],
    "vista": "politica"
@@ -12705,7 +13220,7 @@ window.CRONO = {
    ],
    "fecha": {
     "desde": 1938,
-    "texto": "julio – noviembre de 1938",
+    "texto": "25 de julio de 1938 – 16/18 de noviembre de 1938",
     "fuente": "oficial"
    },
    "resumen": "La batalla más larga de la guerra civil; decide su final.",
@@ -12722,6 +13237,16 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Spanish Civil War",
       "url": "https://www.britannica.com/event/Spanish-Civil-War",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): inicio de la batalla del Ebro",
+      "url": "https://historia-hispanica.rah.es/hechos/1370350-1938-25-vii",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): fin de la batalla del Ebro",
+      "url": "https://historia-hispanica.rah.es/hechos/1446903-1938-17-xi",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -12747,7 +13272,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Bajas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La cronología de Britannica da el 24-7 como inicio y el 18-11 como final; la ficha dice de julio a noviembre."
+     "texto": "Bajas no se leyeron. Revisado el 12-12-2026. Inicio: el cruce del río empezó a las 00:15 del 25 de julio, lo que explica que alguna fuente diga 24. Final: 16 de noviembre según Wikipedia, 17 según la RAH y 18 según Britannica; es el fin de la retirada y no hay un día único."
     }
    ],
    "vista": "politica"
@@ -13196,6 +13721,10 @@ window.CRONO = {
     {
      "id": "isabel-ii-espana",
      "nota": "Durante su reinado."
+    },
+    {
+     "id": "desamortizacion-de-madoz-1855",
+     "nota": "Su gran ley económica."
     }
    ],
    "estado": "aprobado",
@@ -17404,6 +17933,10 @@ window.CRONO = {
     {
      "id": "casa-de-habsburgo",
      "nota": "Dinastía que reinaba en Portugal antes de 1640."
+    },
+    {
+     "id": "union-iberica-1580",
+     "nota": "Llega al trono al romper la unión con España."
     }
    ],
    "estado": "aprobado",
@@ -25942,6 +26475,16 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: National Confederation of Labour",
       "url": "https://www.britannica.com/topic/National-Confederation-of-Labour",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Gran Enciclopèdia Catalana: Confederació Nacional del Treball (en catalán)",
+      "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/confederacio-nacional-del-treball",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): congreso de Solidaridad Obrera (1910)",
+      "url": "https://historia-hispanica.rah.es/hechos/1383559-1910-30-x",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -25975,7 +26518,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel en la guerra civil no se leyó en la introducción. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica sitúa el congreso fundacional en Sevilla; la ficha y Wikipedia, en Barcelona. Sin resolver."
+     "texto": "Su papel en la guerra civil no se leyó en la introducción. Revisado el 12-12-2026. Resuelto: el congreso fue en Barcelona, del 30 de octubre al 1 de noviembre de 1910 (Gran Enciclopèdia Catalana; la RAH da las mismas fechas). Lo de Sevilla en Britannica no se sostiene."
     }
    ],
    "vista": "politica"
@@ -27008,6 +27551,11 @@ window.CRONO = {
       "titulo": "National Geographic Historia: La toma de Sevilla (1248)",
       "url": "https://historia.nationalgeographic.com.es/a/toma-sevilla-1248-asedio-por-mar-y-tierra-que-cambio-reconquista_25147",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Fernando III",
+      "url": "https://historia-hispanica.rah.es/biografias/16455-fernando-iii",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -27028,7 +27576,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es una sola frase: el asedio y el reparto de la ciudad no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no da el día de la rendición (23-11-1248)."
+     "texto": "La introducción es una sola frase: el asedio y el reparto de la ciudad no se leyeron. Revisado el 12-12-2026. Confirmado por la RAH: capituló el 23 de noviembre de 1248; Fernando III entró el 22 de diciembre."
     }
    ],
    "vista": "politica"
@@ -27045,13 +27593,13 @@ window.CRONO = {
    ],
    "fecha": {
     "desde": 1085,
-    "texto": "6 de mayo de 1085",
+    "texto": "rendición, 6 de mayo de 1085; entrada de Alfonso VI, 25 de mayo de 1085",
     "fuente": "oficial"
    },
    "resumen": "Alfonso VI toma Toledo a la taifa de al-Qádir.",
    "segun": [],
    "oficial": {
-    "resumen": "Toma de Toledo por el reino de León el 6 de mayo de 1085, bajo Alfonso VI, que desalojó definitivamente a las fuerzas del emir al-Qádir, de la taifa de Toledo.",
+    "resumen": "Toma de Toledo por el reino de León en mayo de 1085 (rendición el día 6; entrada del rey el 25), bajo Alfonso VI, que desalojó definitivamente a las fuerzas del emir al-Qádir, de la taifa de Toledo.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Conquista de Toledo (1085)",
@@ -27062,6 +27610,16 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Siege of Toledo (1085)",
       "url": "https://www.britannica.com/event/Siege-of-Toledo",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Ricardo Izquierdo Benito, «Alfonso VI y la toma de Toledo» (1986), Real Academia de Toledo",
+      "url": "https://www.realacademiatoledo.es/downloads/publicaciones_cont/224/44.-ricardo-izquierdo-benito-alfonso-vi-y-la-toma-de-toledo-1986.pdf",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Alfonso VI",
+      "url": "https://historia-hispanica.rah.es/biografias/904-alfonso-vi",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -27086,7 +27644,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es una sola frase: cómo se negoció la entrega y qué vino después (almorávides) no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no da el día (la ficha dice 6 de mayo; otras obras dan el 25)."
+     "texto": "La introducción es una sola frase: cómo se negoció la entrega y qué vino después (almorávides) no se leyó. Revisado el 12-12-2026. Las dos fechas valen: según las fuentes árabes la ciudad se rindió el 6 de mayo, y según las cristianas el rey entró el 25. Menéndez Pidal las concilia así (lo recoge Izquierdo Benito). La RAH da el 25 como rendición."
     }
    ],
    "vista": "politica"
@@ -28348,7 +28906,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fecha exacta de aprobación y contenido no están en la introducción leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: El Congreso da su vigencia hasta 1873; la ficha la alarga hasta diciembre de 1874."
+     "texto": "Fecha exacta de aprobación y contenido no están en la introducción leída. Revisado el 12-12-2026. Sin contradicción de fondo: desde febrero de 1873, con la República, solo rigió el Título I, y fue abolida en diciembre de 1874. Contar hasta 1873 o hasta 1874 depende de eso. Leída entera la página del Congreso, no da fecha de fin."
     }
    ],
    "vista": "politica"
@@ -30158,6 +30716,11 @@ window.CRONO = {
       "titulo": "Congreso de los Diputados: Reinado de Alfonso XIII (1902-1923)",
       "url": "https://www.congreso.es/es/cem/reyalfonsoxiii",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Asamblea de Parlamentarios (1917)",
+      "url": "https://historia-hispanica.rah.es/hechos/1383735-1917-19-vii",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -30182,7 +30745,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cómo se resolvió cada desafío no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Solo cubre la huelga: la Asamblea de Parlamentarios y las Juntas de Defensa quedan sin segunda fuente. Las fuentes no coinciden en el día de la convocatoria (9 o 13 de agosto)."
+     "texto": "Cómo se resolvió cada desafío no se leyó. Revisado el 12-12-2026. La RAH confirma la Asamblea de Parlamentarios (Barcelona, 19 de julio). Los días 9 y 13 de agosto no se contradicen: el 9 paró el sindicato ferroviario de Valencia y los demás se sumaron entre el 10 y el 13. Las Juntas de Defensa siguen con una sola fuente."
     }
    ],
    "vista": "politica"
@@ -32678,6 +33241,88 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "desamortizacion-de-madoz-1855",
+   "tipo": "hecho",
+   "titulo": "La desamortización de Madoz (1855)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1855,
+    "texto": "ley del 1 de mayo de 1855; ventas hasta finales del siglo XIX",
+    "fuente": "oficial"
+   },
+   "resumen": "Ley que puso en venta los bienes de la Iglesia, del Estado y de los municipios.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ley de desamortización general del 1 de mayo de 1855, promovida por el ministro de Hacienda Pascual Madoz durante el bienio progresista. Ponía en venta los bienes de «manos muertas»: del clero, del Estado, de las órdenes militares, de la beneficencia y, sobre todo, de los municipios. Fue la de mayor volumen de ventas, y el dinero se destinó principalmente a cubrir el déficit, amortizar deuda y pagar obras públicas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Desamortización española, apartado sobre Madoz",
+      "url": "https://es.wikipedia.org/wiki/Desamortizaci%C3%B3n_espa%C3%B1ola",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Ley de Desamortización de Madoz (1-5-1855)",
+      "url": "https://historia-hispanica.rah.es/hechos/1392702-1855-1-v",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): proyecto de desamortización general (5-2-1855)",
+      "url": "https://historia-hispanica.rah.es/hechos/1442731-1855-5-ii",
+      "consultado": "2026-12-12"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "desamortizacion-espanola",
+     "nota": "Una fase del proceso general."
+    },
+    {
+     "id": "desamortizacion-de-mendizabal-1836",
+     "nota": "La anterior gran venta, de bienes de la Iglesia."
+    },
+    {
+     "id": "bienio-progresista-1854",
+     "nota": "El Gobierno que la aprueba."
+    },
+    {
+     "id": "leopoldo-odonnell",
+     "nota": "Con él se reanuda en 1858."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La ley y su aplicación",
+     "nivel": "hecho",
+     "texto": "Madoz presentó el proyecto a las Cortes el 5 de febrero de 1855. La ley es del 1 de mayo y salió en la Gaceta el día 3; la instrucción para aplicarla es del 31 de mayo. Se suspendió el 14 de octubre de 1856 y se reanudó el 2 de octubre de 1858, con O’Donnell en la presidencia. Las subastas siguieron hasta finales de siglo."
+    },
+    {
+     "titulo": "El dinero",
+     "nivel": "hecho",
+     "texto": "Según la Real Academia de la Historia, los progresistas buscaban sobre todo fondos para una hacienda en déficit. Wikipedia da 7856 millones de reales ingresados entre 1855 y 1895, casi el doble que con Mendizábal, y 198 523 fincas rústicas y 27 442 urbanas vendidas hasta 1867. De todo lo desamortizado calcula un 50 % municipal, un 35 % de la Iglesia y un 15 % de beneficencia."
+    },
+    {
+     "titulo": "Quién ganó y quién perdió",
+     "nivel": "hecho",
+     "texto": "Las parcelas pequeñas las compraron vecinos de la zona; las grandes, gente más rica que solía vivir en ciudades. En el sur latifundista reforzó la gran propiedad. Muchos campesinos perdieron la leña y los pastos de los comunales, lo que empujó la emigración. Son conclusiones para el conjunto de las desamortizaciones, apoyadas en parte en los trabajos de Richard Herr."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las cifras de ventas y de ingresos, y los efectos sobre los campesinos, salen solo de Wikipedia. No se sabe por estas fuentes quiénes fueron los grandes compradores ni qué parte del dinero fue a cada destino."
+    }
+   ],
+   "vista": "economia"
+  },
+  {
    "id": "desamortizacion-de-mendizabal-1836",
    "tipo": "hecho",
    "titulo": "La desamortización de Mendizábal (1836-1837)",
@@ -32719,6 +33364,10 @@ window.CRONO = {
     {
      "id": "desamortizacion-espanola",
      "nota": "El proceso completo."
+    },
+    {
+     "id": "desamortizacion-de-madoz-1855",
+     "nota": "La siguiente gran venta, que suma los bienes municipales."
     }
    ],
    "estado": "aprobado",
@@ -32783,6 +33432,10 @@ window.CRONO = {
     {
      "id": "bienio-progresista-1854",
      "nota": "Etapa progresista."
+    },
+    {
+     "id": "desamortizacion-de-madoz-1855",
+     "nota": "La de mayor volumen de ventas (1855)."
     }
    ],
    "estado": "aprobado",
@@ -32801,7 +33454,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quién compró las tierras y qué pasó con los campesinos que usaban los comunales no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: La fecha de cierre (1924) no está en la segunda fuente."
+     "texto": "Quién compró las tierras y qué pasó con los campesinos que usaban los comunales no se leyó. Revisado el 12-12-2026. El cierre en 1924 corresponde al Estatuto Municipal de Calvo Sotelo, que derogó las leyes sobre los bienes de los pueblos. Sigue solo con la primera fuente."
     }
    ],
    "vista": "economia"
@@ -33502,6 +34155,10 @@ window.CRONO = {
     {
      "id": "falange-espanola",
      "nota": "Partido del régimen."
+    },
+    {
+     "id": "ingreso-de-espana-en-la-onu-1955",
+     "nota": "Admitida en la ONU en 1955."
     }
    ],
    "estado": "aprobado",
@@ -39160,7 +39817,7 @@ window.CRONO = {
   {
    "id": "eta",
    "tipo": "hecho",
-   "titulo": "ETA (1958-2018)",
+   "titulo": "ETA (1959-2018)",
    "carril": "politica-economia",
    "naturaleza": "conflictos-belicos",
    "temas": [],
@@ -39168,15 +39825,15 @@ window.CRONO = {
     "espana"
    ],
    "fecha": {
-    "desde": 1958,
+    "desde": 1959,
     "hasta": 2018,
-    "texto": "fundada en 1958; cese armado el 20-10-2011; disuelta el 3-5-2018",
+    "texto": "fundada en julio de 1959; cese armado el 20-10-2011; disuelta el 3-5-2018",
     "fuente": "oficial"
    },
    "resumen": "Organización terrorista nacionalista vasca; mató a 864 personas.",
    "segun": [],
    "oficial": {
-    "resumen": "Euskadi Ta Askatasuna (ETA) fue una organización terrorista nacionalista vasca, independentista y socialista, fundada en 1958 por miembros de Ekin, escindida de las juventudes del PNV. Desde finales de los sesenta usó el asesinato, el secuestro y la extorsión; se le atribuyen 864 asesinatos, entre ellos 22 niños. Anunció el fin de la violencia en 2011, entregó las armas en 2017 y se disolvió el 3 de mayo de 2018.",
+    "resumen": "Euskadi Ta Askatasuna (ETA) fue una organización terrorista nacionalista vasca, independentista y socialista, fundada en 1959 (hay quien da diciembre de 1958) por miembros de Ekin, escindida de las juventudes del PNV. Desde finales de los sesenta usó el asesinato, el secuestro y la extorsión; se le atribuyen 864 asesinatos, entre ellos 22 niños. Anunció el fin de la violencia en 2011, entregó las armas en 2017 y se disolvió el 3 de mayo de 2018.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Euskadi Ta Askatasuna",
@@ -39187,6 +39844,16 @@ window.CRONO = {
       "titulo": "Ministerio del Interior: El terrorismo en España (unidad didáctica)",
       "url": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/ayudas-y-subvenciones/ayudas-a-victimas-de-actos-terroristas/unidades-didacticas-en-castellano/UD1_Terrorismo_en_Espana_ALUMNOS.pdf",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Santiago de Pablo, «Julio de 1959: el nacimiento de ETA» (2019), resumen en Arovite",
+      "url": "https://www.arovite.com/es/?p=11326",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): fundación de ETA (1959)",
+      "url": "https://historia-hispanica.rah.es/hechos/1390935-1959-31-vi",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -39217,7 +39884,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Financiación total (la fuente da una cifra parcial) y las negociaciones con los Gobiernos no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica da 1959 como año de fundación."
+     "texto": "Financiación total (la fuente da una cifra parcial) y las negociaciones con los Gobiernos no se leyeron. Revisado el 12-12-2026. La fundación fue en julio de 1959, según el artículo del historiador Santiago de Pablo (2019; leído solo el resumen), que rechaza la fecha de diciembre de 1958 como un adelanto posterior por motivos ideológicos. La RAH también da 1959. La ficha decía 1958, como Wikipedia; corregida."
     }
    ],
    "vista": "politica"
@@ -50282,6 +50949,11 @@ window.CRONO = {
       "titulo": "Real Academia de la Historia (DB~e): Quinto Sertorio",
       "url": "https://dbe.rah.es/biografias/8209/quinto-sertorio",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): regreso de Sertorio (80 a. C.)",
+      "url": "https://historia-hispanica.rah.es/hechos/1443041-80-a-c",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -50302,7 +50974,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es breve: el papel de los pueblos hispanos y la muerte de Sertorio no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente sitúa la vuelta de Sertorio a Hispania en el 80 a. C.; el inicio en el 82 a. C. queda solo con la primera fuente."
+     "texto": "La introducción es breve: el papel de los pueblos hispanos y la muerte de Sertorio no se leyeron. Revisado el 12-12-2026. Depende de dónde se empiece a contar. Según la RAH, Sertorio recibe el mando en Hispania en el 83 a. C., es expulsado en el 81 y vuelve en el 80. El 82 a. C. como inicio queda solo con la primera fuente."
     }
    ],
    "vista": "politica"
@@ -50636,6 +51308,11 @@ window.CRONO = {
       "titulo": "National Geographic Historia: Las guerras cántabras",
       "url": "https://historia.nationalgeographic.com.es/a/guerras-cantabras-ultima-resistencia-hispana-ante-imperio-romano_25452",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Estatilio Tauro (29 a. C.)",
+      "url": "https://historia-hispanica.rah.es/hechos/1443134-29-a-c",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -50657,7 +51334,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Campañas y bajas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no da el 29 a. C. como inicio."
+     "texto": "Campañas y bajas no se leyeron. Revisado el 12-12-2026. Confirmado por la RAH: Estatilio Tauro combate a cántabros, vacceos y astures en el 29 a. C. Augusto dio la guerra por terminada en el 24 a. C., pero siguieron los combates."
     }
    ],
    "vista": "politica"
@@ -54943,6 +55620,93 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "ingreso-de-espana-en-la-onu-1955",
+   "tipo": "hecho",
+   "titulo": "El ingreso de España en la ONU (1955)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1955,
+    "texto": "14 de diciembre de 1955",
+    "fuente": "oficial"
+   },
+   "resumen": "La Asamblea General admite a la España de Franco; fin del aislamiento diplomático.",
+   "segun": [],
+   "oficial": {
+    "resumen": "España fue admitida en las Naciones Unidas el 14 de diciembre de 1955, por la resolución 995 (X) de la Asamblea General sobre admisión de nuevos miembros. Había quedado excluida al final de la Segunda Guerra Mundial, y en 1946 la ONU condenó el régimen de Franco; esa condena se retiró en 1950. El ingreso supuso el reconocimiento internacional definitivo de la España franquista.",
+    "fuentes": [
+     {
+      "titulo": "Biblioteca Digital de la ONU: resolución 995 (X), admisión de nuevos miembros",
+      "url": "https://digitallibrary.un.org/record/209584?ln=en",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Centro Regional de Información de la ONU: Historia de la ONU en España",
+      "url": "https://unric.org/es/historia-de-la-onu-en-espana/",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Ministerio de Asuntos Exteriores: Representación de España ante la ONU, historia",
+      "url": "https://exteriores.gob.es/RepresentacionesPermanentes/onu/es/Representacion/Paginas/Historia-.aspx",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): ingreso de España en la ONU (1955)",
+      "url": "https://historia-hispanica.rah.es/hechos/1390702-1955-15-xii",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): retirada de la condena de 1946 (1950)",
+      "url": "https://historia-hispanica.rah.es/hechos/1371223-1950-4-xi",
+      "consultado": "2026-12-12"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "onu",
+     "nota": "La organización."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "El régimen que es admitido."
+    },
+    {
+     "id": "francisco-franco",
+     "nota": "Jefe del Estado."
+    },
+    {
+     "id": "pactos-de-madrid-1953",
+     "nota": "El paso anterior para salir del aislamiento."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El camino",
+     "nivel": "hecho",
+     "texto": "El 4 de noviembre de 1950 la Asamblea retiró la condena de 1946, con el voto de Estados Unidos y de la mayoría de los países latinoamericanos y árabes; votaron en contra el bloque soviético, México, Israel y Uruguay. En enero de 1955 la ONU invitó a España a enviar un observador, y el 27 de septiembre España pidió el ingreso."
+    },
+    {
+     "titulo": "La votación",
+     "nivel": "hecho",
+     "texto": "El Consejo de Seguridad recomendó la admisión de los nuevos miembros por 8 votos y 3 abstenciones: Bélgica, China y Estados Unidos. En la Asamblea, España tuvo 55 votos a favor y dos abstenciones, México y Bélgica. El primer embajador fue José Félix de Lequerica, antiguo ministro de Asuntos Exteriores."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La RAH fecha el ingreso el 15 de diciembre; aquí se sigue el 14, que es la fecha de la propia resolución y la que da el Ministerio. Los 55 votos salen solo de la RAH. No se ha leído por qué se abstuvo Estados Unidos en el Consejo, ni cómo se negoció la entrada conjunta de los nuevos miembros."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
    "id": "inquisicion-espanola",
    "tipo": "hecho",
    "titulo": "Inquisición española",
@@ -55496,10 +56260,10 @@ window.CRONO = {
     "texto": "4-5-1493 (probablemente redactada en junio)",
     "fuente": "oficial"
    },
-   "resumen": "Bula de Alejandro VI que fija un meridiano: al oeste, las tierras halladas y por hallar son de Castilla y Aragón.",
+   "resumen": "Bula de Alejandro VI que fija un meridiano: al oeste, las tierras halladas y por hallar son de los reyes de Castilla y León.",
    "segun": [],
    "oficial": {
-    "resumen": "La bula menor Inter caetera II fue otorgada por Alejandro VI en 1493 a favor de Fernando e Isabel. Lleva fecha del 4 de mayo, aunque se cree redactada en junio. Coincide en gran parte con el breve Inter caetera del 3 de mayo, probablemente juzgado insuficiente por los Reyes Católicos. Su novedad fue definir un meridiano al oeste del cual todas las tierras «halladas y por hallar» pertenecerían a Castilla y Aragón (el breve solo daba las descubiertas por castellanos). No menciona a Portugal.",
+    "resumen": "La bula menor Inter caetera II fue otorgada por Alejandro VI en 1493 a favor de Fernando e Isabel. Lleva fecha del 4 de mayo, aunque se cree redactada en junio. Coincide en gran parte con el breve Inter caetera del 3 de mayo, probablemente juzgado insuficiente por los Reyes Católicos. Su novedad fue definir un meridiano al oeste del cual todas las tierras «halladas y por hallar» pertenecerían a los reyes de Castilla y León, no a Aragón (el breve solo daba las descubiertas por castellanos). No menciona a Portugal.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Bula menor Inter caetera de 1493",
@@ -55510,6 +56274,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Inter caetera",
       "url": "https://en.wikipedia.org/wiki/Inter_caetera",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Bulas Alejandrinas",
+      "url": "https://es.wikipedia.org/wiki/Bulas_Alejandrinas",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -55531,7 +56300,7 @@ window.CRONO = {
     {
      "titulo": "Qué pasó",
      "nivel": "hecho",
-     "texto": "La bula menor, fechada el 4 de mayo y quizá redactada en junio, concedió a Castilla y Aragón las tierras halladas y por hallar al oeste de un meridiano a 100 leguas. En 1494 Castilla y Portugal firmaron Tordesillas, con la línea a 370 leguas al oeste de Cabo Verde, sin mencionar las bulas."
+     "texto": "La bula menor, fechada el 4 de mayo y quizá redactada en junio, concedió a los reyes de Castilla y León las tierras halladas y por hallar al oeste de un meridiano a 100 leguas. En 1494 Castilla y Portugal firmaron Tordesillas, con la línea a 370 leguas al oeste de Cabo Verde, sin mencionar las bulas."
     },
     {
      "titulo": "Seguir el dinero",
@@ -64774,6 +65543,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Motín de Aranjuez",
       "url": "https://es.wikipedia.org/wiki/Mot%C3%ADn_de_Aranjuez",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): motín de Aranjuez",
+      "url": "https://historia-hispanica.rah.es/hechos/1388291-1808-17-iii",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -64817,7 +65591,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Carlos IV dijo después que su abdicación fue forzada. No se leyeron de forma literal las consecuencias ni el debate historiográfico. Una sola fuente."
+     "texto": "Carlos IV dijo después que su abdicación fue forzada. No se leyeron de forma literal las consecuencias ni el debate historiográfico. La RAH fecha el motín el 17 de marzo y Wikipedia, el 18 y el 19: estalló en la madrugada del 17 al 18. Las dos dan la abdicación el 19."
     }
    ],
    "vista": "politica"
@@ -68931,6 +69705,10 @@ window.CRONO = {
     {
      "id": "declaracion-derechos-humanos",
      "nota": ""
+    },
+    {
+     "id": "ingreso-de-espana-en-la-onu-1955",
+     "nota": "España ingresa en 1955."
     }
    ],
    "estado": "borrador",
@@ -71398,6 +72176,16 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Pact of San Sebastián",
       "url": "https://www.britannica.com/topic/Pact-of-San-Sebastian",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Pacto de San Sebastián",
+      "url": "https://historia-hispanica.rah.es/hechos/1384191-1930-17-viii",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Cuadernos de Historia Contemporánea (UCM), artículo sobre el Pacto de San Sebastián",
+      "url": "https://revistas.ucm.es/index.php/CHCO/article/download/53681/49168/102248",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -71422,7 +72210,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Asistentes y acuerdos concretos no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: El Congreso de los Diputados fecha la firma del pacto el 27 de agosto."
+     "texto": "Asistentes y acuerdos concretos no se leyeron. Revisado el 12-12-2026. Resuelto: fue el 17 de agosto, según la RAH, la Gran Enciclopèdia Catalana y un artículo de la revista de Historia Contemporánea de la Universidad Complutense. El 27 del Congreso parece una errata (opinión de Nexus)."
     }
    ],
    "vista": "politica"
@@ -71603,6 +72391,11 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Pacte de Famille",
       "url": "https://www.britannica.com/event/Pacte-de-Famille",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Tercer Pacto de Familia (1761)",
+      "url": "https://historia-hispanica.rah.es/hechos/1386258-1761-15-viii",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -71627,7 +72420,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fechas de cada pacto y guerras en que desembocaron no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: El final en 1789 no está en la segunda fuente."
+     "texto": "Fechas de cada pacto y guerras en que desembocaron no se leyeron. Revisado el 12-12-2026. La RAH confirma el tercer pacto (15 de agosto de 1761). El final en 1789, por la Revolución francesa, sigue solo con la primera fuente."
     }
    ],
    "vista": "politica"
@@ -71797,13 +72590,13 @@ window.CRONO = {
    ],
    "fecha": {
     "desde": 1953,
-    "texto": "23 de septiembre de 1953",
+    "texto": "26 de septiembre de 1953",
     "fuente": "oficial"
    },
    "resumen": "Bases militares de EE. UU. en España a cambio de ayuda; fin del aislamiento de Franco.",
    "segun": [],
    "oficial": {
-    "resumen": "Tres acuerdos ejecutivos firmados en Madrid el 23 de septiembre de 1953 entre Estados Unidos y la España de Franco: se instalarían cinco bases militares estadounidenses a cambio de ayuda económica y militar. Junto con el concordato con la Iglesia de un mes antes, integraron al régimen en el bloque occidental tras su aislamiento por su vínculo con el Eje.",
+    "resumen": "Tres acuerdos ejecutivos firmados en Madrid el 26 de septiembre de 1953 entre Estados Unidos y la España de Franco: se instalarían cinco bases militares estadounidenses a cambio de ayuda económica y militar. Junto con el concordato con la Iglesia de un mes antes, integraron al régimen en el bloque occidental tras su aislamiento por su vínculo con el Eje.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Pactos de Madrid de 1953",
@@ -71814,6 +72607,16 @@ window.CRONO = {
       "titulo": "National Geographic Historia: ¿Por qué hay bases militares de EE. UU. en España?",
       "url": "https://historia.nationalgeographic.com.es/a/por-que-hay-bases-militares-eeuu-espana_23967",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Avalon Project (Yale): Military Facilities in Spain, texto del acuerdo del 26-9-1953 (en inglés)",
+      "url": "https://avalon.law.yale.edu/20th_century/sp1953.asp",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Departamento de Estado de EE. UU. (FRUS 1952-1954, vol. VI, doc. 907; en inglés)",
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54v06p2/d907",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -71830,6 +72633,10 @@ window.CRONO = {
     {
      "id": "otan-1949",
      "nota": "El bloque occidental."
+    },
+    {
+     "id": "ingreso-de-espana-en-la-onu-1955",
+     "nota": "Dos años después, España entra en la ONU."
     }
    ],
    "estado": "aprobado",
@@ -71838,7 +72645,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cláusulas secretas y cuantía de la «ayuda americana» no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Algunos documentos del Departamento de Estado de EE. UU. (FRUS) hablan de acuerdos del 26-9-1953."
+     "texto": "Cláusulas secretas y cuantía de la «ayuda americana» no se leyeron. Revisado el 12-12-2026. La firma fue el 26 de septiembre de 1953: lo dice el propio texto del acuerdo defensivo («26th day of September, 1953») y lo confirma el Departamento de Estado de EE. UU. La ficha decía 23, como Wikipedia; corregida."
     }
    ],
    "vista": "politica"
@@ -73045,6 +73852,11 @@ window.CRONO = {
       "titulo": "Congreso de los Diputados: Cronología constitucional, año 1977",
       "url": "https://app.congreso.es/consti/constitucion/cronologia/cronologia.jsp?anio=1977",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): fundación del PCE",
+      "url": "https://historia-hispanica.rah.es/hechos/1383865-1921-14-xi",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -73077,7 +73889,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel en la guerra civil no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: El día de fundación (14-11-1921) no está en la segunda fuente."
+     "texto": "Su papel en la guerra civil no se leyó. Revisado el 12-12-2026. Confirmado por la RAH: 14 de noviembre de 1921, por la fusión del Partido Comunista Español y el Partido Comunista Obrero Español."
     }
    ],
    "vista": "politica"
@@ -78347,6 +79159,11 @@ window.CRONO = {
       "titulo": "National Geographic Historia: La guerra de las Alpujarras",
       "url": "https://historia.nationalgeographic.com.es/a/guerra-alpujarras-gran-revuelta-moriscos-andalucia_18396",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): expulsión de los moriscos de Granada (1570)",
+      "url": "https://historia-hispanica.rah.es/hechos/1378064-1570-28-x",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -78376,7 +79193,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La represión y las cifras de muertos no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Las fuentes no coinciden en el final: 1570 (Britannica) o 1571."
+     "texto": "La represión y las cifras de muertos no se leyeron. Revisado el 12-12-2026. Sin contradicción de fondo: la expulsión de los moriscos se decretó a finales de octubre de 1570 y quedaron partidas sueltas; por eso unos cierran en 1570 y otros en la primavera de 1571."
     }
    ],
    "vista": "religion"
@@ -86685,6 +87502,11 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Tragic Week of 1909",
       "url": "https://www.britannica.com/topic/Tragic-Week-of-1909",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): fin de la Semana Trágica",
+      "url": "https://historia-hispanica.rah.es/hechos/1431335-1909-2-viii",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -86705,7 +87527,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quema de conventos, cifras de muertos y la ejecución de Ferrer i Guàrdia no están en la introducción leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: National Geographic Historia da del 26-7 al 1-8; la ficha dice hasta el 2-8."
+     "texto": "Quema de conventos, cifras de muertos y la ejecución de Ferrer i Guàrdia no están en la introducción leída. Revisado el 12-12-2026. Resuelto: la RAH da del 26 de julio al 2 de agosto. El 1 de agosto terminan los disturbios; el lunes 2 se vuelve al trabajo."
     }
    ],
    "vista": "politica"
@@ -88638,6 +89460,11 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Pau Claris",
       "url": "https://www.britannica.com/biography/Pau-Claris",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): rendición de Barcelona (1652)",
+      "url": "https://historia-hispanica.rah.es/hechos/1382172-1652-11-x",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -88654,6 +89481,10 @@ window.CRONO = {
     {
      "id": "paz-de-los-pirineos-1659",
      "nota": "Cierra el conflicto."
+    },
+    {
+     "id": "union-iberica-1580",
+     "nota": "Portugal se rebela en diciembre del mismo año."
     }
    ],
    "estado": "aprobado",
@@ -88667,7 +89498,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La alianza con Francia y la fase de 1641-1652 no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: El año 1652 no está en la segunda fuente."
+     "texto": "La alianza con Francia y la fase de 1641-1652 no se leyeron. Revisado el 12-12-2026. Confirmado por la RAH: Barcelona se rindió el 11 de octubre de 1652, tras quince meses de sitio."
     }
    ],
    "vista": "politica"
@@ -88837,6 +89668,11 @@ window.CRONO = {
       "titulo": "Real Academia de la Historia (DB~e): Miguel Pérez Cordón",
       "url": "https://dbe.rah.es/biografias/51593/miguel-perez-cordon",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Casas Viejas (1933)",
+      "url": "https://historia-hispanica.rah.es/hechos/1369582-1933-11-i-12-i",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -88862,7 +89698,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quién dio las órdenes de la represión no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Fuente parcial: no detalla el asalto ni el papel de la Guardia de Asalto."
+     "texto": "Quién dio las órdenes de la represión no se leyó. Revisado el 12-12-2026. La RAH confirma las fechas (11 y 12 de enero) y habla de veinticinco muertos por la represión; Wikipedia cuenta 26. El mando de la Guardia de Asalto (capitán Manuel Rojas) queda solo con Wikipedia."
     }
    ],
    "vista": "politica"
@@ -89996,13 +90832,13 @@ window.CRONO = {
    ],
    "fecha": {
     "desde": 589,
-    "texto": "8 de mayo de 589 (apertura)",
+    "texto": "mayo de 589 (apertura el 4 o el 8, según la fuente)",
     "fuente": "oficial"
    },
    "resumen": "Recaredo abjura del arrianismo y el reino visigodo pasa oficialmente al catolicismo.",
    "segun": [],
    "oficial": {
-    "resumen": "Concilio convocado por el rey visigodo Recaredo y organizado por Leandro de Sevilla y Eutropio de Valencia, abierto en Toledo el 8 de mayo de 589. En él el reino visigodo dejó oficialmente el arrianismo y adoptó el catolicismo, la religión de los hispanorromanos; Recaredo hizo profesión de fe católica y condenó a Arrio.",
+    "resumen": "Concilio convocado por el rey visigodo Recaredo y organizado por Leandro de Sevilla y Eutropio de Valencia, abierto en Toledo en mayo de 589 (el 4 o el 8, según la fuente). En él el reino visigodo dejó oficialmente el arrianismo y adoptó el catolicismo, la religión de los hispanorromanos; Recaredo hizo profesión de fe católica y condenó a Arrio.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): III Concilio de Toledo",
@@ -90013,6 +90849,11 @@ window.CRONO = {
       "titulo": "Real Academia de la Historia (DB~e): Badón",
       "url": "https://dbe.rah.es/biografias/43378/badon",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): III Concilio de Toledo (589)",
+      "url": "https://historia-hispanica.rah.es/hechos/1434005-589-4-v",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -90039,7 +90880,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las actas del concilio y el papel de Leandro no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da otras fechas de apertura: 4-5-589 (entrada de Badón) y 9-5-589 (entrada de Gaudencio); la ficha dice 8-5-589."
+     "texto": "Las actas del concilio y el papel de Leandro no se leyeron. Revisado el 12-12-2026. La RAH da el 4 de mayo en dos sitios (la biografía de la reina Badón y su cronología); Wikipedia, el 8. Puede que una sea la apertura y otra la sesión solemne, pero no se ha encontrado una fuente que lo diga. La ficha da las dos fechas."
     }
    ],
    "vista": "religion"
@@ -94626,6 +95467,107 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Consta que con Yuri Moscú subió de rango. Gengis Kan había muerto en 1227; en lo leído nada permite identificar a los dos."
+    }
+   ],
+   "vista": "politica"
+  },
+  {
+   "id": "union-iberica-1580",
+   "tipo": "hecho",
+   "titulo": "Portugal unido a la Monarquía de España (1580-1640)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1580,
+    "hasta": 1640,
+    "texto": "1580 – 1 de diciembre de 1640 (independencia reconocida el 13-2-1668)",
+    "fuente": "oficial"
+   },
+   "resumen": "Sesenta años con el mismo rey para España y Portugal, cada reino con sus leyes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Periodo en que Portugal y los demás dominios de la Monarquía de España tuvieron el mismo rey: Felipe II, Felipe III y Felipe IV. Empezó con la crisis sucesoria portuguesa de 1580 y se formalizó en las Cortes de Tomar (16-4-1581), donde Felipe II juró respetar las leyes y privilegios del reino. Terminó con la rebelión del 1 de diciembre de 1640, que proclamó rey al duque de Braganza; España reconoció la independencia en el tratado de Lisboa (1668).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Portugal bajo la casa de Austria",
+      "url": "https://es.wikipedia.org/wiki/Portugal_bajo_la_Casa_de_Austria",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Felipe II, jurado rey de Portugal en Tomar (1581)",
+      "url": "https://historia-hispanica.rah.es/hechos/1440494-1581-16-iv",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): derrota del prior de Crato en Alcântara (1580)",
+      "url": "https://historia-hispanica.rah.es/hechos/1440484-1580-30-viii",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): rebelión de Portugal (1640)",
+      "url": "https://historia-hispanica.rah.es/hechos/1381812-1640-1-xii",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): tratado de Lisboa (1668)",
+      "url": "https://historia-hispanica.rah.es/hechos/1382513-1668-13-ii",
+      "consultado": "2026-12-12"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-ii",
+     "nota": "Primer rey de la unión, jurado en Tomar."
+    },
+    {
+     "id": "felipe-iii",
+     "nota": "Segundo rey de la unión."
+    },
+    {
+     "id": "felipe-iv",
+     "nota": "Rey cuando Portugal se separa."
+    },
+    {
+     "id": "conde-duque-de-olivares",
+     "nota": "Quiso usar tropas portuguesas en Cataluña."
+    },
+    {
+     "id": "sublevacion-de-cataluna-1640",
+     "nota": "La otra rebelión del mismo año."
+    },
+    {
+     "id": "casa-de-braganza",
+     "nota": "La dinastía que sale de la rebelión."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Cómo empezó",
+     "nivel": "hecho",
+     "texto": "El rey Sebastián murió sin hijos en la batalla de Alcazarquivir, y su sucesor, su tío abuelo Enrique, también murió sin descendencia. Aspiraban al trono Catalina, duquesa de Braganza; Antonio, prior de Crato, y Felipe II, los tres nietos de Manuel I. En agosto de 1580 el duque de Alba, por tierra, y el marqués de Santa Cruz, por mar, derrotaron al prior de Crato en Alcântara, junto a Lisboa. El prior resistió en la isla Terceira, en las Azores, hasta 1583."
+    },
+    {
+     "titulo": "Qué se pactó",
+     "nivel": "hecho",
+     "texto": "Portugal no se fundió con Castilla: conservó leyes, tribunales e instituciones propias, y los cargos del reino quedaban para portugueses. En Tomar, Felipe II prometió además no subir los tributos, retirar las guarniciones castellanas y favorecer el comercio entre los dos reinos. Los dominios de ambos iban de América a Asia, pasando por las factorías de África y la India."
+    },
+    {
+     "titulo": "Por qué se rompió",
+     "nivel": "hecho",
+     "texto": "Los impuestos subían, la nobleza perdía puestos y el comercio y las posesiones portuguesas sufrían los ataques de ingleses y neerlandeses, enemigos de España. Hubo revueltas en 1634 y 1637. En 1640 Olivares quiso llevar tropas portuguesas contra la sublevación de Cataluña. El 1 de diciembre un grupo de nobles depuso en Lisboa a la virreina Margarita de Mantua y mató al secretario Miguel de Vasconcelos. La guerra duró hasta 1668; Ceuta, portuguesa desde 1415, quedó bajo soberanía española."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Los motivos económicos de la ruptura y el papel de los agentes de Richelieu en Lisboa salen solo de Wikipedia. El nombre «Unión ibérica» es de los historiadores; en Portugal se habla de dinastía filipina. La RAH da el 30 de agosto para Alcântara; el día no se ha contrastado."
     }
    ],
    "vista": "politica"
@@ -99844,16 +100786,16 @@ window.CRONO = {
     "espana"
    ],
    "fecha": {
-    "desde": 1040,
+    "desde": 1047,
     "hasta": 1109,
     "aprox": true,
-    "texto": "1040/1041 – 1-7-1109",
+    "texto": "1047/1048 – 1109 (30-5 o 1-7)",
     "fuente": "oficial"
    },
    "resumen": "Rey de León y Castilla, «emperador de toda España»; conquistó Toledo.",
    "segun": [],
    "oficial": {
-    "resumen": "Alfonso VI, «el Bravo» (1040/1041 – Toledo, 1-7-1109), hijo de Fernando I, fue rey de León (1065-1072 y 1072-1109), de Galicia y de Castilla (desde 1072), y se tituló emperador de toda España. Conquistó Madrid (1079) y Toledo (1085); taifas y almorávides se aliaron y le vencieron en Sagrajas (1086), Consuegra (1097) y Uclés (1108), donde murió su heredero Sancho.",
+    "resumen": "Alfonso VI, «el Bravo» (1047/1048 – Toledo, 1109), hijo de Fernando I, fue rey de León (1065-1072 y 1072-1109), de Galicia y de Castilla (desde 1072), y se tituló emperador de toda España. Conquistó Madrid (1079) y Toledo (1085); taifas y almorávides se aliaron y le vencieron en Sagrajas (1086), Consuegra (1097) y Uclés (1108), donde murió su heredero Sancho.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Alfonso VI de León",
@@ -99861,9 +100803,9 @@ window.CRONO = {
       "consultado": "2026-12-09"
      },
      {
-      "titulo": "Real Academia de la Historia (DB~e): Alfonso VI",
-      "url": "https://dbe.rah.es/biografias/6373/alfonso-vi",
-      "consultado": "2026-12-11"
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Alfonso VI",
+      "url": "https://historia-hispanica.rah.es/biografias/904-alfonso-vi",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -99884,7 +100826,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su relación con el Cid no está en la introducción leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da otras fechas: nacimiento en 1047/1048 y muerte el 30-5-1109 (Wikipedia: 1040/1041 y 1-7-1109)."
+     "texto": "Su relación con el Cid no está en la introducción leída. Revisado el 12-12-2026. Nacimiento: la RAH explica que 1040/1041 sale de la copia de un documento interpolado, y que un cronista de Sahagún presente en su muerte le da 62 años; de ahí 1047 o 1048. Muerte: sigue abierta, el 30-5 según la RAH y el 1-7 según Wikipedia (que cita fuentes entre el 29-6 y el 1-7)."
     }
    ],
    "vista": "politica"
@@ -100308,16 +101250,16 @@ window.CRONO = {
     "espana"
    ],
    "fecha": {
-    "desde": 939,
+    "desde": 938,
     "hasta": 1002,
     "aprox": true,
-    "texto": "c. 939 – 9-8-1002",
+    "texto": "938 o 939 – 9/10-8-1002",
     "fuente": "oficial"
    },
    "resumen": "Chambelán del califa Hisham II y gobernante de hecho de al-Ándalus; famoso por sus aceifas.",
    "segun": [],
    "oficial": {
-    "resumen": "Almanzor, «el Victorioso» (c. 939 – Medinaceli, 9-8-1002), fue un militar y político andalusí. Como hayib (chambelán) del califa Hisham II desde 978 gobernó de hecho al-Ándalus, mientras el califa quedaba en un papel casi simbólico. Hizo numerosas campañas victoriosas en el Magreb y contra los reinos cristianos (las aceifas), que solo frenaron temporalmente su avance.",
+    "resumen": "Almanzor, «el Victorioso» (938 o 939 – Medinaceli, noche del 9 al 10-8-1002), fue un militar y político andalusí. Como hayib (chambelán) del califa Hisham II desde 978 gobernó de hecho al-Ándalus, mientras el califa quedaba en un papel casi simbólico. Hizo numerosas campañas victoriosas en el Magreb y contra los reinos cristianos (las aceifas), que solo frenaron temporalmente su avance.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Almanzor",
@@ -100362,7 +101304,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Pese a sus victorias apenas ganó territorio; el saqueo de Santiago y otras campañas concretas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da como nacimiento el 938 en Torrox (la ficha dice c. 939)."
+     "texto": "Pese a sus victorias apenas ganó territorio; el saqueo de Santiago y otras campañas concretas no se leyeron. Revisado el 12-12-2026. La RAH da el año 326 de la Hégira, que pasa a 938; Wikipedia, hacia 939, y admite 938 o 939. La muerte fue en la noche del 9 al 10 de agosto de 1002, según la RAH."
     }
    ],
    "vista": "politica"
@@ -101476,7 +102418,7 @@ window.CRONO = {
    "resumen": "Artífice de la Restauración y del turno de partidos; asesinado en 1897.",
    "segun": [],
    "oficial": {
-    "resumen": "Antonio Cánovas del Castillo (Málaga, 8-2-1828 – Mondragón, 8-8-1897) fue un político e historiador, principal valedor de Alfonso XII y artífice del sistema de la Restauración, que fundó y dirigió el Partido Conservador. Presidió el Consejo de Ministros seis veces, turnándose sobre todo con Sagasta; bajo su gobierno se aprobó la Constitución de 1876. Lo asesinó el anarquista Michele Angiolillo.",
+    "resumen": "Antonio Cánovas del Castillo (Málaga, 8-2-1828 – balneario de Santa Águeda, Mondragón, 8-8-1897) fue un político e historiador, principal valedor de Alfonso XII y artífice del sistema de la Restauración, que fundó y dirigió el Partido Conservador. Presidió el Consejo de Ministros seis veces, turnándose sobre todo con Sagasta; bajo su gobierno se aprobó la Constitución de 1876. Lo asesinó el anarquista Michele Angiolillo.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Antonio Cánovas del Castillo",
@@ -101529,7 +102471,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Los motivos de Angiolillo no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Mes de nacimiento sin aclarar: la entrada de la RAH da el 8-11-1828 y Wikipedia el 8-2-1828 (otra página de la RAH dice febrero). La RAH sitúa la muerte en el balneario de Santa Águeda, no en Mondragón a secas."
+     "texto": "Los motivos de Angiolillo no se leyeron. Revisado el 12-12-2026. Nacimiento: se mantiene el 8 de febrero. Una biobibliografía de la Universidad CEU (vista en el buscador; la página no se pudo abrir) detalla el nacimiento el 8 de febrero y el bautizo el día 11; la RAH encabeza su entrada con noviembre, sin explicarlo, y parece una errata (opinión de Nexus). Muerte: en el balneario de Santa Águeda, que está en Mondragón, así que no hay contradicción."
     }
    ],
    "vista": "politica"
@@ -105024,6 +105966,10 @@ window.CRONO = {
     {
      "id": "sublevacion-de-cataluna-1640",
      "nota": "Estalla durante su gobierno."
+    },
+    {
+     "id": "union-iberica-1580",
+     "nota": "Su política precipitó la rebelión de Portugal."
     }
    ],
    "estado": "aprobado",
@@ -109113,6 +110059,10 @@ window.CRONO = {
     {
      "id": "juan-de-austria",
      "nota": "Su medio hermano."
+    },
+    {
+     "id": "union-iberica-1580",
+     "nota": "Rey también de Portugal desde 1580-1581."
     }
    ],
    "estado": "aprobado",
@@ -109191,6 +110141,10 @@ window.CRONO = {
     {
      "id": "felipe-iv",
      "nota": "Su hijo y sucesor."
+    },
+    {
+     "id": "union-iberica-1580",
+     "nota": "Reinó también en Portugal."
     }
    ],
    "estado": "aprobado",
@@ -109277,6 +110231,10 @@ window.CRONO = {
     {
      "id": "carlos-ii",
      "nota": "Su hijo y sucesor."
+    },
+    {
+     "id": "union-iberica-1580",
+     "nota": "Perdió Portugal en 1640."
     }
    ],
    "estado": "aprobado",
@@ -109830,16 +110788,16 @@ window.CRONO = {
     "espana"
    ],
    "fecha": {
-    "desde": 1199,
+    "desde": 1201,
     "hasta": 1252,
     "aprox": true,
-    "texto": "1199 o 24-6-1201 – 30-5-1252",
+    "texto": "24-6-1201 (probable; otros, 1199) – 30-5-1252",
     "fuente": "oficial"
    },
    "resumen": "Une Castilla y León y conquista Córdoba, Sevilla y Jaén.",
    "segun": [],
    "oficial": {
-    "resumen": "Fernando III, «el Santo» (Peleas de Arriba, 1199 o 1201 – Sevilla, 30-5-1252), fue rey de Castilla desde 1217 y de León desde 1230, y unió de forma dinástica los dos reinos, separados desde 1157. En su reinado se conquistaron las taifas de Baeza, Córdoba y Sevilla y lo que quedaba de Badajoz; Granada quedó como feudo castellano. Fue canonizado en 1671.",
+    "resumen": "Fernando III, «el Santo» (Peleas de Arriba, probablemente 24-6-1201 – Sevilla, 30-5-1252), fue rey de Castilla desde 1217 y de León desde 1230, y unió de forma dinástica los dos reinos, separados desde 1157. En su reinado se conquistaron las taifas de Baeza, Córdoba y Sevilla y lo que quedaba de Badajoz; Granada quedó como feudo castellano. Fue canonizado en 1671.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Fernando III de Castilla",
@@ -109879,7 +110837,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Año de nacimiento dudoso (1199 o 1201). Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da el nacimiento el 24-6-1201 en Peleas de Arriba (la ficha deja 1199 o 1201)."
+     "texto": "Año de nacimiento dudoso (1199 o 1201). Revisado el 12-12-2026. La RAH, en la biografía completa, da finales de junio de 1201, probablemente el día 24. La ficha pasa a 1201; Wikipedia mantiene 1199 como alternativa."
     }
    ],
    "vista": "politica"
@@ -110807,6 +111765,10 @@ window.CRONO = {
     {
      "id": "pactos-de-madrid-1953",
      "nota": "Bases de EE. UU."
+    },
+    {
+     "id": "ingreso-de-espana-en-la-onu-1955",
+     "nota": "Su régimen entra en la ONU en 1955."
     }
    ],
    "estado": "aprobado",
@@ -118211,7 +119173,7 @@ window.CRONO = {
    "resumen": "Rey de Aragón que conquistó Mallorca y Valencia.",
    "segun": [],
    "oficial": {
-    "resumen": "Jaime I el Conquistador (Montpellier, 2-2-1208 – Valencia, 27-7-1276) fue rey de Aragón y conde de Barcelona desde 1213, rey de Mallorca desde 1229 y de Valencia desde 1238, además de señor de Montpellier y de otros feudos en Occitania.",
+    "resumen": "Jaime I el Conquistador (Montpellier, 2-2-1208 – Alzira o Valencia, según la fuente, 27-7-1276) fue rey de Aragón y conde de Barcelona desde 1213, rey de Mallorca desde 1229 y de Valencia desde 1238, además de señor de Montpellier y de otros feudos en Occitania.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Jaime I de Aragón",
@@ -118238,7 +119200,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción solo da sus títulos: las conquistas, el Llibre dels fets y el tratado de Corbeil no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH sitúa la muerte en Alzira (Valencia); la ficha dice Valencia."
+     "texto": "La introducción solo da sus títulos: las conquistas, el Llibre dels fets y el tratado de Corbeil no se leyeron. Revisado el 12-12-2026. Lugar de la muerte sin resolver: Alzira según la RAH; Valencia según el texto de Wikipedia, cuya propia tabla de datos dice Alzira. La fecha (27-7-1276) no se discute. La ficha da ahora los dos lugares."
     }
    ],
    "vista": "politica"
@@ -121155,16 +122117,16 @@ window.CRONO = {
     "espana"
    ],
    "fecha": {
-    "desde": 1545,
+    "desde": 1547,
     "hasta": 1578,
     "aprox": true,
-    "texto": "24-2-1545 o 1547 – 1-10-1578",
+    "texto": "24-2-1547 (otros, 1545) – 1-10-1578",
     "fuente": "oficial"
    },
    "resumen": "Hijo ilegítimo de Carlos V, militar y diplomático de su hermano Felipe II.",
    "segun": [],
    "oficial": {
-    "resumen": "Don Juan de Austria (Ratisbona, 24-2-1545 o 1547 – Bouge, 1-10-1578), hijo ilegítimo de Carlos V y Bárbara Blomberg, fue militar y diplomático al servicio de su medio hermano Felipe II.",
+    "resumen": "Don Juan de Austria (Ratisbona, 24-2-1547, o 1545 según otros autores – Bouge, 1-10-1578), hijo ilegítimo de Carlos V y Bárbara Blomberg, fue militar y diplomático al servicio de su medio hermano Felipe II.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Juan de Austria",
@@ -121199,7 +122161,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción de su artículo es breve: sus campañas (Alpujarras, Flandes) no se leyeron en ella. Su papel en Lepanto viene de la ficha de esa batalla. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da el nacimiento el 24-2-1547 (la ficha deja 1545 o 1547)."
+     "texto": "La introducción de su artículo es breve: sus campañas (Alpujarras, Flandes) no se leyeron en ella. Su papel en Lepanto viene de la ficha de esa batalla. Revisado el 12-12-2026. La RAH da 1547 y lo repite en su cronología; reconoce que la fecha se debatió y que varios autores siguen dando 1545. La ficha pasa a 1547 y mantiene el aviso."
     }
    ],
    "vista": "politica"
@@ -123247,6 +124209,10 @@ window.CRONO = {
     {
      "id": "ramon-maria-narvaez",
      "nota": "El otro espadón del reinado."
+    },
+    {
+     "id": "desamortizacion-de-madoz-1855",
+     "nota": "Reanudó las ventas en 1858."
     }
    ],
    "estado": "aprobado",
@@ -123399,7 +124365,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fecha de nacimiento desconocida; la ficha se dibuja por su reinado. Guerra con su hijo Hermenegildo no leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da su reinado de 571 a 586; la ficha dice desde 568 o 569 (el inicio probablemente es el de su asociación al trono con su hermano; sin comprobar)."
+     "texto": "Fecha de nacimiento desconocida; la ficha se dibuja por su reinado. Guerra con su hijo Hermenegildo no leída. Revisado el 12-12-2026. Sin contradicción: su hermano Liuva lo asoció al trono en 568 o 569 y reinó solo desde que este murió (573 según el texto de la RAH; 571 o 572 según otros). La RAH usa 571 en el encabezado y 568 en la entrada de Recaredo. Murió entre el 13 de abril y el 8 de mayo de 586."
     }
    ],
    "vista": "politica"
@@ -125904,7 +126870,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su catastro y su caída no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH recoge que Alesanco también reclama su nacimiento (hay dos partidas de bautismo)."
+     "texto": "Su catastro y su caída no se leyeron. Revisado el 12-12-2026. Resuelto a favor de Hervías: la RAH explica que la partida de Alesanco (2 de junio) se fabricó para justificar la hidalguía de la familia en ese pueblo. La de Hervías es del 25 de abril; el día 20 es la fecha más probable, no un dato de la partida."
     }
    ],
    "vista": "politica"
@@ -129352,6 +130318,11 @@ window.CRONO = {
       "titulo": "Fundación Pablo Iglesias: Pablo Iglesias, 1850-1925. Perfiles de su vida y pensamiento",
       "url": "https://fpabloiglesias.es/exposicion/pablo-iglesias-1850-1925-perfiles-de-su-vida-y-pensamiento/",
       "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Pablo Iglesias Posse",
+      "url": "https://historia-hispanica.rah.es/biografias/24077-pablo-iglesias-posse",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -129372,7 +130343,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel como diputado y en 1909 y 1917 no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Las fichas de la RAH que lo enlazan dan el nacimiento el 18-10-1850 (esta ficha, 17-10-1850). La segunda fuente solo da los años, no el día ni Ferrol."
+     "texto": "Su papel como diputado y en 1909 y 1917 no se leyó. Revisado el 12-12-2026. Se mantiene el 17 de octubre: lo dice la biografía propia de la RAH. El 18 solo sale en los listados de la misma web. La RAH confirma también Ferrol."
     }
    ],
    "vista": "politica"
@@ -130606,6 +131577,16 @@ window.CRONO = {
       "titulo": "La Moncloa: Pedro Sánchez Pérez-Castejón (biografía oficial)",
       "url": "https://www.lamoncloa.gob.es/presidente/biografia/paginas/index.aspx",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "BOE núm. 298, de 1-12-2026: Real Decreto 1084/2026, cese del presidente del Gobierno",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Diari Més (ACN), 30-11-2026: dimisión como secretario general del PSOE",
+      "url": "https://www.diarimes.com/es/actualidad/espana/261130/pedro-sanchez-anuncia-dimision-secretario-general-psoe_245095.html",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -130630,7 +131611,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Dato reciente (diciembre de 2026): el artículo se actualiza a menudo; contrastar con prensa. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no recoge las elecciones del 29-11-2026 ni la retirada: siguen como dato reciente a contrastar con prensa."
+     "texto": "Dato reciente (diciembre de 2026): el artículo se actualiza a menudo; contrastar con prensa. Revisado el 12-12-2026. Contrastado: el BOE publica su cese del 30-11-2026 «como consecuencia de la celebración de elecciones generales», en funciones hasta el relevo, y la prensa recoge su dimisión como secretario general y que no recogerá el acta de diputado."
     }
    ],
    "vista": "politica"
@@ -132460,6 +133441,11 @@ window.CRONO = {
       "titulo": "Real Academia de la Historia (DB~e): entradas de Badón y Leovigildo",
       "url": "https://dbe.rah.es/biografias/43378/badon",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Recaredo I",
+      "url": "https://historia-hispanica.rah.es/biografias/38875-recaredo-i",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -132485,7 +133471,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Ese consejo de Leovigildo es dudoso en la propia fuente («al parecer»). Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH no da en estos resultados una biografía propia de Recaredo."
+     "texto": "Ese consejo de Leovigildo es dudoso en la propia fuente («al parecer»). Revisado el 12-12-2026. La RAH sí tiene biografía propia de Recaredo: confirma el reinado (586-601) y la muerte en diciembre de 601 en Toledo, sin día, y da por desconocida la fecha de nacimiento. El año 559 y el día 21 quedan solo con Wikipedia."
     }
    ],
    "vista": "religion"
@@ -133816,13 +134802,13 @@ window.CRONO = {
     "desde": 1048,
     "hasta": 1099,
     "aprox": true,
-    "texto": "c. 1048 – 1099",
+    "texto": "c. 1048-1050 – 10-7-1099",
     "fuente": "oficial"
    },
    "resumen": "Caudillo que dominó el Levante a fines del siglo XI y se hizo señor de Valencia.",
    "segun": [],
    "oficial": {
-    "resumen": "Rodrigo Díaz de Vivar, el Cid Campeador (c. 1048 – Valencia, 1099), fue un caudillo militar que dominó con su propia mesnada el Levante peninsular a finales del siglo XI, sin depender de ningún rey. Conquistó Valencia y la tuvo como señorío independiente desde el 18 de junio de 1094 hasta su muerte; su viuda, Jimena, la mantuvo hasta 1102. Su vida inspiró el Cantar de mio Cid.",
+    "resumen": "Rodrigo Díaz de Vivar, el Cid Campeador (c. 1048-1050 – Valencia, 10-7-1099), fue un caudillo militar que dominó con su propia mesnada el Levante peninsular a finales del siglo XI, sin depender de ningún rey. Conquistó Valencia y la tuvo como señorío independiente desde junio de 1094 hasta su muerte; su viuda, Jimena, la mantuvo hasta 1102. Su vida inspiró el Cantar de mio Cid.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Rodrigo Díaz de Vivar",
@@ -133833,6 +134819,11 @@ window.CRONO = {
       "titulo": "Real Academia de la Historia (DB~e): entradas de al-Qadir y Jerónimo de Perigord",
       "url": "https://dbe.rah.es/biografias/15858/al-qadir",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Rodrigo Díaz de Vivar",
+      "url": "https://historia-hispanica.rah.es/biografias/14410-rodrigo-diaz-de-vivar",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -133863,7 +134854,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su origen familiar y su lugar de nacimiento se discuten. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH no da en estos resultados una biografía propia del Cid."
+     "texto": "Su origen familiar y su lugar de nacimiento se discuten. Revisado el 12-12-2026. La RAH sí tiene biografía propia del Cid: ninguna fuente da el lugar ni la fecha de nacimiento; propone 1048-1050 y Vivar como probable. Murió el 10-7-1099. La rendición de Valencia es el 16-6-1094 según la RAH y el 18 según la primera fuente: sin resolver."
     }
    ],
    "vista": "politica"
@@ -137358,7 +138349,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Año de nacimiento desconocido: la ficha se dibuja por sus años de lucha. Quiénes le traicionaron y por qué no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Otra entrada de la RAH (Tautalos) sitúa la muerte en el 138 a. C."
+     "texto": "Año de nacimiento desconocido: la ficha se dibuja por sus años de lucha. Quiénes le traicionaron y por qué no se leyó. Revisado el 12-12-2026. Resuelto: la biografía de Viriato en la RAH y su cronología dan el 139 a. C.; el 138 sale solo en la entrada de otro personaje. Lo asesinaron tres personas de su confianza alentadas por los romanos."
     }
    ],
    "vista": "politica"
@@ -152248,7 +153239,7 @@ window.CRONO = {
   }
  ],
  "cielo": {
-  "generado": "2026-12-01",
+  "generado": "2026-12-12",
   "metodo": "Calculado con VSOP87D (planetas), ELP2000-82B (Luna), ΔT de Espenak y Meeus, nutación y tiempo de luz: el mismo motor que usa la web. 12:00 UTC, zodiaco tropical, geocéntrico, longitudes aparentes. Rango -3000 a 3000. Plutón: tabla de JPL Horizons 1599-1890 y fórmula de Schlyter 1885-2099; en ciclos y recuentos, desde 1800. Sin Luna ni casas en las fichas: ninguna da la hora.",
   "motor": "VSOP87D-ELP2000",
   "rango": {
@@ -153757,6 +154748,123 @@ window.CRONO = {
    }
   ],
   "dias": {
+   "18-brumario-1799": {
+    "fecha": "1799-11-09",
+    "pos": {
+     "Sol": "17°Esc",
+     "Mercurio": "25°Esc",
+     "Venus": "16°Lib",
+     "Marte": "28°Lib",
+     "Júpiter": "0°Can",
+     "Saturno": "10°Leo",
+     "Urano": "25°Vir",
+     "Neptuno": "14°Esc",
+     "Plutón": "0°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "trígono",
+      "orbe": 2.1
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Ari",
+     "oposiciones": []
+    }
+   },
+   "abdicacion-de-juan-carlos-i-2014": {
+    "fecha": "2014-06-02",
+    "pos": {
+     "Sol": "11°Gem",
+     "Mercurio": "2°Can",
+     "Venus": "5°Tau",
+     "Marte": "10°Lib",
+     "Júpiter": "20°Can",
+     "Saturno": "18°Esc",
+     "Urano": "15°Ari",
+     "Neptuno": "7°Pis",
+     "Plutón": "13°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "5°Leo",
+     "oposiciones": []
+    }
+   },
+   "abdicaciones-de-bayona-1808": {
+    "fecha": "1808-05-06",
+    "pos": {
+     "Sol": "15°Tau",
+     "Mercurio": "24°Ari",
+     "Venus": "22°Ari",
+     "Marte": "12°Tau",
+     "Júpiter": "12°Pis",
+     "Saturno": "19°Esc",
+     "Urano": "2°Esc",
+     "Neptuno": "3°Sag",
+     "Plutón": "14°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 0.3
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "22°Vir",
+     "oposiciones": []
+    }
+   },
    "abolicion-de-la-esclavitud-en-brasil-1888": {
     "fecha": "1888-05-13",
     "pos": {
@@ -153847,6 +154955,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "academia-nacional-ciencias-eeuu-1863": {
+    "fecha": "1863-03-03",
+    "pos": {
+     "Sol": "12°Pis",
+     "Mercurio": "15°Acu",
+     "Venus": "2°Ari",
+     "Marte": "26°Tau",
+     "Júpiter": "26°Lib",
+     "Saturno": "3°Lib",
+     "Urano": "16°Gem",
+     "Neptuno": "2°Ari",
+     "Plutón": "9°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "17°Leo",
+     "oposiciones": []
+    }
+   },
    "acnur-1950": {
     "fecha": "1950-12-14",
     "pos": {
@@ -153910,6 +155045,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "21°Tau",
+     "oposiciones": []
+    }
+   },
+   "acta-de-union-1707": {
+    "fecha": "1707-05-01",
+    "pos": {
+     "Sol": "10°Tau",
+     "Mercurio": "17°Tau",
+     "Venus": "25°Pis",
+     "Marte": "14°Can",
+     "Júpiter": "21°Leo",
+     "Saturno": "3°Gem",
+     "Urano": "9°Leo",
+     "Neptuno": "21°Ari",
+     "Plutón": "20°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 0.7
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Tau",
      "oposiciones": []
     }
    },
@@ -154317,6 +155491,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "24°Leo",
+     "oposiciones": []
+    }
+   },
+   "asesinato-de-carrero-blanco-1973": {
+    "fecha": "1973-12-20",
+    "pos": {
+     "Sol": "28°Sag",
+     "Mercurio": "17°Sag",
+     "Venus": "7°Acu",
+     "Marte": "28°Ari",
+     "Júpiter": "11°Acu",
+     "Saturno": "1°Can",
+     "Urano": "26°Lib",
+     "Neptuno": "7°Sag",
+     "Plutón": "6°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 2.6
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.9
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Esc",
      "oposiciones": []
     }
    },
@@ -154914,6 +156127,130 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "batalla-de-alarcos-1195": {
+    "fecha": "1195-07-19",
+    "pos": {
+     "Sol": "2°Leo",
+     "Mercurio": "29°Leo",
+     "Venus": "25°Gem",
+     "Marte": "20°Can",
+     "Júpiter": "9°Can",
+     "Saturno": "13°Cap",
+     "Urano": "2°Can",
+     "Neptuno": "6°Pis"
+    },
+    "aspectos": [],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "13°Sag",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-arapiles-1812": {
+    "fecha": "1812-07-22",
+    "pos": {
+     "Sol": "29°Can",
+     "Mercurio": "15°Leo",
+     "Venus": "15°Leo",
+     "Marte": "0°Leo",
+     "Júpiter": "20°Can",
+     "Saturno": "2°Cap",
+     "Urano": "19°Esc",
+     "Neptuno": "10°Sag",
+     "Plutón": "19°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "7°Cap",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-ayacucho-1824": {
+    "fecha": "1824-12-09",
+    "pos": {
+     "Sol": "17°Sag",
+     "Mercurio": "27°Sag",
+     "Venus": "20°Cap",
+     "Marte": "27°Cap",
+     "Júpiter": "13°Leo",
+     "Saturno": "3°Gem",
+     "Urano": "14°Cap",
+     "Neptuno": "8°Cap",
+     "Plutón": "1°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "27°Can",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-bailen-1808": {
+    "fecha": "1808-07-19",
+    "pos": {
+     "Sol": "26°Can",
+     "Mercurio": "12°Leo",
+     "Venus": "22°Can",
+     "Marte": "3°Can",
+     "Júpiter": "17°Pis",
+     "Saturno": "15°Esc",
+     "Urano": "0°Esc",
+     "Neptuno": "2°Sag",
+     "Plutón": "14°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.8
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 2.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Gem",
+     "oposiciones": []
+    }
+   },
    "batalla-de-kulikovo-1380": {
     "fecha": "1380-09-08",
     "pos": {
@@ -154930,6 +156267,196 @@ window.CRONO = {
     "sin_pluton": true,
     "luna": {
      "pos": "4°Cap",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-las-navas-de-tolosa-1212": {
+    "fecha": "1212-07-16",
+    "pos": {
+     "Sol": "0°Leo",
+     "Mercurio": "28°Can",
+     "Venus": "27°Leo",
+     "Marte": "26°Can",
+     "Júpiter": "20°Esc",
+     "Saturno": "20°Leo",
+     "Urano": "17°Vir",
+     "Neptuno": "14°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 0.0
+     }
+    ],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "10°Acu",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-pavia-1525": {
+    "fecha": "1525-02-24",
+    "pos": {
+     "Sol": "15°Pis",
+     "Mercurio": "3°Ari",
+     "Venus": "5°Acu",
+     "Marte": "23°Lib",
+     "Júpiter": "13°Ari",
+     "Saturno": "23°Pis",
+     "Urano": "4°Gem",
+     "Neptuno": "10°Pis"
+    },
+    "aspectos": [],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "9°Ari",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-san-quintin-1557": {
+    "fecha": "1557-08-10",
+    "pos": {
+     "Sol": "26°Leo",
+     "Mercurio": "19°Leo",
+     "Venus": "1°Vir",
+     "Marte": "18°Esc",
+     "Júpiter": "28°Sag",
+     "Saturno": "8°Tau",
+     "Urano": "2°Esc",
+     "Neptuno": "24°Tau"
+    },
+    "aspectos": [],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "0°Pis",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-trafalgar-1805": {
+    "fecha": "1805-10-21",
+    "pos": {
+     "Sol": "27°Lib",
+     "Mercurio": "17°Lib",
+     "Venus": "5°Sag",
+     "Marte": "25°Esc",
+     "Júpiter": "6°Sag",
+     "Saturno": "20°Lib",
+     "Urano": "21°Lib",
+     "Neptuno": "26°Esc",
+     "Plutón": "8°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 1.6
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "14°Lib",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-viena-1683": {
+    "fecha": "1683-09-12",
+    "pos": {
+     "Sol": "19°Vir",
+     "Mercurio": "21°Vir",
+     "Venus": "2°Vir",
+     "Marte": "1°Sag",
+     "Júpiter": "6°Vir",
+     "Saturno": "27°Leo",
+     "Urano": "1°Tau",
+     "Neptuno": "27°Acu",
+     "Plutón": "18°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Gem",
+     "oposiciones": []
+    }
+   },
+   "batalla-de-vitoria-1813": {
+    "fecha": "1813-06-21",
+    "pos": {
+     "Sol": "29°Gem",
+     "Mercurio": "28°Gem",
+     "Venus": "7°Can",
+     "Marte": "11°Acu",
+     "Júpiter": "8°Leo",
+     "Saturno": "17°Cap",
+     "Urano": "24°Esc",
+     "Neptuno": "13°Sag",
+     "Plutón": "20°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "27°Pis",
+     "oposiciones": []
+    }
+   },
+   "batalla-del-ebro-1938": {
+    "fecha": "1938-07-25",
+    "pos": {
+     "Sol": "1°Leo",
+     "Mercurio": "28°Leo",
+     "Venus": "12°Vir",
+     "Marte": "1°Leo",
+     "Júpiter": "0°Pis",
+     "Saturno": "18°Ari",
+     "Urano": "17°Tau",
+     "Neptuno": "19°Vir",
+     "Plutón": "29°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.9
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "8°Can",
      "oposiciones": []
     }
    },
@@ -154977,6 +156504,33 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "0°Can",
+     "oposiciones": []
+    }
+   },
+   "bombardeo-de-guernica-1937": {
+    "fecha": "1937-04-26",
+    "pos": {
+     "Sol": "5°Tau",
+     "Mercurio": "23°Tau",
+     "Venus": "22°Ari",
+     "Marte": "4°Sag",
+     "Júpiter": "26°Cap",
+     "Saturno": "0°Ari",
+     "Urano": "9°Tau",
+     "Neptuno": "16°Vir",
+     "Plutón": "26°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 0.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Esc",
      "oposiciones": []
     }
    },
@@ -155477,6 +157031,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "concordato-1801": {
+    "fecha": "1801-07-15",
+    "pos": {
+     "Sol": "22°Can",
+     "Mercurio": "18°Leo",
+     "Venus": "8°Gem",
+     "Marte": "25°Leo",
+     "Júpiter": "10°Leo",
+     "Saturno": "22°Leo",
+     "Urano": "28°Vir",
+     "Neptuno": "16°Esc",
+     "Plutón": "5°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "12°Vir",
+     "oposiciones": []
+    }
+   },
    "confederacion-canadiense-1867": {
     "fecha": "1867-07-01",
     "pos": {
@@ -155514,6 +157095,56 @@ window.CRONO = {
     "luna": {
      "pos": "3°Can",
      "oposiciones": []
+    }
+   },
+   "confederacion-nacional-del-trabajo": {
+    "fecha": "1910-11-01",
+    "pos": {
+     "Sol": "8°Esc",
+     "Mercurio": "1°Esc",
+     "Venus": "1°Esc",
+     "Marte": "26°Lib",
+     "Júpiter": "27°Lib",
+     "Saturno": "2°Tau",
+     "Urano": "21°Cap",
+     "Neptuno": "21°Can",
+     "Plutón": "27°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "conjunción",
+      "orbe": 1.2
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Esc",
+     "oposiciones": [
+      {
+       "planeta": "Saturno",
+       "orbe": 0.8
+      }
+     ]
     }
    },
    "conferencia-de-bandung-1955": {
@@ -155860,6 +157491,70 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "conquista-de-toledo-1085": {
+    "fecha": "1085-05-06",
+    "pos": {
+     "Sol": "21°Tau",
+     "Mercurio": "20°Tau",
+     "Venus": "5°Ari",
+     "Marte": "20°Esc",
+     "Júpiter": "22°Pis",
+     "Saturno": "17°Ari",
+     "Urano": "14°Pis",
+     "Neptuno": "3°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     }
+    ],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "11°Vir",
+     "oposiciones": [
+      {
+       "planeta": "Urano",
+       "orbe": 2.8
+      }
+     ]
+    }
+   },
+   "constitucion-civil-del-clero": {
+    "fecha": "1790-07-12",
+    "pos": {
+     "Sol": "20°Can",
+     "Mercurio": "1°Can",
+     "Venus": "9°Gem",
+     "Marte": "25°Vir",
+     "Júpiter": "0°Vir",
+     "Saturno": "5°Ari",
+     "Urano": "8°Leo",
+     "Neptuno": "22°Lib",
+     "Plutón": "20°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.7
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "23°Can",
+     "oposiciones": []
+    }
+   },
    "constitucion-de-cadiz-1812": {
     "fecha": "1812-03-19",
     "pos": {
@@ -155887,6 +157582,99 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "constitucion-de-eeuu-1787": {
+    "fecha": "1787-09-17",
+    "pos": {
+     "Sol": "24°Vir",
+     "Mercurio": "11°Vir",
+     "Venus": "16°Vir",
+     "Marte": "2°Can",
+     "Júpiter": "25°Gem",
+     "Saturno": "23°Acu",
+     "Urano": "29°Can",
+     "Neptuno": "17°Lib",
+     "Plutón": "14°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Sag",
+     "oposiciones": []
+    }
+   },
+   "constitucion-espanola-de-1876": {
+    "fecha": "1876-06-30",
+    "pos": {
+     "Sol": "8°Can",
+     "Mercurio": "21°Gem",
+     "Venus": "29°Can",
+     "Marte": "22°Can",
+     "Júpiter": "22°Esc",
+     "Saturno": "7°Pis",
+     "Urano": "17°Leo",
+     "Neptuno": "4°Tau",
+     "Plutón": "24°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.4
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "0°Esc",
+     "oposiciones": []
+    }
+   },
+   "constitucion-espanola-de-1931": {
+    "fecha": "1931-12-09",
+    "pos": {
+     "Sol": "16°Sag",
+     "Mercurio": "5°Cap",
+     "Venus": "9°Cap",
+     "Marte": "29°Sag",
+     "Júpiter": "22°Leo",
+     "Saturno": "21°Cap",
+     "Urano": "15°Ari",
+     "Neptuno": "7°Vir",
+     "Plutón": "21°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "17°Sag",
+     "oposiciones": []
+    }
+   },
    "constitucion-espanola-de-1978": {
     "fecha": "1978-12-06",
     "pos": {
@@ -155911,6 +157699,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "7°Pis",
+     "oposiciones": []
+    }
+   },
+   "constitucion-francesa-1791": {
+    "fecha": "1791-09-03",
+    "pos": {
+     "Sol": "10°Vir",
+     "Mercurio": "7°Lib",
+     "Venus": "23°Lib",
+     "Marte": "25°Can",
+     "Júpiter": "5°Lib",
+     "Saturno": "17°Ari",
+     "Urano": "16°Leo",
+     "Neptuno": "25°Lib",
+     "Plutón": "20°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Esc",
      "oposiciones": []
     }
    },
@@ -155977,6 +157804,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "29°Sag",
+     "oposiciones": []
+    }
+   },
+   "convencion-nacional": {
+    "fecha": "1792-09-20",
+    "pos": {
+     "Sol": "28°Vir",
+     "Mercurio": "21°Vir",
+     "Venus": "10°Lib",
+     "Marte": "24°Esc",
+     "Júpiter": "2°Esc",
+     "Saturno": "0°Tau",
+     "Urano": "21°Leo",
+     "Neptuno": "28°Lib",
+     "Plutón": "21°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 1.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.5
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 0.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "18°Esc",
      "oposiciones": []
     }
    },
@@ -156333,6 +158199,87 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "declaracion-de-derechos-1789": {
+    "fecha": "1789-08-26",
+    "pos": {
+     "Sol": "3°Vir",
+     "Mercurio": "1°Vir",
+     "Venus": "27°Vir",
+     "Marte": "6°Can",
+     "Júpiter": "16°Leo",
+     "Saturno": "21°Pis",
+     "Urano": "6°Leo",
+     "Neptuno": "21°Lib",
+     "Plutón": "17°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Esc",
+     "oposiciones": []
+    }
+   },
+   "declaracion-de-independencia-eeuu-1776": {
+    "fecha": "1776-07-04",
+    "pos": {
+     "Sol": "12°Can",
+     "Mercurio": "24°Can",
+     "Venus": "2°Can",
+     "Marte": "21°Gem",
+     "Júpiter": "5°Can",
+     "Saturno": "14°Lib",
+     "Urano": "8°Gem",
+     "Neptuno": "22°Vir",
+     "Plutón": "27°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Acu",
+     "oposiciones": []
+    }
+   },
+   "declaracion-de-indulgencia-1687": {
+    "fecha": "1687-04-04",
+    "pos": {
+     "Sol": "14°Ari",
+     "Mercurio": "27°Ari",
+     "Venus": "29°Ari",
+     "Marte": "13°Cap",
+     "Júpiter": "24°Sag",
+     "Saturno": "8°Lib",
+     "Urano": "12°Tau",
+     "Neptuno": "7°Pis",
+     "Plutón": "20°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Cap",
+     "oposiciones": []
+    }
+   },
    "declaracion-derechos-humanos": {
     "fecha": "1948-12-10",
     "pos": {
@@ -156405,6 +158352,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "decretos-de-nueva-planta-1707": {
+    "fecha": "1707-06-29",
+    "pos": {
+     "Sol": "6°Can",
+     "Mercurio": "2°Can",
+     "Venus": "2°Gem",
+     "Marte": "18°Leo",
+     "Júpiter": "28°Leo",
+     "Saturno": "11°Gem",
+     "Urano": "11°Leo",
+     "Neptuno": "23°Ari",
+     "Plutón": "21°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 0.1
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Can",
+     "oposiciones": []
+    }
+   },
    "derogacion-de-la-ley-glass-steagall-1999": {
     "fecha": "1999-11-12",
     "pos": {
@@ -156429,6 +158415,77 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "6°Cap",
+     "oposiciones": []
+    }
+   },
+   "desamortizacion-de-madoz-1855": {
+    "fecha": "1855-05-01",
+    "pos": {
+     "Sol": "10°Tau",
+     "Mercurio": "27°Ari",
+     "Venus": "13°Gem",
+     "Marte": "5°Tau",
+     "Júpiter": "28°Acu",
+     "Saturno": "14°Gem",
+     "Urano": "16°Tau",
+     "Neptuno": "17°Pis",
+     "Plutón": "3°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.4
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Esc",
+     "oposiciones": [
+      {
+       "planeta": "Plutón",
+       "orbe": 1.0
+      }
+     ]
+    }
+   },
+   "desastre-de-annual-1921": {
+    "fecha": "1921-08-09",
+    "pos": {
+     "Sol": "16°Leo",
+     "Mercurio": "2°Leo",
+     "Venus": "4°Can",
+     "Marte": "3°Leo",
+     "Júpiter": "20°Vir",
+     "Saturno": "22°Vir",
+     "Urano": "8°Pis",
+     "Neptuno": "13°Leo",
+     "Plutón": "9°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 2.8
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Esc",
      "oposiciones": []
     }
    },
@@ -156721,6 +158778,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "dos-de-mayo-1808": {
+    "fecha": "1808-05-02",
+    "pos": {
+     "Sol": "11°Tau",
+     "Mercurio": "18°Ari",
+     "Venus": "17°Ari",
+     "Marte": "9°Tau",
+     "Júpiter": "11°Pis",
+     "Saturno": "19°Esc",
+     "Urano": "2°Esc",
+     "Neptuno": "3°Sag",
+     "Plutón": "14°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 2.6
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "27°Can",
+     "oposiciones": []
+    }
+   },
    "dum-diversas-1452": {
     "fecha": "1452-06-18",
     "pos": {
@@ -156837,6 +158927,182 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "eclipse-1919-eddington": {
+    "fecha": "1919-05-29",
+    "pos": {
+     "Sol": "7°Gem",
+     "Mercurio": "22°Tau",
+     "Venus": "19°Can",
+     "Marte": "2°Gem",
+     "Júpiter": "15°Can",
+     "Saturno": "22°Leo",
+     "Urano": "1°Pis",
+     "Neptuno": "6°Leo",
+     "Plutón": "5°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "6°Gem",
+     "oposiciones": []
+    }
+   },
+   "edicto-de-restitucion-1629": {
+    "fecha": "1629-03-06",
+    "pos": {
+     "Sol": "16°Pis",
+     "Mercurio": "19°Pis",
+     "Venus": "13°Acu",
+     "Marte": "11°Acu",
+     "Júpiter": "28°Cap",
+     "Saturno": "22°Lib",
+     "Urano": "8°Vir",
+     "Neptuno": "1°Esc",
+     "Plutón": "19°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "6°Leo",
+     "oposiciones": []
+    }
+   },
+   "edicto-de-tolerancia-1781": {
+    "fecha": "1781-10-13",
+    "pos": {
+     "Sol": "20°Lib",
+     "Mercurio": "4°Esc",
+     "Venus": "25°Esc",
+     "Marte": "4°Acu",
+     "Júpiter": "28°Esc",
+     "Saturno": "15°Sag",
+     "Urano": "2°Can",
+     "Neptuno": "6°Lib",
+     "Plutón": "4°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.5
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 0.2
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "26°Leo",
+     "oposiciones": []
+    }
+   },
+   "elecciones-generales-1936": {
+    "fecha": "1936-03-01",
+    "pos": {
+     "Sol": "10°Pis",
+     "Mercurio": "14°Acu",
+     "Venus": "10°Acu",
+     "Marte": "6°Ari",
+     "Júpiter": "22°Sag",
+     "Saturno": "12°Pis",
+     "Urano": "2°Tau",
+     "Neptuno": "15°Vir",
+     "Plutón": "25°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 3.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Gem",
+     "oposiciones": [
+      {
+       "planeta": "Júpiter",
+       "orbe": 2.3
+      }
+     ]
+    }
+   },
+   "elecciones-generales-1977": {
+    "fecha": "1977-06-15",
+    "pos": {
+     "Sol": "24°Gem",
+     "Mercurio": "8°Gem",
+     "Venus": "8°Tau",
+     "Marte": "6°Tau",
+     "Júpiter": "16°Gem",
+     "Saturno": "13°Leo",
+     "Urano": "8°Esc",
+     "Neptuno": "14°Sag",
+     "Plutón": "11°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 2.8
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.0
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "10°Gem",
+     "oposiciones": []
+    }
+   },
    "elecciones-generales-2026": {
     "fecha": "2026-10-05",
     "pos": {
@@ -156891,6 +159157,26 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "7°Leo",
+     "oposiciones": []
+    }
+   },
+   "elecciones-municipales-1931": {
+    "fecha": "1931-04-12",
+    "pos": {
+     "Sol": "21°Ari",
+     "Mercurio": "10°Tau",
+     "Venus": "13°Pis",
+     "Marte": "3°Leo",
+     "Júpiter": "12°Can",
+     "Saturno": "22°Cap",
+     "Urano": "15°Ari",
+     "Neptuno": "3°Vir",
+     "Plutón": "18°Can"
+    },
+    "aspectos": [],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Acu",
      "oposiciones": []
     }
    },
@@ -157177,6 +159463,94 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "expedicion-magallanes-elcano": {
+    "fecha": "1519-09-20",
+    "pos": {
+     "Sol": "6°Lib",
+     "Mercurio": "24°Lib",
+     "Venus": "20°Esc",
+     "Marte": "25°Lib",
+     "Júpiter": "26°Lib",
+     "Saturno": "15°Cap",
+     "Urano": "16°Tau",
+     "Neptuno": "26°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "conjunción",
+      "orbe": 1.0
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.2
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "28°Leo",
+     "oposiciones": [
+      {
+       "planeta": "Neptuno",
+       "orbe": 2.1
+      }
+     ]
+    }
+   },
+   "expo-92-sevilla": {
+    "fecha": "1992-10-12",
+    "pos": {
+     "Sol": "19°Lib",
+     "Mercurio": "7°Esc",
+     "Venus": "21°Esc",
+     "Marte": "15°Can",
+     "Júpiter": "0°Lib",
+     "Saturno": "11°Acu",
+     "Urano": "14°Cap",
+     "Neptuno": "16°Cap",
+     "Plutón": "21°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.3
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.7
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "28°Ari",
+     "oposiciones": []
+    }
+   },
    "expulsion-jesuitas-1767": {
     "fecha": "1767-01-29",
     "pos": {
@@ -157227,6 +159601,45 @@ window.CRONO = {
     "sin_pluton": true,
     "luna": {
      "pos": "5°Can",
+     "oposiciones": []
+    }
+   },
+   "falange-espanola": {
+    "fecha": "1933-10-29",
+    "pos": {
+     "Sol": "5°Esc",
+     "Mercurio": "29°Esc",
+     "Venus": "20°Sag",
+     "Marte": "14°Sag",
+     "Júpiter": "10°Lib",
+     "Saturno": "9°Acu",
+     "Urano": "24°Ari",
+     "Neptuno": "11°Vir",
+     "Plutón": "24°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 0.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "20°Pis",
      "oposiciones": []
     }
    },
@@ -157452,6 +159865,66 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "golpe-de-estado-julio-1936": {
+    "fecha": "1936-07-18",
+    "pos": {
+     "Sol": "25°Can",
+     "Mercurio": "19°Can",
+     "Venus": "0°Leo",
+     "Marte": "15°Can",
+     "Júpiter": "15°Sag",
+     "Saturno": "22°Pis",
+     "Urano": "9°Tau",
+     "Neptuno": "14°Vir",
+     "Plutón": "26°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.7
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "23°Can",
+     "oposiciones": []
+    }
+   },
+   "golpe-de-pavia-1874": {
+    "fecha": "1874-01-03",
+    "pos": {
+     "Sol": "13°Cap",
+     "Mercurio": "25°Sag",
+     "Venus": "0°Cap",
+     "Marte": "1°Pis",
+     "Júpiter": "1°Lib",
+     "Saturno": "2°Acu",
+     "Urano": "9°Leo",
+     "Neptuno": "25°Ari",
+     "Plutón": "19°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Can",
+     "oposiciones": []
+    }
+   },
    "golpe-del-23-f-1981": {
     "fecha": "1981-02-23",
     "pos": {
@@ -157483,6 +159956,44 @@ window.CRONO = {
     "luna": {
      "pos": "26°Lib",
      "oposiciones": []
+    }
+   },
+   "gran-logia-de-inglaterra-1717": {
+    "fecha": "1717-06-24",
+    "pos": {
+     "Sol": "2°Can",
+     "Mercurio": "21°Can",
+     "Venus": "3°Can",
+     "Marte": "16°Sag",
+     "Júpiter": "10°Can",
+     "Saturno": "12°Lib",
+     "Urano": "26°Vir",
+     "Neptuno": "15°Tau",
+     "Plutón": "10°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 2.2
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "9°Cap",
+     "oposiciones": [
+      {
+       "planeta": "Júpiter",
+       "orbe": 0.9
+      }
+     ]
     }
    },
    "guerra-austro-prusiana-1866": {
@@ -158461,6 +160972,147 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "ingreso-de-espana-en-la-onu-1955": {
+    "fecha": "1955-12-14",
+    "pos": {
+     "Sol": "21°Sag",
+     "Mercurio": "27°Sag",
+     "Venus": "17°Cap",
+     "Marte": "10°Esc",
+     "Júpiter": "1°Vir",
+     "Saturno": "27°Esc",
+     "Urano": "1°Leo",
+     "Neptuno": "29°Lib",
+     "Plutón": "28°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.9
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.5
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.0
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "23°Sag",
+     "oposiciones": []
+    }
+   },
+   "institucion-smithsonian-1846": {
+    "fecha": "1846-08-10",
+    "pos": {
+     "Sol": "17°Leo",
+     "Mercurio": "10°Vir",
+     "Venus": "15°Can",
+     "Marte": "27°Leo",
+     "Júpiter": "11°Gem",
+     "Saturno": "28°Acu",
+     "Urano": "14°Ari",
+     "Neptuno": "27°Acu",
+     "Plutón": "25°Ari"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 0.7
+     },
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.6
+     },
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 2.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 1.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "3°Ari",
+     "oposiciones": []
+    }
+   },
+   "instituto-pasteur-1887": {
+    "fecha": "1887-06-04",
+    "pos": {
+     "Sol": "13°Gem",
+     "Mercurio": "23°Gem",
+     "Venus": "25°Can",
+     "Marte": "3°Gem",
+     "Júpiter": "26°Lib",
+     "Saturno": "20°Can",
+     "Urano": "8°Lib",
+     "Neptuno": "28°Tau",
+     "Plutón": "3°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 0.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Esc",
+     "oposiciones": []
+    }
+   },
    "inter-caetera-1493": {
     "fecha": "1493-05-04",
     "pos": {
@@ -158550,6 +161202,45 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "25°Tau",
+     "oposiciones": []
+    }
+   },
+   "juegos-olimpicos-barcelona-1992": {
+    "fecha": "1992-08-09",
+    "pos": {
+     "Sol": "17°Leo",
+     "Mercurio": "6°Leo",
+     "Venus": "2°Vir",
+     "Marte": "9°Gem",
+     "Júpiter": "16°Vir",
+     "Saturno": "14°Acu",
+     "Urano": "14°Cap",
+     "Neptuno": "16°Cap",
+     "Plutón": "20°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.0
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "4°Cap",
      "oposiciones": []
     }
    },
@@ -158838,6 +161529,72 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "ley-de-sucesion-1947": {
+    "fecha": "1947-06-07",
+    "pos": {
+     "Sol": "15°Gem",
+     "Mercurio": "7°Can",
+     "Venus": "22°Tau",
+     "Marte": "12°Tau",
+     "Júpiter": "19°Esc",
+     "Saturno": "5°Leo",
+     "Urano": "21°Gem",
+     "Neptuno": "8°Lib",
+     "Plutón": "11°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.5
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "26°Cap",
+     "oposiciones": []
+    }
+   },
+   "ley-para-la-reforma-politica-1976": {
+    "fecha": "1976-11-18",
+    "pos": {
+     "Sol": "26°Esc",
+     "Mercurio": "2°Sag",
+     "Venus": "4°Cap",
+     "Marte": "28°Esc",
+     "Júpiter": "26°Tau",
+     "Saturno": "16°Leo",
+     "Urano": "8°Esc",
+     "Neptuno": "13°Sag",
+     "Plutón": "13°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "oposición",
+      "orbe": 2.1
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "12°Lib",
+     "oposiciones": []
+    }
+   },
    "ley-sherman-antitrust-1890": {
     "fecha": "1890-07-02",
     "pos": {
@@ -158979,6 +161736,30 @@ window.CRONO = {
     "luna": {
      "pos": "19°Leo",
      "oposiciones": []
+    }
+   },
+   "leyes-nuevas-1542": {
+    "fecha": "1542-11-20",
+    "pos": {
+     "Sol": "7°Sag",
+     "Mercurio": "22°Sag",
+     "Venus": "11°Esc",
+     "Marte": "7°Acu",
+     "Júpiter": "22°Lib",
+     "Saturno": "14°Esc",
+     "Urano": "29°Leo",
+     "Neptuno": "18°Ari"
+    },
+    "aspectos": [],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "13°Tau",
+     "oposiciones": [
+      {
+       "planeta": "Saturno",
+       "orbe": 0.7
+      }
+     ]
     }
    },
    "liga-de-naciones-1919": {
@@ -159151,6 +161932,51 @@ window.CRONO = {
      ]
     }
    },
+   "matanza-de-atocha-1977": {
+    "fecha": "1977-01-24",
+    "pos": {
+     "Sol": "4°Acu",
+     "Mercurio": "10°Cap",
+     "Venus": "21°Pis",
+     "Marte": "17°Cap",
+     "Júpiter": "21°Tau",
+     "Saturno": "14°Leo",
+     "Urano": "11°Esc",
+     "Neptuno": "15°Sag",
+     "Plutón": "14°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.6
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.0
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "4°Ari",
+     "oposiciones": []
+    }
+   },
    "matanza-de-kansas-city-1933": {
     "fecha": "1933-06-17",
     "pos": {
@@ -159288,6 +162114,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "mocion-de-censura-2018": {
+    "fecha": "2018-06-01",
+    "pos": {
+     "Sol": "10°Gem",
+     "Mercurio": "5°Gem",
+     "Venus": "15°Can",
+     "Marte": "5°Acu",
+     "Júpiter": "15°Esc",
+     "Saturno": "7°Cap",
+     "Urano": "0°Tau",
+     "Neptuno": "16°Pis",
+     "Plutón": "20°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Cap",
+     "oposiciones": []
+    }
+   },
    "morgan-lamont-mussolini": {
     "fecha": "1925-04-13",
     "pos": {
@@ -159319,6 +162172,110 @@ window.CRONO = {
     "luna": {
      "pos": "20°Sag",
      "oposiciones": []
+    }
+   },
+   "motin-de-aranjuez-1808": {
+    "fecha": "1808-03-19",
+    "pos": {
+     "Sol": "28°Pis",
+     "Mercurio": "4°Ari",
+     "Venus": "23°Acu",
+     "Marte": "5°Ari",
+     "Júpiter": "2°Pis",
+     "Saturno": "21°Esc",
+     "Urano": "4°Esc",
+     "Neptuno": "4°Sag",
+     "Plutón": "13°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Cap",
+     "oposiciones": []
+    }
+   },
+   "motin-de-esquilache-1766": {
+    "fecha": "1766-03-23",
+    "pos": {
+     "Sol": "2°Ari",
+     "Mercurio": "3°Ari",
+     "Venus": "6°Ari",
+     "Marte": "7°Cap",
+     "Júpiter": "12°Leo",
+     "Saturno": "1°Gem",
+     "Urano": "23°Ari",
+     "Neptuno": "0°Vir",
+     "Plutón": "9°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "28°Leo",
+     "oposiciones": []
+    }
+   },
+   "movimiento-15-m-2011": {
+    "fecha": "2011-05-15",
+    "pos": {
+     "Sol": "24°Tau",
+     "Mercurio": "29°Ari",
+     "Venus": "29°Ari",
+     "Marte": "3°Tau",
+     "Júpiter": "25°Ari",
+     "Saturno": "11°Lib",
+     "Urano": "3°Ari",
+     "Neptuno": "0°Pis",
+     "Plutón": "7°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "27°Lib",
+     "oposiciones": [
+      {
+       "planeta": "Júpiter",
+       "orbe": 1.5
+      }
+     ]
     }
    },
    "muerte-bin-laden-2011": {
@@ -159913,6 +162870,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "pacto-de-san-sebastian-1930": {
+    "fecha": "1930-08-17",
+    "pos": {
+     "Sol": "23°Leo",
+     "Mercurio": "19°Vir",
+     "Venus": "8°Lib",
+     "Marte": "22°Gem",
+     "Júpiter": "11°Can",
+     "Saturno": "5°Cap",
+     "Urano": "15°Ari",
+     "Neptuno": "2°Vir",
+     "Plutón": "20°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.7
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Tau",
+     "oposiciones": []
+    }
+   },
    "pacto-de-varsovia-1955": {
     "fecha": "1955-05-14",
     "pos": {
@@ -159961,6 +162945,89 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "16°Acu",
+     "oposiciones": []
+    }
+   },
+   "pactos-de-la-moncloa-1977": {
+    "fecha": "1977-10-25",
+    "pos": {
+     "Sol": "1°Esc",
+     "Mercurio": "6°Esc",
+     "Venus": "10°Lib",
+     "Marte": "29°Can",
+     "Júpiter": "6°Can",
+     "Saturno": "28°Leo",
+     "Urano": "11°Esc",
+     "Neptuno": "14°Sag",
+     "Plutón": "14°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Ari",
+     "oposiciones": [
+      {
+       "planeta": "Plutón",
+       "orbe": 0.2
+      }
+     ]
+    }
+   },
+   "pactos-de-madrid-1953": {
+    "fecha": "1953-09-26",
+    "pos": {
+     "Sol": "3°Lib",
+     "Mercurio": "17°Lib",
+     "Venus": "2°Vir",
+     "Marte": "7°Vir",
+     "Júpiter": "25°Gem",
+     "Saturno": "26°Lib",
+     "Urano": "22°Can",
+     "Neptuno": "22°Lib",
+     "Plutón": "24°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.0
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.7
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.2
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "19°Tau",
      "oposiciones": []
     }
    },
@@ -160096,6 +163163,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "partido-comunista-de-espana": {
+    "fecha": "1921-11-14",
+    "pos": {
+     "Sol": "21°Esc",
+     "Mercurio": "2°Esc",
+     "Venus": "0°Esc",
+     "Marte": "4°Lib",
+     "Júpiter": "10°Lib",
+     "Saturno": "4°Lib",
+     "Urano": "5°Pis",
+     "Neptuno": "15°Leo",
+     "Plutón": "9°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 0.6
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "8°Tau",
+     "oposiciones": []
+    }
+   },
    "patente-tesla-787412": {
     "fecha": "1905-04-18",
     "pos": {
@@ -160120,6 +163220,258 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "12°Lib",
+     "oposiciones": []
+    }
+   },
+   "paz-de-aquisgran-1748": {
+    "fecha": "1748-10-18",
+    "pos": {
+     "Sol": "25°Lib",
+     "Mercurio": "10°Esc",
+     "Venus": "9°Vir",
+     "Marte": "21°Vir",
+     "Júpiter": "12°Acu",
+     "Saturno": "9°Esc",
+     "Urano": "13°Acu",
+     "Neptuno": "25°Can",
+     "Plutón": "27°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 0.9
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "10°Vir",
+     "oposiciones": []
+    }
+   },
+   "paz-de-basilea-1795": {
+    "fecha": "1795-07-22",
+    "pos": {
+     "Sol": "29°Can",
+     "Mercurio": "6°Leo",
+     "Venus": "6°Can",
+     "Marte": "23°Can",
+     "Júpiter": "2°Acu",
+     "Saturno": "10°Gem",
+     "Urano": "1°Vir",
+     "Neptuno": "3°Esc",
+     "Plutón": "27°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.8
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Lib",
+     "oposiciones": []
+    }
+   },
+   "paz-de-hubertsburgo-1763": {
+    "fecha": "1763-02-15",
+    "pos": {
+     "Sol": "26°Acu",
+     "Mercurio": "14°Pis",
+     "Venus": "17°Cap",
+     "Marte": "29°Pis",
+     "Júpiter": "5°Tau",
+     "Saturno": "20°Ari",
+     "Urano": "10°Ari",
+     "Neptuno": "24°Leo",
+     "Plutón": "3°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Pis",
+     "oposiciones": []
+    }
+   },
+   "paz-de-los-pirineos-1659": {
+    "fecha": "1659-11-07",
+    "pos": {
+     "Sol": "15°Esc",
+     "Mercurio": "0°Esc",
+     "Venus": "10°Esc",
+     "Marte": "17°Gem",
+     "Júpiter": "9°Vir",
+     "Saturno": "4°Esc",
+     "Urano": "22°Cap",
+     "Neptuno": "4°Cap",
+     "Plutón": "20°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.9
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "18°Leo",
+     "oposiciones": []
+    }
+   },
+   "paz-de-paris-1763": {
+    "fecha": "1763-02-10",
+    "pos": {
+     "Sol": "21°Acu",
+     "Mercurio": "8°Pis",
+     "Venus": "15°Cap",
+     "Marte": "26°Pis",
+     "Júpiter": "4°Tau",
+     "Saturno": "20°Ari",
+     "Urano": "10°Ari",
+     "Neptuno": "25°Leo",
+     "Plutón": "3°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Cap",
+     "oposiciones": []
+    }
+   },
+   "paz-de-passarowitz-1718": {
+    "fecha": "1718-07-21",
+    "pos": {
+     "Sol": "28°Can",
+     "Mercurio": "11°Can",
+     "Venus": "15°Gem",
+     "Marte": "3°Leo",
+     "Júpiter": "11°Leo",
+     "Saturno": "25°Lib",
+     "Urano": "2°Lib",
+     "Neptuno": "18°Tau",
+     "Plutón": "12°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "7°Tau",
+     "oposiciones": []
+    }
+   },
+   "paz-de-praga-1635": {
+    "fecha": "1635-05-30",
+    "pos": {
+     "Sol": "8°Gem",
+     "Mercurio": "14°Tau",
+     "Venus": "24°Ari",
+     "Marte": "2°Gem",
+     "Júpiter": "0°Leo",
+     "Saturno": "1°Cap",
+     "Urano": "5°Lib",
+     "Neptuno": "12°Esc",
+     "Plutón": "26°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 1.8
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.5
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "22°Esc",
+     "oposiciones": []
+    }
+   },
+   "paz-de-rastatt-1714": {
+    "fecha": "1714-03-07",
+    "pos": {
+     "Sol": "16°Pis",
+     "Mercurio": "11°Pis",
+     "Venus": "7°Pis",
+     "Marte": "1°Ari",
+     "Júpiter": "23°Pis",
+     "Saturno": "7°Vir",
+     "Urano": "14°Vir",
+     "Neptuno": "4°Tau",
+     "Plutón": "4°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 2.4
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "24°Esc",
      "oposiciones": []
     }
    },
@@ -160270,6 +163622,50 @@ window.CRONO = {
     "luna": {
      "pos": "6°Acu",
      "oposiciones": []
+    }
+   },
+   "pragmatica-sancion-1713": {
+    "fecha": "1713-04-19",
+    "pos": {
+     "Sol": "29°Ari",
+     "Mercurio": "18°Tau",
+     "Venus": "14°Gem",
+     "Marte": "13°Vir",
+     "Júpiter": "5°Pis",
+     "Saturno": "21°Leo",
+     "Urano": "7°Vir",
+     "Neptuno": "4°Tau",
+     "Plutón": "1°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 2.6
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.1
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "20°Acu",
+     "oposiciones": [
+      {
+       "planeta": "Saturno",
+       "orbe": 1.0
+      }
+     ]
     }
    },
    "primavera-de-praga-1968": {
@@ -160632,6 +164028,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "rebelion-cantonal-1873": {
+    "fecha": "1873-07-12",
+    "pos": {
+     "Sol": "20°Can",
+     "Mercurio": "16°Leo",
+     "Venus": "4°Gem",
+     "Marte": "5°Esc",
+     "Júpiter": "0°Vir",
+     "Saturno": "0°Acu",
+     "Urano": "5°Leo",
+     "Neptuno": "28°Ari",
+     "Plutón": "21°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.0
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "21°Acu",
+     "oposiciones": []
+    }
+   },
    "rebelion-de-la-india-1857": {
     "fecha": "1857-05-10",
     "pos": {
@@ -160662,6 +164097,84 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "5°Sag",
+     "oposiciones": []
+    }
+   },
+   "referendum-cataluna-2017": {
+    "fecha": "2017-10-01",
+    "pos": {
+     "Sol": "8°Lib",
+     "Mercurio": "2°Lib",
+     "Venus": "14°Vir",
+     "Marte": "16°Vir",
+     "Júpiter": "28°Lib",
+     "Saturno": "22°Sag",
+     "Urano": "27°Ari",
+     "Neptuno": "12°Pis",
+     "Plutón": "16°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "16°Acu",
+     "oposiciones": []
+    }
+   },
+   "referendum-otan-1986": {
+    "fecha": "1986-03-12",
+    "pos": {
+     "Sol": "21°Pis",
+     "Mercurio": "29°Pis",
+     "Venus": "4°Ari",
+     "Marte": "21°Sag",
+     "Júpiter": "4°Pis",
+     "Saturno": "9°Sag",
+     "Urano": "22°Sag",
+     "Neptuno": "5°Cap",
+     "Plutón": "7°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 0.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "13°Ari",
      "oposiciones": []
     }
    },
@@ -160776,6 +164289,56 @@ window.CRONO = {
     "luna": {
      "pos": "19°Esc",
      "oposiciones": []
+    }
+   },
+   "regreso-gonzalez-urrutia-2026": {
+    "fecha": "2026-12-03",
+    "pos": {
+     "Sol": "11°Sag",
+     "Mercurio": "25°Esc",
+     "Venus": "29°Lib",
+     "Marte": "2°Vir",
+     "Júpiter": "26°Leo",
+     "Saturno": "7°Ari",
+     "Urano": "3°Gem",
+     "Neptuno": "1°Ari",
+     "Plutón": "3°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.5
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.7
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "8°Lib",
+     "oposiciones": [
+      {
+       "planeta": "Saturno",
+       "orbe": 0.6
+      }
+     ]
     }
    },
    "rerum-novarum-1891": {
@@ -160983,6 +164546,50 @@ window.CRONO = {
     "luna": {
      "pos": "2°Acu",
      "oposiciones": []
+    }
+   },
+   "revolucion-de-1934": {
+    "fecha": "1934-10-19",
+    "pos": {
+     "Sol": "25°Lib",
+     "Mercurio": "18°Esc",
+     "Venus": "17°Lib",
+     "Marte": "0°Vir",
+     "Júpiter": "1°Esc",
+     "Saturno": "21°Acu",
+     "Urano": "29°Ari",
+     "Neptuno": "13°Vir",
+     "Plutón": "26°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 1.0
+     },
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.2
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 2.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "14°Pis",
+     "oposiciones": [
+      {
+       "planeta": "Neptuno",
+       "orbe": 0.6
+      }
+     ]
     }
    },
    "revolucion-de-los-claveles-1974": {
@@ -161413,6 +165020,38 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "saco-de-roma-1527": {
+    "fecha": "1527-05-06",
+    "pos": {
+     "Sol": "24°Tau",
+     "Mercurio": "13°Gem",
+     "Venus": "7°Gem",
+     "Marte": "2°Sag",
+     "Júpiter": "23°Gem",
+     "Saturno": "24°Ari",
+     "Urano": "15°Gem",
+     "Neptuno": "16°Pis"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 0.9
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.4
+     }
+    ],
+    "sin_pluton": true,
+    "luna": {
+     "pos": "1°Leo",
+     "oposiciones": []
+    }
+   },
    "sagrada-familia-fecha-882": {
     "fecha": "1882-03-19",
     "pos": {
@@ -161708,6 +165347,39 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "semana-tragica-1909": {
+    "fecha": "1909-08-02",
+    "pos": {
+     "Sol": "9°Leo",
+     "Mercurio": "7°Leo",
+     "Venus": "5°Vir",
+     "Marte": "3°Ari",
+     "Júpiter": "15°Vir",
+     "Saturno": "23°Ari",
+     "Urano": "18°Cap",
+     "Neptuno": "17°Can",
+     "Plutón": "26°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.5
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.6
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "17°Acu",
+     "oposiciones": []
+    }
+   },
    "sistema-reserva-federal": {
     "fecha": "1913-12-23",
     "pos": {
@@ -161805,6 +165477,33 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "sociedad-investigacion-psiquica-1882": {
+    "fecha": "1882-02-20",
+    "pos": {
+     "Sol": "1°Pis",
+     "Mercurio": "5°Pis",
+     "Venus": "1°Pis",
+     "Marte": "28°Gem",
+     "Júpiter": "18°Tau",
+     "Saturno": "7°Tau",
+     "Urano": "17°Vir",
+     "Neptuno": "13°Tau",
+     "Plutón": "27°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "5°Ari",
+     "oposiciones": []
+    }
+   },
    "sollicitudo-omnium-ecclesiarum-1814": {
     "fecha": "1814-08-07",
     "pos": {
@@ -161838,6 +165537,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "sublevacion-de-cataluna-1640": {
+    "fecha": "1640-06-07",
+    "pos": {
+     "Sol": "17°Gem",
+     "Mercurio": "4°Gem",
+     "Venus": "19°Tau",
+     "Marte": "23°Acu",
+     "Júpiter": "5°Cap",
+     "Saturno": "0°Pis",
+     "Urano": "29°Lib",
+     "Neptuno": "23°Esc",
+     "Plutón": "1°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "1°Acu",
+     "oposiciones": []
+    }
+   },
    "sublimis-deus-1537": {
     "fecha": "1537-06-02",
     "pos": {
@@ -161854,6 +165592,45 @@ window.CRONO = {
     "sin_pluton": true,
     "luna": {
      "pos": "14°Ari",
+     "oposiciones": []
+    }
+   },
+   "sucesos-de-casas-viejas-1933": {
+    "fecha": "1933-01-12",
+    "pos": {
+     "Sol": "21°Cap",
+     "Mercurio": "5°Cap",
+     "Venus": "27°Sag",
+     "Marte": "19°Vir",
+     "Júpiter": "23°Vir",
+     "Saturno": "5°Acu",
+     "Urano": "19°Ari",
+     "Neptuno": "9°Vir",
+     "Plutón": "22°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.9
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 2.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "29°Can",
      "oposiciones": []
     }
    },
@@ -162113,6 +165890,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "toma-de-la-bastilla": {
+    "fecha": "1789-07-14",
+    "pos": {
+     "Sol": "22°Can",
+     "Mercurio": "23°Can",
+     "Venus": "4°Leo",
+     "Marte": "8°Gem",
+     "Júpiter": "6°Leo",
+     "Saturno": "23°Pis",
+     "Urano": "4°Leo",
+     "Neptuno": "20°Lib",
+     "Plutón": "18°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 1.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 2.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "11°Ari",
+     "oposiciones": []
+    }
+   },
    "traslado-forzoso-de-los-indios-1830": {
     "fecha": "1830-05-28",
     "pos": {
@@ -162179,6 +165995,45 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "tratado-de-belgrado-1739": {
+    "fecha": "1739-09-18",
+    "pos": {
+     "Sol": "25°Vir",
+     "Mercurio": "6°Lib",
+     "Venus": "13°Vir",
+     "Marte": "13°Lib",
+     "Júpiter": "6°Gem",
+     "Saturno": "22°Can",
+     "Urano": "6°Cap",
+     "Neptuno": "5°Can",
+     "Plutón": "4°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.2
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.0
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.7
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "10°Ari",
+     "oposiciones": []
+    }
+   },
    "tratado-de-brest-litovsk-1918": {
     "fecha": "1918-03-03",
     "pos": {
@@ -162203,6 +166058,72 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "13°Esc",
+     "oposiciones": []
+    }
+   },
+   "tratado-de-campo-formio": {
+    "fecha": "1797-10-17",
+    "pos": {
+     "Sol": "24°Lib",
+     "Mercurio": "16°Lib",
+     "Venus": "1°Sag",
+     "Marte": "1°Lib",
+     "Júpiter": "13°Ari",
+     "Saturno": "12°Can",
+     "Urano": "15°Vir",
+     "Neptuno": "9°Esc",
+     "Plutón": "28°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.2
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "20°Vir",
+     "oposiciones": []
+    }
+   },
+   "tratado-de-karlowitz-1699": {
+    "fecha": "1699-01-26",
+    "pos": {
+     "Sol": "6°Acu",
+     "Mercurio": "18°Acu",
+     "Venus": "13°Acu",
+     "Marte": "7°Pis",
+     "Júpiter": "20°Sag",
+     "Saturno": "20°Acu",
+     "Urano": "3°Can",
+     "Neptuno": "1°Ari",
+     "Plutón": "8°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "15°Sag",
      "oposiciones": []
     }
    },
@@ -162269,6 +166190,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "28°Pis",
+     "oposiciones": []
+    }
+   },
+   "tratado-de-madrid-1750": {
+    "fecha": "1750-01-13",
+    "pos": {
+     "Sol": "23°Cap",
+     "Mercurio": "22°Cap",
+     "Venus": "10°Pis",
+     "Marte": "0°Ari",
+     "Júpiter": "24°Pis",
+     "Saturno": "29°Esc",
+     "Urano": "19°Acu",
+     "Neptuno": "26°Can",
+     "Plutón": "3°Sag"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 0.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.9
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "2°Ari",
      "oposiciones": []
     }
    },
@@ -162365,6 +166319,51 @@ window.CRONO = {
      "oposiciones": []
     }
    },
+   "tratado-de-viena-1738": {
+    "fecha": "1738-11-18",
+    "pos": {
+     "Sol": "26°Esc",
+     "Mercurio": "18°Esc",
+     "Venus": "12°Cap",
+     "Marte": "19°Gem",
+     "Júpiter": "21°Ari",
+     "Saturno": "9°Can",
+     "Urano": "4°Cap",
+     "Neptuno": "2°Can",
+     "Plutón": "4°Esc"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Júpiter",
+      "aspecto": "sextil",
+      "orbe": 2.4
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.5
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "26°Acu",
+     "oposiciones": []
+    }
+   },
    "tratados-de-locarno-1925": {
     "fecha": "1925-12-01",
     "pos": {
@@ -162440,6 +166439,39 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "29°Cap",
+     "oposiciones": []
+    }
+   },
+   "tregua-de-ratisbona-1684": {
+    "fecha": "1684-08-15",
+    "pos": {
+     "Sol": "23°Leo",
+     "Mercurio": "14°Leo",
+     "Venus": "22°Vir",
+     "Marte": "5°Leo",
+     "Júpiter": "24°Vir",
+     "Saturno": "5°Vir",
+     "Urano": "6°Tau",
+     "Neptuno": "0°Pis",
+     "Plutón": "19°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Marte",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.8
+     }
+    ],
+    "sin_pluton": false,
+    "luna": {
+     "pos": "23°Lib",
      "oposiciones": []
     }
    },
@@ -163043,10 +167075,10 @@ window.CRONO = {
     "id": "PAR-001",
     "titulo": "Saturno-Plutón en los hechos con día exacto",
     "pregunta": "¿Caen los hechos fechados al día más a menudo en un aspecto duro de Saturno y Plutón (conjunción, cuadratura u oposición, orbe 3°) que un día cualquiera?",
-    "n": 230,
-    "aciertos": 17,
-    "esperado": 15.3,
-    "porc_hechos": 7.4,
+    "n": 278,
+    "aciertos": 19,
+    "esperado": 18.5,
+    "porc_hechos": 6.8,
     "porc_azar": 6.6,
     "hechos": [
      "masacre-de-peterloo-1819",
@@ -163057,7 +167089,9 @@ window.CRONO = {
      "hundimiento-del-maine-1898",
      "segunda-guerra-de-los-boeres-1899",
      "marcha-sobre-roma-1922",
+     "constitucion-espanola-de-1931",
      "independencia-y-particion-de-la-india-1947",
+     "ingreso-de-espana-en-la-onu-1955",
      "revolucion-hungara-1956",
      "crisis-de-suez-1956",
      "dictadura-militar-chile",
@@ -163068,24 +167102,26 @@ window.CRONO = {
      "guerra-de-afganistan-2001"
     ],
     "lectura": "Observación, no prueba: la diferencia con el azar es pequeña y la muestra está sesgada (sobre todo atentados fechados al día).",
-    "razon": 1.12
+    "razon": 1.03
    },
    {
     "id": "PAR-002",
     "titulo": "Ciclo largo Saturno-Plutón y hechos fechados por año",
     "pregunta": "¿Caen los hechos de Wexipedia (1800-2026) más a menudo en los años con aspecto duro de Saturno y Plutón (orbe 6°) que un año cualquiera?",
-    "n": 684,
-    "aciertos": 216,
-    "esperado": 217.0,
-    "porc_hechos": 31.6,
+    "n": 755,
+    "aciertos": 234,
+    "esperado": 239.5,
+    "porc_hechos": 31.0,
     "porc_azar": 31.7,
     "hechos": [
      "abolicion-de-la-esclavitud-imperio-britanico-1833",
+     "academia-nacional-de-medicina-francia-1820",
      "acta-de-helsinki-1975",
      "acuerdos-de-oslo-1993",
      "america-first-movimiento",
      "apartheid-en-sudafrica-1948",
      "arco-iris-y-gusano-mae-wan-ho",
+     "asesinato-de-carrero-blanco-1973",
      "asesinato-de-lincoln-1865",
      "asesinato-de-malcolm-x-1965",
      "asesinatos-osage",
@@ -163113,12 +167149,14 @@ window.CRONO = {
      "canal-de-panama-1914",
      "canal-troncos-schauberger",
      "carta-del-atlantico-1941",
+     "casa-de-sajonia-coburgo-gotha",
      "centro-internacional-de-cabala",
      "cimatica-hans-jenny",
      "college-holy-cross-1843",
      "comite-church-1975",
      "compra-de-alaska-1867",
      "compromiso-de-misuri-1820",
+     "concordato-1801",
      "confederacion-canadiense-1867",
      "conferencia-de-bandung-1955",
      "conferencia-de-berlin-1884",
@@ -163128,6 +167166,8 @@ window.CRONO = {
      "consejo-de-seguridad-estadounidense",
      "consejo-mundial-de-la-energia-1923",
      "consejo-relaciones-exteriores",
+     "constitucion-espanola-de-1876",
+     "constitucion-espanola-de-1931",
      "constitucion-meiji-1890",
      "corte-penal-internacional-2002",
      "cowan-cancer-potencial-agua",
@@ -163140,12 +167180,14 @@ window.CRONO = {
      "declaracion-derechos-humanos",
      "decretos-de-carlsbad-1819",
      "decretos-proclericales-fascismo-1922",
+     "desastre-de-annual-1921",
      "dictadura-franquista",
      "dictadura-militar-chile",
      "dictadura-primo-de-rivera",
      "doctrina-truman-1947",
      "ecat-rossi",
      "efecto-casimir",
+     "elecciones-municipales-1931",
      "entrevista-stalin-emil-ludwig-1931",
      "espana-refugio-nazi",
      "estado-de-israel",
@@ -163154,9 +167196,11 @@ window.CRONO = {
      "evento-201-2019",
      "experimento-aspect",
      "experimento-doble-rendija",
+     "expo-92-sevilla",
      "expulsion-jesuitas-rusia-1820",
      "fabianismo",
      "familia-gambino",
+     "farmaceuticas-condenas-eeuu",
      "fundacion-bill-y-melinda-gates-1994",
      "gates-vacunas-poblacion-2010",
      "gatt-1947",
@@ -163189,9 +167233,11 @@ window.CRONO = {
      "independencia-y-particion-de-la-india-1947",
      "independencias-hispanoamericanas-1809",
      "informe-iron-mountain-1967",
+     "ingreso-de-espana-en-la-onu-1955",
      "instituto-tavistock",
      "iran-criptomonedas-sanciones",
      "ivanka-trump-marcas-china-2019",
+     "juegos-olimpicos-barcelona-1992",
      "kolkhoz-modelo-reducciones-jesuitas",
      "legion-de-honor",
      "lenin-readmite-jesuitas-1922",
@@ -163200,6 +167246,7 @@ window.CRONO = {
      "ley-de-pobres-britanica-1834",
      "ley-de-registros-jfk-1992",
      "ley-de-seguridad-nacional-1947",
+     "ley-de-sucesion-1947",
      "ley-sherman-antitrust-1890",
      "ley-smoot-hawley-1930",
      "libro-bechamp-or-pasteur",
@@ -163211,6 +167258,7 @@ window.CRONO = {
      "masoneria-italiana-1908",
      "memorando-cia-1967",
      "montagnier-adn",
+     "movimiento-15-m-2011",
      "movimiento-scout-1907",
      "movimiento-sionista",
      "movimiento-social-italiano",
@@ -163234,12 +167282,14 @@ window.CRONO = {
      "operacion-highjump",
      "organizacion-gehlen",
      "origen-de-las-especies",
+     "pacto-de-san-sebastian-1930",
      "pacto-de-varsovia-1955",
      "pacto-germano-sovietico-1939",
      "palantir",
      "pandemia-covid-19",
      "panico-financiero-de-1907",
      "partido-comunista-de-china-1921",
+     "partido-comunista-de-espana",
      "pasteur-gusano-de-seda",
      "pentagono",
      "petrodolar",
@@ -163255,6 +167305,7 @@ window.CRONO = {
      "proton-21-mct",
      "putsch-de-munich-1923",
      "quema-libros-reich",
+     "real-sociedad-astronomica-1820",
      "reconstruccion-de-estados-unidos-1865",
      "reconstruccion-santo-sepulcro-1810",
      "reforma-de-los-cien-dias-1898",
@@ -163276,6 +167327,7 @@ window.CRONO = {
      "segunda-republica-espanola-1931",
      "segundo-imperio-frances-1852",
      "seguros-sociales-de-bismarck-1883",
+     "sociedad-investigacion-psiquica-1882",
      "society-for-scientific-exploration",
      "the-lone-gunmen-piloto-2001",
      "tlcan-1994",
@@ -163298,18 +167350,19 @@ window.CRONO = {
      "zollverein-1834"
     ],
     "lectura": "Observación, no prueba. Los autores no reparten sus hechos por igual en el tiempo (hay más en ciertas décadas), y eso solo ya puede subir o bajar el porcentaje.",
-    "razon": 1.0
+    "razon": 0.98
    },
    {
     "id": "PAR-003",
     "titulo": "Naturaleza de las estrellas y hechos con día exacto",
     "pregunta": "¿Tienen los hechos fechados al día, más a menudo que un día cualquiera, un planeta a menos de 1° de una estrella fija de su misma naturaleza, según Robson?",
-    "n": 276,
-    "aciertos": 104,
-    "esperado": 101.4,
-    "porc_hechos": 37.7,
+    "n": 364,
+    "aciertos": 138,
+    "esperado": 133.8,
+    "porc_hechos": 37.9,
     "porc_azar": 36.7,
     "hechos": [
+     "conquista-de-toledo-1085",
      "omne-datum-optimum-1139",
      "clericis-laicos-1296",
      "vox-in-excelso-1312",
@@ -163317,17 +167370,36 @@ window.CRONO = {
      "colon-1492-colonizacion-hordiana",
      "exsurge-domine-1520",
      "dieta-de-worms-1521",
+     "saco-de-roma-1527",
      "sublimis-deus-1537",
      "toma-de-kazan-1552",
+     "batalla-de-san-quintin-1557",
      "regnans-in-excelsis-1570",
      "voc-1602",
+     "paz-de-praga-1635",
      "leyes-de-navegacion-1651",
+     "paz-de-los-pirineos-1659",
+     "tregua-de-ratisbona-1684",
      "revocacion-edicto-nantes-1685",
+     "declaracion-de-indulgencia-1687",
      "sitio-jativa-1522-1707",
+     "gran-logia-de-inglaterra-1717",
+     "tratado-de-viena-1738",
      "vix-pervenit-1745",
+     "paz-de-aquisgran-1748",
+     "tratado-de-madrid-1750",
      "providas-romanorum-1751",
+     "paz-de-paris-1763",
      "expulsion-jesuitas-1767",
+     "declaracion-de-independencia-eeuu-1776",
+     "toma-de-la-bastilla",
+     "convencion-nacional",
+     "paz-de-basilea-1795",
      "legion-de-honor",
+     "batalla-de-trafalgar-1805",
+     "motin-de-aranjuez-1808",
+     "dos-de-mayo-1808",
+     "abdicaciones-de-bayona-1808",
      "secuestro-pio-vii-1809",
      "masacre-de-peterloo-1819",
      "trienio-liberal-1820",
@@ -163336,16 +167408,20 @@ window.CRONO = {
      "primera-guerra-anglo-birmana-1824",
      "traslado-forzoso-de-los-indios-1830",
      "levantamiento-polaco-de-noviembre-1830",
+     "institucion-smithsonian-1846",
      "revolucion-hungara-de-1848",
      "segundo-imperio-frances-1852",
      "vicalvarada-1854",
+     "desamortizacion-de-madoz-1855",
      "guerra-de-reforma-en-mexico-1857",
      "primer-cable-transatlantico-1858",
      "origen-de-las-especies",
      "guerra-austro-prusiana-1866",
      "apertura-del-canal-de-suez-1869",
      "guerra-franco-prusiana",
+     "constitucion-espanola-de-1876",
      "congreso-de-berlin-1878",
+     "sociedad-investigacion-psiquica-1882",
      "sagrada-familia-fecha-882",
      "estatua-de-la-libertad-pedestal-1884",
      "conferencia-de-berlin-1884",
@@ -163355,6 +167431,7 @@ window.CRONO = {
      "guerra-chino-japonesa-1894",
      "segunda-guerra-de-los-boeres-1899",
      "sociedad-de-los-peregrinos",
+     "confederacion-nacional-del-trabajo",
      "atentado-de-sarajevo",
      "tratado-de-brest-litovsk-1918",
      "liga-de-naciones-1919",
@@ -163365,8 +167442,12 @@ window.CRONO = {
      "dictadura-primo-de-rivera",
      "putsch-de-munich-1923",
      "muerte-de-lenin-1924",
+     "pacto-de-san-sebastian-1930",
+     "elecciones-municipales-1931",
      "segunda-republica-espanola-1931",
      "larga-marcha-1934",
+     "revolucion-de-1934",
+     "golpe-de-estado-julio-1936",
      "acuerdos-de-munich-1938",
      "guerra-de-los-mundos-radio-1938",
      "carta-del-atlantico-1941",
@@ -163396,9 +167477,12 @@ window.CRONO = {
      "festival-altamont-1969",
      "visita-de-nixon-a-china-1972",
      "crisis-del-petroleo-1973",
+     "ley-para-la-reforma-politica-1976",
+     "elecciones-generales-1977",
      "atentado-bolonia-1980",
      "golpe-del-23-f-1981",
      "adhesion-de-espana-a-la-cee-1986",
+     "referendum-otan-1986",
      "protestas-de-tiananmen-1989",
      "atentado-wtc-1993",
      "genocidio-de-ruanda-1994",
@@ -163407,8 +167491,10 @@ window.CRONO = {
      "derogacion-de-la-ley-glass-steagall-1999",
      "the-lone-gunmen-piloto-2001",
      "guerra-de-afganistan-2001",
+     "movimiento-15-m-2011",
      "agenda-2030",
      "congreso-iberico-astrologia-vigo-2016",
+     "mocion-de-censura-2018",
      "visita-uss-enterprise-napoles-2018",
      "evento-201-2019",
      "boda-jean-christophe-napoleon-olimpia-2019",
@@ -163420,17 +167506,17 @@ window.CRONO = {
      "ventana_azar": "1885-2026",
      "dias_azar": 20000,
      "dias_azar_con_coincidencia": 7349,
-     "p_una_cola": 0.395,
+     "p_una_cola": 0.34,
      "desde_1885": {
       "nombre": "hechos de 1885 a 2026",
-      "n": 167,
-      "aciertos": 65,
-      "porc": 38.9,
-      "esperado": 61.4,
-      "p_una_cola": 0.306
+      "n": 199,
+      "aciertos": 75,
+      "porc": 37.7,
+      "esperado": 73.1,
+      "p_una_cola": 0.417
      }
     },
-    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 65 de 167 (38,9 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
+    "lectura": "Observación, no prueba. El azar se mide sobre días de 1885 a 2026, la ventana de los otros paralelos, así que la comparación limpia es la de los hechos de esa ventana: 75 de 199 (37,7 %). No sale ni en un recuento ni en el otro, y los hechos anteriores a 1885 se comparan con un azar de otra época.",
     "razon": 1.03
    }
   ],
@@ -163539,60 +167625,19 @@ window.CRONO = {
      }
     ]
    },
-   "-2000": {
+   "-1210": {
     "pos": {
-     "Júpiter": "Cap",
-     "Saturno": "Gem",
-     "Urano": "Tau",
-     "Neptuno": "Leo",
+     "Júpiter": "Leo",
+     "Saturno": "Ari",
+     "Urano": "Lib",
+     "Neptuno": "Gem",
      "Plutón": null
     },
     "grados": {
-     "Júpiter": "10°Cap",
-     "Saturno": "22°Gem",
-     "Urano": "8°Tau",
-     "Neptuno": "29°Leo",
-     "Plutón": null
-    },
-    "aspectos": [
-     {
-      "a": "Júpiter",
-      "b": "Urano",
-      "aspecto": "trígono",
-      "orbe": 2.0
-     }
-    ],
-    "sinergias": [
-     {
-      "a": "Júpiter",
-      "b": "Urano",
-      "aspecto": "trígono"
-     },
-     {
-      "a": "Saturno",
-      "b": "Neptuno",
-      "aspecto": "sextil"
-     },
-     {
-      "a": "Urano",
-      "b": "Neptuno",
-      "aspecto": "cuadratura"
-     }
-    ]
-   },
-   "-1999": {
-    "pos": {
-     "Júpiter": "Acu",
-     "Saturno": "Can",
-     "Urano": "Tau",
-     "Neptuno": "Vir",
-     "Plutón": null
-    },
-    "grados": {
-     "Júpiter": "19°Acu",
-     "Saturno": "4°Can",
-     "Urano": "12°Tau",
-     "Neptuno": "1°Vir",
+     "Júpiter": "17°Leo",
+     "Saturno": "26°Ari",
+     "Urano": "21°Lib",
+     "Neptuno": "28°Gem",
      "Plutón": null
     },
     "aspectos": [
@@ -163600,19 +167645,29 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "sextil",
-      "orbe": 2.7
+      "orbe": 1.9
      }
     ],
     "sinergias": [
      {
       "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
       "b": "Urano",
-      "aspecto": "cuadratura"
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
      },
      {
       "a": "Saturno",
       "b": "Urano",
-      "aspecto": "sextil"
+      "aspecto": "oposición"
      },
      {
       "a": "Saturno",
@@ -163626,49 +167681,83 @@ window.CRONO = {
      }
     ]
    },
-   "-1991": {
+   "-1208": {
     "pos": {
-     "Júpiter": "Vir",
-     "Saturno": "Lib",
-     "Urano": "Gem",
-     "Neptuno": "Vir",
+     "Júpiter": "Lib",
+     "Saturno": "Tau",
+     "Urano": "Esc",
+     "Neptuno": "Can",
      "Plutón": null
     },
     "grados": {
-     "Júpiter": "27°Vir",
-     "Saturno": "1°Lib",
-     "Urano": "17°Gem",
-     "Neptuno": "18°Vir",
+     "Júpiter": "11°Lib",
+     "Saturno": "22°Tau",
+     "Urano": "0°Esc",
+     "Neptuno": "2°Can",
      "Plutón": null
     },
     "aspectos": [
      {
       "a": "Urano",
       "b": "Neptuno",
-      "aspecto": "cuadratura",
-      "orbe": 1.5
+      "aspecto": "trígono",
+      "orbe": 2.5
      }
     ],
     "sinergias": [
      {
       "a": "Júpiter",
-      "b": "Urano",
+      "b": "Neptuno",
       "aspecto": "cuadratura"
      },
      {
-      "a": "Júpiter",
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
       "b": "Neptuno",
-      "aspecto": "conjunción"
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-1201": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Leo",
+     "Urano": "Sag",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "7°Gem",
+     "Saturno": "15°Leo",
+     "Urano": "1°Sag",
+     "Neptuno": "17°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
      },
      {
       "a": "Saturno",
       "b": "Urano",
       "aspecto": "trígono"
-     },
-     {
-      "a": "Urano",
-      "b": "Neptuno",
-      "aspecto": "cuadratura"
      }
     ]
    },
@@ -163795,6 +167884,103 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-1020": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Lib",
+     "Urano": "Cap",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "25°Leo",
+     "Saturno": "3°Lib",
+     "Urano": "28°Cap",
+     "Neptuno": "24°Leo",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 1.2
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-1011": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Cap",
+     "Urano": "Pis",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "15°Gem",
+     "Saturno": "21°Cap",
+     "Urano": "4°Pis",
+     "Neptuno": "13°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.2
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
      }
     ]
    },
@@ -163937,6 +168123,137 @@ window.CRONO = {
      }
     ]
    },
+   "-930": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Lib",
+     "Urano": "Acu",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "21°Ari",
+     "Saturno": "23°Lib",
+     "Urano": "23°Acu",
+     "Neptuno": "14°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 2.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 2.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-929": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Esc",
+     "Urano": "Acu",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "19°Tau",
+     "Saturno": "4°Esc",
+     "Urano": "27°Acu",
+     "Neptuno": "16°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-921": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Acu",
+     "Urano": "Pis",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Cap",
+     "Saturno": "14°Acu",
+     "Urano": "29°Pis",
+     "Neptuno": "4°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "-800": {
     "pos": {
      "Júpiter": "Ari",
@@ -164069,6 +168386,513 @@ window.CRONO = {
      }
     ]
    },
+   "-750": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Sag",
+     "Urano": "Ari",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "19°Gem",
+     "Saturno": "4°Sag",
+     "Urano": "14°Ari",
+     "Neptuno": "20°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-749": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Sag",
+     "Urano": "Ari",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "13°Can",
+     "Saturno": "16°Sag",
+     "Urano": "18°Ari",
+     "Neptuno": "22°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-741": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Ari",
+     "Urano": "Tau",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Pis",
+     "Saturno": "2°Ari",
+     "Urano": "21°Tau",
+     "Neptuno": "10°Tau",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-730": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Leo",
+     "Urano": "Can",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Acu",
+     "Saturno": "18°Leo",
+     "Urano": "8°Can",
+     "Neptuno": "4°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-721": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Esc",
+     "Urano": "Leo",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "9°Esc",
+     "Saturno": "29°Esc",
+     "Urano": "18°Leo",
+     "Neptuno": "23°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-630": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Cap",
+     "Urano": "Vir",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "24°Can",
+     "Saturno": "3°Cap",
+     "Urano": "22°Vir",
+     "Neptuno": "11°Cap",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 2.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-623": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Ari",
+     "Urano": "Lib",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Pis",
+     "Saturno": "7°Ari",
+     "Urano": "24°Lib",
+     "Neptuno": "27°Cap",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-621": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Tau",
+     "Urano": "Esc",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "11°Tau",
+     "Saturno": "3°Tau",
+     "Urano": "3°Esc",
+     "Neptuno": "1°Acu",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 0.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.7
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.5
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-610": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Vir",
+     "Urano": "Sag",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Ari",
+     "Saturno": "14°Vir",
+     "Urano": "22°Sag",
+     "Neptuno": "26°Acu",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-609": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Vir",
+     "Urano": "Sag",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "15°Tau",
+     "Saturno": "25°Vir",
+     "Urano": "26°Sag",
+     "Neptuno": "29°Acu",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.9
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-601": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Sag",
+     "Urano": "Cap",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Cap",
+     "Saturno": "28°Sag",
+     "Urano": "29°Cap",
+     "Neptuno": "17°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "-600": {
     "pos": {
      "Júpiter": "Acu",
@@ -164139,6 +168963,45 @@ window.CRONO = {
      }
     ]
    },
+   "-596": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Pis",
+     "Urano": "Acu",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "15°Gem",
+     "Saturno": "3°Pis",
+     "Urano": "20°Acu",
+     "Neptuno": "28°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
    "-591": {
     "pos": {
      "Júpiter": "Lib",
@@ -164172,6 +169035,548 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Urano",
       "aspecto": "sextil"
+     }
+    ]
+   },
+   "-590": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Tau",
+     "Urano": "Pis",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "29°Esc",
+     "Saturno": "23°Tau",
+     "Urano": "14°Pis",
+     "Neptuno": "11°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-589": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Gem",
+     "Urano": "Pis",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "7°Cap",
+     "Saturno": "6°Gem",
+     "Urano": "18°Pis",
+     "Neptuno": "14°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-586": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Can",
+     "Urano": "Ari",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "25°Ari",
+     "Saturno": "12°Can",
+     "Urano": "0°Ari",
+     "Neptuno": "20°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-581": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Vir",
+     "Urano": "Ari",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "3°Vir",
+     "Saturno": "9°Vir",
+     "Urano": "20°Ari",
+     "Neptuno": "1°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-570": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Cap",
+     "Urano": "Gem",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "11°Leo",
+     "Saturno": "18°Cap",
+     "Urano": "6°Gem",
+     "Neptuno": "25°Tau",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-569": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Acu",
+     "Urano": "Gem",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "6°Vir",
+     "Saturno": "1°Acu",
+     "Urano": "10°Gem",
+     "Neptuno": "28°Tau",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-561": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Tau",
+     "Urano": "Can",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Gem",
+     "Saturno": "18°Tau",
+     "Urano": "15°Can",
+     "Neptuno": "15°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-540": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Cap",
+     "Urano": "Lib",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Pis",
+     "Saturno": "25°Cap",
+     "Urano": "20°Lib",
+     "Neptuno": "0°Leo",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-534": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Ari",
+     "Urano": "Esc",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "22°Leo",
+     "Saturno": "16°Ari",
+     "Urano": "18°Esc",
+     "Neptuno": "12°Leo",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-531": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Tau",
+     "Urano": "Sag",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Esc",
+     "Saturno": "25°Tau",
+     "Urano": "1°Sag",
+     "Neptuno": "19°Leo",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-530": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Gem",
+     "Urano": "Sag",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "26°Sag",
+     "Saturno": "8°Gem",
+     "Urano": "5°Sag",
+     "Neptuno": "21°Leo",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 2.5
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-524": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Leo",
+     "Urano": "Cap",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "7°Can",
+     "Saturno": "19°Leo",
+     "Urano": "1°Cap",
+     "Neptuno": "4°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-521": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Vir",
+     "Urano": "Cap",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "22°Vir",
+     "Saturno": "22°Vir",
+     "Urano": "14°Cap",
+     "Neptuno": "10°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      }
     ]
    },
@@ -164413,6 +169818,89 @@ window.CRONO = {
      }
     ]
    },
+   "-495": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Leo",
+     "Urano": "Ari",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "4°Sag",
+     "Saturno": "14°Leo",
+     "Urano": "29°Ari",
+     "Neptuno": "7°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-494": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Leo",
+     "Urano": "Tau",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "13°Cap",
+     "Saturno": "25°Leo",
+     "Urano": "3°Tau",
+     "Neptuno": "9°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
    "-491": {
     "pos": {
      "Júpiter": "Ari",
@@ -164444,6 +169932,158 @@ window.CRONO = {
      },
      {
       "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-490": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Lib",
+     "Urano": "Tau",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "27°Tau",
+     "Saturno": "10°Lib",
+     "Urano": "20°Tau",
+     "Neptuno": "18°Esc",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-489": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Lib",
+     "Urano": "Tau",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "23°Gem",
+     "Saturno": "21°Lib",
+     "Urano": "24°Tau",
+     "Neptuno": "20°Esc",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 1.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-483": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Cap",
+     "Urano": "Gem",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "9°Sag",
+     "Saturno": "2°Cap",
+     "Urano": "20°Gem",
+     "Neptuno": "3°Sag",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-481": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Cap",
+     "Urano": "Gem",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Acu",
+     "Saturno": "27°Cap",
+     "Urano": "28°Gem",
+     "Neptuno": "8°Sag",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
       "b": "Neptuno",
       "aspecto": "sextil"
      },
@@ -164826,6 +170466,47 @@ window.CRONO = {
      }
     ]
    },
+   "-444": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Tau",
+     "Urano": "Sag",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Ari",
+     "Saturno": "8°Tau",
+     "Urano": "15°Sag",
+     "Neptuno": "2°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
    "-441": {
     "pos": {
      "Júpiter": "Can",
@@ -165060,6 +170741,35 @@ window.CRONO = {
      }
     ]
    },
+   "-399": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Esc",
+     "Urano": "Gem",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Cap",
+     "Saturno": "10°Esc",
+     "Urano": "21°Gem",
+     "Neptuno": "11°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
    "-391": {
     "pos": {
      "Júpiter": "Vir",
@@ -165132,6 +170842,84 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "-386": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Ari",
+     "Urano": "Leo",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "3°Pis",
+     "Saturno": "27°Ari",
+     "Urano": "18°Leo",
+     "Neptuno": "9°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-384": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Tau",
+     "Urano": "Leo",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Tau",
+     "Saturno": "23°Tau",
+     "Urano": "27°Leo",
+     "Neptuno": "13°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
      }
     ]
    },
@@ -165256,6 +171044,55 @@ window.CRONO = {
       "a": "Júpiter",
       "b": "Neptuno",
       "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-359": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Pis",
+     "Urano": "Sag",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "13°Gem",
+     "Saturno": "24°Pis",
+     "Urano": "20°Sag",
+     "Neptuno": "6°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
      },
      {
       "a": "Saturno",
@@ -165501,6 +171338,1079 @@ window.CRONO = {
      }
     ]
    },
+   "-340": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Esc",
+     "Urano": "Pis",
+     "Neptuno": "Lib",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "7°Cap",
+     "Saturno": "12°Esc",
+     "Urano": "9°Pis",
+     "Neptuno": "17°Lib",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 2.0
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-334": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Cap",
+     "Urano": "Ari",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "15°Can",
+     "Saturno": "25°Cap",
+     "Urano": "3°Ari",
+     "Neptuno": "1°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-333": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Acu",
+     "Urano": "Ari",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "9°Leo",
+     "Saturno": "8°Acu",
+     "Urano": "7°Ari",
+     "Neptuno": "3°Esc",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 0.7
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 0.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-331": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Pis",
+     "Urano": "Ari",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "0°Lib",
+     "Saturno": "5°Pis",
+     "Urano": "15°Ari",
+     "Neptuno": "7°Esc",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-330": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Pis",
+     "Urano": "Ari",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "0°Esc",
+     "Saturno": "18°Pis",
+     "Urano": "19°Ari",
+     "Neptuno": "9°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-324": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Gem",
+     "Urano": "Tau",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Tau",
+     "Saturno": "7°Gem",
+     "Urano": "14°Tau",
+     "Neptuno": "23°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-322": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Can",
+     "Urano": "Tau",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Can",
+     "Saturno": "2°Can",
+     "Urano": "22°Tau",
+     "Neptuno": "27°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-321": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Can",
+     "Urano": "Tau",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "12°Leo",
+     "Saturno": "14°Can",
+     "Urano": "26°Tau",
+     "Neptuno": "29°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-310": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Esc",
+     "Urano": "Can",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "22°Can",
+     "Saturno": "19°Esc",
+     "Urano": "13°Can",
+     "Neptuno": "24°Sag",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 3.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-309": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Sag",
+     "Urano": "Can",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Leo",
+     "Saturno": "0°Sag",
+     "Urano": "18°Can",
+     "Neptuno": "26°Sag",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-306": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Cap",
+     "Urano": "Leo",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "9°Esc",
+     "Saturno": "7°Cap",
+     "Urano": "1°Leo",
+     "Neptuno": "3°Cap",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "-301": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Pis",
+     "Urano": "Leo",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Tau",
+     "Saturno": "12°Pis",
+     "Urano": "24°Leo",
+     "Neptuno": "14°Cap",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-300": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Pis",
+     "Urano": "Leo",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "6°Gem",
+     "Saturno": "26°Pis",
+     "Urano": "28°Leo",
+     "Neptuno": "17°Cap",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-299": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Ari",
+     "Urano": "Vir",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Can",
+     "Saturno": "9°Ari",
+     "Urano": "3°Vir",
+     "Neptuno": "19°Cap",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-291": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Can",
+     "Urano": "Lib",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Pis",
+     "Saturno": "20°Can",
+     "Urano": "10°Lib",
+     "Neptuno": "7°Acu",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-290": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Leo",
+     "Urano": "Lib",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "13°Ari",
+     "Saturno": "2°Leo",
+     "Urano": "14°Lib",
+     "Neptuno": "9°Acu",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-286": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Vir",
+     "Urano": "Esc",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "29°Can",
+     "Saturno": "17°Vir",
+     "Urano": "2°Esc",
+     "Neptuno": "19°Acu",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-281": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Esc",
+     "Urano": "Esc",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "26°Sag",
+     "Saturno": "14°Esc",
+     "Urano": "25°Esc",
+     "Neptuno": "0°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-280": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Esc",
+     "Urano": "Esc",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "6°Acu",
+     "Saturno": "25°Esc",
+     "Urano": "29°Esc",
+     "Neptuno": "2°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-275": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Cap",
+     "Urano": "Sag",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Can",
+     "Saturno": "27°Cap",
+     "Urano": "21°Sag",
+     "Neptuno": "13°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-271": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Pis",
+     "Urano": "Cap",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "21°Lib",
+     "Saturno": "20°Pis",
+     "Urano": "9°Cap",
+     "Neptuno": "22°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-250": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Sag",
+     "Urano": "Ari",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "9°Leo",
+     "Saturno": "2°Sag",
+     "Urano": "4°Ari",
+     "Neptuno": "9°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-249": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Sag",
+     "Urano": "Ari",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "4°Vir",
+     "Saturno": "14°Sag",
+     "Urano": "8°Ari",
+     "Neptuno": "11°Tau",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-241": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Pis",
+     "Urano": "Tau",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Tau",
+     "Saturno": "27°Pis",
+     "Urano": "11°Tau",
+     "Neptuno": "29°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil",
+      "orbe": 1.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 0.5
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
    "-220": {
     "pos": {
      "Júpiter": "Pis",
@@ -165539,6 +172449,35 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Urano",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "-217": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Cap",
+     "Urano": "Leo",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "6°Gem",
+     "Saturno": "16°Cap",
+     "Urano": "25°Leo",
+     "Neptuno": "20°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
      }
     ]
    },
@@ -165762,6 +172701,575 @@ window.CRONO = {
      }
     ]
    },
+   "-190": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Sag",
+     "Urano": "Sag",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "27°Leo",
+     "Saturno": "16°Sag",
+     "Urano": "27°Sag",
+     "Neptuno": "18°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-189": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Sag",
+     "Urano": "Cap",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "23°Vir",
+     "Saturno": "28°Sag",
+     "Urano": "1°Cap",
+     "Neptuno": "20°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 2.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-181": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Ari",
+     "Urano": "Acu",
+     "Neptuno": "Lib",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "17°Gem",
+     "Saturno": "12°Ari",
+     "Urano": "5°Acu",
+     "Neptuno": "7°Lib",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-150": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Tau",
+     "Urano": "Gem",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "19°Cap",
+     "Saturno": "3°Tau",
+     "Urano": "11°Gem",
+     "Neptuno": "16°Sag",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-149": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Tau",
+     "Urano": "Gem",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Acu",
+     "Saturno": "16°Tau",
+     "Urano": "15°Gem",
+     "Neptuno": "18°Sag",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-146": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Gem",
+     "Urano": "Gem",
+     "Neptuno": "Sag",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "2°Gem",
+     "Saturno": "24°Gem",
+     "Urano": "28°Gem",
+     "Neptuno": "25°Sag",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-142": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Leo",
+     "Urano": "Can",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "12°Vir",
+     "Saturno": "11°Leo",
+     "Urano": "15°Can",
+     "Neptuno": "4°Cap",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-141": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Leo",
+     "Urano": "Can",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "9°Lib",
+     "Saturno": "23°Leo",
+     "Urano": "20°Can",
+     "Neptuno": "6°Cap",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-90": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Tau",
+     "Urano": "Pis",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "17°Acu",
+     "Saturno": "18°Tau",
+     "Urano": "4°Pis",
+     "Neptuno": "1°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-81": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Vir",
+     "Urano": "Ari",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Esc",
+     "Saturno": "6°Vir",
+     "Urano": "10°Ari",
+     "Neptuno": "21°Tau",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-80": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Vir",
+     "Urano": "Ari",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "4°Sag",
+     "Saturno": "17°Vir",
+     "Urano": "14°Ari",
+     "Neptuno": "23°Tau",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "-73": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Sag",
+     "Urano": "Tau",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "19°Can",
+     "Saturno": "7°Sag",
+     "Urano": "13°Tau",
+     "Neptuno": "8°Gem",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "-71": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Cap",
+     "Urano": "Tau",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Vir",
+     "Saturno": "2°Cap",
+     "Urano": "21°Tau",
+     "Neptuno": "12°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "-50": {
     "pos": {
      "Júpiter": "Can",
@@ -165883,6 +173391,145 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "sextil"
+     }
+    ]
+   },
+   "-30": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Gem",
+     "Urano": "Esc",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "14°Pis",
+     "Saturno": "2°Gem",
+     "Urano": "24°Esc",
+     "Neptuno": "10°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "-28": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Gem",
+     "Urano": "Sag",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "17°Tau",
+     "Saturno": "27°Gem",
+     "Urano": "3°Sag",
+     "Neptuno": "14°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "-21": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Vir",
+     "Urano": "Cap",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "24°Esc",
+     "Saturno": "19°Vir",
+     "Urano": "3°Cap",
+     "Neptuno": "29°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      }
     ]
    },
@@ -166228,6 +173875,142 @@ window.CRONO = {
      }
     ]
    },
+   "50": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Acu",
+     "Urano": "Esc",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "19°Esc",
+     "Saturno": "14°Acu",
+     "Urano": "7°Esc",
+     "Neptuno": "8°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "55": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Ari",
+     "Urano": "Esc",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "17°Tau",
+     "Saturno": "20°Ari",
+     "Urano": "29°Esc",
+     "Neptuno": "19°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.2
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "59": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Gem",
+     "Urano": "Sag",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Leo",
+     "Saturno": "12°Gem",
+     "Urano": "17°Sag",
+     "Neptuno": "28°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
    "60": {
     "pos": {
      "Júpiter": "Vir",
@@ -166398,6 +174181,113 @@ window.CRONO = {
      }
     ]
    },
+   "70": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Lib",
+     "Urano": "Acu",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "7°Leo",
+     "Saturno": "20°Lib",
+     "Urano": "4°Acu",
+     "Neptuno": "23°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "79": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Acu",
+     "Urano": "Pis",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "25°Tau",
+     "Saturno": "9°Acu",
+     "Urano": "10°Pis",
+     "Neptuno": "13°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "100": {
     "pos": {
      "Júpiter": "Acu",
@@ -166463,6 +174353,47 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "conjunción"
+     }
+    ]
+   },
+   "101": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Esc",
+     "Urano": "Gem",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "3°Ari",
+     "Saturno": "8°Esc",
+     "Urano": "10°Gem",
+     "Neptuno": "0°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      }
     ]
    },
@@ -167395,6 +175326,89 @@ window.CRONO = {
      }
     ]
    },
+   "550": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Acu",
+     "Urano": "Lib",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "4°Acu",
+     "Saturno": "12°Acu",
+     "Urano": "24°Lib",
+     "Neptuno": "28°Pis",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "559": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Gem",
+     "Urano": "Sag",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "22°Lib",
+     "Saturno": "9°Gem",
+     "Urano": "5°Sag",
+     "Neptuno": "18°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "560": {
     "pos": {
      "Júpiter": "Esc",
@@ -167428,6 +175442,52 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "568": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Vir",
+     "Urano": "Cap",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "8°Leo",
+     "Saturno": "26°Vir",
+     "Urano": "14°Cap",
+     "Neptuno": "8°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      },
      {
       "a": "Urano",
@@ -167472,6 +175532,101 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "580": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Acu",
+     "Urano": "Pis",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "12°Leo",
+     "Saturno": "19°Acu",
+     "Urano": "4°Pis",
+     "Neptuno": "4°Gem",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "589": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Gem",
+     "Urano": "Ari",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "0°Gem",
+     "Saturno": "16°Gem",
+     "Urano": "10°Ari",
+     "Neptuno": "24°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
      }
     ]
    },
@@ -167887,6 +176042,305 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "oposición"
+     }
+    ]
+   },
+   "710": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Can",
+     "Urano": "Vir",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "2°Leo",
+     "Saturno": "26°Can",
+     "Urano": "19°Vir",
+     "Neptuno": "20°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "711": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Leo",
+     "Urano": "Vir",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "26°Leo",
+     "Saturno": "8°Leo",
+     "Urano": "24°Vir",
+     "Neptuno": "22°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "718": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Lib",
+     "Urano": "Lib",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Ari",
+     "Saturno": "29°Lib",
+     "Urano": "26°Lib",
+     "Neptuno": "8°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "719": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Esc",
+     "Urano": "Esc",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Tau",
+     "Saturno": "10°Esc",
+     "Urano": "1°Esc",
+     "Neptuno": "10°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "720": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Esc",
+     "Urano": "Esc",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Gem",
+     "Saturno": "22°Esc",
+     "Urano": "5°Esc",
+     "Neptuno": "12°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "722": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Sag",
+     "Urano": "Esc",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "6°Leo",
+     "Saturno": "16°Sag",
+     "Urano": "14°Esc",
+     "Neptuno": "17°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "729": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Pis",
+     "Urano": "Sag",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Pis",
+     "Saturno": "13°Pis",
+     "Urano": "16°Sag",
+     "Neptuno": "2°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
      }
     ]
    },
@@ -169066,6 +177520,105 @@ window.CRONO = {
      }
     ]
    },
+   "890": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Vir",
+     "Urano": "Esc",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "26°Vir",
+     "Saturno": "6°Vir",
+     "Urano": "16°Esc",
+     "Neptuno": "26°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "891": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Vir",
+     "Urano": "Esc",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "24°Lib",
+     "Saturno": "18°Vir",
+     "Urano": "21°Esc",
+     "Neptuno": "29°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "899": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Sag",
+     "Urano": "Sag",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "15°Can",
+     "Saturno": "21°Sag",
+     "Urano": "27°Sag",
+     "Neptuno": "16°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
    "900": {
     "pos": {
      "Júpiter": "Leo",
@@ -169255,6 +177808,250 @@ window.CRONO = {
      }
     ]
    },
+   "920": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Vir",
+     "Urano": "Pis",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "2°Tau",
+     "Saturno": "13°Vir",
+     "Urano": "24°Pis",
+     "Neptuno": "2°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "929": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Sag",
+     "Urano": "Tau",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Cap",
+     "Saturno": "28°Sag",
+     "Urano": "0°Tau",
+     "Neptuno": "21°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 2.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "930": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Cap",
+     "Urano": "Tau",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "27°Acu",
+     "Saturno": "10°Cap",
+     "Urano": "4°Tau",
+     "Neptuno": "23°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "938": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Ari",
+     "Urano": "Gem",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "12°Lib",
+     "Saturno": "23°Ari",
+     "Urano": "7°Gem",
+     "Neptuno": "10°Leo",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "939": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Tau",
+     "Urano": "Gem",
+     "Neptuno": "Leo",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "11°Esc",
+     "Saturno": "5°Tau",
+     "Urano": "11°Gem",
+     "Neptuno": "12°Leo",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.2
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1000": {
     "pos": {
      "Júpiter": "Cap",
@@ -169395,6 +178192,228 @@ window.CRONO = {
       "a": "Urano",
       "b": "Neptuno",
       "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1040": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Lib",
+     "Urano": "Leo",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "13°Gem",
+     "Saturno": "10°Lib",
+     "Urano": "26°Leo",
+     "Neptuno": "26°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1043": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Esc",
+     "Urano": "Vir",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "27°Leo",
+     "Saturno": "15°Esc",
+     "Urano": "9°Vir",
+     "Neptuno": "2°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1047": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Cap",
+     "Urano": "Vir",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "25°Sag",
+     "Saturno": "2°Cap",
+     "Urano": "28°Vir",
+     "Neptuno": "11°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1048": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Cap",
+     "Urano": "Lib",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "4°Acu",
+     "Saturno": "15°Cap",
+     "Urano": "2°Lib",
+     "Neptuno": "14°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.5
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "1049": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Cap",
+     "Urano": "Lib",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "13°Pis",
+     "Saturno": "27°Cap",
+     "Urano": "7°Lib",
+     "Neptuno": "16°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
      }
     ]
    },
@@ -169586,6 +178605,45 @@ window.CRONO = {
      }
     ]
    },
+   "1061": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Can",
+     "Urano": "Sag",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "18°Pis",
+     "Saturno": "0°Can",
+     "Urano": "2°Sag",
+     "Neptuno": "13°Tau",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1066": {
     "pos": {
      "Júpiter": "Leo",
@@ -169673,6 +178731,140 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "1080": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Acu",
+     "Urano": "Acu",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "4°Lib",
+     "Saturno": "17°Acu",
+     "Urano": "24°Acu",
+     "Neptuno": "24°Gem",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1085": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Ari",
+     "Urano": "Pis",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Pis",
+     "Saturno": "22°Ari",
+     "Urano": "14°Pis",
+     "Neptuno": "5°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1089": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Gem",
+     "Urano": "Ari",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "23°Can",
+     "Saturno": "13°Gem",
+     "Urano": "0°Ari",
+     "Neptuno": "13°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
      }
     ]
    },
@@ -169865,6 +179057,74 @@ window.CRONO = {
      }
     ]
    },
+   "1112": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Pis",
+     "Urano": "Can",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "5°Can",
+     "Saturno": "20°Pis",
+     "Urano": "4°Can",
+     "Neptuno": "2°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 0.8
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.6
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1118": {
     "pos": {
      "Júpiter": "Sag",
@@ -169950,6 +179210,123 @@ window.CRONO = {
      }
     ]
    },
+   "1120": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Can",
+     "Urano": "Leo",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "7°Pis",
+     "Saturno": "3°Can",
+     "Urano": "9°Leo",
+     "Neptuno": "19°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1121": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Can",
+     "Urano": "Leo",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "13°Ari",
+     "Saturno": "15°Can",
+     "Urano": "13°Leo",
+     "Neptuno": "22°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 2.0
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1129": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Lib",
+     "Urano": "Vir",
+     "Neptuno": "Lib",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "20°Esc",
+     "Saturno": "19°Lib",
+     "Urano": "20°Vir",
+     "Neptuno": "9°Lib",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
    "1130": {
     "pos": {
      "Júpiter": "Sag",
@@ -169983,6 +179360,40 @@ window.CRONO = {
       "a": "Júpiter",
       "b": "Neptuno",
       "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1131": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Esc",
+     "Urano": "Vir",
+     "Neptuno": "Lib",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "4°Acu",
+     "Saturno": "12°Esc",
+     "Urano": "29°Vir",
+     "Neptuno": "13°Lib",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      },
      {
       "a": "Saturno",
@@ -170724,6 +180135,148 @@ window.CRONO = {
      }
     ]
    },
+   "1190": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Esc",
+     "Urano": "Gem",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "22°Cap",
+     "Saturno": "14°Esc",
+     "Urano": "10°Gem",
+     "Neptuno": "25°Acu",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1195": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Cap",
+     "Urano": "Can",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "5°Can",
+     "Saturno": "14°Cap",
+     "Urano": "1°Can",
+     "Neptuno": "6°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1199": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Pis",
+     "Urano": "Can",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Lib",
+     "Saturno": "5°Pis",
+     "Urano": "18°Can",
+     "Neptuno": "15°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 2.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1200": {
     "pos": {
      "Júpiter": "Esc",
@@ -170919,6 +180472,58 @@ window.CRONO = {
      }
     ]
    },
+   "1208": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Can",
+     "Urano": "Leo",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "3°Leo",
+     "Saturno": "0°Can",
+     "Urano": "28°Leo",
+     "Neptuno": "5°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 2.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1209": {
     "pos": {
      "Júpiter": "Leo",
@@ -170996,6 +180601,47 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1212": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Leo",
+     "Urano": "Vir",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "20°Esc",
+     "Saturno": "18°Leo",
+     "Urano": "16°Vir",
+     "Neptuno": "14°Ari",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      }
     ]
    },
@@ -171185,6 +180831,47 @@ window.CRONO = {
      }
     ]
    },
+   "1221": {
+    "pos": {
+     "Júpiter": "Vir",
+     "Saturno": "Sag",
+     "Urano": "Lib",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Vir",
+     "Saturno": "3°Sag",
+     "Urano": "28°Lib",
+     "Neptuno": "4°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.5
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1222": {
     "pos": {
      "Júpiter": "Vir",
@@ -171267,6 +180954,267 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "sextil"
+     }
+    ]
+   },
+   "1230": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Pis",
+     "Urano": "Sag",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "20°Gem",
+     "Saturno": "25°Pis",
+     "Urano": "9°Sag",
+     "Neptuno": "24°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1238": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Can",
+     "Urano": "Cap",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "15°Acu",
+     "Saturno": "7°Can",
+     "Urano": "14°Cap",
+     "Neptuno": "12°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "1239": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Can",
+     "Urano": "Cap",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "23°Pis",
+     "Saturno": "19°Can",
+     "Urano": "18°Cap",
+     "Neptuno": "14°Gem",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 0.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "1240": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Leo",
+     "Urano": "Cap",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "27°Ari",
+     "Saturno": "1°Leo",
+     "Urano": "23°Cap",
+     "Neptuno": "16°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1247": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Lib",
+     "Urano": "Acu",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "2°Esc",
+     "Saturno": "23°Lib",
+     "Urano": "22°Acu",
+     "Neptuno": "1°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.2
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1249": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Esc",
+     "Urano": "Pis",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "11°Cap",
+     "Saturno": "16°Esc",
+     "Urano": "0°Pis",
+     "Neptuno": "5°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      }
     ]
    },
@@ -172688,6 +182636,52 @@ window.CRONO = {
      }
     ]
    },
+   "1334": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Lib",
+     "Urano": "Pis",
+     "Neptuno": "Cap",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Pis",
+     "Saturno": "9°Lib",
+     "Urano": "5°Pis",
+     "Neptuno": "10°Cap",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1337": {
     "pos": {
      "Júpiter": "Gem",
@@ -172850,6 +182844,62 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Urano",
       "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1345": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Acu",
+     "Urano": "Ari",
+     "Neptuno": "Acu",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "26°Acu",
+     "Saturno": "20°Acu",
+     "Urano": "19°Ari",
+     "Neptuno": "5°Acu",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
      },
      {
       "a": "Urano",
@@ -173091,54 +183141,101 @@ window.CRONO = {
      }
     ]
    },
-   "1370": {
+   "1360": {
     "pos": {
-     "Júpiter": "Ari",
-     "Saturno": "Sag",
-     "Urano": "Leo",
-     "Neptuno": "Ari",
+     "Júpiter": "Gem",
+     "Saturno": "Leo",
+     "Urano": "Gem",
+     "Neptuno": "Pis",
      "Plutón": null
     },
     "grados": {
-     "Júpiter": "13°Ari",
-     "Saturno": "26°Sag",
-     "Urano": "3°Leo",
-     "Neptuno": "2°Ari",
+     "Júpiter": "9°Gem",
+     "Saturno": "29°Leo",
+     "Urano": "20°Gem",
+     "Neptuno": "9°Pis",
      "Plutón": null
     },
     "aspectos": [
      {
-      "a": "Urano",
+      "a": "Júpiter",
       "b": "Neptuno",
-      "aspecto": "trígono",
-      "orbe": 1.4
+      "aspecto": "cuadratura",
+      "orbe": 0.1
      }
     ],
     "sinergias": [
      {
       "a": "Júpiter",
       "b": "Saturno",
-      "aspecto": "trígono"
+      "aspecto": "sextil"
      },
      {
       "a": "Júpiter",
       "b": "Urano",
-      "aspecto": "trígono"
-     },
-     {
-      "a": "Júpiter",
-      "b": "Neptuno",
       "aspecto": "conjunción"
      },
      {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
       "a": "Saturno",
       "b": "Urano",
-      "aspecto": "trígono"
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1368": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Sag",
+     "Urano": "Can",
+     "Neptuno": "Pis",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "28°Cap",
+     "Saturno": "2°Sag",
+     "Urano": "24°Can",
+     "Neptuno": "27°Pis",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.5
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
      },
      {
       "a": "Saturno",
       "b": "Neptuno",
-      "aspecto": "trígono"
+      "aspecto": "cuadratura"
      },
      {
       "a": "Urano",
@@ -173147,49 +183244,54 @@ window.CRONO = {
      }
     ]
    },
-   "1379": {
+   "1369": {
     "pos": {
-     "Júpiter": "Sag",
-     "Saturno": "Ari",
-     "Urano": "Vir",
-     "Neptuno": "Ari",
+     "Júpiter": "Pis",
+     "Saturno": "Sag",
+     "Urano": "Can",
+     "Neptuno": "Pis",
      "Plutón": null
     },
     "grados": {
-     "Júpiter": "25°Sag",
-     "Saturno": "19°Ari",
-     "Urano": "13°Vir",
-     "Neptuno": "22°Ari",
+     "Júpiter": "7°Pis",
+     "Saturno": "14°Sag",
+     "Urano": "29°Can",
+     "Neptuno": "29°Pis",
      "Plutón": null
     },
     "aspectos": [
      {
-      "a": "Saturno",
+      "a": "Urano",
       "b": "Neptuno",
-      "aspecto": "conjunción",
-      "orbe": 2.6
+      "aspecto": "trígono",
+      "orbe": 0.7
      }
     ],
     "sinergias": [
      {
       "a": "Júpiter",
       "b": "Saturno",
-      "aspecto": "trígono"
-     },
-     {
-      "a": "Júpiter",
-      "b": "Urano",
       "aspecto": "cuadratura"
      },
      {
       "a": "Júpiter",
-      "b": "Neptuno",
+      "b": "Urano",
       "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
      },
      {
       "a": "Saturno",
       "b": "Neptuno",
-      "aspecto": "conjunción"
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
      }
     ]
    },
@@ -173587,6 +183689,375 @@ window.CRONO = {
      },
      {
       "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1410": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Tau",
+     "Urano": "Acu",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "14°Leo",
+     "Saturno": "9°Tau",
+     "Urano": "3°Acu",
+     "Neptuno": "0°Can",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1412": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Gem",
+     "Urano": "Acu",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "5°Lib",
+     "Saturno": "5°Gem",
+     "Urano": "11°Acu",
+     "Neptuno": "4°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono",
+      "orbe": 0.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 0.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1415": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Can",
+     "Urano": "Acu",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "11°Cap",
+     "Saturno": "12°Can",
+     "Urano": "24°Acu",
+     "Neptuno": "10°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 0.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.7
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 1.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "1419": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Vir",
+     "Urano": "Pis",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Gem",
+     "Saturno": "0°Vir",
+     "Urano": "10°Pis",
+     "Neptuno": "19°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1440": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Tau",
+     "Urano": "Gem",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Pis",
+     "Saturno": "16°Tau",
+     "Urano": "5°Gem",
+     "Neptuno": "4°Vir",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 2.6
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.0
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1445": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Can",
+     "Urano": "Gem",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "1°Leo",
+     "Saturno": "19°Can",
+     "Urano": "25°Gem",
+     "Neptuno": "14°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1448": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Leo",
+     "Urano": "Can",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Lib",
+     "Saturno": "25°Leo",
+     "Urano": "8°Can",
+     "Neptuno": "21°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     }
+    ]
+   },
+   "1449": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Vir",
+     "Urano": "Can",
+     "Neptuno": "Vir",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "16°Esc",
+     "Saturno": "7°Vir",
+     "Urano": "12°Can",
+     "Neptuno": "23°Vir",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
       "b": "Neptuno",
       "aspecto": "sextil"
      }
@@ -174124,6 +184595,55 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Urano",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "1474": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Can",
+     "Urano": "Esc",
+     "Neptuno": "Esc",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "0°Cap",
+     "Saturno": "13°Can",
+     "Urano": "5°Esc",
+     "Neptuno": "17°Esc",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
      }
     ]
    },
@@ -176000,6 +186520,40 @@ window.CRONO = {
      }
     ]
    },
+   "1544": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Esc",
+     "Urano": "Vir",
+     "Neptuno": "Ari",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "21°Esc",
+     "Saturno": "25°Esc",
+     "Urano": "2°Vir",
+     "Neptuno": "25°Ari",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1545": {
     "pos": {
      "Júpiter": "Sag",
@@ -176091,6 +186645,62 @@ window.CRONO = {
      },
      {
       "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1547": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Cap",
+     "Urano": "Vir",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "12°Pis",
+     "Saturno": "1°Cap",
+     "Urano": "15°Vir",
+     "Neptuno": "1°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
       "b": "Neptuno",
       "aspecto": "trígono"
      }
@@ -176440,6 +187050,62 @@ window.CRONO = {
      }
     ]
    },
+   "1557": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Tau",
+     "Urano": "Esc",
+     "Neptuno": "Tau",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "0°Cap",
+     "Saturno": "7°Tau",
+     "Urano": "2°Esc",
+     "Neptuno": "23°Tau",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     }
+    ]
+   },
    "1558": {
     "pos": {
      "Júpiter": "Acu",
@@ -176595,6 +187261,35 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "conjunción"
+     }
+    ]
+   },
+   "1562": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Can",
+     "Urano": "Esc",
+     "Neptuno": "Gem",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "21°Gem",
+     "Saturno": "10°Can",
+     "Urano": "25°Esc",
+     "Neptuno": "4°Gem",
+     "Plutón": null
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
      }
     ]
    },
@@ -177124,6 +187819,47 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Urano",
       "aspecto": "sextil"
+     }
+    ]
+   },
+   "1575": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Sag",
+     "Urano": "Cap",
+     "Neptuno": "Can",
+     "Plutón": null
+    },
+    "grados": {
+     "Júpiter": "21°Can",
+     "Saturno": "14°Sag",
+     "Urano": "22°Cap",
+     "Neptuno": "2°Can",
+     "Plutón": null
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición",
+      "orbe": 1.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
      }
     ]
    },
@@ -177942,6 +188678,55 @@ window.CRONO = {
       "a": "Júpiter",
       "b": "Plutón",
       "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1603": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Esc",
+     "Urano": "Tau",
+     "Neptuno": "Vir",
+     "Plutón": "Ari"
+    },
+    "grados": {
+     "Júpiter": "12°Esc",
+     "Saturno": "27°Esc",
+     "Urano": "16°Tau",
+     "Neptuno": "2°Vir",
+     "Plutón": "27°Ari"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
      },
      {
       "a": "Saturno",
@@ -178784,6 +189569,226 @@ window.CRONO = {
      }
     ]
    },
+   "1622": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Can",
+     "Urano": "Leo",
+     "Neptuno": "Lib",
+     "Plutón": "Tau"
+    },
+    "grados": {
+     "Júpiter": "8°Can",
+     "Saturno": "22°Can",
+     "Urano": "5°Leo",
+     "Neptuno": "13°Lib",
+     "Plutón": "14°Tau"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1623": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Leo",
+     "Urano": "Leo",
+     "Neptuno": "Lib",
+     "Plutón": "Tau"
+    },
+    "grados": {
+     "Júpiter": "3°Leo",
+     "Saturno": "4°Leo",
+     "Urano": "10°Leo",
+     "Neptuno": "15°Lib",
+     "Plutón": "15°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción",
+      "orbe": 1.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1624": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Leo",
+     "Urano": "Leo",
+     "Neptuno": "Lib",
+     "Plutón": "Tau"
+    },
+    "grados": {
+     "Júpiter": "28°Leo",
+     "Saturno": "16°Leo",
+     "Urano": "14°Leo",
+     "Neptuno": "17°Lib",
+     "Plutón": "16°Tau"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción",
+      "orbe": 2.0
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.8
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.8
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
    "1628": {
     "pos": {
      "Júpiter": "Sag",
@@ -179502,45 +190507,124 @@ window.CRONO = {
      }
     ]
    },
-   "1646": {
+   "1643": {
     "pos": {
-     "Júpiter": "Can",
-     "Saturno": "Tau",
+     "Júpiter": "Ari",
+     "Saturno": "Ari",
      "Urano": "Esc",
-     "Neptuno": "Sag",
+     "Neptuno": "Esc",
      "Plutón": "Gem"
     },
     "grados": {
-     "Júpiter": "15°Can",
-     "Saturno": "15°Tau",
-     "Urano": "26°Esc",
-     "Neptuno": "6°Sag",
-     "Plutón": "7°Gem"
+     "Júpiter": "22°Ari",
+     "Saturno": "7°Ari",
+     "Urano": "12°Esc",
+     "Neptuno": "29°Esc",
+     "Plutón": "4°Gem"
     },
     "aspectos": [
      {
-      "a": "Júpiter",
-      "b": "Saturno",
-      "aspecto": "sextil",
-      "orbe": 0.7
-     },
-     {
-      "a": "Neptuno",
+      "a": "Saturno",
       "b": "Plutón",
-      "aspecto": "oposición",
-      "orbe": 1.2
+      "aspecto": "sextil",
+      "orbe": 2.9
      }
     ],
     "sinergias": [
      {
       "a": "Júpiter",
       "b": "Saturno",
-      "aspecto": "sextil"
+      "aspecto": "conjunción"
      },
      {
       "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     }
+    ]
+   },
+   "1644": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Ari",
+     "Urano": "Esc",
+     "Neptuno": "Sag",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "22°Tau",
+     "Saturno": "20°Ari",
+     "Urano": "17°Esc",
+     "Neptuno": "1°Sag",
+     "Plutón": "5°Gem"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
       "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
       "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "1645": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Tau",
+     "Urano": "Esc",
+     "Neptuno": "Sag",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "19°Gem",
+     "Saturno": "2°Tau",
+     "Urano": "21°Esc",
+     "Neptuno": "3°Sag",
+     "Plutón": "6°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 2.5
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción"
      },
      {
       "a": "Saturno",
@@ -179853,6 +190937,88 @@ window.CRONO = {
      }
     ]
    },
+   "1653": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Leo",
+     "Urano": "Sag",
+     "Neptuno": "Sag",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "16°Acu",
+     "Saturno": "11°Leo",
+     "Urano": "28°Sag",
+     "Neptuno": "21°Sag",
+     "Plutón": "14°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.0
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     }
+    ]
+   },
    "1654": {
     "pos": {
      "Júpiter": "Pis",
@@ -179907,6 +191073,73 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Plutón",
       "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     }
+    ]
+   },
+   "1655": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Vir",
+     "Urano": "Cap",
+     "Neptuno": "Sag",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "26°Ari",
+     "Saturno": "5°Vir",
+     "Urano": "7°Cap",
+     "Neptuno": "26°Sag",
+     "Plutón": "16°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
      },
      {
       "a": "Neptuno",
@@ -180094,6 +191327,55 @@ window.CRONO = {
      }
     ]
    },
+   "1662": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Esc",
+     "Urano": "Acu",
+     "Neptuno": "Cap",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "4°Esc",
+     "Saturno": "29°Esc",
+     "Urano": "7°Acu",
+     "Neptuno": "12°Cap",
+     "Plutón": "23°Gem"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1663": {
     "pos": {
      "Júpiter": "Sag",
@@ -180228,6 +191510,69 @@ window.CRONO = {
      {
       "a": "Júpiter",
       "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1667": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Cap",
+     "Urano": "Acu",
+     "Neptuno": "Cap",
+     "Plutón": "Gem"
+    },
+    "grados": {
+     "Júpiter": "1°Tau",
+     "Saturno": "29°Cap",
+     "Urano": "27°Acu",
+     "Neptuno": "23°Cap",
+     "Plutón": "28°Gem"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.1
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.7
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.5
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
       "aspecto": "trígono"
      },
      {
@@ -180500,44 +191845,179 @@ window.CRONO = {
      }
     ]
    },
-   "1677": {
+   "1673": {
     "pos": {
-     "Júpiter": "Acu",
-     "Saturno": "Gem",
-     "Urano": "Ari",
+     "Júpiter": "Lib",
+     "Saturno": "Ari",
+     "Urano": "Pis",
      "Neptuno": "Acu",
      "Plutón": "Can"
     },
     "grados": {
-     "Júpiter": "27°Acu",
-     "Saturno": "4°Gem",
-     "Urano": "7°Ari",
-     "Neptuno": "15°Acu",
-     "Plutón": "9°Can"
+     "Júpiter": "9°Lib",
+     "Saturno": "14°Ari",
+     "Urano": "22°Pis",
+     "Neptuno": "6°Acu",
+     "Plutón": "4°Can"
     },
     "aspectos": [
      {
-      "a": "Urano",
-      "b": "Plutón",
-      "aspecto": "cuadratura",
-      "orbe": 1.5
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.4
      }
     ],
     "sinergias": [
      {
       "a": "Júpiter",
       "b": "Saturno",
-      "aspecto": "trígono"
-     },
-     {
-      "a": "Júpiter",
-      "b": "Urano",
-      "aspecto": "sextil"
+      "aspecto": "oposición"
      },
      {
       "a": "Júpiter",
       "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1675": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Tau",
+     "Urano": "Ari",
+     "Neptuno": "Acu",
+     "Plutón": "Can"
+    },
+    "grados": {
+     "Júpiter": "11°Sag",
+     "Saturno": "9°Tau",
+     "Urano": "0°Ari",
+     "Neptuno": "11°Acu",
+     "Plutón": "7°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 0.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1678": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Gem",
+     "Urano": "Ari",
+     "Neptuno": "Acu",
+     "Plutón": "Can"
+    },
+    "grados": {
+     "Júpiter": "3°Ari",
+     "Saturno": "16°Gem",
+     "Urano": "11°Ari",
+     "Neptuno": "18°Acu",
+     "Plutón": "10°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.3
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
       "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
      },
      {
       "a": "Saturno",
@@ -180672,6 +192152,67 @@ window.CRONO = {
      }
     ]
    },
+   "1683": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Leo",
+     "Urano": "Tau",
+     "Neptuno": "Acu",
+     "Plutón": "Can"
+    },
+    "grados": {
+     "Júpiter": "21°Leo",
+     "Saturno": "18°Leo",
+     "Urano": "1°Tau",
+     "Neptuno": "29°Acu",
+     "Plutón": "16°Can"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     }
+    ]
+   },
    "1684": {
     "pos": {
      "Júpiter": "Vir",
@@ -180797,6 +192338,55 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Plutón",
       "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1687": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Lib",
+     "Urano": "Tau",
+     "Neptuno": "Pis",
+     "Plutón": "Can"
+    },
+    "grados": {
+     "Júpiter": "16°Sag",
+     "Saturno": "6°Lib",
+     "Urano": "17°Tau",
+     "Neptuno": "8°Pis",
+     "Plutón": "21°Can"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
      },
      {
       "a": "Urano",
@@ -181204,6 +192794,88 @@ window.CRONO = {
      }
     ]
    },
+   "1697": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Acu",
+     "Urano": "Gem",
+     "Neptuno": "Ari",
+     "Plutón": "Leo"
+    },
+    "grados": {
+     "Júpiter": "17°Lib",
+     "Saturno": "7°Acu",
+     "Urano": "28°Gem",
+     "Neptuno": "1°Ari",
+     "Plutón": "5°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.7
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura",
+      "orbe": 2.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1698": {
     "pos": {
      "Júpiter": "Esc",
@@ -181426,6 +193098,95 @@ window.CRONO = {
      {
       "a": "Saturno",
       "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1702": {
+    "pos": {
+     "Júpiter": "Ari",
+     "Saturno": "Ari",
+     "Urano": "Can",
+     "Neptuno": "Ari",
+     "Plutón": "Leo"
+    },
+    "grados": {
+     "Júpiter": "12°Ari",
+     "Saturno": "9°Ari",
+     "Urano": "19°Can",
+     "Neptuno": "12°Ari",
+     "Plutón": "13°Leo"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 0.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción",
+      "orbe": 3.0
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.9
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
       "aspecto": "trígono"
      },
      {
@@ -182008,6 +193769,122 @@ window.CRONO = {
      }
     ]
    },
+   "1716": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Lib",
+     "Urano": "Vir",
+     "Neptuno": "Tau",
+     "Plutón": "Vir"
+    },
+    "grados": {
+     "Júpiter": "16°Gem",
+     "Saturno": "1°Lib",
+     "Urano": "22°Vir",
+     "Neptuno": "13°Tau",
+     "Plutón": "8°Vir"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1717": {
+    "pos": {
+     "Júpiter": "Can",
+     "Saturno": "Lib",
+     "Urano": "Vir",
+     "Neptuno": "Tau",
+     "Plutón": "Vir"
+    },
+    "grados": {
+     "Júpiter": "12°Can",
+     "Saturno": "13°Lib",
+     "Urano": "27°Vir",
+     "Neptuno": "15°Tau",
+     "Plutón": "10°Vir"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 0.8
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1718": {
     "pos": {
      "Júpiter": "Leo",
@@ -182155,6 +194032,50 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Plutón",
       "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1721": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Sag",
+     "Urano": "Lib",
+     "Neptuno": "Tau",
+     "Plutón": "Vir"
+    },
+    "grados": {
+     "Júpiter": "25°Lib",
+     "Saturno": "1°Sag",
+     "Urano": "15°Lib",
+     "Neptuno": "24°Tau",
+     "Plutón": "18°Vir"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
      },
      {
       "a": "Neptuno",
@@ -182500,6 +194421,384 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Plutón",
       "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1732": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Ari",
+     "Urano": "Sag",
+     "Neptuno": "Gem",
+     "Plutón": "Lib"
+    },
+    "grados": {
+     "Júpiter": "1°Lib",
+     "Saturno": "16°Ari",
+     "Urano": "6°Sag",
+     "Neptuno": "18°Gem",
+     "Plutón": "15°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 1.8
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 1.1
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.8
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1733": {
+    "pos": {
+     "Júpiter": "Esc",
+     "Saturno": "Ari",
+     "Urano": "Sag",
+     "Neptuno": "Gem",
+     "Plutón": "Lib"
+    },
+    "grados": {
+     "Júpiter": "0°Esc",
+     "Saturno": "28°Ari",
+     "Urano": "11°Sag",
+     "Neptuno": "20°Gem",
+     "Plutón": "17°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "oposición",
+      "orbe": 1.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 2.4
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1735": {
+    "pos": {
+     "Júpiter": "Cap",
+     "Saturno": "Tau",
+     "Urano": "Sag",
+     "Neptuno": "Gem",
+     "Plutón": "Lib"
+    },
+    "grados": {
+     "Júpiter": "8°Cap",
+     "Saturno": "23°Tau",
+     "Urano": "20°Sag",
+     "Neptuno": "24°Gem",
+     "Plutón": "22°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 2.3
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.6
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1736": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Gem",
+     "Urano": "Sag",
+     "Neptuno": "Gem",
+     "Plutón": "Lib"
+    },
+    "grados": {
+     "Júpiter": "16°Acu",
+     "Saturno": "6°Gem",
+     "Urano": "25°Sag",
+     "Neptuno": "26°Gem",
+     "Plutón": "25°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 1.5
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 0.4
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 1.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1737": {
+    "pos": {
+     "Júpiter": "Pis",
+     "Saturno": "Gem",
+     "Urano": "Sag",
+     "Neptuno": "Gem",
+     "Plutón": "Lib"
+    },
+    "grados": {
+     "Júpiter": "23°Pis",
+     "Saturno": "18°Gem",
+     "Urano": "29°Sag",
+     "Neptuno": "28°Gem",
+     "Plutón": "28°Lib"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "oposición",
+      "orbe": 0.8
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.5
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.7
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono"
      },
      {
       "a": "Urano",
@@ -183002,6 +195301,65 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Plutón",
       "aspecto": "sextil"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1748": {
+    "pos": {
+     "Júpiter": "Acu",
+     "Saturno": "Esc",
+     "Urano": "Acu",
+     "Neptuno": "Can",
+     "Plutón": "Esc"
+    },
+    "grados": {
+     "Júpiter": "21°Acu",
+     "Saturno": "2°Esc",
+     "Urano": "16°Acu",
+     "Neptuno": "22°Can",
+     "Plutón": "26°Esc"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción"
      },
      {
       "a": "Urano",
@@ -183608,6 +195966,116 @@ window.CRONO = {
      }
     ]
    },
+   "1762": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Ari",
+     "Urano": "Ari",
+     "Neptuno": "Leo",
+     "Plutón": "Cap"
+    },
+    "grados": {
+     "Júpiter": "5°Tau",
+     "Saturno": "23°Ari",
+     "Urano": "13°Ari",
+     "Neptuno": "22°Leo",
+     "Plutón": "0°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.2
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
+   "1763": {
+    "pos": {
+     "Júpiter": "Gem",
+     "Saturno": "Tau",
+     "Urano": "Ari",
+     "Neptuno": "Leo",
+     "Plutón": "Cap"
+    },
+    "grados": {
+     "Júpiter": "4°Gem",
+     "Saturno": "5°Tau",
+     "Urano": "16°Ari",
+     "Neptuno": "24°Leo",
+     "Plutón": "2°Cap"
+    },
+    "aspectos": [],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     }
+    ]
+   },
    "1765": {
     "pos": {
      "Júpiter": "Can",
@@ -183670,6 +196138,62 @@ window.CRONO = {
      }
     ]
    },
+   "1766": {
+    "pos": {
+     "Júpiter": "Leo",
+     "Saturno": "Gem",
+     "Urano": "Ari",
+     "Neptuno": "Vir",
+     "Plutón": "Cap"
+    },
+    "grados": {
+     "Júpiter": "21°Leo",
+     "Saturno": "13°Gem",
+     "Urano": "28°Ari",
+     "Neptuno": "0°Vir",
+     "Plutón": "8°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.1
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1767": {
     "pos": {
      "Júpiter": "Vir",
@@ -183718,6 +196242,90 @@ window.CRONO = {
       "a": "Saturno",
       "b": "Neptuno",
       "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
+   "1768": {
+    "pos": {
+     "Júpiter": "Lib",
+     "Saturno": "Can",
+     "Urano": "Tau",
+     "Neptuno": "Vir",
+     "Plutón": "Cap"
+    },
+    "grados": {
+     "Júpiter": "13°Lib",
+     "Saturno": "7°Can",
+     "Urano": "6°Tau",
+     "Neptuno": "5°Vir",
+     "Plutón": "12°Cap"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 1.0
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil",
+      "orbe": 1.3
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil",
+      "orbe": 2.8
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 1.5
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "oposición"
      },
      {
       "a": "Urano",
@@ -184231,68 +196839,6 @@ window.CRONO = {
      }
     ]
    },
-   "1777": {
-    "pos": {
-     "Júpiter": "Leo",
-     "Saturno": "Lib",
-     "Urano": "Gem",
-     "Neptuno": "Vir",
-     "Plutón": "Cap"
-    },
-    "grados": {
-     "Júpiter": "0°Leo",
-     "Saturno": "26°Lib",
-     "Urano": "12°Gem",
-     "Neptuno": "24°Vir",
-     "Plutón": "29°Cap"
-    },
-    "aspectos": [
-     {
-      "a": "Júpiter",
-      "b": "Plutón",
-      "aspecto": "oposición",
-      "orbe": 0.9
-     },
-     {
-      "a": "Saturno",
-      "b": "Plutón",
-      "aspecto": "cuadratura",
-      "orbe": 2.7
-     }
-    ],
-    "sinergias": [
-     {
-      "a": "Júpiter",
-      "b": "Saturno",
-      "aspecto": "sextil"
-     },
-     {
-      "a": "Júpiter",
-      "b": "Urano",
-      "aspecto": "sextil"
-     },
-     {
-      "a": "Saturno",
-      "b": "Urano",
-      "aspecto": "trígono"
-     },
-     {
-      "a": "Saturno",
-      "b": "Plutón",
-      "aspecto": "cuadratura"
-     },
-     {
-      "a": "Urano",
-      "b": "Neptuno",
-      "aspecto": "cuadratura"
-     },
-     {
-      "a": "Neptuno",
-      "b": "Plutón",
-      "aspecto": "trígono"
-     }
-    ]
-   },
    "1779": {
     "pos": {
      "Júpiter": "Vir",
@@ -184704,6 +197250,91 @@ window.CRONO = {
      }
     ]
    },
+   "1786": {
+    "pos": {
+     "Júpiter": "Tau",
+     "Saturno": "Acu",
+     "Urano": "Can",
+     "Neptuno": "Lib",
+     "Plutón": "Acu"
+    },
+    "grados": {
+     "Júpiter": "14°Tau",
+     "Saturno": "16°Acu",
+     "Urano": "20°Can",
+     "Neptuno": "14°Lib",
+     "Plutón": "14°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura",
+      "orbe": 1.9
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono",
+      "orbe": 2.1
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción",
+      "orbe": 1.8
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono",
+      "orbe": 0.3
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Saturno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "conjunción"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "trígono"
+     }
+    ]
+   },
    "1787": {
     "pos": {
      "Júpiter": "Gem",
@@ -185093,6 +197724,96 @@ window.CRONO = {
       "a": "Neptuno",
       "b": "Plutón",
       "aspecto": "trígono"
+     }
+    ]
+   },
+   "1794": {
+    "pos": {
+     "Júpiter": "Sag",
+     "Saturno": "Tau",
+     "Urano": "Leo",
+     "Neptuno": "Esc",
+     "Plutón": "Acu"
+    },
+    "grados": {
+     "Júpiter": "27°Sag",
+     "Saturno": "25°Tau",
+     "Urano": "25°Leo",
+     "Neptuno": "1°Esc",
+     "Plutón": "26°Acu"
+    },
+    "aspectos": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono",
+      "orbe": 1.5
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil",
+      "orbe": 1.2
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura",
+      "orbe": 0.4
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura",
+      "orbe": 0.6
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "oposición",
+      "orbe": 0.2
+     }
+    ],
+    "sinergias": [
+     {
+      "a": "Júpiter",
+      "b": "Urano",
+      "aspecto": "trígono"
+     },
+     {
+      "a": "Júpiter",
+      "b": "Plutón",
+      "aspecto": "sextil"
+     },
+     {
+      "a": "Saturno",
+      "b": "Urano",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Saturno",
+      "b": "Neptuno",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Saturno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Neptuno",
+      "aspecto": "cuadratura"
+     },
+     {
+      "a": "Urano",
+      "b": "Plutón",
+      "aspecto": "oposición"
+     },
+     {
+      "a": "Neptuno",
+      "b": "Plutón",
+      "aspecto": "cuadratura"
      }
     ]
    },
