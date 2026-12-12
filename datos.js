@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-09",
+ "generado": "2026-12-12",
  "publica": false,
  "carriles": [
   {
@@ -2443,6 +2443,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Abdicación de Juan Carlos I",
       "url": "https://es.wikipedia.org/wiki/Abdicaci%C3%B3n_de_Juan_Carlos_I",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "BOE: Ley Orgánica 3/2014, de 18 de junio (BOE-A-2014-6476)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2014-6476",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -2467,7 +2472,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las razones de la abdicación no están en la introducción leída. Una sola fuente."
+     "texto": "Las razones de la abdicación no están en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -5987,6 +5992,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Asesinato de Carrero Blanco",
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_Carrero_Blanco",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Luis Carrero Blanco",
+      "url": "https://dbe.rah.es/biografias/10875/luis-carrero-blanco",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -6012,7 +6022,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las preguntas sobre ayuda o conocimiento previo de terceros no están en la introducción leída; no se tratan aquí. Una sola fuente."
+     "texto": "Las preguntas sobre ayuda o conocimiento previo de terceros no están en la introducción leída; no se tratan aquí. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -11754,6 +11764,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Alarcos",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Alarcos",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Battle of Alarcos",
+      "url": "https://www.britannica.com/event/Battle-of-Alarcos",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -11774,7 +11789,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cifras y desarrollo de la batalla no se leyeron. Una sola fuente."
+     "texto": "Cifras y desarrollo de la batalla no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica da el 18-7-1195; la ficha, el 19-7-1195."
     }
    ],
    "vista": "politica"
@@ -11803,6 +11818,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de los Arapiles",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_los_Arapiles",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Battle of Salamanca",
+      "url": "https://www.britannica.com/topic/Battle-of-Salamanca",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -11832,7 +11852,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Desarrollo de la batalla y consecuencias inmediatas (entrada en Madrid) no se leyeron. Una sola fuente."
+     "texto": "Desarrollo de la batalla y consecuencias inmediatas (entrada en Madrid) no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -11861,6 +11881,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Ayacucho",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Ayacucho",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Battle of Ayacucho",
+      "url": "https://www.britannica.com/event/Battle-of-Ayacucho",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -11890,7 +11915,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cifras de los ejércitos no se leyeron. Una sola fuente."
+     "texto": "Cifras de los ejércitos no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -11980,6 +12005,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Covadonga",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Covadonga",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Oppas",
+      "url": "https://dbe.rah.es/biografias/13653/oppas",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12010,7 +12040,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Año (718 o 722), magnitud real y figura de Pelayo sin resolver. Una sola fuente."
+     "texto": "Año (718 o 722), magnitud real y figura de Pelayo sin resolver. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica (Pelayo) añade que buena parte de lo que se cuenta de Pelayo es leyenda."
     }
    ],
    "vista": "politica"
@@ -12039,6 +12069,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Guadalete",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Guadalete",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Roderick",
+      "url": "https://www.britannica.com/biography/Roderick",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12064,7 +12099,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Lugar y año (711 o 712) discutidos; la fuente principal son crónicas árabes muy posteriores. Una sola fuente."
+     "texto": "Lugar y año (711 o 712) discutidos; la fuente principal son crónicas árabes muy posteriores. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica da el 19 y el 23 de julio según la página. National Geographic Historia y la RAH sitúan el choque en la laguna de la Janda, no en el Guadalete."
     }
    ],
    "vista": "politica"
@@ -12172,6 +12207,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de las Navas de Tolosa",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_las_Navas_de_Tolosa",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Battle of Las Navas de Tolosa",
+      "url": "https://www.britannica.com/event/Battle-of-Las-Navas-de-Tolosa",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12214,7 +12254,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cifras de los ejércitos no leídas. Una sola fuente."
+     "texto": "Cifras de los ejércitos no leídas. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -12309,6 +12349,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Madrid",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Madrid",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Spanish Civil War",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12343,7 +12388,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Bajas no se leyeron. Una sola fuente."
+     "texto": "Bajas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La cronología de Britannica da el 6-11-1936 como llegada a las puertas de Madrid."
     }
    ],
    "vista": "politica"
@@ -12372,6 +12417,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Pavía",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Pav%C3%ADa",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Battle of Pavia (1525)",
+      "url": "https://www.britannica.com/event/Battle-of-Pavia",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12392,7 +12442,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es una sola frase: la captura de Francisco I no está en ella y no se afirma aquí. Una sola fuente."
+     "texto": "La introducción es una sola frase: la captura de Francisco I no está en ella y no se afirma aquí. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -12421,6 +12471,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de San Quintín (1557)",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_San_Quint%C3%ADn_%281557%29",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: La batalla de San Quintín",
+      "url": "https://historia.nationalgeographic.com.es/a/la-batalla-de-san-quintin_19134",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12442,7 +12497,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "El Escorial como recuerdo de la victoria no está en la introducción leída. Una sola fuente."
+     "texto": "El Escorial como recuerdo de la victoria no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -12471,6 +12526,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Trafalgar",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Trafalgar",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: La batalla de Trafalgar, la victoria más importante de Nelson",
+      "url": "https://historia.nationalgeographic.com.es/a/batalla-trafalgar-victoria-mas-importante-nelson_10801",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12500,7 +12560,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Bajas y la muerte de Nelson y Gravina no se leyeron en la parte consultada. Una sola fuente."
+     "texto": "Bajas y la muerte de Nelson y Gravina no se leyeron en la parte consultada. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -12657,6 +12717,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla del Ebro",
       "url": "https://es.wikipedia.org/wiki/Batalla_del_Ebro",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Spanish Civil War",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -12682,7 +12747,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Bajas no se leyeron. Una sola fuente."
+     "texto": "Bajas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La cronología de Britannica da el 24-7 como inicio y el 18-11 como final; la ficha dice de julio a noviembre."
     }
    ],
    "vista": "politica"
@@ -13110,6 +13175,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Bienio Progresista",
       "url": "https://es.wikipedia.org/wiki/Bienio_Progresista",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Bienio Progresista (1854-1856)",
+      "url": "https://www.congreso.es/es/cem/bieprog",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -13134,7 +13204,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La desamortización de Madoz (1855) no está en la introducción leída. Una sola fuente."
+     "texto": "La desamortización de Madoz (1855) no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -14419,6 +14489,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Bombardeo de Guernica",
       "url": "https://es.wikipedia.org/wiki/Bombardeo_de_Guernica",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Museo Reina Sofía: Bombardeo de Gernika (Repensar Guernica)",
+      "url": "https://guernica.museoreinasofia.es/en/contextos/bombing-gernika-6211",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -14454,7 +14529,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La cifra de muertos sigue muy discutida (126 a 2000). Una sola fuente."
+     "texto": "La cifra de muertos sigue muy discutida (126 a 2000). Segunda fuente añadida el 11-12-2026. Entre fuentes: El número de muertos varía según la fuente (el Gobierno vasco dio 1654)."
     }
    ],
    "vista": "politica"
@@ -15086,6 +15161,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Brigadas Internacionales",
       "url": "https://es.wikipedia.org/wiki/Brigadas_Internacionales",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: International Brigades",
+      "url": "https://www.britannica.com/topic/International-Brigades",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -15120,7 +15200,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La cifra total depende del estudio. Una sola fuente."
+     "texto": "La cifra total depende del estudio. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica da cifras distintas según la página (unos 60 000 voluntarios o 40 000 más 20 000 en servicios)."
     }
    ],
    "vista": "politica"
@@ -15891,6 +15971,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Califato de Córdoba",
       "url": "https://es.wikipedia.org/wiki/Califato_de_C%C3%B3rdoba",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Caliphate of Cordoba",
+      "url": "https://www.britannica.com/place/Caliphate-of-Cordoba",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -15925,7 +16010,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Economía, ejército y relación con los reinos cristianos no se leyeron. Una sola fuente."
+     "texto": "Economía, ejército y relación con los reinos cristianos no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -24984,6 +25069,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compromiso de Caspe",
       "url": "https://es.wikipedia.org/wiki/Compromiso_de_Caspe",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Compromise of Caspe",
+      "url": "https://www.britannica.com/topic/Compromise-of-Caspe",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -25009,7 +25099,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Los compromisarios y cómo votaron no se leyeron. Una sola fuente."
+     "texto": "Los compromisarios y cómo votaron no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -25847,6 +25937,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Confederación Nacional del Trabajo",
       "url": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Nacional_del_Trabajo",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: National Confederation of Labour",
+      "url": "https://www.britannica.com/topic/National-Confederation-of-Labour",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -25880,7 +25975,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel en la guerra civil no se leyó en la introducción. Una sola fuente."
+     "texto": "Su papel en la guerra civil no se leyó en la introducción. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica sitúa el congreso fundacional en Sevilla; la ficha y Wikipedia, en Barcelona. Sin resolver."
     }
    ],
    "vista": "politica"
@@ -26908,6 +27003,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conquista de Sevilla (1248)",
       "url": "https://es.wikipedia.org/wiki/Conquista_de_Sevilla_%281248%29",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: La toma de Sevilla (1248)",
+      "url": "https://historia.nationalgeographic.com.es/a/toma-sevilla-1248-asedio-por-mar-y-tierra-que-cambio-reconquista_25147",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -26928,7 +27028,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es una sola frase: el asedio y el reparto de la ciudad no se leyeron. Una sola fuente."
+     "texto": "La introducción es una sola frase: el asedio y el reparto de la ciudad no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no da el día de la rendición (23-11-1248)."
     }
    ],
    "vista": "politica"
@@ -26957,6 +27057,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conquista de Toledo (1085)",
       "url": "https://es.wikipedia.org/wiki/Conquista_de_Toledo_%281085%29",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Siege of Toledo (1085)",
+      "url": "https://www.britannica.com/event/Siege-of-Toledo",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -26981,7 +27086,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es una sola frase: cómo se negoció la entrega y qué vino después (almorávides) no se leyó. Una sola fuente."
+     "texto": "La introducción es una sola frase: cómo se negoció la entrega y qué vino después (almorávides) no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no da el día (la ficha dice 6 de mayo; otras obras dan el 25)."
     }
    ],
    "vista": "politica"
@@ -27239,6 +27344,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conquista de Hispania",
       "url": "https://es.wikipedia.org/wiki/Conquista_de_Hispania",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Spain – Iberians",
+      "url": "https://www.britannica.com/place/Spain/Iberians",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -27264,7 +27374,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción del artículo es una sola frase: las fases de la conquista (guerras púnicas, lusitanas, celtíberas, cántabras) no se leyeron. Una sola fuente."
+     "texto": "La introducción del artículo es una sola frase: las fases de la conquista (guerras púnicas, lusitanas, celtíberas, cántabras) no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -28079,6 +28189,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución española de 1837",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1837",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Constitución de 1837",
+      "url": "https://www.congreso.es/es/cem/const1837",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -28103,7 +28218,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Contenido no leído. Una sola fuente."
+     "texto": "Contenido no leído. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -28133,6 +28248,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución española de 1845",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1845",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Constitución de 1845",
+      "url": "https://constitucion.congreso.es/w/constituci%C3%B3n-de-1845",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -28161,7 +28281,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Contenido no leído. Una sola fuente."
+     "texto": "Contenido no leído. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -28191,6 +28311,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución española de 1869",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1869",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Constitución de 1869",
+      "url": "https://constitucion.congreso.es/w/constituci%C3%B3n-de-1869",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -28223,7 +28348,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fecha exacta de aprobación y contenido no están en la introducción leída. Una sola fuente."
+     "texto": "Fecha exacta de aprobación y contenido no están en la introducción leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: El Congreso da su vigencia hasta 1873; la ficha la alarga hasta diciembre de 1874."
     }
    ],
    "vista": "politica"
@@ -28253,6 +28378,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución española de 1876",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1876",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Biblioteca Virtual Miguel de Cervantes: Constitución de la monarquía española de 30 de junio de 1876",
+      "url": "https://www.cervantesvirtual.com/obra-visor/constitucion-de-la-monarquia-espanola-de-30-de-junio-1876/html/da9765ff-cde8-4255-ae6e-479e9d898034_2.html",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -28290,7 +28420,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su articulado no se leyó. Una sola fuente."
+     "texto": "Su articulado no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -28319,6 +28449,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Constitución española de 1931",
       "url": "https://es.wikipedia.org/wiki/Constituci%C3%B3n_espa%C3%B1ola_de_1931",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: La tramitación de la Constitución de 1931",
+      "url": "https://www.congreso.es/es/cem/vidparl1931-7",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -28339,7 +28474,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Contenido (laicidad, voto femenino, autonomías) no se leyó en la fuente; no se afirma aquí. Una sola fuente."
+     "texto": "Contenido (laicidad, voto femenino, autonomías) no se leyó en la fuente; no se afirma aquí. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -30018,6 +30153,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Crisis española de 1917",
       "url": "https://es.wikipedia.org/wiki/Crisis_espa%C3%B1ola_de_1917",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Reinado de Alfonso XIII (1902-1923)",
+      "url": "https://www.congreso.es/es/cem/reyalfonsoxiii",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -30042,7 +30182,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cómo se resolvió cada desafío no se leyó. Una sola fuente."
+     "texto": "Cómo se resolvió cada desafío no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Solo cubre la huelga: la Asamblea de Parlamentarios y las Juntas de Defensa quedan sin segunda fuente. Las fuentes no coinciden en el día de la convocatoria (9 o 13 de agosto)."
     }
    ],
    "vista": "politica"
@@ -32622,6 +32762,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Desamortización española",
       "url": "https://es.wikipedia.org/wiki/Desamortizaci%C3%B3n_espa%C3%B1ola",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Regencia de María Cristina de Borbón (1833-1840)",
+      "url": "https://www.congreso.es/es/web/guest/cem/regmcris",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -32656,7 +32801,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quién compró las tierras y qué pasó con los campesinos que usaban los comunales no se leyó. Una sola fuente."
+     "texto": "Quién compró las tierras y qué pasó con los campesinos que usaban los comunales no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: La fecha de cierre (1924) no está en la segunda fuente."
     }
    ],
    "vista": "economia"
@@ -32685,6 +32830,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Desastre de Annual",
       "url": "https://es.wikipedia.org/wiki/Desastre_de_Annual",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Rif War",
+      "url": "https://www.britannica.com/event/Rif-War",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -32724,7 +32874,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las bajas rifeñas no se conocen. Una sola fuente."
+     "texto": "Las bajas rifeñas no se conocen. Segunda fuente añadida el 11-12-2026. Entre fuentes: Las cifras de muertos varían (Britannica 8000-10 000; National Geographic, más de 7000)."
     }
    ],
    "vista": "politica"
@@ -36428,6 +36578,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Frente Popular (España)",
       "url": "https://es.wikipedia.org/wiki/Frente_Popular_%28Espa%C3%B1a%29",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: II República Española 1931-1939",
+      "url": "https://www.congreso.es/es/cem/iirepesp",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -36476,7 +36631,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "El recuento de 2017 es la tesis de dos autores; no se ha contrastado con otra revisión de las actas. Una sola fuente."
+     "texto": "El recuento de 2017 es la tesis de dos autores; no se ha contrastado con otra revisión de las actas. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -36505,6 +36660,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Elecciones generales de España de 1977",
       "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1977",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Elecciones Generales de 15 de junio de 1977",
+      "url": "https://app.congreso.es/consti/elecciones/generales/1977.htm",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -36533,7 +36693,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cifras exactas de escaños de UCD no están en la parte leída. Una sola fuente."
+     "texto": "Cifras exactas de escaños de UCD no están en la parte leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -36732,6 +36892,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Elecciones municipales de España de 1931",
       "url": "https://es.wikipedia.org/wiki/Elecciones_municipales_de_Espa%C3%B1a_de_1931",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: II República Española 1931-1939",
+      "url": "https://www.congreso.es/ca/cem/iirepesp",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -36752,7 +36917,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Sin resultados oficiales totales; el voto en el campo no se leyó. Una sola fuente."
+     "texto": "Sin resultados oficiales totales; el voto en el campo no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -39017,6 +39182,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Euskadi Ta Askatasuna",
       "url": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Ministerio del Interior: El terrorismo en España (unidad didáctica)",
+      "url": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/ayudas-y-subvenciones/ayudas-a-victimas-de-actos-terroristas/unidades-didacticas-en-castellano/UD1_Terrorismo_en_Espana_ALUMNOS.pdf",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -39047,7 +39217,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Financiación total (la fuente da una cifra parcial) y las negociaciones con los Gobiernos no se leyeron. Una sola fuente."
+     "texto": "Financiación total (la fuente da una cifra parcial) y las negociaciones con los Gobiernos no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Britannica da 1959 como año de fundación."
     }
    ],
    "vista": "politica"
@@ -39583,6 +39753,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Expedición de Magallanes y Elcano",
       "url": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_de_Magallanes_y_Elcano",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Armada Española (Instituto de Historia y Cultura Naval): Expedición Magallanes-Elcano",
+      "url": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaorgano/prefLang-es/02cienciaihcn--10navegaciones--21expvueltalmundo",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -39613,7 +39788,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Tripulantes que salieron y que volvieron no se leyeron. Una sola fuente."
+     "texto": "Tripulantes que salieron y que volvieron no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "ciencia"
@@ -40640,6 +40815,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Exposición Universal de Sevilla de 1992",
       "url": "https://es.wikipedia.org/wiki/Exposici%C3%B3n_Universal_de_Sevilla_de_1992",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Oficina Internacional de Exposiciones (BIE): Expo 1992 Seville",
+      "url": "https://www.bie-paris.org/site/en/1992-seville",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -40669,7 +40849,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Coste y deuda no se leyeron. Una sola fuente."
+     "texto": "Coste y deuda no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -41349,6 +41529,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Falange Española",
       "url": "https://es.wikipedia.org/wiki/Falange_Espa%C3%B1ola",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Falange",
+      "url": "https://www.britannica.com/topic/Falange",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -41378,7 +41563,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su paso a partido único (1937) no se leyó. Una sola fuente."
+     "texto": "Su paso a partido único (1937) no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -44273,6 +44458,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Golpe de Estado en España de julio de 1936",
       "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Espa%C3%B1a_de_julio_de_1936",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Spanish coup of 1936",
+      "url": "https://www.britannica.com/event/Spanish-coup-of-1936",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -44301,7 +44491,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Preparativos, financiación y apoyos exteriores antes del 17 de julio no están en la introducción leída. Una sola fuente."
+     "texto": "Preparativos, financiación y apoyos exteriores antes del 17 de julio no están en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -44330,6 +44520,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Golpe de Estado de Pavía",
       "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_de_Pav%C3%ADa",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Sexenio Revolucionario 1868-1874",
+      "url": "http://www.congreso.es/portal/page/portal/Congreso/Congreso/Hist_Normas/PapHist/SexRevol",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -44368,7 +44563,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Qué pasó con los diputados después no se leyó. Una sola fuente."
+     "texto": "Qué pasó con los diputados después no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -49667,6 +49862,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra numantina",
       "url": "https://es.wikipedia.org/wiki/Guerra_numantina",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: El asedio romano de Numancia",
+      "url": "https://historia.nationalgeographic.com.es/a/asedio-romano-numancia_21310",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -49698,7 +49898,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La fecha exacta de la caída dentro del 133 a. C. no se conoce. Una sola fuente."
+     "texto": "La fecha exacta de la caída dentro del 133 a. C. no se conoce. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -50077,6 +50277,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerra de Sertorio",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Sertorio",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Quinto Sertorio",
+      "url": "https://dbe.rah.es/biografias/8209/quinto-sertorio",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -50097,7 +50302,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es breve: el papel de los pueblos hispanos y la muerte de Sertorio no se leyeron. Una sola fuente."
+     "texto": "La introducción es breve: el papel de los pueblos hispanos y la muerte de Sertorio no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente sitúa la vuelta de Sertorio a Hispania en el 80 a. C.; el inicio en el 82 a. C. queda solo con la primera fuente."
     }
    ],
    "vista": "politica"
@@ -50426,6 +50631,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerras cántabras",
       "url": "https://es.wikipedia.org/wiki/Guerras_c%C3%A1ntabras",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: Las guerras cántabras",
+      "url": "https://historia.nationalgeographic.com.es/a/guerras-cantabras-ultima-resistencia-hispana-ante-imperio-romano_25452",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -50447,7 +50657,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Campañas y bajas no se leyeron. Una sola fuente."
+     "texto": "Campañas y bajas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no da el 29 a. C. como inicio."
     }
    ],
    "vista": "politica"
@@ -57309,6 +57519,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juegos Olímpicos de Barcelona 1992",
       "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Barcelona_1992",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Comité Olímpico Internacional (Olympics.com): Barcelona 1992",
+      "url": "https://www.olympics.com/en/olympic-games/barcelona-1992",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -57339,7 +57554,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Coste y financiación no se leyeron. Una sola fuente."
+     "texto": "Coste y financiación no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -59208,6 +59423,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ley de Sucesión en la Jefatura del Estado",
       "url": "https://es.wikipedia.org/wiki/Ley_de_Sucesi%C3%B3n_en_la_Jefatura_del_Estado",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "BOE: Ley de Sucesión en la Jefatura del Estado (BOE-A-1947-7395)",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1947-7395",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -59228,7 +59448,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Resultado del referéndum no está en la introducción leída. Una sola fuente."
+     "texto": "Resultado del referéndum no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -59474,6 +59694,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ley para la Reforma Política",
       "url": "https://es.wikipedia.org/wiki/Ley_para_la_Reforma_Pol%C3%ADtica",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "BOE: Ley 1/1977, de 4 de enero, para la Reforma Política (BOE-A-1977-165)",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-165",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -59498,7 +59723,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Contenido de sus artículos y postura de la oposición no se leyeron. Una sola fuente."
+     "texto": "Contenido de sus artículos y postura de la oposición no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -59843,6 +60068,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Leyes Nuevas",
       "url": "https://es.wikipedia.org/wiki/Leyes_Nuevas",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: New Laws of the Indies",
+      "url": "https://www.britannica.com/topic/New-Laws-of-the-Indies",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -59867,7 +60097,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cuánto se cumplieron y la rebelión de los encomenderos no se leyeron. Una sola fuente."
+     "texto": "Cuánto se cumplieron y la rebelión de los encomenderos no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -62402,6 +62632,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Matanza de Atocha de 1977",
       "url": "https://es.wikipedia.org/wiki/Matanza_de_Atocha_de_1977",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "La Moncloa: el monumento a los abogados asesinados en Atocha, Lugar de Memoria Democrática (24-1-2025)",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/politica-territorial-memoria-democratica/paginas/2025/240125-monumento-atocha-lugar-memoria.aspx",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -62432,7 +62667,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La participación de Cicuttini y de Gladio queda como tema abierto. Una sola fuente."
+     "texto": "La participación de Cicuttini y de Gladio queda como tema abierto. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -63524,6 +63759,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Moción de censura contra Mariano Rajoy de 2018",
       "url": "https://es.wikipedia.org/wiki/Moci%C3%B3n_de_censura_contra_Mariano_Rajoy_de_2018",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Diario de Sesiones del Pleno, XII legislatura, núm. 127",
+      "url": "https://www.congreso.es/public_oficiales/L12/CONG/DS/PL/DSCD-12-PL-127.PDF",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -63553,7 +63793,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "El motivo de la moción no está en la introducción leída. Una sola fuente."
+     "texto": "El motivo de la moción no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -64670,6 +64910,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Movimiento 15-M",
       "url": "https://es.wikipedia.org/wiki/Movimiento_15-M",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Indignados",
+      "url": "https://www.britannica.com/topic/indignados",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -64696,7 +64941,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Qué colectivos convocaron la primera manifestación no se leyó. Una sola fuente."
+     "texto": "Qué colectivos convocaron la primera manifestación no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -71148,6 +71393,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pacto de San Sebastián",
       "url": "https://es.wikipedia.org/wiki/Pacto_de_San_Sebasti%C3%A1n",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Pact of San Sebastián",
+      "url": "https://www.britannica.com/topic/Pact-of-San-Sebastian",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -71172,7 +71422,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Asistentes y acuerdos concretos no se leyeron. Una sola fuente."
+     "texto": "Asistentes y acuerdos concretos no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: El Congreso de los Diputados fecha la firma del pacto el 27 de agosto."
     }
    ],
    "vista": "politica"
@@ -71348,6 +71598,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pactos de Familia",
       "url": "https://es.wikipedia.org/wiki/Pactos_de_Familia",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Pacte de Famille",
+      "url": "https://www.britannica.com/event/Pacte-de-Famille",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -71372,7 +71627,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fechas de cada pacto y guerras en que desembocaron no se leyeron. Una sola fuente."
+     "texto": "Fechas de cada pacto y guerras en que desembocaron no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: El final en 1789 no está en la segunda fuente."
     }
    ],
    "vista": "politica"
@@ -71401,6 +71656,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pactos de la Moncloa",
       "url": "https://es.wikipedia.org/wiki/Pactos_de_la_Moncloa",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Cronología constitucional, año 1977",
+      "url": "https://app.congreso.es/consti/constitucion/cronologia/cronologia.jsp?anio=1977",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -71421,7 +71681,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Medidas concretas no se leyeron. Una sola fuente."
+     "texto": "Medidas concretas no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "economia"
@@ -71549,6 +71809,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pactos de Madrid de 1953",
       "url": "https://es.wikipedia.org/wiki/Pactos_de_Madrid_de_1953",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: ¿Por qué hay bases militares de EE. UU. en España?",
+      "url": "https://historia.nationalgeographic.com.es/a/por-que-hay-bases-militares-eeuu-espana_23967",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -71573,7 +71838,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cláusulas secretas y cuantía de la «ayuda americana» no se leyeron. Una sola fuente."
+     "texto": "Cláusulas secretas y cuantía de la «ayuda americana» no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Algunos documentos del Departamento de Estado de EE. UU. (FRUS) hablan de acuerdos del 26-9-1953."
     }
    ],
    "vista": "politica"
@@ -72775,6 +73040,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Partido Comunista de España",
       "url": "https://es.wikipedia.org/wiki/Partido_Comunista_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Congreso de los Diputados: Cronología constitucional, año 1977",
+      "url": "https://app.congreso.es/consti/constitucion/cronologia/cronologia.jsp?anio=1977",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -72807,7 +73077,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel en la guerra civil no se leyó. Una sola fuente."
+     "texto": "Su papel en la guerra civil no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: El día de fundación (14-11-1921) no está en la segunda fuente."
     }
    ],
    "vista": "politica"
@@ -73477,6 +73747,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Paz de Basilea",
       "url": "https://es.wikipedia.org/wiki/Paz_de_Basilea",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Peace of Basel",
+      "url": "https://www.britannica.com/topic/Peace-of-Basel",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -73501,7 +73776,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Lo que España cedió en el tratado no está en la introducción leída. Una sola fuente."
+     "texto": "Lo que España cedió en el tratado no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -74777,6 +75052,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Plan de Estabilización de 1959",
       "url": "https://es.wikipedia.org/wiki/Plan_de_Estabilizaci%C3%B3n_de_1959",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "BOE: Decreto-ley 10/1959, de 21 de julio, de ordenación económica",
+      "url": "https://www.boe.es/datos/pdfs/BOE/1959/174/A10005-10007.pdf",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -74793,7 +75073,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quién lo impulsó y qué papel tuvieron organismos como el FMI no están en la introducción leída, que es muy breve. Una sola fuente."
+     "texto": "Quién lo impulsó y qué papel tuvieron organismos como el FMI no están en la introducción leída, que es muy breve. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "economia"
@@ -77936,6 +78216,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Rebelión cantonal",
       "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_cantonal",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: La revuelta cantonal de 1873",
+      "url": "https://historia.nationalgeographic.com.es/a/revuelta-cantonal-1873-rebelion-por-espana-federal_16269",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -77966,7 +78251,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Número de cantones y víctimas no se leyó. Una sola fuente."
+     "texto": "Número de cantones y víctimas no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -78057,6 +78342,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Rebelión de las Alpujarras",
       "url": "https://es.wikipedia.org/wiki/Rebeli%C3%B3n_de_las_Alpujarras",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "National Geographic Historia: La guerra de las Alpujarras",
+      "url": "https://historia.nationalgeographic.com.es/a/guerra-alpujarras-gran-revuelta-moriscos-andalucia_18396",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -78086,7 +78376,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La represión y las cifras de muertos no se leyeron. Una sola fuente."
+     "texto": "La represión y las cifras de muertos no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Las fuentes no coinciden en el final: 1570 (Britannica) o 1571."
     }
    ],
    "vista": "religion"
@@ -78659,6 +78949,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Referéndum de independencia de Cataluña de 2017",
       "url": "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_de_independencia_de_Catalu%C3%B1a_de_2017",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Tribunal Constitucional: Auto 126/2017",
+      "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/25455",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -78694,7 +78989,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Lo que siguió (declaración de independencia, artículo 155, juicio) no se leyó. Una sola fuente."
+     "texto": "Lo que siguió (declaración de independencia, artículo 155, juicio) no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -78723,6 +79018,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Referéndum sobre la permanencia de España en la OTAN",
       "url": "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_sobre_la_permanencia_de_Espa%C3%B1a_en_la_OTAN",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "CIDOB: Felipe González Márquez (biografía)",
+      "url": "https://www.cidob.org/lider-politico/felipe-gonzalez-marquez",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -78743,7 +79043,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las condiciones de la permanencia y el cambio de postura del PSOE no están en la introducción leída. Una sola fuente."
+     "texto": "Las condiciones de la permanencia y el cambio de postura del PSOE no están en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -79446,6 +79746,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reino de Asturias",
       "url": "https://es.wikipedia.org/wiki/Reino_de_Asturias",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Alfonso III (king of Asturias)",
+      "url": "https://www.britannica.com/biography/Alfonso-III-king-of-Asturias",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -79471,7 +79776,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "El paso a reino de León en 910 no se leyó. Una sola fuente."
+     "texto": "El paso a reino de León en 910 no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -79757,6 +80062,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reino nazarí de Granada",
       "url": "https://es.wikipedia.org/wiki/Reino_nazar%C3%AD_de_Granada",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Naṣrid dynasty",
+      "url": "https://www.britannica.com/topic/Nasrid-dynasty",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -79781,7 +80091,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La Alhambra y la vida interna del reino no se leyeron. Una sola fuente."
+     "texto": "La Alhambra y la vida interna del reino no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -81378,6 +81688,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Revolución de 1934",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_1934",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: October Revolution (Spanish history)",
+      "url": "https://www.britannica.com/topic/October-Revolution-Spanish-history",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -81403,7 +81718,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Cifras de muertos y represión posterior no se leyeron. Una sola fuente."
+     "texto": "Cifras de muertos y represión posterior no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -84452,6 +84767,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Saco de Roma",
       "url": "https://es.wikipedia.org/wiki/Saco_de_Roma",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Sack of Rome (1527)",
+      "url": "https://www.britannica.com/event/Sack-of-Rome-1527",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -84472,7 +84792,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Papel del papa Clemente VII, víctimas y consecuencias no se leyeron. Una sola fuente."
+     "texto": "Papel del papa Clemente VII, víctimas y consecuencias no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "religion"
@@ -86360,6 +86680,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Semana Trágica (España)",
       "url": "https://es.wikipedia.org/wiki/Semana_Tr%C3%A1gica_%28Espa%C3%B1a%29",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Tragic Week of 1909",
+      "url": "https://www.britannica.com/topic/Tragic-Week-of-1909",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -86380,7 +86705,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quema de conventos, cifras de muertos y la ejecución de Ferrer i Guàrdia no están en la introducción leída. Una sola fuente."
+     "texto": "Quema de conventos, cifras de muertos y la ejecución de Ferrer i Guàrdia no están en la introducción leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: National Geographic Historia da del 26-7 al 1-8; la ficha dice hasta el 2-8."
     }
    ],
    "vista": "politica"
@@ -88308,6 +88633,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Sublevación de Cataluña",
       "url": "https://es.wikipedia.org/wiki/Sublevaci%C3%B3n_de_Catalu%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Pau Claris",
+      "url": "https://www.britannica.com/biography/Pau-Claris",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -88337,7 +88667,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La alianza con Francia y la fase de 1641-1652 no se leyeron. Una sola fuente."
+     "texto": "La alianza con Francia y la fase de 1641-1652 no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: El año 1652 no está en la segunda fuente."
     }
    ],
    "vista": "politica"
@@ -88502,6 +88832,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Sucesos de Casas Viejas",
       "url": "https://es.wikipedia.org/wiki/Sucesos_de_Casas_Viejas",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Miguel Pérez Cordón",
+      "url": "https://dbe.rah.es/biografias/51593/miguel-perez-cordon",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -88527,7 +88862,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quién dio las órdenes de la represión no se leyó. Una sola fuente."
+     "texto": "Quién dio las órdenes de la represión no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Fuente parcial: no detalla el asalto ni el papel de la Guardia de Asalto."
     }
    ],
    "vista": "politica"
@@ -89673,6 +90008,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): III Concilio de Toledo",
       "url": "https://es.wikipedia.org/wiki/III_Concilio_de_Toledo",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Badón",
+      "url": "https://dbe.rah.es/biografias/43378/badon",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -89699,7 +90039,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las actas del concilio y el papel de Leandro no se leyeron. Una sola fuente."
+     "texto": "Las actas del concilio y el papel de Leandro no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da otras fechas de apertura: 4-5-589 (entrada de Badón) y 9-5-589 (entrada de Gaudencio); la ficha dice 8-5-589."
     }
    ],
    "vista": "religion"
@@ -97855,6 +98195,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Abderramán III",
       "url": "https://es.wikipedia.org/wiki/Abderram%C3%A1n_III",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: ʿAbd al-Raḥmān III",
+      "url": "https://www.britannica.com/biography/Abd-al-Rahman-III",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -97880,7 +98225,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Sus guerras con los reinos cristianos no se leyeron. Una sola fuente."
+     "texto": "Sus guerras con los reinos cristianos no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -98292,6 +98637,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Adolfo Suárez",
       "url": "https://es.wikipedia.org/wiki/Adolfo_Su%C3%A1rez",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Adolfo Suárez González",
+      "url": "https://dbe.rah.es/biografias/8424/adolfo-suarez-gonzalez",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -98346,7 +98696,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La relación entre su dimisión y el 23-F no está en la introducción leída. Una sola fuente."
+     "texto": "La relación entre su dimisión y el 23-F no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -99509,6 +99859,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alfonso VI de León",
       "url": "https://es.wikipedia.org/wiki/Alfonso_VI_de_Le%C3%B3n",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Alfonso VI",
+      "url": "https://dbe.rah.es/biografias/6373/alfonso-vi",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -99529,7 +99884,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su relación con el Cid no está en la introducción leída. Una sola fuente."
+     "texto": "Su relación con el Cid no está en la introducción leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da otras fechas: nacimiento en 1047/1048 y muerte el 30-5-1109 (Wikipedia: 1040/1041 y 1-7-1109)."
     }
    ],
    "vista": "politica"
@@ -99559,6 +99914,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alfonso VIII de Castilla",
       "url": "https://es.wikipedia.org/wiki/Alfonso_VIII_de_Castilla",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Alfonso VIII",
+      "url": "https://dbe.rah.es/biografias/6382/alfonso-viii",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -99579,7 +99939,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es breve: su reinado más allá de las Navas no se leyó. Una sola fuente."
+     "texto": "La introducción es breve: su reinado más allá de las Navas no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -99609,6 +99969,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alfonso X de Castilla",
       "url": "https://es.wikipedia.org/wiki/Alfonso_X_de_Castilla",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Alfonso X",
+      "url": "https://dbe.rah.es/biografias/6403/alfonso-x",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -99639,7 +100004,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las Tablas alfonsíes y las Siete Partidas no se nombran en la introducción leída. Una sola fuente."
+     "texto": "Las Tablas alfonsíes y las Siete Partidas no se nombran en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -99669,6 +100034,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alfonso XII de España",
       "url": "https://es.wikipedia.org/wiki/Alfonso_XII_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Alfonso XII",
+      "url": "https://dbe.rah.es/biografias/6413/alfonso-xii",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -99697,7 +100067,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es breve. Una sola fuente."
+     "texto": "La introducción es breve. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -99727,6 +100097,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alfonso XIII de España",
       "url": "https://es.wikipedia.org/wiki/Alfonso_XIII_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Alfonso XIII",
+      "url": "https://dbe.rah.es/biografias/6415/alfonso-xiii",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -99781,7 +100156,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "El desastre de Annual y su papel en él no están en la introducción leída. Una sola fuente."
+     "texto": "El desastre de Annual y su papel en él no están en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -99948,6 +100323,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Almanzor",
       "url": "https://es.wikipedia.org/wiki/Almanzor",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Almanzor",
+      "url": "https://dbe.rah.es/biografias/6566/almanzor",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -99982,7 +100362,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Pese a sus victorias apenas ganó territorio; el saqueo de Santiago y otras campañas concretas no se leyeron. Una sola fuente."
+     "texto": "Pese a sus victorias apenas ganó territorio; el saqueo de Santiago y otras campañas concretas no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da como nacimiento el 938 en Torrox (la ficha dice c. 939)."
     }
    ],
    "vista": "politica"
@@ -101102,6 +101482,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Antonio Cánovas del Castillo",
       "url": "https://es.wikipedia.org/wiki/Antonio_C%C3%A1novas_del_Castillo",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Antonio Cánovas del Castillo",
+      "url": "https://dbe.rah.es/biografias/10457/antonio-canovas-del-castillo",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -101144,7 +101529,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Los motivos de Angiolillo no se leyeron. Una sola fuente."
+     "texto": "Los motivos de Angiolillo no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: Mes de nacimiento sin aclarar: la entrada de la RAH da el 8-11-1828 y Wikipedia el 8-2-1828 (otra página de la RAH dice febrero). La RAH sitúa la muerte en el balneario de Santa Águeda, no en Mondragón a secas."
     }
    ],
    "vista": "politica"
@@ -102119,6 +102504,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Baldomero Espartero",
       "url": "https://es.wikipedia.org/wiki/Baldomero_Espartero",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Joaquín Baldomero Fernández-Espartero Álvarez de Toro",
+      "url": "https://dbe.rah.es/biografias/8928/joaquin-baldomero-fernandez-espartero-alvarez-de-toro",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -102152,7 +102542,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su regencia (1840-1843) y su caída no se leyeron. Una sola fuente."
+     "texto": "Su regencia (1840-1843) y su caída no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -102182,6 +102572,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Bartolomé de las Casas",
       "url": "https://es.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Bartolomé de las Casas",
+      "url": "https://dbe.rah.es/biografias/11148/bartolome-de-las-casas",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -102217,7 +102612,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "No hay certeza de que aprendiera alguna lengua indígena; la exactitud de sus cifras no se trata aquí. Una sola fuente."
+     "texto": "No hay certeza de que aprendiera alguna lengua indígena; la exactitud de sus cifras no se trata aquí. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "religion"
@@ -103399,6 +103794,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Carlos II de España",
       "url": "https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Carlos II",
+      "url": "https://dbe.rah.es/biografias/10732/carlos-ii",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -103447,7 +103847,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La valoración económica de su reinado es debate abierto entre historiadores. Una sola fuente."
+     "texto": "La valoración económica de su reinado es debate abierto entre historiadores. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -104607,6 +105007,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Conde-duque de Olivares",
       "url": "https://es.wikipedia.org/wiki/Conde-duque_de_Olivares",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Gaspar de Guzmán y Pimentel",
+      "url": "https://dbe.rah.es/biografias/7233/gaspar-de-guzman-y-pimentel-rivera-y-velasco-de-tovar",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -104632,7 +105037,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción de su artículo es solo una frase; su programa (la Unión de Armas) y su caída se toman del artículo de Felipe IV o no se leyeron. Una sola fuente."
+     "texto": "La introducción de su artículo es solo una frase; su programa (la Unión de Armas) y su caída se toman del artículo de Felipe IV o no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -108564,6 +108969,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Felipe González",
       "url": "https://es.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "La Moncloa: Felipe González Márquez (biografía oficial)",
+      "url": "https://www.lamoncloa.gob.es/presidente/presidentes/paginas/gonzalezmarquez_bio.aspx",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -108619,7 +109029,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel personal en el caso GAL no está en la introducción leída. Una sola fuente."
+     "texto": "Su papel personal en el caso GAL no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -108756,6 +109166,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Felipe III de España",
       "url": "https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Felipe III",
+      "url": "https://dbe.rah.es/biografias/10074/felipe-iii",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -108799,7 +109214,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Hacienda, moneda y la crisis de los validos no se leyeron. Una sola fuente."
+     "texto": "Hacienda, moneda y la crisis de los validos no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -108829,6 +109244,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Felipe IV de España",
       "url": "https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Felipe IV",
+      "url": "https://dbe.rah.es/biografias/10075/felipe-iv",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -108880,7 +109300,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su mecenazgo (Velázquez) y la Hacienda no se leyeron. Una sola fuente."
+     "texto": "Su mecenazgo (Velázquez) y la Hacienda no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -109356,6 +109776,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Fernando II de Aragón",
       "url": "https://es.wikipedia.org/wiki/Fernando_II_de_Arag%C3%B3n",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Fernando II de Aragón y V de Castilla",
+      "url": "https://dbe.rah.es/biografias/10093/fernando-ii-de-aragon-y-v-de-castilla",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -109389,7 +109814,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción es breve: la conquista de Navarra, las guerras de Italia y la política con Roma no se leyeron. Una sola fuente."
+     "texto": "La introducción es breve: la conquista de Navarra, las guerras de Italia y la política con Roma no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -109420,6 +109845,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Fernando III de Castilla",
       "url": "https://es.wikipedia.org/wiki/Fernando_III_de_Castilla",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Fernando III",
+      "url": "https://dbe.rah.es/biografias/10090/fernando-iii",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -109449,7 +109879,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Año de nacimiento dudoso (1199 o 1201). Una sola fuente."
+     "texto": "Año de nacimiento dudoso (1199 o 1201). Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da el nacimiento el 24-6-1201 en Peleas de Arriba (la ficha deja 1199 o 1201)."
     }
    ],
    "vista": "politica"
@@ -109567,6 +109997,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Fernando VI de España",
       "url": "https://es.wikipedia.org/wiki/Fernando_VI_de_Espa%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Fernando VI",
+      "url": "https://dbe.rah.es/biografias/10095/fernando-vi",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -109596,7 +110031,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fecha de la prohibición de la masonería no está en la introducción leída. Una sola fuente."
+     "texto": "Fecha de la prohibición de la masonería no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -110425,6 +110860,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Francisco Largo Caballero",
       "url": "https://es.wikipedia.org/wiki/Francisco_Largo_Caballero",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Francisco Largo Caballero",
+      "url": "https://dbe.rah.es/biografias/11779/francisco-largo-caballero",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -110462,7 +110902,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su caída en mayo de 1937 y su exilio no se leyeron. Una sola fuente."
+     "texto": "Su caída en mayo de 1937 y su exilio no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -110493,6 +110933,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Francisco Pizarro",
       "url": "https://es.wikipedia.org/wiki/Francisco_Pizarro",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Francisco Pizarro González",
+      "url": "https://dbe.rah.es/biografias/9825/francisco-pizarro-gonzalez",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -110518,7 +110963,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su muerte en Lima y las guerras entre conquistadores no se leyeron. Una sola fuente."
+     "texto": "Su muerte en Lima y las guerras entre conquistadores no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -116377,6 +116822,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Isabel I de Castilla",
       "url": "https://es.wikipedia.org/wiki/Isabel_I_de_Castilla",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Isabel I",
+      "url": "https://dbe.rah.es/biografias/13005/isabel-i",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -116428,7 +116878,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Inquisición y decretos concretos de su reinado no están en la introducción. Una sola fuente."
+     "texto": "Inquisición y decretos concretos de su reinado no están en la introducción. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -117767,6 +118217,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Jaime I de Aragón",
       "url": "https://es.wikipedia.org/wiki/Jaime_I_de_Arag%C3%B3n",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Jaime I",
+      "url": "https://dbe.rah.es/biografias/13178/jaime-i",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -117783,7 +118238,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción solo da sus títulos: las conquistas, el Llibre dels fets y el tratado de Corbeil no se leyeron. Una sola fuente."
+     "texto": "La introducción solo da sus títulos: las conquistas, el Llibre dels fets y el tratado de Corbeil no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH sitúa la muerte en Alzira (Valencia); la ficha dice Valencia."
     }
    ],
    "vista": "politica"
@@ -120068,6 +120523,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): José Bonaparte",
       "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Bonaparte",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): José Bonaparte",
+      "url": "https://dbe.rah.es/biografias/13210/jose-bonaparte",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -120119,7 +120579,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su vida tras 1813 (exilio en Estados Unidos) no se leyó. Una sola fuente."
+     "texto": "Su vida tras 1813 (exilio en Estados Unidos) no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -120150,6 +120610,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): José Luis Rodríguez Zapatero",
       "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Rodr%C3%ADguez_Zapatero",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "La Moncloa: José Luis Rodríguez Zapatero (biografía oficial)",
+      "url": "https://www.lamoncloa.gob.es/presidente/presidentes/paginas/rodriguezzapatero_bio.aspx",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -120178,7 +120643,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La gestión de la crisis de 2008 no está en la parte leída. Una sola fuente."
+     "texto": "La gestión de la crisis de 2008 no está en la parte leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -120209,6 +120674,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): José María Aznar",
       "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Aznar",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "La Moncloa: José María Aznar López (biografía oficial)",
+      "url": "https://www.lamoncloa.gob.es/presidente/presidentes/paginas/aznarlopez_bio.aspx",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -120238,7 +120708,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su segunda legislatura (mayoría absoluta, guerra de Irak) no está en la parte leída. Una sola fuente."
+     "texto": "Su segunda legislatura (mayoría absoluta, guerra de Irak) no está en la parte leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -120700,6 +121170,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juan de Austria",
       "url": "https://es.wikipedia.org/wiki/Juan_de_Austria",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Juan de Austria",
+      "url": "https://dbe.rah.es/biografias/13446/juan-de-austria",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -120724,7 +121199,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La introducción de su artículo es breve: sus campañas (Alpujarras, Flandes) no se leyeron en ella. Su papel en Lepanto viene de la ficha de esa batalla. Una sola fuente."
+     "texto": "La introducción de su artículo es breve: sus campañas (Alpujarras, Flandes) no se leyeron en ella. Su papel en Lepanto viene de la ficha de esa batalla. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da el nacimiento el 24-2-1547 (la ficha deja 1545 o 1547)."
     }
    ],
    "vista": "politica"
@@ -121056,6 +121531,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juan Negrín",
       "url": "https://es.wikipedia.org/wiki/Juan_Negr%C3%ADn",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Juan Negrín López",
+      "url": "https://dbe.rah.es/biografias/6949/juan-negrin-lopez",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -121085,7 +121565,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su política de guerra y su relación posterior con el PSOE no se leyeron. Una sola fuente."
+     "texto": "Su política de guerra y su relación posterior con el PSOE no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -121194,6 +121674,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juan Prim",
       "url": "https://es.wikipedia.org/wiki/Juan_Prim",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Juan Prim y Prats",
+      "url": "https://dbe.rah.es/biografias/10238/juan-prim-y-prats",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -121222,7 +121707,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Quién le mató sigue sin aclarar; la introducción leída no lo trata. Una sola fuente."
+     "texto": "Quién le mató sigue sin aclarar; la introducción leída no lo trata. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -121327,6 +121812,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juana I de Castilla",
       "url": "https://es.wikipedia.org/wiki/Juana_I_de_Castilla",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Juana I",
+      "url": "https://dbe.rah.es/biografias/13515/juana-i",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -121365,7 +121855,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su estado mental real sigue en discusión. Una sola fuente."
+     "texto": "Su estado mental real sigue en discusión. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH la registra con el sobrenombre «la Loca», que la ficha recoge como revisado por varias historiadoras."
     }
    ],
    "vista": "politica"
@@ -122732,6 +123222,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Leopoldo O'Donnell",
       "url": "https://es.wikipedia.org/wiki/Leopoldo_O%27Donnell",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Leopoldo O'Donnell y Joris",
+      "url": "https://dbe.rah.es/biografias/8508/leopoldo-odonnell-y-joris",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -122760,7 +123255,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La Unión Liberal y la guerra de África no se leyeron en su artículo; la conexión con Tetuán sale del título. Una sola fuente."
+     "texto": "La Unión Liberal y la guerra de África no se leyeron en su artículo; la conexión con Tetuán sale del título. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -122874,6 +123369,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Leovigildo",
       "url": "https://es.wikipedia.org/wiki/Leovigildo",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Leovigildo",
+      "url": "https://dbe.rah.es/biografias/11996/leovigildo",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -122899,7 +123399,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Fecha de nacimiento desconocida; la ficha se dibuja por su reinado. Guerra con su hijo Hermenegildo no leída. Una sola fuente."
+     "texto": "Fecha de nacimiento desconocida; la ficha se dibuja por su reinado. Guerra con su hijo Hermenegildo no leída. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH da su reinado de 571 a 586; la ficha dice desde 568 o 569 (el inicio probablemente es el de su asociación al trono con su hermano; sin comprobar)."
     }
    ],
    "vista": "politica"
@@ -124724,6 +125224,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Manuel Azaña",
       "url": "https://es.wikipedia.org/wiki/Manuel_Aza%C3%B1a",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Manuel Azaña Díaz",
+      "url": "https://dbe.rah.es/biografias/7206/manuel-azana-diaz",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -124759,7 +125264,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su muerte en Montauban y la persecución en el exilio no se leyeron. Una sola fuente."
+     "texto": "Su muerte en Montauban y la persecución en el exilio no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -125207,6 +125712,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Mariano Rajoy",
       "url": "https://es.wikipedia.org/wiki/Mariano_Rajoy",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "La Moncloa: Mariano Rajoy Brey (biografía oficial)",
+      "url": "https://www.lamoncloa.gob.es/lang/en/presidente/presidents/Paginas/marianorajoy_BIO.aspx",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -125235,7 +125745,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su gestión de la crisis y los rescates no está en la parte leída. Una sola fuente."
+     "texto": "Su gestión de la crisis y los rescates no está en la parte leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -125365,6 +125875,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Marqués de la Ensenada",
       "url": "https://es.wikipedia.org/wiki/Marqu%C3%A9s_de_la_Ensenada",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Zenón de Somodevilla y Bengoechea",
+      "url": "https://dbe.rah.es/biografias/6698/zenon-de-somodevilla-y-bengoechea",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -125389,7 +125904,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su catastro y su caída no se leyeron. Una sola fuente."
+     "texto": "Su catastro y su caída no se leyeron. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH recoge que Alesanco también reclama su nacimiento (hay dos partidas de bautismo)."
     }
    ],
    "vista": "politica"
@@ -127715,6 +128230,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Niceto Alcalá-Zamora",
       "url": "https://es.wikipedia.org/wiki/Niceto_Alcal%C3%A1-Zamora",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Niceto Alcalá-Zamora y Torres",
+      "url": "https://dbe.rah.es/biografias/6057/niceto-alcala-zamora-y-torres",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -127739,7 +128259,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su destitución en 1936 no está en la introducción leída. Una sola fuente."
+     "texto": "Su destitución en 1936 no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -128827,6 +129347,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pablo Iglesias Posse",
       "url": "https://es.wikipedia.org/wiki/Pablo_Iglesias_Posse",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Fundación Pablo Iglesias: Pablo Iglesias, 1850-1925. Perfiles de su vida y pensamiento",
+      "url": "https://fpabloiglesias.es/exposicion/pablo-iglesias-1850-1925-perfiles-de-su-vida-y-pensamiento/",
+      "consultado": "2026-12-12"
      }
     ]
    },
@@ -128847,7 +129372,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel como diputado y en 1909 y 1917 no se leyó. Una sola fuente."
+     "texto": "Su papel como diputado y en 1909 y 1917 no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Las fichas de la RAH que lo enlazan dan el nacimiento el 18-10-1850 (esta ficha, 17-10-1850). La segunda fuente solo da los años, no el día ni Ferrol."
     }
    ],
    "vista": "politica"
@@ -129948,6 +130473,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pedro I de Castilla",
       "url": "https://es.wikipedia.org/wiki/Pedro_I_de_Castilla",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Pedro I de Castilla",
+      "url": "https://dbe.rah.es/biografias/8207/pedro-i-de-castilla",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -129964,7 +130494,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La guerra civil con Enrique de Trastámara y quién le mató no están en la introducción leída. Una sola fuente."
+     "texto": "La guerra civil con Enrique de Trastámara y quién le mató no están en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -130071,6 +130601,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pedro Sánchez",
       "url": "https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "La Moncloa: Pedro Sánchez Pérez-Castejón (biografía oficial)",
+      "url": "https://www.lamoncloa.gob.es/presidente/biografia/paginas/index.aspx",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -130095,7 +130630,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Dato reciente (diciembre de 2026): el artículo se actualiza a menudo; contrastar con prensa. Una sola fuente."
+     "texto": "Dato reciente (diciembre de 2026): el artículo se actualiza a menudo; contrastar con prensa. Segunda fuente añadida el 11-12-2026. Entre fuentes: La segunda fuente no recoge las elecciones del 29-11-2026 ni la retirada: siguen como dato reciente a contrastar con prensa."
     }
    ],
    "vista": "politica"
@@ -131587,6 +132122,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Práxedes Mateo-Sagasta",
       "url": "https://es.wikipedia.org/wiki/Pr%C3%A1xedes_Mateo-Sagasta",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Práxedes Mateo-Sagasta Escolar",
+      "url": "https://dbe.rah.es/biografias/5594/praxedes-mateo-sagasta-escolar",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -131611,7 +132151,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su papel en el Sexenio no se leyó. Una sola fuente."
+     "texto": "Su papel en el Sexenio no se leyó. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -131857,6 +132397,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ramón María Narváez",
       "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Mar%C3%ADa_Narv%C3%A1ez",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Ramón María Narváez y Campos",
+      "url": "https://dbe.rah.es/biografias/6787/ramon-maria-narvaez-y-campos",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -131881,7 +132426,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Sus gobiernos concretos no se leyeron. Una sola fuente."
+     "texto": "Sus gobiernos concretos no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
    "vista": "politica"
@@ -131910,6 +132455,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Recaredo I",
       "url": "https://es.wikipedia.org/wiki/Recaredo_I",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): entradas de Badón y Leovigildo",
+      "url": "https://dbe.rah.es/biografias/43378/badon",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -131935,7 +132485,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Ese consejo de Leovigildo es dudoso en la propia fuente («al parecer»). Una sola fuente."
+     "texto": "Ese consejo de Leovigildo es dudoso en la propia fuente («al parecer»). Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH no da en estos resultados una biografía propia de Recaredo."
     }
    ],
    "vista": "religion"
@@ -133278,6 +133828,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Rodrigo Díaz de Vivar",
       "url": "https://es.wikipedia.org/wiki/Rodrigo_D%C3%ADaz_de_Vivar",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): entradas de al-Qadir y Jerónimo de Perigord",
+      "url": "https://dbe.rah.es/biografias/15858/al-qadir",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -133308,7 +133863,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Su origen familiar y su lugar de nacimiento se discuten. Una sola fuente."
+     "texto": "Su origen familiar y su lugar de nacimiento se discuten. Segunda fuente añadida el 11-12-2026. Entre fuentes: La RAH no da en estos resultados una biografía propia del Cid."
     }
    ],
    "vista": "politica"
@@ -136768,6 +137323,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Viriato",
       "url": "https://es.wikipedia.org/wiki/Viriato",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Viriato",
+      "url": "https://dbe.rah.es/biografias/5898/viriato",
+      "consultado": "2026-12-11"
      }
     ]
    },
@@ -136798,7 +137358,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Año de nacimiento desconocido: la ficha se dibuja por sus años de lucha. Quiénes le traicionaron y por qué no se leyó. Una sola fuente."
+     "texto": "Año de nacimiento desconocido: la ficha se dibuja por sus años de lucha. Quiénes le traicionaron y por qué no se leyó. Segunda fuente añadida el 11-12-2026. Entre fuentes: Otra entrada de la RAH (Tautalos) sitúa la muerte en el 138 a. C."
     }
    ],
    "vista": "politica"
