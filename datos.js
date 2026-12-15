@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-12",
+ "generado": "2026-12-15",
  "publica": false,
  "carriles": [
   {
@@ -7871,6 +7871,11 @@ window.CRONO = {
       "titulo": "Comisión del 11S: Executive Summary del informe final",
       "url": "https://www.9-11commission.gov/report/911Report_Exec.htm",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "NIST: preguntas frecuentes sobre la investigación del WTC 7",
+      "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation",
+      "consultado": "2026-12-15"
      }
     ]
    },
@@ -7888,7 +7893,7 @@ window.CRONO = {
     {
      "titulo": "La mañana del 11-S",
      "nivel": "hecho",
-     "texto": "Los cuatro aviones (dos de American Airlines y dos de United) volaban hacia California con los depósitos llenos, unos 91.000 litros de combustible. Los secuestradores tomaron el control con navajas y, según la Comisión, usaron aerosoles para retener a los pasajeros en primera clase; en tres aviones se amenazó con una bomba.\n\nEl vuelo 11 impactó en la Torre Norte a las 08:46:30 y el 175 en la Torre Sur a las 09:02:59, ante las cámaras de televisión. El 77 se estrelló contra el Pentágono a las 09:37:46. En el vuelo 93 los pasajeros, enterados de los otros choques, intentaron recuperar el control y el avión cayó en Shanksville a las 10:03:11. La Torre Sur se derrumbó a las 09:59, la Norte a las 10:28 y el edificio 7 del WTC a las 17:25. El espacio aéreo estadounidense se cerró por primera vez en su historia."
+     "texto": "Los cuatro aviones (dos de American Airlines y dos de United) volaban hacia California con los depósitos llenos, unos 91.000 litros de combustible. Los secuestradores tomaron el control con navajas y, según la Comisión, usaron aerosoles para retener a los pasajeros en primera clase; en tres aviones se amenazó con una bomba.\n\nEl vuelo 11 impactó en la Torre Norte a las 08:46:30 y el 175 en la Torre Sur a las 09:02:59, ante las cámaras de televisión. El 77 se estrelló contra el Pentágono a las 09:37:46. En el vuelo 93 los pasajeros, enterados de los otros choques, intentaron recuperar el control y el avión cayó en Shanksville a las 10:03:11. La Torre Sur se derrumbó a las 09:59, la Norte a las 10:28 y el edificio 7 del WTC a las 17:20:52 (hora del NIST; la FEMA había dado las 17:21:10). El espacio aéreo estadounidense se cerró por primera vez en su historia."
     },
     {
      "titulo": "Las víctimas",
@@ -27161,7 +27166,7 @@ window.CRONO = {
      "nota": "Conferencia que Trallero dio allí."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: un congreso de astrología celebrado en Vigo en junio de 2016, con el tema «El saber cosmológico». El 33.º Congreso Ibérico de Astrología se celebró en Vigo del 24 al 26 de junio de 2016, en el Museo de Arte Contemporáneo de Vigo (MARCO), con el título «El Saber Cosmológico». En el programa, Sergio Trallero figura el sábado 25 de junio a las 10:00 con la conferencia «La Alquimia en la Carta Natal», que relaciona la astrología con la alquimia como saberes cosmológicos tradicionales. Lo promovió SAGA, la Sociedade Astrolóxica de Galicia. En la transcripción la conferencia aparece como «La alquimia de la astrología», que es el título con el que Trallero la cita en su propio currículo; en el programa figura como «La Alquimia en la Carta Natal». Época y lugar: Vigo (España), junio de 2016.",
     "fuentes": [
@@ -27456,7 +27461,7 @@ window.CRONO = {
      "nota": "Lo liga a la digitalización y la IA."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: la conjunción de Júpiter y Saturno del 21 de diciembre de 2020, el momento en que ambos planetas se ven más cerca en el cielo, que ocurre más o menos cada 20 años. Una gran conjunción es la conjunción de Júpiter y Saturno, cuando ambos planetas se ven más cerca en el cielo; ocurre aproximadamente cada 20 años, cuando Júpiter adelanta a Saturno. La más reciente fue el 21 de diciembre de 2020, con los planetas separados 6 minutos de arco, la menor distancia entre ellos desde 1623. La siguiente será el 31 de octubre de 2040 (en longitud eclíptica).",
     "fuentes": [
@@ -34591,7 +34596,7 @@ window.CRONO = {
      "nota": "Concepto que Trallero desarrolla."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "fecha_autor": "2014 (según Sala, de memoria)",
    "oficial": {
     "resumen": "Qué es: un ensayo de Sergio Trallero de 2014 sobre esoterismo, astrología y alquimia. Ensayo de Sergio Trallero publicado en 2014 por Liber Factory (ISBN 978-84-9949-557-6), según el catálogo de Open Library.",
@@ -61963,7 +61968,7 @@ window.CRONO = {
      "nota": "Marco del autor."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: un ensayo de Sergio Trallero de 2017 sobre astrología aplicada y psicológica. Ensayo de Sergio Trallero publicado en 2017 por CreateSpace Independent Publishing Platform (ISBN 978-1-5452-2635-3), según el catálogo de Open Library.",
     "fuentes": [
@@ -90832,13 +90837,13 @@ window.CRONO = {
    ],
    "fecha": {
     "desde": 589,
-    "texto": "mayo de 589 (apertura el 4 o el 8, según la fuente)",
+    "texto": "8 de mayo de 589 (fecha de las actas; la RAH da el 4)",
     "fuente": "oficial"
    },
    "resumen": "Recaredo abjura del arrianismo y el reino visigodo pasa oficialmente al catolicismo.",
    "segun": [],
    "oficial": {
-    "resumen": "Concilio convocado por el rey visigodo Recaredo y organizado por Leandro de Sevilla y Eutropio de Valencia, abierto en Toledo en mayo de 589 (el 4 o el 8, según la fuente). En él el reino visigodo dejó oficialmente el arrianismo y adoptó el catolicismo, la religión de los hispanorromanos; Recaredo hizo profesión de fe católica y condenó a Arrio.",
+    "resumen": "Concilio convocado por el rey visigodo Recaredo y organizado por Leandro de Sevilla y Eutropio de Valencia, reunido en Toledo en mayo de 589; las actas lo fechan el 8 de mayo. En él el reino visigodo dejó oficialmente el arrianismo y adoptó el catolicismo, la religión de los hispanorromanos; Recaredo hizo profesión de fe católica y condenó a Arrio.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): III Concilio de Toledo",
@@ -90854,6 +90859,11 @@ window.CRONO = {
       "titulo": "Real Academia de la Historia (Historia Hispánica): III Concilio de Toledo (589)",
       "url": "https://historia-hispanica.rah.es/hechos/1434005-589-4-v",
       "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Actas del III Concilio de Toledo, texto latino (edición en la Universidad de Trieste)",
+      "url": "https://moodle2.units.it/pluginfile.php/309974/mod_resource/content/1/Concilio%20di%20Toledo%20III.pdf",
+      "consultado": "2026-12-15"
      }
     ]
    },
@@ -90880,7 +90890,7 @@ window.CRONO = {
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Las actas del concilio y el papel de Leandro no se leyeron. Revisado el 12-12-2026. La RAH da el 4 de mayo en dos sitios (la biografía de la reina Badón y su cronología); Wikipedia, el 8. Puede que una sea la apertura y otra la sesión solemne, pero no se ha encontrado una fuente que lo diga. La ficha da las dos fechas."
+     "texto": "Las actas del concilio y el papel de Leandro no se leyeron. Revisado el 12-12-2026. La RAH da el 4 de mayo en dos sitios (la biografía de la reina Badón y su cronología); Wikipedia, el 8. Puede que una sea la apertura y otra la sesión solemne, pero no se ha encontrado una fuente que lo diga. El 15-12-2026 se vio la fecha en el texto latino de las actas: «die VIII Id. Maiar. era DCXXVII», es decir, el octavo día antes de los idus de mayo del año 589: el 8 de mayo. La ficha toma esa fecha y deja anotado el 4 de la RAH, que sigue sin explicar (podría ser la convocatoria o el primer día de reunión). Una traducción castellana antigua de las actas (colección de González) da el 6, que no cuadra con el latín."
     }
    ],
    "vista": "religion"
@@ -140746,7 +140756,7 @@ window.CRONO = {
      "nota": "Dónde lo expuso."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -140925,7 +140935,7 @@ window.CRONO = {
      "nota": "Intento estadístico que Trallero critica."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: el término de Sergio Trallero para una astrología entendida como ciencia cosmológica sagrada, unida a alquimia, numerología y cábala. La astrología, en su acepción más amplia, es un conjunto de tradiciones y creencias que sostienen que es posible reconocer o construir un significado de los eventos celestes y de las constelaciones, basándose en la interpretación de su correlación con los sucesos terrenales. Este paralelismo se utiliza como método de adivinación y de inferencia del carácter de las personas.",
     "fuentes": [
@@ -141820,7 +141830,7 @@ window.CRONO = {
      "nota": "Lo ve como destino final de la ciencia moderna."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -141945,7 +141955,7 @@ window.CRONO = {
      "nota": "El autor la une al cuarto Reich"
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -145169,7 +145179,7 @@ window.CRONO = {
      "nota": "Marco desde el que Trallero entiende la astrología."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -145838,7 +145848,7 @@ window.CRONO = {
      "nota": "Alquimista citado en la conferencia."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "detalle": [
     {
      "titulo": "Qué es",
@@ -148189,7 +148199,7 @@ window.CRONO = {
      "nota": "Planetas y metales de cada fase."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: las tres fases de la Gran Obra de la alquimia, la nigredo (negro), la albedo (blanco) y la rubedo (rojo), que Sergio Trallero asocia a Saturno, la Luna y el Sol. La nigredo es un concepto alquímico: la primera de tres fases, previa a la albedo y la rubedo, en la transmutación de la materia. Se asocia a la putrefacción y a la disolución de la materia prima para generar otra superior. Muchos alquimistas creían que, como primer paso hacia la piedra filosofal, todos los ingredientes debían purificarse y cocerse hasta formar una materia negra uniforme.",
     "fuentes": [
@@ -148566,7 +148576,7 @@ window.CRONO = {
      "nota": "Las fases que llevan a ella."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -150446,7 +150456,7 @@ window.CRONO = {
      "nota": "Marco general."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: la correspondencia alquímica entre los siete planetas clásicos y siete metales, como el plomo con Saturno y el oro con el Sol. En los escritos alquímicos aparecen los siete planetas clásicos y los siete metales de la Antigüedad que se les correspondían, junto con los dioses romanos asociados a esos astros. El planeta clásico es un astro visible a simple vista que se mueve sobre el fondo de estrellas fijas: Sol, Luna, Venus, Júpiter, Mercurio, Marte y Saturno.",
     "fuentes": [
@@ -151342,7 +151352,7 @@ window.CRONO = {
      "nota": "El desfase entre zodiacos produce las eras."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: la idea de las eras zodiacales (Piscis, Acuario…), que Sergio Trallero considera moderna y no tradicional. La era astrológica, en astrología, es un periodo de tiempo que se corresponde con el desplazamiento en 30 grados de arco del eje terrestre debido al fenómeno de la precesión de los equinoccios, equivalentes a un mes del año platónico o ciclo equinoccial, es decir el período que tarda la precesión de la Tierra en dar una vuelta completa de 360° lo que ocurre en aproximadamente 25920 años.",
     "fuentes": [
@@ -152618,7 +152628,7 @@ window.CRONO = {
      "nota": "Parte de su correlación."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: los tres principios de la alquimia de Paracelso, azufre, mercurio y sal, que Sergio Trallero asocia al Sol, la Luna y el Ascendente. Paracelso adoptó la idea de que los medicamentos se componen de tres principios, la tria prima: azufre (lo combustible), mercurio (lo fluido y cambiante) y sal (lo sólido y permanente). La primera mención del modelo está en el Opus paramirum, hacia 1530. Para él, en una madera que arde, lo que se quema es el azufre, el humo es el mercurio y la ceniza es la sal.",
     "fuentes": [
@@ -153224,7 +153234,7 @@ window.CRONO = {
      "nota": "El desfase entre ambos zodiacos produce las eras."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "oficial": {
     "resumen": "Qué es: la diferencia entre el zodiaco sideral, fijado a las estrellas, y el tropical, fijado a las estaciones; Sergio Trallero sostiene que la astrología original era sideral. El zodiaco o zodíaco es una región del cielo en forma de cinturón o banda de la esfera celeste que se extiende aproximadamente 8° al norte y al sur de la eclíptica, que es la trayectoria aparente del Sol a través de la esfera celeste a lo largo del año. Los caminos orbitales de la Luna y los planetas principales están dentro del cinturón del zodíaco.",
     "fuentes": [
