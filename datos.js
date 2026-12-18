@@ -2260,6 +2260,20 @@ window.CRONO = {
      "con": [
       "artur-sala"
      ]
+    },
+    {
+     "id": "conjura-veneciana-monarquia-hispanica",
+     "titulo": "La conjura veneciana contra la Monarquía Hispánica: jesuitas, poder y guerras de religión (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2026-12-09",
+     "duracion": "2 h 15 min",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "referencia": "Directo emitido el 9-12-2026 en el canal «Saliendo de la Caverna» (presentador: Pit), con Jorge Guerra como invitado. Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; no guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "pit-saliendo-de-la-caverna"
+     ],
+     "resumen": "Pit entrevista a Guerra sobre su libro «América, la cruzada del Papa». Según Guerra: la leyenda negra nace en Venecia contra Aragón; Venecia y el papado sabían de América y trasladó su capital a Ámsterdam y Londres; la Compañía de Jesús, de buena fe, sirvió a Venecia en la Reforma y la guerra de los Treinta Años, que Sarpi y los patricios provocaron; la conjura de 1618 fue un montaje veneciano (con Mansau y las cartas de Sarpi); los jesuitas educaron a los criollos y sus alumnos, desde las logias y con dinero británico, rompieron los virreinatos. Reconoce abusos reales en la conquista y propone una «tercera vía». Cierra con opiniones de actualidad (mundo tripolar, Marruecos, Sánchez y el rey), sin ficha."
     }
    ]
   },
@@ -2695,6 +2709,26 @@ window.CRONO = {
    ],
    "ambito": [
     "ciencia"
+   ]
+  },
+  {
+   "id": "pit-saliendo-de-la-caverna",
+   "nombre": "Pit (Saliendo de la Caverna)",
+   "obras": [
+    {
+     "id": "conjura-veneciana-monarquia-hispanica",
+     "titulo": "La conjura veneciana contra la Monarquía Hispánica: jesuitas, poder y guerras de religión (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2026-12-09",
+     "duracion": "2 h 15 min",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "referencia": "Mismo vídeo que la obra del mismo id de Jorge Guerra (registrada allí; aquí solo para atribuir lo que dice Pit). Directo emitido el 9-12-2026 en el canal «Saliendo de la Caverna» (presentador: Pit), con Jorge Guerra como invitado. Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; no guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra"
+     ],
+     "resumen": "Pit entrevista a Guerra sobre su libro «América, la cruzada del Papa». Según Guerra: la leyenda negra nace en Venecia contra Aragón; Venecia y el papado sabían de América y trasladó su capital a Ámsterdam y Londres; la Compañía de Jesús, de buena fe, sirvió a Venecia en la Reforma y la guerra de los Treinta Años, que Sarpi y los patricios provocaron; la conjura de 1618 fue un montaje veneciano (con Mansau y las cartas de Sarpi); los jesuitas educaron a los criollos y sus alumnos, desde las logias y con dinero británico, rompieron los virreinatos. Reconoce abusos reales en la conquista y propone una «tercera vía». Cierra con opiniones de actualidad (mundo tripolar, Marruecos, Sánchez y el rey), sin ficha."
+    }
    ]
   }
  ],
@@ -5038,6 +5072,14 @@ window.CRONO = {
      "ubicacion": "línea 1",
      "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
      "resumen": "Concluye que hoy los Rothschild y sus franquicias controlan la economía bajo la influencia de la nobleza veneciana y los jesuitas.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:46:58–1:48:48",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor, sin documento que la pruebe: el crecimiento de los Rothschild coincide con la expulsión de los jesuitas, que no podían dejar su riqueza en bancos católicos; Mayer Amschel habría entrado en el entorno austrohúngaro «metido por los jesuitas».",
      "contradice": []
     }
    ],
@@ -9557,10 +9599,18 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
      "resumen": "Afirma que los jesuitas dieron el control a los Rothschild gracias a su control sobre Napoleón.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:00:01–1:03:22",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: Venecia parasitó la banca lombarda y desde el siglo XIV tuvo bancos en Londres; el capital veneciano fundó la Compañía de las Indias Orientales y esta, el Banco de Inglaterra, algo que dice que muestran asientos contables investigados por otros (no los cita).",
+     "contradice": []
     }
    ],
    "oficial": {
-    "resumen": "Fundado en 1694; la ley la impulsó Charles Montagu, ministro de Hacienda. Fue privado hasta su nacionalización en 1946 y nunca perteneció a los Rothschild, aunque la casa Rothschild de Londres fue un banco muy influyente en el siglo XIX. Es el banco central del Reino Unido: emite y controla la circulación de la libra esterlina y fija la política monetaria mediante su Comité de Política Monetaria. Se creó en 1694 para actuar como banquero y gestor de la deuda del Gobierno inglés; es el segundo banco central más antiguo del mundo, tras el de Suecia (1668), y se ha tomado como modelo de la mayoría de los bancos centrales modernos.",
+    "resumen": "Fundado en 1694; la ley la impulsó Charles Montagu, ministro de Hacienda. Fue privado hasta su nacionalización en 1946 y nunca perteneció a los Rothschild, aunque la casa Rothschild de Londres fue un banco muy influyente en el siglo XIX. Es el banco central del Reino Unido: emite y controla la circulación de la libra esterlina y fija la política monetaria mediante su Comité de Política Monetaria. Se creó en 1694 para actuar como banquero y gestor de la deuda del Gobierno inglés; es el segundo banco central más antiguo del mundo, tras el de Suecia (1668), y se ha tomado como modelo de la mayoría de los bancos centrales modernos. Se financió con una suscripción pública de 1,2 millones de libras (unos 1.520 suscriptores, entre ellos Guillermo III y María II con 10.000 libras) para prestar al Gobierno en la guerra contra Francia.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Banco de Inglaterra",
@@ -9576,6 +9626,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Banco de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Banco_de_Inglaterra",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Bank of England Museum: Why was the Bank of England founded?",
+      "url": "https://www.bankofengland.co.uk/museum/online-collections/blog/why-was-the-bank-of-england-founded",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -19498,7 +19553,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Rama de la casa de Nassau que dirigió la revuelta de los Países Bajos contra España y que reina en los Países Bajos desde 1815.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "44:54–45:19; 1:02:31–1:03:10",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: la familia Orange estaba financiada desde Venecia (dice que lo muestra con cartas en su libro) y sus miembros eran «auténticos agentes venecianos»; la Revolución Gloriosa fue obra de los Orange para dar a Inglaterra una monarquía parlamentaria con banca central privada.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "La casa de Orange-Nassau es una rama de la casa de Nassau que ha tenido un papel central en la historia de los Países Bajos. Guillermo de Orange, llamado el Taciturno y «Padre de la Patria», organizó la revuelta de los holandeses contra el dominio español, que tras más de ochenta años de guerra llevó a la creación de las Provincias Unidas. Varios miembros de la casa ejercieron como estatúderes durante la guerra y la independencia. La dinastía nació del matrimonio entre Enrique III de Nassau-Breda y Claudia de Châlon; su hijo René de Châlon fue el primero en adoptar el apellido Orange-Nassau. En 1815, tras un largo periodo republicano, los Países Bajos se convirtieron en una monarquía gobernada por la casa. A finales del siglo XVII un miembro de la familia, Guillermo III, fue además rey de Inglaterra tras la Revolución Gloriosa.",
     "fuentes": [
@@ -25096,6 +25160,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Conclusión del autor: los jesuitas, según él, trabajaban para quitar el trono a monarcas ligados al papado (de ahí las expulsiones) y dejar esos dominios en manos de la nobleza negra veneciana.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "32:15–37:44",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor, sin afirmar que fuera deliberado: los jesuitas no serían una infiltración de Venecia, pero su ideario (iluminista, contrario a la monarquía absoluta) coincidía con el modelo anglovenciano; sería un «matrimonio de conveniencia» y el jesuita de a pie no sabe a quién sirve el resultado.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -27478,6 +27550,82 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
+  },
+  {
+   "id": "conjura-de-venecia-1618",
+   "tipo": "hecho",
+   "titulo": "Conjura de Venecia (1618)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [
+    "religion"
+   ],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1618,
+    "fuente": "autor"
+   },
+   "resumen": "Episodio de 1618 en que Venecia denunció un complot contra la República atribuido al embajador español, marqués de Bedmar, y al virrey de Nápoles, duque de Osuna, con el gobernador de Milán, marqués de Villafranca. En junio el Consejo de los Diez mandó quemar en efigie a Osuna y a Quevedo. Los historiadores discuten si hubo un complot real o si fue una construcción política veneciana.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:05:11–1:10:10",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit, que cita a la filóloga André Mansau (cartas de Sarpi y documentos del Palacio Ducal): la «conjura» habría sido una trama de los servicios secretos venecianos, un montaje de falsa bandera, para expulsar de su mar a las flotas española, genovesa y francesa. Pit también lee una frase atribuida a Sarpi sobre redactar un relato «verdadero y completo» y publicar las cartas de los rebeldes.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:10:32–1:11:57",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: confirma lo expuesto por Pit («está en las cartas de Sarpi»); Venecia ganaba tiempo para preparar la guerra de los Treinta Años y España no sabía que detrás estaba el capital anglovenciano.",
+     "contradice": []
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "paolo-sarpi",
+     "nota": "Sus cartas son la fuente que citan Pit y Guerra."
+    },
+    {
+     "id": "guerra-treinta-anos",
+     "nota": "Según Guerra, la conjura fue un paso previo de la guerra."
+    },
+    {
+     "id": "ruptura-venecia-1607",
+     "nota": "Contexto del enfrentamiento Venecia-Roma-España."
+    },
+    {
+     "id": "felipe-iii",
+     "nota": "Reinado en que ocurre."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La versión veneciana, que debe mucho a Paolo Sarpi, atribuye el complot a Osuna, Villafranca y Bedmar; Osuna y Quevedo siempre lo negaron. No está confirmado que la conjuración existiera: algunos historiadores sostienen que existió solo en la mente de los senadores venecianos, como pretexto para forzar la salida de Bedmar. Hay dudas incluso sobre la presencia de Quevedo en Venecia en 1618.",
+    "fuentes": [
+     {
+      "titulo": "El Debate: Quevedo y la conjuración del duque de Osuna",
+      "url": "https://www.eldebate.com/historia/20221125/quevedo-conjuracion-duque-osuna_71378.html",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia: Bedmar Conspiracy",
+      "url": "https://en.wikipedia.org/wiki/Bedmar_Conspiracy",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DBE): Pedro Téllez Girón",
+      "url": "https://dbe.rah.es/biografias/8570/pedro-tellez-giron",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "vista": "politica"
   },
   {
    "id": "conquista-britanica-de-egipto-1882",
@@ -41623,6 +41771,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
      "resumen": "Dice que desde 1750 hubo conflictos y que en 1767 los expulsaron Portugal, Francia, Dos Sicilias, Malta, Parma, España y Austria.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:11:57–1:15:22; 1:20:46–1:22:04",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit, que cita a John Robinson (Pruebas de una conspiración): tras la expulsión, los jesuitas se reciclaron con Prusia y Rusia e infiltraron la masonería francesa a través de los Illuminati (1776-1789). Guerra lo sostiene, con la duda de si fue «definitivo» o coyuntural.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -50074,7 +50230,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Guerra de las Trece Colonias contra Gran Bretaña, cerrada con el Tratado de París, que reconoció la independencia.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:14:26–1:20:37",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: el apoyo de España y Francia fue una revancha contra Inglaterra por lo que perdían en los virreinatos; el modelo bancario inicial de EE. UU. iba contra los anglovenecianos, que acabaron controlándolo hasta la Reserva Federal.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "La guerra de Independencia de los Estados Unidos fue un conflicto armado dentro de la Revolución de las Trece Colonias, en el que el Ejército Continental, mandado por George Washington, derrotó al ejército británico. Se libró en América del Norte, el Caribe y el Atlántico, y terminó con el Tratado de París, por el que Gran Bretaña reconoció la independencia de Estados Unidos.",
     "fuentes": [
@@ -51105,6 +51270,22 @@ window.CRONO = {
      "ubicacion": "min. 31:30",
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1890s",
      "resumen": "Entre 1618 y 1648 eliminó a la mitad de la población alemana; con ella nacen los Estados nación y empieza el ocaso del imperio español.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:03:22–1:05:11",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: en las cartas de Sarpi hay estrategias y nombres para que el protestantismo apoyara la guerra; los jesuitas, de buena fe, la favorecieron; la mente detrás fue Sarpi y los patricios venecianos.",
+     "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "57:38–59:16",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit: la guerra desgastó y endeudó a católicos y protestantes con los bancos; pregunta si Venecia la provocó usando a los jesuitas.",
      "contradice": []
     }
    ],
@@ -55168,9 +55349,18 @@ window.CRONO = {
     "hasta": 1829
    },
    "resumen": "Guerras en las que la mayor parte de la América española se separa de la Monarquía.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:23:53–1:46:16",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: los jesuitas educaron a los criollos en ideas ilustradas y, tras su expulsión, sus alumnos pasaron a las logias, que rompieron los virreinatos con apoyo británico (dinero, armas, barcos); Hidalgo, Morelos y Túpac Amaru II pedían justicia y no separarse de España. Pit aporta préstamos de la City de 1822-1825 y el plan Maitland.",
+     "contradice": []
+    }
+   ],
    "oficial": {
-    "resumen": "Entre 1809 y 1829 se enfrentaron en el Imperio español los partidarios de mantener la autoridad de la Corona y los de la independencia, que vencieron y formaron nuevos Estados. Se consideran también guerras civiles.",
+    "resumen": "Entre 1809 y 1829 se enfrentaron en el Imperio español los partidarios de mantener la autoridad de la Corona y los de la independencia, que vencieron y formaron nuevos Estados. Se consideran también guerras civiles. Financiación: el 13-3-1822 Colombia contrató en París con Herring, Graham y Powles un préstamo de 2 millones de libras nominales, con descuento inicial del 20 % (unos 1,6 millones efectivos) y un 6 % de interés; en 1824 se negoció otro con B. A. Goldschmidt, que quebró en 1826. Las cifras de Chile y Perú y el total de 4,75 millones de 1824 no se han podido confirmar.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Guerras de independencia hispanoamericanas",
@@ -55181,6 +55371,16 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Latin American Wars of Independence",
       "url": "https://www.ebsco.com/research-starters/history/latin-american-wars-independence/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Financing a revolution: the impact of Bolívar's British networks (Journal of Latin American Studies, Cambridge)",
+      "url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/B0B24FB3D80FAE55848C54867D47C87C/S0022216X24000488a.pdf/financing-a-revolution-the-impact-of-bolivars-british-networks-in-the-independence-of-colombia.pdf",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Banco de la República (Colombia): repositorio, deuda externa de la Gran Colombia",
+      "url": "https://repositorio.banrep.gov.co/bitstreams/163fd2c9-6959-415e-9a37-abfe8d7e87de/download",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -60646,6 +60846,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Tesis del autor: las familias venecianas tenían como principal enemigo al Reino de Aragón, y de ahí vendría el origen de la leyenda negra contra España.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "2:26–7:21; 42:09–49:45",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: la propaganda contra España viene de Venecia, primero contra Aragón (derechos del mar de Barcelona, expansión por Sicilia y Nápoles), y viajó con el capital veneciano a Ámsterdam e Inglaterra; en una segunda fase, las cartas de Las Casas, publicadas sin su permiso, cayeron en manos de los Orange; las «mentiras» de la leyenda empiezan con los Borbones. Reconoce abusos reales en la conquista y propone una tercera vía.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -61168,6 +61376,65 @@ window.CRONO = {
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
+  },
+  {
+   "id": "liga-de-cambrai-1508",
+   "tipo": "hecho",
+   "titulo": "Liga de Cambrai (1508)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1508,
+    "hasta": 1510,
+    "fuente": "autor"
+   },
+   "resumen": "Alianza concluida el 10 de diciembre de 1508 en Cambrai contra la República de Venecia por el papado, Francia, el Imperio y Fernando de Aragón. La derrota veneciana en Agnadello (14 de mayo de 1509) le hizo abandonar temporalmente muchas posesiones de tierra firme.",
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "18:01–18:23",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: la Liga fue «la primera alianza de todo el mundo contra Venecia»; poco después Venecia se interesa por Inglaterra, y su traslado a Ámsterdam y Londres ya estaba en marcha. Pit lo relaciona con el inicio de la Reforma y las imprentas venecianas.",
+     "contradice": []
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "traslado-capital-veneciano",
+     "nota": "Según Guerra, la Liga precipita el traslado."
+    },
+    {
+     "id": "gasparo-contarini",
+     "nota": "Años siguientes."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La Liga se formó el 10 de diciembre de 1508 (alguna fuente da el 8); Julio II no entró oficialmente hasta marzo de 1509 y el papado acabó pasándose al bando de Venecia. La guerra más amplia duró hasta 1516.",
+    "fuentes": [
+     {
+      "titulo": "Encyclopedia.com: Cambrai, League of (1508)",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cambrai-league-1508",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia: War of the League of Cambrai",
+      "url": "https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Gran Enciclopèdia Catalana: lliga de Cambrai",
+      "url": "https://www.enciclopedia.cat/EC-GEC-0013803",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "vista": "politica"
   },
   {
    "id": "liga-de-naciones-1919",
@@ -63597,9 +63864,18 @@ window.CRONO = {
     "texto": "noche del 23 al 24 de agosto de 1572"
    },
    "resumen": "Asesinato en masa de hugonotes en París durante las guerras de religión de Francia.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "36:22–36:46",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit: Enrique IV de Francia dijo que los jesuitas querían una guerra civil y que habían asesorado a Catalina de Médici en la matanza de hugonotes.",
+     "contradice": []
+    }
+   ],
    "oficial": {
-    "resumen": "La matanza de San Bartolomé fue el asesinato en masa de hugonotes (protestantes calvinistas franceses) durante las guerras de religión de Francia. Empezó en París en la noche del 23 al 24 de agosto de 1572 y se extendió durante meses por todo el país.",
+    "resumen": "La matanza de San Bartolomé fue el asesinato en masa de hugonotes (protestantes calvinistas franceses) durante las guerras de religión de Francia. Empezó en París en la noche del 23 al 24 de agosto de 1572 y se extendió durante meses por todo el país. La Compañía de Jesús se fundó en 1540; en lo consultado no hay apoyo para atribuirle un papel en la matanza, que la historiografía reciente explica como violencia de multitudes católicas tras el atentado contra Coligny.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Matanza de San Bartolomé",
@@ -63610,6 +63886,11 @@ window.CRONO = {
       "titulo": "«Massacre of St. Bartholomew's Day», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/event/Massacre-of-Saint-Bartholomews-Day",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): St. Bartholomew's Day massacre",
+      "url": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -79282,7 +79563,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Movimiento anticolonial en el Virreinato del Perú, iniciado en 1780 por José Gabriel Condorcanqui, que se extendió por el sur andino y acabó reprimido.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:41:11–1:43:05",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: Túpac Amaru II no buscaba separar sus dominios de España sino acabar con los abusos de militares y encomenderos; fue después utilizado por la propaganda indigenista.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "La rebelión de Túpac Amaru II fue un movimiento anticolonial ocurrido entre 1780 y 1783 en el Virreinato del Perú. Iniciada el 4 de noviembre de 1780 en la provincia de Tinta, la insurrección la encabezó el curaca José Gabriel Condorcanqui Noguera, conocido como Túpac Amaru II, que proclamó la abolición de los repartos mercantiles y de la mita minera. El levantamiento, que comenzó como protesta contra los abusos fiscales y las reformas borbónicas, evolucionó hacia un amplio movimiento de resistencia indígena y mestiza que pretendía restaurar un nuevo imperio incaico. Tras victorias iniciales, la reacción realista y la superioridad militar acabaron con el núcleo rebelde en 1781; Túpac Amaru fue capturado, torturado y ejecutado el 18 de mayo de 1781. La rebelión continuó en el Alto Perú con Túpac Katari y Diego Cristóbal Túpac Amaru hasta 1783.",
     "fuentes": [
@@ -83112,7 +83402,16 @@ window.CRONO = {
     "hasta": 1689
    },
    "resumen": "El Parlamento y Guillermo de Orange derriban a Jacobo II; suben al trono María II y Guillermo III.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:02:38–1:03:22",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: la Revolución Gloriosa fue obra del Orange de turno, agente veneciano, para dar a Inglaterra un modelo de monarquía parlamentaria afín al sistema veneciano, con banca central privada.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "Entre 1688 y 1689 una conspiración de parlamentarios ingleses con Guillermo de Orange derrocó a Jacobo II y llevó al trono a su hija María II y a Guillermo III. La Declaración de Derechos limitó con fuerza los poderes del monarca.",
     "fuentes": [
@@ -85256,6 +85555,14 @@ window.CRONO = {
      "ubicacion": "min. 22:26",
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1346s",
      "resumen": "En 1606 Pablo V (Camillo Borghese) exigió derogar una ley que limitaba construir iglesias y entregar a dos sacerdotes acusados de asesinato. Venecia se negó y el Papa la puso en entredicho; Sarpi respondió que no estaba obligada a acatarlo. El Papa buscó el apoyo de España, Venecia el de Francia y amenazó con recurrir a los protestantes; el Papa tuvo que ceder.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "37:44–39:46",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: el interdicto de Pablo V no cambió nada, porque Venecia ya sabía que su decadencia era inevitable y Sarpi usó el conflicto para separar sus intereses de los católicos; Quevedo los llamaba «disfrazados de católicos».",
      "contradice": []
     }
    ],
@@ -102570,6 +102877,66 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "antonio-perez",
+   "tipo": "persona",
+   "titulo": "Antonio Pérez",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1540,
+    "hasta": 1611,
+    "aprox": true,
+    "margen": 4,
+    "fuente": "oficial"
+   },
+   "resumen": "Secretario de Estado de Felipe II, nacido hacia 1540-1544 (las fuentes discrepan en lugar y año) y fallecido en París en 1611. Implicado en el asesinato de Juan de Escobedo, secretario de Juan de Austria (1578), escapó de prisión en 1590 y huyó a Zaragoza, lo que desató las Alteraciones de Aragón; desde el exilio escribió contra Felipe II.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "40:20–41:45",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit: Pérez manipuló cartas para enfrentar a Felipe II con Juan de Austria, motivó la ejecución de Escobedo, huyó con la princesa de Éboli y sus obras alimentaron la leyenda negra; se formó en Padua y Venecia. Guerra no ha indagado en él.",
+     "contradice": []
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "leyenda-negra",
+     "nota": "Sus escritos, según Pit."
+    },
+    {
+     "id": "felipe-ii",
+     "nota": "Su señor."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Su papel en la muerte de Escobedo (1578), la huida de 1590 y las Alteraciones de Aragón están respaldados por las fuentes consultadas. El lugar y año de nacimiento varían (Valdeconcha, 1540; Madrid, 1544). No se han localizado fuentes sobre sus estudios en Padua y Venecia ni sobre que manipulara cartas contra Juan de Austria.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Antonio Pérez (statesman)",
+      "url": "https://en.wikipedia.org/wiki/Antonio_P%C3%A9rez_(statesman)",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Encyclopedia.com: Pérez, Antonio",
+      "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/perez-antonio",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Gran Enciclopèdia Catalana: Antonio Pérez",
+      "url": "https://www.enciclopedia.cat/EC-GEC-0050259",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "vista": "politica"
+  },
+  {
    "id": "antonio-rosmini",
    "tipo": "persona",
    "titulo": "Antonio Rosmini",
@@ -103524,7 +103891,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Fraile dominico que denunció los abusos de la conquista contra los indígenas.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "42:09–45:19",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: Las Casas no mentía, exageraba; sus cartas al rey no estaban destinadas a publicarse y cayeron en manos de los Orange; logró frenar la conquista y generar las Leyes de Indias y la escuela de Salamanca.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "Bartolomé de las Casas (Sevilla, 1474 o 1484 – Madrid, 18-7-1566) fue un encomendero convertido en fraile dominico, primer obispo residente de Chiapas y primer «protector de los indios», conocido por sus escritos contra los crímenes de algunos conquistadores con los indígenas, como la Brevísima relación de la destrucción de las Indias (1552).",
     "fuentes": [
@@ -106174,6 +106550,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Según el autor, Colón fue en realidad Pedro Madruga, conde de Caminha, caballero de la Orden de Cristo que se llevó mapas de navegación y ocultó su nombre; los Madruga eran parientes de los Colonna y la casa de Alba y los Colonna se unieron en 1935.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "8:56–12:55",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor, que él mismo da como sospecha: Venecia y el papado sabían de América antes de 1492; los Borja, de origen templario, lo sabían mejor, y Rodrigo Borgia (Alejandro VI) dio la bula de la conquista. Venecia no tenía medios para cruzar el Atlántico.",
+     "contradice": []
     }
    ],
    "citas": [],
@@ -106185,7 +106569,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Cristóbal Colón (Cristoforo Colombo) nació entre agosto y octubre de 1451, según la opinión mayoritaria en Génova, y murió el 20 de mayo de 1506 en Valladolid. La inmensa mayoría de los especialistas se apoya en el testamento de 1498 y en documentos de Génova y Savona; las hipótesis alternativas sobre su origen, entre ellas la de que fuera Pedro Madruga, no tienen aceptación académica y no se han podido contrastar aquí con fuente abierta.",
+    "resumen": "Cristóbal Colón (Cristoforo Colombo) nació entre agosto y octubre de 1451, según la opinión mayoritaria en Génova, y murió el 20 de mayo de 1506 en Valladolid. La inmensa mayoría de los especialistas se apoya en el testamento de 1498 y en documentos de Génova y Savona; las hipótesis alternativas sobre su origen, entre ellas la de que fuera Pedro Madruga, no tienen aceptación académica y no se han podido contrastar aquí con fuente abierta. Sobre la dispensa del matrimonio de Fernando e Isabel (primos segundos): según las fuentes consultadas, la boda de octubre de 1469 en Valladolid se apoyó en una bula falsificada, atribuida a Pío II; se señala al arzobispo Alfonso Carrillo o al nuncio Antonio de Véneris como posibles autores, sin fuente primaria. El legado Rodrigo Borgia regularizó el matrimonio hacia 1471-1472 (las fuentes discrepan entre 1471, bula de Sixto IV, y 1472).",
     "fuentes": [
      {
       "titulo": "Britannica: Christopher Columbus",
@@ -106206,6 +106590,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Christopher Columbus",
       "url": "https://en.wikipedia.org/wiki/Christopher_Columbus",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "The Objective: la boda católica de los Reyes Católicos",
+      "url": "https://theobjective.com/cultura/2020-11-25/la-poca-catolica-boda-de-los-reyes-catolicos/",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Marriage of Ferdinand and Isabella",
+      "url": "https://www.ebsco.com/research-starters/history/marriage-ferdinand-and-isabella",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -111544,6 +111938,72 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "francisco-de-quevedo",
+   "tipo": "persona",
+   "titulo": "Francisco de Quevedo",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1580,
+    "hasta": 1645,
+    "fuente": "oficial"
+   },
+   "resumen": "Escritor español del Siglo de Oro (Madrid, 1580 – Villanueva de los Infantes, 1645), amigo y colaborador del duque de Osuna. Venecia lo acusó, y quemó su efigie en 1618, de cómplice de la conjura atribuida a Osuna; él lo negó y hay dudas sobre si estuvo allí.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:06:28–1:09:55",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit: Quevedo, asesor del duque de Osuna, fue acusado de espía en la conjura de 1618 y huyó disfrazado de mendigo; en la sátira de El mundo caduco acusa a Venecia de falsa ortodoxia y de pactar con los turcos.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "39:20–39:28",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: Quevedo decía que los venecianos «ni eran católicos» sino disfrazados de católicos.",
+     "contradice": []
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "conjura-de-venecia-1618",
+     "nota": "Acusado de espía."
+    },
+    {
+     "id": "paolo-sarpi",
+     "nota": "Adversario literario."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Nació en Madrid en 1580 (el día varía según la fuente) y murió en 1645. Fue colaborador de Osuna y quedó implicado en la conjura de Venecia de 1618, que él negó; hay investigaciones que dudan de su presencia en Venecia por un registro notarial en Madrid. Tras caer Osuna (1620) sufrió destierro.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Francisco de Quevedo",
+      "url": "https://en.wikipedia.org/wiki/Francisco_de_Quevedo",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "El Debate: Quevedo y la conjuración",
+      "url": "https://www.eldebate.com/historia/20221125/quevedo-conjuracion-duque-osuna_71378.html",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "RAH (DBE): Pedro Téllez Girón",
+      "url": "https://dbe.rah.es/biografias/8570/pedro-tellez-giron",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "vista": "politica"
+  },
+  {
    "id": "francisco-de-vitoria",
    "tipo": "persona",
    "titulo": "Francisco de Vitoria",
@@ -112631,6 +113091,14 @@ window.CRONO = {
      "ubicacion": "línea 1",
      "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
      "resumen": "Afirma que controlaba a Ignacio de Loyola y respaldó el origen de la Compañía.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "18:39–23:04; 35:15–36:15",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: Contarini, reformista, envió a su tío (nombre dudoso en la transcripción) a Inglaterra para provocar el divorcio de Enrique VIII y Catalina de Aragón, y presentó a Loyola al Papa porque los venecianos veían en la Compañía una forma de encender Europa; la Reforma habría surgido espontánea y Venecia la aprovechó.",
      "contradice": []
     }
    ],
@@ -130732,6 +131200,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Hipótesis del autor: los escritos de Juan de Mariana corren en paralelo con el movimiento veneciano de los «Giovanni», liderado por Sarpi, cuya política habría impuesto la banca central y un modelo financiero origen de organismos como el FMI.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "37:44–39:46; 1:03:22–1:05:11; 1:10:32–1:11:57",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: en las cartas de Sarpi está demostrado que Sarpi y los patricios venecianos gestaron la guerra de los Treinta Años y la conjura de 1618, para ganar tiempo y destruir Europa.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -143354,7 +143830,7 @@ window.CRONO = {
      "nota": "Trallero distingue esta astrología científica, estadística, de la suya."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
