@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-15",
+ "generado": "2026-12-18",
  "publica": false,
  "carriles": [
   {
@@ -65146,6 +65146,10 @@ window.CRONO = {
     {
      "id": "homeopatia",
      "nota": "Según Artur Sala, Montagnier lo comprobó con medicamentos homeopáticos."
+    },
+    {
+     "id": "pcr-reaccion-en-cadena-polimerasa",
+     "nota": "La técnica con que se buscó el ADN en el agua filtrada."
     }
    ],
    "estado": "aprobado",
@@ -73099,6 +73103,10 @@ window.CRONO = {
     {
      "id": "oms-definicion-pandemia-2013",
      "nota": "Cambio de fases de 2013 que el autor cita como paso previo."
+    },
+    {
+     "id": "pcr-reaccion-en-cadena-polimerasa",
+     "nota": "La prueba con que se diagnosticaba la covid."
     }
    ],
    "estado": "aprobado",
@@ -123646,6 +123654,112 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "kary-mullis",
+   "tipo": "persona",
+   "titulo": "Kary Mullis",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1944,
+    "hasta": 2019,
+    "fuente": "oficial",
+    "texto": "28-12-1944, Lenoir (Carolina del Norte) – 7-8-2019, Newport Beach (California)"
+   },
+   "resumen": "Bioquímico estadounidense (1944-2019) que ideó en 1983, en la empresa Cetus, la reacción en cadena de la polimerasa (PCR), la técnica que copia millones de veces un trozo concreto de ADN. Ganó por ella el Nobel de Química de 1993. Fuera de su campo negó que el VIH cause el sida y rechazó el cambio climático y el agujero de la capa de ozono.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Kary Banks Mullis nació el 28 de diciembre de 1944 en Lenoir (Carolina del Norte) y murió el 7 de agosto de 2019 en Newport Beach (California), a los 74 años. Se licenció en química en Georgia Tech (1966) y se doctoró en bioquímica en Berkeley (1973). Trabajando como químico de ADN en Cetus Corporation (Emeryville, California) ideó en 1983 la PCR. Compartió el Nobel de Química de 1993 con Michael Smith; la mitad de Mullis fue «por la invención del método de la reacción en cadena de la polimerasa». Fue muy criticado por sus posturas fuera de su campo: negó que el VIH cause el sida, discutió el cambio climático y el agujero de ozono y defendió la astrología.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Kary Mullis",
+      "url": "https://es.wikipedia.org/wiki/Kary_Mullis",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Kary Mullis",
+      "url": "https://en.wikipedia.org/wiki/Kary_Mullis",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Nobel Prize: Nobel de Química 1993 (resumen y motivación; leído por resultado de búsqueda, la página dio error 403)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1993/summary/",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Associated Press en HeraldNet: «Kary Mullis, quirky Nobel laureate, dies» (13-8-2019; leído por resultado de búsqueda)",
+      "url": "https://www.heraldnet.com/nation-world/kary-mullis-quirky-nobel-laureate-dies",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "The Scientist: «Kary Mullis, Inventor of the PCR Technique, Dies» (2019; leído por resultado de búsqueda)",
+      "url": "https://www.the-scientist.com/kary-mullis--inventor-of-the-pcr-technique--dies-66256",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Publishers Weekly: reseña de «Dancing Naked in the Mind Field» (leído por resultado de búsqueda)",
+      "url": "https://www.publishersweekly.com/9780679442554",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Kirkus Reviews: reseña de «Dancing Naked in the Mind Field» (31-8-1998; leído por resultado de búsqueda)",
+      "url": "https://www.kirkusreviews.com/book-reviews/a/kary-mullis-2/dancing-naked-in-the-mind-field/",
+      "consultado": "2026-12-16"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pcr-reaccion-en-cadena-polimerasa",
+     "nota": "La técnica que inventó y por la que ganó el Nobel."
+    },
+    {
+     "id": "sida-intoxicacion-retrovirus-endogeno",
+     "nota": "Mullis también negó que el VIH cause el sida, aunque sin la tesis de la intoxicación."
+    },
+    {
+     "id": "luc-montagnier",
+     "nota": "Montagnier identificó el VIH en 1983, el mismo año en que Mullis ideó la PCR; los dos acabaron criticados por ideas fuera de su campo."
+    }
+   ],
+   "estado": "borrador",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Formación y carrera",
+     "nivel": "hecho",
+     "texto": "Creció en Columbia (Carolina del Sur). Se licenció en química en el Instituto de Tecnología de Georgia en 1966 y se doctoró en bioquímica en la Universidad de California en Berkeley en 1973, con una tesis sobre un sideróforo bacteriano dirigida por J. B. Neilands. Hizo estancias posdoctorales en Kansas y en la Universidad de California en San Francisco, y entre medias llevó una panadería durante dos años.\n\nEn 1979 entró en Cetus Corporation, una empresa de biotecnología de Emeryville (California), como químico que sintetizaba fragmentos cortos de ADN. Dejó Cetus en 1986 y pasó dos años en Xytronyx, en San Diego. Después trabajó por su cuenta como asesor."
+    },
+    {
+     "titulo": "La idea de la PCR",
+     "nivel": "hecho",
+     "texto": "Según su propio relato, la idea se le ocurrió en 1983 conduciendo hacia su casa de campo del condado de Mendocino (California), con su novia, también química de Cetus. La técnica se demostró por primera vez en el laboratorio el 16 de diciembre de 1983. El primer artículo que la usó salió en Science en 1985, firmado por Randall Saiki, Henry Erlich, Mullis y otros, sobre el diagnóstico de la anemia falciforme. La página del Nobel fecha la invención en 1985, el año de la publicación.\n\nCetus le pagó una prima de 10.000 dólares por el invento. Después vendió la patente de la PCR a Roche por 300 millones de dólares. El funcionamiento de la técnica está en su propia ficha."
+    },
+    {
+     "titulo": "Premios",
+     "nivel": "hecho",
+     "texto": "Nobel de Química de 1993, compartido con el canadiense Michael Smith. El premio en conjunto fue por aportaciones a los métodos de la química basada en el ADN: la mitad de Mullis, por la PCR, y la de Smith, por la mutagénesis dirigida. Ese mismo año recibió el Premio Japón. Antes había recibido el William Allan Award (1990) y el Premio Robert Koch (1992)."
+    },
+    {
+     "titulo": "Posturas fuera de su campo",
+     "nivel": "hecho",
+     "texto": "En su autobiografía, «Dancing Naked in the Mind Field» (1998), discute el cambio climático y el agujero de la capa de ozono, que atribuye a científicos y funcionarios que buscan financiación, y se declara partidario de la astrología. En 1994 publicó una hipótesis alternativa sobre el sida y negó que el VIH sea su causa; la prensa le citaba a menudo junto a Peter Duesberg, el principal defensor de esa tesis. La revista Skeptical Inquirer lo llamó negacionista del sida con credenciales científicas.\n\nReconoció haber tomado LSD. En el libro cuenta que en 1985, de noche y en su cabaña, se encontró con un mapache luminoso que le habló, y que más tarde lo relacionó con relatos de abducciones extraterrestres. Esto se conoce por reseñas del libro, no por el libro mismo.\n\nLa ciencia aceptada sostiene lo contrario en el VIH, el clima y el ozono, y no reconoce base empírica a la astrología."
+    },
+    {
+     "titulo": "Muerte",
+     "nivel": "hecho",
+     "texto": "Murió el 7 de agosto de 2019 en su casa de Newport Beach (California), a los 74 años. La Associated Press, citando a su mujer, Nancy Cosgrove Mullis, dijo que de neumonía; según el resultado de búsqueda, Los Angeles Times habló de un fallo cardiaco y respiratorio."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La causa exacta de la muerte, con dos versiones. El año de la venta a Roche no lo dan las fuentes sobre Mullis. Sin abrir: la página del Nobel, las necrológicas y las reseñas del libro (solo vistas en resultados de búsqueda). Ningún autor de cabecera de Wexipedia habla de Mullis. Nada de lo leído recoge que Mullis se pronunciara sobre usar la PCR para diagnosticar infecciones."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "lady-mary-wortley-montagu",
    "tipo": "persona",
    "titulo": "Lady Mary Wortley Montagu",
@@ -148478,6 +148592,132 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "pcr-reaccion-en-cadena-polimerasa",
+   "tipo": "saber",
+   "titulo": "La PCR (reacción en cadena de la polimerasa)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1983,
+    "fuente": "oficial",
+    "texto": "1983 (primer artículo en 1985)"
+   },
+   "resumen": "Técnica de laboratorio que copia millones de veces un fragmento concreto de ADN en pocas horas, repitiendo ciclos de temperatura con una enzima resistente al calor. La ideó Kary Mullis en 1983 en la empresa Cetus. Se usa en investigación, medicina, pruebas forenses y de paternidad y para detectar microbios, entre ellos el SARS-CoV-2.",
+   "segun": [
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-sergio-virus-terreno",
+     "ubicacion": "min. 3:57–4:12",
+     "url": null,
+     "resumen": "Según Román, las secuencias que la virología atribuye a virus salen de cultivos celulares intoxicados, de «conflictos informáticos» y de pruebas de diagnóstico como la PCR hechas «a la carta».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "ignacio-roman",
+     "obra": "entrevista-elena-virus-terreno-cancer",
+     "ubicacion": "min. 38:41–40:00",
+     "url": null,
+     "resumen": "En la segunda entrevista repite que las pruebas se preparan «a la carta» para detectar partículas que la célula intoxicada expulsa, de modo que daría positivo quien saque ese tóxico.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "huxley-orwell-wells-fabianismo",
+     "ubicacion": "línea 3",
+     "url": null,
+     "resumen": "Según Guerra (vídeo de 2021), los propios CDC dicen que las pruebas PCR no distinguen la covid de la gripe.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "La PCR es una técnica de biología molecular que amplifica un fragmento concreto de ADN: en cada ciclo se separan las dos hebras con calor, se unen unos cebadores que marcan el fragmento buscado y una ADN polimerasa resistente al calor fabrica la copia, de modo que el número de copias se dobla en cada ciclo. Para ARN, como el del SARS-CoV-2, se pasa antes a ADN (RT-PCR). Sobre los autores: la prueba solo detecta lo que buscan sus cebadores, que se diseñan para una secuencia concreta. Eso no es un fraude: es como funciona la técnica, y su fiabilidad se mide con la sensibilidad (falsos negativos) y la especificidad (falsos positivos). Que los CDC dijeran que su PCR no distingue la covid de la gripe es falso: en julio de 2021 retiraron su panel original, hecho solo para el SARS-CoV-2, y recomendaron pruebas que detectan los dos virus a la vez.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reacción en cadena de la polimerasa",
+      "url": "https://es.wikipedia.org/wiki/Reacci%C3%B3n_en_cadena_de_la_polimerasa",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Polymerase chain reaction (historia, Taq y usos; leída en parte)",
+      "url": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Kary Mullis",
+      "url": "https://en.wikipedia.org/wiki/Kary_Mullis",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "Nobel Prize: Nobel de Química 1993 (resumen y motivación; leído por resultado de búsqueda, la página dio error 403)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1993/summary/",
+      "consultado": "2026-12-16"
+     },
+     {
+      "titulo": "CDC: Lab alert, retirada del panel 2019-nCoV RT-PCR (21-7-2021)",
+      "url": "https://www.cdc.gov/csels/dls/locs/2021/07-21-2021-lab-alert-cdc-diagnostic-pcr-panel.html",
+      "consultado": "2026-12-16"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "kary-mullis",
+     "nota": "Su inventor."
+    },
+    {
+     "id": "pandemia-covid-19",
+     "nota": "La PCR fue la prueba principal para diagnosticar la covid."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Román sostiene ahí que las pruebas PCR se hacen «a la carta»."
+    },
+    {
+     "id": "montagnier-adn",
+     "nota": "Montagnier usó la PCR para buscar ADN en el agua filtrada."
+    }
+   ],
+   "estado": "borrador",
+   "detalle": [
+    {
+     "titulo": "Cómo funciona",
+     "nivel": "hecho",
+     "texto": "Se mezclan la muestra de ADN, dos cebadores (trozos cortos de ADN que se pegan a los dos extremos del fragmento buscado), los cuatro nucleótidos y una ADN polimerasa resistente al calor. Un termociclador repite unas 30 o 40 veces tres pasos: calentar para separar las hebras, enfriar para que se peguen los cebadores y templar para que la polimerasa copie. Cada ciclo dobla el número de copias, así que de una molécula se pasa a millones en pocas horas.\n\nHay variantes: la RT-PCR convierte primero el ARN en ADN; la PCR en tiempo real (o cuantitativa) mide las copias mientras se fabrican, con tintes fluorescentes o sondas."
+    },
+    {
+     "titulo": "Cómo surgió",
+     "nivel": "hecho",
+     "texto": "En 1971 Kjell Kleppe, Har Gobind Khorana y otros describieron un método enzimático para copiar ADN parecido, que no se desarrolló. Kary Mullis, químico de Cetus Corporation (California), ideó la PCR en 1983 y la demostró en el laboratorio el 16 de diciembre de ese año. El grupo de Cetus (Randall Saiki, Henry Erlich, Norman Arnheim y otros) la aplicó al gen de la beta-globina y publicó el primer artículo en Science en 1985, sobre el diagnóstico de la anemia falciforme.\n\nAl principio se usaba una polimerasa que el calor destruía y había que añadirla en cada ciclo. La solución fue la polimerasa de Thermus aquaticus, una bacteria de las fuentes termales de Yellowstone descrita en 1969 por Thomas Brock y Hudson Freeze; su enzima, la Taq, se había aislado en 1976. Saiki empezó a usarla en 1986 y el artículo salió en Science en 1988. Con ella la técnica se pudo automatizar."
+    },
+    {
+     "titulo": "El dinero y las patentes",
+     "nivel": "hecho",
+     "texto": "Cetus patentó la PCR y la Taq. A Mullis le pagó una prima de 10.000 dólares; después vendió la patente a Roche por 300 millones de dólares (1992 según Wikipedia, sin confirmar en otra fuente). DuPont intentó anularla alegando que el método de 1971 ya la describía; en 1991 un jurado dio la razón a Cetus. En 1999 un tribunal declaró inaplicable la patente de Roche sobre la Taq porque había trabajos anteriores (Chien y otros, 1976; Kaledin y otros, 1980). En 1993 Mullis recibió el Nobel de Química por la PCR."
+    },
+    {
+     "titulo": "Usos",
+     "nivel": "hecho",
+     "texto": "Clonar y secuenciar genes, estudiar mutaciones, reconstruir parentescos entre especies, analizar ADN antiguo, hacer perfiles genéticos en criminología y en pruebas de paternidad, diagnosticar enfermedades hereditarias y detectar microbios en pruebas de ácidos nucleicos, como las de la covid."
+    },
+    {
+     "titulo": "Lo que dicen los autores",
+     "nivel": "tesis",
+     "texto": "Ignacio Román sostiene que los virus no se han aislado de pacientes y que las pruebas PCR se preparan «a la carta» para encontrar lo que se busca. Jorge Guerra afirmó en 2021 que los CDC reconocían que la PCR no distingue la covid de la gripe."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La técnica en sí no se discute: lo discutido es su uso para diagnosticar infecciones, y ahí entran el umbral de ciclos y los falsos positivos, que no se han documentado aún en esta ficha con fuente. Mullis no se pronunció sobre esto en lo leído. La versión inglesa de Wikipedia se leyó solo en parte."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "peptidos-moleculas-de-la-emocion",
    "tipo": "saber",
    "titulo": "Péptidos y «moléculas de la emoción»",
@@ -150391,6 +150631,10 @@ window.CRONO = {
     {
      "id": "virus-exosomas-mensajeros",
      "nota": "Misma idea del virus como mensajero."
+    },
+    {
+     "id": "kary-mullis",
+     "nota": "El inventor de la PCR también negó que el VIH cause el sida."
     }
    ],
    "estado": "aprobado",
@@ -152973,6 +153217,10 @@ window.CRONO = {
     {
      "id": "sida-intoxicacion-retrovirus-endogeno",
      "nota": "Aplica la tesis al VIH."
+    },
+    {
+     "id": "pcr-reaccion-en-cadena-polimerasa",
+     "nota": "La técnica que Román dice que se usa «a la carta»."
     }
    ],
    "estado": "aprobado",
