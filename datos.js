@@ -2299,10 +2299,13 @@ window.CRONO = {
      "duracion": "2 h 1 min",
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw",
      "referencia": "Coloquio del canal «Saliendo de la Caverna» (presentador: Pit) con Jorge Guerra, Jordi Barea, Iru Landucci e Ibn Asad. Fecha sin registrar. Transcripción automática sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/saliendo-de-la-caverna__coloquio-ciencia-ocultismo__sin-fecha.txt.",
-     "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. Los demás invitados no están registrados como autores.",
+     "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. También hablan Jordi Barea, Iru Landucci e Ibn Asad.",
      "estado": "procesada",
      "con": [
-      "pit-saliendo-de-la-caverna"
+      "pit-saliendo-de-la-caverna",
+      "jordi-barea",
+      "iru-landucci",
+      "ibn-asad"
      ]
     }
    ]
@@ -2924,6 +2927,69 @@ window.CRONO = {
       "pit-saliendo-de-la-caverna"
      ],
      "resumen": "Según Ávila, la ilustración oscura de Nick Land y Curtis Yarvin plantea preguntas legítimas sobre la crisis de la democracia con respuestas reaccionarias. Se habla de aceleracionismo, hiperstición, tecnofeudalismo, inteligencia artificial, transhumanismo, memes y sigilos, y propone defenderse con comunidades pequeñas."
+    }
+   ]
+  },
+  {
+   "id": "jordi-barea",
+   "nombre": "Jordi Barea",
+   "obras": [
+    {
+     "id": "ocultismo-elite-ciencia-saliendo-caverna",
+     "titulo": "Ocultismo en ÉLITE/CIENCIA Jesuítico-Veneziana (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "2 h 1 min",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw",
+     "referencia": "Coloquio del canal «Saliendo de la Caverna» (presentador: Pit) con Jorge Guerra, Jordi Barea, Iru Landucci e Ibn Asad. Fecha sin registrar. Transcripción automática sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/saliendo-de-la-caverna__coloquio-ciencia-ocultismo__sin-fecha.txt.",
+     "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. También hablan Jordi Barea, Iru Landucci e Ibn Asad.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra",
+      "pit-saliendo-de-la-caverna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iru-landucci",
+   "nombre": "Iru Landucci",
+   "obras": [
+    {
+     "id": "ocultismo-elite-ciencia-saliendo-caverna",
+     "titulo": "Ocultismo en ÉLITE/CIENCIA Jesuítico-Veneziana (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "2 h 1 min",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw",
+     "referencia": "Coloquio del canal «Saliendo de la Caverna» (presentador: Pit) con Jorge Guerra, Jordi Barea, Iru Landucci e Ibn Asad. Fecha sin registrar. Transcripción automática sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/saliendo-de-la-caverna__coloquio-ciencia-ocultismo__sin-fecha.txt.",
+     "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. También hablan Jordi Barea, Iru Landucci e Ibn Asad.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra",
+      "pit-saliendo-de-la-caverna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ibn-asad",
+   "nombre": "Ibn Asad",
+   "obras": [
+    {
+     "id": "ocultismo-elite-ciencia-saliendo-caverna",
+     "titulo": "Ocultismo en ÉLITE/CIENCIA Jesuítico-Veneziana (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "2 h 1 min",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw",
+     "referencia": "Coloquio del canal «Saliendo de la Caverna» (presentador: Pit) con Jorge Guerra, Jordi Barea, Iru Landucci e Ibn Asad. Fecha sin registrar. Transcripción automática sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/saliendo-de-la-caverna__coloquio-ciencia-ocultismo__sin-fecha.txt.",
+     "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. También hablan Jordi Barea, Iru Landucci e Ibn Asad.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra",
+      "pit-saliendo-de-la-caverna"
+     ]
     }
    ]
   }
@@ -7101,7 +7167,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "ETA mata al presidente del Gobierno de Franco (Operación Ogro).",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:47:00–1:47:14",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6420s",
+     "resumen": "Jordi Barea recuerda que el coche acabó en el patio de los jesuitas y lo presenta como indicio sobre ellos.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "Atentado de ETA del 20 de diciembre de 1973, llamado Operación Ogro, contra el almirante Luis Carrero Blanco, presidente del Gobierno durante la dictadura. Fue el mayor golpe contra el régimen desde 1939; el sector más inmovilista (el «búnker») salió reforzado y logró que Franco nombrara a Carlos Arias Navarro.",
     "fuentes": [
@@ -26137,6 +26212,22 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=4443s",
      "resumen": "Según el autor (voz probable), el jesuita corriente obedece convencido de hacer el bien; por encima del superior general habría quien manda, y el objetivo final sería presentar al papa en Jerusalén cumpliendo las profecías y romper con la nobleza negra.",
      "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "13:12–13:28",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=792s",
+     "resumen": "Según Iru Landucci, los jesuitas conocieron la existencia de otro plano por las plantas maestras de América.",
+     "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:05:53–1:06:21",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=3953s",
+     "resumen": "Según Iru Landucci, la orden convenció a la humanidad de que la Tierra es una esfera que gira, sin instrumentos que lo probasen en la época.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -44046,6 +44137,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=4817s",
      "resumen": "Con Antony Sutton: Warburg, Schiff, Meyer y Loeb derivan de la nobleza negra y financiaron por igual marxismo y fascismo; Paperclip y MK Ultra muestran que todo es transversal.",
      "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "11:35–11:51",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=695s",
+     "resumen": "Iru Landucci afirma que los Warburg financiaban a Einstein.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -47461,6 +47560,14 @@ window.CRONO = {
      "ubicacion": "párr. 401-414",
      "url": null,
      "resumen": "Según el autor, la primera edición de la Británica (1771) no menciona el imperio ruso y llama Gran Tartaria al país que ocupa casi toda Eurasia, con Siberia independiente y capital en Tobolsk; el volumen 3 (Edimburgo, 1781, p. 877) y el Diccionario Geográfico Universal de España (1795) también la recogen; desde el siglo XIX se borró de la historia.",
+     "contradice": []
+    },
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "32:35–32:59",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=1955s",
+     "resumen": "Según Jordi Barea, mapas, banderas y nombres antiguos como Tartaria ayudan a rescatar conocimiento ocultado.",
      "contradice": []
     }
    ],
@@ -53890,6 +53997,14 @@ window.CRONO = {
      "ubicacion": "min. 24:37",
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1477s",
      "resumen": "En 1613 el Senado le encargó una historia de la Inquisición y en 1616 publicó su obra más famosa, la Historia del Concilio de Trento, una dura crítica al Vaticano que anunciaba la ruptura con Roma y con España. La versión inglesa iba dedicada a Jacobo I. Fue inédita en los países católicos hasta finales del siglo XVII y muy restringida hasta después de la Segunda Guerra Mundial.",
+     "contradice": []
+    },
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "58:10–58:19",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=3490s",
+     "resumen": "Jordi Barea recuerda que Sarpi la firmó con el seudónimo de Pietro Soave para no ser perseguido.",
      "contradice": []
     }
    ],
@@ -82331,6 +82446,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Dice que el precedente más ejemplar del Manifiesto fueron las reducciones jesuitas del Paraguay (1632–1767), de base económica comunista según la propia Enciclopedia Católica.",
      "contradice": []
+    },
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:40:40–1:40:57",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6040s",
+     "resumen": "Según Jordi Barea, muestran la obediencia que los jesuitas imponían a los indígenas.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -87690,10 +87813,26 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=3156s",
      "resumen": "Jorge Guerra relaciona su origen con el contacto de Sarpi con Francis Bacon y con el modelo materialista de la ciencia.",
      "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "28:51–29:06",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=1731s",
+     "resumen": "Según Iru Landucci, que cita una charla de monseñor Sánchez, la academia pontificia del Vaticano ayudó a crear las academias francesa e inglesa.",
+     "contradice": []
+    },
+    {
+     "autor": "ibn-asad",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "24:05–24:47",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=1445s",
+     "resumen": "Según Ibn Asad, el conocimiento académico sobre la India llega filtrado por la Royal Society y el academicismo europeo.",
+     "contradice": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la Royal Society (Real Sociedad de Londres para el Avance de la Ciencia Natural) es la sociedad científica más antigua del Reino Unido y, según la Enciclopedia Británica, la sociedad científica nacional más antigua del mundo. Es una institución privada e independiente que hace las veces de academia nacional de ciencias. Aunque se suele fechar su fundación en 1662, antes ya existía un grupo de científicos que se reunía con cierta periodicidad. Fundada en Londres en 1660 y con carta real desde 1662, se inspiró en el programa de Bacon. Francesco Zorzi (Giorgi), fraile veneciano muerto en 1540, influyó en el hermetismo inglés del siglo XVI según la historiadora Frances Yates; su vínculo con la Royal Society es una interpretación, no un hecho documentado. Época y lugar: Londres (Inglaterra), en la Restauración inglesa, bajo Carlos II (1660).",
+    "resumen": "Qué es: la Royal Society (Real Sociedad de Londres para el Avance de la Ciencia Natural) es la sociedad científica más antigua del Reino Unido y, según la Enciclopedia Británica, la sociedad científica nacional más antigua del mundo. Es una institución privada e independiente que hace las veces de academia nacional de ciencias. Aunque se suele fechar su fundación en 1662, antes ya existía un grupo de científicos que se reunía con cierta periodicidad. Fundada en Londres en 1660 y con carta real desde 1662, se inspiró en el programa de Bacon. Francesco Zorzi (Giorgi), fraile veneciano muerto en 1540, influyó en el hermetismo inglés del siglo XVI según la historiadora Frances Yates; su vínculo con la Royal Society es una interpretación, no un hecho documentado. Época y lugar: Londres (Inglaterra), en la Restauración inglesa, bajo Carlos II (1660). La Academia Pontificia de las Ciencias actual se fundó en 1936 y se considera heredera de la Accademia dei Lincei de Roma (1603), refundada en 1847.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Royal Society",
@@ -87702,6 +87841,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Francesco Giorgi",
       "url": "https://en.wikipedia.org/wiki/Francesco_Giorgi"
+     },
+     {
+      "titulo": "Wikipedia (en): Pontifical Academy of Sciences",
+      "url": "https://en.wikipedia.org/wiki/Pontifical_Academy_of_Sciences",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -95267,6 +95411,14 @@ window.CRONO = {
      "resumen": "El presentador lo enlaza con antiguas aspiraciones religiosas y gnósticas; Ávila cree que se dejan engañar por un caramelo muy viejo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ibn-asad",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "25:18–25:48",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=1518s",
+     "resumen": "Según Ibn Asad, el transhumanismo es la nueva actualización del aparato de control, como lo fue el cientificismo en el siglo XVII.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -104264,6 +104416,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=2850s",
      "resumen": "Según el autor, Einstein se equivocó al decir que nada va más rápido que la luz: el entrelazamiento demostrado por Aspect lo desmiente.",
      "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "11:35–11:51",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=695s",
+     "resumen": "Según Iru Landucci, un recorte de prensa atribuía la relatividad más a J. P. Morgan que a Einstein, a quien además financiaban los Warburg.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -107677,6 +107837,14 @@ window.CRONO = {
      "ubicacion": "párr. 2",
      "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
      "resumen": "Dice que, como superior general de los jesuitas, es el «papa negro» de la orden.",
+     "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:08:41–1:09:25",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=4121s",
+     "resumen": "Según Iru Landucci, el saludo militar en su relevo muestra que la Compañía es una orden militar.",
      "contradice": []
     }
    ],
@@ -111585,6 +111753,14 @@ window.CRONO = {
      "ubicacion": "párr. 55-57",
      "url": null,
      "resumen": "Según el autor, Petavio inventó el sistema BC/AD (antes de Cristo / año del Señor) y, apoyado en la cronología bíblico-escaligeriana, calculó que la Tierra tenía 6000 años; recuerda que los métodos matemáticos y astronómicos de entonces eran muy imperfectos.",
+     "contradice": []
+    },
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "33:07–33:25",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=1987s",
+     "resumen": "Según Jordi Barea, es uno de los historiadores con los que se inventó buena parte de la cronología.",
      "contradice": []
     }
    ],
@@ -117637,6 +117813,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=368s",
      "resumen": "El autor (voz probable) repite que los inventos y descubrimientos atribuidos a Galileo fueron manipulados o robados por Sarpi y su círculo para construir la figura del científico empírico.",
      "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "12:25–12:58",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=745s",
+     "resumen": "Según Iru Landucci, se le presenta como materialista cuando era hermético, cabalista e iniciado.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -118764,6 +118948,51 @@ window.CRONO = {
    "estado": "borrador",
    "citas": [],
    "vivo": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "giordano-bruno",
+   "tipo": "persona",
+   "titulo": "Giordano Bruno",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [
+    "religion"
+   ],
+   "fecha": {
+    "desde": 1548,
+    "hasta": 1600,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofo, teólogo y cosmólogo italiano (1548-1600), ejecutado en Roma tras ser declarado culpable por la Inquisición.",
+   "segun": [
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:20:15–1:20:40",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=4815s",
+     "resumen": "Según Jordi Barea, sostuvo una antigua teología común a todas las religiones, y por eso lo mataron.",
+     "contradice": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: Filósofo, teólogo y cosmólogo italiano (1548-1600), ejecutado en Roma tras ser declarado culpable por la Inquisición. Defendió que el Sol es una estrella más y que hay un número infinito de mundos. Sus afirmaciones teológicas estuvieron también entre las causas de la condena.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Giordano Bruno",
+      "url": "https://es.wikipedia.org/wiki/Giordano_Bruno",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "hermetismo",
+     "nota": "Tradición relacionada."
+    }
+   ],
+   "citas": [],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -122708,6 +122937,14 @@ window.CRONO = {
      "resumen": "Atribuye a su reforma en la Casa de la Moneda el haber ligado la libra al oro durante unos dos siglos.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "12:25–12:58",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=745s",
+     "resumen": "Según Iru Landucci, se le presenta como materialista cuando era hermético, cabalista e iniciado.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -125869,6 +126106,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=2544s",
      "resumen": "Según el autor, el descubrimiento de las lunas de Júpiter que se atribuye a Galileo era de Kepler y Marius.",
      "contradice": []
+    },
+    {
+     "autor": "iru-landucci",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "12:25–12:58",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=745s",
+     "resumen": "Según Iru Landucci, se le presenta como materialista cuando era hermético, cabalista e iniciado.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -126894,6 +127139,47 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "jose-manuel-rodriguez-delgado",
+   "tipo": "persona",
+   "titulo": "José Manuel Rodríguez Delgado",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1915,
+    "hasta": 2011,
+    "fuente": "oficial"
+   },
+   "resumen": "Médico e investigador español (1915-2011), pionero en la estimulación eléctrica del cerebro.",
+   "segun": [
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:41:29–1:41:46",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6089s",
+     "resumen": "Según Jordi Barea, su experimento del toro forma parte de los ensayos de control mental que apuntan a controlar a las personas con implantes.",
+     "contradice": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: Médico e investigador español (1915-2011), pionero en la estimulación eléctrica del cerebro. En el verano de 1964, en una finca de Córdoba, detuvo la embestida de un toro con un radiotransmisor. Fue cuestionado en Estados Unidos al destaparse programas como MK Ultra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): José Manuel Rodríguez Delgado",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Manuel_Rodr%C3%ADguez_Delgado",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "jose-maria-aznar",
    "tipo": "persona",
    "titulo": "José María Aznar",
@@ -127191,6 +127477,14 @@ window.CRONO = {
      "ubicacion": "párr. 600, 653",
      "url": null,
      "resumen": "Según el autor, la obra de Scaliger «De emendatione temporum» (1768 =1583) fue el primer compendio que alinea en el tiempo la Biblia con las civilizaciones antiguas, y se sigue empleando.",
+     "contradice": []
+    },
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "33:07–33:25",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=1987s",
+     "resumen": "Según Jordi Barea, es uno de los historiadores con los que se inventó buena parte de la cronología.",
      "contradice": []
     }
    ],
@@ -154460,6 +154754,52 @@ window.CRONO = {
      "nota": "Otra red de comunicación del cuerpo según el autor"
     }
    ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "picatrix",
+   "tipo": "saber",
+   "titulo": "Picatrix",
+   "carril": "ciencia-saber",
+   "naturaleza": "saber-ancestral",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1050,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Tratado de magia y astrología escrito en árabe (Gāyat al-Hakīm), traducido por orden de Alfonso X y difundido en latín como Picatrix.",
+   "segun": [
+    {
+     "autor": "jordi-barea",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "34:46–35:04",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=2086s",
+     "resumen": "Según Jordi Barea, es una herramienta para unir lo humano con lo astrológico y desarrollarse mejor.",
+     "contradice": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: Tratado de magia y astrología escrito en árabe (Gāyat al-Hakīm), traducido por orden de Alfonso X y difundido en latín como Picatrix. La mayoría de los estudiosos fecha el original a mediados del siglo XI, aunque también se propone la primera mitad del X. Se difundió con éxito en Occidente entre los siglos XV y XVIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Picatrix",
+      "url": "https://es.wikipedia.org/wiki/Picatrix",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "hermetismo",
+     "nota": "Tradición relacionada."
+    }
+   ],
+   "citas": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
