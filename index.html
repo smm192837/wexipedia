@@ -284,6 +284,12 @@ button, input, select { font: inherit; color: inherit; }
 .segun + .segun { margin-top: 14px; }
 .segun .quien { font-family: var(--f-ui); font-size: 12px; color: var(--tenue); margin-bottom: 4px; }
 .segun .quien strong { color: var(--tinta); }
+.segun .quien a { text-decoration: none; }
+.segun .quien a:hover strong { text-decoration: underline; }
+.leyenda { margin: 22px 0 0; padding-top: 10px; border-top: 1px solid var(--tenue); font-family: var(--f-ui); font-size: 11.5px; line-height: 1.7; color: var(--tenue); }
+.leyenda dt, .leyenda dd { display: inline; margin: 0; }
+.leyenda dt { font-weight: 600; color: var(--tinta); }
+.leyenda dt::after { content: " · "; font-weight: 400; color: var(--tenue); }
 .segun p, .oficial p { margin: 0; }
 .vacio { font-family: var(--f-ui); font-size: 13px; color: var(--tenue); border: 1px dashed var(--linea); border-radius: 6px; padding: 10px 12px; line-height: 1.45; }
 .tj-s { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
@@ -764,12 +770,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261218191931"></script>
-<script src="cielo.js?v=20261218191931"></script>
-<script src="datos.js?v=20261218191931"></script>
-<script src="transitos-datos.js?v=20261218191931"></script>
-<script src="transitos.js?v=20261218191931"></script>
-<script src="controversias.js?v=20261218191931"></script>
+<script src="cielo-datos.js?v=20261218193335"></script>
+<script src="cielo.js?v=20261218193335"></script>
+<script src="datos.js?v=20261218193335"></script>
+<script src="transitos-datos.js?v=20261218193335"></script>
+<script src="transitos.js?v=20261218193335"></script>
+<script src="controversias.js?v=20261218193335"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -2067,11 +2073,10 @@ function abrirFicha(f) {
   const segun = f.segun || [];
   const segunHTML = segun.length ? segun.map(s => {
     const au = autores[s.autor];
-    const donde = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.ubicacion || "enlace")}</a>` : esc(s.ubicacion);
     const contra = (s.contradice || []).length ? `<div class="contra">Contradice a: ${s.contradice.map(a => esc(autores[a]?.nombre || a)).join(", ")}</div>` : "";
     const sello = (s.coincide || []).map(a => { const aa = autores[a];
       return `<div class="sello">Coincide con <strong>${esc(aa?.nombre || a)}</strong></div>`; }).join("");
-    return `<div class="segun${(s.contradice || []).length ? " en-disputa" : ""}"><div class="quien"><strong>${esc(au?.nombre || s.autor)}</strong>${donde ? ` · ${donde}` : ""}</div><p>${esc(s.resumen)}</p>${sello}${contra}</div>`;
+    return `<div class="segun${(s.contradice || []).length ? " en-disputa" : ""}"><div class="quien">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" title="Ver en la fuente"><strong>${esc(au?.nombre || s.autor)}</strong></a>` : `<strong>${esc(au?.nombre || s.autor)}</strong>`}</div><p>${esc(s.resumen)}</p>${sello}${contra}</div>`;
   }).join("") : `<div class="vacio">Ningún autor registrado todavía para esta ficha.${f.estado === "prueba" ? " Es un dato de prueba." : ""}</div>`;
   const of = f.oficial;
   const ofFuente = !!(of && (of.fuentes || []).length);
@@ -2093,7 +2098,7 @@ function abrirFicha(f) {
       <section class="col"><h3>Según los autores</h3>${discrepan(f) ? `<div class="discrepa grande">Estos autores discrepan: se muestran todas las versiones, sin elegir ganador.</div><div class="disputa">${segunHTML}</div>` : segunHTML}</section>
       <section class="col"><h3>Versión oficial ${of && of.resumen ? (ofFuente ? `<span class="pill of-ok">con fuente</span>` : `<span class="pill of-sin">sin fuente</span>`) : ""}</h3>${oficialHTML}</section>
     </div>
-    <p class="nota">Niveles: «Versión oficial» es el hecho documentado (con su fuente); «Según los autores» es tesis de autor; el cielo es calculado y no es un hecho. Las hipótesis de Nexus y los temas abiertos van aparte, en las notas.</p>
+    <dl class="leyenda"><div><dt>Versión oficial</dt><dd>hecho documentado, con su fuente</dd></div><div><dt>Según los autores</dt><dd>tesis de cada autor</dd></div><div><dt>Cielo</dt><dd>cálculo astronómico, no es un hecho histórico</dd></div></dl>
     ${citas}${cieloAnio(f)}${cieloDia(f)}${conexHTML}${contemporaneos(f)}${temas}
   </div>`);
 }
