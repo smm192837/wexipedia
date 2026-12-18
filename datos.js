@@ -2290,6 +2290,20 @@ window.CRONO = {
       "julio-saliendo-de-la-caverna",
       "pit-saliendo-de-la-caverna"
      ]
+    },
+    {
+     "id": "ocultismo-elite-ciencia-saliendo-caverna",
+     "titulo": "Ocultismo en ÉLITE/CIENCIA Jesuítico-Veneziana (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "2 h 1 min",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw",
+     "referencia": "Coloquio del canal «Saliendo de la Caverna» (presentador: Pit) con Jorge Guerra, Jordi Barea, Iru Landucci e Ibn Asad. Fecha sin registrar. Transcripción automática sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/saliendo-de-la-caverna__coloquio-ciencia-ocultismo__sin-fecha.txt.",
+     "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. Los demás invitados no están registrados como autores.",
+     "estado": "procesada",
+     "con": [
+      "pit-saliendo-de-la-caverna"
+     ]
     }
    ]
   },
@@ -2800,6 +2814,20 @@ window.CRONO = {
       "alberto-avila-salazar"
      ],
      "resumen": "Según Ávila, la ilustración oscura de Nick Land y Curtis Yarvin plantea preguntas legítimas sobre la crisis de la democracia con respuestas reaccionarias. Se habla de aceleracionismo, hiperstición, tecnofeudalismo, inteligencia artificial, transhumanismo, memes y sigilos, y propone defenderse con comunidades pequeñas."
+    },
+    {
+     "id": "ocultismo-elite-ciencia-saliendo-caverna",
+     "titulo": "Ocultismo en ÉLITE/CIENCIA Jesuítico-Veneziana (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "2 h 1 min",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw",
+     "referencia": "Coloquio del canal «Saliendo de la Caverna» (presentador: Pit) con Jorge Guerra, Jordi Barea, Iru Landucci e Ibn Asad. Fecha sin registrar. Transcripción automática sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/saliendo-de-la-caverna__coloquio-ciencia-ocultismo__sin-fecha.txt.",
+     "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. Los demás invitados no están registrados como autores.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra"
+     ]
     }
    ]
   },
@@ -25745,6 +25773,53 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "compania-britanica-indias-orientales-1600",
+   "tipo": "hecho",
+   "titulo": "Compañía Británica de las Indias Orientales (1600)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1600,
+    "hasta": 1874,
+    "fuente": "oficial"
+   },
+   "resumen": "Compañía comercial inglesa creada con carta de Isabel I el 31 de diciembre de 1600, que llegó a gobernar buena parte de la India.",
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:22:40–1:23:16",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=4960s",
+     "resumen": "Según el autor (voz probable), para entrar en la compañía y hacer carrera había que ingresar en una logia masónica, lo que servía para extender la «nueva religión».",
+     "contradice": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: Compañía comercial inglesa creada con carta de Isabel I el 31 de diciembre de 1600, que llegó a gobernar buena parte de la India. Su dominio en la India empezó tras la batalla de Plassey (1757) y acabó en 1858, cuando la Corona asumió el control; se disolvió en 1874. En la fuente consultada no aparece que ser masón fuera requisito para ingresar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Compañía Británica de las Indias Orientales",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Brit%C3%A1nica_de_las_Indias_Orientales",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-francesa-indias-orientales-1664",
+     "nota": "Su rival francesa."
+    },
+    {
+     "id": "masoneria-especulativa",
+     "nota": "Guerra las liga."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "economia"
+  },
+  {
    "id": "compania-de-jesus",
    "tipo": "hecho",
    "titulo": "La Compañía de Jesús",
@@ -26054,6 +26129,14 @@ window.CRONO = {
      "resumen": "Dice que los jesuitas usan las ideologías según convenga (inyectaron la teología de la liberación en Iberoamérica para controlarla) y que acabaron con los reinos católicos por el modelo de república moderna, no por estar contra el catolicismo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:14:03–1:14:42; 1:14:42–1:15:00; 1:36:35–1:36:57",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=4443s",
+     "resumen": "Según el autor (voz probable), el jesuita corriente obedece convencido de hacer el bien; por encima del superior general habría quien manda, y el objetivo final sería presentar al papa en Jerusalén cumpliendo las profecías y romper con la nobleza negra.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -39519,22 +39602,28 @@ window.CRONO = {
   {
    "id": "escuela-de-chartres",
    "tipo": "hecho",
-   "titulo": "Escuela catedralicia de Chartres (990)",
+   "titulo": "Escuela catedralicia de Chartres",
    "carril": "ciencia-saber",
    "naturaleza": "institutos",
    "temas": [],
    "fecha": {
     "desde": 990,
-    "fuente": "oficial"
+    "fuente": "oficial",
+    "aprox": true
    },
-   "resumen": "Escuela catedralicia francesa fundada hacia 990 por el obispo Fulberto, con su apogeo en la primera mitad del siglo XII.",
+   "resumen": "Escuela catedralicia francesa que destacó desde el obispado de Fulberto (1006-1028), con su apogeo en la primera mitad del siglo XII.",
    "segun": [],
    "oficial": {
-    "resumen": "Qué es: Escuela catedralicia francesa fundada hacia 990 por el obispo Fulberto, con su apogeo en la primera mitad del siglo XII. Una escuela catedralicia medieval de Francia, fundada por el obispo Fulberto de Chartres (960-1028) en el 990, que alcanzó su máximo esplendor en la primera mitad del siglo XII. Su fama se fue apagando, entre otras razones, por la creación de las universidades. Época y lugar: Chartres (Francia), de la Alta a la plena Edad Media.",
+    "resumen": "Qué es: Escuela catedralicia francesa que destacó desde el obispado de Fulberto (1006-1028), con su apogeo en la primera mitad del siglo XII. Fue una escuela catedralicia medieval de Francia. La fecha de inicio es aproximada: Wikipedia en español la sitúa en 990, pero Fulberto no fue obispo hasta 1006, aunque enseñó en la escuela catedralicia. Alcanzó su máximo esplendor en la primera mitad del siglo XII y su fama se fue apagando, entre otras razones, por la creación de las universidades. Época y lugar: Chartres (Francia), de la Alta a la plena Edad Media.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Escuela de Chartres",
       "url": "https://es.wikipedia.org/wiki/Escuela_de_Chartres",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Fulbert of Chartres",
+      "url": "https://en.wikipedia.org/wiki/Fulbert_of_Chartres",
       "consultado": "2026-12-18"
      }
     ]
@@ -39569,6 +39658,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Escuela de Fráncfort",
       "url": "https://es.wikipedia.org/wiki/Escuela_de_Fr%C3%A1ncfort",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Frankfurt School",
+      "url": "https://en.wikipedia.org/wiki/Frankfurt_School",
       "consultado": "2026-12-18"
      }
     ]
@@ -39689,6 +39783,14 @@ window.CRONO = {
      "resumen": "La presenta como precursora católica del liberalismo, con una división de poderes peculiar (papa y soberanía de la masa) y como origen del derecho natural y mercantil al adaptar el derecho católico romano al mercantilismo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:45:11–1:45:43",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6311s",
+     "resumen": "El autor (voz probable) afirma que el dinero de la Escuela de Salamanca venía de Génova y Amberes, plazas cuya banca controlaban intereses venecianos.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -68771,19 +68873,24 @@ window.CRONO = {
    "naturaleza": "institutos",
    "temas": [],
    "fecha": {
-    "desde": -279,
+    "desde": -285,
     "fuente": "oficial",
-    "hasta": 391,
+    "hasta": 272,
     "aprox": true
    },
-   "resumen": "Centro dedicado a las musas, fundado por Ptolomeo I Sóter, donde vivían y trabajaban poetas, escritores y científicos; cerrado en 391.",
+   "resumen": "Centro dedicado a las musas, fundado en Alejandría por los primeros Ptolomeos (Ptolomeo I o Ptolomeo II), donde vivían y trabajaban poetas, escritores y científicos.",
    "segun": [],
    "oficial": {
-    "resumen": "Qué es: Centro dedicado a las musas, fundado por Ptolomeo I Sóter, donde vivían y trabajaban poetas, escritores y científicos; cerrado en 391. El Museion o Museo de Alejandría fue un centro dedicado a las musas donde los mejores poetas, escritores y científicos del mundo antiguo tenían lo necesario para vivir y trabajar. Lo fundó Ptolomeo I Sóter y lo cerró en el 391 el patriarca Teófilo. Época y lugar: Alejandría (Egipto), de la época helenística al final de la Antigüedad.",
+    "resumen": "Qué es: Centro dedicado a las musas, fundado en Alejandría por los primeros Ptolomeos (Ptolomeo I o Ptolomeo II), donde vivían y trabajaban poetas, escritores y científicos. El Museion o Museo de Alejandría tenía lo necesario para que los sabios vivieran y trabajaran. Su final no está claro: las últimas referencias a su actividad son de la década de 260 y probablemente fue destruido en 272 con el barrio del Brucheion; otra versión da el año 391, con el patriarca Teófilo. Época y lugar: Alejandría (Egipto), de la época helenística al final de la Antigüedad.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Museion",
       "url": "https://es.wikipedia.org/wiki/Museion",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Musaeum",
+      "url": "https://en.wikipedia.org/wiki/Musaeum",
       "consultado": "2026-12-18"
      }
     ]
@@ -99488,14 +99595,19 @@ window.CRONO = {
     "desde": 1740,
     "fuente": "oficial"
    },
-   "resumen": "Universidad privada de Filadelfia fundada en 1740 por Benjamin Franklin; miembro de la Ivy League.",
+   "resumen": "Universidad privada de Filadelfia que fecha su origen en 1740; Benjamin Franklin impulsó en 1749 la academia de la que procede. Miembro de la Ivy League.",
    "segun": [],
    "oficial": {
-    "resumen": "Qué es: Universidad privada de Filadelfia fundada en 1740 por Benjamin Franklin; miembro de la Ivy League. Una universidad privada de Filadelfia (Pensilvania), conocida como Penn, fundada en 1740 por Benjamin Franklin y una de las ocho de la Ivy League. Época y lugar: Filadelfia (EE. UU.), en la época colonial.",
+    "resumen": "Qué es: Universidad privada de Filadelfia que fecha su origen en 1740; Benjamin Franklin impulsó en 1749 la academia de la que procede. Miembro de la Ivy League. Conocida como Penn. En 1740 un grupo de vecinos empezó a levantar un local para predicación que después pasó a la academia; la carta del College of Philadelphia es de 1755, y por eso su antigüedad se discute. Época y lugar: Filadelfia (EE. UU.), en la época colonial.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Universidad de Pensilvania",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Pensilvania",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): University of Pennsylvania",
+      "url": "https://en.wikipedia.org/wiki/University_of_Pennsylvania",
       "consultado": "2026-12-18"
      }
     ]
@@ -108348,6 +108460,58 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "benito-jeronimo-feijoo",
+   "tipo": "persona",
+   "titulo": "Benito Jerónimo Feijoo",
+   "carril": "ciencia-saber",
+   "temas": [
+    "religion"
+   ],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1676,
+    "hasta": 1764,
+    "fuente": "oficial"
+   },
+   "resumen": "Religioso benedictino, ensayista y polígrafo (1676-1764), una de las principales figuras de la primera Ilustración española.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:43:37–1:44:29",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6217s",
+     "resumen": "Según Pit (voz probable), Feijoo, formado en Salamanca por jesuitas, trajo a España la Ilustración, el empirismo y la defensa de las mujeres desde dentro de la Iglesia.",
+     "contradice": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: Religioso benedictino, ensayista y polígrafo (1676-1764), una de las principales figuras de la primera Ilustración española. Autor del Teatro crítico universal (desde 1726) y de la Defensa de las mujeres (1726). Era benedictino: estudió Teología en el colegio benedictino de San Vicente de Salamanca (1695-1698), no con los jesuitas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Benito Jerónimo Feijoo",
+      "url": "https://es.wikipedia.org/wiki/Benito_Jer%C3%B3nimo_Feijoo",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "escuela-de-salamanca",
+     "nota": "Pit lo liga a esta escuela."
+    },
+    {
+     "id": "francis-bacon",
+     "nota": "Autor que Feijoo difundió, según Pit."
+    }
+   ],
+   "estado": "aprobado",
+   "naturaleza": "filosofia",
+   "vista": "ciencia"
+  },
+  {
    "id": "benito-mussolini",
    "tipo": "persona",
    "titulo": "Benito Mussolini",
@@ -113411,10 +113575,18 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Según el autor, Enrique IV, de familia protestante y casado con María de Médici, se convirtió al catolicismo en 1595 y tomó un confesor jesuita; así entraron los jesuitas en Francia y sus ideas con ellos. Atribuye a esa solución el asesinato del rey. Las fechas del autor difieren de la versión oficial.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:46:04–1:46:37",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6364s",
+     "resumen": "Según el autor (voz probable), Sarpi encargó a los jesuitas su asesinato como atentado de falsa bandera para culpar a los católicos y a Felipe II.",
+     "contradice": []
     }
    ],
    "oficial": {
-    "resumen": "Enrique de Borbón (Pau, 13-12-1553 – París, 14-5-1610), rey de Navarra y desde 1589 de Francia, primero de la casa de Borbón. Se convirtió al catolicismo en 1593 y fue coronado en 1594. Su Edicto de Nantes (1598) reconoció la tolerancia a los protestantes. Murió apuñalado por François Ravaillac. El autor sitúa la conversión en 1595 y la coronación en 1598; las fechas habituales son 1593 y 1594, y 1598 es el año del Edicto de Nantes.",
+    "resumen": "Enrique de Borbón (Pau, 13-12-1553 – París, 14-5-1610), rey de Navarra y desde 1589 de Francia, primero de la casa de Borbón. Se convirtió al catolicismo en 1593 y fue coronado en 1594. Su Edicto de Nantes (1598) reconoció la tolerancia a los protestantes. Murió apuñalado por François Ravaillac. El autor sitúa la conversión en 1595 y la coronación en 1598; las fechas habituales son 1593 y 1594, y 1598 es el año del Edicto de Nantes. El asesino fue Ravaillac, ejecutado en 1610; en las fuentes consultadas no aparece ningún encargo de Sarpi.",
     "fuentes": [
      {
       "titulo": "Wikipedia",
@@ -113430,6 +113602,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Enrique IV de Francia",
       "url": "https://es.wikipedia.org/wiki/Enrique_IV_de_Francia",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): François Ravaillac",
+      "url": "https://es.wikipedia.org/wiki/Fran%C3%A7ois_Ravaillac",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -116897,6 +117074,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3219s",
      "resumen": "Según el autor, Suárez influyó en el derecho internacional de Locke, Grocio, Gentili, Althusius y Pufendorf.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:45:11–1:45:43",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6311s",
+     "resumen": "El autor (voz probable) incluye a Suárez, con Mariana y Azpilcueta, en el origen del liberalismo materialista.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -117443,6 +117628,14 @@ window.CRONO = {
      "ubicacion": "min. 17:59",
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1079s",
      "resumen": "Hobbes lo consideraba el mayor filósofo de todos los tiempos.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "6:08–6:32",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=368s",
+     "resumen": "El autor (voz probable) repite que los inventos y descubrimientos atribuidos a Galileo fueron manipulados o robados por Sarpi y su círculo para construir la figura del científico empírico.",
      "contradice": []
     }
    ],
@@ -127401,6 +127594,14 @@ window.CRONO = {
      "resumen": "Sostiene, como sospecha propia, que un jesuita no se opone de verdad a su orden: el choque de Mariana habría sido interesado, para minar a los reinos católicos y dar paso a repúblicas de modelo veneciano; cuenta que en la Revolución Francesa la llamaban «la mariana».",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "1:45:11–1:45:43",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6311s",
+     "resumen": "El autor (voz probable) sitúa a Mariana, con Suárez y Azpilcueta, en el origen del liberalismo materialista.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -134847,6 +135048,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=2288s",
      "resumen": "Para Cusa el ser humano puede conocer la razón de la creación; Sarpi quiso destruir esa visión.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "4:58–5:26",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=298s",
+     "resumen": "Según el autor (voz probable), los escritos de Sarpi sirvieron para frenar el humanismo que representaba Cusa.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -136098,10 +136307,18 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: en las cartas de Sarpi está demostrado que Sarpi y los patricios venecianos gestaron la guerra de los Treinta Años y la conjura de 1618, para ganar tiempo y destruir Europa.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "ocultismo-elite-ciencia-saliendo-caverna",
+     "ubicacion": "4:36–5:07; 59:49–1:00:05; 1:00:12–1:00:19; 1:02:36–1:03:19",
+     "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=276s",
+     "resumen": "Según el autor (voz probable), Sarpi es la figura decisiva de la ciencia moderna, admirada por Bacon, Hobbes y Gibbon; sostiene que no se sabe nada de él hasta pasados los cincuenta años y que la mayoría de sus miles de cartas desapareció.",
+     "contradice": []
     }
    ],
    "oficial": {
-    "resumen": "Fraile servita, teólogo e historiador (1552–1623). Defendió a Venecia frente al papado durante el interdicto de 1606–1607 y escribió una historia crítica del Concilio de Trento. Fue nombrado teólogo consultor de la República en 1606. Se conservan unas 450 cartas suyas; en 1769 un gran incendio destruyó el convento servita de Venecia, cuyo archivo habían consultado antes otros estudiosos; no se ha comprobado cuántos de los papeles de Sarpi se perdieron. Estudió anatomía y el magnetismo y describió las válvulas venosas, pero los historiadores atribuyen la circulación de la sangre a William Harvey (1628).",
+    "resumen": "Fraile servita, teólogo e historiador (1552–1623). Defendió a Venecia frente al papado durante el interdicto de 1606–1607 y escribió una historia crítica del Concilio de Trento. Fue nombrado teólogo consultor de la República en 1606. Se conservan unas 450 cartas suyas; en 1769 un gran incendio destruyó el convento servita de Venecia, cuyo archivo habían consultado antes otros estudiosos; no se ha comprobado cuántos de los papeles de Sarpi se perdieron. Estudió anatomía y el magnetismo y describió las válvulas venosas, pero los historiadores atribuyen la circulación de la sangre a William Harvey (1628). Su carrera anterior está documentada a grandes rasgos: estuvo en Mantua desde hacia 1567, fue provincial de los servitas en 1579 y procurador general en 1585.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Paolo Sarpi",
@@ -136121,6 +136338,11 @@ window.CRONO = {
       "titulo": "Santa Maria dei Servi (guía de Venecia)",
       "url": "https://facarospauls.com/apps/venice-art-and-culture/8500/santa-maria-dei-servi",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-18"
      }
     ]
    },
