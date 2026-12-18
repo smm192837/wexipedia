@@ -2274,6 +2274,22 @@ window.CRONO = {
       "pit-saliendo-de-la-caverna"
      ],
      "resumen": "Pit entrevista a Guerra sobre su libro «América, la cruzada del Papa». Según Guerra: la leyenda negra nace en Venecia contra Aragón; Venecia y el papado sabían de América y trasladó su capital a Ámsterdam y Londres; la Compañía de Jesús, de buena fe, sirvió a Venecia en la Reforma y la guerra de los Treinta Años, que Sarpi y los patricios provocaron; la conjura de 1618 fue un montaje veneciano (con Mansau y las cartas de Sarpi); los jesuitas educaron a los criollos y sus alumnos, desde las logias y con dinero británico, rompieron los virreinatos. Reconoce abusos reales en la conquista y propone una «tercera vía». Cierra con opiniones de actualidad (mundo tripolar, Marruecos, Sánchez y el rey), sin ficha."
+    },
+    {
+     "id": "universidades-y-poder-saliendo-caverna",
+     "titulo": "Universidades, iniciación y poder (Saliendo de la Caverna) [título provisional]",
+     "tipo": "video",
+     "fecha": "2021-01-28",
+     "duracion": "2 h 4 min",
+     "url": null,
+     "referencia": "Vídeo del canal «Saliendo de la Caverna» (presentador: Pit), con Jorge Guerra y dos invitados (Julio y Adrián, sin registrar). Estreno 28-1-2021 (dato de SMiguel1); título y enlace sin registrar (título provisional de Nexus). Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/jorge-guerra__universidades-y-poder-saliendo-caverna__2021-01-28.txt.",
+     "resumen": "Pit conversa con Guerra y dos invitados (Julio y Adrián, no registrados) sobre universidades, iniciación y poder. Según Guerra: las universidades son centros de control del conocimiento y no de expansión; en Padua se formaron los venecianos y se dio el giro al materialismo; Roma controla EE. UU. mediante universidades jesuitas como Georgetown y Fordham, que forman «peones» para el sistema; el modelo educativo prusiano lo formaron los jesuitas; jesuitas y Opus Dei serían una bicefalia; Juan de Mariana y una corriente de la Escuela de Salamanca habrían servido a los jesuitas y a Venecia, que creó la banca centralizada. Cierra con actualidad de EE. UU. de 2021, sin ficha.",
+     "estado": "procesada",
+     "con": [
+      "adrian-super-sapiens",
+      "julio-saliendo-de-la-caverna",
+      "pit-saliendo-de-la-caverna"
+     ]
     }
    ]
   },
@@ -2728,6 +2744,66 @@ window.CRONO = {
       "jorge-guerra"
      ],
      "resumen": "Pit entrevista a Guerra sobre su libro «América, la cruzada del Papa». Según Guerra: la leyenda negra nace en Venecia contra Aragón; Venecia y el papado sabían de América y trasladó su capital a Ámsterdam y Londres; la Compañía de Jesús, de buena fe, sirvió a Venecia en la Reforma y la guerra de los Treinta Años, que Sarpi y los patricios provocaron; la conjura de 1618 fue un montaje veneciano (con Mansau y las cartas de Sarpi); los jesuitas educaron a los criollos y sus alumnos, desde las logias y con dinero británico, rompieron los virreinatos. Reconoce abusos reales en la conquista y propone una «tercera vía». Cierra con opiniones de actualidad (mundo tripolar, Marruecos, Sánchez y el rey), sin ficha."
+    },
+    {
+     "id": "universidades-y-poder-saliendo-caverna",
+     "titulo": "Universidades, iniciación y poder (Saliendo de la Caverna) [título provisional]",
+     "tipo": "video",
+     "fecha": "2021-01-28",
+     "duracion": "2 h 4 min",
+     "url": null,
+     "referencia": "Vídeo del canal «Saliendo de la Caverna» (presentador: Pit), con Jorge Guerra y dos invitados (Julio y Adrián, sin registrar). Estreno 28-1-2021 (dato de SMiguel1); título y enlace sin registrar (título provisional de Nexus). Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/jorge-guerra__universidades-y-poder-saliendo-caverna__2021-01-28.txt.",
+     "resumen": "Pit conversa con Guerra y dos invitados (Julio y Adrián, no registrados) sobre universidades, iniciación y poder. Según Guerra: las universidades son centros de control del conocimiento y no de expansión; en Padua se formaron los venecianos y se dio el giro al materialismo; Roma controla EE. UU. mediante universidades jesuitas como Georgetown y Fordham, que forman «peones» para el sistema; el modelo educativo prusiano lo formaron los jesuitas; jesuitas y Opus Dei serían una bicefalia; Juan de Mariana y una corriente de la Escuela de Salamanca habrían servido a los jesuitas y a Venecia, que creó la banca centralizada. Cierra con actualidad de EE. UU. de 2021, sin ficha.",
+     "estado": "procesada",
+     "con": [
+      "adrian-super-sapiens",
+      "jorge-guerra",
+      "julio-saliendo-de-la-caverna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adrian-super-sapiens",
+   "nombre": "Adrián (Súper Sapiens)",
+   "obras": [
+    {
+     "id": "universidades-y-poder-saliendo-caverna",
+     "titulo": "Universidades, iniciación y poder (Saliendo de la Caverna) [título provisional]",
+     "tipo": "video",
+     "fecha": "2021-01-28",
+     "duracion": "2 h 4 min",
+     "url": null,
+     "referencia": "Mismo vídeo que la obra del mismo id de Jorge Guerra (registrada allí; aquí solo para atribuir lo que dice Adrián). Vídeo del canal «Saliendo de la Caverna» (presentador: Pit), con Jorge Guerra y dos invitados (Julio y Adrián, sin registrar). Estreno 28-1-2021 (dato de SMiguel1); título y enlace sin registrar (título provisional de Nexus). Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/jorge-guerra__universidades-y-poder-saliendo-caverna__2021-01-28.txt.",
+     "resumen": "Pit conversa con Guerra y dos invitados (Julio y Adrián, no registrados) sobre universidades, iniciación y poder. Según Guerra: las universidades son centros de control del conocimiento y no de expansión; en Padua se formaron los venecianos y se dio el giro al materialismo; Roma controla EE. UU. mediante universidades jesuitas como Georgetown y Fordham, que forman «peones» para el sistema; el modelo educativo prusiano lo formaron los jesuitas; jesuitas y Opus Dei serían una bicefalia; Juan de Mariana y una corriente de la Escuela de Salamanca habrían servido a los jesuitas y a Venecia, que creó la banca centralizada. Cierra con actualidad de EE. UU. de 2021, sin ficha.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra",
+      "julio-saliendo-de-la-caverna",
+      "pit-saliendo-de-la-caverna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "julio-saliendo-de-la-caverna",
+   "nombre": "Julio (invitado de Saliendo de la Caverna)",
+   "obras": [
+    {
+     "id": "universidades-y-poder-saliendo-caverna",
+     "titulo": "Universidades, iniciación y poder (Saliendo de la Caverna) [título provisional]",
+     "tipo": "video",
+     "fecha": "2021-01-28",
+     "duracion": "2 h 4 min",
+     "url": null,
+     "referencia": "Mismo vídeo que la obra del mismo id de Jorge Guerra (registrada allí; aquí solo para atribuir lo que dice Julio). Vídeo del canal «Saliendo de la Caverna» (presentador: Pit), con Jorge Guerra y dos invitados (Julio y Adrián, sin registrar). Estreno 28-1-2021 (dato de SMiguel1); título y enlace sin registrar (título provisional de Nexus). Transcripción automática con minutos y sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/jorge-guerra__universidades-y-poder-saliendo-caverna__2021-01-28.txt.",
+     "resumen": "Pit conversa con Guerra y dos invitados (Julio y Adrián, no registrados) sobre universidades, iniciación y poder. Según Guerra: las universidades son centros de control del conocimiento y no de expansión; en Padua se formaron los venecianos y se dio el giro al materialismo; Roma controla EE. UU. mediante universidades jesuitas como Georgetown y Fordham, que forman «peones» para el sistema; el modelo educativo prusiano lo formaron los jesuitas; jesuitas y Opus Dei serían una bicefalia; Juan de Mariana y una corriente de la Escuela de Salamanca habrían servido a los jesuitas y a Venecia, que creó la banca centralizada. Cierra con actualidad de EE. UU. de 2021, sin ficha.",
+     "estado": "procesada",
+     "con": [
+      "adrian-super-sapiens",
+      "jorge-guerra",
+      "pit-saliendo-de-la-caverna"
+     ]
     }
    ]
   }
@@ -3342,6 +3418,145 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "academia-de-ciencias-de-prusia",
+   "tipo": "hecho",
+   "titulo": "Academia Prusiana de las Ciencias (1700)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1700,
+    "fuente": "oficial"
+   },
+   "resumen": "Academia fundada en Berlín el 11 de julio de 1700; hoy se llama Academia de las Ciencias de Berlín-Brandeburgo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Academia fundada en Berlín el 11 de julio de 1700; hoy se llama Academia de las Ciencias de Berlín-Brandeburgo. La Real Academia Prusiana de las Ciencias, también llamada Academia de Berlín, se fundó en Berlín el 11 de julio de 1700. Hoy se denomina Academia de las Ciencias de Berlín-Brandeburgo. Época y lugar: Berlín (Brandeburgo-Prusia), en el cambio de siglo XVII-XVIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia Prusiana de las Ciencias",
+      "url": "https://es.wikipedia.org/wiki/Academia_Prusiana_de_las_Ciencias",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "royal-society",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "academia-de-ciencias-de-rusia",
+   "tipo": "hecho",
+   "titulo": "Academia de Ciencias de Rusia (1724)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1724,
+    "fuente": "oficial"
+   },
+   "resumen": "Organización científica nacional de Rusia, creada en 1724 y renombrada y trasladada varias veces; hoy tiene sede en Moscú.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Organización científica nacional de Rusia, creada en 1724 y renombrada y trasladada varias veces; hoy tiene sede en Moscú. La organización científica nacional de Rusia, que agrupa los institutos científicos del país y se dedica a la investigación fundamental. Se creó en 1724 en San Petersburgo y ha cambiado de nombre y de sede varias veces; hoy está en Moscú. Época y lugar: San Petersburgo (Rusia), bajo Pedro el Grande.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia de Ciencias de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Academia_de_Ciencias_de_Rusia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "academia-historia-rusa-1720",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "academia-de-ciencias-francia",
+   "tipo": "hecho",
+   "titulo": "Academia de Ciencias de Francia (1666)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1666,
+    "fuente": "oficial"
+   },
+   "resumen": "Academia francesa de ciencias creada en 1666 bajo Luis XIV con el patrocinio de Colbert.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Academia francesa de ciencias creada en 1666 bajo Luis XIV con el patrocinio de Colbert. La institución francesa que, en sus propias palabras, anima y protege el espíritu de la investigación y contribuye al progreso de las ciencias. Se creó en 1666, bajo Luis XIV y con el patrocinio de su ministro Colbert, y es una de las cinco academias del Instituto de Francia. Época y lugar: París (Francia), reinado de Luis XIV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia de Ciencias de Francia",
+      "url": "https://es.wikipedia.org/wiki/Academia_de_Ciencias_de_Francia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "royal-society",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "academia-de-san-fernando",
+   "tipo": "hecho",
+   "titulo": "Real Academia de Bellas Artes de San Fernando (1752)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1752,
+    "fuente": "oficial"
+   },
+   "resumen": "Institución del Instituto de España creada por real decreto del 12 de abril de 1752, con sede en Madrid.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución del Instituto de España creada por real decreto del 12 de abril de 1752, con sede en Madrid. Una institución integrada en el Instituto de España, creada por Real Decreto del 12 de abril de 1752, con sede en Madrid. Época y lugar: Madrid (España), en el reinado de Fernando VI.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Real Academia de Bellas Artes de San Fernando",
+      "url": "https://es.wikipedia.org/wiki/Real_Academia_de_Bellas_Artes_de_San_Fernando",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "real-academia-de-la-historia",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "academia-historia-rusa-1720",
    "tipo": "hecho",
    "titulo": "Academia de Historia rusa dominada por alemanes (1720-1830)",
@@ -3391,6 +3606,40 @@ window.CRONO = {
      }
     ]
    },
+   "vista": "ciencia"
+  },
+  {
+   "id": "academia-leopoldina",
+   "tipo": "hecho",
+   "titulo": "Leopoldina, Academia Nacional de las Ciencias (1652)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1652,
+    "fuente": "oficial"
+   },
+   "resumen": "Academia alemana fundada en 1652 en Schweinfurt, considerada la sociedad científica más antigua del mundo; hoy en Halle.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Academia alemana fundada en 1652 en Schweinfurt, considerada la sociedad científica más antigua del mundo; hoy en Halle. La Leopoldina o Academia Nacional de las Ciencias de Alemania, fundada en 1652 en Schweinfurt, de la que se afirma que es la sociedad científica más antigua del mundo. Hoy tiene su sede en Halle (Sajonia-Anhalt). Época y lugar: Schweinfurt (Sacro Imperio), tras la guerra de los Treinta Años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia Alemana de las Ciencias Naturales Leopoldina",
+      "url": "https://es.wikipedia.org/wiki/Academia_Alemana_de_las_Ciencias_Naturales_Leopoldina",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "royal-society",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -3494,6 +3743,99 @@ window.CRONO = {
      "texto": "Fuente muy breve. Falta qué se discutió en ella en el siglo XIX; la conexión con Pasteur es solo contextual, no sale de la fuente. Una sola fuente."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "academie-francaise",
+   "tipo": "hecho",
+   "titulo": "Académie française (1635)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1635,
+    "fuente": "oficial"
+   },
+   "resumen": "Academia fundada por Richelieu en 1635 para normalizar la lengua francesa; sus 40 miembros son «los Inmortales».",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Academia fundada por Richelieu en 1635 para normalizar la lengua francesa; sus 40 miembros son «los Inmortales». La Academia Francesa, creada en 1635 por el cardenal Richelieu bajo Luis XIII para normalizar y perfeccionar la lengua francesa. Tiene cuarenta miembros elegidos por sus iguales, llamados «los Inmortales», y es la primera de las cinco academias del Instituto de Francia. Época y lugar: París (Francia), reinado de Luis XIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia Francesa",
+      "url": "https://es.wikipedia.org/wiki/Academia_Francesa",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "accademia-dei-lincei",
+   "tipo": "hecho",
+   "titulo": "Accademia dei Lincei (1603)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1603,
+    "fuente": "oficial"
+   },
+   "resumen": "Academia científica italiana fundada en 1603; hoy tiene su sede en el Palacio Corsini de Roma.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Academia científica italiana fundada en 1603; hoy tiene su sede en el Palacio Corsini de Roma. La Academia Nacional de los Linces, academia de ciencias italiana, fundada en 1603 y con sede en el Palacio Corsini de la Via della Lungara, en Roma. Época y lugar: Roma (Italia), en el Barroco.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Academia Nacional de los Linces",
+      "url": "https://es.wikipedia.org/wiki/Academia_Nacional_de_los_Linces",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "accademia-del-cimento",
+   "tipo": "hecho",
+   "titulo": "Accademia del Cimento (1657-1667)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1657,
+    "fuente": "oficial",
+    "hasta": 1667
+   },
+   "resumen": "Academia florentina del «Experimento», fundada en 1657 por discípulos de Galileo y cerrada una década después.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Academia florentina del «Experimento», fundada en 1657 por discípulos de Galileo y cerrada una década después. Una de las primeras sociedades científicas, fundada en Florencia en 1657 por estudiantes de Galileo como Giovanni Alfonso Borelli y Vincenzo Viviani. Cesó su actividad una década más tarde. Época y lugar: Florencia (Italia), en el Barroco.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Accademia del Cimento",
+      "url": "https://es.wikipedia.org/wiki/Accademia_del_Cimento",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "royal-society",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -4702,6 +5044,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Según Nocera, el 25-9-2015 la asamblea nº 70 de la ONU lanza la Agenda 2030, con presencia del papa Francisco y de Obama, cuyos 17 objetivos buscan acelerar el control de los recursos del planeta y de las necesidades humanas; repasa varios objetivos (1, 2, 3, 4, 6, 7, 8, 9, 13, 14, 15) como apariencia de protección y cita el Pacto de Migración como primer choque; dice que la ONU gastó unos 5.400 millones de dólares en 2018–2019.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:05:25–1:05:58 (voz probable)",
+     "url": null,
+     "resumen": "Dice que, a diferencia de lo anterior, con la Agenda 2030 la ONU y la UNESCO sí inculcan lo que considera un falso ecologismo y la ideología de género para dañar a la sociedad.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -6461,6 +6812,32 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "artes-liberales-trivium-quadrivium",
+   "tipo": "hecho",
+   "titulo": "Las artes liberales (trivium y quadrivium)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Concepto medieval, heredado de la Antigüedad clásica, de las disciplinas cultivadas por personas libres.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Concepto medieval, heredado de la Antigüedad clásica, de las disciplinas cultivadas por personas libres. Un concepto medieval heredado de la antigüedad clásica que designa las disciplinas académicas propias de personas libres, por oposición a las artes vulgares, propias de siervos o esclavos. Se agrupaban en el trivium y el quadrivium. Época y lugar: Europa, de la Antigüedad a la Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Artes liberales",
+      "url": "https://es.wikipedia.org/wiki/Artes_liberales",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -8474,6 +8851,41 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "authentica-habita-1155",
+   "tipo": "hecho",
+   "titulo": "Authentica Habita (hacia 1155)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1155,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Documento de Federico Barbarroja, hacia 1155, que puso por escrito los privilegios de las universidades europeas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Documento de Federico Barbarroja, hacia 1155, que puso por escrito los privilegios de las universidades europeas. Un documento, también llamado Privilegium Scholasticum, redactado hacia 1155 por el emperador del Sacro Imperio Federico Barbarroja. En él puso por primera vez por escrito los derechos, reglas y privilegios de las universidades europeas. Época y lugar: Sacro Imperio Romano Germánico, en la plena Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Authentica habita",
+      "url": "https://es.wikipedia.org/wiki/Authentica_habita",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-bolonia",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "banco-barings",
@@ -10664,7 +11076,26 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Primer banco público de la República de Venecia, en la plaza del Rialto, hasta que lo desplazó el Banco del Giro.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:29:44–1:31:41",
+     "url": null,
+     "resumen": "Dice que, mientras la Escuela de Salamanca defendía el libre mercado, en Venecia la revolución de los «giovani» de Sarpi fundó el primer banco público, modelo que pasó a Holanda y al Banco de Inglaterra; afirma tenerlo documentado.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:32:06–1:32:30",
+     "url": null,
+     "resumen": "Sostiene que fueron los venecianos quienes crearon el sistema moderno de banca centralizada y que importa la relación entre jesuitas y venecianos.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "El Banco della Piazza di Rialto fue el primer banco público de la República de Venecia y funcionaba en la plaza del Rialto. Estuvo activo de 1587 a 1637, cuando sucumbió a la competencia del Banco del Giro, institución pública distinta creada en 1619.",
     "fuentes": [
@@ -15361,6 +15792,44 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "boston-college",
+   "tipo": "hecho",
+   "titulo": "Boston College (1863)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1863,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada y católica de los jesuitas en Chestnut Hill (Massachusetts), fundada en 1863.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada y católica de los jesuitas en Chestnut Hill (Massachusetts), fundada en 1863. Una universidad privada y católica de la Compañía de Jesús, ubicada en Chestnut Hill (Massachusetts), integrada en la Asociación de Universidades Jesuitas (AJCU), que reúne a las 28 universidades que la Compañía dirige en EE. UU. Se fundó en 1863. Época y lugar: Boston (EE. UU.), durante la Guerra Civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Boston College",
+      "url": "https://es.wikipedia.org/wiki/Boston_College",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Institución relacionada."
+    },
+    {
+     "id": "georgetown-universidad",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "bpi-continuidad-posguerra",
    "tipo": "hecho",
    "titulo": "El BPI tras 1945: acusados y continuidad de intereses",
@@ -16603,6 +17072,35 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "caltech",
+   "tipo": "hecho",
+   "titulo": "Instituto de Tecnología de California, Caltech (1891)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1891,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de Pasadena, famosa por sus ciencias naturales e ingeniería; sus orígenes datan de 1891.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de Pasadena, famosa por sus ciencias naturales e ingeniería; sus orígenes datan de 1891. Una universidad privada en Pasadena (California), famosa por la calidad de sus estudios de ciencias naturales e ingeniería y considerada en numerosos listados una de las mejores del mundo. Sus orígenes se remontan a 1891. Época y lugar: Pasadena (EE. UU.), en la Edad Dorada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Instituto Tecnológico de California",
+      "url": "https://es.wikipedia.org/wiki/Instituto_Tecnol%C3%B3gico_de_California",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "cambridge-analytica-2013",
@@ -18964,6 +19462,36 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "casa-de-la-sabiduria-bagdad",
+   "tipo": "hecho",
+   "titulo": "Casa de la Sabiduría de Bagdad",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 830,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Centro intelectual y de traducción del Califato abasí en Bagdad, clave del movimiento de traducción.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Centro intelectual y de traducción del Califato abasí en Bagdad, clave del movimiento de traducción. Universidad, biblioteca pública y sede de traducciones del Califato abasí en Bagdad (Irak). Fue una institución clave del movimiento de traducción de obras antiguas, que se sitúa sobre todo en el siglo IX. Época y lugar: Bagdad (Irak), en el Califato abasí.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Casa de la Sabiduría",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_la_Sabidur%C3%ADa",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "casa-de-liechtenstein",
@@ -24106,6 +24634,35 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "college-de-france",
+   "tipo": "hecho",
+   "titulo": "Collège de France (1530)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1530,
+    "fuente": "oficial"
+   },
+   "resumen": "Institución de enseñanza superior de París, fundada en 1530 por Francisco I.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución de enseñanza superior de París, fundada en 1530 por Francisco I. Una de las instituciones de enseñanza superior más prestigiosas de Francia, en la rue des Écoles (distrito V de París). Se fundó en 1530 por Francisco I con lectores reales. Época y lugar: París (Francia), en el Renacimiento.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Collège de France",
+      "url": "https://es.wikipedia.org/wiki/Coll%C3%A8ge_de_France",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "college-holy-cross-1843",
    "tipo": "hecho",
    "titulo": "Colegio de la Santa Cruz, Worcester (1843)",
@@ -25168,6 +25725,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor, sin afirmar que fuera deliberado: los jesuitas no serían una infiltración de Venecia, pero su ideario (iluminista, contrario a la monarquía absoluta) coincidía con el modelo anglovenciano; sería un «matrimonio de conveniencia» y el jesuita de a pie no sabe a quién sirve el resultado.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:35:12–1:36:44",
+     "url": null,
+     "resumen": "Dice que los jesuitas usan las ideologías según convenga (inyectaron la teología de la liberación en Iberoamérica para controlarla) y que acabaron con los reinos católicos por el modelo de república moderna, no por estar contra el catolicismo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -31694,7 +32260,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Organismo público español de investigación, creado por ley el 24-11-1939 como heredero material de la Junta para Ampliación de Estudios.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "adrian-super-sapiens",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "59:33–1:01:25",
+     "url": null,
+     "resumen": "Cuenta, como exletrado del CSIC durante cinco años, que el organismo está en manos del Opus Dei, que reparte la ciencia subvencionada por filiación y que sus convocatorias orientan la investigación hacia agendas globalistas; es testimonio personal sin datos.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Qué es: el Consejo Superior de Investigaciones Científicas, organismo público español de investigación creado por ley en 1939. El CSIC es un organismo público español de investigación, adscrito al Ministerio de Ciencia, Innovación y Universidades. Su ley fundacional es del 24 de noviembre de 1939 y lo hizo heredero material, no intelectual, de la Junta para Ampliación de Estudios e Investigaciones Científicas (1907-1939). Tiene 121 institutos y tres centros nacionales; con datos de 2009, generaba cerca del 20 % de la producción científica española. Su logotipo es «El árbol de la ciencia» de Ramon Llull. Época y lugar: España, al final de la guerra civil y al comienzo del franquismo (1939).",
     "fuentes": [
@@ -32477,6 +33053,35 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "dartmouth-college",
+   "tipo": "hecho",
+   "titulo": "Dartmouth College (1769)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1769,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de la Ivy League, en Hanover (Nuevo Hampshire), fundada en 1769.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de la Ivy League, en Hanover (Nuevo Hampshire), fundada en 1769. Una universidad privada en Hanover (Nuevo Hampshire) de la Ivy League, una de las ocho universidades americanas fundadas por los británicos antes de la Revolución Americana; recibió su carta en 1769. Época y lugar: Hanover (EE. UU.), en la época colonial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dartmouth College",
+      "url": "https://es.wikipedia.org/wiki/Dartmouth_College",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -36572,6 +37177,64 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "ecole-normale-superieure",
+   "tipo": "hecho",
+   "titulo": "École normale supérieure de París (1794)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1794,
+    "fuente": "oficial"
+   },
+   "resumen": "Gran escuela de París, miembro de Paris Sciences et Lettres, considerada la más prestigiosa de Francia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Gran escuela de París, miembro de Paris Sciences et Lettres, considerada la más prestigiosa de Francia. La École normale supérieure – PSL es una grande école de París, miembro constituyente de la Universidad París Sciences et Lettres. Por su selectividad, su papel histórico y su influencia en la sociedad francesa se la considera generalmente la más prestigiosa de Francia. Se creó en 1794. Época y lugar: París (Francia), durante la Convención.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Escuela Normal Superior de París",
+      "url": "https://es.wikipedia.org/wiki/Escuela_Normal_Superior_de_Par%C3%ADs",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "ecole-polytechnique",
+   "tipo": "hecho",
+   "titulo": "École polytechnique (1794)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1794,
+    "fuente": "oficial"
+   },
+   "resumen": "Gran escuela de ingenieros francesa fundada en 1794 como Escuela central de obras públicas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Gran escuela de ingenieros francesa fundada en 1794 como Escuela central de obras públicas. La «X», una gran escuela de ingenieros francesa fundada en 1794 con el nombre de Escuela central de obras públicas. Es un establecimiento público de enseñanza e investigación bajo la tutela del Ministerio de Defensa y miembro fundador, desde 2019, del Instituto Politécnico de París. Época y lugar: París (Francia), durante la Convención.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): École polytechnique",
+      "url": "https://es.wikipedia.org/wiki/%C3%89cole_polytechnique",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "edicto-de-nantes-1598",
    "tipo": "hecho",
    "titulo": "El Edicto de Nantes (1598)",
@@ -36789,6 +37452,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
      "resumen": "Añade que muchos líderes militares tienen educación jesuita y pone como ejemplo al rey de España.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "35:41–37:38 (voz probable)",
+     "url": null,
+     "resumen": "Sostiene que Roma controla el mundo y EE. UU. a través de órdenes religiosas, de caballería y masonería, y que las universidades católicas y protestantes forman por igual «peones» para el sistema, con matices ideológicos de izquierda o derecha.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "38:20–39:50 (voz probable)",
+     "url": null,
+     "resumen": "Afirma que los alumnos jesuitas no se salen de las líneas del sistema porque están adoctrinados y porque saben que fuera no tendrían futuro; ve en la formación jesuita, con los Ejercicios y la ratio escolar, una máquina de seiscientos años y el brazo de poder en Washington.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -38449,6 +39130,69 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "escuela-de-chartres",
+   "tipo": "hecho",
+   "titulo": "Escuela catedralicia de Chartres (990)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 990,
+    "fuente": "oficial"
+   },
+   "resumen": "Escuela catedralicia francesa fundada hacia 990 por el obispo Fulberto, con su apogeo en la primera mitad del siglo XII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Escuela catedralicia francesa fundada hacia 990 por el obispo Fulberto, con su apogeo en la primera mitad del siglo XII. Una escuela catedralicia medieval de Francia, fundada por el obispo Fulberto de Chartres (960-1028) en el 990, que alcanzó su máximo esplendor en la primera mitad del siglo XII. Su fama se fue apagando, entre otras razones, por la creación de las universidades. Época y lugar: Chartres (Francia), de la Alta a la plena Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Escuela de Chartres",
+      "url": "https://es.wikipedia.org/wiki/Escuela_de_Chartres",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-paris",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "escuela-de-frankfurt-1923",
+   "tipo": "hecho",
+   "titulo": "Escuela de Fráncfort (1923)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1923,
+    "fuente": "oficial"
+   },
+   "resumen": "Escuela alemana de teoría social y filosofía crítica, ligada al Instituto de Investigación Social de Fráncfort, creado en 1923.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Escuela alemana de teoría social y filosofía crítica, ligada al Instituto de Investigación Social de Fráncfort, creado en 1923. Una escuela alemana de teoría social y filosofía crítica asociada al Instituto de Investigación Social de la Universidad Goethe de Fráncfort del Meno. En sentido amplio se llama así al grupo de investigadores e intelectuales de ese instituto, que se creó en 1923. Época y lugar: Fráncfort (Alemania), en la República de Weimar.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Escuela de Fráncfort",
+      "url": "https://es.wikipedia.org/wiki/Escuela_de_Fr%C3%A1ncfort",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "escuela-de-salamanca",
    "tipo": "hecho",
    "titulo": "La Escuela de Salamanca",
@@ -38540,6 +39284,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Opinión del autor: la escuela aportó mucho conocimiento, pero los jesuitas jugaban a otro juego, el de las dos caras.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:18:07–1:20:08",
+     "url": null,
+     "resumen": "Dice que no toda la Escuela de Salamanca, pero sí una corriente dentro de ella, favorecía los intereses de los jesuitas y de la banca veneciana; reconoce que es para él una asignatura pendiente.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "julio-saliendo-de-la-caverna",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:14:37–1:16:25 (voz probable)",
+     "url": null,
+     "resumen": "La presenta como precursora católica del liberalismo, con una división de poderes peculiar (papa y soberanía de la masa) y como origen del derecho natural y mercantil al adaptar el derecho católico romano al mercantilismo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -38630,6 +39392,36 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "escuela-palatina-carlomagno",
+   "tipo": "hecho",
+   "titulo": "Escuela palatina de Carlomagno",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 782,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Escuela fundada por Carlomagno en su palacio de Aquisgrán durante el Renacimiento carolingio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Escuela fundada por Carlomagno en su palacio de Aquisgrán durante el Renacimiento carolingio. La escuela que fundó el emperador Carlomagno en el palacio de su capital, Aquisgrán, durante el llamado Renacimiento carolingio, un periodo de florecimiento intelectual de la Alta Edad Media. Formaba parte del plan de hacer renacer la cultura. Época y lugar: Aquisgrán (Imperio carolingio), en la Alta Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Escuela palatina",
+      "url": "https://es.wikipedia.org/wiki/Escuela_palatina",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "escuela-peripatetica",
    "tipo": "hecho",
    "titulo": "La escuela peripatética o Liceo (desde 335 a. C.)",
@@ -38718,10 +39510,19 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2878s",
      "resumen": "Cuando Napoleón venció a Prusia con un ejército menor, Prusia rehízo su sistema educativo como un ensayo militar de adoctrinamiento. Junto al modelo jesuita, sería la «máquina de aplastar» que barrió el pensamiento vitalista.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "53:04–56:24 (voz probable)",
+     "url": null,
+     "resumen": "Sostiene que el modelo educativo prusiano lo formaron los jesuitas para las tropas de Guillermo y que pasó luego a la escuela; lo critica por fomentar la competitividad y frenar la imaginación del niño.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Prusia ya tenía escuela obligatoria desde 1763, por un reglamento de Federico II. Tras la derrota de Jena (1806), dentro de las reformas que impulsó Stein, la enseñanza pasó a una sección del Ministerio del Interior que Wilhelm von Humboldt, propuesto a finales de 1808, dirigió en 1809-1810 con un proyecto de formación general de ideal humanista. En 1810 se exigió a los maestros un examen del Estado y en 1812 se recuperó el Abitur. Fichte pedía entonces usar la educación de los jóvenes para cultivar el nacionalismo; que el sistema fuera un ensayo militar de adoctrinamiento es una interpretación del autor que las fuentes de referencia no recogen.",
+    "resumen": "Prusia ya tenía escuela obligatoria desde 1763, por un reglamento de Federico II. Tras la derrota de Jena (1806), dentro de las reformas que impulsó Stein, la enseñanza pasó a una sección del Ministerio del Interior que Wilhelm von Humboldt, propuesto a finales de 1808, dirigió en 1809-1810 con un proyecto de formación general de ideal humanista. En 1810 se exigió a los maestros un examen del Estado y en 1812 se recuperó el Abitur. Fichte pedía entonces usar la educación de los jóvenes para cultivar el nacionalismo; que el sistema fuera un ensayo militar de adoctrinamiento es una interpretación del autor que las fuentes de referencia no recogen. El germen está en el decreto de Federico Guillermo I de 1717 sobre la escolarización obligatoria de 5 a 12 años y en el Reglamento General de Escuelas Rurales de Federico el Grande (1763, redactado por Hecker); Humboldt dirigió la sección de educación desde 1809. Ninguna de estas fuentes la vincula con los jesuitas, cuya orden estuvo suprimida de 1773 a 1814.",
     "fuentes": [
      {
       "titulo": "Britannica: Education — Prussia, Humboldt's reforms",
@@ -38742,6 +39543,16 @@ window.CRONO = {
       "titulo": "Wikipedia (de): Wilhelm von Humboldt",
       "url": "https://de.wikipedia.org/wiki/Wilhelm_von_Humboldt",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Prussian education system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Prussian_education_system",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica, 11.ª ed. (1911): Education, Prussia",
+      "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_08.djvu/992",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -39965,6 +40776,41 @@ window.CRONO = {
      "texto": "Lectura de trabajo de Nexus: el informe respalda las transmutaciones, pero sin experimentos propios, apoyado en trabajos ajenos; no es la confirmación experimental que describe el autor.\n\nPendientes: el original en DTIC y saber qué acogida tuvo dentro del Ejército."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "estudio-general-studium-generale",
+   "tipo": "hecho",
+   "titulo": "Estudio general (Studium generale)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Institución de la que surgieron las primeras universidades de la cristiandad latina.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución de la que surgieron las primeras universidades de la cristiandad latina. La institución de la que surgieron las primeras universidades en la cristiandad latina. Época y lugar: Europa latina, en la Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Studium generale",
+      "url": "https://es.wikipedia.org/wiki/Studium_generale",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-bolonia",
+     "nota": "Institución relacionada."
+    },
+    {
+     "id": "universidad-de-paris",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -43865,6 +44711,35 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "fundacion-rockefeller-1913",
+   "tipo": "hecho",
+   "titulo": "Fundación Rockefeller (1913)",
+   "carril": "ciencia-saber",
+   "naturaleza": "organizaciones",
+   "temas": [],
+   "fecha": {
+    "desde": 1913,
+    "fuente": "oficial"
+   },
+   "resumen": "Fundación privada de Nueva York creada en 1913 por John D. Rockefeller, el dueño de Standard Oil, y su hijo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Fundación privada de Nueva York creada en 1913 por John D. Rockefeller, el dueño de Standard Oil, y su hijo. Una fundación privada con sede en Nueva York, establecida por el dueño de Standard Oil, John D. Rockefeller, junto a su hijo John D. Rockefeller Jr. y colaboradores, y regida después por la familia. Se creó en 1913. Época y lugar: Nueva York (EE. UU.), en la Era Progresista.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fundación Rockefeller",
+      "url": "https://es.wikipedia.org/wiki/Fundaci%C3%B3n_Rockefeller",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "fusion-fria",
    "tipo": "hecho",
    "titulo": "La fusión fría de Fleischmann y Pons",
@@ -44897,10 +45772,19 @@ window.CRONO = {
      "url": null,
      "resumen": "Le atribuye un discurso en el que daba las gracias a los jesuitas de Saint-Clément.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "36:27–37:46 (voz probable)",
+     "url": null,
+     "resumen": "La cita junto con Fordham como cantera de políticos, ejecutivos y financieros de las grandes multinacionales; asegura que de allí o de Fordham sale Donald Trump.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Qué es: una universidad católica de los jesuitas en Washington, fundada en 1789. Universidad católica y jesuita de Washington D. C., fundada en 1789 por John Carroll; es la institución jesuita de educación superior más antigua de Estados Unidos. John J. DeGioia fue su 48.º presidente entre 2001 y 2024, y Joel Hellman dirige la Escuela de Servicio Exterior Edmund A. Walsh desde 2015. No hay constancia de que la universidad sea sede de los Caballeros de Malta ni de que su presidente pertenezca a esa orden. Época y lugar: Georgetown (Maryland), hoy parte de Washington D. C., en los primeros años de Estados Unidos (1789).",
+    "resumen": "Qué es: una universidad católica de los jesuitas en Washington, fundada en 1789. Universidad católica y jesuita de Washington D. C., fundada en 1789 por John Carroll; es la institución jesuita de educación superior más antigua de Estados Unidos. John J. DeGioia fue su 48.º presidente entre 2001 y 2024, y Joel Hellman dirige la Escuela de Servicio Exterior Edmund A. Walsh desde 2015. No hay constancia de que la universidad sea sede de los Caballeros de Malta ni de que su presidente pertenezca a esa orden. Época y lugar: Georgetown (Maryland), hoy parte de Washington D. C., en los primeros años de Estados Unidos (1789). Donald Trump cursó dos años en Fordham (1964-1966) y se graduó en 1968 en la Wharton School de la Universidad de Pensilvania, no en una universidad jesuita.",
     "fuentes": [
      {
       "titulo": "Portal de Archivos Españoles: Georgetown University",
@@ -44916,6 +45800,16 @@ window.CRONO = {
       "titulo": "Georgetown ISD: Joel Hellman, dean of the Walsh School",
       "url": "https://isd.georgetown.edu/profiles/joel-hellman/",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "The Chronicle of Higher Education: Trump, The College Years",
+      "url": "https://www.chronicle.com/article/Trump-The-College-Years/237013",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Fortune: No one knows what Donald Trump did at Wharton",
+      "url": "https://fortune.com/2015/08/14/donald-trump-wharton/",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -56119,6 +57013,39 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "institucion-libre-de-ensenanza-1876",
+   "tipo": "hecho",
+   "titulo": "Institución Libre de Enseñanza (1876-1939)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1876,
+    "fuente": "oficial",
+    "hasta": 1939
+   },
+   "resumen": "Experiencia pedagógica española de más de medio siglo, inspirada en el krausismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Experiencia pedagógica española de más de medio siglo, inspirada en el krausismo. Una experiencia pedagógica española que duró más de medio siglo (1876-1939), inspirada en la filosofía krausista que introdujo en la Universidad Central de Madrid Julián Sanz del Río, y de gran repercusión en la vida cultural del país. Época y lugar: España, de la Restauración a la Guerra Civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Institución Libre de Enseñanza",
+      "url": "https://es.wikipedia.org/wiki/Instituci%C3%B3n_Libre_de_Ense%C3%B1anza",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "institucion-religion-cristiana-1536",
    "tipo": "hecho",
    "titulo": "La Institución de la religión cristiana, de Calvino (1536)",
@@ -56234,6 +57161,78 @@ window.CRONO = {
      "texto": "Leída la introducción y el comienzo de la historia; falta el debate parlamentario y sus primeros directores. Una sola fuente."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "instituto-de-francia",
+   "tipo": "hecho",
+   "titulo": "Instituto de Francia (1795)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1795,
+    "fuente": "oficial"
+   },
+   "resumen": "Institución académica francesa creada el 25 de octubre de 1795 que agrupa cinco academias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución académica francesa creada el 25 de octubre de 1795 que agrupa cinco academias. Una institución académica francesa creada el 25 de octubre de 1795, que agrupa cinco academias: la Francesa, la de Inscripciones y Lenguas Antiguas, la de Ciencias, la de Bellas Artes y la de Ciencias Morales y Políticas. Época y lugar: París (Francia), bajo el Directorio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Instituto de Francia",
+      "url": "https://es.wikipedia.org/wiki/Instituto_de_Francia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "academie-francaise",
+     "nota": "Institución relacionada."
+    },
+    {
+     "id": "academia-de-ciencias-francia",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "instituto-estudios-avanzados-princeton-1930",
+   "tipo": "hecho",
+   "titulo": "Instituto de Estudios Avanzados de Princeton (1930)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1930,
+    "fuente": "oficial"
+   },
+   "resumen": "Institución privada de Princeton (Nueva Jersey), creada en 1930 para acoger la investigación básica avanzada.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución privada de Princeton (Nueva Jersey), creada en 1930 para acoger la investigación básica avanzada. Una institución privada de Princeton (Nueva Jersey), diseñada para acoger, financiar o patrocinar investigación básica avanzada de científicos de varios campos. Está cerca de la Universidad de Princeton, pero no forma parte de ella. Se fundó en 1930. Época y lugar: Princeton (EE. UU.), en el periodo de entreguerras.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Instituto de Estudios Avanzados (Princeton)",
+      "url": "https://es.wikipedia.org/wiki/Instituto_de_Estudios_Avanzados_(Princeton)",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-princeton",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -56898,6 +57897,70 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "investidura-doctores-ritual-iniciatico",
+   "tipo": "hecho",
+   "titulo": "La investidura de doctores como ritual iniciático",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [
+    "religion"
+   ],
+   "fecha": null,
+   "resumen": "En la universidad medieval, el nuevo maestro o doctor recibía el grado en una ceremonia que incluía imponerle el birrete (birretatio), a menudo con un libro como señal de su saber; la toga y el birrete derivan del traje clerical y universitario medieval y la ceremonia sigue viva en muchas universidades. Que sea un ritual iniciático o esotérico es una lectura de algunos autores, no la explicación académica.",
+   "segun": [
+    {
+     "autor": "adrian-super-sapiens",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "2:45–13:37",
+     "url": null,
+     "resumen": "Ve en la investidura de doctores (birrete, libro, toga negra) un rito iniciático heredado de la «caballería esotérica», del hermetismo cristiano y de los cultos mistéricos, reservado a las élites mientras se prohibía el saber al pueblo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "julio-saliendo-de-la-caverna",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "18:36–20:06",
+     "url": null,
+     "resumen": "Dice que el origen de los rituales académicos son las escuelas de misterios y la masonería, y que es contradictorio que ámbitos católicos y protestantes los practiquen; apunta que las cátedras vienen de las catedrales que construían los masones.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: la ceremonia de grado de las universidades medievales. Al nuevo maestro o doctor se le imponía el birrete (birretatio), con frecuencia junto con un libro como señal de su saber. La toga se explica por el traje clerical y universitario medieval (abrigo en edificios sin calefacción) y el birrete por el pileus quadratus clerical, antecesor del actual cuadrado universitario; su origen exacto se discute. La versión oficial no atribuye a la ceremonia un sentido esotérico ni la liga a la masonería o a los misterios antiguos.",
+    "fuentes": [
+     {
+      "titulo": "Academic dress (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Academic_dress",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Biretta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Biretta",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Aleteia: The Catholic history of the graduate's cap and gown",
+      "url": "https://aleteia.org/2018/05/23/the-catholic-history-of-the-graduates-cap-and-gown",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "universidades-centros-de-control",
+     "nota": "Misma crítica a la universidad en el vídeo."
+    },
+    {
+     "id": "skull-and-bones-yale",
+     "nota": "Adrián cita su calavera como ejemplo."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "iran-criptomonedas-sanciones",
@@ -58709,6 +59772,48 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "junta-ampliacion-estudios-1907",
+   "tipo": "hecho",
+   "titulo": "Junta para Ampliación de Estudios (1907)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1907,
+    "fuente": "oficial",
+    "hasta": 1939
+   },
+   "resumen": "Institución creada en 1907 en el marco de la Institución Libre de Enseñanza para promover la investigación científica; la presidió Ramón y Cajal.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución creada en 1907 en el marco de la Institución Libre de Enseñanza para promover la investigación científica; la presidió Ramón y Cajal. La Junta para Ampliación de Estudios e Investigaciones Científicas (JAE) se creó en 1907, en el marco de la Institución Libre de Enseñanza, para promover la investigación y la educación científica en España. La presidió Santiago Ramón y Cajal desde su fundación hasta su muerte. Época y lugar: España, en el reinado de Alfonso XIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Junta para Ampliación de Estudios e Investigaciones Científicas",
+      "url": "https://es.wikipedia.org/wiki/Junta_para_Ampliaci%C3%B3n_de_Estudios_e_Investigaciones_Cient%C3%ADficas",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "institucion-libre-de-ensenanza-1876",
+     "nota": "Institución relacionada."
+    },
+    {
+     "id": "csic-1939",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "juramento-hipocratico",
@@ -60644,6 +61749,38 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "ley-moyano-1857",
+   "tipo": "hecho",
+   "titulo": "Ley Moyano (1857)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1857,
+    "fuente": "oficial"
+   },
+   "resumen": "Ley española de enseñanza de 1857, impulsada por el gobierno moderado, que ordenó el sistema educativo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Ley española de enseñanza de 1857, impulsada por el gobierno moderado, que ordenó el sistema educativo. La ley reguladora de la enseñanza, conocida como Ley Moyano, fue impulsada en 1857 por el gobierno del Partido Moderado. Incorporó buena parte del proyecto de Ley de Instrucción Pública del 9 de diciembre de 1855, elaborado en el Bienio Progresista. Época y lugar: España, en el reinado de Isabel II.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley Moyano",
+      "url": "https://es.wikipedia.org/wiki/Ley_Moyano",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "ley-para-la-reforma-politica-1976",
    "tipo": "hecho",
    "titulo": "La Ley para la Reforma Política (1976-1977)",
@@ -60854,6 +61991,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: la propaganda contra España viene de Venecia, primero contra Aragón (derechos del mar de Barcelona, expansión por Sicilia y Nápoles), y viajó con el capital veneciano a Ámsterdam e Inglaterra; en una segunda fase, las cartas de Las Casas, publicadas sin su permiso, cayeron en manos de los Orange; las «mentiras» de la leyenda empiezan con los Borbones. Reconoce abusos reales en la conquista y propone una tercera vía.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:31:03–1:31:34",
+     "url": null,
+     "resumen": "Afirma que el mayor enemigo de Venecia era el reino de Castilla y que la leyenda negra nació en Venecia y no en Inglaterra, adonde la llevaron después.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -64791,6 +65937,35 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "mit",
+   "tipo": "hecho",
+   "titulo": "Instituto Tecnológico de Massachusetts, MIT (1861)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1861,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de Cambridge (Massachusetts) fundada en 1861, una de las más prestigiosas del mundo en ciencia y tecnología.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de Cambridge (Massachusetts) fundada en 1861, una de las más prestigiosas del mundo en ciencia y tecnología. Una universidad privada en Cambridge (Massachusetts), fundada en 1861 y considerada por numerosos rankings una de las mejores del mundo. Época y lugar: Cambridge (EE. UU.), en plena industrialización.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Instituto de Tecnología de Massachusetts",
+      "url": "https://es.wikipedia.org/wiki/Instituto_de_Tecnolog%C3%ADa_de_Massachusetts",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "mocion-de-censura-2018",
    "tipo": "hecho",
    "titulo": "La moción de censura contra Rajoy (2018)",
@@ -66861,6 +68036,37 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "museion-de-alejandria",
+   "tipo": "hecho",
+   "titulo": "Museion de Alejandría",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": -279,
+    "fuente": "oficial",
+    "hasta": 391,
+    "aprox": true
+   },
+   "resumen": "Centro dedicado a las musas, fundado por Ptolomeo I Sóter, donde vivían y trabajaban poetas, escritores y científicos; cerrado en 391.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Centro dedicado a las musas, fundado por Ptolomeo I Sóter, donde vivían y trabajaban poetas, escritores y científicos; cerrado en 391. El Museion o Museo de Alejandría fue un centro dedicado a las musas donde los mejores poetas, escritores y científicos del mundo antiguo tenían lo necesario para vivir y trabajar. Lo fundó Ptolomeo I Sóter y lo cerró en el 391 el patriarca Teófilo. Época y lugar: Alejandría (Egipto), de la época helenística al final de la Antigüedad.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Museion",
+      "url": "https://es.wikipedia.org/wiki/Museion",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "mussolini-caballero-de-malta",
@@ -70795,10 +72001,28 @@ window.CRONO = {
      "url": null,
      "resumen": "Según el autor: 1913 Reserva Federal; 1914-1945 dos guerras mundiales; 1944 Bretton Woods (FMI, Banco Mundial, paraísos fiscales); 1945 ONU; 1948 Israel; 1958 IESE (Opus Dei) y ESADE (Compañía de Jesús); 1959 Concilio Vaticano II («el catolicismo abraza el capitalismo global»); 1991 globalización.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:06:04–1:06:55 (voz probable)",
+     "url": null,
+     "resumen": "Presenta a jesuitas y Opus Dei como una «bicefalia» de los dos bandos del sistema, y dice que a Escrivá lo asesoraba un jesuita, de quien habría tomado la estructura de la obra.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "adrian-super-sapiens",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "32:23–33:25 (voz probable)",
+     "url": null,
+     "resumen": "Cuenta que el Opus Dei intentó captarlo y sostiene que estas organizaciones sirven de cantera de élites y de tráfico de influencias hacia la administración y las empresas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Prelatura personal de la Iglesia católica fundada en Madrid en 1928 por Josemaría Escrivá de Balaguer. Sus miembros, laicos y sacerdotes, buscan la santificación del trabajo ordinario; fue erigida como prelatura personal en 1982 y su primer prelado fue Álvaro del Portillo.",
+    "resumen": "Prelatura personal de la Iglesia católica fundada en Madrid en 1928 por Josemaría Escrivá de Balaguer. Sus miembros, laicos y sacerdotes, buscan la santificación del trabajo ordinario; fue erigida como prelatura personal en 1982 y su primer prelado fue Álvaro del Portillo. Escrivá tuvo como confesor y director espiritual al jesuita Valentín Sánchez Ruiz desde julio de 1930 hasta 1940 (murió en 1963); la obra oficial del Opus Dei no dice que de él tomara su estructura.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Opus Dei",
@@ -70808,6 +72032,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Opus Dei",
       "url": "https://en.wikipedia.org/wiki/Opus_Dei",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Opus Dei: El cambio de confesor",
+      "url": "https://opusdei.org/es-es/article/8-el-cambio-de-confesor/",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Jesuit Online Necrology: Valentín Sánchez Ruiz",
+      "url": "https://jesuitonlinenecrology.bc.edu/catalog/96959",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -76858,6 +78092,35 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "premio-nobel-1901",
+   "tipo": "hecho",
+   "titulo": "Premios Nobel (1901)",
+   "carril": "ciencia-saber",
+   "naturaleza": "organizaciones",
+   "temas": [],
+   "fecha": {
+    "desde": 1901,
+    "fuente": "oficial"
+   },
+   "resumen": "Galardón internacional anual que reconoce descubrimientos y contribuciones notables a la humanidad; se entregó por primera vez en 1901.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Galardón internacional anual que reconoce descubrimientos y contribuciones notables a la humanidad; se entregó por primera vez en 1901. El galardón internacional que se concede cada año a personas o instituciones por investigaciones, descubrimientos o contribuciones notables a la humanidad. Se entregó por primera vez en 1901. Época y lugar: Estocolmo y Oslo, en la Belle Époque.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Premios Nobel",
+      "url": "https://es.wikipedia.org/wiki/Premios_Nobel",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "presbiterianismo",
    "tipo": "hecho",
    "titulo": "El presbiterianismo (desde el siglo XVI)",
@@ -78204,6 +79467,35 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "programa-fulbright-1946",
+   "tipo": "hecho",
+   "titulo": "Programa Fulbright (1946)",
+   "carril": "ciencia-saber",
+   "naturaleza": "organizaciones",
+   "temas": [],
+   "fecha": {
+    "desde": 1946,
+    "fuente": "oficial"
+   },
+   "resumen": "Programa de ayudas educativas patrocinado por el Departamento de Estado de EE. UU., creado en 1946.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Programa de ayudas educativas patrocinado por el Departamento de Estado de EE. UU., creado en 1946. Un programa de ayudas educativas (asociaciones y becas Fulbright) patrocinado por la Oficina de Asuntos Educativos y Culturales del Departamento de Estado de EE. UU., por gobiernos de otros países y por el sector privado. Se creó en 1946. Época y lugar: Washington (EE. UU.), en la posguerra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Programa Fulbright",
+      "url": "https://es.wikipedia.org/wiki/Programa_Fulbright",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "propaganda-fide",
    "tipo": "hecho",
    "titulo": "Propaganda Fide (1622-2022)",
@@ -79175,6 +80467,107 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "real-academia-de-la-historia",
+   "tipo": "hecho",
+   "titulo": "Real Academia de la Historia (1738)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1738,
+    "fuente": "oficial"
+   },
+   "resumen": "Institución madrileña creada en 1738 para estudiar la historia de España en todos sus ramos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución madrileña creada en 1738 para estudiar la historia de España en todos sus ramos. La institución encargada del estudio de la historia de España, antigua y moderna, política, civil, eclesiástica, militar, de las ciencias, letras y artes. Tiene su sede en Madrid y se creó en 1738 bajo Felipe V. Época y lugar: Madrid (España), en el reinado de Felipe V.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Real Academia de la Historia",
+      "url": "https://es.wikipedia.org/wiki/Real_Academia_de_la_Historia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "real-academia-espanola",
+   "tipo": "hecho",
+   "titulo": "Real Academia Española (1713)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1713,
+    "fuente": "oficial"
+   },
+   "resumen": "Institución cultural con sede en Madrid, fundada en 1713, que cuida la lengua española junto con otras 23 academias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Institución cultural con sede en Madrid, fundada en 1713, que cuida la lengua española junto con otras 23 academias. Una institución cultural española con sede en Madrid, fundada en 1713 y aprobada por Felipe V en 1714. Forma, con otras veintitrés academias de la lengua de los países hispanohablantes, la Asociación de Academias de la Lengua Española. Época y lugar: Madrid (España), en el reinado de Felipe V.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Real Academia Española",
+      "url": "https://es.wikipedia.org/wiki/Real_Academia_Espa%C3%B1ola",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "real-colegio-de-espana-bolonia-1364",
+   "tipo": "hecho",
+   "titulo": "Real Colegio de España en Bolonia (1364)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1364,
+    "fuente": "oficial"
+   },
+   "resumen": "Colegio de estudiantes españoles becados en Bolonia, fundado en 1364 (Domus Hispanica).",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Colegio de estudiantes españoles becados en Bolonia, fundado en 1364 (Domus Hispanica). El Real Colegio Mayor de San Clemente de los Españoles, conocido como Real Colegio de España y en su fundación como Domus Hispanica, es un colegio universitario de estudiantes españoles distinguidos que acuden a Bolonia como becarios colegiales. Se fundó en 1364. Época y lugar: Bolonia (Italia), en el siglo XIV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Real Colegio de España",
+      "url": "https://es.wikipedia.org/wiki/Real_Colegio_de_Espa%C3%B1a",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-bolonia",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "real-sociedad-astronomica-1820",
    "tipo": "hecho",
    "titulo": "Se funda la Sociedad Astronómica de Londres, luego Real Sociedad Astronómica (1820)",
@@ -79214,6 +80607,35 @@ window.CRONO = {
      "texto": "Leída solo la introducción: faltan los motivos de su creación, sus primeros trabajos y su relación con la astrología, que en 1820 ya estaba apartada de la astronomía académica. Una sola fuente."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "real-y-pontificia-universidad-de-mexico",
+   "tipo": "hecho",
+   "titulo": "Real y Pontificia Universidad de México (1551)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1551,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad del virreinato de Nueva España creada por real cédula de Carlos V el 21 de septiembre de 1551 e inaugurada en 1553.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad del virreinato de Nueva España creada por real cédula de Carlos V el 21 de septiembre de 1551 e inaugurada en 1553. Una universidad del virreinato de la Nueva España, creada por real cédula del emperador Carlos V, firmada en su nombre por el príncipe Felipe en Toro (Zamora) el 21 de septiembre de 1551 e inaugurada el 25 de enero de 1553. El papado concedió después una bula. Época y lugar: Ciudad de México (Nueva España), a mediados del siglo XVI.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Real y Pontificia Universidad de México",
+      "url": "https://es.wikipedia.org/wiki/Real_y_Pontificia_Universidad_de_M%C3%A9xico",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -80524,6 +81946,40 @@ window.CRONO = {
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
+  },
+  {
+   "id": "reforma-universitaria-cordoba-1918",
+   "tipo": "hecho",
+   "titulo": "Reforma Universitaria de Córdoba (1918)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1918,
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento estudiantil nacido en la Universidad de Córdoba (Argentina) en 1918 para democratizar la universidad.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Movimiento estudiantil nacido en la Universidad de Córdoba (Argentina) en 1918 para democratizar la universidad. Un movimiento de proyección juvenil para democratizar la universidad y darle carácter científico. Empezó con una rebelión estudiantil en la Universidad Nacional de Córdoba (Argentina) entre marzo y octubre de 1918. Época y lugar: Córdoba (Argentina), en la presidencia de Yrigoyen.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reforma Universitaria de 1918",
+      "url": "https://es.wikipedia.org/wiki/Reforma_Universitaria_de_1918",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-nacional-de-cordoba",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "regalismo",
@@ -88330,6 +89786,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Dice que los Russell (duque de Bedford, marqués de Tavistock) dirigen el Tavistock y cofundaron Yale y Skull and Bones, y que Carnegie y Rockefeller eran amigos y rivales.",
      "contradice": []
+    },
+    {
+     "autor": "adrian-super-sapiens",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "25:53–29:51 (voz probable)",
+     "url": null,
+     "resumen": "Lee la calavera de la sociedad como iconografía mistérica de las catacumbas y la liga al culto a Saturno; es interpretación simbólica sin fuente.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -95126,6 +96591,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=L0CdIxr-FZU",
      "resumen": "Dice que Huxley fundó la UNESCO en 1946 y que su manifiesto reclamaba recuperar la eugenesia como primera de las ciencias a la vez que empujaba a aceptar un gobierno mundial.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:05:25–1:05:58 (voz probable)",
+     "url": null,
+     "resumen": "Considera que lo que dictaba la UNESCO era papel mojado hasta la Agenda 2030, a partir de la cual, según él, inculca una agenda dañina a la sociedad.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -96206,6 +97680,378 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "universidad-al-azhar",
+   "tipo": "hecho",
+   "titulo": "Universidad de Al-Azhar (El Cairo)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 970,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "La universidad más antigua de enseñanza islámica, en El Cairo; hoy supervisa una red nacional de escuelas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de enseñanza islámica, en El Cairo; hoy supervisa una red nacional de escuelas. Una universidad pública de El Cairo (Egipto), la más antigua y una de las más prestigiosas en enseñanza islámica; supervisa una red nacional de institutos y escuelas con dos millones de estudiantes. Su origen se sitúa hacia el 970, en época fatimí. Época y lugar: El Cairo (Egipto), en el Califato fatimí.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de al-Azhar",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_al-Azhar",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-al-qarawiyyin",
+   "tipo": "hecho",
+   "titulo": "Universidad de Al-Qarawiyyin (859)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 859,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad islámica y mezquita de Fez (Marruecos), fundada como madrasa en 859 por dos mujeres, entre ellas Fátima al-Fihri.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad islámica y mezquita de Fez (Marruecos), fundada como madrasa en 859 por dos mujeres, entre ellas Fátima al-Fihri. Una universidad islámica y mezquita de Fez (Marruecos), fundada como madrasa de Qarawiyyin en el año 859, durante la dinastía idrisí, por dos mujeres marroquíes, una de ellas Fátima al-Fihri. Época y lugar: Fez (Marruecos), bajo la dinastía idrisí.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Qarawiyyin",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Qarawiyyin",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-brown",
+   "tipo": "hecho",
+   "titulo": "Universidad Brown (1764)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1764,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de Providence (Rhode Island), de la Ivy League, fundada en 1764.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de Providence (Rhode Island), de la Ivy League, fundada en 1764. Una universidad privada estadounidense de Providence (Rhode Island), de la Ivy League; es la séptima institución de educación superior más antigua de EE. UU. y se fundó en 1764. Época y lugar: Providence (EE. UU.), en la época colonial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Brown",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Brown",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-cornell",
+   "tipo": "hecho",
+   "titulo": "Universidad Cornell (1865)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1865,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de la Ivy League en Ithaca (Nueva York), cofundada en 1865 por Ezra Cornell y Andrew D. White.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de la Ivy League en Ithaca (Nueva York), cofundada en 1865 por Ezra Cornell y Andrew D. White. Una universidad privada de investigación de la Ivy League, en Ithaca (Nueva York), cofundada en 1865 por el filántropo Ezra Cornell y el historiador y educador Andrew Dickson White. Época y lugar: Ithaca (EE. UU.), tras la Guerra Civil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Cornell",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Cornell",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-alcala-de-henares",
+   "tipo": "hecho",
+   "titulo": "Universidad de Alcalá o Complutense (1499-1836)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1499,
+    "fuente": "oficial",
+    "hasta": 1836
+   },
+   "resumen": "Universidad fundada por el cardenal Cisneros en Alcalá de Henares en 1499 y trasladada a Madrid en 1836; fue el gran centro académico de los siglos XVI y XVII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad fundada por el cardenal Cisneros en Alcalá de Henares en 1499 y trasladada a Madrid en 1836; fue el gran centro académico de los siglos XVI y XVII. La universidad que existió en Alcalá de Henares desde su fundación por el cardenal Cisneros en 1499 hasta su traslado a Madrid en 1836; también se la llama Complutense o Cisneriana. Durante los siglos XVI y XVII fue un gran centro de excelencia académica. Época y lugar: Alcalá de Henares (España), de los Reyes Católicos a la época liberal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Alcalá (histórica)",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Alcal%C3%A1_(hist%C3%B3rica)",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-salamanca-1218",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-barcelona",
+   "tipo": "hecho",
+   "titulo": "Universidad de Barcelona (1450)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1450,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública de Barcelona, fundada en 1450, con campus en la ciudad y su entorno.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública de Barcelona, fundada en 1450, con campus en la ciudad y su entorno. Una universidad pública española con sede en Barcelona, con facultades repartidas por la ciudad y alrededores (Universitat, Raval, Diagonal, Bellvitge, Mundet, Sants…). Se funda en 1450 como Estudio General. Época y lugar: Barcelona (Corona de Aragón), en el siglo XV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Barcelona",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Barcelona",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-bolonia",
+   "tipo": "hecho",
+   "titulo": "Universidad de Bolonia (1088)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1088,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "La universidad más antigua de Europa, en Bolonia (Italia); se data por tradición en 1088, nacida del estudio del derecho.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de Europa, en Bolonia (Italia); se data por tradición en 1088, nacida del estudio del derecho. Una universidad pública italiana en Bolonia, considerada la más antigua de Europa. Su origen se fecha por tradición en 1088, alrededor del estudio del derecho, y en ella los estudiantes se organizaban en gremios que contrataban a los maestros. Época y lugar: Bolonia (Italia), en la plena Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Bolonia",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Bolonia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-padua",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-cambridge",
+   "tipo": "hecho",
+   "titulo": "Universidad de Cambridge (1209)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1209,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad inglesa fundada en 1209 por profesores que dejaron Oxford; Enrique III le dio carta real en 1231.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad inglesa fundada en 1209 por profesores que dejaron Oxford; Enrique III le dio carta real en 1231. Una universidad pública inglesa en Cambridge, fundada en 1209 como asociación de eruditos que dejaron Oxford tras una disputa con los vecinos. El rey Enrique III le otorgó carta real en 1231. Es la segunda universidad más antigua del mundo anglosajón. Época y lugar: Cambridge (Inglaterra), en el siglo XIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Cambridge",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Cambridge",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-oxford",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-chicago",
+   "tipo": "hecho",
+   "titulo": "Universidad de Chicago (1890)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1890,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de Chicago fundada en 1890 por John D. Rockefeller.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de Chicago fundada en 1890 por John D. Rockefeller. Una universidad privada de Chicago (Illinois) fundada en 1890 por John D. Rockefeller, con campus en el barrio de Hyde Park y más de un centenar de premios Nobel entre sus alumnos y académicos. Época y lugar: Chicago (EE. UU.), en la Edad Dorada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Chicago",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Chicago",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-coimbra",
+   "tipo": "hecho",
+   "titulo": "Universidad de Coímbra (1290)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1290,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad portuguesa fundada en 1290; su campus histórico es Patrimonio de la Humanidad de la Unesco desde 2013.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad portuguesa fundada en 1290; su campus histórico es Patrimonio de la Humanidad de la Unesco desde 2013. Una institución portuguesa de enseñanza superior en Coímbra, fundada en 1290 (nació en Lisboa y se asentó en Coímbra después). En 2013 la Unesco declaró Patrimonio de la Humanidad su campus histórico. Época y lugar: Coímbra (Portugal), a finales del siglo XIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Coímbra",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Co%C3%ADmbra",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-columbia",
+   "tipo": "hecho",
+   "titulo": "Universidad de Columbia (1754)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1754,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de Nueva York fundada en 1754; la más antigua del estado y una de los nueve colegios coloniales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de Nueva York fundada en 1754; la más antigua del estado y una de los nueve colegios coloniales. Una universidad privada de la Ivy League en Alto Manhattan (Nueva York), fundada en 1754: la institución de educación superior más antigua del estado de Nueva York, la quinta de EE. UU. y uno de los nueve colegios coloniales anteriores a la Revolución. Época y lugar: Nueva York (EE. UU.), en la época colonial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Columbia",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Columbia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-copenhague",
+   "tipo": "hecho",
+   "titulo": "Universidad de Copenhague (1479)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1479,
+    "fuente": "oficial"
+   },
+   "resumen": "El centro educativo y de investigación más antiguo y grande de Copenhague, fundado en 1479.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: El centro educativo y de investigación más antiguo y grande de Copenhague, fundado en 1479. La institución educativa y de investigación más antigua y grande de Copenhague (Dinamarca), con unos 37 000 estudiantes y más de 9 000 empleados repartidos en varios campus. Se funda en 1479. Época y lugar: Copenhague (Dinamarca), a finales del siglo XV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Copenhague",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Copenhague",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "universidad-de-deusto-1886",
    "tipo": "hecho",
    "titulo": "Universidad de Deusto (1886)",
@@ -96243,6 +98089,274 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "universidad-de-ginebra",
+   "tipo": "hecho",
+   "titulo": "Universidad de Ginebra (1559)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1559,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad de Ginebra (Suiza), con origen en la Academia fundada por Calvino en 1559.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad de Ginebra (Suiza), con origen en la Academia fundada por Calvino en 1559. La universidad de Ginebra, en Suiza. Su origen se remonta a la Academia que fundó Calvino en 1559. Época y lugar: Ginebra (Suiza), en plena Reforma.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Ginebra",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Ginebra",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-gotinga",
+   "tipo": "hecho",
+   "titulo": "Universidad de Gotinga (1734-1737)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1734,
+    "fuente": "oficial",
+    "hasta": 1737
+   },
+   "resumen": "Universidad fundada en 1734 por Jorge II de Hannover y abierta a los estudiantes en 1737; pronto destacó en las ciencias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad fundada en 1734 por Jorge II de Hannover y abierta a los estudiantes en 1737; pronto destacó en las ciencias. Una universidad alemana fundada en 1734 por Jorge II, príncipe elector de Hannover y rey de Gran Bretaña, que abrió a los estudiantes en 1737. Pronto ocupó un puesto destacado en las ciencias; en 1823 tenía 1.547 estudiantes. Empezó con cuatro facultades. Época y lugar: Gotinga (Hannover), en la Ilustración.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Gotinga",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Gotinga",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-heidelberg",
+   "tipo": "hecho",
+   "titulo": "Universidad de Heidelberg (1386)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1386,
+    "fuente": "oficial"
+   },
+   "resumen": "La universidad más antigua de Alemania, fundada en 1386 en Heidelberg.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de Alemania, fundada en 1386 en Heidelberg. La Universidad Ruperto Carola de Heidelberg, la más antigua de las alemanas, creada en 1386 en la ciudad de Heidelberg (Baden-Wurtemberg). Época y lugar: Heidelberg (Alemania), a finales de la Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Heidelberg",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Heidelberg",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-jena",
+   "tipo": "hecho",
+   "titulo": "Universidad Friedrich Schiller de Jena (1558)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1558,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad alemana de Jena, fundada en 1558 y entre las diez más antiguas del país.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad alemana de Jena, fundada en 1558 y entre las diez más antiguas del país. La Universidad Friedrich Schiller de Jena (Turingia) se fundó en 1558 y es una de las diez más antiguas de Alemania; en 1934 se renombró en honor del escritor Friedrich Schiller, que había sido profesor allí. Época y lugar: Jena (Turingia), a mediados del siglo XVI.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Jena",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Jena",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-leiden",
+   "tipo": "hecho",
+   "titulo": "Universidad de Leiden (1575)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1575,
+    "fuente": "oficial"
+   },
+   "resumen": "La universidad más antigua de los Países Bajos, ciudad universitaria desde el 8 de febrero de 1575.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de los Países Bajos, ciudad universitaria desde el 8 de febrero de 1575. La universidad más antigua de los Países Bajos, situada en Leiden, que es ciudad universitaria desde el 8 de febrero de 1575. Época y lugar: Leiden (Países Bajos), en plena guerra de los Ochenta Años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Leiden",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Leiden",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-leipzig",
+   "tipo": "hecho",
+   "titulo": "Universidad de Leipzig (1409)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1409,
+    "fuente": "oficial"
+   },
+   "resumen": "La segunda universidad más antigua de Alemania, en Leipzig (Sajonia), fundada en 1409.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La segunda universidad más antigua de Alemania, en Leipzig (Sajonia), fundada en 1409. La universidad de Leipzig, en el Estado Libre de Sajonia, es la segunda más antigua de Alemania; se fundó en 1409. Época y lugar: Leipzig (Sajonia), a comienzos del siglo XV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Leipzig",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Leipzig",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-moscu",
+   "tipo": "hecho",
+   "titulo": "Universidad Estatal de Moscú (1755)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1755,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública de investigación de Moscú, fundada en 1755.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública de investigación de Moscú, fundada en 1755. Una universidad pública de investigación de Moscú (Rusia), fundada en 1755 a impulso de Lomonosov. Época y lugar: Moscú (Rusia), bajo la emperatriz Isabel.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Estatal de Moscú",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Estatal_de_Mosc%C3%BA",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-notre-dame",
+   "tipo": "hecho",
+   "titulo": "Universidad de Notre Dame (1842)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1842,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada católica de Indiana, fundada en 1842 por Edward Sorin.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada católica de Indiana, fundada en 1842 por Edward Sorin. Una universidad privada y católica, afiliada a la Congregación de Santa Cruz, situada en Notre Dame (Indiana); la fundó en 1842 Edward Sorin, CSC, y su campus principal ocupa 5,1 km². Época y lugar: Notre Dame (EE. UU.), a mediados del siglo XIX.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Notre Dame",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Notre_Dame",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-oxford",
+   "tipo": "hecho",
+   "titulo": "Universidad de Oxford (1096)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1096,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "La universidad más antigua del mundo anglosajón; hay constancia de enseñanza en Oxford ya en 1096 y creció desde 1167, cuando Enrique II vetó a los estudiantes ingleses ir a París.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua del mundo anglosajón; hay constancia de enseñanza en Oxford ya en 1096 y creció desde 1167, cuando Enrique II vetó a los estudiantes ingleses ir a París. Una universidad pública de investigación en Oxford (Inglaterra). No se conoce la fecha exacta de su fundación, pero hay pruebas de enseñanza en 1096, lo que la hace la segunda más antigua de Europa en funcionamiento continuo y la primera del mundo anglosajón. Creció desde 1167, cuando Enrique II prohibió a los estudiantes ingleses acudir a la Universidad de París, y en 1209 una disputa con los vecinos llevó a algunos profesores a Cambridge. Época y lugar: Oxford (Inglaterra), en la plena Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Oxford",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Oxford",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-cambridge",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "universidad-de-padua",
    "tipo": "hecho",
    "titulo": "Universidad de Padua",
@@ -96264,6 +98378,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3417s",
      "resumen": "Estaba controlada por la nobleza negra veneciana y fue el germen de todo el modelo.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "17:02–18:08",
+     "url": null,
+     "resumen": "Dice que en Padua se formaron los venecianos que forjaron el imperio actual y que allí detecta un giro hacia el materialismo y lo empírico, tras el cual se perdió la dimensión espiritual; reconoce que le falta información.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -96292,6 +98415,128 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-paris",
+   "tipo": "hecho",
+   "titulo": "Universidad de París (Sorbona)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1150,
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Una de las universidades medievales más antiguas e importantes de Europa, surgida a mediados del siglo XII junto a Notre Dame; de ahí viene el nombre de Sorbona.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Una de las universidades medievales más antiguas e importantes de Europa, surgida a mediados del siglo XII junto a Notre Dame; de ahí viene el nombre de Sorbona. Una de las universidades medievales más antiguas e importantes de Europa. Surgió a mediados del siglo XII en la tradición de las escuelas catedralicias, junto a la catedral de Notre Dame; el nombre de Sorbona viene de Robert de Sorbon, canónigo y teólogo. Se centró en la teología y las artes, con maestros pagados por la Iglesia. Época y lugar: París (Francia), en la plena Edad Media.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de París",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Par%C3%ADs",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-padua",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-pensilvania",
+   "tipo": "hecho",
+   "titulo": "Universidad de Pensilvania (1740)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1740,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de Filadelfia fundada en 1740 por Benjamin Franklin; miembro de la Ivy League.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de Filadelfia fundada en 1740 por Benjamin Franklin; miembro de la Ivy League. Una universidad privada de Filadelfia (Pensilvania), conocida como Penn, fundada en 1740 por Benjamin Franklin y una de las ocho de la Ivy League. Época y lugar: Filadelfia (EE. UU.), en la época colonial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Pensilvania",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Pensilvania",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-praga",
+   "tipo": "hecho",
+   "titulo": "Universidad Carolina de Praga (1348)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1348,
+    "fuente": "oficial"
+   },
+   "resumen": "La universidad más antigua de Europa Central y Oriental, fundada en Praga en 1348.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de Europa Central y Oriental, fundada en Praga en 1348. La Universidad Carolina, fundada en 1348 en Praga (Bohemia, hoy República Checa), es la universidad más antigua de Europa Central y del Este y una de las más prestigiosas de la zona. Época y lugar: Praga (Bohemia), en el siglo XIV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Carolina",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Carolina",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-princeton",
+   "tipo": "hecho",
+   "titulo": "Universidad de Princeton (1746)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1746,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad de la Ivy League fundada en 1746 como College of New Jersey; se trasladó a Princeton en 1756.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad de la Ivy League fundada en 1746 como College of New Jersey; se trasladó a Princeton en 1756. Una universidad privada de investigación de la Ivy League. Se fundó en 1746 con el nombre de College of New Jersey, primero en Elizabeth; en 1756 se trasladó a Princeton y más tarde cambió oficialmente su nombre. Época y lugar: Princeton (EE. UU.), en la época colonial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Princeton",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Princeton",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -96342,6 +98587,315 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "universidad-de-san-marcos",
+   "tipo": "hecho",
+   "titulo": "Universidad Nacional Mayor de San Marcos (1551)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1551,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública de Lima, la primera establecida en la América continental, fundada por real provisión en 1551.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública de Lima, la primera establecida en la América continental, fundada por real provisión en 1551. Una universidad pública de investigación de Lima (Perú); es la primera establecida en la América continental, la primera fundada oficialmente por real provisión y autorizada por real cédula en América, y la de mayor tiempo en funcionamiento continuo. Época y lugar: Lima (Virreinato del Perú), a mediados del siglo XVI.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Nacional Mayor de San Marcos",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Nacional_Mayor_de_San_Marcos",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-santo-domingo",
+   "tipo": "hecho",
+   "titulo": "Universidad Autónoma de Santo Domingo (1538)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1538,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública dominicana, la primera fundada en América, por bula de Paulo III del 28 de octubre de 1538.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública dominicana, la primera fundada en América, por bula de Paulo III del 28 de octubre de 1538. Una universidad pública de la República Dominicana que, históricamente, es la primera fundada en América: se estableció mediante la bula del papa Paulo III del 28 de octubre de 1538. Época y lugar: Santo Domingo (La Española), en los primeros años de la colonia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Autónoma de Santo Domingo",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Aut%C3%B3noma_de_Santo_Domingo",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-sevilla",
+   "tipo": "hecho",
+   "titulo": "Universidad de Sevilla (1505)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1505,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública andaluza con sede en Sevilla, fundada en 1505.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública andaluza con sede en Sevilla, fundada en 1505. Una universidad pública con sede en Sevilla (Andalucía), una de las dos públicas de la ciudad junto con la Pablo de Olavide. Se funda en 1505 como Colegio de Santa María de Jesús. Época y lugar: Sevilla (Corona de Castilla), a comienzos del siglo XVI.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Sevilla",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Sevilla",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-stanford",
+   "tipo": "hecho",
+   "titulo": "Universidad Stanford (1885)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1885,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad privada de California fundada en 1885, vinculada a Silicon Valley.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad privada de California fundada en 1885, vinculada a Silicon Valley. La Universidad Leland Stanford Junior, privada, ubicada en Stanford (California) a unos 56 km al sureste de San Francisco. Se fundó en 1885, es célebre por su enseñanza y su cercanía a Silicon Valley, y se considera una de las diez mejores del mundo. Época y lugar: Stanford (EE. UU.), en la Edad Dorada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Stanford",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Stanford",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-tokio",
+   "tipo": "hecho",
+   "titulo": "Universidad de Tokio (1877)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1877,
+    "fuente": "oficial"
+   },
+   "resumen": "La universidad más prestigiosa de Japón, fundada en 1877; entre 1886 y 1947 se llamó Universidad Imperial de Tokio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más prestigiosa de Japón, fundada en 1877; entre 1886 y 1947 se llamó Universidad Imperial de Tokio. Una universidad japonesa, generalmente considerada la más prestigiosa del país y una de las más prestigiosas del mundo. Entre 1886 y 1947 su nombre oficial fue Universidad Imperial de Tokio; se fundó en 1877. Época y lugar: Tokio (Japón), en la era Meiji.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Tokio",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Tokio",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-tubinga",
+   "tipo": "hecho",
+   "titulo": "Universidad de Tubinga (1477)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1477,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública alemana, una de las más antiguas del país, fundada en 1477.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública alemana, una de las más antiguas del país, fundada en 1477. Una universidad pública de Tubinga, una de las más antiguas de Alemania, con reconocimiento internacional en medicina, ciencias naturales y humanidades; fue fundada en 1477. Época y lugar: Tubinga (Alemania), a finales del siglo XV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Tubinga",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Tubinga",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-upsala",
+   "tipo": "hecho",
+   "titulo": "Universidad de Upsala (1477)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1477,
+    "fuente": "oficial"
+   },
+   "resumen": "La universidad más antigua de Escandinavia, fundada en 1477 en Upsala (Suecia).",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de Escandinavia, fundada en 1477 en Upsala (Suecia). Una universidad de Upsala (Suecia), la casa de estudios más antigua de Escandinavia, fundada en 1477 y constantemente clasificada entre las mejores de Europa septentrional. Época y lugar: Upsala (Suecia), a finales del siglo XV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Upsala",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Upsala",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-valencia",
+   "tipo": "hecho",
+   "titulo": "Universidad de Valencia (1499)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1499,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública fundada en 1499 como Estudi General, una de las más antiguas de España.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública fundada en 1499 como Estudi General, una de las más antiguas de España. Una universidad pública, orientada a la docencia y la investigación en casi todos los ámbitos del saber, fundada en 1499 con el nombre de Estudi General; es una de las más antiguas de España. Época y lugar: Valencia (Corona de Aragón), en el reinado de los Reyes Católicos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Valencia",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Valencia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-valladolid",
+   "tipo": "hecho",
+   "titulo": "Universidad de Valladolid (1241)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1241,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública española fundada en 1241, la tercera más antigua de España según su propia historia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública española fundada en 1241, la tercera más antigua de España según su propia historia. Una universidad pública española situada en Valladolid, fundada en 1241, lo que la hace la tercera más antigua de España tras el Studium Generale de Palencia y la Universidad de Salamanca, aunque ella misma se proclama la más antigua. Época y lugar: Valladolid (Castilla), en el siglo XIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Valladolid",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Valladolid",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-salamanca-1218",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-de-viena",
+   "tipo": "hecho",
+   "titulo": "Universidad de Viena (1365)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1365,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad austriaca fundada en 1365 por Rodolfo IV; la segunda más antigua del Sacro Imperio germánico tras Praga.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad austriaca fundada en 1365 por Rodolfo IV; la segunda más antigua del Sacro Imperio germánico tras Praga. Una universidad pública austriaca fundada en 1365 por Rodolfo IV, la segunda más antigua de las fundadas en el Sacro Imperio Romano Germánico, después de la de Praga. Hoy es la mayor de Austria y del área germanoparlante. Época y lugar: Viena (Austria), en el siglo XIV.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Viena",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Viena",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "universidad-de-praga",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "universidad-fordham-1841",
    "tipo": "hecho",
    "titulo": "Universidad Fordham (1841)",
@@ -96353,9 +98907,19 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Universidad jesuita de Nueva York, fundada en 1841 como St. John's College.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "36:27–37:46 (voz probable)",
+     "url": null,
+     "resumen": "La cita junto con Georgetown como cantera de políticos y ejecutivos; dice que de ella viene Donald Trump.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
-    "resumen": "Qué es: una universidad jesuita de Nueva York, fundada en 1841 como St. John's College. La Universidad Fordham es una universidad de investigación jesuita de Nueva York, fundada en 1841 como St. John's College por el obispo coadjutor John Hughes y puesta poco después al cuidado de la Compañía de Jesús. Es la universidad católica y jesuita más antigua del noreste de Estados Unidos. Desde 1969 la gobierna una junta laica independiente de la Iglesia, aunque todos sus presidentes entre 1846 y 2022 fueron sacerdotes jesuitas. Época y lugar: Nueva York (Estados Unidos), a mediados del siglo XIX (1841).",
+    "resumen": "Qué es: una universidad jesuita de Nueva York, fundada en 1841 como St. John's College. La Universidad Fordham es una universidad de investigación jesuita de Nueva York, fundada en 1841 como St. John's College por el obispo coadjutor John Hughes y puesta poco después al cuidado de la Compañía de Jesús. Es la universidad católica y jesuita más antigua del noreste de Estados Unidos. Desde 1969 la gobierna una junta laica independiente de la Iglesia, aunque todos sus presidentes entre 1846 y 2022 fueron sacerdotes jesuitas. Época y lugar: Nueva York (Estados Unidos), a mediados del siglo XIX (1841). Donald Trump cursó dos años en Fordham (1964-1966) antes de pasar a la Wharton School, donde se graduó en 1968.",
     "fuentes": [
      {
       "titulo": "Wikipedia (en): Fordham University",
@@ -96366,6 +98930,16 @@ window.CRONO = {
       "titulo": "«Fordham: A Story of Transformation», Fordham University",
       "url": "https://www.fordham.edu/commencement/events/university-commencement/fordham-a-story-of-transformation/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "The Chronicle of Higher Education: Trump, The College Years",
+      "url": "https://www.chronicle.com/article/Trump-The-College-Years/237013",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Fortune: No one knows what Donald Trump did at Wharton",
+      "url": "https://fortune.com/2015/08/14/donald-trump-wharton/",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -96378,6 +98952,44 @@ window.CRONO = {
     {
      "id": "georgetown-universidad",
      "nota": "Otra universidad jesuita estadounidense."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-gregoriana",
+   "tipo": "hecho",
+   "titulo": "Pontificia Universidad Gregoriana (1551)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1551,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad eclesiástica de Roma, continuadora del Colegio Romano que fundó Ignacio de Loyola en 1551; confiada a los jesuitas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad eclesiástica de Roma, continuadora del Colegio Romano que fundó Ignacio de Loyola en 1551; confiada a los jesuitas. La Pontificia Universidad Gregoriana, heredera y continuadora del Colegio Romano fundado por Ignacio de Loyola, es una universidad eclesiástica confiada a la Compañía de Jesús y basada en el espíritu ignaciano. Época y lugar: Roma (Estados Pontificios), en la Contrarreforma.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pontificia Universidad Gregoriana",
+      "url": "https://es.wikipedia.org/wiki/Pontificia_Universidad_Gregoriana",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Institución relacionada."
+    },
+    {
+     "id": "ratio-studiorum-1599",
+     "nota": "Institución relacionada."
     }
    ],
    "estado": "aprobado",
@@ -96424,6 +99036,40 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "universidad-humboldt-berlin",
+   "tipo": "hecho",
+   "titulo": "Universidad Humboldt de Berlín (1810)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1810,
+    "fuente": "oficial"
+   },
+   "resumen": "La universidad más antigua de Berlín, fundada en 1810 y modelo de otras universidades europeas y occidentales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de Berlín, fundada en 1810 y modelo de otras universidades europeas y occidentales. La Universidad Humboldt de Berlín es la más antigua de esta ciudad alemana; se fundó en 1810 y ha servido de modelo a otras universidades europeas y occidentales. Época y lugar: Berlín (Prusia), en las reformas posnapoleónicas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Humboldt de Berlín",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Humboldt_de_Berl%C3%ADn",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "escuela-prusiana",
+     "nota": "Institución relacionada."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "universidad-johns-hopkins-1876",
    "tipo": "hecho",
    "titulo": "Universidad Johns Hopkins (1876)",
@@ -96453,6 +99099,64 @@ window.CRONO = {
      "nota": "Otra universidad privada de investigación de Estados Unidos."
     }
    ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-la-sapienza",
+   "tipo": "hecho",
+   "titulo": "Universidad de Roma La Sapienza (1303)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1303,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad pública de Roma fundada en 1303, una de las más antiguas de Italia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: Universidad pública de Roma fundada en 1303, una de las más antiguas de Italia. Una universidad pública italiana situada en Roma, fundada en 1303 y una de las instituciones universitarias más antiguas de Italia. Época y lugar: Roma (Italia), en el pontificado de Bonifacio VIII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad de Roma La Sapienza",
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Roma_La_Sapienza",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-nacional-de-cordoba",
+   "tipo": "hecho",
+   "titulo": "Universidad Nacional de Córdoba (1613)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1613,
+    "fuente": "oficial"
+   },
+   "resumen": "La universidad más antigua de Argentina, fundada el 19 de junio de 1613 y conocida como «La Docta».",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: La universidad más antigua de Argentina, fundada el 19 de junio de 1613 y conocida como «La Docta». Una universidad pública de Argentina, con sede en Córdoba, fundada el 19 de junio de 1613: la más antigua del país y una de las primeras de América Latina. Su enseñanza es libre, gratuita y laica. Época y lugar: Córdoba (Virreinato del Perú), a comienzos del siglo XVII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Nacional de Córdoba",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Nacional_de_C%C3%B3rdoba",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
    "vista": "ciencia"
@@ -96627,6 +99331,60 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "universidades-centros-de-control",
+   "tipo": "hecho",
+   "titulo": "Las universidades como centros de control del conocimiento",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": null,
+   "resumen": "Las universidades nacieron en la Europa medieval (Bolonia, París, Padua, Salamanca) como corporaciones de maestros y alumnos con licencia de la Iglesia y de los reyes, y hoy son sistemas públicos o privados de enseñanza e investigación; que sirvan para controlar el conocimiento es una tesis, no un hecho establecido.",
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "16:06–16:52",
+     "url": null,
+     "resumen": "Afirma que las universidades no son centros de expansión del conocimiento sino de control: en la baja Edad Media la Iglesia adaptaba el saber a sus doctrinas y hoy solo forman técnicos de mantenimiento del sistema, con adoctrinamiento en vez de conocimiento.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: la universidad medieval es una asociación de maestros o de estudiantes que obtiene reconocimiento de papas y reyes. Bolonia (hacia 1088) nació del estudio del derecho, con estudiantes que contrataban a los maestros; París, de la teología y las artes, con maestros pagados por la Iglesia, y su corporación se llamó «universitas» hacia 1221; Gregorio IX le dio la bula Parens scientiarum en 1231. La fecha de fundación de cada una se discute. La versión oficial no sostiene que su fin sea controlar el conocimiento; el control de la Iglesia y del Estado sobre su financiación y sus planes de estudio es un hecho histórico, la intención de control es valoración de Guerra.",
+    "fuentes": [
+     {
+      "titulo": "Medieval university (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Medieval_university",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Encyclopedia.com: University, overview",
+      "url": "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/university-overview",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "universidad-de-padua",
+     "nota": "Guerra sitúa en Padua el giro al materialismo."
+    },
+    {
+     "id": "educacion-jesuita-lideres-eeuu",
+     "nota": "Misma tesis aplicada a las universidades jesuitas de EE. UU."
+    },
+    {
+     "id": "escuela-prusiana",
+     "nota": "Crítica al modelo educativo prusiano en el mismo vídeo."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "upu-1874",
@@ -117610,10 +120368,19 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Tesis del autor (remite a otros vídeos de su canal): la Compañía sirvió a la nobleza negra veneciana desde que los Contarini lograron presentar el proyecto de Loyola ante el papa; los Borgia, aragoneses, lo financiaron.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "37:55–38:20 (voz probable)",
+     "url": null,
+     "resumen": "Le atribuye la frase de que, con un niño durante seis años, sería «uno de los nuestros», y la presenta como lema para forjar alumnos para el sistema que quieren.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Ignacio de Loyola (Loyola, Azpeitia, 1491 – Roma, 31-7-1556) fue herido en el sitio de Pamplona en 1521 y se dedicó después a la vida religiosa. Redactó los «Ejercicios espirituales», fundó con sus compañeros la Compañía de Jesús (1534), aprobada por Pablo III en 1540, y fue su primer general. Fue canonizado en 1622.",
+    "resumen": "Ignacio de Loyola (Loyola, Azpeitia, 1491 – Roma, 31-7-1556) fue herido en el sitio de Pamplona en 1521 y se dedicó después a la vida religiosa. Redactó los «Ejercicios espirituales», fundó con sus compañeros la Compañía de Jesús (1534), aprobada por Pablo III en 1540, y fue su primer general. Fue canonizado en 1622. La frase «dame al niño los primeros siete años y te daré al hombre» se atribuye a Loyola o a los jesuitas, pero no se ha hallado fuente primaria: America Magazine afirma que no la dijo y Wikiquote la da como atribución dudosa.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Ignacio de Loyola",
@@ -117623,6 +120390,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Ignatius of Loyola",
       "url": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "America Magazine: «Set the world on fire»: Sorry, St. Ignatius never said it (and other famous Jesuit quotes)",
+      "url": "https://www.americamagazine.org/faith/2017/04/06/set-world-fire-sorry-st-ignatius-never-said-or-these-other-famous-jesuit-quotes",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikiquote: Ignatius of Loyola",
+      "url": "https://en.wikiquote.org/wiki/Ignatius_of_Loyola",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -117658,6 +120435,14 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Fue soldado antes de religioso y la correspondencia con sus súbditos era parte de su gobierno. El control veneciano no aparece en lo leído."
+    }
+   ],
+   "citas": [
+    {
+     "resumen": "Con un niño durante seis años (suele decirse siete), sería «uno de los nuestros».",
+     "atribuida_a": "Ignacio de Loyola (o los jesuitas)",
+     "verificacion": "dudosa",
+     "fuente": "America Magazine (2017) niega que Loyola la dijera; Wikiquote la da como atribución dudosa; sin fuente primaria. Dicha por Guerra en 38:05."
     }
    ],
    "naturaleza": "logias",
@@ -122788,6 +125573,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Conclusión del autor: Mariana fue pieza fundamental, lo supiera o no, de un juego de los jesuitas para desplazar a reyes dependientes del papado en favor de la nobleza negra veneciana.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "universidades-y-poder-saliendo-caverna",
+     "ubicacion": "1:18:07–1:20:34",
+     "url": null,
+     "resumen": "Sostiene, como sospecha propia, que un jesuita no se opone de verdad a su orden: el choque de Mariana habría sido interesado, para minar a los reinos católicos y dar paso a repúblicas de modelo veneciano; cuenta que en la Revolución Francesa la llamaban «la mariana».",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
