@@ -2760,6 +2760,18 @@ window.CRONO = {
       "jorge-guerra",
       "julio-saliendo-de-la-caverna"
      ]
+    },
+    {
+     "id": "del-castillo-banca-central-saliendo-caverna",
+     "titulo": "La historia de la banca central, con José Ignacio del Castillo (Saliendo de la Caverna) [título provisional]",
+     "tipo": "video",
+     "duracion": "1 h 38 min",
+     "referencia": "Vídeo del canal «Saliendo de la Caverna» (presentador: Pit). Título real, enlace y fecha de estreno sin registrar. Transcripción pegada por SMiguel1 el 18-12-2026 y guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "jose-ignacio-del-castillo"
+     ],
+     "resumen": "Según Del Castillo, el Banco de Inglaterra (1694) es el modelo de banca central: une deuda pública, emisión de billetes y mercado de bonos y da al Estado un poder de financiación que sostiene el imperio; el de Ámsterdam es su antecedente. La Reserva Federal centraliza reservas y crédito tras la reunión de Jekyll Island. Repasa patrón oro, 1933, Bretton Woods, 1971, inflación monetaria y del crédito, 1929 y 2008, la agenda de los banqueros centrales, China y la inteligencia artificial y las monedas digitales."
     }
    ]
   },
@@ -2804,6 +2816,24 @@ window.CRONO = {
       "jorge-guerra",
       "pit-saliendo-de-la-caverna"
      ]
+    }
+   ]
+  },
+  {
+   "id": "jose-ignacio-del-castillo",
+   "nombre": "José Ignacio del Castillo",
+   "obras": [
+    {
+     "id": "del-castillo-banca-central-saliendo-caverna",
+     "titulo": "La historia de la banca central, con José Ignacio del Castillo (Saliendo de la Caverna) [título provisional]",
+     "tipo": "video",
+     "duracion": "1 h 38 min",
+     "referencia": "Vídeo del canal «Saliendo de la Caverna» (presentador: Pit). Título real, enlace y fecha de estreno sin registrar. Transcripción pegada por SMiguel1 el 18-12-2026 y guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "pit-saliendo-de-la-caverna"
+     ],
+     "resumen": "Según Del Castillo, el Banco de Inglaterra (1694) es el modelo de banca central: une deuda pública, emisión de billetes y mercado de bonos y da al Estado un poder de financiación que sostiene el imperio; el de Ámsterdam es su antecedente. La Reserva Federal centraliza reservas y crédito tras la reunión de Jekyll Island. Repasa patrón oro, 1933, Bretton Woods, 1971, inflación monetaria y del crédito, 1929 y 2008, la agenda de los banqueros centrales, China y la inteligencia artificial y las monedas digitales."
     }
    ]
   }
@@ -5506,6 +5536,44 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "alphago-2016",
+   "tipo": "hecho",
+   "titulo": "AlphaGo vence a Lee Sedol (2016)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 2016,
+    "fuente": "oficial"
+   },
+   "resumen": "El programa de DeepMind venció al campeón de go Lee Sedol en una serie de cinco partidas en Seúl.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "1:16:45",
+     "url": null,
+     "resumen": "Sostiene que aquella victoria llevó al Partido Comunista chino a poner la inteligencia artificial como prioridad número uno.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: serie de cinco partidas en Seúl (Corea del Sur), en marzo de 2016, en la que AlphaGo venció a Lee Sedol; se emitió también en chino. La relación con las prioridades del Gobierno chino es la tesis del autor, sin apoyo en la fuente consultada; la partida no se jugó en China.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): AlphaGo versus Lee Sedol",
+      "url": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "amazonas-escolta-zarinas-1602",
    "tipo": "hecho",
    "titulo": "Escolta de mujeres a caballo del zar Borís (1602)",
@@ -7624,6 +7692,50 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "asignados-1790",
+   "tipo": "hecho",
+   "titulo": "Los asignados de la Revolución Francesa (1790-1796)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1790,
+    "hasta": 1796,
+    "fuente": "oficial"
+   },
+   "resumen": "Papel moneda de la Revolución Francesa respaldado en los bienes confiscados a la Iglesia, que acabó en hiperinflación.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "21:59",
+     "url": null,
+     "resumen": "Los menciona como el segundo intento francés de papel moneda, respaldado en las tierras confiscadas a la Iglesia.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: papel moneda creado el 1 de abril de 1790 por la Asamblea Nacional, respaldado en los bienes confiscados al clero. Las emisiones se multiplicaron, hubo hiperinflación desde 1792 y el Directorio lo abolió el 19 de febrero de 1796.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asignado",
+      "url": "https://es.wikipedia.org/wiki/Asignado",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-francesa-1789",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "economia"
+  },
+  {
    "id": "asociacion-britanica-avance-ciencia-1831",
    "tipo": "hecho",
    "titulo": "Se funda la Asociación Británica para el Avance de la Ciencia (1831)",
@@ -9484,6 +9596,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3291s",
      "resumen": "El autor lo pone entre las influencias de la economía veneciana: el Banco de Ámsterdam sería un clon del Banco de Rialto.",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "6:12",
+     "url": null,
+     "resumen": "Lo ve como antecedente de los bancos centrales: unificaba pagos de una ciudad mercantil y en principio solo emitía contra metal; aún no financiaba al Estado como el inglés.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -9748,9 +9869,19 @@ window.CRONO = {
     "texto": "1782"
    },
    "resumen": "Banco central de España; su origen es el Banco Nacional de San Carlos, creado en Madrid en el reinado de Carlos III.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "47:59",
+     "url": null,
+     "resumen": "Recuerda que el ministro Solbes vendió una parte de las reservas de oro del Banco de España para tener dólares, justo antes de una gran subida del metal.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
-    "resumen": "El Banco de España es el banco central de España y miembro del Eurosistema. Su origen se sitúa en 1782, cuando Carlos III creó en Madrid el Banco Nacional de San Carlos, una sociedad por acciones de propietarios particulares con protección de la Corona. Su actividad se regula hoy por la Ley de Autonomía de 1994.",
+    "resumen": "El Banco de España es el banco central de España y miembro del Eurosistema. Su origen se sitúa en 1782, cuando Carlos III creó en Madrid el Banco Nacional de San Carlos, una sociedad por acciones de propietarios particulares con protección de la Corona. Su actividad se regula hoy por la Ley de Autonomía de 1994. Entre 2005 y 2007, con Pedro Solbes de ministro, se vendió una parte grande de las reservas de oro, que quedaron en unas 283 toneladas.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Banco de España",
@@ -9766,6 +9897,11 @@ window.CRONO = {
       "titulo": "Banco de España: Historia del Banco de España",
       "url": "https://www.bde.es/wbe/es/sobre-banco/mision/historia-del-banco/",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Vozpópuli: el oro que vendió Zapatero antes de la crisis de 2007",
+      "url": "https://www.vozpopuli.com/economia/banca/el-oro-que-vendio-zapatero-antes-de-la-crisis-de-2007-ya-valdria-13000-millones-mas.html",
+      "consultado": "2026-12-18"
      }
     ]
    },
@@ -9781,7 +9917,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Cómo nació",
@@ -10019,6 +10154,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: Venecia parasitó la banca lombarda y desde el siglo XIV tuvo bancos en Londres; el capital veneciano fundó la Compañía de las Indias Orientales y esta, el Banco de Inglaterra, algo que dice que muestran asientos contables investigados por otros (no los cita).",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "1:57",
+     "url": null,
+     "resumen": "Sitúa en la llegada de Guillermo de Orange el arranque del capitalismo financiero británico, con un sistema fiscal, parlamentario y militar al servicio del imperio.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "17:51",
+     "url": null,
+     "resumen": "Explica que el Banco obtuvo poder para emitir billetes por varias veces su reserva a cambio de deuda pública, creó mercado para esa deuda y la compraba él cuando faltaba demanda.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -11356,7 +11509,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Organización multinacional de financiación y asistencia, creada en julio de 1944 en Bretton Woods.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "35:22",
+     "url": null,
+     "resumen": "Recuerda que Eugene Meyer pasó de gobernar la Reserva Federal y comprar el Washington Post a presidir el Banco Mundial.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "El Banco Mundial es una organización multinacional especializada en finanzas y asistencia. Su propósito declarado es reducir la pobreza mediante préstamos de bajo interés, créditos sin intereses y apoyo económico a las naciones en desarrollo. Lo integran 189 países miembros. Se creó en julio de 1944 como parte de los acuerdos de Bretton Woods y tiene su sede en Washington D. C.",
     "fuentes": [
@@ -11384,7 +11547,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Cómo nació y qué es",
@@ -11758,6 +11920,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Nocera dice que el BIS fue creación de Hjalmar Schacht (1930), luego presidente del banco del III Reich y ministro de economía, y que mientras Mussolini daba piso jurídico al Vaticano en 1929, Hitler preparaba sus finanzas fuera de Alemania.",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "33:32",
+     "url": null,
+     "resumen": "Citando a Carroll Quigley, sostiene que los bancos centrales forman un entramado con agenda propia, ajena a cualquier gobierno.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -31089,7 +31260,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Gran caída de la bolsa de Nueva York desde octubre de 1929 (Jueves Negro, 24; Martes Negro, 29), inicio de la Gran Depresión.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "1:04:09",
+     "url": null,
+     "resumen": "Destaca que, como la de 2008, golpeó de lleno a las familias, que perdieron granjas y casas, y que de la agitación salió el programa de Roosevelt.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "El crac de 1929 fue la mayor caída bursátil de la historia de la bolsa de Nueva York. Empezó en octubre de 1929 con un fuerte descenso de precios y destruyó la confianza en el sistema bancario estadounidense. Se asocia sobre todo al 24 de octubre (Jueves Negro, con un récord de 12,9 millones de acciones negociadas) y al 29 de octubre (Martes Negro, con 16,4 millones). Marcó el comienzo de la Gran Depresión mundial, que duró hasta la entrada de Estados Unidos en la Segunda Guerra Mundial, el 8 de diciembre de 1941.",
     "fuentes": [
@@ -31117,7 +31298,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Los días del crac",
@@ -31288,6 +31468,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Nocera dice que la Reserva Federal es una institución de propiedad privada creada el 23-12-1913 por cinco hombres, entre ellos Paul Warburg; Warburg planeaba desde 1910 controlar la emisión de dinero y los tres opositores (Guggenheim, Straus y Astor) murieron en el Titanic en 1912; la Fed nunca ha sido auditada seriamente.",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "27:50",
+     "url": null,
+     "resumen": "Cuenta que, rechazado el plan de Aldrich, los promotores se reunieron en secreto en Jekyll Island y volvieron a presentarlo con otro nombre tras las elecciones.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -31781,6 +31970,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6184s",
      "resumen": "Según se informó en Europa, muchos bancos no quebraron en 2008 porque lavaban dinero de los cárteles, aunque no se dijo cuáles.",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "59:40",
+     "url": null,
+     "resumen": "Sostiene que Estado y banco central eligieron a quién rescatar y a quién dejar caer, con las agencias de calificación como colaboradoras de las hipotecas basura.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -59191,6 +59389,54 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "john-birch-society-1958",
+   "tipo": "hecho",
+   "titulo": "John Birch Society (1958)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1958,
+    "fuente": "oficial"
+   },
+   "resumen": "Organización estadounidense anticomunista y conservadora radical, fundada por Robert Welch en 1958.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "1:07:24",
+     "url": null,
+     "resumen": "Aparece como la sociedad que presidía McDonald; Del Castillo la describe como opuesta a la concentración de poder en Washington y en los organismos internacionales.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: organización anticomunista y ultraconservadora fundada el 9 de diciembre de 1958 en Indianápolis. Toma el nombre de John Birch (1918-1945), misionero bautista y oficial de inteligencia estadounidense muerto a manos de comunistas chinos; no fue un sacerdote católico, como se dice en el vídeo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): John Birch Society",
+      "url": "https://en.wikipedia.org/wiki/John_Birch_Society",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): John Birch (missionary)",
+      "url": "https://en.wikipedia.org/wiki/John_Birch_%28missionary%29",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "larry-mcdonald",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "josefinismo",
    "tipo": "hecho",
    "titulo": "El josefinismo (1780-1790)",
@@ -72906,7 +73152,17 @@ window.CRONO = {
     "texto": "5 de abril de 1933"
    },
    "resumen": "Orden de Roosevelt que prohibió a los ciudadanos acumular oro y les obligó a entregarlo a la Reserva Federal.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "41:14",
+     "url": null,
+     "resumen": "Explica que con Roosevelt se prohibió a los particulares tener o retirar oro, que quedó en manos de los bancos centrales.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "La orden ejecutiva 6102 obligaba a los estadounidenses a entregar su oro a la Reserva Federal antes del 1 de mayo de 1933, a cambio de 20,67 dólares por onza, con multas de hasta 10.000 dólares o diez años de cárcel. Después, el precio del oro para las transacciones con el exterior subió a 35 dólares, cambio oficializado en 1934.",
     "fuentes": [
@@ -72948,7 +73204,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Excepciones",
@@ -83786,6 +84041,53 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "reunion-jekyll-island-1910",
+   "tipo": "hecho",
+   "titulo": "Reunión secreta de Jekyll Island (1910)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1910,
+    "fuente": "oficial"
+   },
+   "resumen": "Encuentro privado de finales de 1910 en el que el senador Aldrich y un grupo de financieros redactaron un plan de reforma bancaria.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "27:50",
+     "url": null,
+     "resumen": "Sostiene que seis personas, entre ellas Paul Warburg, viajaron con nombres falsos y prepararon volver a presentar el banco central con otro nombre y formato.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: una reunión reservada en la isla Jekyll (Georgia), en noviembre de 1910, del senador Nelson Aldrich, el subsecretario del Tesoro y financieros como Paul Warburg. Aldrich presentó el plan a la Comisión Monetaria Nacional sin mencionar su origen, y una estructura federada parecida entró en la Ley de la Reserva Federal (1913).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Jekyll Island",
+      "url": "https://en.wikipedia.org/wiki/Jekyll_Island",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "paul-warburg",
+     "nota": ""
+    },
+    {
+     "id": "creacion-reserva-federal-1913",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "economia"
+  },
+  {
    "id": "revista-nature",
    "tipo": "hecho",
    "titulo": "Nace la revista Nature",
@@ -86096,7 +86398,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Banco central de Suecia, fundado en 1668; el más antiguo del mundo.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "6:12",
+     "url": null,
+     "resumen": "Lo menciona, junto al Banco de Ámsterdam, como antecedente de la banca central.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "El Banco de Suecia (Riksbank) es el banco central del Reino de Suecia. Se fundó en 1668 y es el banco central más antiguo del mundo. Es la autoridad monetaria de Suecia, se encarga de acuñar sus monedas y billetes, y es miembro del Sistema Europeo de Bancos Centrales.",
     "fuentes": [
@@ -86120,7 +86432,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Cómo nació",
@@ -88012,6 +88323,52 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "sareb-2012",
+   "tipo": "hecho",
+   "titulo": "Sareb, el «banco malo» español (2012)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 2012,
+    "fuente": "oficial"
+   },
+   "resumen": "Sociedad de gestión de activos creada para quedarse con los activos inmobiliarios de las cajas y bancos rescatados en España.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "1:01:56",
+     "url": null,
+     "resumen": "La pone como ejemplo de traspaso de la deuda mala de los bancos a una sociedad que fue vendiendo las casas y asumiendo pérdidas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: la Sociedad de Gestión de Activos Procedentes de la Reestructuración Bancaria, sociedad anónima que recibió los activos de las entidades nacionalizadas (BFA-Bankia, Catalunya Banc y otras), con un plazo de 15 años para venderlos. No es un banco.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sareb",
+      "url": "https://es.wikipedia.org/wiki/Sareb",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "crisis-financiera-2008",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "economia"
+  },
+  {
    "id": "sayops-jumilla-torre-pacheco-2025",
    "tipo": "hecho",
    "titulo": "Jumilla y Torre Pacheco: dos «sayops» (verano de 2025)",
@@ -89329,6 +89686,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Nocera explica que el patrón oro duró hasta el 15 de agosto de 1971 (Bretton Woods, 1944) y afirma que desde entonces el papel moneda no tiene respaldo ni valor real, una pieza del «Engaño Maestro».",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "42:29",
+     "url": null,
+     "resumen": "Lo describe como una bancarrota: Estados Unidos ya no podía pagar en oro a los bancos centrales ni sostener la cotización.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -105138,6 +105504,49 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "andrew-jackson",
+   "tipo": "persona",
+   "titulo": "Andrew Jackson",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1767,
+    "hasta": 1845,
+    "fuente": "oficial"
+   },
+   "resumen": "Séptimo presidente de Estados Unidos (1829-1837); vetó la renovación del Segundo Banco de los Estados Unidos.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "24:53",
+     "url": null,
+     "resumen": "Lo presenta como el presidente que se negó a renovar el privilegio del banco central por su poder casi ilimitado sobre la moneda.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: presidente de Estados Unidos de 1829 a 1837. En 1832 vetó la renovación anticipada del Segundo Banco (su carta vencía en 1836). El vídeo lo liga al banco creado por Hamilton, pero ese, el Primer Banco, había expirado en 1811.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Bank War",
+      "url": "https://en.wikipedia.org/wiki/Bank_War",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): First Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/First_Bank_of_the_United_States",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "andronico-i-comneno",
    "tipo": "persona",
    "titulo": "Andrónico I Comneno",
@@ -108311,6 +108720,50 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "carroll-quigley",
+   "tipo": "persona",
+   "titulo": "Carroll Quigley",
+   "carril": "ciencia-saber",
+   "temas": [],
+   "fecha": {
+    "desde": 1910,
+    "hasta": 1977,
+    "fuente": "oficial"
+   },
+   "resumen": "Historiador estadounidense, profesor de Georgetown y autor de Tragedia y esperanza.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "33:32",
+     "url": null,
+     "resumen": "Lo cita como un conocedor que habla de un cártel de bancos centrales con agenda propia.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: historiador estadounidense que enseñó en Princeton, Harvard y, de 1941 a 1976, en la Escuela de Servicio Exterior de Georgetown; autor de La evolución de las civilizaciones y Tragedia y esperanza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Carroll Quigley",
+      "url": "https://en.wikipedia.org/wiki/Carroll_Quigley",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-pagos-internacionales",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "naturaleza": "filosofia",
+   "vista": "ciencia"
   },
   {
    "id": "catalina-ii-de-rusia",
@@ -112511,6 +112964,53 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "eugene-meyer",
+   "tipo": "persona",
+   "titulo": "Eugene Meyer",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1875,
+    "hasta": 1959,
+    "fuente": "oficial"
+   },
+   "resumen": "Financiero estadounidense: presidente de la Reserva Federal, dueño del Washington Post y primer presidente del Banco Mundial.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "35:22",
+     "url": null,
+     "resumen": "Destaca que compró el Washington Post y lo convirtió en un periódico de influencia política para promover la entrada en la Segunda Guerra Mundial.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: financiero estadounidense, presidente de la Reserva Federal de 1930 a 1933, comprador y editor del Washington Post desde 1933 y primer presidente del Banco Mundial de junio a diciembre de 1946. Que usara el periódico para empujar a la guerra es una interpretación del autor.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Eugene Meyer (financier)",
+      "url": "https://en.wikipedia.org/wiki/Eugene_Meyer_%28financier%29",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "banco-mundial-1944",
+     "nota": ""
+    },
+    {
+     "id": "creacion-reserva-federal-1913",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "euripides",
@@ -120753,6 +121253,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Según el autor, Newton dedicó muchos años a la cronología y en «La cronología corregida de los reinos antiguos» sostuvo que los pueblos antiguos exageraron su antigüedad; acercó a Egipto 1800 años; remite a una traducción al español de la Universidad de Málaga.",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "22:37",
+     "url": null,
+     "resumen": "Atribuye a su reforma en la Casa de la Moneda el haber ligado la libra al oro durante unos dos siglos.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -124212,6 +124721,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3274s",
      "resumen": "Según el autor, la Escuela de Salamanca influyó en John Law.",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "3:35",
+     "url": null,
+     "resumen": "Presenta su proyecto, ligado a la Compañía del Misisipi, como un intento francés de copiar el modelo inglés que acabó en inflación, burbuja y quiebra.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -127070,6 +127588,53 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "larry-mcdonald",
+   "tipo": "persona",
+   "titulo": "Larry McDonald",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1935,
+    "hasta": 1983,
+    "fuente": "oficial"
+   },
+   "resumen": "Médico y congresista demócrata por Georgia, presidente de la John Birch Society; murió en el vuelo 007 de Korean Air Lines derribado por la URSS.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "1:07:24",
+     "url": null,
+     "resumen": "Cuenta que en 1976 prologó The Rockefeller File, de Gary Allen, denunciando un proyecto de concentración de poder mundial de los Rockefeller.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: médico y político estadounidense, representante demócrata por el séptimo distrito de Georgia; presidió la John Birch Society en 1983 y murió el 1 de septiembre de 1983 en el vuelo 007 de Korean Air Lines. La tesis de que había un proyecto de dominio mundial es suya.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Larry McDonald",
+      "url": "https://en.wikipedia.org/wiki/Larry_McDonald",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "john-birch-society-1958",
+     "nota": ""
+    },
+    {
+     "id": "david-rockefeller",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "lee-harvey-oswald",
    "tipo": "persona",
    "titulo": "Lee Harvey Oswald",
@@ -128621,6 +129186,53 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "louis-t-mcfadden",
+   "tipo": "persona",
+   "titulo": "Louis T. McFadden",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1876,
+    "hasta": 1936,
+    "fuente": "oficial"
+   },
+   "resumen": "Banquero y congresista republicano por Pensilvania, presidente de la comisión de Banca de la Cámara y crítico acérrimo de la Reserva Federal.",
+   "segun": [
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "1:10:36",
+     "url": null,
+     "resumen": "Lo presenta como un conocedor desde dentro que denunció la Reserva Federal como un sistema corrupto que produjo y agravó la Gran Depresión, y que murió en 1936 en circunstancias extrañas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: banquero y congresista republicano (1915-1935); presidió la comisión de Banca y Moneda de la Cámara entre 1920 y 1931 (unos once años, no quince). Sostuvo que la Reserva Federal la creaban y manejaban intereses bancarios judíos, una acusación antisemita sin base. Murió el 1 de octubre de 1936; las fuentes consultadas no apoyan que fuera una muerte sospechosa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Louis T. McFadden",
+      "url": "https://en.wikipedia.org/wiki/Louis_T._McFadden",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "creacion-reserva-federal-1913",
+     "nota": ""
+    },
+    {
+     "id": "paul-warburg",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "luc-frieden",
@@ -134652,6 +135264,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=PKmCzXCZrFM&t=320s",
      "resumen": "Según el autor, Paul Warburg ayudó a crear la Reserva Federal, dentro de una familia de agentes de los Borghese.",
      "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "27:50",
+     "url": null,
+     "resumen": "Le da un papel central en la reunión secreta de Jekyll Island y en el diseño de la Reserva Federal.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
