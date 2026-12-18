@@ -282,7 +282,7 @@ button, input, select { font: inherit; color: inherit; }
 .segun, .oficial { border-top: 2px solid var(--tinta); padding-top: 10px; font-family: var(--f-lectura); font-size: 15.5px; line-height: 1.55; }
 .oficial { border-top-color: var(--linea); }
 .segun + .segun { margin-top: 14px; }
-.segun .quien { font-family: var(--f-ui); font-size: 13px; color: var(--tenue); margin-bottom: 4px; }
+.segun .quien { font-family: var(--f-ui); font-size: 12px; color: var(--tenue); margin-bottom: 4px; }
 .segun .quien strong { color: var(--tinta); }
 .segun p, .oficial p { margin: 0; }
 .vacio { font-family: var(--f-ui); font-size: 13px; color: var(--tenue); border: 1px dashed var(--linea); border-radius: 6px; padding: 10px 12px; line-height: 1.45; }
@@ -764,12 +764,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261218191817"></script>
-<script src="cielo.js?v=20261218191817"></script>
-<script src="datos.js?v=20261218191817"></script>
-<script src="transitos-datos.js?v=20261218191817"></script>
-<script src="transitos.js?v=20261218191817"></script>
-<script src="controversias.js?v=20261218191817"></script>
+<script src="cielo-datos.js?v=20261218191921"></script>
+<script src="cielo.js?v=20261218191921"></script>
+<script src="datos.js?v=20261218191921"></script>
+<script src="transitos-datos.js?v=20261218191921"></script>
+<script src="transitos.js?v=20261218191921"></script>
+<script src="controversias.js?v=20261218191921"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -2066,12 +2066,12 @@ function abrirFicha(f) {
   const persona = f.tipo === "persona";
   const segun = f.segun || [];
   const segunHTML = segun.length ? segun.map(s => {
-    const au = autores[s.autor], ob = au?.obras?.find(o => o.id === s.obra);
+    const au = autores[s.autor];
     const donde = s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.ubicacion || "enlace")}</a>` : esc(s.ubicacion);
     const contra = (s.contradice || []).length ? `<div class="contra">Contradice a: ${s.contradice.map(a => esc(autores[a]?.nombre || a)).join(", ")}</div>` : "";
-    const sello = (s.coincide || []).map(a => { const e = segun.find(x => x.autor === a), aa = autores[a], oo = e && aa?.obras?.find(o => o.id === e.obra);
-      return `<div class="sello">Coincide con <strong>${esc(aa?.nombre || a)}</strong>${e ? `, en <em>${esc(oo?.titulo || e.obra)}</em>` : ""}</div>`; }).join("");
-    return `<div class="segun${(s.contradice || []).length ? " en-disputa" : ""}"><div class="quien">Según <strong>${esc(au?.nombre || s.autor)}</strong>, en <em>${esc(ob?.titulo || s.obra)}</em> (${donde})</div><p>${esc(s.resumen)}</p>${sello}${contra}</div>`;
+    const sello = (s.coincide || []).map(a => { const aa = autores[a];
+      return `<div class="sello">Coincide con <strong>${esc(aa?.nombre || a)}</strong></div>`; }).join("");
+    return `<div class="segun${(s.contradice || []).length ? " en-disputa" : ""}"><div class="quien"><strong>${esc(au?.nombre || s.autor)}</strong>${donde ? ` · ${donde}` : ""}</div><p>${esc(s.resumen)}</p>${sello}${contra}</div>`;
   }).join("") : `<div class="vacio">Ningún autor registrado todavía para esta ficha.${f.estado === "prueba" ? " Es un dato de prueba." : ""}</div>`;
   const of = f.oficial;
   const ofFuente = !!(of && (of.fuentes || []).length);
