@@ -2772,6 +2772,34 @@ window.CRONO = {
       "jose-ignacio-del-castillo"
      ],
      "resumen": "Según Del Castillo, el Banco de Inglaterra (1694) es el modelo de banca central: une deuda pública, emisión de billetes y mercado de bonos y da al Estado un poder de financiación que sostiene el imperio; el de Ámsterdam es su antecedente. La Reserva Federal centraliza reservas y crédito tras la reunión de Jekyll Island. Repasa patrón oro, 1933, Bretton Woods, 1971, inflación monetaria y del crédito, 1929 y 2008, la agenda de los banqueros centrales, China y la inteligencia artificial y las monedas digitales."
+    },
+    {
+     "id": "grimorio-triangulo-negro-saliendo-caverna",
+     "titulo": "Grimorio del Triángulo negro, la tecno-magia tras el materialismo con Alberto Ávila (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2024-05-02",
+     "duracion": "2 h 1 min",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs",
+     "referencia": "Canal «Saliendo de la Caverna». Transcripción automática leída de YouTube el 18-12-2026 y guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "alberto-avila-salazar"
+     ],
+     "resumen": "Según Ávila, la magia es un lenguaje y una desprogramación frente a lo aprendido, ligada a la magia del caos y contraria al ritual; presenta el Grimorio del Triángulo Negro y la orden del mismo nombre. Habla de tulpas y egregores, del renacimiento ocultista inglés, de la vigilancia entre iguales y la gestión del miedo, de los ovnis y de que la inteligencia artificial no puede tener conciencia."
+    },
+    {
+     "id": "ilustracion-oscura-saliendo-caverna",
+     "titulo": "La ilustración oscura: ocultismo digital y magia cibernética, con Alberto Ávila (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2026-12-08",
+     "duracion": "1 h 52 min",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE",
+     "referencia": "Emitido en directo en «Saliendo de la Caverna». Transcripción automática guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "alberto-avila-salazar"
+     ],
+     "resumen": "Según Ávila, la ilustración oscura de Nick Land y Curtis Yarvin plantea preguntas legítimas sobre la crisis de la democracia con respuestas reaccionarias. Se habla de aceleracionismo, hiperstición, tecnofeudalismo, inteligencia artificial, transhumanismo, memes y sigilos, y propone defenderse con comunidades pequeñas."
     }
    ]
   },
@@ -2834,6 +2862,40 @@ window.CRONO = {
       "pit-saliendo-de-la-caverna"
      ],
      "resumen": "Según Del Castillo, el Banco de Inglaterra (1694) es el modelo de banca central: une deuda pública, emisión de billetes y mercado de bonos y da al Estado un poder de financiación que sostiene el imperio; el de Ámsterdam es su antecedente. La Reserva Federal centraliza reservas y crédito tras la reunión de Jekyll Island. Repasa patrón oro, 1933, Bretton Woods, 1971, inflación monetaria y del crédito, 1929 y 2008, la agenda de los banqueros centrales, China y la inteligencia artificial y las monedas digitales."
+    }
+   ]
+  },
+  {
+   "id": "alberto-avila-salazar",
+   "nombre": "Alberto Ávila Salazar",
+   "obras": [
+    {
+     "id": "grimorio-triangulo-negro-saliendo-caverna",
+     "titulo": "Grimorio del Triángulo negro, la tecno-magia tras el materialismo con Alberto Ávila (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2024-05-02",
+     "duracion": "2 h 1 min",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs",
+     "referencia": "Canal «Saliendo de la Caverna». Transcripción automática leída de YouTube el 18-12-2026 y guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "pit-saliendo-de-la-caverna"
+     ],
+     "resumen": "Según Ávila, la magia es un lenguaje y una desprogramación frente a lo aprendido, ligada a la magia del caos y contraria al ritual; presenta el Grimorio del Triángulo Negro y la orden del mismo nombre. Habla de tulpas y egregores, del renacimiento ocultista inglés, de la vigilancia entre iguales y la gestión del miedo, de los ovnis y de que la inteligencia artificial no puede tener conciencia."
+    },
+    {
+     "id": "ilustracion-oscura-saliendo-caverna",
+     "titulo": "La ilustración oscura: ocultismo digital y magia cibernética, con Alberto Ávila (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2026-12-08",
+     "duracion": "1 h 52 min",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE",
+     "referencia": "Emitido en directo en «Saliendo de la Caverna». Transcripción automática guardada en entrada/.",
+     "estado": "procesada",
+     "con": [
+      "pit-saliendo-de-la-caverna"
+     ],
+     "resumen": "Según Ávila, la ilustración oscura de Nick Land y Curtis Yarvin plantea preguntas legítimas sobre la crisis de la democracia con respuestas reaccionarias. Se habla de aceleracionismo, hiperstición, tecnofeudalismo, inteligencia artificial, transhumanismo, memes y sigilos, y propone defenderse con comunidades pequeñas."
     }
    ]
   }
@@ -3867,6 +3929,46 @@ window.CRONO = {
    "estado": "aprobado",
    "solo_oficial": true,
    "vista": "ciencia"
+  },
+  {
+   "id": "aceleracionismo",
+   "tipo": "hecho",
+   "titulo": "El aceleracionismo",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Idea de que hay que intensificar el capitalismo y la técnica para provocar un cambio radical.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 19:56",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=1196s",
+     "resumen": "Lo describe como la respuesta a procesos tecnológicos y sociales que ya están en marcha.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: corriente de teoría política y social según la cual el sistema capitalista y sus procesos deben llevarse más lejos para generar una transformación radical. Tiene versiones de izquierda y de derecha.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Aceleracionismo",
+      "url": "https://es.wikipedia.org/wiki/Aceleracionismo",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "nick-land",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "acercamiento-mussolini-vaticano-1925",
@@ -23023,6 +23125,53 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "ccru",
+   "tipo": "hecho",
+   "titulo": "La CCRU, Unidad de Investigación de Cultura Cibernética (1995)",
+   "carril": "ciencia-saber",
+   "naturaleza": "organizaciones",
+   "temas": [],
+   "fecha": {
+    "desde": 1995,
+    "fuente": "oficial"
+   },
+   "resumen": "Colectivo interdisciplinario de la Universidad de Warwick ligado a Sadie Plant y Nick Land.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 13:19",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=799s",
+     "resumen": "Cuenta que Land la fundó en Warwick con Sadie Plant y que fue un laboratorio de ideas clave.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: colectivo interdisciplinario fundado en 1995 en el departamento de filosofía de Warwick, asociado a Sadie Plant y Nick Land.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cybernetic Culture Research Unit",
+      "url": "https://es.wikipedia.org/wiki/Cybernetic_Culture_Research_Unit",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "nick-land",
+     "nota": ""
+    },
+    {
+     "id": "mark-fisher",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "ceca-1951",
    "tipo": "hecho",
    "titulo": "La Comunidad Europea del Carbón y del Acero (1951)",
@@ -37916,6 +38065,46 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "egregor",
+   "tipo": "hecho",
+   "titulo": "El egregor",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": null,
+   "resumen": "En el esoterismo occidental, entidad no física que surgiría de los pensamientos y emociones de un grupo.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:40:31",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=6031s",
+     "resumen": "Llama egregores a las fuerzas que alimentan el miedo y la violencia y dice que dañan a la gente.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: concepto del esoterismo occidental: una entidad o forma de pensamiento no física que surgiría de las ideas y emociones colectivas de un grupo. No tiene existencia demostrada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Egregore",
+      "url": "https://en.wikipedia.org/wiki/Egregore",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tulpa",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
    "id": "einstein-eter-leiden",
    "tipo": "hecho",
    "titulo": "Einstein y el éter de la relatividad general",
@@ -46103,6 +46292,46 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "goecia",
+   "tipo": "hecho",
+   "titulo": "La goecia",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Nombre antiguo de ciertas prácticas de encantamiento, asociado después a la invocación de espíritus y demonios.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:17:57",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4677s",
+     "resumen": "La describe como invocar o evocar un espíritu o demonio con un símbolo en el suelo, una de las magias más clásicas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: término empleado desde la Antigüedad para ciertas prácticas mágicas y de encantamiento, a menudo asociadas al engaño; en la magia posterior se usa para la evocación de espíritus.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Goecia",
+      "url": "https://es.wikipedia.org/wiki/Goecia",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "john-dee",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
    "id": "golden-dawn-1888",
    "tipo": "hecho",
    "titulo": "Orden Hermética de la Golden Dawn",
@@ -46122,6 +46351,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Dice que los Medici, con otras familias (Dreyfus, Sassoon, Pritzker), administran la Golden Dawn, orden de finales del XIX.",
      "contradice": []
+    },
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:12:25",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4345s",
+     "resumen": "La ve como uno de los focos de ese renacimiento mágico en el Reino Unido.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -47290,6 +47528,49 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "grimorio-triangulo-negro",
+   "tipo": "hecho",
+   "titulo": "Grimorio del Triángulo Negro (2022)",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": {
+    "desde": 2022,
+    "fuente": "oficial"
+   },
+   "resumen": "Libro de Alberto Ávila Salazar, «contra el ritual», publicado en 2022.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 13:26",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=806s",
+     "resumen": "Cuenta que es el libro oficial de una orden esotérica llamada Triángulo Negro, de la que se presenta como portavoz.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: libro en español de Alberto Ávila Salazar, de 146 páginas, publicado en 2022 (ISBN 9788412564334), relacionado con la magia del caos. La existencia de la orden solo consta por lo que cuenta el autor.",
+    "fuentes": [
+     {
+      "titulo": "Alibri: Grimorio del Triángulo Negro",
+      "url": "https://alibri.cat/en/libro/grimorio-del-triangulo-negro/9788412564334/1132434",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "magia-del-caos",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
   },
   {
    "id": "grupo-de-la-mesa-redonda",
@@ -53394,6 +53675,49 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "hipersticion",
+   "tipo": "hecho",
+   "titulo": "La hiperstición",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1995,
+    "fuente": "oficial"
+   },
+   "resumen": "Concepto de Nick Land: una idea que se vuelve real por el mero hecho de circular.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 26:20",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=1580s",
+     "resumen": "Define la hiperstición de Land como algo irreal que se hace real y la relaciona con los bulos y la posverdad.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: término acuñado por Nick Land en 1995 (de hiper y superstición) para una idea que se cumple a sí misma al difundirse, como una profecía autocumplida.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Hyperstition",
+      "url": "https://en.wikipedia.org/wiki/Hyperstition",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "nick-land",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "hipotesis-tiempo-fantasma-1986",
    "tipo": "hecho",
    "titulo": "Hipótesis del tiempo fantasma (Illig y Niemitz)",
@@ -55329,6 +55653,53 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "ilustracion-oscura",
+   "tipo": "hecho",
+   "titulo": "La ilustración oscura o neorreacción (2012)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 2012,
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento antidemocrático y antiigualitario asociado a Curtis Yarvin y Nick Land.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 4:22",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=262s",
+     "resumen": "Explica que es el libro de Nick Land que propone volver a soluciones del antiguo régimen; ve legítimas sus preguntas sobre la crisis de la democracia y rechaza sus respuestas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: movimiento neorreaccionario de extrema derecha, antidemocrático, que rechaza el igualitarismo y propone formas de gobierno de tipo monárquico o empresarial. Nick Land le dio nombre con su ensayo de 2012.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ilustración oscura",
+      "url": "https://es.wikipedia.org/wiki/Ilustraci%C3%B3n_oscura",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "nick-land",
+     "nota": ""
+    },
+    {
+     "id": "curtis-yarvin",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "impeller-pax-jay-harman",
@@ -63929,6 +64300,115 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "magia-del-caos",
+   "tipo": "hecho",
+   "titulo": "La magia del caos",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": {
+    "desde": 1970,
+    "aprox": true,
+    "fuente": "oficial"
+   },
+   "resumen": "Corriente mágica contemporánea surgida en Inglaterra en los años setenta, inspirada en Austin Osman Spare y centrada en los resultados más que en el ritual tradicional.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 15:55",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=955s",
+     "resumen": "Liga a ella su orden: desprogramarse de lo aprendido y prescindir del ritual.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 18:49",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=1129s",
+     "resumen": "Entiende la magia como un lenguaje o forma de interpretar, no como un recetario.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: tradición mágica contemporánea desarrollada en Inglaterra en la década de 1970 dentro del esoterismo y el neopaganismo, muy inspirada en el artista y ocultista Austin Osman Spare. Pone el acento en los resultados más que en los sistemas rituales heredados. No hay prueba científica de efectos mágicos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Magia del caos",
+      "url": "https://es.wikipedia.org/wiki/Magia_del_caos",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Chaos magic",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "austin-osman-spare",
+     "nota": ""
+    },
+    {
+     "id": "peter-j-carroll",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
+   "id": "magia-memetica",
+   "tipo": "hecho",
+   "titulo": "«Memetic Magic» y la magia memética (2004)",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": {
+    "desde": 2004,
+    "fuente": "autor"
+   },
+   "resumen": "Práctica que trata los memes como herramientas mágicas, a la manera de los sigilos.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 1:00:13",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=3613s",
+     "resumen": "Lo presenta como el primer grimorio sobre el uso de memes, unido a los sigilos.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: idea ocultista reciente que usa los memes como sigilos; el libro Memetic Magic, fechado en 2004 según el autor, no se ha podido comprobar fuera del vídeo. No hay prueba de efectos mágicos; la influencia de los memes como propaganda es otra cosa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Sigil (magic)",
+      "url": "https://en.wikipedia.org/wiki/Sigil_%28magic%29",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "sigilo-magico",
+     "nota": ""
+    },
+    {
+     "id": "magia-del-caos",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
    "id": "magna-ciencia-obra",
    "tipo": "hecho",
    "titulo": "«Magna Ciencia», de Artur Sala",
@@ -69207,6 +69687,44 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "neuromante-1984",
+   "tipo": "hecho",
+   "titulo": "«Neuromante», de William Gibson (1984)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1984,
+    "fuente": "oficial"
+   },
+   "resumen": "Novela fundacional del ciberpunk que popularizó la idea de ciberespacio.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 30:25",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=1825s",
+     "resumen": "Sitúa en la novela el origen de la idea de ciberespacio, de la que Land es admirador.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: novela de ciencia ficción de William Gibson publicada en 1984, obra central del ciberpunk y ganadora de los premios Nébula, Hugo y Philip K. Dick.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Neuromante",
+      "url": "https://es.wikipedia.org/wiki/Neuromante",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "new-deal-1933",
@@ -74504,6 +75022,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=3870s",
      "resumen": "Ahora ponen de presidentes a multimillonarios y tecnócratas. Peter Thiel, cofundador de Palantir, nació en Hesse; Alex Karp se formó en la Universidad Goethe de Hesse. Así se ve qué familias mueven los hilos.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 50:14",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=3014s",
+     "resumen": "El presentador pregunta por la empresa y la liga a la inteligencia militar y al control de la información.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -75244,6 +75771,45 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "panoptico",
+   "tipo": "hecho",
+   "titulo": "El panóptico de Bentham",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1791,
+    "aprox": true,
+    "fuente": "oficial"
+   },
+   "resumen": "Diseño de cárcel de Jeremy Bentham, a finales del siglo XVIII, en el que se puede vigilar a todos sin que sepan si se les mira.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 26:51",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=1611s",
+     "resumen": "Admite la comparación con el panóptico que le propone el presentador y sostiene que hoy la vigilancia más eficaz es la que se ejercen los iguales entre sí.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: arquitectura carcelaria ideada por el filósofo utilitarista Jeremy Bentham a finales del siglo XVIII: una torre central desde la que el guardián observa las celdas sin que los presos sepan cuándo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Panóptico",
+      "url": "https://es.wikipedia.org/wiki/Pan%C3%B3ptico",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "papas-negro-blanco-gris",
@@ -89755,6 +90321,50 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "sigilo-magico",
+   "tipo": "hecho",
+   "titulo": "El sigilo mágico",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Símbolo usado en magia; en la magia del caos representa el deseo de quien lo practica.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 1:15:34",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=4534s",
+     "resumen": "Explica que se condensa un deseo en un dibujo, se carga y se olvida; atribuye el método a Spare.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: símbolo de uso mágico; antiguamente la firma gráfica de un espíritu y, en la magia del caos, la representación de un resultado deseado. No hay prueba de efectos sobrenaturales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Sigil (magic)",
+      "url": "https://en.wikipedia.org/wiki/Sigil_%28magic%29",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "austin-osman-spare",
+     "nota": ""
+    },
+    {
+     "id": "magia-del-caos",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
    "id": "sinodo-de-dort-1618",
    "tipo": "hecho",
    "titulo": "El Sínodo de Dort (1618-1619)",
@@ -94541,6 +95151,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Según Trallero, el transhumanismo sería la contrarreligión del final del ciclo, junto a la nueva era y el tema extraterrestre, y destino de la ciencia moderna: crear una inteligencia artificial como parodia del Golem.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 1:27:09",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=5229s",
+     "resumen": "El presentador lo enlaza con antiguas aspiraciones religiosas y gnósticas; Ávila cree que se dejan engañar por un caramelo muy viejo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -96639,6 +97258,46 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "tulpa",
+   "tipo": "hecho",
+   "titulo": "Los tulpas",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Seres que se creen creados por la mente; idea tomada del budismo tibetano y popularizada por la teosofía del siglo XX.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:05:59",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=3959s",
+     "resumen": "Explica que crear un tulpa, un ser con conciencia propia, es para su orden el paso más alto y delicado del mago.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: concepto que procede del sprul-pa budista (emisión o manifestación), adaptado en el siglo XX por teósofos; en el discurso paranormal, un ser imaginado que acabaría teniendo realidad y conciencia propias. No hay prueba de que existan.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tulpa",
+      "url": "https://es.wikipedia.org/wiki/Tulpa",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "helena-blavatsky",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
   },
   {
    "id": "uicn-fundacion-1948",
@@ -100473,6 +101132,45 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "videos-ovnis-pentagono",
+   "tipo": "hecho",
+   "titulo": "Los vídeos de ovnis del Pentágono (2017-2020)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 2017,
+    "hasta": 2020,
+    "fuente": "oficial"
+   },
+   "resumen": "Grabaciones de la Armada de EE. UU. difundidas en 2017 y publicadas oficialmente en 2020.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:41:31",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=6091s",
+     "resumen": "Menciona los vídeos de objetos no identificados difundidos en el confinamiento y subraya que su origen se desconoce.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: tres grabaciones de cabinas de cazas de la Armada de Estados Unidos, tomadas entre 2004 y 2015, con gran cobertura en 2017 y publicadas por el Pentágono en 2020. Que un objeto no esté identificado no significa que sea extraterrestre.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Videos de ovnis del Pentágono",
+      "url": "https://es.wikipedia.org/wiki/Videos_de_ovnis_del_Pent%C3%A1gono",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "viejos-creyentes",
    "tipo": "hecho",
    "titulo": "Los viejos creyentes rusos (desde 1654)",
@@ -102181,6 +102879,49 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "wicca",
+   "tipo": "hecho",
+   "titulo": "La wicca (1954)",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": {
+    "desde": 1954,
+    "fuente": "oficial"
+   },
+   "resumen": "Religión neopagana moderna ligada a la brujería, presentada al público por Gerald Gardner en 1954.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:12:25",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4345s",
+     "resumen": "La ve como heredera del renacimiento mágico y celta inglés, que recupera antiguos rituales.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: religión sincrética y neopagana moderna, vinculada a la brujería y centrada en el culto a la Tierra; se desarrolló en Inglaterra en la primera mitad del siglo XX y Gerald Gardner la presentó en 1954. Los estudiosos la clasifican como nuevo movimiento religioso; su continuidad con cultos antiguos no está demostrada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Wicca",
+      "url": "https://es.wikipedia.org/wiki/Wicca",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "golden-dawn-1888",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
    "id": "world-trade-center",
    "tipo": "hecho",
    "titulo": "World Trade Center (1966–2001 y el nuevo, 2013–2014)",
@@ -102820,6 +103561,44 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "achille-mbembe",
+   "tipo": "persona",
+   "titulo": "Achille Mbembe",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1957,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofo e historiador camerunés, teórico de la necropolítica.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:39:51",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=5991s",
+     "resumen": "Recurre a su idea de necropolítica: el poder que decide quién vive y quién muere, gobernando con el miedo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: historiador, filósofo y teórico político camerunés nacido en 1957; acuñó el concepto de necropolítica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Achille Mbembe",
+      "url": "https://es.wikipedia.org/wiki/Achille_Mbembe",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "adam-smith",
    "tipo": "persona",
    "titulo": "Adam Smith",
@@ -103303,6 +104082,49 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "alan-moore",
+   "tipo": "persona",
+   "titulo": "Alan Moore",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1953,
+    "fuente": "oficial"
+   },
+   "resumen": "Guionista de cómics británico, autor de Watchmen y V de Vendetta.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:07:53",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4073s",
+     "resumen": "Lo llama mago del caos y dice que asegura haber visto a John Constantine, personaje creado por él.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: escritor y guionista de cómics británico, nacido en Northampton en 1953, autor de Watchmen, V de Vendetta y From Hell.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alan Moore",
+      "url": "https://es.wikipedia.org/wiki/Alan_Moore",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "magia-del-caos",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "albert-einstein",
    "tipo": "persona",
    "titulo": "Albert Einstein",
@@ -103753,6 +104575,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JeM1DeOL0j8&t=4659s",
      "resumen": "Cita a William Ramsey: Crowley imaginó una sociedad de aristocracia patriarcal con estado esclavista, eliminación de los «incapaces» y nacimientos en laboratorio; ve un parecido con Julius Evola.",
      "contradice": []
+    },
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:12:25",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4345s",
+     "resumen": "Destaca su enorme influencia, que considera todavía viva y con editoriales que siguen publicándolo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -104082,6 +104913,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=3870s",
      "resumen": "Según el autor, Karp se formó en la Universidad Goethe de Fráncfort, en Hesse.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 50:35",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=3035s",
+     "resumen": "El presentador resume su libro La república tecnológica: las tecnológicas deben aliarse con el Estado.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -106647,6 +107487,50 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "arthur-conan-doyle",
+   "tipo": "persona",
+   "titulo": "Arthur Conan Doyle",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1859,
+    "hasta": 1930,
+    "fuente": "oficial"
+   },
+   "resumen": "Escritor y médico británico, creador de Sherlock Holmes.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:07:22",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4042s",
+     "resumen": "Lo pone como ejemplo de escritor que decía haber visto a su personaje, Sherlock Holmes, y recuerda que acabó en el espiritismo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: escritor y médico británico (Edimburgo, 1859 – Crowborough, 1930), creador del detective Sherlock Holmes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Arthur Conan Doyle",
+      "url": "https://es.wikipedia.org/wiki/Arthur_Conan_Doyle",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "bram-stoker",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "arturo-sosa",
    "tipo": "persona",
    "titulo": "Arturo Sosa",
@@ -106921,6 +107805,93 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "vista": "ciencia"
+  },
+  {
+   "id": "austin-osman-spare",
+   "tipo": "persona",
+   "titulo": "Austin Osman Spare",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": {
+    "desde": 1886,
+    "hasta": 1956,
+    "fuente": "oficial"
+   },
+   "resumen": "Pintor y escritor británico, practicante de corrientes ocultistas e inspirador de la magia del caos.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:53:58",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=6838s",
+     "resumen": "Lo recomienda como autor del libro pionero de la magia del caos, El libro del placer, que él mismo ha traducido.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: pintor y escritor británico (Londres, 1886-1956) que practicó varias corrientes ocultistas; su filosofía es una de las bases de la magia del caos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Austin Osman Spare",
+      "url": "https://es.wikipedia.org/wiki/Austin_Osman_Spare",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "magia-del-caos",
+     "nota": ""
+    },
+    {
+     "id": "aleister-crowley",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
+   "id": "ayn-rand",
+   "tipo": "persona",
+   "titulo": "Ayn Rand",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1905,
+    "hasta": 1982,
+    "fuente": "oficial"
+   },
+   "resumen": "Escritora y filósofa rusa nacionalizada estadounidense, creadora del objetivismo.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 37:51",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=2271s",
+     "resumen": "El presentador ve en el objetivismo la base de la idea de una sociedad dirigida como una empresa; Ávila asiente.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: filósofa y novelista (1905-1982), autora de El manantial y La rebelión de Atlas; defendió el egoísmo racional y el capitalismo de laissez faire.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ayn Rand",
+      "url": "https://es.wikipedia.org/wiki/Ayn_Rand",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -107844,6 +108815,50 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "bram-stoker",
+   "tipo": "persona",
+   "titulo": "Bram Stoker",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1847,
+    "hasta": 1912,
+    "fuente": "oficial"
+   },
+   "resumen": "Escritor irlandés, autor de Drácula.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:07:46",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4066s",
+     "resumen": "Cuenta que Stoker, enfermo y agonizando, habría asegurado ver a Drácula.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: novelista irlandés (1847-1912), conocido por Drácula (1897).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Bram Stoker",
+      "url": "https://es.wikipedia.org/wiki/Bram_Stoker",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "arthur-conan-doyle",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "buffon",
    "tipo": "persona",
    "titulo": "Conde de Buffon",
@@ -107993,6 +109008,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Según Trallero, la influencia de Jung (que levantaba la carta astral en casos difíciles) contribuyó a la psicologización de la astrología en el siglo XX.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:38:54",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=5934s",
+     "resumen": "El presentador recuerda que ya trató los contactos con entidades como una mitología moderna.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -109839,6 +110863,49 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "curtis-yarvin",
+   "tipo": "persona",
+   "titulo": "Curtis Yarvin",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1973,
+    "fuente": "oficial"
+   },
+   "resumen": "Bloguero estadounidense de extrema derecha, conocido como Mencius Moldbug.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 24:49",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=1489s",
+     "resumen": "Lo presenta como el divulgador más claro de la neorreacción, cercano a Trump.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: bloguero estadounidense nacido en 1973, que escribió como Mencius Moldbug y está asociado al movimiento de la ilustración oscura.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Curtis Yarvin",
+      "url": "https://es.wikipedia.org/wiki/Curtis_Yarvin",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ilustracion-oscura",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "dante-alighieri",
    "tipo": "persona",
    "titulo": "Dante Alighieri",
@@ -110935,6 +112002,49 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "donna-haraway",
+   "tipo": "persona",
+   "titulo": "Donna Haraway",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1944,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofa estadounidense de la ciencia y la tecnología, autora de la figura del cíborg.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:23:25",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=5005s",
+     "resumen": "El presentador recuerda su preferencia por el cíborg frente a la diosa y lo toma como signo de antihumanismo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: filósofa estadounidense nacida en 1944, profesora emérita en Santa Cruz, centrada en ciencia, tecnología y feminismo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Donna Haraway",
+      "url": "https://es.wikipedia.org/wiki/Donna_Haraway",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "transhumanismo-termino-huxley",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "dragutin-dimitrijevic",
    "tipo": "persona",
    "titulo": "Dragutin Dimitrijević «Apis»",
@@ -111350,6 +112460,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Sostiene que Bernays, doble sobrino de Freud, pasó por la CPI y aplicó el psicoanálisis a la propaganda; escribió Propaganda (1928) y organizó Torches of Freedom, el bacon and eggs y el reloj de pulsera.",
      "contradice": []
+    },
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 31:51",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=1911s",
+     "resumen": "Lo recuerda como quizá el publicista más importante de la historia, convencido de que se puede dirigir el consumo de la sociedad.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -111833,6 +112952,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Dice que muchos condados usaron Starlink para el registro de votantes, que Musk dijo el 18-10-2024 que las máquinas de voto son «demasiado fácil de piratear», que un satélite Starlink cayó el 9 de noviembre y que su patrimonio subió 51.000 millones en una semana.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 1:19:38",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=4778s",
+     "resumen": "El presentador le atribuye la frase de que se espera un nuevo dios, referida a la inteligencia artificial.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -113011,6 +114139,45 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "politica"
+  },
+  {
+   "id": "eugenio-trias",
+   "tipo": "persona",
+   "titulo": "Eugenio Trías",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1942,
+    "hasta": 2013,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofo español, Premio Internacional Friedrich Nietzsche en 1995.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 1:01:49",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=3709s",
+     "resumen": "Toma de su ensayo sobre el pensamiento mágico la relación entre magia y terror.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: filósofo español (Barcelona, 1942-2013), uno de los pensadores en lengua española más destacados de su tiempo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Eugenio Trías",
+      "url": "https://es.wikipedia.org/wiki/Eugenio_Tr%C3%ADas",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "euripides",
@@ -115001,6 +116168,44 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "francis-fukuyama",
+   "tipo": "persona",
+   "titulo": "Francis Fukuyama",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1952,
+    "fuente": "oficial"
+   },
+   "resumen": "Politólogo estadounidense, autor de El fin de la Historia y el último hombre.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 42:04",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=2524s",
+     "resumen": "El presentador cree que las élites tecnológicas buscan cerrar la historia con ellas arriba.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: politólogo estadounidense nacido en 1952; en El fin de la Historia (1992) sostuvo que la democracia liberal culminaba la evolución ideológica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Francis Fukuyama",
+      "url": "https://es.wikipedia.org/wiki/Francis_Fukuyama",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "francis-galton",
    "tipo": "persona",
    "titulo": "Francis Galton",
@@ -116034,6 +117239,45 @@ window.CRONO = {
      "nota": "El autor usa una lámina suya."
     }
    ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "friedrich-nietzsche",
+   "tipo": "persona",
+   "titulo": "Friedrich Nietzsche",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1844,
+    "hasta": 1900,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofo alemán, crítico de la cultura, la religión y la moral occidentales.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:33:49",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=5629s",
+     "resumen": "El presentador sostiene que en sus últimos años, que la historia académica da por locura, tuvo revelaciones.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: filósofo y filólogo alemán (1844-1900), de enorme influencia en el pensamiento contemporáneo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Friedrich Nietzsche",
+      "url": "https://es.wikipedia.org/wiki/Friedrich_Nietzsche",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
    "estado": "aprobado",
    "vista": "ciencia"
   },
@@ -119439,6 +120683,15 @@ window.CRONO = {
      "ubicacion": "min. 47:20",
      "url": null,
      "resumen": "Según el autor, varios físicos de hacia 1900 (nombra a Einstein, Marie Curie y Crookes) estaban fascinados por sus ideas, que él considera contrainiciáticas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:12:25",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4345s",
+     "resumen": "La sitúa, con la Sociedad Teosófica, en el renacimiento mágico que la egiptomanía alimentó en el siglo XIX.",
      "contradice": [],
      "coincide": []
     }
@@ -123544,6 +124797,45 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "jean-baudrillard",
+   "tipo": "persona",
+   "titulo": "Jean Baudrillard",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1929,
+    "hasta": 2007,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofo y sociólogo francés de la posmodernidad y el simulacro.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:36:58",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=5818s",
+     "resumen": "Sostiene, con la idea de simulacro que le atribuye, que se puede escapar de la realidad simulada.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: filósofo y sociólogo francés (1929-2007), analista de la posmodernidad y crítico de la cultura.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jean Baudrillard",
+      "url": "https://es.wikipedia.org/wiki/Jean_Baudrillard",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "jean-bodin",
    "tipo": "persona",
    "titulo": "Jean Bodin",
@@ -124503,6 +125795,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=7313s",
      "resumen": "Un taumaturgo que trabajaba con las fuerzas del universo al servicio del poder.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 36:25",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=2185s",
+     "resumen": "El presentador compara a los asesores del poder con Dee y relaciona un emblema de la inteligencia británica con un sello suyo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -130815,6 +132116,94 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "mario-roso-de-luna",
+   "tipo": "persona",
+   "titulo": "Mario Roso de Luna",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": {
+    "desde": 1872,
+    "hasta": 1931,
+    "fuente": "oficial"
+   },
+   "resumen": "Abogado, masón, teósofo y escritor español.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:14:26",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=4466s",
+     "resumen": "Señala que el renacimiento esotérico llega a España con él.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: abogado, astrónomo, masón, teósofo y escritor español (Logrosán, 1872 – Madrid, 1931).",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Mario Roso de Luna",
+      "url": "https://es.wikipedia.org/wiki/Mario_Roso_de_Luna",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "helena-blavatsky",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
+   "id": "mark-fisher",
+   "tipo": "persona",
+   "titulo": "Mark Fisher (teórico)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1968,
+    "hasta": 2017,
+    "fuente": "oficial"
+   },
+   "resumen": "Teórico británico vinculado a la CCRU y al aceleracionismo.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 16:09",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=969s",
+     "resumen": "Lo sitúa en la CCRU y lo considera una de las grandes voces del neomarxismo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: teórico británico (1968-2017) vinculado a la CCRU y al aceleracionismo, voz destacada de la nueva izquierda.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Mark Fisher",
+      "url": "https://es.wikipedia.org/wiki/Mark_Fisher",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ccru",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "marques-de-la-ensenada",
    "tipo": "persona",
    "titulo": "El marqués de la Ensenada",
@@ -132468,6 +133857,50 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "michel-foucault",
+   "tipo": "persona",
+   "titulo": "Michel Foucault",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1926,
+    "hasta": 1984,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofo e historiador francés, estudioso de las instituciones y el poder.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 27:37",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=1657s",
+     "resumen": "El presentador lo cita a propósito de la sociedad hipervigilada.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: filósofo e historiador francés (1926-1984), profesor del Collège de France, que estudió la relación entre saber, poder e instituciones como la cárcel.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Michel Foucault",
+      "url": "https://es.wikipedia.org/wiki/Michel_Foucault",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "panoptico",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "mohamed-naguib",
    "tipo": "persona",
    "titulo": "Mohamed Naguib",
@@ -133281,6 +134714,57 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "nick-land",
+   "tipo": "persona",
+   "titulo": "Nick Land",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1962,
+    "fuente": "oficial"
+   },
+   "resumen": "Filósofo inglés, figura del aceleracionismo y de la ilustración oscura.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 10:41",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=641s",
+     "resumen": "Lo presenta como filósofo británico, padre del aceleracionismo, más provocador que filósofo convencional, afincado en Shanghái.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: filósofo y bloguero inglés nacido en 1962, cofundador de la CCRU, considerado padre del aceleracionismo y uno de los teóricos de la ilustración oscura.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Nick Land",
+      "url": "https://es.wikipedia.org/wiki/Nick_Land",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ilustracion-oscura",
+     "nota": ""
+    },
+    {
+     "id": "ccru",
+     "nota": ""
+    },
+    {
+     "id": "aceleracionismo",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "nicolaes-van-geelkercken",
@@ -135706,6 +137190,50 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "peter-j-carroll",
+   "tipo": "persona",
+   "titulo": "Peter J. Carroll",
+   "carril": "religion",
+   "naturaleza": "ocultismo",
+   "temas": [],
+   "fecha": {
+    "desde": 1953,
+    "hasta": 2026,
+    "fuente": "oficial"
+   },
+   "resumen": "Ocultista y escritor inglés, uno de los fundadores de la teoría de la magia del caos.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "grimorio-triangulo-negro-saliendo-caverna",
+     "ubicacion": "min. 1:53:58",
+     "url": "https://www.youtube.com/watch?v=NPAfiT4q3fs&t=6838s",
+     "resumen": "Recomienda su Liber Null y Psiconauta para iniciarse.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: ocultista y escritor inglés (1953 – 22 de abril de 2026), uno de los creadores de la teoría de la magia del caos, cofundador de los Illuminates of Thanateros.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Peter J. Carroll",
+      "url": "https://en.wikipedia.org/wiki/Peter_J._Carroll",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "magia-del-caos",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
+  },
+  {
    "id": "peter-thiel",
    "tipo": "persona",
    "titulo": "Peter Thiel",
@@ -135726,6 +137254,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=3006s",
      "resumen": "Según el autor, Thiel parece un nuevo rico frente a la vieja riqueza, pero lo aupó el Estado.",
      "contradice": []
+    },
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 1:35:39",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=5739s",
+     "resumen": "Le llama la atención su obsesión con el Apocalipsis y deduce que debe de sentirse bastante invulnerable.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -142797,6 +144334,45 @@ window.CRONO = {
      "texto": "Frente a las fuentes leídas, hay diferencias de fecha en lo que cuenta Sala: Viena hacia 1918-1919 y no 1921, Oslo en 1934 y no 1935, Estados Unidos en agosto de 1939 y no 1940. Sobre el lugar de nacimiento, Dobzau está en Galicia y la familia pasó pronto a Bucovina. La muerte de su hermano Robert sí aparece, en la Wikipedia alemana.\n\nBuena parte de lo que se cuenta de su vida descansa en Sharaf, que fue alumno y paciente suyo y cuya mujer lo dejó por Reich en 1954; conviene contrastarlo con documentos del archivo de Harvard. Es una lectura de trabajo de Nexus, no un dato."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "william-burroughs",
+   "tipo": "persona",
+   "titulo": "William S. Burroughs",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1914,
+    "hasta": 1997,
+    "fuente": "oficial"
+   },
+   "resumen": "Novelista estadounidense de la generación beat, autor de El almuerzo desnudo.",
+   "segun": [
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 35:21",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=2121s",
+     "resumen": "Lo cita como antecedente de Land en la reflexión sobre el control y el lenguaje como virus.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Qué es: novelista, artista y ensayista estadounidense (1914-1997), figura principal de la generación beat.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): William S. Burroughs",
+      "url": "https://es.wikipedia.org/wiki/William_S._Burroughs",
+      "consultado": "2026-12-18"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
