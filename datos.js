@@ -5928,12 +5928,17 @@ window.CRONO = {
      {
       "titulo": "Иоганн Шлезвиг-Гольштейнский (Wikipedia en ruso)",
       "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BE%D0%B3%D0%B0%D0%BD%D0%BD_%D0%A8%D0%BB%D0%B5%D0%B7%D0%B2%D0%B8%D0%B3-%D0%93%D0%BE%D0%BB%D1%8C%D1%88%D1%82%D0%B5%D0%B9%D0%BD%D1%81%D0%BA%D0%B8%D0%B9",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): John, Prince of Schleswig-Holstein",
       "url": "https://en.wikipedia.org/wiki/John,_Prince_of_Schleswig-Holstein",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Xenia Borisovna of Russia",
+      "url": "https://en.wikipedia.org/wiki/Xenia_Borisovna_of_Russia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -5947,24 +5952,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El duque Juan (Hans) de Schleswig-Holstein, hermano del rey Cristián IV de Dinamarca, nacido en 1583, fue a Moscú como prometido de Xenia, hija del zar Borís Godunov."
+     "titulo": "Las «amazonas» de palacio en la corte moscovita",
+     "cuando": "finales del siglo XVI – comienzos del XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de esta ficha recoge que los relatos de viajeros europeos de finales del siglo XVI y comienzos del XVII describen una escolta femenina a caballo en los cortejos de la corte moscovita. Fue un fenómeno breve pero llamativo, que la historiografía ha estudiado bajo el rótulo de «amazonas» de palacio.\n\nEl fondo en que se sitúa esa presencia es una corte en la que las mujeres no se mostraban. Según el relato de Isaac Massa que recoge la biografía rusa del príncipe Juan, la zarina y la princesa lo vieron a través de una celosía, pero él no vio a ellas, porque los moscovitas no mostraban a sus esposas e hijas y las tenían encerradas."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Aceptó instalarse como príncipe en Rusia, fue recibido con gran alegría y murió de forma inesperada en Moscú el 28 de octubre de 1602. Los cronistas citados cuentan que la zarina y la princesa lo vieron a través de una celosía, porque los moscovitas no mostraban a sus esposas e hijas."
+     "titulo": "Xenia Godunova y la búsqueda de marido",
+     "cuando": "1600 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Xenia Borisovna Godunova (1582–1622) era hija del zar Borís Godunov y hermana del zar Feodor II. Se la describe como muy bella y culta, de estatura media, rostro blanco y sonrosado, cabello negro ondulado y grandes ojos negros.\n\nEntre sus pretendientes estuvo el príncipe Gustavo de Suecia, que llegó a Moscú en 1600, pero el compromiso se rompió por su vida disoluta. En 1602 llegó el príncipe Juan de Schleswig-Holstein, que enfermó y murió antes de que pudiera celebrarse la boda."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en 1602 el príncipe vio una escolta de 24 doncellas a caballo con la cara cubierta; las amazonas griegas serían copia de las mujeres a caballo de los zares."
+     "titulo": "Quién era el príncipe Juan (Hans) de Dinamarca",
+     "cuando": "1583 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Johan (Juan o Hans) de Schleswig-Holstein nació el 9 de julio de 1583 en el castillo de Haderslev, en el sur de Dinamarca. Era el hijo menor del rey Federico II de Dinamarca y Noruega y de Sofía de Mecklemburgo, y hermano del rey Cristián IV. En la historia rusa se le conoce como el príncipe Juan (Ioann korolevich; en algunos documentos rusos, Yagan).\n\nEl matrimonio proyectado con Xenia era un intento de aliar Dinamarca-Noruega con el Imperio ruso. Juan llegó a Moscú en 1602 como prometido de la princesa y aceptó instalarse como príncipe en Rusia."
+      }
+     ]
+    },
+    {
+     "titulo": "La llegada a Moscú y la escolta de 1602",
+     "cuando": "1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan fue recibido con gran alegría. Según Isaac Massa, el zar Borís expresó una alegría extraordinaria y la zarina y la joven princesa vieron al duque a través de una celosía, sin que él pudiera verlas. El obispo Arsenio de Elassona escribe que el príncipe gustó mucho a la hija y a sus padres, el zar y la zarina, y a todos los cortesanos que lo veían, porque no solo era noble y rico, sino joven, hermoso y de gran inteligencia; el zar y la zarina lo recibían a diario en palacio con deseo de concertar la boda.\n\nEl príncipe se puso a estudiar las costumbres rusas y Xenia viajó antes de la boda en peregrinación a la Trinidad-Sergio, un viaje fastuoso que quedó descrito. La ficha titula el episodio «Escolta de mujeres a caballo del zar Borís (1602)»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que en 1602 el príncipe Juan de Dinamarca vio una escolta de 24 doncellas a caballo con la cara cubierta. De ahí deduce que las amazonas griegas serían una copia de las mujeres a caballo de los zares, y afirma que un mapa de Carlos V sitúa «Amazonia» entre el Volga y el Don."
+      }
+     ]
+    },
+    {
+     "titulo": "La muerte inesperada y el entierro",
+     "cuando": "28 de octubre de 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan enfermó de forma repentina y murió en Moscú el 28 de octubre de 1602, sin haber visto a su prometida ni celebrado la boda. Le enterraron en la iglesia luterana de San Miguel, en la colonia alemana (Nemetskaia sloboda), donde se daba sepultura a las principales figuras luteranas. Después de su muerte, el zar Borís colmó de regalos a todos sus acompañantes antes de que regresaran a su país.\n\nDurante el Tiempo de Turbaciones su tumba fue saqueada por «gente polaca y lituana»."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza la causa de la muerte. La versión inglesa del artículo recoge la posibilidad de que los ministros de Borís Godunov lo hubieran envenenado; la rusa se limita a decir que enfermó de repente."
+      }
+     ]
+    },
+    {
+     "titulo": "Después: Xenia y el destino de los restos",
+     "cuando": "1605 – 1637",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Xenia siguió soltera hasta la muerte de su padre en 1605, cuando su hermano Feodor subió al trono. Meses más tarde, al comenzar el Tiempo de Turbaciones, su madre y su hermano fueron asesinados por orden del Falso Dmitri I. Ella se salvó, pero el Falso Dmitri la violó y la tuvo en palacio como concubina durante cinco meses; antes de la llegada de su prometida Marina Mniszech, fue enviada al monasterio Voskresensky de Beloozero y obligada a tomar los hábitos con el nombre de Olga. Pasó después al monasterio de la Asunción de Vladimir. Según un relato, quedó embarazada y tuvo en el monasterio un hijo del Falso Dmitri.\n\nEn 1606 acudió a la Trinidad-Sergio al nuevo entierro de su padre; unos hábitos que cosió como monja se conservan en esa lavra. En 1637 su hermano, el rey Cristián IV, pidió al zar Miguel Fiódorovich que le devolvieran los restos de Juan y envió un barco a Narva; se encontraron en la tumba en presencia del embajador danés y, por orden del zar, se recogieron en un nuevo ataúd y se llevaron a Narva, como el zar comunicó al rey en una carta del 5 de marzo de 1637."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El viaje y la muerte del príncipe constan. En las dos biografías leídas no se ha buscado con éxito la escolta, que queda apoyada solo en la versión oficial; la relación con las amazonas griegas no tiene apoyo en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El viaje, la enfermedad y la muerte del príncipe constan en las biografías leídas; en cambio, la existencia de la escolta de mujeres a caballo y su relación con la llegada de Juan en 1602 solo se apoya, en lo consultado, en la versión oficial de esta ficha. Los tres artículos de Wikipedia leídos hoy no mencionan la escolta.\n\nLa idea de que las amazonas griegas sean copia de las mujeres a caballo de los zares y la localización de «Amazonia» entre el Volga y el Don en un mapa de Carlos V no tienen apoyo en los artículos leídos. Tampoco se ha podido comprobar de forma independiente cómo era la escolta: número, vestuario, armas o montura."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -8678,12 +8740,23 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Paolo Sarpi",
-      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi"
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "History Walks Venice: el atentado de 1607, con el relato de Micanzio (Vita del padre Paolo)",
       "url": "https://historywalksvenice.com/article/venetians/a-roman-assassination-attempt-paolo-sarpi-1607/",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Wikipedia (es): Paolo Sarpi",
+      "url": "https://es.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Fulgenzio Micanzio",
+      "url": "https://en.wikipedia.org/wiki/Fulgenzio_Micanzio",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -8704,24 +8777,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Paolo Sarpi, fraile servita, fue la figura principal de la defensa veneciana frente al interdicto de Pablo V. Antes del atentado ya se había descubierto una conjura contra él y detenido a tres sicarios que pasaron a territorio veneciano."
+     "titulo": "Quién era Paolo Sarpi",
+     "cuando": "1552 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paolo Sarpi (Venecia, 14 de agosto de 1552 – 15 de enero de 1623) fue un fraile servita y sacerdote católico italiano, historiador, científico, canonista y hombre de Estado al servicio de la República de Venecia. Nació como Pietro Sarpi, hijo de un comerciante y de una dama veneciana; su padre murió siendo él niño y lo educaron un tío materno maestro de escuela y el fraile servita Giammaria Capella. En 1566, con trece años, ingresó en la Orden de los Siervos de María, donde recibió el nombre de fray Paolo.\n\nHacia 1567 fue destinado al convento de Mantua; en 1570 sostuvo allí sus tesis —la Wikipedia española habla de no menos de 318— y el duque Guillermo Gonzaga lo invitó a quedarse cuatro años como teólogo de corte, estudiando matemáticas y lenguas orientales. En 1575 pasó a Milán como consejero de Carlos Borromeo, pero sus superiores lo trasladaron pronto a Venecia como profesor de filosofía del convento servita. En 1579 fue elegido provincial de la provincia veneciana de su orden; fue también procurador general y estuvo en Roma, donde trató con tres papas sucesivos y con el gran inquisidor. Volvió a Venecia en 1588 y pasó diecisiete años entregado al estudio. En 1601 el Senado veneciano lo propuso para el obispado de Caorle, pero el nuncio papal lo acusó de negar la inmortalidad del alma y de contrariar a Aristóteles, y el nombramiento no salió adelante; otro intento al año siguiente también fracasó.\n\nLa Wikipedia inglesa lo presenta como partidario del sistema de Copérnico, amigo y protector de Galileo Galilei y seguidor de las investigaciones anatómicas, astronómicas y balísticas de la Universidad de Padua; entre sus corresponsales estuvieron Francis Bacon y William Harvey. La Wikipedia española le atribuye descubrimientos como la contractilidad del iris y la existencia de válvulas en los vasos sanguíneos, y recoge que se cree que pudo anticiparse un cuarto de siglo a Harvey en la circulación de la sangre."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 5 de octubre de 1607 lo atacaron y lo dieron por muerto con tres puñaladas de estilete, pero se recuperó. Los agresores hallaron refugio y buena acogida en territorio papal, y el entusiasmo allí se enfrió al saberse que vivía. Su jefe, Poma, declaró que lo hizo por motivos religiosos."
+     "titulo": "El interdicto de Pablo V: Sarpi frente a Roma",
+     "cuando": "1605 – abril de 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clemente VIII murió en marzo de 1605 y su sucesor, Paulo V, tensó los límites de la prerrogativa papal. Venecia restringió a la vez ese poder: afirmó el derecho de los tribunales seculares a juzgar los delitos de los eclesiásticos y extendió a todo su territorio dos leyes antiguas, una que prohibía fundar nuevas iglesias o congregaciones religiosas sin permiso del Estado y otra que prohibía a sacerdotes y órdenes adquirir bienes. En enero de 1606 el nuncio papal entregó un breve que exigía la sumisión incondicional de los venecianos. El Senado prometió protección a los eclesiásticos que ayudasen a la República con su consejo y Sarpi presentó un memorial: las censuras amenazadas podían afrontarse de hecho, prohibiendo su publicación, y de derecho, apelando a un concilio general. El escrito fue bien recibido y Sarpi fue nombrado canonista y consejero teológico de la República.\n\nEn abril de 1606 Pablo V excomulgó a los venecianos e intentó poner sus dominios en entredicho. Sarpi entró con energía en la polémica, defendiendo la sujeción del clero al Estado. Reeditó las opiniones antipapales del canonista Jean Gerson y publicó un tratado anónimo que pronto fue incluido en el Índice de Libros Prohibidos; el cardenal Belarmino atacó con dureza a Gerson y Sarpi le respondió con una Apología. Siguieron las Considerazioni sulle censure y el Trattato dell'interdetto, preparado en parte bajo su dirección, y muchos otros folletos inspirados o controlados por él, que recibió además el nombramiento de censor de todo lo que se escribiera en Venecia en defensa de la República. La Wikipedia española añade que el Senado lo nombró también miembro del Consejo de los Diez.\n\nSiguiendo el consejo de Sarpi, el clero veneciano desatendió en gran medida el interdicto y siguió ejerciendo sus funciones; la excepción principal fueron los jesuitas, que se marcharon por su cuenta pero fueron a la vez expulsados por ley. Francia y España rehusaron entrar en la disputa y echaron mano de la diplomacia. En abril de 1607 la mediación de Enrique IV de Francia logró un arreglo que salvaba la dignidad del papa pero concedía los puntos en litigio: los dos sacerdotes volvieron a Roma, aunque Venecia se reservó el derecho de juzgar a los clérigos en tribunales civiles. El resultado mostró menos una derrota de las pretensiones papales que el reconocimiento de que los interdictos y las excomuniones habían perdido su fuerza."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el enfrentamiento con Roma derivó en el intento de asesinato; Sarpi lo atribuyó a la curia y hubo otros sicarios premiados por Roma."
+     "titulo": "La conjura descubierta y el atentado del 5 de octubre de 1607",
+     "cuando": "septiembre – octubre de 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La República recompensó a Sarpi con la distinción de consejero de Estado en jurisprudencia y con la libertad de acceso a los archivos del Estado. Según la Wikipedia inglesa, esas honras exasperaron a sus adversarios, en particular a Paulo V. En septiembre de 1607, a instigación del papa y de su cardenal sobrino Scipio Borghese, Sarpi fue blanco de un intento de asesinato: el fraile exclaustrado y bandido Rotilio Orlandini, ayudado por sus dos cuñados, se comprometió a matarlo por 8.000 coronas. La conjura se descubrió y los tres asesinos fueron detenidos y encarcelados cuando pasaron del territorio papal al veneciano. La versión oficial de la ficha confirma que antes del atentado ya se había descubierto una conjura y detenido a tres sicarios que pasaron a territorio veneciano.\n\nEl 5 de octubre de 1607 varios asaltantes apuñalaron a Sarpi en Venecia y lo dejaron por muerto con tres puñaladas de estilete; la Wikipedia española precisa que ocurrió de noche y que fue curado a costa del Gobierno. Sobrevivió. Sus agresores huyeron a los Estados Pontificios, donde hallaron refugio y buena acogida; un contemporáneo describió su entrada como una «marcha triunfal». El entusiasmo papal se enfrió al saberse que Sarpi no había muerto. El jefe de los asesinos, Poma, declaró que lo había intentado por motivos religiosos. Los asesinos frustrados se establecieron en Roma y acabaron recibiendo una pensión del virrey de Nápoles, Pedro Téllez-Girón, tercer duque de Osuna."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el enfrentamiento con Roma derivó en un intento de asesinato: según esa lectura, lo apuñalaron en el cuello y en la cabeza, Sarpi lo atribuyó a la Curia romana y hubo además otros sicarios premiados por Roma."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años: nuevas conjuras, libros y muerte",
+     "cuando": "1607 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El resto de su vida lo pasó Sarpi apaciblemente en el claustro, aunque se siguieron tramando conjuras contra él y hablaba a veces de buscar refugio en Inglaterra. Cuando no preparaba papeles de Estado se dedicaba a los estudios científicos y a componer obras. Sirvió a la República hasta el final: sirvió también en la guerra con Austria de 1615–1617 a causa de los piratas uscoques. El día anterior a su muerte dictó tres respuestas sobre asuntos de la República veneciana, y sus últimas palabras fueron «Esto perpetua», «que ella dure para siempre», refiriéndose a Venecia. Murió el 15 de enero de 1623.\n\nSu obra principal, la Istoria del Concilio Tridentino, se imprimió en Londres en 1619 bajo el nombre de Pietro Soave Polano, anagrama de Paolo Sarpi Veneto. El editor, Marco Antonio de Dominis, después declarado hereje manifiesto por la Inquisición, dio forma al texto; se le acusó de falsificarlo, pero la comparación con un manuscrito corregido por Sarpi muestra que las alteraciones eran menores. Siguieron traducciones al inglés, de Nathaniel Brent, y una edición latina de 1620 a cargo de Adam Newton, De Dominis y William Bedell, además de versiones francesa y alemana. La obra ponía el acento en el papel de la Curia papal, con ánimo hostil hacia ella, y trataba la historia eclesiástica como política; fue leída por protestantes, mientras historiadores católicos como Bossuet la consideraban sin valor. La Wikipedia española recuerda que la Istoria fue pronto incluida en el Índice de Libros Prohibidos y que su Historia del Interdicto se imprimió en Venecia al año siguiente de su muerte con pie de imprenta fingido de Lyon."
+      }
+     ]
+    },
+    {
+     "titulo": "La frase del estilete y la tradición biográfica de Micanzio",
+     "cuando": "1607 – 1654",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A Sarpi se le atribuye, tras el atentado, la frase «agnosco stylum Curiae Romanae» («reconozco el estilo de la Curia romana»), con un juego de palabras entre «estilo» y «estilete». La ficha oficial precisa que la frase la transmite la tradición biográfica que arranca de su discípulo Fulgenzio Micanzio. La Wikipedia inglesa dice que Sarpi respondió «Agnosco stylum Romanae Curiae» a su cirujano cuando este comentó el carácter irregular y poco artístico de las heridas.\n\nFulgenzio Micanzio (Passirano, 1570 – Venecia, 1654) fue un fraile servita lombardo, estrecho colaborador de Sarpi: llevó su correspondencia y llegó a ser su biógrafo. Le sucedió como canonista de Venecia y fue partidario de Galileo. La Wikipedia inglesa señala que la vida de Sarpi se contó por primera vez en un elogio fúnebre de Micanzio, su secretario y sucesor, y que buena parte de la información sobre él procede de ahí; añade que su faceta de biógrafo se considera hoy parcial, en particular por haberlo defendido de los ataques de Giovanni Francesco Biondi. La Wikipedia española recoge en su bibliografía la Vita del padre Paolo de Micanzio, impresa en Leiden en 1646."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El atentado y el refugio papal constan. Quién lo ordenó no queda probado en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El atentado del 5 de octubre de 1607, la supervivencia de Sarpi y la acogida de los agresores en los Estados Pontificios constan en la versión oficial y en los artículos leídos. En cambio, quién lo ordenó no queda probado en lo leído según la versión oficial de la ficha: la Wikipedia inglesa afirma que fue a instigación de Pablo V y de su cardenal sobrino Scipio Borghese, pero la ficha oficial deja la autoría intelectual sin probar. La atribución de Sarpi a la Curia y el detalle de que lo apuñalaron en el cuello y en la cabeza se recogen como tesis, no como hechos de la versión oficial. Tampoco consta que los sicarios fueran premiados por Roma: la Wikipedia inglesa dice que recibieron una pensión del virrey de Nápoles. La frase «agnosco stylum Curiae Romanae» es una tradición biográfica que arranca de Micanzio, cuya biografía se considera parcial, no un documento judicial."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -12083,7 +12199,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Banco della Piazza di Rialto",
       "url": "https://en.wikipedia.org/wiki/Banco_della_Piazza_di_Rialto",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Banco del Giro",
+      "url": "https://en.wikipedia.org/wiki/Banco_del_Giro",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -12102,29 +12223,79 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Antes del banco: los banqueros privados",
-     "nivel": "hecho",
-     "texto": "En 1356 el senador Giovanni Dolfin propuso al Senado veneciano un «banco por el Común», un banco público municipal que complementara a los bancos privados, y en 1374 una comisión encabezada por Michele Morosini hizo una propuesta parecida. Se rechazaron, y el sistema veneciano siguió dependiendo de banqueros privados que competían en la plaza del Rialto. Pero el número de esos bancos fue bajando: de ocho a diez a comienzos del siglo XIV a un puñado desde finales del XV, y finalmente a uno solo, la casa Pisani-Tiepolo, en el tercer cuarto del XVI. Cuando ese banco tuvo problemas en 1576, el Estado lo apoyó con un préstamo de la ceca, pero acabó sucumbiendo a una retirada masiva de fondos en 1584. Tras algún debate, el Senado invitó a empresarios privados a presentar solicitudes y no apareció ninguna."
+     "titulo": "Antes del banco: propuestas fallidas y banqueros privados",
+     "cuando": "1356 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1356 el senador Giovanni Dolfin propuso al Senado veneciano un «banco por el Común», un banco público municipal que complementara a los privados. En 1374 una comisión encabezada por Michele Morosini presentó una propuesta comparable. Ambas se rechazaron y el sistema siguió dependiendo de banqueros privados que competían en la plaza del Rialto.\n\nSu número fue bajando: de ocho o diez a principios del siglo XIV a un puñado desde finales del siglo XV y a uno solo, la casa Pisani-Tiepolo, en el tercer cuarto del siglo XVI. Cuando este banco tuvo problemas en 1576, el Estado lo apoyó con un préstamo de la ceca, pero en 1584 acabó sucumbiendo a una retirada masiva de fondos. Después de debatirlo, el Senado invitó a empresarios privados a presentar solicitudes; no llegó ninguna."
+      }
+     ]
     },
     {
-     "titulo": "El banco (1587-1637)",
-     "nivel": "hecho",
-     "texto": "El 11 de abril de 1587 el Senado decidió crear un banco público, el Banco della Piazza di Rialto, aunque gestionado por un banquero privado a sueldo del Estado. Tras algunos tiras y aflojas, ese esquema se sustituyó ese mismo año por una concesión pública de tres años, con responsabilidad ilimitada del concesionario, que debía cerrar todas sus posiciones al terminar su mandato. El banco estaba obligado a mantener su dinero plenamente convertible en moneda, y lo mantuvo durante toda su existencia. En 1593 una ley dio curso legal a los depósitos del banco y obligó a los ciudadanos a liquidar todas las letras de cambio a través de él. Estaba sometido a supervisión bancaria por los Provveditori sopra Banchi, magistrados especializados creados antes en el siglo XVI.\n\nEn su mejor momento tuvo unos cuatro mil depositantes y un balance de casi un millón de ducados a finales del siglo XVI. Esos depósitos se usaban activamente como el principal medio de pago en las transacciones comerciales. Se supone que su máximo fue en 1618, con 1,7 millones de ducados en depósitos."
+     "titulo": "Nace el banco público",
+     "cuando": "1587 – 1593",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 11 de abril de 1587 el Senado decidió crear el Banco della Piazza di Rialto, aunque en un primer esquema lo gestionaría un banquero privado a sueldo del Estado. Tras varios tira y afloja, ese mismo año se sustituyó por una concesión pública de tres años: el concesionario respondía con responsabilidad ilimitada y debía cerrar todas sus posiciones al terminar su mandato. El banco estaba obligado a mantener su dinero plenamente convertible en moneda.\n\nEn 1593 una ley dio curso legal a los depósitos del banco y obligó a los ciudadanos a liquidar todas las letras de cambio a través de él. La supervisión correspondía a los Provveditori sopra Banchi, magistrados especializados creados antes, en el siglo XVI."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, mientras la Escuela de Salamanca defendía el libre mercado, la revolución de los «giovani» de Paolo Sarpi fundó en Venecia el primer banco público, y que este modelo pasó después a Holanda y al Banco de Inglaterra. Sus defensores afirman tenerlo documentado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial circunscribe el título de primer banco público a la República de Venecia. Los artículos leídos no mencionan a Sarpi ni a los «giovani» en la fundación, ni al Banco de Inglaterra como heredero; sí señalan como modelo directo el Banco de Ámsterdam, de 1609."
+      }
+     ]
     },
     {
-     "titulo": "El declive frente al Banco del Giro",
-     "nivel": "hecho",
-     "texto": "Desde 1619 tuvo que competir con el Banco del Giro, creado en un principio como un mecanismo temporal de compensación. En enero de 1627 el Senado resolvió trasladar el Banco de Rialto a los locales del Banco Giro, porque su actividad ya había menguado mucho. En 1630 la emisión monetaria del Giro era el doble que la del Banco de Rialto, cuyo negocio siguió cayendo en los años treinta. Cesó la actividad en 1637 y se cerró formalmente por un decreto de enero de 1638."
+     "titulo": "Cómo funcionó y hasta dónde creció",
+     "cuando": "1593 – 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con el respaldo legal de 1593, los depósitos del Rialto se usaron activamente como el principal medio de pago en las transacciones comerciales. En su mejor momento el banco tuvo unos cuatro mil depositantes y su balance se acercó al millón de ducados a finales del siglo XVI. La fuente presenta 1618 como su máximo presumible, con 1,7 millones de ducados en depósitos.\n\nDurante toda su existencia el banco mantuvo la convertibilidad plena de su dinero y estuvo sometido a la supervisión de los Provveditori sopra Banchi."
+      }
+     ]
     },
     {
-     "titulo": "Su lugar en la historia",
-     "nivel": "hecho",
-     "texto": "Duró relativamente poco y no fue el primer banco público europeo con rasgos de banco central, un concepto que según la fuente fue pionero en la Taula de Canvi de Barcelona, de 1401, aunque en Venecia se habían hecho propuestas de un ente así en el siglo XIV. Aun así, tuvo mucha influencia en el desarrollo de las finanzas europeas y fue el modelo directo para fundar el Banco de Ámsterdam en 1609.\n\nHay además un debate historiográfico que afecta a la ficha del Banco de Venecia de 1157: varios autores del siglo XIX describieron un «Banco de Venecia» fundado en el siglo XII, pero la investigación de archivo distingue entre las oficinas de financiación de la República, el negocio de sus banqueros privados y este banco de 1587, que fue el primer banco público real de la República."
+     "titulo": "La competencia del Banco del Giro y el cierre",
+     "cuando": "1619 – 1638",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1619 se creó el Banco del Giro, institución pública distinta. El comerciante Giovanni Vendramin había propuesto que sus créditos contra el gobierno de la ciudad fueran transferibles a terceros mediante cuentas gestionadas por la República; el Estado aceptó y lo estableció como mecanismo temporal de compensación, destinado a desaparecer a los tres años. El éxito hizo prorrogar el plazo año tras año y las cuentas crecieron durante la guerra de la sucesión de Mantua y la peste de 1629–1631. El Senado nombraba al Depositario, el magistrado que dirigía el Giro, entre sus propios miembros.\n\nA diferencia del dinero plenamente convertible del Rialto, el del Giro era deuda gubernamental en principio inconvertible. El Rialto tuvo que competir con esta institución desde 1619. En enero de 1627 el Senado resolvió trasladarlo a los locales del Banco del Giro, porque su actividad ya había menguado mucho. Hacia 1630 la emisión del Giro era el doble que la del Rialto, cuyo negocio siguió cayendo en los años treinta. Cesó su actividad en 1637 y un decreto de enero de 1638 lo cerró formalmente."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados. Siguiendo la regla de seguir el dinero y el poder, el dato más claro es que el Estado intervino cuando fallaron los bancos privados, con un préstamo de la ceca en 1576 y con la creación del banco público en 1587, y que lo hizo con garantías de convertibilidad y bajo supervisión. Qué intereses privados estaban detrás de cada decisión del Senado no consta en esta fuente y queda como tema abierto, no como dato."
+     "titulo": "Legado europeo y debate historiográfico",
+     "cuando": "1401 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Rialto duró relativamente poco y no fue el primer banco público europeo con rasgos de banca central: los artículos leídos consideran pionera en ese sentido la Taula de Canvi de Barcelona, de 1401, aunque ya en el siglo XIV se habían hecho propuestas semejantes en Venecia. Pese a ello, el Rialto tuvo mucha influencia en el desarrollo de las finanzas europeas y fue el modelo directo para fundar el Banco de Ámsterdam en 1609. El Banco del Giro, nacido como mecanismo temporal, se hizo permanente y se mantuvo hasta el fin de la República en 1797.\n\nExiste además un debate sobre un supuesto «Banco de Venecia» del siglo XII. Varios autores del XIX lo describieron como primer banco nacional europeo e innovador del dinero de deuda no redimible. La investigación de archivo corrigió esos relatos: distingue las oficinas de financiación de la República, el negocio de sus banqueros privados y este banco de 1587, el primer banco público real de la República. Según el relato discutido, en 1157 o 1171 se había tomado un préstamo de emergencia para las guerras comerciales contra el Imperio bizantino; tras la derrota de 1171, la República lo convirtió en anualidad perpetua. Ya en el siglo XIX hubo quien calificó esa historia de «gran ilusión corriente» y quien señaló que faltaba documentación; en 1892 se adujeron archivos que mostraban banqueros de depósito privados en Venecia desde 1318 y como únicos banqueros hasta 1584."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura que atribuye la fundación a los «giovani» de Sarpi sostiene que fueron los venecianos quienes crearon el sistema moderno de banca centralizada y que importa la relación entre jesuitas y venecianos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos consultados no tratan la relación entre jesuitas y venecianos. Presentan el Rialto como influyente y con rasgos de banca central, pero también como posterior a la Taula de Canvi de Barcelona."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha no registra qué intereses privados concretos estaban detrás de cada decisión del Senado. Lo comprobado es que el Estado intervino cuando fallaron los banqueros privados, con un préstamo de la ceca en 1576 y con la creación del banco público en 1587, y que lo hizo con garantías de convertibilidad y bajo supervisión; el detalle de esos intereses no consta en las fuentes leídas.\n\nTampoco queda aclarado el alcance exacto de la influencia veneciana más allá del Banco de Ámsterdam, ni la cifra de depósitos de 1618, que la fuente da como máximo presumible."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -13332,12 +13503,32 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Banco di Santo Spirito",
       "url": "https://en.wikipedia.org/wiki/Banco_di_Santo_Spirito",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Banco di Santo Spirito",
       "url": "https://es.wikipedia.org/wiki/Banco_di_Santo_Spirito",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Pope Paul V",
+      "url": "https://en.wikipedia.org/wiki/Pope_Paul_V",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Capitalia",
+      "url": "https://en.wikipedia.org/wiki/Capitalia",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): UniCredit",
+      "url": "https://en.wikipedia.org/wiki/UniCredit",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Banco Santander",
+      "url": "https://en.wikipedia.org/wiki/Banco_Santander",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -13358,29 +13549,89 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El archihospital del Santo Spirito, fundado en 1201, arrastraba dificultades económicas crecientes durante el siglo XVI."
+     "titulo": "El hospital que se quedó sin dinero",
+     "cuando": "1201 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Archihospital del Santo Spirito se había fundado en 1201 y a lo largo del siglo XVI acumulaba dificultades económicas crecientes. El edificio donde después se instaló el banco, el Palazzo del Banco di Santo Spirito, se empezó a construir en 1513 por el papa León X en la calle que llegó a conocerse como «calle de los Bancos»."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Pablo V, un Borghese, fundó el banco el 13 de diciembre de 1605. Dio nuevos ingresos al hospital, que era su dueño, y desde 1607 el banco supervisó sus cuentas. Fue el primer banco público de depósito de Roma y el más antiguo en activo en la ciudad hasta su fusión de 1992."
+     "titulo": "Paulo V funda el Banco del Santo Spirito",
+     "cuando": "1605 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El papa Paulo V, nacido Camilo Borghese, fundó el banco el 13 de diciembre de 1605 en el edificio de la Bench of S. Spirit. La nueva entidad dio al Archihospital del Santo Spirito, que era su dueño, una fuente de ingresos; desde 1607 el banco supervisaba las finanzas del hospital."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta la fundación como una obra de los Borghese, que la habrían hecho efectiva por medio del papa Paulo V."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Financió iglesias, hospitales, comercio y obras públicas, como el acueducto de Trajano."
+     "titulo": "Préstamos, usura y papel moneda",
+     "cuando": "1606 – siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde el 20 de febrero de 1606 y hasta 1923 el banco dio capital a iglesias y hospitales de Roma y a otros usos comerciales; prestó fondos a obras públicas, entre ellas el acueducto de Trajano, empezado en 1608. En 1750 el papa Benedicto XIV, conocido por su condena de la usura en la bula Vix pervenit (1745), lo reorganizó y restringió sus préstamos. En 1786 fue uno de los primeros bancos en emitir papel moneda, bajo el pontificado de Pío VI. A finales del siglo XIX lo controlaba el Estado. Sus registros se conservan en los Archivos Secretos del Vaticano, pero no en los Introitus et Exitus de la Cámara Apostólica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés y la española lo describen como el primer banco central o nacional de Europa, en cuanto banco de los Estados Pontificios situado por encima de las ciudades-estado, y como el primer banco público de depósito de Roma. La versión oficial de la ficha matiza que no fue el primer banco público de Europa: antes estuvieron, entre otros, la Taula de Canvi de Barcelona (1401) y el Banco di San Giorgio de Génova (1407)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, lo fundaron los Borghese por medio de Pablo V, y tras pasar a Banca di Roma y Capitalia acabó en UniCredit, que firmó después contratos con Santander, Warburg Pincus y General Atlantic."
+     "titulo": "Sociedad anónima, el IRI y un hallazgo bajo las bóvedas",
+     "cuando": "1923 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1923 el banco se reorganizó como sociedad anónima. En 1935 el Instituto para la Reconstrucción Industrial (IRI) del Gobierno fascista italiano se hizo con una participación de control. Era el banco en activo más antiguo de Roma. En los años treinta, unos ladrones napolitanos que intentaban excavar hasta las bóvedas subterráneas hallaron por azar esqueletos de víctimas de la epidemia de cólera de 1836; tras las excavaciones arqueológicas el lugar se conoció como cementerio de Fontanelle."
+      }
+     ]
+    },
+    {
+     "titulo": "Las fusiones que lo hicieron desaparecer",
+     "cuando": "1989 – 2007",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1989 y 1991 el Banco di Santo Spirito se fusionó con la Cassa di Risparmio di Roma (fundada en 1836). En 1992 la entidad resultante se unió al Banco di Roma (fundado en 1880) para formar la Banca di Roma, que en 2002 se fusionó con otros bancos para dar lugar a Capitalia. Capitalia nació el 1 de julio de 2002 de la unión de la Banca di Roma —con el Banco di Sicilia y Mediocredito Centrale— y Bipop Carire —con Fineco—. En mayo de 2007 UniCredit acordó comprarla; la sede social de UniCredit pasó ese año a Roma y volvió a Milán en 2017."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores leen el final del banco como una cadena de absorciones: del Santo Spirito a la Banca di Roma y de esta a Capitalia, hasta quedar dentro de UniCredit."
+      }
+     ]
+    },
+    {
+     "titulo": "UniCredit y los fondos: lo que consta y lo que se sostiene",
+     "cuando": "2013 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés sobre el Banco Santander sitúa en 2013 a los fondos General Atlantic y Warburg Pincus adquiriendo junto al Santander el 50 % de Santander Asset Management. En septiembre de 2014 se anunció que Santander y UniCredit negociaban fusionar sus gestoras de activos. En abril de 2015 ambas entidades llegaron a un acuerdo preliminar para unir sus negocios de gestión de activos, valorados en unos 5400 millones de euros; el acuerdo se rompió el 27 de julio de 2016. Aun así, la gestora Pioneer se vendió en diciembre de 2016 a Amundi por 3545 millones de euros y UniCredit recibió de Pioneer un dividendo extraordinario de 315 millones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que UniCredit, una vez absorbido Capitalia, firmó después contratos con Santander, Warburg Pincus y General Atlantic."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fundación por un papa Borghese consta. La Wikipedia en inglés lo llama primer banco central de Europa por encima de las ciudades-estado; la versión oficial recuerda bancos públicos anteriores. Los contratos de UniCredit no se han comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación por el papa Paulo V el 13 de diciembre de 1605 está documentada. No está cerrado el título de «primer banco»: la Wikipedia en inglés lo llama el primer banco central de Europa por encima de las ciudades-estado, mientras la versión oficial recuerda bancos públicos anteriores como la Taula de Canvi de Barcelona (1401) y el Banco di San Giorgio de Génova (1407); ambas afirmaciones pueden compadecerse si se distingue banco público de banco central o nacional. No se ha comprobado que UniCredit firmara contratos con Santander, Warburg Pincus y General Atlantic: los artículos leídos solo registran la entrada de esos dos fondos en Santander Asset Management y una negociación fallida entre UniCredit y Santander."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -22178,12 +22429,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Casa de Orange-Nassau",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Orange-Nassau",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "World Encyclopedia (Oxford), en Encyclopedia.com, «Orange, House of»",
       "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/orange-house",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Guillermo de Orange",
+      "url": "https://es.wikipedia.org/wiki/Guillermo_de_Orange",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Guillermo III de Inglaterra",
+      "url": "https://es.wikipedia.org/wiki/Guillermo_III_de_Inglaterra",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -22210,24 +22471,81 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "La casa que encabezó la independencia de las Provincias Unidas y que después se convirtió en la familia real neerlandesa. Guillermo el Taciturno organizó la revuelta contra España; sus descendientes alternaron el poder como estatúderes con periodos republicanos."
+     "titulo": "De Nassau a Orange: herencia, título y formación",
+     "cuando": "siglos XIII – 1559",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La casa de Nassau tiene su primer conde conocido, Enrique I, en la primera mitad del siglo XIII. Sus hijos Walram y Otón dividieron las posesiones: de Walram salieron los Nassau-Weilburg y los duques de Nassau; de Otón, el linaje otóniano, del que desciende Orange-Nassau. Engelberto I, al servicio del duque de Borgoña, se casó con una noble holandesa y heredó tierras en los Países Bajos, entre ellas la baronía de Breda; sus sucesores se llamaron Nassau-Breda.\n\nEnrique III de Nassau-Breda fue estatúder de Holanda y Zelanda al servicio de Carlos V a comienzos del siglo XVI. De su matrimonio con Claudia de Châlon nació René de Châlon-Orange, el primero que adoptó el apellido Orange-Nassau; a Enrique lo sucedió en 1538. Cuando René murió en el campo de batalla en 1544, sus posesiones pasaron a su sobrino Guillermo de Orange.\n\nGuillermo había nacido en Dillenburg el 24 de abril de 1533, hijo de Guillermo el Rico, conde de Nassau-Dillenburg, y de Juliana de Stolberg. A los once años heredó el título de príncipe de Orange y extensas propiedades en los Países Bajos. Carlos V actuó como regente del principado, exigió que recibiera educación católica y lo envió a Bruselas; allí aprendió idiomas y se formó militar y diplomáticamente. El 6 de julio de 1551 se casó con Ana de Egmond-Buren, rica heredera, y ganó los títulos de señor de Egmond y conde de Buren. En 1555 entró en el Consejo de Estado y en 1559 Felipe II lo nombró estatúder de Holanda, Zelanda, Utrecht y Borgoña."
+      }
+     ]
     },
     {
-     "titulo": "Dos coronas",
-     "nivel": "hecho",
-     "texto": "En 1689 Guillermo III de Orange-Nassau fue rey de Inglaterra junto a María II tras la Revolución Gloriosa, y en 1815 la casa pasó a reinar en los Países Bajos. La rama Orange-Nassau se extinguió con Guillermo III de Inglaterra en 1702; la línea Nassau-Dietz continuó y dio a Guillermo I de los Países Bajos."
+     "titulo": "Guillermo el Taciturno: de servidor del rey a jefe de la revuelta",
+     "cuando": "1560 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo fue amigo de Carlos V y de Felipe II y al principio no se opuso directamente al rey. Pero en el Consejo de Estado encabezó, con los condes de Horn y Egmont, la oposición de la nobleza local: reclamaban más poder político y se quejaban de la influencia de los españoles. La creciente persecución de los protestantes reformados por la Inquisición, dirigida por el cardenal Granvela bajo la regente Margarita de Austria y Parma, aumentó el descontento. En 1565 nobles de menor rango formaron la Asamblea de Nobles; el 5 de abril de 1566 presentaron el Compromiso de Breda para pedir el fin de la persecución. Entre agosto y octubre de 1566 la Tormenta de las Imágenes destruyó estatuas e imágenes en iglesias y monasterios. Guillermo respaldó a los protestantes, en su mayoría calvinistas, y había estado implicado financieramente en varias rebeliones.\n\nFelipe II envió al duque de Alba. Guillermo abandonó sus funciones y se retiró a Nassau en abril de 1567; Alba creó el Tribunal de los Tumultos, lo declaró fuera de la ley y confiscó sus propiedades. Guillermo se convirtió en jefe de la resistencia armada: financió a los Mendigos, corsarios protestantes, y reclutó mercenarios alemanes; se alió con los hugonotes franceses. El 23 de mayo de 1568 su hermano Luis venció en Heiligerlee y el 21 de julio Alba lo derrotó en Jemmingen; estas batallas se consideran el inicio de la guerra de los Ochenta Años.\n\nEn 1572 los Mendigos del Mar tomaron Brielle; muchas ciudades de Holanda y Zelanda se pasaron a los rebeldes y Guillermo fue restaurado como estatúder de Holanda, Utrecht y Zelanda. Se hizo calvinista en 1573 y en 1574, tras el sitio de Leiden, fundó su universidad. En 1579 las provincias del norte firmaron la Unión de Utrecht, que Guillermo acabó apoyando en mayo. El 22 de julio de 1581 los Estados Generales proclamaron el Acta de Abjuración y dejaron de reconocer a Felipe II. El rey lo había declarado rebelde en 1580 y ofrecía 25 000 coronas por su cabeza. El 10 de julio de 1584 el católico borgoñón Balthasar Gérard, vasallo del rey, lo asesinó en Delft."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la familia Orange estaba financiada desde Venecia y que sus miembros eran auténticos agentes venecianos; quien lo afirma dice que lo prueban cartas reproducidas en un libro. Esta lectura choca con la versión oficial y con los artículos leídos, que no mencionan Venecia, dinero veneciano ni servicios de la familia a aquella república. Los artículos presentan a Guillermo financiando corsarios y mercenarios, con dificultades de dinero y bienes confiscados por el rey."
+      }
+     ]
     },
     {
-     "titulo": "Hitos",
-     "nivel": "hecho",
-     "texto": "Guillermo el Taciturno heredó Orange en 1544 y dirigió la revuelta contra España; Guillermo III fue rey de Inglaterra en 1689; en 1815 empieza el reino de los Países Bajos con Guillermo I."
+     "titulo": "Estatúderes, república y exilio",
+     "cuando": "1585 – 1672",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo fue sucedido por su segundo hijo, Mauricio de Nassau, educado en el protestantismo y buen estratega militar. Fue nombrado estatúder de Holanda en 1585 y aprovechó la debilidad española tras la muerte de Felipe II en 1598 para ampliar sus territorios. Chocó con la oligarquía mercantil representada por el gran pensionario Johan van Oldenbarnevelt, que se oponía a sus pretensiones de más poder; Mauricio venció en esa lucha con la ejecución judicial de Oldenbarnevelt. Murió soltero y sin hijos legítimos en 1625 y lo sucedió su hermanastro Federico Enrique, hijo menor de Guillermo I, que se casó semanas después con Amalia de Solms-Braunfels.\n\nCon Amalia se tejieron alianzas dinásticas: sus hijas se casaron con los Hohenzollern y con los Nassau de Frisia, y su único hijo, Guillermo, se casó con María, hija mayor de Carlos I de Inglaterra. Federico Enrique murió en 1647 y lo sucedió su hijo Guillermo II. La guerra de los Ochenta Años terminó con el Tratado de Münster en 1648 y las Provincias Unidas quedaron reconocidas como Estado independiente. Guillermo II intentó extender su poder por encima del ejército en tiempo de paz y chocó con los regentes de Ámsterdam; llegó a asediarla y murió de viruela el 6 de noviembre de 1650. Su hijo Guillermo nació el 14 de noviembre. Los opositores dejaron vacante el cargo de estatúder y el niño fue exiliado con su familia; los Estados Generales de Holanda lo hicieron «hijo del Estado» y le dieron una educación orientada a mantenerlo apartado del gobierno."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Patrimonio; la entrada es muy breve."
+     "titulo": "Guillermo III: de estatúder a rey de Inglaterra",
+     "cuando": "1672 – 1702",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1672, el «año del desastre», Francia e Inglaterra atacaron la República. La posición militar del estatúder volvió a ser necesaria y Guillermo, con el apoyo de sus partidarios, recibió el cargo como Guillermo III, rechazó la invasión y acumuló más poder que sus predecesores durante la guerra. En 1677 se casó con María, hija del futuro Jacobo II de Inglaterra. En 1688 un grupo de políticos ingleses, los Siete Inmortales, lo invitó a invadir Inglaterra; al principio se mostró renuente y exigió la invitación. Desembarcó en Brixham el 5 de noviembre de 1688 con un ejército neerlandés de unos 15 500 soldados y hasta 4000 caballos. Jacobo II huyó. El 13 de febrero de 1689 el Parlamento declaró vacante el trono y ofreció la corona a Guillermo y María; fueron coronados el 11 de abril de 1689. En diciembre se aprobó el Acta de Derechos, uno de los documentos constitucionales más importantes de la historia inglesa, que regulaba la sucesión de la corona.\n\nSu reinado marcó el comienzo de la transición del gobierno personal de los Estuardo al gobierno parlamentario. El artículo dice que la Revolución Gloriosa fue en realidad un golpe de Estado y que el éxito de Guillermo se explica en parte por su reputación anticatólica, pero sobre todo por su ejército y su flota. Murió sin hijos el 8 de marzo de 1702 tras caerse del caballo; en Gran Bretaña lo sucedió la reina Ana I."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Revolución Gloriosa fue obra de los Orange para dar a Inglaterra una monarquía parlamentaria con banca central privada. Los artículos leídos no mencionan ningún banco central ni un plan de la casa en ese sentido. Presentan a Guillermo III invitado por políticos ingleses, al principio renuente, desembarcando con un ejército neerlandés y aceptando la corona junto a su esposa; la versión oficial también lo sitúa tras la Revolución Gloriosa sin atribuirle la creación de una monarquía parlamentaria ni de una banca central."
+      }
+     ]
+    },
+    {
+     "titulo": "La rama extinguida y la herencia Nassau-Dietz",
+     "cuando": "1702 – 1813",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Guillermo III se extinguió su línea directa. Los opositores declararon vacante el estatúder, y se disputaron el título de príncipe de Orange Juan Guillermo Friso, de los Nassau de Frisia —la línea Nassau-Dietz—, y el rey de Prusia Federico I, ambos descendientes de Federico Enrique; se acordó que ambos llevaran el título. La cuestión de las tierras se cerró en 1713, cuando Luis XIV conquistó el principado hereditario de Orange. Juan Guillermo Friso murió ahogado cerca de Moerdijk en 1711 y dejó un hijo póstumo, Guillermo IV, proclamado en 1722 estatúder de Güeldres, Overijssel, Drente y Utrecht.\n\nEn 1747, con la invasión francesa, Guillermo IV fue restaurado como estatúder de toda la República, con carácter hereditario por vía masculina y femenina. Murió en 1751 y su hijo Guillermo V tenía tres años; los regentes que gobernaron en su nombre debilitaron el cargo. En 1787 Guillermo V sobrevivió a un golpe de los patriotas gracias a la intervención de Prusia, y en 1795, ante la invasión francesa, huyó del país. La casa sobrevivió exiliada en cortes de Prusia e Inglaterra; Guillermo V murió en 1806. La línea Nassau-Dietz continuó y de ella salió el futuro Guillermo I de los Países Bajos."
+      }
+     ]
+    },
+    {
+     "titulo": "El reino de los Países Bajos: de Guillermo I a Guillermo Alejandro",
+     "cuando": "1813 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras expulsar a los franceses y a Luis Bonaparte, un gobierno provisional llamó al príncipe Guillermo Federico, hijo de Guillermo V. Respaldado por Inglaterra, regresó el 30 de noviembre de 1813 y el 6 de diciembre fue proclamado príncipe soberano hereditario; rechazó el título de rey. En 1814 se añadieron los Países Bajos Austríacos, la actual Bélgica. El 15 de marzo de 1815, tras la vuelta de Napoleón y con el apoyo del Congreso de Viena, se proclamó Guillermo I, rey de los Países Bajos y gran duque de Luxemburgo, dos países separados con un mismo monarca. En Viena cambió con Prusia las tierras alemanas de Nassau por Luxemburgo. Como rey intentó imponer una cultura común, el neerlandés y el predominio calvinista, contra los territorios del sur, católicos y francófonos. En 1830 Bélgica declaró la independencia; Guillermo I combatió sin éxito hasta 1839 y abdicó en 1840. Su hijo Guillermo II aceptó en 1848 una constitución que limitó la monarquía.\n\nLe sucedió en 1849 Guillermo III, opuesto a la Constitución. Sus tres hijos varones murieron antes que él; tras enviudar de Sofía de Wurtemberg en 1877 se casó con Emma de Waldeck-Pyrmont en 1879 y en 1880 nació la princesa heredera Guillermina. Al morir Guillermo III en 1890 se extinguió la casa por línea masculina y, por la ley sálica, Luxemburgo pasó a la casa de Nassau-Weilburg. Guillermina reinó de 1890 a 1948; su madre Emma fue regente hasta 1898, fue símbolo de la resistencia neerlandesa durante la Segunda Guerra Mundial y restauró la autoridad moral de la monarquía. Abdicó en su hija Juliana, que reinó hasta 1980, fue conocida por la «monarquía en bicicleta» y abdicó en Beatriz. Beatriz reinó hasta 2013; su boda en 1966 con el diplomático alemán Claus von Amsberg, que había pertenecido a las Juventudes Hitlerianas y a la Wehrmacht, necesitó permiso del gobierno. El 30 de abril de 2013 abdicó en su hijo Guillermo Alejandro, nacido en 1967, primer rey varón desde 1890; se casó en 2002 con la argentina Máxima Zorreguieta y tiene tres hijas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que los Orange-Nassau proceden de una rama de la casa de Nassau, que Guillermo el Taciturno encabezó la revuelta contra España y que sus descendientes fueron estatúderes y después reyes de los Países Bajos consta en la versión oficial y en los artículos leídos. Esos artículos no mencionan Venecia, cartas que prueben pagos venecianos ni a miembros de la familia como agentes venecianos. Tampoco hablan de un banco central privado ni de que la Revolución Gloriosa se organizara para crear uno.\n\nEl patrimonio de la casa y su peso en la revuelta quedan sin cifra: los artículos hablan de herencias, títulos, dotes, confiscación de bienes, financiación de corsarios y mercenarios y dificultades de dinero, pero no permiten calcular la fortuna familiar. La ficha anterior dejaba esta cuestión abierta y era muy breve. No se ha consultado documentación primaria ni las cartas que se alegan."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -30885,12 +31203,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Congregatio de Auxiliis",
       "url": "https://en.wikipedia.org/wiki/Congregatio_de_Auxiliis",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Polémica de auxiliis",
       "url": "https://es.wikipedia.org/wiki/Pol%C3%A9mica_de_auxiliis",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Margarita Aldobrandini",
+      "url": "https://es.wikipedia.org/wiki/Margarita_Aldobrandini",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -30907,29 +31230,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La disputa",
-     "nivel": "hecho",
-     "texto": "La cuestión era cómo conciliar la eficacia infalible de la gracia con la libertad humana. Los jesuitas acusaban a los dominicos de dejar poco sitio a la libertad y acercarse a Calvino; los dominicos veían inconsistencias en la doctrina jesuita. Suele fecharse el comienzo en 1581, con unas tesis del jesuita Prudencio de Montemayor atacadas por Domingo Báñez; en 1588 Luis de Molina publicó su obra."
+     "titulo": "Qué estaba en juego: gracia, libertad y dos órdenes",
+     "cuando": "1567 – 1586",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La cuestión era cómo conciliar la eficacia infalible de la gracia divina con la libertad humana. Los dominicos explicaban la gracia eficaz mediante la premoción física y la predeterminación: Dios determina y aplica las facultades al acto. Los jesuitas acudían a la ciencia media: Dios conoce lo que haría cada persona en cualquier circunstancia y, previendo que responderá libremente a una gracia y no a otra, le concede la primera. Los dominicos reprochaban a los jesuitas conceder demasiado al libre albedrío y acercarse al pelagianismo; los jesuitas, que los dominicos no salvaguardaban bastante la libertad y se inclinaban al calvinismo.\n\nEl jesuita Francisco Suárez presentaba la defensa de la libertad frente al determinismo luterano como uno de los fines de la Compañía de Jesús. Ya en 1567 el dominico Domingo Báñez había disputado públicamente en Alcalá de Henares con ideas premolinistas del jesuita Alonso Deza. Hay discrepancia de fecha para el choque que suele darse por inicio: el artículo inglés lo sitúa en 1581, cuando el jesuita Prudencio de Montemayor defendió en Salamanca unas tesis sobre la gracia atacadas por Báñez; el artículo español fecha ese acto escolástico en 1582. El texto de las tesis no se publicó nunca, y Montemayor no reconoció como suyas las que se llevaron a la Inquisición. Según el relato español, el Santo Oficio falló contra Montemayor, obligado a abandonar la enseñanza de la teología, y contra fray Luis de León, defensor suyo, a quien se prohibió seguir defendiendo esa doctrina; el premolinismo quedó prohibido en España."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo la congregación",
-     "nivel": "hecho",
-     "texto": "Clemente VIII la creó para zanjar el pleito. Murió en 1605 y, tras el breve pontificado de León XI, Paulo V presidió diecisiete debates más; en total hubo decenas de sesiones, ochenta y cinco ante los papas."
+     "titulo": "Lovaina, la Concordia de Molina y Valladolid",
+     "cuando": "1587 – 1594",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Lovaina, el teólogo Michel Baius y algunos colegas extrajeron en 1587 de cuadernos de alumnos jesuitas treinta y cuatro proposiciones y lograron que la universidad las condenara el 9 de septiembre. El jesuita Leonard Lessius, blanco de los ataques, elaboró otra lista de treinta y cuatro proposiciones con la doctrina jesuita y pidió sin éxito ser oído; después publicó una réplica. La condena se difundió por Bélgica y fue respaldada por algunos obispos y por la Universidad de Douai. El nuncio papal intervino y pidió a Sixto V una decisión que no llegó; para entonces una disputa semejante había estallado en Salamanca y las dos se fundieron.\n\nEn 1588 el jesuita Luis de Molina publicó en Lisboa su Concordia liberi arbitrii cum gratiae donis, que explicaba la gracia eficaz a partir de la ciencia media. Báñez informó al archiduque Alberto de que el libro contenía trece proposiciones censuradas por la Inquisición española; el archiduque prohibió su venta y envió un ejemplar a Salamanca. Báñez respondió que nueve de esas proposiciones eran de Molina y señaló los pasajes que consideraba erróneos. Molina escribió una réplica, que se imprimió junto a la obra en la edición de 1589. Los dominicos lo acusaron de negar la gracia eficaz; los jesuitas respondieron que lo que rechazaban era la predeterminación dominica, incompatible, a su juicio, con la libertad.\n\nLas disputas siguieron cinco años. En 1594 se volvieron públicas y turbulentas en Valladolid, donde el jesuita Antonio de Padilla y el dominico Diego Nuño defendieron sus posiciones. Hubo enfrentamientos semejantes en Salamanca, Zaragoza, Córdoba y otras ciudades."
+      }
+     ]
     },
     {
-     "titulo": "Cómo acabó",
-     "nivel": "hecho",
-     "texto": "El decreto comunicado el 5 de septiembre de 1607 permitió a cada orden defender su doctrina, les prohibió censurar la contraria y les mandó esperar la decisión definitiva de Roma, que no llegó."
+     "titulo": "El papa toma el asunto en sus manos",
+     "cuando": "1594 – 1599",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ante los disturbios, Clemente VIII tomó el asunto en sus manos y ordenó a ambos bandos abstenerse de discutir y esperar la decisión de la Sede Apostólica. Entre 1594 y 1597 consultó a universidades y teólogos españoles: llegaron doce informes de las universidades de Salamanca, Alcalá y Sigüenza, de varios obispos y de otros religiosos.\n\nLa ficha y su versión oficial datan en 1597 la creación de la Congregatio de Auxiliis Divinae Gratiae. El artículo inglés sitúa el comienzo de los trabajos de la comisión el 2 de enero de 1598, presidida por los cardenales Madrucci y Aragone. El 19 de marzo presentó un dictamen que condenaba el libro de Molina; al papa le pareció apresurado y ordenó revisarlo con los documentos españoles. La comisión volvió a insistir en noviembre en la condena. Clemente VIII mandó entonces a los generales de dominicos y jesuitas que acudieran con teólogos a explicar sus doctrinas; las conferencias empezaron el 22 de febrero de 1599 y duraron todo el año. El cardenal Belarmino, creado cardenal en marzo, se incorporó a las sesiones. La muerte de Madrucci interrumpió las conferencias y el papa decidió que el asunto se discutiera en su presencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien explica la creación de la congregación por el propósito de Clemente VIII, papa de la familia Aldobrandini, de poner paz entre jesuitas y dominicos. La versión oficial y el artículo inglés coinciden en esa finalidad pacificadora y en la de resolver la disputa; el artículo inglés añade que la paz se buscó entre las órdenes sin que se alcanzara un acuerdo doctrinal."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés cuenta que Clemente VIII, de la familia Aldobrandini, la puso en marcha para poner paz entre jesuitas y dominicos."
+     "titulo": "Los debates ante Clemente VIII y la boda de 1600",
+     "cuando": "1600 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 19 de marzo de 1602 se celebró ante Clemente VIII el primer debate, con los cardenales Borghese y Aragone y los teólogos convocados. Se celebraron sesenta y ocho sesiones entre 1602 y 1605. El cardenal Belarmino predijo que la cuestión nunca se resolvería y aconsejó al papa no pronunciarse; Clemente VIII murió el 5 de marzo de 1605.\n\nEl 7 de mayo de 1600, en plena disputa, se había casado en Roma Margarita Aldobrandini, sobrina nieta del papa, con Ranuccio I Farnesio. El pontífice presidió la ceremonia, que sellaba la paz entre las familias Aldobrandini y Farnesio. Ella tenía doce años y él treinta; fue un matrimonio político que aseguró a Ranuccio una dote rica y la independencia de su ducado, todavía feudo de la Iglesia confiado a los Farnesio. La enciclopedia no relaciona esa boda con la congregación."
+      }
+     ]
+    },
+    {
+     "titulo": "Paulo V cierra los debates sin condenar",
+     "cuando": "1605 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el breve pontificado de León XI, Paulo V ocupó la silla papal. Celebró diecisiete debates más en su presencia: por los dominicos intervinieron Diego Álvarez y Tomás de Lemos, y por los jesuitas Gregorio de Valencia, Pedro de Arrúbal, Fernando de Bastida y Juan de Salas. En total, según el artículo inglés, fueron veinte años de discusión y ochenta y cinco conferencias ante los papas, sin que se resolviera la cuestión.\n\nEl decreto comunicado el 5 de septiembre de 1607 permitió a cada orden defender su propia doctrina, prohibió a dominicos y jesuitas censurar o condenar la opinión contraria y les ordenó esperar la decisión definitiva de la Sede Apostólica. Esa decisión nunca llegó: ambas órdenes pudieron mantener sus teorías como cualquier otra opinión teológica."
+      }
+     ]
+    },
+    {
+     "titulo": "El silencio impuesto sobre la gracia eficaz",
+     "cuando": "1611 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de diciembre de 1611 la Inquisición prohibió publicar ningún libro sobre la gracia eficaz hasta nueva orden. La prohibición estuvo vigente durante la mayor parte del siglo XVII, aunque se esquivó con frecuencia mediante comentarios explícitos a santo Tomás de Aquino. El debate sobre la gracia eficaz, y en general sobre la libertad y la gracia, siguió abierto en la teología católica."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El fin pacificador que describe el autor coincide con lo leído. La relación con el matrimonio Aldobrandini-Farnese de 1600 que recoge la ficha no aparece en los pasajes leídos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El propósito pacificador que se atribuye a Clemente VIII coincide con la versión oficial y con los artículos leídos. La congregación logró terminar con las disputas públicas y prohibir las censuras mutuas, pero no fijó doctrina; la decisión definitiva nunca llegó y no consta que se debiera a un acuerdo entre las órdenes.\n\nLa relación del matrimonio Aldobrandini-Farnesio de 1600 con el asunto de los auxiliis no aparece en los artículos leídos: el artículo sobre Margarita Aldobrandini lo presenta como una alianza política y dinástica con dote e independencia para los Farnesio, sin mencionar la congregación. La versión oficial de la ficha solo anota que el enlace se celebró en 1600 y que se relacionó con el asunto.\n\nLas fuentes consultadas no detallan cuánto costó la congregación ni si hubo patronazgo o dinero en juego en la disputa. El texto de las tesis de Montemayor nunca se publicó, de modo que no se puede comprobar su contenido."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -40534,6 +40905,21 @@ window.CRONO = {
       "titulo": "Muhammad, prophet of Islam (Encyclopaedia Britannica)",
       "url": "https://www.britannica.com/biography/Muhammad",
       "consultado": "2026-11-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Cristianismo",
+      "url": "https://es.wikipedia.org/wiki/Cristianismo",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Islam",
+      "url": "https://es.wikipedia.org/wiki/Islam",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Budismo",
+      "url": "https://es.wikipedia.org/wiki/Budismo",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -40547,24 +40933,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Lo establecido",
-     "nivel": "hecho",
-     "texto": "El cristianismo surgió en el siglo I a partir del judaísmo, se dividió en 1054 entre Oriente y Occidente y de nuevo desde 1517 con la Reforma. El budismo nace en la India siglos antes."
+     "titulo": "El budismo, siglos antes que el cristianismo",
+     "cuando": "siglos VI – IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El budismo es una religión y una filosofía espiritual de la familia dhármica. Se originó en la India, al sur de Nepal, entre los siglos VI y IV a. C., y desde allí se extendió a gran parte del este de Asia. Se basa en las enseñanzas de un maestro espiritual llamado Buda, «el Despierto», que vivió entre los siglos V y IV a. C. La evidencia de los primeros textos sugiere que nació en Lumbini (actual Nepal) y creció en Kapilavastu; las fechas precisas son inciertas. Es la cuarta religión más numerosa del mundo, con más de quinientos millones de adeptos, y tiene dos ramas principales, la theravada y la mahayana."
+      }
+     ]
     },
     {
-     "titulo": "El caso del islam",
-     "nivel": "hecho",
-     "texto": "Según la tradición recogida por la BBC, Mahoma nació en La Meca en 570 y en 610 tuvo la primera revelación, que siguió recibiendo el resto de su vida: el islam es casi mil años anterior a finales del siglo XVI."
+     "titulo": "El cristianismo nace del judaísmo",
+     "cuando": "siglo I – siglo V",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El cristianismo es una religión basada en la vida y las enseñanzas de Jesucristo y una de las tres principales religiones abrahámicas, junto con el judaísmo y el islam. Surgió del judaísmo a mediados del siglo I d. C. en la provincia romana de Judea, de modo que el judaísmo es anterior. En sus primeras décadas fue considerado por algunos integrantes del Imperio romano y por la autoridad religiosa judía como una doctrina sectaria de las tradiciones judías ortodoxas; Jesús de Nazaret se identificó siempre como judío devoto.\n\nComparte con el judaísmo escrituras sagradas: el Tanaj forma la base del Antiguo Testamento cristiano. Tras la muerte de Esteban y, sobre todo, tras la destrucción del Templo de Jerusalén por los romanos en el año 70, se separaron progresivamente el cristianismo primitivo y el judaísmo rabínico. Los seguidores de Jesús recibieron por primera vez el nombre de cristianos en Antioquía. El cristianismo es hoy la religión más extendida del mundo, con unos 2600 millones de fieles.\n\nEn los primeros siglos pasó de religión minoritaria y perseguida a religión legalizada bajo Constantino I el Grande (siglo IV) y oficial del Imperio romano bajo Teodosio I el Grande. La Iglesia de los primeros concilios ecuménicos estaba en plena comunión entre católicos, ortodoxos y ortodoxos orientales, pero las disputas cristológicas separaron a la Iglesia del Oriente tras el concilio de Éfeso (431) y a las Iglesias ortodoxas orientales tras el de Calcedonia (451)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, hasta finales del siglo XVI hubo un solo cristianismo que se repartió en ortodoxia, catolicismo, islam, judaísmo, budismo y otras, con sus símbolos; la religión comparada del siglo XIX lo habría entendido al revés por seguir la cronología de Scaliger."
+     "titulo": "El nacimiento del islam",
+     "cuando": "570 – 632",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El islam es una religión abrahámica monoteísta que tiene a Mahoma por profeta y al Corán por libro sagrado. Se originó históricamente a principios del siglo VII en la península arábica, en La Meca. Mahoma nació según la tradición en La Meca en el año 570 (el Año del Elefante) y murió en Medina en 632.\n\nComenzó a divulgar a los cuarenta años las revelaciones divinas que sus compañeros memorizaron y registraron, y durante veintitrés años predicó en La Meca contra el politeísmo. Sus seguidores fueron perseguidos; tras trece años de predicación emigró con ellos a Medina en la Hégira (622), donde estableció su autoridad política y religiosa. El islam es casi mil años anterior a finales del siglo XVI."
+      }
+     ]
+    },
+    {
+     "titulo": "El gran cisma y la Reforma",
+     "cuando": "1054 – 1563",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Iglesia católica y la Iglesia ortodoxa se separaron en el gran cisma de 1054, en parte por diferencias sobre la autoridad del papa de Roma. El protestantismo aparece por primera vez durante la Reforma protestante del siglo XVI, iniciada con la publicación por Martín Lutero de sus noventa y cinco tesis en 1517, por lo que sus promotores percibían como importantes desviaciones teológicas y eclesiológicas de la Iglesia católica. Es en realidad un conjunto de denominaciones: anglicanismo, luteranismo, anabaptismo, calvinismo y otras.\n\nComo respuesta a la Reforma, la Iglesia católica celebró el concilio de Trento (1545-1563) e impulsó la Contrarreforma. Con la expansión europea, el cristianismo se extendió por América y otras partes del mundo. Sus principales ramas son hoy el catolicismo, el protestantismo y la ortodoxia."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura alternativa: un cristianismo único y un reparto de símbolos",
+     "cuando": "finales del siglo XVI – siglo XIX",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que hasta finales del siglo XVI el cristianismo fue único y que entonces se dividió en ortodoxia, catolicismo, islam, judaísmo, budismo y otras confesiones, que se repartieron los símbolos: la cruz ancha o estrecha, la estrella de seis puntas y la media luna con estrella. Según esta lectura, la religión comparada del siglo XIX lo habría entendido al revés por seguir la cronología de Scaliger. La tesis choca con la versión oficial y con los artículos consultados: el budismo se originó entre los siglos VI y IV a. C., el cristianismo surgió en el siglo I y el islam a principios del siglo VII."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Es parte de una cronología alternativa que las fuentes no admiten. Solo se pudo abrir la página de la BBC; la Britannica denegó el acceso."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La idea de un cristianismo único hasta finales del siglo XVI que se reparte en religiones y símbolos pertenece a una cronología alternativa que las fuentes consultadas no admiten. En lo leído no hay rastro de ese reparto de símbolos ni de que la religión comparada del siglo XIX lo invirtiera por seguir a Scaliger. La ficha anterior solo pudo abrir la página de la BBC y la Britannica le denegó el acceso; las comprobaciones de hoy se apoyan en Wikipedia. Queda sin resolver de dónde sale esa cronología y qué pruebas la sostienen."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -54002,30 +54427,111 @@ window.CRONO = {
      {
       "titulo": "Zemsky Sobor of 1613, Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Zemsky_Sobor_of_1613",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Time of Troubles",
+      "url": "https://en.wikipedia.org/wiki/Time_of_Troubles",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Michael of Russia",
+      "url": "https://en.wikipedia.org/wiki/Michael_of_Russia",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El periodo conocido como Tiempo de los Disturbios incluyó una ocupación polaco-lituana, pretendientes que se hacían pasar por herederos y disputas entre candidatos al trono."
+     "titulo": "Antecedentes: la dinastía agotada y el hambre",
+     "cuando": "1598–1603",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Tiempo de los Disturbios (Smutnoye vremya) fue una crisis política que empezó en 1598 con la muerte sin hijos de Fiódor I, último zar de la rama principal de la dinastía Rúrik, y terminó en 1613 con la subida al trono de Miguel I, primer Románov. Fiódor, hijo de Iván el Terrible, era piadoso y desinteresado por la política, y posiblemente débil de entendimiento; gobernó a través de Borís Godunov, su cuñado, hermano de su esposa Irina. En 1591 se denunció la muerte del zarévich Dmitri, hijo menor de Iván el Terrible y de María Nagaya: una comisión investigadora concluyó que se había herido la garganta a sí mismo durante un ataque de epilepsia mientras jugaba con un cuchillo.\n\nFiódor murió en enero de 1598 sin heredero; su viuda Irina abdicó y entró en un convento. Godunov se impuso a su principal rival, Fiódor Románov, y se hizo coronar en septiembre de 1598, después de que una asamblea (Zemski Sobor) lo eligiera; según el historiador Chester Dunning, fue una farsa convocada a posteriori para afianzar su legitimidad. Tras una conspiración de los Románov en 1600, Fiódor Románov fue obligado a hacerse monje con el nombre de Filareto."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según Dunning, Godunov ya había enserfado efectivamente a millones de personas en 1592, cargó al pueblo con fuertes impuestos y en 1597 aprobó una ley que convertía a los esclavos por contrato en esclavos de por vida. Entre 1601 y 1603 una hambruna, posiblemente causada por la erupción del volcán peruano Huaynaputina, arruinó las cosechas; el hambre y la enfermedad acabaron, según las estimaciones, con entre un tercio y dos tercios de la población. Hubo motines de hambrientos y en septiembre de 1603 la rebelión de Jolopko. La catástrofe dañó gravemente la imagen de Borís, pues muchos la vieron como un castigo de Dios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria afirma que a principios del siglo XVII el llamado Gran Imperio se dividió en varios Estados —Rusia, Turquía, Alemania, España, Egipto, Inglaterra, China, Japón, India, América…— y que la dinastía rusa de la Horda fue exterminada."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Expulsados los ocupantes, una asamblea de los estamentos (Zemski Sobor) se abrió en la catedral de la Dormición del Kremlin el 16 de enero de 1613 y el 3 de marzo eligió zar a Miguel Románov. Su coronación se toma por el final de los Disturbios. Hubo otros aspirantes, como Trubetskói o Pozharski, que no lograron los apoyos."
+     "titulo": "Los falsos Dmitris y la guerra civil",
+     "cuando": "1603–1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1603 apareció en la Mancomunidad Polaco-Lituana un hombre que decía ser el zarévich Dmitri, supuestamente salvado de un intento de asesinato de Godunov. Lo ayudaron el magnate ucraniano Adam Vishnevetsky, que le consiguió el apoyo de los cosacos zaporogos y del Don, y Jerzy Mniszech, que le dio cobijo y testigos. El rey Segismundo III, los dirigentes católicos polacos y los jesuitas se interesaron por su posible conversión al catolicismo. En septiembre de 1604 Mniszech reunió unos 2500 hombres y en octubre cruzaron la frontera; la invasión desató la primera guerra civil rusa, una rebelión del suroeste y del sur que derribó a la dinastía Godunov."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte de Godunov en 1605, el falso Dmitri entró triunfal en Moscú y se coronó zar el 21 de julio. Visitó la tumba de Iván el Terrible y el convento de María Nagaya, que lo aceptó como hijo; en mayo de 1606 se casó por poderes con Marina Mniszech, se convirtió al catolicismo y se apoyó en jesuitas y nobles polacos. Pronto fue impopular por verse en él un instrumento de Polonia. El 17 de mayo de 1606, diez días después de su boda, fue asesinado en un motín dirigido por el príncipe Vasili Shuiski; murieron también unos 420 polacos. Shuiski se hizo proclamar zar el 19 de mayo y coronar el 1 de junio de 1606, sin el respaldo de un Zemski Sobor, y su autoridad quedó minada desde el principio. Contra él se alzó Iván Bolótnikov, y en julio de 1607 apareció un segundo falso Dmitri, que instaló su corte en Tushino y sitió Moscú durante dieciocho meses."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en 1613 subió la dinastía occidentalizada de los Romanov, que impuso la servidumbre, expulsó a la Horda cosaca y escribió la versión actual de la historia rusa."
+     "titulo": "Intervención extranjera y milicias populares",
+     "cuando": "1609–1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1609 el rey Segismundo III de Polonia invadió Rusia y puso sitio a Smolensk. En febrero de 1610 muchos nobles rusos aceptaron como zar al príncipe Wladyslaw, hijo de Segismundo; tras la derrota rusa en Klushino (junio), el 17 de julio Vasili Shuiski fue arrestado, obligado a hacerse monje y encerrado, y un Consejo de los Siete Boyardos asumió el gobierno. En agosto unos diez mil rusos juraron fidelidad a Wladyslaw. Pero Segismundo siguió con el sitio de Smolensk y los polacos ocuparon el Kremlin con una guarnición; en diciembre de 1610 el segundo falso Dmitri fue asesinado. Un tercer falso Dmitri apareció en 1611 y fue ahorcado por orden de Zarutski en mayo de 1612. Suecia intervino por su lado, ocupó Nóvgorod en julio de 1611 y se anexionó plazas fronterizas. El patriarca Hermógenes fue encarcelado y murió de hambre en febrero de 1612."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La resistencia se organizó en milicias. En la primavera de 1611 la primera, dirigida por Prokopi Liapunov, Dmitri Trubetskói e Iván Zarutski, no prosperó: Liapunov murió en una disputa con los cosacos el 22 de julio. En el otoño de 1611 Kuzmá Minin, un carnicero de Nizhni Nóvgorod, recaudó impuestos entre la población, los monasterios y las aldeas de la corona para financiar una segunda milicia y puso al frente al príncipe Dmitri Pozharski; Yaroslavl fue su cuartel general y sede de un gobierno provisional. En 1612 la milicia derrotó al ejército de la Mancomunidad y puso cerco a la guarnición polaca del Kremlin. A finales de octubre de 1612 los polacos capitularon y las milicias entraron en la capital, el 5 de noviembre según otra de las fuentes leídas."
+      }
+     ]
+    },
+    {
+     "titulo": "El Zemski Sobor de 1613",
+     "cuando": "1612–1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Liberada la capital, se enviaron cartas a las ciudades para que enviaran representantes a Moscú; el plazo, fijado primero para el 6 de diciembre de 1612, se aplazó al 6 de enero. La asamblea de estamentos (Zemski Sobor) se abrió el 16 de enero de 1613 en la catedral de la Dormición del Kremlin, el único edificio en condiciones de acoger a los reunidos; el número de participantes se calcula entre 700 y 1500. Entre los candidatos figuraban los príncipes extranjeros Wladyslaw, el archiduque Maximiliano de Habsburgo y Carlos Felipe de Suecia, y nobles rusos como los Galitzin, los Mstislavski, los Kurákin, los Vorotynski, los Godunov, los Shuiski, Pozharski y Trubetskói, además de Marina Mniszech y su hijo. Una de las primeras decisiones fue rechazar a los soberanos extranjeros así como a Marina y a su hijo. Los Románov no destacaban por su origen frente a los clanes antiguos: su primer antepasado históricamente fiable es el boyardo moscovita Andréi Kobyla.\n\nEl 3 de marzo de 1613 —21 de febrero en otras de las fuentes leídas— la asamblea eligió zar a Miguel Románov, de dieciséis años, hijo de Fiódor Nikítich Románov (el monje Filareto) y de Xenia Shestova, y pariente de los Rúrik a través de su tía abuela Anastasia Románovna, primera esposa de Iván el Terrible. El elegido estaba en el monasterio de Ipatiev, cerca de Kostroma; llegó a Moscú el 12 de mayo y fue coronado el 21 de julio de 1613. Su coronación se considera el final del Tiempo de los Disturbios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La explicación tradicional de la elección, desarrollada por el historiador Nikolái Lavrovski y sostenida por autores como Karamzín, Soloviov, Kostomárov y Tatishchev, la presenta como un compromiso: los boyardos podían esperar influir en un zar joven e inexperto; Filareto, que había estado en el campo del segundo falso Dmitri, daba esperanza a los desertores de Tushino; gozaba de autoridad entre el clero; los Románov estaban menos comprometidos con la colaboración con Polonia, y se recordaba a Anastasia Zajárina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros historiadores sostienen que la elección no fue del todo voluntaria. La primera votación sobre Miguel, el 4 o el 7 de febrero, no dio el resultado esperado y se aplazó dos semanas; la asamblea exigió que el candidato acudiera, y hubo presión de los cosacos: el 10 de febrero llegó a Nóvgorod la noticia de que los cosacos querían a Miguel, y un jefe cosaco defendió ante los boyardos, que habían propuesto una lista de ocho candidatos sin él, al hijo de Filareto. Según estos relatos, la intervención cosaca fue decisiva."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que en 1613 subió al trono la dinastía occidentalizada de los Románov, que impuso la servidumbre, expulsó a la Horda cosaca y escribió la versión «contemporánea» de la historia rusa."
+      }
+     ]
+    },
+    {
+     "titulo": "Miguel I y el comienzo de los Románov",
+     "cuando": "1613–1645",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Miguel I reinó hasta su muerte, el 23 de julio de 1645, y le sucedió su hijo Alexis. Era un zar piadoso y de carácter apacible que se dejaba dirigir por sus consejeros y sufrió una lesión progresiva en una pierna. La guerra de Ingria con Suecia terminó en 1617 con el tratado de Stolbovo: Rusia cedió Ingria y partes de Carelia y renunció a Estonia y Livonia, mientras Suecia reconocía a Miguel. La guerra polaco-rusa terminó en 1618 con la tregua de Deúlino: Rusia perdió Smolensk a cambio de la liberación de su padre, Filareto, que se convirtió en patriarca y gobernó de hecho hasta su muerte en 1633. La guerra de 1632–1634 no recuperó Smolensk, pero Wladyslaw IV renunció a sus pretensiones al trono ruso por el tratado de Poliánovka (1634).\n\nDurante el reinado de Miguel continuó la conquista de Siberia, llevada a cabo en gran parte por cosacos y financiada por la familia de mercaderes Stróganov; en 1638 Miguel nombró a Piotr Golovín primer voivoda de Lenski Ostrog, y para el final del reinado los exploradores rusos habían llegado al océano Pacífico. Según Dunning, el nuevo zar puso fin a los Disturbios en parte aplastando a los mismos cosacos patriotas que habían salvado el país y lo habían llevado al poder."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El balance de los Disturbios fue demoledor: las estimaciones de muertos oscilan entre 1 y 1,2 millones, algunas regiones perdieron más de la mitad de su población y la superficie cultivada en el centro de Rusia se redujo varias veces. Al elevarse los salarios campesinos por la despoblación, el proceso de servidumbre, que se había intensificado en la segunda mitad del siglo XVI, retrocedió en cierto grado. El Tiempo de los Disturbios unió a las clases sociales en torno a los zares Románov y preparó las reformas de Pedro el Grande."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La elección consta, con los cosacos tomando parte en las luchas entre candidatos. En lo leído no aparece ninguna Horda expulsada ni la reescritura de la historia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La elección de Miguel consta, con los cosacos tomando parte en las luchas entre candidatos; el alcance exacto de su presión sigue siendo objeto de debate. En lo leído no aparece ninguna Horda cosaca expulsada por los Románov, ni que estos reescribieran la versión de la historia rusa, ni la división del Gran Imperio en los Estados citados, ni el exterminio de la dinastía rusa de la Horda. Sobre la servidumbre, las fuentes consultadas la relacionan con medidas de Borís Godunov anteriores a 1613 y con un proceso ya intensificado en la segunda mitad del siglo XVI; no la atribuyen a los Románov."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -56176,29 +56682,97 @@ window.CRONO = {
       "titulo": "Livonian War 1558-83, History of War",
       "url": "https://www.historyofwar.org/articles/wars_livonian_1558-83.html",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Livonian War",
+      "url": "https://en.wikipedia.org/wiki/Livonian_War",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Siege of Kazan",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Kazan",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Russo-Crimean Wars",
+      "url": "https://en.wikipedia.org/wiki/Russo-Crimean_Wars",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Estonia oriental era vulnerable por las divisiones de la Orden Livonia y sus conflictos con el arzobispado de Riga y unas ciudades cada vez más protestantes."
+     "titulo": "Antecedentes: una Livonia dividida y codiciada",
+     "cuando": "hasta 1558",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A mediados del siglo XVI la Livonia antigua (actuales Estonia y Letonia) era una confederación descentralizada y religiosamente dividida. La formaban la rama livona de la Orden Teutónica, los principados episcopales de Dorpat (Tartu) y Ösel-Wiek, y Courland, el arzobispado de Riga y la ciudad de Riga. Las ciudades de Riga, Dorpat y Reval (Tallin), igual que las propiedades de la nobleza, tenían privilegios que las hacían casi independientes; el único órgano común eran las dietas (Landtags). Desde que la Reforma llegó en la década de 1520 había un cisma en la Orden, aunque la conversión luterana fue gradual y parte de ella siguió siendo favorable a Roma. La administración era débil, con rivalidades entre el arzobispo de Riga y el maestre de la Orden, sin defensas potentes ni apoyo exterior, y rodeada de monarquías expansionistas.\n\nRusia se había convertido en vecina oriental al absorber Nóvgorod (1478) y Pskov (1510), y se fortaleció con la anexión del kanato de Kazán (1552) y el de Astracán (1556). El asedio de Kazán de 1552 fue la batalla final de las guerras ruso-kazanas y acabó con el kanato; la resistencia continuó en el campo hasta 1556. Aislada del comercio marítimo, Rusia buscaba una salida al Báltico. El nuevo puerto de Ivangorod (1550) tenía aguas someras, e Iván IV exigió a la confederación livona unos 6000 marcos para conservar el obispado de Dorpat; los livones prometieron pagar en 1557, no lo hicieron y se les hizo volver desde Moscú, con lo que se rompieron las negociaciones. Iván aspiraba a un corredor entre el Báltico y sus nuevos territorios del Caspio, porque una guerra abierta con grandes potencias occidentales le exigiría importar armamento más sofisticado.\n\nSegismundo II Augusto de Polonia y Lituania, receloso de la expansión rusa, apoyó a su primo Guillermo de Brandeburgo, arzobispo de Riga, frente al maestre de la Orden, Guillermo de Fürstenberg, con la esperanza de convertir Livonia en un vasallo como Prusia. Tras la invasión de Fürstenberg al arzobispado en 1556, las gestiones diplomáticas y la incursión de Segismundo forzaron en septiembre de 1557 el Tratado de Pozvol, una alianza defensiva y ofensiva cuyo objetivo principal era Rusia. Para Iván, aquel acercamiento a Polonia-Lituania violaba la tregua de quince años de 1554, en la que Livonia se había comprometido a no aliarse con ellos."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1558 Iván IV la invadió en busca de un asidero en el Báltico, y empezaron más de veinte años de guerra. Con sus rivales ocupados, Moscú tuvo éxitos iniciales y hacia 1560 dominaba Narva, Dorpat y buena parte del interior, lo que provocó la intervención de otras potencias. En 1571 el kan de Crimea saqueó e incendió Moscú. Iván lanzó otra ofensiva desde 1572 sin tomar Reval ni Riga, y la guerra terminó en 1582-1583."
+     "titulo": "1558–1562: invasión rusa y disolución de la Orden",
+     "cuando": "1558 – 1562",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 22 de enero de 1558 Iván IV invadió Livonia. La vanguardia rusa iba mandada por el kan de Qasim, Shahghali, con otros dos príncipes tártaros al frente de boyardos rusos, caballería tártara y cosacos. Muchos campesinos veían a los rusos como libertadores del dominio alemán y numerosas fortalezas se rindieron sin resistencia. Los rusos tomaron Dorpat en mayo y Narva en julio y pusieron sitio a Reval. Reforzadas con 1200 lansquenetes y 100 artilleros llegados de Alemania, las fuerzas livonas recuperaron Wesenberg (Rakvere) y otras plazas, pero Dorpat, Narva y muchas fortalezas menores quedaron en manos rusas. En enero de 1559 Rusia volvió a invadir y firmó con Livonia una tregua de seis meses, de mayo a noviembre, mientras guerreaba contra los crimeos.\n\nLivonia pidió ayuda en vano al emperador Fernando I y luego a Polonia-Lituania. En junio de 1559 los estamentos livones aceptaron la protección polaco-lituana (primer Tratado de Vilna), aunque el Sejm polaco se negó a ratificarlo. En enero de 1560 Segismundo envió al embajador Martín Volodkov a Moscú para tratar de frenar la caballería rusa. Los rusos tomaron plazas como Fellin (Viljandi), pero no tenían medios para tomar Riga, Reval ni Pernau. En agosto de 1560 los caballeros livones sufrieron una derrota desastrosa en Érģeme. Algunos historiadores creen que la nobleza rusa estaba dividida sobre el momento de la invasión. Agotada, la Orden se disolvió con el segundo Tratado de Vilna (1561): sus tierras se secularizaron como Ducado de Livonia y Ducado de Curlandia y Semigalia y se asignaron al Gran Ducado de Lituania. Kettler fue el primer duque de Curlandia y se hizo luterano; el tratado garantizó a los estamentos livones privilegios, entre ellos la libertad religiosa conforme a la Confesión de Augsburgo y la continuidad de la administración alemana.\n\nDinamarca y Suecia también se lanzaron a la disputa. El obispo Johann von Münchhausen acordó con Federico II de Dinamarca-Noruega el 26 de septiembre de 1559 cederle el derecho a nombrar obispo de Ösel-Wiek, lo que equivalía a vender el territorio por 30 000 táleros. Federico nombró obispo a su hermano Magnus de Holstein, que tomó posesión en abril de 1560 y compró sin permiso el obispado de Curlandia. En 1561 llegaron las fuerzas suecas y los nobles de Harrien-Wierland y Jerwen se sometieron a Suecia, formando el Ducado de Estonia; Reval aceptó poco después el dominio sueco. Dinamarca dominaba el Báltico y Suecia quería territorio al otro lado para controlar el comercio occidental con Rusia. Cuando las tropas de Eric XIV tomaron Pernau en junio de 1562, sus diplomáticos intentaron proteger Riga y chocaron con Segismundo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Frente a ello, hay quien sostiene que todo fue una campaña punitiva de la Horda: después de reprimir Kazán, la Horda envió tropas hacia el oeste y eso dio comienzo a la Guerra de Livonia. Según esta lectura, los historiadores reducen a una guerra por Livonia entre Dinamarca, Polonia, Rusia y Suecia lo que en realidad era el intento del imperio de someter toda Europa occidental en el siglo XVI, y los preparativos de la campaña habrían desatado disturbios en la capital. La versión oficial difiere por completo: los artículos leídos presentan la guerra como la pugna por el control de la Livonia antigua, con el Zarato de Rusia frente a una coalición cambiante de Dinamarca-Noruega, Suecia y Polonia-Lituania, y fechan su inicio en la invasión de Iván IV el 22 de enero de 1558. En ellos no aparece ninguna Horda que mandara las tropas hacia el oeste ni un plan de conquistar Europa occidental; las fuerzas tártaras figuran integradas en los ejércitos rusos, y la Horda Nogaya y los tártaros de Crimea actúan en otros frentes."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, tras reprimir Kazán la Horda envió tropas al oeste para someter Europa; los historiadores reducirían a una guerra por Livonia lo que fue una campaña punitiva."
+     "titulo": "1562–1570: varios frentes y la guerra nórdica",
+     "cuando": "1562 – 1570",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La intervención de Dinamarca-Noruega, Suecia y Polonia-Lituania abrió un periodo de lucha por el dominio del mar Báltico (dominium maris baltici). Tras los años iniciales de combates intensos, de 1562 a 1570 hubo una guerra de baja intensidad mientras Dinamarca, Suecia y en parte Polonia-Lituania estaban ocupadas en la Guerra Nórdica de los Siete Años (1563-1570), aunque Livonia siguió siendo estratégicamente importante. En 1562 Dinamarca y Rusia firmaron el Tratado de Mozhaisk, que respetaba sus respectivas pretensiones en Livonia, y en 1564 Suecia y Rusia acordaron en Dorpat el reconocimiento sueco de Reval a cambio de la aceptación rusa del resto de Livonia; en 1565 firmaron una tregua de siete años. Iván IV se volvió contra parte de su nobleza con la opríchnina iniciada en 1565, que dejó a Rusia en un estado de caos político y guerra civil.\n\nAl expirar la tregua ruso-lituana en 1562, Iván rechazó prorrogarla y, tras reforzarse en Livonia, invadió Lituania: saqueó Vítebsk y tomó Polotsk en 1563. Los lituanos ganaron en Ula (1564) y Chashniki (1567), mientras Iván ganaba terreno en el centro de Livonia pero los lituanos lo contenían en la costa. Las derrotas y la deserción de Andréi Kurbski lo llevaron a trasladar su capital a Aleksándrov y a reprimir con sus opríchnikí a la oposición que creía ver. En 1569 la Unión de Lublin unificó Polonia y Lituania en la Mancomunidad polaco-lituana, y el Ducado de Livonia pasó a soberanía conjunta. En junio de 1570 Rusia firmó con la Mancomunidad una tregua de tres años. Segismundo II murió en 1572 sin sucesor claro y se abrió la primera elección libre polaca; algunos nobles lituanos propusieron un candidato ruso, pero Iván exigió Kiev, coronación ortodoxa y monarquía hereditaria, y los electores eligieron a Enrique de Valois.\n\nCon Suecia, Eric XIV fue derrocado en 1568 y lo sucedió su medio hermano Juan III. La disputa por Catalina Jagellónica, esposa de Juan, envenenó las relaciones: en 1569 una embajada sueca fue maltratada en Nóvgorod. Al volver a Moscú en mayo de 1570, Iván exigió a Suecia que renunciara a Reval, aportara jinetes, pagara 10 000 táleros, cediera las minas de plata finlandesas y le permitiera llamarse señor de Suecia; Juan rechazó el ultimátum y la guerra se reanudó. El Tratado de Stettin (1570) cerró la Guerra Nórdica de los Siete Años con Dinamarca como potencia dominante del norte; Suecia aceptó entregar sus posesiones livonas a cambio de un pago del emperador Maximiliano II, que no pagó. Las cláusulas sobre Livonia se ignoraron y la guerra siguió. En 1563 Juan había prestado a Segismundo 120 000 táleros a cambio de siete castillos livonos en garantía, lo que llevó a Eric XIV a encarcelarlo; a finales de 1573 Suecia debía 200 000 táleros a sus mercenarios alemanes y Juan les entregó como garantía los castillos de Hapsal, Leal y Lode, que al impagarlos pasaron a Dinamarca."
+      }
+     ]
+    },
+    {
+     "titulo": "1570–1577: apogeo ruso, rey de Livonia e incendio de Moscú",
+     "cuando": "1570 – 1577",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A comienzos de los años 1570 Juan III de Suecia afrontó una ofensiva rusa en Estonia. Reval resistió los asedios de 1570 y 1571, aunque los rusos tomaron varias ciudades menores. En la batalla de Lode, un ejército ruso y tártaro de 16 000 hombres mandado por el kan Sain-Bulat se enfrentó a 700 infantes y 600 jinetes suecos al mando de Clas Åkesson Tott. La ofensiva rusa culminó con el saqueo de Weissenstein (Paide) en 1573, donde los ocupantes asaron vivos a algunos jefes de la guarnición sueca, incluido el comandante. Juan respondió con una campaña centrada en Wesenberg; hubo incursiones rusas en Finlandia, una hasta Helsingfors (Helsinki) en 1572, y en 1575 se firmó una tregua de dos años en ese frente. La contraofensiva sueca se atascó en el sitio de Wesenberg (1574), entre otras cosas por las disputas entre sus unidades alemanas y escocesas y por el duro invierno; la guerra era ya una carga financiera enorme para Suecia.\n\nEl asedio de Reval por Magnus, sin apoyo de Iván ni de Federico II, se abandonó en marzo de 1571. Por las mismas fechas los tártaros de Crimea devastaron territorios rusos e incendiaron y saquearon Moscú. En mayo de 1571 un ejército crimeo y otomano de unos 60 000 hombres, mandado por el kan de Crimea Devlet I Giray con las hordas nogayas y circasianos, burló las defensas rusas del Oká y el Ugrá y se presentó ante Moscú, cuyo ejército se retiró. Los invasores incendiaron los arrabales y, con viento fuerte, la ciudad ardió entera en tres horas. Los contemporáneos contaron hasta 80 000 víctimas y 150 000 cautivos; el embajador papal Possevino calculó en 1580 unos 30 000 habitantes, frente a unos 100 000 en 1520. En 1572 Devlet volvió a invadir y el 26 de julio de 1572 fue rechazado en la batalla de Molodi; solo 20 000 jinetes tártaros regresaron a Crimea. La sequía y las epidemias dañaban la economía rusa, y la opríchnina había desorganizado el gobierno; tras la derrota crimea y nogaya de 1572 se desmanteló la opríchnina y cambió la forma de formar los ejércitos. Iván pasó a apoyarse en decenas de miles de tropas nativas, cosacos y tártaros en lugar de unos pocos miles de soldados expertos y mercenarios.\n\nLa campaña de Iván llegó a su punto culminante en 1577, cuando otros 30 000 soldados rusos entraron en Livonia y devastaron las zonas danesas en represalia por la compra danesa de Hapsal, Leal y Lode. La influencia danesa en Livonia cesó. Las fuerzas suecas quedaron sitiadas en Reval y los rusos incursionaron hasta Dünaburg (Daugavpils). Los territorios conquistados se sometieron a Iván o a su vasallo Magnus, proclamado rey de Livonia en 1570 y pasado al otro bando en 1576 tras apropiarse de castillos sin consultar al zar. Cuando Kokenhusen se sometió a Magnus para evitar luchar contra Iván, el zar saqueó la ciudad y ejecutó a sus mandos alemanes. La campaña se centró entonces en Wenden (Cēsis), «el corazón de Livonia»."
+      }
+     ]
+    },
+    {
+     "titulo": "1577–1583: derrota de Rusia y armisticios",
+     "cuando": "1577 – 1583",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1576 el príncipe transilvano Esteban Báthory llegó al trono de Polonia y al gran ducado de Lituania tras una elección disputada con el emperador Habsburgo Maximiliano II; ambos habían sido proclamados elegidos en diciembre de 1575 con tres días de diferencia, y la muerte de Maximiliano en octubre de 1576 evitó que el conflicto creciera. Báthory quería expulsar a Iván de Livonia, pero tenía en contra la oposición de Danzig (Gdansk), apoyada por Dinamarca. La guerra de Danzig de 1577 terminó cuando Báthory le concedió más derechos autónomos a cambio de 200 000 zlotys. Por otros 200 000 zlotys nombró administrador de Prusia a Jorge Federico Hohenzollern y se aseguró su apoyo militar. Recibió pocos soldados de sus vasallos polacos y hubo de reclutar mercenarios, sobre todo polacos, húngaros, bohemios, alemanes y valacos; una brigada szekler luchó en Livonia.\n\nEn diciembre de 1577 Juan III de Suecia y Esteban Báthory se aliaron contra Iván IV, pese al contencioso por la herencia de Catalina Jagellónica y a que Polonia reclamaba toda Livonia sin aceptar el dominio sueco. En noviembre las fuerzas lituanas que avanzaban hacia el norte tomaron Dünaburg, y una fuerza polaco-sueca tomó Wenden a principios de 1578. Los rusos fracasaron al intentar recuperarla en febrero. En septiembre Iván envió un ejército de 18 000 hombres, que recuperó Oberpahlen de Suecia y marchó sobre Wenden; la ciudad fue sitiada, pero una fuerza de socorro de unos 6000 soldados alemanes, polacos y suecos la liberó en la batalla de Wenden, con fuertes bajas rusas y la primera derrota seria de Iván en Livonia.\n\nBáthory reunió 56 000 soldados, 30 000 de ellos lituanos, para su primer asalto a Rusia, Polotsk, que cayó el 30 de agosto de 1579. Su aliado Jan Zamoyski mandó 48 000 hombres, con 25 000 lituanos, contra Velikie Luki, tomada el 5 de septiembre de 1580; Sokol, Velizh y Usvzat cayeron pronto. En 1581 las fuerzas de Báthory sitiaron Pskov, bien fortificada y defendida; el apoyo financiero del parlamento polaco decrecía y Báthory no logró sacar a las tropas rusas de Livonia al campo abierto antes del invierno. Iván, sin saber que el avance polaco-lituano decaía, firmó la tregua. Del lado sueco, el fracaso del sitio de Narva en 1579 llevó a nombrar comandante en jefe a Pontus de la Gardie. Los suecos tomaron Kexholm y Padise en 1580 y, en 1581, a la vez que caía Wesenberg, un ejército de mercenarios pagado por Suecia reconquistó Narva; según la crónica contemporánea de Russow murieron 7000 rusos en represalia por matanzas anteriores. Cayeron luego Ivangorod, Jama y Koporye.\n\nLas negociaciones del legado papal Antonio Possevino condujeron a la tregua de Jam Zapolski (1582) entre Rusia y la Mancomunidad polaco-lituana. Fue una humillación para el zar, que la pidió: Rusia cedía a la Mancomunidad todas las zonas de Livonia que aún conservaba y Dorpat, y Polotsk seguía en manos polaco-lituanas; Velikie Luki volvía a Rusia. La tregua era de diez años y se renovó en 1591 y 1601. El 10 de agosto de 1583 Rusia y Suecia firmaron la tregua de Plussa: Rusia renunciaba a la mayor parte de Ingria y dejaba Narva e Ivangorod en manos suecas; Suecia ganaba la mayor parte de Ingria y el norte de Livonia y conservaba el Ducado de Estonia. Prevista para tres años, se prorrogó hasta 1590. Rusia perdió todas sus antiguas posesiones en Livonia y Polotsk y no ganó salida al Báltico."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1583 – 1721",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Curlandia y Semigalia, al sur del Daugava, comenzó un periodo de estabilidad política basado en el Tratado de Vilna de 1561. Al norte del río, Báthory redujo los privilegios que Segismundo había concedido al Ducado de Livonia, considerando las tierras recuperadas botín de guerra; el polaco sustituyó poco a poco al alemán como lengua administrativa y los voivodatos redujeron la administración alemana del Báltico. El clero local y los jesuitas impulsaron la Contrarreforma, ayudados por Báthory, que dio a la Iglesia católica rentas y propiedades confiscadas a los protestantes; aun así la población livona no se convirtió en masa.\n\nEn 1590 expiró la tregua de Plussa y se reanudó la guerra ruso-sueca de 1590-1595, que terminó con el Tratado de Teusina: Suecia cedió a Rusia Ingria y Kexholm. Después, en medio de las guerras polaco-suecas, Gustavo Adolfo recuperó Ingria y Kexholm y, por el Tratado de Stolbovo (1617), Suecia se quedó con Ingria, Kexholm y la mayor parte del Ducado de Livonia. En 1621 Suecia tomó Riga y creó la Livonia sueca; por el Tratado de Altmark (1629) Polonia-Lituania aceptó las ganancias suecas en Livonia. Dinamarca cedió Øsel a Suecia en 1645 y esta lo conservó tras Oliva y Copenhague (1660). La situación no cambió hasta 1710, cuando Estonia y Livonia capitularon ante Rusia durante la Gran Guerra del Norte, algo formalizado en el Tratado de Nystad (1721)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La guerra consta como disputa por el Báltico entre varios estados. En lo leído no aparece ninguna Horda que mandara las tropas; la fuerza tártara que figura atacó a Moscú."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La guerra consta como una disputa por el control de la Livonia antigua entre varios estados. En los artículos leídos no aparece ninguna Horda que enviara tropas al oeste ni un plan para someter Europa occidental en el siglo XVI: las fuerzas tártaras figuran unas veces con Rusia (el kan de Qasim Shahghali, Sain-Bulat, las tropas tártaras de Iván) y otras contra ella (los crimeos de Devlet I Giray, que en 1571 incendiaron Moscú). Tampoco hay respaldo a que los preparativos de la campaña desataran disturbios en la capital; los desórdenes que describe la fuente (la opríchnina desde 1565, el saqueo de Nóvgorod en 1570, el incendio de Moscú en 1571) responden a otros motivos. La afirmación de conjunto queda sin comprobar."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -61827,12 +62401,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Iglesia del Gesù",
       "url": "https://es.wikipedia.org/wiki/Iglesia_del_Ges%C3%B9",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Church of the Gesù",
       "url": "https://en.wikipedia.org/wiki/Church_of_the_Ges%C3%B9",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -61853,29 +62427,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Ignacio de Loyola encargó en 1551 un primer templo a Nanni di Baccio Bigio; Miguel Ángel lo rediseñó en 1554 y se ofreció a proyectarlo gratis, pero la obra quedó sin hacer."
+     "titulo": "El primer proyecto de Loyola",
+     "cuando": "1551 – 1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ignacio de Loyola, fundador de la Compañía de Jesús, encargó en 1551 al arquitecto florentino Nanni di Baccio Bigio el diseño del primer templo jesuita. En 1554 Miguel Ángel lo rediseñó y envió sus planos por carta. La versión inglesa añade que el escultor se ofreció a diseñar la iglesia gratis por devoción, a petición del cardenal español Bartolomeo de la Cueva. El proyecto quedó inconcluso, pues Loyola murió en 1556.\n\nSegún la versión inglesa, el templo se levantó en el mismo lugar de la antigua iglesia de Santa María de la Strada, donde Loyola había rezado ante una imagen de la Virgen que se conserva en el Gesù."
+      }
+     ]
     },
     {
-     "titulo": "La obra",
-     "nivel": "hecho",
-     "texto": "En 1568 el cardenal Alejandro Farnesio, nieto de Pablo III, encargó la iglesia a Vignola, siendo general Francisco de Borja. Muerto Vignola en 1573, Giacomo della Porta rehízo la fachada. Se terminó en 1584 y fue modelo de iglesias jesuitas en todo el mundo."
+     "titulo": "Los Farnese pagan y Vignola proyecta",
+     "cuando": "1565 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1565 Francisco de Borja fue elegido tercer superior general de la Compañía y gobernó hasta 1572; bajo su mandato se construyó el Gesù. En 1568 el cardenal Alejandro Farnesio, nieto de Pablo III, el papa que había autorizado la fundación de la Compañía, encargó la iglesia a Jacopo Barozzi de Vignola, arquitecto de la familia Farnese. Las obras comenzaron el 26 de junio de 1568.\n\nVignola fue asistido por el jesuita Giovanni Tristano, que tomó el relevo en 1571; la versión inglesa añade que a la muerte de Tristano, en 1575, le sucedió el también jesuita Giovanni de Rosis. Giacomo della Porta intervino en la bóveda del crucero, la cúpula y el ábside. No contento con la fachada, el cardenal Farnesio eligió a Della Porta para modificarla; el diseño rechazado de Vignola se conservó en un grabado de 1573. La iglesia fue consagrada el 25 de noviembre de 1584 por el cardenal Giulio Antonio Santorio, delegado de Gregorio XIII."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores subrayan que el templo romano de la orden es el Gesù y lo presentan como una iglesia marcada por el apellido Farnese, con imágenes en la fachada que mostrarían a Loyola humillando a los herejes."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La pagó el cardenal Farnesio, cuyo abuelo había aprobado la Compañía. El original de una de sus esculturas fue fundido por orden de Pío VI, probablemente para pagar las reparaciones a Napoleón del Tratado de Tolentino (1797)."
+     "titulo": "El Nombre de Jesús: fachada, bóveda y capilla",
+     "cuando": "1575 – 1700",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la fachada reformada por Della Porta, sobre la puerta principal, hay un medallón con las letras IHS y un ángel. Según la versión inglesa, IHS es la forma latina de las tres primeras letras del nombre griego de Jesús y funciona como cristograma, ligado al nombre de la Compañía de Jesús. A ambos lados de la fachada se hallan las estatuas de san Francisco Javier y de san Ignacio de Loyola. El nombre oficial del templo es el del Santísimo Nombre de Jesús.\n\nEn el interior, el techo de la nave está pintado al fresco con el Triunfo del nombre de Jesús (1678–1679), de Giovanni Battista Gaulli, que también pintó la cúpula; la versión oficial de la ficha añade que ese fresco muestra a los herejes aplastados. En la capilla de San Ignacio, diseñada por Andrea Pozzo entre 1696 y 1700, está la tumba del fundador. A sus lados hay grupos escultóricos: la Religión vence a la herejía, con un putto que arranca páginas a libros heréticos, y la Fe vence a la idolatría; la versión inglesa nombra en esos libros a Lutero, Calvino y Zwinglio.\n\nLa versión oficial de la ficha precisa que el nombre de los Farnese aparece en el mecenazgo y en la decoración, no como inscripción titular del templo. En las descripciones leídas, la derrota de la herejía está en el interior y no se menciona en la fachada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que las letras IHS del logotipo jesuita son iniciales de divinidades paganas del inframundo —Isis, Horus y Set, o bien Isión, Hades y Estigia— y no un monograma de Cristo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el templo lleva el apellido Farnese, su fachada muestra a Loyola humillando a los herejes y el anagrama IHS esconde divinidades del inframundo."
+     "titulo": "Un modelo para las iglesias jesuitas",
+     "cuando": "1583 – 1888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Gesù, con una fachada considerada la primera verdaderamente barroca, fue la mayor y primera iglesia completamente nueva edificada en Roma después del saqueo de la ciudad, y sirvió de modelo a numerosas iglesias jesuitas del mundo. La versión inglesa enumera, entre otras, San Miguel de Múnich (1583–1597), Corpus Christi en Nesvizh (1587–1593), los santos Pedro y Pablo de Cracovia (1597–1619), la catedral de Córdoba (Argentina) y San Ignacio de Loyola en Buenos Aires (1710–1722).\n\nSu planta se apartó de la basílica tradicional: sin nártex ni naves laterales, una sola nave para que la congregación se concentrara en el altar mayor y oyera mejor el sermón, con capillas interconectadas a los lados. La versión española reconoce que el Gesù no eliminó la iglesia basilical con naves, pero después de su ejemplo las plantas barrocas ovales o de cruz griega quedaron en gran medida para templos menores. El modelo duró hasta el siglo XX, y la versión española destaca su influencia en la arquitectura jesuita de América, adonde la orden llegó con los españoles."
+      }
+     ]
+    },
+    {
+     "titulo": "La supresión, la restitución y el altar de plata",
+     "cuando": "1773 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Gesù fue la sede del superior general de la Compañía hasta la supresión de la orden en 1773. En 1797, con el Tratado de Tolentino, el papa Pío VI ordenó fundir la estatua original de plata de san Ignacio, obra de Pierre Legros, seguramente para pagar las reparaciones de guerra a Napoleón. La estatua actual es una copia, probablemente de Adamo Tadolini en el taller de Antonio Canova.\n\nEn 1814 la iglesia fue restituida a los jesuitas. En la segunda mitad del siglo XIX se construyó el altar mayor actual, diseñado por Antonio Sarti. Entre 1858 y 1861 el ornamento del templo se hizo para la magnificencia del príncipe Alessandro Torlonia, que hizo revestir la nave de mármol."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El mecenazgo Farnese consta. IHS es un monograma cristiano del nombre de Jesús; no se ha hallado apoyo a la lectura pagana."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El mecenazgo del cardenal Alejandro Farnesio está comprobado. En cambio, ninguna de las fuentes leídas hoy confirma que la fachada contenga imágenes de Loyola humillando a los herejes: la derrota de la herejía aparece descrita dentro del templo. Tampoco se ha hallado apoyo a la lectura de IHS como iniciales de divinidades paganas; las fuentes lo explican como monograma de Cristo.\n\nNo consta que el apellido Farnese fuese inscripción titular del templo, y la ficha oficial lo niega: reduce su presencia al mecenazgo y a la decoración. Queda sin precisar el alcance de esa presencia en el ornamento, que las fuentes leídas no detallan."
+      }
+     ]
     }
    ],
    "naturaleza": "arquitecturas",
@@ -65730,35 +66346,95 @@ window.CRONO = {
      {
       "titulo": "Ivan the Terrible, Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Iván IV de Rusia",
       "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_IV_de_Rusia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Simeon Bekbulatovich",
+      "url": "https://en.wikipedia.org/wiki/Simeon_Bekbulatovich",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Iván IV, nieto de Iván III, sucedió de niño a su padre Basilio III en 1533 y fue el primer zar coronado, en 1547."
+     "titulo": "Niñez y coronación",
+     "cuando": "1530–1547",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván IV Vasílievich nació el 25 de agosto de 1530 en Kolómenskoye. Era el hijo mayor de Basilio III y de su segunda esposa, Elena Vasílievna Glínskaya, y nieto de Iván III el Grande; por su padre descendía de la princesa bizantina Sofía Paleólogo. Cuando tenía tres años murió su padre (1533) y fue proclamado gran príncipe de Moscú. Su madre ejerció la regencia hasta su muerte en 1538, que muchos atribuyen a un envenenamiento; desde entonces el poder alternó entre familias boyardas enemistadas, sobre todo los Shuiski y los Belski. Según sus propias cartas, él y su hermano menor Yuri fueron desatendidos por los boyardos; Yuri tenía discapacidad psíquica y murió en 1563.\n\nEl 16 de enero de 1547, a los dieciséis años, fue coronado zar en la catedral de la Dormición del Kremlin por el metropolitano de Moscú: fue el primer monarca ruso coronado como zar de toda Rusia. Dos semanas después, el 3 de febrero, se casó con Anastasia Románovna Zajárina, miembro del clan que daría nombre a la dinastía Románov."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Conquistó los kanatos de Kazán y Astracán, gobernó al principio con un consejo (la Rada) del que formaba parte Adáshev, del que luego se deshizo, y abrió la guerra de Livonia (1558-1583), que arruinó el país sin lograr su objetivo. Creó la oprichnina, responsable de purgas y de la matanza de Nóvgorod, y la abolió en 1572 tras su fracaso frente a los tártaros de Crimea. En 1575 proclamó gran príncipe a Simeón Bekbulátovich, gobernante nominal durante cerca de un año mientras él conservaba el poder. Murió en marzo de 1584."
+     "titulo": "Reformas, Kazán y Astracán",
+     "cuando": "1547–1558",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los primeros años gobernó con un grupo de reformadores, la «Rada» o Consejo Elegido, del que formaban parte el sacerdote Silvestre y el secretario Alekséi Adáshev. Se convocó el primer Zemski Sobor (1549), se revisó el código legal con el Sudébnik de 1550, se creó el primer ejército permanente de arcabuceros, los streltsí, y el concilio de los Cien Capítulos (1551) reformó la Iglesia. En 1553, tras una enfermedad que casi le costó la vida, pidió a los boyardos que juraran fidelidad a su hijo pequeño; muchos se negaron y el episodio aumentó su desconfianza hacia ellos. Ese año llegó el navegante inglés Richard Chancellor, se abrió el comercio con Inglaterra por el mar Blanco y se instaló la primera imprenta en Moscú.\n\nEn 1552 conquistó el kanato de Kazán: el asedio, iniciado el 30 de agosto, terminó el 2 de octubre con la toma de la ciudad por el ejército de Aleksandr Gorbaty-Shuiski y unos 150 cañones. En 1554 y 1556 incorporó el kanato de Astracán, con lo que Moscú controló todo el Volga y abrió camino hacia Siberia. Para conmemorar Kazán mandó construir la catedral de San Basilio. Su primer hijo, Dmitri, nació en octubre de 1552 y murió el 26 de junio de 1553, al poco de nacer. En 1558 empezó la guerra de Livonia para conseguir una salida al mar Báltico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que bajo el nombre de «Iván el Terrible» se mezclan cuatro zares distintos. El primero de ellos sería este Iván Vasílievich, que según esa lectura tomó Kazán, enloqueció y acabó siendo el mendigo san Basilio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que el segundo de los cuatro fue su hijo Dmitri, que habría gobernado con la Rada de Alekséi Adáshev. Choca con la versión oficial, que ve en Iván IV a un único gobernante y sitúa la muerte del primer Dmitri en la infancia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, bajo «Iván el Terrible» se mezclan cuatro zares: Iván, su hijo Dmitri, un hermano menor educado por los Zajarin-Romanov y Simeón Bekbulátovich."
+     "titulo": "Livonia, la oprichnina y Nóvgorod",
+     "cuando": "1558–1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra de Livonia se prolongó hasta 1583 y acabó en fracaso: Rusia no conservó Livonia ni la salida al mar Báltico. En 1560 murió Anastasia; su pérdida, junto con la deserción en 1564 del príncipe Andréi Kurbski, que se pasó a Lituania, marcó un giro. El 3 de diciembre de 1564 Iván salió de Moscú hacia Aleksándrovskaya slobodá y anunció su abdicación por la traición de la aristocracia y del clero; los boyardos le rogaron que regresara y él aceptó con la condición de poder castigar y confiscar bienes sin intervención del consejo ni de la Iglesia. Nació así la oprichnina, un territorio separado bajo su poder exclusivo, con una guardia, los oprichniki, reclutada en la pequeña nobleza y dirigida por Maliuta Skurátov; el resto del reino, la zemshchina, quedó bajo el consejo de los boyardos.\n\nEn 1566 la oprichnina se extendió a ocho distritos: de 12 000 nobles, 570 se hicieron oprichniki y el resto fue expulsado. Los nuevos dueños recibieron tierras sin rendir cuentas, se apoderaron de bienes de los campesinos y contribuyeron a que el precio del grano subiera unas diez veces. Se sucedieron las purgas, entre ellas la del metropolitano Felipe y la de Aleksandr Gorbaty-Shuiski, el vencedor de Kazán. En 1570, con el pretexto de una conjura con Lituania que los historiadores modernos consideran falsa, ordenó la masacre de Nóvgorod: las crónicas antiguas hablan de decenas de miles de muertos, mientras los investigadores modernos calculan entre 2000 y 3000 sobre una ciudad ya diezmada por el hambre y la peste. En 1571 los tártaros de Crimea de Devlet I Giray incendiaron Moscú; al año siguiente el ejército ruso de Mijaíl Vorotynski los derrotó en la batalla de Mólodi (27 de julio–2 de agosto de 1572) y ese mismo año Iván abolió la oprichnina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria atribuye este período a un tercer zar: un hermano menor de Iván, también llamado Iván, educado por los Zajarin-Romanov, a quienes presenta como partidarios de Occidente. A ese hermano le atribuye haber frustrado la guerra de Livonia y haber abierto la oprichnina hasta la derrota de Moscú en 1572."
+      }
+     ]
+    },
+    {
+     "titulo": "Simeón Bekbulátovich y los últimos años",
+     "cuando": "1575–1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre u octubre de 1575 Iván proclamó gran príncipe de toda Rusia a Simeón Bekbulátovich, un estadista de origen tártaro, descendiente de Gengis Kan, que había sido jan de Qasim antes de bautizarse y de servir a Iván en la guerra de Livonia. Simeón actuó como gobernante nominal durante cerca de un año, mientras Iván conservaba el poder efectivo y se llamaba a sí mismo «Iván de Moscú». Según el embajador inglés Giles Fletcher, Simeón confiscó por orden de Iván tierras de monasterios mientras Iván fingía oponerse; en septiembre de 1576 le devolvió el trono, conservó buena parte de los bienes y dio a Simeón el título de gran príncipe de Tver y Torzhok. Ya bajo Fiódor, en 1585 se le retiró ese título y se le confinó; en 1595 se quedó ciego y murió en 1616.\n\nEn los últimos años el frente se hundió: el rey Esteban Báthory tomó Pólotsk (1579) y Velíkiye Luki (1580) y puso sitio a Pskov en 1581, y Suecia tomó Narva ese mismo año. Por las treguas de Yam-Zapolski (1582) con Polonia-Lituania y de Pliusa (1583) con Suecia, Rusia perdió Livonia e Ingria. En Siberia, los Stróganov recibieron tierras en 1558 y 1574; hacia 1577 contrataron al cosaco Yermak Timoféyevich, que desde 1580 derrotó al ejército del jan Kuchum y tomó el kanato de Sibir. Iván envió refuerzos que se perdieron por hambre; Yermak murió y los supervivientes abandonaron la región: solo en 1586, ya muerto Iván, los rusos fundaron Tiumén.\n\nEn noviembre de 1581, en un acceso de ira, Iván golpeó mortalmente a su hijo mayor y heredero, el zarévich Iván Ivánovich; su mujer, Yelena, embarazada, sufrió un aborto. El zar murió el 28 de marzo de 1584 (18 de marzo del calendario juliano) de un derrame cerebral mientras jugaba al ajedrez con Bogdán Belski, y fue enterrado en la catedral del Arcángel del Kremlin. Le sucedió su hijo Fiódor I, poco capacitado para gobernar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores completan la lectura de los cuatro zares con Simeón Bekbulátovich: según ellos, tras él habrían reinado Fiódor y luego Borís Godunov."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Iván: qué dejó",
+     "cuando": "1584–1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fiódor I reinó hasta su muerte sin hijos en 1598; con él se extinguió la dinastía Rúrikida y comenzó el Período tumultuoso, que a la postre llevó al trono a la dinastía Románov. El balance de la historiografía es ambivalente: reconoce a Iván la formación de un Estado más centralizado y la expansión territorial, pero también un legado económico desastroso. Había heredado un Estado endeudado y las guerras, los impuestos y la oprichnina empobrecieron al país y debilitaron su ejército; para la historiadora Janet Martin, su reinado fue «un desastre para Moscovia». El historiador Robert Wipper lo revalorizó en 1922 como un monarca que habría amado al pueblo llano, y Stalin impulsó después su elogio como líder fuerte. En la Rusia posterior se ha pedido sin éxito su canonización, rechazada por la Iglesia ortodoxa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los episodios que el autor reparte entre varios zares, incluido Simeón, constan como etapas de un mismo reinado. En lo buscado no aparece ningún historiador que sostenga cuatro personas; el primer Dmitri murió al poco de nacer."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los episodios que la lectura minoritaria reparte entre varios zares, incluido Simeón, constan en las fuentes oficiales como etapas de un mismo reinado. En lo consultado no aparece ningún historiador que sostenga que fueran cuatro personas distintas, y el primer Dmitri, hijo de Iván IV, murió a los pocos meses de nacer, en 1553. Tampoco hay acuerdo sobre la salud del zar: la exhumación de 1963 descartó la sífilis y el envenenamiento por arsénico y atribuyó el mercurio hallado en sus restos a los ungüentos para las articulaciones, frente a quienes han pensado en un envenenamiento o en los efectos del mercurio."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -66164,34 +66840,113 @@ window.CRONO = {
       "titulo": "Agencia de Turismo de Japón (MLIT): Hokkaido, del siglo XIX a hoy",
       "url": "https://www.mlit.go.jp/tagengo-db/en/R6-00297.html",
       "consultado": "2026-11-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Kirishitan",
+      "url": "https://en.wikipedia.org/wiki/Kirishitan",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Hokkaido",
+      "url": "https://en.wikipedia.org/wiki/Hokkaido",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Samurai",
+      "url": "https://en.wikipedia.org/wiki/Samurai",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Cómo llegó",
-     "nivel": "hecho",
-     "texto": "Francisco Javier llevó el cristianismo en 1549; predicó en torno a Hirado, donde en pocos meses convirtió a cientos de personas."
+     "titulo": "Los samuráis, clase guerrera japonesa",
+     "cuando": "794 – 1543",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los samuráis fueron miembros de la clase guerrera profesional del Japón preindustrial, vasallos armados de los señores. Se formaron desde la época Heian (794–1185) a partir de guerreros terratenientes: la corte dejó de depender de un ejército de conscriptos y delegó la seguridad en clanes como los Minamoto y los Taira. Con el shogunato de Kamakura (1185–1333) quedaron integrados en un gobierno militar encabezado por el shogun.\n\nSe entrenaban desde jóvenes en esgrima, arco y equitación, y también estudiaban literatura, caligrafía y filosofía confuciana. En su cultura pesaron el confucianismo y el budismo —el zen entre otras escuelas—, además del sintoísmo. En 1274 y 1281 muchos samuráis combatieron a los invasores mongoles."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que los samuráis medievales procedían de la Horda y que eran cristianos, con cruces en sus cascos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha afirma que los samuráis fueron la clase guerrera japonesa y no un cuerpo de origen mongol. Las fuentes inglesas leídas hoy los presentan como clase guerrera autóctona desde la época Heian, y el cristianismo no llegó a Japón hasta 1549."
+      }
+     ]
     },
     {
-     "titulo": "Prohibición y clandestinidad",
-     "nivel": "hecho",
-     "texto": "Toyotomi Hideyoshi, que veía a jesuitas y misioneros extranjeros como amenaza para la unidad, los expulsó; en 1614 el shogunato Tokugawa ilegalizó el cristianismo. Las persecuciones siguieron durante el periodo Edo y hubo «cristianos ocultos» que transmitieron la fe en secreto, como en la isla de Ikitsuki."
+     "titulo": "Francisco Javier y la expansión del cristianismo",
+     "cuando": "1543 – 1587",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los barcos portugueses empezaron a llegar a Japón en 1543. La misión católica arrancó hacia 1549: Francisco Javier, Cosme de Torres y Juan Fernández llegaron a Kagoshima. La versión oficial de la ficha resume que el cristianismo llegó con Francisco Javier en 1549 y se difundió en la segunda mitad del siglo XVI. Francisco Javier predicó en torno a Hirado, donde en pocos meses convirtió a cientos de personas.\n\nHasta 1600 trabajaron en Japón 95 jesuitas: 57 portugueses, 20 españoles y 18 italianos. Los jesuitas, patrocinados por Portugal, buscaron primero a los señores y después a sus vasallos; llegó a haber unos 300 000 cristianos en su máximo apogeo y en 1579 se contaban unos 130 000 conversos. Entre 1553 y 1620 fueron bautizados oficialmente ochenta y seis daimios, y muchos más simpatizaron; algunos lo hicieron para obtener un acceso más favorable al salitre de la pólvora.\n\nLa misión no fue solo religiosa: la evangelización se veía como parte de la expansión de Portugal y España, y el derecho exclusivo a propagar el cristianismo se confundía con el derecho al comercio. Desde 1579 los jesuitas, patrocinados por Portugal, llevaron el peso de la predicación; después llegaron franciscanos, dominicos y agustinos patrocinados por España."
+      }
+     ]
     },
     {
-     "titulo": "El nombre de Hokkaido",
-     "nivel": "hecho",
-     "texto": "La isla del norte se llamaba Ezo; en 1869 el gobierno Meiji la incorporó oficialmente y le puso Hokkaido, con duras consecuencias para el pueblo ainu."
+     "titulo": "Hideyoshi prohibe a los misioneros",
+     "cuando": "1587 – 1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Toyotomi Hideyoshi, ya dueño de Japón, veía a jesuitas y misioneros extranjeros como una amenaza para la unidad. En 1587, tras invadir Kyushu, promulgó el 24 de julio una orden de expulsión de los jesuitas (bateren tsuihō rei) en once artículos. El artículo décimo prohibía vender japoneses a los portugueses. La orden prohibía los misioneros, pero no se aplicó con rigor.\n\nUn incidente con un capitán español de un barco naufragado, el caso San Felipe, alentó la sospecha: el capitán aseguró que los misioneros preparaban la conquista de Japón. El gobierno también había recibido denuncias de conversiones forzadas de vasallos y plebeyos, de que señores cristianos tenían guarnición en Nagasaki, de su participación en la trata de japoneses y, como ofensa a los sentimientos budistas de Hideyoshi, de que permitían matar caballos y bueyes para comer. Los franciscanos, dominicos y agustinos predicaban abiertamente entre el pueblo, y Hideyoshi temía que unos vasallos con lealtades divididas se alzaran como la secta Ikkō-ikki: en 1597 mandó ejecutar a los veintiséis mártires de Japón. Murió en 1598 y durante la sucesión la persecución se atenuó."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, un mapa portugués de 1623 pone una cruz sobre Japón, el atlas Blaeu de 1655 llama «Ieso» (Jesús) a Hokkaido y los samuráis medievales eran gente de la Horda y cristianos."
+     "titulo": "El shogunato Tokugawa: prohibición, tortura y clandestinidad",
+     "cuando": "1614 – 1639",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1614 el shogunato Tokugawa prohibió el catolicismo. El edicto de expulsión de todos los misioneros, redactado por el monje zen Konchiin Suden y promulgado bajo el segundo shogun, Hidetada, se aplicó y se incorporó a las leyes fundamentales del shogunato. La prohibición nació, entre otras causas, de un fraude protagonizado por un vasallo católico de Ieyasu (el incidente Okamoto Daihachi), del temor a una invasión de las potencias ibéricas y de las medidas contra el clan Toyotomi. El shogunato obligó a todos los súbditos a inscribirse en un templo budista local, control que verificaba que una persona no era cristiana; hacia la década de 1630 se exigían certificados de afiliación a un templo budista.\n\nEl gobierno utilizó imágenes de Cristo o de la Virgen (fumi-e) para descubrir a quien siguiera siendo católico: quien se resistía a pisarlas era detenido, torturado y, si no abjuraba, ejecutado. En 1637 estalló la rebelión de Shimabara, dirigida por el joven cristiano Amakusa Shirō y motivada por la desesperación económica y la opresión; unos 27 000 se sumaron y el shogunato la aplastó. El shogun Iemitsu había restringido ya el comercio con el edicto de Sakoku dos años antes. Muchos cristianos fueron deportados a Macao y Filipinas.\n\nLa comunidad cristiana pasó a la clandestinidad: los cristianos ocultos (kakure kirishitan) transmitieron de padres a hijos oraciones y frases bíblicas, y su comunidad clandestina tenía puestos secretos para bautizar. Hubo cristianos ocultos en lugares como la isla de Ikitsuki. La prohibición y las persecuciones se prolongaron durante el periodo Edo y más allá."
+      }
+     ]
+    },
+    {
+     "titulo": "Ezo, el nombre del norte",
+     "cuando": "1623 – 1899",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que un mapa portugués de 1623 pone una cruz sobre Japón y que el atlas de Blaeu de 1655 llama «Ieso» a la isla del norte. Según su lectura, «Ieso» equivaldría a Jesús."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La isla del norte se conocía como Ezo, Ezochi y Ezogashima. Estaba habitada principalmente por los ainu, aunque desde el siglo XVI había asentamientos japoneses en la punta sur; el clan Matsumae gobernaba el sur y comerciaba con los ainu. En 1869, tras la Restauración Meiji, el gobierno anexionó la isla, la colonizó y la renombró Hokkaido. La versión oficial de la ficha puntualiza que el nombre era Ezo —no «Ieso»— hasta que la isla pasó a llamarse Hokkaido en 1869. Los artículos leídos hoy no mencionan «Ieso» ni relacionan el topónimo con Jesús.\n\nEl nuevo nombre fue elegido por el gobierno Meiji entre las propuestas de Matsuura Takeshirō, que presentó seis, entre ellas Kaihokudō y Hokkaidō. Los colonos japoneses desposeyeron a los ainu de sus tierras y los forzaron a asimilarse; en 1899 una ley de protección los marginó y empobreció, y las campañas asimilacionistas les prohibieron su lengua y les obligaron a adoptar nombres y apellidos japoneses. En el siglo XXI los ainu están casi por completo asimilados y su cultura y lengua se hallan en peligro crítico."
+      }
+     ]
+    },
+    {
+     "titulo": "Meiji: fin de los samuráis y cristianos a la luz",
+     "cuando": "1853 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1853 el comodoro estadounidense Matthew Perry forzó la apertura de Japón y en 1858 el tratado Harris permitió a los extranjeros residir en el país. En 1865 unos japoneses de Urakami, cerca de Nagasaki, visitaron la nueva iglesia de Ōura, construida un mes antes, y dijeron al sacerdote francés Bernard Petitjean que sus familias habían guardado la fe. Habían conservado el bautismo y el calendario litúrgico sin sacerdotes europeos durante casi 250 años; el papa Pío IX lo llamó milagro.\n\nLa prohibición seguía vigente. En 1868 los Tokugawa entregaron el poder al emperador Meiji, y al principio el nuevo gobierno continuó las persecuciones: varios millares de cristianos fueron desterrados (Urakami Yoban Kuzure). Presionado por las críticas de Europa y Estados Unidos, Japón levantó la prohibición en 1873. Muchos desterrados regresaron y la catedral de Urakami se completó en 1895. Decenas de miles de cristianos habían sobrevivido cerca de Nagasaki: unos volvieron a la Iglesia católica y otros siguieron como kakure kirishitan con creencias propias. En 1981 Juan Pablo II bautizó en Nagasaki a algunos jóvenes de familias de cristianos ocultos.\n\nLa Restauración Meiji desmanteló la base institucional de los samuráis: en 1869 los señores feudales y nobles de corte pasaron a ser kazoku y la mayoría de los antiguos guerreros, shizoku; en 1871 se abolieron los dominios y en 1873 la conscripción separó el servicio militar del estatus hereditario. Algunos se adaptaron y otros se empobrecieron; hubo rebeliones en los años setenta, como la de Satsuma (1877), aplastada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que en Aizu hubo gente de rasgos europeos y asiáticos y que, después del siglo XIX, se borraron los nombres cristianos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos leídos hoy no mencionan Aizu, personas de rasgos europeos y asiáticos ni el borrado de nombres cristianos. Sí documentan, en cambio, que las autoridades Meiji obligaron a los ainu a adoptar nombres y apellidos japoneses."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La presencia cristiana en Japón consta desde 1549, no antes. No se ha hallado apoyo a la identificación de Ezo con Jesús ni al origen de los samuráis en la Horda. No se han examinado los mapas que cita."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se han examinado los mapas citados. Los artículos leídos hoy no mencionan un mapa portugués de 1623 con una cruz sobre Japón ni el nombre «Ieso» en el atlas de Blaeu de 1655: el topónimo que registran para la isla del norte es Ezo, Ezochi o Ezogashima, cambiado por Hokkaido en 1869.\n\nTampoco se ha hallado apoyo a que los samuráis medievales procedieran de la Horda ni a cruces en sus cascos. Las fuentes los presentan como clase guerrera japonesa y el cristianismo llegó en 1549; hubo daimios cristianos en los siglos XVI y XVII, no una filiación mongola. Falta asimismo respaldo para lo de Aizu, los rasgos europeos y asiáticos de su gente y el borrado de nombres cristianos tras el siglo XIX: las medidas de cambio de nombre que aparecen son las impuestas a los ainu.\n\nQueda sin resolver una discrepancia sobre el final de las persecuciones: la versión oficial de la ficha las prolonga hasta 1871, mientras que la versión inglesa de Wikipedia dice que la prohibición se levantó en 1873 y que las persecuciones bajo el shogunato duraron hasta 1867."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -73007,7 +73762,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Matanza de San Bartolomé",
       "url": "https://es.wikipedia.org/wiki/Matanza_de_San_Bartolom%C3%A9",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Massacre of St. Bartholomew's Day», Encyclopaedia Britannica",
@@ -73017,7 +73772,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): St. Bartholomew's Day massacre",
       "url": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Compañía de Jesús",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -73032,9 +73792,73 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La segunda fuente (Britannica) atribuye la trama a Catalina de Médicis y da 3.000 muertos solo en París, en la noche del 24 al 25 de agosto de 1572; no da cifra global ni confirma que se prolongara durante meses por todo el país."
+     "titulo": "Una paz precaria y una boda no aceptada",
+     "cuando": "1570 – agosto de 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La matanza de San Bartolomé fue el asesinato en masa de hugonotes —cristianos protestantes franceses de doctrina calvinista— durante las guerras de religión de Francia del siglo XVI. La paz de Saint-Germain puso fin el 8 de agosto de 1570 a la tercera guerra de religión, pero era precaria: los católicos más intransigentes no la aceptaron. La poderosa familia católica de los Guisa había caído en desgracia en la corte; el líder hugonote, el almirante Gaspar de Coligny, fue readmitido en el consejo del rey en septiembre de 1571. Catalina de Médici y su hijo Carlos IX apoyaban la paz y a Coligny por las dificultades financieras del reino y porque los hugonotes controlaban plazas fuertes como La Rochelle, La Charité-sur-Loire, Cognac y Montauban.\n\nPara sellar la paz, Catalina proyectó casar a su hija Margarita de Valois con el príncipe protestante Enrique de Navarra, futuro Enrique IV, hijo de la reina hugonote Jeanne d'Albret. La boda se fijó para el 18 de agosto de 1572. No la aceptaron los católicos tradicionalistas ni el papa; tanto el pontífice como Felipe II de España condenaron con dureza la política de Catalina hacia los hugonotes.\n\nParís era una ciudad violentamente antihugonota y sus habitantes, en gran medida católicos extremos, veían intolerable la presencia de los numerosos protestantes ilustres que llegaron a la boda; los predicadores católicos los alentaban. Las malas cosechas, la subida de los impuestos, el encarecimiento de los alimentos y el lujo de la boda aumentaron la tensión. Un punto especialmente sensible era la cruz alzada en el solar de la casa de Philippe de Gastine, hugonote ejecutado en 1569: el pueblo había derruido su casa y levantado una gran cruz de madera sobre base de piedra; conforme a la paz, y tras mucha resistencia popular, la cruz fue retirada en diciembre de 1571 y reinstalada en un cementerio, lo que ya había causado unos cincuenta muertos en disturbios. En la matanza de agosto, los parientes de los Gastine estuvieron entre los primeros muertos.\n\nLa corte estaba muy dividida. Catalina no había obtenido del papa Gregorio XIII permiso para celebrar aquel matrimonio irregular y los prelados franceses dudaban; la reina madre tuvo que emplear toda su habilidad para convencer al cardenal de Borbón de que oficiara la ceremonia. Reaparecieron las rivalidades entre las grandes familias: los Guisa no estaban dispuestos a ceder el lugar a los Montmorency. François, duque de Montmorency y gobernador de París, no logró controlar los disturbios y el 20 de agosto dejó la capital y se retiró a Chantilly.\n\nAdemás, en mayo de 1572 llegó a París la noticia de que un ejército hugonote francés al mando de Luis de Nassau había cruzado la frontera hacia el condado de Henao y tomado las plazas católicas de Mons y Valenciennes. Luis gobernaba el principado de Orange en nombre de su hermano Guillermo el Taciturno, que dirigía la revuelta de los Países Bajos contra España. La intervención amenazaba con implicar a Francia en esa guerra y muchos católicos creyeron que Coligny había vuelto a persuadir al rey de intervenir del lado holandés."
+      }
+     ]
+    },
+    {
+     "titulo": "El atentado contra Coligny",
+     "cuando": "22 – 23 de agosto de 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después de la boda, Coligny y los principales hugonotes permanecieron en París para tratar con el rey sus quejas pendientes sobre la paz. El 22 de agosto de 1572, cuando Coligny volvía del Louvre a su casa, le dispararon desde una ventana y lo hirieron de gravedad; perdió un dedo y resultó herido en el brazo izquierdo. El presunto asesino, muy probablemente Charles de Louviers, señor de Maurevert, huyó en la confusión. No se sabe quién fue el instigador.\n\nLos sospechosos más probables son los Guisa: el cardenal de Lorena, que estaba en Roma, y sus sobrinos los duques de Guisa y de Aumale, jefes del partido católico, querían vengar la muerte de Francisco de Guisa, padre de los duques, asesinado diez años antes y cuyo crimen atribuían a Coligny; el disparo partió de una casa de los Guisa. También se ha señalado al duque de Alba, gobernador de los Países Bajos por Felipe II: Coligny preparaba una campaña en los Países Bajos para apoyar la rebelión holandesa y había enviado tropas en secreto a socorrer a los protestantes de Mons, asediados por Alba; a los ojos españoles era una amenaza cierta. Sin embargo, la correspondencia del embajador español Diego de Zúñiga y Benavides, del duque de Alba y de Felipe II no permite probar la implicación de la Corona española en el atentado.\n\nSegún la tradición, Catalina de Médici temía que Coligny adquiriera demasiada influencia sobre el joven Carlos IX —que lo llamaba «mon père»— y que lo arrastrara a una guerra contra España. La mayoría de los historiadores contemporáneos encuentra difícil creer en su culpabilidad, dados sus esfuerzos por la paz interior, y para otros no está probado que Coligny ejerciera una influencia decisiva sobre el rey. También se ha considerado la posibilidad de un acto aislado encargado por alguien de importancia secundaria, cercano a los Guisa y a los medios proespañoles."
+      }
+     ]
+    },
+    {
+     "titulo": "La noche de San Bartolomé y la versión del rey",
+     "cuando": "23 – 26 de agosto de 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El atentado contra Coligny desencadenó la crisis que llevó a la matanza. Coligny era el líder hugonote más respetado y tenía una relación estrecha con el rey, aunque la madre del rey desconfiaba de él. El rey y la corte visitaron a Coligny en su lecho de enfermo y le prometieron que los culpables serían castigados. Mientras la reina madre cenaba, unos protestantes irrumpieron para exigir justicia, algunos con palabras amenazantes; creció el miedo a una represalia hugonote. El cuñado de Coligny tenía un ejército de unos 4000 hombres acampado a las afueras de París y, aunque no hay prueba de que pensara atacar, los católicos de la ciudad temieron que se vengara de los Guisa o de los vecinos.\n\nAquella tarde Catalina celebró en el palacio de las Tullerías una reunión con sus consejeros italianos, entre ellos Alberto de Gondi, conde de Retz. La noche del 23 de agosto Catalina se entrevistó con el rey para tratar la crisis; aunque no se conserva el detalle de la entrevista, Carlos IX y su madre decidieron al parecer eliminar a los jefes protestantes. Según una especulación de Mack P. Holt, serían entre dos y tres docenas de nobles que aún estaban en París; otros historiadores se muestran reticentes a calcular el número. Poco después se convocó a las autoridades municipales: se ordenó cerrar las puertas de la ciudad y armar a los ciudadanos para prevenir una sublevación protestante. Los mercenarios suizos del rey recibieron la orden de matar a una lista de protestantes destacados. Es difícil saber la cronología exacta y el momento en que empezó la matanza; parece probable que diera la señal el toque de maitines, entre medianoche y el amanecer, en la iglesia de San Germán de Auxerrois, cercana al Louvre. Los suizos expulsaron del palacio a los nobles protestantes y los mataron en las calles.\n\nEl almirante Coligny fue sacado de su cama por un grupo que, según el artículo en inglés, dirigía el propio Guisa; lo mataron y arrojaron su cuerpo por la ventana. Los nobles hugonotes del edificio intentaron salvarle. La tensión acumulada desde la paz de Saint-Germain estalló en una ola de violencia popular: la gente común persiguió a los protestantes por toda la ciudad, incluidas mujeres y niños; se cerraron calles con cadenas y los cadáveres se recogieron en carros y se arrojaron al Sena. La matanza de París duró tres días pese a los intentos del rey por detenerla. La versión española dice que la matanza de miles de personas continuó varios días pese a las tentativas del rey por detenerla.\n\nLa versión oficial de la ficha subraya que la historiografía reciente la explica como violencia de multitudes católicas desatada tras el atentado. El artículo inglés recoge además otras lecturas: Holt concluye que, aunque la matanza general podría haberse evitado, no hay pruebas de que la élite cortesana la pretendiera, y cita casos de cortesanos católicos que salvaron a protestantes que no eran dirigentes; Jérémie Foa, estudiando la prosopografía, sostiene que la llevaron a cabo militantes que ya habían hecho listas de protestantes a exterminar y que la masa de la población, aprobara o no, no participó directamente.\n\nEl 26 de agosto el rey y la corte fijaron la versión oficial de los hechos ante el Parlamento de París: Carlos IX declaró que había ordenado la matanza para frustrar un complot hugonote contra la familia real. Según la versión española, endosó la responsabilidad a los hugonotes y los declaró partícipes de un complot regicida, y se celebró un jubileo con procesión mientras continuaban asesinatos en partes de la ciudad."
+      }
+     ]
+    },
+    {
+     "titulo": "Las provincias y la cifra de muertos",
+     "cuando": "agosto – octubre de 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque Carlos IX envió el 24 de agosto órdenes a sus gobernadores provinciales para impedir la violencia y mantener los términos del edicto de 1570, entre agosto y octubre ocurrieron matanzas semejantes en otras doce ciudades: Tolosa, Burdeos, Lyon, Bourges, Ruán, Orleans, Meaux, Angers, La Charité, Saumur, Gaillac y Troyes. La versión española da estas fechas: el 25 de agosto en Orleans y Meaux; el 26 en Charité-sur-Loire; el 28 y 29 en Angers y Saumur; el 31 de agosto en Lyon; el 11 de septiembre en Bourges; el 3 de octubre en Burdeos. En la mayoría siguieron pronto a la noticia de la matanza de París, pero en algunos lugares hubo más de un mes de retraso.\n\nLa Compañía de Jesús había sido fundada en 1534 por Ignacio de Loyola y sus primeros compañeros y fue aprobada por el papa Paulo III en septiembre de 1540. En varios casos el partido católico de la ciudad creyó haber recibido órdenes del rey para empezar la matanza; parece improbable que tales órdenes procedieran del rey, aunque la facción de los Guisa quizá las deseaba. Algunas cartas aparentemente auténticas del duque de Anjou, hermano menor del rey, urgieron a matanzas en nombre del rey; en Nantes el alcalde guardó la suya hasta que llegaron una semana después órdenes contrarias del rey. En algunas ciudades dirigió la matanza la multitud y las autoridades intentaron suprimirla; en otras, pequeños grupos de soldados y funcionarios detuvieron a protestantes con poca participación popular. En Burdeos, el sermón inflamatorio del jesuita Edmond Auger del 29 de septiembre animó la matanza que ocurrió días después.\n\nEn las ciudades afectadas, la pérdida de las comunidades hugonotes fue mucho mayor que el número de muertos: en las semanas siguientes hubo conversiones masivas al catolicismo. En Ruán, donde murieron algunos cientos, la comunidad hugonote pasó de 16 500 personas a menos de 3000, sobre todo por conversiones y emigración. A los dos bandos les esperaba una cuarta guerra civil, que comenzó antes de que terminara el año.\n\nNunca se han recopilado cifras precisas de víctimas. Las estimaciones van de 2000, según un apologista católico, a 70 000, según el contemporáneo hugonote Maximilien de Béthune, que escapó por poco. Entre historiadores modernos el rango es también amplio: las cifras más bajas son unos 2000 muertos en París y 3000 en provincias (estimación de Philip Benedict en 1978); otras estimaciones dan unos 10 000 en total, con unos 3000 en París y 7000 en provincias; en el extremo alto se habla de hasta 20 000 o 30 000 en total. La versión española cifra en unos 3000 los muertos en París y en 10 000 a 20 000 en toda Francia. El único dato firme para París es el pago de la ciudad a unos obreros por recoger y enterrar 1100 cuerpos que llegaron a las orillas del Sena aguas abajo en una semana. Entre los muertos estuvieron el filósofo Petrus Ramus y, en Lyon, el compositor Claude Goudimel."
+      }
+     ]
+    },
+    {
+     "titulo": "Reacciones, memoria y consecuencias",
+     "cuando": "agosto de 1572 – 1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Politiques, los católicos que anteponían la unidad nacional a los intereses de partido, quedaron horrorizados; muchos católicos dentro y fuera de Francia vieron en cambio al principio las matanzas como una liberación frente a un inminente golpe de Estado hugonote. La cabeza cortada de Coligny fue enviada al parecer al papa Gregorio XIII, aunque no pasó de Lyon. El papa envió al rey una Rosa de Oro, ordenó cantar un Te Deum de acción de gracias e hizo acuñar una medalla con el lema Ugonottorum strages 1572; encargó también a Giorgio Vasari tres frescos para la Sala Regia con la herida y la muerte de Coligny y Carlos IX ante el Parlamento. Aunque estos actos formales de regocijo no se repudiaron en público, en la curia aumentaron las dudas conforme se conocía la verdadera historia de los asesinatos; el propio Gregorio XIII se negó a recibir a Charles de Maurevert, a quien se tenía por asesino de Coligny, alegando que era un asesino.\n\nSegún el artículo inglés, Felipe II de España habría reído al conocer la noticia; el poeta Jean-Antoine de Baïf escribió un soneto encomiástico, mientras el emperador Maximiliano II, suegro de Carlos IX, se mostró asqueado y calificó la matanza de «vergonzoso baño de sangre». Los católicos moderados franceses empezaron a preguntarse si la uniformidad religiosa valía el precio de tanta sangre y engrosaron las filas de los Politiques. La matanza provocó una crisis internacional: los países protestantes quedaron horrorizados; solo los esfuerzos de los embajadores de Catalina, en particular una misión de Gondi, evitaron el derrumbe de su política. El embajador de Isabel I de Inglaterra, sir Francis Walsingham, escapó por poco con vida; hasta el zar Iván el Terrible expresó horror. La versión española añade que Isabel I se negó a recibir al embajador francés Michel de Castelnau hasta que pareció aceptar la tesis de la conspiración, y que Felipe II demostró al parecer satisfacción.\n\nLa matanza marcó un punto de giro en las guerras de religión: el movimiento político hugonote quedó lisiado por la pérdida de muchos de sus dirigentes destacados, muchos militantes se convirtieron y los que quedaron se radicalizaron cada vez más. Las ideas antimonárquicas encontraron amplio apoyo entre los hugonotes: escritores que antes mostraban en gran parte lealtad a la Corona pasaron a pedir la deposición o el asesinato de un rey impío que hubiera autorizado o permitido la masacre. La matanza desembocó en la cuarta guerra religiosa: las hostilidades se reanudaron, con treguas entre 1575 y 1580, y el edicto de Nantes de 1598 concedió libertad de culto donde se ejercía libremente en 1597, pero no en París ni donde estuviera la corte."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura alternativa: los jesuitas y Enrique IV",
+     "cuando": "1572 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Enrique IV de Francia la afirmación de que los jesuitas querían una guerra civil y de que habían asesorado a Catalina de Médicis en la matanza de hugonotes. Esta versión choca con los artículos consultados: la Compañía de Jesús fue fundada en 1534 y aprobada en 1540, y ninguno de los textos sobre la matanza menciona un asesoramiento jesuita a Catalina ni recoge esa supuesta frase de Enrique IV. El artículo inglés solo registra la predicación del jesuita Edmond Auger en Burdeos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Quién ordenó el atentado contra Coligny sigue sin saberse: las fuentes manejan a los Guisa, al duque de Alba, a Catalina de Médici y la posibilidad de un acto aislado, sin prueba concluyente. Tampoco hay acuerdo sobre la responsabilidad última de la matanza: la interpretación tradicional culpa a Catalina y sus consejeros; otros historiadores modernos señalan a Carlos IX, a los dirigentes de la ciudad o a facciones como los Guisa, y hay discrepancias sobre cuánto se premeditó. Las cifras de muertos son estimaciones muy dispares y no existe un recuento preciso. La ficha anterior anotaba que Britannica atribuía la trama a Catalina de Médicis y daba 3000 muertos solo en París en la noche del 24 al 25 de agosto de 1572, sin cifra global ni confirmación de que la matanza se prolongara meses por todo el país; los artículos leídos hoy fechan el inicio en la noche del 23 al 24 de agosto, hablan de tres días en París y de varias semanas o meses en el conjunto. No hay prueba en lo leído de que los jesuitas como orden asesoraran a Catalina ni de la frase atribuida a Enrique IV; solo consta el sermón del jesuita Edmond Auger en Burdeos."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -74560,12 +75384,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Monasterio de San Lorenzo de El Escorial",
       "url": "https://es.wikipedia.org/wiki/Monasterio_de_San_Lorenzo_de_El_Escorial",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): El Escorial",
       "url": "https://en.wikipedia.org/wiki/El_Escorial",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Juan Bautista Villalpando",
+      "url": "https://es.wikipedia.org/wiki/Juan_Bautista_Villalpando",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Benito Arias Montano",
+      "url": "https://es.wikipedia.org/wiki/Benito_Arias_Montano",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -74582,29 +75416,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Por qué se hizo",
-     "nivel": "hecho",
-     "texto": "Felipe II lo promovió, entre otras razones, para conmemorar la victoria de San Quintín (10 de agosto de 1557, San Lorenzo) y como panteón de su dinastía. La carta de fundación, de 1567, habla de devoción al santo y de la victoria recibida en su fiesta sin nombrar la guerra."
+     "titulo": "Por qué se levantó",
+     "cuando": "1557 – 1567",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Felipe II ganó la batalla de San Quintín el 10 de agosto de 1557, festividad de san Lorenzo. La victoria marcó el inicio de un proceso de planificación que llevó a colocar la primera piedra el 23 de abril de 1563. Entre las razones de la fundación estaba la de conmemorar aquella victoria.\n\nEl último testamento de Carlos I (1558) pedía un lugar de entierro junto a la emperatriz Isabel de Portugal y la nueva dinastía, lejos de los enterramientos habituales de los Trastámara. De ahí surgió la necesidad de un monasterio que asegurase el culto en torno a un panteón familiar.\n\nLa Carta de Fundación y Dotación, firmada por Felipe II el 22 de abril de 1567, dedicaba el monasterio a San Lorenzo por su devoción al santo y «en memoria de la merced y victoria» recibida en su festividad; no citaba expresamente la batalla, probablemente para no dar a la guerra el papel de motivo de un edificio religioso. El rey alegaba además el agradecimiento a Dios por sus beneficios, el sostenimiento de la fe en sus reinos en paz y justicia, el culto divino, la oración por sus antecesores y sucesores y el descanso de sus restos y los de su familia. La historiografía añade otras razones: la primera victoria de Felipe II como rey, el desafío a Francia al evocar una batalla librada a unos ciento cincuenta kilómetros de París, la veneración a san Lorenzo en tiempos en que la Reforma atacaba el culto a los santos y a las reliquias, y la necesidad de un centro unificador de la nueva fe salida del concilio de Trento."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se construyó",
-     "nivel": "hecho",
-     "texto": "Las obras duraron de 1563 a 1584. Lo ideó Juan Bautista de Toledo y lo continuó Juan de Herrera, con otros maestros. Reúne palacio, basílica, panteón, biblioteca, colegio y monasterio, fundado con monjes jerónimos y ocupado hoy por agustinos."
+     "titulo": "Trazas, maestros y obras",
+     "cuando": "1559 – 1586",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1559 Felipe II llamó a España a Juan Bautista de Toledo y le encomendó la dirección de las obras de la Corona; a él se atribuye el primer diseño general, la «Traza Universal». El 23 de abril de 1563 se colocó la primera piedra. Ese mismo año se sumaron al proyecto Juan de Herrera y Juan de Valencia. Juan Bautista de Toledo murió en 1567; le sucedieron Giovanni Battista Castello, El Bergamasco, y después su discípulo Juan de Herrera. En 1572 Herrera asumió la reorganización del proyecto y en 1576 fue nombrado aposentador real, trazador principal, matemático e ingeniero de las obras de la Corona. Participaron también Juan de Minjares y Francisco de Mora.\n\nLas primeras trazas conservadas de Toledo preveían un edificio muy distinto del final: torres en los centros de las fachadas laterales, dos torres en la cabecera de la iglesia y dos en la portada, un Patio de Reyes abierto y cabida para cincuenta monjes en lugar de los cien previstos al final. La iglesia se proyectó primero con naves más bajas y ábside semicircular; Felipe II llamó a Francesco Paciotto, que aconsejó un ábside plano, y la solución definitiva fue la de Herrera: un templo cuadrado de planta basilical, con cuatro torres en las esquinas y fachadas unitarias y sin escalonamientos.\n\nLa última piedra se puso el 13 de septiembre de 1584, veintiún años después de la primera, y las obras se dieron por concluidas oficialmente bajo Francisco de Mora aunque la basílica no estaba terminada; se culminó en 1586. El complejo reúne palacio real, basílica, panteón, biblioteca, colegio y monasterio. Fue encomendado a los monjes jerónimos y desde 1885 lo ocupan frailes agustinos. Ocupa 33 327 m² sobre la ladera del monte Abantos."
+      }
+     ]
     },
     {
-     "titulo": "La idea del templo de Salomón",
-     "nivel": "hecho",
-     "texto": "El programa del edificio subraya la comparación de Felipe II con Salomón, con un fresco en la biblioteca. El origen de la traza es discutido: la forma de parrilla asociada a San Lorenzo solo apareció cuando Herrera eliminó torres del proyecto, y no era exclusiva de este edificio."
+     "titulo": "La parrilla y el Templo de Salomón",
+     "cuando": "1563 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La planta definitiva, con cuatro torres en las esquinas y el Palacio Real haciendo de «mango», recuerda una parrilla. Tradicionalmente se ha relacionado esa forma con el martirio de san Lorenzo, quemado en una parrilla en Roma. Sin embargo, el origen de la planta es muy controvertido: la semejanza con la parrilla solo apareció cuando Herrera cerró la fachada principal con la «falsa fachada» de la biblioteca y eliminó seis de las torres del proyecto anterior, y esa forma no era exclusiva de este edificio.\n\nLa planta parece basarse más bien en las descripciones bíblicas del Templo de Salomón y en las de Flavio Josefo, aunque las necesidades del convento y las funciones del edificio obligaron a duplicar las dimensiones iniciales. En 1584 se colocaron en la portada de la basílica las estatuas de David y Salomón, que recuerdan el paralelismo entre el guerrero Carlos I y el prudente Felipe II. En las bóvedas de la biblioteca y de la celda prioral hay frescos de Salomón como rey sabio y juez justo: la discusión con la reina de Saba y el pleito de las dos madres.\n\nLa interpretación salomónica es antigua y discutida. Muchos autores, siguiendo un artículo de René Taylor, han querido ver connotaciones ocultistas y mágicas en la comparación con el Templo, algo que parece difícil dada la religiosidad de Felipe II; además, las connotaciones esotéricas del Templo se habrían desarrollado dos siglos después con la masonería. La explicación más aceptada hoy es que la semejanza con el Templo de Jerusalén y las estatuas de David y Salomón subrayaban la presencia real de Dios en la Eucaristía, idea negada por los protestantes y defendida en Trento."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que El Escorial es la construcción que más se parece al templo de Salomón y que Felipe II lo levantó con el asesoramiento de Arias Montano. Según esta versión, Montano se había formado en Holanda en la Familia Caritatis, una sociedad secreta que habría llevado la cábala a la geometría sagrada del monasterio, del que fue bibliotecario. Esta lectura choca con la explicación más aceptada, que ve en el templo un modelo bíblico de la Casa de Dios y no un vehículo de cábala."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, es la construcción que más se parece al templo de Salomón y Felipe II la levantó asesorado por Arias Montano, formado en la Familia Caritatis, que habría llevado la cábala a su geometría."
+     "titulo": "La biblioteca y su programa de saber",
+     "cuando": "1567 – 1671",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Felipe II cedió a la biblioteca del monasterio sus códices y encargó adquirir las obras más ejemplares de España y del extranjero. El edificio lo proyectó Juan de Herrera, que cerró con él el atrio de la basílica y unificó la fachada principal, y también diseñó sus estanterías. Arias Montano fue su primer bibliotecario, entre 1576 y 1584, elaboró su primer catálogo y seleccionó algunas de las obras más importantes. La biblioteca llegó a reunir más de 40 000 volúmenes. En 1616 recibió el privilegio de tener un ejemplar de cada obra publicada en España, aunque nunca se cumplió del todo.\n\nArias Montano (Fregenal de la Sierra, c. 1525-1527 – Sevilla, 1598), humanista, poeta, teólogo y filólogo, había editado en Amberes la Biblia Regia (1568-1572) con el impresor Cristóbal Plantino y era capellán real. La fama de Salomón como rey sabio pesó en que Felipe II decidiera donar sus libros para crear un centro de sabiduría. La bóveda de cañón está decorada con frescos de las siete artes liberales. En 1671 un gran incendio destruyó unos 5280 códices manuscritos; las obras impresas se salvaron."
+      }
+     ]
+    },
+    {
+     "titulo": "El Templo reconstruido por Villalpando",
+     "cuando": "1595 – 1606",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El jesuita Juan Bautista Villalpando (Córdoba, 1552 – Roma, 1608), arquitecto, matemático y teólogo, estudió según su propio testimonio geometría y arquitectura con Juan de Herrera. Con el jesuita Jerónimo de Prado escribió un triple volumen sobre el Templo de Salomón, los In Ezechielem Explanationes, impreso en Roma entre 1595 y 1606 y financiado por Felipe II. Prado murió en 1595 y Villalpando firmó los volúmenes siguientes.\n\nVillalpando creía que el templo judío había sido diseño de Dios y que de él podían deducirse las reglas de la arquitectura perfecta; sostuvo que Dios creó el estilo clásico para su Templo y que desde allí se irradió a Grecia y Roma. Su recreación del templo tenía planta cuadrada, con nueve patios interiores. Su obra influyó en el Barroco y se prolongó hasta el siglo XIX. Ya en su época El Escorial fue considerado un segundo Templo de Jerusalén y Felipe II un segundo Salomón; los dibujos de Villalpando fueron posteriores al edificio y se explican por el ambiente salomónico que rodeó su ideación.\n\nFrente a esa lectura, Arias Montano defendió en el Apparatus de la Biblia Regia (1572) una recreación histórica del Templo, y fray José de Sigüenza se atuvo a las sencillas dimensiones que da la Biblia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La inspiración salomónica es una interpretación discutida. El papel de la Familia Caritatis en la geometría no aparece en los pasajes leídos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen salomónico de la planta es una interpretación discutida, no un dato cerrado: las fuentes lo presentan como muy controvertido y la forma de parrilla pudo ser consecuencia de las modificaciones de Herrera. El papel que se atribuye a la Familia Caritatis y a la cábala en la geometría sagrada del monasterio no aparece en los textos leídos hoy, ni hay en ellos prueba de que Arias Montano asesorara a Felipe II en el diseño. Ninguna fuente consultada cierra esa discusión."
+      }
+     ]
     }
    ],
    "naturaleza": "arquitecturas",
@@ -84159,7 +85031,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Horatio Palavicino",
       "url": "https://en.wikipedia.org/wiki/Horatio_Palavicino",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Pallavicini family",
+      "url": "https://en.wikipedia.org/wiki/Pallavicini_family",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -84176,29 +85053,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Horacio Pallavicino nació en Génova hacia 1540, de una familia que gestionaba el monopolio papal del alumbre. Pasó por Amberes como agente del negocio y se estableció en Inglaterra, donde con la reina María fue recaudador de impuestos papales."
+     "titulo": "La casa Pallavicini antes de Horacio",
+     "cuando": "1162 – 1358",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Pallavicini, también llamados Pallavicino y antes Pelavicino, son una antigua casa noble italiana fundada por Oberto II Pelavicino, de la casa franca de los Obertenghi. El primer miembro documentado fue Oberto I (muerto en 1148); el primer feudo Pallavicino lo creó Oberto II, que lo recibió del emperador Federico Barbarroja en 1162. Varias líneas descendieron de Guglielmo (muerto en 1217), señor de feudos entre Parma y Piacenza. Por sus hijos Guy y Rubino, una rama ascendió en el Imperio latino fundado tras la cuarta cruzada (1204): gobernó el marquesado de Bodonitsa entre 1204 y 1358, creció en riqueza después de 1224 y llegó a ser la familia más poderosa del antiguo reino de Tesalónica. Después de la muerte de Alberto en 1311 su influencia declinó lentamente; los siguientes marqueses Zorzi eran descendientes por línea materna de la última marquesa Pallavicini, Guglielma.\n\nLa rama mayor poseía junto al Po un territorio llamado Stato Pallavicino y la menor se estableció en Génova. Varios miembros de la familia fueron regentes de Génova nombrados por los duques de Milán, más de uno fue cardenal y uno sirvió a los reyes ingleses Enrique VIII y Eduardo VI."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la casa Pallavicini, con águila bicéfala en su escudo, no perdió influencia en el siglo XIV como se suele decir. Añade que financió a Isabel I de Inglaterra contra España porque ya había decidido que sus herederos serían los ingleses, a quienes prestaba desde el siglo XIV. Los artículos consultados sitúan en cambio el declive de la rama de Bodonitsa a partir de 1311 y su final en 1358, y no mencionan préstamos a Inglaterra en el siglo XIV."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Según la tradición, al morir María renunció al catolicismo y, quedándose con lo recaudado para el papa, puso la base de una fortuna enorme. Fue agente financiero y político: prestó a Isabel I, a Enrique de Navarra y a los Países Bajos. Murió en 1600."
+     "titulo": "Horacio Pallavicino: de Génova a recaudador papal",
+     "cuando": "c. 1540 – 1558",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Horacio Pallavicino nació en Génova hacia 1540. Era hijo de Tobías Pallavicino y de su esposa Battina. La familia manejaba el monopolio papal del alumbre, que se usaba para teñir. Se cree que fue enviado a Amberes como agente de la firma familiar. Más tarde pasó a Inglaterra, donde fue recomendado a la reina María y nombrado recaudador de los impuestos papales."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Prestaba siempre con interés usurario; Isabel le debía tanto que se decía que de él dependía la suerte del reino, y en una ocasión dio a Enrique de Navarra cien mil coronas francesas."
+     "titulo": "La fortuna y la deuda con Isabel I",
+     "cuando": "1558 – 1587",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la tradición, al morir María, Pallavicino renunció a su fe católica y, quedándose con las sumas que había recaudado para el papa, puso los cimientos de una enorme fortuna. Se dedicó a los negocios y amplió sus operaciones a buena parte del globo.\n\nLa riqueza le convirtió en un agente financiero importante. Prestó cuantiosamente a la reina Isabel I, a Enrique de Navarra y a los Países Bajos, y siempre con intereses usurarios; tan grande era la deuda de Isabel con él que se decía que de él dependía la suerte del reino. En una ocasión dio a Enrique de Navarra cien mil coronas francesas. Era además comerciante de bienes de lujo: vendió tapices al tercer conde de Sussex para las cámaras que Isabel usaba en Newhall.\n\nSu posición como recolector de información política fue igual de importante: sus corresponsales comerciales le permitían adelantarse a cualquier otra fuente, y el Gobierno le empleó para obtener inteligencia del extranjero, labor que desempeñaba en 1581. En junio de aquel año tuvo problemas por negarse a ir a la iglesia. En 1583 estuvo en París y favoreció a William Parry. En abril de 1584 Richard Hakluyt escribió a Francis Walsingham que Pallavicino estaba dispuesto a sumarse a la expedición occidental. En 1585, cuando fue encarcelado el conde de Arundel, este le pidió ayuda para preparar su defensa. El 7 de febrero de 1585-1586 Burghley lo recomendó a Leicester en los Países Bajos; aquel año recibió una patente de naturalización. En 1587 Isabel lo armó caballero."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, la casa Pallavicini no perdió influencia en el siglo XIV y financió a Isabel contra España porque ya se había decidido que sus herederos serían los ingleses."
+     "titulo": "La Armada española y la fracasada intriga de 1588",
+     "cuando": "1588 – 1590",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A comienzos de 1588 estaba en Alemania; volvió antes del verano y pidió servir contra la Armada española. Burghley le consultó sobre cómo reunir dinero para afrontar la invasión; armó un barco a su costa y estuvo como voluntario en las operaciones del canal de la Mancha y en Calais. Se dice habitualmente que mandó una nave contra la Armada y que su retrato figuraba entre los capitanes conmemorados en el tapiz de la Cámara de los Lores, pero su nombre no aparece en la lista de capitanes.\n\nEn octubre intentó por su cuenta una intriga política, en la que el Gobierno inglés probablemente no estaba implicado, aunque Walsingham quizá le había sugerido algo parecido. Escribió a Alejandro Farnesio, comandante español en los Países Bajos, proponiéndole que asumiera la soberanía de los Países Bajos excluyendo a Felipe II, que garantizara a Isabel las ciudades de precaución hasta que se le reembolsaran los adelantos hechos a los holandeses y que recibiera el apoyo y la alianza perpetua de Inglaterra. Farnesio rechazó indignado las propuestas y declaró que lo habría matado si se las hubiera hecho en persona; envió un relato detallado a Felipe II, que sugirió invitar a Pallavicino a Flandes y castigarlo después de que revelara toda la información que pudiera. En febrero de 1589-1590 fue enviado a Alemania con una asignación de cincuenta chelines diarios para su manutención."
+      }
+     ]
+    },
+    {
+     "titulo": "Diplomático y prestamista de las guerras",
+     "cuando": "1590 – 1600",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1590 fue enviado como emisario al rey de Francia; en noviembre estaba de nuevo en Alemania, país que volvió a visitar en 1591 y 1592. Mantuvo correspondencia con el Gobierno, con el embajador sir Thomas Bodley en La Haya y con otros diplomáticos. Su principal negocio era la negociación de préstamos para los Gobiernos inglés y holandés. En 1594 pidió otra vez licencia para salir al extranjero, pero pronto cesó su actividad y se retiró a su señorío de Babraham, cerca de Cambridge. Allí murió el 5 de julio de 1600 y fue sepultado. La reina le debía cerca de 29 000 libras, cantidad que fue motivo de disputas frecuentes entre sus hijos y el Gobierno y que nunca se pagó por completo."
+      }
+     ]
+    },
+    {
+     "titulo": "Matrimonios, hijos y herencia",
+     "cuando": "1591 – 1694",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mientras estuvo en los Países Bajos se casó con una mujer de condición humilde a la que no quiso reconocer como esposa en vida de su padre; tuvieron un hijo, Edward, a quien, por deseo de la segunda mujer de Pallavicino, declaró ilegítimo y desheredó. Muchos años después de morir la primera esposa, se casó en Fráncfort el 27 de abril de 1591 con Anne, hija de Gillis Hooftman, de Amberes, que al año siguiente obtuvo patente de naturalización inglesa. Con ella tuvo dos hijos y una hija: Henry, que murió el 14 de octubre de 1615 sin descendencia; Tobías, nacido el 20 de mayo de 1593 en Babraham, que dilapidó la fortuna paterna, estuvo preso en la cárcel de Fleet y murió dejando tres hijos y una hija; y Baptina.\n\nLa familia quedó estrechamente emparentada con los Cromwell: la viuda se casó, un año y un día después de la muerte de Horacio, con sir Oliver Cromwell, tío abuelo del protector; los hijos Henry y Tobías se casaron el 10 de abril de 1606 con Catharine y Jane, dos hijas de sir Oliver de un matrimonio anterior; y la hija Baptina se casó con Henry, hijo mayor y heredero de sir Oliver. Más adelante, otro miembro de la familia, Peter Palavicino, llegó a Inglaterra como comerciante, fue armado caballero el 19 de junio de 1687 y murió en febrero de 1694."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los préstamos de un Pallavicino a Isabel constan. En lo leído no aparece un plan de la casa ni una decisión previa sobre la herencia; la fuente trata a un individuo y distingue la rama genovesa de la mayor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído no aparece un plan de la casa Pallavicini ni una decisión previa sobre la herencia inglesa: las fuentes tratan a Horacio como individuo y distinguen la rama genovesa de la mayor. Tampoco consta que renunciara al catolicismo y se quedara con lo recaudado para el papa, pues la fuente lo presenta como tradición, ni que mandara una nave contra la Armada, ya que su nombre falta en la lista de capitanes. El águila bicéfala del escudo no aparece en los artículos consultados."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -90869,6 +91794,21 @@ window.CRONO = {
       "titulo": "Confessional Divisions (c. 1560) - German History in Documents and Images",
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:map-2815",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerra de Esmalcalda",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Esmalcalda",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Reforma protestante",
+      "url": "https://es.wikipedia.org/wiki/Reforma_protestante",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Paz de Westfalia",
+      "url": "https://es.wikipedia.org/wiki/Paz_de_Westfalia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -90886,29 +91826,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El contexto",
-     "nivel": "hecho",
-     "texto": "En el Sacro Imperio faltaba una autoridad central fuerte: mientras en Inglaterra, Francia o Dinamarca se formaban iglesias del reino, en Alemania eran los príncipes territoriales quienes mandaban sobre las iglesias de sus tierras, un proceso con raíces en los acuerdos del papado con el emperador y algunos príncipes en la década de 1440."
+     "titulo": "Un imperio sin un centro fuerte",
+     "cuando": "1440 – 1517",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Sacro Imperio Romano Germánico carecía de una autoridad central fuerte. Mientras en Inglaterra, Francia o Dinamarca se formaban iglesias del reino, en Alemania eran los príncipes territoriales quienes mandaban sobre las iglesias de sus tierras. Un relato de la ficha remonta ese proceso a los acuerdos del papado con el emperador y con algunos príncipes en la década de 1440.\n\nA finales de la Edad Media, la Iglesia acumulaba riqueza y poder político, y la venta de indulgencias para financiar la basílica de San Pedro escandalizaba a muchos. Había precedentes de disidencia, como los valdenses, los lolardos y los husitas, y críticas humanistas a la corrupción y a las prácticas eclesiásticas. Ese era el terreno sobre el que actuaría Lutero."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Las reformas de Lutero en Wittenberg, Zwinglio en Zúrich y Calvino en Ginebra se difundieron con folletos y polémicas y produjeron cismas. En el Imperio se extendieron la confesión luterana y después la reformada. Según la versión oficial de la ficha, Carlos V venció a la Liga de Esmalcalda en 1546-1547 y la Paz de Augsburgo (1555) reconoció la coexistencia."
+     "titulo": "Lutero, la imprenta y la ruptura religiosa",
+     "cuando": "1517 – 1529",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 31 de octubre de 1517 Lutero publicó sus noventa y cinco tesis. Fue excomulgado por el papa León X en 1521 y ese mismo año el Sacro Imperio lo condenó y prohibió difundir sus ideas; sobrevivió protegido por el príncipe elector Federico el Sabio. La imprenta multiplicó en pocos años los escritos en lenguas vernáculas.\n\nDe Wittenberg la disputa pasó a Zúrich con Zwinglio y a Ginebra con Calvino, con teologías distintas entre sí. Los folletos y las polémicas extendieron primero el luteranismo y después la confesión reformada por el Imperio. La Reforma necesitó el apoyo de príncipes y monarcas para crear iglesias de ámbito estatal; a mediados de siglo el luteranismo dominaba el norte de Europa.\n\nLa ruptura no fue pacífica. En la guerra de los campesinos de 1524-1525, tanto príncipes católicos como protestantes reprimieron a los anabaptistas. En la Dieta de Espira de 1529 los príncipes luteranos protestaron contra el edicto de Carlos V que retiraba la tolerancia; en la Dieta de Augsburgo de 1530 presentaron la Confesión de Augsburgo, sobre la que Melanchton escribió su Apología, rechazada por el emperador."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hipotesis",
-     "texto": "La fuente leída habla de quién mandaba sobre las iglesias territoriales; no se ha leído aquí nada sobre los bienes que cambiaron de manos."
+     "titulo": "Príncipes, ligas y la víspera de la guerra",
+     "cuando": "1529 – 1545",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El luteranismo daba a sus príncipes un poder decisivo frente al predominio, más teórico que real, del emperador, que se apoyaba en el catolicismo desde sus territorios de los Habsburgo. Varios príncipes luteranos se reunieron en Esmalcalda en 1531 y formaron una liga militar dirigida por el elector Juan Federico I de Sajonia y el landgrave Felipe I de Hesse. Los católicos respondieron con la Liga Católica o Santa Liga de Núremberg (1538). Ambos bandos intentaron evitar el choque en la Dieta de Fráncfort de 1539.\n\nCarlos V estuvo ausente de Alemania, ocupado en las guerras de Italia contra Francia y el Imperio otomano. Aprovechando la situación, los protestantes expulsaron en 1542 al duque católico Enrique el Joven de Brunswick-Luneburgo. En 1544 el emperador volvió tras firmar el Tratado de Crépy, que cerraba un frente; en 1545 comenzó el Concilio de Trento, que los protestantes no aceptaban. Carlos V se alió con el papa Paulo III y con príncipes luteranos como el duque Mauricio de Sajonia, y adoptó medidas fuertes contra los confederados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que a mediados del siglo XVI se rebelaron gobernadores alemanes que querían la independencia política y militar, y que eso es lo que los libros llaman Reforma: esta lectura ve en ella una sublevación contra el Imperio, no solo un movimiento religioso. Choca con la versión oficial y con los artículos consultados, que describen ante todo un movimiento religioso iniciado por Lutero y la formación de alianzas de príncipes y ciudades; no hablan de gobernadores ni de una independencia militar."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, lo que los libros llaman Reforma fue una rebelión de gobernadores alemanes que querían independencia política y militar; el imperio preparó una campaña que los conspiradores frustraron, y el partido prooccidental ganó en el siglo XVII y dividió el imperio."
+     "titulo": "La guerra de Esmalcalda",
+     "cuando": "1546 – 1547",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 4 de julio de 1546 los líderes de la Liga de Esmalcalda se reunieron en Ichtershausen y acordaron un ataque preventivo. Las hostilidades empezaron en Suabia: varias ciudades imperiales libres luteranas ocuparon la ciudad católica de Füssen y el paso de Ehrenberg el 9 de julio. Los imperiales se retiraron a Ingolstadt.\n\nLa Liga llegó a tener unos 50 000 soldados y 110 piezas de artillería. Carlos V mandaba tropas más veteranas aunque menos numerosas: 20 000 lansquenetes alemanes, 9000 españoles, 11 000 infantes italianos enviados por Paulo III, 4000 hombres de armas, 1500 caballos ligeros y 32 cañones. El 20 de julio de 1546 un edicto imperial proscribió a Juan Federico I y Felipe I, acusándolos de haber depuesto en 1542 al duque católico Enrique de Brunswick-Luneburgo. El duque Mauricio de Sajonia invadió en octubre los territorios de su primo Juan Federico; el elector acudió a defenderlos y el invierno dejó la guerra en suspenso.\n\nEl 28 de marzo de 1547 Carlos V marchó a Bohemia; la falta de ayuda de los luteranos bohemios debilitó a Juan Federico I. El 24 de abril las tropas imperiales lo derrotaron en Mühlberg y lo hicieron prisionero. El 19 de mayo de 1547 firmó la capitulación de Wittenberg: perdió la dignidad electoral y parte de sus territorios, que pasaron a Mauricio, elevado a elector el 4 de junio. Felipe I se entregó en Halle y Carlos V lo encarceló. La Liga de Esmalcalda quedó disuelta. Aun así, Bremen y Magdeburgo resistieron, y el 23 de mayo de 1547 los protestantes vencieron a tropas imperiales en Drakenburg."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En la misma línea, hay quien afirma que el Imperio preparó una campaña militar y que los conspiradores consiguieron frustrarla. Esa lectura choca con el relato de los artículos consultados: la ofensiva imperial de 1546-1547 venció en Mühlberg, capturó a los jefes de la Liga y la disolvió, aunque después la resistencia reapareció."
+      }
+     ]
+    },
+    {
+     "titulo": "El Interim, la revuelta de los príncipes y la Paz de Augsburgo",
+     "cuando": "1548 – 1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 15 de mayo de 1548 Carlos V dictó el Interim de Augsburgo, con el que pretendía reintegrar a los protestantes en la Iglesia católica. Concedía el cáliz a los laicos, no imponía el celibato sacerdotal y aceptaba las apropiaciones de bienes eclesiásticos que ya habían hecho en su beneficio los príncipes protestantes. Las ideas de Lutero, muerto en 1546, seguían extendidas, y el Interim generó descontento entre los príncipes.\n\nEn 1552 el elector Mauricio de Sajonia, antes aliado del emperador, se puso al frente de una nueva revuelta, la guerra de los Príncipes. Firmó con el rey Enrique II de Francia el Tratado de Chambord (15 de enero de 1552), por el que Francia ocupó Metz, Toul y Verdún. En mayo de 1552 el ejército de Mauricio entró en Tirol y amenazó Innsbruck; Carlos V huyó atravesando los Alpes. Por la Paz de Passau (2 de agosto de 1552) el emperador retiró el Interim y liberó a Juan Federico I y a Felipe I; Mauricio rompió su alianza con Francia. Los príncipes protestantes consideraron insuficiente el acuerdo e impulsaron la Segunda Guerra de los Margraves (1552-1555), en la que Mauricio derrotó a Alberto Alcibíades de Brandeburgo-Kulmbach en Sievershausen el 9 de julio de 1553 y murió.\n\nCarlos V fracasó ante Metz (1552-1553) y no pudo imponer una solución militar. El 25 de septiembre de 1555 firmó la Paz de Augsburgo, que reconocía a los príncipes católicos y protestantes la libertad de imponer su religión en sus estados (cuius regio, eius religio). El emperador inició después sus abdicaciones: su hermano Fernando I le sucedió como emperador y su hijo Felipe II concentró el resto de los reinos de la Monarquía Hispánica."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra de los Treinta Años y Westfalia",
+     "cuando": "1618 – 1648",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Paz de Augsburgo no cerró los conflictos confesionales. La versión oficial de la ficha señala que la guerra de los Treinta Años (1618-1648) consolidó la fragmentación política y confesional del Imperio. Los tratados de Westfalia, firmados en Osnabrück y Münster el 24 de octubre de 1648, pusieron fin a esa guerra y a la guerra de los Ochenta Años entre España y los Países Bajos.\n\nParticiparon el emperador Fernando III, la Monarquía Hispánica, Francia, Suecia, las Provincias Unidas y príncipes del Imperio. Westfalia reconoció la independencia de las Provincias Unidas y de facto la de Suiza. El emperador perdió poder real y más de trescientos estados alemanes quedaron con mayor autonomía; Francia y Suecia salieron fortalecidas, y Francia se convirtió en la potencia hegemónica. En Alemania los estados solo podían fusionarse con otro si lo aprobaban Francia y Suecia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En este marco, hay quien afirma que en el siglo XVII se impuso un partido prooccidental y que su victoria dividió el Imperio. La versión oficial comparte que el resultado fue la fragmentación política y confesional, pero no habla de un partido prooccidental; los artículos leídos presentan la Paz de Westfalia como un acuerdo entre potencias y príncipes en el que Francia y Suecia actuaron como garantes y principales beneficiarias, sin usar esa denominación."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Que los príncipes ganaron autonomía frente al emperador y a Roma consta. La campaña imperial frustrada y el relato de un imperio dividido tal como lo cuenta el autor no aparecen en lo leído. La Britannica, citada por la ficha, no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que los príncipes y las ciudades alemanas ganaron autonomía frente al emperador y que la Reforma se apoyó en ellos consta en la ficha y en los artículos leídos. En cambio, esos artículos no presentan a los rebeldes como gobernadores que aspiraran a la independencia política y militar, ni hablan de una campaña imperial frustrada por conspiradores o de un partido prooccidental vencedor en el siglo XVII. La Britannica que citaba la versión oficial de la ficha no se pudo abrir en esta consulta.\n\nSobre el dinero, el Interim de Augsburgo preveía aceptar las apropiaciones de bienes eclesiásticos ya realizadas por los príncipes protestantes, pero las fuentes leídas no cuantifican cuánto ni quién se benefició. Tampoco permiten afirmar toda la cadena de causas que llevó de la disputa religiosa a la guerra."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -105906,35 +106902,98 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Khanate of Kazan",
       "url": "https://en.wikipedia.org/wiki/Khanate_of_Kazan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Kanato de Kazán",
       "url": "https://es.wikipedia.org/wiki/Kanato_de_Kaz%C3%A1n",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Siege of Kazan",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Kazan",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Khazars",
+      "url": "https://en.wikipedia.org/wiki/Khazars",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El kanato de Kazán, en el Volga medio, en el antiguo territorio de la Bulgaria del Volga, fue uno de los estados sucesores de la Horda de Oro, con una historia de guerras con Moscú."
+     "titulo": "Los jázaros, siglos antes de Kazán",
+     "cuando": "siglos VI – X",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha sitúa al kaganato jázaro, Jazaria, dominando entre los siglos VII y X la estepa del Volga y del Don. Añade que su élite adoptó el judaísmo —las circunstancias de la conversión son oscuras, aunque el hecho no se discute— y que Sviatoslav de Kiev destruyó su poder en 965, casi seis siglos antes de la toma de Kazán.\n\nLa Wikipedia inglesa precisa que los jázaros eran un pueblo túrquico seminómada que a finales del siglo VI formó un gran imperio comercial en la estepa euroasiática occidental. En su apogeo, en la segunda mitad del siglo VIII, se extendía desde el Dniéper hasta el mar de Aral y desde el Volga medio hasta el Cáucaso, con capital en Atil. Su religión originaria se cree que era el tengrismo, aunque la población, multiétnica y multilingüe, incluía paganos, judíos, cristianos y musulmanes. Hay pruebas de que la élite gobernante se convirtió al judaísmo rabínico en el siglo VIII, pero el alcance de esa conversión dentro del kanato sigue siendo incierto; según el viajero persa Ahmad ibn Rustah, el resto de la población probablemente siguió la religión tradicional. Sviatoslav I de Kiev destruyó el poder imperial jázaro en la década de 960: Sarkel cayó en 965 y la capital, Atil, poco después, hacia 968 o 969."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Tras un asedio de más de cuarenta días, los rusos volaron las murallas y tomaron la ciudad el 2 de octubre de 1552 (calendario juliano); el kan Yadegar fue llevado a Moscú, la mayoría de los defensores murió y la población sufrió una matanza. La administración del kanato se liquidó; hubo rebeliones, y la resistencia de los mari duró hasta 1557. Una oficina del gobierno ruso impuso rusificación y cristianización forzosas."
+     "titulo": "Kazán, un kanato tártaro y musulmán a orillas del Volga",
+     "cuando": "1438 – 1544",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El kanato de Kazán fue un estado tártaro del Volga medio, en el territorio de la antigua Bulgaria del Volga, que existió desde mediados del siglo XV hasta 1552 y tuvo su capital en Kazán. Ocupó los actuales Tataristán, Mari El, Chuvasia, Mordovia y partes de Udmurtia y Bashkortostán. Fue uno de los estados sucesores de la Horda de Oro. Los historiadores discrepan sobre su fundación: unos la sitúan en 1437 o 1438, cuando Ulugh Muhammad tomó el poder en Kazán, y otros en 1445, cuando empezó a gobernar allí su hijo Maxmud; la Gran Enciclopedia Rusa se inclina por la segunda fecha, mientras que la Historia de los tártaros concluye que ninguna de las versiones está confirmada por dos fuentes independientes.\n\nSu población era multiétnica: tártaros, chuvasios, maris, mordvinos, udmurtos y bashkires. El islam suní, de escuela hanafí, era la religión del Estado. El kan era formalmente el único gobernante, pero el poder real residía en el diwan, una asamblea de la alta aristocracia religiosa y secular. Las ciudades vivían del artesanado y del comercio con Rusia, Asia Central y el Cáucaso; la feria de Taşayaq, en Kazán, era la principal de la región del Volga. Se exportaban pieles, cuero, miel, grano y también esclavos, y se importaban artículos de lujo, armas costosas, tejidos y especias; el kanato no acuñaba moneda propia y usaba sobre todo monedas rusas. Según la enciclopedia chuvasia, entre las décadas de 1520 y 1540 había 100.000 cautivos rusos en el kanato; cuando en 1551 se liberó a los esclavos rusos, unas 60.000 personas volvieron a casa según las cifras oficiales. Los cautivos, sobre todo las mujeres, eran el principal objeto del comercio de esclavos y se vendían a harenes de las tierras del Caspio.\n\nDesde 1487 hasta 1521 el kanato fue en la práctica un protectorado moscovita. Su historia estuvo marcada por los frecuentes cambios de kan y por el choque entre los grupos de la nobleza partidarios de Moscú y los partidarios de Crimea. En 1521 el príncipe crimeo Sahib Giray tomó el trono de Kazán con apoyo de su madre, Nur Sultan, y, apoyado en la alianza con Crimea, lanzó campañas contra Rusia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Kazán (kanato de Jazaria) se había convertido en centro del judaísmo, su rey quiso separarse del imperio e Iván reprimió la rebelión; añade que los jázaros adoraban a Saturno."
+     "titulo": "La crisis final: facciones, tutela y la fortaleza de Sviazhsk",
+     "cuando": "1545 – 1551",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El crecimiento de la influencia crimea disgustó a los partidarios de Moscú en Kazán. Algunos nobles protagonizaron el levantamiento de 1545–1546: a comienzos de enero de 1546 depusieron a Safa Giray y mataron a buena parte de su séquito crimeo, y el moscófilo Şahğäli ocupó el trono. Desde 1545 Moscú organizó una serie de campañas contra Kazán, entre ellas las de febrero–marzo de 1547 y enero–febrero de 1548, pero Safa Giray se mantuvo en el poder: huyó junto al gobernante nogayo Yusuf, consiguió tropas, volvió y derrocó a Şahğäli. Los jefes del levantamiento fueron ejecutados y 75 nobles kazaneses entraron al servicio de Iván IV.\n\nSafa Giray murió en un accidente a principios de marzo de 1549 y su hijo Ütämeşgäräy, de dos años, fue proclamado kan. Su madre, Söyembikä, gobernó como regente apoyada en la guardia crimea dirigida por el oğlan Qoşçaq. En 1551 Söyembikä intentó huir con su hijo a la Horda Nogaya, pero fue capturada; Qoşçaq y los suyos fueron ejecutados, y Söyembikä y Ütämeşgäräy enviados a Moscú. La nobleza de Kazán aceptó las condiciones rusas: la cesión de las tierras al oeste del Volga (Taw yağı) y la entronización de Şahğäli, que inició su tercer reinado.\n\nLos rusos habían sitiado Kazán al menos diez veces desde 1469. En 1547 y en 1549–1550 Iván el Terrible la cercó, pero las dificultades de abastecimiento le obligaron a retirarse; los rusos se replegaron 29 kilómetros y construyeron la fortaleza de Sviazhsk, que el ingeniero militar Iván Vyrodkov había levantado en madera en 1551, después de la paz, cuando la orilla derecha del kanato pasó a Rusia. Sviazhsk sería la base para tomar Kazán."
+      }
+     ]
+    },
+    {
+     "titulo": "El asedio y la toma de Kazán",
+     "cuando": "marzo – 2 de octubre de 1552",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 6 de marzo de 1552 Şahğäli abandonó Kazán. Un levantamiento contrario a Moscú, dirigido por emires y por el sayyid Qolşärif, expulsó a la guarnición rusa y llevó al trono al príncipe astracaní Yadegar Mokhammad. Líderes religiosos como Qolsharif animaron a la población a resistir.\n\nLas fuerzas rusas, unos 150.000 hombres mandados por Iván el Terrible, pusieron cerco a Kazán el 22 de agosto de 1552 (calendario juliano). Los cañones rusos batieron las murallas desde el 29 de agosto y pronto silenciaron los escasos cañones tártaros de gran calibre. Entre el 30 de agosto y el 6 de septiembre Alexánder Gorbaty-Shuiski derrotó a la caballería del interior de Yapancha y de los Ar y quemó Archa; Andréi Kurbski venció a las tropas chéremises. Los zapadores volaron el pasadizo subterráneo que abastecía de agua potable a Kazán. Iván Vyrodkov levantó allí una torre de asedio de madera de doce metros de altura, capaz de sostener diez cañones de gran calibre y cincuenta más ligeros, que concentró el fuego sobre un tramo de la muralla y fue decisiva para quebrar la resistencia.\n\nEl 2 de octubre los zapadores —según las crónicas rusas, dirigidos por el inglés Butler, llamado Rozmysl— volaron la muralla junto a las puertas Nogaya y Atalyk. Los soldados rusos entraron en la ciudad y se enfrentaron tanto al ejército como a la población civil; tras una lucha callejera desesperada, parte de los supervivientes quedó cercada en la ciudadela. El kan Yadegar Moxammad y el caudillo nogayo Zaynash fueron capturados; los defensores de la ciudadela intentaron escapar hacia los bosques del norte, pero fueron vencidos. La ciudad sufrió una gran matanza de tártaros de Kazán y la destrucción de casi todos sus edificios tártaros, mezquitas incluidas. El asedio había durado más de cuarenta días."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura que hace de Kazán un reino judío",
+     "cuando": "c. 1550 – 1552",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que a mediados del siglo XVI el reino de Kazán, al que llama kanato de Jazaria, se había convertido en centro del judaísmo; que su rey quiso separarse del imperio, y que en 1552 Iván el Terrible reprimió esa rebelión. La misma lectura añade que los jázaros eran paganos que adoraban a Saturno, aunque antes haya hecho de Kazán un centro judío. Según esta versión, lo ocurrido en 1552 no fue la conquista de un estado musulmán, sino la represión de una rebelión separatista."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Frente a ello, la versión oficial de la ficha y los artículos leídos presentan la toma de 1552 como la conquista de un estado musulmán, el kanato tártaro de Kazán (1438–1552), y no como la represión de un reino judío. En lo leído no aparece Jazaria relacionada con Kazán: el kaganato jázaro había desaparecido casi seis siglos antes."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de la conquista: represión, resistencia y rusificación",
+     "cuando": "1552 – 1557",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída de Kazán quedó en ella una guarnición de 18.000 hombres e Iván volvió a Moscú a celebrarlo. El kan Yadegar fue llevado a Moscú. La administración del kanato se liquidó: los nobles partidarios de Moscú y los neutrales conservaron sus tierras, pero otros fueron ejecutados. Se deportó a tártaros lejos de los ríos, los caminos y Kazán; las tierras libres se poblaron con rusos y, a veces, con tártaros prorrusos. El clero ortodoxo, como el obispo Germogen, bautizó por la fuerza a muchos tártaros. El territorio quedó bajo el Prikaz del Palacio de Kazán, una oficina rusa que impuso la rusificación y la cristianización forzosas; la denominación de Zarato de Kazán se usó hasta 1708, cuando se formó la gobernación de Kazán. A los tártaros, chuvasios y maris se les prohibió instalarse junto a los ríos y en las ciudades y ejercer la herrería y la joyería.\n\nLa resistencia continuó en el campo. Los pueblos se negaron a pagar tributos y mataron a mercaderes rusos, lo que provocó represalias. Se formaron gobiernos rebeldes en Çalım y Mişätamaq y se invitó a un príncipe nogayo, Ali Akram, a ser kan. La guerra de guerrillas se prolongó hasta 1556, y la de los maris hasta mayo de 1557. Soltikov marchó contra Mişätamaq, pero él y quinientos hombres quedaron cercados en la nieve y murieron; Iván envió una fuerza mayor. En los combates se registraron diez mil muertos, seis mil cautivos con quince mil mujeres y niños, y mil seiscientos tártaros notables ejecutados. Los jefes Yepancha y Aleka murieron; Ali Akram se mostró incompetente y lo mató Mameshbirde, que luego fue traicionado ante los rusos. Tras la caída de Çalım en 1556, en gran parte la resistencia cesó. En 1556 los rusos bajaron por el Volga y conquistaron el kanato de Astracán; en 1558 se concedieron a Anikey Stroganov grandes tierras en el río Kama.\n\nLos tártaros de Kazán siguieron viviendo en la zona y conservaron su lengua y su religión. En Tataristán se celebra cada octubre un Día de la Memoria (Xäter Köne) por la caída de Kazán, prohibido por el Gobierno ruso en 2021. La catedral de San Basilio, en Moscú, conmemora la conquista, que Mijaíl Jeraskov narró en el poema épico Rossiada (1771–1779)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La toma de 1552 consta, como conquista de un estado musulmán, no como represión de un reino judío. En lo buscado no aparecen los jázaros: según la versión oficial su kaganato había desaparecido siglos antes."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La toma de Kazán el 2 de octubre de 1552 por Iván IV está documentada como la conquista de un estado musulmán, el kanato tártaro de Kazán, y no como la represión de un reino judío. En los artículos leídos no aparecen los jázaros ni un centro del judaísmo en Kazán a mediados del siglo XVI: el kaganato jázaro había sido destruido por Sviatoslav de Kiev en la década de 960. La conversión de su élite al judaísmo está admitida, pero el alcance que tuvo sigue siendo incierto, y nada de lo leído menciona que los jázaros adoraran a Saturno. Queda como tesis, no comprobada, la lectura que ve en Kazán un reino judío que quiso separarse del imperio.\n\nLos propios estudiosos reconocen que las fuentes del kanato son escasas: ningún documento kazánes suyo sobrevivió a la conquista rusa y los registros de la primera administración colonial, el Prikaz del Palacio de Kazán, se destruyeron durante el Time of Troubles. Por eso siguen abiertas cuestiones como la fecha exacta de la fundación o el número de kans —quince en 118 años según un recuento, catorce en 114 según otro—, y el tamaño de la población tártara también está discutido."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -112474,12 +113533,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Henry Wotton",
-      "url": "https://en.wikipedia.org/wiki/Henry_Wotton"
+      "url": "https://en.wikipedia.org/wiki/Henry_Wotton",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Henry Wotton",
       "url": "https://es.wikipedia.org/wiki/Henry_Wotton",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Robert Cecil, 1st Earl of Salisbury",
+      "url": "https://en.wikipedia.org/wiki/Robert_Cecil,_1st_Earl_of_Salisbury",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -112497,24 +113562,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Henry Wotton (1568-1639), escritor y diplomático inglés, estudió en Winchester y Oxford."
+     "titulo": "Quién fue Henry Wotton: formación y primeros viajes",
+     "cuando": "1568 – 1603",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Henry Wotton nació el 30 de marzo de 1568 en Bocton Hall, en Boughton Malherbe (Kent), hijo de Thomas Wotton y de su segunda mujer, Elionora Finch, y hermano menor de Edward Wotton. Su padre murió en 1587 y le dejó apenas cien marcos al año. Estudió en Winchester College y en New College, Oxford, donde se matriculó el 5 de junio de 1584, y pasó luego a Queen's College, donde se graduó en 1588. En Oxford fue amigo del jurista Alberico Gentili y del poeta John Donne; escribió una obra, Tancredo, hoy perdida, y se interesó por la ciencia.\n\nHacia 1589 viajó al extranjero durante unos seis años, por Viena, Venecia y Roma; en 1593 estuvo en Ginebra, en casa de Isaac Casaubon. Volvió a Inglaterra en 1594, ingresó en Middle Temple en 1595 y entró al servicio de Robert Devereux, conde de Essex, como agente o secretario. Fue secretario de Essex en Irlanda entre abril y septiembre de 1599. Aunque no participó directamente en la rebelión de Essex, prefirió salir de Inglaterra: a las pocas horas de la detención de su señor ya estaba en Francia, desde donde pasó a Venecia y Roma.\n\nEn 1602 vivía en Florencia. El gran duque de Toscana le confió unas cartas para avisar a Jacobo VI de Escocia de un complot contra su vida; Wotton viajó bajo el nombre supuesto de «Ottavio Baldi», fue bien recibido y pasó tres meses en la corte escocesa. Al saber que Jacobo ascendía al trono de Inglaterra se apresuró a volver: el rey lo nombró caballero y le ofreció las embajadas de Madrid o París, pero Wotton, sabiendo que ambas acarreaban gastos ruinosos, prefirió representarle en Venecia.\n\nLa Wikipedia en español lo presenta como poeta y diplomático inglés, nacido en Kent y formado en Oxford entre 1584 y 1588, que alcanzó prominencia en la corte de Isabel I y hubo de exiliarse en Florencia tras la caída de Essex."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Pasó gran parte de unos veinte años como embajador en Venecia, ayudó al dux frente a las pretensiones eclesiásticas y se relacionó estrechamente con Paolo Sarpi, cuya historia del concilio de Trento se enviaba al rey Jacobo a medida que se escribía."
+     "titulo": "Embajador en Venecia: el dux, Paolo Sarpi y una frase desafortunada",
+     "cuando": "1604 – 1611",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wotton salió de Londres en 1604 acompañado de sir Albertus Morton, su medio sobrino, como secretario, y de William Bedell, traductor de la Biblia al irlandés, como capellán. Pasó la mayor parte de los veinte años siguientes en Venecia, con dos interrupciones (1612–1616 y 1619–1621). Ayudó al dux en su resistencia a las pretensiones eclesiásticas y estuvo estrechamente unido a Paolo Sarpi, cuya historia del concilio de Trento se enviaba al rey Jacobo a medida que se escribía.\n\nEn 1604, durante una misión a Augsburgo, Wotton había escrito en el álbum de un amigo su definición del embajador como «un hombre honrado enviado al extranjero para mentir por el bien de su país». En 1611 el erudito Caspar Schoppe la usó contra Jacobo I en un libro titulado Ecclesiasticus; la frase le valió a Wotton una desgracia temporal, y se defendió por escrito ante el rey y ante Mark Welser. En septiembre de 1608 el dux Leonardo Donato le había hablado de una vena de plata hallada en Hilderstone (Escocia) y le había deseado que fuera tan copiosa y continua como las minas de las Indias."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Henry Wotton, embajador inglés en Venecia y adulador de Paolo Sarpi, reclutó el círculo proveneciano de la Universidad de Oxford."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Robert Cecil y William Cavendish, con Francis Bacon, encabezaban el «Venetian Party» de Londres, el primer partido político inglés, y Wotton reclutó en Oxford su círculo proveneciano."
+     "titulo": "El «Venetian Party»: la versión oficial y lo que sostienen algunos autores",
+     "cuando": "Hacia 1600 – finales del siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha afirma que los historiadores no recogen ningún partido inglés con el nombre de «Venetian Party»: la expresión procede de la historiografía de autores modernos como Webster Tarpley, y los partidos ingleses, whigs y tories, no surgieron hasta finales del siglo XVII.\n\nDe las personas que se asocian a esa supuesta formación, la Wikipedia inglesa permite comprobar que Robert Cecil, primer conde de Salisbury (1563–1612), fue secretario de Estado de Inglaterra entre 1596 y 1612 y lord gran tesorero desde 1608; dirigió el gobierno en los primeros nueve años del reinado de Jacobo I y era primo carnal del filósofo Francis Bacon."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Frente a esa versión, hay quien sostiene que Robert Cecil y William Cavendish, con Francis Bacon, estaban al frente del «Venetian Party» de Londres, presentado como el primer partido político inglés."
+      }
+     ]
+    },
+    {
+     "titulo": "De La Haya a Viena: los otros destinos",
+     "cuando": "1612 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1614, de vuelta en Inglaterra, fue elegido diputado por Appleby en el llamado Parlamento de los Añadidos. Fue enviado a La Haya y en 1616 regresó a Venecia.\n\nEn 1620 marchó en embajada especial a Viena ante el emperador Fernando II para hacer cuanto pudiera por la causa de Isabel de Bohemia, hija de Jacobo I. Su devoción por esa princesa quedó en unos versos que empiezan «You meaner beauties of the night». Al despedirse, el emperador le regaló una joya valiosa: Wotton la aceptó con respeto, pero antes de salir de la ciudad se la dio a su anfitriona, porque, dijo, no aceptaría regalos del enemigo de la reina de Bohemia.\n\nTras su tercer período de servicio en Venecia regresó a Londres a principios de 1624 y en julio fue nombrado preboste de Eton College. Ese mismo año publicó en vida The Elements of Architecture, traducción libre de Vitruvio hecha durante su estancia en Venecia."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años: deudas, reconocimientos y escritos",
+     "cuando": "1624 – 1639",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El cargo de preboste de Eton no resolvió sus problemas de dinero: en alguna ocasión fue arrestado por deudas. En 1625 salió elegido diputado por Sandwich. En 1627 recibió una pensión de 200 libras, elevada a 500 en 1630 con la condición de que escribiera una historia de Inglaterra. No descuidó sus deberes de preboste y disfrutó agasajando espléndidamente a sus amigos; sus compañeros más constantes fueron Izaak Walton y John Hales.\n\nMurió a principios de diciembre de 1639 y fue enterrado en la capilla de Eton College. De los veinticinco poemas impresos en Reliquiae Wottonianae (1651), quince son suyos, entre ellos «O his Mistris, the Queen of Bohemia» y «The Character of a Happy Life». En vida publicó también una alocución en latín al rey a su regreso de Escocia (1633). La Wikipedia en español destaca que su obra fue escasa pero interesante y que tradujo al inglés los Elementos de Arquitectura de Vitruvio."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La relación de Wotton con Venecia y Sarpi consta. En lo leído no aparece un partido con ese nombre; según la versión oficial, la expresión viene de autores modernos y los partidos ingleses son posteriores."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación de Wotton con Venecia, con el dux y con Paolo Sarpi consta en las fuentes leídas, igual que su paso por Oxford y su servicio a Jacobo I. En cambio, en lo leído no aparece ningún partido inglés con el nombre de «Venetian Party», ni consta que Wotton reclutara para él a nadie: la versión oficial de la ficha atribuye la expresión a autores modernos y sitúa el nacimiento de los partidos ingleses a finales del siglo XVII. Lo que sostienen quienes ven en Cecil, Cavendish, Bacon y Wotton las piezas de un partido proveneciano queda como tesis, no como hecho comprobado."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -113026,12 +114138,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Virreinato de Nueva España",
       "url": "https://es.wikipedia.org/wiki/Virreinato_de_Nueva_Espa%C3%B1a",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): New Spain",
       "url": "https://en.wikipedia.org/wiki/New_Spain",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Leyenda negra española",
+      "url": "https://es.wikipedia.org/wiki/Leyenda_negra_espa%C3%B1ola",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -113044,29 +114161,81 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tenochtitlan cayó el 13 de agosto de 1521 tras el asedio de Cortés y sus aliados indígenas; la viruela, que portaban algunos españoles, había matado a Cuitláhuac."
+     "titulo": "La caída de México-Tenochtitlan",
+     "cuando": "1519 – 1521",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1519 Hernán Cortés llegó a México-Tenochtitlan. En junio de 1520 los españoles detuvieron a Moctezuma, lo que provocó disturbios; Cuitláhuac, su hermano, fue elegido tlatoani y el 30 de junio lanzó al pueblo contra los conquistadores, que se vieron obligados a abandonar la ciudad. Los mexicas pasaron a ser gobernados por Cuauhtémoc, pues Cuitláhuac había fallecido en noviembre víctima de la viruela, enfermedad de la que eran portadores algunos españoles y ante la cual los indígenas eran muy vulnerables.\n\nEn 1521 Cortés comenzó el sitio de la ciudad, a la que cortó el agua y los recursos básicos. México-Tenochtitlan se rindió el 13 de agosto de 1521 y Cuauhtémoc fue arrestado. Cortés ordenó demoler la capital mexica y edificar sobre sus restos la nueva capital, con el trazado español de Alonso García Bravo. Consolidada la conquista, los españoles hicieron de la Ciudad de México la capital de Nueva España."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El virreinato se creó el 8 de marzo de 1535, con Antonio de Mendoza como primer virrey y la Ciudad de México como capital; abarcó América del Norte y Central y territorios de Asia y Oceanía. Entró en crisis a comienzos del XIX y se deshizo con la independencia de México en 1821."
+     "titulo": "Nace el virreinato y se funda la capital",
+     "cuando": "1535 – 1553",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El virreinato se creó en 1535, con Antonio de Mendoza y Pacheco como primer virrey y la Ciudad de México como capital, establecida sobre la antigua México-Tenochtitlan. La fuente en español documenta la creación el 8 de marzo de 1535; la fuente en inglés fecha el decreto real el 12 de octubre de ese año y precisa que Mendoza era un aristócrata leal al monarca, no al conquistador Cortés. Fue el primer virreinato español en América, antes que el del Perú (1542).\n\nSu territorio fue enorme: comprendió territorios de España en América del Norte y América Central, además de posesiones en Asia y Oceanía. Incluyó los actuales México, buena parte del oeste y sur de los Estados Unidos, la capitanía general de Guatemala, la de Santo Domingo, la provincia de Venezuela y la capitanía general de Filipinas, con las Carolinas y las Marianas. La organización política lo dividió en reinos y capitanías generales.\n\nLa versión oficial de la ficha señala que Ciudad de México fue una de las mayores ciudades del mundo. En 1551, a petición de la sociedad novohispana, Carlos I dictó en Toro la cédula de creación de la Real y Pontificia Universidad de México; los cursos se inauguraron el 25 de enero de 1553, con el virrey Luis de Velasco."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La minería y la agricultura fueron sus actividades principales. La fuente recoge la crítica de Eduardo Galeano: las minas exigieron grandes desplazamientos, trabajo forzado y entrega de tierras por los indígenas."
+     "titulo": "El desplome de la población indígena",
+     "cuando": "1520 – 1581",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La población indígena se desplomó durante el siglo XVI, sobre todo por las epidemias. Según la fuente en inglés, los colonos españoles trajeron viruela, sarampión, tifus y otras enfermedades infecciosas ante las que los pueblos indígenas no tenían defensas. Hubo al menos tres grandes epidemias: viruela (1520–1521), sarampión (1545–1548) y tifus (1576–1581), además de al menos doce brotes atribuidos a la cocoliztli. La población nativa de México pasó de una estimación de entre 8 y 20 millones antes de la conquista a menos de dos millones en el siglo XVI; al comenzar el siglo XVII, amplias zonas quedaron despobladas, con ciudades y maizales abandonados.\n\nLa fuente en español añade otros factores: la pérdida del equilibrio ecológico, la falta de producción de alimentos, la distribución desigual de la riqueza, el desplazamiento de la agricultura por la minería y el comercio, los repartimientos que afectaron a la mano de obra y la reducción de las superficies cultivables. Pese a todo, la población indígena siguió siendo mayoritaria durante los tres siglos de vida del virreinato."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la leyenda negra no tiene sentido ante lo que se construyó, hubo un periodo en que allí se vivía mejor que en la mayoría de Europa y hay que revisar esa historia."
+     "titulo": "La economía: minería, agricultura y Corona",
+     "cuando": "1540 – finales del siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las actividades principales fueron la minería y la agricultura, junto con la ganadería introducida por los europeos y el comercio, limitado a las posesiones españolas. La minería fue la actividad que más impulso tuvo: cualquiera podía explotar una mina a cambio de entregar a la Corona la quinta parte de las ganancias, el «quinto real», aunque las leyes declaraban que las riquezas del subsuelo eran propiedad de la Corona. Los principales centros mineros fueron Zacatecas (1546), Pachuca (1552), Fresnillo y Guanajuato (1554) y San Luis Potosí (1592); la plata fue el producto principal y sirvió para financiar gastos de Estado, guerras y acuñación de moneda. La Corona controló el mercurio, esencial para extraer la plata.\n\nLa agricultura producía maíz, cacao y otros productos originarios de Mesoamérica, además de trigo, caña de azúcar y otros cultivos traídos de Europa. El puerto de Acapulco fue la terminal americana del comercio transpacífico con Filipinas a través del galeón de Manila. La Iglesia católica acumuló grandes propiedades y monopolizó la educación, los servicios de salud y otras áreas de la administración. El virrey de Nueva España recibía 27 000 pesos anuales, frente a los 41 000 del virrey del Perú; bajo los Borbones ambos llegaron a 60 000 pesos anuales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura crítica denuncia que las minas exigieron grandes desplazamientos de población y desarticularon las unidades agrícolas comunitarias; no solo extinguieron vidas innumerables por el trabajo forzado, sino que además abatieron el sistema colectivo de cultivos. Los indígenas fueron conducidos a los socavones, sometidos a la servidumbre de los encomenderos y obligados a entregar por nada las tierras que dejaban o descuidaban."
+      }
+     ]
+    },
+    {
+     "titulo": "Sociedad, nivel de vida y el debate sobre la leyenda negra",
+     "cuando": "siglos XVI – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La sociedad novohispana fue muy desigual. Los indígenas eran la mayoría, pero los españoles peninsulares acaparaban la mayor parte del comercio y la Iglesia concentraba gran poder económico. El mestizaje fue visible desde los primeros años, impulsado en parte por la escasez inicial de mujeres españolas; hacia 1790, según el censo de Revillagigedo, los indígenas eran cerca del 61 % de la población, los mestizos alrededor del 21 % y los europeos cerca del 18 %.\n\nLa versión oficial de la ficha señala que el nivel de vida comparado con Europa es objeto de debate entre historiadores. Sobre la leyenda negra española, la fuente en español la describe como una supuesta tendencia historiográfica a atribuir características negativas a ciertos eventos de la historia de España, difundida desde el siglo XVI por la rivalidad con otras potencias; añade que la opinión de los académicos está dividida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la leyenda negra no tiene sentido si se atiende a todo lo que se construyó en Nueva España. Afirman que hubo un periodo en el que allí se vivía mejor que en la mayor parte de Europa y que es preciso hacer un revisionismo de esa historia."
+      }
+     ]
+    },
+    {
+     "titulo": "Reformas borbónicas, crisis e independencia",
+     "cuando": "1786 – 1821",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El rey Carlos III introdujo en 1786 las reformas borbónicas, que crearon las intendencias y limitaron las atribuciones del virrey. Al comenzar el siglo XIX el virreinato entró en crisis, agravada por la guerra contra las tropas francesas en la península. La crisis política de México de 1808 acabó con el gobierno de José de Iturrigaray y abrió paso a la conjura de Valladolid y a la de Querétaro, antecedente directo de la independencia; en 1810 Miguel Hidalgo inició la guerra con el grito de Dolores.\n\nLa Constitución de Cádiz de 1812 suprimió el cargo de virrey y lo sustituyó por el de jefe político superior; el virrey Francisco Xavier Venegas la promulgó y el 30 de septiembre de 1812 asumió el nuevo cargo. Restaurado Fernando VII, Félix María Calleja desconoció la Constitución el 4 de mayo de 1814 y volvió a asumir el título de virrey. Con el Trienio Liberal, Juan Ruiz de Apodaca juró la Constitución el 31 de mayo de 1820 y pasó a ser jefe político superior.\n\nEn 1821 Agustín de Iturbide y Vicente Guerrero pactaron el Plan de Iguala y formaron el Ejército Trigarante, que entró en Ciudad de México el 27 de septiembre de 1821. Juan de O'Donojú pactó con Iturbide el Tratado de Córdoba y firmó el Acta de Independencia del Imperio Mexicano, consumada el 28 de septiembre de 1821. El virreinato se disolvió y nació el Imperio Mexicano."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La creación y las fechas constan. La comparación del nivel de vida con Europa se discute entre historiadores y no se ha comprobado en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La creación del virreinato en 1535 y su primer virrey constan, aunque las dos fuentes difieren en el día exacto del decreto: 8 de marzo frente a 12 de octubre. La comparación del nivel de vida con Europa se discute entre historiadores y no se ha comprobado en lo leído; tampoco se ha verificado aquí que hubiera un periodo en que Nueva España viviera mejor que la mayoría de Europa."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -113120,35 +114289,97 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Zarato ruso",
       "url": "https://es.wikipedia.org/wiki/Zarato_ruso",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Sacro Imperio Romano Germánico",
       "url": "https://es.wikipedia.org/wiki/Sacro_Imperio_Romano_Germ%C3%A1nico",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Iván IV de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_IV_de_Rusia",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En el siglo XVI el gobernante de Moscú se había convertido en un autócrata, el zar, título que Iván IV tomó en 1547."
+     "titulo": "Antecedentes: la herencia bizantina y la minoría de Iván IV",
+     "cuando": "1472 – 1533",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1472 Iván III se casó con Sofía Paleólogo, sobrina del emperador bizantino Constantino XI, y la corte moscovita adoptó términos, rituales, títulos y emblemas del Imperio bizantino, como el águila bicéfala. En 1510 el hegúmeno Filoféi de Pskov afirmó que, tras la caída de Constantinopla en 1453, el zar ruso seguía siendo el único gobernante ortodoxo legítimo y que Moscú era la «Tercera Roma».\n\nIván IV nació en Kolómenskoye el 25 de agosto de 1530. En 1533, con tres años y a la muerte de su padre, se convirtió en gran príncipe de Moscú; las familias boyardas Shuiski y Belski compitieron por el control de la regencia hasta que asumió el trono en 1547."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El Zarato ruso fue el nombre del Estado desde 1547 hasta que Pedro el Grande fundó el imperio en 1721. En Europa central, el Sacro Imperio de tiempos de Carlos V tenía su propio emperador y comprendía, entre otras tierras, Bohemia, el Franco Condado, parte del norte de Italia y casi todos los Países Bajos."
+     "titulo": "El zar y el emperador: dos títulos frente a frente",
+     "cuando": "1519 – 1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XVI el gobernante de Moscú se había convertido en una figura autocrática, el zar. El 16 de enero de 1547 Iván IV se casó con Anastasia Románovna Zajárina y fue coronado zar y gran príncipe de toda Rusia en la catedral de la Dormición de Moscú. Fue el primer monarca ruso en adoptar el título de zar, con un ritual inspirado en los emperadores bizantinos. El Estado llevó el nombre de Zarato ruso desde 1547 hasta que Pedro el Grande fundó el Imperio ruso en 1721. En la década de 1550 Iván promulgó un nuevo código de leyes, el Sudébnik, renovó el ejército y reorganizó el gobierno local.\n\nEn Europa occidental el título de emperador lo llevaba el del Sacro Imperio Romano Germánico, en el siglo XVI de la casa de Habsburgo: Carlos V (1519–1556). El Sacro Imperio era una agrupación política de Europa occidental y central formada en 962 que nunca llegó a ser un Estado nación. En tiempos de Carlos V comprendía, además del territorio germánico, Bohemia, Moravia y Silesia, el Franco Condado y Saboya, Lombardía y Toscana y casi todos los Países Bajos. Desde 1519 los dominios de Carlos V abarcaban también España y América, los Países Bajos, Austria, Italia, Túnez y hasta Transilvania. Tras su abdicación, el Imperio se dividió entre su hijo Felipe II, que quedó con la Corona española, los Países Bajos y la herencia italiana, y su hermano Fernando, que fue emperador. La versión oficial añade que Francia, Inglaterra y España eran monarquías soberanas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los contactos de Moscovia con Europa occidental fueron escasos y difíciles. En 1547 el agente Hans Schlitte contrató artesanos alemanes para el Zarato, pero fueron detenidos en Lübeck a petición de Polonia y Livonia, que obstaculizaba el comercio ruso con Occidente. En 1553 el navegante inglés Richard Chancellor llegó por el mar Blanco a Moscú, y a su regreso se formó la Compañía Moscovita. Iván IV estableció vínculos comerciales con Inglaterra y llegó a pretender casarse con la reina Isabel I, quien rechazó la idea."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, a finales del XVI cada país de Europa occidental tenía un virrey de la Horda y sus soberanos eran vasallos del zar, al que llamaban emperador."
+     "titulo": "La expansión hacia el Volga y Siberia",
+     "cuando": "1552 – 1583",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván IV derrotó y anexionó el janato de Kazán en el Volga medio en 1552 y el de Astracán, donde el Volga desemboca en el mar Caspio, en 1556. Con ello controló todo el Volga y obtuvo acceso a Asia Central. Rusia pasó de 2,8 a 5,4 millones de kilómetros cuadrados entre 1533 y 1584 y se convirtió en un Estado multiétnico y multiconfesional. La conquista de Kazán añadió un territorio de un millón de kilómetros cuadrados y abrió las vías a la migración rusa hacia Siberia.\n\nHacia el final de su vida, entre 1581 y 1583, se conquistó el janato de Siberia, que se extendía por la cuenca del Obi y hasta el Yeniséi; al mando de las tropas estaba el cosaco Yermak Timoféyevich. La versión oficial resume que Iván gobernó un Estado que se expandía hacia el Volga y Siberia."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra de Livonia y las incursiones tártaras",
+     "cuando": "1558 – 1583",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La expansión hacia el noroeste, hacia el mar Báltico, resultó mucho más difícil. En 1558 Iván invadió Livonia (actuales Estonia y Letonia) para conseguir una salida al mar Báltico; la conquista le dio el puerto de Narva, pero se vio envuelto finalmente en una guerra de veinticinco años contra la Mancomunidad Polaco-Lituana, Suecia y Dinamarca. Pese a los primeros éxitos, su ejército fue empujado hacia atrás y no logró asegurarse una posición en el Báltico. Hacia 1583, presionado internamente por el clero y los boyardos, perdió la guerra y tuvo que entregar a Suecia Ingria y Carelia Meridional y devolver Livonia a Polonia.\n\nMientras tanto, Devlet I Giray, jan de Crimea, acompañado de hasta 120 000 jinetes, devastó repetidamente la región de Moscú; en 1571 los tártaros quemaron los alrededores de la capital y capturaron más de 100 000 esclavos. La batalla de Molodi puso fin a esas incursiones hacia el norte, pero las tierras fronterizas del sur siguieron siendo saqueadas cada año por la Horda Nogai y el janato de Crimea, que se llevaban a los habitantes como esclavos. Decenas de miles de soldados protegían la Gran Cinturón de Abatis."
+      }
+     ]
+    },
+    {
+     "titulo": "La oprícnina y el final del reinado",
+     "cuando": "1565 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales de la década de 1550 Iván desarrolló hostilidad hacia sus consejeros, el gobierno y los boyardos. En 1565 dividió Rusia en su dominio privado, la oprícnina, y el reino público, la zémschina. En las zonas elegidas, sus agentes atacaron a boyardos, comerciantes e incluso gente común, ejecutando sumariamente a unos y confiscando tierras y posesiones; así comenzó una década de terror que culminó en la masacre de Nóvgorod (1570). La oprícnina quebró el poder económico y político de las principales familias boyardas, el comercio disminuyó y los campesinos, ante los crecientes impuestos y la violencia, empezaron a abandonar Rusia. En 1572 Iván abandonó definitivamente esas prácticas.\n\nEn 1581, en un acceso de cólera, golpeó mortalmente a su hijo mayor y heredero, el zarévich Iván Ivánovich. Iván IV murió en Moscú el 18 de marzo de 1584 y le sucedió su hijo menor, Teodoro I. En 1598, muerto Teodoro sin heredero, se extinguió la dinastía Rúrik y comenzó el Tiempo de problemas (1598–1613), que terminó con la proclamación de Miguel Románov como zar en 1613."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión alternativa: virreyes de la Horda en Europa occidental",
+     "cuando": "finales del siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha afirma que no consta que a finales del siglo XVI hubiera virreyes de la Horda en Europa occidental ni que sus reyes fueran vasallos del soberano ruso. Frente al Zarato moscovita, en Occidente el título de emperador lo llevaba el del Sacro Imperio Romano Germánico, y Francia, Inglaterra y España eran monarquías soberanas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que hacia finales del siglo XVI cada país de Europa occidental tenía un virrey o vicario de la Horda, que sus soberanos eran vasallos del zar ruso, a quien llamaban emperador, y que su nobleza estaba formada en gran parte por conquistadores eslavos. Esta versión choca con la oficial y con los artículos consultados, que presentan a los reyes occidentales como soberanos y no mencionan tales virreyes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los dos estados constan por separado. En los pasajes buscados no aparece ningún virrey ruso ni un vasallaje de los reyes occidentales al zar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los dos estados constan por separado: el Zarato ruso y el Sacro Imperio, con su propio emperador. En los pasajes consultados no aparece ningún virrey ruso o de la Horda en Europa occidental ni un vasallaje de los reyes occidentales al zar; tampoco se ha encontrado noticia de una nobleza occidental formada en gran parte por conquistadores eslavos. La afirmación queda sin verificar."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -119377,7 +120608,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Antonio Pérez (statesman)",
       "url": "https://en.wikipedia.org/wiki/Antonio_P%C3%A9rez_(statesman)",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Encyclopedia.com: Pérez, Antonio",
@@ -119388,9 +120619,149 @@ window.CRONO = {
       "titulo": "Gran Enciclopèdia Catalana: Antonio Pérez",
       "url": "https://www.enciclopedia.cat/EC-GEC-0050259",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Antonio Pérez del Hierro",
+      "url": "https://es.wikipedia.org/wiki/Antonio_P%C3%A9rez_del_Hierro",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Origen discutido, formación y entrada al servicio real",
+     "cuando": "1540 – 1568",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antonio Pérez del Hierro nació en 1540. El lugar y el año exactos no son seguros: la ficha oficial recoge Valdeconcha, 1540, o Madrid, 1544, y la Wikipedia española da «¿?, 1540». Fue legitimado por el emperador en 1542 como hijo de Gonzalo Pérez, secretario de Carlos I. Como Gonzalo era sacerdote, sus enemigos le acusaron de haberlo engendrado después de ordenarse, acusación que Gonzalo negó siempre. Gregorio Marañón vio indicios de que Antonio pudiera ser hijo natural de Ruy Gómez de Silva, príncipe de Éboli, en cuyas tierras se crio; Gonzalo habría admitido la paternidad como favor al aristócrata. La Wikipedia inglesa dice que nació en Madrid, que su padre lo legitimó y lo registró como nacido en Aragón, y que se crio en Val de Concha, Guadalajara, en tierras de Ruy Gómez. Ambas wikipedias coinciden en que se educó en las universidades más prestigiosas de su tiempo: Alcalá de Henares, Salamanca, Lovaina, Venecia y Padua. La ficha oficial advierte, en cambio, de que sus fuentes no localizaron datos sobre estudios en Padua y Venecia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su padre lo inició en los asuntos de Estado. La Wikipedia española dice que en 1553 fue nombrado secretario del príncipe Felipe; en 1556, abdicado Carlos I, continuó como secretario particular de Felipe II mientras Gonzalo era secretario de Estado. Gonzalo murió en 1566 y Antonio fue nombrado secretario de Estado en 1567, con competencias recortadas: solo los asuntos atlánticos —Países Bajos, Francia, Inglaterra y Alemania—, aunque por su secretaría en el Consejo de Castilla tenía acceso a la correspondencia interna. Los asuntos del Mediterráneo quedaron en manos de Diego de Vargas; tras morir este, Antonio intentó obtener esa secretaría, a lo que se opusieron el conde de Chinchón y quienes temían su poder, y Felipe II la concedió a Gabriel de Zayas. Aquel episodio hizo que el rey empezara a desconfiar de él. En 1567 Antonio se casó con Juana Coello, con quien tuvo varios hijos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Pérez se formó en Padua y Venecia. La ficha oficial dice que no localizó datos sobre esos estudios, mientras que las wikipedias española e inglesa sí los incluyen entre sus universidades. La misma lectura añade que otra línea de investigación no se ha ocupado de su figura."
+      }
+     ]
+    },
+    {
+     "titulo": "Auge en la corte: facciones, la princesa de Éboli y el dinero",
+     "cuando": "1567 – 1577",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante sus primeros diez años como secretario, Antonio Pérez ejerció gran influencia sobre Felipe II, que solía seguir sus consejos y reconocía su inteligencia, su conocimiento de los asuntos de Estado y su instinto. Aunque el rey le retiró competencias, la confianza real le sirvió para acumular más poder y, como la mayoría de sus contemporáneos, enriquecerse en el cargo. La familia procedía de Monreal de Ariza y su ascendencia aragonesa sería después decisiva."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde la época de Carlos I había en la corte dos facciones: la «liberal», encabezada por Ruy Gómez de Silva, príncipe de Éboli, y su secretario Francisco de Eraso, y la «conservadora», encabezada por Fernando Álvarez de Toledo, duque de Alba, y el inquisidor general Fernando de Valdés. Muerto Ruy Gómez en 1573, Antonio Pérez pasó a encabezar la facción liberal y se asoció con la viuda, Ana de Mendoza de la Cerda, princesa de Éboli. La relación le acercó a la aristocracia y benefició económicamente a ambos: Antonio le reveló secretos de Estado y juntos traficaron con información gubernamental. En su contra estaban el duque de Alba, los Álvarez de Toledo y el conde de Barajas. La Wikipedia inglesa dice que la princesa era tuerta y que, al morir el príncipe, Antonio pasó a dirigir su facción de acuerdo con ella."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída: Escobedo y el asesinato de 1578",
+     "cuando": "1575 – 1579",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1575, aconsejado por Pérez, el rey impuso a Juan de Escobedo como secretario de Juan de Austria, con el plan de que espiara para Pérez; pero Escobedo se volvió fiel a su señor. Pérez, que como secretario de los asuntos de Flandes podía interceptar documentos, empezó a manipular informes y a escribir comentarios burlones al margen de cartas destinadas al rey, y le insinuó repetidamente que Juan de Austria conspiraba contra él y que Escobedo, al que llamaba «Verdinegro», lo alentaba. La Wikipedia española añade que jugó con las ya tensas relaciones entre Felipe II y su hermano e hizo parecer subversivas las pretensiones de Juan de Austria sobre Inglaterra. En 1577 Escobedo vino de Flandes a Madrid; según la versión inglesa, Pérez convenció al rey de que había que matarlo sin proceso judicial por «razón de Estado», y el rey dio su asentimiento, aunque no tuvo otra participación. La española dice que el rey parece que accedió a que Escobedo fuese eliminado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según la Wikipedia inglesa fracasaron tres torpes intentos de envenenar a Escobedo, tras los cuales Pérez contrató a espadachines. La noche del 31 de marzo de 1578, en un callejón estrecho de Madrid, los asesinos apuñalaron a Escobedo; el matarife se llamaba Insausti y lo ayudó un grupo de leales a Pérez, gente de Aragón. La española concreta que el crimen fue a la salida de casa de la princesa de Éboli, junto a la iglesia de Santa María, que Insausti dio la estocada fatal con la ayuda de Juan Rubio y Miguel Bosque, y que Diego Martínez, Antonio Enríquez y Juan de Mesa les dieron apoyo. Pronto corrieron rumores de que Antonio Pérez estaba detrás. La familia de Escobedo mantuvo vivo el asunto; al principio pidió una investigación, pero luego desistió, probablemente indemnizada por Pérez o por alguien próximo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de octubre de 1578 murió Juan de Austria de tifus en los Países Bajos. Cuando sus documentos llegaron a Madrid, el rey descubrió la trama y las mentiras de Pérez y que su hermano siempre había sido leal; se sintió traicionado y empezó a desconfiar de la asociación de Pérez con la princesa de Éboli. Al principio lo protegió, en parte por su propio sentimiento de culpabilidad y en parte porque Pérez tenía información que podía dañarlo, incluido el asesinato de Escobedo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Pérez manipuló cartas para enfrentar a Felipe II con Juan de Austria y que motivó la ejecución de Escobedo. Los artículos de Wikipedia leídos hoy describen que interceptó y manipuló documentos y que convenció al rey de que Juan de Austria conspiraba, y que fue quien organizó el asesinato de Escobedo, con el consentimiento del rey; no hablan de una ejecución judicial."
+      }
+     ]
+    },
+    {
+     "titulo": "Prisión, procesos de Castilla y fuga de 1590",
+     "cuando": "1579 – 1590",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 28 de julio de 1579 Antonio Pérez y la princesa de Éboli fueron detenidos por orden del rey. Ella fue confinada sucesivamente en la Torre de Pinto, el castillo de Santorcaz y su palacio de Pastrana, donde pasó el resto de sus días hasta morir el 12 de febrero de 1592. Antonio Pérez tuvo primero arresto domiciliario con relativa libertad, cada vez menor. En 1584 fue sometido al proceso llamado «visita», revisión de su servicio como secretario, en el que se le acusó formalmente de corrupción y de alterar mensajes cifrados al rey. El 31 de enero de 1585 saltó por una ventana y se refugió en la iglesia de San Justo, pero los oficiales del rey forzaron la puerta y lo arrestaron; la iglesia demandó al Estado por allanamiento, sin resultado. Fue llevado al castillo de Turégano; en marzo se le notificó la sentencia de la visita: dos años de reclusión, diez de destierro de la corte con inhabilitación para cargos oficiales y multas —la wikipedia española habla de una enorme multa—. Un intento de sus seguidores de tomar Turégano fracasó; le embargaron los bienes y su mujer e hijos fueron encarcelados en Madrid."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1587 se le acusó formalmente del asesinato de Escobedo, proceso que avanzó con lentitud mientras lo trasladaban de prisión en prisión. El rey quería recuperar unos papeles incriminatorios que Pérez guardaba escondidos y que no quiso entregar; su seguridad dependía de conservarlos. A comienzos de 1590 fue interrogado bajo tortura y confesó de forma muy vaga, insinuando que el rey estaba detrás de la muerte; creyó que sería condenado a muerte y volvió a preparar la fuga. La Wikipedia inglesa da la noche del 19 de abril de 1590 y la española el 18 de marzo. Huyó con ayuda de su esposa, Juana Coello, embarazada de ocho meses, y de dos hombres leales; cabalgaron toda la noche, cambiando de caballos en las postas reales, hacia la frontera de Aragón, reino con leyes propias que lo amparaban. Un segundo grupo, disfrazado de criados de un noble, siguió poco después para cansar los caballos de la posta e impedir que lo alcanzaran los oficiales del rey."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Aragón pidió la «manifestación de personas», una suerte de hábeas corpus que garantizaba el debido proceso según los fueros, y le fue concedida de inmediato. Pasó por el monasterio de Santa María de Huerta y el 1 de mayo entró triunfalmente en Zaragoza con seguidores y escolta. Quedó preso en la cárcel de manifestados, bajo la justicia aragonesa, con gran libertad: recibía amigos, preparaba su defensa y tenía acceso a sus documentos. El 23 de abril, antes de que llegara a Zaragoza, el rey había iniciado en Aragón un nuevo proceso contra él por el asesinato de Escobedo, por haberle dado información falsa para que aprobara un homicidio extrajudicial, por usar secretos de Estado en provecho propio, por falsificar mensajes al descifrarlos y por haberse escapado de la prisión. El 1 de julio un juez de Madrid dictó sentencia de muerte contra él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Antonio Pérez huyó con la princesa de Éboli. Esto choca con la versión oficial y con los artículos leídos hoy: ambos dicen que fueron detenidos a la vez en 1579, que ella permaneció confinada, sobre todo en Pastrana, hasta su muerte en 1592, y que él escapó en 1590 con ayuda de su esposa Juana Coello."
+      }
+     ]
+    },
+    {
+     "titulo": "Aragón: fueros, Inquisición y las Alteraciones",
+     "cuando": "1590 – 1592",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia española presenta a Pérez como juzgado culpable de traición a la Corona y del asesinato de Juan de Escobedo, que usó su ascendencia aragonesa para acogerse a la protección del Justicia Mayor de Aragón y ganar tiempo y apoyos con los que huir a Francia. En la cárcel de manifestados de Zaragoza recibía amigos y preparaba su defensa. El rey, desesperado por la lentitud y hostilidad de la justicia aragonesa, retiró los cargos ante el Justicia y recurrió a la Inquisición, tribunal contra el que los fueros no podían oponerse. Aunque Pérez no era hereje, según la Wikipedia española no fue difícil construir un caso contra él. El rey puso una guardia especial ante la cárcel de manifestados y Pérez explotó el conflicto presentándolo como una agresión de Castilla a la soberanía de Aragón; al ligar su causa a los fueros obtuvo el apoyo popular. Ante la lentitud de los tribunales aragoneses, el rey retiró su acusación y su representante en Aragón, el marqués de Almenara, presentó una denuncia privada y una nueva acusación por servir mal al rey de Aragón, de la que Pérez se defendió diciendo que nunca había servido en asuntos de ese reino."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 13 de mayo de 1591, cuando se lo iba a trasladar a la prisión de la Inquisición en la Aljafería, hubo motines en Zaragoza, conocidos como las Alteraciones de Aragón o revuelta de Antonio Pérez. El marqués de Almenara fue herido en el traslado y murió días después. Pérez fue devuelto triunfalmente a la cárcel de manifestados e hizo una campaña de opinión ligando su suerte a los fueros. El 24 de septiembre, un nuevo intento de llevarlo a la Aljafería provocó motines y una batalla en la plaza del mercado; Pérez fue liberado, rompió las cadenas de la puerta de Santa Engracia y huyó, aunque enfermo; el 2 de octubre volvió a Zaragoza y se escondió en casa de Martín de Lanuza. Las autoridades huyeron; el 15 de octubre el rey ordenó invadir Aragón con un ejército castellano. El 10 de noviembre Pérez huyó de Zaragoza y el ejército real entró el 12 de noviembre sin resistencia. El Justicia Mayor Juan de Lanuza y Urrea, que se había puesto al frente de las protestas forales, fue detenido y ejecutado sin juicio; su cabeza se exhibió el 20 de diciembre. Villahermosa y Aranda fueron presos y murieron en circunstancias sospechosas en 1592. Las Cortes de Tarazona, reunidas en diciembre de 1592, modificaron los fueros; ese año la Inquisición condenó a Pérez en ausencia y lo quemó en efigie."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La noche del 23 al 24 de noviembre de 1591, disfrazado de pastor y bajo la nieve, Antonio Pérez cruzó los Pirineos hacia el reino de Bearn-Navarra y llegó a Pau, donde gobernaba Catalina, hermana de Enrique III de Navarra, luego Enrique IV de Francia. La Wikipedia española dice que en 1592 intentó organizar una invasión de bearneses que fracasó; la inglesa recuerda que recibió el apoyo de Enrique de Navarra para intentar al año siguiente una invasión francesa, que también fracasó."
+      }
+     ]
+    },
+    {
+     "titulo": "El exilio: Inglaterra, Francia, los escritos y la leyenda negra",
+     "cuando": "1592 – 1615",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pérez pasó el resto de su vida intentando vivir de la venta de los secretos que conocía, sin lograr impresionar a la reina Isabel I ni a su ministro William Cecil. En 1593 llegó a Inglaterra como huésped de Anthony Bacon y fue admirado por el círculo de Essex por su conocimiento del tacitismo. El impresor Richard Field publicó sus «Pedacos de Historia o Relaciones». Fue huésped de Francis Bacon en la famosa «Noche de Errores» de Gray's Inn, cuando la multitud desordenada casi impidió una representación de «La comedia de las equivocaciones». Fue blanco de varios intentos fallidos de asesinato procedentes del Gobierno español: Patrick O'Collun y John Annias, ejecutados en 1594 por conspirar para matar a la reina, confesaron al principio solo un intento de matar a Pérez, y el médico real Rodrigo López, ejecutado por el mismo crimen, participó en una conspiración separada para matarlo. Se ha afirmado que Shakespeare lo ridiculizó en «Trabajos de amor perdidos» bajo la figura del ridículo español Don Armado; Gustav Ungerer vio muchas semejanzas entre Pérez y Armado, incluido su estilo en prosa y su vida amorosa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Enrique de Navarra, ya Enrique IV, lo reclamó a Francia; permaneció allí hasta el final de sus días, salvo varios viajes a Inglaterra: según la Wikipedia española regresó a Francia en agosto de 1595, hizo un brevísimo viaje a Inglaterra en mayo de 1596 y otro en diciembre de 1603. La española dice que reveló secretos e información militar que sirvieron para el ataque inglés a Cádiz de 1596. En 1598, al morir Felipe II, quedaron en libertad su mujer y sus hijos, que seguían presos en Madrid."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus escritos tratan de justificar su conducta. Destacan las «Relaciones», publicadas bajo el seudónimo de Rafael Peregrino, y las «Cartas», cuyo valor literario se señaló ya en el siglo XVIII y que fueron incluidas en el catálogo del Diccionario de Autoridades de la Real Academia Española. Sus escritos políticos influyeron notablemente en Spinoza, que lo menciona expresamente y cita sus obras en el «Tractatus Politicus»; un ejemplar impreso en Ginebra en 1644 figuraba en su biblioteca. La Wikipedia española llama a las «Relaciones» obra cumbre de la leyenda negra contra Felipe II, y la inglesa dice que ellas, junto con la «Apología» de Guillermo de Orange de 1580, son en gran parte responsables de la leyenda negra en torno al rey."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Antonio Pérez murió en París el 7 de abril de 1611, según la Wikipedia española en la más absoluta pobreza. Fue enterrado en el convento de los celestinos, destruido durante la Revolución francesa, y sus restos se perdieron. En noviembre de 1611 su mujer y sus hijos abrieron un proceso de rehabilitación ante la Inquisición, que en 1615 dictó sentencia absolutoria; ese año murió Juana Coello."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que sus obras alimentaron la leyenda negra contra Felipe II. Es lo que afirman también las wikipedias española e inglesa, que ponen sus «Relaciones» entre los textos que más contribuyeron a esa imagen del rey."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza dónde ni cuándo nació —la ficha recoge Valdeconcha, 1540, o Madrid, 1544; la Wikipedia española da lugar desconocido y 1540— ni si era hijo natural de Gonzalo Pérez o, como pensó Gregorio Marañón, del príncipe de Éboli. Tampoco está probado que huyera con la princesa de Éboli: los artículos leídos dicen que fueron detenidos juntos en 1579, que ella estuvo confinada hasta su muerte en 1592 y que él escapó en 1590 con ayuda de su esposa Juana Coello. La identificación de Pérez con Don Armado en una comedia de Shakespeare es una afirmación de estudiosos, no un hecho establecido."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha oficial, con sus fuentes, no localizó datos sobre sus estudios en Padua y Venecia ni sobre que manipulara cartas contra Juan de Austria; los artículos de Wikipedia leídos hoy sí los mencionan. Queda abierto si el rey ordenó realmente la muerte o solo la consintió: la Wikipedia inglesa dice que dio su asentimiento y no tuvo otra participación; la española, que parece que accedió a la eliminación. Las fechas de la fuga de 1590 varían entre el 18 de marzo y el 19 de abril según la wiki consultada."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -120276,12 +121647,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Athanasius Kircher",
       "url": "https://en.wikipedia.org/wiki/Athanasius_Kircher",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Encyclopedia.com: Kircher, Athanasius (Complete Dictionary of Scientific Biography)",
       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kircher-athanasius",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Atanasio Kircher",
+      "url": "https://es.wikipedia.org/wiki/Atanasio_Kircher",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Árbol de la vida (cábala)",
+      "url": "https://es.wikipedia.org/wiki/%C3%81rbol_de_la_vida_(c%C3%A1bala)",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -120297,6 +121678,85 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue: infancia, formación y jesuitato",
+     "cuando": "1601/1602 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Athanasius Kircher nació en Geisa, cerca de Fulda (Hesse), el 2 de mayo de 1601 o 1602; él mismo no sabía el año. Era el menor de nueve hermanos. Su padre, Johannes Kircher, era filósofo y doctor en teología que no llegó a ordenarse; la familia era demasiado pobre para costear estudios a los hijos, y seis de ellos ingresaron en diversas órdenes religiosas.\n\nAsistió al colegio jesuita de Fulda entre 1614 y 1618 y luego ingresó en la Compañía de Jesús; la fuente en español fecha su entrada el 2 de octubre de 1618 en Paderborn. Estudió filosofía y teología en Paderborn, pero huyó a Colonia en 1622 ante el avance de las fuerzas protestantes en la guerra de los Treinta Años. Entre 1622 y 1624 hizo su período de regencia como maestro en Coblenza. Después fue destinado a Heiligenstadt, donde enseñó matemáticas, hebreo y siríaco y preparó un espectáculo de fuegos artificiales y escenografía móvil para el arzobispo elector de Maguncia. Aprendió hebreo con un rabino y fue ordenado sacerdote en 1628."
+      }
+     ]
+    },
+    {
+     "titulo": "Würzburg, la guerra y el camino a Roma",
+     "cuando": "1628 – 1634",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1628 fue profesor de ética y matemáticas en la Universidad de Würzburg, donde también enseñó hebreo y siríaco, y comenzó su interés por los jeroglíficos egipcios. En 1631, mientras estaba en Würzburg, se le atribuyó una visión profética de una luz brillante y de hombres armados a caballo en la ciudad; poco después Würzburg fue atacada y capturada, y se le respetó por haber predicho el desastre mediante la astrología, aunque él insistió en privado en que no había recurrido a ella. Ese año publicó su primer libro, Ars Magnesia, sobre sus investigaciones del magnetismo.\n\nAtrapado por la guerra, se trasladó a la Universidad papal de Aviñón, en Francia. En 1633 el emperador lo llamó a Viena para suceder a Kepler como matemático de la corte de los Habsburgo, pero por intervención de Nicolas-Claude Fabri de Peiresc la orden se revocó y se lo envió en su lugar a Roma; su barco se desvió y llegó a Roma antes de conocer el cambio de destino. Se estableció allí el resto de su vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Egipto y los jeroglíficos: el acierto del copto y el error de la traducción",
+     "cuando": "1633 – 1654",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kircher aprendió copto en 1633 y en 1636 publicó su primera gramática, el Prodromus coptus sive aegyptiacus. Sostuvo que el copto conservaba la última etapa del antiguo egipcio y reconoció la relación entre la escritura hierática y la jeroglífica. Por eso se le considera un pionero de la egiptología, y Erik Iversen lo llamó su fundador.\n\nEntre 1650 y 1654 publicó cuatro volúmenes de «traducciones» de jeroglíficos; ninguna se ajustaba remotamente a los textos originales. En su Oedipus Aegyptiacus (1652–1654), vasto estudio de egiptología y religión comparada, afirmó que el antiguo egipcio era la lengua de Adán y Eva, que Hermes Trismegisto era Moisés y que los jeroglíficos eran símbolos ocultos que no podían traducirse con palabras. Así, el texto jeroglífico ḏd Wsr («Osiris dice») lo vertió como «La traición de Tifón termina en el trono de Isis; la humedad de la naturaleza está guardada por la vigilancia de Anubis». E. A. Wallis Budge calificó sus traducciones de «auténtico sinsentido», aunque en su tiempo muchos creyeron que eran correctas. Los datos que reunió fueron consultados más tarde por Champollion. La versión oficial de la ficha concluye que muchas de sus ideas, como su lectura de los jeroglíficos, resultaron erróneas, pero se le considera un pionero de la egiptología."
+      }
+     ]
+    },
+    {
+     "titulo": "El Colegio Romano, el museo y el estudio de la naturaleza",
+     "cuando": "1634 – 1680",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1634 enseñó matemáticas, física y lenguas orientales en el Colegio Romano (hoy Universidad Pontificia Gregoriana). Dio clase allí más de cuarenta años antes de que lo liberaran para dedicarse a la investigación. En el Colegio creó un gabinete de curiosidades, el Museo Kircheriano, y reunió una colección de antigüedades que exhibía junto a aparatos de su invención. Estudió la malaria y la peste.\n\nEn 1638 viajó al sur de Italia: lo bajaron al cráter del Vesubio, entonces a punto de entrar en erupción, para examinar su interior, y le intrigaron los ruidos subterráneos que oyó en el estrecho de Mesina. También estudió los volcanes Etna y Stromboli y fósiles de «elefantes antediluvianos». Fruto de esos trabajos fue Mundus Subterraneus (1664), en el que sugirió que las mareas se debían al movimiento del agua hacia un océano subterráneo. Comprendió que los fósiles eran restos de animales, aunque atribuyó los huesos grandes a razas de gigantes. En 1661 descubrió las ruinas de una iglesia que se decía construida por Constantino y recaudó fondos para reconstruirla como el Santuario della Mentorella, donde se enterró su corazón. Murió en Roma el 27 de noviembre de 1680; la fuente en español da el 27 o el 28."
+      }
+     ]
+    },
+    {
+     "titulo": "El saber enciclopédico: magnetismo, música, China y medicina",
+     "cuando": "1641 – 1679",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kircher publicó unas cuarenta obras mayores, escritas en latín y ampliamente difundidas. En Magnes (1641) trató del magnetismo y de otras formas de atracción, como la gravedad y el amor; diseñó un reloj magnético, aunque mostró que su movimiento podía deberse a un reloj de agua. En Musurgia Universalis (1650) expuso su idea de que la armonía musical reflejaba las proporciones del universo e incluyó planes de órganos automáticos movidos por agua. En Ars Magna Lucis et Umbrae (1646) estudió la proyección de imágenes con una lámpara «catóptrica»: no inventó la linterna mágica, pero mejoró el aparato.\n\nEn China Illustrata (1667), obra enciclopédica basada en informes de jesuitas en China, divulgó la presencia temprana de cristianos nestorianos con la traducción latina de la estela de Xi'an, pero también sostuvo que los chinos descendían de los hijos de Cam, que Confucio era Hermes Trismegisto o Moisés y que los caracteres chinos eran jeroglíficos abstractos. En Scrutinium Pestis (1658) observó al microscopio pequeños «gusanos» en la sangre de enfermos de peste y concluyó que la enfermedad la causaban microorganismos; probablemente lo que vio fueron glóbulos rojos o blancos y no el agente de la peste. Propuso medidas higiénicas como el aislamiento, la cuarentena, quemar la ropa de los infectados y usar mascarillas.\n\nTambién escribió Arca Noë (1675), sobre las dimensiones y la logística del arca de Noé; Polygraphia Nova (1663), donde propuso una lengua universal artificial; y Ars Magna Sciendi (1669), sobre combinatoria. En biología defendió la generación espontánea y explicó algunas especies como híbridos de otras. La valoración moderna es ambigua: no se le reconocen contribuciones originales importantes y muchas de sus ideas resultaron erróneas, pero se aprecia su curiosidad enciclopédica."
+      }
+     ]
+    },
+    {
+     "titulo": "Fama, declive y lecturas posteriores",
+     "cuando": "siglo XVII – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante gran parte de su vida Kircher fue una estrella científica de su época, con una reputación global casi sin igual. A su obra sumó la correspondencia con más de 760 científicos, médicos y jesuitas repartidos por el mundo, y fue el primer científico capaz de sostenerse con la venta de sus libros. Hacia el final de su vida su prestigio cayó con el avance del racionalismo cartesiano; Descartes lo llamó «más charlatán que sabio». Quedó en gran medida olvidado hasta finales del siglo XX, cuando resurgió el interés por su obra: se le ha comparado con Leonardo da Vinci y se le ha llamado «maestro de cien artes» y «último hombre del Renacimiento».\n\nEl árbol de la vida es uno de los símbolos cabalísticos más importantes del judaísmo. Según la Wikipedia en español consta de diez esferas (sefirot) unidas por veintidós senderos y representa un «mapa» de la Creación; fue adoptado más tarde por algunos cristianos, hermetistas y paganos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta a Kircher entre los taumaturgos vinculados a los jesuitas que, según esa lectura, moldeaban la realidad al servicio del poder. La versión oficial de la ficha aclara que atribuirle ese servicio al poder para adaptar la realidad es una interpretación, no un hecho comprobado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura destaca la representación del árbol cabalístico de Kircher y propone ver en ella una analogía con los siete chakras del hinduismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos consultados no mencionan la cábala, el árbol sefirótico ni los chakras a propósito de Kircher, de modo que la analogía con los siete chakras no se ha comprobado; el árbol descrito por Wikipedia tiene diez sefirot y veintidós senderos. Tampoco aparece en lo leído la caracterización de Kircher como taumaturgo ni la idea de que moldeara la realidad al servicio del poder: la versión oficial la deja como interpretación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -120539,12 +121999,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Baldassarre_Capra",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Baldassarre Capra», Museo Galileo",
       "url": "https://catalogo.museogalileo.it/biografia/BaldassarreCapra.html",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Sector (instrument)",
+      "url": "https://en.wikipedia.org/wiki/Sector_(instrument)",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -120556,6 +122021,91 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: el compás proporcional y su mercado",
+     "cuando": "1567 – 1606",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El sector, también llamado regla de sector, compás proporcional o compás militar, es un instrumento de cálculo con dos reglas de igual longitud unidas por una bisagra y varias escalas grabadas que sirven para resolver proporciones, multiplicaciones, divisiones, geometría y trigonometría, y para calcular raíces cuadradas y cúbicas; también para artillería, topografía y navegación. Su nombre viene de la cuarta proposición del libro sexto de Euclides: los triángulos semejantes tienen sus lados homólogos proporcionales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa dice que el sector lo inventaron, de forma casi simultánea e independiente, varias personas antes de que empezara el siglo XVII. Fabrizio Mordente (1532–h. 1608) publicó en Venecia en 1567 un tratado de una hoja con su «compás proporcional de ocho puntas»; Giordano Bruno lo usó en 1585 contra la tesis aristotélica de la inconmensurabilidad de los infinitésimos; Guidobaldo del Monte desarrolló un «compás polimétrico»; Galileo Galilei añadió nuevas escalas en la década de 1590 y publicó un libro sobre el aparato en 1606. Los dos sectores ingleses más antiguos conocidos, de Robert Beckit y Charles Whitwell, están fechados en 1597."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Galileo desarrolló su sector a comienzos de la década de 1590 como herramienta para artilleros; hacia 1597 ya servía para cálculos mucho más amplios, como el área de figuras planas. La versión conocida, capaz de calcular el área de segmentos circulares, comenzó a producirla en 1599 con el artesano Marc'Antonio Mazzoleni, a quien daba alojamiento y comida y pagaba dos tercios de las 35 liras del precio de venta. Galileo cobraba 120 liras por un curso para usar el instrumento, cerca de la mitad del salario anual de un artesano cualificado. La mayoría de sus clientes eran nobles ricos; el archiduque Fernando le compró uno de plata. Se hicieron más de cien y solo se conocen tres. En su manual de 1606 describió 32 cálculos distintos con el sector."
+      }
+     ]
+    },
+    {
+     "titulo": "Baldassarre Capra: familia y formación en Padua",
+     "cuando": "1580 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Baldassarre Capra nació en Milán en 1580, hijo del conde Marco Aurelio Capra y de Ippolita Dalla Croce. Su familia era de la nobleza antigua pero tenía recursos menguados; el padre era médico aficionado. En 1594 se trasladó con su hijo a Padua para que este estudiara medicina, astronomía y matemáticas; para mantenerlos, Marco Aurelio daba lecciones de esgrima. Uno de sus alumnos fue el propio Galileo Galilei, presentado por el conocido común Giacomo Alvise Cornaro. En Padua, Capra conoció al astrónomo Simon Mayr, discípulo de Tycho Brahe, con quien estudió matemáticas. En 1602, Capra y su padre pidieron a Galileo que les dejara ver cómo funcionaba su compás proporcional; aunque Galileo no había inventado el instrumento, lo había hecho mucho más fácil de usar y le había ideado nuevas aplicaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "La estrella nueva de 1604 y el folleto de 1605",
+     "cuando": "1604 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 10 de octubre de 1604, junto con Simon Mayr, Capra observó una estrella nueva, hoy conocida como supernova de Kepler, que ya había sido vista antes por el fraile Ilario Altobelli, quien había escrito a Galileo sobre el descubrimiento. Galileo dedicó tres lecciones públicas a la estrella para desafiar a los filósofos peripatéticos de Padua, que sostenían la visión aristotélica de que la esfera de las estrellas es inmutable. Capra se ofendió porque Galileo no lo reconoció como descubridor de la estrella y, animado por Mayr, publicó en 1605 el panfleto «Consideratione astronomica circa la nova et portentosa Stella che nell'anno 1604 a dì 10 ottobre apparse», que atacaba la posición de Galileo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre sus conclusiones, Capra hacía notar que en 1572 había aparecido otra estrella nueva similar, la supernova de Tycho, en la constelación de Casiopea; sostenía que el intervalo entre la aparición de ambas era el mismo número de años que la vida de Jesucristo y que, por estar situadas entre las estrellas fijas, su aparición debía de anunciar algo muy importante. Galileo no respondió directamente a la provocación: anotó en su ejemplar al margen insultos como «bue» («buey») y «coglione», burlándose de su ignorancia del italiano y del latín, y bajo el seudónimo «Cecco di Ronchitti» replicó al panfleto de Antonio Lorenzini «Discorso intorno alla Nuova Stella» (Padua, 1605) con un cáustico «Dialogo de Cecco di Ronchitti da Bruzene in perpuosito de la stella Nuova», escrito en dialecto paduano."
+      }
+     ]
+    },
+    {
+     "titulo": "El plagio del compás y el pleito ante los rectores",
+     "cuando": "1605 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1605 los Capra pidieron prestado un compás de Galileo a su amigo Giacomo Alvise Cornaro y pasaron tiempo en el taller de Marc'Antonio Mazzoleni, el artesano que fabricaba los instrumentos de Galileo, para aprender cómo se hacía. En 1607 Baldassarre publicó el tratado «Usus et fabrica circini cuiusdam proportionis, per quem omnia fere tum Euclidis, tum mathematicorum omnium problemata facile negotio resolvitur», que era en buena medida una traducción al latín de la obra de Galileo de 1606 «Le operazioni del compasso geometrico et militare». Lo dedicó a Cornaro y lo usó para atribuirse la invención del compás proporcional."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Galileo, que ya se había defendido con éxito de una acusación de plagio en 1602, pidió que el asunto lo juzgaran los rectores de la universidad. En la vista demostró no solo que no había copiado a Capra, sino que Capra había copiado su obra, y que donde este había añadido material propio había introducido errores. El testimonio de su amigo Paolo Sarpi fue decisivo: declaró que Galileo le había dado un compás ya en 1597. Capra se mostró dispuesto a disculparse publicando un libro que reconociera la ofensa; Galileo lo rechazó, porque quería dar la mayor publicidad posible a la condena. La posición de Capra se debilitó aún más cuando se negó a demostrar ante el tribunal cómo se usaba el compás. Los rectores lo hallaron culpable y ordenaron destruir todos los ejemplares de su libro, aunque algunos ya habían salido de la República de Venecia. Galileo publicó el veredicto a su favor y un escrito, «Difesa contro alle calunnie et imposture di Baldessar Capra» (Venecia, 1607), que mostraba la falsedad de las acusaciones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Para la Wikipedia inglesa, Galileo creía que Simon Mayr había instigado la falsa atribución, y en «Il Saggiatore» acusó a Mayr de haber traducido al latín sus instrucciones sobre el compás y de haberlas impreso con el nombre de Capra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el compás que se atribuye a Galileo era de Capra. Los rectores de Padua fallaron en contra de Capra y la ficha oficial da la razón a Galileo; la Wikipedia inglesa añade que el sector se había inventado antes, casi simultáneamente y de manera independiente, por varias personas, y que Galileo no fue su inventor, aunque lo hizo mucho más fácil de usar y le ideó nuevas aplicaciones. La atribución a Capra no aparece en los artículos leídos como cierta."
+      }
+     ]
+    },
+    {
+     "titulo": "Milán: la vuelta y los últimos años",
+     "cuando": "1607 – 1626",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el pleito, Capra dejó Padua y regresó a Milán, donde siguió enseñando el uso del compás. Su desgracia no se olvidó: en 1620 se le negó la admisión en el Colegio de Medicina de la ciudad por los esfuerzos de Ludovico Settala, que se le oponía con energía por su comportamiento con Galileo. Murió en Milán el 8 de mayo de 1626. La ficha oficial lo describe como científico italiano que disputó a Galileo la prioridad en el descubrimiento de la supernova de Kepler y que se atribuyó la invención del compás proporcional acusando a Galileo de plagio."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta que Capra publicara la retractación que había ofrecido; la Wikipedia inglesa solo dice que se negó a demostrar ante el tribunal el uso del compás y que los rectores ordenaron destruir su libro. Tampoco está probado que Simon Mayr instigara la acusación: es una creencia de Galileo, recogida por la Wikipedia inglesa, no un hecho establecido. No se sabe si Capra llegó a ejercer la medicina en Milán; solo consta el rechazo de 1620."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -124015,12 +125565,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Christoph_Scheiner",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Christoph Scheiner",
       "url": "https://es.wikipedia.org/wiki/Christoph_Scheiner",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -124036,6 +125586,111 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Nacimiento, formación jesuita y el pantógrafo",
+     "cuando": "1573 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Christoph Scheiner nació el 25 de julio de 1573 —o, según otras dataciones, de 1575; la Wikipedia española da 1575— en Markt Wald, cerca de Mindelheim, en Suabia, entonces margraviato de Burgau, posesión de los Habsburgo. Asistió a la escuela de gramática jesuita de San Salvador en Augsburgo entre mayo de 1591 y octubre de 1595, se graduó como «rétor» y entró en la Compañía de Jesús en Landsberg am Lech el 26 de octubre de 1595. Hizo el bienio de noviciado (1595–1597) con el maestro Rupert Reindl y estudió filosofía —metafísica y matemáticas— en Ingolstadt entre 1598 y 1601. De 1603 a 1605 enseñó humanidades y latín en Dillingen, donde obtuvo el título de Magister Artium. Durante sus estudios de teología recibió el diaconado el 14 de marzo de 1609 y las órdenes mayores en Eichstätt el 18 de abril; terminó sus estudios el 30 de junio de 1609 con sus Theses Theologicae y una disputa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1603 inventó el pantógrafo, un instrumento capaz de copiar planos y dibujos a escala regulable. El duque Guillermo V de Baviera lo invitó a Múnich a demostrarlo. La Wikipedia española lo llama físico y astrónomo jesuita alemán, inventor del pantógrafo."
+      }
+     ]
+    },
+    {
+     "titulo": "Profesor en Ingolstadt: telescopios y manchas solares",
+     "cuando": "1610 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1610 y 1616/1617 fue profesor de matemáticas —física y astronomía— y de hebreo en Ingolstadt, en sucesión de Johannes Lantz. Dio lecciones sobre relojes de sol, geometría práctica, astronomía, óptica y telescopio. La Wikipedia española resume: en 1610 regresó a Ingolstadt, enseñó hebreo y matemáticas y comenzó sus trabajos de investigación; empezó a construir telescopios y a observar el Sol, primero con lentes coloreadas y después con la técnica de proyección. Organizó debates públicos sobre astronomía, entre ellos sobre el sistema geocéntrico frente al heliocéntrico."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1611 Scheiner y su estudiante Johann Baptist Cysat observaron manchas solares. La Wikipedia española dice que en marzo de 1611 descubrió las manchas solares —un fenómeno que contrariaba la idea de la perfección del Sol y por eso evitó darlo a conocer— y que comunicó el hallazgo a un amigo, quien lo publicó en 1612 bajo pseudónimo. La inglesa precisa que en 1612 publicó las «Cartas de Apeles» en Augsburgo; Mark Welser hizo imprimir las tres primeras el 5 de enero de 1612. El intercambio dio lugar a la disputa con Galileo Galilei, que respondió con sus «Cartas sobre las manchas solares»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En trabajos posteriores describió la rotación de las manchas y la aparición de fáculas. En 1617 emitió sus últimos votos ante el padre Johannes Manhart. Publicó por entonces Disquisitiones mathematicae (1614), Sol ellipticus (1615), Exegeses fundamentorum gnomonicorum y Refractiones coelestes (1617). Ese año manifestó su deseo de ir a China como misionero; el general Mutio Vitelleschi le escribió que se quedara en Europa y perseverara en sus estudios matemáticos. En el invierno de 1617/1618 marchó a Innsbruck requerido por el archiduque Maximiliano III."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el estudio de las manchas solares que se atribuye a Galileo era en realidad obra de Scheiner. Los artículos de Wikipedia describen observaciones casi simultáneas y una abierta disputa de prioridad; la Wikipedia española añade que, al parecer, ninguno de los dos fue el primero, sino David Fabricius."
+      }
+     ]
+    },
+    {
+     "titulo": "Al servicio de los Habsburgo: Innsbruck y la óptica del ojo",
+     "cuando": "1617 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde noviembre de 1614 Maximiliano III lo había llamado varias veces a Innsbruck para tratar cuestiones astronómicas y matemáticas. El archiduque tenía un telescopio con dos lentes convexas que invertía las imágenes; Scheiner le añadió una tercera lente y fabricó un telescopio terrestre que permitía ver el paisaje sin invertir. La Wikipedia española dice que creó el primer telescopio terrestre y varios tipos, en particular uno de dos lentes convexas que mejoró notablemente la calidad de las imágenes. En Innsbruck desarrolló una cámara oscura portátil y otra por la que se podía caminar. Muerto Maximiliano III en 1618, su sucesor Leopoldo V de Austria-Tirol siguió confiando en él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1619 publicó en Innsbruck «Oculus, hoc est: Fundamentum opticum», escrito antes en Ingolstadt y dividido en tres partes: la anatomía del ojo, la refracción del rayo de luz dentro del ojo y la retina y el ángulo visual. Siguiendo el camino de la observación y el experimento, halló, como antes Kepler, que la retina es la sede de la visión y que el nervio óptico transmite las imágenes al cerebro. Mantuvo con Leopoldo V una nutrida correspondencia entre 1620 y 1632; una carta de 1626 le pide que Galileo no sepa de su trabajo sobre las manchas. Leopoldo recibió de Galileo en mayo de 1618 telescopios y un tratado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue constructor de la nueva iglesia jesuita de Innsbruck, cuyas obras sufrieron un hundimiento en septiembre de 1624. La Universidad de Friburgo, en declive, lo reclamó en noviembre de 1620; en la primavera de 1621 fue llamado para ser confesor del archiduque Carlos, con quien viajó a Madrid cuando Felipe IV lo nombró virrey de Portugal. En febrero de 1623 fue nombrado superior del futuro colegio de Neisse y viajó a Roma para gestionar su fundación; se quedó allí más tiempo del que exigía el encargo."
+      }
+     ]
+    },
+    {
+     "titulo": "Roma: la «Rosa Ursina», los halos y el proceso de Galileo",
+     "cuando": "1624 – 1633",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Scheiner llegó a Roma en 1624, unos amigos le pidieron que escribiera sobre sus observaciones solares. Allí tuvo por fin tiempo para los libros de matemáticas, entre ellos «Il saggiatore» de Galilei, que contiene su obra sobre las manchas solares: semejante a la de Scheiner —no en vano ambos observaban a la vez—, alimentó las acusaciones mutuas de plagio y una profunda enemistad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1629 y 1630 observó una serie de parhelios y halos, entre ellos una compleja muestra el 24 de enero de 1630, que describió en su libro «Parhelia», con honda influencia en René Descartes y más tarde en Christiaan Huygens. Observó también un eclipse el 8 de abril de 1633. El 22 de junio de 1633 se dictó la sentencia de Galileo, que tuvo que abjurar de sus afirmaciones; la influencia de Scheiner en el proceso no puede probarse. Los autos del juicio solo contienen una pequeña nota que lo menciona como contrario a los copernicanos, y Scheiner estaba entonces aún en Roma, alojado en el seminario para futuros sacerdotes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Roma escribió tres libros. «Rosa Ursina sive Sol» (Bracciano, 1626–1630), sobre las manchas solares, fue durante mucho tiempo obra de referencia. Consta de cuatro libros: el primero trata la prioridad del descubrimiento; el segundo describe los telescopios, los tipos de proyección y el helioscopio, y compara la óptica del telescopio con la del ojo; el tercero reúne los datos de sus observaciones; el cuarto trata fenómenos solares, el período de rotación de 27 días y la inclinación del eje, y cierra con numerosas citas de la Biblia, los Padres de la Iglesia y los filósofos para mostrar que su visión geocéntrica concuerda con la doctrina católica. Publicó también «Pantographice» (1631) sobre el pantógrafo y «Prodromus» (escrito hacia 1632/1633 y publicado póstumamente en 1651), panfleto contra la teoría heliocéntrica. La Wikipedia española le atribuye además la invención del helioscopio y de una montura paraláctica."
+      }
+     ]
+    },
+    {
+     "titulo": "Viena y Neisse: los últimos años",
+     "cuando": "1633 – 1650",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguió a Roma un período en Viena: el general Vitelleschi le dirigió su primera carta allí el 21 de enero de 1634, de modo que debió de regresar entre diciembre de 1633 y enero de 1634. No quería volver a Neisse y en Viena tuvo que afrontar la financiación insegura de la «Rosa Ursina»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Después del 15 de noviembre de 1637 estaba en Neisse, en Silesia, como asesor, consejero del rector, mentor y confesor de los estudiantes. La necrológica de 1650 dice que la guerra lo obligó a quedarse en Viena y que hubo de huir de Neisse con todos sus instrumentos astronómicos; lo pinta madrugador, dedicado a escribir o leer y a cuidar el jardín y plantar árboles con sus manos, y menciona su modestia y su castidad, aunque también que era envidiado por muchos y que él mismo luchaba con la envidia. Christoph Scheiner murió en Neisse (hoy Nysa, Polonia) el 18 de junio de 1650; la Wikipedia española da en cambio el 18 de julio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia española destaca como uno de sus resultados más valiosos la descripción del plano de rotación de las manchas solares. El cráter lunar Scheiner y el asteroide (85216) Schein llevan su nombre; la inglesa añade el colegio Christoph-Scheiner-Gymnasium de Ingolstadt, una escuela primaria de Markt Wald, una calle de Berlín, una moneda acuñada en Ingolstadt en 1999 y un sello austriaco de 2005."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No está probada ninguna influencia de Scheiner en el proceso de Galileo: los autos solo recogen una breve nota de que se oponía a los copernicanos. Tampoco se han confirmado las teorías de que fuera llamado a Roma como astrónomo experto a causa de Galileo o de que su traslado a Neisse fuera un castigo. No consta la razón por la que en 1626 pedía a Leopoldo V que Galileo no supiera de su trabajo sobre las manchas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierta la prioridad de las manchas solares: la Wikipedia española apunta a David Fabricius como posible primero y la inglesa no zanja la disputa entre Scheiner y Galileo. También difieren las fuentes sobre la fecha de nacimiento —1573 o 1575— y la Wikipedia española da la muerte el 18 de julio frente al 18 de junio de la inglesa y de la ficha."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -124565,17 +126220,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Christian I of Anhalt-Bernburg",
       "url": "https://en.wikipedia.org/wiki/Christian_I_of_Anhalt-Bernburg",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Cristián I de Anhalt-Bernburg",
       "url": "https://es.wikipedia.org/wiki/Cristi%C3%A1n_I_de_Anhalt-Bernburg",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Paolo Sarpi",
       "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -124597,24 +126252,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Príncipe alemán de la casa de Ascania (11 de mayo de 1568 - 17 de abril de 1630), gobernador del Alto Palatinado desde 1595 y principal consejero del elector Federico IV."
+     "titulo": "Nacimiento, formación y primeros servicios",
+     "cuando": "1568 – 1595",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cristián I de Anhalt-Bernburg nació en Bernburg el 11 de mayo de 1568. Fue el segundo hijo varón de Joaquín Ernesto, príncipe de Anhalt, y de su primera esposa, Inés de Barby-Mühlingen. Desde 1570 se formó en Dessau con Caspar Gottschalk en latín, italiano y francés, y siendo niño participó en misiones diplomáticas, entre ellas una a Constantinopla.\n\nA comienzos de 1586 marchó a Dresde, donde permaneció varios años como íntimo amigo de su homónimo Cristián I, elector de Sajonia, con quien compartía simpatías calvinistas; se le atribuyen excesos alcohólicos durante su estancia en la corte electoral. En diciembre de 1586 tomó posesión de las tierras de su familia y se mantuvo como calvinista convencido. En 1591 dirigió los ejércitos del Palatinado enviados en ayuda del rey Enrique IV de Francia. En 1592, durante la llamada guerra de los Obispos por la posesión del obispado de Estrasburgo, apoyó a Brandeburgo contra Lorena. En 1595 Federico IV lo nombró gobernador del Alto Palatinado y se estableció en la ciudad bávara de Amberg. El 2 de julio de ese año se casó en Lohrbach con Ana de Bentheim-Tecklenburg, con quien tuvo dieciséis hijos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha lo describe como príncipe alemán de la casa de Ascania, gobernador del Alto Palatinado desde 1595 y principal consejero del elector Federico IV."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Tuvo un papel destacado en la formación de la Unión Protestante en 1608, sirvió luego a Federico V y mandó las tropas en Bohemia, derrotadas en la Montaña Blanca en 1620. Fue proscrito del Imperio en 1621 y se refugió en Suecia y Dinamarca."
+     "titulo": "Príncipe de Anhalt-Bernburg y la Unión Protestante",
+     "cuando": "1595 – 1608",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como gobernador del Alto Palatinado y consejero principal de Federico IV, Cristián se convirtió en un diplomático ambicioso y de modales urbanos. En 1603 el principado de Anhalt se dividió formalmente entre Cristián y sus hermanos supervivientes: le correspondió Bernburg, con lo que revivió el antiguo principado del mismo nombre, extinguido desde 1468, y pasó a ser príncipe gobernante de Anhalt-Bernburg.\n\nEn 1608 su actuación diplomática fue importante en la formación de la Unión Protestante."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, amigo de Sarpi, asesoraba a Federico V, y en 1875 se halló correspondencia entre ambos."
+     "titulo": "Entre Venecia y el Palatinado",
+     "cuando": "1608 – 1619",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paolo Sarpi, fraile servita y consultor de la República de Venecia, fue el centro de una amplia red de corresponsales políticos y eruditos de la que se conservan unas 430 cartas. Entre sus interlocutores estuvo Christoph von Dohna, enviado de Cristián I de Anhalt-Bernburg ante Venecia. Con Dohna habló Sarpi de sus convicciones íntimas: le dijo que detestaba decir misa y que la celebraba lo menos posible, y que esperaba tolerancia del culto protestante en Venecia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores presentan a Cristián de Anhalt, organizador de la Unión Protestante, como amigo de Paolo Sarpi, y sostienen que en 1875 se halló correspondencia entre ambos. En esa misma lectura, Anhalt asesoraba a Federico V."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra de Bohemia y la Montaña Blanca",
+     "cuando": "1619 – 1620",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Muerto Federico IV, Cristián pasó a servir a su hijo y nuevo elector, Federico V. En 1619 los nobles bohemios eligieron rey a Federico V frente al emperador Fernando II y sus aliados. Cristián fue nombrado comandante de las fuerzas protestantes encargadas de defender Bohemia y ese mismo año fue admitido en la Sociedad Fructífera.\n\nEn 1620 las tropas bohemias fueron derrotadas en la batalla de la Montaña Blanca. Cristián aconsejó a Federico que no presentara resistencia en Praga, y ambos se vieron obligados a abandonar la ciudad. La versión oficial de la ficha resume que mandó las tropas en la Montaña Blanca."
+      }
+     ]
+    },
+    {
+     "titulo": "Proscripción, destierro y regreso",
+     "cuando": "1621 – 1630",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1621, como represalia por su colaboración con los palatinos, un bando imperial lo puso fuera de la ley en el Sacro Imperio y lo privó de sus tierras. Cristián huyó primero a Suecia y después fue huésped del rey Cristián IV en la corte de Dinamarca-Noruega. En 1624 apeló a la clemencia del emperador Fernando II y obtuvo permiso para regresar a su principado, donde murió el 17 de abril de 1630. Le sucedió su hijo Cristián II."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su papel en la Unión y junto a Federico V consta. Sarpi se carteó con Christoph von Dohna, enviado de Anhalt a Venecia. En lo leído no aparecen cartas directas entre Sarpi y Anhalt ni el hallazgo de 1875."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El papel de Cristián en la Unión Protestante y su servicio a Federico IV y a Federico V constan en las fuentes. En lo leído hoy, Sarpi aparece carteándose con Christoph von Dohna, enviado de Anhalt a Venecia, pero no con Cristián en persona. Ninguna fuente consultada menciona cartas directas entre Sarpi y Anhalt ni el hallazgo de 1875, de modo que la amistad entre ambos y la correspondencia hallada quedan por comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -126598,7 +128300,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Dudley_Carleton,_1st_Viscount_Dorchester",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -126616,24 +128318,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Diplomático, coleccionista y secretario de Estado inglés (10 de marzo de 1573 - 15 de febrero de 1632), formado en Westminster y Oxford."
+     "titulo": "Nacimiento, estudios y primeros servicios",
+     "cuando": "1573 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dudley Carleton nació el 10 de marzo de 1573, segundo hijo de Anthony Carleton, de Brightwell Baldwin (Oxfordshire), y de Joyce Goodwin. Se educó en la Westminster School y en Christ Church, Oxford, donde se graduó de bachiller en 1595 y de maestro en 1600. Después trabajó como secretario de sir Edward Norreys en Ostende; en 1598 acompañó a Francis Norreys en una misión diplomática a París y en 1603 fue secretario del embajador Thomas Parry. Pasó luego a la casa del conde de Northumberland.\n\nEn 1604 fue elegido diputado por St Mawes. Por su relación con Northumberland se vio implicado en 1605 en el caso de la Conspiración de la Pólvora: Thomas Percy había usado su nombre para alquilar la casa contigua a la bodega de la pólvora. Estaba en Francia, fue llamado a declarar y retenido un mes, hasta que Robert Cecil lo hizo liberar. En noviembre de 1607 se casó con Anne Tredway, viuda, hija de George Gerrard; no tuvo hijos vivos de ella."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Embajador en Venecia desde 1610, ayudó a cerrar el tratado de Asti, protegió a perseguidos por la Inquisición y en 1613 encargó a Sarpi un informe para el rey. En 1616 pasó a embajador en las Provincias Unidas. Llegó a vizconde de Dorchester."
+     "titulo": "Embajador en Venecia",
+     "cuando": "1610 – 1615",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1610 fue armado caballero y enviado como embajador a Venecia, cargo que ocupó hasta 1615. Allí contribuyó a cerrar el tratado de Asti. Buena parte de su labor estuvo ligada a asuntos religiosos: envió a Inglaterra al ex carmelita Giulio Cesare Vanini, ayudó a Giacomo Castelvetro a salir de la cárcel de la Inquisición en 1611 y, por encargo del rey, solicitó en 1613 a Paolo Sarpi un informe sobre la teología de Conrad Vorstius. En su personal figuraban Isaac Wake y Nathaniel Brent, que después sacaría clandestinamente de Venecia la historia del Concilio de Trento de Sarpi para publicarla en Londres.\n\nMantuvo una extensa correspondencia y cruzó información con inteligenciarios como Sarpi, que tenía una amplia red, y reclutó informantes como el jurista napolitano Giacomo Antonio Marta. Alentado por Walter Cope, buscó obras de arte para Carlos, duque de York, y para el conde de Salisbury; como su predecesor en Venecia, Henry Wotton, promovió la estética italiana y el Grand Tour entre la alta sociedad de los Estuardo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Carleton haber hablado de «poner a toda la cristiandad en combustión»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, habló de «poner a toda la cristiandad en combustión»."
+     "titulo": "Embajador en las Provincias Unidas",
+     "cuando": "1616 – 1625",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Regresó a Inglaterra en 1615 y al año siguiente fue nombrado embajador en los Países Bajos. Mejoró las relaciones anglo-holandesas, lastradas por la matanza de Amboyna, las disputas comerciales y la inclinación de Jacobo I a aliarse con España. Durante la Tregua de los Doce Años el debate calvinista-arminiano entre remonstrantes y contrarremonstrantes dividía el país. Carleton, calvinista ortodoxo, se alineó con Mauricio de Nassau, se valió de Matthew Slade como informante y apremió para que se celebrara el sínodo nacional de Dort (1618-1619); su intervención pública en el «asunto de la Balanza» fortaleció a los contrarremonstrantes.\n\nSiguió con el comercio de arte: intercambió mármoles por pinturas con Rubens y actuó de intermediario para coleccionistas como Somerset, Pembroke, Buckingham y Arundel. En 1621 Federico V, elector palatino, y su esposa Isabel de Bohemia se refugiaron en su casa de La Haya. Volvió a Inglaterra en 1625 con el duque de Buckingham y fue hecho vicechambelán y consejero privado."
+      }
+     ]
+    },
+    {
+     "titulo": "Parlamento y ascenso nobiliario",
+     "cuando": "1625 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Poco después participó en una misión a Francia en favor de los hugonotes y para impulsar una liga contra la casa de Habsburgo. A su regreso en 1626, elegido diputado por Hastings, encontró al Parlamento ocupado con el ataque a Buckingham; defendió a su protector y apoyó el uso de la prerrogativa real. El 12 de mayo advirtió de que, si se contrariaba al rey, este podría seguir «nuevos consejos». Su carrera en los Comunes se cortó en mayo de 1626 al ser elevado a la dignidad de barón Carleton de Imber Court. En el debate sobre Roger Maynwaring sostuvo que el libro censurado no debía quemarse por si ofendía al rey. Poco después fue enviado de nuevo a La Haya; a su vuelta, en julio de 1628, fue creado vizconde de Dorchester. Fue activo en las conferencias entre Buckingham y Contarini para la paz con Francia."
+      }
+     ]
+    },
+    {
+     "titulo": "Secretario de Estado y muerte",
+     "cuando": "1628 – 1632",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En diciembre de 1628 Dorchester fue nombrado principal secretario de Estado, uno de los hombres fuertes del Gobierno personal de Carlos I. Trabajó con el eficaz burócrata sir John Coke y asumió plena responsabilidad en los asuntos de política exterior. Sus cartas conservadas cubren casi toda la historia de la diplomacia entre 1610 y 1628 y son fuente importante para las redes de mecenazgo de la época.\n\nSu primera mujer murió en 1627 sin hijos vivos; en 1630 se casó con Anne Glemham, viuda de Paul Bayning, primer vizconde de Bayning, con quien tuvo un único hijo que murió niño. Dorchester murió el 15 de febrero de 1632 y fue enterrado en la abadía de Westminster; el título de vizconde se extinguió con él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su trato con Sarpi consta. La frase no aparece en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El trato y el intercambio de información con Sarpi constan en el artículo. En cambio, la frase «poner a toda la cristiandad en combustión» no aparece en lo buscado: queda sin acreditar quién la dijo, en qué contexto y con qué intención."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -127300,7 +129045,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Edwin Sandys (1561–1629)",
       "url": "https://en.wikipedia.org/wiki/Edwin_Sandys_(1561%E2%80%931629)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Virginia Company",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Company",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -127318,24 +129073,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político inglés (9 de diciembre de 1561 - octubre de 1629), diputado en varias legislaturas entre 1589 y 1626. Viajó por el extranjero de 1593 a 1599."
+     "titulo": "Infancia, estudios y primeros pasos",
+     "cuando": "1561 – 1593",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edwin Sandys nació el 9 de diciembre de 1561 en Worcestershire. Era el segundo hijo de Edwin Sandys, arzobispo de York, y de Cecily Wilford. Estudió en la escuela Merchant Taylors, a la que entró en 1571, y en el Corpus Christi College de Oxford desde 1577; se graduó en Artes (B.A.) en 1579, fue admitido como fellow ese mismo año y obtuvo el B.C.L. en 1589. Su tutor en Oxford fue Richard Hooker, de quien llegó a ser amigo íntimo y albacea; se dice que Sandys tuvo gran parte en conseguirle la maestría de la Temple Church de Londres.\n\nEn 1582 su padre le concedió la prebenda de Wetwang en la catedral de York, pero nunca recibió las órdenes sagradas y luego renunció tanto a la prebenda como a su fellowship. En 1589 entró en el Middle Temple y fue elegido diputado por Plympton Erle; en 1593 volvió a ser elegido por esa circunscripción."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En Venecia se relacionó estrechamente con Paolo Sarpi, que le ayudó a componer un tratado sobre el estado religioso de Europa, impreso en 1605 desde una copia robada. Participó en la Compañía de las Indias Orientales y fue uno de los fundadores de la Virginia Company, su tesorero desde 1619, cuando repartió tierras para atraer colonos e inversores."
+     "titulo": "El viaje por Europa y fray Paolo Sarpi",
+     "cuando": "1593 – 1599",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1593 a 1599 Sandys viajó por el extranjero. En Venecia se vinculó estrechamente con fray Paolo Sarpi, que le ayudó a componer el tratado sobre el estado religioso de Europa conocido como Europae speculum.\n\nSarpi, nacido Pietro Sarpi en Venecia en 1552, era fraile de la orden de los servitas y estudioso de la teología, la filosofía y las ciencias; más tarde fue consultor canónico y teológico de la República de Venecia y defendió sus derechos frente al papa Paulo V. Su red de corresponsales fue muy amplia —se conservan unas 430 cartas— y entre ellos hubo figuras inglesas como Francis Bacon, William Harvey o William Cavendish, segundo conde de Devonshire."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, como fundador de la Virginia Company informaba a Sarpi del oro español y de la flota holandesa."
+     "titulo": "De cortesano de Jacobo I a parlamentario",
+     "cuando": "1599 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después de 1599, ante la próxima muerte de Isabel I, Sandys cortejó a Jacobo VI de Escocia, y al subir este al trono de Inglaterra en 1603 recibió el título de caballero. En 1604 fue diputado por Stockbridge en el primer parlamento de Jacobo I y se distinguió entre los atacantes de los grandes monopolios; intentó asegurar a todos los presos el derecho a contar con abogado, propuesta que algunos juristas rechazaron por subversiva.\n\nEn 1605 se imprimió su tratado, desde una copia robada, con el título A Relation of the State of Religion in Europe; Sandys logró que se suprimiera esa edición, pero el libro se reimprimió en La Haya en 1629. En 1614 fue elegido diputado por Rochester y fue alto sheriff de Kent en 1615–1616. En 1621 era diputado por Sandwich cuando, el 16 de junio, él y John Selden fueron detenidos por orden de la Cámara de los Comunes; no los soltaron hasta el 18 de julio. Sus inclinaciones le llevaban a la oposición y se le sospechaba hostil a la corte, pero aplacó la ira del rey con protestas de obediencia."
+      }
+     ]
+    },
+    {
+     "titulo": "La Virginia Company: de fundador a tesorero",
+     "cuando": "1606 – 1619",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Virginia Company fue una compañía comercial inglesa con carta real de Jacobo I de 10 de abril de 1606 para colonizar la costa este de América, llamada Virginia por Isabel I y extendida desde la actual Maine hasta las Carolinas. Sus accionistas eran londinenses y se distinguía de la Plymouth Company, autorizada al mismo tiempo. La Compañía de Londres fundó Jamestown el 14 de mayo de 1607, unas 40 millas tierra adentro, junto al río James. No encontró oro ni plata en Virginia, para decepción de sus inversores, pero estableció comercio de varios tipos y se benefició de loterías celebradas en toda Inglaterra hasta que la Corona las canceló; más tarde, las cepas de tabaco más dulce que introdujo John Rolfe desde el Caribe dieron un sólido cultivo de exportación.\n\nSandys fue uno de los fundadores de la Virginia Company of London. Antes de 1614 ya estaba vinculado a la Compañía de las Indias Orientales, en cuyos asuntos participó activamente hasta 1629. En 1619 fue nombrado tesorero de la Virginia Company, sucediendo a Thomas Smythe."
+      }
+     ]
+    },
+    {
+     "titulo": "Tierras, sirvientes y «novias del tabaco»",
+     "cuando": "1618 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sandys puso en marcha un programa para dar incentivos a inversores y colonos a emigrar. Concedió tierras de Virginia a quienes quisieran vivir allí: los «antiguos colonos» llegados antes de 1616 recibían cien acres cada uno y los que llegaran después de 1616, cincuenta. Envió varios cientos de aparceros a trabajar tierras reservadas a la compañía y urgió a producir algo más que tabaco. Para aumentar la mano de obra promovió la servidumbre por contrato de pobres ingleses; estas políticas produjeron un auge del crecimiento de Virginia, aunque la gran cantidad de mano de obra disponible y las condiciones del viaje llevaron a la explotación de sirvientes y aparceros y permitieron que los grandes propietarios explotaran también a la compañía. Sandys defendió firmemente el sistema de «headright» (derechos de cabeza), con el fin de crear una colonia permanente que ampliara el territorio inglés, aliviara la superpoblación de la nación y agrandara el mercado para los productos ingleses. Se le atribuye también el aumento de mujeres enviadas a las colonias para que los hombres se casaran con «novias del tabaco» y formaran familias.\n\nEl 18 de noviembre de 1618 los oficiales de la compañía Thomas Smythe y Edwin Sandys enviaron instrucciones al gobernador de Virginia, George Yeardley, conocidas como «La Gran Carta» aunque no las expidió Jacobo I. Daban a la colonia autogobierno, con un Consejo de Estado nombrado por el gobernador y una Asamblea General elegida (la Cámara de Burgueses), y establecían que la colonia ya no se financiaría con acciones sino con la plantación de tabaco. Sandys nunca viajó a Virginia, pero trabajó incansablemente en Inglaterra y contribuyó a que la colonia superara los desastres de sus primeros años. Prestó 300 libras sin interés a los peregrinos para establecer su colonia en Plymouth, Massachusetts.\n\nEn 1622 la Gran Masacre, perpetrada por pueblos indígenas, devastó la población inglesa y llevó a la Corona a mirar con malos ojos la colonia. El 24 de mayo de 1624 Jacobo I disolvió la compañía y convirtió Virginia en colonia real, aunque los colonos varones con propiedades conservaron cierta representación en la Cámara de Burgueses. La empresa fracasó financieramente en 1624, si bien la colonia creció y prosperó hasta independizarse a finales del siglo XVIII. Ese mismo año Sir Nathaniel Rich acusó a Sandys de simpatías republicanas y de intentar establecer una «república brownista» en Virginia; la acusación no carecía por completo de fundamento, pues el proyecto colonial tenía desde sus inicios rasgos cuasi republicanos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, como fundador de la Virginia Company, Sandys informaba a Sarpi del oro español y de la flota holandesa."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y legado",
+     "cuando": "1624 – 1629",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sandys siguió siendo una influencia dirigente en la Virginia Company hasta su disolución en 1624. Fue diputado por Kent en 1624 y por Penryn en el primer parlamento de Carlos I, en 1625, y de nuevo en 1626. Murió en octubre de 1629 y fue enterrado en la iglesia de Northbourne, en Kent, junto a su última esposa, Catherine. Dejó a la Universidad de Oxford una dotación de 1500 libras para financiar una lectura de metafísica. Se casó cuatro veces y tuvo numerosos hijos; la parroquia de Sandys, en Bermudas —la segunda colonia de la Virginia Company—, lleva su nombre."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La amistad con Sarpi y su papel en la compañía constan. En lo buscado no aparecen informes sobre oro ni flotas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Está comprobado que Sandys viajó por Europa, trató a Sarpi en Venecia, participó en la redacción del tratado y fue fundador y tesorero de la Virginia Company. En cambio, los tres artículos de Wikipedia leídos hoy no mencionan que informara a Sarpi del oro español ni de la flota holandesa; la afirmación queda como tesis sin respaldo documental en lo consultado. El artículo sobre Sarpi confirma que su red de corresponsales fue amplia, pero no cita a Sandys entre sus nombres."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -128095,7 +129903,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Henry_IV_of_France",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Enrique IV de Francia",
@@ -128105,12 +129913,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Enrique IV de Francia",
       "url": "https://es.wikipedia.org/wiki/Enrique_IV_de_Francia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): François Ravaillac",
       "url": "https://es.wikipedia.org/wiki/Fran%C3%A7ois_Ravaillac",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -128124,24 +129932,83 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Pau en diciembre de 1553, bautizado católico y educado calvinista por su madre; rey de Navarra desde 1572 y primer Borbón en el trono de Francia desde 1589. Fue asesinado en París el 14 de mayo de 1610."
+     "titulo": "Nacimiento, bautismo católico y educación calvinista",
+     "cuando": "1553 – 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enrique de Borbón nació en Pau, capital de Navarra, la noche del 12 al 13 de diciembre de 1553. Era hijo de Antonio de Borbón, duque de Vendôme, y de Juana de Albret, reina de Navarra. Le bautizaron católico en 1554, pero su madre lo educó en la fe calvinista; sus padres disputaron por su religión. A la muerte de su padre en 1562 lo sucedió como duque de Vendôme y de Borbón.\n\nParticipó en el bando hugonote en la tercera guerra de religión y asistió a las batallas de Jarnac, La Roche-l'Abeille y Moncontour; combatió por primera vez en 1570 en Arnay-le-Duc. La paz de Saint-Germain (1570) abrió un intento de reconciliación entre católicos y protestantes y en ese marco se acordó su boda con Margarita de Valois, hermana de Carlos IX, que se celebró el 18 de agosto de 1572 en París contra su voluntad. Su madre murió el 9 de junio de ese año, camino de la boda, y Enrique le sucedió en el trono de Navarra como Enrique III, con 19 años. También fue copríncipe de Andorra entre 1572 y 1610."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Escapó por poco en San Bartolomé y mandó las fuerzas protestantes. Se convirtió al catolicismo el 25 de julio de 1593, fue coronado en 1594 y dio en 1598 el Edicto de Nantes. Saneó las finanzas, impulsó la agricultura y el comercio y las primeras colonias francesas en América. Casó en 1600 con María de Médici."
+     "titulo": "San Bartolomé y la guerra de los Tres Enriques",
+     "cuando": "1572 – 1589",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una semana después de la boda, el 24 de agosto de 1572, comenzó en París la matanza de San Bartolomé: fueron asesinados miles de protestantes llegados a la ciudad para el enlace y miles más en los días siguientes. Enrique se salvó por su condición de príncipe de sangre y por prometer convertirse; permaneció unos años como rehén en la corte, donde se vinculó a Francisco de Anjou y participó en el sitio de La Rochelle (1573). En febrero de 1576 huyó, abjuró del catolicismo en Tours el 5 de febrero y volvió al bando protestante.\n\nLa muerte en 1584 de Francisco de Anjou, hermano y heredero de Enrique III, convirtió a Enrique de Navarra en heredero legítimo de Francia por la ley sálica. El 30 de abril de 1589 se reconcilió con el rey, que lo reconoció como sucesor. La Liga Católica, dirigida por el duque de Guisa y apoyada por Felipe II de España, rechazaba a un rey protestante: en la guerra de los Tres Enriques el rey dispuso asesinar a Guisa en diciembre de 1588 y él mismo fue asesinado por un monje el 2 de agosto de 1589. La corona pasó formalmente a Enrique de Navarra, pero solo lo reconocieron los hugonotes; el papa Sixto V lo excomulgó y lo declaró incapaz de heredar, y la Liga ofreció la corona al cardenal Carlos de Borbón."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Enrique de Navarra se apoyaba en Duplessis-Mornay como asesor y que este formaba parte de la red de Sarpi."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, tenía como asesor a Duplessis-Mornay, de la red de Sarpi; se convirtió en 1595 y tomó confesor jesuita, con lo que los jesuitas entraron en Francia, y a esa solución atribuye su asesinato."
+     "titulo": "Convertirse para reinar",
+     "cuando": "1589 – 1595",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enrique no pudo tomar París: la intervención española al mando de Alejandro Farnesio lo impidió en 1590, pese a sus victorias de Coutras (1587), Arques (1589) e Ivry (1590). La entrada de Felipe II en los asuntos franceses, que aspiraba a que su hija Isabel Clara Eugenia accediera al trono, dividió a la Liga y facilitó un acuerdo: Enrique abjuraría del protestantismo. Lo hizo el 25 de julio de 1593. Se le atribuye la frase «París bien vale una misa», aunque su atribución es dudosa.\n\nFue coronado el 27 de febrero de 1594 en la catedral de Chartres, no en Reims, que seguía en manos de la Liga, y entró en París el 22 de marzo. El papa Clemente VIII levantó su excomunión el 17 de septiembre de 1595. La conversión le ganó la lealtad de la mayoría de sus súbditos, pero le valió el resentimiento de los hugonotes y de su aliada Isabel I de Inglaterra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sitúa la conversión en 1595 y la coronación en 1598, fechas que no coinciden con las anteriores. Sostiene que Enrique IV, de familia protestante y casado con María de Médici, se convirtió al catolicismo en 1595 y tomó un confesor jesuita; así habrían entrado los jesuitas en Francia y sus ideas con ellos, y a esa solución atribuye el asesinato del rey."
+      }
+     ]
+    },
+    {
+     "titulo": "Paz religiosa, reconstrucción del reino y dinero",
+     "cuando": "1596 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1598 firmó con España la paz de Vervins, por la que Felipe II renunciaba a intervenir en Francia y reconocía a Enrique IV, y publicó el Edicto de Nantes, que concedía libertades religiosas y lugares de culto a los hugonotes, reconocía tres universidades protestantes y permitía sus sínodos; el catolicismo siguió siendo la religión del Estado. El edicto encontró oposición de los parlamentos: el de Ruan no lo registró hasta 1609. En 1601, por el tratado de Lyon con Saboya, obtuvo Bresa, Bugey y Gex.\n\nPara apaciguar a los jefes católicos empleó sobornos de unos 7 millones de escudos, más que los ingresos anuales del reino. Ante la crisis financiera, la Asamblea de Notables de noviembre de 1596 aprobó un nuevo impuesto sobre las mercancías que entraban en las ciudades, la pancarte. En 1597 los españoles tomaron Amiens, que Enrique recuperó ese mismo año."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Gobernó con su ministro Maximilien de Béthune, duque de Sully, con quien regularizó las finanzas del Estado, fomentó la agricultura, drenó pantanos, construyó caminos, puentes y canales y promovió la educación. No admitió primer ministro, dejó de convocar los Estados Generales, redujo la influencia de los parlamentos y controló los cargos de la Corte. Creó manufacturas reales de cristal, seda y tapices, reimplantó el tejido de la seda en Tours y Lyon, levantó el Pont Neuf y la Place Royale y financió las expediciones de Samuel de Champlain y de Pierre Dugua de Mons a Norteamérica, donde nacieron las primeras colonias francesas en Canadá. Financió a la República Neerlandesa con más de 12 millones de libras entre 1598 y 1610.\n\nSe casó en segundas nupcias con María de Médici el 17 de diciembre de 1600; su primer matrimonio con Margarita de Valois fue declarado nulo en 1599 y no había tenido hijos. Del nuevo matrimonio nacieron seis hijos y tuvo además al menos once hijos fuera del matrimonio."
+      }
+     ]
+    },
+    {
+     "titulo": "El asesinato del rey",
+     "cuando": "1609 – 1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enrique fue objeto de al menos doce intentos de asesinato, entre ellos los de Pierre Barrière en agosto de 1593 y Jean Châtel en diciembre de 1594. En 1610 se preparaba para intervenir en la crisis de sucesión de Juliers-Cléveris contra los Habsburgo católicos. El 14 de mayo salió en carro por París después de visitar a Sully, su ministro de Hacienda, que estaba enfermo; en la Rue de la Ferronnerie el tráfico lo detuvo y François Ravaillac, un católico fanático, le asestó dos puñaladas mortales.\n\nRavaillac había nacido cerca de Angulema en 1578, en un enclave católico de una comarca hugonote, y creció en el odio a los hugonotes. La guerra arruinó a su familia, aprendió a leer y escribir con sus tíos canónigos, pasó brevemente por un convento y tuvo deudas. Decía sufrir visiones en las que Dios le pedía salvar a Francia de los herejes: viajó a París para convencer al rey de que guerrease contra ellos y, al no lograr verlo, decidió matarlo. Robó un cuchillo y aguardó el paso de la carroza real."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ravaillac no intentó huir; fue detenido, interrogado y torturado durante días. Declaró siempre que actuó por su cuenta y que nadie lo había contratado, pero ni los jueces ni la opinión pública le creyeron. Fue condenado a muerte y ejecutado el 27 de mayo de 1610 en la plaza de Grève: le quemaron la mano con azufre, le vertieron plomo derretido, aceite hirviendo y resina en las heridas, lo ataron a cuatro caballos y fue descuartizado; sus restos se redujeron a cenizas.\n\nLe sucedió su hijo Luis XIII, de nueve años, bajo la regencia de María de Médici hasta 1617. En 1614 se levantó una estatua en su honor en el Pont Neuf; destruida durante la Revolución francesa, fue la primera que se reconstruyó, en 1818."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Paolo Sarpi encargó a los jesuitas el asesinato, urdido como atentado de falsa bandera para culpar a los católicos y a Felipe II."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La conversión consta en 1593, no en 1595, y el asesino fue un fanático católico. En lo buscado no aparecen el confesor jesuita ni la relación con el crimen."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas habituales sitúan la conversión de Enrique IV en 1593 y la coronación en 1594, no en 1595 y 1598. Ravaillac declaró actuar solo y fue ejecutado como fanático católico; en lo leído no aparecen el confesor jesuita ni un encargo de Sarpi que expliquen el crimen. Tampoco hay respaldo para integrar a Duplessis-Mornay en una red dirigida por Sarpi.\n\nQueda abierto si hubo un plan más amplio detrás del asesino y qué peso tuvieron en el crimen los conflictos religiosos y políticos del momento."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -129281,12 +131148,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Federico V del Palatinado",
-      "url": "https://es.wikipedia.org/wiki/Federico_V_del_Palatinado"
+      "url": "https://es.wikipedia.org/wiki/Federico_V_del_Palatinado",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Frederick V of the Palatinate",
       "url": "https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -129304,24 +131172,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Príncipe elector del Palatinado desde 1610, nacido en agosto de 1596, hijo de Federico IV y Luisa Juliana de Orange-Nassau; murió en Maguncia en 1632."
+     "titulo": "Quién fue y cómo se formó",
+     "cuando": "1596 – 1614",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Federico V de Wittelsbach-Simmern nació el 26 de agosto de 1596. La versión inglesa sitúa el nacimiento en el pabellón de caza de Deinschwang, en el Palatinado; la española dice que nació en Amberg y precisa que fue en el pabellón de caza del Alto Palatinado. Era hijo y heredero de Federico IV, elector palatino, y de Luisa Juliana de Orange-Nassau. Su padre murió el 19 de septiembre de 1610, cuando Federico tenía catorce años, y él lo sucedió como príncipe elector del Palatinado del Rin en el Sacro Imperio Romano Germánico.\n\nLa española dice que quedó bajo tutela del conde Juan II de Zweibrücken hasta 1614. La inglesa explica que su padre había designado tutor a Juan II, pariente varón, frente a Wolfgang Guillermo de Neuburgo, el pariente más cercano, que era católico; el emperador Matías intervino en 1613 y permitió a Federico iniciar su gobierno personal antes de la mayoría de edad. La disputa terminó en 1614, al cumplir los dieciocho años.\n\nSegún la versión inglesa, era intelectual, místico y calvinista, y se educó en la corte protestante de Sedán con el teólogo Daniel Tilenus, que enseñaba el deber cristiano de intervenir en defensa de los correligionarios. La española lo presenta como príncipe elector del Palatinado desde 1610 y rey de Bohemia de 1619 a 1620."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Casó en 1613 con Isabel Estuardo. Aceptó en 1619 la corona de Bohemia; sin apoyo militar de la Unión Protestante, fue derrotado en la Montaña Blanca en noviembre de 1620 y quedó como «rey de un invierno». Perdió el Palatinado, repartido entre españoles y Baviera, y vivió exiliado sobre todo en La Haya."
+     "titulo": "Matrimonio con Isabel Estuardo y corte de Heidelberg",
+     "cuando": "1613 – 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 1613 Federico se casó con Isabel Estuardo, hija del rey Jacobo I de Inglaterra. La versión inglesa fecha la boda el 14 de febrero, en la capilla real del palacio de Whitehall; la española la fecha el 13. La inglesa cuenta que el enlace fue precedido de negociaciones diplomáticas y que Francis Bacon organizó los festejos posteriores. Tuvieron trece hijos; entre ellos, Carlos I Luis, que recuperó el electorado palatino en 1648 por la Paz de Westfalia, y Sofía, declarada presunta heredera de las coronas inglesa, escocesa e irlandesa en 1701. La pareja se instaló en Heidelberg, donde Federico impulsó obras como el jardín Hortus Palatinus.\n\nLa versión inglesa añade que, tras una enfermedad que lo puso al borde de la muerte, Federico delegó gran parte del gobierno en su canciller Cristián I, príncipe de Anhalt-Bernburg. La ficha oficial registra que Frances Yates estudió la relación de su corte con el rosacrucismo; en el artículo inglés, su obra «The Rosicrucian Enlightenment» figura en la bibliografía."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la corte de Heidelberg tenía tendencias rosacruces, en las que sitúa a Zorzi y a Francis Bacon, y que Federico contaba con asesores amigos de Paolo Sarpi, como Cristián de Anhalt."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, su corte de Heidelberg tenía tendencias rosacruces y lo asesoraban amigos de Sarpi como Cristián de Anhalt."
+     "titulo": "La revuelta de Bohemia y la corona de un invierno",
+     "cuando": "1618 – 1620",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1618 la nobleza checa, en su mayoría protestante, se rebeló contra el católico Fernando II, rey de Bohemia. La versión inglesa explica que los protestantes temían por la libertad religiosa garantizada por la Carta de Majestad de Rodolfo II (1609) y se oponían a la autoridad imperial sobre ciertos bienes eclesiásticos. El 23 de mayo de 1618, después de que los Estados hubieran aceptado a Fernando como heredero en 1617, los nobles protestantes asaltaron el Castillo de Praga y arrojaron por una ventana a dos gobernadores imperiales y a su escribiente: fue la Segunda Defenestración de Praga, comienzo de la revuelta bohemia y de la guerra de los Treinta Años.\n\nMatías murió el 20 de marzo de 1619. Los Estados bohemios se negaron a reconocer a Fernando como rey, se unieron con Silesia, Lusacia y Moravia en la Confederación de Bohemia y en agosto de 1619 declararon que Fernando había perdido el trono. La española dice que los Estados protestantes ofrecieron la corona a Federico por ser miembro influyente de la Unión Protestante, alianza fundada por su padre. La inglesa precisa que fue elegido el 26 de agosto de 1619, que supo la noticia el día 29 y que Fernando II fue elegido emperador dos días después; Federico fue el único elector que votó en contra. Fue coronado como Federico I en la catedral de San Vito de Praga el 4 de noviembre de 1619; Isabel fue coronada tres días más tarde, según la española.\n\nAmbas versiones recogen el apodo de «rey de un invierno» por la brevedad de su reinado. La inglesa precisa que el mote apareció en un panfleto imperial de 1619 y que los propagandistas de Federico respondieron llamándolo «león de invierno», que también sería «león de verano».\n\nLa ficha oficial precisa que el líder bohemio, Enrique Matías de Thurn, procedía de los Della Torre, linaje distinto del de los Tasso, aunque los Thurn und Taxis se atribuyeron ese origen. Añade que Dudley Carleton era embajador inglés —en Venecia hasta 1615 y luego en La Haya—, no veneciano."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura presenta al conde de Thurn, líder de los bohemios, como miembro de la rama veneciana de los Della Torre, los Thurn und Taxis, y atribuye a Dudley Carleton haber escrito de «poner a toda la cristiandad en combustión»."
+      }
+     ]
+    },
+    {
+     "titulo": "Por qué aceptó, quién lo apoyó y la derrota de la Montaña Blanca",
+     "cuando": "1619 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión inglesa señala que los Estados eligieron a Federico porque era el principal príncipe protestante disponible y esperaban el respaldo de su suegro Jacobo I. Jacobo, sin embargo, se opuso a que su yerno quitara Bohemia a los Habsburgo. El 3 de julio de 1620 la Unión Protestante, que había pedido a Federico no intervenir, firmó el Tratado de Ulm y se retiró del conflicto; la República Holandesa envió solo una pequeña fuerza y prometió 50.000 florines mensuales. Bohemia tenía las finanzas trastocadas por años de guerra y el rey dependía de la nobleza y de las dietas para recaudar. Federico usó fondos privados, empeñó sus joyas y en mayo de 1620 trasladó dos toneladas de oro a Bohemia, lo que llevó al Palatinado a la insolvencia.\n\nFernando II se aseguró el apoyo de Maximiliano de Baviera, jefe de la Liga Católica, y de Juan Jorge de Sajonia. El 8 de noviembre de 1620 el ejército de Federico, escaso de medios, fue derrotado por Tilly en la Montaña Blanca, cerca de Praga. Federico huyó al día siguiente a Breslau con su esposa, su hijo y algunos consejeros; Maximiliano tomó Praga poco después. El 21 de enero de 1621 Fernando dictó un decreto contra Federico y su canciller por ruptura de la paz, apoyo a los rebeldes y traición, y le confiscó tierras y títulos imperiales.\n\nLas fuerzas imperiales y españolas invadieron el Palatinado. Los españoles tomaron su parte occidental para asegurar el Camino Español desde Italia a los Países Bajos; Maximiliano de Baviera tomó el Alto Palatinado y en 1623 recibió también el título electoral de Federico. Este quedó privado formalmente del Palatinado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sobre las razones para aceptar la corona, la fuente inglesa recoge una disputa historiográfica: la propaganda católica posterior, en una lectura que siguió Friedrich Schiller, lo atribuyó sobre todo al deseo de Isabel de ser reina; historiadores más recientes han concluido que pesó principalmente el deber hacia los protestantes, aunque Federico dudaba entre la obediencia al emperador y su compromiso religioso. También parecen haber contado consideraciones económicas: el Alto Palatinado era centro europeo de producción de hierro y Bohemia, de estaño y vidrio, y su canciller le dijo que la unión de ambos territorios podía ser ventajosa para el comercio."
+      }
+     ]
+    },
+    {
+     "titulo": "Exilio, intentos de recuperación y muerte",
+     "cuando": "1622 – 1632",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Federico huyó a las Provincias Unidas en 1622 y se refugió con su tío, el príncipe Mauricio de Nassau. Vivió el resto de su vida exiliado con su esposa y su familia, principalmente en La Haya, donde organizó un gobierno palatino en el exilio. Hubo intentos de reconciliación con el emperador en 1624–1625 y en 1627, pero fracasaron porque Federico quería la restitución de sus tierras y del título electoral. En 1632 buscó el apoyo de Gustavo Adolfo de Suecia; el rey sueco le dispensó honores reales, pero condicionó la restauración a que el Palatinado fuera feudo suyo y a la igualdad de derechos para los luteranos, condiciones que Federico rechazó.\n\nFederico murió en Maguncia el 29 de noviembre de 1632, a los 36 años, de una fiebre pestilente, en una ciudad ocupada por los suecos. La española precisa que la ocupación sueca había ocurrido en diciembre del año anterior. Su hijo Carlos I Luis fue restaurado en el electorado en 1648."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El papel de Anhalt consta en lo leído sobre él. Lo rosacruz solo asoma en la bibliografía, que cita «The Rosicrucian Enlightenment» de Frances Yates, no abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El papel de Cristián de Anhalt como canciller y responsable de parte del gobierno consta en la fuente inglesa. En cambio, la relación rosacruceña no queda aclarada: el artículo inglés cita la obra de Frances Yates sobre la Ilustración rosacruz solo en la bibliografía y el español no la trata; la ficha oficial afirma que Yates estudió la relación, pero los artículos leídos no detallan sus conclusiones.\n\nTampoco confirman los artículos la frase atribuida a Dudley Carleton. La ficha oficial mantiene la corrección sobre su cargo —embajador inglés, no veneciano— y sobre Thurn, procedente de los Della Torre, linaje distinto del de los Tasso, aunque los Thurn und Taxis se atribuyeran ese origen. La amistad de Anhalt con Sarpi y la supuesta tendencia rosacruceña de la corte son afirmaciones de la lectura anónima recogida, no hechos establecidos por las fuentes consultadas."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -131197,12 +133116,23 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Francis Bacon",
-      "url": "https://es.wikipedia.org/wiki/Francis_Bacon"
+      "url": "https://es.wikipedia.org/wiki/Francis_Bacon",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Francis Bacon», Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/francis-bacon/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Francis Bacon",
+      "url": "https://en.wikipedia.org/wiki/Francis_Bacon",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Fulgenzio Micanzio",
+      "url": "https://en.wikipedia.org/wiki/Fulgenzio_Micanzio",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -131222,6 +133152,93 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: infancia y formación",
+     "cuando": "1561–1583",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francis Bacon, primer barón de Verulamium y primer vizconde de Saint Albans, nació el 22 de enero de 1561 en York House, cerca de Strand (Londres), y murió el 9 de abril de 1626 en Highgate. Fue filósofo, político, abogado y escritor inglés. Era el hijo menor de sir Nicholas Bacon, guardián del Gran Sello, y de su segunda mujer, Anne Cooke; la hermana de su madre estaba casada con William Cecil, primer barón de Burghley, de modo que este era tío de Bacon. Su madre, muy instruida, lo educó en el puritanismo, aunque de adulto Bacon se adhirió a la vía media isabelina de la Iglesia de Inglaterra.\n\nDe salud frágil, se educó en casa con preceptores, entre ellos John Walsall, de inclinación puritana. El 5 de abril de 1573 ingresó en el Trinity College de Cambridge, donde estudió tres años junto a su hermano mayor Anthony, en gran parte en latín y con el currículo medieval, y conoció a la reina Isabel I. Sus estudios lo llevaron a la conclusión de que los métodos y resultados de la ciencia de su tiempo eran erróneos y le hicieron rechazar la filosofía aristotélica por estéril y discutidora. El 27 de junio de 1576 entró con su hermano en Gray's Inn y meses después marchó a Francia con el embajador Amias Paulet; durante unos tres años recorrió Blois, Poitiers, Tours, Italia y España, se instruyó en idiomas, Estado y derecho civil e hizo tareas diplomáticas. La muerte súbita de su padre en febrero de 1579 lo obligó a volver a Inglaterra con una herencia muy inferior a la prevista; con deudas, se instaló en Gray's Inn para estudiar leyes, con una renta de 46 libras que le pasaba su madre por el señorío de Marks (Essex)."
+      }
+     ]
+    },
+    {
+     "titulo": "Los años de Isabel I",
+     "cuando": "1581–1603",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comenzó su carrera parlamentaria en 1581 al ser elegido diputado por Bossiney (Cornualles) en una elección parcial; en 1584 tomó asiento por Melcombe, en 1586 por Taunton, en 1588 por Liverpool y en 1593 por Middlesex. Se dio a conocer como reformador de mente liberal, partidario de simplificar la ley; defendió la unión de Inglaterra y Escocia y se opuso a los privilegios feudales y a la persecución religiosa. Fue admitido como abogado exterior en 1582, bencher en 1586 y lector en 1587; en 1589 recibió la reversión de la secretaría del Star Chamber, cargo de 1600 libras anuales que no ocupó formalmente hasta 1608. Hacia 1583, a los veintidós años, escribió «Temporis partus masculus».\n\nHacia 1591 era consejero confidencial del conde de Essex, favorito de la reina. En 1594 el puesto de fiscal general fue para Edward Coke pese al apoyo de Essex, y en 1595 el de procurador general para Thomas Fleming. En 1597 fue el primer designado como consejero de la reina (Queen's Counsel) y publicó la primera edición de sus «Ensayos», con diez piezas; ese mismo año se le concedió una patente de precedencia en el colegio de abogados. En 1598 fue arrestado por deudas y se distanció de Essex, cuya expedición a Irlanda había fracasado. En 1601 formó parte del equipo legal que juzgó a Essex por traición y, tras su ejecución, escribió por orden de la reina el relato oficial del proceso."
+      }
+     ]
+    },
+    {
+     "titulo": "La corte de Jacobo I: de abogado a canciller",
+     "cuando": "1603–1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la llegada al trono de Jacobo I en 1603 fue armado caballero; al año siguiente publicó una apología de su actuación en el proceso de Essex. Se casó el 10 de mayo de 1606 con Alice Barnham, hija de un acaudalado concejal londinense. En 1605 publicó «El avance del saber» («The Advancement and Proficience of Learning»), en 1607 fue nombrado procurador general y en 1608 empezó a ejercer como secretario del Star Chamber. En 1609 publicó «De sapientia veterum», una interpretación de los mitos antiguos muy bien acogida, y hacia 1610 escribió «La nueva Atlántida», utopía de una sociedad fundada en la ciencia y la técnica, publicada póstumamente.\n\nEn 1613 fue nombrado fiscal general del reino. Como tal, sus celosos esfuerzos por lograr la condena por traición de Edmund Peacham, que incluyeron la tortura, suscitaron controversias constitucionales; en 1616 acusó con éxito de asesinato a Robert Carr, conde de Somerset, y a su mujer, Frances Howard. En 1614 el Parlamento del Príncipe se opuso a su escaño por Cambridge y aprobó una ley que prohibía al fiscal general sentarse en la Cámara. En 1616 fue nombrado miembro del Consejo Privado; en marzo de 1617 fue regente de Inglaterra durante un mes y en 1618 fue nombrado canciller; el 12 de julio de 1618 el rey lo creó barón de Verulam."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Bacon dirigía, junto con Robert Cecil y William Cavendish, el llamado «Venetian Party» de Londres."
+      }
+     ]
+    },
+    {
+     "titulo": "La filosofía: el Novum Organum",
+     "cuando": "1620–1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1620 publicó la «Instauratio magna», cuya pieza central es el «Novum organum» (Nuevo órgano), y en 1623 amplió en latín su tratado de 1605 como «De dignitate et augmentis scientiarum». Frente al silogismo aristotélico, que consideraba bueno solo para la disputa verbal, Bacon propuso una nueva lógica experimental: observar los casos particulares, ordenarlos en tablas —de presencia, de ausencia y de grados— y ascender gradualmente a axiomas generales para volver luego a la experiencia y dominar la naturaleza en provecho de la vida humana. Denunció cuatro clases de prejuicios o «ídolos»: los de la tribu, comunes al género humano; los de la caverna, propios de la educación y los hábitos de cada uno; los del foro, nacidos del lenguaje impreciso, y los del teatro, procedentes de falsas filosofías. Comparó al científico con la abeja, que recoge el material y lo transforma.\n\nSu empirismo hizo de él una de las figuras centrales de la revolución científica y uno de los fundadores del método experimental. En sus «Meditationes Sacrae» (1597) aparece la máxima «ipsa scientia potestas est» («la propia ciencia es poder»). Su clasificación del conocimiento en historia, poesía y filosofía, según las facultades de la memoria, la imaginación y la razón, servía también para ordenar las bibliotecas. Fue un anglicano devoto que promovió la experimentación como forma de glorificar a Dios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Mantuvo correspondencia con Fulgenzio Micanzio, secretario de Paolo Sarpi; Micanzio trabajó para que los «Ensayos» de Bacon se publicaran en italiano (1619). Los «Pensieri» de Sarpi se conservaron manuscritos y se publicaron en el siglo XX; los historiadores no establecen que Bacon los conociera."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Bacon se carteaba constantemente con Paolo Sarpi y que su método de inducción procede íntegramente de él."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años y la muerte",
+     "cuando": "1621–1626",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 27 de enero de 1621 fue elevado a vizconde de Saint Albans. Ese mismo año su carrera pública terminó en desgracia: endeudado, fue acusado por un comité parlamentario de 23 delitos de corrupción, entre ellos aceptar regalos de litigantes, práctica extendida entonces. Reconoció los hechos —«es mi acto, mi mano y mi corazón»— aunque sostuvo que los regalos no habían influido en sus sentencias. Fue condenado a una multa de 40 000 libras y al encarcelamiento en la Torre a voluntad del rey; la prisión duró pocos días y la multa le fue perdonada, pero el Parlamento lo declaró incapaz de ocupar cargos o sentarse en él y escapó por poco a la degradación de sus títulos. Se ha sugerido que sirvió de chivo expiatorio de la corrupción de otros, como el duque de Buckingham.\n\nApartado de la política, se dedicó al estudio y a escribir: en 1622 publicó una «Historia natural y experimental» y una «Historia de Enrique VII»; en 1623 la versión latina ampliada de «De dignitate et augmentis scientiarum»; en 1625 una nueva edición de los «Ensayos», con 58 piezas. Murió el 9 de abril de 1626 de neumonía en Highgate, en casa del conde de Arundel, a los sesenta y cinco años. Según el relato de John Aubrey, tomado de Thomas Hobbes, contrajo el enfriamiento al enterrar un pollo en la nieve para comprobar si el frío conservaba los alimentos; su capellán William Rawley lo describe como una fiebre con un fuerte enfriamiento. Fue enterrado en la iglesia de San Miguel de St Albans. Dejó bienes por unas 7000 libras y tierras que se vendieron por 6000, frente a deudas superiores a 23 000. Al año siguiente se publicó póstumamente «Sylva sylvarum», junto con «La nueva Atlántida»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que dejó",
+     "cuando": "1626–siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la Restauración, Bacon fue invocado como espíritu guía de la Royal Society, fundada en 1660 bajo Carlos II; Robert Hooke y Thomas Browne se inspiraron en él. En 1733 Voltaire lo presentó en Francia como «padre» del método científico, y en el siglo XIX William Whewell desarrolló su énfasis en la inducción. Se le llama también padre del empirismo. Su influencia tocó la colonización de Norteamérica —redactó un informe sobre la colonia de Virginia (1609) y participó en la compañía que fundó Terranova en 1610—, el derecho y la ordenación del saber.\n\nLa teoría baconiana sobre la autoría de las obras de Shakespeare, surgida a mediados del siglo XIX, atribuye a Bacon al menos parte de las obras, pero la mayoría de los especialistas la rechaza. También se ha discutido mucho su supuesta relación con los rosacruces y los francmasones: no hay pruebas sustanciales de que fuera rosacruz, aunque algunos autores, como Frances Yates, ven afinidades entre su proyecto de renovación del saber y el movimiento rosacruz alemán, y recuerdan que «La nueva Atlántida» describe una tierra gobernada por rosacruces."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria afirma que la Royal Society se basó en un rosacrucismo «adulterado» que habría llevado a Inglaterra el agente veneciano Francesco Giorgi (Zorzi)."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La correspondencia de Bacon con Micanzio consta; en cambio, en lo leído no aparece que Bacon se cartease constantemente con Sarpi ni que su método de inducción proceda de él. Tampoco aparece el «Venetian Party» de Londres ni que Bacon lo dirigiera con Cecil y Cavendish, ni Francesco Giorgi (Zorzi) como introductor en Inglaterra de un rosacrucismo que sirviera de base a la Royal Society. Sobre su relación con el ocultismo, las fuentes consultadas recogen debates y afinidades, no una pertenencia probada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -134453,7 +136470,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Giordano Bruno",
       "url": "https://es.wikipedia.org/wiki/Giordano_Bruno",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Giordano Bruno",
+      "url": "https://en.wikipedia.org/wiki/Giordano_Bruno",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -134465,6 +136487,93 @@ window.CRONO = {
    ],
    "citas": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Nola, la orden dominica y la huida",
+     "cuando": "1548 – 1576",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Filippo Bruno nació en Nola, a unos veinte kilómetros de Nápoles, entonces bajo dominio español, en 1548. La versión española dice que nació a comienzos de enero y la inglesa, en febrero. Sus padres fueron Giovanni Bruno, hombre de armas del ejército español, y Fraulissa Savolino. Estudió primero en Nola y en 1562 pasó a Nápoles, donde recibió lecciones de Giovanni Vincenzo de Colle en el Studium Generale y de Teófilo da Vairano en el monasterio agustino. En junio de 1565 ingresó en la Orden de los Dominicos, en el monasterio de Santo Domingo Mayor de Nápoles, y tomó el nombre de Giordano. La versión inglesa añade que lo eligió por su profesor de metafísica, Giordano Crispo. Allí estudió filosofía aristotélica y teología tomista.\n\nEn 1571 compareció ante el papa Pío V para exponer su sistema nemotécnico y le dedicó su obra «Sobre el Arca de Noé». En 1572 fue ordenado sacerdote; la española añade que recibió el título de doctor en Teología en 1575. Sus problemas con la orden empezaron pronto. Fue procesado por rechazar las imágenes de los santos en su celda y aceptar solo el crucifijo, y por recomendar a otro novicio que dejara un libro sobre la vida de la Virgen y leyera otras obras. Se le acusó también de defender la herejía arriana; la inglesa añade que apareció escondido en la letrina un ejemplar prohibido de Erasmo anotado por él. En marzo de 1576 huyó del convento sin esperar a que terminara la causa. Pasó por Roma, donde sus opiniones causaron escándalo y, según la versión española, se formularon 130 artículos de acusación contra él; a los veintiocho años huyó también de Roma."
+      }
+     ]
+    },
+    {
+     "titulo": "Vida errante, memoria y la ruptura cosmológica",
+     "cuando": "1576 – 1585",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bruno recorrió el norte de Italia, entre otras ciudades Génova, Savona, Turín, Venecia y Padua, y se ganó la vida enseñando gramática y cosmogonía a niños. Estudió a Nicolás de Cusa y a Bernardino Telesio y adoptó el sistema de Copérnico. En 1579 llegó a Ginebra, donde lo acogió el marqués de Vico; abandonó los hábitos y se inscribió en la Universidad. Publicó un ataque contra el profesor calvinista Antoine de La Faye en el que señalaba veinte errores de una de sus lecciones; él y el impresor Jean Bergeon fueron detenidos y Bruno abandonó la ciudad poco después. En Francia se doctoró en teología en Toulouse y enseñó allí de 1580 a 1581. En París, Enrique III, impresionado por su memoria prodigiosa, lo acogió y le dio un cargo de lector extraordinario; publicó entonces obras sobre el arte de la memoria, como «Las sombras de las ideas», «El arte de la memoria» y «El canto de Circe», y la comedia «Candelaio».\n\nEn 1583 marchó a Inglaterra con recomendación de Enrique III como secretario del embajador francés Michel de Castelnau. Frecuentó al poeta Philip Sidney y enseñó en Oxford la nueva cosmología copernicana, atacando las ideas tradicionales; tras varias discusiones y sin conseguir un puesto de profesor, abandonó Oxford. En 1584 completó y publicó los diálogos italianos que contienen lo más conocido de su pensamiento: «La cena de las cenizas», «Del universo infinito y los mundos» y «Sobre la causa, el principio y el uno». En 1585 escribió «Los furores heroicos», donde describe en diálogo platónico el camino hacia Dios por la sabiduría.\n\nSu cosmología afirmaba que la Tierra gira sobre su eje y alrededor del Sol, y que la rotación diurna aparente de los cielos es una ilusión. Sostenía que las estrellas son otros soles con planetas a su alrededor y que cabe que alberguen animales y habitantes; que el universo es infinito y sin centro, y que Dios, infinito, se refleja en esa infinitud. La versión española añade que concibió un universo homogéneo, con las mismas leyes físicas en todas partes, espacio y tiempo infinitos, y sin lugar para la creación cristiana ni el juicio final. El artículo inglés precisa que no fue el primero en proponer un universo infinito: Thomas Digges lo había publicado en 1576, ocho años antes, y Nicolás de Cusa había sugerido ya en 1440 un universo infinito y la posibilidad de otros mundos. Sí se le atribuye haber comprendido que las estrellas son otros soles con sus propios planetas. La española lo presenta como antiaristotélico, gran representante de la tradición hermética y cultivador de la magia y del arte de la memoria."
+      }
+     ]
+    },
+    {
+     "titulo": "Alemania, Praga y el regreso a Italia",
+     "cuando": "1585 – 1592",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1585 regresó a París con el embajador y al año siguiente expuso sus ideas en la Sorbona y en el Colegio de Cambrai. La versión española cuenta que un debate público en ese colegio contra los aristotélicos terminó con ridiculizaciones, un ataque físico y su expulsión; la inglesa dice que no obtuvo un puesto en Marburgo, pero sí permiso para enseñar en Wittenberg, donde explicó a Aristóteles durante dos años. En 1588 viajó a Praga, donde obtuvo 300 talers de Rodolfo II, pero no un puesto docente, y escribió escritos dedicados al embajador español Guillem de Santcliment y al emperador. Sirvió brevemente como profesor en Helmstedt, hasta que fue excomulgado por los luteranos y tuvo que huir en 1590. En Alemania dictó a su secretario Girolamo Besler obras latinas sobre magia y arte de la memoria y compuso los poemas «De triplici minimo et mensura», «De monade numero et figura» y «De innumerabilibus, immenso et infigurabili». La española lo sitúa también en Fráncfort, donde ganó fama de «hombre universal», y en Zúrich.\n\nEn 1591 estaba en Fráncfort cuando recibió la invitación del patricio veneciano Giovanni Mocenigo para instruirle en el arte de la memoria; también supo de una cátedra vacante de matemáticas en Padua. Regresó a Italia, enseñó brevemente en Padua y solicitó la cátedra, que no obtuvo y que un año después fue para Galileo Galilei. En marzo de 1592 se trasladó a Venecia y aceptó la invitación de Mocenigo. Durante unos dos meses fue su tutor doméstico y dejó escapar algunas ideas heterodoxas. La fuente inglesa sostiene que la aparente menor rigidez inquisitorial y la relativa libertad de Venecia lo llevaron a confiarse y a cometer el error de volver."
+      }
+     ]
+    },
+    {
+     "titulo": "La denuncia de Mocenigo y la Inquisición veneciana",
+     "cuando": "1592 – 1593",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 21 de mayo de 1592 Giovanni Mocenigo, descontento con la enseñanza y molestado por los discursos heréticos de su huésped, lo denunció a la Inquisición. La versión inglesa fecha la detención por la Inquisición veneciana el 22 de mayo; la española, el 23. Entre los numerosos cargos venecianos de blasfemia y herejía figuraba su creencia en la pluralidad de mundos, junto con acusaciones de mala conducta personal. Bruno se defendió con habilidad, subrayó el carácter filosófico de algunas de sus posiciones, negó otras y admitió haber tenido dudas sobre algunos dogmas.\n\nLa Inquisición romana pidió su traslado. Tras varios meses de discusión, las autoridades venecianas cedieron a regañadientes y lo enviaron a Roma en enero de 1593. La española precisa que Roma lo reclamó el 12 de septiembre de 1592 y que el 27 de enero de 1593 se ordenó su encierro en el Palacio del Santo Oficio."
+      }
+     ]
+    },
+    {
+     "titulo": "El proceso romano, la condena y la hoguera",
+     "cuando": "1593 – 1600",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bruno permaneció siete años confinado durante su proceso en Roma, al final en la Torre de Nona. Se perdieron documentos importantes, pero se conservaron otros, entre ellos un resumen de las actuaciones redescubierto en 1940. Los numerosos cargos, basados en libros suyos y en testimonios, incluían blasfemia, conducta inmoral y herejía en materia de teología dogmática, y tocaban doctrinas básicas de su filosofía y su cosmología. La reconstrucción de Luigi Firpo recoge, entre otros, los de sostener opiniones contrarias a la fe sobre la Trinidad, la divinidad de Cristo, la encarnación, la virginidad de María y la transustanciación y la misa; afirmar la pluralidad y eternidad de los mundos; defender la metempsicosis y ocuparse de magia y adivinación. La versión española menciona además el alma del mundo, la materia original eterna, el movimiento de la Tierra y la oposición a la doctrina tomista del alma.\n\nBruno se defendió como en Venecia: insistía en que aceptaba las enseñanzas dogmáticas de la Iglesia, pero intentaba salvar la base de sus opiniones cosmológicas. En particular se mantuvo firme en la pluralidad de los mundos, aunque le advirtieron de que la abandonara. El proceso estuvo supervisado por el cardenal Roberto Belarmino, que exigió una retractación completa; Bruno vaciló repetidamente, según la versión española, y acabó negándose. El 20 de enero de 1600 el papa Clemente VIII lo declaró hereje y la Inquisición dictó la sentencia de muerte. Fue entregado a las autoridades seculares y el 17 de febrero de 1600, desnudo y con la lengua sujeta, murió quemado vivo en la plaza romana del Campo de' Fiori; sus cenizas se arrojaron al Tíber."
+      }
+     ]
+    },
+    {
+     "titulo": "Herencias y disputas sobre su pensamiento",
+     "cuando": "1600 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1603 todas sus obras fueron incluidas en el Índice de Libros Prohibidos. En 1889, casi tres siglos después de su muerte, se erigió por suscripción internacional una estatua en el lugar de la ejecución, que lo exaltaba como mártir de la libertad de pensamiento y de los nuevos ideales. La versión inglesa subraya que su fama póstuma creció sobre todo entre comentaristas del siglo XIX y principios del XX, que lo celebraron como mártir de la ciencia, y que su contribución a la ciencia moderna sigue siendo discutida.\n\nEn la historiografía recogida por el artículo inglés hay pareceres muy distintos. Algunos estudiosos, como Frances Yates, destacan que su universo infinito y sin centro geocéntrico fue un cruce importante entre la imagen antigua y la nueva, aunque la propia Yates lo sitúa dentro del hermetismo y dice que devolvía la obra de Copérnico a una etapa precientífica. Otros ven en su pluralidad de mundos una anticipación de interpretaciones modernas. El artículo español recoge la valoración de Alexandre Koyré, para quien la audacia de Bruno produjo una verdadera revolución en la imagen del mundo, y la de Isaac Asimov, que atribuye a su muerte un efecto disuasorio sobre el avance científico."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha afirma que Bruno defendió que el Sol es una estrella más y que hay un número infinito de mundos, y que sus afirmaciones teológicas estuvieron también entre las causas de su condena."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos leídos no emplean la fórmula de una antigua teología común a todas las religiones. Registran su hermetismo, su panteísmo y sus críticas a dogmas cristianos, junto con un conjunto variado de cargos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Bruno defendió una antigua teología común a todas las religiones y que fue ejecutado por eso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sobre el motivo de la condena, la fuente inglesa recoge posiciones encontradas: algunos historiadores creen que el proceso respondió a sus ideas sobre religión y ultratumba más que a su cosmología, mientras otros rechazan esa separación. La Enciclopedia de Filosofía de Stanford, citada allí, afirma que en 1600 no había postura oficial de la Iglesia sobre el sistema copernicano, que ciertamente no era herejía y que la quema de Bruno no tuvo que ver con sus escritos en apoyo de esa cosmología."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los documentos del proceso no se conservan completos: la versión española dice que la mayoría de los folios se perdieron durante la ocupación napoleónica y la inglesa que faltan papeles importantes, aunque se halló un resumen en 1940. La lista exacta de cargos y el peso de cada uno dependen de reconstrucciones; la atribución de la lista a Luigi Firpo es una conjetura del propio estudioso. No se ha comprobado que Bruno sostuviera una antigua teología común a todas las religiones como causa única de su muerte ni que fuera ante todo un mártir de la ciencia: ambas lecturas siguen discutidas.\n\nLas fechas de su nacimiento y de su detención veneciana varían entre las dos versiones leídas —enero o febrero de 1548; 22 o 23 de mayo de 1592—. Tampoco coinciden todos los relatos sobre sus vacilaciones ante la retractación ni sobre el alcance científico de su cosmología."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -134584,12 +136693,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Giovanni Diodati",
       "url": "https://en.wikipedia.org/wiki/Giovanni_Diodati",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Giovanni Diodati",
       "url": "https://es.wikipedia.org/wiki/Giovanni_Diodati",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Fulgenzio Micanzio",
+      "url": "https://en.wikipedia.org/wiki/Fulgenzio_Micanzio",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -134607,29 +136721,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Ginebra en 1576, de familia noble de Lucca que se hizo protestante; los negocios del padre la llevaron a Lyon y la persecución a Ginebra. Estudió teología con Beza y hebreo en Herborn y fue profesor muy joven."
+     "titulo": "Quién fue: de Lucca a Ginebra",
+     "cuando": "1576 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giovanni Diodati o Deodati nació en Ginebra el 3 de junio de 1576 —la Wikipedia española trae el 6 de junio—, hijo de Carlo Diodati. Era de una familia noble originaria de Lucca, exiliada a causa de su protestantismo, y él mismo se consideraba italiano «de nación luquesa». Los Diodati formaban parte de un grupo de unas sesenta familias nobles luquesas emigradas a Ginebra, a veces llamado la «camarilla italiana». Entre 1594 y 1597 el futuro burgomaestre de Ámsterdam Jacob Dircksz de Graeff vivió tres años en casa de los Diodati.\n\nSe matriculó en la Academia de Ginebra en 1596. A los veintiún años fue nombrado profesor de hebreo en Ginebra a propuesta de Teodoro de Beza. En 1606 pasó a ser profesor de teología, en 1608 pastor o ministro de parroquia en Ginebra y al año siguiente sucedió a Beza como profesor de teología.\n\nLa Wikipedia española añade que la familia se convirtió al protestantismo durante la estancia de Pietro Martire Vermigli en Lucca, que por los negocios comerciales del padre pasó a Lyon, donde entró en contacto con los hugonotes, y que la persecución la llevó a Ginebra en 1567. Según esa misma fuente, Diodati estudió teología con Beza y más tarde hebreo y arameo en la academia alemana de Herborn, se doctoró en teología a los diecinueve años y fue profesor de hebreo con veintiún años."
+      }
+     ]
     },
     {
-     "titulo": "Obra",
-     "nivel": "hecho",
-     "texto": "Tradujo al italiano la Biblia desde las lenguas originales (1607), referencia de los protestantes italianos, y al francés la historia del concilio de Sarpi; participó mucho en el Sínodo de Dort (1618-1619)."
+     "titulo": "La Biblia italiana, obra de referencia de los protestantes italianos",
+     "cuando": "1607 – 1643",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Diodati tradujo la Biblia al italiano a partir de fuentes hebreas, griegas, latinas y siríacas, y su versión se convirtió en la de referencia para los protestantes italianos. La Wikipedia española dice que fue el primero en traducirla al italiano desde las fuentes originales hebrea y griega antigua, que publicó la primera edición en 1607 con notas sencillas y que en 1641 la reeditó revisada y con más notas; según ella, es la traducción que hasta hoy usan la mayoría de los protestantes italianos.\n\nTambién revisó la versión francesa de la Biblia de Pierre Robert Olivétan y publicó sus correcciones en 1643. La ficha oficial añade que tradujo al francés la Historia del Concilio de Trento de Paolo Sarpi y que trabajó con él."
+      }
+     ]
     },
     {
-     "titulo": "Venecia",
-     "nivel": "hecho",
-     "texto": "Estuvo en Italia cerca de Sarpi con intención misionera; el intento de introducir la Reforma en la República no prosperó."
+     "titulo": "Italia y Venecia: el intento de reforma junto a Sarpi",
+     "cuando": "1607 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Diodati visitó Italia y allí conoció a Paolo Sarpi, a quien intentó atraer sin éxito a un movimiento de reforma. La versión oficial de la ficha coincide: estuvo en Italia cerca de Sarpi con intención misionera y el intento de introducir la Reforma en la República de Venecia no prosperó.\n\nLa Wikipedia inglesa, en el artículo sobre Fulgenzio Micanzio, cuenta que el embajador inglés Henry Wotton, aconsejado por Sarpi y por Micanzio, había invitado a Diodati a Venecia en 1607. En 1609 unas cartas de Diodati a un destinatario francés, censuradas en parte, llegaron a las autoridades venecianas por medio del embajador de Francia, que presentó a Micanzio como un caballo de Troya del protestantismo en Venecia; a Micanzio se le prohibió entonces predicar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa a Diodati, ligado a Mauricio de Nassau, dentro de la red calvinista de Sarpi."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo integra, ligado a Mauricio de Nassau, en la red calvinista de Sarpi."
+     "titulo": "El Sínodo de Dort y los últimos años",
+     "cuando": "1614 – 1649",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como predicador Diodati era elocuente, y en 1614 fue enviado en misión a Francia. En 1618 y 1619 asistió al Sínodo de Dort, donde intervino de forma destacada: fue uno de los seis teólogos nombrados para redactar los Cánones de Dort y se mostró de acuerdo con la condena de los arminianos. La Wikipedia española lo describe como un calvinista sólido, entregado a condenar el arminianismo.\n\nEn 1645 renunció a su cátedra y murió en Ginebra el 3 de octubre de 1649."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El contacto con Sarpi consta; el vínculo con Nassau no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El contacto de Diodati con Sarpi y su intento de atraerlo a la Reforma constan en los artículos leídos y en la ficha, igual que su traducción italiana de la Biblia y su participación en el Sínodo de Dort. En cambio, en lo leído no aparece que Diodati estuviera ligado a Mauricio de Nassau ni que perteneciera a una red calvinista organizada en torno a Sarpi: son afirmaciones que la ficha recoge como tesis. Las fuentes leídas tampoco detallan el papel exacto de Diodati en la traducción francesa de la Historia del Concilio de Trento que la ficha le atribuye."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -134670,6 +136812,11 @@ window.CRONO = {
       "titulo": "«Sagredo, Giovan Francesco», Dizionario Biografico degli Italiani (Treccani)",
       "url": "https://www.treccani.it/enciclopedia/giovan-francesco-sagredo_%28Dizionario-Biografico%29/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Giovanni Francesco Sagredo",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Francesco_Sagredo",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -134685,6 +136832,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Familia patricia, riqueza y entrada en el gobierno veneciano",
+     "cuando": "1571 – 1596",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giovanni Francesco Sagredo nació en Venecia el 19 de junio de 1571. Fue el cuarto de los seis hijos de Nicolò Sagredo, de la rama S. Sofia de la familia, y de Cecilia, hija de Paolo Tiepolo. Los Sagredo hacían remontar sus orígenes al siglo V. Su abuelo Bernardo fue procurador de San Marcos. Su padre, que murió en 1615, había sido administrador de Palmanova en 1600, de Chipre en 1605, procurador de San Marcos en 1611 y reformador de la Universidad de Padua en 1613.\n\nLa familia vivía sobre todo en el Palazzo Sagredo, cerca del arsenal veneciano y de su iglesia de San Francesco della Vigna, pero poseía además extensas tierras en el continente, un palacio en Marocco y bosques de hayas con minas de hierro cerca de Cadore. El hijo mayor, Bernardo, estaba destinado a dirigir las ambiciones políticas de la casa, pero murió en 1603 a los 37 años. El segundo, Paolo, desapareció en 1611; del tercero, Stefano, quedan rastros escasos. El menor, Zaccaria, hizo carrera política y su hijo Nicolò llegó a ser dux. Giovanni Francesco no se casó ni tuvo hijos y entró en el Gran Consejo de Venecia en 1596, a los 25 años."
+      }
+     ]
+    },
+    {
+     "titulo": "Discípulo de Galileo, astrónomo y estudioso del magnetismo",
+     "cuando": "1592 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Casi todo lo que se sabe de Sagredo procede de unas cien cartas suyas a Galileo Galilei que se conservan; las respuestas de Galileo se perdieron. En la década de 1590 estudió en privado con Galileo, que había llegado a la Universidad de Padua en 1592. En 1599 se disculpó ante él por no haberle conseguido un aumento de sueldo en la universidad, aunque había usado sus influyentes relaciones familiares para defender su caso. En 1602 Galileo le hizo un horóscopo en el que lo describía como amable, alegre, benéfico, pacífico, sociable, amante del placer, amante de Dios e impaciente con las molestias.\n\nSagredo compartió con Galileo y con Paolo Sarpi el interés por la astronomía y el magnetismo. Hacia 1600 su nombre era conocido por Tycho Brahe, que en una carta a Gian Vincenzo Pinelli lo consideraba buen contacto para los dos ejemplares de unos mapas estelares que había ofrecido al dux y al Senado. Otra carta, dirigida a William Gilbert, lo llamaba «gran hombre magnético». Se esperaba que el estudio del trabajo de Gilbert permitiera trazar la declinación magnética del planeta y resolver el cálculo de la longitud. Galileo ideó un instrumento para medir la inclinación magnética, que Sagredo llevó consigo en su posterior viaje a Siria.\n\nLa aportación de Sagredo al magnetismo no fue solo teórica: dirigió las minas familiares cerca de Borca di Cadore, de donde se extraía mineral de hierro magnético. Galileo aprendió a armar aquellos imanes y el más potente, conocido como Rodomonte, se ofreció a la venta a Fernando I de Médici, gran duque de Toscana, y al emperador Rodolfo II."
+      }
+     ]
+    },
+    {
+     "titulo": "La querella con los jesuitas: tesorero y embaucador",
+     "cuando": "1606 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1606 la escalada de disputas entre Venecia y el Vaticano llevó al papa Pablo V a decretar el entredicho contra la República, y al dux Leonardo Donato a expulsar a los jesuitas. En agosto de 1606 Sagredo fue nombrado tesorero de la fortaleza de Palmanova. El entredicho se revocó en abril de 1607; Sagredo regresó a Venecia en mayo y en noviembre fue designado cónsul en Siria.\n\nEntre marzo y julio de 1608 se dedicó a una trampa para avergonzar a los jesuitas. Su primer objetivo fue el erudito jesuita Antonio Possevino, rector del colegio de Ferrara, que había publicado con seudónimo panfletos contra Venecia. Sagredo escribió al rector sin saber que Possevino ya había sido sustituido por Antonio Barisone. Fingiéndose una viuda adinerada, Cecilia Contarini, le pidió consejo sobre cómo burlar las leyes venecianas que le impedían dejar un gran legado a los jesuitas. En julio llegó una carta que daba a Barisone los 5.000 ducados de la supuesta difunta si presentaba un documento formal que confirmara que su alma había sido recibida en el cielo. Sagredo desveló entonces el engaño e hizo circular ampliamente la correspondencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Alepo, la red científica y el consulado de Persia",
+     "cuando": "1608 – 1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pese a su intensa hostilidad hacia los jesuitas, Sagredo usó su nueva base en Alepo para intentar organizar una empresa científica de largo alcance: escribió a las misiones jesuitas de Asia, les envió un dispositivo magnético a cada una y les pidió observaciones de la declinación magnética. Hizo sus propias mediciones en Siria y las remitió a Galileo. Algunas misiones respondieron al principio con interés, pero nunca le enviaron observaciones. Su actitud de fondo no había cambiado: en una carta a Sarpi del 30 de abril de 1609 decía que el mundo caía poco a poco en manos de los jesuitas, sobre todo en la India oriental y Japón.\n\nA sus funciones consulares y científicas unía las de espía. Además de cónsul veneciano, fue nombrado cónsul de Persia por el sah Abás. En ese cargo recibió al comerciante armenio Xwāje Ṣafar, que viajaba a Venecia por cuenta del sah con correspondencia de los carmelitas de Isfahán. Los papeles incluían información militar sensible que el virrey de la India enviaba a Felipe III de España y detalles de las negociaciones entre Abás y Felipe para un tratado antitomano que afectaría al acceso veneciano a la seda persa. Sagredo copió esos documentos, por lo que recibió una reprimenda del Consejo de los Diez y probablemente se aceleró el final de su carrera diplomática.\n\nRegresó a Venecia por Marsella, Génova y Milán. En 1611 el sah Abás lo nombró procurador general de Persia ante la República de Venecia, y en 1613 empezó un servicio de dos años como uno de los Cinque Savi alla Mercanzia, la Junta de Comercio veneciana."
+      }
+     ]
+    },
+    {
+     "titulo": "Correspondencia, termómetros y memoria en la obra de Galileo",
+     "cuando": "1612 – 1638",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Sagredo volvió a Venecia, Galileo se había trasladado a Florencia y ya no volverían a verse; su relación fue desde entonces enteramente epistolar. Entre 1612 y 1620 trataron astronomía, óptica y fabricación de lentes, termoscopia, cartografía, husos horarios, teoría de las mareas, hidrostática y magnetismo, pero también perros, pintura, literatura, vino y mujeres. Sagredo añadió una escala al termoscopio de Galileo para permitir la medición cuantitativa de la temperatura y fabricó termómetros portátiles más cómodos. También habló con Galileo de la posibilidad de un telescopio que usara un espejo, es decir, un telescopio reflector.\n\nEn junio de 1619 intercambiaron retratos. El de Sagredo lo pintó Leandro Bassano: lo representa con su comisión del dux delante, sobre una alfombra que era regalo de Abás I a cambio de la oferta de instrumentos científicos. El retrato está hoy en el Museo Ashmolean y colgaba de las habitaciones de Galileo cuando escribió el «Diálogo sobre los dos máximos sistemas del mundo» (1632) y las «Dos nuevas ciencias» (1638). En esas obras Galileo inmortalizó a su amigo: Sagredo es uno de los personajes del «Diálogo», ambientado en un palacio de los Sagredo aunque en realidad él había dejado el palacio familiar en 1611. Entre 1615 y 1618 vivió en el Palazzo Donà de S. Stin y entre 1618 y 1620 en Ca' Foscari. Se han identificado otros dos retratos suyos, uno en el Museo Regional de Zhytomyr, en Ucrania, y otro en una colección privada.\n\nSagredo murió el 5 de marzo de 1620 y lo confesó por última vez Sarpi. Fue enterrado junto a su padre en la cripta familiar de San Francesco della Vigna. Sus bienes pasaron a su hermano Zaccaria, que se deshizo de todos los instrumentos científicos; su colección de cartas no se ha encontrado. Las cartas de Sagredo a Gilbert ardieron en el gran incendio de Londres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el termómetro que se atribuye a Galileo era en realidad de Sagredo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído atribuye a Sagredo haber añadido una escala al termoscopio de Galileo para medir cuantitativamente la temperatura y haber fabricado termómetros portátiles más cómodos, pero no afirma que el termómetro que se atribuye a Galileo fuera obra suya. La atribución del termómetro a Sagredo queda como tesis sin confirmar en esa fuente.\n\nGran parte de lo que se sabe de su vida científica depende de sus cartas a Galileo, pues se perdieron las respuestas de este, su colección epistolar no se ha encontrado y las cartas a Gilbert ardieron en el gran incendio de Londres. Su hermano Zaccaria se deshizo de todos sus instrumentos científicos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -136909,7 +139121,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Jindřich Matyáš Thurn",
       "url": "https://en.wikipedia.org/wiki/Jind%C5%99ich_Maty%C3%A1%C5%A1_Thurn",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (de): Heinrich Matthias von Thurn",
+      "url": "https://de.wikipedia.org/wiki/Heinrich_Matthias_von_Thurn",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Thurn und Taxis family",
+      "url": "https://en.wikipedia.org/wiki/Thurn_und_Taxis_family",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -136927,24 +139149,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Noble nacido en Innsbruck el 24 de febrero de 1567 y muerto en enero de 1640, de la familia Thurn-Valsassina, que en italiano se llamaba della Torre."
+     "titulo": "Nacimiento, familia y primeros servicios",
+     "cuando": "1567 – 1604",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jindřich Matyáš Thurn-Valsassina nació el 24 de febrero de 1567. La versión inglesa lo hace nacer en Innsbruck y añade que la familia se trasladó a Moravia en 1574; la alemana lo hace nacer en el castillo de Lipnitz (Bohemia). Su padre fue Franz Napus von Thurn und Valsassina (František Thurn), conde de Linz (1508–1586), consejero del archiduque Fernando II de Austria; su madre, Barbora von Schlick (1547–1581), hija del conde Hieronymus Schlick. Ambos eran protestantes. Tras la muerte del padre, lo educó su tío católico Johann Ambross, aunque conservó la fe protestante. Fue el menor de catorce hijos.\n\nLos Thurn-Valsassina eran una familia que en italiano se llamaba della Torre o della Torre di Valsassina. La versión alemana dice que sus antepasados procedían de una rama alemana del linaje patricio italiano de los Torriani (Della Torre)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Joven conde, sirvió en la embajada imperial de los Habsburgo y en 1585–1586 formó parte de la embajada al sultán otomano Murad III en Constantinopla; viajó además por Siria, Egipto y Jerusalén. En 1591 se casó con Magdalena von Gall, hija de Bernhard von Gall; al año siguiente nació su único hijo, Franz Eberhard (Bernard), que moriría en 1628. Por matrimonio y herencias reunió bienes considerables en Austria, Gorizia y la Krajina croata. Desde 1592 sirvió en el ejército imperial contra los otomanos en Hungría y llegó a coronel y consejero de guerra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Thurn, el líder bohemio, pertenecía a la rama veneciana de los Della Torre, a la que asocia con la casa Thurn und Taxis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La casa Thurn und Taxis es una familia noble alemana originaria de Lombardía, cuyo nombre italiano es della Torre e Tasso y que hizo fortuna con el correo; sus antepasados lombardos, los Tasso de Bérgamo, están documentados hacia 1200. En 1624, al ser elevada a condes, la rama de Bruselas encargó genealogistas que «aclararan» su origen: estos afirmaron, sin prueba documental, que descendían de la noble familia italiana Della Torre o Torriani, que había gobernado Milán y Lombardía hasta 1311. El nombre Thurn, germanización de Torre, se antepuso a Taxis y se adoptó formalmente en 1650. Las biografías leídas de Thurn-Valsassina no mencionan Venecia, y el artículo de la casa Thurn und Taxis no menciona a Thurn-Valsassina."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue uno de los jefes de la revuelta protestante de Bohemia contra Fernando II, participó en los hechos que llevaron a la Guerra de los Treinta Años y luego sirvió a Suecia como militar y diplomático; vivió en la Estonia sueca. Escribió una justificación de la defenestración de 1618 como defensa de su fe."
+     "titulo": "Ascenso en Bohemia y la defensa de la libertad religiosa",
+     "cuando": "1605 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1605 compró el señorío de Veliš, al nordeste de Bohemia, cerca de Jičín, con lo que entró en el estamento de los nobles bohemios; en 1606 heredó de la familia de su primera esposa, muerta en 1600, el castillo de Loosdorf en la Baja Austria. No dominaba el checo, pero lo unía a los bohemios la fe protestante. En 1609 figuró entre los jefes de los estamentos evangélicos que obligaron al emperador Rodolfo II a firmar la Carta de Majestad, que garantizaba amplia libertad religiosa a los protestantes. En 1611 dirigió el ejército de los estamentos contra las tropas de Passau y el rey Matías II le nombró burgrave de Karlstein por sus servicios. Acumuló los títulos de conde de Thurn, barón de Valsassina y de la Santa Cruz, señor de Loosdorf, Veliš, Godingen y Winterz y burgrave de Karlstein.\n\nEn 1617, el archiduque Fernando de Estiria, católico convencido, fue propuesto como sucesor de los Habsburgo al anciano emperador Matías, sin hijos, y como candidato al trono de Bohemia. Los nobles bohemios le exigieron respetar su libertad religiosa, recogida en la Carta de Majestad de Rodolfo II; Thurn fue uno de los firmantes de la respuesta crítica a Fernando. Votó contra la elección de Fernando como rey de Bohemia. Este le retiró el burgraviato de Karlstein y se lo dio a Jaroslav Bořita de Martinice; Thurn fue nombrado juez de la corte, con menos rentas y prestigio que el cargo anterior."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, era de la rama veneciana Della Torre (Thurn und Taxis)."
+     "titulo": "La defenestración de Praga",
+     "cuando": "23 de mayo de 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una mezcla de agravio personal por la pérdida del burgraviato y de preocupación por la causa protestante lo llevó a arriesgarse a la revuelta abierta contra Fernando. El 23 de mayo de 1618 encabezó, entre los nobles que incitaron a la multitud, el asalto a la cancillería bohemia situada en el Castillo de Praga: dos consejeros reales, Jaroslav Bořita de Martinice y Vilém Slavata de Chlum, y su escribano Philip Fabricius fueron arrojados por la ventana. La rebelión protestante bohemia comenzó ese día. Thurn fue elegido después uno de los treinta defensores de la fe protestante y el directorio de la Confederación bohemia lo nombró jefe militar del ejército de los estamentos. También figuró entre los redactores de la apología con que los estamentos bohemios justificaron su conducta. La versión alemana presenta la defenestración como desencadenante de la Guerra de los Treinta Años."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra, la derrota y el exilio",
+     "cuando": "1619 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con el ejército de los estamentos avanzó el 5 de junio y el 26 de octubre de 1619 hasta las puertas de Viena, sin éxito militar por falta de artillería de asedio y de soldados. Participó en la deposición de Fernando como rey de Bohemia y en la elección de Federico V, elector palatino, como nuevo rey. En la batalla de la Montaña Blanca (1620) mandó un regimiento; tras la derrota, Fernando II proscribió a los cabecillas del alzamiento, entre ellos Thurn, que perdió todas sus propiedades en Bohemia y Austria. Salvó la ejecución huyendo a Transilvania, junto a Gabriel Bethlen, y después al Imperio otomano. El castillo de Veliš, confiscado por la Cámara de Bohemia, lo compró el general imperial Wallenstein e incorporó a su ducado de Friedland.\n\nContinuó tomando parte en los combates y negociaciones de la Guerra de los Treinta Años como diplomático y soldado contra los Habsburgo. En 1626 mandó un pequeño cuerpo en Silesia y después sirvió como teniente general en el ejército sueco del rey Gustavo Adolfo. Su único hijo, el conde František Bernard, coronel al servicio de Suecia, enfermó durante la campaña de Polonia y murió en 1628."
+      }
+     ]
+    },
+    {
+     "titulo": "Al servicio de Suecia y los planes con Wallenstein",
+     "cuando": "1631 – 1633",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1631 entró en Bohemia en compañía del mariscal de campo sajón Hans Georg von Arnim-Boitzenburg, a quien desconfiaba profundamente; participó ese año en la creación de un canal secreto de conversación entre Gustavo Adolfo y Wallenstein, gestionado por el cuñado de este, Trčka. Cuando Arnim fue rechazado de Bohemia por Wallenstein en 1632, Thurn se retiró con él. Muerto Gustavo Adolfo en la batalla de Lützen (1632), el canciller sueco Axel Oxenstierna le dio en 1633 el mando de un pequeño cuerpo sueco de unos 6000 hombres, en realidad un cuerpo de emigrantes protestantes bohemios. Marchó con él a Silesia; también intervino en los contactos discretos entre Wallenstein y Oxenstierna y en el verano de 1633 se entrevistó con Wallenstein durante una tregua. Se le atribuyen erróneamente las batallas de Breitenfeld (1631) y Lützen (1632): en ellas participó su primo más joven, Johann Jakob von Thurn, jefe del llamado «Regimiento Negro».\n\nEl 11 de octubre de 1633 su cuerpo, de unos 8000 hombres, fue cercado cerca de Steinau an der Oder por el ejército de Wallenstein y Thurn fue hecho prisionero. Pronto fue liberado tras hacer concesiones militares a Wallenstein, como la entrega de todas las fortalezas de Silesia, lo que provocó gran indignación en la corte imperial de Viena."
+      }
+     ]
+    },
+    {
+     "titulo": "Retiro, muerte y justificación",
+     "cuando": "1633 – 1640",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se retiró después a la vida privada en Pernau (Pärnu), en la Estonia sueca. Allí murió: la ficha oficial y la versión inglesa dan el 26 de enero de 1640; la alemana, el 28 de enero de 1640. Fue enterrado en la catedral de Santa María de Tallin (Reval). Su heredero fue un nieto menor de edad, el conde Heinrich von Thurn-Valsassina de Pärnu (1628–1656), hijo de František Bernard; según la versión alemana llegó a ser general sueco, consejero imperial y gobernador de Riga y Reval, y con él se extinguió su rama familiar.\n\nEn Suecia escribió su «Defensionsschrift», un opúsculo en alemán sobre la defenestración, en el que justificaba su papel de 1618 como defensa deliberada y consciente de sus creencias religiosas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El origen della Torre del apellido consta. En los pasajes buscados no se le liga a la rama Thurn und Taxis ni a Venecia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen della Torre del apellido consta en la ficha oficial y en la versión alemana, que lo concreta en una rama alemana de los Torriani. En cambio, los artículos leídos no establecen que existiera una rama veneciana de los Della Torre a la que perteneciera Thurn, ni lo emparentan con la casa Thurn und Taxis: la reclamación de descender de los Della Torre por parte de los Thurn und Taxis fue afirmada por genealogistas en 1624 sin prueba documental, y esa casa solo tomó el nombre «Thurn und Taxis» en 1650. Tampoco se ha aclarado si el apellido de los Thurn-Valsassina y el de los Thurn und Taxis tienen un origen común real.\n\nQuedan discrepancias que las fuentes no resuelven: el lugar de nacimiento (Innsbruck para la versión inglesa, castillo de Lipnitz para la alemana) y la fecha de muerte (26 de enero para la ficha oficial y la versión inglesa, 28 de enero para la alemana). No se ha consultado la obra genealógica que acredite la procedencia italiana de los Thurn-Valsassina."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -137457,12 +139740,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Henry Wotton",
       "url": "https://en.wikipedia.org/wiki/Henry_Wotton",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Henry Wotton",
       "url": "https://es.wikipedia.org/wiki/Henry_Wotton",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -137480,24 +139763,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor, diplomático y político inglés (30 de marzo de 1568 - diciembre de 1639), formado en Winchester y Oxford."
+     "titulo": "Nacimiento y formación",
+     "cuando": "1568–1588",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Henry Wotton nació el 30 de marzo de 1568 en Bocton Hall, en la parroquia de Boughton Malherbe (Kent). Era hijo de Thomas Wotton y de su segunda mujer, Elionora Finch; su hermano mayor fue Edward Wotton y fue sobrino nieto del diplomático Nicholas Wotton. Se educó en el Winchester College y en el New College de Oxford, donde se matriculó el 5 de junio de 1584; dos años después pasó al Queen's College, donde se graduó en 1588.\n\nEn Oxford trabó amistad con Alberico Gentili, entonces catedrático de Derecho civil, y con John Donne. Escribió una obra de teatro, «Tancredo», hoy perdida, aunque sus intereses principales eran científicos: para el grado de maestro de Artes leyó tres lecciones «De oculo» y conservó toda su vida la afición a los experimentos físicos. Su padre murió en 1587 y le dejó solo cien marcos de renta anual."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Embajador de Jacobo I, pasó gran parte de unos veinte años en Venecia, apoyó al dux frente a las pretensiones eclesiásticas y trató mucho con Sarpi. Es autor de la frase sobre el embajador como hombre honrado enviado a mentir por su país. Acabó como director del colegio de Eton."
+     "titulo": "Viajes, Essex y el servicio a Jacobo I",
+     "cuando": "1589–1604",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1589 marchó al extranjero, probablemente para prepararse para la carrera diplomática, y sus viajes duraron unos seis años. En Altdorf conoció a Edward, lord Zouch, a quien escribió entre 1590 y 1593 unas cartas con noticias políticas; pasó por Viena y Venecia hasta Roma y en 1593 se hospedó en Ginebra en casa de Isaac Casaubon. Regresó a Inglaterra en 1594 y al año siguiente ingresó en el Middle Temple.\n\nYa desde el extranjero enviaba información a Robert Devereux, conde de Essex, y después entró a su servicio como agente o secretario, encargado de las noticias de Transilvania, Polonia, Italia y Alemania. Fue secretario de Essex en Irlanda del 15 de abril al 4 de septiembre de 1599. No participó directamente en la rebelión de Essex, pero juzgó prudente abandonar Inglaterra y a las dieciséis horas de la detención de su señor ya estaba en Francia, desde donde marchó a Venecia y Roma.\n\nEn 1602 vivía en Florencia. Cuando llegó a oídos del gran duque de Toscana una conjura para asesinar a Jacobo VI de Escocia, se le encomendó llevar cartas que avisaran al rey del peligro, junto con antídotos italianos contra el veneno. Viajó a Escocia con el nombre falso de «Ottavio Baldi», fue bien recibido por Jacobo y permaneció tres meses en la corte escocesa. De vuelta en Florencia recibió la noticia de la ascensión de Jacobo al trono inglés y corrió a Inglaterra: el rey lo armó caballero y le ofreció las embajadas de Madrid o París, pero Wotton, sabiendo que ambas acarreaban gastos arruinadores, prefirió representar a Jacobo en Venecia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, admirador de Sarpi, reclutó el círculo proveneciano de Oxford y propuso una alianza protestante con Venecia."
+     "titulo": "La embajada de Venecia",
+     "cuando": "1604–1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Salió de Londres en 1604 con su sobrino Albertus Morton como secretario y con William Bedell, autor de una traducción de la Biblia al irlandés, como capellán. Pasó la mayor parte de los veinte años siguientes en Venecia, con dos interrupciones (1612–1616 y 1619–1621). Ayudó al dux a resistir las pretensiones eclesiásticas y estuvo estrechamente relacionado con Paolo Sarpi, cuya historia del concilio de Trento se enviaba al rey Jacobo a medida que se escribía. En septiembre de 1608 el dux Leonardo Donato le comentó su esperanza de que la veta de plata hallada en Hilderstone (Escocia) fuera tan copiosa como las minas de las Indias; Wotton envió un obsequio de triaca veneciana a dos criados del príncipe Enrique."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Wotton se había ganado la enemistad del erudito Caspar Schoppe, condiscípulo suyo en Altdorf. En 1611 Schoppe publicó contra Jacobo un libro difamatorio, «Ecclesiasticus», en el que utilizó un dicho que Wotton había escrito años antes en el álbum de su amigo Christoff Fleckhammer: que el embajador es un hombre honrado enviado al extranjero a mentir por el bien de su país. La forma latina original no admitía el doble sentido, pero el libro lo presentó como muestra de la moral de Jacobo y de sus servidores, y Wotton cayó en desgracia temporal. Estaba entonces de permiso en Inglaterra y escribió dos defensas, una contra su acusador dirigida a Mark Welser de Augsburgo y otra privada al rey."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "No obtuvo cargos diplomáticos durante un tiempo, hasta que al parecer recuperó el favor real con su apoyo en el Parlamento a la pretensión de Jacobo de imponer tributos arbitrarios sobre las mercancías. En 1614 fue elegido diputado por Appleby en el llamado Parlamento Addled; fue enviado a La Haya y en 1616 regresó a Venecia. En 1620 se le envió en embajada extraordinaria a Fernando II en Viena para interceder por Isabel de Bohemia, hija de Jacobo. Su devoción por la princesa, expresada en unos versos que empiezan «You meaner beauties of the night», fue sincera e invariable; a la partida el emperador le regaló una valiosa joya, que recibió con respeto pero antes de salir de la ciudad entregó a su aposentadora, diciendo que no aceptaría regalos del enemigo de la reina de Bohemia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Wotton, embajador en Venecia y admirador de Sarpi, reclutó un «círculo proveneciano» en Oxford."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman además que Wotton propuso una alianza protestante con Venecia."
+      }
+     ]
+    },
+    {
+     "titulo": "Preboste de Eton",
+     "cuando": "1624–1639",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras su tercer período de servicio en Venecia regresó a Londres a principios de 1624 y en julio fue instalado como prepósito (provost) del Eton College. El cargo no resolvió sus problemas económicos: en una ocasión fue arrestado por deudas. En 1625 fue elegido diputado por Sandwich. En 1627 recibió una pensión de 200 libras, elevada a 500 en 1630 con el entendimiento de que escribiera una historia de Inglaterra.\n\nNo descuidó sus deberes como prepósito y fue feliz agasajando a sus amigos con largueza. Sus compañeros más constantes fueron Izaak Walton y John Hales; un recodo del Támesis bajo los campos de juego, conocido como «Black Potts», se sigue señalando como el lugar donde Wotton y Walton pescaban juntos. Murió a principios de diciembre de 1639 y fue enterrado en la capilla del Eton College."
+      }
+     ]
+    },
+    {
+     "titulo": "La obra escrita",
+     "cuando": "1624–1651",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En vida publicó dos obras: «The Elements of Architecture» (1624), traducción libre de «De Architectura» de Vitruvio hecha durante sus años en Venecia, y una alocución en latín al rey a su regreso de Escocia (1633). Del primer libro procede la sentencia de que el buen edificio ha de tener firmeza, utilidad y deleite, tomada de Vitruvio, aunque algunos consideran los «Elements» más paráfrasis que traducción. En 1651 aparecieron las «Reliquiae Wottonianae», con una vida de Wotton por Izaak Walton: de los 25 poemas impresos, 15 son suyos, entre ellos «O his Mistris, the Queen of Bohemia», «The Character of a Happy Life» y el epitafio a Elizabeth Apsley, viuda de su sobrino Albertus Morton."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La relación con Sarpi consta. En lo buscado no aparecen el círculo de Oxford ni la propuesta de alianza."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación de Wotton con Paolo Sarpi consta en las fuentes leídas. En cambio, en lo consultado no aparecen ni el círculo proveneciano de Oxford ni la propuesta de una alianza protestante con Venecia, de modo que tales atribuciones quedan sin comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -138785,7 +141123,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Hugo Grocio",
-      "url": "https://es.wikipedia.org/wiki/Hugo_Grocio"
+      "url": "https://es.wikipedia.org/wiki/Hugo_Grocio",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "École française de Rome: Paolo Sarpi a colloquio con i gallicani (Grocio cita una carta de Sarpi en 1636)",
@@ -138795,7 +141134,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Hugo Grotius",
       "url": "https://en.wikipedia.org/wiki/Hugo_Grotius",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -138820,24 +141164,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jurista, escritor y poeta neerlandés nacido en Delft el 10 de abril de 1583 y muerto en Rostock en 1645; adolescente prodigio, estudió en Leiden."
+     "titulo": "El niño prodigio de Delft",
+     "cuando": "1583 – 1599",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hugo Grocio (Hugo de Groot) nació en Delft el 10 de abril de 1583, primogénito de Jan Cornets de Groot y Alida van Overschie, de familia patricia. Humanista, jurista, teólogo y poeta, fue un niño prodigio: entró en la Universidad de Leiden con once años y tuvo maestros como Scaliger y Snellius. A los dieciséis publicó su primera obra, una edición de Marciano Capela. En 1598 acompañó a Oldenbarnevelt a París y se graduó en Derecho en Orleans; en 1599 fue abogado en La Haya y en 1601 historiador oficial de los Estados de Holanda. En 1608 se casó con Maria van Reigersberch, con quien tuvo tres hijas y cuatro hijos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Preso en Loevestein por las controversias religiosas de la República, escapó escondido en un cofre de libros y escribió sus principales obras en Francia. Con «Mare Liberum» y «De iure belli ac pacis» puso bases del derecho internacional, apoyado en Vitoria y Gentili; difundió por Europa ideas de la Escuela de Salamanca."
+     "titulo": "Mare liberum: el mar no se puede apropiar",
+     "cuando": "1603 – 1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1603 el capitán Jacob van Heemskerk, primo de Grocio, apresó frente a la actual Singapur la carraca portuguesa Santa Catarina. Representantes de la compañía armadora le encargaron la defensa jurídica del botín; de ahí salió su tratado De Jure Praedae (1604-1605), inédito en vida. En 1609 publicó aparte y anónimo el capítulo Mare Liberum: el mar no puede apropiarse como territorio y debe quedar abierto a la navegación y al comercio, lo que justificaba el desafío holandés al monopolio portugués en Asia. El inglés John Selden le respondió con Mare clausum. En 1613 Grocio fue enviado a Londres en una misión diplomática; ese año era ya pensionario de Rotterdam."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, nutrido de la Escuela de Salamanca, llamaba a Sarpi «Paolo el Grande» e influyó en las aspiraciones venecianas sobre los Países Bajos."
+     "titulo": "Grocio y Sarpi: una atribución dudosa",
+     "cuando": "1605 – 1636",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paolo Sarpi (1552-1623) fue un fraile servita, historiador, canonista y hombre de Estado al servicio de la República de Venecia, famoso por su defensa de las libertades venecianas frente al papa Paulo V en el entredicho de 1605-1607. Mantuvo correspondencia con protestantes y se inclinó por los contrademonstrantes calvinistas en el sínodo de Dort. La versión oficial de la ficha afirma que Grocio conocía y citaba sus cartas, como hace en 1636, pero que no consta amistad personal ni el apelativo «Paolo el Grande»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Grocio, uno de los mayores expertos en derecho internacional y nutrido de la Escuela de Salamanca, llamaba a Sarpi «Paolo el Grande»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que Grocio influyó en las aspiraciones venecianas sobre los Países Bajos."
+      }
+     ]
+    },
+    {
+     "titulo": "La controversia arminiana y la huida en un cofre",
+     "cuando": "1613 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la República Holandesa estalló la disputa entre arminianos (remonstrantes), partidarios de la tolerancia religiosa, y calvinistas ortodoxos (contrademonstrantes). Grocio defendió el derecho de las autoridades civiles a nombrar profesores y a imponer la moderación; su Ordinum Pietas y su edicto Decretum pro pace ecclesiarum (1613-1614) irritaron a los contrarios. El conflicto con el príncipe Mauricio de Nassau llevó a que el 29 de agosto de 1618 arrestaran a Oldenbarnevelt, a Grocio y a Rombout Hogerbeets. Oldenbarnevelt fue decapitado en 1619 y Grocio condenado a cadena perpetua en el castillo de Loevestein. En 1621 escapó escondido en un cofre de libros con ayuda de su mujer y de su sirvienta Elsje van Houwening, y huyó a París."
+      }
+     ]
+    },
+    {
+     "titulo": "El derecho de la guerra y de la paz",
+     "cuando": "1621 – 1625",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En París, con una pensión real, Grocio vivió casi sin interrupción de 1621 a 1644. En 1625 publicó su obra más famosa, De iure belli ac pacis, dedicada a Luis XIII y empezada en prisión. Defendía un derecho natural válido para todos los pueblos al margen de la costumbre local, y que la guerra solo es justificable en ciertos casos: entre las causas justas figuran la defensa propia, la reparación de una injuria y el castigo. Las reglas de la guerra obligan a todas las partes, tengan o no razón.\n\nJunto con las obras anteriores de Francisco de Vitoria y Alberico Gentili, sus escritos sentaron las bases del derecho internacional y le valieron a Grocio el título de padre de la disciplina. Citó con frecuencia a Vitoria, Vázquez de Menchaca y Suárez, y difundió por Europa las ideas de la Escuela de Salamanca; su noción de ley natural influyó después en Pufendorf y en Locke."
+      }
+     ]
+    },
+    {
+     "titulo": "Embajador de Suecia y muerte en Rostock",
+     "cuando": "1631 – 1645",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1631 intentó volver a Holanda sin éxito y se instaló en Hamburgo. En 1634 los suecos lo enviaron como embajador a París; ocupó el cargo diez años y negoció para Suecia en el final de la guerra de los Treinta Años. En 1644 la reina Cristina lo llamó a Estocolmo. Dejó Suecia en el verano de 1645, naufragó en el viaje y, enfermo, arribó a Rostock, donde murió el 28 de agosto de 1645. Su cuerpo fue enterrado en la Nieuwe Kerk de Delft."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La influencia salmantina consta. En los pasajes buscados no se ha hallado la expresión sobre Sarpi, aunque una de las fuentes trata de Sarpi y los círculos galicanos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación de Grocio con Vitoria, Vázquez de Menchaca y Suárez y con las cartas de Sarpi está documentada en la ficha y en las entradas consultadas. En cambio, no se ha localizado la expresión «Paolo el Grande» ni consta amistad personal con Sarpi; la ficha marca esa atribución como dudosa. Tampoco se ha comprobado que Grocio influyera en las aspiraciones venecianas sobre los Países Bajos: lo que consta es que Sarpi se interesó por la vida religiosa holandesa y se inclinó por los contrademonstrantes en el sínodo de Dort. Los artículos leídos sobre Grocio no mencionan a Sarpi."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -139273,7 +141674,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Isaac Casaubon",
       "url": "https://en.wikipedia.org/wiki/Isaac_Casaubon",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -139289,6 +141695,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia hugonote y aprendizaje del griego",
+     "cuando": "1559 – 1581",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isaac Casaubon nació en Ginebra el 18 de febrero de 1559, hijo de dos refugiados hugonotes franceses. La familia volvió a Francia tras el edicto de Saint-Germain de 1562 y se estableció en Crest, en el Delfinado, donde su padre, Arnaud Casaubon, llegó a ser ministro de una congregación hugonote. Hasta los diecinueve años Isaac no recibió más educación que la de su padre, a menudo ausente en el campo calvinista, mientras la familia huía a los montes de las partidas armadas católicas. Dio su primera lección de griego en una cueva de los montes del Delfinado, después de la matanza de San Bartolomé, con el Discurso a Demónico de Isócrates.\n\nA los diecinueve años fue enviado a la Academia de Ginebra, donde estudió griego con el cretense Franciscus Portus. Este murió en 1581 y recomendó a Casaubon, que tenía entonces veintidós años, como sucesor. Permaneció en Ginebra como profesor de griego hasta 1596. Allí se casó dos veces; su segunda mujer fue Florence Estienne, hija del impresor erudito Henri Estienne."
+      }
+     ]
+    },
+    {
+     "titulo": "Profesor en Ginebra: libros, ediciones y amistades",
+     "cuando": "1581 – 1596",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Ginebra, Casaubon se formó como helenista y filólogo consumado y gastó en libros todo lo que podía ahorrar, copiando a mano autores clásicos que aún no estaban impresos. Cultivó la amistad de viajeros doctos: conoció a Henry Wotton, que se alojó en su casa y le pidió dinero, y a través de Richard Thomson llegó a la atención de Joseph Scaliger; con él mantuvo desde 1594 una larga correspondencia, aunque nunca se vieron en persona.\n\nProdujo notas sobre Diógenes Laercio, Teócrito y el Nuevo Testamento y debutó como editor con una edición completa de Estrabón (1587), a la que siguieron Polieno (1589), Aristóteles (1590) y Los caracteres de Teofrasto (1592), primer ejemplo de su comentario ilustrativo. Cuando dejó Ginebra ya trabajaba en su obra magna: la edición y el comentario de Ateneo."
+      }
+     ]
+    },
+    {
+     "titulo": "Montpellier, Lyon y París",
+     "cuando": "1596 – 1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1596 se trasladó a la Universidad de Montpellier con los títulos de consejero del rey y profesor asalariado de lenguas y buenas letras. Solo estuvo tres años, mal tratado y mal pagado. En 1598 estaba en Lyon vigilando la impresión de su Ateneo, alojado en casa de Méric de Vicq; con él visitó brevemente París y fue presentado a Enrique IV. A comienzos de 1599 se le llamó a París, pero las condiciones eran tan vagas que dudó; dimitió de su cátedra y pasó otro año en Lyon.\n\nParticipó como árbitro en la Conferencia de Fontainebleau, en el desafío del cardenal Duperron a Du Plessis Mornay, lo que lo dejó en una posición incómoda y alimentó las sospechas de que pensaba abjurar. Su estudio de los Padres de la Iglesia lo llevó a una posición intermedia entre el calvinismo ginebrino y el ultramontanismo. El rey le dio una pensión y en 1604 sucedió a Jean Gosselin como subbibliotecario, con 400 libras de sueldo además de la pensión; la versión oficial lo llama bibliotecario de Enrique IV. Permaneció en París hasta el asesinato de Enrique IV en 1610: fueron sus años más brillantes, con dinero y acceso a libros griegos y manuscritos, aunque su vida como hugonote era insegura. El propio rey intentó convertirlo y los teólogos hugonotes, sobre todo Pierre du Moulin, le reprochaban ceder demasiado."
+      }
+     ]
+    },
+    {
+     "titulo": "En Inglaterra con Jacobo I",
+     "cuando": "1610 – 1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el asesinato de Enrique IV, el cardenal Duperron redobló sus presiones. Casaubon atendió las ofertas de los obispos y de la corte inglesas, y en octubre de 1610 llegó a Inglaterra en el séquito del embajador lord Wotton de Marley, con invitación oficial del arzobispo de Canterbury Richard Bancroft. Jacobo I lo recibió con gran favor y lo llamó a menudo para tratar cuestiones teológicas. Los obispos ingleses se alegraron de encontrar en el gran erudito francés a un anglicano hecho: había llegado por su estudio de los Padres a la vía media entre el puritanismo y el catolicismo.\n\nAunque era laico, se le concedió una prebenda en Canterbury y una pensión de 300 libras anuales. Conservó sus cargos e ingresos en Francia y el título de bibliotecario; la reina regente María de Médicis se negó a enviar su biblioteca y solo una petición expresa de Jacobo permitió que su mujer llevara una parte de los libros más necesarios. Se naturalizó en 1611. Se alojó un año en el deanato de San Pablo con el obispo John Overall, trabó amistad con Lancelot Andrewes, obispo de Ely, y visitó Cambridge; en 1613 fue a Oxford con sir Henry Savile y declinó un doctorado honorario.\n\nNo todo fue favorable: la envidia y el rechazo al extranjero le trajeron insultos, ventanas rotas y un ojo amoratado; no hablaba inglés, lo que limitó su vida social. El rey y los obispos le hicieron escribir panfletos sobre la supremacía real y le pidieron que refutara los Anales del cardenal Baronio. Los jesuitas lo atacaron e insinuaron que había vendido su conciencia por oro inglés."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las cartas de Sarpi pasaban por la casa de Casaubon."
+      }
+     ]
+    },
+    {
+     "titulo": "El Corpus Hermeticum, último combate y muerte",
+     "cuando": "1614",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1614 publicó De rebus sacris et ecclesiasticis exercitationes XVI, un análisis filológico del Corpus Hermeticum, conjunto de textos neoplatónicos. Frente a la opinión anterior, que los hacía casi contemporáneos de Moisés, Casaubon situó su origen entre los siglos II y III d. C., esto es, después de la era cristiana; su análisis derribó la idea anterior. La versión oficial de la ficha resume que demostró por criterios filológicos que no era una obra del antiguo Egipto sino posterior a la era cristiana.\n\nEntre sus demás ediciones y comentarios figuran Persio, Suetonio, Esquilo y los Scriptores Historiae Augustae; dejó inacabada su edición de Polibio. El ejercicio contra Baronio quedó en fragmento y no tuvo gran éxito ni entre protestantes. Casaubon murió en Londres el 1 de julio de 1614 por una malformación congénita de la vejiga, agravada por el exceso de estudio y la ansiedad; fue enterrado en la abadía de Westminster, donde su amigo Thomas Morton, obispo de Durham, le erigió un monumento en 1632. Su hijo Méric también fue erudito clásico.\n\nSu correspondencia, escrita en latín, cubrió Europa entera: se carteó con intérpretes de la Biblia del rey Jacobo, a los que ayudó a resolver dudas de traducción, y trabajó sobre monedas árabes y turcas. El epistolario se recogió en 1709 y el de sus años ingleses se publicó en Ginebra en 2018."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos sobre Casaubon y sobre Sarpi describen amplias redes de correspondencia: el segundo habla de unos 430 cartas conservadas de Sarpi, pero no menciona a Casaubon, y el primero no menciona a Sarpi. Queda sin comprobar que las cartas de Sarpi pasaran por la casa de Casaubon: ninguna fuente leída hoy lo confirma."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -139643,12 +142114,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Elizabeth_Stuart,_Queen_of_Bohemia",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Isabel Estuardo",
       "url": "https://es.wikipedia.org/wiki/Isabel_Estuardo",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Frederick V of the Palatinate",
+      "url": "https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -139666,24 +142142,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Princesa escocesa nacida en Fife el 19 de agosto de 1596, hija de Jacobo VI y I y de Ana de Dinamarca; murió en Londres en febrero de 1662. Se la tuvo por una de las mujeres más sabias del siglo, aficionada a la filosofía."
+     "titulo": "Quién fue: una princesa Estuardo",
+     "cuando": "1596 – 1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isabel Estuardo nació el 19 de agosto de 1596, a las dos de la madrugada, en el palacio de Dunfermline, en Fife (Escocia). Era hija de Jacobo VI de Escocia y I de Inglaterra y de Ana de Dinamarca; la Wikipedia inglesa la llama la única hija superviviente del matrimonio y la hermana mayor de Carlos I, y la española la sitúa como tercera de sus nueve hijos. Recibió el nombre de su madrina, Isabel I de Inglaterra, fue bautizada el 28 de noviembre de 1596 en la capilla real de Holyroodhouse y proclamada lady Elizabeth. Se crio en el palacio de Linlithgow al cuidado de lord Livingstone y Eleanor Hay.\n\nCuando murió Isabel I en 1603, su padre sucedió en los tronos de Inglaterra e Irlanda y trasladó a la familia al sur. La princesa pasó al cuidado de lord y lady Harington en la abadía de Coombe. En 1605 la Conspiración de la Pólvora proyectó asesinar a su padre y a la nobleza protestante, secuestrar a la niña de nueve años y sentarla en el trono como reina títere católica; el complot fracasó cuando Guy Fawkes fue detenido antes de encender la pólvora. Recibió una educación completa —historia natural, geografía, teología, idiomas, escritura, música y danza—; su padre le negó el latín porque creía que volvía astutas a las mujeres. A los doce años hablaba con fluidez varios idiomas, entre ellos el francés, montaba bien y tenía aptitud para las cartas. La Wikipedia española la cuenta entre las mujeres más sabias del siglo XVII y dice que renunció a brillantes alianzas por entregarse a la afición que tenía al estudio de la filosofía."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Casó en 1613 en Whitehall con Federico V y fue electora palatina y reina de Bohemia desde 1619. Tras la derrota vivió en el exilio en La Haya, donde nacieron muchos de sus trece hijos; entre ellos Sofía, declarada en 1701 presunta heredera de la corona británica."
+     "titulo": "Boda en Whitehall y corte de Heidelberg",
+     "cuando": "1612 – 1619",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como hija de un monarca reinante, Isabel fue pretendida por muchos príncipes: el rey Felipe III de España, Gustavo Adolfo de Suecia, el príncipe Mauricio de Nassau, el duque Federico Ulrico de Brunswick-Wolfenbüttel y otros. La mayoría se descartaron por su origen, por falta de perspectivas o por motivos religiosos. El elegido fue Federico V, conde palatino del Rin, príncipe del Imperio y firme defensor del protestantismo, que llegó a Inglaterra el 16 de octubre de 1612. Se conocieron entonces, aunque ya se habían escrito en francés, y se entendieron bien; se comprometieron formalmente en enero de 1613.\n\nLa boda se celebró en la capilla real del palacio de Whitehall el 14 de febrero de 1613 según la fuente inglesa, que la española fecha el día 13. Fue una ocasión con más realeza que cualquier otra anterior en la corte inglesa; John Donne le dedicó un epitalamio y las fiestas en Londres y Heidelberg costaron cerca de 50 000 libras, hasta el punto de casi arruinar a Jacobo I. Para costear los regalos que debía distribuir por el camino, Isabel tuvo que empeñar una de sus joyas. El matrimonio entró en Heidelberg el 12 de junio de 1613 entre grandes celebraciones. Federico transformó el castillo, mandó construir para ella el Englischer Bau, una casa de monos y un parque zoológico, y el jardín Hortus Palatinus, obra de su antiguo tutor Salomon de Caus, llamado por los contemporáneos la octava maravilla del mundo. En Heidelberg nacieron sus tres primeros hijos: Enrique Federico (1614), Carlos (1617) e Isabel (1618).\n\nLas relaciones con la suegra, Luisa Juliana de Nassau, fueron tirantes: antes de salir de Inglaterra, Jacobo había hecho prometer a Federico que Isabel tendría precedencia sobre su madre y sería tratada como reina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Federico V, casado con Isabel Estuardo, tenía en Heidelberg una corte con tendencias rosacruces. Las fuentes oficiales leídas no lo confirman: describen a Federico como intelectual, místico y calvinista y detallan sus obras en Heidelberg, sin mencionar a los rosacruces. La bibliografía inglesa cita The Rosicrucian Enlightenment, de Frances Yates, que dedica sus primeros capítulos a la boda de 1613 y a la reputación de la pareja en Europa, pero el texto no desarrolla ninguna tendencia rosacruz de la corte."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la corte de Heidelberg de la pareja tenía tendencias rosacruces."
+     "titulo": "Reina de Bohemia: el invierno de 1619",
+     "cuando": "1619 – 1620",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1619 la corona de Bohemia, una monarquía electiva en la práctica, fue ofrecida a Federico. El reino había disfrutado de una larga libertad religiosa, pero tras la muerte del emperador Matías en marzo de 1619 los nobles, temerosos del catolicismo del heredero Habsburgo Fernando —coronado rey de Bohemia en 1617 y perseguidor de los protestantes en Estiria—, lo depusieron y ofrecieron el trono al elector palatino. Federico dudó, pero Isabel lo persuadió apelando a su honor de príncipe y caballero y a su humanidad cristiana, y se alineó con él por completo. La familia se trasladó a Praga; Federico fue coronado en la catedral de San Vito del castillo de Praga el 4 de noviembre de 1619 —la fuente española da el 2— e Isabel fue coronada reina tres días después, según la inglesa, o cinco según la española. Un mes después de la coronación nació en Praga su tercer hijo, Ruperto.\n\nEl reinado duró un año. La corona de Bohemia era pieza clave de la política de los Habsburgo y Fernando, ya emperador Fernando II, no cesó hasta derrotar a los ejércitos protestantes bohemios en la batalla de la Montaña Blanca, el 8 de noviembre de 1620, que cerró la primera fase de la Guerra de los Treinta Años. Por la brevedad de su reinado y por la estación de la derrota, Isabel y Federico pasaron a la historia como la reina y el rey del invierno. La Wikipedia española recuerda que Isabel fue también llamada «reina de corazones» por su popularidad."
+      }
+     ]
+    },
+    {
+     "titulo": "El exilio en La Haya",
+     "cuando": "1620 – 1632",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando se produjo la derrota de la Montaña Blanca, Isabel ya había salido de Praga y esperaba el nacimiento de su quinto hijo en el castillo de Küstrin, a unos 80 km de Berlín; allí nació Mauricio el 6 de enero de 1621. La derrota acabó con toda esperanza de volver a Praga y la familia tuvo que huir; el Palatinado estaba ocupado por la Liga Católica y un contingente español, de modo que, invitados por el príncipe de Orange, se instalaron en La Haya. Isabel llegó en la primavera de 1621 con una pequeña corte. Allí tuvo ocho hijos más, cuatro niños y cuatro niñas; el último, Gustavo, nació el 2 de enero de 1632. En total el matrimonio tuvo trece hijos. Su dama de compañía Amalia van Solms se casó en 1625 con Federico Enrique de Orange, y las dos mujeres fueron rivales en la corte de La Haya.\n\nMientras tanto, la causa de Federico se hundió. El emperador lo puso bajo proscripción imperial en el verano de 1621 y le hizo perder tierras y títulos; Heidelberg, sitiado durante once semanas, cayó el 19 de septiembre de 1622 y Mannheim el 5 de noviembre. El 23 de febrero de 1623 Fernando II concedió el título electoral de Federico a Maximiliano de Baviera, que también recibió el Alto Palatinado. Tras la conquista de Heidelberg se cerraron las iglesias protestantes y la universidad, y la gran biblioteca Palatina —3500 manuscritos— fue regalada al papa Gregorio XV en agradecimiento por los 620 000 florines con que había financiado las campañas de la Liga Católica. Federico organizó un gobierno palatino en el exilio en La Haya, dirigido por Ludwig Camerarius. Sus intentos de recuperar el Palatinado fracasaron; en 1629 sufrió un accidente de barco en el Haarlemmermeer en el que murió ahogado su primogénito, Enrique Federico. Participó en la campaña de Gustavo Adolfo de Suecia en Baviera y estuvo presente en la entrada en Múnich el 17 de mayo de 1632, pero rechazó las condiciones del rey sueco para recuperar sus tierras. Enfermo desde octubre, murió la mañana del 29 de noviembre de 1632 antes de llegar a La Haya."
+      }
+     ]
+    },
+    {
+     "titulo": "Viudedad: cartas, hijos y regreso a Inglaterra",
+     "cuando": "1632 – 1662",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al recibir la noticia de la muerte de Federico, Isabel quedó sin sentido por el dolor y pasó tres días sin comer, beber ni dormir. Carlos I la invitó a volver a Inglaterra, pero se negó: tenía que luchar por los derechos de su hijo y heredero, Carlos Luis. Permaneció en La Haya incluso después de que este recuperara el electorado del Palatinado en 1648. Se dedicó a escribir abundantes cartas y a concertar matrimonios para sus hijos; fue patrona de las artes y encargó un gran retrato familiar en 1636. Entre 1632 y 1662 vio morir a cuatro de sus diez hijos supervivientes: Gustavo (1641), Felipe (1650), Enriqueta María (1651) y Mauricio (1652). La ejecución de su hermano Carlos I a principios de 1649 y el exilio de los Estuardo durante la Mancomunidad la golpearon también. Las relaciones con los hijos que le quedaban se distanciaron, aunque disfrutó de sus nietos.\n\nEn 1660 la Restauración devolvió el trono a su sobrino Carlos II y ella pudo volver a Inglaterra: llegó el 26 de mayo de 1661. Se instaló en Drury House y el 29 de enero de 1662 se mudó a Leicester House, en Westminster, ya bastante enferma. Contrajo una neumonía, sufrió una hemorragia pulmonar el 10 de febrero y murió poco después de medianoche el 13 de febrero de 1662, a los 65 años. Su muerte causó poca conmoción pública; solo su hijo Ruperto siguió el cortejo fúnebre hasta la abadía de Westminster, donde fue enterrada en la capilla de Enrique VII, cerca de su hermano Enrique. La Wikipedia española afirma que tuvo un romance con William, primer conde de Craven, que le hizo construir Ashdown House; la inglesa presenta la construcción como leyenda y precisa que la casa no estaba terminada cuando ella murió. De sus hijos, la española destaca que su hija Isabel fue abadesa de Herford y mantuvo una correspondencia filosófica con René Descartes, y que Ruperto fue duque de Cumberland y mandó la caballería real en la guerra civil inglesa."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: Sofía de Hannover y la sucesión británica",
+     "cuando": "1701 – 1714",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1701, la Ley de Establecimiento inglesa fijó la sucesión de las coronas de Inglaterra y Escocia —más tarde la británica— en la hija menor de Isabel, Sofía de Hannover, y en sus descendientes. La ley restringía el trono a los herederos protestantes de Sofía que nunca hubieran sido católicos ni se hubieran casado con un católico. Sofía, nacida en La Haya el 14 de octubre de 1630 y casada con Ernesto Augusto de Brunswick-Luneburgo, elector de Hannover, fue declarada en 1701 presunta heredera; murió el 8 de junio de 1714, dos meses antes que la reina Ana. En agosto de 1714 ascendió al trono su hijo Jorge I, nieto de Isabel, y la futura familia real británica descendió de él y, por tanto, de Isabel Estuardo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes buscados no aparece nada sobre rosacruces."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no recogen que la corte de Federico V en Heidelberg tuviera tendencias rosacruces: la bibliografía inglesa cita una obra de Frances Yates titulada The Rosicrucian Enlightenment que dedica sus primeros capítulos a la boda de 1613 y a la reputación de la pareja, pero ningún artículo desarrolla esa tendencia. Tampoco es seguro lo de un romance con William Craven: la fuente inglesa lo llama leyenda y dice que Ashdown House no estaba terminada a su muerte, mientras la española afirma la relación. Las fuentes discrepan además en la fecha de la boda (13 o 14 de febrero de 1613), en las fechas de las coronaciones de noviembre de 1619 (Federico el 2 o el 4; Isabel tres o cinco días después, es decir, el 7) y en el número de hermanos de Isabel (la española la llama tercera de nueve hijos). No se ha podido determinar cuál de las versiones es exacta."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -140881,7 +143410,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Jacobo I de Inglaterra y VI de Escocia",
       "url": "https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): James VI and I",
@@ -140904,24 +143433,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Hijo de María Estuardo, nacido en Edimburgo el 19 de junio de 1566; rey de Escocia desde 1567 y de Inglaterra e Irlanda desde 1603 hasta su muerte en 1625."
+     "titulo": "Nacimiento y minoría: rey con un año",
+     "cuando": "1566 – 1581",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jacobo Carlos Estuardo nació el 19 de junio de 1566 en el castillo de Edimburgo. Era hijo único de María I Estuardo, reina de Escocia, y de su segundo marido, Enrique Estuardo, lord Darnley. Sus padres, católicos, afrontaron la rebelión de los nobles protestantes; el padre fue asesinado el 10 de febrero de 1567. En junio de 1567 los rebeldes arrestaron a María y la encerraron en el castillo de Loch Leven; el 24 de julio fue obligada a abdicar en su hijo. Jacobo fue coronado el 29 de julio de 1567 en Stirling, a los trece meses.\n\nAunque fue bautizado católico, se educó en la severa disciplina calvinista bajo el historiador y poeta George Buchanan y bajo regentes como Moray, Lennox, Mar y Morton. Su minoría terminó oficialmente en 1578, aunque no obtuvo el control verdadero del Estado hasta 1581."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Gobernó con acierto en Escocia y chocó en Inglaterra con el Parlamento, sobre todo por los impuestos; sufrió la Conspiración de la Pólvora de 1605. Mantuvo la paz con España gran parte del reinado, ordenó la Biblia que lleva su nombre y escribió contra la brujería y el tabaco. Toleró en la práctica a muchos católicos."
+     "titulo": "Gobierno personal en Escocia",
+     "cuando": "1581 – 1603",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1582 la Incursión de Ruthven lo secuestró y lo obligó a desterrar a su favorito Lennox; en 1583 recuperó el poder. Entre 1584 y 1603, ayudado por John Maitland de Thirlestane, impuso un gobierno efectivo y una paz relativa entre los nobles. En 1586 firmó el Tratado de Berwick con Inglaterra; su madre fue ejecutada el 8 de febrero de 1587. En 1589 se casó con Ana de Dinamarca.\n\nInteresado por la brujería, escribió en 1597 la Demonología, un tratado a favor de su existencia. En 1597-1598 redactó The True Law of Free Monarchies y Basilikon Doron, donde expuso el derecho divino de los reyes. El artículo resume que gobernó con acierto en Escocia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Wotton propuso una alianza protestante con Venecia y Sarpi ideó una guerra de Jacobo contra el papa; el autor lo llama «rey pederasta» y «degenerado reyezuelo»."
+     "titulo": "El trono de Inglaterra y la unión de coronas",
+     "cuando": "1603 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al morir Isabel I el 24 de marzo de 1603, Jacobo fue proclamado rey de Inglaterra e Irlanda como Jacobo I; fue coronado el 25 de julio de 1603. Los reinos siguieron siendo Estados separados, con parlamentos y leyes propios, unidos solo en la persona del rey. Ambicionaba un reino unificado: en abril de 1604 los Comunes rechazaron el título de «rey de Gran Bretaña», que asumió por proclamación en octubre. Su principal consejero fue Robert Cecil, conde de Salisbury. El 28 de agosto de 1604 se firmó la paz con España.\n\nEl 5 de noviembre de 1605 Guy Fawkes fue descubierto en los sótanos de Westminster junto a una pila de leña y dos decenas de barriles de pólvora. El complot, dirigido por Robert Catesby, pretendía volar el Parlamento y sustituir a Jacobo por su hija Isabel. Los conspiradores fueron ejecutados o murieron al ser capturados, y Salisbury aprovechó el clima creado para obtener del Parlamento subsidios mayores que los que había recibido Isabel I."
+      }
+     ]
+    },
+    {
+     "titulo": "La Iglesia, la Biblia del rey Jacobo y sus escritos",
+     "cuando": "1604 – 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la Conferencia de Hampton Court de 1604 se autorizó una traducción oficial de la Biblia, la del rey Jacobo, completada en 1610 y tenida por obra maestra de la prosa jacobina; la versión oficial de la ficha la fecha en 1611. El rey escribió además contra el tabaco (A Counterblaste to Tobacco, 1604) y patrocinó a literatos como Shakespeare, John Donne, Ben Jonson y Francis Bacon.\n\nTras el Complot de la Pólvora sancionó medidas de control y en 1606 el Parlamento aprobó un juramento de obediencia que negaba la autoridad del papa sobre el monarca inglés; en la práctica, sin embargo, Jacobo fue indulgente y toleró el catolicismo y el criptocatolicismo incluso en la corte. La versión oficial de la ficha subraya que toleró en la práctica a muchos católicos. En Escocia quiso asimilar la Kirk a la Iglesia anglicana; en 1618 los obispos impusieron los Cinco Artículos de Perth, rechazados por los presbiterianos, y el rey dejó la Iglesia escocesa dividida."
+      }
+     ]
+    },
+    {
+     "titulo": "Jacobo I frente al Parlamento y las finanzas",
+     "cuando": "1604 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Acostumbrado a un Parlamento dócil en Escocia, Jacobo chocó con el inglés, sobre todo por los impuestos. En 1605 impuso derechos de aduana sin consentimiento parlamentario. La subida de precios y la prodigalidad de la corte agravaron las dificultades financieras: el Gran Contrato de 1610 no prosperó y el rey disolvió el Parlamento; el de 1614, llamado el Parlamento Inútil, no aprobó ninguna ley ni impuesto, y Jacobo gobernó sin Parlamento durante siete años.\n\nPara obtener ingresos vendió títulos y dignidades: en 1611 creó el de baronet por 1080 libras, y en su reinado se crearon 62 nuevos títulos frente a los 8 de Isabel I. En 1621 convocó de nuevo el Parlamento para socorrer a su yerno, y los Comunes reclamaron la guerra contra España y el endurecimiento de las leyes anticatólicas; el rey respondió que no intervinieran en asuntos de prerrogativa real y volvió a disolverlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Favoritos, política exterior y muerte",
+     "cuando": "1614 – 1625",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La paz con España fue el eje de su política exterior. La boda del príncipe de Gales con la infanta María Ana se negoció durante casi una década, y en 1623 el príncipe Carlos y Buckingham viajaron a España de incógnito; la misión fracasó y ambos volvieron pidiendo guerra contra los Habsburgo. El estallido de la Guerra de los Treinta Años en 1618 echó a perder la política pacifista: su yerno Federico V, elegido rey de Bohemia, fue expulsado y las tropas españolas invadieron el Palatinado.\n\nEl último favorito fue George Villiers, duque de Buckingham desde 1623, a quien otorgó títulos, tierras, pensiones y joyas. Muchos historiadores han debatido la orientación sexual del rey; la versión oficial precisa que sus relaciones con favoritos como Buckingham se han interpretado como homosexuales, pero que no hay acusación documentada de pederastia. Jacobo murió el 27 de marzo de 1625 en Theobalds House, a los 58 años, y fue sepultado en la abadía de Westminster.\n\nUna tradición historiográfica iniciada a mediados del siglo XVII atribuyó a su política absolutista, su irresponsabilidad financiera y sus favores a favoritos impopulares las bases de la Revolución inglesa. La situación de Inglaterra y Escocia fue, sin embargo, relativamente estable durante su vida, y los historiadores contemporáneos lo consideran un soberano inteligente y reflexivo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Wotton propuso una alianza protestante que incluyera a Venecia, y que Sarpi ideó una guerra de Jacobo I contra el papa. Esa lectura lo descalifica además con los apelativos de «rey pederasta» y «degenerado reyezuelo»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La tradición historiográfica de su mala fama arranca a mediados del XVII y los historiadores actuales lo consideran inteligente y reflexivo. En lo buscado no aparece el plan de guerra contra el papa."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo revisado no aparece el plan de guerra de Jacobo I contra el papa ni una alianza protestante con Venecia tramada por Sarpi. Tampoco aparece una acusación documentada de pederastia: las relaciones con sus favoritos se han interpretado como homosexuales, sin más prueba. Queda sin comprobar, por tanto, la imagen del rey como instrumento de un plan ajeno."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -147908,12 +150490,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Leonardo Donato",
       "url": "https://es.wikipedia.org/wiki/Leonardo_Donato",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Leonardo Donato",
       "url": "https://en.wikipedia.org/wiki/Leonardo_Donato",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -147931,24 +150518,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Venecia el 12 de febrero de 1536 en una familia de comerciantes, convirtió con su sentido de los negocios el patrimonio familiar en una fortuna. Murió en julio de 1612."
+     "titulo": "El mercader que llegó a dux",
+     "cuando": "1536 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leonardo Donà o Donato nació en Venecia el 12 de febrero de 1536, hijo de Giovanni Battista Donato y Giovanna Corner, en una familia de comerciantes. Con su fino sentido de los negocios convirtió el patrimonio familiar en una fortuna. Ya rico, comenzó su carrera pública: fue embajador de Venecia en Constantinopla, podestà, gobernador y procurador de San Marcos, y finalmente embajador ante la Santa Sede, con una larga estancia en Roma. Su oposición a las ambiciones del papado lo llevó a enfrentarse al cardenal Borghese, el futuro papa Paulo V. Su postura antipapal alimentó el rumor de que era protestante en secreto, del que los historiadores no han hallado prueba."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Opuesto a las ambiciones papales, ya se había enfrentado al cardenal Borghese, luego Pablo V. Fue dux desde enero de 1606; aconsejado por Sarpi rechazó la protesta del papa y, tras el interdicto de abril, ordenó al clero veneciano ignorarlo y seguir diciendo misa bajo pena de expulsión."
+     "titulo": "La disputa que heredó del dux Grimani",
+     "cuando": "1601 – enero de 1606",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1601 y 1604, bajo el dux Marino Grimani, Venecia aprobó leyes que limitaban el poder del papado y recortaban privilegios del clero. La tensión estalló a finales de 1605, cuando la República acusó a dos sacerdotes como delincuentes comunes y les negó la inmunidad eclesiástica ante los tribunales seculares. El 10 de diciembre de 1605 Paulo V envió a Venecia una protesta formal. Grimani murió el 25 de diciembre; Donato se presentó a la elección frente a otros candidatos, entre ellos Marcantonio Memmo, y obtuvo el apoyo de ambos: fue elegido dux el 10 de enero de 1606."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, amenazó al papa con la apostasía."
+     "titulo": "El interdicto de abril de 1606",
+     "cuando": "enero – abril de 1606",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Donato rechazó la protesta de Paulo V nada más ser elegido, aconsejado por el fraile servita Paolo Sarpi, consultor teológico de la República. En consecuencia, en abril de 1606 el papa dictó el interdicto contra Venecia, que excomulgaba a toda su población. A instancias de Sarpi, Donato ordenó a todo el clero católico veneciano ignorar el interdicto y seguir diciendo misa bajo pena de expulsión inmediata de la República. El clero siguió oficiando salvo los jesuitas, que se marcharon —o fueron expulsados— en lugar de violar la orden papal. Paulo V excomulgó personalmente a Donato y a Sarpi."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el dux Donà, en su pulso con Paulo V, llegó a amenazar al Papa con la apostasía."
+      }
+     ]
+    },
+    {
+     "titulo": "La mediación francesa y el atentado contra Sarpi",
+     "cuando": "1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Reino de Francia medió en el conflicto y el 21 de abril de 1607 se cerró un acuerdo: los dos sacerdotes acusados por Venecia quedarían custodiados por Francia y, a cambio, el papa levantaría el interdicto. En la práctica, Venecia se reservó el derecho a juzgar a clérigos en tribunales civiles. La República recompensó a Sarpi nombrándolo consejero de Estado en jurisprudencia y dándole acceso a sus archivos. El 5 de octubre de 1607 unos asesinos atacaron a Sarpi y le dejaron tres puñaladas de estilete; lo dieron por muerto, pero sobrevivió, y los atacantes hallaron refugio en territorios papales."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años del dux",
+     "cuando": "1607 – 1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El resto del reinado de Donato fue en gran medida intrascendente. No era popular entre la multitud veneciana y, tras su primer año como dux, redujo mucho sus apariciones públicas. Corrieron entonces muchos rumores sobre su reclusión, ninguno sustanciado. Donato murió en Venecia el 16 de julio de 1612. Los jesuitas no regresaron a la ciudad hasta mediados del siglo XVII."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su postura antipapal alimentó rumores de que era protestante en secreto, de lo que los historiadores no han hallado pruebas. En lo leído no aparece una amenaza de apostasía."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La postura antipapal de Donato alimentó rumores de que era protestante en secreto; los historiadores no han hallado prueba de ello. En los artículos leídos no aparece la amenaza de apostasía que se le atribuye: solo consta su negativa a aceptar la protesta de Paulo V y su orden de desobedecer el interdicto. Tampoco se ha comprobado qué peso tuvo Sarpi, más allá de su papel como consejero teológico, en las decisiones del dux."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -147984,12 +150614,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Leonardus_Lessius",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Leonardus Lessius",
       "url": "https://es.wikipedia.org/wiki/Leonardus_Lessius",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Escuela de Salamanca",
+      "url": "https://es.wikipedia.org/wiki/Escuela_de_Salamanca",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -148007,29 +150642,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Brecht en 1554, becado en Lovaina, jesuita desde 1572, estudió en Roma con Suárez y Belarmino y enseñó teología en Lovaina desde 1585, donde defendió la postura de Molina sobre el libre albedrío pese a censuras."
+     "titulo": "Brecht, Lovaina y la Compañía de Jesús",
+     "cuando": "1554 – 1585",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lenaert Leys, conocido como Leonardus Lessius, nació en Brecht, en Brabante, el 1 de octubre de 1554 y murió en Lovaina el 15 de enero de 1623. Era hijo de un campesino y el único varón de cuatro hermanos. Cursó estudios primarios en su aldea; su tío lo animó a seguir en el Atrechtcollege de Lovaina y obtuvo una beca. Estudió artes en la pedagogía Het Varken y en 1572 se graduó primus entre los estudiantes de filosofía. Ese mismo año, en lugar de seguir Derecho o Teología en la universidad, ingresó en la Compañía de Jesús.\n\nHizo el noviciado en el colegio jesuita de Saint-Omer en 1574 y enseñó filosofía en el colegio d'Anchin de Douai. De formación autodidacta, aprendió griego antiguo, estudios bíblicos, patrística, teología y derecho canónico y civil. Tras un año de estudio en Lieja, en 1583 fue enviado al Colegio Romano para estudiar teología con Roberto Belarmino y Francisco Suárez; allí conoció también a Maffeo Barberini, futuro papa Urbano VIII. En 1585 regresó a Lovaina y fue profesor de teología en su colegio jesuita. La ficha lo califica de jurista, teólogo y economista brabanzón, y le atribuye el apodo de «el oráculo de los Países Bajos»."
+      }
+     ]
     },
     {
-     "titulo": "La obra",
-     "nivel": "hecho",
-     "texto": "De iustitia et iure (1605), con más de veinte ediciones en el siglo XVII, fue la primera aproximación moral a fondo a la economía y las finanzas; influyó en Grocio."
+     "titulo": "La polémica sobre la gracia y las censuras",
+     "cuando": "1585 – 1600",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En sus primeros años de enseñanza se vio envuelto en el debate sobre la predestinación que sacudió Lovaina entre 1587 y 1588. Se puso del lado de la postura de Luis de Molina sobre el libre albedrío y la predestinación, contra el bayanismo; muchos teólogos la consideraban demasiado poco conservadora. El artículo inglés dice que padeció por ello persecución y censuras significativas, aunque el artículo español no detalla cuáles. En 1600, por enfermedad, fue relevado de la enseñanza."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Viajó a Amberes, centro mundial de negocios, para estudiar comercio y banca; los historiadores de la economía elogian la finura de su tratamiento del interés."
+     "titulo": "De iustitia et iure y la moral de los contratos",
+     "cuando": "1600 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al dejar la docencia, Lessius inspeccionó colegios de la Compañía con Olivier Mannaerts y se dedicó a escribir su obra doctrinal. En 1605 publicó en Lovaina De iustitia et iure (Sobre la justicia y el derecho), su trabajo más destacado: solo en el siglo XVII tuvo más de veinte ediciones y se presenta como la primera aproximación teológica moral en profundidad a cuestiones económicas y financieras.\n\nSiguiendo la sistematización de Domingo de Soto, desempeñó un gran papel en el desarrollo del derecho de obligaciones y contratos y fue una de las principales referencias de Grocio. Sistematizó el vicio del consentimiento por error y permitió anular el contrato en favor de la parte intimidada; puso fin a la distinción romana entre contratos stricti iuris y bonae fidei. Con Luis de Molina estableció la distinción entre derecho de contratos y derecho testamentario. Fue partidario decidido del consensualismo contractual, aunque concedió a los poderes públicos la posibilidad de limitarlo para proteger a la población vulnerable, garantizar el interés público o la salvación. Formuló además principios de libertad contractual que después reutilizó Pedro de Oñate."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra le atribuye teorizar en Amberes el valor del dinero, los seguros y los intereses."
+     "titulo": "Seguir el dinero: Amberes, seguros e intereses",
+     "cuando": "1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para entender los negocios, viajó a Amberes, entonces un centro mundial de negocios en rápida expansión, y estudió allí cómo funcionaban el comercio y la banca. Esa experiencia dio peso a sus soluciones éticas sobre las actividades mercantiles y financieras. Los historiadores modernos de la economía han elogiado la sutileza de su tratamiento del interés y lo han reconocido como «maestro del análisis económico», con una anticipación de la preferencia por la liquidez.\n\nEn sus escritos, el precio de un contrato de seguro depende del riesgo del suceso asegurado. Renovó el concepto de precio justo recibido de santo Tomás y, como otros miembros de la Escuela de Salamanca, lo entendió como resultado de la estimación humana: dependía de la oferta y la demanda, del mercado monetario y del tipo de transacción. El artículo español añade que aceptó que la propuesta tomista ya no era viable en el siglo XVI. Se mostró favorable a prácticas mercantiles nuevas, a veces contra la moral tradicional: apoyó la creación de montes de piedad y el uso del contractum trinius. Sobre el interés, el artículo sobre la Escuela de Salamanca, que no cita a Lessius en ese apartado, recoge las razones que sus miembros daban para justificarlo: beneficio del prestatario, prima por el riesgo del prestamista, coste de oportunidad y dinero como mercancía; Martín de Azpilcueta añadió el tiempo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Lessius haber teorizado en los mercados de Amberes el «valor fortuito» del dinero, los seguros y los intereses. Los artículos leídos confirman que estudió Amberes, que relacionó el precio del seguro con el riesgo y que los historiadores elogian su tratamiento del interés; pero no emplean la expresión «valor fortuito del dinero» ni la explican. Otra lectura, más valorativa, lo presenta como defensor del capitalismo naciente: el artículo inglés dice que aportó argumentos en defensa del capitalismo naciente, a la vez que aceptaba límites a la libertad contractual y partía del tomismo y del derecho romano."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, muerte y huella",
+     "cuando": "1610 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1610, con la salud ya frágil, Lessius se orientó a la escritura ascética y teológica. Publicó De bono statu eorum qui vovent (Colonia, 1615) y De perfectionibus moribusque divinis (Amberes, 1620). En 1615 el papa Pablo V le agradeció personalmente sus servicios a la Iglesia católica. Murió en Lovaina el 15 de enero de 1623 y fue enterrado en la iglesia de San Miguel; su tumba sencilla está en el baptisterio, al norte del ábside, y antes había sido sepultado en el cercano colegio de los jesuitas.\n\nSu influencia se extendió por la teología moral y el derecho. La ficha y el artículo inglés lo presentan como figura de la Escuela de Salamanca e inspirador de juristas posteriores como Grocio, Juan de Lugo y Pedro de Oñate. Su tratado De iustitia et iure conoció más de veinte ediciones en el siglo XVII. El artículo inglés destaca también su papel en el desarrollo del derecho de obligaciones y contratos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Coincide con lo documentado; leerlo como defensor del capitalismo naciente es interpretación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La formación, la docencia, la obra y los datos editoriales están documentados en la ficha y en los artículos. Que estudiara los mercados de Amberes y que escribiera sobre seguros, precio justo e interés encaja con lo documentado; llamarlo «valor fortuito del dinero» es una formulación que no aparece en los artículos leídos, que tampoco explican si equivale a alguna de sus tesis. No se ha leído el texto original de De iustitia et iure ni documentación de archivo.\n\nLeerlo como defensor del capitalismo naciente es una interpretación: el artículo inglés usa esa expresión, pero también recuerda su base tomista, su uso del derecho romano y su aceptación de límites a la libertad contractual por el interés público o la salvación. No se ha medido cuánto influyó realmente ni qué fortuna personal obtuvo de sus escritos o de su asesoramiento financiero."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -148591,9 +151264,89 @@ window.CRONO = {
       "titulo": "Fina Wiki (ÖAW): Levinus Hulsius",
       "url": "https://fina.oeaw.ac.at/Levinus_Hulsius",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Levinus Hulsius",
+      "url": "https://en.wikipedia.org/wiki/Levinus_Hulsius",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (de): Levinus Hulsius",
+      "url": "https://de.wikipedia.org/wiki/Levinus_Hulsius",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Theatrum Orbis Terrarum",
+      "url": "https://en.wikipedia.org/wiki/Theatrum_Orbis_Terrarum",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Gante, Middelburgo y el refugio de Frankenthal",
+     "cuando": "hacia 1550 – 1586",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Levinus Hulsius (también Livinus Hulsius, Levin Hulsius o Levinus van Hulse) nació en Gante, en Flandes, hacia 1550; la ficha recoge que las fuentes discrepan entre 1546 y 1550, y la genealogía de la Wikipedia alemana da 1546. Era de fe calvinista y procedía de los Países Bajos españoles.\n\nTras una estancia prolongada en Middelburgo (Holanda), se estableció en 1583 como refugiado religioso en Frankenthal, en el Palatinado (entonces Baviera). Allí fundó una escuela francesa que tuvo éxito regional, pero los problemas con la ciudad le hicieron cerrarla en 1586; intentó en vano obtener permiso para enseñar francés en la Universidad de Heidelberg."
+      }
+     ]
+    },
+    {
+     "titulo": "Núremberg: maestro de lenguas, notario y editor",
+     "cuando": "1586 – 1596",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Finalmente se trasladó a Núremberg, donde desarrolló una actividad intensa como maestro de lenguas, notario, escritor, editor y comerciante de instrumentos matemático-astronómicos. El 20 de enero de 1587 se casó en Frankenthal con Susanna van Roomen, en lo que fue su segundo matrimonio.\n\nDesde 1596 trabajó también como escritor y editor. Publicó un diccionario francés-alemán (1596) y otro italiano-alemán (1605), de los que se conocen varias ediciones. La Wikipedia inglesa lo describe como flamenco fabricante y comerciante de finos instrumentos científicos, además de editor, impresor, lingüista, lexicógrafo, notario y escritor; escribió extensamente sobre la construcción de instrumentos geométricos y vivió y trabajó en la República Neerlandesa y el Sacro Imperio Romano Germánico."
+      }
+     ]
+    },
+    {
+     "titulo": "La colección de viajes",
+     "cuando": "1598 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1598 aparecieron, en su propia traducción del neerlandés al alemán, los primeros informes de navegación y descubrimiento. La serie, muy exitosa, fue continuada tras su muerte por su viuda y sus herederos y llegó en total a 26 relaciones de viaje; la ficha lo recuerda como famoso por esa colección de 26 viajes desde 1598. Publicó además escritos sobre astronomía e instrumentos matemáticos.\n\nEn 1602 se ausentó durante año y medio, tiempo que pasó en Holanda e Inglaterra."
+      }
+     ]
+    },
+    {
+     "titulo": "Instrumentos, globos y mapas: la lectura de las fechas",
+     "cuando": "1598 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1602 adquirió de los herederos de Tycho Brahe (1546–1601) las planchas de impresión de la Astronomiae instauratae mechanica para una segunda edición. En la obra Dritter Tractat der mechanischen Instrumente (1604/1605) menciona el compás de reducción de Jost Bürgi y se queja de que varios mecánicos lo habían copiado. Trató también un instrumento semicircular y un dispositivo de puntería para cañones; quería presentar y describir dieciséis instrumentos, cosa que le impidió su muerte inesperada. La Wikipedia inglesa cita su Tractatus instrumentorum mechanicorum, en tres volúmenes impresos en Fráncfort por Wolfgang Richter en 1605.\n\nAdemás de los libros, Hulsius fue comerciante de instrumentos científicos como astrolabios, cuadrantes, relojes de sol y globos terrestres y celestes; tal vez fue el fundador del comercio específico de instrumentos. Probablemente construía él mismo los aparatos, pero hoy no se conserva ninguno suyo. Los grabados en cobre de los globos que vendía debían de ser de Cornelius de Jode (1568–1600). De 1604 existe también una representación histórica que es un mapa de Irlanda.\n\nEl Theatrum Orbis Terrarum de Abraham Ortelius, presentado por la Wikipedia inglesa como el primer atlas moderno, se imprimió por primera vez el 20 de mayo de 1570 en Amberes y se revisó y amplió hasta la muerte de Ortelius en 1598; la ficha oficial da 1574 como su fecha de referencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la cifra que precede a las fechas en el Theatrum Orbis Terrarum de Ortelius (1574 oficialmente), en el mapa de Hulsius (1598) y en el de Geelkercken (1610) sería una «I» o «J» de Iesus, no un «1»; según ella, las fechas reales serían 574, 598, 499, 579, 587 y 632."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte en Fráncfort, familia y continuidad del negocio",
+     "cuando": "1606 – 1635",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hulsius murió en Fráncfort el 13 de marzo de 1606; su muerte fue inesperada y le sorprendió antes de completar sus dieciséis instrumentos. Se había casado tres veces: primero con una mujer cuyo nombre no se registra, en segundo lugar con Susanna van Roomen el 20 de enero de 1587 en Frankenthal y hacia 1600 con Maria Ruting. Tuvo al menos un hijo del primer matrimonio y al menos tres hijos y una hija del tercero. Su viuda continuó el negocio con el nombre de Verlag Witwe Hulsius.\n\nDos hijos suyos destacaron como grabadores y editores: Esaias Hulsius (ca. 1580–1626), orfebre, ingeniero, grabador en cobre y editor de estampas en Stuttgart; y Friedrich Hulsius (ca. 1601–1635), grabador y editor de cobre en Fráncfort, que publicó el Inventarium Sveciae bajo el sello «Hulsius Erben»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha exacta de nacimiento no se ha podido fijar: la ficha y la Wikipedia alemana recogen tanto 1546 como hacia 1550, y la inglesa da 1550. Tampoco se conserva ningún instrumento suyo, la atribución de los grabados de los globos a Cornelius de Jode es hipotética y solo se conjetura que fundara el comercio de instrumentos. No se ha podido precisar cuántos de los dieciséis instrumentos llegó a describir ni cuántos de los 26 viajes salieron en vida.\n\nLa lectura de que la cifra inicial de las fechas fuera una «I» o «J» de Iesus no aparece en los artículos leídos; estos no mencionan el mapa de Hulsius de 1598 ni el de Geelkercken de 1610. La versión oficial de la ficha señala que la versión académica no contempla esa interpretación, y la Wikipedia inglesa fecha la primera impresión del Theatrum en 1570, no en 1574."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -150866,12 +153619,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Marco Antonio de Dominis",
       "url": "https://es.wikipedia.org/wiki/Marco_Antonio_de_Dominis",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Marco Antonio de Dominis",
       "url": "https://en.wikipedia.org/wiki/Marco_Antonio_de_Dominis",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -150894,28 +153647,80 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en la isla de Rab (Dalmacia) en 1560, de familia noble, formado por los jesuitas, profesor de matemáticas, retórica y filosofía en Brescia y Padua y arzobispo de Split."
+     "cuando": "1560 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Marco Antonio de Dominis nació en 1560 en la isla de Rab (Arbes), frente a la costa de Dalmacia, en una familia noble. Según la Wikipedia española, era de buena posición y de la familia de Gregorio X. Se educó con los jesuitas, en el colegio ilirio de Loreto y en la Universidad de Padua, y llegó a ser profesor de matemáticas, retórica y filosofía en Brescia y Padua.\n\nPor influencia imperial fue nombrado obispo de Senj y Modruš (Croacia) en 1596 y en noviembre de 1602 pasó a la sede arzobispal de Split, de la que fue primate de Dalmacia y de toda Croacia."
+      }
+     ]
     },
     {
-     "titulo": "Ruptura e Inglaterra",
-     "nivel": "hecho",
-     "texto": "Su correspondencia con Sarpi, los choques con su clero y la pérdida de un pleito económico en la Curia lo llevaron a renunciar y retirarse a Venecia. Amenazado por la Inquisición, pasó en 1616 a Inglaterra con ayuda de la embajada inglesa, abjuró, fue decano de Windsor y atacó al papado en De republica ecclesiastica, condenada por teólogos de París."
+     "titulo": "De Split a Venecia: el pleito y la ruptura",
+     "cuando": "1602 – 1616",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como arzobispo intentó reformar la Iglesia y pronto chocó con sus sufragáneos. La injerencia de la curia papal en sus derechos de metropolitano, agravada por la disputa entre el papado y Venecia, le hizo la posición insostenible. Durante el enfrentamiento entre Pablo V y la República (1606-1607) se puso del lado de Venecia, en cuyo territorio estaba su diócesis.\n\nA ello se sumaron su correspondencia con Paolo Sarpi y los conflictos con su clero y con otros obispos, que culminaron en la pérdida de un pleito económico importante en la curia romana. Renunció a la sede en favor de un pariente y se retiró a Venecia. En su apología Consilium profectionis (Londres, 1616) sostuvo que fueron esas dificultades las que lo llevaron a estudiar derecho eclesiástico, historia de la Iglesia y teología dogmática, y que aquellos estudios lo convencieron de que el sistema papal se alejaba de la verdadera Iglesia católica.\n\nAmenazado por la Inquisición y decidido a abandonar el catolicismo, entró en contacto con el embajador inglés en Venecia, Henry Wotton. Con la garantía de que sería bien recibido, salió para Inglaterra en 1616. De camino publicó en Heidelberg Scogli del Christiano naufragio, un ataque violento contra Roma que después se reimprimió en Inglaterra."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero y vuelta",
-     "nivel": "hecho",
-     "texto": "Perdió a sus amigos ingleses; cronistas hostiles lo pintan avaro. Al irse le confiscaron arcones de dinero, devueltos tras rogar al rey. De vuelta atacó a la Iglesia de Inglaterra y murió en Roma en 1624."
+     "titulo": "La ciencia: el arco iris y las mareas",
+     "cuando": "1611 – 1625",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1611 publicó en Venecia su tratado Tractatus de radiis visus et lucis in vitris, perspectivis et iride. Según Isaac Newton, fue el primero en desarrollar la teoría del arco iris al señalar que la luz sufre en cada gota de lluvia dos refracciones y una reflexión intermedia; la Wikipedia inglesa advierte de que ese mérito se disputa en favor de Descartes. La española dice que explicó el arco iris como efecto de la lluvia y del sol y dio razón de sus colores, que habló de los anteojos de larga vista recién inventados por Jacobo Metius y que mezcló errores con verdades que había hallado, corregidas y completadas después por Descartes.\n\nEn 1625 se publicó póstumamente en Roma su Euripus, seu de fluxu et refluxu maris sententia, fuente importante para la historia de la teoría de las mareas, que contiene una explicación lunisolar exacta pero cualitativa del fenómeno."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien va más allá y sostiene que la teoría de las mareas que se atribuye a Galileo era de De Dominis. Las fuentes oficiales leídas hoy no lo afirman: solo constatan la publicación póstuma del Euripus y su explicación lunisolar, sin referirse a Galileo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra le atribuye la difusión de Sarpi en Inglaterra y la teoría de las mareas que se asigna a Galileo."
+     "titulo": "Inglaterra: decano de Windsor y editor de Sarpi",
+     "cuando": "1616 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jacobo I lo recibió con los brazos abiertos: lo alojó con el arzobispo Abbot de Canterbury, pidió a los demás obispos que le pagaran una pensión y le dio precedencia tras los arzobispos de Canterbury y York. En Inglaterra abjuró del catolicismo. Fue asistente en la consagración de George Montaigne como obispo de Lincoln y de Nicolas Felton como obispo de Bristol el 14 de diciembre de 1617, y ese mismo año el rey lo nombró decano de Windsor y le concedió la maestría del Savoy.\n\nEscribió varios sermones contra Roma: Papatus Romanus, publicado anónimo en Londres (1617) y en Fráncfort (1618); Scogli del naufragio Christiano, que apareció con traducciones al inglés, al francés y al alemán, y un sermón predicado ante el rey en italiano. Su obra principal fue De Republica Ecclesiastica contra Primatum Papae (Londres, 1617; Londres, 1620; Hanau, 1622), un tratado sobre la organización histórica de la Iglesia que defiende las prerrogativas divinas del episcopado católico frente a las pretensiones de la monarquía papal. La primera parte, revisada por teólogos anglicanos, salió con patrocinio real. El 15 de diciembre de 1618 una parte de los doctores de la Facultad de Teología de París condenó 47 proposiciones de esa obra, y la facultad de Colonia publicó la censura de sus cuatro primeros libros. Por entonces se presentó como defensor de la reunificación cristiana sobre unos pocos principios elementales.\n\nEn 1619 publicó en Londres, en italiano, la Historia del Concilio Tridentino de Paolo Sarpi, con una portada antirromana y una carta dedicatoria a Jacobo I. El manuscrito lo había obtenido de Sarpi para el arzobispo Abbot su agente Nathaniel Brent."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que De Dominis fue quien difundió en Inglaterra la obra de Sarpi. La versión oficial lo confirma: la edición londinense de 1619 consta en la Wikipedia inglesa, que además detalla cómo llegó el manuscrito a sus manos."
+      }
+     ]
+    },
+    {
+     "titulo": "El dinero y la salida de Inglaterra",
+     "cuando": "1621 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los cronistas contemporáneos lo describen como gordo, irascible, pretencioso y muy avaro, aunque le reconocen una capacidad indudable. Su vanidad, avaricia e irascibilidad le hicieron perder a sus amigos ingleses. El proyectado matrimonio español del príncipe Carlos lo hizo temer por su seguridad en Inglaterra, y la elección de Gregorio XV el 9 de febrero de 1621 le dio ocasión de insinuar, por medio de diplomáticos católicos, que deseaba volver a Roma. El rey se enfadó cuando el 16 de enero de 1622 anunció su propósito de marcharse, y se amenazó con un proceso en la Cámara Estrellada por correspondencia ilegal con Roma. Al fin se le permitió partir, pero los hombres del rey se incautaron de sus arcones de dinero ahorrado; solo se los devolvieron tras una súplica lastimosa al rey.\n\nYa fuera de Inglaterra atacó a la Iglesia inglesa con tanta violencia como antes al papado. En Sui Reditus ex Anglia Consilium (París, 1623) se retractó de todo lo que había escrito en el Consilium profectionis y declaró que había mentido deliberadamente en cuanto había dicho contra Roma. Después de seis meses en Bruselas pasó a Roma, donde vivió de una pensión del papa."
+      }
+     ]
+    },
+    {
+     "titulo": "Roma: abjuración, prisión y muerte",
+     "cuando": "1622 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 24 de noviembre de 1622 volvió a Roma. Allí abjuró de sus tesis anteriores, aceptó la ortodoxia católica en una declaración amplia y pidió perdón por su apostasía en un consistorio público, lo que le valió ser restituido como arzobispo de Split. Poco después fue denunciado por defender posiciones heterodoxas sobre los concilios.\n\nA la muerte de Gregorio XV, el 8 de julio de 1623, cesó la pensión papal y la irritación le soltó la lengua. Enfrentado a la Inquisición, fue declarado hereje reincidente y recluido en el Castillo de Sant'Angelo, donde murió de muerte natural en septiembre de 1624 (la Wikipedia inglesa da el día 7). La española dice que se sintió atacado casi desde el primer día por la enfermedad que un año más tarde lo llevó al sepulcro.\n\nNi la muerte puso fin al proceso. El 20 de diciembre de 1624 se pronunció sentencia sobre su cadáver en la iglesia de Santa María sopra Minerva: su herejía fue declarada manifiesta y, por orden de la Inquisición, el cuerpo fue sacado del ataúd, arrastrado por las calles de Roma y quemado públicamente en el Campo de' Fiori junto con sus obras el 21 de diciembre. La publicación de su Reditus consilium fue después prohibida en Venecia por defender sin concesiones la supremacía del Papa sobre los poderes temporales. En 1624 la obra de teatro A Game at Chess, de Thomas Middleton, lo caricaturizó como el «obispo gordo de Spalato» que cambia de fe tantas veces como le conviene."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La edición londinense de Sarpi consta. La autoría de la teoría de las mareas no se ha examinado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La edición londinense de Sarpi consta documentada. En cambio, la atribución a De Dominis de la teoría de las mareas que se asigna a Galileo no se ha examinado aquí: las fuentes leídas solo recogen su Euripus póstumo, sin confirmar ni negar esa autoría. Tampoco queda aclarado si llegó a pertenecer a la Compañía de Jesús: unos lo suponen miembro y la opinión más extendida dice que el cardenal Aldobrandini lo disuadió de entrar en ella."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -152255,7 +155060,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Matteo Ricci",
       "url": "https://en.wikipedia.org/wiki/Matteo_Ricci",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Matteo Ricci",
+      "url": "https://es.wikipedia.org/wiki/Matteo_Ricci",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Pope Pius XII and China",
+      "url": "https://en.wikipedia.org/wiki/Pope_Pius_XII_and_China",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -152268,34 +155083,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Macerata en 1552, jesuita, pasó casi treinta años en China y murió en Pekín en 1610. Hizo en 1602 un mapamundi en chino, tradujo clásicos confucianos al latín y escribió sobre matemáticas, memoria y religión."
+     "titulo": "Quién fue: de Macerata a la India",
+     "cuando": "1552 – 1582",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Matteo Ricci nació el 6 de octubre de 1552 en Macerata, en las Marcas, entonces en los Estados Pontificios. Su familia era adinerada e importante; sus padres fueron Giovanni Battista y Giovanna Angiolelli Ricci. Cursó estudios en la escuela jesuita de su ciudad desde 1561 y en 1568, terminados los estudios básicos, su padre lo envió a Roma a estudiar Derecho en La Sapienza. En 1571, con 19 años, ingresó en la Compañía de Jesús en el Colegio Romano —la Wikipedia inglesa dice en abril y la española el 15 de agosto— y abandonó el Derecho contra la voluntad paterna. Allí estudió filosofía y teología y recibió lecciones de matemáticas, astronomía y cosmología de Christoph Clavius.\n\nEn 1577 pasó a la Universidad de Coímbra y el 24 de marzo de 1578 zarpó de Lisboa con catorce jesuitas rumbo a Goa, adonde llegó el 13 de septiembre. En la India enseñó humanidades y estudió teología; defendió que los indios pudieran estudiar filosofía y teología, frente a la prohibición de las autoridades jesuitas, y se opuso a los métodos coercitivos de los portugueses. Enfermó y fue trasladado a Cochín, donde fue ordenado sacerdote en 1580. En 1582 fue llamado a Macao para reunirse con Michele Ruggieri y preparar la entrada en China; llegó a Macao en los primeros días de agosto, tras un viaje en el que enfermó gravemente."
+      }
+     ]
     },
     {
-     "titulo": "El método",
-     "nivel": "hecho",
-     "texto": "Entró vistiendo como monje budista y adaptó el mensaje; dominicos y franciscanos denunciaron esa acomodación, la querella de los ritos duró siglos y en 1721 llevó al emperador Kangxi a expulsar a los jesuitas. Sus libros influyeron también en Corea."
+     "titulo": "Entrar en China: Zhaoqing y Shaozhou",
+     "cuando": "1583 – 1595",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1583 Ricci y Ruggieri se establecieron en Zhaoqing, al oeste de Guangzhou, invitados por el gobernador Wang Pan, que había oído hablar de su saber matemático y cartográfico. Viajaron con apariencia de monjes budistas para evitar conflictos, y el mandarín les concedió terreno para la primera residencia jesuita en territorio chino. Hasta entonces la misión cristiana en China se limitaba casi por completo a Macao; los dos jesuitas se habían formado en su lengua y costumbres.\n\nEn Zhaoqing mostraron a los visitantes un mapamundi y un prisma de vidrio veneciano que descomponía la luz; a sugerencia de los curiosos, Ricci copió el mapa, tradujo los topónimos al chino y lo imprimió en 1584. Ese año compusieron el primer mapamundi de estilo europeo en chino, y a finales de noviembre se publicó Tianzhu shiyi, el primer libro impreso por los jesuitas en China, redactado sobre todo por Ruggieri. La fuente inglesa dice que fue expulsado de Zhaoqing en 1588 por un nuevo virrey; la española cuenta que a finales de 1588 algunos mandarines retirados de Cantón lo denunciaron como espía y que en 1589 se le obligó a abandonar la residencia en tres días. En ambos casos se trasladó a Shaozhou (Shaoguan).\n\nEn Shaozhou, con el visto bueno de Valignano, adoptó la vestimenta y las maneras de los letrados confucianos y buscó explicar el cristianismo con categorías chinas. Conoció a Qu Taisu y comenzó con él la traducción al chino de la geometría de Euclides. Hacia 1590 había traducido al latín libros de Confucio y había creado, con Ruggieri, un sistema para transcribir el chino a caracteres latinos; su diccionario portugués-chino, el primero de una lengua europea, se perdió en los archivos jesuitas de Roma hasta 1934 y no se publicó hasta 2001. La residencia sufrió ataques en 1591 y en julio de 1592; en el segundo Ricci se torció un tobillo y ya no pudo caminar largas distancias."
+      }
+     ]
     },
     {
-     "titulo": "Memoria",
-     "nivel": "hecho",
-     "texto": "Fue declarado venerable en 2022."
+     "titulo": "Nanchang, Nankín y el camino a Pekín",
+     "cuando": "1595 – 1601",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1595 viajó hacia Nankín, pero las autoridades locales le impidieron quedarse y se instaló en Nanchang, donde fundó la tercera residencia a finales de junio de 1595. Allí escribió en chino un Tratado sobre la amistad (finales de 1595) y, a raíz de sus demostraciones de memoria ante los letrados, un Tratado sobre artes mnemotécnicas (1596). Predijo con mayor precisión que los astrónomos chinos el eclipse solar del 22 de septiembre de 1596. En 1597 fue nombrado superior de la misión china y en 1598 emprendió el primer viaje a Pekín: llegó a la capital el 7 de septiembre de 1598, pero la guerra con Japón en Corea le impidió acceder al palacio y se marchó a los dos meses. De vuelta pasó por Nankín y se estableció allí en 1599, fundando la cuarta residencia.\n\nEn Nankín conoció a Xu Guangqi, que se bautizó hacia 1600, y le enseñó matemáticas y astronomía hasta 1608. En marzo de 1600 regresó Lazzaro Cattaneo con regalos y con el joven jesuita Diego de Pantoja. En mayo de 1600 Ricci salió de nuevo hacia Pekín, pero el eunuco Ma Tang lo arrestó en el camino y lo retuvo en la fortaleza de Tianjin hasta enero de 1601, robándole objetos y regalos y manipulando sus cartas. Por orden del emperador Wanli, los prisioneros fueron llevados a Pekín con sus regalos; Ricci entró en la capital el 24 de enero de 1601, con 48 años."
+      }
+     ]
     },
     {
-     "titulo": "Siglo XX",
-     "nivel": "hecho",
-     "texto": "Tras 1949 el gobierno comunista expulsó a los misioneros extranjeros y persiguió a los católicos."
+     "titulo": "En Pekín: ciencia, libros y muerte",
+     "cuando": "1601 – 1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Pekín Ricci fue admitido en la corte del emperador Wanli, que le dio un generoso estipendio y lo tomó bajo su patrocinio. La Wikipedia inglesa afirma que nunca llegó a ver al emperador, retraído y recluido, aunque tenía libre acceso a la Ciudad Prohibida; la española dice que lo llamó a palacio. Ricci estableció la Catedral de la Inmaculada Concepción, la iglesia católica más antigua de la ciudad, alternó con funcionarios y letrados y convirtió a varios de ellos, entre ellos Xu Guangqi.\n\nEn 1602 creó, con el mandarín Zhong Wentao y el traductor Li Zhizao, la edición ampliada del mapamundi Kunyu Wanguo Quantu, que mostraba a los chinos Europa, África y América. Con Xu Guangqi tradujo al chino los seis primeros libros de los Elementos de Euclides, publicados en 1607, y ambos fueron los primeros en verter algunos clásicos confucianos al latín. Escribió más de veinte obras, entre ellas un catecismo, Las diez paradojas (1608), un tratado sobre la amistad, otro sobre mnemotecnia, un diccionario portugués-chino y El verdadero sentido del Señor del Cielo, que presentaba el cristianismo como cumplimiento de las enseñanzas confucianas. En 1606 murió Valignano; en 1607 llegó Sabatino de Ursis para ayudarle en la astronomía, y en 1608 empezó su historia de la misión.\n\nMatteo Ricci murió en Pekín el 11 de mayo de 1610, a los 57 años, tras nueve días de enfermedad. El código Ming obligaba a enterrar en Macao a los extranjeros, pero Diego de Pantoja pidió a la corte que le diera sepultura en Pekín en atención a sus méritos; el emperador Wanli accedió, designó un templo budista y en octubre de 1610 los restos se trasladaron al cementerio de Zhalan. Lo sucedió Nicolò Longobardo, y Nicolas Trigault editó y tradujo al latín sus papeles, publicados en Augsburgo en 1615 como De Christiana expeditione apud Sinas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que, fracasada la cristianización, los jesuitas infiltraron China por otras vías, entre ellas la revolución comunista."
+     "titulo": "Qué dejó: los ritos, Corea y la memoria",
+     "cuando": "1610 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El método de Ricci —explicar el cristianismo con categorías chinas, vestir como los letrados y aceptar prácticas como el culto a los antepasados— fue discutido. Dominicos y franciscanos consideraron esa acomodación inaceptable y apelaron a Roma: fue la querella de los ritos chinos, que duró siglos. En 1721, sus consecuencias llevaron al emperador Kangxi a expulsar a los jesuitas; la Santa Sede reconoció los ritos chinos en 1939. La Wikipedia inglesa recoge que algunos autores contemporáneos lo elogian como ejemplo de inculturación beneficiosa, que no deformó el Evangelio ni renunció a los medios culturales propios.\n\nLa intensa labor de Ricci en China supuso, según la Wikipedia española, el mayor intercambio cultural entre Europa y China hasta ese momento: por él entraron en China conocimientos técnicos, matemáticos y cartográficos, y él fundó las primeras comunidades católicas del país. Sus escritos sobre China ampliaron el conocimiento de este país en Occidente. La causa de beatificación se abrió en 1984, se reabrió el 24 de enero de 2010 y la fase diocesana se cerró el 10 de mayo de 2013. El 17 de diciembre de 2022 el papa Francisco aprobó el decreto que le reconoció las virtudes heroicas y lo declaró venerable. Un cráter lunar y varias instituciones llevan su nombre.\n\nLa Wikipedia inglesa añade que Ricci conoció en China a un emisario coreano, le enseñó los rudimentos del catolicismo y le regaló varios libros; esas dádivas, junto con las de João Rodrigues al embajador Jeong Duwon en 1631, influyeron en el nacimiento del movimiento Silhak en Corea."
+      }
+     ]
+    },
+    {
+     "titulo": "El siglo XX: expulsión y persecución",
+     "cuando": "1942 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1942 la Santa Sede y la República de China establecieron relaciones diplomáticas, y en 1946 el Vaticano elevó al primer cardenal chino. Durante la guerra civil, el papa Pío XII, anticomunista, prohibió a los católicos chinos afiliarse al Partido Comunista o participar en sus actividades. Los comunistas derrotaron a los nacionalistas y proclamaron la República Popular China el 1 de octubre de 1949. Hacia 1949 había unos cuatro millones de católicos chinos, menos del 1 % de la población, 20 archidiócesis, 39 prefecturas apostólicas, 3080 misioneros extranjeros y 2557 sacerdotes chinos. En 1950 la Santa Sede declaró que ciertas organizaciones del partido acarrearían excomunión.\n\nEl gobierno de la República Popular persiguió a muchos católicos chinos en los años cincuenta. Tras estallar la guerra de Corea, los misioneros extranjeros fueron acusados de ser agentes de potencias imperialistas: se les expulsó de China, no se les permitió volver y se confiscaron los bienes de las misiones. La fuente inglesa matiza que el gobierno se abstuvo de encarcelar o ejecutar en masa a católicos por miedo a una guerra con las potencias occidentales. El nuncio apostólico Antonio Riberi fue detenido bajo la acusación de colaborar con la inteligencia estadounidense y de un supuesto complot para matar a Mao, y deportado a Hong Kong. En 1957 se creó la Asociación Católica Patriótica China, encuadrada en el sistema de frente único del partido, que se arrogaría el nombramiento de obispos frente a la doctrina vaticana. La versión oficial de la ficha añade que se expulsó a todos los misioneros extranjeros a comienzos de los años cincuenta y se persiguió a los católicos chinos, entre ellos el jesuita Bede Cheung, muerto en la cárcel en 1951."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los jesuitas intentaron cristianizar China con Ricci y no lo lograron, aunque allí se le tiene por héroe; que después infiltraron el país por otras vías, como la revolución comunista, en la que los jesuitas estuvieron presentes, y que hoy China depende de SWIFT, la ONU y la OMS. La versión oficial no respalda esa lectura: registra que el gobierno comunista expulsó a los misioneros extranjeros a comienzos de los años cincuenta y persiguió a los católicos chinos, entre ellos el jesuita Bede Cheung, muerto en la cárcel en 1951, y que las fuentes consultadas no recogen participación jesuita en la revolución comunista. Los artículos leídos hoy tampoco mencionan a SWIFT, la ONU ni la OMS. El fracaso relativo de la cristianización tiene cierto apoyo en los datos: hacia 1949 los católicos eran unos cuatro millones, menos del 1 % de la población; en cambio, la presencia jesuita en la revolución comunista no aparece en ninguna de las fuentes leídas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En las fuentes leídas no hay participación jesuita en la revolución; sí persecución."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída menciona a los jesuitas en la revolución comunista ni una infiltración jesuita posterior; el artículo sobre China en tiempos de Pío XII describe lo contrario: expulsión de los misioneros extranjeros y persecución de los católicos. Tampoco hay en lo leído nada sobre una dependencia de China respecto de SWIFT, la ONU o la OMS. Queda por aclarar si Ricci llegó a entrevistarse con el emperador Wanli: la Wikipedia inglesa dice que nunca lo vio y la española afirma que lo llamó a palacio. Las fuentes tampoco coinciden en la fecha exacta de su ingreso en la Compañía de Jesús (abril o 15 de agosto de 1571) ni en la expulsión de Zhaoqing (1588 o 1589)."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -152386,12 +155244,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mauricio de Nassau",
       "url": "https://es.wikipedia.org/wiki/Mauricio_de_Nassau",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Maurice, Prince of Orange",
       "url": "https://en.wikipedia.org/wiki/Maurice,_Prince_of_Orange",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -152409,24 +155267,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Hijo de Guillermo de Orange y Ana de Sajonia, nacido en Dillenburg el 14 de noviembre de 1567; murió en La Haya en abril de 1625."
+     "titulo": "Quién fue y cómo llegó al poder",
+     "cuando": "1567 – 1590",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mauricio de Nassau nació en el castillo de Dillenburg, actual Alemania, el 14 de noviembre de 1567. Era hijo de Guillermo de Orange, el Taciturno, y de Ana de Sajonia, hija del elector Mauricio de Sajonia; recibió precisamente el nombre de su abuelo materno, también general destacado. Fue criado en Dillenburg por su tío Juan de Nassau, el Viejo. Con su primo Guillermo Luis estudió en Heidelberg y luego en Leiden, donde conoció a Simon Stevin. Los Estados de Holanda y Zelanda costearon sus estudios porque su padre se había arruinado en las primeras fases de la revuelta holandesa.\n\nSu padre fue asesinado en Delft en 1584, cuando Mauricio tenía dieciséis años. Los monarcas de Inglaterra y Francia habían rechazado la soberanía, lo que dejó al joven como único candidato aceptable para el estatuderato. La ficha oficial dice que fue estatúder de Holanda y Zelanda desde 1585 y príncipe de Orange desde 1618. La versión española data con carácter general su estatuderato en el norte de los Países Bajos entre 1584 y 1625, aunque su propio texto sitúa la sucesión de su padre en Holanda y Zelanda en 1585; la inglesa da 1585 y añade que asumió también Utrecht, Güeldres y Overijssel en 1590, y Groningen y Drenthe en 1620. En 1587 fue nombrado capitán general del ejército, por encima del conde de Leicester, que al enterarse regresó a Inglaterra.\n\nLa versión española añade que nunca se casó, pero tuvo hijos ilegítimos con Margaretha van Mechelen y Anna van de Kelder, y que murió sin descendencia legítima. En 1618 heredó el título de príncipe de Orange de su medio hermano mayor, el católico Felipe Guillermo, que había estado cautivo en España hasta 1596 y no había podido liderar la causa neerlandesa."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Estatúder de las provincias del norte de los Países Bajos de 1584 a 1625 y uno de los grandes jefes militares de la guerra contra España."
+     "titulo": "La reforma del ejército y las victorias contra España",
+     "cuando": "1588 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mauricio convirtió la rebelión neerlandesa contra España en una campaña coherente y disciplinada. Con su primo Guillermo Luis reorganizó el ejército de los Estados. Dividió las tropas en unidades más pequeñas y manejables, menos vulnerables a la artillería; impuso la disciplina; procuró que los soldados cobraran de forma regular y puntual; introdujo más armas de fuego; reorganizó la artillería y estableció la leva para combatir a los tercios españoles. A finales del siglo XVI el ejército de las Provincias Unidas tenía unos 20.000 infantes y 2.000 jinetes, sin contar la armada.\n\nEn los años noventa conquistó Breda, Nimega y Deventer, entre otras plazas. La fuente inglesa destaca las tomas de Breda (1590), Zutphen, Steenwijk, Coevorden, Geertruidenberg (1593) y Groningen (1594), y en 1597 las de Rheinberg, Meurs, Groenlo, Bredevoort, Enschede, Ootmarsum, Oldenzaal y Lingen. En 1600 desembarcó en Ostende y venció a Alberto de Austria en la batalla que la fuente inglesa llama de Nieuwpoort y la española, de las Dunas. Allí se empleó por primera vez en combate europeo el fuego de salva, que compensaba la imprecisión de las armas disparando en grupo. La versión española añade que después conquistó Grave y La Esclusa.\n\nLa instrucción de la tropa fue para Mauricio el fundamento de la táctica, no solo un medio de mantener la disciplina. La fuente inglesa lo presenta como uno de los principales estrategas de su tiempo por sus asedios, su organización y su sistema de instrucción moderno; también registra que fue derrotado por los españoles en Mülheim en octubre de 1605. El modelo formó discípulos y continuadores, como Gustavo Adolfo de Suecia. La versión española inscribe estos cambios en la revolución militar europea de 1560–1650."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La fuente inglesa recoge valoraciones encontradas sobre su talla táctica: David Trim considera difícil llegar a un veredicto porque Mauricio prefirió los asedios y las acciones de pequeña escala; Jonathan Israel señala que su victoria en Nieuwpoort fue muy arriesgada y que el general procuró entonces retirar a su ejército y evitar otra batalla campal."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, en la guerra de los uscocos bloqueó el Adriático."
+     "titulo": "La tregua de los Doce Años y el pulso con Oldenbarnevelt",
+     "cuando": "1609 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mauricio había sido protegido de Johan van Oldenbarnevelt, abogado de la tierra de Holanda y jefe de hecho del gobierno provincial y de los Estados Generales, pero sus tensiones crecieron. Contra el consejo y las protestas de Mauricio, Oldenbarnevelt firmó con España la Tregua de los Doce Años, que duró de 1609 a 1621. Mauricio era partidario de continuar la guerra. También chocaban por los fondos necesarios para el ejército y la armada y por el rumbo de la guerra; Mauricio quería desplazar poder de las provincias al gobierno central.\n\nDurante la tregua, el enfrentamiento teológico y político entre los gomaristas, calvinistas estrictos, y los remonstrantes arminianos llevó la pugna al extremo. Mauricio respaldó a los gomaristas y Oldenbarnevelt a los remonstrantes. Mauricio ordenó arrestar y juzgar a su rival, que fue decapitado en 1619 por alta traición pese a numerosas peticiones de clemencia. La versión española dice que contó con el apoyo de la baja burguesía y del campesinado. Importantes regidores municipales de Ámsterdam, como Jacob Dircksz de Graeff y Cornelis Hooft, fueron apartados temporalmente del cargo por el poderoso partidario de Mauricio, Reynier Pauw. Desde 1618 hasta su muerte, Mauricio tuvo poder indiscutido en la República y amplió el palacio del estatúder en el Binnenhof de La Haya."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra de los Treinta Años y la de los Uscocos: dos atribuciones",
+     "cuando": "1615 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los dos artículos leídos hoy no mencionan a Mauricio ni la guerra de los Uscocos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El historiador Jonathan Israel, citado en la fuente inglesa, atribuye a Mauricio parte de la responsabilidad del estallido de la guerra de los Treinta Años. Según esa lectura, no solo animó a los bohemios a enfrentarse a los Habsburgo, sino que persuadió a su sobrino Federico V, elector palatino, de aceptar la corona de Bohemia, les proporcionó 50.000 guilders y envió tropas neerlandesas a la batalla de la Montaña Blanca; la decisión resultó desastrosa para Bohemia, para Federico, que perdió sus tierras, y para la propia República."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, además, que durante la guerra de los Uscocos Mauricio de Nassau bloqueó el Adriático."
+      }
+     ]
+    },
+    {
+     "titulo": "La reanudación de la guerra y la muerte",
+     "cuando": "1621 – 1625",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1621, acabada la tregua y ya empezada la guerra de los Treinta Años, se reanudó la guerra con España. Mauricio no repitió sus éxitos anteriores. Los españoles dirigidos por Ambrosio Spínola lograron avances notables, como el sitio de Breda, antigua residencia de la familia Nassau. Mauricio murió en La Haya el 23 de abril de 1625, mientras el sitio continuaba. Su hermano Justino de Nassau rindió Breda en junio de 1625, tras once meses de asedio. Sin descendencia legítima, Mauricio fue sucedido por su medio hermano menor Federico Enrique. La isla de Mauricio fue nombrada en su honor."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo buscado no aparece Mauricio en esa guerra. Lo leído sobre ella nombra a Juan Ernesto de Nassau-Siegen como reclutador de tropas para Venecia y a una flotilla holandesa e inglesa que bloqueó la ayuda española."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha comprobado en los artículos consultados que Mauricio de Nassau bloqueara el Adriático durante la guerra de los Uscocos. La ficha conservaba la observación, no verificada hoy, de que lo leído sobre esa guerra nombraba a Juan Ernesto de Nassau-Siegen como reclutador de tropas para Venecia y a una flotilla holandesa e inglesa que bloqueó la ayuda española. No consta que Mauricio mandara esa flotilla ni que interviniera en el conflicto.\n\nTampoco se ha comprobado en fuentes distintas de la citada valoración de Jonathan Israel el alcance de su responsabilidad en la guerra de los Treinta Años. La acusación sobre el Adriático permanece como tesis atribuida y sin respaldo en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -152653,7 +155562,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Maximilian_I,_Elector_of_Bavaria",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -152671,24 +155580,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "De la casa de Wittelsbach (17 de abril de 1573 - 27 de septiembre de 1651), duque de Baviera desde 1597 y elector desde 1623; católico devoto."
+     "titulo": "Nacimiento y formación en Múnich",
+     "cuando": "1573 – 1597",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Maximiliano I nació en Múnich el 17 de abril de 1573, hijo primogénito de Guillermo V, duque de Baviera, y de Renata de Lorena que sobrevivió a la infancia. Pertenecía a la casa de Wittelsbach. Lo educaron los jesuitas; ante las dificultades crecientes de su padre para gobernar el país, empezó a participar en el gobierno hacia 1591 y, a más tardar, en 1594. En 1595 se casó en Nancy con su prima hermana Elisabeth Renata, hija del duque Carlos III de Lorena; el matrimonio no tendría hijos. En 1597, con la abdicación de su padre, se convirtió en duque de Baviera."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue uno de los grandes promotores de la Contrarreforma y fundador de la Liga Católica. Sus tropas, al mando de Tilly, derrotaron a Federico V en la Montaña Blanca en 1620; recibió la dignidad electoral y en 1648 Westfalia le confirmó el Alto Palatinado y el título. Sentó bases del absolutismo frente a los estamentos."
+     "titulo": "Duque católico: Contrarreforma y Estado",
+     "cuando": "1597 – 1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Católico devoto, fue uno de los principales promotores de la Contrarreforma. Como gobernante, superó los derechos feudales de los estamentos locales (Landstände) y sentó las bases del dominio absolutista en Baviera. Rehabilitó las finanzas públicas, reorganizó la administración y el ejército, aplicó medidas mercantilistas y promovió un nuevo cuerpo legal, el Codex Maximilianeus. Mandó ampliar la Residencia de Múnich y mejorar el Hofgarten en 1610, y reunió pinturas de Durero, Rubens y otros artistas.\n\nHasta 1607 se mantuvo al margen de la política alemana. Ese año recibió el encargo de ejecutar la proscripción imperial contra Donauwörth, ciudad libre protestante; en diciembre de 1607 sus tropas la ocuparon e implantaron medidas para restaurar la primacía del catolicismo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, al año de la Unión Protestante surgió la Liga Católica de Maximiliano."
+     "titulo": "La Liga Católica",
+     "cuando": "1608 – 1619",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ocupación de Donauwörth alarmó a algunos príncipes protestantes, que formaron la Unión Protestante; en 1609 le respondió la creación de la Liga Católica, en cuya formación Maximiliano tuvo un papel importante. Bajo su dirección se levantó un ejército, pero su política fue estrictamente defensiva y se negó a que la Liga fuera un instrumento de la casa de Habsburgo. Las disensiones entre sus colegas le hicieron renunciar a su cargo en 1616; la proximidad de problemas lo trajo de vuelta a la Liga unos dos años después."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores hacen coincidir el nacimiento de la Liga Católica de Maximiliano con el año siguiente al de la Unión Protestante."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Rechazó presentarse al trono imperial en la elección de 1619. Ante la revuelta bohemia, firmó en octubre de 1619 un tratado con Fernando II: a cambio de grandes concesiones puso las fuerzas de la Liga al servicio del emperador. Concertó también un tratado de neutralidad con la Unión Protestante y ocupó la Alta Austria como garantía de los gastos de la campaña."
+      }
+     ]
+    },
+    {
+     "titulo": "La Montaña Blanca y el título electoral",
+     "cuando": "1620 – 1630",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 8 de noviembre de 1620 sus tropas, mandadas por Johann Tserclaes, conde de Tilly, derrotaron cerca de Praga a Federico V, rey de Bohemia y conde palatino del Rin, en la batalla de la Montaña Blanca. Aunque había pactado la neutralidad con la Unión, Tilly devastó después el Palatinado renano. En febrero de 1623 Maximiliano fue investido formalmente con la dignidad electoral que desde 1356 disfrutaban los condes palatinos del Rin.\n\nRecibió el Alto Palatinado y devolvió la Alta Austria a Fernando; la había tenido como prenda hasta 1628. Después encabezó el partido que pidió la destitución de Albrecht von Wallenstein del servicio imperial: en la Dieta de Ratisbona de 1630 Fernando se vio obligado a aceptarla."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra llega a Baviera",
+     "cuando": "1631 – 1648",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las consecuencias fueron desastrosas para Baviera y su gobernante. En 1631 Maximiliano firmó con Francia el tratado secreto de Fontainebleau para intentar mantenerse neutral, pero resultó inútil. A comienzos de 1632 Gustavo Adolfo de Suecia marchó sobre el electorado y ocupó Múnich; Maximiliano solo obtuvo ayuda de las tropas imperiales poniéndose a las órdenes de Wallenstein, restaurado en el mando. Los estragos de los suecos y de sus aliados franceses lo empujaron a negociar la paz con Suecia y con el cardenal Richelieu, y propuso modificar el Edicto de Restitución de 1629 para atraerse a los protestantes; los intentos fracasaron.\n\nEn septiembre de 1638 el barón Franz von Mercy fue nombrado maestro general de la artillería del ejército bávaro, entonces el segundo mayor del Sacro Imperio; Mercy y Johann von Werth combatieron a Francia y Suecia. En marzo de 1647 Maximiliano concluyó con Francia y Suecia la tregua de Ulm, pero cedió a las instancias de Fernando III y la desatendió. Baviera volvió a ser devastada y el ejército electoral fue derrotado en mayo de 1648 en Zusmarshausen.\n\nLa Paz de Westfalia puso fin al conflicto: Maximiliano conservó la dignidad electoral, que se hizo hereditaria en su familia junto con el Alto Palatinado, y tuvo que renunciar al Palatinado Inferior, devuelto a Carlos Luis, hijo y heredero de Federico V."
+      }
+     ]
+    },
+    {
+     "titulo": "Familia, corte y muerte",
+     "cuando": "1635 – 1651",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer matrimonio fue estéril. Tras morir Elisabeth Renata, Maximiliano se casó el 15 de julio de 1635 en Viena con su sobrina María Ana de Austria, de 25 años e hija de Fernando II. De ella tuvo dos hijos: Fernando María (1636-1679), que lo sucedió, y Maximiliano Felipe. El elector murió en Ingolstadt el 27 de septiembre de 1651 y fue enterrado en la iglesia de San Miguel de Múnich.\n\nLa versión oficial de la ficha resume su figura: duque de Baviera desde 1597, príncipe elector desde 1623 y jefe de la Liga Católica."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fundación de la Liga consta. Aviso: la Wikipedia en español que se descargó primero trata de otro Maximiliano I, rey de Baviera nacido en 1756."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación de la Liga Católica está documentada. La ficha advierte de una homonimia: el artículo de la Wikipedia en español titulado «Maximiliano I de Baviera» trata de otro personaje, un rey nacido en 1756, no de este duque y elector. Queda por precisar hasta qué punto su política católica fue solo religión o también cálculo de poder: el artículo lo describe como católico rígido, pero no siempre sumiso a la Iglesia, y deseoso de evitar que Alemania se convirtiera en el campo de batalla de Europa."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -154788,9 +157754,83 @@ window.CRONO = {
       "titulo": "Crouch Rare Books: Geelkercken",
       "url": "https://crouchrarebooks.com/?p=2985",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (nl): Nicolaes van Geelkercken",
+      "url": "https://nl.wikipedia.org/wiki/Nicolaes_van_Geelkercken",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Octant projection",
+      "url": "https://en.wikipedia.org/wiki/Octant_projection",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Theatrum Orbis Terrarum",
+      "url": "https://en.wikipedia.org/wiki/Theatrum_Orbis_Terrarum",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Origen y oficio de un cartógrafo neerlandés",
+     "cuando": "hacia 1585 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nicolaes van Geelkercken nació en Scherpenzeel hacia 1585 y murió en Arnhem en 1656, según la versión neerlandesa de Wikipedia. La ficha oficial lo presenta como cartógrafo, grabador y agrimensor neerlandés, menciona Ámsterdam, Leiden y Arnhem y también da las fechas como aproximadas: advierte de que el catálogo de la Biblioteca Nacional de Francia pone 1657 con un interrogante.\n\nEra hermano del cartógrafo Arnoldus van Geelkercken (1570/72–1602). La vida de Nicolaes transcurrió en la edad de oro de la cartografía neerlandesa, que el artículo sobre el Theatrum Orbis Terrarum sitúa aproximadamente entre los años 1570 y 1670 y cuyo inicio se asocia con la publicación de ese atlas en 1570."
+      }
+     ]
+    },
+    {
+     "titulo": "Agrimensor y cartógrafo al servicio de Güeldres",
+     "cuando": "siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue agrimensor y cartógrafo de Güeldres y estuvo al servicio del gobierno de esa provincia en el siglo XVII. Es conocido por sus numerosos mapas manuscritos, buena parte de los cuales se conserva en el Gelders Archief (archivo de Güeldres).\n\nLa Wikipedia neerlandesa cita, entre la bibliografía sobre él, dos trabajos de P. H. Meurer publicados en 2001 y un capítulo de H. J. Helmers incluido en «News Networks in Early Modern Europe». El título de este último asocia la temprana carrera de Geelkercken, entre 1610 y 1630, con la cartografía, la correspondencia de guerra y la publicación de noticias."
+      }
+     ]
+    },
+    {
+     "titulo": "El mapamundi de 1610 y la proyección de octantes",
+     "cuando": "1610 – 1616",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la ficha oficial, el mapamundi de doble hemisferio de Geelkercken es de 1610. El artículo dedicado a la proyección de octantes describe esta como una proyección cartográfica propuesta por primera vez en 1508 por Leonardo da Vinci en su Códice Atlántico y la primera proyección poliédrica conocida. Entre las proyecciones basadas en el triángulo de Reuleaux que ese artículo enumera aparece «1616 – Nicolaas Geelkercken»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que, en el Theatrum Orbis Terrarum de Ortelius (1574), en el mapa de Hulsius (1598) y en el mapa de Geelkercken (1610), la cifra que precede a las fechas no sería un «1» sino una «I» o una «J» de Iesus; así, las fechas reales serían 574, 598, 499, 579, 587 y 632."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo sobre el Theatrum Orbis Terrarum lo considera el primer atlas verdaderamente moderno; dice que lo escribió Abraham Ortelius, que se imprimió por primera vez el 20 de mayo de 1570 en Amberes y que reunía mapas de otros autores adaptados y uniformados. Ortelius lo revisó y amplió en sucesivas ediciones hasta su muerte en 1598; desde finales de 1572 hubo ediciones también en neerlandés, alemán y francés, y existió una edición de 1574. El artículo sobre la proyección de octantes no menciona las fechas alternativas ni la lectura de sus cifras."
+      }
+     ]
+    },
+    {
+     "titulo": "Continuadores y legado manuscrito",
+     "cuando": "siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su oficio le sucedieron sus hijos Isaac, Jacob y Arnold van Geelkercken. La versión neerlandesa destaca que buena parte de sus numerosos mapas manuscritos se conserva hoy en el Gelders Archief. La ficha oficial añade que fue también grabador."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de vida no son exactas: la ficha oficial da hacia 1585–1656, la versión neerlandesa hacia 1585–1656 y el catálogo de la BnF que cita la ficha anota 1657 con interrogante. Tampoco se aclara el papel de Ámsterdam y Leiden, que la ficha menciona junto a Arnhem, mientras la versión neerlandesa solo dice que nació en Scherpenzeel y murió en Arnhem. No se detalla quién costeó sus mapas ni cuáles fueron impresos y cuáles quedaron manuscritos.\n\nNo se han examinado los mapas originales ni se ha leído un artículo sobre Hulsius. La propuesta de leer en las fechas una «I» o «J» de Iesus, con las fechas alternativas 574, 598, 499, 579, 587 y 632, es una interpretación que la ficha oficial no da por comprobada. El artículo sobre el Theatrum fija la primera impresión en 1570, aunque registra una edición de 1574. Tampoco se ha aclarado si el mapamundi de doble hemisferio de 1610 y la proyección de octantes fechada en 1616 son el mismo trabajo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -156666,12 +159706,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Paolo Sarpi",
-      "url": "https://es.wikipedia.org/wiki/Paolo_Sarpi"
+      "url": "https://es.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Paolo Sarpi",
       "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikisource: Bianchi-Giovini, Biografia di Frà Paolo Sarpi (1847), vol. 2",
@@ -156686,7 +159727,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Paolo Sarpi",
       "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -156724,24 +159765,123 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Fraile servita veneciano, nacido el 14 de agosto de 1552 y muerto el 15 de enero de 1623; teólogo, historiador, matemático, anatomista y polemista. Entró muy joven en la orden y en 1570 defendió en Mantua más de trescientas tesis."
+     "titulo": "Orígenes, formación y carrera en la orden",
+     "cuando": "1552 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pietro Sarpi nació en Venecia el 14 de agosto de 1552, hijo de un comerciante —no especialmente afortunado— y de una noble veneciana. Su padre murió siendo él niño; lo educaron un tío materno, maestro de escuela, y el fraile servita Giammaria Capella. En 1566, con trece años, entró en la Orden de los Siervos de María y tomó el nombre de fray Paolo. La Wikipedia en español lo presenta como religioso, teólogo, historiador, astrónomo, matemático, físico, anatomista, escritor y polemista."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1567 fue destinado a Mantua. En 1570 defendió allí sus tesis —la Wikipedia en español dice que no menos de 318— y fue invitado a quedarse como teólogo de corte del duque Guillermo Gonzaga; pasó cuatro años estudiando matemáticas y lenguas orientales. En 1575 marchó a Milán como consejero de Carlos Borromeo, pero sus superiores lo trasladaron pronto a Venecia como profesor de filosofía en su convento. Según la ficha, fue provincial de los servitas en 1579 y procurador general en 1585; la Wikipedia inglesa sitúa ambos cargos en 1579. Volvió a Venecia en 1588 y pasó los diecisiete años siguientes entregado al estudio, con intervenciones ocasionales en las disputas de su orden."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1601 el Senado veneciano lo propuso para el obispado de Caorle, pero el nuncio papal, que quería el puesto para un protegido suyo, lo acusó de negar la inmortalidad del alma y de contrariar a Aristóteles. Al año siguiente fracasó otro intento de obtener un obispado: Clemente VIII se ofendió por su costumbre de cartearse con sabios heréticos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que de sus primeros cincuenta y cuatro años apenas hay documentos, hasta el punto de que los estudiosos servitas se preguntan dónde están, y que no se sabe nada de él hasta pasados los cincuenta años. Añade que tomó el hábito servita en 1565 con el nombre de Paolo; la Wikipedia en español da 1566."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Defendió a Venecia en el interdicto y sobrevivió en 1607 a un atentado. Su «Historia del concilio de Trento» se publicó en Londres en 1619 con seudónimo; sus obras están en el Índice. Descubrió válvulas en los vasos sanguíneos y la contractilidad del iris, y se cree que pudo anticiparse a Harvey en la circulación. Sus escritos inspiraron a Hobbes y a Gibbon."
+     "titulo": "El interdicto: Venecia frente a Paulo V",
+     "cuando": "1605 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clemente VIII murió en marzo de 1605 y su sucesor, Paulo V, llevó al límite las prerrogativas papales. Venecia restringió a la vez el poder eclesiástico: afirmó la competencia de los tribunales seculares sobre los delitos de los clérigos y extendió a todo el dominio dos leyes antiguas, una que prohibía fundar iglesias o congregaciones sin permiso del Estado y otra que impedía a sacerdotes y religiosos adquirir bienes raíces. En enero de 1606 el nuncio entregó un breve que exigía la sumisión incondicional de los venecianos. El Senado prometió protección a los eclesiásticos que ayudaran a la República con su consejo y Sarpi presentó un memorial: las censuras podían afrontarse de hecho, prohibiendo su publicación, y de derecho, apelando a un concilio general. El documento fue bien acogido y Sarpi fue nombrado canonista y consejero teológico de la República."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1606 Paulo V excomulgó a los venecianos e intentó imponerles el interdicto. Sarpi se volcó en la controversia: republicó las opiniones antipapales del canonista Jean Gerson y atacó la autoridad pontificia en materia secular; el libro entró en el Índice. El cardenal Bellarmino refutó a Gerson y Sarpi le respondió con una «Apología»; siguieron las «Consideraciones sobre las censuras» y el «Tratado del interdicto», preparado en parte bajo su dirección por otros teólogos, y multitud de panfletos inspirados o controlados por él. Recibió además el cargo de censor de todo lo que se escribiera en Venecia en defensa de la República. Siguiendo su consejo, el clero veneciano ignoró en gran medida el interdicto; los jesuitas se marcharon por su cuenta y la ley los declaró expulsados. Francia y España rehuyeron la pelea y recurrieron a la diplomacia. En abril de 1607 la mediación de Enrique IV de Francia logró un arreglo que salvó la dignidad papal pero concedió los puntos en litigio: los dos sacerdotes volvieron a Roma y Venecia se reservó el derecho de juzgar a los clérigos en tribunales civiles."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Sarpi fue el alma de la llamada «revolución de los Giovani»: con ella habría provocado la ruptura de Venecia con el catolicismo tradicional, y de su entorno saldrían el nuevo sistema financiero y los cambios culturales, políticos, filosóficos, científicos y religiosos que diseñan el mundo desde 1600 hasta hoy."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta como hipótesis que los escritos de Juan de Mariana corren en paralelo con el movimiento veneciano de los «Giovani», encabezado por Sarpi, cuya política habría impuesto la banca central y un modelo financiero del que procederían organismos como el FMI. Los artículos de Wikipedia leídos hoy no mencionan a los Giovani, a Mariana, la banca central ni el FMI."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue el alma de la revolución de los Giovani, de cuyo entorno salen el nuevo sistema financiero y los cambios que diseñan el mundo desde 1600; forjó una mente materialista, extendió el empirismo, trató con Bacon e influyó en Adam Smith, y su política habría impuesto la banca central."
+     "titulo": "El atentado, la ciencia y los últimos años",
+     "cuando": "1607 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La República colmó a Sarpi de honores y le dio acceso libre a los archivos del Estado. En septiembre de 1607 se descubrió una conjura: el fraile exclaustrado y bandolero Rotilio Orlandini y sus dos cuñados habían acordado matarlo por 8000 coronas; al cruzar de territorio papal a veneciano fueron arrestados. El 5 de octubre de 1607 unos asesinos lo atacaron y lo dejaron por muerto con tres puñaladas de estilete; se recuperó y fue curado a costa del gobierno. Los agresores hallaron refugio y buena acogida en territorios papales; el cabecilla, Poma, declaró haberlo intentado por motivos religiosos, y acabaron instalados en Roma con una pensión del virrey de Nápoles, el duque de Osuna. Paulo V y su cardenal sobrino, Scipio Borghese, fueron señalados como instigadores. La Wikipedia inglesa recoge que, cuando el cirujano comentó la fealdad de las heridas, Sarpi respondió: «Reconozco el estilo de la Curia romana»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El resto de su vida transcurrió en el claustro, aunque siguieron tramándose planes contra él y pensó alguna vez en refugiarse en Inglaterra. Alternó los papeles de Estado con los estudios científicos. El día antes de morir dictó tres respuestas a consultas sobre asuntos de la República; sus últimas palabras fueron «Esto perpetua» («que ella dure para siempre»), referidas a Venecia. Murió el 15 de enero de 1623. La Wikipedia española añade que se hallaba meditando la separación definitiva de Venecia de la Iglesia romana; la inglesa recoge que esperaba tolerancia para el culto protestante y una iglesia veneciana libre que rechazara los decretos de Trento, y que fue sospechoso de heterodoxia e interrogado por la Inquisición hacia 1575, en 1594 y en 1607."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Como científico fue sobre todo un estudioso de la anatomía, la astronomía y la balística en la Universidad de Padua, amigo y defensor de Galileo y partidario del sistema copernicano. Supo del telescopio en noviembre de 1608, quizá antes que Galileo, y en 1609 hizo que la República rechazara un telescopio que se le ofrecía, a la espera del mejor modelo que Galileo trajo después. La Wikipedia inglesa le atribuye con seguridad un único descubrimiento fisiológico, la contractilidad del iris; la española añade que describió válvulas en los vasos sanguíneos y que se cree que pudo descubrir la circulación de la sangre un cuarto de siglo antes que William Harvey. La inglesa advierte de que la pretensión de anticiparse a Harvey se apoya en un memorando probablemente copiado de Cesalpino o del propio Harvey. Mantuvo correspondencia con Francis Bacon y William Harvey, entre muchos otros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que dominaba física, matemáticas, astronomía, anatomía y fisiología, que pudo adelantarse a Harvey en la circulación de la sangre y que fue precursor del magnetismo. Lo consideran figura decisiva de la ciencia moderna y difusor por Europa del empirismo, la idea de que solo existe lo demostrable, y de una nueva mente europea materialista y alejada de Dios. Dicen que trató con Francis Bacon, que influyó en Hobbes y que Adam Smith dejó escrita su admiración por él, y que sus escritos fueron admirados por Bacon, Hobbes y Gibbon. Frente a ello, la Wikipedia inglesa solo da por seguro el descubrimiento de la contractilidad del iris y no menciona el magnetismo ni a Adam Smith; sí atestigua la correspondencia con Bacon y Harvey y atribuye a sus escritos haber inspirado a Hobbes y a Gibbon."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se afirma también que tejió una red de contactos en casi todas las cortes y en universidades como Ginebra, Leiden, Oxford y Cambridge, y que de sus miles de cartas desapareció la mayoría. La Wikipedia inglesa habla de una vasta red política y erudita de corresponsales, con unas 430 cartas conservadas, y no enumera esas universidades."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma, a partir de las cartas de Sarpi, que Sarpi y los patricios venecianos gestaron la guerra de los Treinta Años y la conjura de 1618 para ganar tiempo y destruir Europa. Los artículos consultados hoy no mencionan esa intervención."
+      }
+     ]
+    },
+    {
+     "titulo": "El historiador del concilio de Trento y la obra escrita",
+     "cuando": "1606 – 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su obra mayor, la «Istoria del Concilio Tridentino», se imprimió en Londres en 1619 con el seudónimo Pietro Soave Polano, anagrama de Paolo Sarpi Veneto. El editor fue Marco Antonio de Dominis, más tarde declarado hereje, que dio forma al texto; comparado con un manuscrito corregido por Sarpi, las alteraciones son de poca monta. Siguieron traducciones al inglés de Nathaniel Brent, al latín en 1620, al francés y al alemán; sin las adiciones de De Dominis se publicó en Ginebra en 1629. La obra subraya el papel de la curia papal con un sesgo hostil: es historia no oficial que trata la historia eclesiástica como política. Sarpi nunca reconoció su autoría."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre sus demás escritos figuran los del conflicto del interdicto («Tratado del interdicto», «Consideraciones sobre las censuras», «Apología»), el «Tratado de las inmunidades de las iglesias» (1622, inmediatamente puesto en el Índice), la historia y procedimiento de la Inquisición veneciana que el Senado le encargó en 1613 y que sostenía que era institución del Estado veneciano desde 1289, la «Historia de los beneficios eclesiásticos» (póstuma) y la «Historia del interdicto» (impresa en Venecia al año siguiente de su muerte, con pie de imprenta falso de Lyon). La Wikipedia española dice que todas sus obras están en el Índice romano de libros prohibidos y que sus obras completas se publicaron en Nápoles en 1790, en 24 volúmenes; la inglesa sitúa en 1736 la traducción inglesa de la Historia de los beneficios, con una biografía de John Lockman."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La fama de la obra fue enorme: el papado abrió sus archivos al cardenal Sforza Pallavicino para que escribiera una refutación en tres volúmenes (1656–1657). John Milton llamó a Sarpi «el gran desenmascarador» y Bossuet lo tuvo por historiador sin valor. Leopold von Ranke comparó ambas historias y las consideró por debajo de su rigor, pero apreció mucho la calidad de la de Sarpi y lo puso por encima de Guicciardini. Hubert Jedin también le reprocha el uso de las fuentes, mientras David Wootton cree que pudo servirse de documentos originales hoy perdidos y considera cuidadoso su trato del concilio. Un tratado maquiavélico sobre máximas de la política veneciana que se le atribuyó data en realidad de 1681."
+      }
+     ]
+    },
+    {
+     "titulo": "El incendio de 1769 y la memoria",
+     "cuando": "1769 – 1820",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1769 un gran incendio destruyó el convento servita de Venecia, cuyo archivo habían consultado antes otros estudiosos. La ficha oficial advierte de que no se ha comprobado cuántos papeles de Sarpi se perdieron. La Wikipedia inglesa dice que se conservan unas 430 cartas suyas y que las memorias de Francesco Griselini de 1760 se basaron en escritos inéditos de Sarpi después destruidos por quema de libros. En 1820 John Adams evocó las últimas palabras del fraile en una carta a Thomas Jefferson y deseó para los Estados Unidos lo que Sarpi había deseado para Venecia; «Esto perpetua» es además lema del estado de Idaho."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que el incendio de 1769 destruyó la mayor parte de sus papeles y que quedan unas 450 cartas. La ficha oficial da por destruido el convento y su archivo, consultado antes por otros estudiosos, pero no confirma que se perdiera la mayor parte de los papeles de Sarpi ni cuántos; la Wikipedia inglesa habla de unas 430 cartas conservadas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su papel contra Roma, sus trabajos científicos y su influjo en Hobbes constan; la Wikipedia en español dice además que meditaba separar a Venecia de la Iglesia romana al morir. En lo buscado no aparecen la banca central, Adam Smith ni el magnetismo.\n\nSobre el incendio de 1769: se buscó cuántos papeles de Sarpi se perdieron y no se ha abierto ninguna fuente que lo detalle."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda sin respuesta si había alguien más detrás de Sarpi, como se pregunta expresamente una de las lecturas recogidas. Ninguna fuente leída hoy menciona la banca central, el FMI, Adam Smith ni el magnetismo, ni respalda la gestación de la guerra de los Treinta Años y la conjura de 1618 por Sarpi y los patricios venecianos, ni detalla cuántos de sus papeles se perdieron en el incendio de 1769. Tampoco consta que los Giovani fueran una revolución dirigida por él."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Su relación con Inglaterra está documentada —correspondencia con Bacon y Harvey, contacto con Jacobo I, admiración por el Libro de Oración Común—, pero su posición religiosa sigue discutiéndose: fue tenido por criptoprotestante, algunos lo ven como materialista científico y ateo velado, y otros lo consideran católico ortodoxo, reformador religioso o alguien que se apartó del cristianismo dogmático. La Wikipedia inglesa recoge esas lecturas discrepantes sin zanjarlas."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -158508,12 +161648,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Felipe de Mornay",
       "url": "https://es.wikipedia.org/wiki/Felipe_de_Mornay",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Philippe de Mornay",
       "url": "https://en.wikipedia.org/wiki/Philippe_de_Mornay",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -158535,24 +161680,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor protestante francés, señor de Plessis Marly, nacido el 5 de noviembre de 1549 y muerto en noviembre de 1623. Estudió derecho en Heidelberg y, en 1566, hebreo y alemán en Padua."
+     "titulo": "Nacimiento, familia y estudios",
+     "cuando": "1549 – 1566",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Philippe de Mornay, señor de Plessis-Marly, nació en Buhy (hoy Val-d'Oise) el 5 de noviembre de 1549. Su madre se inclinaba al protestantismo; su padre trató de contrarrestarlo enviándolo al Collège de Lisieux, de la Universidad de París. Al morir el padre en 1559, la familia adoptó formalmente la fe reformada.\n\nEn 1565 estudió Derecho y jurisprudencia en la Universidad de Heidelberg; al año siguiente, hebreo y alemán en la Universidad de Padua."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Apologista y diplomático hugonote, pasó a ser la mano derecha de Enrique de Navarra y lo representó en Inglaterra y los Países Bajos. Se le tiene por probable autor de las «Vindiciae contra tyrannos» (1579). Tras la conversión del rey en 1593 se fue apartando de la corte y fundó en 1599 la academia hugonote de Saumur."
+     "titulo": "Guerras de religión y diplomacia al servicio de Navarra",
+     "cuando": "1567 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1567, durante las guerras de religión de Francia, se alistó en el ejército de Luis I de Borbón, príncipe de Condé, pero una caída de su caballo le impidió participar activamente en la campaña. Su carrera de apologista hugonote empezó en 1571 con la «Dissertation sur l'Église visible». En 1572 cumplió una misión confidencial encargada por el almirante de Coligny ante Guillermo el Taciturno, príncipe de Orange.\n\nEse mismo año escapó de la matanza de San Bartolomé gracias a un amigo católico y se refugió en Inglaterra. A finales de 1573 regresó a Francia y durante los dos años siguientes combatió con diversa fortuna en las campañas del futuro Enrique IV, entonces solo rey de Navarra. El duque de Guisa lo hizo prisionero el 10 de octubre de 1575; rescatado por una suma pequeña que pagó Charlotte Arbaleste, se casó con ella poco después en Sedan.\n\nMornay se fue convirtiendo en la mano derecha de Enrique: lo representó en Inglaterra en 1577–1578 y otra vez en 1580, y en los Países Bajos en 1581–1582. En Inglaterra, él y su esposa trataron a protestantes como Francis Walsingham, Mary Sidney y su hermano Philip Sidney. Miembro de los monarcómacos, se le tiene por probable autor, y muchos lo consideran el candidato más probable, de las «Vindiciae contra tyrannos» (1579), panfleto que defiende la resistencia a la corona."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, asesor de Enrique de Navarra que pasó por Padua, formaba parte de la red calvinista de Sarpi."
+     "titulo": "El «papa hugonote» y la retirada de la corte",
+     "cuando": "1584 – 1593",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Muerto el duque de Alençon-Anjou en 1584, Enrique de Navarra quedó a las puertas del trono de Francia y empezó la etapa de mayor actividad política de Mornay. En 1588 murió Enrique I de Borbón, príncipe de Condé, y su influencia creció hasta tal punto que se lo llamó «el papa hugonote». Estuvo en el sitio de Dieppe, combatió en Ivry y participó en el sitio de Rouen en 1591–1592, hasta que fue enviado en misión a la corte de la reina Isabel.\n\nEn 1593 Enrique IV abjuró del protestantismo; la versión española data la abjuración el 25 de julio. Mornay quedó profundamente decepcionado y se retiró poco a poco de la corte."
+      }
+     ]
+    },
+    {
+     "titulo": "Saumur, el edicto y la disputa de la eucaristía",
+     "cuando": "1598 – 1600",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Retirado de la corte, dedicó sus afanes a la Academia de Saumur, universidad hugonote que fundó en marzo de 1599 y gozó de gran prestigio hasta que Luis XIV la suprimió.\n\nEn 1598 contribuyó a la redacción del Edicto de Nantes, que reconoció a los hugonotes derechos políticos y cierta libertad religiosa. Ese mismo año publicó una obra en la que llevaba mucho tiempo trabajando, «De l'institution, usage et doctrine du saint sacrement de l'eucharistie en l'église ancienne», con unas 5000 citas de las Escrituras, los Padres y los escolásticos. Jacques Davy Du Perron, obispo de Évreux, después cardenal y arzobispo de Sens, lo acusó de citar mal al menos 500 pasajes. El 4 de mayo de 1600 se celebró en Fontainebleau una disputa pública; se dio la razón a Du Perron en nueve puntos presentados, y el debate se interrumpió por enfermedad de Mornay. El duque de Sully contó que Mornay se había defendido tan mal que hizo reír a unos, enfadar a otros y compadecer a otros."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años",
+     "cuando": "1605 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus últimos años se vieron entristecidos por la muerte de su único hijo en 1605 y de su esposa en 1606, aunque los dedicó a perfeccionar la organización hugonote. En 1618 fue elegido diputado para representar a los protestantes franceses en el Sínodo de Dort; Luis XIII le prohibió asistir, pero contribuyó a las deliberaciones mediante comunicaciones escritas. En 1621 perdió el gobierno de Saumur cuando las fuerzas reales conquistaron la ciudad durante la rebelión hugonote; la versión española fecha la toma el 11 de mayo. Murió en su propiedad de La Forêt-sur-Sèvre el 11 de noviembre de 1623."
+      }
+     ]
+    },
+    {
+     "titulo": "Sarpi y la supuesta red calvinista",
+     "cuando": "1605 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paolo Sarpi (1552–1623) fue un fraile servita y sacerdote católico, historiador, científico y jurista canónico, además de hombre de Estado al servicio de la República de Venecia. Defendió las libertades venecianas y la separación entre Iglesia y Estado durante el entredicho papal de 1605–1607 y la guerra con Austria por los piratas uscoques (1615–1617); escribió una historia del Concilio de Trento (1619). En 1579 fue elegido prior provincial de su orden mientras estudiaba en la Universidad de Padua.\n\nSarpi fue el centro de una amplia red política y erudita de corresponsales, con unas 430 cartas conservadas. Entre ellos estuvieron Francis Bacon, William Harvey, el rey Jacobo I de Inglaterra y centenares de franceses, en su mayoría juristas como Jacques Auguste de Thou, Jacques Lechassier y Jacques Gillot. Correspondía con «eruditos herejes», según sus detractores; al final de su vida escribió a Daniel Heinsius que favorecía a los calvinistas contra-remonstrantes en el Sínodo de Dort. Su posible protestantismo oculto es objeto de debate: unos lo ven filoprotestante y católico en lo esencial, otros un reformador eclesial, y también se ha defendido que era materialista y ateo velado. El artículo sobre Sarpi no menciona a Mornay.\n\nLas dos biografías consultadas de Mornay confirman su estudio en Padua en 1566 y su papel junto a Enrique, pero no mencionan a Sarpi."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Duplessis-Mornay, asesor de Enrique de Navarra que había pasado por Padua, formaba parte de la red calvinista de Sarpi."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El paso por Padua y el cargo junto a Enrique constan. En lo buscado no aparece Sarpi."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El paso de Duplessis-Mornay por Padua y su condición de hombre de confianza de Enrique de Navarra están documentados. No se ha hallado en las fuentes leídas hoy mención a Sarpi en su biografía ni a Mornay en la red de Sarpi: la relación que los vincula a una red calvinista no aparece confirmada por esos artículos.\n\nTampoco queda claro si puede hablarse de una «red calvinista» de Sarpi: su artículo lo presenta como fraile y sacerdote católico cuyo posible protestantismo oculto discuten los estudiosos, y solo recoge que al final favoreció a los contra-remonstrantes calvinistas en el Sínodo de Dort. Queda abierta esa interpretación."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -161286,17 +164484,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Robert Cecil, 1st Earl of Salisbury",
       "url": "https://en.wikipedia.org/wiki/Robert_Cecil,_1st_Earl_of_Salisbury",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Robert Cecil (conde)",
       "url": "https://es.wikipedia.org/wiki/Robert_Cecil_(conde)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "She-philosopher: Robert Cecil, I conde de Salisbury",
       "url": "https://she-philosopher.com/ib/bios/cecil.html",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Virginia Company",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Company",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -161314,24 +164517,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Estadista inglés (1 de junio de 1563 - 24 de mayo de 1612), hijo menor de lord Burghley y primo hermano de Francis Bacon; primer conde de Salisbury."
+     "titulo": "Quién fue: familia, cuerpo y formación",
+     "cuando": "1563 – 1589",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Cecil, primer conde de Salisbury, nació el 1 de junio de 1563 y murió el 24 de mayo de 1612. Fue un estadista inglés, hijo menor de William Cecil, primer barón de Burghley, y de su segunda esposa, Mildred Cooke, hija mayor de sir Anthony Cooke. Su medio hermano mayor fue Thomas Cecil, primer conde de Exeter, y el filósofo Francis Bacon, primer vizconde de St Albans, era su primo hermano.\n\nMedía unos 163 cm (5 pies y 4 pulgadas) y tenía escoliosis, que le curvaba la espalda. En una época que daba mucha importancia a la belleza física sufrió burlas: Isabel I lo llamó «mi pigmeo» y Jacobo I «mi pequeño beagle». A pesar de ello, su padre reconoció que había heredado su genio político él y no su medio hermano Thomas. En los años ochenta estudió en el St John's College de Cambridge, sin graduarse, y asistió a las «disputations» de la Sorbona.\n\nEn 1589 se casó con Elizabeth Brooke, hija de William Brooke, décimo barón de Cobham. Tuvieron un hijo, William Cecil, nacido en Westminster el 28 de marzo de 1591 y bautizado el 11 de abril, y una hija, lady Frances Cecil (1593-1644). Elizabeth murió en 1597 y dejó a Cecil con dos niños pequeños. Sus hermanos Henry, undécimo barón de Cobham, y George Brooke fueron arrestados por Cecil por su participación en las conspiraciones Bye y Main; George, el menor, fue ejecutado en Winchester el 5 de diciembre de 1603 por alta traición."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Secretario de Estado desde 1596 y lord tesorero desde 1608, dirigió el gobierno en el paso de los Tudor a los Estuardo en 1603. Fue el principal descubridor de la Conspiración de la Pólvora de 1605; se discute desde cuándo la conocía y si actuó como agente provocador."
+     "titulo": "De diputado a secretario de Estado",
+     "cuando": "1584 – 1603",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1584 Cecil se sentó por primera vez en la Cámara de los Comunes, por el distrito de Westminster, y fue reelegido en 1586. Fue diputado sin protagonismo: no pronunció su primer discurso hasta 1593, después de haber sido nombrado consejero privado. En 1588 acompañó a lord Derby en su misión a los Países Bajos para negociar la paz con España. Fue elegido por Hertfordshire en 1589, 1593, 1597 y 1601. En 1591 fue armado caballero y nombrado miembro del Consejo Privado, y hacia 1597 se convirtió en su líder.\n\nTras la muerte de sir Francis Walsingham en 1590, Burghley actuó como secretario de Estado mientras Cecil asumía una carga de trabajo cada vez mayor. Comenzó a actuar como secretario de Estado en 1589, aunque el nombramiento formal llegó después: fue secretario de Estado de Inglaterra entre 1596 y 1612. En 1597 fue nombrado canciller del ducado de Lancaster. En febrero de 1598 fue enviado a Francia para impedir la alianza inminente entre Enrique IV y España; viajó con John Herbert y Thomas Wilkes, que murió poco después de llegar a Ruan. Se alojaron en París en casa del duque de Montpensier y en marzo se entrevistaron con el rey en Angers; el duque de Bouillon le dio un relicario con el retrato del rey. Volvió a Inglaterra y en agosto de 1598, al morir su padre, quedó como ministro principal.\n\nCecil se enemistó con el segundo conde de Essex y solo se impuso en la corte cuando la mala campaña de este contra los rebeldes irlandeses durante la guerra de los Nueve Años (1599). La rebelión fracasada de Essex en 1601 se dirigió en gran parte contra Cecil, que debía ser apartado del poder y sometido a juicio político; no está claro si Essex pretendía realmente que muriera. Por insistencia de Cecil, la reina trató a los rebeldes con una clemencia inusual: Essex y cuatro de sus allegados fueron ejecutados, pero la gran mayoría de sus seguidores se salvó. A Cecil no le aprovechó ante el pueblo, que quería a Essex; se volvió muy impopular y fue atacado en canciones como «Essex's Last Good Night». También se ocupó mucho de la seguridad del Estado y, como hijo del principal ministro de Isabel y protegido de Walsingham, se formó en el oficio del espionaje. En mayo de 1591 participó en un espectáculo para la llegada de Isabel a Theobalds, la casa familiar de Hertfordshire."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Robert Cecil estuvo junto a Francis Bacon al frente del «Venetian Party» de Londres, al que esa lectura llama «el primer partido político inglés»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, estuvo con Bacon al frente del «Venetian Party» de Londres, «el primer partido político inglés»."
+     "titulo": "La sucesión de Jacobo I y los complots",
+     "cuando": "1600 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1600 Cecil inició con Jacobo de Escocia una correspondencia secreta para persuadirlo de que favorecía sus derechos al trono inglés. El entendimiento le permitió asegurar a Jacobo su sucesión, garantizar su propio poder y su predominio en el nuevo reinado frente a sir Walter Raleigh y otros competidores, y asegurar la tranquilidad de los últimos años de Isabel. Cecil puso como condiciones que Jacobo dejara de intentar obtener el reconocimiento parlamentario de su título, que respetara los sentimientos de la reina y que las comunicaciones quedaran en secreto. Jacobo subió al trono sin oposición en 1603 y le elevó a la nobleza: el 20 de agosto de 1603 fue nombrado barón Cecil de Essendon. Poco después el rey le creó vizconde de Cranborne y, en 1605, conde de Salisbury. Fue canciller de la Universidad de Cambridge entre 1601 y 1612.\n\nEn 1603 sus cuñados Henry Brooke, lord Cobham, y George Brooke, junto con sir Walter Raleigh, fueron implicados en las conspiraciones Bye y Main, que pretendían apartar a Jacobo I del trono y sustituirlo por su prima hermana lady Arbella Stuart. Cecil fue uno de los jueces que los juzgaron por traición; en el juicio de Raleigh fue el único juez que pareció tener dudas sobre su culpabilidad, cuestión aún debatida. Aunque fueron declarados culpables y condenados a muerte, Cobham y Raleigh fueron indultados, en parte quizá por los ruegos de Cecil.\n\nCecil encabezó la delegación inglesa en el tratado de Londres, que puso fin a la larga guerra entre España e Inglaterra. Las negociaciones con la delegación española duraron entre 1603 y 1604 y, por su gestión, Inglaterra obtuvo una paz que se presentó como honrosa y ventajosa. Fue un triunfo personal de Cecil; aceptó aquel año una pensión de 1000 libras, subida al año siguiente a 1500.\n\nFue el principal descubridor de la conspiración de la pólvora de 1605. Desde entonces se discute cuándo conoció el complot y hasta qué punto actuó como agente provocador. Lo más probable es que hubiera oído rumores sin pruebas firmes hasta que el par católico William Parker, cuarto barón de Monteagle, le mostró la célebre carta anónima que le advertía de que no acudiera a la apertura del Parlamento. El complot fue una reacción tardía a lo que se veía como la traición del rey a la promesa de derogar o suavizar las leyes penales contra los católicos; Cecil estaba sin duda entre quienes aconsejaron a Jacobo no modificar las leyes existentes. Su actitud hacia los católicos no fue especialmente dura para la época: le disgustaba la ley de jesuitas de 1584, que castigaba con la muerte a los sacerdotes católicos, y creía que el exilio era mejor castigo; distinguía entre los católicos leales y quienes conspiraban contra el trono. Deseaba que Inglaterra encabezara la alianza protestante internacional."
+      }
+     ]
+    },
+    {
+     "titulo": "La Compañía de Virginia",
+     "cuando": "1606 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha atribuye a Cecil el impulso de la colonización de Virginia. La Compañía de Virginia fue una sociedad comercial inglesa creada por el rey Jacobo I el 10 de abril de 1606 con el objetivo de colonizar la costa oriental de América. La costa se llamó Virginia por Isabel I y se extendía desde la actual Maine hasta las Carolinas. Sus accionistas eran londinenses y se distinguía de la Compañía de Plymouth, creada a la vez y formada en gran parte por caballeros de Plymouth.\n\nLa compañía estableció el asentamiento de Jamestown el 14 de mayo de 1607, unas cuarenta millas tierra adentro junto al río James. En 1620 Jorge Calvert pidió a Jacobo una carta para católicos ingleses que pudiera añadirse a la Compañía de Plymouth. La Compañía de Virginia fracasó en 1624 tras la gran masacre de 1622; el 24 de mayo Jacobo la disolvió y convirtió Virginia en colonia real. El artículo consultado sobre la compañía no menciona a Cecil."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años: tesorero, casas y muerte",
+     "cuando": "1606 – 1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1606 fue nombrado caballero de la Orden de la Jarretera. En 1607 Jacobo le nombró lord tesorero, sucediendo a Thomas Sackville, primer conde de Dorset; fue lord gran tesorero entre 1608 y 1612. Como tesorero mostró una notable capacidad financiera. El año anterior a aceptar el cargo, 1608, el gasto había subido a 500 000 libras, con un déficit anual de 73 000. Aprovechó la sentencia del caso Bates, que reconoció al rey el derecho a cobrar imposiciones, y gravó artículos de lujo y manufacturas extranjeras que competían con los ingleses. Con esa medida y una recaudación más cuidadosa, el ingreso ordinario subió a 460 000 libras y se pagaron 700 000 de deuda.\n\nEntre 1610 y 1611 se esforzó por que el Parlamento aprobara el Gran Contrato: el rey renunciaría a todas sus fuentes feudales y consuetudinarias de renta (tutelas y purveyance) a cambio de unos 300 000 anuales. El rey gastaba en exceso: superaba sus ingresos en 140 000 y en 1608 la deuda era de 1,4 millones, que el tesorero logró reducir a 300 000 hacia 1610. La Cámara de los Comunes fue perdiendo interés, Francis Bacon lo tachó de humillante y Jacobo no mostró entusiasmo; el proyecto fracasó cuando el rey disolvió el Parlamento en 1611 contra el consejo de Cecil. Fue un doble golpe para un hombre enfermo y prematuramente envejecido, que veía cómo el rey prefería la compañía de sus favoritos, como el primer conde de Somerset. La idea de pagar una renta anual al monarca resurgió cinco décadas después como base del acuerdo financiero de la Restauración de Carlos II."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1606 agasajó en Theobalds a Jacobo I y a su cuñado, el rey Cristián IV de Dinamarca. En 1607 el rey tomó posesión de Theobalds y le dio a cambio el palacio de Hatfield; Salisbury derribó partes y aprovechó los ladrillos para construir Hatfield House, obra que continuó hasta 1612. También remodeló Cranborne Manor y construyó Salisbury House (Cecil House) en el Strand, su residencia londinense. La familia Cecil amparó a músicos como William Byrd, Orlando Gibbons, Thomas Robinson y el arpista irlandés Cormac MacDermott; Byrd compuso en su memoria la pavana The Earle of Salisbury. Su lema era «Sero, sed serio» («tarde, pero con empeño»)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Enfermo y agotado por años de exceso de trabajo, en la primavera de 1612 fue a tomar las aguas de Bath; obtuvo poco alivio y, de regreso, murió de cáncer en Marlborough (Wiltshire) el 24 de mayo de 1612, a una semana de cumplir 49 años. Fue sepultado en la iglesia de Santa Eteldreda de Hatfield, en un sepulcro diseñado por Maximilian Colt."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El parentesco con Bacon consta. En lo buscado no aparece ningún partido veneciano. Una biografía citada en she-philosopher.com recoge que aportó 333 libras a la Virginia Company."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos consultados no mencionan ningún «Venetian Party» ni un partido veneciano liderado por Cecil y Bacon, aunque el parentesco entre ambos sí consta. Sobre la conspiración de la pólvora sigue abierto desde cuándo la conocía Cecil y en qué medida fue agente provocador. De su impulso a la colonización de Virginia solo hay constancia en la versión oficial de la ficha: el artículo sobre la Compañía de Virginia no lo cita. Una biografía citada en la ficha anterior, en she-philosopher.com, le atribuye una aportación de 333 libras a la Virginia Company, dato que no se ha podido comprobar en lo leído hoy. Tampoco se ha comprobado la pensión que quizá recibió de Francia en 1611."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -163047,7 +166301,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Samuel_Hartlib",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Deutsche Biographie",
@@ -163057,7 +166311,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Samuel Hartlib",
       "url": "https://es.wikipedia.org/wiki/Samuel_Hartlib",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Invisible College",
+      "url": "https://en.wikipedia.org/wiki/Invisible_College",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -163069,6 +166328,89 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen y formación de un políglota",
+     "cuando": "c. 1600 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Samuel Hartlib o Hartlieb nació hacia 1600 en Elbląg (Elbing), en la Prusia Real de la Commonwealth polaco-lituana. Su padre, Georg Hartlieb, era un comerciante alemán protestante que había dejado Poznań en 1579 ante la persecución religiosa y se había instalado en Elbing; su madre, Elizabeth Langthon, era hija de un rico comerciante inglés de Danzig. Estudió en el Gymnasium de Brieg y en la Albertina, y después en la academia de Herborn, donde fue alumno de Johannes Heinrich Alsted y Johannes Bisterfeld. Pasó brevemente por la Universidad de Cambridge, aunque no parece que se graduara. En 1628 conoció al predicador escocés John Dury y se trasladó a Inglaterra."
+      }
+     ]
+    },
+    {
+     "titulo": "Los años ingleses: escuela, agricultura y guerra civil",
+     "cuando": "1628 – 1650",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Inglaterra fracasó en su intento de abrir una escuela en Chichester conforme a sus ideas pedagógicas y en 1630 se estableció en Londres, en Duke's Place (Holborn); en 1629 se había casado con Mary Burmingham, con quien tuvo al menos seis hijos. Tuvo protectores como John Williams, obispo de Lincoln, y John Pym. Durante la guerra civil se dedicó al estudio de la agricultura: publicó obras propias y costeó la impresión de tratados ajenos. Proyectó una escuela para hijos de caballeros fundada en nuevos principios, y a ella respondieron el Tratado de la educación que John Milton le dedicó en 1644 y las dos cartas sobre el mismo tema de William Petty (1647-1648)."
+      }
+     ]
+    },
+    {
+     "titulo": "El Intelligencer: una red para todo el conocimiento",
+     "cuando": "c. 1630 – 1662",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A partir de 1630 fue tejiendo el «círculo de Hartlib», una amplia red de contactos y corresponsales que iba de filósofos a agricultores; se le llamó el «Gran Intelligencer de Europa». Su meta era avanzar en el conocimiento: registrar todo el saber humano y hacerlo universalmente disponible para educar a la humanidad. Gestionó patentes, difundió información y promovió el aprendizaje; hizo circular diseños de calculadoras, instrumentos de escritura doble, máquinas de siembra y motores de asedio. Su correspondencia, en alemán, latín, inglés y otras lenguas, se perdió en 1667, pero mucho se ha recuperado desde 1945 y se guarda en la Universidad de Sheffield. Sus dos corresponsales más cercanos eran John Dury y Jan Comenius; conoció bien a Robert Boyle y fue vecino de Samuel Pepys."
+      }
+     ]
+    },
+    {
+     "titulo": "Baconiano: educación, ciencia y reforma",
+     "cuando": "1637 – 1650",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hartlib debía a Francis Bacon una teoría general de la educación que era terreno común con Jan Comenius. Publicó dos estudios sobre la obra de Comenius (1637 y 1639) y se esforzó por traerlo a Inglaterra; Comenius llegó en 1641 y se fue en 1642. Hombres como ellos querían facilitar la difusión del conocimiento en tiempos en que la mayor parte del saber no estaba catalogado ni estandarizado y las bibliotecas eran en su mayoría privadas; querían ilustrar y mejorar la sociedad como obra de Dios. En 1640 Hartlib presentó al Parlamento planes utópicos de una nueva república y del avance del aprendizaje. Inspirándose en la «Casa de Salomón» de la Nueva Atlántida de Bacon (1624), pidió sin éxito financiación pública durante los años cuarenta; solo recibió una pequeña pensión, pero reunió a gentes como John Dury, John Milton, Kenelm Digby, William Petty y su yerno Frederick Clod. Se interesó también por la medicina y la química temprana; tomaba ácido sulfúrico diluido para sus cálculos renales, remedio que pudo contribuir a su muerte."
+      }
+     ]
+    },
+    {
+     "titulo": "El círculo de Hartlib y el Colegio Invisible",
+     "cuando": "1646 – 1660",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El círculo de Hartlib, construido desde alrededor de 1630, fue una de las bases de la Real Sociedad de Londres, fundada una generación después; la relación no es transparente, porque Hartlib y sus allegados, salvo William Petty, fueron excluidos de la Royal Society cuando se constituyó en 1660. En cartas de 1646 y 1647 Robert Boyle hablaba de «nuestro Colegio Invisible» o «colegio filosófico», y una de ellas iba dirigida a Hartlib. El nombre designa una red informal de investigadores reunida en torno a la ciencia experimental, sin institución formal. Los historiadores discrepan sobre a quién aludía: unos lo ligan al grupo de Hartlib y Benjamin Worsley —red que se solapaba con su círculo y se interesaba, entre otras cosas, por la alquimia—, otros al grupo de Gresham College que impulsó la Royal Society, y la identificación de ambos se discute."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el círculo de Hartlib era un grupo rosacruz que fundó el Colegio Invisible."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura presenta ese Colegio Invisible como origen de la Royal Society y de la masonería inglesa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha solo afirma que su círculo promovió la ciencia baconiana, la educación y la agricultura y que mantuvo correspondencia con Milton, Boyle y Comenius; no menciona a los rosacruces, al Colegio Invisible ni a la masonería. Los artículos consultados tampoco los relacionan con Hartlib."
+      }
+     ]
+    },
+    {
+     "titulo": "Restauración y muerte",
+     "cuando": "1650 – 1662",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la década de 1650 Oliver Cromwell le concedió una pensión de 100 libras, que después subió a 300, porque había gastado toda su fortuna en experimentos. Con la Restauración de Carlos II en 1660 quedó arrinconado por su vinculación con Cromwell y perdió la pensión, que ya estaba atrasada; algunos corresponsales llegaron a pedirle sus cartas por miedo a verse comprometidos. Samuel Pepys anotó en 1660 que la hija de Hartlib, Nan, no tenía un penique. Hartlib murió en Londres el 10 de marzo de 1662."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Está comprobado que el círculo de Hartlib fue una de las bases de la Royal Society y que el Colegio Invisible fue una red informal de investigadores ligada a Boyle y a Hartlib; también que Hartlib y sus allegados, salvo Petty, quedaron fuera de la Royal Society en 1660. No se ha encontrado en los artículos leídos rastro de que el círculo fuera rosacruz ni de que fundara la masonería inglesa. Queda abierto qué alcance tuvo la influencia de Hartlib y cómo encajan entre sí el Colegio Invisible de Boyle, el grupo de Hartlib y el de Gresham, cuya identificación los historiadores discuten."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -163182,12 +166524,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Santorio_Santorio",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Santorio Santorio",
       "url": "https://es.wikipedia.org/wiki/Santorio_Santorio",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Filippo Salviati",
+      "url": "https://en.wikipedia.org/wiki/Filippo_Salviati",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -163203,6 +166550,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: de Capodistria a Padua",
+     "cuando": "1561 – 1585",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Santorio Santorio —cuyo nombre real era Santorio Santori, o Sanctorius Sanctorius en latín— nació el 29 de marzo de 1561 en Capodistria, en la Istria veneciana (hoy Koper, Eslovenia). Su madre, Elisabetta Cordoni o Cordonia, era una noble de una familia istriana; su padre, Antonio, un noble del Friuli que trabajaba al servicio de la República de Venecia como jefe de ordenanza de la ciudad. Se educó en su ciudad natal y siguió estudios en Venecia; en 1578 entró en la Universidad de Padua, donde obtuvo el título de medicina en 1585, según la fuente inglesa. La española da 1582 para la licenciatura y dice que más tarde fue profesor de teoría de la medicina (1611-1624).\n\nSe le considera un médico y fisiólogo italiano, introductor del enfoque cuantitativo en las ciencias de la vida y padre de la fisiología experimental. La Wikipedia española dice que fue el primero en servirse de instrumentos de precisión en la práctica médica y que se le considera inventor del termómetro clínico."
+      }
+     ]
+    },
+    {
+     "titulo": "En Venecia: médico, inventor y amigo de Galileo",
+     "cuando": "1587 – 1611",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fuente inglesa cuenta que fue médico personal de un noble croata entre 1587 y 1594; la española dice que desde 1587 hasta 1599 pasó mucho tiempo entre los eslavos del sur, sin dejar de cartearse con sus colegas de Padua, el astrónomo Galileo Galilei y el anatomista Girolamo Fabrizi d'Acquapendente. Después estableció su consulta en Venecia, donde conoció a Galileo. Fue un temprano partidario de la escuela iatromecánica, que pretendía explicar el funcionamiento del cuerpo animal por razones puramente mecánicas.\n\nLa Wikipedia inglesa le atribuye el primer uso de un anemómetro, un medidor de corriente de agua, el pulsilogio (aparato para medir la frecuencia del pulso) y un termoscopio. Según ella, presentó el pulsilogio en 1602 y el termoscopio en 1611, y ambos preceden a inventos similares de Galileo, Paolo Sarpi y Giovanni Francesco Sagredo, su círculo de amigos en Venecia. La española afirma, en cambio, que adaptó varias invenciones de Galileo a la práctica médica, como un termómetro clínico (1612) y un reloj medidor del pulso (1602). El pulsilogio fue probablemente la primera máquina de precisión de la historia de la medicina; con él Santorio estandarizó la doctrina galénica del pulso y describió cuantitativamente sus frecuencias regulares e irregulares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la mecánica que se atribuye a Galileo procedía de Santorio y de Salviati. Las fuentes oficiales leídas no lo confirman. La inglesa dice que los instrumentos de Santorio preceden a inventos similares de Galileo, Sarpi y Sagredo, pero se refiere a aparatos, no a la mecánica, y la española afirma que fue Santorio quien adaptó invenciones de Galileo. Filippo Salviati (Florencia, 1583-Barcelona, 1614) fue un noble y científico amigo de Galileo, al que alojó y ayudó y que lo inmortalizó como personaje copernicano en sus diálogos; su artículo no lo relaciona con Santorio ni con el origen de la mecánica galileana."
+      }
+     ]
+    },
+    {
+     "titulo": "Cátedra de medicina teórica en Padua",
+     "cuando": "1611 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1611 a 1624 Santorio ocupó la cátedra de medicina teórica en la Universidad de Padua, donde, según la fuente inglesa, realizó los primeros experimentos sobre la temperatura corporal, la perspiración insensible y el peso. En ese periodo publicó sus comentarios a la medicina de Galeno y, en 1614, su obra principal, De Statica Medicina. Renunció a la cátedra en 1624 por la oposición política del Senado de Venecia, aunque conservó el título de profesor y la pensión durante un año."
+      }
+     ]
+    },
+    {
+     "titulo": "La báscula y la perspiración insensible",
+     "cuando": "1614 – 1737",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para comprobar la afirmación de Galeno de que la respiración se produce también a través de la piel como «transpiración insensible», Santorio construyó una gran báscula —la silla de pesarse, o sella Sanctorii— en la que comía, trabajaba y dormía. Durante treinta años se pesó a sí mismo y todo lo que comía y bebía, así como su orina y sus heces. Comprobó que la suma de las excretas era muy inferior a lo ingerido: por cada ocho libras de alimento solo excretaba tres, según la fuente inglesa, que añade que los estudios con sus pacientes se han perdido. La española señala que concluyó que el cuerpo perdía 1,25 kg al día de agua. Explicó la diferencia por la perspiración insensible a través de los poros o por la respiración.\n\nSu De Statica Medicina (1614) fue el primer estudio sistemático del metabolismo basal. La fuente española dice que sus descubrimientos tuvieron poco valor científico, pero se le reconoce su metodología empírica, y que partió de que un organismo sano mantiene constantes sus parámetros (homeostasis) salvo por la enfermedad, definida como distancia de la normalidad (morbus est recessus). El libro conoció numerosas ediciones e influyó en generaciones de médicos; según la española, en 1737 llevaba ya cinco ediciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años: Venecia, la peste y la muerte",
+     "cuando": "1624 – 1636",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al dejar Padua en 1624 volvió a ejercer la medicina en Venecia en 1625. En 1630 fue uno de los médicos del Colegio de Médicos de Venecia designados para combatir la peste de la ciudad. Publicó todavía Commentaria in primam fen primi Canonis Avicennae (1625), Commentaria in primam sectionem Aphorismorum Hippocratis (1629), De remediorum inventione (1629) y De lithotomia seu calculi vesicae consultatio (1629), este último en colaboración con L. Batarourum; dejó inédito De instrumentis medicis.\n\nSantorio murió en Venecia de las complicaciones de una enfermedad de las vías urinarias que padecía desde hacía muchos años. La fuente inglesa da el 25 de febrero de 1636 y la española el 22 de febrero. Fue enterrado en la Iglesia de los Siervos de la Bienaventurada Virgen María (Santa Maria dei Servi), el convento donde había servido como médico durante muchos años."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1636 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la historia de la ciencia y la medicina, el puesto de Santorio se debe principalmente a su contribución al desarrollo del método experimental: un temprano corpuscularismo y, sobre todo, la invención de instrumentos de precisión para averiguar el equilibrio homeostático del cuerpo, en especial el pulso, la temperatura y la perspiración insensible. Un siglo después, François Boissier de Sauvages de Lacroix empleó el pulsilogio para estudiar la función cardiaca. Sus experimentos fueron repetidos y ampliados por sus seguidores y finalmente superados por Antoine Lavoisier en 1790; aun así se le celebra como padre de la fisiología experimental.\n\nLa Wikipedia española recoge un elogio de Leibniz, que lamentaba que el origen de las enfermedades se buscara más con las manos que con una lógica precisa y encontraba pocos autores comparables a Santorio «entre los primeros» y a Descartes «entre los más recientes». En enero de 2018, el Institutio Santoriana-Fondazione Comel creó en su honor el Centro de Estudio de la Medicina y el Cuerpo en el Renacimiento (CSMBR), que concede becas internacionales con su nombre, como el Santorio Award for Excellence in Research y el Santorio Fellowship for Medical Humanities and Science."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda sin comprobar la afirmación de que la mecánica atribuida a Galileo procediera de Santorio y de Salviati: ninguna de las fuentes leídas lo dice. La Wikipedia inglesa sostiene que el pulsilogio y el termoscopio de Santorio preceden a inventos similares de Galileo, Sarpi y Sagredo, mientras la española afirma que Santorio adaptó invenciones de Galileo; no se aclara en lo leído cuál de las dos direcciones es la correcta. Tampoco menciona nadie a Salviati en relación con Santorio. Las fuentes discrepan en la fecha de la muerte (22 o 25 de febrero de 1636) y en la del título médico (1582 o 1585)."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -163413,7 +166835,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Simon Marius",
       "url": "https://es.wikipedia.org/wiki/Simon_Marius",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Simon Marius",
+      "url": "https://en.wikipedia.org/wiki/Simon_Marius",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Satélite galileano",
+      "url": "https://es.wikipedia.org/wiki/Sat%C3%A9lite_galileano",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -163429,6 +166861,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: Gunzenhausen, Heilsbronn y sus primeros trabajos",
+     "cuando": "1573 – 1601",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Simon Marius, forma latinizada de Simon Mayr, nació en Gunzenhausen, cerca de Núremberg, el 10 de enero de 1573. Era hijo de Reichart Mayr, alcalde de Gunzenhausen, y pasó la mayor parte de su vida en la ciudad de Ansbach. Por recomendación de Jorge Federico, margrave de Brandeburgo-Ansbach, fue admitido en 1586 en la Academia del Margrave en Heilsbronn, donde estudió hasta 1601. Durante ese tiempo publicó observaciones sobre un cometa y tablas astronómicas, que le dieron reputación de buen astrónomo y matemático, y el margrave lo nombró su matemático oficial.\n\nMarius quiso estudiar en la Universidad de Königsberg, pero no obtuvo beca. El margrave le escribió una carta de recomendación el 22 de mayo de 1601 para que pudiera estudiar en Praga con Tycho Brahe, lo que hizo durante varios meses, aunque quizá trabajó directamente con David Fabricius y no con el propio Brahe."
+      }
+     ]
+    },
+    {
+     "titulo": "Padua, la medicina y la enemistad con Galileo",
+     "cuando": "1601 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1601 Marius ya había dejado Praga y en diciembre de 1601 llegó a Padua para estudiar medicina en su universidad. Fue tutor de otros estudiantes en astronomía, entre ellos Baldassarre Capra, con quien escribió un libro sobre una nueva estrella, en realidad la supernova de Kepler, observada en 1604. Capra tenía una disputa con Galileo Galilei sobre la invención de la brújula proporcional, y Marius se puso del lado de su alumno.\n\nEn 1607 Capra publicó otro libro que en realidad había plagiado de Galileo; Marius quedó implicado por su asociación anterior con Capra, aunque ya había dejado Padua. Galileo se refirió a su «viejo adversario», sin nombrarlo, como un «reptil venenoso» y un «enemigo de toda la humanidad». Marius dejó la escuela en julio de 1605 y regresó a Ansbach para convertirse en el matemático y médico de los nuevos margraves, Christian y Joachim Ernst."
+      }
+     ]
+    },
+    {
+     "titulo": "Ansbach: médico, matemático y constructor de telescopios",
+     "cuando": "1605 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1606 Marius se casó en Ansbach con Felicitas Lauer, hija de su editor. En 1609 publicó las primeras traducciones alemanas de los Elementos de Euclides. Ese mismo año construyó su propio telescopio y realizó observaciones de las lunas de Júpiter, alrededor del mismo tiempo que Galileo."
+      }
+     ]
+    },
+    {
+     "titulo": "Las lunas de Júpiter: descubrimiento y pleito por la prioridad",
+     "cuando": "1609 – 1614",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha afirma que Simon Marius descubrió de forma independiente las cuatro lunas mayores de Júpiter en diciembre de 1609 y las publicó en Mundus Iovialis (1614), donde propuso los nombres Ío, Europa, Ganímedes y Calisto, que son los que se usan hoy.\n\nSegún la fuente inglesa, Marius ya había publicado el descubrimiento en 1611 en un almanaque local. En Mundus Iovialis (1614) afirmó haber descubierto las cuatro lunas aproximadamente un mes antes que Galileo, quien se enfureció y en Il Saggiatore (1623) lo acusó de plagio. Marius las había descubierto de forma independiente, pero no anotó el hallazgo hasta el 29 de diciembre de 1609 de su calendario juliano, equivalente al 8 de enero de 1610 del gregoriano usado por Galileo, un día después de la carta en que este las describió por primera vez. Un comité científico de los Países Bajos examinó las pruebas en 1903 y falló a favor de los descubrimientos independientes de Marius, con resultados publicados por Johannes Bosscha en 1907.\n\nLa fuente en español matiza que hoy se considera posible que Marius descubriera los satélites independientemente de Galileo, pero posiblemente unos días más tarde, y recuerda que los nombres los propuso Marius a instancias de Johannes Kepler. La fuente sobre los satélites galileanos atribuye el descubrimiento a Galileo, que avistó las lunas el 7 de enero de 1610 y las anunció en Sidereus Nuncius en marzo de ese año; añade que Marius afirmó haberlas observado en 1609, aunque no publicó sus hallazgos hasta después. Los nombres que prevalecen son los de Marius, sugeridos por Kepler cuando se encontraron en la feria de Ratisbona en octubre de 1613."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que las lunas de Júpiter que se atribuyen a Galileo las descubrieron Kepler y Marius. Esta versión discrepa de la oficial y de los artículos consultados: estos atribuyen el descubrimiento a Galileo, con observaciones independientes de Marius, y presentan a Kepler como quien sugirió los nombres, no como descubridor."
+      }
+     ]
+    },
+    {
+     "titulo": "Otros trabajos y su idea del cosmos",
+     "cuando": "1612 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1612 Marius midió el diámetro de la nebulosa de Andrómeda y percibió en ella una luz tenue y pálida que aumentaba hacia el centro, «como una vela que brilla a través de un cuerno». También afirmó haber descubierto la galaxia de Andrómeda, descubrimiento atribuido a astrónomos musulmanes de la Edad Media y ya conocido en su época.\n\nDetectó discos espurios de estrellas creados por su telescopio y los interpretó como discos físicos; concluyó que, si podía ver discos estelares, las estrellas no podían estar tan lejanas como exigía el sistema copernicano, y que su aspecto contradecía a Copérnico. De sus observaciones de las lunas de Júpiter dedujo periodos de revolución y otros elementos orbitales mejores que los de Galileo, y concluyó que las lunas orbitaban Júpiter mientras Júpiter orbitaba el Sol; por eso sostuvo que el sistema geocéntrico ticónico era el correcto. Observó también la posición de la supernova de Tycho Brahe de 1572 y halló allí una estrella que estimó «algo más tenue que la tercera luna de Júpiter»."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y legado",
+     "cuando": "1624 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Marius murió el 26 de diciembre de 1624 según la fuente en español y el 5 de enero de 1625 según la inglesa. Durante casi trescientos años su reputación quedó manchada por las acusaciones de plagio de Galileo, hasta que el dictamen de 1903 y su publicación por Bosscha en 1907 reconocieron sus descubrimientos independientes. Hoy el cráter lunar Marius, el asteroide (7984) Marius y la región Marius Regio de Ganímedes llevan su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La prioridad exacta del descubrimiento de las lunas no quedó cerrada: las fuentes difieren entre sí, y la propia fuente en español dice que Marius pudo descubrirlas independientemente pero quizá unos días más tarde que Galileo. Ninguna fuente consultada atribuye a Kepler el descubrimiento de las lunas; solo la sugerencia de los nombres. La fecha de la muerte también varía entre el 26 de diciembre de 1624 y el 5 de enero de 1625."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -164992,12 +168499,23 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Thomas Hobbes",
-      "url": "https://es.wikipedia.org/wiki/Thomas_Hobbes"
+      "url": "https://es.wikipedia.org/wiki/Thomas_Hobbes",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Thomas Hobbes», Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/hobbes/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Thomas Hobbes",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Fulgenzio Micanzio",
+      "url": "https://en.wikipedia.org/wiki/Fulgenzio_Micanzio",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -165013,6 +168531,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia, estudios y entrada al servicio de los Cavendish",
+     "cuando": "1588 – 1608",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Hobbes nació el 5 de abril de 1588 (calendario antiguo) en Westport, hoy parte de Malmesbury (Wiltshire). Su parto fue prematuro, precipitado —según contó él mismo— por el temor de su madre a la invasión de la Armada española; de ahí la frase que se le atribuye: «Mi madre dio a luz gemelos: yo y el miedo». Tuvo un hermano, Edmund, unos dos años mayor, y una hermana, Anne; el nombre de su madre no se conoce. Su padre, Thomas Hobbes padre, era vicario de Charlton y Westport; tras una pelea con el clero local se vio obligado a abandonar el lugar, y la familia quedó al cuidado de su hermano mayor, Francis Hobbes, un rico fabricante de guantes sin familia propia.\n\nSe educó desde los cuatro años en la iglesia de Westport, luego en la escuela de Malmesbury y después en una escuela privada regentada por Robert Latimer, graduado de Oxford. Entre 1601 y 1602 —la Wikipedia española dice hacia 1603— pasó a Magdalen Hall, precursor del Hertford College, en Oxford, donde recibió lógica escolástica y matemáticas bajo el director puritano John Wilkinson. Antes de ir a Oxford había traducido del griego al latín en verso la Medea de Eurípides. Dejó Oxford y completó su bachillerato en Artes por incorporación en St John's College, Cambridge, en 1608.\n\nEse mismo año fue recomendado por su maestro sir James Hussey como preceptor de William, hijo de William Cavendish, barón de Hardwick y luego conde de Devonshire. Empezó así una relación de por vida con la familia Cavendish: fue tutor y secretario de varios de sus miembros. Se hizo amigo de su pupilo William, con quien hizo el gran viaje por Europa."
+      }
+     ]
+    },
+    {
+     "titulo": "El gran viaje y el encuentro con Micanzio en Venecia",
+     "cuando": "1610 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa data el gran viaje de Hobbes por Europa entre 1610 y 1615; la española lo sitúa en 1608 y 1610, y la versión oficial coloca a Hobbes en Venecia hacia 1614 como tutor de William Cavendish. En el continente asimiló los métodos científicos y críticos europeos, en contraste con la filosofía escolástica que había aprendido en Oxford.\n\nEn Venecia conoció a Fulgenzio Micanzio, estrecho colaborador de Paolo Sarpi, el erudito y hombre de Estado veneciano que había escrito contra las pretensiones del papado al poder temporal a raíz del interdicto de Pablo V. Jacobo I había invitado en 1612 a Micanzio y Sarpi a Inglaterra. Micanzio y Sarpi sostenían que Dios había querido la naturaleza humana y que esta indicaba la autonomía del Estado en los asuntos temporales. Al volver a Inglaterra en 1615, William Cavendish mantuvo correspondencia con Micanzio y Sarpi, y Hobbes tradujo del italiano las cartas que circulaban entre el círculo del duque. El artículo sobre Micanzio precisa que el intercambio con William Cavendish y su secretario Thomas Hobbes, iniciado en Venecia, se prolongó de 1615 a 1628, que trataba asuntos militares y religiosos y que Hobbes las tradujo del italiano para Cavendish. La versión oficial de la ficha coincide en que tradujo al inglés cartas de Micanzio, secretario de Sarpi."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Hobbes tradujo multitud de cartas y que en 1614 visitó Venecia y Padua para reunirse con Sarpi. Según Gregorio Baldin, Sarpi inspiró su filosofía. La misma lectura recuerda que Hobbes admiraba a Galileo, al que consideraba el mayor filósofo de todos los tiempos."
+      }
+     ]
+    },
+    {
+     "titulo": "De los clásicos a la filosofía: tutorías, Tucídides y Galileo",
+     "cuando": "1615 – 1637",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus esfuerzos en estos años se dirigieron al estudio cuidadoso de los autores griegos y latinos. En 1628 publicó su edición y traducción de la Historia de la guerra del Peloponeso de Tucídides, primera traducción al inglés hecha directamente de un manuscrito griego; profesaba una honda admiración por Tucídides, a quien elogiaba como «el historiador más político que jamás escribió», y algún estudioso ha sugerido que su lectura confirmó o cristalizó los rasgos de su propio pensamiento. También se ha sostenido que tres de los discursos de Horae Subsecivae (1620) son obra suya.\n\nSe relacionó con escritores como Ben Jonson y trabajó brevemente como amanuense de Francis Bacon, traduciendo al latín varios de sus Ensayos. No extendió sus esfuerzos a la filosofía hasta después de 1629. En junio de 1628 murió de peste su patrón, el conde de Devonshire, y la condesa viuda, Christian, lo despidió. En 1629 marchó como preceptor de Gervase Clifton, hijo de sir Gervase Clifton, hasta noviembre de 1630, en su mayor parte en París. Después volvió a servir a los Cavendish como tutor de William Cavendish, tercer conde de Devonshire, hijo mayor de su anterior alumno; la Wikipedia española fecha esa vuelta en 1631. Durante los siete años siguientes amplió su conocimiento de la filosofía.\n\nEn 1636 visitó en Florencia a Galileo Galilei, entonces bajo arresto domiciliario tras su condena. Fue luego asiduo de las tertulias filosóficas de París reunidas por Marin Mersenne. Su primer campo de estudio fue la doctrina física del movimiento y del impulso; pese a su interés, desdeñaba el trabajo experimental en física. Concibió un sistema de pensamiento al que dedicaría su vida: primero una doctrina del cuerpo que explicase los fenómenos físicos por el movimiento; después una teoría del hombre —sensación, conocimiento, afectos y pasiones—; y por último el Estado. La versión oficial añade que en su De Corpore elogió a Galileo como el primero que abrió la puerta de la física."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra civil, el exilio en París y el proyecto del Leviatán",
+     "cuando": "1640 – 1651",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Regresó a Inglaterra desde París en 1637, en un país agitado. Al terminar el Parlamento Corto, en 1640, había escrito The Elements of Law, Natural and Politic, que no se imprimió y circuló como manuscrito entre conocidos. En noviembre de 1640, al suceder el Parlamento Largo al Corto, Hobbes se sintió en desgracia por la circulación de su tratado y huyó a París; no volvió hasta once años después.\n\nEn París se reunió de nuevo con el círculo de Mersenne y escribió una crítica a las Meditaciones de Descartes, impresa como la tercera de las Objeciones en 1641. Trabajó luego en la tercera parte de su sistema, De Cive, terminada en noviembre de 1641; circuló primero en privado y fue bien recibida. Se publicó en latín en 1642 y hubo una edición ampliada en 1647. En 1645 fue elegido, junto con Descartes, Roberval y otros, para arbitrar la disputa entre John Pell y Longomontanus sobre la cuadratura del círculo.\n\nLa guerra civil inglesa comenzó en agosto de 1642; a mediados de 1644, cuando la causa realista declinaba, muchos realistas exiliados llegaron a París y Hobbes los trató, lo que reavivó su interés político. En 1647 aceptó un puesto de instructor de matemáticas del joven Carlos, príncipe de Gales, que ocupó hasta 1648. Ese mismo año sufrió una enfermedad casi mortal que lo incapacitó seis meses; recuperado, terminó el Leviatán hacia 1650. También en 1650 se publicó una edición pirateada de The Elements of Law, dividida en dos volúmenes: Human Nature y De Corpore Politico."
+      }
+     ]
+    },
+    {
+     "titulo": "El Leviatán y el regreso a Londres",
+     "cuando": "1651",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1651 apareció también en inglés la traducción del De Cive con el título de Philosophicall Rudiments concerning Government and Society, y a mediados de año el Leviatán, o La materia, forma y poder de una república eclesiástica y civil. La obra se ocupa en gran parte de demostrar la necesidad de una autoridad central fuerte para evitar la discordia y la guerra civil. Hobbes parte de una concepción mecanicista del ser humano y de sus pasiones y postula el «estado de naturaleza», en el que cada persona tendría derecho a todo, lo que llevaría a una «guerra de todos contra todos» y a una vida «solitaria, pobre, tosca, embrutecida y breve». El miedo a la muerte y la falta de comodidades empujan a los hombres a un contrato social y a establecer una sociedad civil con una autoridad soberana a la que ceden sus derechos a cambio de protección; esa soberanía no puede ser resistida y abarca los poderes civil, militar, judicial y eclesiástico. El libro se cierra con una «Revisión y conclusión» que responde a si un súbdito tiene derecho a cambiar de lealtad cuando el soberano ya no puede protegerlo.\n\nEl grabado de la portada muestra a un gigante coronado por encima de la cintura, sobre colinas y un paisaje, con espada y báculo, formado por diminutas figuras humanas. La obra tuvo un impacto inmediato y pronto Hobbes fue más elogiado y censurado que cualquier otro pensador de su tiempo. Su espíritu secularista enfureció a anglicanos y católicos franceses y su primera consecuencia fue romper su vínculo con los realistas exiliados, que podrían haberlo matado. Hobbes pidió protección al Gobierno revolucionario inglés y huyó a Londres en el invierno de 1651; tras someterse al Consejo de Estado se le permitió retirarse a la vida privada en Fetter Lane."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años: polémicas, mecenazgo y muerte",
+     "cuando": "1651 – 1679",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1654 el obispo John Bramhall publicó un tratado contra Hobbes, Of Liberty and Necessity, origen de una larga disputa sobre la libertad y la necesidad. Hobbes respondió con The Questions Concerning Liberty, Necessity and Chance (1656), que se ha considerado una de las primeras exposiciones claras del determinismo psicológico. Desde 1655, con De Corpore, John Wallis se convirtió en uno de sus adversarios más tenaces por su errónea prueba de la cuadratura del círculo; la polémica duró casi un cuarto de siglo y Hobbes no admitió el error hasta el final. En 1658 publicó De Homine, última parte de su sistema filosófico, dedicada en gran parte a una teoría de la visión.\n\nDesde la Restauración, el «hobbismo» se convirtió en sinónimo de lo que la sociedad respetable debía denunciar. El joven rey Carlos II, su antiguo alumno, lo llamó a la corte y le concedió una pensión de 100 libras. En 1666, cuando la Cámara de los Comunes presentó un proyecto de ley contra el ateísmo y la profanación, el rey lo protegió; el 17 de octubre de ese año se ordenó al comité recibir información sobre libros que tendieran al ateísmo y, en particular, sobre el Leviatán. Temeroso de ser declarado hereje, Hobbes quemó algunos papeles comprometedores y examinó el derecho de herejía; sus conclusiones se publicaron como apéndice en tres diálogos a su traducción latina del Leviatán (Ámsterdam, 1668). Como consecuencia, no volvió a poder publicar en Inglaterra nada relativo a la conducta humana; la edición de sus obras de 1668 se imprimió en Ámsterdam por falta de licencia, y Behemoth, historia de las causas de las guerras civiles de Inglaterra, apareció póstumamente en 1681. Sus opiniones religiosas fueron y siguen siendo discutidas: varios contemporáneos lo acusaron de ateísmo, acusación que él siempre rechazó, y los estudiosos no se ponen de acuerdo sobre el alcance de su heterodoxia. Su reputación en el extranjero siguió siendo formidable.\n\nPasó sus últimos cuatro o cinco años con su mecenas William Cavendish, primer duque de Devonshire, en Chatsworth House. Sus últimos trabajos fueron una autobiografía en verso latino (1672) y una traducción de cuatro libros de la Odisea en rimas inglesas, que llevó a una traducción completa de la Ilíada y la Odisea (1675). En octubre de 1679 sufrió un trastorno de la vejiga y un ictus paralizante; murió el 4 de diciembre de 1679, a los 91 años, en Hardwick Hall, propiedad de los Cavendish. Sus últimas palabras se dicen que fueron «Un gran salto en la oscuridad». Fue enterrado en la iglesia de San Juan Bautista de Ault Hucknall, en Derbyshire."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El paso de Hobbes por Venecia y su trato con Fulgenzio Micanzio, así como la traducción de cartas del círculo de Sarpi, constan en la versión oficial y en los artículos leídos. En cambio, en lo leído no aparece que Hobbes visitara Padua en 1614 ni que se reuniera personalmente con Paolo Sarpi: los artículos solo documentan el encuentro con Micanzio. Que Sarpi inspirara su filosofía es una tesis sostenida por Gregorio Baldin, no un hecho comprobado. Las fechas del gran viaje también varían: la Wikipedia inglesa lo sitúa entre 1610 y 1615, la española en 1608 y 1610 y la versión oficial coloca a Hobbes en Venecia hacia 1614.\n\nEl encuentro con Galileo en Florencia en 1636 y su elogio como el primero que abrió la puerta de la física, citado por la versión oficial, constan; que lo considerara el mayor filósofo de todos los tiempos es una afirmación de la tesis recogida. La atribución exacta de las cartas traducidas también ofrece dudas: la versión oficial y el artículo sobre Micanzio las atribuyen a Micanzio, mientras que la Wikipedia sobre Hobbes dice que tradujo «las cartas de este último» tras nombrar a Micanzio y a Sarpi, frase ambigua. Sus opiniones religiosas siguen siendo objeto de discusión entre los estudiosos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -166915,12 +170508,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): William Cavendish (1591-1628)",
       "url": "https://es.wikipedia.org/wiki/William_Cavendish_(1591-1628)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): William Cavendish, 2nd Earl of Devonshire",
       "url": "https://en.wikipedia.org/wiki/William_Cavendish,_2nd_Earl_of_Devonshire",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -166938,24 +170536,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Cortesano y político inglés, segundo conde de Devonshire, nacido en 1590 según la Enciclopedia de Stanford y la Wikipedia en inglés (1591 en la española) y muerto en junio de 1628."
+     "titulo": "Nacimiento, familia y formación con Hobbes",
+     "cuando": "hacia 1590 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Cavendish, segundo conde de Devonshire, nació hacia 1590 según la Wikipedia inglesa y en 1591 según la española; la ficha recoge ambas cifras. Era el segundo hijo de William Cavendish, primer conde de Devonshire, y de su primera esposa, Anne Keighley. Le educó el filósofo Thomas Hobbes, que vivió en Chatsworth como su preceptor privado durante muchos años; según la ficha, Hobbes fue su tutor desde 1608 y después su secretario.\n\nEn 1608 subió al St John's College de Cambridge acompañado de Hobbes. Fue armado caballero en Whitehall en 1609. El 10 de abril de 1608 se había casado con Christiana Bruce, hija de Edward Bruce, primer lord Kinloss."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Tuvo a Thomas Hobbes de tutor desde 1608, luego de secretario, y viajó con él por Francia e Italia entre 1610 y 1615. Heredó el escaño en los Lores a comienzos de 1626 y se opuso a Buckingham."
+     "titulo": "El viaje por Francia e Italia y el círculo de Sarpi",
+     "cuando": "1610 – 1615 (la Wikipedia inglesa: desde 1614)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha y la Wikipedia española sitúan entre 1610 y 1615 el Grand Tour de Cavendish con Hobbes por Francia e Italia; la inglesa dice que fue a partir de 1614. Durante el viaje se expusieron a los métodos científicos y críticos europeos, en contraste con el pensamiento escolástico que había aprendido en Oxford. Hobbes alabó el saber de Cavendish en la dedicatoria de su traducción de Tucídides.\n\nLa Wikipedia inglesa de Paolo Sarpi registra a William Cavendish, segundo conde de Devonshire, entre los corresponsales del fraile veneciano. Thomas Hobbes, secretario del conde, tradujo y publicó 45 cartas dirigidas a este; hoy se cree que procedían conjuntamente de Sarpi y de su estrecho amigo Fulgenzio Micanzio, algo que entonces se ocultó por prudencia. La red de Sarpi, de la que se conservan unas 430 cartas, incluía también a Francis Bacon y a William Harvey."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, estuvo con Cecil y Bacon al frente del «Venetian Party»."
+     "titulo": "Cortesano de Jacobo I y diputado por Derbyshire",
+     "cuando": "1614 – 1625",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1614 Cavendish fue elegido diputado por Derbyshire y se convirtió en una figura dirigente de la sociedad cortesana, amigo íntimo de Jacobo I. En 1619 fue nombrado lord teniente de Derbyshire. Volvió a ser elegido diputado por Derbyshire en 1621, 1624 y 1625.\n\nEn abril de 1622 introdujo ante el rey, en audiencias, al embajador del emperador Fernando, Schwarzenburg, al veneciano Valerssio y a d'Arsennes y Joachimi, de las Provincias Unidas. En 1625 estuvo presente en la boda de Carlos I con Enriqueta María de Francia."
+      }
+     ]
+    },
+    {
+     "titulo": "Los Lores, Buckingham y las deudas",
+     "cuando": "1626 – 1627",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1626 fue gran administrador de Tutbury y volvió a ser elegido diputado por Derbyshire; la muerte de su padre a comienzos de ese año le dio un escaño en la Cámara de los Lores. Allí se opuso al intento de George Villiers, primer duque de Buckingham, de encontrar un sentido traidor en un discurso de Sir Dudley Digges, el 13 de mayo de 1626.\n\nSu gasto puso en aprieto sus recursos y se procuró una ley privada del Parlamento, la Earl of Devon's Estate Act de 1627, para poder vender parte de sus propiedades vinculadas y descargar sus deudas. Su casa londinense estaba en Bishopsgate, en el lugar que después ocuparía Devonshire Square."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que William Cavendish estuvo, junto con Cecil y Bacon, al frente del «Venetian Party» (partido veneciano)."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, familia y memoria",
+     "cuando": "1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cavendish murió en su casa de Londres el 20 de junio de 1628, a los treinta y cinco años aproximadamente; se dijo que por excesos. Fue enterrado en la iglesia de All Hallows (Todos los Santos) de Derby, donde su monumento lo esculpió Edward Marshall.\n\nTuvo con Christiana Bruce cuatro hijos según la Wikipedia inglesa —Anne (c. 1611–1638), casada con Robert Rich, tercer conde de Warwick; William Cavendish, tercer conde de Devonshire (1617–1684); Charles (1620–1643), y Henry, muerto en abril de 1620—; la española enumera tres, sin Henry."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El viaje por Italia y la relación con Hobbes constan. En lo buscado no aparece ningún partido veneciano ni su relación con Bacon."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación con Hobbes, el Grand Tour y la correspondencia con Sarpi constan. En cambio, ninguno de los artículos leídos menciona un «partido veneciano» ni presenta a Cavendish junto a Cecil y Bacon al frente de nada parecido; la afirmación queda sin apoyo en lo consultado. La ficha advierte de que no se precisa a cuál de los William Cavendish de la época se refiere el encargo y de que se eligió al vinculado a Hobbes.\n\nQuedan sin resolver la diferencia sobre el año de nacimiento (1590 o 1591), la del comienzo del Grand Tour (desde 1610 o desde 1614) y el número de hijos. La Wikipedia española incluye además un episodio de 1624 en el golfo de Guayaquil que no figura en la inglesa ni en la ficha y encaja mal con su actividad parlamentaria de ese año; no se ha comprobado."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -167166,7 +170807,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: William Harvey",
       "url": "https://es.wikipedia.org/wiki/William_Harvey",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): William Harvey",
+      "url": "https://en.wikipedia.org/wiki/William_Harvey",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -167186,6 +170837,89 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: infancia y estudios",
+     "cuando": "1578–1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Harvey nació el 1 de abril de 1578 en Folkestone (Kent), hijo de Thomas Harvey, próspero comerciante y magistrado que fue alcalde de la villa en 1600, y de Joan Halke; era el mayor de nueve hermanos. Aprendió latín en Folkestone y pasó cinco años en The King's School de Canterbury. En 1593 se matriculó en el Gonville and Caius College de Cambridge, college de ambiente italianizante por la formación paduana de su director, John Caius, y en 1597 se graduó como bachiller en Artes. Viajó por Francia y Alemania hasta Italia, donde ingresó en la Universidad de Padua en 1599 y estudió con Hieronymus Fabricius, que había descrito las válvulas de las venas en «De venarum ostiolis» (1603). Se graduó como doctor en Medicina en Padua el 25 de abril de 1602, a los veinticuatro años; de vuelta en Inglaterra, revalidó su título en Cambridge ese mismo año y fue miembro del Gonville and Caius College."
+      }
+     ]
+    },
+    {
+     "titulo": "Médico en Londres: el Colegio y San Bartolomé",
+     "cuando": "1604–1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se estableció en Londres e ingresó en el Real Colegio de Médicos el 5 de octubre de 1604. Pocas semanas después se casó con Elizabeth Browne, hija del médico Lancelot Browne; no tuvieron hijos. El 5 de junio de 1607 fue elegido miembro del Colegio (FRCP) y el 14 de octubre de 1609 sucedió al doctor Wilkinson como médico a cargo del Hospital de San Bartolomé, puesto que ocupó casi todo el resto de su vida. Ganaba unas treinta y tres libras al año y vivía en una pequeña casa de Ludgate, con dos casas en West Smithfield como complemento del cargo; debía atender una vez por semana a los pobres que le enviaban, recetarles sin lucro ni regalo y sin preferencia por el boticario.\n\nEl 4 de agosto de 1615 fue nombrado profesor Lumleian, cátedra fundada en 1582 por Lord Lumley y el doctor Richard Caldwell para difundir la anatomía durante siete años. Empezó sus lecciones en abril de 1616; sus apuntes se conservan en el Museo Británico. A los treinta y siete años lo describieron como hombre de baja estatura, cara redonda, ojos pequeños, redondos y muy negros, y pelo negro y rizado. El 3 de febrero de 1618 fue nombrado médico extraordinario de Jacobo I y atendió también a aristócratas, entre ellos el canciller Francis Bacon, de quien dijo que escribía filosofía como un lord canciller. Fue censor del Colegio de Médicos en 1613 y 1625, y más tarde tesorero."
+      }
+     ]
+    },
+    {
+     "titulo": "El descubrimiento de la circulación de la sangre",
+     "cuando": "1616–1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Harvey desarrolló sus estudios sobre la circulación de la sangre a partir de sus lecciones Lumleianas de 1616, recogidas en sus «Praelectiones Anatomicae», y publicó los resultados en Frankfurt en 1628 con el título «Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus» («De motu cordis»): 72 páginas y 17 capítulos dedicados a Carlos I. Fue el primer médico conocido en describir de forma completa y detallada la circulación pulmonar y sistémica y el bombeo de la sangre por el corazón al cerebro y al resto del cuerpo.\n\nSu método combinó la observación anatómica con la experimentación y la vivisección. Estudió el corazón de muchos animales —anguilas y otros peces, caracoles, cigalas, el pollo antes de nacer y hasta la paloma—, ató venas y arterias, practicó ligaduras en brazos humanos y observó las válvulas de las venas que su maestro Fabricius había descrito; comprobó que la sangre circula en un solo sentido hacia el corazón. Calculó que el corazón expulsa unos 4,7 mililitros por latido y que, a mil latidos por media hora, el hígado tendría que producir 498 libras de sangre al día, más que el peso del cuerpo: luego la sangre no se consumía, sino que se reciclaba. Su descubrimiento fue una inferencia, no una observación directa, y no predijo los capilares: creyó que la sangre pasaba por los poros de la carne."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El hallazgo rompió el modelo de Galeno, seguido durante siglos, según el cual la sangre venosa se formaba en el hígado y la arterial en el corazón, y ambas se consumían por el cuerpo. Hubo precursores: Ibn al-Nafis describió en 1242 una forma de circulación pulmonar; Miguel Servet la identificó en el Manuscrito de París (1546) y la publicó en «Christianismi Restitutio» (1553); también la describieron Realdo Colombo, Andrea Cesalpino y Vesalio. La fuente española añade que el descubrimiento confirmó lo que René Descartes había afirmado sobre las arterias y venas como tubos conductores de nutrientes.\n\nLa publicación suscitó controversias médicas; hubo quienes dijeron preferir «errar con Galeno antes que proclamar la verdad con Harvey». El propio Harvey temía la hostilidad de sus colegas y, según la fuente española, cayó mucho en su práctica; Jean Riolan lo atacó en sus «Opuscula anatomica» (1649) y Harvey le respondió ese año con sus «Exercitationes anatomicae… ad Joannem Riolanum filium». Tardó unos veinte años en ser aceptada su teoría. Fue reelegido censor del Colegio de Médicos en 1629, y con el tiempo tesorero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Paolo Sarpi pudo anticiparse a Harvey en el descubrimiento de la circulación de la sangre."
+      }
+     ]
+    },
+    {
+     "titulo": "Médico real y la guerra civil",
+     "cuando": "1630–1646",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A los cincuenta y dos años el rey le ordenó acompañar al duque de Lennox en un viaje de tres años por Francia y España durante la guerra de Mantua y la peste; de vuelta en Inglaterra en 1632, acompañó a Carlos I como médico ordinario, y sus cacerías le dieron acceso a cadáveres de ciervos que estudió. En 1632, viajando con el rey a Newmarket, fue enviado a investigar a una mujer acusada de brujería: le hizo llamar a un sapo, lo mató y lo diseccionó, y concluyó que era un animal corriente, sin nada sobrenatural. En 1634 fue uno de los examinadores de cuatro mujeres de Lancashire acusadas de brujería y, gracias a su informe, todas fueron absueltas. En octubre de 1636 volvió a Italia, cenó en el Colegio Inglés de Roma como huésped de los jesuitas y es posible que conociera a Galileo en Florencia.\n\nDurante la guerra civil inglesa, una turba de ciudadanos-soldados contrarios al rey entró en su alojamiento, robó sus bienes y esparció sus papeles: registros de numerosas disecciones de cuerpos enfermos, observaciones sobre el desarrollo de los insectos y notas de anatomía comparada. Harvey mantuvo su puesto, atendió a los heridos en varias ocasiones y protegió a los hijos del rey durante la batalla de Edgehill. Los conflictos llevaron a Carlos I a Oxford, con Harvey a su lado: allí fue hecho «Doctor of Physic» en 1642 y después warden del Merton College en 1645. La rendición de Oxford en 1646 marcó el comienzo de su retirada gradual de la vida pública."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años: la generación y la muerte",
+     "cuando": "1646–1657",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Retirado de sus cargos, pasó la mayor parte del tiempo leyendo literatura; tenía sesenta y ocho años, no tenía hijos y había perdido a su mujer y a tres hermanos. Vivió con sus hermanos Eliab y Daniel. En 1651 publicó «Exercitationes de generatione animalium» (Sobre la generación de los animales), fruto de muchos años de trabajo que su amigo George Ent le animó a terminar. El libro empieza por el desarrollo del huevo de gallina y, en su mayor parte teórico, trata de Aristóteles, de los médicos seguidores de Galeno y de Fabricius y de la embriogénesis de los vivíparos, en especial las ciervas, con un tratamiento aristotélico y limitado por el uso de una simple lente de aumento. Su doctrina «omne vivum ex ovo» —en la formulación española, «ex ovo omnia», todo procede del huevo— fue la primera afirmación clara contra la generación espontánea: negó que pudieran engendrarse seres del excremento o del lodo y señaló que hasta los gusanos tienen huevos. La fuente española precisa que en 1651 mencionó por primera vez el concepto de ovocito, sin observarlo como tal; fue el primero en sugerir que los humanos y otros mamíferos albergan una especie de «huevo» que contiene al individuo sucesor."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Murió el 3 de junio de 1657 en Roehampton, en casa de su hermano Eliab; según los indicios, de una hemorragia cerebral por vasos dañados por la gota. El relato de su muerte cuenta que perdió el habla, hizo llamar a sus sobrinos e indicó que le sangraran la lengua, y murió esa misma tarde. Su testamento repartió sus bienes entre la familia y dejó una suma sustancial al Real Colegio de Médicos, además de café por valor de 56 libras para que sus miembros se reunieran mensualmente y conmemoraran su muerte con café. Fue enterrado en la iglesia de San Andrés de Hempstead, en Essex; el cortejo fúnebre salió el 26 de junio de 1657 y su cuerpo, envuelto en plomo y sin ataúd, fue colocado en la capilla Harvey construida por Eliab. El 18 de octubre de 1883 sus restos fueron depositados en un sarcófago con sus obras y una inscripción."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que dejó",
+     "cuando": "1657–siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1656 había fundado la Harveian Oration anual del Real Colegio de Médicos de Londres. Se le dedicaron la Sociedad Harveiana de Edimburgo (1782), la de Londres (1831), el Harvey Club de Londres fundado en Canadá en 1919, la Harvey Society de Nueva York (1905), el anfiteatro principal de la facultad de medicina de Cambridge, el William Harvey Research Institute del hospital de Barts y la escuela de medicina de Londres, el hospital William Harvey de Ashford (Kent) y una estatua en su Folkestone natal; un cráter lunar lleva su nombre. Su bastón de ballena con punta de plata, que usaba para señalar en las lecciones, se conserva en el Real Colegio de Médicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La prioridad de Harvey se apoya en sus lecciones Lumleianas de 1616 y en el libro de 1628. Sobre la posible anticipación de Sarpi, el artículo en inglés dedicado a este afirma que sus aficiones anatómicas no fueron significativas y que su pretensión de haber anticipado el descubrimiento de Harvey se basa en un memorándum probablemente copiado de Andreas Caesalpinus o del propio Harvey, con quien, igual que con Francis Bacon y William Gilbert, se carteaba; añade que el único descubrimiento fisiológico que se le puede atribuir con seguridad es la contractilidad del iris. En lo leído no consta que Sarpi publicara ni describiera la circulación de la sangre antes que Harvey."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -167752,7 +171486,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Zacharias Janssen",
       "url": "https://es.wikipedia.org/wiki/Zacharias_Janssen",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Zacharias Janssen",
+      "url": "https://en.wikipedia.org/wiki/Zacharias_Janssen",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Historia del telescopio",
+      "url": "https://es.wikipedia.org/wiki/Historia_del_telescopio",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -167764,6 +171508,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Familia, nacimiento discutido y primeros años",
+     "cuando": "1580 – 1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Zacharias Janssen, también Zacharias Jansen o Sacharias Jansen, nació hacia 1585, aunque las fuentes dan fechas desde 1580 hasta 1588 y la ficha oficial lo sitúa entre 1585 y 1588. La versión oficial lo hace natural de Middelburg; el artículo inglés y el acta de su primer matrimonio, de 23 de octubre de 1610, dicen que había nacido en La Haya: en el documento aparece como natural de La Haya. Antes de ese hallazgo se le tenía por originario de Middelburg; el acta fue redescubierta en 1906 por Cornelis de Waard. El lugar de nacimiento es, por tanto, discutido.\n\nSus padres fueron Hans Martens, quizá vendedor ambulante, y Maeyken Meertens, ambos probablemente de Amberes. Creció en Middelburg, entonces la segunda ciudad más importante de los Países Bajos, con su hermana Sara. Se ganaba la vida como vendedor ambulante y tenía problemas frecuentes con las autoridades locales."
+      }
+     ]
+    },
+    {
+     "titulo": "El microscopio compuesto: una atribución temprana y dudosa",
+     "cuando": "1590 – 1595",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se le atribuye haber inventado el microscopio compuesto. La versión española describe el instrumento como dos lentes convexas montadas en un tubo, capaces de ampliar los objetos varias veces; se dice que construyó uno de nueve aumentos, quizá con ayuda de su padre Hans Janssen o incluso enteramente por este. La fecha que suele darse es 1590, a veces 1595, mientras buscaba lentes de mayor aumento para personas con serios defectos de vista. La versión oficial lo considera conocido por su trabajo en los primeros microscopios compuestos, pero añade que la invención se le ha atribuido sin pruebas firmes.\n\nLa propia cronología hace difícil la atribución. Si nació hacia 1585, en 1590 tendría entre dos y cinco años; por eso algunos historiadores concluyeron que, de existir, el microscopio lo habría hecho su abuelo Hans Martens. El artículo español dice que los microscopios compuestos fueron la principal fuente de ingresos de padre e hijo, aunque no aporta registros que lo demuestren. El artículo inglés fecha la reclamación en 1655 y la atribuye al testimonio del hijo."
+      }
+     ]
+    },
+    {
+     "titulo": "El telescopio: patentes de 1608 y el anteojo de Galileo",
+     "cuando": "1608 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los primeros telescopios conocidos aparecieron en los Países Bajos en 1608 y se atribuyen a Hans Lippershey, cuyo nombre figura en la patente conocida más antigua. Lippershey presentó la solicitud ante los Estados Generales el 2 de octubre de 1608; Jacob Metius de Alkmaar presentó otra pocas semanas después. Ninguna de las dos prosperó, porque había ya otras reclamaciones sobre la invención; el gobierno holandés recompensó generosamente a Lippershey por copias de su diseño. A Lippershey se le atribuye la creación y difusión de los primeros diseños prácticos; su anteojo original, con una lente convexa y otra cóncava, magnificaba tres veces.\n\nJanssen es uno de los tres nombres asociados a la invención, junto a Lippershey y Metius; era fabricante de lentes en Middelburg y llegó a vivir al lado de Lippershey. El artículo inglés dice que no hay pruebas concretas y que los testimonios son confusos y contradictorios. El español cuenta que el astrónomo Simon Marius escribió a su protector sobre un neerlandés sin nombre que intentaba venderle un aparato parecido a un telescopio en la feria de Fráncfort de 1608; dado el oficio de Janssen, se ha especulado con que fuera él, pero no hay identificación. William Boreel, que investigó en 1655, concluyó que el telescopio de Janssen data de hacia 1610.\n\nEn cuanto al anteojo de Galileo, el artículo sobre la historia del telescopio dice que Galileo se encontraba en Venecia en junio de 1609 cuando oyó hablar de las «lentes perspectivas holandesas»; al volver a Padua construyó su primer telescopio y lo presentó ante el dux y el Consejo. El senado le dio un puesto vitalicio de profesor en Padua y le duplicó el salario. Mejoró el instrumento de tres a ocho y luego hasta treinta y tres aumentos, con los que descubrió las lunas de Júpiter, las fases de Venus y las manchas solares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el telescopio que se atribuye a Galileo era en realidad de Janssen. Los artículos leídos no lo dan por hecho: presentan a Galileo construyendo el suyo en 1609 a partir de noticias sobre lentes holandesas y a Lippershey con la solicitud conocida más antigua de 1608. El artículo español recoge la creencia de que Janssen también participó en la invención del telescopio de Galileo, pero la propia ficha advierte de que la atribución a Janssen carece de pruebas firmes."
+      }
+     ]
+    },
+    {
+     "titulo": "Matrimonio, oficio, falsificación de monedas y quiebra",
+     "cuando": "1610 – 1638",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de octubre de 1610 se casó con Catharina de Haene. En 1612 nació su hijo Johannes Zachariassen. En 1615 fue nombrado tutor de dos hijos de Lowys Lowyssen, llamado Enrique el fabricante de lentes; se supone que tomó también sus herramientas porque la primera noticia de Zacharias como fabricante de lentes es de 1616.\n\nEntre 1613 y 1619 fue juzgado varias veces por falsificar monedas. Había crecido junto a la ceca de Middelburg, donde trabajaba su cuñado, y eso le facilitó imitar el proceso. En 1618 huyó a la vecina Arnemuiden al descubrirse sus actividades; allí siguió falsificando y en 1619 fue detenido por tener aparatos para hacerlo. El delito solía castigarse con la muerte, pero el padre del gobernador de Arnemuiden estaba implicado, el proceso se demoró, Janssen huyó otra vez y el caso acabó desestimado; regresó a Middelburg en 1621.\n\nSu primera esposa murió en 1624; al año siguiente se casó con Anna Couget, de Amberes, viuda de un Willem Janssen, probablemente pariente. En noviembre de 1626 se trasladó a Ámsterdam como fabricante y pulidor de lentes, pero en 1628 había quebrado. La fecha de su muerte no está resuelta: la ficha oficial la sitúa hacia 1628-1632 y algunas fuentes llegan a 1638; su hermana declaró que había muerto para 1632 y su hijo Johannes afirmó que sus padres habían muerto cuando él se casó, en abril de 1632."
+      }
+     ]
+    },
+    {
+     "titulo": "Los testigos del siglo XVII: Johannes, Boreel y Borel",
+     "cuando": "1634 – 1656",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El origen documental de la fama de inventor es tardío. En una nota de 1634, el filósofo neerlandés Isaac Beeckman menciona que Johannes Zachariassen aseguraba que su padre había hecho su primer telescopio en 1604 y que era copia de un aparato italiano de 1590. En 1655 el diplomático Willem Boreel investigó quién había inventado el telescopio; un magistrado de Middelburg siguió el recuerdo de Boreel, de unos cuarenta y cinco años antes, sobre un fabricante de lentes llamado «Hans» que decía haberlo inventado. En la investigación apareció Johannes, que juró que su padre había inventado el telescopio y el microscopio ya en 1590 y que Lippershey le había robado la invención del telescopio. Boreel concluyó que el inventor era Zacharias; Pierre Borel difundió la atribución en su obra de 1656 sobre el inventor del telescopio.\n\nEl propio Johannes dio versiones que no encajan: que su padre lo inventó en 1590, que lo hizo en 1604, que ambos inventaron el telescopio kepleriano en 1618 y que Metius y Cornelis Drebbel les compraron un telescopio en 1620 para copiarlo. Al parecer mintió también sobre su propia fecha de nacimiento, quizá para asegurar su propio mérito. Quienes declararon ante Boreel contaban cosas ocurridas cincuenta o sesenta años antes, y el investigador pudo confundir nombres de fabricantes de lentes de su infancia y atribuir a Janssen un microscopio hecho por otro óptico para Drebbel."
+      }
+     ]
+    },
+    {
+     "titulo": "Coleccionistas, investigadores y el archivo perdido",
+     "cuando": "1816 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1816, al prepararse un homenaje a Janssen como inventor del telescopio y del microscopio, una investigación encontró nuevos problemas: las solicitudes de patente de Lippershey y Metius de 1608, su nacimiento a finales de 1585 y la ausencia de cualquier registro suyo como fabricante de lentes antes de 1615. Aun así, el físico Jean Henri van Swinden, en una investigación de 1822-1823, se pronunció a favor de Janssen. En 1841 el coleccionista Zacharias Snijder presentó cuatro tubos de hierro con lentes como supuestos telescopios originales de Janssen, y en 1858 el biólogo Pieter Harting dijo tener un microscopio temprano atribuido a él. La atribución de ambos aparatos siguió en disputa.\n\nMás tarde, Albert Van Helden, Sven Dupré, Rob Van Gent y Huib Zuidervaart concluyeron en su estudio sobre los orígenes del telescopio que Janssen tal vez no se convirtió en óptico hasta 1616 y que las reivindicaciones que lo rodeaban podían ser invenciones de su hijo Johannes, hechas por fama y por posibles ganancias. La investigación moderna depende de estudios anteriores a la Segunda Guerra Mundial: muchos archivos de Middelburg se perdieron en el bombardeo del 17 de mayo de 1940 durante la invasión nazi de Holanda. La memoria pública se conserva en nombres como el cráter lunar Jansen y, según el artículo inglés, la super-Tierra 55 Cancri Ae recibió el nombre de Janssen."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni el lugar y la fecha de nacimiento ni la fecha exacta de su muerte están zanjados: la propia ficha oficial advierte de que las fuentes discrepan. Tampoco hay pruebas firmes de que inventara el telescopio o el microscopio compuesto; los primeros testimonios son de su hijo, tardíos, contradictorios y posiblemente interesados. Sigue abierto cuánto de la atribución nace de una invención suya y cuánto de la construcción de una fama por parte de Johannes.\n\nLa afirmación de que el telescopio atribuido a Galileo era de Janssen no aparece respaldada en los artículos leídos: la historia del telescopio sitúa a Galileo construyendo su anteojo en 1609 a partir de noticias holandesas, mientras la solicitud conocida más antigua es de Lippershey en 1608. El artículo español recoge una creencia de participación de Janssen, pero sin prueba. Tampoco se ha podido comprobar que los microscopios fueran su principal fuente de ingresos: consta que falsificó monedas, que se trasladó y que quebró en Ámsterdam en 1628. El posible beneficio económico de la fama de inventor se atribuye sobre todo al hijo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -172340,11 +176159,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Empirismo",
-      "url": "https://es.wikipedia.org/wiki/Empirismo"
+      "url": "https://es.wikipedia.org/wiki/Empirismo",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Método científico",
-      "url": "https://es.wikipedia.org/wiki/Método_científico"
+      "url": "https://es.wikipedia.org/wiki/Método_científico",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Schiller Institute (movimiento de LaRouche): Sarpi, Galileo y Hobbes como origen del empirismo",
@@ -172355,6 +176176,11 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Paolo Sarpi (los Pensieri, publicados completos en 1996)",
       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/paolo-sarpi",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Wikipedia (es): Paolo Sarpi",
+      "url": "https://es.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -172407,6 +176233,83 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La experiencia antes del empirismo moderno",
+     "cuando": "Antigüedad clásica – siglo XIV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «empirismo» viene del griego empeiría, traducido al latín como experientia, de donde sale «experiencia». En la Antigüedad clásica, lo empírico era el saber que médicos, arquitectos, artistas y artesanos obtenían por su experiencia y orientaban a lo útil y técnico; el conocimiento teórico, en cambio, se entendía como contemplación de la verdad. Aristóteles expresó el valor de la experiencia como fuente de conocimiento, aunque la subordinaba a lo teórico: la acumulación de experiencia hace a los hombres «expertos» y, unida a la reflexión, los convierte en artesanos.\n\nEn la Edad Media, la recuperación de Aristóteles y la disputa sobre los universales abrieron paso al nominalismo. Roger Bacon, Duns Scoto y, sobre todo, Guillermo de Ockham revalorizaron el conocimiento de lo individual desde la orden franciscana y la Universidad de Oxford. De Ockham procede la «navaja» o principio de parsimonia: no multiplicar las entidades sin necesidad. En París, Nicolás Oresme estudió el movimiento mediante tablas y relaciones de cantidades, y Jean Buridan avanzó la teoría del ímpetu, antecedente del principio de inercia."
+      }
+     ]
+    },
+    {
+     "titulo": "El método científico moderno",
+     "cuando": "siglos XVI – XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El método científico es una metodología para obtener nuevos conocimientos que consiste en la observación sistemática, la medición, la experimentación y la formulación, análisis y modificación de hipótesis. Entre sus características están la falsabilidad y la reproducibilidad de los resultados, corroborada por la revisión por pares; no existe un único modelo y cada ciencia puede requerir el suyo. En las ciencias empíricas no hay verificación definitiva: toda teoría queda abierta a ser refutada.\n\nEn la Edad Moderna, la filosofía aristotélica entró en crisis con el heliocentrismo y los nuevos métodos de investigación, entre ellos el «resolutivo-compositivo» de Galileo y los modelos de Francis Bacon y Descartes. La ciencia moderna se apoyó en la medida y la cuantificación de hechos observables. Newton pretendía deducir sus leyes de los fenómenos observados por Kepler y afirmaba no hacer suposiciones, aunque tuvo que introducir su teoría de las perturbaciones y no llegó a explicar la gravedad.\n\nLa versión oficial de la ficha resume que el método científico moderno combina observación, hipótesis, matemáticas y experimento, con Galileo, Kepler y Newton, y que ha producido descubrimientos verificables."
+      }
+     ]
+    },
+    {
+     "titulo": "Paolo Sarpi, teólogo y defensor de la observación",
+     "cuando": "1552 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pietro Sarpi, fray Paolo Sarpi, nació en Venecia el 14 de agosto de 1552 y murió en la misma ciudad el 15 de enero de 1623. Religioso de la Orden de los Siervos de María, fue teólogo, historiador, astrónomo, matemático, físico, anatomista, escritor y polemista. Entró en la orden en 1566, estudió en Mantua, Milán y Roma, y en 1585 alcanzó el cargo de procurador general de su orden.\n\nDesde 1606 defendió a Venecia frente al papa Paulo V en el conflicto del interdicto; el Senado veneciano lo nombró teólogo consultor y después miembro del Consejo de los Diez, y sufrió el interdicto y la excomunión. En la Universidad de Padua encontró a Galileo Galilei, con quien trabó amistad. La noche del 5 de octubre de 1607 fue atacado por asesinos al servicio de la curia y dado por muerto; se recuperó a costa del gobierno. El artículo lo describe como gran defensor de la ciencia experimental y cerrado opositor de los privilegios del clero. Sus Pensieri naturali, metafisici e matematici se publicaron en 1951."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha afirma que Sarpi tuvo ideas empiristas en sus Pensieri, pero que los historiadores de la filosofía no lo consideran fundador del empirismo ni del capitalismo."
+      }
+     ]
+    },
+    {
+     "titulo": "El empirismo inglés",
+     "cuando": "siglos XVII – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El empirismo, con ese nombre, surge en la Edad Moderna como fruto maduro de una tendencia filosófica desarrollada sobre todo en el Reino Unido desde la Baja Edad Media. Se le suele oponer el racionalismo continental (Descartes, Spinoza, Malebranche, Leibniz, Wolff), y la discusión se concentra en la admisión o no de ideas innatas. Sus representantes modernos más influyentes son Francis Bacon, John Locke, George Berkeley y David Hume.\n\nLocke respondió al racionalismo con su Ensayo sobre el entendimiento humano (1689): para él todo conocimiento es a posteriori y la mente es una tabula rasa en la que escribe la experiencia; distingue ideas simples, recibidas pasivamente, e ideas complejas, formadas por combinación, comparación o abstracción. Berkeley (1685-1753) llevó el empirismo a un idealismo con su esse est percipi: ser es ser percibido, y Dios garantiza la percepción cuando ningún humano percibe. Hume redujo el conocimiento a impresiones e ideas y sostuvo que la relación de causa no se deriva de ninguna impresión, sino de la costumbre de asociar impresiones sucesivas.\n\nLa versión oficial de la ficha define el empirismo como la corriente filosófica que funda el conocimiento en la experiencia, con Bacon, Locke, Berkeley y Hume como grandes representantes."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: una ciencia creada para destruir la ciencia",
+     "cuando": "c. 1600",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Sarpi diseñó una triple estrategia: crear una ciencia materialista radical —el empirismo—, atribuirse los descubrimientos ajenos y difundirla por sus redes hasta imponerla. El objetivo no habría sido fundar la ciencia moderna, sino conservar su nombre eliminando el descubrimiento y destruirla desde dentro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según esa lectura, ese empirismo reduce el universo a cuerpos con extensión y movimiento; la mente solo tendría sensaciones, la razón no existiría y el creador sería poderoso pero no razonable. Solo valdría lo que perciben los sentidos; lo demás sería estadística o agencias ocultas, con lo que quedaría sitio para «poderes mágicos».\n\nEl sabio de Sarpi viviría en el presente, sin verdades y solo con opiniones. Se le atribuye una máxima que invita a ser degenerados y a seguir la opinión que lleva el título de placer o utilidad, no la que se presenta como verdad. También se le atribuye la idea de que distinguir entre los sentidos y la razón sirve para eludir la responsabilidad de los propios actos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay además quien encaja a Sarpi en una tradición de materialismo aristotélico apto para la usura, y por eso lo presenta como fundador del capitalismo moderno."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha señala que el planteamiento del documental coincide en parte con escritos del movimiento de Lyndon LaRouche, por ejemplo de Webster Tarpley."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos frases que el documental atribuye a Sarpi no se han localizado en sus Pensieri. Nada de lo leído prueba que Sarpi creara el empirismo, que se atribuyera descubrimientos ajenos ni que dirigiera una red para imponerlo: la versión oficial recoge sus ideas empiristas, pero no lo cuenta entre los fundadores del empirismo ni del capitalismo. La intención oculta y la autoría de las frases quedan sin prueba documental."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -173867,12 +177770,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Filosofía perenne",
       "url": "https://es.wikipedia.org/wiki/Filosof%C3%ADa_perenne",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Perennial philosophy (en)",
       "url": "https://en.wikipedia.org/wiki/Perennial_philosophy",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -173892,6 +177795,85 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Raíces antiguas y renacentistas",
+     "cuando": "siglos III – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La filosofía perenne —en latín philosophia perennis—, llamada también perennialismo o sabiduría perenne, es una escuela de pensamiento en filosofía y espiritualidad que sostiene que la recurrencia de temas comunes en las religiones del mundo ilumina verdades universales sobre la naturaleza de la realidad, la humanidad, la ética y la conciencia. La noción supone un conjunto universal de verdades y valores comunes a todos los pueblos y culturas; unos perennialistas insisten en los temas comunes de la experiencia religiosa y las tradiciones místicas, y otros en una única verdad u origen metafísico del que derivan todos los conocimientos y doctrinas esotéricas y exotéricas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El perennialismo se origina en la fusión del neoplatonismo con el cristianismo. El neoplatonismo nació en el siglo III, fundado por Plotino, y describía la derivación de toda la realidad de un único principio, «el Uno»; pensadores medievales musulmanes, cristianos y judíos lo integraron en sus obras. En el Renacimiento, Marsilio Ficino (1433–1499) quiso integrar el hermetismo con el pensamiento griego y cristiano y distinguió una prisca theologia o antigua teología presente en todas las épocas; su discípulo Giovanni Pico della Mirandola (1463–1494) sostuvo que la verdad podía encontrarse en muchas tradiciones, no solo en dos, y propuso la armonía entre Platón y Aristóteles, viendo atisbos de la prisca theologia en Averroes, el Corán, la cábala y otras fuentes. La Wikipedia inglesa añade la huella antigua de Filón de Alejandría, que intentó reconciliar el racionalismo griego con la Torá."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura describe la filosofía perenne como la esfera universal y atemporal presente en el núcleo de toda tradición espiritual, con capas exotéricas por encima. Los artículos consultados recogen, en efecto, la distinción perennialista entre una dimensión exotérica, doctrinal y cultural, y otra esotérica o mística, común por debajo de las diferencias."
+      }
+     ]
+    },
+    {
+     "titulo": "Steuco acuña el término",
+     "cuando": "1540 – 1687",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término philosophia perennis lo acuñó Agostino Steuco (1497–1548), que lo usó para titular su tratado De perenni philosophia libri X, publicado en 1540. La expresión aparece solo dos veces en la obra, el intento más sostenido de síntesis y armonía filosófica de su tiempo. Steuco afirma que hay «un solo principio de todas las cosas, del que siempre ha habido un mismo conocimiento entre todos los pueblos»; prefiere Platón a Aristóteles, considera la filosofía en armonía con la religión y encaminada al conocimiento de Dios, y sostiene que la verdad procede de una única fuente más antigua que los griegos. Lo influyen Iamblichus y Hermes Trismegisto. La Wikipedia española dice que la filosofía escolástica es vista como la cumbre de la sabiduría cristiana a la que todas las demás corrientes apuntan."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El tratado fue apreciado por algunos eruditos durante los dos siglos siguientes, pero en conjunto no fue muy influyente y quedó casi olvidado hasta que Otto Willmann lo redescubrió a finales del siglo XIX; no fue incluido en el Índice, aunque sí su Cosmopoeia. Sus mejores acogidas fueron sobre todo protestantes e inglesas. Gottfried Leibniz recogió más tarde el término: conocía la obra de Steuco al menos desde 1687, su filosofía de la armonía tenía afinidad con esas ideas y fue el primer filósofo que se refirió a la filosofía perenne sin mencionar al italiano; la Wikipedia española dice que la usó para designar la filosofía común y eterna que subyace tras todas las religiones y en particular tras las corrientes místicas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Leibniz uno de los primeros usos del término. La Wikipedia inglesa lo sitúa más bien como continuador del acuñado por Steuco en 1540 y solo le reconoce el haber sido el primero en referirse a la filosofía perenne sin nombrar a Steuco; la ficha oficial atribuye a Steuco la acuñación."
+      }
+     ]
+    },
+    {
+     "titulo": "Del universalismo del siglo XIX a Huxley",
+     "cuando": "siglo XIX – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los siglos XIX y XX el perennialismo integró religiones orientales y universalismo, la idea de que todas las religiones, bajo aparentes diferencias, apuntan a una misma verdad. A principios del siglo XIX los trascendentalistas, con Ralph Waldo Emerson entre sus figuras, propagaron una verdad metafísica y el universalismo; influyeron en los unitarios, que predicaron entre las élites indias. Hacia el final del siglo, la Sociedad Teosófica, con Helena Blavatsky y Annie Besant, popularizó el universalismo en Occidente y sus colonias bajo los nombres de «religión de la sabiduría» o «sabiduría antigua». Reformadores hindúes como Ram Mohan Roy, fundador del Brahmo Samaj, Ramakrishna y Swami Vivekananda, que viajó a Estados Unidos en la década de 1890 y fundó allí la Sociedad Vedanta, se apoyaron en el Advaita Vedanta y contribuyeron a difundir esa visión."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XX el término lo popularizó Aldous Huxley con su libro The Perennial Philosophy (1945), influido por el neovédanta de Vivekananda y el universalismo. Huxley define la filosofía perenne como la metafísica que reconoce una Realidad divina sustancial al mundo, a la vida y a las mentes; la psicología que halla en el alma algo similar, o incluso idéntico, a esa Realidad divina; y la ética que pone el fin último del hombre en el conocimiento de la Base inmanente y trascendente de todo ser, inmemorial y universal. Ve sus rudimentos en el saber tradicional de pueblos primitivos de todas las regiones y, en su forma plenamente desarrollada, en cada una de las grandes religiones. Para Huxley la filosofía perenne se resume en la fórmula sánscrita tat tvam asi («eso eres tú») y en la experiencia mística de lo divino más que en la metafísica; exige condiciones como ser amante, puro de corazón y pobre de espíritu, que muy pocos alcanzan."
+      }
+     ]
+    },
+    {
+     "titulo": "Tradicionalismo, Nueva Era y críticas",
+     "cuando": "siglo XX – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XX surgió, frente al perennialismo universalista, la escuela tradicionalista antimoderna, inspirada en el Advaita Vedanta, el sufismo y obras críticas con la modernidad como La crisis del mundo moderno de René Guénon. Sus primeros exponentes fueron Guénon, Ananda Coomaraswamy y Frithjof Schuon. La Wikipedia española dice que la existencia de una filosofía perenne es el principio fundamental del tradicionalismo, formalizado en los escritos de Guénon, y cita también a Titus Burckhardt, Martin Lings, Seyyed Hossein Nasr, Huston Smith o, en España, Antonio Medrano. El tradicionalismo subraya una fuente metafísica unitaria de las grandes religiones en sus formas «ortodoxas» y rechaza el sincretismo, el cientificismo y el secularismo; entiende la philosophia perennis como una visión contraria a la ciencia moderna secular. Huston Smith señala que la visión tradicionalista no se basa en experiencias místicas, sino en intuiciones metafísicas. La idea influyó también en el movimiento de la Nueva Era y en la teoría integral de Ken Wilber."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Perennialistas y críticos discrepan. La Wikipedia inglesa recoge críticas académicas: que el perennialismo hace afirmaciones ontológicas sobre lo divino y poderes sobrenaturales no verificables y adopta una mirada ahistórica que exagera semejanzas y minimiza diferencias; Craig Martin añade que sus afirmaciones empíricas son infalsificables. Críticas religiosas desde el cristianismo, el islam y el hinduismo reprochan que posponga la revelación y los textos sagrados o reinterprete a figuras históricas para confirmar sus tesis, y Gary Stogsdill ve consecuencias sociales negativas en su individualismo. Algunos pensadores tradicionalistas han sido criticados por su influencia en la extrema derecha: Julius Evola militó en el fascismo italiano y es invocado en la alt-right. La Wikipedia inglesa también recuerda el debate académico sobre si la experiencia mística tiene un núcleo común: William James, W. T. Stace, Huston Smith o Robert Forman lo defienden, y otros, como Richard King, objetan que ese enfoque privatiza la mística y desatiende la justicia social."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura afirma que el término tomó relevancia en el siglo XX con Guénon y la escuela tradicionalista. Los artículos leídos confirman ese lugar del tradicionalismo, aunque añaden que la popularización del término se debió sobre todo a Huxley y su libro de 1945."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay una definición universalmente acordada de «filosofía perenne»: sus defensores difieren sobre si puede definirse y cómo, y unos subrayan la participación mística en una verdad inefable mientras otros buscan una metafísica más elaborada. Queda abierto si las semejanzas entre tradiciones prueban de verdad su origen común o apuntan a verdades universales; los críticos señalan que las afirmaciones ontológicas del perennialismo no pueden verificarse en la práctica y que el enfoque ahistórico exagera las coincidencias. Tampoco consta una lista cerrada de autores o de corrientes que deban incluirse bajo el rótulo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -175499,6 +179481,16 @@ window.CRONO = {
       "titulo": "The lie that Mary Magdalene was a prostitute persisted for centuries | America",
       "url": "https://www.americamagazine.org/arts-culture/2024/06/28/mary-magdalene-theater-review-gospel-248254/",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Mary Magdalene",
+      "url": "https://en.wikipedia.org/wiki/Mary_Magdalene",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): María Magdalena",
+      "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Magdalena",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -175512,29 +179504,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El problema",
-     "nivel": "hecho",
-     "texto": "En los evangelios María Magdalena es discípula, testigo de la crucifixión y primera en ver al resucitado. La figura de prostituta arrepentida nace de confundirla con María de Betania y con la pecadora anónima de Lucas 7."
+     "titulo": "La discípula de los evangelios",
+     "cuando": "siglo I",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los evangelios canónicos presentan a María Magdalena como seguidora de Jesús. Lucas 8:2-3 cuenta que de ella habían salido siete demonios y que sufragaba su ministerio con sus bienes; Marcos 16:9, añadido posterior al final del evangelio, repite lo de los siete demonios. En el siglo I se atribuían a los demonios enfermedades físicas y psíquicas. Los evangelios la sitúan entre las mujeres que vieron la crucifixión desde lejos y el entierro; Juan la hace la primera testigo del resucitado y la que recibió el encargo de anunciarlo a los apóstoles, de donde viene el título de «apóstol de los apóstoles».\n\nLos historiadores, seculares y religiosos, la tienen por figura histórica, aunque poco se sabe de su vida y no se conserva ningún escrito suyo. Su apodo indica que procedía de Magdala, aldea pesquera del lago de Galilea."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se fijó la confusión",
-     "nivel": "hecho",
-     "texto": "Gregorio Magno unió las tres figuras en una homilía del año 591 y la lectura duró siglos, también en el arte de la Contrarreforma; la Iglesia católica la corrigió en 1969. L'Osservatore Romano la sigue señalando como un prejuicio que perdura en la predicación."
+     "titulo": "Los gnósticos y otras tradiciones",
+     "cuando": "siglos II–VI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los escritos gnósticos —el Diálogo del Salvador, Pistis Sophia, el Evangelio de Tomás, el de Felipe y el Evangelio de María— María aparece como discípula predilecta, visionaria y líder, la única que entiende de verdad a Jesús. Los estudiosos no los tienen por fuentes fiables sobre su vida: se escribieron mucho después de su muerte. El Evangelio de María, el único texto gnóstico que lleva nombre de mujer, es obra anónima de más de un siglo después y no se le atribuye. El Evangelio de Felipe la llama compañera (koinonos) de Jesús.\n\nEn el siglo IV Efrén de Siria habla ya de ella como pecadora redimida; Ambrosio rechazó mezclarla con María de Betania y con la pecadora anónima, y Agustín tampoco la asoció a ellas. La Iglesia ortodoxa nunca hizo esa confusión y la honra como portadora de mirra e igual a los apóstoles. Otras tradiciones la llevaron a Éfeso con la Virgen María."
+      }
+     ]
     },
     {
-     "titulo": "Otras tradiciones",
-     "nivel": "hecho",
-     "texto": "La leyenda medieval la presentó como ermitaña, y el llamado Evangelio de María, de los textos gnósticos, alimenta lecturas modernas discutidas."
+     "titulo": "Gregorio Magno la convierte en penitente",
+     "cuando": "591 – siglo XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En una homilía de Pascua del año 591, el papa Gregorio I identificó a María Magdalena con María de Betania y con la pecadora anónima que unge los pies de Jesús en Lucas 7:36-50. Convirtió los siete demonios en los siete pecados capitales y presentó a la Magdalena como prostituta arrepentida. Los evangelios canónicos no la llaman prostituta ni la identifican con esas mujeres. La lectura de Gregorio cuajó en Occidente durante siglos.\n\nLa leyenda medieval la hizo rica, bella y penitente: el arte y la literatura la representaron como ermitaña en el desierto, con rasgos tomados de María de Egipto. En el siglo XIII, La leyenda dorada la llevó a predicar en Provenza y a retirarse a una cueva. En el siglo XV Donatello esculpió una Magdalena penitente demacrada."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el mito de la Magdalena va ligado a un cambio de era en la segunda mitad del siglo XVI, cuando el cristianismo se vuelve imperial y militar y la mujer queda estigmatizada."
+     "titulo": "El debate del siglo XVI",
+     "cuando": "1517 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1517 Lefèvre d'Étaples negó que María Magdalena, María de Betania y la pecadora anónima fueran la misma mujer; la Sorbona condenó esa idea como herética en 1521. Lutero y Zwingli defendieron la Magdalena compuesta; Calvino rechazó la identificación. Durante la Contrarreforma y el Barroco, el catolicismo acentuó su papel de pecadora penitente: la palabra «penitente» se añadió a su fiesta del 22 de julio, aunque no estaba en el calendario tridentino de 1569, y se mantuvo hasta el calendario de 1960. El arte barroco multiplicó las Magdalenas penitentes, a menudo desnudas y con fuerte carga erótica. Zwingli pidió abolir su culto y destruir sus imágenes. La misa tridentina la recordaba como María de Betania y leía el pasaje de la pecadora que unge los pies de Jesús."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el relato de la Magdalena está ligado a un cambio de era ocurrido en la segunda mitad del siglo XVI. En ese momento, según esta lectura, el cristianismo habría adoptado una visión imperialista y militarizada, y la mujer habría quedado estigmatizada pública y simbólicamente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha rechaza esa cronología: la confusión de las tres mujeres está documentada desde el siglo VI, mil años antes, y no hay base documental para situar la figura o el culto de María Magdalena en un cambio de era del siglo XVI."
+      }
+     ]
+    },
+    {
+     "titulo": "1969: la corrección de la Iglesia",
+     "cuando": "1969 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1969, con Pablo VI, la revisión del calendario general romano suprimió la identificación de María Magdalena con María de Betania y con la pecadora de Lucas; la memoria del 22 de julio pasó a referirse solo a la primera testigo del resucitado, y la fiesta de María de Betania y Lázaro se unió a la de Marta el 29 de julio. Juan Pablo II la llamó «apóstol de los apóstoles» en 1988 y en 2016 su memoria se elevó a fiesta. La ficha oficial recoge que L'Osservatore Romano sigue señalando el prejuicio de la prostituta arrepentida como algo que perdura en la predicación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores relacionan el relegamiento de María Magdalena a un papel secundario con la posición subordinada de la mujer en la Iglesia; otros teólogos católicos lo discuten y alegan la veneración especial que la Iglesia da a la Virgen María."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La confusión está documentada desde el siglo VI, mil años antes de la fecha del autor. No se ha hallado base para situar el origen de la figura en el XVI."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La confusión de las tres mujeres está documentada desde el siglo VI y la corrección litúrgica es de 1969. Ninguna fuente leída hoy da base a la tesis de un cambio de era en la segunda mitad del siglo XVI: en ese siglo hubo un debate religioso intenso y la Contrarreforma acentuó la imagen penitente, pero el retrato de la prostituta venía de mil años antes. Queda abierto hasta qué punto esa imagen persistente influyó en la situación de la mujer en la Iglesia. La leyenda medieval de la ermitaña y las lecturas basadas en textos gnósticos son tradición, no datos históricos comprobados."
+      }
+     ]
     }
    ],
    "vista": "religion"
