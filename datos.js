@@ -3093,52 +3093,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "185-anos-extra-calendario-gregoriano-1725",
-   "tipo": "hecho",
-   "titulo": "Se añaden 185 años a la historia (1725 = año 540 del calendario juliano)",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1725
-   },
-   "resumen": "Una tesis de la cronología alternativa según la cual se habrían añadido 185 años a la historia hacia 1725, ligados al proyecto del calendario gregoriano; la versión oficial es la reforma de 1582.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 649",
-     "url": null,
-     "resumen": "Según el autor, en 1725 (año 540) se añaden 185 años a la historia y empieza el proyecto del calendario gregoriano, borrando el rastro del proyecto imperial del Arca de Salomón (1486-1671).",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: una tesis de la cronología alternativa según la cual se habrían añadido 185 años a la historia hacia 1725, ligados al proyecto del calendario gregoriano; la versión oficial es la reforma de 1582. El calendario gregoriano lo promulgó el papa Gregorio XIII en 1582 (bula Inter gravissimas): se saltaron 10 días (al jueves 4 de octubre siguió el viernes 15) para corregir la deriva del calendario juliano desde el concilio de Nicea (325). No consta en las fuentes consultadas ningún añadido de 185 años a la historia en 1725 ni un proyecto imperial del Arca de Salomón; es tesis del autor (Nueva Cronología).",
-    "fuentes": [
-     {
-      "titulo": "Britannica: Ten Days That Vanished",
-      "url": "https://www.britannica.com/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia: Gregorian calendar",
-      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "EBSCO: Gregory XIII Reforms the Calendar",
-      "url": "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "2001-odisea-del-espacio",
    "tipo": "hecho",
    "titulo": "«2001: una odisea del espacio» (1968)",
@@ -6704,7 +6658,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Vatican Apostolic Archive",
       "url": "https://en.wikipedia.org/wiki/Vatican_Apostolic_Archive",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Catholic Encyclopedia: Vatican Archives",
@@ -6714,108 +6668,114 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Archivo Apostólico Vaticano",
       "url": "https://es.wikipedia.org/wiki/Archivo_Apost%C3%B3lico_Vaticano",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "En 1612 Pablo V ordenó reunir en un solo lugar los documentos de la Iglesia. «Secreto» significaba entonces privado, del círculo del papa; en 2019 pasó a llamarse Archivo Apostólico."
-    },
-    {
-     "titulo": "Expolio napoleónico",
-     "nivel": "hecho",
-     "texto": "Napoleón exigió obras y manuscritos como tributo; en 1809 ordenó llevar todo el archivo a París y en 1813 se habían enviado más de 3.000 cajas. Devuelto en 1814 con poco dinero, hubo ventas de volúmenes y papel al peso: un estudioso estimó que entre un cuarto y un tercio no regresó."
-    },
-    {
-     "titulo": "Apertura",
-     "nivel": "hecho",
-     "texto": "Pío IX y su prefecto Theiner dieron algunos accesos y León XIII lo abrió a investigadores hacia 1879-1881."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, se creó en 1795 (equivalente a 1910), con origen en la Biblioteca Vaticana y en la Biblioteca Imperial de Constantinopla."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fundación de 1612 está documentada; las pérdidas del viaje a París dejan huecos reales, que no prueban una ocultación deliberada."
-    }
-   ],
-   "vista": "religion"
-  },
-  {
-   "id": "archivos-avinon-vaticano-1783",
-   "tipo": "hecho",
-   "titulo": "Traslado de los archivos de Aviñón al Vaticano (1783)",
-   "carril": "religion",
-   "temas": [],
-   "fecha": {
-    "desde": 1783
-   },
-   "resumen": "Los archivos de Aviñón se trasladaron a Roma de forma gradual y su última parte llegó en 1783; en 1798 el contenido del archivo de Sant'Angelo pasó al Vaticano.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 606-608",
-     "url": null,
-     "resumen": "Según el autor, los archivos de Aviñón se trasladan al Vaticano en 1783, Napoleón ocupa Roma y el Vaticano en 1798, y el Archivo Secreto del Vaticano se crea en 1795 (=1910), con origen en la Biblioteca Vaticana de 1633 (=1448) y en la Biblioteca Imperial de Constantinopla, destruida por los turcos en 1638 (=1453).",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "lascaris-comneno-habsburgo",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Los archivos de Aviñón se trasladaron a Roma de forma gradual y su última parte llegó en 1783; en 1798 el contenido del archivo de Sant'Angelo pasó al Vaticano. Las fechas del autor (1783, 1798) coinciden con las académicas; su interpretación de que son fechas de un montaje de la historia no figura en las fuentes consultadas.",
-    "fuentes": [
-     {
-      "titulo": "Catholic Encyclopedia: Vatican Archives",
-      "url": "https://www.catholic.org/encyclopedia/view.php?id=11932",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
-      "titulo": "Enciclopedia.com: Vatican Archives",
-      "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/vatican-archives",
-      "consultado": "2026-11-16"
+      "titulo": "Wikipedia (es): Papado de Aviñón",
+      "url": "https://es.wikipedia.org/wiki/Papado_de_Avi%C3%B1%C3%B3n",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Cómo llegaron a Aviñón",
-     "nivel": "hecho",
-     "texto": "Benedicto XII trasladó en 1339 los registros desde Asís a Aviñón, donde residieron los papas de 1309 a 1377; allí se formó la serie conocida como Registra Avenionensia."
+     "titulo": "Los archivos papales y Aviñón",
+     "cuando": "Siglos IV – 1417",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Archivo Apostólico Vaticano es el archivo de la documentación de la Santa Sede y se encuentra en el Palacio Apostólico de la Ciudad del Vaticano. En estricto rigor es el archivo privado del romano pontífice, aunque está a disposición de la Santa Sede y de la Curia, y los investigadores e historiadores pueden consultarlo con acreditación y autorización. Conserva el documento más antiguo del siglo VIII y series sin interrupción desde 1198; el artículo en español calcula unos 150 000 documentos, más de 650 fondos y unos 85 kilómetros de estanterías."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El primer archivo se formó en el siglo IV en San Juan de Letrán, sede del papado, y allí permaneció hasta el siglo XII, con algunos desplazamientos temporales; en esa época se creó también el archivo del castillo de Sant'Angelo. De los primeros siglos casi no queda nada, en parte por las persecuciones de Diocleciano, y en la Edad Media las guerras entre imperios y casas nobles por influir en el papado hicieron perder muchos documentos. Hacia el siglo XI los archivos estaban repartidos al menos entre Letrán, San Pedro y el Palatino. En 1405, durante el saqueo del Vaticano, se arrojaron a la calle registros papales y documentos históricos, e Inocencio VII huyó con su corte a Viterbo. Se conservan registros regulares desde Inocencio III (1198-1216); a los Registros Vaticanos siguieron los Registros Aviñonenses, con cartas y bulas de papas y antipapas hasta 1415, y después los Registros Lateranenses."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los papas residieron en Aviñón entre 1309 y 1377: siete pontífices, todos franceses. Cuando se trasladaron allí, el transporte de sus archivos abarcó veinte años y los lugares donde se guardaron fueron saqueados por los gibelinos en 1314, 1319 y 1320. En 1339 Benedicto XII trasladó los registros desde Asís a Aviñón, donde se formó la serie conocida como Registra Avenionensia (Registros Aviñonenses). Durante el Cisma de Occidente (1378-1417) coexistieron dos conjuntos de archivos papales, y tres en la época del antipapa pisano Juan XXIII."
+      }
+     ]
     },
     {
-     "titulo": "La vuelta, por partes",
-     "nivel": "hecho",
-     "texto": "Terminado el cisma, Martín V devolvió archivos a Roma entre 1419 y 1422, pero los registros aviñoneses no llegaron al Vaticano hasta 1783."
+     "titulo": "El regreso a Roma y la concentración de 1612",
+     "cuando": "1419 – 1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Terminado el cisma, Martín V devolvió archivos a Roma entre 1419 y 1422. Los registros aviñoneses, sin embargo, siguieron en Aviñón y no llegaron al Vaticano hasta 1783. Los archivos de los distintos aspirantes al papado no quedaron plenamente reunidos en el Vaticano hasta 1784, según el artículo en inglés. En el siglo XVII, por orden de Pablo V, se reunieron los archivos papales en el Vaticano y quedaron completamente cerrados al público. La ficha y el artículo en inglés datan en 1612 la orden de Pablo V de reunir en un solo lugar todos los documentos de la Iglesia y de separar el Archivo Secreto de la Biblioteca Vaticana; el artículo en español habla de la creación del archivo en 1610 y de que los papeles se reunieron «alrededor del año 1610»."
+      }
+     ]
     },
     {
-     "titulo": "Lo que vino después",
-     "nivel": "hecho",
-     "texto": "En 1798 se sacó el archivo del Castillo de Sant'Angelo, que en 1799 viajó a París dentro del proyecto napoleónico de un archivo central europeo."
+     "titulo": "El traslado de 1783 y el expolio napoleónico",
+     "cuando": "1783 – 1817",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1783 todo lo almacenado en Aviñón en los Registros Aviñonenses se trasladó al Vaticano, según el artículo en español y la ficha de la absorbida; el artículo en inglés dice que los archivos de los rivales papales no quedaron plenamente reunidos hasta 1784. En 1798 se unieron a los fondos vaticanos los archivos del castillo de Sant'Angelo, unos 81 legajos, entre ellos uno de Federico Barbarroja de 1164. La ficha de la absorbida también fecha en 1798 el paso del contenido del archivo de Sant'Angelo al Vaticano y añade que en 1799 viajó a París dentro del proyecto napoleónico de un archivo central europeo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón Bonaparte exigió a la Santa Sede obras de arte y manuscritos como tributo. El armisticio del 23 de junio de 1796 estipuló la entrega de quinientos manuscritos, entre otras piezas escogidas por agentes franceses; el Tratado de Tolentino de 1798 aumentó las exigencias e incluyó el Codex Vaticanus, el manuscrito griego más antiguo que se conserva de la Biblia. Ya emperador, Napoleón concibió un archivo central en París con los papeles y tesoros de Europa. En 1809 ordenó trasladar a París todo el archivo vaticano; hacia 1813 se habían enviado más de tres mil cajas, que se guardaron en los Archivos Nacionales de Francia, en el Hôtel de Soubise. El artículo en español fecha el traslado en 1810 y la devolución entre 1815 y 1817. En abril de 1814, tras entrar las tropas de la Sexta Coalición en París, el nuevo Gobierno francés ordenó devolver el archivo, pero dio financiación insuficiente. Los funcionarios vaticanos reunieron dinero vendiendo algunos volúmenes y documentos al peso; un estudioso estimó que entre un cuarto y un tercio de lo enviado a París nunca regresó."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee estos hechos desde otra cronología. Según esa lectura, los archivos de Aviñón se trasladaron al Vaticano en 1783; Napoleón ocupó Roma y el Vaticano en 1798; y el Archivo Secreto Vaticano se creó en 1795 —año que equivaldría a 1910 en su cómputo—, con origen en la Biblioteca Vaticana de 1633 (=1448) y en la Biblioteca Imperial de Constantinopla, destruida por los turcos en 1638 (=1453). Las fechas de 1783 y 1798 acompañarían, así, la creación del archivo en 1795, equivalente a 1910."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha acepta las fechas de 1783 y 1798 como concordes con las académicas, pero sostiene que su interpretación como fechas de un montaje de la historia o como una ocultación posterior a Napoleón no figura en las fuentes consultadas. El artículo en inglés y la ficha datan la fundación en 1612; el español, en torno a 1610."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, estas fechas (1783, 1798) acompañan la creación del Archivo Secreto en 1795, equivalente a 1910 en su cronología."
+     "titulo": "La apertura a los investigadores",
+     "cuando": "1855 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El archivo permaneció cerrado a los extraños hasta finales del siglo XIX. Bajo Pío IX, su prefecto Augustin Theiner empezó en 1855 a publicar colecciones de documentos y, desde 1867, él y su sucesor concedieron acceso individual a investigadores a los manuscritos del proceso de Galileo, que dio lugar a una prolongada disputa sobre su autenticidad. El predecesor de Theiner, Marino Marini, había publicado un relato de los juicios de Galileo que no satisfizo a quienes lo vieron como una disculpa de la Inquisición. La disolución de los Estados Pontificios en 1870 interrumpió brevemente el acceso, porque los responsables lo restringieron para afirmar su control frente al nuevo Estado italiano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1879 el papa León XIII nombró archivero al cardenal Josef Hergenröther, que recomendó de inmediato permitir el acceso a los historiadores. El temor a que investigadores protestantes usaran los papeles para difamar a la Iglesia había mantenido las restricciones; Hergenröther propició que el papa ordenara construir una sala de lectura, abierta el 1 de enero de 1881. En abril de 1883 el historiador protestante alemán Theodor von Sickel publicó investigaciones del archivo que defendían a la Iglesia frente a acusaciones de falsificación, y en agosto el papa escribió a los tres cardenales responsables alabando el valor de la investigación histórica y anunciando apertura a la investigación imparcial y crítica. En febrero de 1884 dijo ante la sociedad Görres: «Id a las fuentes. Por eso os he abierto los archivos. No tememos que publiquen documentos de ellos». El artículo en español añade que el 10 de mayo de 1884 León XIII estableció el motu proprio del Archivo Vaticano y que Benedicto XV lo abrió de forma más general y parcial en 1922; según esa fuente, el primer historiador que lo usó fue el alemán Ludwig von Pastor."
+      }
+     ]
+    },
+    {
+     "titulo": "El nombre apostólico y los fondos actuales",
+     "cuando": "2019 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Secreto» no significaba oculto en el sentido actual: secretum se aplicaba desde el siglo XV a las personas e instituciones cercanas al príncipe y a su oficina; el Archivum Secretum Vaticanum era el archivo personal, exclusivo o privado del pontífice. Con el tiempo la palabra se fue asociando a lo oculto o que no debe conocerse, y en octubre de 2019 el papa Francisco renombró la institución Archivo Apostólico Vaticano. El artículo en inglés precisa que el motu proprio está fechado el 22 de octubre y se publicó el 28 de octubre de 2019."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El archivo conserva documentación de la Santa Sede acumulada durante siglos: actas, correspondencia diplomática, registros, cuentas y otros papeles. Entre los documentos notables están la solicitud de anulación del matrimonio de Enrique VIII, una transcripción manuscrita del juicio a Galileo y cartas de Miguel Ángel quejándose de que no le habían pagado por la Capilla Sixtina. El artículo en inglés advierte de que siguen reservadas partes del archivo en el sentido actual de secreto, sobre todo lo relativo a personalidades y actividades contemporáneas, incluidos los documentos posteriores a 1958 y los expedientes privados de eclesiásticos posteriores a 1922. En 2020 se abrieron los documentos del pontificado de Pío XII (1939-1958): Francisco anunció el 4 de marzo de 2019 que estarían disponibles el 2 de marzo de 2020. El archivo tiene unos 85 kilómetros de estanterías y 35 000 volúmenes en el catálogo selectivo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fechas del traslado constan. Que formen parte de un montaje de la historia no figura en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha da por documentada la fundación de 1612, que el artículo en inglés también fecha en 1612; el artículo en español habla de 1610 y la discrepancia no se ha podido dirimir. El inglés fecha en 1784 la reunión completa de los archivos de los rivales papales, mientras la ficha y el español dicen 1783. El inglés fecha el traslado napoleónico en 1809 y la orden de devolución en abril de 1814; el español, en 1810 y 1815-1817. El viaje a París en 1799 del archivo de Sant'Angelo procede de la ficha de la absorbida y no aparece en los artículos leídos hoy."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las pérdidas del viaje a París dejan huecos reales, que no prueban una ocultación deliberada. El artículo en español afirma que un cardenal romano quemó algunos documentos para deshacerse de pruebas que la Santa Sede pudiera usar en su contra; el artículo en inglés no recoge ese episodio y queda sin comprobar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La tesis de una creación del Archivo Secreto en 1795 —equivalente a 1910—, con origen en la Biblioteca Vaticana de 1633 (=1448) y en la Biblioteca Imperial de Constantinopla destruida en 1638 (=1453), no figura en los artículos leídos hoy. Las fechas de 1783 y 1798 constan, pero su interpretación como parte de un montaje de la historia o de una ocultación posterior a Napoleón no está respaldada por las fuentes consultadas."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "archivos-avinon-vaticano-1783"
    ],
    "vista": "religion"
   },
@@ -7927,7 +7887,7 @@ window.CRONO = {
      "nota": "Reabrió el caso."
     },
     {
-     "id": "juicio-de-clay-shaw-1969",
+     "id": "clay-shaw",
      "nota": "Único juicio penal."
     },
     {
@@ -12089,10 +12049,6 @@ window.CRONO = {
     {
      "id": "bretton-woods-1944",
      "nota": "Conferencia de la que nació."
-    },
-    {
-     "id": "bretton-woods-fmi-1944",
-     "nota": "Organismo hermano de 1944."
     }
    ],
    "estado": "aprobado",
@@ -12843,7 +12799,7 @@ window.CRONO = {
      "nota": "La Compañía de las Indias lo absorbió."
     },
     {
-     "id": "burbuja-de-los-mares-del-sur-1720",
+     "id": "compania-del-mar-del-sur",
      "nota": "Burbuja paralela en Londres."
     },
     {
@@ -15230,12 +15186,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Bienio Progresista",
       "url": "https://es.wikipedia.org/wiki/Bienio_Progresista",
-      "consultado": "2026-12-09"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Congreso de los Diputados: Bienio Progresista (1854-1856)",
       "url": "https://www.congreso.es/es/cem/bieprog",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Wikipedia (es): Revolución española de 1854",
+      "url": "https://es.wikipedia.org/wiki/Revolución_española_de_1854",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Desamortización española",
+      "url": "https://es.wikipedia.org/wiki/Desamortización_española",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -15254,87 +15220,125 @@ window.CRONO = {
      "nota": "Durante su reinado."
     },
     {
-     "id": "desamortizacion-de-madoz-1855",
+     "id": "desamortizacion-espanola",
      "nota": "Su gran ley económica."
+    },
+    {
+     "id": "revolucion-gloriosa-en-espana-1868",
+     "nota": "Revolución posterior."
     }
    ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La desamortización de Madoz (1855) no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
+     "titulo": "Antecedentes: la crisis de la Década Moderada",
+     "cuando": "1852 – junio de 1854",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Bienio Progresista transcurrió durante el reinado de Isabel II y fue el intento del Partido Progresista de reformar un sistema político dominado por los moderados desde 1843. El desencadenante inmediato fue la crisis del final de la Década Moderada: tras la dimisión de Juan Bravo Murillo a finales de 1852, tres Gobiernos sucesivos legislaron por decreto, al margen de la Constitución de 1845. La reina madre, María Cristina de Borbón, controlaba de hecho el Partido Moderado y había apartado de la iniciativa política a figuras de peso como Francisco Martínez de la Rosa, Alejandro Mon y el general Leopoldo O'Donnell.\n\nEn febrero de 1854 hubo protestas callejeras en Zaragoza que se extendieron por España hasta julio; el 20 de febrero, militares afines al Partido Democrático intentaron sin éxito sublevarse allí bajo el brigadier José de Hore, con apoyo de civiles como Eduardo Ruiz Pons. La violación de los usos parlamentarios por la Corona acercó a los moderados de Ramón María Narváez, a los moderados «puritanos» de Joaquín Francisco Pacheco y Antonio de los Ríos Rosas y a los progresistas de Salustiano de Olózaga y del general Baldomero Espartero: llegaron a formar un comité electoral para presentar candidaturas conjuntas y defender así el régimen representativo que consideraban en peligro."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los puritanos Pacheco y Ríos Rosas contactaron con militares como O'Donnell, Domingo Dulce y Antonio Ros de Olano para organizar un pronunciamiento que obligara a Isabel II a cambiar el Gobierno del conde de San Luis por otro de «conciliación liberal» o «unión liberal». O'Donnell, oculto en Madrid, contó con el respaldo de Francia y Gran Bretaña a través de sus embajadas."
+      }
+     ]
+    },
+    {
+     "titulo": "La Vicalvarada y el giro de Manzanares",
+     "cuando": "28 de junio – 7 de julio de 1854",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El general O'Donnell inició el pronunciamiento el 28 de junio de 1854. El choque con las tropas leales al Gobierno en Vicálvaro, a las afueras de Madrid, resultó indeciso —ambos bandos se proclamaron vencedores—; las fuerzas sublevadas se retiraron hacia el sur, por La Mancha y en dirección a Portugal, mientras esperaban que se les unieran otras unidades. La persecución del Ejército gubernamental dejó desguarnecida la capital.\n\nEn Manzanares, el general Francisco Serrano convenció a O'Donnell de que había que dar un giro al movimiento y ofrecer cambios políticos que no figuraban en sus intenciones iniciales. El 7 de julio se hizo público el Manifiesto de Manzanares, redactado por el joven Antonio Cánovas con el consejo de Serrano. Prometía la «regeneración liberal»: nuevas leyes de imprenta y electoral, convocatoria de Cortes, descentralización administrativa, restablecimiento de la Milicia Nacional y rebaja de impuestos; proclamaba la conservación del trono «sin camarilla que lo deshonre». Eran propuestas clásicas del progresismo, incorporadas para ganar adhesiones populares. El historiador Jorge Vilches interpreta el giro como un recurso para agrupar a la oposición contra el conde de San Luis y aumentar la presión sobre la reina."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Algunas fuentes no contrastadas añaden que los sublevados pretendían suprimir la Constitución de 1845 y conceder una amnistía amplia a los presos políticos, y que el pronunciamiento fue financiado por diversos sectores económicos, sobre todo por el banquero Juan Bruil. Esos extremos no se explican ni se confirman en lo leído."
+      }
+     ]
+    },
+    {
+     "titulo": "La insurrección popular y la entrada de Espartero",
+     "cuando": "14 – 28 de julio de 1854",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La difusión del Manifiesto abrió la segunda fase de la revolución: la insurrección de progresistas y demócratas. Empezó en Barcelona el 14 de julio —con una participación obrera especialmente intensa— y en Madrid el 17. El paro y la carestía empujaron a las clases populares: en Madrid se asaltaron los palacios del marqués de Salamanca, del presidente del Gobierno, conde de San Luis, y de María Cristina, que tuvo que refugiarse con sus hijos en el Palacio de Oriente; también se asaltó la cárcel del Saladero para liberar a los demócratas Nicolás María Rivero y Sixto Cámara. Se formaron juntas en Zaragoza, Logroño, Valencia, Valladolid, Alcira, Cuenca y otras ciudades; en Valladolid y otras plazas leonesas, castellanas y asturianas el motín tuvo carácter antifiscal, con el grito «¡Más pan y menos consumos!»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Madrid amaneció llena de barricadas el 18 de julio. Isabel II ya había destituido el 17 al conde de San Luis y puesto en su lugar al general Fernando Fernández de Córdova, que formó un Gobierno con puritanos y progresistas y duró dos días; le sucedió el duque de Rivas, que resistió otros dos y reprimió la revuelta popular, lo que le valió el apodo de «ministerio metralla». La reina acabó llamando a Baldomero Espartero, retirado en Logroño, y pidió a O'Donnell que regresara a la corte. Espartero puso como condiciones la convocatoria de Cortes Constituyentes, que María Cristina respondiera por las acusaciones de corrupción y que la reina publicara un manifiesto reconociendo errores; todo fue aceptado y el manifiesto salió el 26 de julio. El 28 de julio Espartero entró triunfalmente en Madrid, aclamado por la multitud y abrazado a su antiguo enemigo O'Donnell."
+      }
+     ]
+    },
+    {
+     "titulo": "El Gobierno de Espartero y las Cortes Constituyentes",
+     "cuando": "julio de 1854 – 1855",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dos días después de su entrada, el 30 de julio, Espartero formó Gobierno. O'Donnell exigió el Ministerio de la Guerra; el puritano Joaquín Francisco Pacheco ocupó Estado, y las demás carteras quedaron en manos de figuras de segundo orden de los puritanos y de los progresistas templados. Las juntas provinciales revolucionarias fueron convertidas en organismos consultivos y se suspendieron sus acuerdos; en particular, se restablecieron los impopulares consumos, porque no se encontró con qué sustituirlos. El 14 de agosto la Milicia Nacional restaurada reprimió una manifestación de trabajadores de las obras públicas que reclamaba subidas salariales y el fin del destajo. El 25 de agosto el Gobierno no cumplió su promesa de juzgar a María Cristina y la dejó marchar junto a su marido, Agustín Fernando Muñoz y Sánchez, hacia Portugal; los demócratas intentaron sublevarse y la milicia los desarmó y encarceló."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los comicios a Cortes Constituyentes se celebraron en octubre de 1854 con la ley de 1837, que amplió el cuerpo electoral de unos 100 000 a cerca de 500 000 votantes y cambió los distritos uninominales de 1846 por distritos provinciales. Los candidatos gubernamentales de la llamada «unión liberal» —puritanos y progresistas templados, entre estos Manuel Cortina— obtuvieron unos 240 escaños; los moderados y los demócratas, una veintena cada uno; y los progresistas puros, unos setenta, con Salustiano de Olózaga, Pedro Calvo Asensio y el joven Práxedes Mateo Sagasta.\n\nLas Cortes abrieron el 8 de noviembre de 1854 y comenzaron a debatir la sustitución de la Constitución de 1845. El proyecto admitía una tímida tolerancia religiosa: nadie sería perseguido por sus opiniones o creencias mientras no las manifestara con actos públicos contrarios a la religión católica. Los obispos protestaron y se rompieron las relaciones con el Vaticano. Los demócratas no lograron que se aprobara la libertad de cultos, la educación primaria gratuita ni el sufragio universal masculino."
+      }
+     ]
+    },
+    {
+     "titulo": "La desamortización, el ferrocarril y la conflictividad social",
+     "cuando": "mayo de 1855 – junio de 1856",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ley de desamortización general civil y eclesiástica, impulsada por el ministro de Hacienda Pascual Madoz, fue promulgada el 1 de mayo de 1855; el artículo dedicado a la desamortización fecha su publicación en La Gaceta de Madrid el 3 de mayo y la instrucción para aplicarla, el 3 de junio. Se declararon en venta bienes comunales y de propios de los pueblos, del Estado, del clero, de las órdenes militares, cofradías, obras pías, santuarios, del ex infante don Carlos, de la beneficencia y de la instrucción pública, con excepciones para escolapios y hospitalarios de San Juan de Dios. La medida provocó protestas eclesiásticas: la jerarquía llegó a advertir a la reina de que si la sancionaba iría al infierno; Isabel II la promulgó ante el temor de perder la Corona, y aparecieron partidas carlistas alentadas por el clero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue la desamortización de mayor volumen: se calcula que, del conjunto de lo subastado, el 50 % correspondió a bienes municipales, el 35 % a la Iglesia y el 15 % a la beneficencia. El Estado ingresó 7 856 millones de reales entre 1855 y 1895, casi el doble que con la de Mendizábal; el dinero se destinó sobre todo a cubrir el déficit, amortizar deuda y financiar obras públicas, con 30 millones anuales reservados a reparar iglesias. La ley benefició a los compradores con recursos y perjudicó a campesinos y municipios que usaban los comunales: en el sur reforzó el latifundio, y la privatización de montes y tierras comunales tuvo consecuencias ecológicas y migratorias.\n\nEl Gobierno también aprobó una ley de ferrocarriles que concedió grandes ventajas e incentivos a los inversores, sobre todo franceses y británicos, y liberalizó las sociedades anónimas y los bancos para ampliar el sistema financiero. Eran medidas encaminadas a industrializar el país y a dar salida al capital; la fuente no cuantifica cuánto ganó cada grupo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El coste social fue inmediato. En Cataluña la revolución de 1854 había movilizado a los obreros; con Espartero proliferaron las asociaciones obreras —treinta formaron una Junta Central—, pero el nuevo capitán general, Juan Zapatero y Navas, apodado «General Cuatro Tiros», pasó a la represión: ejecutó al dirigente José Barceló por un presunto robo con asesinato, prohibió las asociaciones y anuló los convenios colectivos el 21 de junio de 1855, y encarceló y deportó a dirigentes obreros y republicanos. El 2 de julio de 1855 estalló en Cataluña la primera huelga general de la historia de España, con banderas rojas que pedían asociación, pan y trabajo. Los huelguistas volvieron al trabajo cuando Espartero les envió un representante personal; elaboraron la «Exposición de la clase jornalera a las Cortes» y recogieron 33 000 firmas mediante El Eco de la Clase Obrera.\n\nA la crisis obrera se sumó la de subsistencias. La guerra de Crimea elevó la demanda europea de trigo y las exportaciones; el cólera azotó España en el verano de 1854 y rebrotó los dos años siguientes. En el otoño de 1854 hubo revueltas en Burgos contra la salida de grano hacia Santander; el Gobierno bajó temporalmente los consumos y usó la milicia, pero al restablecerlos a principios de 1856 por sus problemas de Hacienda, se multiplicaron los motines. En Castilla la protesta por el precio del pan se saldó con quema de fábricas de harina y almacenes de grano en Valladolid, Palencia y Medina de Rioseco. El ministro de la Gobernación, Patricio de la Escosura, negó el 24 de junio de 1856 en las Cortes que la miseria fuera la causa y la atribuyó a instigadores desconocidos; el Ayuntamiento de Valladolid culpó a la influencia de los obreros industriales de Barcelona, Valencia y Aragón."
+      }
+     ]
+    },
+    {
+     "titulo": "La contrarrevolución de O'Donnell y el fin del Bienio",
+     "cuando": "julio – septiembre de 1856",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los motines de subsistencia de principios de 1856, las huelgas catalanas y los motines de quintas en Valencia dieron a O'Donnell, alentado por Serrano, el argumento para atacar al Gobierno. En las Cortes denunció que las protestas respondían al «principio del socialismo» y al lema «¡Guerra al que tiene!», y propuso desarmar a la Milicia Nacional y encomendar la represión al Ejército. A principios de julio de 1856 el ministro de la Gobernación, Patricio de la Escosura, viajó a Valladolid y, a su vuelta, el día 9, advirtió a Espartero de que los militares estaban juzgando civiles en consejos de guerra sumarísimos y ejecutándolos; le propuso destituir a O'Donnell, responsable como ministro de la Guerra. También le previno de que O'Donnell y Serrano conspiraban contra él y de que sospechaba que los moderados alentaban los motines de Castilla. Espartero no hizo caso."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El enfrentamiento entre O'Donnell y Escosura llegó a la reina, que respaldó a O'Donnell y aceptó la dimisión de Escosura y la de Espartero, quien se sintió desautorizado y alegó problemas de salud. La dimisión de Espartero se ha fechado el 13 de julio de 1856; el nombramiento de O'Donnell como presidente se publicó el día 14 y se acompañó de la declaración del estado de guerra en toda España. Las Cortes estaban en vacaciones desde el 1 de julio y la Constitución de 1856, ya terminada, seguía pendiente de la sanción real. Aquella tarde, entre 83 y 91 diputados de los 350 se reunieron en el Congreso y aprobaron casi por unanimidad una censura al nuevo Gobierno propuesta por Pascual Madoz. Al no ser recibidos por la reina, pasaron la noche encerrados; O'Donnell ordenó bombardear el edificio, una granada entró en el salón de sesiones y a las 11:30 de la mañana del 15 de julio los 43 diputados que resistían —37 progresistas y 6 demócratas— abandonaron el palacio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El desenlace dependía de Espartero, pero el general se negó a dirigir la oposición —según él, para no poner en peligro la monarquía de Isabel II—, dio el grito «¡Viva la independencia nacional!» y se retiró de la política; sus partidarios desencantados dijeron que se había «fugado». El Ejército tomó Madrid y recurrió a la artillería contra la milicia, que se rindió el 16 de julio. El Gobierno disolvió el Ayuntamiento y la Diputación de Madrid y ordenó la entrega de armas; Espartero, escondido en Madrid, se despidió de la reina el 3 de agosto y se marchó a Logroño.\n\nEn Barcelona la resistencia fue más dura: el 18 de julio Zapatero mandó ametrallar una manifestación, al día siguiente se alzaron barricadas y el 20 se combatió calle a calle; el castillo de Montjuïc bombardeó la ciudad, la infantería asaltó las barricadas a la bayoneta y el día 22 terminó la rebelión. Hubo 63 muertos del Ejército y más de 400 civiles, sin contar las represalias posteriores. El cónsul francés refirió gritos contra la reina y los generales, y lemas de guerra a los ricos, a los fabricantes y a los propietarios mezclados con vivas a Espartero y a la república democrática y social. El último foco, Zaragoza, se rindió el 31 de julio.\n\nO'Donnell suprimió la Milicia Nacional, destituyó ayuntamientos y diputaciones y reprimió la prensa. El 2 de septiembre de 1856 cerró por decreto las Cortes Constituyentes sin que la nueva Constitución llegara a proclamarse, y restableció la Constitución de 1845 con un Acta Adicional que la liberalizaba. El historiador Josep Fontana llama al cambio «golpe contrarrevolucionario». La desamortización de Madoz quedó suspendida el 14 de octubre de 1856 y se reanudó el 2 de octubre de 1858, ya con O'Donnell en la presidencia; las subastas siguieron hasta finales de siglo y en 1867 sumaban 198 523 fincas rústicas y 27 442 urbanas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La financiación del pronunciamiento de 1854 no está aclarada en las fuentes leídas: las que mencionan al banquero Juan Bruil o a sectores económicos lo hacen como fuentes no contrastadas, y tampoco se detalla el alcance del respaldo de las embajadas francesa y británica. Las fuentes no concuerdan sobre el destino inmediato de María Cristina: una la sitúa camino de Portugal el 25 de agosto y otra en Francia al producirse la entrada de Espartero. Tampoco se sabe si el consejo de la reina madre fue decisivo para llamar a Espartero; una fuente dice que «tal vez» lo fue."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No está probado quién alentó los motines de 1856. Escosura sospechaba de los moderados, pero el informe del ministro ante las Cortes atribuyó las revueltas a instigadores desconocidos. Las fuentes describen el acceso de compradores con recursos a la tierra y el perjuicio a los campesinos, pero no permiten saber cuántas tierras pasaron a cada grupo social ni cuánto pagaron; tampoco cuantifican la ganancia de los inversores ferroviarios."
+      }
+     ]
     }
    ],
-   "vista": "politica"
-  },
-  {
-   "id": "bill-of-rights-1689",
-   "tipo": "hecho",
-   "titulo": "La Declaración de Derechos de 1689",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [],
-   "fecha": {
-    "desde": 1689,
-    "texto": "1689",
-    "fuente": "oficial"
-   },
-   "resumen": "Acta del Parlamento inglés de 1689 impuesta a Guillermo de Orange como condición para acceder al trono, que limitó el poder del monarca.",
-   "segun": [],
-   "oficial": {
-    "resumen": "La Carta de Derechos o Declaración de Derechos de 1689 (Bill of Rights) es un acta de 1689 que el Parlamento inglés impuso al príncipe Guillermo de Orange para poder suceder al rey Jacobo II. Firmada por Guillermo como condición para acceder al trono, limitaba en gran medida el poder del monarca: separaba los poderes y creaba la posición de primer ministro, elegido por el Parlamento, entre otras medidas. Su propósito principal era recuperar y fortalecer facultades parlamentarias desaparecidas o mermadas durante el reinado absolutista de los Estuardo (Carlos II y Jacobo II). Es uno de los precedentes inmediatos de las modernas declaraciones de derechos, como el preámbulo de la Declaración de Independencia de Estados Unidos (1776), la Declaración de los Derechos del Hombre y del Ciudadano (1789) y la Declaración Universal de Derechos Humanos (1948).",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Declaración de Derechos de 1689",
-      "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Derechos_de_1689",
-      "consultado": "2026-12-01"
-     },
-     {
-      "titulo": "EBSCO Research Starters, Randy P. Schiff, «Declaration of Rights» (2022)",
-      "url": "https://www.ebsco.com/research-starters/history/declaration-rights/",
-      "consultado": "2026-12-03"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "revolucion-gloriosa-1688",
-     "nota": "Marco en que se aprobó."
-    },
-    {
-     "id": "guillermo-iii-de-inglaterra",
-     "nota": "Tuvo que firmarla para reinar."
-    },
-    {
-     "id": "acta-de-establecimiento-1701",
-     "nota": "Continuación constitucional."
-    },
-    {
-     "id": "declaracion-de-derechos-1789",
-     "nota": "Uno de sus herederos."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "La ley que convirtió la monarquía inglesa en parlamentaria: sin consentimiento del Parlamento no había impuestos, ejército permanente ni leyes suspendidas."
-    },
-    {
-     "titulo": "Impuestos y ejército",
-     "nivel": "hecho",
-     "texto": "La Declaración (febrero de 1689) pasó a ley el 16 de diciembre. Los ingresos de la Corona y el ejército permanente requerían consentimiento del Parlamento, que debía reunirse con frecuencia; se prohibió suspender leyes y se excluyó a los católicos del trono."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quién ganó poder económico con el nuevo reparto."
-    }
+   "alias": [
+    "vicalvarada-1854"
    ],
    "vista": "politica"
   },
@@ -17289,6 +17293,10 @@ window.CRONO = {
     {
      "id": "lascaris-comneno-habsburgo",
      "nota": ""
+    },
+    {
+     "id": "banco-mundial-1944",
+     "nota": "Organismo hermano de 1944."
     }
    ],
    "estado": "aprobado",
@@ -17313,103 +17321,97 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Conferencia de Bretton Woods",
       "url": "https://es.wikipedia.org/wiki/Conferencia_de_Bretton_Woods",
-      "consultado": "2026-11-25"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Qué fue la conferencia",
-     "nivel": "hecho",
-     "texto": "La Conferencia Monetaria y Financiera de las Naciones Unidas, conocida como Conferencia de Bretton Woods, reunió a delegados de las 44 naciones aliadas en el Hotel Mount Washington, en Bretton Woods (Carroll, Nuevo Hampshire, Estados Unidos), del 1 al 22 de julio de 1944. Su objetivo era regular el sistema monetario y el orden financiero para cuando acabara la Segunda Guerra Mundial. De los acuerdos salieron el Banco Internacional de Reconstrucción y Fomento (BIRF, hoy parte del Grupo del Banco Mundial) y el Fondo Monetario Internacional (FMI), dos instituciones que siguen existiendo. Algunos de los acuerdos obligatorios no empezaron a operar hasta diciembre de 1958, cuando todas las monedas de Europa pasaron a ser convertibles. Muchos atribuyen a este acuerdo el crecimiento de la posguerra y la estabilidad de los tipos de cambio."
-    },
-    {
-     "titulo": "Qué se acordó",
-     "nivel": "hecho",
-     "texto": "Los términos principales fueron cuatro. Primero, la formación del FMI y del BIRF. Segundo, un sistema de tipos de cambio fijos pero ajustables: se fijaban, con posibilidad de cambiarlos si hacía falta. Tercero, las monedas debían ser convertibles para el comercio y otras transacciones corrientes, aunque los gobiernos conservaban el poder de regular los grandes flujos de capital; y como un tipo fijado así podía resultar desfavorable para la balanza de pagos de algún país, los gobiernos podían revisarlo hasta en un 10 %. Cuarto, la creación de una Organización Internacional de Comercio, que luego llevaría al GATT. En la práctica, el sistema fijaba el dólar al oro a 35 dólares la onza, con las demás monedas ligadas al dólar.\n\nLa idea de fondo era la de los mercados abiertos y las instituciones de «laissez faire». En su discurso de despedida, Henry Morgenthau dijo que el FMI y el Banco Mundial marcaban el final del nacionalismo económico: los países mantendrían su interés nacional, pero los bloques comerciales y las esferas de influencia económica dejarían de ser sus medios. La segunda idea era la gestión conjunta del orden político-económico occidental: las principales naciones democráticas industriales debían estar por debajo de las barreras al comercio y a la circulación de capitales y, a la vez, ser responsables de gobernar el sistema. El acuerdo permitió sintetizar el deseo británico de pleno empleo y estabilidad económica y el deseo estadounidense de libre comercio."
-    },
-    {
-     "titulo": "Dos propuestas que no salieron",
-     "nivel": "hecho",
-     "texto": "La Organización Internacional de Comercio habría complementado al FMI y al Banco Mundial para fijar normas del comercio internacional. Su carta se acordó en la Conferencia de las Naciones Unidas sobre Comercio y Empleo, en La Habana en marzo de 1948, pero el Senado de Estados Unidos no la ratificó y la organización nunca existió. En 1995, durante la Ronda Uruguay del GATT, se creó la Organización Mundial del Comercio, como sustituta del GATT, y asumió sus principios y acuerdos.\n\nJohn Maynard Keynes propuso la Unión de Compensación Internacional, una forma de regular la balanza comercial. Le preocupaba que los países con déficit comercial no pudieran salir de él, pagando cada vez más intereses por una deuda creciente y frenando así el crecimiento global. La unión habría sido en la práctica un banco con su propia moneda, el «bancor», intercambiable con las monedas nacionales a un tipo fijo y usada como unidad de cuenta entre las naciones, de modo que sus déficits o excedentes comerciales pudieran medirse con ella. No se adoptó."
-    },
-    {
-     "titulo": "La pelea por el Banco de Pagos Internacionales",
-     "nivel": "hecho",
-     "texto": "En 1944, en las últimas fases de la guerra, el Banco de Pagos Internacionales (BPI) se convirtió en el centro de una disputa. La delegación noruega presentó pruebas de que el BPI era culpable de crímenes de guerra y planteó una moción para disolverlo; la apoyaron los estadounidenses, concretamente el presidente Franklin D. Roosevelt y Henry Morgenthau, y Harry Dexter White. En el otro lado, la delegación británica, encabezada por John Maynard Keynes, y Dean Acheson, que según la fuente representaba al Chase, intentaron vetar la disolución.\n\nEl problema era el origen del BPI. Se formó en 1930 y sus principales defensores fueron el gobernador del Banco de Inglaterra, Montagu Norman, y su colega Hjalmar Schacht, más tarde ministro de Economía de Hitler. Se pensó, hasta donde se sabe, para facilitar las transferencias derivadas de las obligaciones del tratado de paz tras la Primera Guerra Mundial: el Comité Joven lo propuso en 1929 como medio de pago de las reparaciones alemanas; el plan se acordó en agosto de ese año en La Haya, la carta se redactó en la Conferencia Internacional de Banqueros de Baden-Baden en noviembre y se aprobó en la segunda Conferencia de La Haya, el 20 de enero de 1930. La junta original incluía a dos hombres nombrados por Hitler, Walther Funk y Emil Puhl, a Hermann Schmitz, director de IG Farben, y al barón Kurt von Schroeder, propietario del banco J. H. Stein, que guardaba los depósitos de la Gestapo.\n\nAnte las denuncias de que el BPI había ayudado a los alemanes a saquear los activos de los países ocupados, la conferencia recomendó su «liquidación con la mayor brevedad posible». En julio de 1944 Acheson interrumpió a Keynes en una reunión, temiendo que Roosevelt lo disolviera; Keynes acudió a Morgenthau para impedirlo o retrasarlo, pero al día siguiente se aprobó la disolución. La delegación británica no se rindió, y cuando murió Roosevelt aún no se había ejecutado. En abril de 1945 el nuevo presidente, Harry S. Truman, y los británicos la suspendieron, y la decisión de liquidarlo se revirtió oficialmente en 1948. La disolución nunca se cumplió."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "El autor registrado en esta ficha presenta Bretton Woods dentro de una cronología larga del poder: 1913, la Reserva Federal; 1914-1945, dos guerras mundiales; 1944, Bretton Woods, con el FMI, el Banco Mundial y los «paraísos fiscales»; 1945, la ONU; 1948, Israel; 1958, el IESE (Opus Dei) y ESADE (Compañía de Jesús); 1959, el Concilio Vaticano II. Es su lectura de cómo se encadenan esos hechos.\n\nLa versión oficial de la ficha dice que no consta que la conferencia creara «paraísos fiscales», y que el resto de esa cronología no se ha contrastado."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo que consta es la conferencia, sus acuerdos y la disputa por el BPI. Lo que queda abierto es si esos hechos forman una cadena con intención, como sugiere el autor, o son episodios separados. Con lo leído aquí no hay forma de decidirlo: el hecho comprobado es que el BPI sobrevivió a la propuesta de disolución, apoyada por Estados Unidos y Noruega y bloqueada por los británicos, y que Estados Unidos y Gran Bretaña, con Keynes y White, fueron los arquitectos principales del sistema.\n\nSiguiendo la regla de seguir el dinero y el poder, el dato más claro es que el dólar quedó como moneda de reserva ligada al oro, con una posición central de Estados Unidos, que el siguiente acto (el fin de la convertibilidad en 1971) desmontó. Es una hipótesis de Nexus sobre el estado de la cuestión, no un dato."
-    }
-   ],
-   "vista": "economia"
-  },
-  {
-   "id": "bretton-woods-fmi-1944",
-   "tipo": "hecho",
-   "titulo": "Fondo Monetario Internacional (1944-1945)",
-   "carril": "politica-economia",
-   "naturaleza": "banca",
-   "temas": [],
-   "fecha": {
-    "desde": 1944,
-    "hasta": 1945,
-    "texto": "1944 – 27 de diciembre de 1945",
-    "fuente": "oficial"
-   },
-   "resumen": "Organismo nacido en los acuerdos de Bretton Woods (1944); entró en vigor el 27 de diciembre de 1945.",
-   "segun": [],
-   "oficial": {
-    "resumen": "El Fondo Monetario Internacional es una organización financiera internacional de las Naciones Unidas, con sede en Washington. Nació en 1944 en los acuerdos de Bretton Woods, sobre todo de las ideas de Harry Dexter White y John Maynard Keynes, en una reunión de 730 delegados de 44 países aliados de la Segunda Guerra Mundial. Entró en vigor el 27 de diciembre de 1945 con 29 países miembros, con el objetivo de reconstruir el sistema monetario internacional. Tras 1976 y la desaparición del cambio fijo, pasó a dar créditos a los Estados a cambio de que apliquen sus recomendaciones.",
-    "fuentes": [
+      "consultado": "2026-12-19"
+     },
      {
       "titulo": "Wikipedia (es): Fondo Monetario Internacional",
       "url": "https://es.wikipedia.org/wiki/Fondo_Monetario_Internacional",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
-      "titulo": "Wikipedia (es): Conferencia de Bretton Woods",
-      "url": "https://es.wikipedia.org/wiki/Conferencia_de_Bretton_Woods",
-      "consultado": "2026-11-25"
+      "titulo": "Wikipedia (es): Acuerdos de Bretton Woods",
+      "url": "https://es.wikipedia.org/wiki/Acuerdos_de_Bretton_Woods",
+      "consultado": "2026-12-19"
      }
     ]
    },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "bretton-woods-1944",
-     "nota": "Conferencia de la que nació."
-    },
-    {
-     "id": "banco-mundial-1944",
-     "nota": "Organismo hermano de 1944."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Cómo nació",
-     "nivel": "hecho",
-     "texto": "El Fondo Monetario Internacional (FMI) es una organización financiera internacional, con sede en Washington. Nació de los acuerdos de la conferencia de Bretton Woods de julio de 1944, que reunió a unos 730 delegados de 44 países aliados de la Segunda Guerra Mundial, sobre todo a partir de las ideas de Harry Dexter White y John Maynard Keynes. Entró en vigor el 27 de diciembre de 1945, con 29 países miembros, con el objetivo de reconstruir el sistema monetario internacional.\n\nEn el sistema original, el dólar se fijaba al oro a 35 dólares la onza y las demás monedas se ligaban al dólar con tipos fijos que podían ajustarse. Los gobiernos podían revisar el tipo hasta un 10 % si les era desfavorable para la balanza de pagos, y conservaban el poder de regular los grandes flujos de capital. Algunos acuerdos obligatorios no empezaron a operar hasta diciembre de 1958, cuando las monedas europeas pasaron a ser convertibles."
+     "titulo": "Antecedentes: la guerra, el dinero de Estados Unidos y una lectura en cadena",
+     "cuando": "1913 – julio de 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Conferencia Monetaria y Financiera de las Naciones Unidas se celebró en el Hotel Mount Washington, en Bretton Woods (Carroll, Nuevo Hampshire), del 1 al 22 de julio de 1944, con delegados de las 44 naciones aliadas. Nació para regular el sistema monetario y el orden financiero de la posguerra. Los acuerdos pretendían enterrar el proteccionismo del período 1914-1945, que había empezado con la Primera Guerra Mundial, y crear un orden librecambista que se consideraba necesario para la paz.\n\nEstados Unidos llegó a la cita como la economía más fuerte del mundo: no había sufrido destrucciones en su territorio, su producción industrial en 1945 duplicaba la media anual de 1935-1939 y concentraba cerca de la mitad del PIB mundial con menos del 5 % de la población. La guerra había dejado agotados a los demás contendientes: Alemania, Japón e Italia estaban a punto de ser derrotados y las naciones de Europa occidental aún eran campo de batalla. La mayoría de los pueblos colonizados del entonces llamado Tercer Mundo no tuvo representación propia; India asistió dentro de la delegación británica. La Unión Soviética participó, pero no ratificó los acuerdos, y China se retiró tras la revolución comunista de 1949.\n\nLa planificación venía de lejos. La Carta del Atlántico, acordada por Roosevelt y Churchill en agosto de 1941, proclamó el derecho de todas las naciones al igual acceso al comercio y a las materias primas, la libertad de los mares y el desarme de los agresores. Roosevelt veía en el nuevo orden de posguerra una forma de evitar que la desmovilización trajera una depresión como la de los años treinta y de garantizar la prosperidad estadounidense. William L. Clayton, responsable estadounidense de Asuntos Económicos, lo resumió: «Precisamos de grandes mercados por todo el mundo, donde comprar y vender». La conferencia fue la culminación de dos años y medio de planes de los Tesoros de Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien inscribe Bretton Woods en una cronología larga del poder: la Reserva Federal en 1913; las dos guerras mundiales de 1914 a 1945; los acuerdos de 1944, con el FMI, el Banco Mundial y los «paraísos fiscales»; la ONU en 1945; Israel en 1948; el IESE (Opus Dei) y ESADE (Compañía de Jesús) en 1958; el Concilio Vaticano II en 1959, que a juicio de esa lectura hizo que el catolicismo abrazara el capitalismo global, y la globalización de 1991. Es una interpretación de cómo se encadenan esos hechos. La versión oficial de la ficha advierte de que no consta que la conferencia creara «paraísos fiscales» y de que el resto de esa cronología no se ha contrastado."
+      }
+     ]
     },
     {
-     "titulo": "Qué cambió después",
-     "nivel": "hecho",
-     "texto": "El 15 de agosto de 1971 el presidente Nixon canceló la convertibilidad del dólar en oro, y el sistema de cambios fijos de Bretton Woods dejó de funcionar. En 1973, un régimen de tipos de cambio flotantes sustituyó de hecho al anterior para las demás monedas del mundo. La ficha recoge que, tras 1976 y la desaparición del cambio fijo, el FMI pasó a dar créditos a los Estados a cambio de que apliquen sus recomendaciones. La ficha del shock de Nixon cuenta cómo se llegó a eso.\n\nEl FMI ha seguido existiendo como organismo permanente. Complementa su capital, entre otras vías, con acuerdos de préstamo como los Acuerdos Generales de Préstamo (GAB), de enero de 1962, y los Nuevos Acuerdos de Préstamo (NAB), aprobados en 1997 y en vigor desde el 17 de noviembre de 1998, que figuran en otras fichas."
+     "titulo": "Dos planes en pugna: White, Keynes y el bancor",
+     "cuando": "1943 – julio de 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los meses previos a la conferencia se debatieron dos diseños. El británico, elaborado por John Maynard Keynes, proponía una Unión de Compensación Internacional: un banco con su propia moneda, el «bancor», intercambiable a tipo fijo con las nacionales, que habría medido los desequilibrios comerciales y habría obligado a los países con superávit a financiar a los deficitarios. Cada país habría podido girar en descubierto hasta la mitad de su comercio medio de cinco años; al acercarse al límite se le habrían cobrado intereses, y los excedentes excesivos habrían pagado también un 10 %, con confiscación del sobrante al final del año. Keynes quería evitar que los países deficitarios quedaran atrapados pagando cada vez más intereses por una deuda creciente, con el freno consiguiente para el crecimiento mundial.\n\nEl plan estadounidense, obra de Harry Dexter White, sustituía el bancor por un Fondo Monetario de Estabilización —el futuro FMI— que ponía la carga del ajuste en los países deficitarios y no ponía límite a lo que los ricos pudieran acumular, y añadía un Banco de Reconstrucción —el futuro BIRF— para financiar la reconstrucción. Lionel Robbins dijo que la propuesta británica habría tenido un efecto «electrizante» en todo el aparato del Gobierno; White, en nombre del mayor acreedor del mundo, respondió que su posición era de una inflexibilidad absoluta.\n\nEstados Unidos tenía a su favor la correlación de fuerzas. Poseía el 80 % de las reservas mundiales de oro al final de la guerra, era el gran acreedor y no quería verse obligado a gastar su superávit en los países deudores. Gran Bretaña necesitaba créditos estadounidenses para sobrevivir a la guerra, y Washington aprovechó esa dependencia para imponer su diseño y descartar el británico. La propuesta del bancor se rechazó porque habría supuesto una pérdida de influencia del dólar. Estados Unidos y Reino Unido, con White y Keynes, fueron los dos arquitectos principales del sistema, pero el diseño que prevaleció fue el estadounidense."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados, así que aquí solo hay hechos. Para seguir el dinero y el poder haría falta saber quién tiene cuántos votos en el FMI y qué condiciones impone a quien le pide préstamos; esa información no consta en las fuentes leídas para esta ficha y no se ha comprobado. Queda como tema abierto, a documentar en fichas de episodios concretos (crisis de deuda, programas de ajuste), no como dato."
+     "titulo": "El acuerdo: reglas, cuotas y sede",
+     "cuando": "1 – 22 de julio de 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los términos principales fueron la creación del FMI y del Banco Internacional de Reconstrucción y Fomento (BIRF, hoy parte del Grupo del Banco Mundial); un sistema de tipos de cambio fijos pero ajustables; la obligación de convertir las monedas para el comercio y las transacciones corrientes, con el derecho de los gobiernos a regular los grandes movimientos de capital, y la revisión de un tipo desfavorable hasta un 10 %. Se previó además una Organización Internacional de Comercio. En la práctica, el dólar quedó fijado al oro a 35 dólares la onza y las demás monedas se ataron al dólar, con un margen de fluctuación del 1 %. Estados Unidos se reservó la facultad de cambiar dólares por oro a ese precio sin restricciones.\n\nEl reparto de cuotas reveló quién mandaba. Sobre un capital total de 8800 millones de dólares, a Estados Unidos le correspondían 2740 millones (31,1 %), al Reino Unido 1300 (14,8 %), a la Unión Soviética 1200 (13,6 %), a China 550 (6,3 %) y a Francia 450 (5,1 %). La cuota determinaba el poder de voto y el control del Fondo. Asegurado ese reparto, era fácil que la sede del Banco Mundial y la del FMI quedaran en territorio estadounidense; Gran Bretaña pidió que al menos una estuviera en Europa y no lo consiguió. Keynes intentó también, sin éxito, que los directores ejecutivos del Fondo fueran funcionarios a tiempo parcial subordinados a los bancos centrales nacionales, para que muchas decisiones escaparan al control de Washington.\n\nEl FMI se diseñó para financiar los déficits temporales de balanza de pagos con las reservas internacionales o con préstamos del Fondo; para acceder a estos, los países debían acordar sus políticas económicas con el FMI. La asistencia a largo plazo quedaba para el BIRF y las demás instituciones del grupo. La idea de fondo era la de los mercados abiertos: en su discurso de despedida, Henry Morgenthau dijo que el FMI y el Banco Mundial marcaban el final del nacionalismo económico, y el acuerdo permitió sintetizar el deseo británico de pleno empleo y estabilidad con el deseo estadounidense de libre comercio."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que no salió: la disputa por el BPI y la Organización Internacional de Comercio",
+     "cuando": "julio de 1944 – 1995",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la conferencia, la delegación noruega presentó pruebas de que el Banco de Pagos Internacionales (BPI) había cometido crímenes de guerra y propuso disolverlo. Apoyaban la moción Estados Unidos —Roosevelt, Henry Morgenthau y Harry Dexter White—; enfrente estuvieron la delegación británica, encabezada por Keynes, y Dean Acheson, a quien el artículo presenta como representante del banco Chase. El BPI había nacido en 1930 con el impulso de Montagu Norman, gobernador del Banco de Inglaterra, y Hjalmar Schacht, después ministro de Economía de Hitler. Se había pensado para canalizar los pagos derivados de las reparaciones alemanas: el Comité Young lo propuso en 1929, el plan se acordó en La Haya en agosto, la carta se redactó en Baden-Baden en noviembre y se aprobó en la segunda Conferencia de La Haya el 20 de enero de 1930. En su junta el artículo sitúa a dos hombres nombrados por Hitler, Walther Funk y Emil Puhl, a Hermann Schmitz, director de IG Farben, y al barón Kurt von Schroeder, dueño del banco J. H. Stein, que guardaba depósitos de la Gestapo.\n\nLa conferencia recomendó su «liquidación con la mayor brevedad posible». En julio de 1944 Acheson interrumpió a Keynes en una reunión, por miedo a que Roosevelt lo disolviera; Keynes acudió a Morgenthau para impedirlo o retrasarlo, pero al día siguiente se aprobó la disolución. La delegación británica no cejó y cuando murió Roosevelt aún no se había cumplido. En abril de 1945 el nuevo presidente, Harry S. Truman, y los británicos la suspendieron; la decisión se revirtió oficialmente en 1948. El BPI no llegó a disolverse.\n\nLa Organización Internacional de Comercio, llamada a completar al FMI y al Banco Mundial, vio su carta acordada en La Habana en marzo de 1948, pero el Senado estadounidense no la ratificó y nunca existió. En 1948 se firmó el GATT, que ocupó ese hueco; en 1995, al cerrar la Ronda Uruguay, nació la Organización Mundial del Comercio como sustituta del GATT, con sus principios y acuerdos."
+      }
+     ]
+    },
+    {
+     "titulo": "El sistema en marcha y la ruptura del dólar-oro",
+     "cuando": "1945 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El FMI entró en vigor el 27 de diciembre de 1945 con 29 países miembros; el Banco Mundial y el Fondo empezaron a funcionar en 1946. El régimen de cambios fijos estuvo vigente hasta principios de los años setenta, y muchos le atribuyen el crecimiento de la posguerra y la estabilidad de los tipos de cambio. Algunos acuerdos obligatorios, como la convertibilidad de las monedas europeas, no operaron hasta diciembre de 1958.\n\nEl sistema se rompió durante la guerra de Vietnam. Estados Unidos imprimía y enviaba al exterior miles de millones de dólares para financiarla y en 1971 tuvo su primer déficit comercial del siglo XX. Los países europeos empezaron a cambiar dólares sobrevalorados por marcos y por oro; Francia y Gran Bretaña pidieron convertir sus excedentes en oro y las reservas de Fort Knox se redujeron. El 15 de agosto de 1971 Nixon canceló la convertibilidad del dólar en oro, devaluó la moneda e impuso un arancel temporal del 10 % para forzar a otros países a revalorizar las suyas. En 1973 un régimen de tipos de cambio flotantes sustituyó de hecho al anterior. El FMI siguió existiendo como organismo permanente; tras 1976, desaparecido el cambio fijo, pasó a conceder créditos a los Estados a cambio de que aplicaran sus recomendaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién manda en el Fondo: cuotas, votos y condiciones",
+     "cuando": "1945 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El peso de cada país en el FMI depende de su cuota y de variables como el tamaño de su economía, su cuenta corriente y sus reservas internacionales. Las cuotas son aportes al fondo común y las mayores economías hacen aportes proporcionalmente mayores. Las decisiones ordinarias se adoptan por una mayoría cualificada del 70 %; las más importantes, por el 85 %. Con el 16,74 % de los votos, Estados Unidos tiene de facto un veto: su voto en contra o su abstención basta para bloquear las decisiones que exigen el 85 %. De los 25 directores ejecutivos, solo Estados Unidos, Japón, Alemania, Francia y el Reino Unido pueden elegir uno sin apoyo ajeno; China y Arabia Saudí lo hacen de facto, y los demás se reparten por bloques. Tradicionalmente el director gerente del FMI ha sido europeo y el presidente del Banco Mundial, estadounidense; el primer subdirector gerente, número dos del Fondo, ha sido estadounidense. Esa costumbre está cada vez más cuestionada.\n\nEl artículo del FMI describe cómo concede el dinero: un miembro tiene acceso automático al 25 % de su cuota si sufre problemas de balanza de pagos, y para más fondos debe negociar un plan de estabilización con un calendario de devolución de tres a cinco años, a veces hasta quince. Para financiarse, el Fondo cuenta con las cuotas de los Estados miembros y con préstamos. Entre estos figuran los Acuerdos Generales de Préstamo (GAB), de enero de 1962, y los Nuevos Acuerdos de Préstamo (NAB), aprobados en 1997 y en vigor desde el 17 de noviembre de 1998; estas líneas figuran en otras fichas. En 2009 el G20 cuadruplicó su capacidad financiera hasta un billón de dólares y le encargó supervisar los estímulos y las reformas regulatorias. En 2010, tras la 14.ª revisión general de cuotas, los fondos disponibles sumaban 755.700 millones de dólares.\n\nEl artículo recoge también las críticas. Varios economistas sostienen que el peso de los países desarrollados orienta al Fondo hacia el capitalismo de libre mercado y que la condicionalidad —recortes del déficit y del gasto público, reducción de subsidios, flexibilidad laboral, medidas propias del Consenso de Washington— aplicada en América Latina en los años ochenta y en algunos países europeos tras la crisis de 2008 aumentó la desigualdad y empeoró los servicios públicos. Entre los críticos citados está Joseph Stiglitz, economista jefe del Banco Mundial entre 1997 y 2000 y premio Nobel de Economía de 2001. Se le reprocha además haber financiado dictaduras militares en América Latina y África, y un informe de la propia Oficina de Evaluación Independiente del FMI le atribuye no haber previsto la crisis de 2008."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda sin decidir si los hechos encadenados en esa lectura responden a un plan intencionado o son episodios separados. Las fuentes leídas hoy permiten comprobar la conferencia, sus acuerdos, el reparto de cuotas y la supervivencia del BPI a la propuesta de disolución; no permiten probar una intención común detrás de todos ellos. Tampoco se ha contrastado la cronología que va de 1913 a 1991 ni la atribución de «paraísos fiscales» a la conferencia.\n\nLa ficha antigua del FMI dejaba abierto quién tenía cuántos votos y qué condiciones imponía a quien le pedía préstamos. El artículo del FMI da hoy el reparto de voto y describe la condicionalidad, pero no dice cómo se aplicó en cada crisis concreta; eso queda para fichas de episodios concretos, como las crisis de deuda o los programas de ajuste, y no como dato comprobado. Tampoco se ha comprobado en otra fuente la filiación de Dean Acheson con el banco Chase que atribuye el artículo.\n\nUna lectura posible, atenta al dinero y al poder, ve en Bretton Woods la consagración del dólar como moneda de reserva ligada al oro, con una posición central de Estados Unidos, y en el fin de su convertibilidad en 1971 el acto que desmontó ese orden. La centralidad del dólar y la ruptura de 1971 constan en los artículos; que esa sea la clave del conjunto es una hipótesis de esta ficha, no un hecho."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "bretton-woods-fmi-1944"
    ],
    "vista": "economia"
   },
@@ -17620,66 +17622,6 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
-  },
-  {
-   "id": "burbuja-de-los-mares-del-sur-1720",
-   "tipo": "hecho",
-   "titulo": "La burbuja de los Mares del Sur (1720)",
-   "carril": "politica-economia",
-   "naturaleza": "banca",
-   "temas": [],
-   "fecha": {
-    "desde": 1720,
-    "fuente": "oficial",
-    "texto": "1720"
-   },
-   "resumen": "Especulación con las acciones de la Compañía de los Mares del Sur que estalla en Gran Bretaña.",
-   "segun": [],
-   "oficial": {
-    "resumen": "La Compañía de los Mares del Sur, creada en 1711 para ordenar la deuda pública, obtuvo en 1713 el monopolio del comercio británico con la América española; en 1720 el Parlamento le permitió hacerse cargo de la deuda nacional. La fiebre por sus acciones estalló en 1720, cuando se vio que las oportunidades prometidas no eran realizables.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Burbuja de los mares del Sur",
-      "url": "https://es.wikipedia.org/wiki/Burbuja_de_los_mares_del_Sur",
-      "consultado": "2026-11-29"
-     },
-     {
-      "titulo": "Historic UK: The South Sea Bubble",
-      "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble/",
-      "consultado": "2026-11-29"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "tratado-de-utrecht-1713",
-     "nota": "Hecho relacionado."
-    },
-    {
-     "id": "tulipomania-1637",
-     "nota": "Hecho relacionado."
-    },
-    {
-     "id": "banco-de-inglaterra",
-     "nota": "Hecho relacionado."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "Quién invirtió",
-     "nivel": "hecho",
-     "texto": "Desde pequeños ahorradores hasta los lores más ricos, atraídos por los rumores sobre las riquezas de Sudamérica, aunque el comercio con los virreinatos estaba muy restringido."
-    },
-    {
-     "titulo": "Subida y caída",
-     "nivel": "hecho",
-     "texto": "Compró 32 millones de libras de deuda nacional por 7,5 millones. La acción llegó a 1.000 libras en agosto de 1720 y había caído a 124 en diciembre."
-    }
-   ],
-   "vista": "economia"
   },
   {
    "id": "bush-escuela-sarasota-2001",
@@ -18312,6 +18254,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Según el autor, el calendario gregoriano, «falsificado», lo promovió Gregorio XIII (que conoció a Felipe II al ir a Toledo contra Carranza) y salió de estudios de la Universidad de Salamanca (los Alba); los primeros países en adoptarlo fueron España, Italia y Portugal; el pueblo no entendió el engaño.",
      "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "historia-ndm",
+     "ubicacion": "párr. 649",
+     "url": null,
+     "resumen": "Según el autor, en 1725 (año 540) se añaden 185 años a la historia y empieza el proyecto del calendario gregoriano, borrando el rastro del proyecto imperial del Arca de Salomón (1486-1671).",
+     "contradice": []
     }
    ],
    "citas": [],
@@ -18343,68 +18293,108 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Inter Gravissimas",
       "url": "https://es.wikipedia.org/wiki/Inter_Gravissimas",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Calendario gregoriano",
       "url": "https://es.wikipedia.org/wiki/Calendario_gregoriano",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia: Gregorian calendar",
+      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+      "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "EBSCO: Gregory XIII Reforms the Calendar",
+      "url": "https://www.ebsco.com/research-starters/history/gregory-xiii-reforms-calendar",
+      "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (es): Nueva cronología",
+      "url": "https://es.wikipedia.org/wiki/Nueva_cronolog%C3%ADa",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "alias": [
-    "inter-gravissimas-1582"
+    "inter-gravissimas-1582",
+    "185-anos-extra-calendario-gregoriano-1725"
    ],
    "detalle": [
     {
-     "titulo": "El problema del calendario juliano",
+     "titulo": "El desfase del calendario juliano",
      "cuando": "46 a. C. – 1563",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Julio César implantó en el 46 a. C. un calendario de 365,25 días, con un bisiesto cada cuatro años. El año trópico real dura unos 365,2422 días, y esos once minutos de más por año acumularon unos diez días entre el Concilio de Nicea (325), que había fijado la Pascua según el equinoccio del 21 de marzo, y 1582, cuando el equinoccio cayó el 11 de marzo. El Concilio de Trento acordó corregirlo para ordenar el calendario litúrgico."
+       "texto": "Julio César implantó en el año 46 a. C. el calendario juliano, que fijaba el año en 365,25 días y ponía un año bisiesto cada cuatro. El año trópico dura aproximadamente 365,2422 días, de modo que el juliano usaba un año medio más largo y las fechas se fueron desplazando. Entre el concilio de Nicea (325), que había fijado la Pascua según el equinoccio del 21 de marzo, y 1582 se acumularon unos diez días de desfase: ese año el equinoccio cayó el 11 de marzo. El concilio de Trento acordó corregirlo para ordenar el calendario litúrgico."
       }
      ]
     },
     {
-     "titulo": "Los estudios de Salamanca y la comisión",
+     "titulo": "Los estudios de Salamanca y la comisión de Roma",
      "cuando": "1515 – 1580",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El calendario gregoriano partió de un estudio de científicos de la Universidad de Salamanca en 1515, al que no se hizo caso, y de otro en 1578, del que salió el calendario actual, aunque el mérito se atribuyó a otros. En Roma se formó la Comisión del Calendario: el principal autor de la reforma fue Luis Lilio, que murió en 1576, y la completó el jesuita Cristóbal Clavio. El matemático español Pedro Chacón redactó el Compendium con el dictamen de Lilio. Se tomó como duración del año la de las Tablas alfonsíes y la reforma se aprobó el 14 de septiembre de 1580."
+       "texto": "El artículo de Wikipedia sobre el calendario gregoriano sitúa su origen en un primer estudio de científicos de la Universidad de Salamanca, en 1515, del que no se hizo caso, y en un segundo de 1578, del que finalmente salió el calendario actual, aunque el mérito se atribuyó a otros. En Roma se formó la Comisión del Calendario, en la que destacaron el jesuita Cristóbal Clavio y Luis Lilio. Lilio fue el principal autor de la reforma y murió en 1576 sin verla terminada; Clavio, matemático y astrónomo reputado, la completó. El matemático español Pedro Chacón redactó el Compendium con el dictamen de Lilio, apoyado por Clavio, y la reforma se aprobó el 14 de septiembre de 1580. Como duración del año se tomó la de las Tablas alfonsíes."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien liga la reforma a la Universidad de Salamanca y a los Alba, y a un encuentro de Gregorio XIII con Felipe II cuando el futuro papa fue a Toledo por el proceso contra Carranza."
+       "texto": "Hay quien hace venir la reforma de unos estudios de la Universidad de Salamanca vinculados a los Alba, y la relaciona con un encuentro entre Gregorio XIII y Felipe II cuando el que sería papa viajó a Toledo con motivo del proceso contra Carranza. La versión oficial de la ficha atribuye el proyecto a Luigi Lilio y a Christopher Clavius y subraya que sus fuentes no mencionan Salamanca ni a los Alba. El artículo de Wikipedia leído hoy sí recoge los estudios salmantinos de 1515 y 1578 y que el mérito se atribuyó a otros, pero no menciona a los Alba, el viaje a Toledo ni el proceso contra Carranza."
       }
      ]
     },
     {
-     "titulo": "La reforma",
+     "titulo": "La reforma de 1582",
      "cuando": "24 de febrero – octubre de 1582",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Gregorio XIII promulgó la bula Inter gravissimas el 24 de febrero de 1582. Al jueves 4 de octubre de 1582 siguió el viernes 15: desaparecieron diez días. La nueva regla mantiene un bisiesto cada cuatro años salvo los múltiplos de 100 que no lo sean de 400, con lo que el año medio es de 365,2425 días."
+       "texto": "El calendario gregoriano lleva el nombre de su promotor, el papa Gregorio XIII. El 24 de febrero de 1582 promulgó la bula Inter gravissimas, que reformó el calendario juliano y puso las bases del nuevo. La bula pretendía restaurar el calendario para ajustar la primavera al equinoccio y ordenar la fecha de la Pascua. Al jueves 4 de octubre de 1582 le siguió el viernes 15: desaparecieron diez días. La nueva regla mantiene un bisiesto cada cuatro años, salvo los múltiplos de 100 que no sean de 400, con lo que el año medio queda en 365,2425 días. El artículo señala que el gregoriano se desvía del año trópico en unos 0,0003 días por año —unos 26,8 segundos—, es decir, un día cada 3333 años."
       },
       {
        "nivel": "tesis",
-       "texto": "Una lectura minoritaria tacha el calendario de falsificado y sostiene que el pueblo no entendió el engaño."
+       "texto": "Una lectura minoritaria considera que el calendario gregoriano es una falsificación promovida por Gregorio XIII y sostiene que el pueblo no entendió el engaño. La versión oficial de la ficha lo presenta como una corrección del desfase del calendario juliano y afirma que las fuentes consultadas no lo describen como engaño; los artículos leídos hoy tampoco lo califican de falsificación."
       }
      ]
     },
     {
-     "titulo": "Quién lo adoptó",
-     "cuando": "1582 – 1752",
+     "titulo": "Quién lo adoptó primero",
+     "cuando": "1582 – 1701",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Los primeros en adoptarlo fueron el Imperio español y el portugués, y enseguida los países de influencia católica. Los países protestantes, anglicanos y ortodoxos tardaron años o siglos: Gran Bretaña y sus colonias americanas, hasta 1752. Hoy es la base del año civil en casi todo el mundo, aunque las iglesias ortodoxas, salvo la de Finlandia, mantienen el juliano en su liturgia."
+       "texto": "En 1582 lo adoptaron Italia, Portugal, España —en sus posesiones europeas y Canarias— y la zona católica de Polonia: tras el jueves 4 de octubre vino el viernes 15. El Imperio español y el portugués fueron los primeros, y enseguida los países de influencia católica. En América y Filipinas el cambio se hizo en 1583, por una pragmática de Felipe II del 14 de mayo. Después lo fueron adoptando otros territorios: Francia, Lorena y el valle del Misisipí en diciembre de 1582; partes de los Países Bajos entre diciembre de 1582 y enero de 1583; zonas católicas de Alemania y Austria en 1583; Bohemia, Suiza y Silesia en 1584; Hungría en 1587; Transilvania en 1590; Prusia en 1610; y los territorios protestantes de Alemania, Dinamarca y Noruega en 1700."
       },
       {
        "nivel": "tesis",
-       "texto": "La misma lectura coincide con la versión oficial en que España, Italia y Portugal fueron los primeros en adoptarlo."
+       "texto": "La lectura minoritaria que ve una falsificación coincide con la versión oficial en que España, Italia y Portugal estuvieron entre los primeros países en adoptarlo. La versión oficial de la ficha cuenta entre los primeros a los países católicos —Italia, España, Portugal y Polonia—; el artículo leído hoy sitúa el cambio en Italia, Portugal, España y la zona católica de Polonia el mismo octubre de 1582."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de los 185 años y el Arca de Salomón",
+     "cuando": "1725 (año 540 del calendario juliano, según la tesis); 1486 – 1671",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay una tesis de cronología alternativa según la cual en 1725 —el año 540 del calendario juliano— se habrían añadido 185 años a la historia y habría empezado entonces el proyecto del calendario gregoriano, con el que se borraba el rastro del proyecto imperial del Arca de Salomón, situado entre 1486 y 1671. La versión oficial de la ficha califica esta afirmación como tesis y no como hecho: dice que no consta en las fuentes consultadas ningún añadido de 185 años a la historia en 1725 ni un proyecto imperial del Arca de Salomón."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ninguno de los tres artículos de Wikipedia leídos hoy menciona el añadido de 185 años en 1725, el año 540 del calendario juliano ni un proyecto imperial del Arca de Salomón. El artículo sobre el calendario gregoriano sitúa la reforma en 1582 y repasa adopciones hasta 1923; el de Inter Gravissimas data la bula el 24 de febrero de 1582. El artículo sobre la nueva cronología describe una teoría pseudohistórica —la de Fomenko y Nosovski— según la cual la historia anterior a 1600 fue falsificada para intereses del Vaticano y otros poderes, y recoge que historiadores y arqueólogos la rechazan por pseudocientífica; no menciona la versión concreta de los 185 años ni el Arca de Salomón."
+      }
+     ]
+    },
+    {
+     "titulo": "De Gran Bretaña al calendario civil actual",
+     "cuando": "1752 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los países protestantes, anglicanos y ortodoxos tardaron años o siglos en adoptar el gregoriano. Gran Bretaña y sus colonias americanas no lo hicieron hasta 1752: tras el miércoles 2 de septiembre vino el jueves 14. En 1753 lo hicieron Suecia y Finlandia, y en los siglos XIX y XX se fueron sumando Japón (1873), Egipto (1875), Albania (1912), Bulgaria (1916), Rusia y Estonia (1918), Rumanía y Yugoslavia (1919) y Grecia (1923); en el caso de China las fuentes discrepan entre 1912 y 1929. Hoy el gregoriano es la base del año civil en casi todo el mundo. Las iglesias ortodoxas, salvo la de Finlandia, mantienen el calendario juliano, o variantes suyas, en su liturgia."
       }
      ]
     },
@@ -18413,7 +18403,15 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Ninguna fuente leída hoy menciona a los Alba, el viaje a Toledo ni que el calendario fuera un engaño. Tampoco se ha vuelto a comprobar hoy la cláusula de la bula sobre vencimientos de préstamos e impuestos, por lo que queda fuera del relato."
+       "texto": "Ninguna de las fuentes leídas hoy menciona a los Alba, el viaje de Gregorio XIII a Toledo por el proceso contra Carranza ni describe el calendario como un engaño. El artículo de Wikipedia sobre el calendario sí recoge los estudios de la Universidad de Salamanca de 1515 y 1578, pero no permite confirmar el resto de esa atribución."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La tesis de los 185 años no aparece en los artículos leídos: no consta el añadido de 185 años en 1725, ni el año 540 del calendario juliano, ni el proyecto imperial del Arca de Salomón (1486-1671). Queda como afirmación sin comprobar. El artículo sobre la nueva cronología describe teorías pseudohistóricas distintas, sin mencionar esta versión concreta."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se ha vuelto a comprobar hoy la cláusula de la bula sobre vencimientos de préstamos e impuestos, por lo que queda fuera del relato."
       }
      ]
     }
@@ -25448,186 +25446,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "cimatica-hans-jenny",
-   "tipo": "hecho",
-   "titulo": "Hans Jenny bautiza la cimática",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1967,
-    "fuente": "oficial"
-   },
-   "fecha_autor": "un siglo y pico después de Chladni",
-   "resumen": "La cimática estudia los patrones que forma la vibración o el sonido en polvos, pastas o líquidos; el nombre lo puso el médico suizo Hans Jenny.",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "charla-teoria-del-todo-1",
-     "ubicacion": "min. 1:03:13",
-     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3793s",
-     "resumen": "Según el autor, «un siglo y pico» después de Chladni, Hans Jenny le dio a este fenómeno el nombre de cimática.",
-     "contradice": []
-    },
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "charla-teoria-del-todo-1",
-     "ubicacion": "min. 1:03:23",
-     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3803s",
-     "resumen": "Según el autor, en tres dimensiones (agua con sonido) aparecen la geometría sagrada y los sólidos platónicos: las formas con las que el tiempo genera la materia.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "directo-eter",
-     "ubicacion": "min. 38:26",
-     "url": null,
-     "resumen": "Según el autor, los patrones de la cimática y de los ferrofluidos muestran que el campo, es decir el éter, da forma a la materia según el número áureo.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: en los experimentos de cimática se hace vibrar una placa, diafragma o membrana cubierta por una capa fina de partículas, pasta o líquido; aparecen zonas de máximo y mínimo desplazamiento, con patrones que cambian según la geometría de la placa y la frecuencia. Hans Jenny (1904-1972) llamó cimática (del griego kyma, «ola») a este campo. Hans Jenny, médico y científico suizo, estudió cómo el sonido forma patrones en polvos y líquidos con un oscilador, y llamó cimática a este campo. Su obra «Kymatik» es de 1967. Los patrones se explican con la física clásica de las ondas; la lectura como «geometría sagrada» generadora de materia es del autor. Época y lugar: Suiza, en la Guerra Fría (1945-1991).",
-    "fuentes": [
-     {
-      "titulo": "Cymatics (Wikipedia, resultado de búsqueda)",
-      "url": "https://www.wikipedia.com/wiki/Cymatics",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (es): Cimática",
-      "url": "https://es.wikipedia.org/wiki/Cim%C3%A1tica",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Cymatics",
-      "url": "https://en.wikipedia.org/wiki/Cymatics",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Hans Jenny (cymatics)",
-      "url": "https://en.wikipedia.org/wiki/Hans_Jenny_(cymatics)",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "figuras-chladni",
-     "nota": ""
-    },
-    {
-     "id": "teoria-tres-ejes-realidad",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Qué estudia la cimática: ondas, polvo y figuras de Chladni",
-     "cuando": "1630 – 1787",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La cimática es una rama del estudio de los fenómenos modales vibratorios. En el experimento típico se hace vibrar una placa, un diafragma o una membrana cubiertos por una capa fina de partículas, pasta o líquido; aparecen zonas de desplazamiento máximo y mínimo y se forman patrones que cambian según la geometría de la superficie y la frecuencia de la vibración. El término viene del griego kyma, «ola». El aparato puede ser tan sencillo como un cuenco chino o una placa de Chladni, o tan complejo como el CymaScope, un instrumento de laboratorio que hace visibles las geometrías que el sonido y la música producen. El nombre genérico del campo es el estudio de los fenómenos modales; cimática es el nombre que le dio el médico suizo Hans Jenny para describir los efectos periódicos del sonido y la vibración sobre la materia."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Uno de los primeros en observar que un cuerpo oscilante dibuja patrones regulares fue Galileo Galilei, hacia 1630. El 8 de julio de 1680 Robert Hooke frotó con un arco el borde de una placa de vidrio cubierta de harina y vio aparecer figuras nodales. En el siglo XVIII el físico y músico alemán Ernst Chladni estudió los modos de vibración de membranas y placas espolvoreando polvo fino —licopodio, harina o arena— sobre la superficie vibrante: el polvo se desplaza y se acumula en las líneas nodales. Chladni las presentó sistemáticamente en 1787 en su libro «Entdeckungen über die Theorie des Klanges» («Descubrimientos sobre la teoría del sonido»); esas figuras se siguen llamando figuras de Chladni. Para una superficie homogénea, los modos normales y sus líneas nodales están determinados por la forma del cuerpo y por la manera en que está sujeto. Michael Faraday descubrió después que los líquidos de un cuenco también forman patrones regulares cuando se les hace vibrar, las ondas de Faraday."
-      }
-     ]
-    },
-    {
-     "titulo": "Hans Jenny: médico, antroposofía y el nombre de cimática",
-     "cuando": "1904 – 1967",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Hans Jenny nació el 16 de agosto de 1904 en Basilea y murió el 23 de junio de 1972 en Dornach. Fue un médico y naturalista suizo. Tras doctorarse enseñó ciencias cuatro años en la Escuela Rudolf Steiner de Zúrich antes de abrir consulta médica. El artículo en inglés sobre cimática lo describe como discípulo del antroposofista Rudolf Steiner. En 1967 publicó el primer volumen de «Kymatik» —citado también como «Cymatics: The Study of Wave Phenomena»—, y el segundo apareció en 1972, el año de su muerte. Antes había publicado «Der Typus» (1954) y «Das Gesetz der Wiederholung» (1962). El término cimática se le atribuye como acuñado por él."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Jenny resumió su hallazgo con una frase: «Esto no es un caos sin reglas; es un patrón dinámico pero ordenado». La ficha oficial fecha su obra principal en 1967 y lo sitúa en Suiza durante la Guerra Fría (1945-1991)."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sitúa a Hans Jenny «un siglo y pico» después de Chladni y sostiene que fue él quien dio a este fenómeno el nombre de cimática."
-      }
-     ]
-    },
-    {
-     "titulo": "El experimento de Jenny: arena, pastas y líquidos sobre un oscilador",
-     "cuando": "1967 – 1972",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Jenny hacía evolucionar imágenes armónicas sometiendo sustancias inertes a ondas sonoras oscilantes. Esparcía polvos, pastas y líquidos sobre una placa metálica conectada a un oscilador capaz de producir un amplio espectro de frecuencias; las sustancias se ordenaban en estructuras con formas geométricas características de la frecuencia emitida. Usó osciladores de cristal y un aparato que llamó tonoscopio. En uno de sus experimentos extendió arena de cuarzo sobre una membrana negra de tambor de 60 centímetros de diámetro y la hizo vibrar cantando fuerte a través de un tubo de cartón: la arena dibujó patrones simétricos de Chladni. Los tonos bajos daban imágenes más bien simples y claras; los agudos, estructuras más complejas. El primer volumen de su obra, de 1967, documentó con texto y fotografías los efectos de las vibraciones sonoras sobre fluidos, polvos y pastas líquidas; el segundo salió en 1972."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El propio Jenny interpretaba sus figuras. Según el artículo, las estructuras que obtenía, semejantes a mandalas y a formas que se repiten en la naturaleza, serían para él la manifestación de un campo invisible de energía vibratoria que las generaba. Le impresionó en particular que al vocalizar el monosílabo sánscrito Om el polvo de licopodio formara un círculo con un punto central, una de las formas con que se representa ese sonido."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que en tres dimensiones, es decir, con agua y sonido, aparecen la geometría sagrada y los sólidos platónicos: las formas con las que el tiempo genera la materia."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los artículos leídos no mencionan sólidos platónicos ni geometría sagrada como resultado de estos experimentos, ni una generación de materia por el tiempo; describen patrones nodales en placas, membranas y líquidos. La versión oficial de la ficha afirma que la lectura de la cimática como «geometría sagrada» generadora de materia es una interpretación, no un hecho establecido."
-      }
-     ]
-    },
-    {
-     "titulo": "La explicación física: ondas clásicas y simetría",
-     "cuando": "1967 – 1972",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Los artículos dan una explicación física de lo que Jenny veía. En una placa circular apoyada en el centro, o sujeta por puntos con simetría central, todos los modos nodales de vibración tienen simetría central; por eso el círculo con un punto central que impresionó a Jenny encaja con propiedades matemáticas conocidas. Desde el punto de vista físico-matemático, la forma de los patrones nodales está predeterminada por la geometría del cuerpo que vibra o, en el caso de ondas acústicas en un gas, por la cavidad que lo contiene. La onda sonora no influye en la forma del cuerpo ni en la de los patrones nodales: la vibración solo cambia la colocación de la arena. El espectro de frecuencias decide qué modos se muestran, porque cada modo tiene su frecuencia propia. Los fenómenos de las figuras de Chladni se explican mejor con la física clásica."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El artículo en inglés describe la obra de Jenny como basada en metodología científica rigurosa y como desarrollo de los experimentos de Chladni; el mismo artículo explica los patrones por la física clásica. La versión oficial de la ficha insiste en que los patrones se explican con la física clásica de las ondas y que su lectura como geometría sagrada generadora de materia es una tesis. La ficha también sitúa a Jenny en Suiza, durante la Guerra Fría (1945-1991)."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que los patrones de la cimática y de los ferrofluidos muestran que el campo, es decir el éter, da forma a la materia según el número áureo."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los artículos leídos no mencionan ferrofluidos, éter ni número áureo. Explican los patrones por modos de vibración y frecuencias; el artículo en inglés atribuye a Jenny la idea de un campo invisible de energía vibratoria que generaría las formas, sin llamarlo éter ni relacionarlo con el número áureo."
-      }
-     ]
-    },
-    {
-     "titulo": "Legado: del arte y la música a la ingeniería",
-     "cuando": "1972 – 2022",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Los dos volúmenes de Jenny y las figuras de Chladni influyeron en el arte y la música. El compositor Alvin Lucier tomó de ellas su pieza «Queen of the South»; György Kepes, fundador del Centro de Estudios Visuales Avanzados del MIT, hizo vibrar una chapa metálica perforada para ver patrones con pequeñas llamas de gas; en los años ochenta el artista Ron Rocco usó espejos movidos por sonido para dibujar con luz, y Alexander Lauterwasser fotografió superficies de agua agitadas por sonido, con un libro traducido al inglés en 2006, «Water Sound Images». La cantante Björk proyectó patrones cimáticos utilizando frecuencias graves en la gira de su álbum «Biophilia», y el músico Nigel Stanford rodó en 2014 un vídeo titulado «Cymatics» para mostrar el aspecto visual del fenómeno. Los motivos cimáticos llegaron también a la imagen del festival de Eurovisión de 2022 y a los títulos de la serie «El Señor de los Anillos: los Anillos de Poder». En ingeniería, P. Chen y colaboradores se inspiraron en los patrones periódicos y simétricos de una interfaz líquido-aire para diseñar plantillas líquidas capaces de organizar materiales microscópicos."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Hay usos culturales presentados como afirmaciones de sus autores. Los compositores Stuart Mitchell y T. J. Mitchell sostuvieron en 2005 que los relieves de la capilla de Rosslyn contienen referencias a patrones cimáticos y compusieron «The Rosslyn Motet» tratando de hacer coincidir figuras de Chladni con trece símbolos esculpidos en la capilla."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Los artículos leídos no permiten confirmar las lecturas simbólicas de la cimática: ni la aparición de la geometría sagrada y los sólidos platónicos en agua con sonido, ni que el campo o éter dé forma a la materia según el número áureo. Ninguno menciona ferrofluidos, éter, número áureo, sólidos platónicos ni una generación de materia por el tiempo; la física de ondas explica la formación de los patrones. Queda por comprobar fuera de estas fuentes la relación entre la cimática y los ferrofluidos, la recepción científica de los dos volúmenes de Jenny y si sus figuras se han replicado experimentalmente. El artículo en inglés califica su método de riguroso, pero el extracto no cita estudios independientes que evalúen o repliquen sus resultados."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "circulacion-sangre-harvey",
    "tipo": "hecho",
    "titulo": "Descubrimiento de la circulación de la sangre",
@@ -28468,21 +28286,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Compañía del Mar del Sur",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_del_Mar_del_Sur",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Royal Museums Greenwich, «South Sea Bubble»",
       "url": "https://www.rmg.co.uk/stories/maritime-history/south-sea-bubble",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Burbuja de los mares del Sur",
+      "url": "https://es.wikipedia.org/wiki/Burbuja_de_los_mares_del_Sur",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Historic UK: The South Sea Bubble",
+      "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/South-Sea-Bubble/",
+      "consultado": "2026-11-29"
      }
     ]
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "burbuja-de-los-mares-del-sur-1720",
-     "nota": "La burbuja que protagonizó."
-    },
     {
      "id": "asiento-de-negros",
      "nota": "Recibió el asiento británico de esclavos."
@@ -28494,36 +28318,151 @@ window.CRONO = {
     {
      "id": "banco-de-inglaterra",
      "nota": "La otra gran institución financiera del momento."
+    },
+    {
+     "id": "tulipomania-1637",
+     "nota": "Hecho relacionado."
     }
    ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "Una compañía privilegiada que funcionó sobre todo como vehículo de deuda pública. Su monopolio comercial americano fue en la práctica un negocio de esclavos y un barco anual, lastrado por la guerra con España."
+     "titulo": "La deuda de guerra y el plan de Harley",
+     "cuando": "1710 – 1711",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1710 Robert Harley fue nombrado ministro de Hacienda de Gran Bretaña. El país sostenía la costosa guerra de sucesión española y el Gobierno dependía del Banco de Inglaterra, una empresa privada con privilegios financieros que gestionaba los préstamos públicos, pero cuyo servicio no daba el resultado esperado. El nuevo Parlamento se reunió en noviembre de 1710 dispuesto a sanear las finanzas; en enero de 1711 los Comunes nombraron una comisión para investigar toda la deuda y el gasto público. La integraban el propio Harley, su hermano Edward, su cuñado Paul Foley, el secretario del Tesoro William Lowndes y el diputado John Aislabie."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Harley necesitaba 300.000 libras para el ejército en Europa. Las consiguió de un consorcio privado formado por Edward Gibbon, George Caswall y el Banco Hoare. La lotería estatal que gestionaba el Banco de Inglaterra rendía mal, así que encargó la venta de billetes a John Blunt, director de Hollow Sword Blade Company: la venta empezó el 3 de marzo de 1711 y los billetes se agotaron el día 7. El éxito fue la antesala de la Compañía del Mar del Sur.\n\nLa comisión había hallado unos 9 millones de libras de deuda sin ingresos asignados. Harley y Blunt propusieron canjear esos títulos por acciones de una compañía nueva; a cambio, el Gobierno le pagaría una renta anual perpetua, que la ficha oficial cifra en 576.534 libras y el artículo consultado en 568.279,10 libras. Parte de aquella deuda cotizaba hacia 55 libras por título de 100, de modo que quien conociera el plan de antemano podía comprarla barata, canjearla por acciones y revenderlas con una gran ganancia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La compañía se llamó «del Mar del Sur» por el monopolio nominal del comercio con América del Sur y Central que el Gobierno le concedió; también se la llamó Compañía de los Mares del Sur. Harley fue recompensado con el título de conde de Oxford el 23 de mayo de 1711. El artículo sobre la burbuja añade que Harley había intentado antes crear un banco con patente propia, lo que chocó con la oposición del Parlamento y de la Corona y con el monopolio del Banco de Inglaterra, entonces vinculado a los whigs, rivales de los tories de Harley; la nueva compañía fue el instrumento legal para sortear a sus rivales y financiar la deuda. Los creadores sabían que el negocio americano era más simbólico que real: no había dinero público para desarrollarlo y España no parecía dispuesta a ceder el comercio de sus colonias."
+      }
+     ]
     },
     {
-     "titulo": "La burbuja",
-     "nivel": "hecho",
-     "texto": "En el primer semestre de 1720 las acciones pasaron de 100 a 1000 libras y después volvieron a unas 100. La crisis se conoce como burbuja del Mar del Sur y fue una de las más devastadoras de la historia financiera."
+     "titulo": "Qué era: deuda pública con accionistas de poder",
+     "cuando": "1711 – 1718",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La carta orgánica la redactó Blunt, que cobró 3.846 libras por ello. La compañía tenía un gobernador honorífico, un subgobernador, un adjunto y treinta directores ordinarios; de estos, nueve eran políticos, cinco pertenecían a la Hollow Sword Blade Company y siete eran grandes financieros. La Hollow Sword Blade hizo de banquero de la compañía. La carta prohibía que un director del Banco de Inglaterra o de la Compañía de las Indias Orientales lo fuera también de la del Mar del Sur.\n\nEl capital procedía del canje de deuda pública por acciones. Las dos primeras fases, por 2.750.000 libras, comprometieron a unos 200 grandes inversores antes de que la compañía emitiera sus títulos el 10 de septiembre de 1711. Harley canjeó 8.000 libras de deuda y fue nombrado gobernador; un consorcio extranjero cambió más de 250.000 libras y Blunt y sus socios, 65.000. Con unos 10 millones de libras de capital, la compañía representaba cerca de la mitad de todo el capital social emitido en el país, y en 1714 ya tenía más accionistas que cualquiera de sus rivales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El negocio dependía del Gobierno y, por tanto, del partido que gobernase. Harley cayó como lord del Tesoro el 27 de julio de 1714 y la reina Ana murió el 1 de agosto. Con Jorge I se retiraron los políticos tories y entraron hombres de negocios; en 1715 el príncipe de Gales, futuro Jorge II, fue elegido gobernador de la compañía, y en 1718 lo fue el propio rey Jorge I. Tanto Jorge I como su hijo tenían acciones, igual que políticos prominentes como James Craggs, el conde de Halifax y Joseph Jekyll. El Gobierno anterior había dejado de pagar intereses durante dos años y debía más de un millón de libras; el nuevo emitió acciones para compensar los atrasos. En 1715 la compañía asumió otros dos millones de libras de deuda del Gobierno."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La compañía sobrevivió a los cambios de Gobierno porque era, sobre todo, un vehículo de la deuda estatal. Su función principal fue siempre la gestión de la deuda pública británica."
+      }
+     ]
     },
     {
-     "titulo": "El contrato de esclavos",
-     "nivel": "hecho",
-     "texto": "El Tratado de Utrecht (1713) dio a Gran Bretaña el derecho de suministrar esclavos a la América española y la compañía compró ese contrato al gobierno por 9,5 millones de libras. Los beneficios esperados de la trata no llegaron."
+     "titulo": "El asiento de esclavos y el navío de permiso",
+     "cuando": "1713 – 1718",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El negocio con América no arrancó hasta marzo de 1713, cuando el Tratado de Utrecht puso fin a la guerra de sucesión española. Casi toda la América española estaba bajo control de España, y lo que obtuvo Gran Bretaña fue un asiento de esclavos: 4.800 esclavos al año durante treinta años, con oficinas en Buenos Aires, Caracas, Cartagena, La Habana, Panamá, Portobelo y Veracruz, más el «navío de permiso»: un buque de hasta 500 toneladas al año con mercancías generales, una cuarta parte de cuyas ganancias se reservaba al rey de España. La ficha antigua de la burbuja concreta que la compañía compró el contrato al Gobierno por 9,5 millones de libras. La trata se organizó con la Royal African Company: la Compañía del Mar del Sur pagaba 10 libras por cada esclavo mayor de 16 años y 8 por los mayores de 10."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los resultados desmintieron las expectativas de los accionistas. En el primer año la compañía trasladó 1.230 esclavos desde Jamaica a las colonias españolas, sin contar los que los capitanes introdujeran ilegalmente; las autoridades locales no aceptaron los primeros cargamentos hasta que los confirmó Madrid y varios esclavos se vendieron con pérdida. En 1714 se trasladaron 2.680 y entre 1716 y 1718 unos 13.000 más. La mortalidad durante las travesías fue alta incluso para la época y hubo errores comerciales, como enviar a Cartagena un barco cargado de lana en 1714, donde no se vendió nada. El comercio americano dejó beneficios escasos; el artículo sobre la compañía sostiene que el transporte de esclavos no era además una actividad rentable y que el flujo se veía alterado por las disputas con España. Los beneficios esperados de la trata no llegaron."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La guerra volvió a estallar en 1718. España confiscó los bienes de la compañía en América del Sur, que ella misma valoraba en 300.000 libras, y el comercio con la región quedó arruinado. Aun así, la compañía siguió presentando su futuro como muy rentable."
+      }
+     ]
     },
     {
-     "titulo": "Investigación",
-     "nivel": "hecho",
-     "texto": "La investigación parlamentaria posterior halló que muchos se habían lucrado ilegalmente y les confiscó bienes."
+     "titulo": "El gran canje de deuda y las opciones repartidas entre políticos",
+     "cuando": "1719 – abril de 1720",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ejemplo de Francia empujó a la compañía. El financiero escocés John Law había huido de Gran Bretaña, fundó un banco en Francia y en 1717 reunió varias empresas en la Compañía del Misisipi o de Occidente; su banco se convirtió en 1718 en el Banco Real y en 1719 la especulación con las acciones de Luisiana fue enorme. El éxito de Law animó a John Blunt y a sus asociados. En febrero de 1719 James Craggs expuso a los Comunes el canje de anualidades por acciones de la Compañía del Mar del Sur; una ley del Parlamento autorizó la emisión de nuevas acciones y redujo el coste de la deuda. La conversión fue voluntaria y se cambiaron aproximadamente dos terceras partes de los títulos disponibles. Tras la derrota jacobita y española en Glenshiel, el 10 de junio de 1719, la compañía lanzó su oferta y la acción subió de 100 a 114 libras en pocos meses."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1719 la deuda pública británica rondaba los 50 millones de libras: 18,3 millones en manos de tres compañías (3,4 del Banco de Inglaterra, 3,2 de la Compañía de las Indias Orientales y 11,7 de la del Mar del Sur), 16,5 millones en inversores privados y 15 millones en anualidades irredimibles. La Compañía del Mar del Sur propuso absorber la mayor parte de la deuda ajena a ella: 30.981.712 libras. Los términos preveían que el Gobierno pagase un 5 % durante siete años y después un 4 %, y que la compañía le entregase tres millones de libras en cuatro plazos trimestrales. La versión antigua de la ficha de la burbuja resume la operación así: compró 32 millones de libras de deuda nacional por 7,5 millones. Los tenedores de deuda redimible no podían negarse; los de anualidades sí, y se les tentó con la subida de la acción. La compañía acabó adquiriendo el 85 % de los redimibles y el 80 % de los irredimibles."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 21 de enero de 1720 el plan se presentó a la junta de la compañía y al día siguiente lo llevó al Parlamento el ministro de Hacienda, John Aislabie. Los legisladores exigieron que el Banco de Inglaterra pudiera mejorar la oferta. La del Mar del Sur subió a 3,5 millones; el Banco ofreció 5,5 millones y un precio fijo de conversión de 170 libras por acción. El 1 de febrero los negociadores de Blunt ofrecieron 4 millones más hasta otros 3,5 millones según la deuda que se convirtiera, rebajaron el plazo para la bajada de intereses y se comprometieron a colocar por el Gobierno un millón de libras en letras del Tesoro. Los Comunes aceptaron. La propuesta quedó aprobada, con retoques, en abril de 1720."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la Navidad de 1719 la compañía había anunciado que aplazaba doce meses el pago de un dividendo y repartió opciones sobre acciones entre diputados y personas seleccionadas, que podían embolsarse la diferencia si el precio subía. El artículo sobre la compañía lo describe como un incentivo a la especulación que ligó los intereses de la elite política a los de la empresa. El artículo sobre la burbuja añade que la línea de crédito de 70 millones de libras para la expansión comercial, presentada como respaldada por el Parlamento y el rey, y los rumores sobre el oro y la plata de Sudamérica alimentaron el frenesí."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El museo presenta la compañía como creada para suministrar esclavos (4.800 al año durante 30 años); Wikipedia pone en primer plano la financiación de la deuda pública. Faltan los balances y los nombres de los beneficiados."
+     "titulo": "La burbuja y su estallido",
+     "cuando": "1720",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde que se propuso el plan, la acción pasó por 128 libras en enero de 1720, 175 en febrero, 330 en marzo y 550 a finales de mayo. A comienzos de junio, tras la aprobación de la Ley de la Burbuja, saltó a 890. Los directores ordenaron a sus agentes comprar títulos para frenar las ventas y sostuvieron el precio en torno a 750 libras. El artículo sobre la burbuja atribuye el auge a tres factores: la apariencia de ingresos estables procedentes de la deuda pública, los rumores sobre fabulosas cantidades de oro y plata sudamericanos y el crédito de 70 millones para la expansión comercial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La fiebre llegó a todas las capas sociales. La ficha de la burbuja describe a inversores desde pequeños ahorradores hasta los lores más ricos, atraídos por las riquezas de Sudamérica aunque el comercio con los virreinatos estaba muy restringido. Surgieron numerosas compañías burbuja dedicadas a toda clase de negocios, desde seguros hasta la mejora de jabones o de jardines. El 22 de febrero de 1720 John Hungerford pidió investigar a las compañías irregulares, que pretendían reunir 40 millones de libras; el comité se llenó de partidarios de la Mar del Sur, la propuesta de investigar a la Hollow Sword Blade fue rechazada y el propio Stanhope recibió 50.000 libras en acciones. La Ley de la Burbuja, aprobada en junio de 1720, obligó a las nuevas sociedades anónimas a tener carta real o ley del Parlamento y a pagar 300.000 libras para operar, con excepciones para las aseguradoras Royal Exchange y London Assurance; la prohibición no se derogó hasta 1825."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El instrumento decisivo fue el crédito. John Blunt hizo que la propia compañía prestara dinero a los inversores para comprar sus acciones. Cuando en agosto venció la primera devolución de esos préstamos, muchos accionistas vendieron títulos para pagar sus deudas y desencadenaron la caída. A la vez estallaban las burbujas de París (la Compañía del Misisipi de John Law) y Ámsterdam; el Banco Real francés suspendió los pagos, Law fue destituido y huyó a Venecia. La acción de la Mar del Sur tocó 1.000 libras a comienzos de agosto. La ficha antigua de la burbuja data el máximo en agosto y la caída a 124 libras en diciembre; el artículo sobre la compañía da 150 a finales de septiembre y el de la burbuja dice que quedó en 100 antes de fin de año. La ficha oficial resume el arco en 100 libras, 1.000 y de nuevo alrededor de 100."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Miles de personas se arruinaron, entre ellas miembros de la aristocracia y del Gobierno. El artículo sobre la burbuja cuenta que el físico Isaac Newton, que había ganado 7.000 libras en abril, perdió después 20.000; el artículo sobre la compañía advierte de que no está claro si esa cifra fue una pérdida real o la ganancia máxima que llegó a tener en el pico. La caída arrastró a bancos y orfebres que habían prestado contra acciones y provocó numerosas bancarrotas. La crisis dañó la credibilidad del rey Jorge I y de los banqueros."
+      }
+     ]
+    },
+    {
+     "titulo": "Investigación, castigo y larga supervivencia de la compañía",
+     "cuando": "diciembre de 1720 – 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En diciembre de 1720 el Parlamento abrió una investigación. El informe de 1721 reveló fraude entre los directores y corrupción en el Gabinete. Estuvieron implicados el ministro de Hacienda John Aislabie, que acabó encarcelado; James Craggs el Viejo, director general de Correos; James Craggs el Joven, secretario de la compañía; y los jefes de Gobierno lord Stanhope y lord Sunderland. Ambos Craggs murieron en desgracia —el artículo sobre la burbuja dice que James Craggs se suicidó—; los directores fueron arrestados y llevados a la Torre de Londres y la mayor parte fue desposeída de sus bienes. A Blunt le quedaron 5.000 libras de las 183.000 que tenía. La ficha principal recuerda que la investigación parlamentaria halló que muchos se habían lucrado ilegalmente y les confiscó bienes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Robert Walpole, canciller del Exchequer y primer lord del Tesoro, tomó medidas para restaurar la confianza pública y la solvencia de la compañía. Las propiedades de los directivos se destinaron a aliviar a las víctimas y las acciones de la compañía se entregaron al Banco de Inglaterra y a la Compañía de las Indias Orientales. Lejos de desaparecer, la compañía continuó con el comercio de esclavos cuando la guerra no lo interrumpía y cumplió su cuota anual, algo que no todas las empresas hacían. Según los registros que cita el artículo (de David Eltis y otros), en 96 viajes a lo largo de veinticinco años compró 34.000 esclavos, de los que 30.000 sobrevivieron a la travesía; el tráfico alcanzó su punto máximo en 1725, cinco años después del estallido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "También probó la caza de ballenas en el Ártico. En 1724 la compañía se hizo cargo de la actividad ballenera, que tenía exenciones arancelarias; armó doce buques construidos en el Támesis que en 1725 partieron hacia Groenlandia, con comandantes y arponeros holandeses y daneses porque faltaba personal experto en Gran Bretaña. Los costes se habían calculado mal y en 1732 acumulaba una pérdida neta de 177.782 libras tras ocho años. El Parlamento amplió las exenciones fiscales en 1732 y concedió subvenciones en 1733, pero la compañía decidió no enviar más balleneros después de la temporada de 1732."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El asiento siguió siendo fuente de conflictos. España se quejaba del contrabando inglés amparado en el asiento y el navío de permiso, y en 1731 la captura del navío Rebeca, al mando de Robert Jenkins, y el corte de la oreja de este por un corsario español sirvieron de pretexto para la guerra de 1739, llamada del Asiento en España y de la oreja de Jenkins en Inglaterra. El artículo consultado señala que la compañía exigía la devolución de los bienes incautados en las guerras de 1718 y 1727 y un nuevo permiso de navío. El tratado de Aquisgrán le reconoció cuatro años más de asiento y navío de permiso como compensación por los años de guerra; en octubre de 1750 el Tratado Particular de Indemnizaciones y Comercio devolvió esos privilegios a España a cambio de una compensación de 100.000 libras.\n\nLa compañía siguió comerciando con las colonias españolas hasta el final de la guerra de los Siete Años (1756-1763), pero su función principal fue siempre la gestión de la deuda pública, hasta su disolución en la década de 1850."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue abierto el desacuerdo de encuadre. La ficha recoge que el museo Royal Museums Greenwich presenta la compañía como creada para suministrar esclavos (4.800 al año durante treinta años), mientras Wikipedia pone en primer plano la financiación de la deuda pública. Los artículos leídos hoy muestran las dos caras, pero no resuelven cuál fue el propósito primero. Tampoco aparecen en las fuentes consultadas los balances completos de la compañía ni los nombres de todos los beneficiados por el fraude y las confiscaciones."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Hay cifras que no coinciden entre las fuentes: la renta anual inicial (576.534 libras en la ficha oficial y 568.279,10 en el artículo), el importe del canje de 1720 (32 millones en la ficha antigua y 30.981.712 en el artículo) y el precio de la acción al cerrar 1720 (124 libras en la ficha antigua, 100 en el artículo). Tampoco está claro si las 20.000 libras que se atribuyen como pérdida a Isaac Newton fueron dinero perdido de verdad o la ganancia que dejó de obtener en el máximo. Ninguna fuente leída permite reconstruir por completo quién ganó y quién perdió."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "burbuja-de-los-mares-del-sur-1720"
    ],
    "vista": "economia"
   },
@@ -32260,7 +32199,7 @@ window.CRONO = {
      "nota": "Conflicto previo."
     },
     {
-     "id": "bill-of-rights-1689",
+     "id": "revolucion-gloriosa-1688",
      "nota": "Tradición constitucional inglesa."
     }
    ],
@@ -36446,7 +36385,7 @@ window.CRONO = {
      "nota": "Documento central de la Revolución."
     },
     {
-     "id": "bill-of-rights-1689",
+     "id": "revolucion-gloriosa-1688",
      "nota": "Precedente inglés."
     },
     {
@@ -37062,88 +37001,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "desamortizacion-de-madoz-1855",
-   "tipo": "hecho",
-   "titulo": "La desamortización de Madoz (1855)",
-   "carril": "politica-economia",
-   "naturaleza": "banca",
-   "temas": [],
-   "pais": [
-    "espana"
-   ],
-   "fecha": {
-    "desde": 1855,
-    "texto": "ley del 1 de mayo de 1855; ventas hasta finales del siglo XIX",
-    "fuente": "oficial"
-   },
-   "resumen": "Ley que puso en venta los bienes de la Iglesia, del Estado y de los municipios.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Ley de desamortización general del 1 de mayo de 1855, promovida por el ministro de Hacienda Pascual Madoz durante el bienio progresista. Ponía en venta los bienes de «manos muertas»: del clero, del Estado, de las órdenes militares, de la beneficencia y, sobre todo, de los municipios. Fue la de mayor volumen de ventas, y el dinero se destinó principalmente a cubrir el déficit, amortizar deuda y pagar obras públicas.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Desamortización española, apartado sobre Madoz",
-      "url": "https://es.wikipedia.org/wiki/Desamortizaci%C3%B3n_espa%C3%B1ola",
-      "consultado": "2026-12-12"
-     },
-     {
-      "titulo": "Real Academia de la Historia (Historia Hispánica): Ley de Desamortización de Madoz (1-5-1855)",
-      "url": "https://historia-hispanica.rah.es/hechos/1392702-1855-1-v",
-      "consultado": "2026-12-12"
-     },
-     {
-      "titulo": "Real Academia de la Historia (Historia Hispánica): proyecto de desamortización general (5-2-1855)",
-      "url": "https://historia-hispanica.rah.es/hechos/1442731-1855-5-ii",
-      "consultado": "2026-12-12"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "desamortizacion-espanola",
-     "nota": "Una fase del proceso general."
-    },
-    {
-     "id": "desamortizacion-de-mendizabal-1836",
-     "nota": "La anterior gran venta, de bienes de la Iglesia."
-    },
-    {
-     "id": "bienio-progresista-1854",
-     "nota": "El Gobierno que la aprueba."
-    },
-    {
-     "id": "leopoldo-odonnell",
-     "nota": "Con él se reanuda en 1858."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "La ley y su aplicación",
-     "nivel": "hecho",
-     "texto": "Madoz presentó el proyecto a las Cortes el 5 de febrero de 1855. La ley es del 1 de mayo y salió en la Gaceta el día 3; la instrucción para aplicarla es del 31 de mayo. Se suspendió el 14 de octubre de 1856 y se reanudó el 2 de octubre de 1858, con O’Donnell en la presidencia. Las subastas siguieron hasta finales de siglo."
-    },
-    {
-     "titulo": "El dinero",
-     "nivel": "hecho",
-     "texto": "Según la Real Academia de la Historia, los progresistas buscaban sobre todo fondos para una hacienda en déficit. Wikipedia da 7856 millones de reales ingresados entre 1855 y 1895, casi el doble que con Mendizábal, y 198 523 fincas rústicas y 27 442 urbanas vendidas hasta 1867. De todo lo desamortizado calcula un 50 % municipal, un 35 % de la Iglesia y un 15 % de beneficencia."
-    },
-    {
-     "titulo": "Quién ganó y quién perdió",
-     "nivel": "hecho",
-     "texto": "Las parcelas pequeñas las compraron vecinos de la zona; las grandes, gente más rica que solía vivir en ciudades. En el sur latifundista reforzó la gran propiedad. Muchos campesinos perdieron la leña y los pastos de los comunales, lo que empujó la emigración. Son conclusiones para el conjunto de las desamortizaciones, apoyadas en parte en los trabajos de Richard Herr."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las cifras de ventas y de ingresos, y los efectos sobre los campesinos, salen solo de Wikipedia. No se sabe por estas fuentes quiénes fueron los grandes compradores ni qué parte del dinero fue a cada destino."
-    }
-   ],
-   "vista": "economia"
-  },
-  {
    "id": "desamortizacion-de-mendizabal-1836",
    "tipo": "hecho",
    "titulo": "La desamortización de Mendizábal (1836-1837)",
@@ -37185,10 +37042,6 @@ window.CRONO = {
     {
      "id": "desamortizacion-espanola",
      "nota": "El proceso completo."
-    },
-    {
-     "id": "desamortizacion-de-madoz-1855",
-     "nota": "La siguiente gran venta, que suma los bienes municipales."
     }
    ],
    "estado": "aprobado",
@@ -37231,12 +37084,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Desamortización española",
       "url": "https://es.wikipedia.org/wiki/Desamortizaci%C3%B3n_espa%C3%B1ola",
-      "consultado": "2026-12-09"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Congreso de los Diputados: Regencia de María Cristina de Borbón (1833-1840)",
       "url": "https://www.congreso.es/es/web/guest/cem/regmcris",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): Ley de Desamortización de Madoz (1-5-1855)",
+      "url": "https://historia-hispanica.rah.es/hechos/1392702-1855-1-v",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Real Academia de la Historia (Historia Hispánica): proyecto de desamortización general (5-2-1855)",
+      "url": "https://historia-hispanica.rah.es/hechos/1442731-1855-5-ii",
+      "consultado": "2026-12-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Pascual Madoz",
+      "url": "https://es.wikipedia.org/wiki/Pascual_Madoz",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -37255,28 +37123,133 @@ window.CRONO = {
      "nota": "Etapa progresista."
     },
     {
-     "id": "desamortizacion-de-madoz-1855",
-     "nota": "La de mayor volumen de ventas (1855)."
+     "id": "leopoldo-odonnell",
+     "nota": "Con él se reanuda en 1858."
     }
    ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Definición",
-     "nivel": "hecho",
-     "texto": "Francisco Tomás y Valiente la resume en apropiación unilateral por el Estado de bienes de manos muertas, venta y uso del dinero para amortizar títulos de deuda, sobre todo vales reales."
+     "titulo": "La propiedad amortizada y el reformismo ilustrado",
+     "cuando": "1765 – 1795",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La desamortización española fue un proceso largo, iniciado en 1798 con la llamada desamortización de Godoy —que tuvo un antecedente en el reinado de Carlos III— y cerrado el 16 de diciembre de 1924. Consistía en expropiar forzosa y unilateralmente bienes inmuebles de las «manos muertas» —la Iglesia, las órdenes religiosas y los municipios—, venderlos en subasta pública y destinar lo obtenido a amortizar títulos de deuda pública, sobre todo vales reales. Así la resumió Francisco Tomás y Valiente: apropiación por el Estado de bienes de manos muertas, venta y asignación del importe a la amortización de títulos de la deuda. También se pretendía acrecentar la riqueza nacional, crear una clase media de labradores propietarios y sentar condiciones capitalistas para que el Estado recaudara más impuestos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los ilustrados veían en la propiedad amortizada una de las causas del atraso agrario: era enorme, sus tierras estaban mal cultivadas, quedaban fuera del mercado porque no se podían vender, hipotecar ni ceder, encarecían la tierra libre y no tributaban a la Hacienda Real. El conde de Floridablanca se quejó de ello en su informe reservado de 1787. Pablo de Olavide propuso vender baldíos y Jovellanos incluyó también las tierras concejiles; este defendió la venta «libre y absoluta» en su Informe sobre la ley agraria (1795), muy influyente entre los liberales del siglo XIX. Con las tierras de la Iglesia, en cambio, los ilustrados solo sugirieron limitar que siguieran acumulándose, y el Consejo Real rechazó la propuesta en junio de 1766; los escritos de Pedro Rodríguez de Campomanes (1765) y Jovellanos (1795) acabaron en el Índice de la Inquisición."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las medidas de Carlos III quedaron lejos de una desamortización. A raíz del motín de Esquilache, el corregidor-intendente de Badajoz mandó arrendar tierras municipales a los vecinos más necesitados, y el conde de Aranda extendió el reparto a Extremadura (2 de mayo de 1766) y luego al reino. La orden de 1768 buscaba el beneficio de jornaleros y campesinos pobres, pero en 1770 se derogó y se dio preferencia a los labradores con una, dos o tres yuntas. Muchos de los primeros concesionarios no pudieron cultivar los lotes por falta de medios y crédito, y las tierras quedaron en manos de las oligarquías locales. No hubo venta: seguían siendo municipales y solo se arrendaban."
+      }
+     ]
     },
     {
-     "titulo": "Sentido político",
-     "nivel": "hecho",
-     "texto": "Fue una de las armas con las que los liberales cambiaron la propiedad del Antiguo Régimen para implantar el Estado liberal."
+     "titulo": "De la desamortización de Godoy a las Cortes de Cádiz",
+     "cuando": "1798 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La desamortización de Godoy comenzó en septiembre de 1798, ya apartado Manuel Godoy del poder, impulsada por Mariano Luis de Urquijo y el secretario de Hacienda Miguel Cayetano Soler. Carlos IV obtuvo permiso de la Santa Sede para expropiar los bienes de la Compañía de Jesús, suprimida en 1773, y de obras pías, que en conjunto eran alrededor de una sexta parte de los bienes eclesiásticos. Se vendieron además bienes de hospitales, hospicios, Casas de Misericordia, colegios mayores y algunos bienes no explotados de particulares. Con ella, según Tomás y Valiente, dio un giro decisivo la desamortización: desde entonces se vinculó a la deuda pública y no a la reforma agraria, camino que siguieron las desamortizaciones liberales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante la guerra de la Independencia, José I Bonaparte decretó el 18 de agosto de 1809 la supresión de todas las órdenes regulares, monacales, mendicantes y clericales, cuyos bienes pasaban a la nación; también confiscó temporalmente sus rentas para avituallar y pagar las tropas francesas, rentas que se devolvieron en 1814. Las Cortes de Cádiz afrontaron en marzo de 1811 una deuda en vales reales que el secretario de Hacienda interino José Canga Argüelles estimaba en 7000 millones de reales. Aprobaron su «Memoria» y desamortizar bienes de manos muertas: dos tercios del precio de remate se pagarían en títulos de deuda nacional y el resto en efectivo se dedicaría a intereses y capitales de esa deuda."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El decreto de 13 de septiembre de 1813 llamó «bienes nacionales» a los inmuebles que el Estado confiscaría para venderlos en subasta: los de Godoy y los afrancesados, los de las órdenes militares y de San Juan de Jerusalén, los de conventos y monasterios suprimidos o destruidos en la guerra, fincas de la Corona —salvo los Sitios Reales— y la mitad de los baldíos y realengos. Antes, el 4 de enero de 1813, las Cortes habían mandado desamortizar baldíos, realengos, propios y arbitrios municipales, con una mitad para pagar deuda y otra para repartir tierras a veteranos y vecinos sin tierras, estos últimos con canon. La vuelta de Fernando VII y del absolutismo en 1814 dejó estos planes en letra muerta o con escasa aplicación."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quién compró las tierras y qué pasó con los campesinos que usaban los comunales no se leyó. Revisado el 12-12-2026. El cierre en 1924 corresponde al Estatuto Municipal de Calvo Sotelo, que derogó las leyes sobre los bienes de los pueblos. Sigue solo con la primera fuente."
+     "titulo": "El Trienio Liberal, Mendizábal y Espartero",
+     "cuando": "1820 – 1851",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Restaurada la Constitución en 1820, las Cortes del Trienio revalidaron el decreto de 1813 mediante otro de 9 de agosto de 1820, que añadió los bienes de la Inquisición, recién extinguida. Ahora los remates se pagaban solo en vales reales y otros títulos de crédito, por su valor nominal, aunque en el mercado valían mucho menos. El desembolso efectivo de los compradores en alguna ocasión no pasó del 15 % del precio de tasación. Diputados denunciaron en 1823 que las fincas pasaban a manos de ricos capitalistas que subían el arriendo al labrador pobre; el proceso siguió adelante. En 1820 se suprimieron monasterios y conventos de diversas órdenes, sus bienes se declararon nacionales y se prohibió a las manos muertas adquirir inmuebles."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1835, el gobierno del conde de Toreno ordenó exclaustrar los conventos con menos de doce religiosos profesos (25 de julio). Ya con Juan Álvarez Mendizábal al frente del Consejo de Ministros, se suprimieron todos los monasterios de órdenes monacales y militares (11 de octubre), se mandó vender sus inmuebles (19 de febrero de 1836) y se extendió la supresión a los religiosos varones (8 de marzo). Las comisiones municipales encargadas de los lotes los hicieron grandes e inasequibles a los pequeños propietarios; nobles y burgueses urbanos adinerados compraron la mayor parte. Como la Iglesia excomulgó a expropiadores y compradores, muchos actuaron mediante intermediarios o testaferros. En 1837 la medida se amplió a las monjas. La exclaustración dejó en la calle a miles de religiosos y transformó la vida social y el aspecto de las ciudades."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Baldomero Espartero, ya regente, impuso en 1841 la desamortización de los bienes del clero secular con un proyecto de Pedro Surra Rull; la ley duró escasamente tres años y fue derogada al hundirse el partido progresista. En 1845, durante la Década Moderada, el Gobierno buscó restablecer relaciones con la Iglesia, y en 1851 se firmó el Concordato."
+      }
+     ]
+    },
+    {
+     "titulo": "La ley de Madoz y su aplicación",
+     "cuando": "1855 – 1858",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pascual Madoz e Ibáñez (Pamplona, 1806 – Génova, 1870), político del Partido Progresista, presidía las Cortes a comienzos de 1855 y el 21 de enero de ese año fue nombrado ministro de Hacienda. Durante el bienio progresista, con Espartero y O'Donnell, presentó a las Cortes su proyecto de desamortización general el 5 de febrero de 1855. La ley se aprobó el 1 de mayo y se publicó en la Gaceta de Madrid el día 3. Declaraba en venta bienes del clero, del Estado, de las órdenes militares, de cofradías, obras pías y santuarios, del ex infante Don Carlos, de los propios y comunes de los pueblos, de la beneficencia y de la instrucción pública, además de los censos correspondientes, con excepciones como las Escuelas Pías y los hospitalarios de San Juan de Dios. Suponía la fusión de las normas desvinculadoras civiles y eclesiásticas, fue la de mayor volumen de ventas y la última pieza que mantuvo en vigor estas políticas a lo largo del siglo XIX."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La aplicación fue suspendida el 14 de octubre de 1856 y se reanudó el 2 de octubre de 1858, con O'Donnell presidente del Consejo de Ministros. Los cambios de Gobierno no detuvieron después las subastas, que siguieron hasta finales del siglo XIX. Aunque se la llama a menudo desamortización civil porque subastó gran cantidad de fincas comunales, también vendió muchos bienes de la Iglesia, sobre todo del clero secular."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: ingresos, compradores y perdedores",
+     "cuando": "1855 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la Real Academia de la Historia, los progresistas buscaban sobre todo fondos para una hacienda en déficit. El Estado ingresó 7856 millones de reales entre 1855 y 1895, casi el doble que con Mendizábal. Hasta 1867 se habían vendido 198 523 fincas rústicas y 27 442 urbanas. De todo lo desamortizado se calcula que un 50 % era municipal, un 35 % de la Iglesia y un 15 % de beneficencia. El dinero se destinó fundamentalmente a cubrir el déficit presupuestario, amortizar deuda pública y pagar obras públicas, y se reservaron 30 millones de reales anuales para reedificar y reparar iglesias. El artículo cifra en más de 14 000 millones de reales el total ingresado por las subastas a lo largo de todo el proceso."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los compradores no fueron un grupo único. Las parcelas pequeñas las adquirieron habitantes de localidades próximas; las grandes, personas más ricas que solían vivir en ciudades. En el sur latifundista no había pequeños agricultores con recursos para pujar por las grandes propiedades, y se reforzó el latifundio; en la franja norte de explotaciones medianas y pequeñas, en general no ocurrió así. De acuerdo con los trabajos de Richard Herr, el resultado fue concentrar la propiedad en cada región en proporción al tamaño que ya existía, sin un cambio radical de estructura. Quedó sin cumplirse el objetivo de crear una clase de pequeños y medianos propietarios adeptos al régimen liberal."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Quienes usaban los bienes comunales salieron perdiendo. Los campesinos se vieron privados de recursos que completaban su precaria economía —leña, pastos, frutos— y de sistemas de gestión comunitaria centenarios; la privatización acentuó la emigración rural hacia zonas industrializadas o América, sobre todo a finales del siglo XIX y principios del XX. La mayoría de los pueblos sufrió un revés económico, porque las tierras comunales dedicadas al pasto pasaron a manos privadas."
+      }
+     ]
+    },
+    {
+     "titulo": "Consecuencias y cierre",
+     "cuando": "Siglo XIX – 16 de diciembre de 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En lo económico, el artículo señala que aumentó la superficie cultivada y la productividad agrícola, con mejoras y especialización de cultivos favorecidas por nuevas inversiones de los propietarios: en Andalucía se extendieron el olivar y la vid. En lo político, la venta de las tierras comunales, que eran cerca de la mitad de lo subastado, destruyó formas de vida y organización popular centenarias."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El balance cultural y urbanístico fue desigual. Muchos cuadros y libros de monasterios se vendieron baratos y acabaron en el extranjero, aunque buena parte de los libros pasó a bibliotecas públicas y universidades; otros fondos se perdieron en manos particulares. Numerosos edificios artísticos quedaron abandonados y se arruinaron; otros se convirtieron en museos, hospitales, oficinas o cuarteles, y algunos conventos se derribaron para abrir ensanches y calles. La ciudad conventual dio paso a la ciudad burguesa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo describe un coste ecológico enorme. Millones de hectáreas de montes públicos pasaron a manos privadas; muchas se talaron y roturaron, y considera la desamortización, en especial la de Madoz, la mayor catástrofe ecológica de la península en los últimos siglos. Grandes extensiones de bosque mediterráneo se privatizaron y sus compradores hicieron carbón vegetal para pagar la tierra; el artículo relaciona con ello la deforestación y la extinción de especies. El proceso terminó el 16 de diciembre de 1924: el Estatuto Municipal de José Calvo Sotelo derogó las leyes sobre desamortización de los bienes de los pueblos, y con ello se dio por cerrada la desamortización de Madoz."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe quiénes fueron exactamente los grandes compradores ni qué parte del dinero fue a cada destino. Las cifras de ventas e ingresos y los efectos sobre los campesinos se apoyan aquí en el artículo de Wikipedia; no se contrastaron hoy con otra fuente, y la distribución detallada de los fondos entre déficit, deuda y obras públicas no está desglosada."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda una discrepancia sobre la instrucción para aplicar la ley: la ficha de la absorbida la fechaba el 31 de mayo de 1855 y el artículo leído hoy dice que se publicó el 3 de junio. Ninguna de las dos fechas se ha podido dirimir con una fuente adicional. Tampoco consta qué ocurrió exactamente en cada comunidad campesina que usaba los comunales, más allá del patrón general de pérdida de pastos y leña y de emigración."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "desamortizacion-de-madoz-1855"
    ],
    "vista": "economia"
   },
@@ -40044,55 +40017,6 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
-  },
-  {
-   "id": "ecat-rossi",
-   "tipo": "hecho",
-   "titulo": "El ECAT de Andrea Rossi",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 2011
-   },
-   "resumen": "Generador de energía presentado por Andrea Rossi en 2011, que su inventor relaciona con el hidrógeno atómico y la transmutación de metales.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "magna-ciencia-plural21",
-     "ubicacion": "charla, bloque «química: el hidrógeno» (transcripción .txt sin minutaje)",
-     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
-     "resumen": "Según el autor, el ECAT trabaja a 1.100 °C —frente a los 3.500 °C necesarios para disociar el hidrógeno—, donde ya hay un 3-4 % de hidrógeno atómico; el bombardeo de cobre de granulometría concreta lo transmutaría en níquel y explicaría la energía producida.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: el Energy Catalyzer (E-Cat), un aparato que Andrea Rossi presentó en 2011 como un reactor de fusión fría que generaba energía a partir de hidrógeno y metales. El Energy Catalyzer (E-Cat) es un supuesto reactor de fusión fría presentado por Andrea Rossi en 2011, con el apoyo de Sergio Focardi. Según sus promotores, calentaba hidrógeno y lo infundía en polvo de níquel, transmutándolo en cobre y produciendo calor excesivo. No ha sido validado de forma independiente, la comunidad científica lo considera no demostrado y la solicitud de patente internacional recibió un informe desfavorable en 2011. Época y lugar: Italia, 2011.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Energy Catalyzer",
-      "url": "https://en.wikipedia.org/wiki/Energy_Catalyzer",
-      "consultado": "2026-11-15"
-     },
-     {
-      "titulo": "Physics Today: Well-known media outlets confer credibility on new cold-fusion claim (2011)",
-      "url": "https://physicstoday.aip.org/opinion/well-known-media-outlets-confer-credibility-on-new-cold-fusion-claim",
-      "consultado": "2026-12-04"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "andrea-rossi",
-     "nota": "Su inventor."
-    },
-    {
-     "id": "hidrogeno-atomico",
-     "nota": "El autor lo interpreta como una aplicación del hidrógeno atómico."
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
   },
   {
    "id": "ecclesiam-a-jesu-christo-1821",
@@ -45218,53 +45142,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "experimento-aspect",
-   "tipo": "hecho",
-   "titulo": "Experimento de Aspect sobre el entrelazamiento",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1982,
-    "fuente": "oficial"
-   },
-   "resumen": "Alain Aspect comprueba el entrelazamiento cuántico.",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "charla-teoria-del-todo-1",
-     "ubicacion": "min. 47:30",
-     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=2850s",
-     "resumen": "Según el autor, el experimento de Alain Aspect demostró el entrelazamiento: algo viaja más rápido que la luz y Einstein se equivocó. Para él, eso que viaja es el tiempo, la información.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: una serie de experimentos de Alain Aspect (años 80) con pares de fotones entrelazados, que ponen a prueba si lo que mide uno depende de lo que se mida en el otro (desigualdades de Bell). Alain Aspect cerró una laguna importante de los experimentos sobre las desigualdades de Bell (en 1982) y compartió el Nobel de Física 2022 con Clauser y Zeilinger «por experimentos con fotones entrelazados que establecen la violación de las desigualdades de Bell». Los resultados descartan teorías de variables ocultas locales, pero la física aceptada no interpreta el entrelazamiento como transmisión de información más rápida que la luz. Época y lugar: Francia, en la Guerra Fría (1945-1991).",
-    "fuentes": [
-     {
-      "titulo": "Nobel Prize: comunicado de Física 2022",
-      "url": "https://nobelprize.org/prizes/physics/2022/press-release/",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Scientific American: Explorers of quantum entanglement win 2022 Nobel Prize in Physics",
-      "url": "https://www.scientificamerican.com/article/explorers-of-quantum-entanglement-win-2022-nobel-prize-in-physics/",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "albert-einstein",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "experimento-botella-latimer",
    "tipo": "hecho",
    "titulo": "La planta en la botella cerrada de David Latimer",
@@ -48195,7 +48072,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "cimatica-hans-jenny",
+     "id": "hans-jenny",
      "nota": ""
     },
     {
@@ -52260,58 +52137,6 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Coste y financiación."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
-   "id": "guerra-boshin-1868",
-   "tipo": "hecho",
-   "titulo": "La guerra Boshin en Japón (1868-1869)",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [],
-   "fecha": {
-    "desde": 1868,
-    "hasta": 1869,
-    "fuente": "oficial",
-    "texto": "1868 – 1869"
-   },
-   "resumen": "Guerra civil entre el shogunato Tokugawa y quienes querían devolver el poder a la corte imperial.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Entre 1868 y 1869 se enfrentaron en Japón los partidarios del shogunato Tokugawa y quienes querían devolver el poder a la corte imperial. La alianza de clanes del sur, como Chōshū y Satsuma, con funcionarios de la corte controló esta e influyó en el joven emperador Meiji; el shōgun Yoshinobu abdicó, pero la lucha siguió.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Guerra Boshin",
-      "url": "https://es.wikipedia.org/wiki/Guerra_Boshin",
-      "consultado": "2026-12-01"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "expedicion-de-perry-a-japon-1853",
-     "nota": "La apertura."
-    },
-    {
-     "id": "restauracion-meiji-1868",
-     "nota": "Resultado."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "El origen",
-     "nivel": "hecho",
-     "texto": "Descontento de nobles y jóvenes samuráis con el trato a los extranjeros tras la apertura del país."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
    "vista": "politica"
@@ -57722,7 +57547,7 @@ window.CRONO = {
      "nota": "Dinastía bajo la que se aprobó."
     },
     {
-     "id": "bill-of-rights-1689",
+     "id": "revolucion-gloriosa-1688",
      "nota": "Otra pieza constitucional."
     }
    ],
@@ -58079,56 +57904,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
-   "id": "hipotesis-tiempo-fantasma-1986",
-   "tipo": "hecho",
-   "titulo": "Hipótesis del tiempo fantasma (Illig y Niemitz)",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1986
-   },
-   "resumen": "La hipótesis de Heribert Illig y Hans-Ulrich Niemitz de que faltan unos 300 años de historia en la Alta Edad Media. La hipótesis del tiempo fantasma la formuló Heribert Illig en 1991 (y Hans-Ulrich Niemitz la apoyó en 1995): sostiene que los años 614-911 son una invención, con una supuesta conspiración de Otto III y el papa Silvestre II para situarse en el año 1000.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 80",
-     "url": null,
-     "resumen": "Según el autor, en 1986 los alemanes Heribert Illig y Hans-Ulrich Niemitz propusieron que faltan 300 años de historia (siglos VIII-XI) y que los registros de entonces son falsos: Otto II y el papa Silvestre II habrían falsificado pruebas para apoderarse de tierras y crear un árbol genealógico «real», aprovechando el miedo al cambio de milenio.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "heribert-illig",
-     "nota": ""
-    },
-    {
-     "id": "hans-ulrich-niemitz",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: la hipótesis de Heribert Illig y Hans-Ulrich Niemitz de que faltan unos 300 años de historia en la Alta Edad Media. La hipótesis del tiempo fantasma la formuló Heribert Illig en 1991 (y Hans-Ulrich Niemitz la apoyó en 1995): sostiene que los años 614-911 son una invención, con una supuesta conspiración de Otto III y el papa Silvestre II para situarse en el año 1000. Los historiadores la rechazan: la contradicen calendarios de otras regiones y los eclipses anteriores al 600, que encajan con la cronología habitual. El año 1986 que da el autor no coincide con las fuentes consultadas. Época y lugar: Alemania, a finales de la Guerra Fría (1986-1991).",
-    "fuentes": [
-     {
-      "titulo": "Phantom time conspiracy theory (Wikipedia, resultado de búsqueda)",
-      "url": "https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Mental Floss: la hipótesis del tiempo fantasma",
-      "url": "https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory",
-      "consultado": "2026-11-16"
-     }
-    ]
-   },
    "vista": "ciencia"
   },
   {
@@ -61663,7 +61438,8 @@ window.CRONO = {
    "carril": "ciencia-saber",
    "naturaleza": "organizaciones",
    "temas": [
-    "politica-economia"
+    "politica-economia",
+    "ciencia-saber"
    ],
    "fecha": {
     "desde": 1910,
@@ -61725,6 +61501,15 @@ window.CRONO = {
      "resumen": "Según Román, el informe Flexner de 1910, encargado por las fundaciones Rockefeller y Carnegie, cambió los estudios de medicina en Estados Unidos, Canadá y luego en el resto del mundo, eliminando el estudio del ambiente, la alimentación y el ejercicio a favor de la visión microbiana de la enfermedad.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "la-farmafia",
+     "ubicacion": "transcripción .txt, línea 7",
+     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
+     "resumen": "Según el autor, Rockefeller, Carnegie y JP Morgan, a los que llama «sionistas», se movieron para influir en legisladores estatales y federales y lograr normas que favorecieran la medicina con fármacos costosos y cerraran las puertas a los remedios naturales baratos. Las universidades que no se sometieron habrían sido aplastadas, la homeopatía y la medicina natural ridiculizadas y algunos médicos encarcelados. Rockefeller habría donado más de 100 millones a colegios y hospitales y fundado la «Junta General de Educación», con lo que las facultades pasaron a enseñar todas lo mismo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -61758,7 +61543,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): General Education Board",
       "url": "https://en.wikipedia.org/wiki/General_Education_Board",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (copia 2024): Flexner Report, consecuencias",
+      "url": "https://wiki.neonvagabond.xyz/content/mdwiki_en_all_2024-06/A/Flexner_Report",
+      "consultado": "2026-11-14"
      }
     ]
    },
@@ -61772,50 +61562,54 @@ window.CRONO = {
      "nota": "(propuesta del cronista)"
     },
     {
-     "id": "supresion-medicinas-alternativas-eeuu-1910",
-     "nota": "Según Jorge Guerra, continuación del plan en leyes y universidades."
-    },
-    {
      "id": "rockefeller-monopolio-petroquimica-medicina",
      "nota": "Según Jorge Guerra, el informe encaja en el plan de Rockefeller."
+    },
+    {
+     "id": "homeopatia",
+     "nota": "La homeopatía es una de las prácticas que el autor dice que fueron desplazadas."
     }
    ],
    "estado": "aprobado",
    "citas": [],
    "detalle": [
     {
-     "titulo": "La medicina antes del informe",
+     "titulo": "La medicina sin regulación",
      "cuando": "Siglo XIX – 1904",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En el siglo XIX la medicina estadounidense no recibía dinero del Gobierno ni estaba apenas regulada. Pocas leyes estatales exigían licencia y, cuando existían, se aplicaban con debilidad. Abrir una facultad era fácil: muchas eran escuelas privadas con ánimo de lucro, propiedad de uno o varios médicos, sin universidad detrás, que vivían de las matrículas. Solían dar el título a los dos años, dejaban el laboratorio y la disección como materias opcionales y se apoyaban en médicos locales que enseñaban a tiempo parcial. Apenas había catedráticos dedicados por completo a la enseñanza, y la palabra «curandero» estaba en boca de todos."
+       "texto": "En el siglo XIX la medicina estadounidense no recibía dinero del Gobierno y estaba apenas regulada. Pocas leyes estatales exigían licencia y, cuando existían, se aplicaban con debilidad. Abrir una facultad era fácil: muchas eran escuelas privadas con ánimo de lucro, propiedad de uno o varios médicos y sin universidad detrás, que vivían de las matrículas. Solían conceder el título a los dos años, dejaban el laboratorio y la disección como materias opcionales y se apoyaban en médicos locales que enseñaban a tiempo parcial. Apenas había catedráticos dedicados por completo a la enseñanza, y la palabra «curandero» estaba en boca de todos."
       },
       {
        "nivel": "hecho",
-       "texto": "La homeopatía, la osteopatía, la medicina ecléctica, la naturopatía, la quiropráctica, la electroterapia y la medicina fisiomédica, de base botánica y sin aval científico, competían con la medicina convencional. En 1904 la American Medical Association creó su Consejo de Educación Médica para reorganizar la enseñanza. En su primera reunión anual el Consejo adoptó dos normas: una preparación previa mínima para entrar y una carrera de cuatro años, dos de anatomía y fisiología y dos de práctica clínica en un hospital docente. Quería estudiantes mejor preparados, en lo posible de las clases acomodadas e instruidas."
+       "texto": "Junto a la medicina convencional competían la homeopatía, la osteopatía, la medicina ecléctica, la naturopatía, la quiropráctica, la electroterapia y la medicina fisiomédica, de base botánica y sin aval científico. Las facultades eran muy desiguales en currículo, evaluación y exigencias. En 1904 la American Medical Association (AMA) creó su Consejo de Educación Médica para reorganizar la enseñanza. En su primera reunión anual el Consejo adoptó dos normas: una preparación previa mínima para entrar y una carrera de cuatro años, dos de anatomía y fisiología y dos de práctica clínica en un hospital docente. Quería estudiantes mejor preparados, en lo posible de las clases acomodadas e instruidas."
       }
      ]
     },
     {
      "titulo": "El encargo y el inspector",
-     "cuando": "1904 – 1909",
+     "cuando": "1902 – 1909",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1908 el Consejo de Educación Médica de la asociación médica, deseoso de acelerar la desaparición de las escuelas que no cumplían sus normas, acordó con la Fundación Carnegie para el Avance de la Enseñanza un estudio de la educación médica norteamericana. Su presidente, Henry Pritchett, partidario firme de la reforma, escogió para dirigirlo a Abraham Flexner (1866–1959). Flexner no era médico, ni científico, ni profesor de medicina: se había licenciado en clásicas por Johns Hopkins y dirigía en Louisville (Kentucky) una escuela privada propia. En 1908 publicó «The American College: A Criticism», una crítica de la universidad estadounidense que llamó la atención de Pritchett, quien lo eligió por su forma de escribir y su desdén hacia la enseñanza tradicional. El encargo, por tanto, figura en las fuentes a nombre del Consejo de la asociación médica y de la Fundación Carnegie."
+       "texto": "En 1908 el Consejo de Educación Médica de la AMA, deseoso de acelerar la desaparición de las escuelas que no cumplían sus normas, contrató con la Fundación Carnegie para el Avance de la Enseñanza un estudio de la educación médica norteamericana. Su presidente, Henry Pritchett, partidario firme de la reforma, escogió para dirigirlo a Abraham Flexner (1866–1959). Flexner no era médico, ni científico, ni profesor de medicina: se había licenciado en clásicas por Johns Hopkins y dirigía en Louisville (Kentucky) una escuela privada propia, con ánimo de lucro. En 1908 publicó «The American College: A Criticism», una crítica de la universidad estadounidense que llamó la atención de Pritchett, quien lo eligió por su forma de escribir y su desdén hacia la enseñanza tradicional. El encargo figura así a nombre del Consejo de la asociación médica y de la Fundación Carnegie."
       },
       {
        "nivel": "hecho",
-       "texto": "Flexner era hijo de inmigrantes judíos alemanes y el primero de su familia en terminar secundaria y pasar por la universidad. Su hermano Simon Flexner, cuyos estudios de medicina había ayudado a costear, era investigador del Instituto Rockefeller para la Investigación Médica entre 1901 y 1935. Abraham no había pisado nunca una facultad de medicina y llegó a visitar las 155 escuelas que funcionaban en Estados Unidos y Canadá, muy distintas en currículo, evaluación y requisitos. Elogió las facultades de Harvard, Michigan, Pensilvania, Western Reserve, Wake Forest, McGill y Toronto, y tomó como modelo Johns Hopkins; en cambio, llamó a las catorce facultades de Chicago «una deshonra para el Estado» y «el foco de la peste de la nación». Describió días de interminables lecciones y recitaciones, profesores a tiempo parcial y estudiantes que, si conseguían entrar en un hospital, miraban más de lo que atendían."
+       "texto": "Flexner era hijo de inmigrantes judíos alemanes y el primero de su familia en terminar secundaria y pasar por la universidad. Su hermano Simon Flexner, cuyos estudios de medicina había ayudado a costear, investigaba en el Instituto Rockefeller para la Investigación Médica entre 1901 y 1935. Abraham no había pisado nunca una facultad de medicina. Visitó las 155 escuelas que funcionaban entonces en Estados Unidos y Canadá, muy distintas en currículo, evaluación y requisitos. Elogió Harvard, Michigan, Pensilvania, Western Reserve, Wake Forest, McGill y Toronto, y tomó como modelo Johns Hopkins; en cambio, llamó a las catorce facultades de Chicago «una deshonra para el Estado» y «el foco de la peste de la nación». Describió días de lecciones y recitaciones interminables, profesores a tiempo parcial y estudiantes que, si conseguían entrar en un hospital, miraban más de lo que atendían."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El dinero de John D. Rockefeller ya había creado en 1902 la General Education Board (Junta General de Educación), con un millón de dólares inicial. En junio de 1905 añadió diez millones y en 1907 otros treinta y dos; la familia acabaría donando más de 180 millones, destinados sobre todo a la enseñanza superior, las facultades de medicina y la agricultura del sur. El artículo inglés sobre el informe dice que Rockefeller creó esa junta para facilitar la transición y cambiar la opinión de otros médicos y científicos, aunque la propia junta ya existía antes del informe. Rockefeller dio además muchos millones a universidades y hospitales."
       },
       {
        "nivel": "tesis",
-       "texto": "Varios autores sostienen que el informe fue encargado por las fundaciones Rockefeller y Carnegie, y que desde esas grandes fortunas se impulsó el cambio de la enseñanza médica primero en Estados Unidos y Canadá y después en el resto del mundo."
+       "texto": "Varios autores sostienen que el informe fue encargado por las fundaciones Rockefeller y Carnegie y que desde esas grandes fortunas se impulsó el cambio de la enseñanza médica primero en Estados Unidos y Canadá y después en el resto del mundo. Ese relato del encargo no coincide con la versión oficial: según esta y los artículos leídos, quien contrató el estudio en 1908 fue el Consejo de Educación Médica de la AMA con la Fundación Carnegie; la General Education Board de Rockefeller existía desde 1902 y financió la reforma después, con Flexner al frente de su programa médico."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien presenta todo el proceso como una aplicación de la dialéctica hegeliana, con un problema, una reacción y una solución: Rockefeller y Carnegie habrían enviado desde la Fundación Carnegie a Flexner, aunque no fuera médico, a revisar hospitales y facultades para rehacer la medicina conforme a sus intereses."
+       "texto": "Hay quien presenta todo el proceso como una aplicación de la dialéctica hegeliana, con un problema, una reacción y una solución: Rockefeller y Carnegie habrían enviado desde la Fundación Carnegie a Flexner, aunque no fuera médico, a revisar hospitales y facultades para rehacer la medicina conforme a sus intereses. Que Flexner no era médico es un hecho comprobado; la intención que se le atribuye a ese supuesto plan no consta en las fuentes leídas."
       }
      ]
     },
@@ -61825,53 +61619,71 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El resultado se publicó en 1910 como Boletín n.º 4 de la Fundación Carnegie con el título «Medical Education in the United States and Canada». Es un estudio extenso de un libro, no un folleto: describe y juzga escuela por escuela. Flexner concluyó que sobraban facultades de medicina y que demasiados médicos se formaban de forma inadecuada. Tomó como modelo Johns Hopkins, inspirada en la medicina alemana, y propuso reducir las escuelas de 155 a 31, exigir al menos el bachillerato y dos años de universidad con materias básicas, cuatro años de carrera, profesorado a tiempo completo dedicado a enseñar e investigar, que las facultades controlaran la docencia en los hospitales y que recibieran más financiación. Las escuelas propietarias debían cerrar o incorporarse a una universidad."
+       "texto": "El resultado se publicó en 1910 como Boletín n.º 4 de la Fundación Carnegie con el título «Medical Education in the United States and Canada». Es un estudio extenso, de la extensión de un libro, que describe y juzga escuela por escuela, no un folleto. Flexner concluyó que sobraban facultades de medicina y que demasiados médicos se formaban de forma inadecuada. Tomó como modelo Johns Hopkins, inspirada en la medicina alemana, y propuso reducir las escuelas de 155 a 31, exigir al menos el bachillerato y dos años de universidad con materias básicas, cuatro años de carrera, profesorado a tiempo completo dedicado a enseñar e investigar, que las facultades controlaran la docencia en los hospitales y que recibieran más financiación. Las escuelas propietarias debían cerrar o incorporarse a una universidad."
       },
       {
        "nivel": "hecho",
-       "texto": "Recomendó además que los profesores clínicos ocuparan plazas a tiempo completo y quedaran «libres de toda práctica salvo la caritativa», lo que encontró la oposición de buena parte del profesorado existente. La exigencia de dos años de universidad era entonces excepcional: solo 16 de las 155 escuelas de Estados Unidos y Canadá la pedían, y en 1920 ya la exigían el 92 % de las facultades estadounidenses. Flexner admiraba de Alemania sus estándares nacionales, la libertad académica, la investigación y la formación de posgrado, y quería acercar la enseñanza médica estadounidense a la práctica de la Europa continental."
+       "texto": "Recomendó además que los profesores clínicos ocuparan plazas a tiempo completo y quedaran «libres de toda práctica salvo la caritativa», lo que encontró la oposición de buena parte del profesorado existente. La exigencia de dos años de universidad era entonces excepcional: solo 16 de las 155 escuelas de Estados Unidos y Canadá la pedían, y en 1920 ya la exigían el 92 % de las facultades estadounidenses. Flexner admiraba de Alemania sus estándares nacionales, la libertad académica, la investigación y la formación de posgrado, y quería acercar la enseñanza médica estadounidense a la práctica de la Europa continental. Dudaba de la validez científica de toda medicina ajena a la investigación y consideraba propia de la charlatanería cualquier práctica que no propugnara tratamientos como las vacunas para prevenir y curar la enfermedad."
       },
       {
        "nivel": "hecho",
-       "texto": "El capítulo 11 del informe, dedicado a las juntas estatales, arremetía contra ellas: las veía débiles, incompetentes, dominadas por intereses políticos y lentas en cerrar el paso a las escuelas de baja calidad. Dependía tanto de ellas la reforma que las consideraba guardadoras del título. Puso el ejemplo de un centro de Chicago sin requisitos de entrada, laboratorio ni hospital que en 1906 presumía del mejor historial ante las juntas. Las juntas estatales fueron después adoptando y aplicando sus recomendaciones, y ello explica en buena medida los cierres."
+       "texto": "El capítulo 11 del informe, dedicado a las juntas estatales, arremetía contra ellas: las veía débiles, incompetentes, dominadas por intereses políticos y lentas en cerrar el paso a las escuelas de baja calidad; algunas, decía, ni siquiera eran débiles ni bienintencionadas, sino astutas y poderosas, ligadas a intereses políticos egoístas y dañinos. Dependía tanto de ellas la reforma que las consideraba guardadoras del título. Puso el ejemplo de un centro de Chicago sin requisitos de entrada, laboratorio ni hospital que en 1906 presumía del mejor historial ante las juntas. Las juntas estatales fueron después adoptando y aplicando sus recomendaciones, y ello explica en buena medida los cierres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cifra el informe en «22 páginas» y afirma que con él se pasó de 160 escuelas de medicina estadounidenses a 80 en menos de quince años y a menos de 70 en la Segunda Guerra Mundial. Esa extensión choca con la versión oficial y con los artículos leídos, que describen un libro; las cifras disponibles son 160 escuelas en 1904, 85 en 1920 y 66 en 1935, compatibles con un descenso rápido pero no con la extensión que se le atribuye."
       }
      ]
     },
     {
-     "titulo": "Los cierres y quién pagó la reforma",
+     "titulo": "Los cierres y la reforma de las escuelas",
      "cuando": "1910 – 1935",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1904 había 160 instituciones estadounidenses que concedían el título de médico, con más de 28.000 estudiantes. En 1920 quedaban 85, con unos 13.800 estudiantes, y en 1935 solo 66, de las que 57 formaban parte de una universidad. Entre 1910 y 1935 más de la mitad de las facultades de medicina del país se fusionaron o cerraron. En Canadá el informe consideró inadecuada una sola, la de Western University, y ninguna cerró. Algunas escuelas despidieron a profesores veteranos como parte de su renovación."
+       "texto": "En 1904 había 160 instituciones estadounidenses que concedían el título de médico, con más de 28.000 estudiantes. En 1920 quedaban 85, con unos 13.800 estudiantes, y en 1935 solo 66, de las que 57 formaban parte de una universidad. Entre 1910 y 1935 se fusionaron o cerraron más de la mitad de las facultades de medicina del país. En Canadá el informe consideró inadecuada una sola, la de Western University, y ninguna cerró. Algunas escuelas despidieron a profesores veteranos como parte de su renovación. La consolidación de la formación universitaria de calidad en salud fue otra de sus secuelas."
       },
       {
        "nivel": "hecho",
-       "texto": "A las escuelas que enseñaban electroterapia, fototerapia, homeopatía, medicina ecléctica, medicina fisiomédica o naturopatía se les dijo que quitaran esas materias o perderían la acreditación y el apoyo económico. Resistieron algunas por un tiempo; la mayoría acabó plegándose o cerrando, y los colegios de electroterapia se cerraron. La osteopatía se adaptó en parte: la American Osteopathic Association llevó varios centros a una formación basada en pruebas y hoy los currículos de los títulos de médico (MD) y de osteópata (DO) son casi idénticos, salvo la instrucción añadida en medicina manipulativa osteopática."
+       "texto": "A las escuelas que enseñaban electroterapia, fototerapia, homeopatía, medicina ecléctica, medicina fisiomédica o naturopatía se les exigió abandonar esas materias o perder la acreditación y el apoyo económico. Resistieron algunas por un tiempo; la mayoría acabó plegándose o cerrando, y los colegios de electroterapia se cerraron. La homeopatía, la osteopatía tradicional, la medicina ecléctica y la botánica no contrastada quedaron desacreditadas. La osteopatía se adaptó en parte: la American Osteopathic Association llevó varios centros a una formación basada en pruebas y hoy los currículos de los títulos de médico (MD) y de osteópata (DO) son casi idénticos, salvo la instrucción añadida en medicina manipulativa osteopática."
       },
       {
        "nivel": "hecho",
-       "texto": "La calidad media de los médicos subió y la profesión pasó a ser lucrativa y respetada. La formación se apoyó en la fisiología y la bioquímica humanas y la investigación siguió los protocolos de la ciencia. Pero la enseñanza se estrechó en torno a la enfermedad: la prevención y la salud de la población se separaron como un campo propio, la salud pública, y se dejó de considerar responsabilidad del médico ocuparse de ellas."
+       "texto": "La calidad media de los médicos subió y la profesión pasó a ser lucrativa y respetada. La formación se apoyó en la fisiología y la bioquímica humanas y la investigación siguió los protocolos de la ciencia. Pero la enseñanza se estrechó en torno a la enfermedad: la prevención y la salud de la población se separaron como un campo propio, la salud pública, y se dejó de considerar responsabilidad del médico ocuparse de ellas. El artículo inglés matiza que, en conjunto, las escuelas siguieron muchas recomendaciones y que después han puesto más énfasis en la salud pública."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Carnegie y Rockefeller se sirvieron del informe para imponer la medicina farmacológica y para cerrar las facultades de medicina alternativa. Los artículos leídos confirman la financiación de la Fundación Carnegie y de la junta de Rockefeller, la exigencia de ciencia convencional y el cierre de muchas escuelas alternativas; no documentan que esas decisiones obedecieran a un plan de las dos fortunas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el gran capital utilizó el informe para imponer en las universidades y en las revistas científicas la medicina que le convenía, una medicina ligada a Pasteur y al petróleo. En lo leído consta que el informe recomendó la enseñanza según la ciencia establecida y que se cerraron escuelas alternativas; no aparece el petróleo como interés organizador ni el uso del informe para controlar revistas."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: Rockefeller y su Junta General de Educación",
+     "cuando": "1910 – 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La General Education Board se incorporó por ley del Congreso el 12 de enero de 1903 con el objeto declarado de promover la educación «sin distinción de raza, sexo o credo». Sus programas abarcaron las explotaciones agrícolas demostrativas y las escuelas públicas del sur, además de la enseñanza superior. Flexner dirigió su programa médico desde 1913, estuvo en la junta entre 1912 y 1925 y fue su secretario desde 1917. Con dinero de la Fundación Rockefeller realizó después un estudio de la educación médica europea; su biografía señala que su trabajo llegó a ser casi tan conocido en Europa como en América e influyó en la formación médica de algunos de los centros más prestigiosos."
       },
       {
        "nivel": "hecho",
-       "texto": "Detrás estaba también el dinero de John D. Rockefeller. Su General Education Board nació en 1902 con un millón de dólares suyos, ampliado con 10 millones en 1905 y 32 millones en 1907, y llegó a recibir de la familia más de 180 millones, sobre todo para la enseñanza superior, las facultades de medicina y la agricultura del sur. El artículo inglés del informe menciona que Rockefeller creó esa junta para ayudar a la transición y cambiar la opinión de otros médicos y científicos, aunque la junta ya existía antes del informe. Rockefeller dio además muchos millones a universidades y hospitales. Flexner dirigió su programa médico desde 1913, estuvo en la junta entre 1912 y 1925 y fue su secretario desde 1917. Con dinero de la Fundación Rockefeller realizó un estudio de la educación médica europea; su biografía señala que su trabajo llegó a ser casi tan conocido en Europa como en América e influyó en la formación médica de algunos de los centros más prestigiosos. La junta financió también Howard y Meharry, las dos escuelas negras que siguieron abiertas, con preferencia por que sus titulados se quedaran en el sur rural. El artículo sobre la junta da dos finales distintos: que dejó de actuar por separado en 1960 y que cerró en 1964."
+       "texto": "Rockefeller dio además muchos millones a universidades y hospitales. Para 1914 la junta había hecho apropiaciones condicionales por 8.817.500 dólares a instituciones de enseñanza superior, con donaciones que se acercaban a un total de 41.020.500. La junta tenía 17 miembros y sede en Nueva York; en 1920 la presidía Wallace Buttrick y Flexner era su secretario. En 1934 concedía 5,5 millones de dólares al año. El artículo sobre la junta da dos finales: dejó de actuar por separado en 1960, cuando sus programas pasaron a la Fundación Rockefeller, y cerró en 1964; para 1950 había gastado casi todo su dinero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La junta financió también Howard y Meharry, las dos escuelas negras que siguieron abiertas, con preferencia por que sus titulados se quedaran en el sur rural. El artículo sobre la junta añade que las escuelas cuyos graduados establecían consultas privadas en el norte recibían menos fondos, y que las becas para programas médicos negros desalentaban los proyectos de investigación científica y favorecían la educación remedial. Hasta 1914 había contribuido con 620.105 dólares a escuelas para afroamericanos, sobre todo de formación de maestros; Anna T. Jeanes había aportado un millón para ese fin."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que Carnegie y Rockefeller se sirvieron del informe para imponer la medicina farmacológica y para cerrar las escuelas de medicina alternativas."
+       "texto": "Hay quien asegura que Rockefeller, Carnegie y J. P. Morgan —a los que llama «sionistas»— maniobraron ante legisladores estatales y federales para conseguir normas que favorecieran la medicina de fármacos caros y cerraran las puertas a los remedios naturales baratos. Según esa versión, las universidades que no se sometieron habrían sido aplastadas, la homeopatía y la medicina natural habrían quedado ridiculizadas, algunos médicos habrían sido encarcelados y Rockefeller habría donado más de cien millones a colegios y hospitales y fundado la «Junta General de Educación», de modo que todas las facultades pasaron a enseñar lo mismo. Que Rockefeller donó muchos millones y creó la junta está comprobado; los artículos leídos no sitúan a J. P. Morgan en el proceso, no mencionan encarcelamientos de médicos alternativos y no respaldan la etiqueta de «sionistas»."
       },
       {
        "nivel": "tesis",
-       "texto": "Otra afirmación de esa línea asegura que Rockefeller prefería la homeopatía y que murió a los 97 años atendido por su médico homeópata."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores sostienen que el capital utilizó el informe para imponer en las universidades y en las revistas científicas la clase de medicina que le convenía, una medicina ligada a Pasteur y al petróleo."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien cifra el informe en «22 páginas» y afirma que con él se pasó de 160 escuelas de medicina estadounidenses a 80 en menos de quince años y a menos de 70 en la Segunda Guerra Mundial."
+       "texto": "Otra afirmación de esa línea sostiene que Rockefeller prefería la homeopatía y que murió a los 97 años atendido por su médico homeópata. En lo leído no hay respaldo para ninguna de las dos cosas."
       }
      ]
     },
@@ -61881,15 +61693,19 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Flexner propuso cerrar todas las facultades de medicina históricamente negras menos dos. Solo siguieron abiertas Howard University College of Medicine y Meharry Medical College; otras cinco se cerraron. En el informe escribió que el médico negro debía atender únicamente a pacientes negros y desempeñar un papel subordinado al del médico blanco, más dedicado a la higiene que a la cirugía, como «higienista» o sanitarista; sostenía que, mal formados y mal tratados, los afroamericanos eran una amenaza sanitaria para los blancos de clase media y alta. Howard y Meharry tuvieron después serias dificultades para cumplir los requisitos pensados para las facultades blancas."
+       "texto": "Flexner propuso cerrar todas las facultades de medicina históricamente negras menos dos. Solo siguieron abiertas Howard University College of Medicine y Meharry Medical College; otras cinco se cerraron. En el informe escribió que el médico negro debía atender únicamente a pacientes negros y desempeñar un papel subordinado al del médico blanco, más dedicado a la higiene que a la cirugía, como «higienista» o sanitarista. Sostenía que los afroamericanos, mal formados y mal tratados, eran una amenaza sanitaria para los blancos de clase media y alta, y que había que educar a sus médicos para proteger a estos últimos. El artículo sobre la General Education Board le atribuye además la idea de que el deber de esos médicos los llevaba a la aldea y a la plantación, lejos de las grandes ciudades."
       },
       {
        "nivel": "hecho",
-       "texto": "El historiador Thomas N. Bonner rechaza que el informe perjudicara a las escuelas negras y sostiene que Flexner trabajó para salvar las dos que más médicos negros graduaban. La crítica mayoritaria le imputa haber impulsado políticas de racismo y sexismo sistémicos. Durante los cincuenta años siguientes al informe muchos estudiantes negros no fueron admitidos en facultades estadounidenses, y los médicos negros siguieron infrarrepresentados más de un siglo después. En 2020 la Asociación de Facultades de Medicina de Estados Unidos (AAMC) retiró el nombre de Abraham Flexner de su premio a la docencia médica por sus escritos racistas y sexistas; su responsable de diversidad, David Acosta, dijo que no se podía ignorar la historia racista de la medicina. Sobre las mujeres, el informe afirmó que, ya admitidas con libertad, mostraban cada vez menos inclinación a entrar en la carrera: más escuelas les abrían las puertas, pero acudían y se graduaban menos. Se le critica por haber contribuido a la casi desaparición de las mujeres de la profesión entre 1910 y 1970, y hoy se conjetura que ayudó a empujarlas a especialidades como la pediatría, la obstetricia y la ginecología. Antes del informe, ellas habían fundado sus propias escuelas de medicina."
+       "texto": "El historiador Thomas N. Bonner rechaza que el informe perjudicara a las escuelas negras y sostiene que Flexner trabajó para salvar las dos que más médicos negros graduaban. La crítica mayoritaria le imputa haber impulsado políticas de racismo y sexismo sistémicos. Howard y Meharry tuvieron después serias dificultades para cumplir requisitos pensados para las facultades blancas. Durante los cincuenta años siguientes al informe muchos estudiantes negros no fueron admitidos en facultades estadounidenses, y los médicos negros siguieron infrarrepresentados más de un siglo después. El artículo inglés añade que estudiantes afroamericanos demandaron a universidades para impugnar el precedente de Plessy contra Ferguson y se toparon con escuelas decididas a mantener la enseñanza segregada; la AAMC no respaldó la diversificación de las facultades hasta quince años después de Brown contra el Consejo de Educación (1954)."
       },
       {
        "nivel": "hecho",
-       "texto": "Flexner siguió su carrera fuera de la medicina: en 1930 fundó el Institute for Advanced Study de Princeton, que dirigió hasta 1939 y al que ayudó a llevar a científicos europeos, entre ellos Albert Einstein. Murió en 1959. La medicina estadounidense actual debe a su informe muchas cosas, desde la exigencia de estudios universitarios previos hasta la regulación estatal de las facultades; la ficha oficial dice que muchos aspectos de la medicina norteamericana actual parten de él."
+       "texto": "En 2020 la Asociación de Facultades de Medicina de Estados Unidos (AAMC) retiró el nombre de Abraham Flexner de su premio a la docencia médica por sus escritos racistas y sexistas; su responsable de diversidad, David Acosta, dijo que no se podía ignorar la historia racista de la medicina. Sobre las mujeres, el informe afirmó que, ya admitidas con libertad, mostraban cada vez menos inclinación a entrar en la carrera: más escuelas les abrían las puertas, pero acudían y se graduaban menos. Se le critica por haber contribuido a la casi desaparición de las mujeres de la profesión entre 1910 y 1970, y hoy se conjetura que ayudó a empujarlas a especialidades como la pediatría, la obstetricia y la ginecología. Antes del informe, ellas habían fundado sus propias escuelas de medicina. El artículo inglés añade que las universidades redujeron la admisión de mujeres y que algunas volvieron a programas reservados a varones para ajustarse a un cupo menor."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Flexner siguió su carrera fuera de la medicina: en 1930 fundó el Institute for Advanced Study de Princeton, que dirigió hasta 1939 y al que ayudó a llevar a científicos europeos, entre ellos Albert Einstein. Murió en 1959. La medicina estadounidense actual debe a su informe muchas cosas, desde la exigencia de estudios universitarios previos hasta la regulación estatal de las facultades; la ficha oficial dice que muchos aspectos de la medicina norteamericana actual parten de él. Las fuentes oficiales describen el proceso como una reforma de la formación médica con costes reales —entre ellos el cierre de casi todas las escuelas de estudiantes negros— y no como un plan concertado."
       },
       {
        "nivel": "tesis",
@@ -61897,11 +61713,11 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien afirma que el informe transformó los estudios de medicina primero en Estados Unidos y Canadá y luego en todo el mundo, y que desplazó el estudio del ambiente, la alimentación y el ejercicio en favor de una visión microbiana de la enfermedad."
+       "texto": "Hay quien afirma que el informe transformó los estudios de medicina primero en Estados Unidos y Canadá y luego en todo el mundo, y que desplazó el estudio del ambiente, la alimentación y el ejercicio en favor de una visión microbiana de la enfermedad. Los artículos leídos confirman que muchas escuelas estadounidenses siguieron sus recomendaciones y que su trabajo influyó también en centros europeos; no describen, en cambio, que se abandonara el estudio del ambiente, la alimentación y el ejercicio ni que se impusiera una visión microbiana."
       },
       {
        "nivel": "tesis",
-       "texto": "No falta quien lo señala como causa directa de la mayoría de los problemas de salud actuales."
+       "texto": "No falta quien señala el informe como causa directa de la mayoría de los problemas de salud actuales. Ninguna de las fuentes leídas sostiene esa relación causal; sí registran críticas por sus efectos racistas y sexistas y por haber estrechado la enseñanza hacia la enfermedad."
       }
      ]
     },
@@ -61910,14 +61726,21 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las fuentes leídas confirman que Flexner no era médico, que el estudio lo pagó una fundación de un gran capital, que otra gran fortuna financió después la reforma y que cerraron muchas escuelas alternativas. Añaden un actor que las lecturas críticas no mencionan: el consejo de la propia asociación médica, que encargó el estudio y quería menos facultades."
+       "texto": "El impulso de una asociación profesional y una fundación, y el cierre de escuelas, constan. Las fuentes leídas confirman que Flexner no era médico, que el estudio lo pagó la Fundación Carnegie, que la fortuna de Rockefeller financió después la reforma y que cerraron muchas escuelas alternativas. Añaden un actor que las lecturas críticas no mencionan: el Consejo de Educación Médica de la propia AMA, que encargó el estudio y quería menos facultades."
       },
       {
        "nivel": "hipotesis",
-       "texto": "En lo leído no aparece el interés del petróleo, ni que el informe se empleara para controlar las revistas científicas, ni que Rockefeller prefiriera la homeopatía. Tampoco se comprueba que el informe sea causa directa de los problemas de salud actuales ni que respondiera a la dialéctica hegeliana. Para seguir el dinero habría que revisar en los archivos de la General Education Board a qué facultades fueron las donaciones y con qué condiciones."
+       "texto": "En lo leído no aparece el interés del petróleo, ni que el informe se empleara para controlar las revistas científicas, ni que Rockefeller prefiriera la homeopatía y muriera atendido por un homeópata. Tampoco se comprueba que el informe sea causa directa de los problemas de salud actuales ni que respondiera a la dialéctica hegeliana. No consta J. P. Morgan en el proceso, ni un plan de «sionistas» —etiqueta que las fuentes no respaldan—, ni encarcelamientos de médicos alternativos."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Para seguir el dinero habría que revisar en los archivos de la General Education Board a qué facultades fueron las donaciones y con qué condiciones. También están pendientes los archivos de la AMA y de las fundaciones sobre la presión legislativa."
       }
      ]
     }
+   ],
+   "alias": [
+    "supresion-medicinas-alternativas-eeuu-1910"
    ],
    "vista": "ciencia"
   },
@@ -64980,66 +64803,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "juicio-de-clay-shaw-1969",
-   "tipo": "hecho",
-   "titulo": "El juicio de Clay Shaw (1969)",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [],
-   "fecha": {
-    "desde": 1969,
-    "fuente": "oficial",
-    "texto": "29 de enero – 1 de marzo de 1969"
-   },
-   "resumen": "Único proceso penal celebrado por el asesinato de Kennedy: el jurado de Nueva Orleans absolvió a Clay Shaw.",
-   "segun": [],
-   "oficial": {
-    "resumen": "El fiscal de distrito de Nueva Orleans, Jim Garrison, detuvo el 1 de marzo de 1967 al empresario Clay Shaw y lo acusó de conspirar para asesinar a Kennedy con Lee Harvey Oswald, David Ferrie y otros. El juicio comenzó el 29 de enero de 1969 y el 1 de marzo el jurado lo declaró no culpable tras deliberar menos de una hora. Es el único juicio penal celebrado por el magnicidio.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (en): Trial of Clay Shaw",
-      "url": "https://en.wikipedia.org/wiki/Trial_of_Clay_Shaw",
-      "consultado": "2026-12-01"
-     },
-     {
-      "titulo": "Wikipedia (en): Clay Shaw",
-      "url": "https://en.wikipedia.org/wiki/Clay_Shaw",
-      "consultado": "2026-12-01"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "asesinato-kennedy",
-     "nota": "El crimen juzgado."
-    },
-    {
-     "id": "jim-garrison",
-     "nota": "El fiscal."
-    },
-    {
-     "id": "clay-shaw",
-     "nota": "El acusado."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "El acusado",
-     "nivel": "hecho",
-     "texto": "Shaw había sido militar y empresario, y contacto ocasional del servicio de contactos internos de la CIA."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fuente señala que algunos siguen especulando sobre su participación; el veredicto fue absolutorio."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
    "id": "juicios-de-nuremberg-1945",
    "tipo": "hecho",
    "titulo": "Los juicios de Núremberg (1945–1946)",
@@ -65253,92 +65016,6 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
-  },
-  {
-   "id": "justicia-social-taparelli",
-   "tipo": "hecho",
-   "titulo": "El jesuita Taparelli y la «justicia social»",
-   "carril": "religion",
-   "temas": [],
-   "fecha": {
-    "desde": 1840,
-    "aprox": true,
-    "margen": 10,
-    "fuente": "oficial"
-   },
-   "fecha_autor": "contemporáneo del trabajo de Marx",
-   "resumen": "Luigi Taparelli d'Azeglio, jesuita, usó por primera vez «justicia social» en su *Saggio teoretico di dritto naturale* (1840–1843); Rosmini la popularizó en 1848.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "revolucion-sovietica-sospechosos-habituales",
-     "ubicacion": "P7 (transcripción sin minutos)",
-     "url": null,
-     "resumen": "Dice que el jesuita Luigi Taparelli, contemporáneo del trabajo de Marx, fue el primero en usar el concepto de justicia social junto a la ciencia del socialismo, apoyándose en un «Fuentes» sin identificar.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Luigi Taparelli d'Azeglio, jesuita, usó por primera vez «justicia social» en su *Saggio teoretico di dritto naturale* (1840–1843); Rosmini la popularizó en 1848. Taparelli la formuló contra el socialismo, para aplicar la justicia tradicional a la sociedad; no la equipara a la ciencia del socialismo de Marx. «Fuentes», citado por el autor, no se identifica.",
-    "fuentes": [
-     {
-      "titulo": "Cambridge Review of Politics: origen de la justicia social en Rosmini",
-      "url": "https://www.cambridge.org/core/journals/review-of-politics/article/abs/origins-of-social-justice-in-the-natural-law-philosophy-of-antonio-rosmini/FB3712305263EB53D9EC7D32091A5D4A",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "ISI: The Origins of Social Justice (Burke)",
-      "url": "https://isi.org/intercollegiate-review/the-origins-of-social-justice-taparelli-dazeglio/",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Catholic World Report: Behr sobre Taparelli",
-      "url": "https://www.catholicworldreport.com/2020/04/13/recovering-the-historical-roots-true-meaning-of-social-justice/",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "luigi-taparelli",
-     "nota": "Autor del término."
-    },
-    {
-     "id": "origen-catolico-del-comunismo",
-     "nota": "Tesis general del autor."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "El origen del término",
-     "nivel": "hecho",
-     "texto": "Un estudio en The Review of Politics dice que uno de los primeros en usar «justicia social» fue Antonio Rosmini y subraya que los orígenes y el sentido de la expresión son poco claros."
-    },
-    {
-     "titulo": "Taparelli",
-     "nivel": "hecho",
-     "texto": "El historiador Thomas Behr presenta a Luigi Taparelli como pionero católico de una política basada en el derecho natural tomista, colaborador de La Civiltà Cattolica, cuya influencia se ve en las encíclicas sociales, incluidas sus ideas de justicia social y subsidiariedad. Su tratado principal no se ha traducido al inglés."
-    },
-    {
-     "titulo": "Entre dos posiciones",
-     "nivel": "hecho",
-     "texto": "Behr lo sitúa entre los teóricos de los derechos naturales como Hobbes y Locke y los teóricos opuestos a ellos."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que el jesuita Taparelli, contemporáneo del trabajo de Marx, fue el primero en usar la justicia social junto a la ciencia del socialismo, apoyándose en un «Fuentes» sin identificar."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La prioridad entre Taparelli y Rosmini se discute. No se ha leído el artículo completo de The Review of Politics, solo su resumen, ni se ha identificado a «Fuentes»."
-    }
-   ],
-   "naturaleza": "tratados-y-escritos",
-   "vista": "religion"
   },
   {
    "id": "juventudes-hitlerianas-1926",
@@ -67075,61 +66752,6 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
-  },
-  {
-   "id": "ley-histeresis-steinmetz",
-   "tipo": "hecho",
-   "titulo": "Steinmetz y la histéresis",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1892,
-    "fuente": "oficial"
-   },
-   "resumen": "Charles Proteus Steinmetz, ingeniero eléctrico alemán, formuló una ley empírica de las pérdidas por histéresis magnética, útil para diseñar mejores aparatos eléctricos.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "directo-ciencia-manipulada",
-     "ubicacion": "min. 1:25:19",
-     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=5119s",
-     "resumen": "Steinmetz trabajó diez años para Westinghouse resolviendo la histéresis y los armónicos de los transformadores, lo que permitió electrificar EE. UU. Lo hizo pensando en ondas propagándose en el éter; la física aplicada de hoy vendría de quienes creían en el éter.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: Charles Proteus Steinmetz (1865-1923) fue un matemático e ingeniero eléctrico alemán, profesor en el Union College. Fomentó el desarrollo de la corriente alterna, que hizo posible la expansión de la industria eléctrica en Estados Unidos, y formuló teorías matemáticas para los ingenieros. Sus descubrimientos sobre la histéresis permitieron diseñar mejores equipos eléctricos. Steinmetz presentó su ley de la histéresis en 1892 ante el American Institute of Electrical Engineers: permitió calcular de antemano las pérdidas por magnetismo en las máquinas eléctricas. Entró en General Electric en 1893 y siguió allí toda su vida; no trabajó para Westinghouse. Las fuentes no relacionan su ley con el éter.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: Charles Proteus Steinmetz",
-      "url": "https://www.britannica.com/print/article/565056",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Wikipedia (es): Charles Proteus Steinmetz",
-      "url": "https://es.wikipedia.org/wiki/Charles_Proteus_Steinmetz",
-      "consultado": "2026-11-24"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "charles-steinmetz",
-     "nota": "Artur Sala menciona a Charles Proteus Steinmetz en este episodio."
-    },
-    {
-     "id": "nikola-tesla",
-     "nota": "Artur Sala menciona a Nikola Tesla en este episodio."
-    },
-    {
-     "id": "eter-luminifero",
-     "nota": "Según Artur Sala, Steinmetz trabajaba pensando en ondas que se propagan en el éter."
-    }
-   ],
-   "estado": "aprobado",
-   "citas": [],
-   "vista": "ciencia"
   },
   {
    "id": "ley-moyano-1857",
@@ -71712,54 +71334,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "modelo-nuclear-moon",
-   "tipo": "hecho",
-   "titulo": "Modelo geométrico del núcleo de Robert Moon",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1986,
-    "aprox": true,
-    "fuente": "oficial"
-   },
-   "resumen": "Un modelo del núcleo atómico de Robert Moon (1986), con protones en los vértices de sólidos geométricos regulares encajados unos dentro de otros.",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "charla-teoria-del-todo-1",
-     "ubicacion": "min. 1:06:06",
-     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3966s",
-     "resumen": "Según el autor, el físico Robert Moon llegó a la conclusión de que los protones del núcleo se disponen en geometrías concretas: las formas de la materia obedecen a geometrías incluso en el núcleo.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: un modelo del núcleo atómico de Robert Moon (1986), con protones en los vértices de sólidos geométricos regulares encajados unos dentro de otros. Robert J. Moon (1911–1989), físico del Laboratorio Metalúrgico de Chicago en el Proyecto Manhattan, propuso en 1986 un modelo del núcleo con protones en los vértices de sólidos platónicos anidados. Lo difundieron sobre todo publicaciones de la Fusion Energy Foundation y no figura entre los modelos nucleares estándar. Época y lugar: Estados Unidos, en la Guerra Fría (1986).",
-    "fuentes": [
-     {
-      "titulo": "Robert J. Moon, National Museum of Nuclear Science & History",
-      "url": "https://ahf.nuclearmuseum.org/ahf/profile/robert-j-moon",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Robert James Moon (Wikipedia, resultado de búsqueda)",
-      "url": "https://en.wikipedia.org/wiki/Robert_James_Moon",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "teoria-tres-ejes-realidad",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "monarquia-unida-de-israel",
    "tipo": "hecho",
    "titulo": "La monarquía unida de Israel",
@@ -72517,67 +72091,6 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
-  },
-  {
-   "id": "morris-fishbein-jama-1924",
-   "tipo": "hecho",
-   "titulo": "Morris Fishbein al frente del JAMA (1924–1950)",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": {
-    "desde": 1924,
-    "hasta": 1950,
-    "fuente": "oficial",
-    "texto": "1924–1950"
-   },
-   "fecha_autor": "«su reinado duró 40 años»",
-   "resumen": "Papel del editor del JAMA en la política de la Asociación Médica Americana y en la lucha contra lo que llamaba curanderismo.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "la-farmafia",
-     "ubicacion": "transcripción .txt, líneas 11 y 15",
-     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
-     "resumen": "Según el autor, Fishbein dirigió la Asociación Médica Americana y controló su revista, favoreciendo a médicos y farmacéuticas que le pagaran por debajo de la mesa, llamando charlatanes a científicos legítimos y aplastando a quienes descubrían curas del cáncer. Dice que nunca ejerció la medicina, que su dominio duró 40 años y que ocultó que la mejora de las estadísticas del cáncer venía de la enfermería y no de los tratamientos.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: el cargo de Morris Fishbein como editor de la revista de la Asociación Médica Americana (JAMA) desde 1924, y su campaña contra lo que llamaba curanderismo. Morris Fishbein (1889–1976), médico por Rush Medical College (1912), fue editor del Journal of the American Medical Association de 1924 a 1949 o 1950 y portavoz de la AMA, no su director. Trabajó solo unos meses como médico residente (dos años de formación clínica según otras fuentes) y desde el JAMA persiguió lo que consideraba curanderismo; en 1938 la AMA fue condenada por violar la ley antimonopolio y multada, y él fue absuelto. Las fuentes consultadas no recogen pagos bajo mesa ni un mandato de 40 años (fueron unos 25 como editor jefe). Época y lugar: Chicago (Estados Unidos), entre el periodo de entreguerras y la posguerra (1924-1950).",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Morris Fishbein",
-      "url": "https://en.wikipedia.org/wiki/Morris_Fishbein",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "SNAC (papeles de Fishbein, Univ. de Chicago)",
-      "url": "https://snaccooperative.org/view/34954075",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Hektoen International: Morris Fishbein, MD (2021)",
-      "url": "https://hekint.org/2021/05/28/morris-fishbein-md-foe-of-four-flushers-flimflammers-and-fakes/",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "morris-fishbein",
-     "nota": "Ficha de la persona."
-    },
-    {
-     "id": "tratamientos-oficiales-cancer-critica",
-     "nota": "El autor lo vincula con la supresión de terapias alternativas del cáncer."
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
   },
   {
    "id": "moscu-capital-imperio-xvi",
@@ -80194,7 +79707,7 @@ window.CRONO = {
      "nota": "Reducciones."
     },
     {
-     "id": "justicia-social-taparelli",
+     "id": "luigi-taparelli",
      "nota": "Justicia social."
     },
     {
@@ -81528,77 +81041,6 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
-  },
-  {
-   "id": "pam-reynolds-ecm",
-   "tipo": "hecho",
-   "titulo": "Pam Reynolds: experiencia cercana a la muerte durante una operación con hipotermia",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1991,
-    "fuente": "oficial",
-    "texto": "agosto de 1991"
-   },
-   "resumen": "El caso de Pam Reynolds, operada en 1991 con la actividad cerebral detenida, que después contó lo ocurrido en el quirófano; se cita como prueba de percepción sin cerebro.",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "trioria-del-todo-libro",
-     "ubicacion": "p. 271",
-     "url": null,
-     "resumen": "Según el autor, Pam Reynolds fue operada de un aneurisma con paro cardíaco y circulatorio inducido por hipotermia (cuerpo a 10 °C, sangre drenada del cerebro). Al recuperarse dijo haber visto la operación desde fuera, identificado aparatos desconocidos y reproducido conversaciones, con los oídos tapados por el ruido del taladro.",
-     "contradice": [],
-     "coincide": []
-    },
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "trioria-del-todo-libro",
-     "ubicacion": "p. 272",
-     "url": null,
-     "resumen": "Según el autor, aunque la ECM se diera antes o después del paro, que reconociera instrumentos con los ojos cerrados y relatara conversaciones con los oídos tapados indica percepción sin sentidos ni cerebro. Añade que vio con más claridad de lo habitual.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: el caso de Pam Reynolds, operada en 1991 con la actividad cerebral detenida, que después contó lo ocurrido en el quirófano; se cita como prueba de percepción sin cerebro. El caso es real: en agosto de 1991 el neurocirujano Robert Spetzler la operó en el Barrow Neurological Institute (Phoenix) con parada cardíaca por hipotermia. Los críticos sostienen que el tiempo «plano» suele exagerarse y que la experiencia ocurrió con anestesia general y cerebro aún activo, horas antes del paro. El anestesiólogo G. M. Woerlee atribuye lo percibido a conciencia bajo anestesia. En el estudio AWARE (Parnia) ningún paciente identificó las imágenes ocultas. Las cifras de temperatura varían según las fuentes: el autor da 10 °C y otra fuente unos 15,6 °C. Época y lugar: Phoenix (Arizona, Estados Unidos), en 1991, al final de la Guerra Fría.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Pam Reynolds case",
-      "url": "https://en.wikipedia.org/wiki/Pam_Reynolds_case",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Sabom: The Shadow of Death (cronología de la operación, 8-8-1991)",
-      "url": "https://www.equip.org/article/the-shadow-of-death-part-1-near-death-experiences-an-update-on-the-research-and-the-controversy/",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Woerlee: Pam Reynolds near death experience",
-      "url": "https://neardth.com/pam-reynolds-nde.php",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "vicki-noratuk-ecm-ciega-de-nacimiento",
-     "nota": "Segundo caso que usa el autor"
-    },
-    {
-     "id": "psincronologia",
-     "nota": "Tesis de que la mente causa la actividad cerebral"
-    },
-    {
-     "id": "pam-reynolds",
-     "nota": "La persona del caso"
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
   },
   {
    "id": "pandemia-covid-19",
@@ -83251,7 +82693,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "bretton-woods-fmi-1944",
+     "id": "bretton-woods-1944",
      "nota": "Hecho relacionado."
     },
     {
@@ -85506,7 +84948,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "experimento-aspect",
+     "id": "alain-aspect",
      "nota": "El autor lo relaciona con la no localidad cuántica."
     }
    ],
@@ -91138,12 +90580,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Restauración Meiji",
       "url": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_Meiji",
-      "consultado": "2026-11-29"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Office of the Historian (EE. UU.): The United States and the Opening to Japan, 1853",
       "url": "https://history.state.gov/milestones/1830-1860/opening-to-japan",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerra Boshin",
+      "url": "https://es.wikipedia.org/wiki/Guerra_Boshin",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Era Meiji",
+      "url": "https://es.wikipedia.org/wiki/Era_Meiji",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -91156,21 +90608,143 @@ window.CRONO = {
     {
      "id": "guerra-ruso-japonesa",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "expedicion-de-perry-a-japon-1853",
+     "nota": "La apertura."
     }
    ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Cambios",
-     "nivel": "hecho",
-     "texto": "Se abolieron los privilegios de los samuráis y la población pudo tener apellido. Hubo muchas revueltas, entre ellas la de Saigō Takamori, antes protagonista de la restauración."
+     "titulo": "Antecedentes: la apertura forzosa y el choque con Occidente",
+     "cuando": "1853 – 1864",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Japón estuvo gobernado desde 1603 por el shogunato Tokugawa, un régimen de tipo feudal en el que el emperador, considerado descendiente de los dioses, no ejercía el poder real: dependía del shōgun, el daimyō de mayor rango. Bajo la política del sakoku, el comercio exterior estaba severamente limitado —se permitía con Corea a través de Tsushima, con la China Qing mediante las islas Ryūkyū y con los Países Bajos por Dejima— y a los japoneses comunes se les prohibía salir del país.\n\nEn 1853 llegó a la bahía de Tokio una escuadra estadounidense al mando del comodoro Matthew Perry para exigir un tratado de comercio; el detalle anterior de la ficha precisa que eran cuatro barcos. Eran los «barcos negros». Japón no tenía una armada capaz de resistir y tuvo que aceptar la apertura. El artículo de la Guerra Boshin fecha en 1854 el inicio de la apertura comercial forzosa y los tratados de Kanagawa. Los términos humillantes de los «tratados desiguales» y el comercio impuesto por las potencias occidentales, junto con factores internos, debilitaron la autoridad del shogun."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La apertura provocó un movimiento radical xenófobo, el Sonnō jōi («reverenciar al emperador, expulsar a los bárbaros»), que expresaba el descontento de muchos nobles y jóvenes samuráis con el trato a los extranjeros. El emperador Kōmei rompió con siglos de tradición y tomó un papel activo en los asuntos de Estado: denunció los tratados e intentó influir en la sucesión del shōgun. En marzo de 1863 dictó la orden de expulsar a los bárbaros. El clan Mōri de Chōshū, bajo Mōri Takachika, la acató y disparó contra barcos extranjeros en el estrecho de Shimonoseki. El asesinato del comerciante inglés Charles Lennox Richardson obligó al shogunato a pagar cien mil libras esterlinas de indemnización."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1864 las potencias respondieron: los británicos bombardearon Kagoshima y una fuerza multinacional bombardeó Shimonoseki. Aunque fuerzas de Chōshū y rōnin xenófobos intentaron tomar Kioto en la rebelión Hamaguri, Tokugawa Yoshinobu los derrotó al frente de una expedición de castigo. A partir de entonces los Tokugawa fueron incapaces de mantener el control: muchos daimyos empezaron a ignorar las órdenes de Edo. Un golpe de Estado en Chōshū devolvió el poder a la facción extremista opuesta al shogunato; el shōgun anunció una segunda expedición para castigar al dominio y Chōshū estableció una alianza secreta con Satsuma. En el verano de 1866 las fuerzas de Chōshū derrotaron a la expedición, con lo que el shogun perdió mucha autoridad."
+      }
+     ]
     },
     {
-     "titulo": "La presión exterior",
-     "nivel": "hecho",
-     "texto": "En 1853 el comodoro estadounidense Perry entró con cuatro barcos en la bahía de Tokio. El comercio forzado por las potencias occidentales, junto con factores internos, debilitó al shogun."
+     "titulo": "La alianza Satsuma-Chōshū y el final del shogunato",
+     "cuando": "1864 – enero de 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La modernización militar fue también una pugna por apoyos exteriores. Después del bombardeo de Kagoshima, Satsuma se acercó a los británicos y con su ayuda modernizó tropas y marina. El comerciante escocés Thomas Blake Glover vendió buques de guerra y fusiles a los dominios del sur, y el embajador británico Harry Parkes respaldó al bando anti-shogunato para contrarrestar la influencia francesa. El shogunato se apoyó en Francia: contrató consejeros y una misión militar en enero de 1867, construyó en Yokosuka el primer arsenal naval moderno de Japón con el ingeniero Léonce Verny y llegó a tener una marina con ocho barcos de guerra a vapor. El artículo de la Guerra Boshin señala que es posible que exoficiales angloamericanos tuvieran un papel directo junto a Satsuma y Chōshū."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La alianza entre Satsuma y Chōshū, formada en 1866, tenía entre sus dirigentes a Saigō Takamori, Kido Takayoshi y Toshimichi Ōkubo y contó con Sakamoto Ryōma. A finales de 1866 murieron el shōgun Iemochi y el emperador Kōmei, sucedidos por Tokugawa Yoshinobu y el joven Mutsuhito, que reinaría como emperador Meiji hasta 1912. El 9 de noviembre de 1867 Satsuma y Chōshū promulgaron una orden secreta en nombre del emperador para dar muerte al «súbdito traidor Yoshinobu». Antes de que se ejecutara, a propuesta del daimyō de Tosa, Yoshinobu renunció a su autoridad y la entregó al emperador y aceptó convocar una asamblea general de daimyos. El shogunato había terminado como título, pero su aparato estatal y la casa Tokugawa seguían siendo una fuerza importante."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los sectores más intransigentes de Satsuma y Chōshū no aceptaban que los Tokugawa conservaran tanto poder. El 3 de enero de 1868 tomaron el palacio imperial de Kioto y al día siguiente hicieron que el emperador Meiji, de apenas quince años, declarara la restauración de su poder absoluto. Saigō presionó a la asamblea consultiva para que aboliera el título de shōgun y confiscara las tierras de Yoshinobu. Este aceptó primero las demandas, pero el 17 de enero se declaró no obligado por la proclamación y apeló a la corte. El 24 de enero decidió atacar Kioto, tras una serie de incendios en Edo, entre ellos el de los alrededores del castillo. El 25, las fuerzas del shogunato atacaron la residencia del daimyō de Satsuma en Edo, donde se escondían opositores; el edificio ardió y muchos murieron o fueron ejecutados después."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra Boshin: de Toba-Fushimi a la rendición de Edo",
+     "cuando": "enero – mayo de 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 27 de enero de 1868 las fuerzas del shogunato atacaron a las de Chōshū y Satsuma en Toba-Fushimi, cerca de Kioto. El ejército del shōgun tenía unos 15 000 hombres, parte entrenados por consejeros franceses, pero en su mayoría samuráis tradicionales; los de Chōshū y Satsuma, aunque eran tres veces menos, disponían de cañones Armstrong, fusiles Minié y ametralladoras Gatling. El segundo día se envió un estandarte imperial al bando proimperial y el príncipe Komatsu Akihito fue nombrado comandante en jefe, con lo que se reconoció su carácter de ejército imperial. El daimyō de Yodo cambió de bando el 29 de enero y el de Tsu el 30. Ese día Yoshinobu huyó de Osaka a Edo a bordo del Kanrin Maru; la desmoralización y las deserciones sellaron la victoria imperial. El castillo de Osaka cayó el 31 de enero. La batalla naval de Awa, el 28 de enero, fue el primer choque entre dos marinas modernas japonesas y se saldó a favor del shogunato, aunque sin peso decisivo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el plano diplomático, los ministros extranjeros reunidos en Hyōgo (Kōbe) declararon a primeros de febrero que el shogunato seguía siendo el gobierno legítimo; días después, una delegación imperial les aseguró que el shogunato había sido abolido y que se respetarían los tratados, y los ministros reconocieron al nuevo gobierno. La xenofobia persistió: el 8 de marzo, samuráis de Tosa mataron a once marineros franceses de la corbeta Dupleix en el incidente de Sakai, y quince días después un grupo atacó al embajador británico Harry Parkes en una calle de Kioto.\n\nA principios de febrero, el embajador francés Léon Roches preparó un plan para frenar el avance imperial en Odawara, pero Yoshinobu se opuso y Roches dimitió. A principios de marzo, con el patrocinio de Parkes, las potencias acordaron una estricta neutralidad. Saigō condujo a las tropas imperiales al norte y al este, venció en Kōshū-Katsunuma y cercó Edo en mayo. Katsu Kaishū, ministro del ejército del shōgun, entregó la ciudad; algunos grupos siguieron resistiendo y fueron derrotados en la batalla de Ueno."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El conflicto movilizó a unos 120 000 soldados y causó cerca de 3500 muertes en combate. El artículo advierte contra la imagen de una guerra entre tradicionalistas y modernizadores: ambos bandos usaron armas y tácticas modernas, como buques blindados, ametralladoras Gatling y consejeros occidentales. Con el tiempo, el conflicto se ha idealizado como una «revolución sin sangre» por sus cifras relativamente moderadas de bajas."
+      }
+     ]
+    },
+    {
+     "titulo": "La resistencia del norte y la República de Ezo",
+     "cuando": "mayo de 1868 – junio de 1869",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la rendición de Yoshinobu, la mayor parte del país aceptó la autoridad imperial, pero varios dominios del norte siguieron la lucha en apoyo de Aizu. En mayo se formó la Coalición del Norte —Sendai, Yonezawa, Aizu, Shonai y Nagaoka, entre otros— con unos 50 000 hombres y el príncipe Kitashirakawa Yoshihisa como jefe, con la intención de proclamarlo «emperador Tobu». Estaba mal equipada y dependía en buena medida de métodos tradicionales: los cañones de madera reforzados con cuerdas que se fabricaron solo aguantaban cuatro o cinco disparos antes de estallar. Nagaoka, sin embargo, consiguió dos de las tres ametralladoras Gatling que había en el país y 2000 fusiles franceses del traficante Henry Schnell. En la batalla de Hokuetsu infligió grandes pérdidas a los imperiales, pero su castillo cayó el 19 de mayo. La derrota del Shinsengumi en el paso de Bonari abrió el camino hacia Aizuwakamatsu; la batalla de Aizu, en octubre de 1868, hizo insostenible la posición de Sendai."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 20 de agosto de 1868 Enomoto Takeaki, jefe de la marina del shōgun, huyó con ocho barcos de guerra y 2000 marinos, acompañado por consejeros franceses como Jules Brunet, para unir fuerzas con los daimyos del norte. La flota se reunió en Sendai el 26 de agosto. La coalición se desmoronó y el 12 de octubre zarpó hacia Hokkaidō con dos navíos más y alrededor de otros 1000 hombres, entre ellos restos del ejército del shōgun, el Shinsengumi de Hijikata Toshizō y guerrillas. El 26 de octubre Edo fue renombrada Tokio y se inició oficialmente la era Meiji. En Aizu, tras un asedio de un mes, la plaza se rindió el 6 de noviembre; antes, los jóvenes guerreros del Byakkotai se suicidaron en masa en lugar de rendirse."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Hokkaidō, los restos del bando Tokugawa y sus consejeros franceses formaron el 25 de diciembre la República de Ezo, la única república que ha tenido Japón, inspirada en el modelo estadounidense; Enomoto fue elegido presidente. No obtuvo reconocimiento ni apoyo internacional. Su ejército se organizó bajo mando francojaponés: Otori Keisuke como comandante y el capitán Jules Brunet como asistente, con suboficiales franceses al frente de cuatro brigadas. En marzo de 1869 la marina imperial llegó a Miyako; el plan rebelde para capturar el buque blindado Kōtetsu fracasó por el mal tiempo, las averías y las ametralladoras Gatling imperiales. En abril, los imperiales enviaron a Hokkaidō una flota y 7000 infantes; vencieron en la batalla naval de la bahía de Hakodate y cercaron Goryōkaku, defendido por unos 800 hombres. Los consejeros franceses huyeron en el buque Coëtlogon y no fueron castigados en Francia. Enomoto se rindió el 18 de mayo de 1869 y la República de Ezo dejó de existir el 27 de junio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tras la victoria, el bando imperial abandonó el objetivo de expulsar a los extranjeros y adoptó la modernización y la renegociación de los tratados desiguales bajo el lema «un país rico, un ejército fuerte». Por intervención de Saigō Takamori e Iwakura Tomomi, y por la presión del embajador británico Parkes, muchos dirigentes Tokugawa se salvaron de la ejecución; tras dos o tres años de prisión, varios ocuparon cargos en el nuevo gobierno. Enomoto Takeaki llegó a ser embajador en Rusia y China y ministro de Educación. En 1869 se construyó en Tokio el santuario Yasukuni en honor de las víctimas de la guerra Boshin."
+      }
+     ]
+    },
+    {
+     "titulo": "El nuevo Estado Meiji: juramento, capital y fin de los dominios",
+     "cuando": "1868 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nuevo régimen presentó en 1868 la Carta de juramento, una declaración con cinco principios —asambleas deliberativas, integración de todas las clases en la tarea del Estado, sustitución de las «costumbres nocivas» por «leyes naturales», búsqueda internacional del conocimiento y fortalecimiento de los cimientos del gobierno imperial—. Con ella la oligarquía Meiji buscaba ganarse la confianza y el apoyo financiero del nuevo Gobierno. Se elaboraron once artículos constitucionales, se creó un Consejo de Estado y un cuerpo legislativo, se limitaron los cargos públicos a cuatro años y se permitió la votación pública. El Gobierno aseguró a las potencias que respetaría los tratados anteriores. La capital se trasladó de Kioto a Tokio, nuevo nombre de Edo, y Mutsuhito dio a su reinado el título de era Meiji, «culto a la regla»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Aunque se proclamó la restauración del poder imperial, el poder real pasó a una oligarquía de antiguos daimyos y samuráis de los dominios del sur, y el joven emperador no tenía poder efectivo. El artículo describe el proceso como una revolución dirigida por la propia clase alta, que vio la necesidad de cambiar y de renunciar a sus privilegios. El 20 de enero de 1869 los daimyos de Satsuma, Chōshū, Tosa y Hizen devolvieron sus dominios al emperador; otros los imitaron. Los antiguos daimyos se convirtieron en gobernadores, el Gobierno central asumió sus gastos administrativos y el pago de los estipendios de los samuráis, y el sistema han fue sustituido por prefecturas en 1871. Antes de 1888 el número de estas se había reducido de 306 a 47. Los cargos se concentraron en personas procedentes de Satsuma, Chōshū, Tosa y Hizen y en aristócratas de la corte."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién ganó y quién perdió: reformas, dinero y poder",
+     "cuando": "1869 – 1889",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 25 de junio de 1869 la élite se dividió en dos clases: kazoku (nobleza con título, formada por aristócratas de la capital y antiguos daimyos) y shizoku (antiguos samuráis). Agricultores, artesanos y comerciantes quedaron como heimin («comunes»), se proclamó su igualdad y en 1871 se incluyó en esa clase a los buraku, históricamente discriminados. Se permitieron los matrimonios mixtos entre las dos clases altas y se eliminaron las restricciones de viaje y de profesión. Los comunes pasaron a estar obligados a tener apellido, antes propio de los samuráis, y el 4 de abril de 1871 se promulgó la ley de registro de población. La clase samurái fue abolida y sus privilegios especiales suprimidos; en 1876 se les prohibió llevar la katana en público. El Gobierno creó un ejército moderno: el 10 de enero de 1873, a iniciativa de Ōmura Masujirō y Yamagata Aritomo, estableció el servicio militar obligatorio para los varones de veinte años, con exenciones para cabezas de familia y herederos, funcionarios, estudiantes y quienes pagaran 270 yenes; el ejército imperial quedó formado sobre todo por campesinos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La nobleza recibía pensiones anuales que sumaban el 30 % del presupuesto nacional. Para aliviar la carga, en 1873 el Gobierno obligó a los nobles a cambiar la pensión periódica por un pago único, y en 1876 suprimió los pagos. A los samuráis les prohibió llevar la katana ese mismo año. Muchos pasaron a ser funcionarios, policías o maestros; otros intentaron cultivar o dedicarse al comercio, fracasaron a menudo por falta de experiencia empresarial, y los subsidios y la colonización de Hokkaidō no bastaron para sostenerlos, lo que alimentó disturbios. El descontento estalló en las rebeliones de Saga (1874) y Chōshū (1876), y en la Rebelión Satsuma de 1877, dirigida por Saigō Takamori, que había dejado el Gobierno por diferencias sobre política exterior. Combatieron por la clase samurái y un gobierno más virtuoso, con el lema «nuevo gobierno, gran moralidad»; fueron derrotados en la batalla de Shiroyama. Saigō se proclamó leal al emperador, llevó el uniforme imperial y murió antes de la carga final; el emperador lo perdonó póstumamente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Gobierno también transformó la tierra y los impuestos. En 1871 creó nuevas tierras de cultivo en terrenos vírgenes; en 1872 terminó con la prohibición de vender tierras y reconoció la propiedad privada mediante certificados con el precio de cada parcela, lo que desplazó la tenencia comunal. El 28 de julio de 1873 comenzó una reforma del impuesto sobre la tierra que duró hasta 1880: en lugar de basarse en el rendimiento inestable, se fijó en un 3 % del valor de la tierra y debía pagarse en efectivo. Esto dio al Estado ingresos estables, pero aumentó la presión sobre el campo y el descontento campesino; los bosques y montes que usaban las comunidades fueron tratados como tierras sin dueño.\n\nHubo ganadores. Muchos antiguos daimyos beneficiados por la indemnización de sus pensiones invirtieron en las nuevas industrias y prosperaron, igual que quienes ya participaban informalmente en el comercio exterior antes de la Restauración. El Gobierno subvencionó y supervisó la modernización, creó fábricas modelo, contrató a más de 3000 expertos extranjeros, envió estudiantes al exterior, unificó la moneda en el yen y desarrolló banca, bolsa, comunicaciones y ferrocarriles; grandes firmas como Mitsui y Mitsubishi, los zaibatsu, aumentaron su poder. En educación, se creó el Ministerio de Cultura en 1871, un decreto organizó en 1872 el sistema sobre el modelo francés y en 1877 se fundó la Universidad de Tokio. La era Meiji consolidó la industrialización del país, pero la estabilidad solo llegó, según el artículo, después de cuatro décadas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el plano político, el sufragio se amplió lentamente. Tras la Restauración surgieron partidos y movimientos que pedían un gobierno representativo, como el que impulsó Itagaki Taisuke. La Constitución Meiji de 1889 creó la Dieta Imperial, con una Cámara de Representantes electa por varones mayores de 25 años que pagaran 15 yenes de impuestos nacionales —cerca del 1 % de la población— y una Cámara de Nobles. El jefe del Gobierno seguía respondiendo ante el emperador, no ante la cámara, y la soberanía residía en el emperador. Un pequeño grupo de la élite de Satsuma y Chōshū continuó gobernando a través del Genrō, que tomaba las decisiones reservadas al emperador."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no permiten fijar quién financió la guerra Boshin ni cuánto costó. Tampoco detallan el alcance real de la intervención extranjera: se documentan ventas de armas, consejeros franceses y apoyo diplomático británico, pero el artículo de la guerra dice que es posible que exoficiales angloamericanos participaran directamente, sin precisarlo. Ninguna fuente cuantifica cuánto se enriquecieron los antiguos daimyos, los zaibatsu o los comerciantes, ni cuántos antiguos samuráis cayeron en la pobreza; solo se describe el patrón general."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos discrepan en algunos datos. Uno fecha la llegada de Perry en 1853 y otro la apertura comercial en 1854; las fechas de la sucesión de Mutsuhito varían entre finales de 1866, febrero de 1867 y febrero de 1868. Sobre Saigō Takamori, el artículo de la Restauración dice que fue ejecutado y también que, según algunas fuentes, se habría suicidado ritualmente, mientras el de la guerra Boshin asegura que se suicidó antes de la carga final en Shiroyama. Tampoco coinciden todas las cifras sobre la duración del régimen Tokugawa."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "guerra-boshin-1868"
    ],
    "vista": "politica"
   },
@@ -92600,12 +92174,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Revolución Gloriosa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_Gloriosa",
-      "consultado": "2026-11-29"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "EBSCO Research Starters: Glorious Revolution",
       "url": "https://www.ebsco.com/research-starters/history/glorious-revolution/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Wikipedia (es): Declaración de Derechos de 1689",
+      "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_de_Derechos_de_1689",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "EBSCO Research Starters, Randy P. Schiff, «Declaration of Rights» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/declaration-rights/",
+      "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Bill of Rights 1689",
+      "url": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -92618,21 +92207,167 @@ window.CRONO = {
     {
      "id": "banco-de-inglaterra",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "guillermo-iii-de-inglaterra",
+     "nota": "Tuvo que firmarla para reinar."
+    },
+    {
+     "id": "acta-de-establecimiento-1701",
+     "nota": "Continuación constitucional."
+    },
+    {
+     "id": "declaracion-de-derechos-1789",
+     "nota": "Uno de sus herederos."
     }
    ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Detonante",
-     "nivel": "hecho",
-     "texto": "El nacimiento en 1688 de un hijo varón de Jacobo abría una dinastía católica, y un grupo de opositores pidió ayuda a Guillermo."
+     "titulo": "Un Estuardo católico en un país protestante",
+     "cuando": "1668 – 1687",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jacobo, duque de York, hijo de Carlos I y hermano de Carlos II, se convirtió al catolicismo hacia 1668 o 1669, aunque lo mantuvo en secreto casi una década y siguió asistiendo a servicios anglicanos hasta 1676. La creciente desconfianza hacia la influencia católica en la corte llevó al Parlamento a votar en 1673 una nueva Ley de Prueba (Test Act): los funcionarios civiles y militares debían prestar juramento contra la transubstanciación y recibir la eucaristía de la Iglesia de Inglaterra. Jacobo se negó y renunció a su puesto de lord gran almirante; su conversión se hizo pública. Su hermano Carlos II, que se oponía, hizo criar a las hijas de Jacobo, María y Ana, en la Iglesia de Inglaterra. Viudo, Jacobo se casó con María de Módena, una princesa italiana de quince años a la que muchos consideraban agente del papado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1678 el catolicismo de Jacobo había creado un clima de histeria en torno a un supuesto complot papista para asesinar a Carlos II y ponerlo en el trono. Entre 1679 y 1681 tres parlamentos sucesivos intentaron excluirlo de la sucesión por ley; Jacobo pasó largos periodos en el exilio en Bruselas y Edimburgo. Los exclusionistas fueron derrotados y en 1682 regresó a Inglaterra y tomó el liderazgo de los tories anglicanos, cuyo poder local se afianzó mediante la remodelación de las corporaciones municipales y los condados en su favor.\n\nCuando Carlos II murió el 6 de febrero de 1685, Jacobo accedió al trono a los 51 años con un apoyo amplio y escasa oposición abierta: tras el trauma de la Mancomunidad republicana, el público se mostraba reacio a socavar la sucesión hereditaria y muchos anglicanos confiaban en que una monarquía católica fuera pasajera. Pero el Parlamento inglés y el escocés se negaron a aprobar medidas que socavaran la primacía de la religión anglicana."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El reinado de Jacobo II (1685-1688) fue una pugna entre el derecho divino de la Corona y los derechos políticos del Parlamento. Su intento de relajar las leyes penales le enajenó a los tories, que lo veían como un ataque a la Iglesia de Inglaterra. En 1687 apoyó la tolerancia religiosa y emitió la Declaración de Indulgencia, buscando una coalición con católicos, disidentes y no conformistas que le diera la emancipación católica. En 1686 había forzado al tribunal del King's Bench a declarar que el rey podía dispensar las restricciones religiosas de las Actas de Prueba; cambió al obispo de Londres, Henry Compton, y sustituyó a los miembros protestantes del Magdalen College de Oxford por católicos. Creó un gran ejército permanente, empleó a católicos en puestos de poder militar, prorrogó el Parlamento sin su consentimiento y purgó de protestantes el ejército de Irlanda: en 1687 tenía más de 34.000 hombres en armas en sus tres reinos."
+      }
+     ]
     },
     {
-     "titulo": "Nombre discutido",
-     "nivel": "hecho",
-     "texto": "Se la llamó incruenta, aunque hubo combates y muertos en Irlanda y Escocia. Algunos historiadores prefieren «Revolución de 1688»."
+     "titulo": "El heredero, la invitación y el desembarco holandés",
+     "cuando": "1688",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1688 Jacobo reeditó la Declaración de Indulgencia y ordenó a todo el clero que la leyera en sus iglesias. El arzobispo de Canterbury, William Sancroft, y seis obispos más le escribieron pidiéndole que reconsiderase la política; fueron arrestados por libelo sedicioso, pero un juicio los exoneró entre los vítores de la multitud londinense. El 10 de junio de 1688 nació un hijo varón de Jacobo y María de Módena, Jacobo Francisco Eduardo. Hasta entonces la heredera era su hija María, protestante y casada con Guillermo de Orange; con el niño se abría la perspectiva de una dinastía católica duradera, y algunos líderes tories se unieron a la oposición whig."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ya en 1686 se reunieron conspiradores en Charborough House (Dorset), y en junio de 1688 otra conjura en Old Whittington (Chesterfield, Derbyshire) buscó sustituir a Jacobo por María y su marido Guillermo Enrique de Orange, ambos protestantes y nietos de Carlos I. El 30 de junio de 1688 un grupo de notables, los «Siete Inmortales» —un obispo y seis nobles—, envió a Guillermo la invitación formal que él necesitaba para no parecer un conquistador extranjero. Guillermo era estatúder de las principales provincias de la República holandesa, tenía fama de campeón de la causa protestante frente al catolicismo y al absolutismo francés y era sobrino y yerno del rey. Desde el verano de 1687 mantenía correspondencia secreta con los principales líderes whig: no se comprometió a una acción concreta, pero se entendió que si llegaba al trono gobernaría con moderación y emplearía todo el potencial militar inglés contra Francia. En abril de 1688 empezó a considerar seriamente la intervención y a buscar apoyo financiero y político. El artículo consultado deja como materia de controversia si la iniciativa de la conspiración fue de los ingleses o del estatúder y su esposa; también señala que su hombre de confianza, Hans Willem Bentinck, dirigió en Inglaterra una campaña de propaganda para presentar a Guillermo como un Estuardo libre de los vicios de la dinastía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo y María prepararon la expedición durante meses. La ciudad de Ámsterdam la financió tras negociaciones secretas de Bentinck; se alquilaron 400 transportes y se contrataron 14.000 mercenarios alemanes de Brandeburgo, Wurtemberg, Hesse-Kassel y Celle para guarnecer las fronteras holandesas y liberar tropas de élite holandesas. El banquero Francisco Lopes Suasso prestó dos millones de guilders. A finales de septiembre de 1688 Luis XIV apresó todos los barcos holandeses surtos en puertos franceses y cruzó el Rin hacia Alemania; la guerra con Francia parecía inminente. El 29 de septiembre los Estados de Holanda, temiendo una alianza franco-inglesa, aprobaron en sesión secreta la operación y ordenaron que una flota de 53 barcos de guerra escoltase a los transportes. El mando nominal se dio al contralmirante inglés Arthur Herbert, que había llevado la invitación a La Haya disfrazado de marinero; la dirección efectiva correspondió a los almirantes holandeses Cornelis Evertsen el Joven y Philips van Almonde, y el mariscal Federico Schomberg mandaba las tropas de tierra. Guillermo, que era almirante general de la República, se abstuvo del mando operacional y navegó en el yate Den Briel acompañado por el magnate naviero Willem Bastiaensz Schepers."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tras tres semanas de vientos contrarios, la flota zarpó el 28 de octubre, se reagrupó el 11 de noviembre y entró en el canal de la Mancha el 13; la escuadra inglesa no pudo interceptarla. El 5 de noviembre de 1688 Guillermo desembarcó en Brixham (Devon). Llevaba entre 15.000 y 18.000 infantes y unos 3.000 jinetes: sobre todo 14.352 soldados regulares mercenarios al servicio de Holanda —muchos escoceses, escandinavos, alemanes y suizos—, unos 5.000 voluntarios ingleses y escoceses, hugonotes y 200 personas negras de las plantaciones de América. Muchos de los mercenarios eran católicos. Había pagado tres meses de campaña por adelantado y prohibió el saqueo. En sus banderas podía leerse que mantendría las libertades de Inglaterra y la religión protestante. El 9 de noviembre tomó Exeter y desde el 12 muchos nobles del norte se declararon por él; durante las primeras semanas gran parte de la nación permaneció pasiva, a la espera de los acontecimientos."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída de Jacobo II y el trono ofrecido a Guillermo y María",
+     "cuando": "noviembre de 1688 – abril de 1689",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ante el avance de Guillermo, Jacobo rechazó una oferta francesa de enviar tropas. A mediados de noviembre reunió su ejército en Salisbury; las tropas no estaban dispuestas a combatir y la lealtad de muchos mandos era dudosa. El 23 de noviembre desertó el general John Churchill, más tarde duque de Marlborough, y el 26 hizo lo mismo la princesa Ana, hija del rey. Ese día Jacobo regresó a Londres. El 10 de diciembre la reina y el príncipe de Gales huyeron a Francia; las fuerzas de Guillermo ganaban posiciones y el rey ordenó desbandar su ejército. El 11 de diciembre Jacobo intentó huir y arrojó el Gran Sello al Támesis, pero unos pescadores lo capturaron al día siguiente en Faversham. Los lores pidieron a Guillermo que restaurase el orden; hubo disturbios anticatólicos y saqueos de casas de católicos y embajadas católicas en Londres, y la noche del 12 se levantó una multitud de unas 100.000 personas ante el rumor de un ataque irlandés."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Jacobo volvió a Londres el 16 de diciembre y trató de retomar el gobierno, pero Guillermo le pidió que se marchase. Fue llevado a Rochester bajo guardia holandesa el 18 de diciembre, el mismo día en que Guillermo entraba en Londres, y escapó a Francia el 23 de diciembre. El 26 de diciembre Guillermo convocó, siguiendo el consejo de sus aliados whig, una asamblea de todos los miembros del Parlamento que habían sobrevivido al reinado de Carlos II, con lo que puenteó a los tories del Parlamento Leal de 1685. La asamblea convocó una Convención; el 28 Guillermo aceptó las responsabilidades del gobierno y el 30 amenazó con marcharse si Jacobo volvía o si a él se le nombraba regente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Convención se reunió el 22 de enero de 1689. El 29 de enero los Comunes propusieron redactar una declaración de derechos y de las violaciones cometidas por Jacobo; el 2 de febrero un comité presentó 23 agravios, el 7 los Comunes aprobaron la versión revisada y el 8 se encargó el texto único. El 13 de febrero el secretario de la Cámara de los Lores leyó la Declaración de Derecho y el marqués de Halifax, en nombre de los estamentos del reino, ofreció el trono a Guillermo y María. Guillermo aceptó «con gratitud» lo que se le ofrecía en nombre de ambos. La Convención declaró que la huida de Jacobo equivalía a una abdicación y que el trono estaba vacante; Guillermo exigió el título de rey y rechazó el papel de regente. Los dos fueron coronados el 11 de abril de 1689 y juraron gobernar según las leyes acordadas en el Parlamento, un juramento nuevo establecido por la Coronation Oath Act de 1688. María murió en 1694 y Guillermo reinó solo hasta 1702. En Escocia, una convención separada adoptó un acuerdo parecido en junio de 1689, que se plasmó en el Claim of Right Act."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que la Revolución Gloriosa no fue principalmente una conspiración de parlamentarios ingleses, sino una maniobra del príncipe de Orange, a quien presenta como agente veneciano. Según esta interpretación, Guillermo habría actuado para dar a Inglaterra una monarquía parlamentaria parecida a la veneciana, acompañada de un banco central privado. Esta lectura choca con la versión oficial de la ficha, que atribuye la iniciativa a parlamentarios ingleses aliados con Guillermo de Orange."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Frente a esa lectura, la versión oficial de la ficha y los artículos leídos hoy describen una conspiración urdida entre parlamentarios ingleses y Guillermo de Orange, sin atribuir a este la condición de agente veneciano. El Banco de Inglaterra no nació con la Revolución: se creó en 1694, cinco años después, y el artículo sobre la Declaración de Derechos lo menciona entre los cambios del nuevo régimen."
+      }
+     ]
+    },
+    {
+     "titulo": "La Declaración de Derechos: de condición para reinar a ley del Parlamento",
+     "cuando": "febrero – diciembre de 1689",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Declaración de Derecho presentada en febrero era una condición para aceptar el trono: Guillermo la firmó como requisito para reinar. La versión oficial de la ficha la presenta como la ley que convirtió la monarquía inglesa en parlamentaria y afirma que separaba los poderes y creaba la posición de primer ministro, elegido por el Parlamento. Su propósito principal era recuperar y fortalecer facultades parlamentarias desaparecidas o mermadas durante el reinado absolutista de los Estuardos, Carlos II y Jacobo II. El artículo en inglés describe la Bill of Rights como una ley que limitó los poderes del monarca, estableció los derechos del Parlamento —reuniones regulares, elecciones libres y privilegio parlamentario—, enumeró derechos individuales y condenó varios actos de Jacobo II. La Declaración se convirtió en acta del Parlamento, la Bill of Rights, que recibió la sanción real el 16 de diciembre de 1689."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El texto declaró ilegal el pretendido poder de suspender o dispensar las leyes en nombre de la autoridad regia sin consentimiento del Parlamento; ilegal la comisión para causas eclesiásticas; e ilegal cobrar impuestos sin concesión del Parlamento. Los ingresos de la Corona quedaban así sujetos al consentimiento parlamentario. Reconoció el derecho de los súbditos a presentar peticiones al rey y declaró contrario a la ley mantener un ejército permanente en tiempos de paz sin acuerdo del Parlamento. Definió que los protestantes podían tener armas para su defensa «según su condición y como permita la ley», que las elecciones a los Comunes debían ser libres y que la libertad de palabra, debates y procedimientos en el Parlamento no podía ser impugnada ante ningún tribunal ni fuera de él. Añadió que no se exigieran fianzas excesivas ni se impusieran multas excesivas ni castigos crueles e inusuales, que los jurados en causas de alta traición fueran propietarios libres, que las promesas de multas y decomisos antes de la condena fueran ilegales y que los parlamentos debían reunirse con frecuencia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El acta enumeró doce políticas con las que, a su juicio, Jacobo había intentado subvertir la religión protestante y las leyes y libertades del reino: suspender y dispensar leyes sin el Parlamento; procesar a los siete obispos; crear la comisión eclesiástica; cobrar impuestos por prerrogativa; mantener un ejército permanente en tiempos de paz; desarmar a los protestantes mientras armaba a los papistas; violar la libertad de las elecciones; procesar en el Tribunal del Rey asuntos propios del Parlamento; emplear jurados no cualificados; imponer fianzas excesivas; imponer multas excesivas y castigos ilegales y crueles; y conceder multas antes de la condena. Además, excluyó del trono a los católicos, por considerar que un príncipe papista era incompatible con la seguridad del reino protestante, y fijó la sucesión: Guillermo III y María II, primero los herederos de María y después Ana y los suyos, y luego los que Guillermo tuviera de un matrimonio posterior."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1689 el Parlamento aprobó la Ley de Tolerancia, que permitió el culto público a los protestantes inconformistas o disidentes, pero excluyó a los católicos y a los no trinitarios. No fue una libertad religiosa plena: mantenía la religión anglicana como oficial y toleraba solo a ciertos grupos."
+      }
+     ]
+    },
+    {
+     "titulo": "La revolución armada: jacobitas, Irlanda y Escocia",
+     "cuando": "1689 – 1691",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La sucesión inglesa fue relativamente pacífica, pero no así en Irlanda y Escocia. Jacobo había cultivado apoyos en la católica Irlanda y en las Tierras Altas escocesas. En Escocia estalló en 1689 una rebelión jacobita dirigida por John Graham de Claverhouse, «Bonnie Dundee», al frente de clanes de las Highlands; los jacobitas ganaron en Killiecrankie, pero la muerte de su caudillo deshizo la revuelta. En Irlanda, los católicos dirigidos por Richard Talbot, conde de Tyrconnell, tomaron todas las plazas fuertes salvo Derry y conservaron el reino para Jacobo. Jacobo desembarcó en Irlanda con 6.000 soldados franceses para recuperar el trono. La guerra guillermita duró de 1689 a 1691: Jacobo huyó tras la derrota del Boyne y la resistencia jacobita terminó tras la batalla de Aughrim, en 1691, cuando cerca de la mitad de su ejército murió o fue hecho prisionero. Los jacobitas irlandeses se rindieron por el Tratado de Limerick el 3 de octubre de 1691. En Inglaterra hubo relativa calma, aunque algunos ingleses jacobitas lucharon en Irlanda."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Por eso se discute el nombre de «Revolución Gloriosa» o «Incruenta»: hubo combates y pérdida de vidas humanas en Irlanda y Escocia. Historiadores católicos y tories prefieren «Revolución de 1688», porque «Gloriosa» o «Incruenta» reflejarían los prejuicios whig. Otros, como el historiador W. A. Speck, señalan que «revolución» sería incorrecto, porque estuvo lejos de ser un levantamiento espontáneo contra Jacobo II: probablemente la mayoría de la nación quería la continuidad de su reinado. El artículo añade que los sucesos pueden verse más como un golpe de Estado conseguido por la fuerza de las armas que como una revolución auténtica, y que muchos, sobre todo en Irlanda y Escocia, siguieron viendo a los Estuardo como monarcas legítimos; hubo más rebeliones jacobitas en Escocia en 1715 y 1745."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién ganó poder y qué vino después",
+     "cuando": "1689 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la Declaración de Derechos el monarca ya no podía suspender leyes, crear impuestos ni mantener un ejército permanente en tiempos de paz sin el permiso del Parlamento. El artículo consultado considera que desde 1689 Inglaterra, y más tarde el Reino Unido, ha sido gobernada sin interrupción bajo una monarquía parlamentaria en la que el Parlamento ha ganado poder y la Corona lo ha perdido progresivamente. El mismo artículo señala que, a diferencia de la guerra civil de mediados del siglo XVII, la Revolución de 1688 no involucró a las masas; por eso muchos historiadores la ven más como un golpe de Estado que como una revolución social."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el terreno económico, los artículos mencionan que la creación del Banco de Inglaterra en 1694 y de un ministerio de comercio (Board of Trade), que consiguió ventajas comerciales, aseguraron una época de desarrollo del capitalismo. También subrayan que la Revolución acercó a Inglaterra a las Provincias Unidas en la guerra contra Francia: hasta su muerte en 1702, Guillermo combinó los cargos de estatúder neerlandés y monarca británico; los dos Estados se hicieron aliados contra la expansión francesa, los recursos neerlandeses se concentraron en la guerra terrestre y la Marina Real llevó la iniciativa en el mar. El artículo ve en ello un factor significativo de que la República neerlandesa fuera superada por Gran Bretaña como gran potencia marítima durante la guerra de sucesión española."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Ley de Tolerancia de 1689 amparó a los protestantes no conformistas, pero no a los católicos; los artículos señalan que la Revolución acabó con la posibilidad de restablecer el catolicismo en Inglaterra y que se marginó a católicos, judíos y ateos. El nuevo rey Guillermo III había pertenecido a la Iglesia reformada neerlandesa, muy distinta de la anglicana. La victoria de Guillermo en Irlanda se sigue conmemorando con la Orden de Orange. La Revolución también impulsó un reexamen de las creencias políticas: los whigs, que habían esperado largo tiempo aumentar la autoridad del Parlamento a costa de la monarquía, se pusieron al servicio del nuevo régimen."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Bill of Rights fue completado en 1701 por el Acta de Establecimiento, que modificó la línea sucesoria. Se le considera, junto con la Carta Magna, la Petición de Derechos, el Habeas Corpus de 1679 y las Parliament Acts de 1911 y 1949, documento básico de la Constitución no escrita británica; sigue vigente y se cita ante los tribunales, en especial su artículo 9 sobre la libertad de expresión parlamentaria. El artículo en inglés dice que se basó en gran medida en las ideas de John Locke y que influyó en la Declaración de Derechos de Virginia de 1776, que a su vez influyó en la Declaración de Independencia de los Estados Unidos. La ficha oficial enumera como precedentes inmediatos el preámbulo de la Declaración de Independencia (1776), la Declaración de los Derechos del Hombre y del Ciudadano (1789) y la Declaración Universal de Derechos Humanos (1948). También se cita como modelo de la Carta de Derechos de Estados Unidos, la Declaración Universal de Derechos Humanos de la ONU y el Convenio Europeo de Derechos Humanos. Tras el Acuerdo de Perth de 2011, la legislación que enmendó el Bill of Rights y el Acta de Establecimiento entró en vigor en varios reinos de la Commonwealth el 26 de marzo de 2015 y cambió las leyes de sucesión al trono."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La pregunta que dejó abierta la ficha absorbida sigue sin respuesta: quién ganó poder económico con el nuevo reparto. Los artículos leídos hoy describen el ascenso político del Parlamento frente a la Corona y mencionan la creación del Banco de Inglaterra en 1694 y del Board of Trade, pero no identifican qué personas o grupos se enriquecieron, ni cuánto ganaron o perdieron con la Revolución y con el nuevo marco legal."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo sobre la Revolución Gloriosa califica de materia de controversia si la iniciativa de la conspiración fue de los ingleses o del estatúder y su esposa. Tampoco está probado que Guillermo facilitara deliberadamente la fuga de Jacobo: el artículo solo observa que la escasa vigilancia y la proximidad de la costa permiten pensarlo. La tesis que ve en Guillermo un agente veneciano al servicio de una monarquía parlamentaria de modelo veneciano y de un banco central privado no está respaldada por las fuentes oficiales ni por los artículos consultados."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Hay una afirmación de la versión oficial que los artículos leídos hoy no permiten comprobar: que la Declaración de Derechos separara los poderes y creara la posición de primer ministro, elegido por el Parlamento. El artículo en inglés describe límites a la Corona, derechos del Parlamento y garantías individuales, pero no menciona la creación de ese cargo. Tampoco se detallan en las fuentes consultadas las cuentas de los gastos de la expedición holandesa ni el reparto de sus beneficios entre quienes la financiaron."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "bill-of-rights-1689"
    ],
    "vista": "politica"
   },
@@ -94109,10 +93844,6 @@ window.CRONO = {
     {
      "id": "informe-flexner",
      "nota": "Según el autor, el informe Flexner fue el siguiente paso del mismo plan."
-    },
-    {
-     "id": "supresion-medicinas-alternativas-eeuu-1910",
-     "nota": "Continuación de la tesis: leyes y universidades a favor de los fármacos patentables."
     }
    ],
    "estado": "aprobado",
@@ -100278,94 +100009,6 @@ window.CRONO = {
    "vista": "religion"
   },
   {
-   "id": "supresion-medicinas-alternativas-eeuu-1910",
-   "tipo": "hecho",
-   "titulo": "Leyes y universidades contra las medicinas alternativas en EE. UU. tras el informe Flexner",
-   "carril": "politica-economia",
-   "temas": [
-    "ciencia-saber"
-   ],
-   "fecha": {
-    "desde": 1910,
-    "hasta": 1935,
-    "aprox": true,
-    "fuente": "oficial",
-    "texto": "1910–1935"
-   },
-   "fecha_autor": "«hace cien años»",
-   "resumen": "Entre 1910 y 1935 más de la mitad de las escuelas de medicina de EE. UU. se fusionaron o cerraron, entre ellas muchas de homeopatía y de medicina ecléctica, y las juntas médicas estatales fueron adoptando los criterios del informe Flexner; el proceso lo impulsaron la AMA y la Fundación Carnegie, y después la Fundación Rockefeller con su General Education Board.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "la-farmafia",
-     "ubicacion": "transcripción .txt, línea 7",
-     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
-     "resumen": "Según el autor, Rockefeller, Carnegie y JP Morgan, a los que llama «sionistas», se movieron para influir en legisladores estatales y federales y lograr normas que favorecieran la medicina con fármacos costosos y cerraran las puertas a los remedios naturales baratos. Las universidades que no se sometieron habrían sido aplastadas, la homeopatía y la medicina natural ridiculizadas y algunos médicos encarcelados. Rockefeller habría donado más de 100 millones a colegios y hospitales y fundado la «Junta General de Educación», con lo que las facultades pasaron a enseñar todas lo mismo.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Entre 1910 y 1935 más de la mitad de las escuelas de medicina de EE. UU. se fusionaron o cerraron, entre ellas muchas de homeopatía y de medicina ecléctica, y las juntas médicas estatales fueron adoptando los criterios del informe Flexner; el proceso lo impulsaron la AMA y la Fundación Carnegie, y después la Fundación Rockefeller con su General Education Board. Las fuentes consultadas no mencionan a J. P. Morgan en este proceso ni encarcelamientos de médicos alternativos como parte de él, y no lo presentan como un plan concertado de «sionistas»: lo describen como una reforma de la formación médica con costes reales, como el cierre de casi todas las escuelas de estudiantes negros.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Flexner Report",
-      "url": "https://en.wikipedia.org/wiki/Flexner_Report",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (copia 2024): Flexner Report, consecuencias",
-      "url": "https://wiki.neonvagabond.xyz/content/mdwiki_en_all_2024-06/A/Flexner_Report",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "informe-flexner",
-     "nota": "El informe de 1910 es el punto de partida de esta tesis."
-    },
-    {
-     "id": "homeopatia",
-     "nota": "La homeopatía es una de las prácticas que el autor dice que fueron desplazadas."
-    },
-    {
-     "id": "rockefeller-monopolio-petroquimica-medicina",
-     "nota": "Mismo plan, según el autor."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Antes de la reforma",
-     "nivel": "hecho",
-     "texto": "En el siglo XIX la medicina estadounidense apenas estaba regulada, las licencias estatales eran pocas y se aplicaban poco, y había muchas facultades de calidad muy desigual. La Asociación Médica Americana creó en 1904 un consejo de educación médica para reformarla, con requisitos de acceso y un plan de dos años de ciencias y dos de clínica."
-    },
-    {
-     "titulo": "El informe y sus efectos",
-     "nivel": "hecho",
-     "texto": "El informe Flexner (1910), bajo la Fundación Carnegie, pidió exigencias más altas, enseñanza según la ciencia establecida y centralización, y concluyó que sobraban facultades y médicos. Cerca de la mitad de las escuelas se fusionaron o cerraron. Las de electroterapia y otras alternativas cerraron, y se desacreditó la homeopatía, la osteopatía tradicional, la medicina ecléctica y la botánica no contrastada."
-    },
-    {
-     "titulo": "Otros efectos",
-     "nivel": "hecho",
-     "texto": "Quedaron solo dos facultades para estudiantes negros y las universidades redujeron la admisión de mujeres."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Rockefeller, Carnegie y J. P. Morgan, a los que llama «sionistas», presionaron a legisladores para favorecer la medicina de fármacos."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El impulso de una asociación profesional y una fundación, y el cierre de escuelas, constan. En lo leído no aparece J. P. Morgan ni un plan de «sionistas», etiqueta sin apoyo.\n\nPendiente: los archivos de la AMA y de las fundaciones sobre la presión legislativa."
-    }
-   ],
-   "naturaleza": "banca",
-   "vista": "economia"
-  },
-  {
    "id": "syllabus-de-pio-ix-1864",
    "tipo": "hecho",
    "titulo": "El Syllabus de errores de Pío IX (1864)",
@@ -103935,7 +103578,7 @@ window.CRONO = {
      "nota": "Orden Constantiniana de San Jorge."
     },
     {
-     "id": "185-anos-extra-calendario-gregoriano-1725",
+     "id": "calendario-gregoriano-gregorio-xiii",
      "nota": "Origen de la diferencia de 185 años entre las fechas del autor y las oficiales."
     }
    ],
@@ -104045,7 +103688,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "burbuja-de-los-mares-del-sur-1720",
+     "id": "compania-del-mar-del-sur",
      "nota": "Hecho relacionado."
     }
    ],
@@ -104887,7 +104530,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "burbuja-de-los-mares-del-sur-1720",
+     "id": "compania-del-mar-del-sur",
      "nota": "Hecho relacionado."
     },
     {
@@ -108730,56 +108373,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "vicalvarada-1854",
-   "tipo": "hecho",
-   "titulo": "La Vicalvarada (1854)",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [],
-   "pais": [
-    "espana"
-   ],
-   "fecha": {
-    "desde": 1854,
-    "fuente": "oficial",
-    "texto": "28 de junio – 28 de julio de 1854"
-   },
-   "resumen": "Pronunciamiento de O'Donnell e insurrección popular que abren el bienio progresista en España.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Entre el 28 de junio y el 28 de julio de 1854 un pronunciamiento militar encabezado por Leopoldo O'Donnell, que empezó con un choque junto a Vicálvaro, seguido de una insurrección popular, puso fin a la década moderada y abrió el bienio progresista (1854-1856).",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Revolución española de 1854",
-      "url": "https://es.wikipedia.org/wiki/Revolución_española_de_1854",
-      "consultado": "2026-12-01"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "revolucion-gloriosa-en-espana-1868",
-     "nota": "Revolución posterior."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "El reinado",
-     "nivel": "hecho",
-     "texto": "Ocurrió bajo Isabel II."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
    "id": "vicki-noratuk-ecm-ciega-de-nacimiento",
    "tipo": "hecho",
    "titulo": "Vicki Noratuk: visión durante una ECM siendo ciega de nacimiento",
@@ -108831,7 +108424,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "pam-reynolds-ecm",
+     "id": "pam-reynolds",
      "nota": "Caso que el autor cita junto a este"
     }
    ],
@@ -112067,6 +111660,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=2858s",
      "resumen": "Según el autor, Aspect demostró experimentalmente el entrelazamiento cuántico y con ello que Einstein se equivocó.",
      "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-1",
+     "ubicacion": "min. 47:30",
+     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=2850s",
+     "resumen": "Según el autor, el experimento de Alain Aspect demostró el entrelazamiento: algo viaja más rápido que la luz y Einstein se equivocó. Para él, eso que viaja es el tiempo, la información.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -112086,17 +111687,113 @@ window.CRONO = {
       "titulo": "Wikipedia: Alain Aspect",
       "url": "https://es.wikipedia.org/wiki/Alain_Aspect",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Nobel Prize: comunicado de Física 2022",
+      "url": "https://nobelprize.org/prizes/physics/2022/press-release/",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Scientific American: Explorers of quantum entanglement win 2022 Nobel Prize in Physics",
+      "url": "https://www.scientificamerican.com/article/explorers-of-quantum-entanglement-win-2022-nobel-prize-in-physics/",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Alain Aspect",
+      "url": "https://en.wikipedia.org/wiki/Alain_Aspect",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Aspect's experiment",
+      "url": "https://en.wikipedia.org/wiki/Aspect%27s_experiment",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "experimento-aspect",
+     "id": "albert-einstein",
      "nota": ""
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "experimento-aspect"
+   ],
+   "detalle": [
+    {
+     "titulo": "Un físico ante una vieja pregunta",
+     "cuando": "1935 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alain Aspect nació en Agen (Francia) el 15 de junio de 1947. Se graduó en la École Normale Supérieure de Cachan, aprobó la agregación de física en 1969 y se doctoró en 1971 en la École supérieure d'optique de la Universidad de Orsay con un trabajo sobre holografía. Después enseñó tres años en Camerún en lugar del servicio militar obligatorio y regresó a Francia en 1974 para preparar su tesis de habilitación en el Instituto de Óptica de Orsay.\n\nLa pregunta que iba a investigar tenía ya cuarenta años. En 1935 Albert Einstein, Boris Podolsky y Nathan Rosen publicaron un experimento mental según el cual la mecánica cuántica describe la realidad de forma incompleta: si medir una partícula permite predecir con certeza el valor de una propiedad de la otra, sin tocarla, esa propiedad tendría que existir de antemano, y la teoría debería incluir unas «variables ocultas» capaces de explicarla. En 1964 John Stewart Bell demostró que, si esas variables actuaran localmente, las correlaciones entre dos partículas separadas tendrían que satisfacer una desigualdad matemática; la mecánica cuántica, en cambio, predice que se viola. En 1969 John Clauser y Michael Horne, con Abner Shimony y Richard Holt, formularon la desigualdad CHSH, más apta para el laboratorio. En 1972 John Clauser y Stuart Freedman hicieron en Berkeley la primera prueba rudimentaria con fotones, y en 1973 los experimentos de Holt en Harvard y de Edward Fry en Texas dieron resultados contradictorios entre sí.\n\nEn el Instituto de Óptica, el físico Christian Imbert le pasó los artículos de Bell. Aspect dedicó cinco años a construir y probar el dispositivo."
+      }
+     ]
+    },
+    {
+     "titulo": "Del proyecto a los primeros resultados",
+     "cuando": "1975 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1975 Aspect publicó una propuesta de experimento diseñado para ser concluyente. La fuente debía dar fotones entrelazados en cantidad suficiente, había que demostrar que las correlaciones no procedían de un efecto clásico más lento que la luz y el esquema debía ajustarse lo más posible al de Bell.\n\nEntre 1980 y 1981 llevó a cabo en Orsay tres rondas experimentales cada vez más complejas, con la ayuda del ingeniero de investigación Gérard Roger y del entonces estudiante Philippe Grangier. La primera reprodujo los ensayos anteriores de Clauser, Holt y Fry; la segunda añadió polarizadores de dos canales, que medían tanto la polarización transmitida como la reflejada y mejoraban la eficacia de la detección. Para la fuente usó una cascada radiativa de átomos de calcio excitada con un láser de kriptón, con un ritmo de unos cien fotones por segundo, órdenes de magnitud mayor que el de los montajes anteriores, que redujo el tiempo de medida de una semana a cien segundos. Publicó sus primeros resultados en 1981. En 1983 completó su tesis de habilitación con los resultados finales; en el tribunal estaban, entre otros, Christian Imbert, Franck Laloë, Bernard d'Espagnat, Claude Cohen-Tannoudji y John Bell."
+      }
+     ]
+    },
+    {
+     "titulo": "El experimento de 1982: decidir en pleno vuelo",
+     "cuando": "1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tercera ronda se realizó en 1982 con Roger y el entonces estudiante Jean Dalibard. La fuente era la cascada de calcio excitada por láser de kriptón, y se situaron dos polarizadores, uno a cada lado, a seis metros de la fuente y a doce metros entre sí, para que ningún influjo viajara de uno a otro durante la medida. Entre la emisión de una pareja de fotones y su detección pasaban unos veinte nanosegundos. Como en ese tiempo no se puede girar un polarizador, se dispuso en cada lado dos polarizadores ya orientados y un conmutador de alta frecuencia que elegía uno u otro cada diez nanosegundos, de forma asíncrona con la emisión: la orientación aún no estaba decidida cuando los fotones salieron y no podía determinar su estado. Eran polarizadores de dos canales, cubos polarizadores que transmiten una polarización y reflejan la otra, lo que permitía medir resultados positivos y negativos con las fórmulas de Bell.\n\nLas tres rondas violaron las desigualdades de Bell tal como predice la mecánica cuántica. El acuerdo estadístico llegó a 242 desviaciones típicas y el resultado se consideró decisivo. Según la versión oficial de la ficha, los experimentos de Aspect con pares de fotones entrelazados pusieron a prueba si lo que se mide en uno depende de lo que se mida en el otro y cerraron una laguna importante de las pruebas de Bell."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Aspect demostró experimentalmente el entrelazamiento cuántico y que, con ello, Einstein se equivocó."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que en ese experimento algo viaja más rápido que la luz, y que eso que viaja es el tiempo, la información."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial choca con esa lectura. Los resultados descartan las teorías de variables ocultas locales, pero la física aceptada no interpreta el entrelazamiento como una transmisión de información más rápida que la luz: las correlaciones se comprueban al comparar las mediciones, no permiten enviar una señal instantánea. La literatura consultada señala que la mecánica cuántica invalida las teorías de variables ocultas separables; de las interpretaciones no locales, como la de Bohm, dice que admiten comunicación instantánea en el nivel de las variables ocultas, pero no enviar señales."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que la prueba dejó sin cerrar",
+     "cuando": "1982 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El experimento de 1982 se considera la primera prueba que cerraba la laguna de localidad, pero a esa conclusión se le pusieron objeciones. La principal era la laguna de detección: no todos los fotones emitidos se detectaban, de modo que quedaban explicaciones alternativas compatibles con el realismo local. También se señaló que la conmutación era casi periódica, y no completamente aleatoria, y que las correlaciones se contaban en tiempo real mediante circuitos que unían ambos lados del montaje. El experimento ideal debía conmutar de forma puramente aleatoria y registrar cada resultado sin enlace físico entre los detectores, para compararlos después.\n\nLos huecos se fueron cerrando con pruebas posteriores. En 1998 el experimento de Ginebra, con detectores separados treinta kilómetros por la red de fibra óptica suiza, pudo conmutar de forma aleatoria e independiente y comparar los registros después. En 2015 se publicaron las tres primeras pruebas sin lagunas importantes, de grupos independientes de la Universidad Tecnológica de Delft, la Universidad de Viena y el NIST, que atacaron a la vez la laguna de detección, la de localidad y la de memoria."
+      }
+     ]
+    },
+    {
+     "titulo": "Después: otra física y el Nobel",
+     "cuando": "1983 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aspect fue subdirector de la École supérieure d'optique hasta 1994. Tras sus pruebas de Bell se orientó al enfriamiento láser de átomos neutros y a los condensados de Bose-Einstein en el Laboratorio Kastler-Brossel. Fue profesor de la École polytechnique y miembro de la Academia de las Ciencias y de la Academia de Tecnologías de Francia, y director de investigación del CNRS, que le dio su medalla de oro en 2005. En 2010 compartió con John Clauser y Anton Zeilinger el Premio Wolf de Física, y en 2015 fue elegido miembro extranjero de la Royal Society.\n\nEn 2022 recibió con Clauser y Zeilinger el Nobel de Física «por experimentos con fotones entrelazados que establecen la violación de las desigualdades de Bell», unos trabajos que la institución considera pioneros de la ciencia de la información cuántica. En 2025 fue elegido miembro de la Académie Française y fue recibido bajo la cúpula el 23 de abril de 2026.\n\nEl eco del experimento desbordó la física básica. Antes de Aspect, el teorema de Bell era un tema minoritario; sus publicaciones abrieron el debate sobre el entrelazamiento y, desde 1982, las búsquedas de aplicaciones llevaron al desarrollo de la computación cuántica y de la criptografía cuántica. De la misma manera, otros experimentos probaron la violación de las desigualdades de Bell con magnitudes distintas de la polarización, como tiempo y energía."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Qué significa exactamente la violación de las desigualdades de Bell sigue abierto. Las interpretaciones de la mecánica cuántica discrepan sobre qué suposición hay que abandonar: las de tradición copenhaguense suelen rechazar la definitud contrafactual; las de mundos múltiples, la idea de que la medición tenga un único resultado; la de Bohm o de ondas piloto, la localidad. Las pruebas sin lagunas importantes de 2015 respondieron a las objeciones técnicas, no al debate interpretativo.\n\nNinguna fuente leída hoy afirma que lo que viaja más rápido que la luz sea el tiempo. La lectura que atribuye al experimento un viaje instantáneo del tiempo o de la información no coincide con la versión oficial de la física. Queda sin respuesta experimental dirimente cuál de las interpretaciones es la correcta."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -112210,7 +111907,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "experimento-aspect",
+     "id": "alain-aspect",
      "nota": "El autor lo presenta como prueba de que Einstein se equivocó."
     }
    ],
@@ -114517,6 +114214,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, Rossi presentó en 2011 el ECAT, un sistema que produciría hidrógeno atómico a unos 1.100 °C y permitiría obtener energía al transmutar cobre en níquel.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "magna-ciencia-plural21",
+     "ubicacion": "charla, bloque «química: el hidrógeno» (transcripción .txt sin minutaje)",
+     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
+     "resumen": "Según el autor, el ECAT trabaja a 1.100 °C —frente a los 3.500 °C necesarios para disociar el hidrógeno—, donde ya hay un 3-4 % de hidrógeno atómico; el bombardeo de cobre de granulometría concreta lo transmutaría en níquel y explicaría la energía producida.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -114525,22 +114230,169 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Energy Catalyzer",
       "url": "https://en.wikipedia.org/wiki/Energy_Catalyzer",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Andrea Rossi (empresario)",
       "url": "https://en.wikipedia.org/wiki/Andrea_Rossi_(entrepreneur)",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Physics Today: Well-known media outlets confer credibility on new cold-fusion claim (2011)",
+      "url": "https://physicstoday.aip.org/opinion/well-known-media-outlets-confer-credibility-on-new-cold-fusion-claim",
+      "consultado": "2026-12-04"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "ecat-rossi",
-     "nota": "El ECAT es el dispositivo que presentó."
+     "id": "hidrogeno-atomico",
+     "nota": "El autor lo interpreta como una aplicación del hidrógeno atómico."
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "ecat-rossi"
+   ],
+   "detalle": [
+    {
+     "titulo": "De Milán a Petroldragon",
+     "cuando": "1950 – 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Andrea Rossi, empresario e inventor italiano, nació el 3 de junio de 1950 en Milán. En 1973 se licenció en Filosofía por la Universidad de Milán con una tesina sobre la teoría de la relatividad de Albert Einstein y su relación con la fenomenología de Edmund Husserl. La Wikipedia inglesa añade que también posee un título de ingeniería química de la Universidad de Kensington, en California, institución que después se cerró por funcionar como fábrica de diplomas. Está casado con Maddalena Pascucci."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1974 registró una patente para un sistema de incineración. En 1978 publicó en Milán, con la editorial Tecniche Nuove, «The Incineration of Waste and River Purification», y fundó Petroldragon, una empresa a la que se pagaba por procesar residuos tóxicos y que aseguraba convertirlos, mediante su procedimiento, en productos petrolíferos aprovechables."
+      }
+     ]
+    },
+    {
+     "titulo": "Residuos tóxicos, condenas y un contrato militar",
+     "cuando": "1978 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1989 la aduana italiana incautó varios depósitos de residuos y activos de Petroldragon. Las investigaciones mostraron que el petróleo que supuestamente producía la empresa nunca había llegado al mercado y que se almacenaban en silos o se vertían ilegalmente mezclas de residuos tóxicos y disolventes químicos peligrosos. Rossi fue detenido y acabó juzgado por 56 delitos; cinco terminaron en condenas por fraude fiscal. Según la Wikipedia inglesa, en 2004 la región de Lombardía llevaba gastados más de cuarenta millones de euros en deshacerse de las 70.000 toneladas de residuos tóxicos que Petroldragon había vertido de forma indebida."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1996 Rossi se trasladó a Estados Unidos. Allí creó la consultora Leonardo Technologies, Inc. (LTI) y obtuvo un contrato de defensa para evaluar la generación de electricidad a partir del calor residual mediante generadores termoeléctricos, que normalmente solo se usan para calentar o enfriar porque su rendimiento eléctrico es de pocos porcentajes; Rossi sostuvo que los suyos podrían alcanzar el 20 %. Envió 27 de esos aparatos al Engineer Research and Development Center: 19 no generaron electricidad alguna y el resto, menos de un vatio cada uno, frente a los 800–1000 vatios que se esperaban. Entre 2001 y 2003 trabajó bajo contrato del Ejército de Estados Unidos; el resultado quedó en torno a la milésima parte de lo prometido."
+      }
+     ]
+    },
+    {
+     "titulo": "El E-Cat: la promesa de 2011",
+     "cuando": "2008 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2008 intentó patentar un aparato llamado Energy Catalyzer (E-Cat), presentado como fuente de energía térmica basada en la fusión fría o en reacciones nucleares de baja energía. La solicitud internacional se publicó el 15 de octubre de 2009. En enero de 2011 Rossi y el físico Sergio Focardi afirmaron haber demostrado energía nuclear viable comercialmente. Según sus promotores, el aparato infundía hidrógeno calentado en polvo de níquel, que se transmutaba en cobre y producía un exceso de calor. Rossi afirmaba que aquel calor podía aprovecharse para generar electricidad. El dispositivo, sin embargo, es un supuesto reactor de fusión fría: nunca ha sido validado de forma independiente y la comunidad científica lo considera no demostrado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 2011 la Oficina Italiana de Patentes y Marcas concedió una patente válida solo en Italia, sin un examen técnico: según la ley italiana de entonces, el trámite era más formal y menos técnico que el de la solicitud internacional. Esa solicitud, presentada en 2008, recibió en 2011 un informe preliminar desfavorable de la Organización Mundial de la Propiedad Intelectual, emitido por la Oficina Europea de Patentes. El informe consideraba que la descripción se basaba en «afirmaciones generales y especulaciones», tenía numerosas deficiencias en la descripción y en las pruebas de viabilidad y contradecía leyes de la física y teorías establecidas; para superarlo habría hecho falta una prueba experimental o una base teórica sólida."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Rossi y Focardi no encontraron una revista científica revisada por pares que publicara su explicación del funcionamiento: el artículo apareció solo en el blog que Rossi administraba, el Journal of Nuclear Physics. Focardi sostuvo que dentro del aparato se producían reacciones de fusión nuclear y que el proceso lo facilitaba un aditivo secreto que solo Rossi conocía; sin ese aditivo, decía, sería mucho menos intenso."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del hidrógeno atómico",
+     "cuando": "2011 – 2023",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta el E-Cat como un sistema que produciría hidrógeno atómico a unos 1100 °C. Según esta lectura, Rossi habría dado a conocer en 2011 un aparato que obtendría energía al transmutar cobre en níquel."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Esa explicación sostiene que el E-Cat trabajaría a 1100 °C, frente a los 3500 °C necesarios para disociar el hidrógeno, y que a esa temperatura ya existiría un 3–4 % de hidrógeno atómico. El bombardeo de cobre con una granulometría concreta lo transmutaría en níquel y daría cuenta de la energía producida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quienes defienden esta lectura invierten el sentido del proceso que describían Rossi y Focardi, que hablaban de níquel convertido en cobre y no de cobre convertido en níquel. Es una tesis que choca con la versión de los propios promotores y no cuenta con validación independiente."
+      }
+     ]
+    },
+    {
+     "titulo": "Pruebas, inversores y pleito",
+     "cuando": "2011 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2011 se celebraron en Bolonia varias demostraciones ante invitados. Según Phys.org (11 de agosto de 2011), las de enero a abril tuvieron fallos que comprometían su credibilidad y Rossi se negó a hacer pruebas que pudieran verificar sus afirmaciones. Investigadores de la Universidad de Bolonia asistieron a algunas solo como observadores; el 5 de noviembre de 2011 la universidad aclaró que no habían participado y que ninguna tuvo lugar allí. El contrato firmado con Rossi se había rescindido y no se investigó porque Rossi no hizo el primer pago."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 28 de octubre de 2011 la unidad fue «probada por un cliente». Se dijo que había liberado 2.635 kWh en cinco horas y media de funcionamiento autosostenido, una potencia media de 479 kW, justo por debajo de la mitad del megavatio prometido. A los observadores independientes no se les permitió ver las mediciones ni hacer las suyas, y la instalación siguió conectada a la red eléctrica, supuestamente para alimentar los ventiladores y las bombas de agua."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 2012 el aviador australiano y escéptico Dick Smith ofreció un millón de dólares a Rossi si demostraba que el E-Cat producía muchas veces más energía de la que consume. La oferta caducó porque Rossi no la aceptó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 2013 se publicó en el archivo arXiv un trabajo no revisado por pares sobre dos ensayos del E-Cat HT. Los propios autores reconocían que no controlaban todos los aspectos del proceso, pero concluían que, aun con las mediciones más conservadoras, el exceso de calor daba una densidad de energía al menos un orden de magnitud superior a la de cualquier fuente convencional. La prueba fue financiada en parte por el consorcio sueco de investigación energética Elforsk, que la consideró muy notable pero advirtió de que era muy discutible hablar de transformación nuclear cuando no se había dado acceso a los reactivos.\n\nEn octubre de 2014 los mismos autores publicaron otro trabajo no revisado sobre una versión mejorada, de mayor temperatura, evaluada en marzo durante 32 días con equipos de monitorización y en un laboratorio que no era de Rossi. Los autores tampoco controlaban todo: Rossi intervino en la carga del combustible, el arranque, la parada y la extracción del combustible gastado. El total de exceso de calor calculado superaba lo posible por fuentes convencionales no nucleares, y el análisis de las muestras les llevó a indicar reacciones nucleares, aunque reconocían que resultaba difícil conciliarlo con que no se detectara radiactividad fuera del reactor durante el ensayo. Especularon con que participaran isótopos de níquel y de litio, en particular transmutaciones de níquel-58 y níquel-60 en níquel-62 y de litio-7 en litio-6 por un proceso desconocido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 2014 la empresa Industrial Heat LLC anunció que había adquirido los derechos de la tecnología. En abril de 2016 Rossi demandó a Industrial Heat en Estados Unidos: decía que no se le había pagado una tarifa de licencia de 89 millones de dólares que vencía tras un período de prueba de un año de una unidad E-Cat. La empresa respondió que después de tres años de esfuerzos no había podido reproducir los resultados. El 5 de julio de 2017 ambas partes llegaron a un acuerdo cuyas condiciones no se hicieron públicas."
+      }
+     ]
+    },
+    {
+     "titulo": "Los reparos de la ciencia y el E-Cat SK",
+     "cuando": "2011 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa señala que nunca se han hecho pruebas independientes del E-Cat ni se han publicado ensayos revisados por pares. En marzo de 2014 la Oficina de Patentes de Estados Unidos rechazó provisionalmente la solicitud estadounidense por inoperante: no hallaba pruebas de que el níquel ionizara espontáneamente el hidrógeno gaseoso y absorbiera el protón resultante."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 31 de enero de 2019 la empresa de Rossi presentó por transmisión en directo un nuevo producto, el E-Cat SK, y lo ofreció para alquilarlo a fábricas como fuente de calor."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios físicos han sostenido que las afirmaciones del E-Cat chocan con la física nuclear. Ethan Siegel y Peter Thieberger argumentan que la barrera de Coulomb de la reacción de fusión supuestamente implicada es tan alta que resulta infranqueable en cualquier lugar del universo conocido, incluso en el interior de las estrellas, y que la reacción produciría rayos gamma capaces de atravesar el escaso blindaje del aparato y causar un síndrome de radiación aguda a quienes estaban cerca. Añaden que las proporciones de isótopos del cobre atribuido a la fusión son idénticas a las del cobre natural. Siegel señaló además que en los reactivos no había bastante níquel-62 ni níquel-64 —un 3,6 % y un 0,9 %— para explicar el 10 % de cobre producido; también reprochó a Rossi que se negara a desenchufar la máquina mientras funcionaba, cuando habría sido una forma sencilla de descartar un suministro oculto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Peter Ekström, docente del Departamento de Física Nuclear de la Universidad de Lund, concluyó ya en mayo de 2011 que todo era un gran fraude que se descubriría en menos de un año: aducía la falta de rayos gamma, la ausencia de radiactividad esperada tras fusionar un protón con níquel-58, el 11 % de hierro sin explicar en el combustible gastado, el 10 % de cobre con proporciones isotópicas naturales y la falta de isótopos inestables de cobre. Kjell Aleklett, profesor de Física de la Universidad de Uppsala, objetó que el porcentaje de cobre era demasiado alto para cualquier reacción conocida del níquel, y añadió que las reacciones químicas conocidas no explican la cantidad de energía medida: una reacción nuclear podría explicarla, pero la física actual dice que esa reacción no puede producirse. Tommaso Dorigo llamó «asombrosas» a las mediciones isotópicas de 2014, pero consideró que la intervención de Rossi en la recogida del combustible invalidaba sus conclusiones. Ethan Siegel criticó que los ensayos no eran independientes, que Rossi podía haber manipulado las muestras y que el calorímetro abierto utilizado era inapropiado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El escéptico Ian Bryce sostuvo que el aparato pudo estar mal conectado en las demostraciones y que la energía atribuida a la fusión llegaba por el cable de tierra; Peter Thieberger, del Laboratorio Nacional de Brookhaven, consideró muy difícil que semejante error ocurriera por accidente y que la cuestión solo se aclararía con una prueba completamente independiente. James Randi vaticinó que la reclamación acabaría demostrada como fraude. El divulgador Steve Featherstone escribió en Popular Science que en el verano de 2012 las afirmaciones parecían «completamente desacreditadas»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "No todo el mundo científico lo rechazó. En 2011 Dennis M. Bushnell, científico jefe del Centro de Investigación Langley de la NASA, describió la fusión de baja energía como tecnología «prometedora» y elogió el trabajo de Rossi y Focardi. El físico nuclear teórico Yeong E. Kim, de la Universidad de Purdue, propuso una explicación teórica de los resultados, pero advirtió de que para confirmarla urgían experimentos independientes de tipo Rossi. Kim ya había aplicado antes esa teoría al experimento de Fleischmann y Pons de 1989, hoy desacreditado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Tras ver el vídeo de presentación del E-Cat SK, Tom Casten afirmó que la demostración hacía grandes promesas de avances científicos sin validación. Ian Bryce señaló que no se definían entradas, salidas ni puntos de medición, lo que volvía los resultados prácticamente sin significado, y que una reacción nuclear como la supuesta emitiría radiación muy peligrosa; los medidores marcaban cero radiación ionizante y ningún neutrón. Concluyó que no le cabía duda de que era un engaño."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída permite afirmar que en el E-Cat se produjera una reacción nuclear ni una transmutación. Los ensayos no fueron independientes, Rossi intervino en pasos decisivos y no hubo acceso a los reactivos; la explicación del hidrógeno atómico con conversión de cobre en níquel queda como una tesis sin comprobar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se sabe qué fue de la tecnología tras el acuerdo de 2017, cuyas condiciones no se publicaron, ni si el E-Cat SK llegó a venderse o alquilarse a fábricas. No consta una validación independiente posterior. La comunidad científica mantiene que el dispositivo no está demostrado."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -119179,6 +119031,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, Steinmetz, defensor del éter, creó la red eléctrica de Estados Unidos y explicó la histéresis magnética y los armónicos; quienes dieron la electricidad y la radio eran partidarios del éter, pero la fama se la llevaron los cuánticos y relativistas.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-ciencia-manipulada",
+     "ubicacion": "min. 1:25:19",
+     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=5119s",
+     "resumen": "Steinmetz trabajó diez años para Westinghouse resolviendo la histéresis y los armónicos de los transformadores, lo que permitió electrificar EE. UU. Lo hizo pensando en ondas propagándose en el éter; la física aplicada de hoy vendría de quienes creían en el éter.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -119193,17 +119053,155 @@ window.CRONO = {
       "titulo": "«Charles Proteus Steinmetz», Engineering and Technology History Wiki (IEEE)",
       "url": "https://ethw.org/Charles_Proteus_Steinmetz",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Britannica: Charles Proteus Steinmetz",
+      "url": "https://www.britannica.com/print/article/565056",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Charles Proteus Steinmetz",
+      "url": "https://es.wikipedia.org/wiki/Charles_Proteus_Steinmetz",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Histéresis",
+      "url": "https://es.wikipedia.org/wiki/Hist%C3%A9resis",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Magnetic hysteresis",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_hysteresis",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "ley-histeresis-steinmetz",
-     "nota": "Artur Sala lo menciona en «Steinmetz y la histéresis»."
+     "id": "nikola-tesla",
+     "nota": "Artur Sala menciona a Nikola Tesla en este episodio."
+    },
+    {
+     "id": "eter-luminifero",
+     "nota": "Según Artur Sala, Steinmetz trabajaba pensando en ondas que se propagan en el éter."
     }
    ],
    "estado": "aprobado",
    "citas": [],
+   "alias": [
+    "ley-histeresis-steinmetz"
+   ],
+   "detalle": [
+    {
+     "titulo": "Nacimiento, formación y nombre",
+     "cuando": "1865 – 1889",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Proteus Steinmetz nació el 9 de abril de 1865 en Breslavia, entonces en Prusia y actualmente en Polonia. Su nombre de nacimiento era Karl August Rudolf Steinmetz y era hijo de un empleado ferroviario. En Estados Unidos adoptó la forma inglesa de su primer nombre y el segundo «Proteus», apodo que de niño le pusieron sus profesores en alusión a Proteo, el sabio y multiforme dios marino de la Odisea. Padecía cifosis y displasia de cadera, una discapacidad física que le daba una figura contrahecha y una estatura de 1,22 metros; siempre fue apreciado por su inteligencia y su sentido del humor."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Estudió en la Universidad de Breslavia, pero tuvo que huir a Zúrich poco antes de terminar su formación técnica, perseguido policialmente por sus actividades con grupos socialistas en la universidad. Más tarde emigró a Estados Unidos. Fue matemático e ingeniero eléctrico alemán, y la versión oficial lo describe también como ingeniero eléctrico germano-estadounidense."
+      }
+     ]
+    },
+    {
+     "titulo": "La histéresis y la ley de 1892",
+     "cuando": "1890 – 1892",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «histéresis» lo acuñó Alfred Ewing en 1890 a partir del griego. En física designa la tendencia de un material a conservar una propiedad después de desaparecido el estímulo que la generó, de modo que su estado no depende solo de las circunstancias actuales, sino también de cómo se llegó a ellas. En el caso del magnetismo, un material ferromagnético mantiene una magnetización remanente cuando se retira el campo magnético que la indujo; en electrotecnia se define como el retraso de la inducción magnética respecto al campo que la acciona. Al someter un núcleo a un campo alterno, los dipolos elementales giran para orientarse según él; al decrecer el campo, muchos recuperan su orientación anterior, pero otros no y persiste una magnetización remanente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las pérdidas por histéresis son energía que se disipa en forma de calor en los núcleos magnéticos y reducen el rendimiento del aparato. La pérdida de potencia es directamente proporcional al área de la curva de histéresis. Para limitarla se emplean materiales magnéticos especiales, como el acero al silicio, y para imanes permanentes se eligen materiales de campo coercitivo alto. Los materiales magnéticos blandos, de coercividad baja, sirven de núcleo en transformadores y electroimanes; los duros conservan la memoria que se aprovecha en cintas magnéticas, discos duros y tarjetas. La curva de magnetización presenta una zona reversible, otra lineal y una de saturación; la magnetización que queda a campo cero es la remanencia y la anchura del lazo a lo largo del eje del campo es el doble de la coercividad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Steinmetz comenzó trabajando como dibujante técnico en la compañía de Rudolf Eickemeyer. Allí estableció la importancia del ciclo de histéresis para explicar el calentamiento de motores y transformadores y presentó sus resultados en una reunión científica del American Institute of Electrical Engineers (AIEE) en 1892, lo que le dio un gran reconocimiento profesional. Ese año formuló su ley de la histéresis, una ley empírica de las pérdidas por histéresis magnética que permitía calcular de antemano las pérdidas por magnetismo en las máquinas eléctricas. Sus descubrimientos sobre la histéresis permitieron diseñar mejores equipos electromagnéticos, en especial transformadores y motores eléctricos industriales. La Wikipedia española llama a su fórmula la «ecuación de Steinmetz», que define la energía térmica aproximada que libera la histéresis magnética por ciclo y por unidad de volumen de material magnético."
+      }
+     ]
+    },
+    {
+     "titulo": "Eickemeyer, General Electric y la corriente alterna",
+     "cuando": "1892 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando se organizó General Electric, la compañía quiso contratar a los mejores profesionales de su tiempo, entre ellos Steinmetz. Él rechazó la oferta por lealtad a Eickemeyer; General Electric compró entonces la compañía de Eickemeyer, con lo que Steinmetz pasó a trabajar para General Electric en 1893 y permaneció allí hasta su muerte. La versión oficial destaca que no trabajó para Westinghouse."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus trabajos más reconocidos se centran en el análisis de circuitos de corriente alterna, donde preconizó el uso de números complejos, la notación simbólica. Estudió el ciclo de histéresis de los materiales ferromagnéticos y desarrolló un pararrayos que podía conectarse directamente a las líneas de transmisión para evitar que los rayos dañaran los equipos. También diseñó una conexión estrella y delta conocida como conexión Steinmetz, y la teoría del circuito equivalente de Steinmetz se sigue usando para diseñar y probar motores de inducción. Formuló teorías matemáticas para los ingenieros y su trabajo ayudó a imponer la distribución de energía eléctrica mediante tensiones alternas, frente a la continua de su época; fomentó el desarrollo de la corriente alterna que hizo posible la expansión de la industria eléctrica en Estados Unidos."
+      }
+     ]
+    },
+    {
+     "titulo": "Inventos, matemáticas y reconocimiento",
+     "cuando": "1897 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1897 diseñó la primera central hidroeléctrica trifásica de Norteamérica. En 1902 empezó como profesor a tiempo parcial en la Universidad de Schenectady, en Nueva York, donde colaboró hasta su muerte; fue profesor en el Union College. En 1912 inventó la lámpara de haluro metálico. En geometría estudió los sólidos que resultan de la intersección de cilindros, conocidos en su honor como sólidos de Steinmetz. Al morir tenía registradas más de 200 patentes a su nombre."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Presidió el American Institute of Electrical Engineers entre 1900 y 1901. Se le conocía con los sobrenombres del «Forjador de Rayos» y del «Mago de Schenectady», y obtuvo un amplio reconocimiento de la comunidad científica, con premios y honores en vida y a título póstumo. La IEEE otorga un premio con su nombre por aportaciones a la normalización, y el Union College celebra cada año un simposio Steinmetz en el que estudiantes de pregrado presentan sus investigaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Vida personal y muerte",
+     "cuando": "1902 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque apreciaba la familia y los niños, Steinmetz prefirió no casarse por temor a que sus hijos heredaran la discapacidad que él tenía y que también padecían su padre y su abuelo. Cuando su asistente y amigo Joseph LeRoy Hayden se casó, le ofreció vivir en su amplia casa; los esposos aceptaron y la convivencia fue buena. Steinmetz adoptó formalmente a LeRoy y ejercía de abuelo con los tres hijos del matrimonio, a los que dejaba moverse con libertad por su laboratorio y su invernadero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el otoño de 1923 viajó con su familia en tren hacia el oeste de Estados Unidos y se detuvo en el Gran Cañón, Yosemite y Hollywood, donde vio a Douglas Fairbanks. Murió mientras dormía en el viaje de vuelta, por un fallo cardíaco, el 26 de octubre de 1923, y fue enterrado en el cementerio Vale, en Schenectady (Nueva York)."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del éter",
+     "cuando": "1893 – 2023",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa a Steinmetz, junto a Nikola Tesla, entre los creadores de la física aplicada actual, y sostiene que lo hizo creyendo en el éter."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura lo presenta como defensor del éter que creó la red eléctrica de Estados Unidos y explicó la histéresis magnética y los armónicos. Añade que quienes dieron la electricidad y la radio fueron partidarios del éter, pero que la fama se la llevaron después los cuánticos y los relativistas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros autores concretan que Steinmetz trabajó diez años para Westinghouse resolviendo la histéresis y los armónicos de los transformadores, lo que permitió electrificar Estados Unidos. Sostienen que lo hizo pensando en ondas que se propagaban en el éter y que la física aplicada de hoy vendría de quienes creían en él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La documentación consultada no respalda esa reconstrucción. La versión oficial y la Wikipedia en español sitúan a Steinmetz en General Electric desde 1893 hasta su muerte, no en Westinghouse: rechazó primero la oferta de General Electric por lealtad a Eickemeyer y fue General Electric la que compró la empresa de este. Tampoco lo presentan como creador de la red eléctrica, sino como alguien que fomentó la corriente alterna y contribuyó a imponer la distribución en tensiones alternas y a expandir la industria eléctrica de Estados Unidos. Ninguna de las tres fuentes de Wikipedia leídas relaciona su ley de la histéresis con el éter; la explicación que da la Wikipedia inglesa se basa en la rotación de la magnetización y en los cambios de tamaño o número de los dominios magnéticos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente consultada permite confirmar que Steinmetz defendiera el éter ni que lo usara como base de su ley de histéresis o de sus cálculos de armónicos. Tampoco hay constancia de un paso de diez años por Westinghouse ni de que creara por sí solo la red eléctrica estadounidense."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto el alcance exacto de su aportación personal frente a otros ingenieros de General Electric y de su tiempo. La ecuación de Steinmetz se presenta como una aproximación empírica a la energía térmica por ciclo, y las fuentes leídas no detallan su validez ni su vigencia actuales."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -119437,35 +119435,127 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Clay Shaw",
       "url": "https://en.wikipedia.org/wiki/Clay_Shaw",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Clay Shaw",
       "url": "https://es.wikipedia.org/wiki/Clay_Shaw",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (en): Trial of Clay Shaw",
+      "url": "https://en.wikipedia.org/wiki/Trial_of_Clay_Shaw",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Jim Garrison",
+      "url": "https://en.wikipedia.org/wiki/Jim_Garrison",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "juicio-de-clay-shaw-1969",
-     "nota": "Su juicio."
+     "id": "asesinato-kennedy",
+     "nota": "El crimen juzgado."
+    },
+    {
+     "id": "jim-garrison",
+     "nota": "El fiscal."
     }
    ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "El veredicto",
-     "nivel": "hecho",
-     "texto": "El jurado deliberó menos de una hora antes de absolverlo."
+     "titulo": "Quién fue: infancia, estudios y guerra",
+     "cuando": "17 de marzo de 1913 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clay LaVergne Shaw nació el 17 de marzo de 1913 en Kentwood (Luisiana). Era hijo de Glaris Lenora Shaw, alguacil federal, y de Alice Shaw; su abuelo, Thomas Clay Shaw, había sido alguacil municipal de Kentwood y ayudante del sheriff del condado de Tangipahoa. A los cinco años la familia se trasladó a Nueva Orleans, donde cursó en el instituto Warren Easton. Se graduó en 1928 y lo contrató Western Union para dirigir una oficina local; en 1935 lo trasladaron a Nueva York como director de distrito. Allí estudió en la Universidad de Columbia con la idea de llegar a ser escritor, y después dejó la empresa para dedicarse a las relaciones públicas en la Keedick Lecture Bureau. Siendo estudiante de instituto había escrito con H. Stuart Cottman la obra Submerged (1929), y llegó a ser un dramaturgo publicado.\n\nAl entrar Estados Unidos en la Segunda Guerra Mundial se alistó en el Ejército como soldado y fue destinado al cuerpo médico. Obtuvo el grado de oficial y fue enviado a Inglaterra, donde sirvió brevemente en un hospital; pasó después al cuerpo de intendencia y fue secretario del Estado Mayor en Inglaterra. Tras el desembarco de Normandía estuvo en Francia y Bélgica. Recibió la Legión al Mérito y la Estrella de Bronce; Francia le dio la Cruz de Guerra y lo nombró caballero de la Orden del Mérito, y Bélgica, caballero de la Orden de la Corona. En 1946 fue licenciado del Ejército con el grado de mayor."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La especulación posterior sobre su papel no cambia el veredicto."
+     "titulo": "El empresario, el Barrio Francés y su vínculo con la CIA",
+     "cuando": "1946 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Nueva Orleans, Shaw ayudó a poner en marcha el International Trade Mart, un centro que facilitaba la venta de productos nacionales e importados, y llegó a ser su director. Fue conocido en la ciudad por su empeño en conservar los edificios del Barrio Francés; una placa en el 724 de la calle Governor Nicholls recuerda esa labor. Desde 1947 fue amigo de Holland McCombs, de la revista Time. Representó a Estados Unidos en el consejo de administración de Permindex, una organización comercial suiza. El 9 de mayo de 1961 presentó en Nueva Orleans a Charles Cabell, subdirector de la CIA, en un acto de la Foreign Policy Association.\n\nEn 1979, el exdirector de la CIA Richard Helms declaró bajo juramento que Shaw había sido contacto a tiempo parcial del Servicio de Contactos Internos (DCS) entre 1948 y al menos 1956, y que había pasado voluntariamente información de sus viajes al extranjero, sobre todo por América Latina. Helms dijo que Shaw era uno de los aproximadamente 150.000 estadounidenses —empresarios, periodistas y otros— que habían colaborado así con el DCS hasta mediados de los años setenta, «de forma no clandestina», y que eso no debía confundirse con una relación real con la agencia."
+      }
+     ]
+    },
+    {
+     "titulo": "La investigación de Garrison y el arresto de Shaw",
+     "cuando": "22 de noviembre de 1963 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El fiscal de distrito de la parroquia de Orleans, Jim Garrison —demócrata, en el cargo desde 1962—, empezó a reexaminar el asesinato de Kennedy en el otoño de 1966, a raíz de los dichos de Jack Martin sobre David Ferrie. La historia venía de lejos: el 22 de noviembre de 1963, el mismo día del magnicidio, Guy Banister golpeó con la pistola a Martin durante una discusión acalorada sobre facturas de teléfono o archivos que faltaban. En los días siguientes Martin contó a la policía y a periodistas que Banister solía estar con Ferrie, que Ferrie conocía a Oswald desde la Patrulla Aérea Civil y que «debía haber sido el piloto de la huida»; también dijo que Ferrie había conducido a Dallas la noche antes del asesinato. Ferrie explicó el viaje como un estudio de viabilidad para abrir una pista de hielo en Nueva Orleans. El FBI interrogó a Martin y a Ferrie el 25 de noviembre; juzgó a Martin poco fiable, pero volvió a interrogar a Ferrie y a una veintena de personas más, no formó un caso sustancial y lo puso en libertad con disculpas. El comité de la Cámara que revisó el magnicidio en los años setenta concluiría después que la investigación del FBI en 1963 no había sido minuciosa.\n\nEn el otoño de 1966 Garrison volvió a hablar con Martin, quien le contó que Banister y sus asociados robaban armas y municiones en armerías y se dedicaban al contrabando de armas; Garrison creyó que abastecían a cubanos anticastristas. El fiscal se convenció de que un grupo de derechistas —Ferrie, Banister y Shaw, director del International Trade Mart— había conspirado con elementos de la CIA para matar a Kennedy. La noticia de su investigación salió en el New Orleans States-Item el 17 de febrero de 1967. El 22 de febrero, menos de una semana después, Ferrie apareció muerto en su apartamento por un aneurisma cerebral; el forense dictaminó causas naturales, pero Garrison sospechó que lo habían asesinado y recordó que Ferrie había llamado a su ayudante Lou Ivon advirtiéndole de que «era hombre muerto». Con Ferrie fuera de escena, Garrison concentró sus sospechas en Shaw y lo detuvo el 1 de marzo de 1967, acusándolo de conspirar con Lee Harvey Oswald, Ferrie y otros para asesinar a Kennedy."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Garrison buscaba desde antes a un «Clay Bertrand» mencionado en el informe de la Comisión Warren. El abogado de Nueva Orleans Dean Andrews había declarado a la comisión que, mientras estaba hospitalizado por una neumonía, recibió el día siguiente al asesinato una llamada de «Clay Bertrand» pidiéndole que fuera a Dallas a representar a Oswald; según informes del FBI, Andrews dijo después que la llamada era una invención suya, y al declarar ante la comisión explicó que lo había contado por el acoso que sufría del FBI. En el juicio, el 25 de febrero de 1969, Andrews testificó que el nombre «Clay Bertrand» era un producto de su imaginación. Garrison escribió que un camarero del bar Cosimo's reveló a su equipo que Shaw usaba ese alias y que era secreto a voces en el Barrio Francés; sin embargo, un memo del investigador Lou Ivon al fiscal, fechado el 25 de febrero de 1967, decía que no había logrado localizar a ningún Clay Bertrand tras muchas indagaciones. En la comisaría, según el policía Aloysius Habighorst, Shaw respondió «Clay Bertrand» cuando le preguntó si usaba alias; la anotación quedó en la ficha de detención y en la ficha de huellas, pero el juicio no la admitió por haberse obtenido irregularmente.\n\nMás tarde, en diciembre de 1967, Garrison sostuvo en televisión que una foto tomada en Dealey Plaza mostraba a un agente federal de paisano recogiendo y llevándose una bala del calibre .45, prueba de un segundo tirador. El ayudante del sheriff de Dallas Buddy Walthers replicó que la foto se había tomado unos diez minutos después del magnicidio, que lo que se veía era «nada significativo» —sangre en la hierba o acaso un trozo de cráneo— y que, de haber sido una bala, sí habría tenido importancia. Un gran jurado acusó formalmente a Shaw de conspirar con Ferrie, Oswald y otros; un tribunal de tres jueces confirmó la acusación y ordenó que lo juzgara un jurado. El fiscal general Ramsey Clark había dicho tras la detención que el FBI ya había investigado a Shaw y no halló pruebas de que participara; luego rectificó y afirmó que no había habido tal investigación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El fiscal Garrison presentó su caso como resuelto desde semanas antes y dijo tener pruebas «fuera de toda duda». Sostuvo que Shaw era el «Clay Bertrand» de las llamadas, nombre que usaba en los ambientes homosexuales de Nueva Orleans, que se reunió con Oswald y Ferrie para planear el magnicidio y que participó en una conspiración; a lo largo de su investigación atribuyó el magnicidio, según el momento, a personal de la CIA, a la mafia, a exiliados cubanos anticastristas, a activistas de ultraderecha o a un crimen cometido por placer homosexual. En su versión, Shaw, Banister y Ferrie prepararon a Oswald como chivo expiatorio y el móvil fue el disgusto de los conspiradores con la política exterior de Kennedy: su búsqueda de una salida política, no militar, en Cuba y el sudeste asiático, y su acercamiento a la Unión Soviética. Garrison afirmó también que la CIA y el FBI se habían puesto de acuerdo para ocultar los hechos."
+      }
+     ]
+    },
+    {
+     "titulo": "El juicio: la acusación, los testigos y las pruebas",
+     "cuando": "29 de enero – 1 de marzo de 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El juicio comenzó el 29 de enero de 1969 en el Tribunal Penal de la Parroquia de Orleans y duró 34 días. El 6 de febrero Garrison leyó en 42 minutos un alegato inicial de 15 páginas. Prometió probar que Kennedy recibió disparos desde varios puntos; que Oswald conspiraba con Shaw desde junio de 1963; que Shaw, Oswald y Ferrie viajaron a Clinton (Luisiana), donde los vio un testigo; que Oswald llevó al edificio del libro de Dallas el rifle que la Comisión Warren identificó como arma del magnicidio; que el disparo mortal llegó desde otra dirección; que Oswald se escapó en una camioneta conducida por otro hombre, y que Shaw recibía correspondencia como «Clay Bertrand».\n\nEl testigo principal de la acusación fue Perry Russo, un vendedor de seguros de Baton Rouge de 25 años. Declaró que había estado en una fiesta en el apartamento del activista anticastrista David Ferrie en la que Oswald —presentado como «Leon Oswald»—, Ferrie y «Clem Bertrand», a quien identificó en la sala como Shaw, habían hablado de asesinar a Kennedy; la conversación habría incluido planes de «triangulación del fuego cruzado» y coartadas para los participantes. Su versión quedó muy cuestionada: el memo de su primera entrevista, hecho por el ayudante del fiscal Andrew Sciambra, no mencionaba ninguna «fiesta del asesinato» y situaba dos encuentros de Russo con Shaw, ninguno en la fiesta; Russo había sido hipnotizado y se le había administrado pentotal sódico, y las versiones diferían. El periodista James Phelan testificó que Russo le reconoció en marzo de 1967 que el memo del 25 de febrero era correcto; Russo y Sciambra declararon que en la entrevista se dijeron más cosas de las que recogía la nota. Garrison defendió los tests —detector de mentiras, suero de la verdad e hipnosis— como una verificación sin precedentes. El artículo menciona además otros testigos frágiles, como Vernon Bundy, adicto a la heroína, y Charles Spiesel, que decía haber sido hipnotizado muchas veces por agencias del Gobierno.\n\nPor la acusación desfilaron seis testigos sorpresa que decían haber visto a Oswald con Ferrie y Shaw en Clinton en el otoño de 1963; entre ellos, Corrie C. Collins, jefa de la sección local del Congreso de Igualdad Racial, y el barbero Edwin L. MacGehee. Algunos investigadores, como Gerald Posner y Patricia Lambert, los tuvieron por poco creíbles; el Comité Selecto de la Cámara sobre Asesinatos diría en 1979 que los encontró «creíbles y significativos» y que decían la verdad tal como la conocían. También depusieron el ayudante del sheriff de Dallas Roger Craig, que decía haber visto a Oswald huir en una camioneta verde conducida por un hombre de tez oscura, y Carolyn Walther, que dijo haber visto a dos hombres en una ventana del edificio del libro, uno de ellos con un arma.\n\nGarrison consiguió por citación judicial una copia del filme de Zapruder de Time Inc. Su proyección en la sala, de 26 segundos, fue la primera vez que el público lo veía como película y no como una serie de fotogramas; los jurados quedaron fascinados y pidieron verlo varias veces. El profesor de patología John Nichols declaró que las imágenes eran compatibles con un disparo desde delante. El patólogo de la autopsia, Pierre Finck, admitió bajo el interrogatorio del ayudante del fiscal Alvin Oser que la autopsia no la había dirigido el patólogo jefe James Humes, sino generales y almirantes del Ejército sin nombre, y que un general ordenó a los patólogos terminarla antes de acabar. El juez Edward Haggerty, tras desalojar al jurado y celebrar una vista de un día, declaró inadmisible la ficha con el supuesto alias: dos policías habían violado el derecho de Shaw a tener abogado durante la toma de huellas y el agente Habighorst había incumplido las advertencias de Miranda y Escobedo; el juez añadió que no creía a Habighorst."
+      }
+     ]
+    },
+    {
+     "titulo": "El veredicto y la muerte de Clay Shaw",
+     "cuando": "1 de marzo de 1969 – 15 de agosto de 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de marzo de 1969 el jurado deliberó 54 minutos, menos de una hora, y declaró a Clay Shaw no culpable. Sigue siendo el único juicio penal celebrado por el asesinato de Kennedy. Shaw negó cualquier participación en la conspiración y se declaró gran admirador de Kennedy, de quien dijo que había dado al país un rumbo nuevo después de los años grises de Eisenhower.\n\nShaw murió en su casa el 15 de agosto de 1974, a los 61 años, de cáncer de pulmón con metástasis; era fumador empedernido. El poeta Rod McKuen, amigo suyo, pronunció su elogio fúnebre, y fue enterrado en el cementerio Woodland de Kentwood (Luisiana). Soltero toda su vida, no tenía herederos ni parientes vivos. Al morir mantenía una demanda de cinco millones de dólares contra Garrison y contra Truth and Consequences Inc., la organización que había financiado la investigación del fiscal; el Tribunal Supremo de Estados Unidos la desestimó en 1978 porque ya no quedaba nadie que pudiera beneficiarse de ella."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El fiscal Garrison escribió en 1988 que el jurado había aceptado su tesis de que hubo conspiración, pero que absolvió a Shaw porque entonces no conocía su papel de agente clandestino de la CIA y no vio el móvil. El abogado y escritor Mark Lane dijo haber entrevistado a varios jurados —las entrevistas nunca se publicaron— que creían probada la conspiración pero no la relación de Shaw con ella. El dramaturgo James Kirkwood, amigo de Shaw, replicó que varios jurados negaron haber hablado con Lane y que el presidente del jurado, Sidney Hebert, le dijo que después del juicio pensaba mejor del informe Warren que antes. El juez Haggerty afirmó en 1992 que creía que Shaw había mentido al jurado y que les había dado «un buen engaño»."
+      }
+     ]
+    },
+    {
+     "titulo": "El legado: críticas, revisiones y documentos",
+     "cuando": "1969 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después del juicio, Garrison escribió libros sobre el caso; uno de ellos, On the Trail of the Assassins (1988), fue fuente principal de la película JFK (1991), de Oliver Stone. En 1973 fue absuelto en un juicio por sobornos y perdió la reelección frente a Harry Connick Sr.; en 1978 ganó un puesto de juez en el Tribunal de Apelación del Cuarto Circuito de Luisiana, que ocupó hasta su muerte en 1992. La película de Stone, con Kevin Costner como Garrison y el propio Garrison en un pequeño papel como Earl Warren, dio al caso una enorme difusión.\n\nEn 1979 el Comité Selecto de la Cámara sobre Asesinatos afirmó que ciertos registros daban «una credibilidad sustancial» a la posibilidad de que Oswald y Ferrie hubieran pertenecido a la misma unidad de la Patrulla Aérea Civil, y que estaba «inclinado a creer» que Oswald estuvo en Clinton (Luisiana) a finales de agosto o principios de septiembre de 1963 acompañado de Ferrie, si no de Shaw. Los testigos de Clinton establecían, según el comité, «una asociación de naturaleza indeterminada» entre Ferrie, Shaw y Oswald menos de tres meses antes del magnicidio. En 1993 el programa Frontline de la PBS obtuvo una foto de grupo tomada ocho años antes del asesinato en la que Oswald y Ferrie aparecen en una parrillada con otros cadetes de la Patrulla Aérea; el productor Michael Sullivan advirtió de que la foto no probaba que estuvieran juntos en 1963 ni que participaran en una conspiración, aunque apoyaba a los testigos que los vieron juntos en la Patrulla y hacía menos creíble la negativa de Ferrie a conocer a Oswald.\n\nEn febrero de 2003 la CIA hizo públicos documentos sobre el proyecto QKENCHANT —que servía para dar autorizaciones de seguridad a personal ajeno a la agencia— a raíz de una consulta de la Junta de Revisión de los Registros del Asesinato. Según esos documentos, Shaw recibió una autorización inicial de cinco organismos el 23 de marzo de 1949 y «con toda probabilidad» no fue autorizado por el programa QKENCHANT. En 1995 el sucesor de Garrison, Harry Connick Sr., prometió a esa junta donar los expedientes de la investigación; según el informe final de la junta, ordenó a un investigador, Gary Raymond, destruirlos. Raymond se los llevó a casa en vez de quemarlos y en 1995 los entregó al periodista de televisión Richard Angelico para que llegaran al Congreso; tras un pleito con citaciones de ambas partes y con ayuda del Departamento de Justicia, la junta ganó y los documentos quedaron en la Colección JFK."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La reacción de la prensa fue mayoritariamente hostil. El New York Times recogió que el proceso era «ampliamente descrito como un circo»; el Los Angeles Times lo llamó «un largo juicio de ópera cómica desprovisto de pruebas contra el acusado» y «un juicio esperpéntico», y Hugh Aynesworth, de Newsweek, escribió que, de no haber gente viviendo y siendo juzgada por ello, el caso contra Shaw parecería una parodia de las teorías de la conspiración. Entre los comentaristas y estudiosos, George Will dijo que Garrison había montado una «investigación» del asesinato con temeridad, crueldad, abuso de poder, afán de publicidad y deshonestidad; el sucesor de Garrison en la fiscalía, Harry Connick Sr., lo tachó de «burla de la justicia» y de uno de los peores errores judiciales de la historia; el historiador Alecia Long, los periodistas Gerald Posner y Max Holland y el investigador Harold Weisberg también hablaron de «error judicial», «farsa» o «tragedia». La escritora Sylvia Meagher había escrito ya en 1967 que la investigación daba motivos crecientes para dudar de la validez de las pruebas, de la credibilidad de los testigos y de la escrupulosidad de los métodos. Según la defensa de Shaw, algunos testigos, entre ellos Russo, dijeron haber sido sobornados o amenazados con cargos de perjurio y desacato por Garrison; Garrison sostuvo, en cambio, que había hecho someter a los suyos a pruebas independientes de verificación.\n\nHubo también defensores. El escritor Jim Marrs sostuvo que el caso se vio lastrado por testigos ausentes a los que Garrison quería interrogar, como el exiliado cubano Sergio Arcacha Smith, Gordon Novel o el exdirector de la CIA Allen Dulles, cuya citación fue anulada, y otros como Sandra Moffett, Warren DeBrueys y Regis Kennedy. El analista Carl Oglesby, creyente en la conspiración, consideró a Garrison uno de los héroes de primera clase de aquella historia; el escritor David Lifton, autor de libros sobre conspiraciones, lo llamó «intelectualmente deshonesto, fiscal temerario y charlatán». En su libro, Garrison afirmó que Shaw había tenido un «extenso papel internacional como empleado de la CIA»; Shaw lo había negado en la revista Penthouse en septiembre de 1969."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El veredicto fue absolutorio y no cambia por la especulación posterior sobre su papel; algunos siguen especulando sobre su posible participación en el magnicidio. Las fuentes leídas hoy no permiten afirmar que Clay Shaw conspirara para matar a Kennedy ni que fuera el «Clay Bertrand» de la llamada a Dean Andrews: Andrews dijo que era una invención, el juez no admitió la ficha policial y desconfió del agente Habighorst, y el propio investigador de Garrison no había logrado localizarlo.\n\nEl grado de su relación con la CIA no queda cerrado. Está probado que fue contacto voluntario a tiempo parcial del DCS entre 1948 y al menos 1956, y que en 1949 recibió una autorización inicial de cinco organismos; no consta que tuviera una relación clandestina ni que interviniera en el asesinato. La afirmación de Garrison de que era empleado de la CIA con un papel internacional extenso no se ha comprobado con las fuentes leídas.\n\nTampoco está resuelto si el jurado creyó en una conspiración sin vínculo con Shaw. Las entrevistas de Mark Lane no se publicaron y Kirkwood las contradice; son testimonios de segunda mano. La afirmación del juez Haggerty en 1992 de que Shaw mintió es una opinión suya, no una prueba. Los informes del HSCA de 1979 apreciaron en los testigos de Clinton credibilidad y situaron una asociación de naturaleza indeterminada entre Ferrie, Shaw y Oswald menos de tres meses antes del magnicidio, pero no concluyeron que Shaw participara en una conspiración."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "juicio-de-clay-shaw-1969"
    ],
    "vista": "politica"
   },
@@ -130165,6 +130255,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, Arp observó galaxias con corrimientos al rojo muy distintos unidas por filamentos de energía y cuásares conectados con galaxias cercanas, lo que le llevó a rechazar que el corrimiento al rojo mida la distancia.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "magna-ciencia-plural21",
+     "ubicacion": "charla, bloque «física: cosmología» (transcripción .txt sin minutaje)",
+     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
+     "resumen": "Según el autor, el corrimiento al rojo no indica distancia: las galaxias no se alejan, sino que el éter está más compactado y por eso se ven más pequeñas; la cosmología estándar se apoyaría así en una premisa falsa.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -130173,12 +130271,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Halton Arp",
       "url": "https://en.wikipedia.org/wiki/Halton_Arp",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Physics Today: Halton Arp (obituario)",
       "url": "https://physicstoday.aip.org/news/halton-arp",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Wikipedia: Redshift",
+      "url": "https://en.wikipedia.org/wiki/Redshift",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Redshift quantization",
+      "url": "https://en.wikipedia.org/wiki/Redshift_quantization",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -130186,13 +130294,85 @@ window.CRONO = {
     {
      "id": "eter-luminifero",
      "nota": "El autor reinterpreta el corrimiento al rojo de Arp como efecto del éter."
-    },
-    {
-     "id": "corrimiento-al-rojo-arp",
-     "nota": "Su objeción al corrimiento al rojo como medida de distancia."
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "corrimiento-al-rojo-arp"
+   ],
+   "detalle": [
+    {
+     "titulo": "Quién fue: de Harvard y Caltech al Atlas de galaxias peculiares",
+     "cuando": "1927 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Halton Christian «Chip» Arp nació en Nueva York el 21 de marzo de 1927. Se licenció en Harvard en 1949 y se doctoró en Caltech en 1953. Ese mismo año fue investigador de la Institución Carnegie de Washington en los observatorios de Mount Wilson y Palomar; en 1955 pasó a ser asistente de investigación en la Universidad de Indiana y en 1957 entró como personal fijo del Observatorio de Palomar, donde trabajó veintinueve años. En 1960 recibió el premio Helen B. Warner de la Sociedad Astronómica Estadounidense y el premio Newcomb Cleveland.\n\nEn 1966 publicó el Atlas of Peculiar Galaxies, con fotografías de 338 galaxias cercanas que no encajaban en las clases habituales de forma. Lo motivaba que los astrónomos sabían poco de cómo cambian las galaxias con el tiempo; el atlas quería darles imágenes con las que estudiaran su evolución. Hoy se reconoce como una excelente recopilación de galaxias en interacción o fusión, con una mezcla de alineaciones casuales entre objetos no relacionados y a distancias muy distintas. Arp rechazaba que aquellas galaxias se estuvieran fusionando: decía que las asociaciones aparentes eran eyecciones de una galaxia anfitriona."
+      }
+     ]
+    },
+    {
+     "titulo": "Los cuásares y la sospecha de un corrimiento intrínseco",
+     "cuando": "1912 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El corrimiento al rojo es el aumento de la longitud de onda de la radiación electromagnética. En astronomía se distinguen tres formas: el Doppler por el movimiento relativo de la fuente, el gravitatorio cuando la luz escapa de un pozo de gravedad y el cosmológico, atribuido a la expansión del universo. Desde 1912 Vesto Slipher midió corrimientos de galaxias; en 1929 Edwin Hubble combinó sus datos con distancias propias y mediciones de Milton Humason para establecer la relación aproximada entre corrimiento y distancia que se llama ley de Hubble.\n\nEn los años cincuenta se conocían fuentes de radio brillantes, los futuros cuásares, sin contrapartida óptica aparente. En 1960 se asoció una de ellas, 3C 48, con lo que parecía una pequeña estrella azul cuyo espectro tenía líneas que no se sabían explicar; la idea de John Bolton de que eran líneas muy desplazadas al rojo no se aceptó entonces. En 1963 Maarten Schmidt encontró el espectro de 3C 273: parecía hidrógeno desplazado un 15,8 %, que si fuera por movimiento implicaría una velocidad de recesión de 47 000 km/s. Schmidt señaló que, si el corrimiento se debía a la expansión, el objeto estaría muy lejos y tendría una luminosidad extraordinaria, y concluyó que los cuásares eran objetos muy lejanos y luminosos. Su explicación no fue universal: se propusieron, entre otras, el corrimiento gravitatorio.\n\nEn 1967 Arp notó que varios de los pequeños objetos compañeros de las galaxias de su atlas con números del 1 al 101 aparecían en las listas de cuásares. En unas fotografías el cuásar parecía estar delante de una galaxia conocida y en otras parecía haber materia uniendo ambos objetos, lo que a primera vista indicaría que estaban muy cerca. Si así fuera y el corrimiento se debiera a la expansión de Hubble, ambos tendrían que tener corrimientos parecidos; en muchos casos el de la galaxia era mucho menor que el del cuásar. Notó además que los cuásares no se repartían por igual en el cielo, sino que solían aparecer a pequeña separación angular de ciertas galaxias."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Arp observó galaxias con corrimientos al rojo muy distintos unidas por filamentos de energía y cuásares conectados con galaxias cercanas; esas observaciones lo habrían llevado a rechazar que el corrimiento al rojo mida la distancia."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de Arp y la réplica de la cosmología",
+     "cuando": "1967 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Arp argumentó que el corrimiento al rojo de los cuásares no se debía a la expansión de Hubble ni al movimiento de los objetos, sino que tenía un origen no cosmológico o intrínseco. Los cuásares serían objetos locales expulsados de núcleos de galaxias activas. Galaxias cercanas con fuerte emisión de radio y formas peculiares, en particular M87 y Centauro A, le parecían respaldar esa hipótesis. Defendió también la teoría de la cuantización de los corrimientos: en 1973 William Tifft había informado de una periodicidad de 220 km/s en galaxias de Coma, Perseo y A2199, y Arp la usó como argumento contra la cosmología estándar.\n\nSus argumentos quedaron reunidos en varios libros: The Redshift Controversy (1973), escrito con George B. Field y John N. Bahcall; Quasars, Redshifts and Controversies (1987); Seeing Red: Redshift, Cosmology and Academic Science (1998), y más tarde Catalogue of Discordant Redshift Associations (2003)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el corrimiento al rojo no indica distancia: las galaxias no se alejarían, sino que el éter estaría más compactado y por eso se verían más pequeñas. De ser así, la cosmología estándar se apoyaría en una premisa falsa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha separa esa explicación de Arp: el éter más compactado es una propuesta de quien da la charla, no del astrónomo. Sobre las objeciones de Arp, la astronomía actual considera que la mayoría de esas asociaciones son proyecciones o casualidades, y también lentes gravitatorias, y que el corrimiento cosmológico está confirmado por pruebas independientes. El artículo sobre el corrimiento al rojo resume que el consenso entre los astrónomos es que los corrimientos observados se deben a alguna combinación de las tres formas establecidas: Doppler, gravitatoria y cosmológica. Precisa que el corrimiento cosmológico se atribuye a la expansión del universo y sirve para estimar distancias con la ley de Hubble, y que el de una galaxia combina la parte debida a la expansión con la de su movimiento propio respecto a su entorno."
+      }
+     ]
+    },
+    {
+     "titulo": "Palomar, el retiro anticipado y los últimos años",
+     "cuando": "1983 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1983 Arp dejó de obtener tiempo de observación en los telescopios de Palomar. Pesaron sus teorías heterodoxas, pero también su negativa a presentar solicitudes de observación, porque sostenía que todo el mundo sabía lo que estaba haciendo. Como reacción se acogió a un retiro anticipado y se incorporó al personal del Instituto Max Planck de Astrofísica, en Alemania. En 1984 recibió el premio Alexander von Humboldt para científicos senior.\n\nNunca abandonó su oposición a la teoría del Big Bang. Hasta poco antes de su muerte siguió publicando artículos con su postura contraria, tanto divulgativos como científicos, a menudo en colaboración con Geoffrey Burbidge, hasta la muerte de este en 2010, y con Margaret Burbidge. Murió en Múnich el 28 de diciembre de 2013."
+      }
+     ]
+    },
+    {
+     "titulo": "Las pruebas posteriores y la cuantización a examen",
+     "cuando": "1990 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde los años sesenta cambiaron mucho los telescopios y los instrumentos: se lanzó el telescopio Hubble, se detectaron agujeros negros y agujeros negros supermasivos, entraron en servicio telescopios de ocho a diez metros como el Keck y el VLT y se generalizaron los detectores CCD. Con todo ello se consolidó la interpretación de los cuásares como galaxias activas muy lejanas con corrimientos altos. El campo profundo del Hubble encontró muchos objetos de alto corrimiento que no eran cuásares sino galaxias normales parecidas a las cercanas, y sus espectros, de rayos X a radio, coinciden con los de galaxias cercanas cuando se corrigen por el corrimiento.\n\nOtras observaciones independientes apuntalan el corrimiento cosmológico. La radiación de fondo de microondas tiene un corrimiento de unos 1089 y muestra el universo de hace unos 13 800 millones de años, 379 000 años después del Big Bang, con una temperatura que ha bajado de unos 3000 K a unos 3 K. La relación aproximada entre corrimiento y distancia de la ley de Hubble se cumple para galaxias más allá del Grupo Local y del cúmulo de Virgo y hasta unos mil megaparsecs, y las observaciones de supernovas de tipo Ia desde 1988 sugirieron que la expansión se acelera. La idea de la luz cansada, que atribuía el corrimiento a una pérdida gradual de energía, ha quedado descartada en gran medida por las observaciones del estiramiento de las escalas de tiempo en esas supernovas.\n\nLa teoría de la cuantización de los corrimientos que Arp defendía fue sometida a escrutinio con muestras mucho mayores. Desde mediados de los noventa quedó en los márgenes de la astronomía y hoy la descarta la gran mayoría. Un estudio de 2005 con datos del SDSS y del 2dF no halló evidencia de periodicidad. Bell y McDiarmid encontraron en 2006 que seis picos en 46 400 cuásares del SDSS encajaban con un modelo de corrimiento intrínseco decreciente, pero Richards y colaboradores en 2006, y Schneider y colaboradores en 2007, respondieron que los picos desaparecían al corregir efectos de selección. Bell y Comeau retiraron después que esas señales se debieran a periodicidad del corrimiento y las atribuyeron a sesgos de selección. También un análisis de 2002 de 1647 pares galaxia-cuásar del 2dF no encontró evidencia; sus autores y los defensores de la periodicidad discutieron el tratamiento del ruido. El atlas de Arp tuvo, en cambio, reconocimiento duradero: se considera una excelente recopilación de galaxias en interacción y algunos de sus objetos, como Arp 220, sirven de plantilla espectral para estudiar galaxias de alto corrimiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La astronomía actual da por establecido el corrimiento cosmológico y explica la mayoría de las asociaciones discordantes por proyección, casualidad o lentes gravitatorias. Ninguna fuente leída hoy presenta una medición directa de galaxias unidas por filamentos de energía ni de un éter más compactado que haga ver más pequeñas a las galaxias; la existencia y el mecanismo de un corrimiento intrínseco en esos cuásares siguen sin aceptación.\n\nQueda abierto si alguna asociación concreta entre una galaxia y un cuásar es física o casual, y si las periodicidades que algunos autores creyeron ver en los corrimientos reaparecerán en muestras futuras mejor corregidas o se explicarán del todo por sesgos de selección. Tampoco hay acuerdo sobre qué mecanismo, si alguno, generaría un corrimiento intrínseco."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -130285,6 +130465,31 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3793s",
      "resumen": "Según el autor, «un siglo y pico» después de Chladni, Hans Jenny dio al fenómeno el nombre de cimática.",
      "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-1",
+     "ubicacion": "min. 1:03:13",
+     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3793s",
+     "resumen": "Según el autor, «un siglo y pico» después de Chladni, Hans Jenny le dio a este fenómeno el nombre de cimática.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-1",
+     "ubicacion": "min. 1:03:23",
+     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3803s",
+     "resumen": "Según el autor, en tres dimensiones (agua con sonido) aparecen la geometría sagrada y los sólidos platónicos: las formas con las que el tiempo genera la materia.",
+     "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 38:26",
+     "url": null,
+     "resumen": "Según el autor, los patrones de la cimática y de los ferrofluidos muestran que el campo, es decir el éter, da forma a la materia según el número áureo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -130298,18 +130503,163 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Hans Jenny (cymatics)",
       "url": "https://en.wikipedia.org/wiki/Hans_Jenny_(cymatics)",
-      "consultado": "2026-12-04"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Cymatics (Wikipedia, resultado de búsqueda)",
+      "url": "https://www.wikipedia.com/wiki/Cymatics",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Cimática",
+      "url": "https://es.wikipedia.org/wiki/Cim%C3%A1tica",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Cymatics",
+      "url": "https://en.wikipedia.org/wiki/Cymatics",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "cimatica-hans-jenny",
+     "id": "figuras-chladni",
+     "nota": ""
+    },
+    {
+     "id": "teoria-tres-ejes-realidad",
      "nota": ""
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "cimatica-hans-jenny"
+   ],
+   "detalle": [
+    {
+     "titulo": "Antes de Jenny: el sonido que dibuja patrones",
+     "cuando": "Hacia 1630 – 1787",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La cimática es una rama del estudio de los fenómenos modales vibratorios. En el experimento típico se hace vibrar una placa, un diafragma o una membrana sobre cuya superficie hay una capa fina de partículas, pasta o líquido; aparecen zonas de desplazamiento máximo y mínimo y se forman patrones que cambian según la geometría de la superficie y la frecuencia de la vibración. El término viene del griego kyma, «ola». El aparato puede ser tan sencillo como un cuenco que se hace vibrar al frotarlo o una placa de Chladni, o tan complejo como el CymaScope, un instrumento de laboratorio que hace visibles geometrías atribuidas al sonido y a la música. El nombre genérico del campo es el estudio de los fenómenos modales; cimática es el nombre que le dio el médico suizo Hans Jenny para describir los efectos periódicos del sonido y la vibración sobre la materia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Uno de los primeros en registrar que un cuerpo oscilante dibuja patrones regulares fue Galileo Galilei: hacia 1630 según el artículo en inglés y en 1632 según el español. El 8 de julio de 1680 Robert Hooke frotó con un arco el borde de una placa de vidrio cubierta de harina y vio aparecer figuras nodales. En el siglo XVIII el físico y músico alemán Ernst Chladni estudió los modos de vibración de membranas y placas espolvoreando polvo fino —licopodio, harina o arena— sobre la superficie vibrante: el polvo se desplaza y se acumula en las líneas nodales. Chladni las presentó sistemáticamente en 1787 en su libro «Entdeckungen über die Theorie des Klanges» («Descubrimientos sobre la teoría del sonido»); esas figuras se siguen llamando figuras de Chladni.\n\nPara una superficie homogénea, los modos normales y sus líneas nodales están determinados por la forma del cuerpo y por la manera en que está sujeto. Más tarde, Michael Faraday descubrió que los líquidos de un cuenco también forman patrones regulares al vibrar, las ondas de Faraday."
+      }
+     ]
+    },
+    {
+     "titulo": "Hans Jenny, médico y naturalista entre Zúrich y Dornach",
+     "cuando": "1904 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hans Jenny nació el 16 de agosto de 1904 en Basilea y murió el 23 de junio de 1972 en Dornach. Fue médico y naturalista suizo. Tras completar el doctorado enseñó ciencias cuatro años en la Escuela Rudolf Steiner de Zúrich antes de abrir consulta médica.\n\nEl artículo en inglés sobre cimática lo presenta como discípulo del antroposofista Rudolf Steiner, y la ficha oficial lo llama antropósofo y lo sitúa en Suiza durante la Guerra Fría (1945–1991). Antes de sus volúmenes sobre las ondas publicó «Der Typus» (1954), un estudio de morfología, y «Das Gesetz der Wiederholung» (1962), sobre las leyes de la repetición."
+      }
+     ]
+    },
+    {
+     "titulo": "Kymatik: Jenny pone nombre a la cimática",
+     "cuando": "1967 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1967 Hans Jenny publicó el primer volumen de «Kymatik» —citado en los artículos en inglés como «Kymatic» y traducido como «Cymatics: The Study of Wave Phenomena»—, una documentación escrita y fotográfica de los efectos de las vibraciones sonoras sobre fluidos, polvos y pastas líquidas. El segundo volumen apareció en 1972, el año de su muerte.\n\nEl término «cimática» se le atribuye como acuñado por él para describir los efectos acústicos de las ondas sonoras y los efectos periódicos del sonido y la vibración sobre la materia; así lo recogen los artículos en inglés y en español, que lo llaman médico suizo y pionero del campo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo en inglés describe la obra de Jenny como un desarrollo de los experimentos de Chladni, hechos con polvo sobre superficies vibrantes, y como basada en metodología científica rigurosa. Aplica esos antecedentes a sustancias inertes sometidas a ondas sonoras oscilantes. El artículo en español destaca que el CymaScope hace visibles las geometrías inherentes al sonido y a la música, mientras que la placa de Chladni y el cuenco son los aparatos sencillos con que se estudia el fenómeno."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores subrayan que entre la demostración de Chladni y el nombre de cimática pasó más de un siglo, y atribuyen a Jenny el bautizo del fenómeno."
+      }
+     ]
+    },
+    {
+     "titulo": "El experimento: polvo, ondas y un oscilador",
+     "cuando": "1967 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jenny hacía evolucionar imágenes armónicas sometiendo sustancias inertes a ondas sonoras oscilantes. Esparcía polvos, pastas y líquidos sobre una placa metálica conectada a un oscilador capaz de producir un amplio espectro de frecuencias; las sustancias se ordenaban en estructuras con formas geométricas características de la frecuencia emitida. Usó osciladores de cristal y un aparato que llamó tonoscopio.\n\nEn uno de sus experimentos extendió arena de cuarzo sobre una membrana negra de tambor de 60 centímetros de diámetro y la hizo vibrar cantando fuerte a través de un tubo de cartón: la arena dibujó patrones simétricos de Chladni. Los tonos bajos daban imágenes más bien simples y claras; los agudos, estructuras más complejas. Los dos volúmenes, de 1967 y 1972, documentaron con texto y fotografías estos efectos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El propio Jenny interpretaba sus figuras. Según el artículo en inglés, las estructuras que obtenía, semejantes a mandalas y a formas que se repiten en la naturaleza, serían para él la manifestación de un campo invisible de energía vibratoria que las generaba. Le impresionó en particular que al vocalizar el monosílabo sánscrito Om el polvo de licopodio formara un círculo con un punto central, una de las formas con que se representa ese sonido. Resumió su hallazgo con una frase: «Esto no es un caos sin reglas; es un patrón dinámico pero ordenado»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en tres dimensiones, es decir, con agua y sonido, aparecen la geometría sagrada y los sólidos platónicos: las formas con las que el tiempo genera la materia. Esa lectura choca con la versión oficial de la ficha, según la cual los patrones se explican con la física clásica de las ondas y la cimática entendida como «geometría sagrada» generadora de materia es una interpretación, no un hecho establecido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos leídos no mencionan los sólidos platónicos ni la geometría sagrada como resultado de estos experimentos, ni una generación de materia por el tiempo; describen patrones nodales en placas, membranas y líquidos."
+      }
+     ]
+    },
+    {
+     "titulo": "La explicación física: modos de vibración y simetría",
+     "cuando": "1967 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos dan una explicación física de lo que Jenny veía. En una placa circular apoyada en el centro, o sujeta por puntos con simetría central, todos los modos nodales de vibración tienen simetría central; por eso el círculo con un punto central que impresionó a Jenny encaja con propiedades matemáticas conocidas. Desde el punto de vista físico-matemático, la forma de los patrones nodales está predeterminada por la geometría del cuerpo que vibra o, en el caso de ondas acústicas en un gas, por la cavidad que lo contiene. La onda sonora no influye en la forma del cuerpo ni en la de los patrones nodales: la vibración solo cambia la colocación de la arena. El espectro de frecuencias decide qué modos se muestran, porque cada modo tiene su frecuencia propia. Los fenómenos de las figuras de Chladni se explican mejor con la física clásica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que los patrones de la cimática y de los ferrofluidos muestran que el campo —es decir, el éter— da forma a la materia según el número áureo. La versión oficial no respalda esa lectura: se apoya en la física clásica de las ondas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos leídos no mencionan ferrofluidos, éter ni número áureo. Explican los patrones por modos de vibración y frecuencias; el artículo en inglés atribuye a Jenny la idea de un campo invisible de energía vibratoria que generaría las formas, sin llamarlo éter ni relacionarlo con el número áureo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que vino después: arte, música, espectáculo e ingeniería",
+     "cuando": "1972 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los dos volúmenes de Jenny y las figuras de Chladni influyeron en el arte y la música. El compositor Alvin Lucier tomó de ellas su pieza «Queen of the South». György Kepes, fundador del Centro de Estudios Visuales Avanzados del MIT, hizo vibrar una chapa metálica perforada para ver patrones con pequeñas llamas de gas. En los años ochenta el artista Ron Rocco usó espejos movidos por sonido para dibujar con luz, y Alexander Lauterwasser fotografió superficies de agua agitadas por sonido, con un libro traducido al inglés en 2006, «Water Sound Images». La cantante Björk proyectó patrones cimáticos utilizando frecuencias graves en la gira de su álbum «Biophilia», y el músico Nigel Stanford rodó en 2014 un vídeo titulado «Cymatics» para mostrar el aspecto visual del fenómeno. Una edición especial de «Exactly As I Say», del grupo Hafler Trio, incluyó un DVD con material descrito como basado y ampliado a partir de técnicas sugeridas por el propio Jenny."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los motivos cimáticos llegaron también a la imagen del festival de Eurovisión de 2022 y a los títulos de la serie «El Señor de los Anillos: los Anillos de Poder». En 2020 la Real Casa de la Moneda de los Países Bajos emitió una medalla por el 65.º aniversario de Eurovisión, celebrado en Róterdam: un escáner 3D capturó las formas cimáticas de un plato de agua del río Mosa vibrando con la mezcla de todas las canciones ganadoras emitida por un altavoz.\n\nHay además usos culturales presentados como afirmaciones de sus autores: los compositores Stuart Mitchell y T. J. Mitchell sostuvieron en 2005 que los relieves de la capilla de Rosslyn contienen referencias a patrones cimáticos y compusieron «The Rosslyn Motet» tratando de hacer coincidir figuras de Chladni con trece símbolos esculpidos en la capilla."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo en inglés enumera otros usos: el vídeo «Becoming Harmonious» de The Glitch Mob; el vestido escultura «Kamadhenu», de la diseñadora Mandali Mendrilla, inspirado en diagramas yantra y en la cimática; las actuaciones participativas del colectivo Analema Group desde 2010; el dispositivo «the Drawing Machine», que Samson Szakacsy llevó de gira en 2016; el mural «511.95 Hz of wine», de Jimmy O'Neal, hecho con su propio cimascopio; y una conversación en la que Aphex Twin recomendó informarse sobre la cimática a propósito de la afinación maestra de 440 Hz."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En ingeniería, P. Chen y colaboradores se inspiraron en los patrones periódicos y simétricos de una interfaz líquido-aire creados por la vibración sonora para diseñar plantillas líquidas capaces de organizar materiales microscópicos; esas plantillas se pueden reconfigurar cambiando la frecuencia y la aceleración de la vibración."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos no permiten confirmar las lecturas simbólicas de la cimática: ni la aparición de la geometría sagrada y los sólidos platónicos en agua con sonido, ni que el campo o éter dé forma a la materia según el número áureo. Ninguno menciona ferrofluidos, éter, número áureo, sólidos platónicos ni una generación de materia por el tiempo; la física de ondas explica la formación de los patrones."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda por comprobar fuera de estas fuentes la relación entre la cimática y los ferrofluidos, la recepción científica de los dos volúmenes de Jenny y si sus figuras se han replicado experimentalmente. El artículo en inglés califica su método de riguroso, pero el extracto no cita estudios independientes que evalúen o repliquen sus resultados."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos tampoco dicen quién financió su consulta, sus aparatos o la edición de «Kymatik», ni cómo se difundieron los volúmenes más allá de las influencias artísticas enumeradas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -130339,7 +130689,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "hipotesis-tiempo-fantasma-1986",
+     "id": "heribert-illig",
      "nota": ""
     }
    ],
@@ -130350,12 +130700,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Phantom time conspiracy theory",
       "url": "https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Hans-Ulrich Niemitz",
       "url": "https://es.wikipedia.org/wiki/Hans-Ulrich_Niemitz",
-      "consultado": "2026-11-19"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Uwe Topper: Nachruf auf Hans-Ulrich Niemitz (2010)",
@@ -130366,9 +130716,90 @@ window.CRONO = {
       "titulo": "OCLC WorldCat Entities: Hans-Ulrich Niemitz (1946-2010)",
       "url": "https://entities.oclc.org/worldcat/entity/E39PBJpdJvKhVP68jJrPPwkMT3.html",
       "consultado": "2026-11-19"
+     },
+     {
+      "titulo": "Mental Floss: la hipótesis del tiempo fantasma",
+      "url": "https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory",
+      "consultado": "2026-11-16"
      }
     ]
    },
+   "alias": [
+    "hipotesis-tiempo-fantasma-1986"
+   ],
+   "detalle": [
+    {
+     "titulo": "Quién fue Niemitz: ingeniero, profesor y estudioso de la cronología",
+     "cuando": "1946 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hans-Ulrich Niemitz nació en Berlín el 22 de noviembre de 1946 y murió el 2 de noviembre de 2010. Estudió aeronáutica e ingeniería mecánica y fue asistente de investigación de matemáticas prácticas en la Universidad Técnica de Berlín. Cursó historia como estudio secundario, junto con la ética de la ciencia y la ingeniería, y se doctoró en 1992. Fue director del Centro de Historia de la Tecnología y el Museo del Auto de la Universidad de Tecnología, Economía y Cultura de Leipzig, y entre 1995 y 2009 fue profesor en esa universidad, encargado de los estudios generales.\n\nSus campos de enseñanza e investigación fueron la historia y la ética de la ciencia y la tecnología, los cambios en las relaciones entre tecnología, cultura y sociedad, la evaluación de tecnologías, el cambio de modelo del desarrollo técnico y la cronología. En 1994 fundó con Uwe Topper y Christian Blöss el salón histórico de Berlín. También se le conoce como defensor de la nueva medicina germánica; la biografía consultada señala que tanto esa doctrina como la hipótesis del tiempo fantasma son consideradas pseudociencias por algunos científicos profesionales."
+      }
+     ]
+    },
+    {
+     "titulo": "Heribert Illig y el revisionismo cronológico",
+     "cuando": "1947 – 1995",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Heribert Illig, la otra figura de la hipótesis, nació en 1947 en Vohenstrauß (Baviera). Fue activo en una asociación dedicada a Immanuel Velikovsky, al catastrofismo y al revisionismo histórico, la Gesellschaft zur Rekonstruktion der Menschheits- und Naturgeschichte. Entre 1989 y 1994 dirigió la revista Vorzeit-Frühzeit-Gegenwart; desde 1995 trabaja como editor y autor en su propia editorial, Mantis-Verlag, desde la que publica la revista Zeitensprünge. Fuera de sus escritos sobre cronología revisada, editó obras de Egon Friedell.\n\nAntes de ocuparse de la Alta Edad Media, Illig publicó varias propuestas de cronologías revisadas de la prehistoria y del antiguo Egipto, que tuvieron amplia cobertura en medios populares alemanes en los años noventa."
+      }
+     ]
+    },
+    {
+     "titulo": "La hipótesis del tiempo fantasma",
+     "cuando": "1991 – 1995",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según las fuentes consultadas, la hipótesis del tiempo fantasma la formuló Heribert Illig en 1991 y Hans-Ulrich Niemitz la respaldó con un artículo en 1995. Sostiene que la cronología cristiana se falseó para situar a sus autores en el año 1000. En concreto, atribuye al emperador del Sacro Imperio Romano Germánico Otto III y al papa Silvestre II una conspiración para fabricar hacia atrás el sistema de datación Anno Domini, colocarse en el año especial de 1000 y reescribir la historia para legitimar la pretensión de Otto al trono imperial. El medio habría sido la alteración, tergiversación y falsificación de pruebas documentales y materiales.\n\nEn ese escenario, todo el período carolingio, Carlomagno incluido, es una invención: se habrían añadido 297 años de «tiempo fantasma» a la Alta Edad Media, entre el 614 y el 911. La ficha oficial redondea la cifra en unos 300 años. La biografía en español añade que Niemitz acuñó el concepto de «año fantasma» y que, como Illig, sostuvo la existencia de un período ficticio en la Alta Edad Media; allí se le atribuyen dudas sobre la precisión de la datación por radiocarbono y la dendrocronología y, en principio, sobre los demás métodos científicos de datación.\n\nLos argumentos que Illig presentaba incluían la escasez de restos arqueológicos datables con fiabilidad entre el 614 y el 911, la supuesta inexactitud de la radiometría y la dendrocronología, el exceso de confianza de los medievalistas en las fuentes escritas y la presencia de arquitectura románica en la Europa occidental del siglo X, que a su juicio indicaría que la época romana no fue tan lejana. Añadía un cálculo de calendario: al implantarse el calendario gregoriano en 1582 habría debido haber trece días de diferencia entre el juliano y el tropical, cuando los astrónomos de Gregorio XIII encontraron que bastaba ajustar diez. De ahí deducía Illig que la era cristiana había contado unos tres siglos inexistentes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que en 1986 los alemanes Heribert Illig y Hans-Ulrich Niemitz propusieron que faltan unos 300 años de historia, los siglos VIII a XI, y que los registros de entonces son falsos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma versión sostiene que Otto II y el papa Silvestre II habrían falsificado pruebas para apoderarse de tierras y crear un árbol genealógico «real», aprovechando el miedo al cambio de milenio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha corrige varios puntos de ese relato. El año 1986 no coincide con las fuentes consultadas: sitúan la formulación de Illig en 1991 y el artículo de apoyo de Niemitz en 1995. El período inventado se concreta en los años 614–911 (297 años), frente a los siglos VIII a XI que da esa fuente. El conspirador es el emperador Otto III, no Otto II. El fin que se le atribuye es situarse en el año 1000 y legitimar su pretensión al Sacro Imperio; las fuentes leídas no mencionan la apropiación de tierras ni la creación de un árbol genealógico. La versión oficial de la ficha también califica la hipótesis de rechazada por los historiadores."
+      }
+     ]
+    },
+    {
+     "titulo": "La recepción académica y los últimos años",
+     "cuando": "1996 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1996 Illig publicó Das erfundene Mittelalter («La Edad Media inventada»). El libro recibió recensiones académicas, pero los historiadores lo rechazaron de forma universal por estar fundamentalmente equivocado. En 1997 la revista Ethik und Sozialwissenschaften abrió una plataforma de discusión crítica con varios historiadores; después de ese año la propuesta tuvo poca recepción académica y siguió tratándose como pseudohistoria en medios populares alemanes. La página en inglés añade que la evidencia abrumadora de restos arqueológicos, métodos de datación científica, registros astronómicos y calendarios de otros países europeos, de la mayor parte de Asia y de partes de América precolombina contradice la hipótesis, que no logró apoyo de historiadores y arqueólogos.\n\nNiemitz siguió vinculado a la historia de la técnica y a la crítica de los métodos de datación. En 1997 escribió con Christian Blöss C14-Crash, un libro que cuestionaba el uso del radiocarbono y la dendrocronología. Fue profesor hasta 2009 y murió el 2 de noviembre de 2010."
+      }
+     ]
+    },
+    {
+     "titulo": "Las pruebas que contradicen la hipótesis",
+     "cuando": "1997 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los historiadores no han apoyado la hipótesis. Las observaciones astronómicas antiguas, sobre todo los eclipses solares citados por fuentes europeas anteriores al año 600, cuando el tiempo fantasma habría distorsionado la cronología, encajan con la cronología habitual y no con la de Illig. Entre los casos más precisos está uno recogido por Plinio el Viejo para el año 59, con un eclipse confirmado. También las observaciones de la dinastía Tang en China y las del cometa Halley encajan con la astronomía actual sin añadir tiempo fantasma.\n\nLos restos arqueológicos y la dendrocronología contradicen la hipótesis en lugar de respaldarla. El argumento del calendario se sostiene en un error: la reforma gregoriana no pretendía ajustar el calendario al juliano tal como era en su institución en el 45 a. C., sino al que regía en el año 325, en el concilio de Nicea, que fijó el método para calcular la Pascua situando el equinoccio de primavera el 21 de marzo del calendario juliano. En 1582 el equinoccio astronómico ocurría el 10 de marzo juliano, pero la Pascua se seguía calculando desde el 21 de marzo nominal. En el 45 a. C. el equinoccio astronómico caía hacia el 23 de marzo. Los «tres siglos ausentes» de Illig corresponden en realidad a los 369 años transcurridos entre la institución del calendario juliano en el 45 a. C. y la fijación de la Pascua en Nicea el 325.\n\nAdemás, si Carlomagno y la dinastía carolingia se hubieran inventado, habría que fabricar también la historia del resto de Europa en la misma época, incluidos la Inglaterra anglosajona, el papado y el Imperio bizantino. El período fantasma abarca además la vida de Mahoma y la expansión islámica, entre ella la conquista de la Iberia visigoda, y habría que reconciliarlo con la historia de la China de los Tang y su contacto con el mundo islámico, como en la batalla de Talas. La página inglesa menciona otra versión de tiempo fantasma con una pérdida mayor, propuesta en 2006 por Florin Diacu en The Lost Millennium, de la que no da más detalles."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La hipótesis del tiempo fantasma no ha encontrado apoyo en la historiografía ni en la arqueología, y las pruebas astronómicas, calendáricas y dendrocronológicas la contradicen. Ninguna fuente leída hoy aporta pruebas de los 297 años inventados ni de la conspiración atribuida a Otto III y Silvestre II, ni confirma el año 1986 o la autoría de Otto II que da la versión anterior.\n\nQueda abierto, si acaso, qué llevó a Niemitz, ingeniero y profesor de historia de la técnica, a respaldar la hipótesis, y si alguna de sus objeciones a la precisión de la datación por radiocarbono y dendrocronología resiste el escrutinio; las fuentes leídas no documentan esas motivaciones ni avalan sus dudas. Que existiera tiempo perdido en la cronología medieval no es una hipótesis que sostengan las pruebas disponibles."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -131390,7 +131821,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "hipotesis-tiempo-fantasma-1986",
+     "id": "hans-ulrich-niemitz",
      "nota": ""
     }
    ],
@@ -136135,7 +136566,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "juicio-de-clay-shaw-1969",
+     "id": "clay-shaw",
      "nota": "Llevó la acusación."
     },
     {
@@ -141316,7 +141747,7 @@ window.CRONO = {
      "nota": "El otro espadón del reinado."
     },
     {
-     "id": "desamortizacion-de-madoz-1855",
+     "id": "desamortizacion-espanola",
      "nota": "Reanudó las ventas en 1858."
     }
    ],
@@ -142715,6 +143146,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Lo presenta como el primero en usar «justicia social» junto a la ciencia del socialismo.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "revolucion-sovietica-sospechosos-habituales",
+     "ubicacion": "P7 (transcripción sin minutos)",
+     "url": null,
+     "resumen": "Dice que el jesuita Luigi Taparelli, contemporáneo del trabajo de Marx, fue el primero en usar el concepto de justicia social junto a la ciencia del socialismo, apoyándose en un «Fuentes» sin identificar.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -142728,49 +143167,141 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Luigi Taparelli d'Azeglio",
       "url": "https://en.wikipedia.org/wiki/Luigi_Taparelli_d%27Azeglio",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Luigi Taparelli",
       "url": "https://es.wikipedia.org/wiki/Luigi_Taparelli",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Cambridge Review of Politics: origen de la justicia social en Rosmini",
+      "url": "https://www.cambridge.org/core/journals/review-of-politics/article/abs/origins-of-social-justice-in-the-natural-law-philosophy-of-antonio-rosmini/FB3712305263EB53D9EC7D32091A5D4A",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "ISI: The Origins of Social Justice (Burke)",
+      "url": "https://isi.org/intercollegiate-review/the-origins-of-social-justice-taparelli-dazeglio/",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Rerum novarum",
+      "url": "https://es.wikipedia.org/wiki/Rerum_novarum",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "justicia-social-taparelli",
-     "nota": "Hecho."
+     "id": "origen-catolico-del-comunismo",
+     "nota": "Tesis general del autor."
     }
    ],
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Turín en 1793, hermano del estadista Massimo d'Azeglio, estudió derecho y se hizo jesuita; murió en Roma en 1862."
+     "titulo": "Quién fue: Turín, el derecho y la Compañía de Jesús",
+     "cuando": "1793 – 1825",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luigi Taparelli d'Azeglio nació en Turín el 24 de noviembre de 1793 y fue bautizado como Prospero Taparelli d'Azeglio. Era hermano del estadista Massimo d'Azeglio. Su padre, Cesare Taparelli, fue embajador de Víctor Manuel I de Cerdeña ante la Santa Sede, miembro de las asociaciones Amicizia cristiana y Amicizia cattolica y uno de los principales colaboradores de L'Ape, la primera revista católica italiana.\n\nEstudió con los Escolapios en Siena y en el Ateneo de Turín, y pasó unos meses en la Escuela Militar de Saint-Cyr, en París. Estudió primero derecho. Entró en la Compañía de Jesús en Roma el 12 de noviembre de 1814, hizo el noviciado en San Andrés del Quirinal y se ordenó sacerdote jesuita en 1820. Llegó a ser el primer rector del Colegio Romano después de que León XII lo restaurara para los jesuitas y enseñó filosofía durante dieciséis años en Palermo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1825 se convenció de que la filosofía de Tomás de Aquino necesitaba una renovación. Pensaba que la filosofía subjetiva de René Descartes conducía a errores graves en la moral y la política: las opiniones distintas sobre las ciencias naturales no alteran la naturaleza, pero las ideas metafísicas confusas sobre el ser humano y la sociedad pueden llevar al caos social."
+      }
+     ]
     },
     {
-     "titulo": "Ideas",
-     "nivel": "hecho",
-     "texto": "En su Ensayo teórico del derecho natural (1840-1843) desarrolló la justicia social y la subsidiariedad: autoridad que viene de Dios y del pueblo y deber de cooperar al bien común. Se le considera precursor de la idea de comunidad internacional."
+     "titulo": "El «Saggio» y la justicia social",
+     "cuando": "1840 – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su obra principal, el «Saggio teoretico di diritto naturale appoggiato sul fatto» («Ensayo teórico del derecho natural fundado sobre los hechos»), se publicó entre 1840 y 1843. En ella desarrolló la justicia social y el principio de subsidiariedad como partes de una teoría del orden social justo basada en el derecho natural. La Wikipedia inglesa dice que la obra fue en cierto modo el comienzo de la sociología moderna y que se tradujo al alemán en 1845 y dos veces al francés, en 1851 y 1896."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Para él, la sociedad no era una masa uniforme de individuos, sino un conjunto de niveles y sub-sociedades en las que cada persona se inserta. Cada nivel tiene derechos y deberes que deben reconocerse y apoyarse, y todos deben cooperar de manera racional en lugar de competir o enfrentarse. La Wikipedia española añade que, en su pensamiento, la autoridad emana de Dios y del pueblo, pero la sociedad no crea la jerarquía: esta procede de la necesidad de los ciudadanos. La sociedad se compone del poder público y de la obligación de cooperar con el bien social, y su pensamiento se considera precursor de la concepción moderna de comunidad internacional. La versión oficial de la ficha resume que la autoridad viene de Dios y del pueblo y que hay un deber de cooperar al bien común."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre el origen de la expresión «justicia social» hay discrepancias. Las wikipedias inglesa y española atribuyen a Taparelli la acuñación del término; la versión oficial de la ficha dice que fue el primero en usarlo en el «Saggio», que lo formuló contra el socialismo para aplicar la justicia tradicional a la sociedad y que Rosmini lo popularizó en 1848. En cambio, un estudio en The Review of Politics señala que uno de los primeros en usar «justicia social» fue Antonio Rosmini y subraya que los orígenes y el sentido de la expresión son poco claros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Taparelli fue el primero en usar la expresión «justicia social» junto a la ciencia del socialismo, e incluso que fue el primero en unir ambas ideas. Lo presenta como contemporáneo de la obra de Marx y apoya esa atribución en un «Fuentes» que no identifica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Esa lectura choca con la versión oficial de la ficha, según la cual Taparelli formuló la justicia social contra el socialismo, para aplicar la justicia tradicional a la sociedad, y no la equiparaba a la ciencia del socialismo de Marx. La misma versión oficial sostiene que fue el primero en usar la expresión, pero que fue Rosmini quien la popularizó en 1848."
+      }
+     ]
     },
     {
-     "titulo": "Influencia",
-     "nivel": "hecho",
-     "texto": "Fundó con Curci La Civiltà Cattolica y se cree que su obra influyó en León XIII y la Rerum novarum."
+     "titulo": "La Civiltà Cattolica y la batalla de las ideas",
+     "cuando": "1848 – 1854",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las revoluciones de 1848 empujaron a la Iglesia católica a entrar en el conflicto entre los capitalistas defensores del laissez-faire y los socialistas; hasta entonces se había apoyado sobre todo en actividades caritativas de inspiración evangélica. La Wikipedia inglesa describe a Taparelli como liberal y revolucionario hasta 1850, año en que el papa Pío IX le autorizó a fundar con Carlo Maria Curci la revista La Civiltà Cattolica. Taparelli escribió en ella durante doce años y atacó sobre todo la tendencia a separar la moral del derecho positivo y el «espíritu heterodoxo» de una libertad de conciencia sin límites, que a su juicio destruía la unidad de la sociedad. Le preocupaban de manera especial los problemas derivados de la Revolución Industrial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su obra escrita no se limitó a la revista. En 1854 publicó el «Examen crítico de los ordenamientos representativos en la sociedad moderna»; antes había escrito sobre la nacionalidad, la soberanía del pueblo y la guerra (1847–1849), y en 1860 trató la belleza según los principios de Tomás de Aquino. Escribió además numerosos artículos de economía política y derechos sociales y reseñas de libros."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta como el primero en unir justicia social y ciencia del socialismo."
+     "titulo": "De su muerte a «Rerum novarum»",
+     "cuando": "1862 – 1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Taparelli murió en Roma en 1862. Las dos wikipedias discrepan sobre el día: la inglesa da el 2 de septiembre y la española, el 21. Su influencia se extendió más allá de su vida: la Wikipedia inglesa afirma que sus enseñanzas sociales influyeron en la encíclica de León XIII «Rerum novarum» (1891), y la española recoge que se considera que su obra influyó en León XIII, quien publicó esa encíclica. La versión oficial de la ficha lo resume diciendo que influyó en la doctrina social de la Iglesia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El historiador Thomas Behr lo presenta como un pionero católico de una política basada en el derecho natural tomista y como colaborador de La Civiltà Cattolica, y sostiene que su influencia se ve en las encíclicas sociales, incluidas sus ideas de justicia social y subsidiariedad. Añade que su tratado principal no se ha traducido al inglés."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El mismo historiador lo sitúa entre los teóricos de los derechos naturales como Hobbes y Locke y los teóricos que se les oponían."
+      }
+     ]
+    },
+    {
+     "titulo": "«Rerum novarum»: la encíclica de 1891",
+     "cuando": "1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Rerum novarum» se publicó el viernes 15 de mayo de 1891 con el título «De Conditione Opificum» («Sobre la situación de los obreros»). Es la trigésima octava encíclica de León XIII y la primera encíclica social de la Iglesia católica, y se dirigió como carta abierta a todos los obispos y catedráticos. La Wikipedia española la presenta como un resumen de muchos de los asuntos planteados por la Revolución Industrial, el creciente movimiento obrero y las sociedades democráticas modernas, y señala que precisó los principios para buscar la justicia social en la economía y la industria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En ella León XIII defendió el derecho de los trabajadores a formar uniones o sindicatos y reafirmó el derecho a la propiedad privada. Condenó la pobreza y la degradación de muchos obreros, sostuvo que deshumanizar al trabajador y pagarle un salario injusto eran contrarios a la fe católica y afirmó que cada trabajador debe recibir lo suficiente para vivir y llevar una vida razonablemente cómoda. El Estado debía intervenir en su favor con normas de higiene y seguridad, descanso dominical y límites de jornada, y la encíclica proponía una organización socioeconómica que más tarde se llamaría distributismo. Se la considera la carta de fundación de la democracia cristiana y una pieza clave de la doctrina social de la Iglesia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Wikipedia le atribuye el término; otro estudio apunta a Rosmini entre los primeros."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La prioridad en el uso de «justicia social» sigue discutiéndose: las wikipedias se la atribuyen a Taparelli, mientras un estudio en The Review of Politics sitúa entre los primeros a Antonio Rosmini y considera poco claros los orígenes y el sentido de la expresión. No se ha leído el artículo completo de ese estudio, solo su resumen, y no se ha identificado el «Fuentes» en el que se apoya la afirmación de que Taparelli unió la justicia social con la ciencia del socialismo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se ha aclarado la discrepancia sobre el día de su muerte: las wikipedias inglesa y española dan el 2 y el 21 de septiembre de 1862, respectivamente, y las fuentes leídas no permiten decidir cuál es la fecha correcta."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "justicia-social-taparelli"
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
@@ -146653,6 +147184,15 @@ window.CRONO = {
      "resumen": "Según el autor, dirigió la Asociación Médica Americana y su revista durante 40 años, y desde ahí aplastó a científicos con curas alternativas; dice que nunca ejerció la medicina.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "la-farmafia",
+     "ubicacion": "transcripción .txt, líneas 11 y 15",
+     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
+     "resumen": "Según el autor, Fishbein dirigió la Asociación Médica Americana y controló su revista, favoreciendo a médicos y farmacéuticas que le pagaran por debajo de la mesa, llamando charlatanes a científicos legítimos y aplastando a quienes descubrían curas del cáncer. Dice que nunca ejerció la medicina, que su dominio duró 40 años y que ocultó que la mejora de las estadísticas del cáncer venía de la enfermería y no de los tratamientos.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -146661,22 +147201,159 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Morris Fishbein",
       "url": "https://en.wikipedia.org/wiki/Morris_Fishbein",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "SNAC (papeles de Fishbein, Univ. de Chicago)",
       "url": "https://snaccooperative.org/view/34954075",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Hektoen International: Morris Fishbein, MD (2021)",
+      "url": "https://hekint.org/2021/05/28/morris-fishbein-md-foe-of-four-flushers-flimflammers-and-fakes/",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): JAMA",
+      "url": "https://en.wikipedia.org/wiki/JAMA",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Morris Fishbein",
+      "url": "https://es.wikipedia.org/wiki/Morris_Fishbein",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "morris-fishbein-jama-1924",
-     "nota": "Hecho asociado."
+     "id": "tratamientos-oficiales-cancer-critica",
+     "nota": "El autor lo vincula con la supresión de terapias alternativas del cáncer."
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "morris-fishbein-jama-1924"
+   ],
+   "detalle": [
+    {
+     "titulo": "Origen, formación y entrada en el JAMA",
+     "cuando": "1889 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Morris Fishbein nació el 22 de julio de 1889 en San Luis (Misuri), hijo de un inmigrante judío vendedor ambulante que trasladó a la familia a Indianápolis. Estudió en el Rush Medical College y se graduó en 1912. Se incorporó como asistente de George H. Simmons, editor del Journal of the American Medical Association (JAMA), y en 1924 ascendió a la dirección editorial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Fishbein nunca ejerció la medicina."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial no sostiene que no ejerciera: lo presenta como médico graduado en 1912 y precisa que trabajó solo unos meses como médico residente, o dos años de formación clínica según otras fuentes. La Wikipedia inglesa dice que sirvió durante 18 meses como médico residente en el Durand Hospital for Infectious Diseases."
+      }
+     ]
+    },
+    {
+     "titulo": "El poder de dirigir el JAMA",
+     "cuando": "1924 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El JAMA había sido fundado en 1883 por la Asociación Médica Americana (AMA) y sustituyó a las Transactions of the American Medical Association. El artículo consultado la describe como una revista revisada por pares que publica 48 números al año, con investigación original, revisiones y editoriales sobre biomedicina. A finales del siglo XIX, publicar allí se entendía como un privilegio de la membresía de la AMA. Entre las décadas de 1910 y mediados de 1920 la revista atravesó la llamada «turndown era»: había ya tantos originales que empezó a rechazar trabajos por su calidad. La revisión por pares no se institucionalizó como rutina hasta después de la Segunda Guerra Mundial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fishbein fue editor del JAMA desde 1924 hasta 1950 (la ficha oficial admite 1949 o 1950) y portavoz de la AMA, no director de la asociación. El 21 de junio de 1937 apareció en la portada de la revista Time."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Fishbein dirigió la Asociación Médica Americana y controló su revista durante cuarenta años, y que su dominio se prolongó cuatro décadas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que desde ese poder favorecía a los médicos y a las farmacéuticas que le pagaban por debajo de la mesa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha no coincide con ese retrato: lo sitúa como editor del JAMA y portavoz de la AMA, no como su director; calcula unos 25 años como editor jefe, entre 1924 y 1949 o 1950, no cuarenta; y señala que las fuentes consultadas no recogen pagos de médicos ni de farmacéuticas. Las páginas de Wikipedia leídas hoy tampoco mencionan esos pagos."
+      }
+     ]
+    },
+    {
+     "titulo": "La campaña contra el curanderismo",
+     "cuando": "1925 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fishbein se hizo conocido por combatir lo que consideraba curanderismo. En Fads and Quackery in Healing (1932) desacreditaba la homeopatía, la osteopatía, la quiropráctica, la Ciencia Cristiana, la radiónica y otras prácticas que tenía por dudosas. También publicó The Medical Follies (1925), The New Medical Follies (1927) y Shattering Health Superstitions (1930)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Destacó por su empeño en exponer charlatanes, en particular al cirujano de las glándulas de cabra John R. Brinkley, y por impulsar la regulación de los dispositivos médicos. En 1938 publicó en la revista Hygeia un artículo en dos partes, «Modern Medical Charlatans», contra la charlatanería de Brinkley. Este lo demandó por difamación y perdió: el jurado estimó que Brinkley debía ser considerado charlatán y curandero en el sentido corriente de esas palabras. Fishbein celebró la sentencia como una gran victoria para la medicina científica honesta y para los estándares de educación y conducta de la AMA.\n\nTambién criticó a Mary Baker Eddy, a quien tenía por fraudulenta y plagiaria. La comunidad quiropráctica lo vilipendia por su papel principal en la fundación y propagación de la campaña para suprimir y acabar con la quiropráctica como profesión, que consideraba basada en prácticas pseudocientíficas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien va más lejos y sostiene que, desde ese puesto, Fishbein aplastó a científicos que tenían curas alternativas, llamó charlatanes a científicos legítimos y aplastó a quienes descubrían curas contra el cáncer."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma versión afirma que ocultó que la mejoría de las estadísticas del cáncer se debía a la enfermería y no a los tratamientos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las páginas consultadas no mencionan que aplastara a científicos con curas alternativas, que llamara charlatanes a investigadores legítimos, que frenara descubrimientos de curas contra el cáncer ni que ocultara una mejora estadística atribuida a la enfermería. Lo que documentan es su campaña pública contra quienes consideraba charlatanes o practicantes de pseudociencias."
+      }
+     ]
+    },
+    {
+     "titulo": "El juicio antimonopolio de 1938",
+     "cuando": "1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1938 Fishbein fue imputado junto con la AMA por violar la Ley Sherman Antimonopolio. La asociación fue condenada y multada con 2500 dólares; él fue absuelto. Las páginas consultadas no detallan qué prácticas concretas motivaron el proceso."
+      }
+     ]
+    },
+    {
+     "titulo": "Después del JAMA: libros, prensa médica y fundación",
+     "cuando": "1947 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1947 publicó A History of the American Medical Association 1847 to 1947 y en 1969 su autobiografía, Morris Fishbein, M.D.: An Autobiography. En 1960, ya terminada su etapa al frente de la revista, el JAMA adoptó el título que conserva: JAMA: The Journal of the American Medical Association.\n\nEn 1961 se convirtió en editor fundador de Medical World News, una revista para médicos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1970 dotó en la Universidad de Chicago el Morris Fishbein Center for the Study of the History of Science and Medicine, cuya primera actividad fue un ciclo de conferencias en mayo de ese año. Allen G. Debus fue su director de 1971 a 1977 y en 1978 ocupó la cátedra que Fishbein había dotado para la misma materia. El séptimo piso de Shoreland Hall se conocía como Fishbein House."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y legado",
+     "cuando": "27 de septiembre de 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fishbein murió en Chicago el 27 de septiembre de 1976. Le sobrevivieron sus hijas Barbara Fishbein Friedell y Marjorie Clavey y su hijo Justin M. Fishbein. La Wikipedia inglesa remite a Seeking the Cure: A History of Medicine in America, de Ira Rutkow, que ofrece un breve repaso de su influencia en la medicina estadounidense de entreguerras."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las acusaciones de pagos bajo la mesa, de científicos legítimos llamados charlatanes, de supresión de curas alternativas y de ocultación de estadísticas del cáncer no están respaldadas por las fuentes leídas. El proceso antimonopolio de 1938 tampoco queda explicado: las páginas consultadas dicen que la AMA fue condenada y que Fishbein fue absuelto, pero no detallan qué hechos se le imputaban ni cuál fue su intervención concreta."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco hay una respuesta única sobre su ejercicio médico: la ficha oficial habla de unos meses de residencia, otras fuentes de dos años de formación clínica y la Wikipedia inglesa de 18 meses como residente. Ninguna fuente leída precisa si ejerció fuera de ese período; las que describen su formación lo presentan como médico titulado y con residencia, no como alguien que nunca practicó."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -148806,6 +149483,24 @@ window.CRONO = {
      "resumen": "Según el autor, Pam Reynolds, operada de un aneurisma con paro inducido, relató al despertar lo ocurrido en el quirófano, lo que interpreta como percepción sin sentidos ni cerebro.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "trioria-del-todo-libro",
+     "ubicacion": "p. 271",
+     "url": null,
+     "resumen": "Según el autor, Pam Reynolds fue operada de un aneurisma con paro cardíaco y circulatorio inducido por hipotermia (cuerpo a 10 °C, sangre drenada del cerebro). Al recuperarse dijo haber visto la operación desde fuera, identificado aparatos desconocidos y reproducido conversaciones, con los oídos tapados por el ruido del taladro.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "trioria-del-todo-libro",
+     "ubicacion": "p. 272",
+     "url": null,
+     "resumen": "Según el autor, aunque la ECM se diera antes o después del paro, que reconociera instrumentos con los ojos cerrados y relatara conversaciones con los oídos tapados indica percepción sin sentidos ni cerebro. Añade que vio con más claridad de lo habitual.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -148814,11 +149509,21 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pam Reynolds case",
       "url": "https://en.wikipedia.org/wiki/Pam_Reynolds_case",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Cavac: Pam Reynolds case (copia de Wikipedia, fechas de vida)",
       "url": "https://cavac.at/cavacopedia/Pam%20Reynolds%20case",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Sabom: The Shadow of Death (cronología de la operación, 8-8-1991)",
+      "url": "https://www.equip.org/article/the-shadow-of-death-part-1-near-death-experiences-an-update-on-the-research-and-the-controversy/",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Woerlee: Pam Reynolds near death experience",
+      "url": "https://neardth.com/pam-reynolds-nde.php",
       "consultado": "2026-11-14"
      }
     ]
@@ -148826,11 +149531,117 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "pam-reynolds-ecm",
-     "nota": "Su caso"
+     "id": "vicki-noratuk-ecm-ciega-de-nacimiento",
+     "nota": "Segundo caso que usa el autor"
+    },
+    {
+     "id": "psincronologia",
+     "nota": "Tesis de que la mente causa la actividad cerebral"
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "pam-reynolds-ecm"
+   ],
+   "detalle": [
+    {
+     "titulo": "Quién era y qué le estaba pasando",
+     "cuando": "31 de mayo de 1956 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pam Reynolds Lowery (31 de mayo de 1956 – 22 de mayo de 2010) era estadounidense y vivía en Atlanta (Georgia). En 1991 consultó a su médico por mareos, pérdida del habla y dificultad para mover partes del cuerpo. La envió a un neurólogo y un TAC reveló un aneurisma grande en el cerebro, junto al tronco encefálico. La localización era tan difícil que se preveía que no tenía ninguna posibilidad de sobrevivir a la operación para extirparlo."
+      }
+     ]
+    },
+    {
+     "titulo": "La operación con parada circulatoria e hipotermia",
+     "cuando": "8 de agosto de 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El neurocirujano Robert F. Spetzler, del Barrow Neurological Institute de Phoenix (Arizona), optó como último recurso por una intervención poco frecuente: la parada circulatoria hipotérmica profunda, conocida en inglés como «standstill operation». El 8 de agosto de 1991 se le bajó la temperatura corporal a 50 °F (10 °C); se le detuvieron la respiración y los latidos, y se drenó la sangre de la cabeza. Le cerraron los ojos con cinta y le colocaron en los oídos unos pequeños tapones con altavoces que emitían clics audibles, varios por segundo. Los clics servían para vigilar el tronco encefálico y comprobar que el electroencefalograma fuera plano antes de continuar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La operación duró unas siete horas y tuvo algunas complicaciones. Salió bien y Reynolds se recuperó por completo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que dijo haber vivido y cómo se interpreta",
+     "cuando": "1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reynolds afirmó que, durante la operación, oyó un sonido semejante a un re natural que parecía tirar de ella fuera de su cuerpo y le permitía flotar sobre el quirófano y ver trabajar a los médicos. Dijo sentirse más consciente de lo normal y ver con más claridad y nitidez que de costumbre. Vio el serrucho quirúrgico como un cepillo de dientes eléctrico y dijo haber oído conversaciones del personal pese a los clics de los auriculares.\n\nContó también que en algún momento notó una presencia y se sintió atraída hacia una luz. En ella distinguió figuras: su abuela, un tío, otros familiares fallecidos y personas desconocidas. Cuanto más tiempo pasaba, más lo disfrutaba, hasta que algo le recordó que debía volver. Según su relato, su tío la llevó de regreso a su cuerpo; ella no quería ir y él la empujó, con una sensación comparable a zambullirse en agua helada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Reynolds fue operada de un aneurisma con una parada cardíaca y circulatoria inducida por hipotermia, con el cuerpo a 10 °C y la sangre drenada del cerebro, y que al recuperarse dijo haber visto la operación desde fuera, identificado aparatos que no conocía y reproducido conversaciones con los oídos tapados por el ruido del taladro. De ese relato deduce una percepción sin sentidos ni cerebro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que, aunque la experiencia se diera antes o después de la parada, que reconociera instrumentos con los ojos cerrados y contara conversaciones con los oídos tapados indica percepción sin sentidos ni cerebro. Añade que en esa experiencia vio con más claridad de lo habitual."
+      }
+     ]
+    },
+    {
+     "titulo": "Acogida y divulgación",
+     "cuando": "1998 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El cardiólogo Michael Sabom llevó el caso a su libro Light and Death (1998). En 2003, la BBC (Bristol) emitió el documental de una hora The Day I Died: The Mind, the Brain, and Near-Death Experience. En él, Robert Spetzler declaró que le resultaba inconcebible que Reynolds hubiera visto y oído lo que describía por medios ordinarios, porque tenía los ojos cubiertos y los oídos obturados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El cardiólogo Michael Sabom sostiene que la experiencia ocurrió durante un período en que el cerebro de Reynolds había dejado de funcionar por completo y la presenta como prueba de una vida después de la muerte. Dentro de los estudios sobre experiencias cercanas a la muerte y entre quienes creen en la vida después de la muerte, hay defensores que consideran el caso bien documentado y significativo, y lo citan como evidencia de que la conciencia sobrevive a la muerte."
+      }
+     ]
+    },
+    {
+     "titulo": "Las objeciones de los críticos",
+     "cuando": "2005 – 2011",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Frente a la lectura que ve aquí una percepción sin cerebro, los críticos sostienen que se exagera el tiempo en que Reynolds estuvo «plana» y que su experiencia ocurrió bajo anestesia general, con el cerebro aún activo, horas antes de la parada cardíaca hipotérmica. El anestesiólogo Gerald Woerlee, tras analizar el caso, atribuye lo percibido a conciencia bajo anestesia, no a una percepción sin actividad cerebral."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Woerlee hace hincapié en que Reynolds solo pudo dar su versión algún tiempo después de salir de la anestesia, porque aún estaba intubada cuando recobró la conciencia; en ese plazo pudo asociar y elaborar sus sensaciones con conocimientos y expectativas previos. Tampoco le impresiona que describiera el pequeño serrucho neumático: por su sonido y su aspecto se parecía a los taladros de dentista. El psicólogo Chris French, editor jefe de The Skeptic, recogió ese análisis al comentar el caso."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En su gran estudio sobre experiencias cercanas a la muerte, el grupo Human Consciousness Project de Sam Parnia identificó en el estudio AWARE a uno de 101 supervivientes de un paro cardíaco que describió detalles relacionados con el equipo técnico de reanimación. Ninguno de los pacientes dijo haber visto el diseño de prueba con las imágenes orientadas hacia arriba. El artículo menciona ese estudio al tratar la recepción del caso, sin vincularlo con Reynolds."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y memoria",
+     "cuando": "22 de mayo de 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reynolds murió por un fallo cardíaco el 22 de mayo de 2010 en el Emory University Hospital de Atlanta (Georgia), a los 53 años."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los datos sobre la temperatura corporal no son unánimes: la Wikipedia inglesa y una de las lecturas hablan de 10 °C (50 °F), mientras que otra fuente citada en la ficha da unos 15,6 °C. Tampoco está resuelto el momento exacto de la experiencia: si fue antes, durante o después de la parada, ni si pudo tener lugar con el cerebro eléctricamente silencioso."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo afirma que el personal médico consideró exactas varias observaciones de Reynolds, pero no detalla cuáles ni cómo se comprobaron. Ninguna fuente leída decide si hubo percepción durante el período sin actividad eléctrica detectable. Los resultados del estudio AWARE corresponden a otro grupo de pacientes y no permiten por sí solos resolver este caso concreto."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -151741,7 +152552,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "cimatica-hans-jenny",
+     "id": "hans-jenny",
      "nota": "El autor ve los sólidos platónicos en la cimática en 3D."
     },
     {
@@ -153686,6 +154497,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3966s",
      "resumen": "Según el autor, Moon concluyó que los protones del núcleo se disponen siguiendo geometrías concretas.",
      "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-1",
+     "ubicacion": "min. 1:06:06",
+     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3966s",
+     "resumen": "Según el autor, el físico Robert Moon llegó a la conclusión de que los protones del núcleo se disponen en geometrías concretas: las formas de la materia obedecen a geometrías incluso en el núcleo.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -153699,18 +154518,125 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Robert_James_Moon",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Fusion Energy Foundation",
+      "url": "https://en.wikipedia.org/wiki/Fusion_Energy_Foundation",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "modelo-nuclear-moon",
+     "id": "teoria-tres-ejes-realidad",
      "nota": ""
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "modelo-nuclear-moon"
+   ],
+   "detalle": [
+    {
+     "titulo": "Quién fue: infancia, formación y primeros estudios",
+     "cuando": "1911 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert James Moon nació el 14 de febrero de 1911. Fue un físico, químico e ingeniero estadounidense. La versión oficial de la ficha lo hace nacer en Chicago; la Wikipedia inglesa sitúa su nacimiento en Springfield (Misuri).\n\nCreció en un medio rural y desde niño se interesó por la mecánica, los sistemas eléctricos y la ingeniería práctica. Padeció fiebre reumática y epilepsia, que limitaron durante largos periodos su escolarización y lo llevaron a estudiar en casa. Hacia los ocho años ya tenía un pequeño taller de reparación en el garaje familiar, donde mecanizaba piezas de repuesto para automóviles y trabajaba con sistemas eléctricos. En secundaria mostró aptitudes para las matemáticas, incluso el cálculo y la trigonometría, pese a su escasa formación reglada, y se graduó antes de tiempo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1930, con diecinueve años, se trasladó a Chicago y comenzó sus estudios en la Universidad de Chicago, donde trabajó bajo la dirección del químico físico William Draper Harkins. Sus primeros intereses académicos fueron la química nuclear, la teoría del neutrón y la estructura atómica.\n\nA mediados de los años treinta colaboró con el físico Arthur Jeffrey Dempster en espectrometría de masas, en experimentos que ayudaron a identificar isótopos del uranio, entre ellos el uranio-235. En 1936 se doctoró en química física por la Universidad de Chicago. Por entonces comenzó con Harkins el diseño de un ciclotrón que usaba técnicas de aceleración multifase, con pulsos eléctricos sincronizados para ganar eficiencia frente a los aparatos anteriores; entre 1936 y 1937 Moon, Harkins y colaboradores como Henry Newson y Louis Slotin construyeron el ciclotrón de la Universidad de Chicago, dedicado a la investigación nuclear. En 1939 obtuvo un segundo doctorado, en física, y siguió enseñando e investigando allí: trabajó en difracción de electrones, desarrollo de instrumentación y detectores tempranos de radiación."
+      }
+     ]
+    },
+    {
+     "titulo": "El Proyecto Manhattan: grafito, neutrones y reactores",
+     "cuando": "1940 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1940 y 1941 Moon realizó estudios experimentales sobre las interacciones de los neutrones con el uranio y el grafito, que contribuyeron a las primeras investigaciones sobre las reacciones nucleares en cadena. En 1942 sus experimentos demostraron que impurezas en pequeñas cantidades en el grafito, en particular el boro, aumentaban de forma significativa la absorción de neutrones; ese trabajo contribuyó al desarrollo de moderadores de grafito purificado para los primeros reactores nucleares.\n\nEl 2 de diciembre de 1942 se logró en el Chicago Pile-1, en la Universidad de Chicago, la primera reacción nuclear en cadena controlada y autosostenida. Moon estaba adscrito por entonces al Laboratorio Metalúrgico y contribuyó a los trabajos experimentales y de instrumentación asociados al desarrollo del reactor."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1943 y 1945 trabajó en la investigación del Proyecto Manhattan en varios emplazamientos: el Laboratorio Metalúrgico de Chicago, los Clinton Laboratories de Oak Ridge (Tennessee) y el emplazamiento de Hanford (Washington). Se ocupó de instrumentación de reactores, medición de neutrones y análisis experimental. En agosto de 1944 desarrolló un termómetro de neutrones para medir las condiciones del reactor y trabajó en instrumentos basados en termopilas para vigilar el flujo de neutrones y el comportamiento del reactor, además de otros sistemas de detección. En Hanford participó en la operación e instrumentación del reactor y en la identificación de problemas operativos relacionados con la absorción de neutrones por productos de fisión, incluido el xenón-135, que provocaba paradas periódicas del reactor.\n\nEn julio de 1945 firmó la petición de Szilárd, que pedía demostrar la bomba atómica antes de usarla contra poblaciones civiles."
+      }
+     ]
+    },
+    {
+     "titulo": "La posguerra: radiación, medicina y política atómica",
+     "cuando": "1946 – años cincuenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Terminada la Segunda Guerra Mundial, Moon permaneció en la Universidad de Chicago y orientó su investigación hacia la radiobiología, la biofísica y las aplicaciones médicas de la radiación. En 1946 participó en la creación de los Atomic Scientists of Chicago y en los debates sobre política de energía atómica, incluido el control civil de la tecnología nuclear; apoyó la legislación que llevó a crear la Comisión de Energía Atómica de Estados Unidos. A finales de los años cuarenta contribuyó a la divulgación de la ciencia nuclear con publicaciones que explicaban la energía atómica y sus implicaciones.\n\nEn 1949 desarrolló un pequeño dispositivo de medición radiactiva para uso diagnóstico dentro del cuerpo humano, en particular en aplicaciones cardíacas. En 1950 construyó un sistema de imagen fluoroscópica con cristales de fluorita cálcica que permitía visualizar rayos X en tiempo real con luz normal. Ese mismo año formó parte del Subcomité de Instrumentos y Técnicas de los Clinton Laboratories, dedicado a normas de instrumentación nuclear, y fue entrevistado por el FBI por su contacto pasado con el físico Bruno Pontecorvo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante los años cincuenta siguió investigando en medición de radiación, tecnologías de imagen e instrumentación biofísica, y mantuvo su puesto académico en la Universidad de Chicago. Pasó la mayor parte de su vida profesional en Chicago y permaneció vinculado a la universidad durante varias décadas."
+      }
+     ]
+    },
+    {
+     "titulo": "El modelo geométrico del núcleo",
+     "cuando": "1980 – 1986",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años ochenta Moon desarrolló un modelo geométrico de la estructura atómica que proponía disposiciones espaciales fijas para los nucleones dentro del núcleo, frente a los modelos probabilísticos de la mecánica cuántica convencional. En 1985 elaboró el marco conceptual central de su tabla periódica geométrica a partir de conversaciones con colaboradores, y en agosto de 1986 quedó terminada la primera presentación escrita del modelo. Se inspiraba en principios geométricos asociados a los sólidos platónicos y en ideas anteriores de Johannes Kepler, en particular el «Mysterium Cosmographicum» (1596). Siguió desarrollándolo con colaboradores como Laurence Hecht y Charles Stevens.\n\nLa versión oficial de la ficha describe el modelo como una propuesta de 1986 sobre el núcleo atómico, con los protones situados en los vértices de sólidos geométricos regulares —sólidos platónicos— encajados unos dentro de otros. Lo ubica en Estados Unidos, en plena Guerra Fría, y subraya que no figura entre los modelos nucleares estándar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Moon como alguien que llegó a la conclusión de que los protones del núcleo se disponen siguiendo geometrías concretas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Esa misma lectura añade que, para él, las formas de la materia obedecen a la geometría incluso en el interior del núcleo."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién lo difundió: la Fusion Energy Foundation",
+     "cuando": "1986 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El modelo se difundió sobre todo a través de publicaciones de la Fusion Energy Foundation (FEF), según la versión oficial de la ficha. Esta era una organización sin ánimo de lucro cofundada en Nueva York en 1974 por Lyndon LaRouche, que promovía la construcción de centrales nucleares, la investigación en fusión y en armas de haces, entre otras causas. Muchos comentaristas la han descrito como una fachada del Partido Laborista de Estados Unidos y del movimiento LaRouche; su publicación principal, la revista «Fusion», decía tener 80.000 suscriptores en 1980 y la fundación editaba también una revista técnica, libros y folletos.\n\nMoon ya había estado vinculado a ese entorno editorial: fue durante algún tiempo redactor jefe de la «International Journal of Fusion Energy», publicada de forma intermitente entre marzo de 1977 y octubre de 1985. Después, en 1988, nació la revista trimestral «21st Century Science and Technology» como sucesora de «Fusion Magazine» tras el cierre de esta; según la Wikipedia inglesa, apoya una alternativa a la teoría atómica estándar basada en el «modelo de Moon» y, según Science y otras fuentes, la editan partidarios de Lyndon LaRouche."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La FEF era una entidad sin ánimo de lucro que en 1981 declaró unos ingresos de 3,5 millones de dólares. A mediados de los años ochenta fue acusada de recaudar fondos de forma fraudulenta para otras entidades de LaRouche; fiscales federales la forzaron a la bancarrota en 1986 para cobrar multas por desacato, una decisión que después se anuló, y sus principales responsables fueron condenados en 1988."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y legado",
+     "cuando": "1989 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert James Moon falleció el 1 de noviembre de 1989. Su esposa, Christine Monpleseurer, con la que se había casado el 22 de agosto de 1931 y con la que tuvo cuatro hijos, había muerto el 16 de mayo de 1984.\n\nLa Wikipedia inglesa resume su legado señalando que su trabajo abarcó la física nuclear, la instrumentación de reactores, la imagen médica y los modelos teóricos de la estructura atómica; que sus aportaciones al Proyecto Manhattan se hicieron bajo condiciones clasificadas y que muchas de ellas no se publicitaron; que su labor posterior en instrumentación médica contribuyó a desarrollos en medición de radiación e imagen; y que su modelo geométrico de la estructura atómica siguió siendo explorado por colaboradores e investigadores independientes."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La versión oficial de la ficha subraya que el modelo no figura entre los modelos nucleares estándar; la Wikipedia inglesa lo menciona como una alternativa a la teoría atómica convencional difundida por publicaciones del entorno LaRouche. Ninguna de las fuentes leídas aporta una comprobación experimental independiente del modelo ni explica cómo se conciliaría con los modelos probabilísticos de la mecánica cuántica. Tampoco indican que se publicara en una revista científica sometida a revisión por pares, y la consulta a la Wikipedia inglesa por el modelo no devolvió extracto alguno."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se ha dirimido el lugar de nacimiento: la versión oficial dice Chicago y la Wikipedia inglesa, Springfield (Misuri). No se ha consultado una fuente primaria que aclare la discrepancia.\n\nLos pormenores biográficos proceden de la entrada de Wikipedia sobre Moon y no se han contrastado con otras fuentes independientes."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -162581,57 +163507,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "corrimiento-al-rojo-arp",
-   "tipo": "saber",
-   "titulo": "El corrimiento al rojo según Halton Arp",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1966,
-    "aprox": true,
-    "margen": 5
-   },
-   "resumen": "Lectura del corrimiento al rojo que lo desliga de la distancia y de la expansión del universo.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "magna-ciencia-plural21",
-     "ubicacion": "charla, bloque «física: cosmología» (transcripción .txt sin minutaje)",
-     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
-     "resumen": "Según el autor, el corrimiento al rojo no indica distancia: las galaxias no se alejan, sino que el éter está más compactado y por eso se ven más pequeñas; la cosmología estándar se apoyaría así en una premisa falsa.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la lectura de Halton Arp del corrimiento al rojo de la luz de las galaxias, que lo separa de la distancia y de la expansión del universo. El corrimiento al rojo es el aumento de la longitud de onda de la radiación; en cosmología, el corrimiento cosmológico se interpreta como efecto de la expansión del universo y sirve para estimar distancias mediante la ley de Hubble. Las objeciones de Arp —corrimiento intrínseco y asociaciones entre galaxias y cuásares— no han sido aceptadas: la mayoría de esas asociaciones se explican por proyección y lentes gravitatorias, y el corrimiento cosmológico está respaldado por pruebas independientes. La explicación por un éter más compactado es una propuesta del autor de la charla, no de Arp.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Redshift",
-      "url": "https://en.wikipedia.org/wiki/Redshift",
-      "consultado": "2026-11-15"
-     },
-     {
-      "titulo": "Wikipedia: Halton Arp",
-      "url": "https://en.wikipedia.org/wiki/Halton_Arp",
-      "consultado": "2026-11-15"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "eter-luminifero",
-     "nota": "El autor explica el corrimiento al rojo por la compactación del éter, no por la expansión."
-    },
-    {
-     "id": "halton-arp",
-     "nota": "La tesis procede de las observaciones de Halton Arp."
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "covid-microondas-5g-coagulacion",
    "tipo": "saber",
    "titulo": "La COVID-19 como intoxicación por microondas y química (tesis de Román)",
@@ -166228,7 +167103,7 @@ window.CRONO = {
      "nota": "El autor relaciona el hidrógeno atómico con tecnologías que, según él, rinden más energía de la que consumen."
     },
     {
-     "id": "ecat-rossi",
+     "id": "andrea-rossi",
      "nota": "El autor explica el ECAT de Rossi a partir del hidrógeno atómico."
     }
    ],
@@ -172624,7 +173499,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "cimatica-hans-jenny",
+     "id": "hans-jenny",
      "nota": ""
     },
     {
@@ -179327,44 +180202,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "desamortizacion-de-madoz-1855": {
-    "fecha": "1855-05-01",
-    "pos": {
-     "Sol": "10°Tau",
-     "Mercurio": "27°Ari",
-     "Venus": "13°Gem",
-     "Marte": "5°Tau",
-     "Júpiter": "28°Acu",
-     "Saturno": "14°Gem",
-     "Urano": "16°Tau",
-     "Neptuno": "17°Pis",
-     "Plutón": "3°Tau"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Plutón",
-      "aspecto": "conjunción",
-      "orbe": 2.4
-     },
-     {
-      "a": "Urano",
-      "b": "Neptuno",
-      "aspecto": "sextil",
-      "orbe": 1.2
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "2°Esc",
-     "oposiciones": [
-      {
-       "planeta": "Plutón",
-       "orbe": 1.0
-      }
-     ]
-    }
-   },
    "desastre-de-annual-1921": {
     "fecha": "1921-08-09",
     "pos": {
@@ -182065,45 +182902,6 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "4°Cap",
-     "oposiciones": []
-    }
-   },
-   "juicio-de-clay-shaw-1969": {
-    "fecha": "1969-03-01",
-    "pos": {
-     "Sol": "10°Pis",
-     "Mercurio": "14°Acu",
-     "Venus": "21°Ari",
-     "Marte": "1°Sag",
-     "Júpiter": "3°Lib",
-     "Saturno": "22°Ari",
-     "Urano": "2°Lib",
-     "Neptuno": "28°Esc",
-     "Plutón": "24°Vir"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Júpiter",
-      "aspecto": "sextil",
-      "orbe": 1.8
-     },
-     {
-      "a": "Marte",
-      "b": "Urano",
-      "aspecto": "sextil",
-      "orbe": 1.0
-     },
-     {
-      "a": "Júpiter",
-      "b": "Urano",
-      "aspecto": "conjunción",
-      "orbe": 0.8
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "9°Leo",
      "oposiciones": []
     }
    },
@@ -187565,45 +188363,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "vicalvarada-1854": {
-    "fecha": "1854-07-28",
-    "pos": {
-     "Sol": "5°Leo",
-     "Mercurio": "9°Leo",
-     "Venus": "0°Can",
-     "Marte": "11°Lib",
-     "Júpiter": "20°Cap",
-     "Saturno": "12°Gem",
-     "Urano": "16°Tau",
-     "Neptuno": "15°Pis",
-     "Plutón": "3°Tau"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Saturno",
-      "aspecto": "trígono",
-      "orbe": 1.6
-     },
-     {
-      "a": "Saturno",
-      "b": "Neptuno",
-      "aspecto": "cuadratura",
-      "orbe": 2.9
-     },
-     {
-      "a": "Urano",
-      "b": "Neptuno",
-      "aspecto": "sextil",
-      "orbe": 0.9
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "12°Vir",
-     "oposiciones": []
-    }
-   },
    "visita-de-nixon-a-china-1972": {
     "fecha": "1972-02-21",
     "pos": {
@@ -187915,7 +188674,6 @@ window.CRONO = {
      "carta-del-atlantico-1941",
      "casa-de-sajonia-coburgo-gotha",
      "centro-internacional-de-cabala",
-     "cimatica-hans-jenny",
      "college-holy-cross-1843",
      "comite-church-1975",
      "compra-de-alaska-1867",
@@ -187949,7 +188707,6 @@ window.CRONO = {
      "dictadura-militar-chile",
      "dictadura-primo-de-rivera",
      "doctrina-truman-1947",
-     "ecat-rossi",
      "efecto-casimir",
      "elecciones-municipales-1931",
      "entrevista-stalin-emil-ludwig-1931",
@@ -187958,7 +188715,6 @@ window.CRONO = {
      "estatua-de-la-libertad-pedestal-1884",
      "estructuras-disipativas",
      "evento-201-2019",
-     "experimento-aspect",
      "experimento-doble-rendija",
      "expo-92-sevilla",
      "expulsion-jesuitas-rusia-1820",
@@ -188175,8 +188931,6 @@ window.CRONO = {
      "institucion-smithsonian-1846",
      "revolucion-hungara-de-1848",
      "segundo-imperio-frances-1852",
-     "vicalvarada-1854",
-     "desamortizacion-de-madoz-1855",
      "guerra-de-reforma-en-mexico-1857",
      "primer-cable-transatlantico-1858",
      "origen-de-las-especies",
@@ -188236,7 +188990,6 @@ window.CRONO = {
      "comision-warren-zapruder-1964",
      "numero-911-emergencias-1968",
      "asesinato-de-robert-kennedy-1968",
-     "juicio-de-clay-shaw-1969",
      "festival-altamont-1969",
      "visita-de-nixon-a-china-1972",
      "crisis-del-petroleo-1973",
