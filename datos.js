@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-19",
+ "generado": "2026-12-20",
  "publica": false,
  "carriles": [
   {
@@ -38421,88 +38421,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "cursos-artur-sala-2022",
-   "tipo": "hecho",
-   "titulo": "Los cursos de Artur Sala (la «universidad» de Plural 21)",
-   "carril": "ciencia-saber",
-   "naturaleza": "organizaciones",
-   "temas": [],
-   "fecha": {
-    "desde": 2022
-   },
-   "resumen": "Cursos anuales que Artur Sala imparte desde 2022 en Plural 21, con colaboradores como Ana María Oliva, Almudena o Alejandro Moreno.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "magna-ciencia-plural21",
-     "ubicacion": "charla, bloque «presentación personal» (transcripción .txt sin minutaje)",
-     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
-     "resumen": "Según el autor, en 2022 abrió una etapa de formación y puso en marcha, con Ana María Oliva, Almudena, Alejandro Moreno y otros, una «universidad» con cursos de física, química, biología, geología y botánica aplicada a la homeopatía y la espagiria.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "la-voz-de-arthur-24-steiner",
-     "ubicacion": "min. 34:22",
-     "url": null,
-     "resumen": "Se presenta como licenciado en física, autor del blog La ciencia perdida y de Magna Ciencia (editorial Cauac); imparte un curso anual en la Living University of Terra desde hace unos cuatro años, con más de 200 estudiantes en cuatro promociones.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "la-voz-de-arthur-24-steiner",
-     "ubicacion": "min. 36:07",
-     "url": null,
-     "resumen": "Su curso trata la ciencia antroposófica en una sesión doble (calendario biodinámico, septenios, cristalización sensible, cromatografía de suelos) y la agrohomeopatía de Kolisko en otra.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "la-voz-de-arthur-24-steiner",
-     "ubicacion": "min. 37:28",
-     "url": null,
-     "resumen": "Considera la ciencia antroposófica uno de los pilares de la «ciencia postmaterialista».",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: un programa de cursos anuales que Artur Sala imparte desde 2022 en Plural 21. Artur Sala puso en marcha en 2022 un programa de formación anual en Plural 21, presentado como «universidad» o «Pluriversidad», con cursos de física, química, biología, geología y botánica aplicada a la homeopatía y la espagiria. En el proyecto colaboran Ana María Oliva, Almudena, Alejandro Moreno, Pedro Cano, Rocío Lapuente y Naira, según el propio autor. La información procede del autor y de la web de Plural 21, que difunde sus actividades y el canal «La pluriversidad»: no hay una versión oficial independiente. Época y lugar: Barcelona (España), 2022.",
-    "fuentes": [
-     {
-      "titulo": "Artur Sala: Curso Anual Ciencia Rigurosa",
-      "url": "https://www.artursala.com/blog/categories/curso-anual-ciencia-rigurosa",
-      "consultado": "2026-11-15"
-     },
-     {
-      "titulo": "Plural-21: web oficial",
-      "url": "https://plural-21.org/",
-      "consultado": "2026-11-15"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "magna-ciencia-obra",
-     "nota": "Los cursos desarrollan el contenido de Magna Ciencia."
-    },
-    {
-     "id": "calendario-biodinamico-siembra",
-     "nota": "Temas del curso."
-    },
-    {
-     "id": "cristalizacion-sensible-cromatografia",
-     "nota": "Temas del curso."
-    },
-    {
-     "id": "agrohomeopatia-kolisko",
-     "nota": "Temas del curso."
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "dartmouth-college",
    "tipo": "hecho",
    "titulo": "Dartmouth College (1769)",
@@ -73396,10 +73314,6 @@ window.CRONO = {
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "cursos-artur-sala-2022",
-     "nota": "El curso anual desarrolla el contenido de la obra."
-    },
     {
      "id": "plural-21",
      "nota": "La obra y sus cursos se presentan en Plural 21."
