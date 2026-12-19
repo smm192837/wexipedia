@@ -2507,8 +2507,8 @@ window.CRONO = {
     {
      "id": "defensa",
      "nombre": "Defensa nacional",
-     "tesis": "El vínculo entre ejército, contratistas y política responde a la necesidad de defensa frente a rivales y se controla por vías democráticas.",
-     "nivel": "tesis de un autor",
+     "tesis": "El vínculo entre ejército, contratistas y política responde a la necesidad de defensa frente a rivales y se controla por vías democráticas. Es la postura contraria formulada por Nexus: ningún autor de Wexipedia la tiene registrada.",
+     "nivel": "hipótesis de Nexus / tema abierto",
      "fichas": []
     },
     {
@@ -2543,7 +2543,8 @@ window.CRONO = {
      "url": "https://es.wikipedia.org/wiki/Discurso_de_despedida_de_Dwight_D._Eisenhower",
      "consultado": "2026-12-20"
     }
-   ]
+   ],
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "arpanet-internet",
@@ -2590,7 +2591,8 @@ window.CRONO = {
      "url": "https://es.wikipedia.org/wiki/ARPANET",
      "consultado": "2026-12-20"
     }
-   ]
+   ],
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "lifelog-facebook",
@@ -2604,7 +2606,7 @@ window.CRONO = {
     {
      "id": "oficial",
      "nombre": "Sin relación probada",
-     "tesis": "LifeLog se canceló sin llegar a desplegarse y Facebook nació como red de estudiantes de Harvard. La coincidencia de fecha no demuestra relación.",
+     "tesis": "LifeLog se canceló en 2004 y Facebook nació como red de estudiantes de Harvard. La coincidencia de fecha no demuestra relación.",
      "nivel": "hecho comprobado",
      "fichas": []
     },
@@ -2636,12 +2638,13 @@ window.CRONO = {
      "url": "https://es.wikipedia.org/wiki/Facebook",
      "consultado": "2026-12-20"
     }
-   ]
+   ],
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "geoingenieria",
    "nombre": "Geoingeniería: clima y sospecha",
-   "desde": 1960,
+   "desde": 2014,
    "hasta": 2026,
    "que_es": "La geoingeniería es la modificación deliberada y a gran escala del clima para frenar el calentamiento: reflejar parte de la luz del sol o retirar dióxido de carbono. La han estudiado, entre otros, la NASA y la Royal Society.",
    "que_es_nivel": "hecho comprobado",
@@ -2677,7 +2680,8 @@ window.CRONO = {
      "url": "https://es.wikipedia.org/wiki/Geoingeniería",
      "consultado": "2026-12-20"
     }
-   ]
+   ],
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "agente-naranja",
@@ -2691,7 +2695,7 @@ window.CRONO = {
     {
      "id": "eeuu",
      "nombre": "Estados Unidos y fabricantes",
-     "tesis": "El objetivo era quitar cobertura a la guerrilla. El Gobierno de Estados Unidos considera poco fiables las cifras vietnamitas, y el juez Jack Weinstein no vio base legal para las demandas de las víctimas vietnamitas.",
+     "tesis": "El objetivo era quitar cobertura a la guerrilla. El Gobierno de Estados Unidos considera poco fiables las cifras vietnamitas, y el juez Jack Weinstein no vio base legal para las demandas de las víctimas vietnamitas. El Departamento de Veteranos sí ha indemnizado a parte de los soldados estadounidenses expuestos.",
      "nivel": "hecho comprobado",
      "fichas": [
       "guerra-de-vietnam"
@@ -2701,7 +2705,7 @@ window.CRONO = {
      "id": "vietnam",
      "nombre": "Vietnam y las víctimas",
      "tesis": "Vietnam calcula tres millones de víctimas y medio millón de niños con malformaciones; la Cruz Roja de Vietnam, hasta un millón de personas con discapacidad o problemas de salud.",
-     "nivel": "tesis de un autor",
+     "nivel": "hecho comprobado",
      "fichas": [
       "guerra-de-vietnam"
      ]
@@ -2721,8 +2725,14 @@ window.CRONO = {
      "titulo": "Wikipedia (es): Agente Naranja",
      "url": "https://es.wikipedia.org/wiki/Agente_Naranja",
      "consultado": "2026-12-20"
+    },
+    {
+     "titulo": "Wikipedia (en): Agent Orange",
+     "url": "https://en.wikipedia.org/wiki/Agent_Orange",
+     "consultado": "2026-12-20"
     }
-   ]
+   ],
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "universidades-flexner",
@@ -2761,14 +2771,19 @@ window.CRONO = {
      "fichas": []
     },
     {
-     "texto": "Tras el informe, cerca de la mitad de las facultades se fusionaron o cerraron, entre ellas las de medicinas alternativas y casi todas las de estudiantes negros salvo dos.",
+     "texto": "La Junta daba ayudas con condiciones: hasta 1914 llevaba comprometidos 8.817.500 dólares en asignaciones condicionadas.",
+     "nivel": "hecho comprobado",
+     "fichas": []
+    },
+    {
+     "texto": "Tras el informe, cerca de la mitad de las facultades se fusionaron o cerraron, entre ellas las de medicinas alternativas y todas las de medicina para estudiantes negros salvo dos.",
      "nivel": "hecho comprobado",
      "fichas": [
       "informe-flexner"
      ]
     }
    ],
-   "abierto": "Cuánto de la reforma fue mejora y cuánto control por el dinero. Que se donó con condiciones que orientaban las facultades es el núcleo discutible; que eso buscara un monopolio farmacéutico es la tesis de los autores.",
+   "abierto": "Cuánto de la reforma fue mejora y cuánto control por el dinero. Hubo ayudas condicionadas; que las condiciones buscaran un monopolio farmacéutico es la tesis de los autores, y ninguna fuente consultada la prueba.",
    "abierto_nivel": "hipótesis de Nexus / tema abierto",
    "fuentes": [
     {
@@ -2786,7 +2801,8 @@ window.CRONO = {
      "url": "https://es.wikipedia.org/wiki/Informe_Flexner",
      "consultado": "2026-12-20"
     }
-   ]
+   ],
+   "revisado": "2026-12-20 contrastador"
   }
  ],
  "autores": [
