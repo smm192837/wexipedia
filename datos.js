@@ -14530,30 +14530,130 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Batalla de Kulikovo",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Kulikovo",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Battle of Kulikovo",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kulikovo",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "A finales de los años 1370 Dmitri, príncipe de Moscú, aprovechó las divisiones tártaras para afirmar cierta independencia. Mamái, que aspiraba a dirigir la Horda de Oro, llevó un ejército a imponer su autoridad."
+     "titulo": "Moscú crece mientras la Horda se divide",
+     "cuando": "siglo XIII – 1378",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde la invasión mongola de la Rus' en el siglo XIII, los principados rusos eran vasallos de la Horda de Oro. Moscú fue ganando poder y chocaba a menudo con sus vecinos por territorio: en 1300 se apoderó de Kolomna, arrebatada a Riazán. En 1359, tras la muerte violenta del kan Berdi Beg, estalló en la Horda la «Gran Turbulencia»: el caudillo militar (temnik) Mamái, yerno y beylerbey de Berdi Beg, tomó el poder en la parte occidental. Como no era descendiente de Gengis Kan, su autoridad era frágil: entronizó kanes títeres —Abdullah en 1361 y Muhammad Bolak en 1370— y tuvo que luchar sin tregua por el poder supremo y contra el separatismo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El príncipe de Moscú Dmitri Ivánovich, el futuro Donskói, tenía nueve años cuando murió su padre, Iván II, en 1359. Las élites moscovitas no aceptaron que el kan concediera el trono del Gran Ducado de Vladímir al príncipe de Nizhni Nóvgorod: combinando armas y sobornos, en 1365 obligaron a los de Nizhni Nóvgorod a renunciar a sus pretensiones. Después Dmitri se impuso a sus vecinos: en 1368 empezó el conflicto con Tver, cuyo príncipe Mijaíl buscó ayuda de Lituania y de Mamái; en 1375 Dmitri reunió un ejército mayor que el que llevaría a Kulikovo, obligó a Tver a capitular y Mijaíl se reconoció su «hermano menor» y se comprometió a participar en las guerras contra los tártaros. En 1374 había empezado el conflicto abierto con Mamái, cuyas causas exactas no se conocen: se cree que la ilegitimidad de sus kanes títeres era ya demasiado evidente y que Mamái, que perdía la guerra por el trono de la Horda, le exigía cada vez más dinero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En los años siguientes los tártaros atacaron a los aliados de Dmitri y las tropas moscovitas hicieron una campaña más allá del río Oká (1376) y se apoderaron de Bólgar (1377). En 1377 los tártaros de Mamái derrotaron en el río Piana al ejército de Nizhni Nóvgorod y empezaron a saquear Nizhni Nóvgorod y Riazán. En 1378 Mamái envió al caudillo Murza Begich para obligar a Dmitri a obedecer, pero fue derrotado en el río Vozha. Mientras tanto, otro kan, Tokhtamysh, se apoderó de la parte oriental de la Horda de Oro con el apoyo de Tamerlán y estaba dispuesto a unirla toda bajo su mando."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 8 de septiembre de 1380 Dmitri cruzó el Don y le hizo frente; en las filas de Mamái había alanos, circasianos, rusos y genoveses. Mamái fue derrotado y perdió la pugna por la Horda, pero dos años después el nuevo jefe, Toqtamish, saqueó Moscú hasta que Dmitri aceptó pagar un tributo elevado."
+     "titulo": "Hacia el Don",
+     "cuando": "1378 – septiembre de 1380",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1380, a pesar de la amenaza de Tokhtamysh, Mamái decidió dirigir personalmente su ejército contra Moscú. Se alió con el gran duque Jogaila de Lituania; el príncipe Oleg de Riazán, derrotado por Mamái en 1378 y con la capital quemada, se puso de su lado, aunque algunos historiadores lo discuten. Mamái acampó a orillas del Don esperando a sus aliados. En agosto Dmitri supo que se acercaba el ejército de Mamái —se dice que le avisó Oleg de Riazán— y reunió rápidamente un ejército en Kolomna. Allí llegaron embajadores de Mamái con la exigencia de un tributo mayor, «como en tiempos del kan Jani Beg»; Dmitri aceptó pagar, pero solo la cantidad pactada en su contrato anterior."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 20 de agosto Dmitri salió al oeste por el río Oká, lo cruzó en Lopasnia los días 24 y 25 y marchó al sur. El 6 de septiembre el ejército llegó al Don y se reorganizó con las unidades que se habían ido sumando; en el consejo se decidió cruzar el Don antes de que se unieran los enemigos, aunque así se cortaba la retirada. La mañana del 8 de septiembre, con una niebla espesa, el ejército cruzó el río; según la crónica de Nikon, después se destruyeron los puentes. Era la fiesta de la Natividad de la Madre de Dios, tenida por patrona de Rusia. Los rusos ocuparon el campo limpio cerca de la desembocadura del Nepriadva.\n\nEl artículo español dice que la Horda recibió apoyo de Suecia y de algunas tribus finlandesas del Báltico, y que en la vanguardia de Mamái había un destacamento importante de genoveses, al parecer porque el kan habría ofrecido Sudak a Génova a cambio de su ayuda. El artículo inglés señala que la infantería genovesa procede de relatos posteriores. En las filas de Mamái había además alanos, circasianos y rusos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El ejército ruso se organizó en seis «regimientos» —patrulla, avanzada, derecha, izquierda, grande y de emboscada—, divididos a su vez en unas 23 «banderas». El de emboscada, al mando de Vladímir el Audaz y de Dmitri Bobrok, se ocultó tras la línea rusa en un robledal. Dmitri se fue a la primera línea y dejó al frente del regimiento grande a su boyardo de confianza Mijaíl Brenok, con quien intercambió caballo, abrigo y casco para poder combatir como un boyardo corriente sin ser reconocido.\n\nLas crónicas más tempranas no detallan la composición del ejército ruso. Los historiadores reconstruyen que había contingentes de la mayor parte del noreste de Rusia y de parte de Smolensk y de los principados del alto Oká, pero no de Nizhni Nóvgorod ni de Tver, salvo Kashin. Probablemente se sumaron los hermanos rebeldes de Jogaila, Andréi de Pólotsk y Dmitri de Briansk."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue una guerra civil religiosa entre dos ramas del cristianismo que ganó la apostólica; un icono de Yaroslavl hallado en 1959 mostraría pistolas, y después se fundó Moscú."
+     "titulo": "La batalla junto al Don",
+     "cuando": "8 de septiembre de 1380",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo español describe la batalla como la victoria de los rusos y de rebeldes lituanos mandados por Dmitri sobre los tártaros, mongoles y lituanos mandados por Mamái. Los relatos recogidos por los artículos la abren con un duelo singular: el guerrero ruso Aleksandr Peresvet, que según algunas fuentes era de Lituania, y el campeón de la Horda, Temir-Murza —también llamado Chelubéi—, se mataron el uno al otro en la primera embestida. Después chocaron los ejércitos principales, hacia las 10:35. Los tártaros fueron dominando el combate, llegaron hasta la bandera del regimiento grande, la derribaron y mataron a Brenok; el regimiento de la izquierda también se vino abajo y cundió el pánico entre algunos reclutas moscovitas. En ese momento la caballería del regimiento de emboscada salió del robledal y cayó sobre el flanco de la Horda, cuyos hombres y caballos estaban agotados. La línea tártara se hundió y los rusos persiguieron al enemigo más de 50 kilómetros, hasta el río Krásivaya Mecha."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las pérdidas fueron grandes: murió un tercio de los comandantes de las 23 «banderas». El propio Dmitri sobrevivió, herido y desmayado por el agotamiento; su escolta murió o se dispersó y lo encontraron con dificultad entre los cuerpos. El ejército vencedor permaneció seis días «sobre los huesos». El artículo español cuenta que cuando el sol empezó a descender, unas tres horas después de iniciado el combate, la reserva de Bobrok atacó a los tártaros cegados por el sol; el inglés sitúa ese golpe decisivo en la caballería de emboscada. Después de la batalla, Dmitri recibió el sobrenombre de Donskói, «del Don»."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién ganó y qué cambió",
+     "cuando": "1380 – 1480",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al saber de la derrota de Mamái, Jogaila dio media vuelta y volvió a Lituania. Habitantes de la tierra de Riazán atacaron a destacamentos rusos que regresaban del campo, los saquearon e hicieron prisioneros; el asunto de los prisioneros siguió en los tratados entre Moscú y Riazán de 1381 y 1402. Dmitri se preparó para represalias, pero Oleg de Riazán huyó —según la crónica de Nikon, a Lituania— y los boyardos de Riazán recibieron gobernadores de Moscú. Oleg volvió al poder, pero obligado a aceptar a Dmitri como «hermano mayor» y a firmar la paz."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El kan títere de Mamái, Mujámed-Bulak, murió en la batalla. Mamái huyó a la fortaleza genovesa de Caffa, en Crimea, reunió un nuevo ejército, pero sus nobles se pasaron a su rival Tokhtamysh; volvió a huir a Caffa y allí lo mataron. La guerra con Moscú arruinó a su Horda: Tokhtamysh recibió todo el poder y acabó con veinte años de división de la Horda de Oro. El historiador Gorski considera que quien sacó más provecho político de la derrota de Mamái fue precisamente Tokhtamysh."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Dmitri no consiguió independizarse de la Horda de Oro: en 1382 el kan Tokhtamysh lanzó otra campaña, tomó e incendió Moscú y lo obligó a aceptarlo como señor y a pagar un tributo elevado. Aun así, la victoria de Kulikovo se considera el inicio del fin del dominio mongol y el arranque del ascenso de Moscú, que en el siglo siguiente se consolidó al frente de los demás principados rusos. La dependencia oficial de la Horda terminó en 1480, un siglo después, tras la derrota tártara en la gran batalla del río Ugrá."
+      }
+     ]
+    },
+    {
+     "titulo": "Memoria, fuentes y lecturas en disputa",
+     "cuando": "siglo XV – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos presentan la batalla como la primera gran derrota de los tártaros en Rusia y le atribuyen sobre todo un valor simbólico y espiritual en la unificación rusa: los rusos fueron a Kulikovo como habitantes de varios principados y volvieron como una nación rusa unida, dice el artículo español. Militarmente no fue una derrota definitiva, porque los tártaros se rehicieron y saquearon Moscú dos años después. Desde el siglo XIX muchos historiadores rusos la han visto como la liberación del «yugo tártaro»; otra interpretación cree que en sí misma no produjo cambios fundamentales, pero mostró que Moscú ya tenía una posición dominante en el noreste de Rusia. La versión oficial de la ficha, que cita a Britannica, añade que la batalla no liberó a Rusia del dominio mongol aunque borró el recuerdo de la colaboración de Moscú con él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Lo que se sabe procede de muy pocas fuentes. Se conservan cinco testimonios primarios: uno en eslavo eclesiástico, dos en alto alemán medio y dos búlgaros de finales del siglo XVII o del XVIII; no hay fuentes del lado tártaro. Las obras del «ciclo de Kulikovo» —la Crónica, Zadonshchina (cuyo manuscrito más antiguo es de la década de 1470) y el Relato de la batalla con Mamái— tienen errores y ficciones, se contradicen entre sí y ofrecen versiones distintas del papel de Dmitri. Los cronistas alemanes no fueron testigos presenciales y probablemente se informaron por lituanos; para Ostrowski son, por lo general, más tempranos y fiables que el ciclo eslavo, y mostrarían que la batalla ocurrió en el Don pero no fue tan importante como se ha dicho."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En cuanto a los restos, la ubicación no se precisó hasta 2005, cuando un equipo dirigido por Dvurechensky la localizó entre el Nepriadva y el Smolka; el historiador Azbelev criticó duramente esa conclusión en 2016. El catálogo de 2008 de hallazgos del campo recoge, como armas de la época, cuatro puntas de lanza, una punta de jabalina, fragmentos de hachas y de armadura, una malla y varias puntas de flecha; muchos otros objetos hallados cerca son de los siglos XVI al XVIII y no pueden tener relación con la batalla. En 1848 se levantó una columna conmemorativa diseñada por Aleksandr Briulov y a principios del siglo XX se construyó una iglesia conmemorativa, obra de Alekséi Shchúsev. El planeta menor 2869 Nepriadva, descubierto en 1980 por el astrónomo soviético Nikolái Chernyj, recibió su nombre en recuerdo de la victoria rusa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta la batalla como una guerra civil religiosa entre las dos ramas del cristianismo, en la que venció la rama apostólica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que el icono de Yaroslavl, descubierto en 1959, muestra pistolas y estandartes con la misma imagen del Salvador, y que después de aquellos hechos se fundó Moscú."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha advierte de que no se ha encontrado respaldo para leer la batalla como una guerra civil religiosa entre dos ramas del cristianismo ni para el icono de Yaroslavl de 1959. Los artículos de Wikipedia leídos hoy presentan el choque entre Mamái y Dmitri como una guerra entre la Horda de Oro y los principados rusos. Los relatos del «ciclo de Kulikovo» son religiosos, pero no describen una guerra entre dos ramas del cristianismo, y ninguno menciona el icono de Yaroslavl ni unas pistolas en él. Los artículos muestran, además, que Moscú era ya un principado en expansión antes de 1380 —en 1300 tomó Kolomna—, no una ciudad fundada después."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La batalla consta y Britannica señala que no liberó a Rusia del dominio mongol, aunque borró el recuerdo de la colaboración de Moscú con él. En lo buscado no aparecen la guerra religiosa ni el icono."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay datos exactos sobre el número de combatientes. Las crónicas rusas hablan de 150.000 a 200.000 hombres de Dmitri —cifra que el artículo inglés considera inverosímil— y de un ejército tártaro «innumerable»; no hay fuentes del bando tártaro. Las estimaciones modernas varían mucho: 100.000–150.000 para Maslovski (1881), 50.000–60.000 para Razin (1957), un máximo de 36.000 para Kírpichnikov (1966) y solo 6.000–7.000 para Dvurechensky (2014). Algunos autores critican estas reducciones. Tampoco está claro que Oleg de Riazán fuera realmente aliado de Mamái."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Quedan sin respaldo en lo leído la guerra civil religiosa entre dos ramas del cristianismo, el icono de Yaroslavl de 1959 con pistolas y estandartes del Salvador y la idea de que Moscú se fundara después. La versión oficial ya señala que no encontró respaldo para las dos primeras, y los artículos consultados no las mencionan. Tampoco consta que la batalla trajera una liberación inmediata: fue sobre todo un golpe simbólico y dos años después Moscú fue saqueada."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue abierto el alcance real de la victoria y la fiabilidad del «ciclo de Kulikovo»: las fuentes discrepan sobre el papel de Dmitri en el combate y sobre el lugar exacto de la batalla, y los restos materiales hallados en el campo son escasos."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -18405,60 +18505,111 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Caída de Constantinopla",
       "url": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Constantinopla",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La caída de Constantinopla es la toma de la capital del Imperio bizantino por el ejército otomano de Mehmed II el 29 de mayo de 1453, tras un asedio de unos dos meses. Terminó con el Imperio bizantino, que había durado más de mil años, y la ciudad pasó a ser la capital del Imperio otomano.\n\nNo fue un hecho aislado: la ciudad había resistido veintidós sitios a lo largo de su historia y ya había sido tomada por los cruzados en 1204. Lo decisivo en 1453 fue la artillería: por primera vez las murallas que habían frenado a persas, godos, hunos, ávaros, búlgaros y rusos cedieron ante los cañones."
+     "titulo": "Bizancio se debilita y crece el emirato otomano",
+     "cuando": "1190 – 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Puede decirse que la decadencia bizantina comenzó en 1190, cuando Bizancio se mantuvo neutral en los preparativos de la Tercera Cruzada. Con esa reticencia como excusa y con la codicia por sus tesoros como motor, los cruzados de la Cuarta Cruzada saquearon Constantinopla en 1204 y crearon el Imperio latino, que duró hasta 1261, cuando Miguel VIII Paleólogo reconquistó la ciudad al frente del Imperio de Nicea. El saqueo dejó las arcas vacías. Las murallas occidentales habían repelido veintidós asedios —persas, germanos, hunos, ávaros, búlgaros y rusos—, pero el ataque de 1204 mostró la debilidad del litoral: los bizantinos lo reforzaron y tendieron una cadena de hierro en la entrada del Cuerno de Oro."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Anatolia, los selyúcidas fueron ocupando territorio bizantino; de la fragmentación de su Estado surgió el emirato de Osmán I, hijo de Ertoğrül, núcleo del futuro Imperio otomano. Los otomanos tomaron Bursa, Nicea y Nicomedia. En 1351 el emperador Juan VI Cantacuceno pactó con ellos y los otomanos se quedaron con Galípoli, base estratégica para su expansión por Europa. Con Juan V Paleólogo, Bizancio quedó como Estado vasallo del sultán: pagaba tributo anual y aportaba soldados."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ciudad estuvo a punto de caer antes. Beyazid I la cercó por tierra durante siete meses en 1391 y volvió a bloquearla desde 1396; resistió seis años gracias a los suministros por mar hasta que en 1402 la invasión de Tamerlán obligó al sultán a marchar y Constantinopla se salvó. En las dos décadas siguientes los hijos de Beyazid se disputaron el trono. En 1422 Murad II envió diez mil soldados y el 24 de agosto ordenó un asalto que fracasó. La lección era clara: mientras la ciudad recibiera suministros por mar, el cerco terrestre no bastaba."
+      }
+     ]
     },
     {
-     "titulo": "Los antecedentes: de 1204 al Imperio otomano",
-     "nivel": "hecho",
-     "texto": "La decadencia bizantina se suele fechar en 1190, cuando Bizancio se mantuvo neutral ante la Tercera Cruzada. Con esa excusa y con la codicia por sus tesoros, los cruzados de la Cuarta Cruzada saquearon Constantinopla en 1204 y crearon el Imperio latino, que duró hasta 1261, cuando Miguel VIII Paleólogo reconquistó la ciudad desde el Imperio de Nicea. El saqueo dejó las arcas vacías para siempre.\n\nMientras tanto, en Anatolia los selyúcidas fueron ocupando territorio bizantino y de su fragmentación surgió el emirato de Osmán I, el núcleo del futuro Imperio otomano. En el siglo XIV los otomanos ya habían tomado Bursa, Nicea y Nicomedia, y Bizancio se convirtió en Estado vasallo que pagaba tributo y aportaba soldados. En 1351 los otomanos se quedaron con Galípoli, su base para expandirse por Europa."
+     "titulo": "Preparativos: Constantino XI, Mehmed II y el gran cañón",
+     "cuando": "1448 – marzo de 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan VIII murió en 1448 y en 1449 su hermano Constantino XI Paleólogo asumió el trono. Buscó apoyo en Occidente y siguió la política de unión de las iglesias, que provocó tumultos entre la población y desconfianza en el clero bizantino. En 1451 murió Murad II y le sucedió su hijo Mehmed II, que al principio prometió no entrar en territorio bizantino; cuando Constantino le exigió el pago de una renta anual por un príncipe otomano retenido como rehén, el sultán lo tomó como una afrenta y ordenó preparar el asedio completo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Constantino XI hizo censar la ciudad: unos cincuenta mil habitantes —frente a medio millón en el siglo V— y apenas entre cinco y siete mil soldados. Recibió promesas de refuerzo, tres navíos genoveses contratados por el Papa y al genovés Giovanni Giustiniani Longo con setecientos hombres para la muralla oriental. Mehmed II reunió un ejército estimado en cien mil soldados —ochenta mil de ellos combatientes turcos profesionales, con doce mil jenízaros y quince mil cipayos— y al menos ciento veinticinco navíos, y construyó la fortaleza de Rumeli Hisarı en el Bósforo para cortar el paso del mar Negro. A comienzos de 1452 contrató al ingeniero húngaro Orbón, que fundió un cañón de nueve metros arrastrado por cientos de bueyes a dos kilómetros por día. El sultán prometió a sus hombres tres días de pillaje."
+      }
+     ]
     },
     {
-     "titulo": "Los sitios anteriores",
-     "nivel": "hecho",
-     "texto": "Constantinopla ya había estado a punto de caer. En 1391 Beyazid I la cercó por tierra durante siete meses, y en 1396 volvió a bloquearla durante seis años, hasta que en 1402 la invasión de Tamerlán obligó a los otomanos a marcharse. Los dos décadas siguientes la ciudad se libró del asedio, mientras los hijos de Beyazid se disputaban el trono.\n\nEn 1422 Murad II envió diez mil soldados contra la ciudad y el 24 de agosto ordenó un asalto a las murallas que fracasó. La lección de todos esos intentos era clara: mientras la ciudad recibiera suministros por mar, el asedio terrestre no bastaba. Mehmed II lo sabía y en 1453 preparó un bloqueo por los dos lados."
+     "titulo": "El asedio, día a día",
+     "cuando": "6 – 24 de abril de 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El sitio comenzó el 7 de abril según el cuerpo del artículo de Wikipedia —su introducción lo fecha el 6 de abril— con el primer disparo del gran cañón contra el valle del río Lico, junto a la puerta de San Romano. La muralla, pensada para otra guerra, empezó a ceder en menos de una semana; cada noche los bizantinos salían a repararla con sacos de arena, piedras y empalizadas. El 12 de abril la flota otomana fue rechazada en el Cuerno de Oro y el 18 un ataque en el Lico fracasó ante los hombres de Giustiniani."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 20 de abril llegaron los navíos enviados por el Papa y uno con grano; el almirante otomano Baltoghlu no pudo interceptarlos, fue humillado y perdió títulos y tierras. El 22 de abril Mehmed respondió con una maniobra decisiva: construyó un camino de rodadura al norte de Pera y llevó sus barcos por tierra hasta el Cuerno de Oro, burlando la cadena de hierro. Desde entonces la ciudad fue bombardeada por dos frentes. Los otomanos abrieron minas y los griegos contraminaron tres galerías; un comando bizantino quemó además una torre de asedio. La moral se hundió con los malos presagios: el eclipse lunar de la noche del 24 de mayo, la caída de un icono de la Virgen durante una procesión y una tormenta de lluvia y granizo."
+      }
+     ]
     },
     {
-     "titulo": "Los dos bandos y la artillería",
-     "nivel": "hecho",
-     "texto": "Constantino XI Paleólogo, emperador desde 1449, buscó apoyo en Occidente y promovió la unión de las iglesias, que provocó tumultos entre la población. Reunió a genoveses, venecianos y voluntarios: el genovés Giovanni Giustiniani Longo con setecientos hombres se encargó de la muralla oriental. Un censo reveló lo poco que había: unos 50.000 habitantes —frente al medio millón del siglo V— y apenas entre 5.000 y 7.000 soldados.\n\nMehmed II reunió unos 100.000 soldados, 80.000 de ellos profesionales, con 12.000 jenízaros y 15.000 cipayos, y al menos 125 navíos. Construyó la fortaleza de Rumeli Hisarı en el Bósforo para cortar el paso del mar Negro y contrató al ingeniero húngaro Orbón, que fundió un cañón de nueve metros que era arrastrado por cientos de bueyes a dos kilómetros por día. Prometió a sus hombres tres días de pillaje."
+     "titulo": "El asalto final y el saqueo",
+     "cuando": "28 – 29 de mayo de 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 28 de mayo Mehmed ordenó descansar a sus tropas. Los socorros prometidos por Venecia no llegaban y las arcas bizantinas no podían pagar el tributo de cien mil besantes de oro al año que, según la fuente, el sultán ofrecía a cambio de levantar el cerco. Antes del amanecer del 29 lanzó el asalto total, concentrado en el valle del Lico. Los mercenarios y prisioneros fueron rechazados durante dos horas por los hombres de Giustiniani; luego el gran cañón abrió una brecha, el emperador organizó una cadena humana para taparla y entraron los jenízaros."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Giustiniani cayó herido y se retiró; al verlo, los genoveses abandonaron sus puestos. Constantino XI desapareció en la lucha y la ciudad cayó. Los supervivientes corrieron al puerto y los barcos cristianos, sobrecargados de refugiados, rompieron la cadena y escaparon. Giustiniani moriría después a causa de las heridas en la isla de Quíos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las tropas otomanas saquearon la ciudad durante los tres días prometidos: hubo asesinatos, robos y miles de personas reducidas a esclavitud. Muchos habitantes se refugiaron en Santa Sofía, que fue tomada y sus refugiados capturados. Se dispersaron objetos religiosos, obras de arte y manuscritos. Mehmed II entró por la tarde con sus generales y ordenó convertir Santa Sofía en mezquita. Los bizantinos pudieron quedarse bajo la autoridad de un nuevo patriarca, Genadio II, designado por el propio sultán."
+      }
+     ]
     },
     {
-     "titulo": "El asedio",
-     "nivel": "hecho",
-     "texto": "El sitio comenzó el 7 de abril de 1453 con el primer disparo del gran cañón contra el valle del río Lico, junto a la puerta de San Romano. La muralla, pensada para otra guerra, empezó a ceder en menos de una semana, y cada noche los bizantinos salían a repararla con sacos de arena y empalizadas. Los defensores lograron dos victorias: el 12 de abril rechazaron a la flota otomana en el Cuerno de Oro y el 18 rechazaron un ataque en el Lico.\n\nEl 20 de abril llegaron los navíos del Papa y uno con grano, y el almirante otomano Baltoghlu fue humillado. El 22 de abril Mehmed respondió con una maniobra decisiva: construir un camino de rodadura al norte de Pera y llevar sus barcos por tierra hasta el Cuerno de Oro, evitando la cadena de hierro que cerraba la entrada. Desde entonces la ciudad fue bombardeada por dos frentes. Los otomanos también abrieron minas, y los griegos contraminaron tres galerías."
+     "titulo": "La capital otomana, el dinero y las rutas",
+     "cuando": "1453 – 1498",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Constantinopla pasó a ser capital del Imperio otomano, en sustitución de Adrianópolis, y Mehmed II se proclamó emperador romano (Kayzer-i Rum), con medidas para repoblar y reorganizar la ciudad.\n\nLa ciudad cayó con las arcas vacías desde el saqueo de 1204 y sin poder pagar el tributo que le habría comprado el levantamiento del cerco. El Imperio otomano, en cambio, pudo sostener cien mil hombres y financiar cañones gigantes: la artillería era cara y solo un Estado con recursos podía costearla. La diferencia no fue solo religiosa, sino también de capacidad fiscal y tecnológica. Sostener el ejército costaba mucho y los oficiales otomanos criticaban la marcha del asedio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La caída conmocionó a Occidente y se habló de una nueva cruzada que no se organizó. Con el Bósforo en manos otomanas, el comercio entre Europa y Asia declinó; los mercaderes cristianos perdieron el paso hacia la India y China, de donde venían las especias y los artículos de lujo. Eso empujó a buscar rutas alternativas: los portugueses bordearon África hasta la India con Vasco da Gama (1497-1498) y los Reyes Católicos financiaron a Colón, que en 1492 llegó a América buscando Asia por el oeste. Según Immanuel Wallerstein, de ahí salió el sistema mundial moderno. Los genoveses se apresuraron a presentar sus respetos al sultán y los florentinos pronto establecieron buenas relaciones con él; los ragusanos esperaron cinco años antes de negociar un convenio comercial, y Venecia predicaba la cruzada mientras enviaba embajadas amistosas al sultán."
+      }
+     ]
     },
     {
-     "titulo": "El asalto final",
-     "nivel": "hecho",
-     "texto": "La moral bizantina se hundió con los malos presagios: un eclipse lunar la noche del 24 de mayo, la caída de un icono de la Virgen durante una procesión y una tormenta de lluvia y granizo. Los socorros prometidos por Venecia no llegaban y el dinero no alcanzaba para pagar el tributo de cien mil besantes de oro al año que ofrecía Mehmed.\n\nEl sultán ordenó descansar a sus tropas el 28 de mayo y lanzó el asalto total antes del amanecer del 29. Los mercenarios fueron rechazados durante dos horas por los hombres de Giustiniani, hasta que el gran cañón abrió una brecha. El emperador organizó una cadena humana para taparla y luego entraron los jenízaros. Giustiniani cayó herido y, al verlo retirarse, los genoveses abandonaron sus puestos; el emperador desapareció en la lucha y la ciudad cayó."
+     "titulo": "Otra cronología sostenida por una lectura minoritaria",
+     "cuando": "1453 – 1810",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que la conquista «otomana» fue en realidad la segunda ola de la Horda rusa: tras caer Constantinopla en 1453, bajo Iván III, como creen ahora sus partidarios que la conquistaron unos «atamanes» eslavos de los Balcanes, habría surgido un segundo centro en Estambul. Para esta lectura, el nombre «otomano» vendría del cosaco Gizman Ataman y Rusia y Turquía habrían sido una sola potencia hasta finales del siglo XVI. La versión oficial de la ficha y la Wikipedia consultada lo contradicen: tratan a rusos y otomanos como Estados distintos, no mencionan a Iván III ni a atamanes eslavos, y presentan el nombre otomano ligado a Osmán I."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura alternativa propone otra cronología para los siglos siguientes: sitúa en 1453 —que equivaldría a 1260— la ocupación de Constantinopla por Mehmed II, identificado con Mahoma; sostiene que la Jerusalén de Palestina se creó en el siglo XVI y que los seguidores de Mahoma la ocuparon entre 1650 y 1700; y añade que, tras la caída de Napoleón en Egipto y Siria en 1801, se construyó el Santo Sepulcro cristiano en 1810 por Nikolaos Komnenos. Nada de esto figura en la versión oficial: la Wikipedia leída fecha la toma en 1453 y no respalda esas equivalencias ni esas fechas."
+      }
+     ]
     },
     {
-     "titulo": "El saqueo y la ciudad otomana",
-     "nivel": "hecho",
-     "texto": "Las tropas otomanas saquearon la ciudad durante los tres días prometidos: hubo asesinatos, robos y miles de personas reducidas a esclavitud. Muchos habitantes se refugiaron en Santa Sofía, que fue tomada y sus refugiados capturados. Se dispersaron objetos religiosos, obras de arte y manuscritos.\n\nMehmed II entró por la tarde con sus generales y ordenó convertir Santa Sofía en mezquita. Los bizantinos pudieron quedarse bajo la autoridad de un nuevo patriarca, Gennadio II, designado por el propio sultán. Constantinopla pasó a ser capital del Imperio otomano y Mehmed se proclamó emperador romano (Kayzer-i Rum), con medidas para repoblar y reorganizar la ciudad."
-    },
-    {
-     "titulo": "Las consecuencias: el comercio y las rutas",
-     "nivel": "hecho",
-     "texto": "La caída conmocionó a Occidente y se habló de una nueva cruzada que nunca se organizó. Pero el efecto más profundo fue económico: con el Bósforo en manos musulmanas, el comercio entre Europa y Asia declinó de golpe. Los mercaderes cristianos perdieron el paso hacia la India y China, de donde venían las especias y los artículos de lujo.\n\nEso empujó a buscar rutas alternativas. Los portugueses bordearon África hasta la India con Vasco da Gama (1497-1498) y los Reyes Católicos financiaron a Colón, que en 1492 llegó a América buscando Asia por el oeste. Según Immanuel Wallerstein, de ahí salió el sistema mundial moderno. Los florentinos y los ragusanos, mientras tanto, fueron los primeros en pactar con el sultán: el interés comercial pesó más que la fe, y Venecia negoció con el turco a la vez que predicaba la cruzada."
-    },
-    {
-     "titulo": "Quién tenía el dinero y el poder",
-     "nivel": "hecho",
-     "texto": "La ciudad cayó con las arcas vacías desde el saqueo de 1204 y sin poder pagar el tributo que le habría comprado el levantamiento del cerco. El Imperio otomano, en cambio, pudo sostener un ejército de cien mil hombres y pagar la fundición de cañones gigantes: la artillería era cara y solo un Estado con recursos podía permitírsela. La diferencia de 1453 no fue solo religiosa, fue también de capacidad fiscal y tecnológica.\n\nDespués de la conquista, el poder se reorganizó en torno a Estambul: el sultán se declaró heredero de Roma, repobló la ciudad y concedió privilegios comerciales a genoveses y florentinos. Europa, dividida, no pudo responder, y las ciudades mercantiles hicieron negocio con el vencedor."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto el número exacto de defensores y de atacantes: la fuente da entre 5.000 y 7.000 soldados bizantinos y unos 100.000 otomanos, cifras que los historiadores discuten. También el papel real de la artillería frente a otros factores —la falta de socorro occidental, la división religiosa bizantina, la muerte o desaparición de Constantino XI—, y qué habría pasado si Venecia hubiera llegado a tiempo.\n\nEl rastro del dinero merece más detalle: cuánto costó el ejército otomano, quién financió la fundición de los cañones y qué términos tuvieron los primeros pactos comerciales de Florencia y Ragusa con el sultán. Son cuestiones de archivo que esta ficha no ha consultado."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto el número exacto de defensores y atacantes: entre cinco y siete mil bizantinos y unos cien mil otomanos son cifras que las fuentes dan y que los historiadores discuten. También el peso real de la artillería frente a otros factores —la falta de socorro occidental, la división religiosa bizantina, la muerte o desaparición de Constantino XI— y qué habría pasado si Venecia hubiera llegado a tiempo.\n\nEl rastro del dinero merece más detalle: cuánto costó el ejército otomano, quién financió la fundición de los cañones y qué términos tuvieron los primeros pactos comerciales de Florencia y Ragusa con el sultán. Son cuestiones de archivo que las fuentes leídas no aclaran."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -27260,6 +27411,21 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Cristóbal Colón",
       "url": "https://es.wikipedia.org/wiki/Crist%C3%B3bal_Col%C3%B3n",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Cristóbal Colón",
+      "url": "https://es.wikipedia.org/wiki/Cristóbal_Colón",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Descubrimiento de América",
+      "url": "https://es.wikipedia.org/wiki/Descubrimiento_de_América",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Capitulaciones de Santa Fe",
+      "url": "https://es.wikipedia.org/wiki/Capitulaciones_de_Santa_Fe",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -27273,29 +27439,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Colón, tras fracasar en Portugal, buscaba llegar a Asia navegando al oeste. El 17 de abril de 1492 firmó con los Reyes Católicos las Capitulaciones de Santa Fe."
+     "titulo": "El proyecto de Colón y la búsqueda de patronazgo",
+     "cuando": "hacia 1480 – 1491",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cristóbal Colón (¿1451?–Valladolid, 20 de mayo de 1506) fue un navegante al servicio de la Corona de Castilla. Sus orígenes son discutidos, aunque la hipótesis más extendida lo hace genovés. Concibió el proyecto de llegar a Cipango (Japón) y a las tierras del Gran Kan navegando hacia occidente, con la idea de que Asia quedaba más cerca de Europa de lo que en realidad está.\n\nEl contexto era la expansión otomana: la toma de Constantinopla en 1453 encareció el comercio con Oriente, y Portugal y Castilla buscaban una ruta marítima directa a las especias. Entre 1483 y 1485 Colón ofreció su proyecto al rey Juan II de Portugal, que lo consultó con expertos y lo rechazó. Ya en Castilla, fue recibido por los Reyes Católicos en enero de 1486 y su plan pasó por juntas de expertos que lo consideraron inviable. Buscó entonces apoyo en los duques de Medina Sidonia, que lo rechazó, y de Medinaceli, que lo acogió dos años. Los frailes de La Rábida, en especial Juan Pérez y Antonio de Marchena, lo respaldaron, y en 1491 fray Juan Pérez abogó por él ante Isabel. La reina lo llamó de nuevo a la corte."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La expedición, al mando de Colón y por mandato de Isabel y Fernando, llegó el 12 de octubre de 1492 a Guanahani, en las Bahamas. Desde el segundo viaje avanzaron a la vez los descubrimientos, la conquista y la invasión."
+     "titulo": "Las Capitulaciones de Santa Fe y quién puso el dinero",
+     "cuando": "diciembre de 1491 – junio de 1492",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las negociaciones las llevaron fray Juan Pérez por Colón y el secretario Juan de Coloma por la Corona. El 17 de abril de 1492 Colón firmó con los Reyes Católicos las Capitulaciones de Santa Fe. Se le concedían los títulos de almirante, virrey y gobernador general de las tierras que descubriese o ganase, el diez por ciento de las ganancias de su almirantazgo y la opción de aportar un octavo de los gastos de futuras expediciones a cambio de esa misma proporción de los beneficios.\n\nLas arcas reales estaban mermadas por la guerra de Granada. Luis de Santángel, escribano de ración, se ofreció a adelantar el dinero que correspondía aportar a la Corona, 1 140 000 maravedíes, y consta en el Archivo de Simancas la devolución de esa cantidad. Según Bartolomé de las Casas, Martín Alonso Pinzón aportó de su hacienda medio millón de maravedíes, la tercera parte de los gastos en metálico. Por real provisión, ciertos vecinos de Palos de la Frontera debían entregar dos carabelas equipadas como pago de una sanción. Tras superar las reticencias de la villa, la expedición quedó formada por la nao Santa María y las carabelas Pinta y Niña, con unos noventa hombres, al mando de Colón."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Las Capitulaciones concedían a Colón los cargos de almirante, virrey y gobernador y una décima parte de las riquezas."
+     "titulo": "El primer viaje: la llegada a América",
+     "cuando": "3 de agosto de 1492 – 15 de marzo de 1493",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La expedición salió de Palos de la Frontera el 3 de agosto de 1492, hizo escala en las Canarias y continuó desde La Gomera el 6 de septiembre. La noche del 11 al 12 de octubre se avistó tierra; según una versión fue el grumete Rodrigo de Triana, y el premio de 10 000 maravedíes lo cobró Colón, que afirmó haber visto fuego antes.\n\nEl 12 de octubre de 1492 llegaron a una isla de las Bahamas llamada Guanahani por sus habitantes, a la que Colón rebautizó como San Salvador. La isla estaba habitada por el pueblo taíno. Colón creyó haber alcanzado las Indias de las especias y nunca asumió del todo que era un continente distinto. Después recorrió Cuba y La Española; el 25 de diciembre de 1492 encalló la Santa María y con sus restos se construyó el fuerte de La Navidad. El 15 de marzo de 1493, tras arribar antes a Lisboa, Colón regresó a Palos en la Niña."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, un grabado de 1493 muestra a Colón vestido de khan, con animales como en el arca y la bandera de Vladímir; el diluvio de Noé sería esta colonización «hordiana-otomana»."
+     "titulo": "Lo que vino después",
+     "cuando": "1493 – 1506",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El segundo viaje partió de Cádiz a finales de septiembre de 1493 con diecisiete naves y el objetivo de explorar, colonizar y evangelizar los territorios descubiertos. A partir de ese segundo viaje, descubrimientos, conquista militar e invasión progresaron conjuntamente. Colón fundó La Isabela en 1494 y exploró Puerto Rico y Jamaica; en el tercer viaje (1498) llegó a Trinidad y a la costa de Venezuela, y en el cuarto (1502) recorrió América Central.\n\nEn 1499 la Corona abrió a otros navegantes y empresarios las navegaciones a las Indias, poniendo fin al monopolio colombino. Las acusaciones de brutalidad en su gobierno de La Española lo llevaron a ser arrestado y enviado a España en 1500; perdió sus poderes y murió en Valladolid en 1506. El contacto abrió la exploración, la conquista y la colonización europeas del continente."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura minoritaria: el grabado y el diluvio",
+     "cuando": "1493 – finales del siglo XV",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que un grabado de 1493 muestra a Colón con atuendo de khan, con animales en el barco semejantes a los del arca de Noé y con una bandera con un león, que sería el escudo de Vladímir. A partir de esa imagen, identifica el viaje de Noé por las «grandes aguas», y el propio diluvio, con una colonización «hordiana-otomana» de América a finales del siglo XV, que hoy se conoce como el viaje de Colón de 1492."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial rechaza esa lectura: sostiene que la expedición se financió desde Castilla y se inscribe en la expansión atlántica de la Monarquía Hispánica, no en una colonización mongol u otomana. Los artículos consultados describen el viaje como una empresa castellana al servicio de los Reyes Católicos y no mencionan el grabado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El viaje consta como empresa de la corona castellana y aragonesa. En lo buscado no aparecen el grabado ni nada que ligue la expedición con mongoles u otomanos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El viaje consta como empresa de la Corona castellana y aragonesa; en lo consultado no aparecen el grabado descrito ni ningún dato que ligue la expedición con mongoles u otomanos. Sigue abierto si las Capitulaciones fueron un contrato vinculante o una merced revocable, y si el documento se modificó tras el regreso de 1493. Tampoco se ha comprobado si Colón llegó a ejercer su opción de aportar un octavo, ni cuál fue su verdadero origen; los historiadores discuten además quién avistó tierra primero."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -27421,12 +27625,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Imperio mongol",
       "url": "https://es.wikipedia.org/wiki/Imperio_mongol",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Poblamiento de América",
       "url": "https://es.wikipedia.org/wiki/Poblamiento_de_Am%C3%A9rica",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio mogol",
+      "url": "https://es.wikipedia.org/wiki/Imperio_mogol",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -27440,24 +27649,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Temuyín unió las tribus mongolas y fue proclamado Gengis Kan en 1206."
+     "titulo": "De Temuyín a Gengis Kan: las conquistas mongolas",
+     "cuando": "1206 – 1279",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1206 Temuyín había unido todas las tribus mongolas bajo su mando y fue proclamado gran kan con el nombre de Gengis Kan. Ese año fundó el Imperio mongol. Su ejército era relativamente reducido, pero contaba con caballería bien preparada, arqueros expertos y disciplina entre sus jefes.\n\nGengis Kan se enfrentó a los imperios jin y xi xia en el norte de China; ante la resistencia del Imperio corasmio marchó a Asia Central, devastó la Transoxiana y el oriente de Persia y penetró en el sur de Rusia y el Cáucaso. Murió en 1227 durante la guerra contra Xia Occidental. Sus sucesores continuaron la expansión bajo el segundo gran kan, Ögedei: cayeron Persia y los restos de los corasmios, y siguieron las guerras contra la dinastía Song de la China meridional hasta ocupar y reunificar todo el país bajo los mongoles en 1279.\n\nA finales de la década de 1230 Batu Kan invadió Rusia, causó la muerte de cerca de la mitad de su población y redujo la mayoría de los principados al vasallaje. En 1241, tras vencer a los ejércitos polaco y alemán en Liegnitz y a los húngaros en Mohi, los mongoles tuvieron que volver a Mongolia para elegir nuevo gran kan a la muerte de Ögedei; aun así, devastaron Polonia, Lituania, Hungría, Rumanía, Croacia y Bulgaria.\n\nHulagu, nieto de Gengis Kan, conquistó el califato abasí en Bagdad y acabó con los nizaríes; entró después en Siria y Palestina camino de Egipto. La muerte de su hermano, el gran kan Möngke, lo obligó a regresar, y la guarnición que dejó al mando de Kitbuqa fue derrotada por los mamelucos egipcios en Ain Jalut en 1260. Fue el primer gran revés mongol y frenó su avance hacia África, Arabia y Europa.\n\nEn su punto álgido el imperio abarcó unos 23 millones de kilómetros cuadrados, desde la Manchuria rusa y Corea hasta el río Danubio y Oriente Próximo, con más de 100 millones de habitantes y territorios como China, Mesopotamia, Persia, Europa oriental, parte de la India y Rusia. Fue el mayor imperio de la historia formado por territorios continuos y el segundo más extenso."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Entre 1206 y 1368 los mongoles crearon el mayor imperio terrestre continuo, de Corea al Danubio y el Mediterráneo oriental. La evidencia arqueológica y genética apunta a que los primeros pobladores de América llegaron del extremo noreste de Asia, mucho antes; las culturas mesoamericanas tenían registros escritos desde siglos antes de nuestra era."
+     "titulo": "Ejército, comercio y religión",
+     "cuando": "1206 – 1368",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ejército mongol reunía al menos 105.000 hombres en 1206 y se organizaba en escuadrones de diez, cien, mil y diez mil combatientes. Eran famosos sus arqueros a caballo, pero también reclutaron especialistas de las tierras conquistadas, como ingenieros chinos para los asedios. Todos los varones adultos hasta los sesenta años podían ser llamados a filas, y la disciplina se entrenaba con cacerías colectivas.\n\nLos mongoles protegían a los mercaderes y embajadores que llevaban la documentación adecuada y favorecieron el comercio terrestre del Mediterráneo a China. La llamada «paz mongola» facilitó el intercambio de mercancías e ideas y los viajes de Marco Polo. Gengis Kan era chamán, pero garantizó la libertad religiosa y eximió de impuestos a los líderes religiosos; Ögedei mandó construir lugares de culto para budistas, musulmanes, cristianos y taoístas. Con el tiempo, los Estados sucesores adoptaron la religión dominante de sus territorios: la dinastía Yuan, el budismo y el chamanismo; los tres kanatos occidentales, el islam."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, entre los siglos XIV y XVI el imperio mongol colonizó de forma más o menos pacífica Eurasia y América: mayas, incas, mogoles de la India, mamelucos y samuráis vendrían de la Horda rusa."
+     "titulo": "La disolución del Imperio mongol",
+     "cuando": "1260 – 1368",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante el reinado de Kublai Kan, hermano de Möngke y de Hulagu, el imperio empezó a dividirse en kanatos más pequeños; los occidentales se separaron progresivamente. Entre los Estados resultantes estuvieron la dinastía Yuan en China, el Ilkanato con base en Persia y la Horda de Oro, que controló Asia Central y el sur de Rusia. La Horda de Oro llegó a perder sus dominios occidentales, las actuales Bielorrusia y Ucrania, ante Polonia y Lituania entre 1342 y 1369.\n\nEntre los factores de la decadencia estuvieron la peste negra, las rivalidades tribales y las crisis sucesorias, la asimilación de las culturas conquistadas, las limitaciones del ejército mongol y el uso de la pólvora. La caída del imperio en el siglo XIV deshizo la unidad política, cultural y económica de la Ruta de la Seda. En 1368 los chinos nativos derrocaron a la dinastía Yuan, fundaron la dinastía Ming y siguieron una política de aislacionismo económico."
+      }
+     ]
+    },
+    {
+     "titulo": "América antes de Colón",
+     "cuando": "Antigüedad – 1492",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los estudios científicos afirman que los seres humanos no son originarios de América. La evidencia paleoantropológica y genética apoya que los primeros pobladores procedían del extremo noreste de Asia y entraron por Beringia durante la última glaciación. Hay dos grandes hipótesis sobre la fecha: la del poblamiento tardío lo sitúa entre el 15.000 y el 14.000 a. C.; la del poblamiento temprano, basada en restos datados por carbono 14, lo adelanta más de 14.000 años y algunas investigaciones recientes hasta unos 33.000 años.\n\nAntes de 1492 las culturas americanas se desarrollaron sin contacto con el Imperio mongol. La civilización maya tenía registros históricos escritos desde antes del comienzo de nuestra era, los más antiguos conservados de San Bartolo, del 300 a. C., y situaba su «tiempo cero» en agosto de 3114 a. C.; los zapotecos tenían registros escritos que se remontan al año 500 a. C. Salvo la comunicación entre esquimales y paleoesquimales de Alaska y Siberia, unos breves asentamientos vikingos en Canadá y Groenlandia a finales del siglo X o principios del XI y posibles contactos polinesios, no hay pruebas concluyentes de contacto transoceánico entre la América precolombina y el resto del mundo. Las conquistas mongolas nunca alcanzaron América."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura alternativa de los siglos XIV a XVI",
+     "cuando": "siglos XIV – XVI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "En contradicción con la versión oficial, hay quien sostiene que en los siglos XIV a XVI el gran imperio mongol llevó su influencia a Eurasia y a América valiéndose de una colonización relativamente pacífica de tierras escasamente pobladas. Esta lectura hace descender de la Horda rusa a los mayas y los incas, al imperio mongol de la India (el de los arios), a los mamelucos de Egipto y a los samuráis de Samara."
+      }
+     ]
+    },
+    {
+     "titulo": "El Imperio mogol de la India",
+     "cuando": "1526 – 1857",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la India existió entre los siglos XVI y XIX el Imperio mogol, un poderoso Estado túrquico-mongol islámico del subcontinente indio. Su nombre es una corrupción persa de «mongol», en alusión al origen timúrida de su dinastía, y no debe confundirse con el Imperio mongol de los siglos XIII y XIV. Se dice convencionalmente que lo fundó en 1526 Babur, príncipe túrquico del kanato de Chagatai y descendiente de Tamerlán, al derrotar al sultán de Delhi en la primera batalla de Panipat. Su estructura imperial perduró hasta 1720 y el Raj británico lo disolvió formalmente tras la rebelión de la India de 1857."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El imperio euroasiático consta. En lo leído no aparece ninguna presencia mongola en América, y las inscripciones mayas son muy anteriores al siglo XIII."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El imperio euroasiático de los mongoles consta en las fuentes leídas. En ellas no aparece ninguna presencia mongola en América: los primeros pobladores llegaron del noreste de Asia miles de años antes y las inscripciones mayas son muy anteriores al siglo XIII. Tampoco hay en lo leído nada sobre un origen en la Horda rusa de mayas, incas, mamelucos o samuráis, ni sobre una colonización mongola pacífica de Eurasia y América en los siglos XIV-XVI."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -31650,35 +31908,101 @@ window.CRONO = {
      {
       "titulo": "Rise of the Ottoman Empire (Wikipedia, resultado de búsqueda)",
       "url": "https://en.wikipedia.org/wiki/Rise_of_the_Ottoman_Empire",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Nükhet Varlık, Plague and Empire in the Early Modern Mediterranean World (reseña)",
       "url": "https://www-cambridge-org.ezproxyberklee.flo.org/core/journals/renaissance-quarterly/article/plague-and-empire-in-the-early-modern-mediterranean-world-the-ottoman-experience-13471600-nukhet-varlik-cambridge-cambridge-university-press-2015-xviii-336-pp-9999/B6D229B21CE93643E43712C2BF89B7AC",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Second plague pandemic",
+      "url": "https://en.wikipedia.org/wiki/Second_plague_pandemic",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El principado otomano nació hacia 1299 en Bitinia, en el noroeste de Anatolia, como uno más de los estados en competencia. La Peste Negra devastó desde 1347 las ciudades y zonas sedentarias de Anatolia y los Balcanes, y las primeras incursiones otomanas en los Balcanes empezaron poco después."
+     "titulo": "Los orígenes del principado otomano",
+     "cuando": "hacia 1299 – 1346",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El principado otomano nació hacia 1299 en Bitinia, en el noroeste de Anatolia, como uno más de los estados en competencia de la región. Lo gobernaba la dinastía otomana de los turcos oguz kayi. La fecha de 1299 se da a menudo como comienzo del reinado de Osmán I, pero no corresponde a ningún hecho histórico concreto y es simbólica: hacia 1300 Osmán dirigía un grupo de tribus pastoriles turcas en torno a Söğüt y lanzaba incursiones contra el Imperio bizantino. La victoria de Bapheus en 1301 o 1302 le atrajo guerreros.\n\nAl morir Osmán le sucedió su hijo Orhan, que conquistó Bursa en 1326 y el emirato de Karesi en 1345-1346, con lo que los otomanos se hicieron con los puntos de paso a Europa. Su ejército era sobre todo de jinetes, aptos para correrías, emboscadas y ataques por sorpresa; la falta de medios para asediar plazas explica que Bursa se rindiera por hambre tras un largo bloqueo."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Hacia 1453 el principado se había convertido en un imperio. Su poder se apoyaba en coaliciones con jefes tribales turcos y aliados y vasallos balcánicos. La peste fue recurrente en los siglos siguientes y el comercio de larga distancia que trajo la expansión contribuyó a difundirla; a mediados del siglo XVI los otomanos habían mejorado su salud pública."
+     "titulo": "La Peste Negra y el avance en los Balcanes",
+     "cuando": "1347 – 1389",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Peste Negra, que llegó a Europa en 1346-1347 y mató hasta a la mitad de la población de Eurasia en los cuatro años siguientes, devastó desde 1347 las ciudades y zonas sedentarias de Anatolia y los Balcanes; los grupos nómadas sufrieron menos. Las primeras incursiones otomanas en los Balcanes empezaron poco después. Según una de las fuentes leídas, la despoblación causada por la peste fue casi con seguridad un factor principal del éxito de la primera expansión otomana en los Balcanes y contribuyó al debilitamiento del Imperio bizantino y a la despoblación de Constantinopla.\n\nEl brote llegó a Constantinopla en el verano de 1347, con comerciantes genoveses procedentes de Caffa, duró un año y se reintrodujo diez veces antes de 1400 por la posición de la ciudad entre dos mares y dos continentes. La expansión otomana siguió: Orhan apoyó a Juan VI Cantacuceno, obtuvo el castillo de Çimpe en 1354 y colonizó Tracia; Murad I tomó Adrianópolis en 1362, la rebautizó Edirne y trasladó allí su capital en 1363, su ejército venció en Maritsa en 1371 y en Kosovo en 1389, donde murió el sultán. Los estados balcánicos estaban divididos y mal preparados."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los khanes decidieron exterminar a la población enferma y esa operación sería la conquista otomana del siglo XV, descrita en la Biblia como la caída de Babilonia o la conquista de la tierra prometida."
+     "titulo": "La lectura que ve en la conquista un exterminio de enfermos",
+     "cuando": "1347 – 1453",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las rutas de caravanas difundieron las epidemias y que, ante la debilidad médica de la época, los khanes decidieron exterminar a la población enferma. Esta lectura choca con la versión académica, que no recoge ninguna decisión de los «khanes» de exterminar a población enferma."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión académica explica la expansión otomana por Anatolia y los Balcanes, con la toma de Constantinopla en 1453, por factores políticos y militares. La peste, que golpeaba la región desde la Peste Negra, aparece como un factor demográfico cuyo peso se discute: algunos historiadores creen que despobló a los rivales de los otomanos y otros lo ponen en duda."
+      }
+     ]
+    },
+    {
+     "titulo": "De Ankara a Constantinopla",
+     "cuando": "1396 – 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1453 el principado se había convertido en un imperio. Durante la mayor parte del periodo los otomanos fueron solo uno de los muchos estados en competencia y se apoyaban en jefes tribales turcos, aliados y vasallos balcánicos; la centralización culminó con Mehmed II (1451-1481).\n\nA finales del siglo XIV Bayezid I extendió la conquista por los Balcanes y en 1396 derrotó en Nicópolis a una cruzada húngara y francesa. En 1402 Timur derrotó a los otomanos en Ankara y capturó a Bayezid; siguió un interregno de 1402 a 1413 entre sus hijos que frenó la expansión. Mehmed I reunificó el estado y su hijo Murad II reanudó la guerra: asedió Constantinopla en 1422, tomó Tesalónica en 1430 y venció en Varna en 1444 y en Kosovo en 1448.\n\nMehmed II preparó durante dos años el asalto a Constantinopla: construyó una marina, compró cañones al fundidor húngaro Urbano, erigió una fortaleza en el Bósforo y reunió tropas en Tracia. En abril de 1453 puso cerco a la ciudad. Sus defensores, mandados por Giovanni Giustiniani bajo el emperador Constantino XI, resistieron dos meses hasta que la artillería abrió brecha; en la madrugada del 29 de mayo de 1453 los otomanos tomaron la ciudad. Mehmed se tituló «Kaiser-i-Rum» (César de los romanos), convirtió Santa Sofía en mezquita, hizo de Constantinopla su capital y repobló la ciudad ofreciendo propiedades a artesanos y comerciantes de todas las religiones. Después hizo matar a su gran visir Çandarlı Halil Pachá; sus cuatro grandes visires siguientes fueron de origen devshirme."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que esa operación de exterminio fue la conquista otomana del siglo XV, descrita en la Biblia como la caída de Babilonia o la conquista de la tierra prometida, y que dividió Europa entre la Horda y el Imperio Otomano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los relatos bíblicos (Babilonia, tierra prometida) no se toman como crónica de la conquista otomana."
+      }
+     ]
+    },
+    {
+     "titulo": "La peste en el imperio y la salud pública",
+     "cuando": "1453 – mediados del siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Constantinopla conservó su condición de capital imperial en el centro del Imperio otomano tras la conquista de 1453. La peste fue recurrente en los siglos siguientes: aproximadamente el 1 o el 2 % de la población de la ciudad moría cada año por la enfermedad. Hubo episodios especialmente graves entre 1491 y 1503, la peste volvió en 1511-1514 y fue endémica en la ciudad entre 1520 y 1529, de nuevo entre 1533 y 1549 y entre 1552 y 1567.\n\nEl comercio de larga distancia que trajo la expansión contribuyó a difundir la peste dentro del imperio, al conectar personas y patógenos de todo el mundo. A mediados del siglo XVI los otomanos habían mejorado su capacidad de promover la salud pública, sobre todo fomentando la limpieza de los espacios urbanos, al adoptar nuevas ideas sobre la relación entre ecología y enfermedad. El sultán Solimán el Magnífico fue decisivo en esas reformas, que limpiaron espacios urbanos y crearon hospitales para frenar las epidemias."
+      }
+     ]
+    },
+    {
+     "titulo": "Siglos de brotes recurrentes",
+     "cuando": "siglos XVII – XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La peste siguió siendo un acontecimiento mayor de la sociedad otomana hasta el segundo cuarto del siglo XIX. En el siglo XVII se anotaron epidemias en Constantinopla en 1603, 1611-1613, 1647-1649, 1653-1656, 1659-1688, 1671-1680, 1685-1695 y 1697-1701. En el siglo XVIII hubo 64 años con brotes en la capital y otros 30 en la primera mitad del siglo XIX; entre 1701 y 1750 se registraron 37 epidemias, grandes y pequeñas, en Constantinopla, y otras 31 entre 1751 y 1800.\n\nEntre las más graves, la Gran Peste de 1738 afectó al territorio otomano de los Balcanes hasta 1740, y la peste de Caragea, en 1813-1814, fue una de las últimas que golpearon los Balcanes durante la segunda pandemia. A comienzos del siglo XIX la amenaza de la peste había disminuido, aunque pronto la sustituyó la primera pandemia de cólera, iniciada en 1817. A finales de ese siglo los otomanos se enfrentaron a la tercera pandemia de peste, más veloz por los barcos de vapor y los trenes, cuando ya contaban con una amplia infraestructura de salud pública."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes discrepan sobre el peso de la peste: una la tiene por factor casi seguro del éxito en los Balcanes y la otra lo considera discutido. En ninguna aparece una decisión de exterminar enfermos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes discrepan sobre el peso de la peste: una la tiene por factor casi seguro del éxito en los Balcanes y otra lo considera discutido. Los historiadores siguen discutiendo si la Peste Negra facilitó la expansión temprana de los otomanos al afectar de forma desproporcionada a sus rivales. En ninguna fuente leída aparece una decisión de exterminar enfermos; tampoco se concreta qué khanes la habrían tomado ni cuándo. El origen de la segunda pandemia de peste, entre Asia Central y Crimea, también está abierto."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -35763,60 +36087,132 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Crisis del siglo XIV",
       "url": "https://es.wikipedia.org/wiki/Crisis_del_siglo_XIV",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Bardi family",
+      "url": "https://en.wikipedia.org/wiki/Bardi_family",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La crisis del siglo XIV es el nombre que da la historiografía a un periodo de crisis general en Europa y el Mediterráneo, al final de la Edad Media, que se prolongó hasta la recuperación de la población, la economía y la cultura del Renacimiento. Se la considera un factor determinante en la transición de la Edad Media a la Edad Moderna.\n\nLa Gran Hambruna de 1315-1317 y la Peste Negra de 1347-1351 redujeron la población europea a la mitad o más, coincidiendo con el final del periodo cálido medieval y el comienzo de la Pequeña Edad del Hielo. Europa no recuperó los niveles de población de 1300 hasta 1500."
+     "titulo": "Qué fue: una crisis de época",
+     "cuando": "1301 – 1400 (recuperación hasta 1500)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Crisis del siglo XIV» es el nombre que la historiografía da a un período que puede considerarse de crisis secular o general, al menos para Europa y la cuenca del Mediterráneo. Abarca el tramo final de la Edad Media y se prolonga hasta la recuperación de la población, del dinamismo económico y del vigor cultural que trajeron el Renacimiento y la era de los descubrimientos. En las interpretaciones de la civilización occidental se la considera un factor determinante para explicar la transición de la Edad Media a la Edad Moderna.\n\nLa Gran Hambruna de 1315-1317 y la peste negra de 1347-1351 pudieron reducir la población europea a la mitad o más, cuando el período cálido medieval llegó a su fin y comenzó el primer siglo de la Pequeña Edad del Hielo. Fue necesario hasta 1500 para que la población europea recuperara los niveles de 1300."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Desde el materialismo histórico se ha interpretado el conjunto de estos fenómenos como el comienzo de la transición del feudalismo al capitalismo, una transición secular entre modos de producción que no terminaría hasta el final del Antiguo Régimen y el comienzo de la Edad Contemporánea."
+      }
+     ]
     },
     {
-     "titulo": "El clima y la Gran Hambruna",
-     "nivel": "hecho",
-     "texto": "El «óptimo medieval», que había permitido cultivar viñas en Inglaterra y colonizar Groenlandia, terminó. Las temperaturas bajaron, las cosechas se hicieron más inseguras y la ley de rendimientos decrecientes empezó a notarse: el crecimiento de la población desde el año 1000 había empujado a roturar tierras marginales, y las mejoras técnicas no avanzaban al mismo ritmo.\n\nLa Gran Hambruna de 1315-1317 abrió el siglo. Las malas cosechas debilitaron físicamente a la población y prepararon el terreno para que la peste de 1348 fuera una catástrofe. Hay investigadores que buscan el mismo patrón en otros lugares, como la civilización jemer de Angkor, cuyo auge y declive se ha atribuido a variaciones de El Niño y a la sobreexplotación del medio."
+     "titulo": "El clima, el hambre y la peste",
+     "cuando": "1315 – 1351 (epidemias hasta finales de siglo)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El llamado «óptimo medieval», que había permitido cultivar vides en Inglaterra y colonizar Groenlandia, llegó a su fin. Las temperaturas bajaron, las cosechas se hicieron más inseguras y empezó a notarse la ley de rendimientos decrecientes: el crecimiento demográfico sostenido al menos desde el año 1000 había empujado a roturar tierras marginales y las lentas mejoras técnicas no avanzaban al mismo ritmo. Las malas cosechas trajeron hambrunas que debilitaron físicamente a la población y prepararon el terreno para que la peste de 1348 fuera una catástrofe.\n\nLa Gran Hambruna de 1315-1317 marcó el inicio del siglo. La peste negra, o peste bubónica, llegó en 1348 y las epidemias se sucedieron cíclicamente durante los decenios siguientes. La población de Europa se redujo en no menos de un tercio. El ciclo de epidemias caracterizó todo un siglo: donde antes había una población abundante y barata quedó una población reducida, en mejores condiciones para negociar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se ha investigado si hubo circunstancias climáticas y ambientales semejantes en otras partes del mundo, lo que convertiría la crisis en una crisis general a escala global. La civilización jemer de Angkor, en Camboya, tuvo un auge y un declive compatibles con un modelo parecido, atribuidos a variaciones de El Niño y a su propia sobreexplotación del medio."
+      }
+     ]
     },
     {
-     "titulo": "La peste negra",
-     "nivel": "hecho",
-     "texto": "La peste bubónica llegó en 1348 y las epidemias se repitieron cíclicamente durante los decenios siguientes. La población de Europa se redujo en no menos de un tercio. Fue el golpe demográfico más fuerte de la historia europea y el que más contribuyó a cambiar las relaciones sociales: con menos brazos, la tierra dejó de ser el único factor escaso y el trabajo pasó a valer más.\n\nEl ciclo de epidemias caracterizó todo un siglo. Donde antes había una población abundante y barata, quedó una población reducida que podía negociar mejores condiciones."
+     "titulo": "Seguir el dinero: los banqueros florentinos y la corona inglesa",
+     "cuando": "1290 – 1444",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Bardi y los Peruzzi, dos familias florentinas, tenían sucursales en Inglaterra ya en la década de 1290 y hacia la década de 1320 eran los principales banqueros europeos. Los Bardi, que en el siglo XV seguían entre los grandes comerciantes de Italia, llegaron a tener trece sucursales: Barcelona, Sevilla y Mallorca; París, Aviñón, Niza y Marsella; Londres, Brujas, Constantinopla, Rodas, Chipre y Jerusalén. En 1338 había en Florencia más de ochenta casas de banca. La familia fue tan poderosa que el gobierno florentino la consideró una amenaza y acabó comprándole su castillo.\n\nEl instrumento de estos banqueros era la letra de cambio: el dinero que un deudor pagaba en una ciudad podía cobrarse en otra presentando el documento. Entre los deudores de los Bardi había algunos de los reyes más poderosos de Europa, y esa dependencia de los grandes señores se ha señalado como una de las causas principales de su caída."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la década de 1340, en plena guerra de los Cien Años, Eduardo III de Inglaterra sostenía una guerra costosa contra Francia. Pidió prestados 600.000 florines a los Peruzzi y 900.000 a los Bardi. En 1345 dejó de pagar y ambas casas de banca quebraron. La versión oficial de la ficha resume que las quiebras de los Bardi y los Peruzzi en la década de 1340 se debieron en parte a los impagos de Eduardo III.\n\nLa quiebra no borró a los Bardi. Continuaron entre los comerciantes más prósperos de Italia y conservaron su condición nobiliaria. Contessina de' Bardi se casó con Cosimo de' Medici hacia 1415; cuando este llegó al poder en 1434 les restituyó los derechos políticos y en 1444 los eximió de ciertos impuestos. En el siglo XV la familia contribuyó a financiar algunos de los primeros viajes de descubrimiento, entre ellos los de Colón y Caboto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, apoyándose en Fernand Braudel, que Venecia —sin industria salvo la naval— fue el gran éxito comercial de la Edad Media, dominó el Mediterráneo y en el siglo XIV vivía su ascenso. En la misma línea, otra lectura, que cita «Teoría general de la basura» de Agustín Fernández Mallo, sitúa en la Venecia medieval el inicio del capitalismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que en el siglo XIV coincidieron la guerra de los Cien Años, la peste negra, la banca italiana de los Bardi y los Peruzzi y la letra de cambio, que acabó convertida en préstamos usurarios de una «nobleza negra» a reyes de toda Europa. De ahí, afirman, nace la política moderna, y el mundo actual se les parece. Esta lectura añade que las hambrunas se hicieron pasar por peste; choca con la versión oficial y con el artículo consultado, que presentan la peste negra como una epidemia bubónica real, distinta de las hambrunas que la precedieron y debilitaron a la población."
+      }
+     ]
     },
     {
-     "titulo": "La economía: rentas, salarios y capital",
-     "nivel": "hecho",
-     "texto": "La crisis no fue negativa para todos. Los supervivientes acumularon capital inesperado en forma de herencias, que a veces se invirtió en empresas comerciales. Los precios de los productos sufrieron tensiones nunca vistas de oferta y demanda, y la percepción de las relaciones económicas cambió: los salarios crecían mientras las rentas feudales se volvían inseguras, lo que obligó a los señores a decisiones difíciles.\n\nAl principio muchos señores fueron más comprensivos con sus siervos, que a veces lograron imponer una nueva relación y liberarse de la servidumbre. Después, tras rebeliones campesinas fracasadas y duramente reprimidas, en algunas zonas se impuso una nueva refeudalización o un cambio de estrategia productiva: el paso de la agricultura a la ganadería, con la expansión de la Mesta. El negocio de la lana creó alianzas entre señores ganaderos, mercaderes y artesanos de paños que provocaron verdaderas guerras comerciales."
+     "titulo": "La sociedad se da la vuelta",
+     "cuando": "1348 – finales del siglo XIV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La crisis no fue negativa para todos. Los supervivientes acumularon inesperadamente capital en forma de herencias, que en algunos casos se invirtió en empresas comerciales, o patrimonios nobiliarios. Los precios sufrieron tensiones nunca vistas de oferta y demanda; los salarios crecieron mientras las rentas feudales se volvían inseguras, lo que obligó a los señores a decisiones difíciles. Al principio tendieron a mostrarse más comprensivos con sus siervos, que a veces lograron imponer una nueva relación y liberarse de la servidumbre. Después, sobre todo tras algunas rebeliones campesinas fracasadas y duramente reprimidas, impusieron en ciertas zonas una nueva refeudalización o cambiaron de estrategia productiva, como el paso de la agricultura a la ganadería con la expansión de la Mesta.\n\nEl negocio de la lana produjo alianzas internacionales e interestamentales entre señores ganaderos, mercaderes de la lana y artesanos de paños, que suscitaron verdaderas guerras comerciales. Así se ha interpretado el cambiante mapa de alianzas y divisiones internas entre Inglaterra, Francia y Flandes durante la guerra de los Cien Años, en la que Castilla se implicó en su propia guerra civil."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La nobleza se polarizó. Solo los nobles con más capacidad —demostrada la mayor parte de las veces despojando a los más débiles— se convirtieron en una gran aristocracia; la pequeña nobleza se empobreció y buscó nuevos ingresos en la creciente administración de las monarquías o en la Iglesia. En el clero se abrió un abismo semejante entre obispos, canónigos y abades y los curas de parroquias pobres; por abajo pululaban frailes y clérigos vagabundos, goliardos y estudiantes sin oficio ni beneficio.\n\nEn las ciudades, la alta y la baja burguesía vivieron una separación de fortunas parecida: el aprendiz o el maestro pobre ya no tenían nada que ver con el mercader enriquecido por el comercio a larga distancia. Se abrió paso una idea antes inaudita, la de que la condición social dependiera más de la capacidad económica —no necesariamente ligada a la tierra— que del origen familiar. Frente al mundo medieval de los tres órdenes, asentado en la agricultura y en la posesión de la tierra, emergía un mundo de ciudades basado en una economía comercial; los centros de poder se desplazaban hacia los nuevos burgos."
+      }
+     ]
     },
     {
-     "titulo": "La sociedad: los que suben y los que bajan",
-     "nivel": "hecho",
-     "texto": "Solo los nobles con más capacidad —demostrada muchas veces despojando a los más débiles— se convirtieron en una gran aristocracia, mientras la pequeña nobleza se empobrecía y buscaba ingresos en la administración de las monarquías o en la Iglesia. En el clero se abrió un abismo entre el alto clero y los curas pobres y los frailes vagabundos.\n\nEn las ciudades pasó algo parecido: la alta burguesía se separó de la baja, y se abrió paso una idea antes inaudita, que la condición social dependiera más de la capacidad económica que del origen familiar. Frente al mundo medieval de los tres órdenes, basado en la tierra, emergió un mundo de ciudades basado en el comercio; los centros de poder se desplazaron hacia los burgos."
+     "titulo": "Reyes, ejércitos y conciencias",
+     "cuando": "1307 – 1415",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La crisis desestabilizó las cadenas de vasallaje y recrudeció los conflictos militares, con la guerra de los Cien Años (1337-1453) como gran escenario, frente al clima de relativa seguridad percibido desde el final de las invasiones altomedievales. Al mismo tiempo creció el poder de los reyes de Europa Occidental: superaron el concepto de monarquía feudal y avanzaron hacia las monarquías autoritarias.\n\nEn los campos de batalla el caballero feudal empezó a ser superado por nuevas técnicas: el arco largo, que los ingleses usaron para barrer a los franceses en Agincourt (1415), y la pica de la infantería mercenaria suiza. Reaparecieron los primeros ejércitos profesionales, formados por soldados unidos a su señor por la paga y no por el vasallaje."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La piedad se volvió extrema: flagelantes, danzas de la muerte, mística. La ortodoxia religiosa entró en crisis con el Cisma de Occidente y con movimientos calificados de heréticos —husitas, lolardos, fraticelli—, que anunciaban la Reforma del siglo XVI. Las nuevas ideas religiosas se adaptaban mejor a la vida de la burguesía que a la de los privilegiados; ya habían fermentado en las herejías anteriores, como el catarismo y el valdismo, respondidas por las órdenes mendicantes, y ahora el husismo y el wycliffismo tenían mayor proyección. El milenarismo de los flagelantes convivía con el misticismo y con los desórdenes y la corrupción de costumbres en la Iglesia.\n\nLa escolástica, que había tenido su cumbre en Pedro Abelardo, Tomás de Aquino y Roger Bacon, se enfrentó a su propia crisis y se cuestionó desde dentro con Guillermo de Ockham y Duns Scoto. En el arte, el gótico puro evolucionó hacia el flamígero en buena parte de Europa Occidental. En Italia surgieron las condiciones intelectuales del Prerrenacimiento, con Petrarca, Boccaccio y Giotto; la mentalidad teocéntrica fue dando paso lentamente a otra antropocéntrica, un proceso que culminaría en el humanismo del siglo XV. Mientras tanto, el amor cortés y el ideal caballeresco se revitalizaron como ideología justificadora del modo de vida nobiliario justo cuando este empezaba a estar en cuestión: vivieron una época dorada, y decadente, en la corte de Borgoña, la que reflejó Johan Huizinga en «El otoño de la Edad Media».\n\nEl desafío al monopolio económico, social, político e intelectual de los privilegiados abría nuevos espacios de poder para los reyes y un lugar cada vez más amplio para la burguesía. Aunque la mayoría de la población siguió siendo campesina, el impulso y las novedades ya no venían del castillo o del monasterio, sino de la corte y de la ciudad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria, apoyada en Philip K. Dick, sostiene que el imperio nunca terminó: Roma se transfiguró en el Vaticano y en el siglo XIV pasó de una visión gibelina a una güelfa, lo que simboliza la destrucción del Temple."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura presenta a Dante —güelfo por familia y gibelino por ideas, autor de «De Monarchia»— como testigo del cambio de su tiempo y de la corrupción del papado, de la que dejó testimonio al escribir en el siglo XIV."
+      }
+     ]
     },
     {
-     "titulo": "La guerra y los ejércitos profesionales",
-     "nivel": "hecho",
-     "texto": "La crisis trajo un recrudecimiento de los conflictos militares, con la guerra de los Cien Años (1337-1453) como gran escenario, frente al clima de relativa seguridad que se percibía desde el final de las invasiones altomedievales. A la vez creció el poder de los reyes en Europa Occidental, que superaron el concepto de monarquía feudal y avanzaron hacia las monarquías autoritarias.\n\nEn los campos de batalla el caballero feudal empezó a ser superado por nuevas técnicas: el arco largo inglés, que barrió a los franceses en Agincourt (1415), y la pica de la infantería mercenaria suiza. Reaparecieron los primeros ejércitos profesionales, formados por soldados unidos a su señor por la paga y no por el vasallaje."
+     "titulo": "Las excepciones de Europa Central y la recuperación del siglo XV",
+     "cuando": "siglo XIV – siglo XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La crisis no fue general en todas partes. Mientras Inglaterra, Francia, Nápoles, el Sacro Imperio, Castilla y Aragón se hallaban sumidos en ella, Hungría, Polonia y Bohemia se fortalecieron política y económicamente y sobresalieron por encima de sus vecinos.\n\nEn Hungría, Carlos I y Luis I reformaron la economía y los impuestos y explotaron el oro y la plata. El reino gozó de estabilidad interna y prosperidad militar: Luis I conquistó el reino de Nápoles y muchos pequeños principados satélite quedaron bajo tutela feudal húngara. Los dos reyes de la Casa de Anjou intervinieron en la política francesa, polaca, checa e italiana, y el reino no sufrió las calamidades de la peste negra.\n\nBohemia, gobernada por Juan I, se convirtió en centro de la cultura; después llegaron la creación de la universidad de Praga y el fortalecimiento del reino bajo Carlos de Luxemburgo, también emperador germánico. Wenceslao IV continuó la obra de sus antepasados, pero su mala gestión agravó la situación y el reino entró en declive tras la muerte de Carlos. En Polonia, Vladislao I dio al estado estabilidad interna y su hijo Casimiro III restauró las fronteras originales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A partir del siglo XV, a medida que disminuían los efectos de la crisis, Europa comenzó a recuperarse. La población volvió a crecer, favorecida por la disminución de las guerras y las epidemias. Con más población aumentaron la demanda de productos agrícolas y la mano de obra disponible para las tareas rurales; la producción agrícola se benefició de algunos adelantos técnicos, como la mejora de los arados y del riego, y de la incorporación de tierras abandonadas durante la crisis.\n\nCrecieron también las manufacturas y los intercambios. Surgió una nueva forma de producción, el trabajo rural domiciliado: los comerciantes daban materias primas y créditos a los campesinos, que fabricaban en sus aldeas y vendían los productos a los comerciantes para que estos los llevaran a las ciudades. La mejora de los caminos y el perfeccionamiento de los medios de pago impulsaron un crecimiento significativo del comercio."
+      }
+     ]
     },
     {
-     "titulo": "La crisis religiosa e intelectual",
-     "nivel": "hecho",
-     "texto": "La piedad se volvió extrema: flagelantes, danzas de la muerte y mística. La ortodoxia religiosa entró en crisis con el Cisma de Occidente y con movimientos calificados de heréticos —husitas, lolardos, fraticelli—, que anunciaban la Reforma del siglo XVI. La escolástica se cuestionó desde dentro, con Guillermo de Ockham y Duns Scoto, y el arte gótico puro evolucionó al flamígero.\n\nEn Italia surgieron las condiciones intelectuales del Prerrenacimiento, con Petrarca, Boccaccio y Giotto. La mentalidad teocéntrica fue dando paso a una antropocéntrica, un proceso que culminaría en el humanismo del siglo XV."
-    },
-    {
-     "titulo": "Las excepciones: Europa Central",
-     "nivel": "hecho",
-     "texto": "Mientras Inglaterra, Francia, Nápoles, el Sacro Imperio, Castilla y Aragón estaban sumidos en la crisis, Europa Central prosperaba. Hungría se fortaleció con Carlos I y Luis I, que reformaron la economía y los impuestos y explotaron el oro y la plata; el reino no sufrió las calamidades de la peste negra.\n\nBohemia, con Juan I, se convirtió en centro cultural, y bajo Carlos de Luxemburgo se creó la universidad de Praga. Polonia se estabilizó con Vladislao I y Casimiro III restauró sus fronteras. La crisis, por tanto, no fue general: tuvo geografías muy distintas."
-    },
-    {
-     "titulo": "La recuperación del siglo XV",
-     "nivel": "hecho",
-     "texto": "A partir del siglo XV, con menos guerras y epidemias, la población volvió a crecer. Con más gente hubo más demanda de productos agrícolas y más mano de obra, y la producción subió con mejoras del arado y del riego y con tierras abandonadas que se volvieron a poner en cultivo.\n\nCrecieron las manufacturas y el comercio. Apareció una forma nueva de producción, el trabajo rural domiciliado: los comerciantes daban materias primas y créditos a los campesinos, que fabricaban en sus aldeas y vendían a los comerciantes para que estos lo llevaran a las ciudades. La mejora de los caminos y de los medios de pago impulsó los intercambios."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto si la crisis del siglo XIV fue una crisis general o una suma de crisis con ritmos distintos: la fuente compara el caso europeo con el de Angkor y deja la puerta abierta a causas climáticas globales, pero no lo cierra. Tampoco hay acuerdo sobre cuánto pesó cada factor —clima, peste, guerra, estructura agraria— ni sobre el alcance real de la «refeudalización» posterior.\n\nEl dinero merece un rastro más fino: la quiebra de las grandes bancas florentinas de la década de 1340, que la versión oficial de la ficha recoge con los impagos de Eduardo III, no la desarrolla este artículo. Para seguir el dinero harían falta las cuentas de los Bardi y los Peruzzi y los registros de la deuda real inglesa, que aquí no se han consultado. Tampoco se han leído las obras de la bibliografía (Hilton, Romano y Tenenti, Huizinga)."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto si la crisis del siglo XIV fue una crisis general o una suma de crisis con ritmos distintos. La comparación con Angkor abre la puerta a causas climáticas globales, pero el artículo consultado no la cierra. Tampoco hay acuerdo sobre cuánto pesó cada factor —clima, peste, guerra, estructura agraria— ni sobre el alcance real de la «refeudalización» posterior."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El rastro del dinero está incompleto. El artículo sobre la crisis no desarrolla la quiebra de los Bardi y los Peruzzi en la década de 1340, que la versión oficial recoge con los impagos de Eduardo III; para seguirla harían falta las cuentas de las dos casas y los registros de la deuda real inglesa, que aquí no se han consultado. Tampoco se han leído las obras de la bibliografía citada (Hilton, Romano y Tenenti, Huizinga)."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La frase atribuida a Fernand Braudel sobre Venecia tiene verificación dudosa: la idea se le atribuye, pero la frase literal no se ha localizado en sus obras (búsqueda del 13-11-2026). Las lecturas sobre el imperio, el Temple o Dante no proceden de los artículos consultados hoy: quedan como tesis de quienes las sostienen."
+      }
+     ]
     }
    ],
    "citas": [
@@ -35887,12 +36283,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Franco-Mongol alliance",
       "url": "https://en.wikipedia.org/wiki/Franco-Mongol_alliance",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Alianza franco-mongola",
       "url": "https://es.wikipedia.org/wiki/Alianza_franco-mongola",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Crusades",
+      "url": "https://en.wikipedia.org/wiki/Crusades",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -35906,24 +36307,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los francos de Oriente y los mongoles del Ilkanato de Persia negociaron una alianza contra los mamelucos desde Hulagu y sus sucesores, sin llegar a cerrarla."
+     "titulo": "Las cruzadas hasta 1291",
+     "cuando": "1095 – 1291",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las cruzadas fueron una serie de campañas militares lanzadas por el papado entre 1095 y 1291 para recuperar y defender Tierra Santa frente a los gobernantes musulmanes. La Primera Cruzada fue proclamada por el papa Urbano II en el concilio de Clermont en noviembre de 1095; su éxito llevó a crear cuatro estados cruzados en el Levante: el reino de Jerusalén, el principado de Antioquía y los condados de Trípoli y Edesa.\n\nTras la pérdida de Jerusalén ante Saladino en 1187, la Tercera Cruzada fue un gran esfuerzo contra él, pero Jerusalén siguió en manos musulmanas. La Cuarta se desvió hacia el Imperio bizantino y culminó con el saqueo de Constantinopla y la creación del Imperio latino en 1204. Las campañas posteriores fracasaron: la Quinta contra Egipto (1219-1221) y las dos de Luis IX de Francia contra Egipto (1248-1251) y Túnez (1270). Los mamelucos de Egipto, que habían reunido Egipto y la Siria musulmana hacia 1260, conquistaron a los cruzados sus últimos bastiones continentales en 1291."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Entre 1281 y 1312 los mongoles invadieron Siria varias veces, en ocasiones intentando operar con los francos, pero las dificultades logísticas hacían que las fuerzas llegaran con meses de diferencia. Acre cayó en 1291. Gazán, convertido al islam, tomó Alepo en 1299 y llamó a los francos de Chipre. En 1302 cayó la isleta de Ruad, último apoyo cruzado en Tierra Santa. Los historiadores discuten si una alianza habría cambiado el equilibrio."
+     "titulo": "Los mongoles llegan a Oriente Próximo",
+     "cuando": "1220 – 1260",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los mongoles barrieron varios estados cristianos y musulmanes en su avance por Asia y, tras destruir a los nizaríes de Alamut y a las dinastías abasí y ayubí, combatieron en la región contra los mamelucos de Egipto. Algunos reinos cristianos se sometieron a ellos: el rey Hethum I de la Armenia cilicia lo hizo en 1247 y el príncipe Bohemundo VI de Antioquía en 1260. En la corte mongol había muchos cristianos nestorianos y algunos europeos albergaban la leyenda del Preste Juan, un rey cristiano de Oriente que acudiría en auxilio de los cruzados.\n\nHulagu, nieto de Gengis Kan, tomó Bagdad el 15 de febrero de 1258. En 1260, los mongoles y sus vasallos cristianos conquistaron Alepo en enero y Damasco en marzo; iban al mando del general cristiano nestoriano Kitbuqa, con armenios y francos de Antioquía. Hulagu tuvo que retirarse con el grueso de sus tropas por la muerte del gran kan y dejó una fuerza pequeña. Los francos de Acre, que veían a los mongoles como una amenaza mayor, pactaron una tregua pasiva con los mamelucos y les permitieron cruzar su territorio. El 3 de septiembre de 1260 los mamelucos derrotaron a los mongoles en Ain Jalut."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, las cruzadas con éxito del siglo XIV se hicieron con los mongoles y la división entre islam, ortodoxia y Roma ocurrió solo en los siglos XVI-XVII."
+     "titulo": "Embajadas y proyectos de alianza",
+     "cuando": "1245 – 1274",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los contactos entre europeos y mongoles comenzaron hacia 1220. El patrón se repitió: los europeos pedían a los mongoles que se convirtieran al cristianismo y los mongoles respondían con exigencias de sumisión y tributo. En 1245 el papa Inocencio IV envió al franciscano Juan de Plano Carpini ante el gran kan Güyük, que respondió reclamando la sumisión del papa.\n\nHacia mediados de la década de 1260, los europeos empezaron a ver a los mongoles menos como enemigos y más como posibles aliados contra los musulmanes. Los ilkanes de Persia, desde su fundador Hulagu hasta sus descendientes Abaqa, Arghun, Ghazán y Öljaitü, negociaron con el papado y con reyes cristianos y llegaron a prometer la devolución de Jerusalén a cambio de cooperación militar. En 1274 el papa Gregorio X convocó el segundo concilio de León, al que Abaqa envió una delegación mongola de entre trece y dieciséis personas; tres de ellas se bautizaron. El concilio proclamó una nueva cruzada en unión con los mongoles, pero los demás monarcas europeos no apoyaron los planes y el proyecto se vino abajo con la muerte de Gregorio en enero de 1276."
+      }
+     ]
+    },
+    {
+     "titulo": "Operaciones conjuntas frustradas",
+     "cuando": "1269 – 1291",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1269 el príncipe Eduardo de Inglaterra, futuro Eduardo I, emprendió la novena cruzada. Al llegar a Acre el 9 de mayo de 1271 pidió ayuda a Abaqa, que envió a su general Samagar con unos 10.000 mongoles. Eduardo solo pudo hacer incursiones sin ganar territorio, aunque su presencia ayudó a obtener una tregua con los mamelucos en 1272; se considera lo más cercano que hubo a una coordinación militar entre francos y mongoles.\n\nEn 1280-1281 los mongoles volvieron a invadir Siria. Algunos hospitalarios de Marqab y, en menor medida, francos de Chipre y Antioquía intentaron sumarse a la campaña, pero el sultán Qalawun se interpuso y renovó treguas con Acre y Trípoli. La batalla de Homs, el 30 de octubre de 1281, quedó indecisa. Arghun, que gobernó entre 1284 y 1291, reanudó las embajadas a Europa, entre ellas las de Isa Kelemechi, el monje Rabban Bar Sauma y Buscarello de Ghizolfi, y prometió bautizarse y devolver Jerusalén si la conquistaban, pero Occidente ya tenía poco interés. En mayo de 1291 los mamelucos tomaron Acre; Arghun había muerto el 10 de marzo de 1291 y el papa Nicolás IV en 1292. Entre 1281 y 1312 los mongoles invadieron Siria en varias ocasiones, a veces intentando actuar junto a los francos; las dificultades logísticas hicieron que las fuerzas llegaran con meses de diferencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Gazán y el último intento de coordinación",
+     "cuando": "1295 – 1313",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1295 accedió al poder el hijo de Arghun, Ghazán, que se convirtió públicamente al islam al ser entronizado, aunque siguió siendo tolerante con sus vasallos cristianos. En 1299 invadió Siria por primera vez, tomó Alepo e invitó a los francos de Chipre a unirse a él; derrotó a los mamelucos en Wadi al-Khazandar el 23 o 24 de diciembre de 1299. La noticia hizo correr en Europa el rumor de que Tierra Santa había sido recuperada, pero Jerusalén no fue tomada ni sitiada: solo hubo incursiones mongolas hasta Gaza a comienzos de 1300 y, cuando los egipcios avanzaron en mayo, los mongoles se retiraron.\n\nEn julio de 1300 los cruzados hicieron incursiones navales desde Chipre. En noviembre intentaron ocupar Tortosa y acabaron estableciendo una base en la isleta de Ruad, frente a la costa; los mongoles llegaron tarde. En febrero de 1301 una fuerza mongola de unos 60.000 hombres al mando de Kutlushka solo pudo hacer incursiones y se retiró. Los mamelucos sitiaron Ruad y la isla se rindió en 1302, con lo que los cruzados perdieron su último apoyo en Tierra Santa.\n\nEn 1303 Ghazán volvió a invadir Siria con unos 80.000 hombres y armenios, pero fue derrotado en Homs el 30 de marzo y en la batalla de Shaqhab el 21 de abril de 1303, considerada la última gran invasión mongola de Siria. Ghazán murió el 10 de mayo de 1304. Su hermano y sucesor Öljaitü (1304-1316) ofreció en 1305 una nueva colaboración militar a Felipe IV de Francia, al papa Clemente V y a Eduardo I de Inglaterra; preparativos europeos se retrasaron y su campaña contra los mamelucos de 1312-1313 fracasó. Su hijo Abu Sa'id firmó con los mamelucos el tratado de Alepo en 1322."
+      }
+     ]
+    },
+    {
+     "titulo": "El siglo XIV y la lectura alternativa",
+     "cuando": "1312 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El contacto diplomático entre francos y mongoles continuó en el siglo XIV hasta la disolución del Ilkanato en la década de 1330, y la peste negra cortó las comunicaciones con Oriente. En el terreno militar, la única cruzada que la fuente leída menciona en la zona durante ese siglo es la de Alejandría de 1365, que reavivó brevemente la actividad cruzada. La cristiandad latina y la ortodoxia ya se habían separado por las excomuniones mutuas de 1054."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En contradicción con la versión oficial, hay quien sostiene que las cruzadas que triunfaron en el siglo XIV contaron con los mongoles, y que la ruptura entre el islam, la ortodoxia y Roma se habría demorado hasta los siglos XVI-XVII: solo entonces habría surgido la idea de una cruzada contra el islam. Esta lectura añade que en un mapa del siglo XVI aparecería una enseña otomana sobre Navarra."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las negociaciones y acciones conjuntas frustradas de finales del XIII y principios del XIV constan. En lo leído no aparecen cruzadas con éxito en el XIV."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las negociaciones y las acciones conjuntas frustradas de finales del siglo XIII y principios del XIV constan en las fuentes leídas; en cambio, no aparece en ellas ninguna cruzada mongola ni cruzada con éxito en el siglo XIV. Los historiadores discuten si una alianza entre francos y mongoles habría cambiado el equilibrio de poder en la región y si habría sido prudente para los europeos. Tampoco hay en lo leído constancia del mapa del siglo XVI con bandera otomana en Navarra."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -40876,7 +41330,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Latin Empire",
       "url": "https://en.wikipedia.org/wiki/Latin_Empire",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Imperio latino",
@@ -40886,30 +41340,148 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Fourth Crusade",
       "url": "https://en.wikipedia.org/wiki/Fourth_Crusade",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Andronikos I Komnenos",
+      "url": "https://en.wikipedia.org/wiki/Andronikos_I_Komnenos",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La Cuarta Cruzada, pensada para Tierra Santa, se desvió hacia Constantinopla entre deudas y disputas por el trono bizantino."
+     "titulo": "Andrónico I, Constantinopla y Jerusalén",
+     "cuando": "1182 – 1198",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1182, tras la muerte de Manuel I Comneno (1180) y durante el reinado del joven Alejo II, Andrónico I Comneno se hizo con el poder en Constantinopla como supuesto protector del emperador. Andrónico, nacido hacia 1118–1120, era sobrino de Juan II y primo de Manuel I; eliminó a sus rivales, entre ellos María de Antioquía, madre y regente de Alejo II. Poco después de tomar la ciudad en abril de 1182 estalló la matanza de los latinos: la mayor parte de la población latina de Constantinopla fue muerta o huyó, sus barrios fueron saqueados e incendiados y un legado papal fue decapitado. En septiembre de 1183 Andrónico se coronó coemperador e hizo asesinar a Alejo II para gobernar en su nombre. Fue el último emperador bizantino de la dinastía de los Comnenos. Su política contra la aristocracia fue brutal, aunque sus reformas favorecieron a la gente común. En 1185 Guillermo II de Sicilia tomó y saqueó Tesalónica; la impopularidad de Andrónico creció, fue capturado y asesinado brutalmente el 12 de septiembre de 1185."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1187 Saladino conquistó la mayor parte de los estados cruzados y tomó Jerusalén, lo que dio lugar a la Tercera Cruzada (1189–1193). Esta recuperó un extenso territorio y las ciudades costeras de Acre y Jaffa, pero no Jerusalén; la tregua firmada en Jaffa el 2 de septiembre de 1192 con Saladino duró tres años y ocho meses. Saladino murió en 1193 y su imperio se dividió entre sus hijos y hermanos. En 1197 la Cruzada alemana rompió la paz y, el 1 de julio de 1198, el rey Aimerico de Chipre firmó con al-Adil una tregua de cinco años y ocho meses que conservó el statu quo. En enero de 1198 había accedido al papado Inocencio III, que se fijó como objetivo principal predicar una nueva cruzada, expuesto en la bula Post miserabile. Los monarcas europeos lo ignoraron en gran medida: los alemanes disputaban con el papado y Francia e Inglaterra estaban en guerra."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Constantinopla era la ciudad más grande y refinada de la cristiandad, con una población estimada de medio millón de habitantes y unos 20 kilómetros de murallas triples; su posición dominaba las rutas comerciales entre el Mediterráneo y el mar Negro, China, la India y Persia, lo que la convertía en rival y blanco tentador para las potencias occidentales, sobre todo Venecia. En 1195 el emperador Isaac II Ángelo fue depuesto en un golpe de palacio por su hermano, que reinó como Alejo III; este hizo cegar y desterrar a Isaac. Su gobierno fue ineficaz y despilfarrador: Alejo III arruinó el tesoro y descuidó la defensa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que a finales del siglo XII Rusia dirigió las cruzadas para vengar a Andrónico-Cristo."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En abril de 1204 los cruzados tomaron y saquearon la ciudad, eligieron emperador a Balduino de Flandes y repartieron el territorio. El Imperio latino duró hasta 1261, disputado por los estados griegos de Nicea y Trebisonda, entre otros."
+     "titulo": "El negocio de la cruzada: Venecia, las deudas y Zara",
+     "cuando": "1198 – noviembre de 1202",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la predicación de Fulco de Neuilly, el conde Tibaldo III de Champaña juró en un torneo en su castillo de Écry-sur-Aisne dedicar sus armas al servicio de Dios y unirse a la cruzada. A principios de 1200, los principales barones cruzados —Tibaldo, Luis de Blois y Balduino de Flandes— se reunieron en Soissons, acordaron no ir por tierra a través del Imperio bizantino y navegar hacia Egipto, y nombraron un comité de seis miembros, entre ellos Godofredo de Villehardouin, para contratar barcos. Tibaldo fue elegido jefe, pero su muerte súbita en 1201 llevó al mando a Bonifacio de Montferrato."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1201 se abrieron negociaciones con el dogo de Venecia, Enrico Dandolo, que aceptó transportar a 33.500 cruzados —4.500 caballeros con sus caballos, 9.000 escuderos y 20.000 peones— a cambio de 85.000 marcos de plata. Los venecianos debían construir la flota y entrenar a las tripulaciones durante un año, y la expedición debería zarpar el 24 de junio de 1203 hacia El Cairo. En mayo de 1202, sin embargo, en Venecia solo había unos 12.000 hombres, no 33.500, y los venecianos tenían dispuestas 50 galeras de guerra y 450 transportes, suficientes para tres veces el ejército reunido. No dejaban salir a los cruzados sin el pago íntegro: primero pagaron 35.000 marcos y después, empobreciéndose, otros 14.000. Dandolo propuso que pagaran la deuda intimidando puertos y ciudades del Adriático, culminando en Zara (Zadar), en Dalmacia, que se había rebelado contra Venecia en 1181 y estaba bajo la protección del rey Emerico de Hungría y Croacia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El grueso del ejército llegó a Zara entre el 10 y el 11 de noviembre de 1202 y atacó; los habitantes colgaron banderas con cruces de sus ventanas para recordar que eran católicos, pero la ciudad cayó el 24 de noviembre tras un breve sitio. Hubo un saqueo extenso y los venecianos y otros cruzados se enfrentaron por el reparto del botín. El papa Inocencio III había prohibido atacar a los cristianos; una carta suya quizá no llegó a tiempo y, cuando supo lo ocurrido, excomulgó a la expedición y ordenó a los cruzados volver a sus votos y marchar a Jerusalén. Los jefes ocultaron la excomunión a sus hombres; en febrero de 1203 el papa la levantó a todos los no venecianos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, a finales del siglo XII Rusia dirigió las cruzadas para vengar a Andrónico-Cristo y de la guerra de Troya salieron dos cristianismos, uno real o familiar y otro apostólico de Pedro y Pablo, que se impuso."
+     "titulo": "La desviación a Constantinopla",
+     "cuando": "enero de 1203 – febrero de 1204",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bonifacio de Montferrato había visitado antes a su primo Felipe de Suabia. En su corte estaba Alejo IV Ángelo, hijo de Isaac II y cuñado de Felipe, que ofreció a los cruzados pagar toda la deuda con Venecia, dar 200.000 marcos de plata, 10.000 soldados bizantinos, mantener 500 caballeros en Tierra Santa, poner la marina bizantina a su servicio para llevar el ejército a Egipto y someter la Iglesia ortodoxa a la autoridad del papa, a cambio de navegar a Constantinopla y derrocar a Alejo III. La oferta llegó a los jefes el 1 de enero de 1203, mientras invernaban en Zara. El dogo Dandolo la apoyó con firmeza y la mayoría la aceptó, animada por sus sobornos; los disidentes encabezados por Reinaldo de Montmirail se marcharon a Siria. La flota —60 galeras de guerra, 100 transportes de caballos y 50 grandes transportes, con 10.000 remeros y marinos venecianos y 300 máquinas de asedio— zarpó a finales de abril de 1203. La dirección efectiva correspondió a Bonifacio de Montferrato y al dogo Enrico Dandolo, no a Rusia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de junio de 1203 la expedición llegó a Constantinopla, una ciudad de unos 500.000 habitantes, con una guarnición de 15.000 hombres —entre ellos 5.000 varegos— y una flota de 20 galeras. Los cruzados atacaron la Torre de Galata, rompieron la cadena del Cuerno de Oro y entraron en el puerto; el 17 de julio, mientras las tropas de tierra atacaban las murallas y los venecianos las murallas marítimas, estos tomaron un trecho de unos 25 torres. El incendio destruyó unas 120 acres de la ciudad y dejó a 20.000 personas sin hogar. Alejo III huyó; los oficiales depusieron al emperador fugitivo y restauraron a Isaac II, y su hijo fue coronado coemperador el 1 de agosto de 1203 como Alejo IV."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sin embargo, Alejo IV no pudo pagar lo prometido: Alejo III había huido con 1.000 libras de oro y joyas, y el joven emperador mandó fundir valiosos iconos para sacar oro y plata; solo reunió 100.000 marcos de plata. En agosto de 1203 estallaron disturbios en la ciudad y murieron varios residentes latinos; los venecianos y otros cruzados atacaron una mezquita y, para cubrir su retirada, provocaron el «Gran Incendio» del 19 al 21 de agosto, que destruyó gran parte de Constantinopla y dejó a unos 100.000 sin hogar. En enero de 1204 murió Isaac II; Alejo IV fue derrocado, encarcelado y estrangulado a principios de febrero por Alejo Ducas, apodado Murzuflo, que se coronó como Alejo V y se negó a cumplir el contrato. El 8 de abril los cruzados atacaron la ciudad y fracasaron; solo cinco torres fueron atacadas y ninguna se aseguró."
+      }
+     ]
+    },
+    {
+     "titulo": "12 de abril de 1204: el asalto y el saqueo",
+     "cuando": "abril de 1204",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el fracaso del 8 de abril, el clero latino arengó al ejército y le presentó las derrotas como pruebas de Dios; el 12 de abril de 1204 el viento del norte favoreció a los venecianos, que acercaron sus barcos a las murallas. Unos setenta cruzados entraron en la ciudad, abrieron brechas y tomaron el barrio de Blaquerna; los varegos y otros defensores cedieron. El fuego provocado durante la lucha dejó a 15.000 personas sin hogar y los cruzados tomaron la ciudad entera el 13 de abril."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante tres días saquearon Constantinopla: mataron a muchos civiles, robaron propiedades y destruyeron, profanaron y expoliaron iglesias y monasterios, pese a la amenaza de excomunión. Se robaron o arruinaron muchas obras de arte grecorromanas y medievales; según se dijo, el botín total ascendió a unos 900.000 marcos de plata. Los venecianos recibieron 150.000 marcos que se les debían, los cruzados 50.000, y otros 100.000 se repartieron por partes iguales; los 500.000 restantes se los guardaron en secreto muchos caballeros cruzados. En Santa Sofía se rompieron el iconostasio de plata, los iconos y los libros santos. Los cronistas testigos Niketas Choniates, Godofredo de Villehardouin, Roberto de Clari y el anónimo de la Devastatio Constantinopolitana acusaron a los cruzados de una rapacidad atroz."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Inocencio III, que no había autorizado el saqueo, se llenó de vergüenza e ira y reprendió duramente a los cruzados en cartas. Muchos cruzados, como Simón de Montfort, se habían negado a participar en los ataques a Zara y Constantinopla."
+      }
+     ]
+    },
+    {
+     "titulo": "El Imperio Latino y el reparto",
+     "cuando": "1204 – 1261",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el saqueo, los cruzados eligieron emperador de entre sus jefes a Balduino IX de Flandes, proclamado el 9 de mayo de 1204 con apoyo veneciano y coronado el 16 de mayo en Santa Sofía con un ceremonial muy cercano al de Oriente. Bonifacio de Montferrato no fue elegido —los venecianos lo creían demasiado vinculado al imperio anterior y favorable a los genoveses— y fundó el Reino de Tesalónica, vasallo del nuevo Estado. En el Tratado de Partición del Imperio Romano (Partitio terrarum imperii Romaniae), firmado el 1 de octubre de 1204, tres octavas partes del territorio, incluidas Creta y otras islas, pasaron a Venecia; el Imperio Latino se quedó con el resto y lo organizó en feudos vasallos: el Reino de Tesalónica, el Principado de Acaya, el Ducado de Atenas, el Ducado del Archipiélago y el Ducado de Filipópolis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Imperio Latino —nombre que no era contemporáneo, sino que adoptaron los historiadores en el siglo XVI, y que se llamó oficialmente Imperio de Rumania— era un Estado feudal cruzado que pretendía sustituir al Imperio bizantino como Imperio Romano reconocido en Occidente, con un emperador católico en lugar de los ortodoxos. Su autoridad fue desafiada de inmediato por los Estados bizantinos sucesores de Nicea (los Láscaris), Trebisonda (los Comnenos) y Epiro (los Comnenos Ducas). El dogo de Venecia no era vasallo del Imperio y controlaba tres octavas partes del territorio y partes de Constantinopla. En 1205 Balduino fue derrotado y capturado por el zar búlgaro Kaloyán en Adrianópolis (14 de abril) y murió cautivo en Tarnovo; le sucedió Enrique de Flandes. El Imperio Latino no logró dominar a los demás poderes latinos, sobre todo Venecia, y menguó por las guerras con Bulgaria y con los pretendientes bizantinos. En la década de 1230, Constantinopla, con la población muy reducida, padecía escasez de alimentos. El último emperador, Balduino II, empeñó la Corona de Espinas a los venecianos por 13.134 hyperpers para financiarse; la corona fue rescatada por Luis IX de Francia. El artículo inglés señala que la venta de reliquias expoliadas de las iglesias griegas fue la base económica más real del Imperio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 24 o 25 de julio de 1261 una fuerza de Nicea mandada por el general Alejo Strategopoulos, con apenas 800 hombres, entró en Constantinopla por un paso secreto que le abrieron unos lugareños; los latinos fueron sorprendidos y huyeron, y Balduino II se refugió en Occidente. La ciudad volvió al Imperio bizantino, restaurado bajo Miguel VIII Paleólogo. El último emperador latino y sus sucesores siguieron titulándose emperadores y buscando ayuda hasta el siglo XIV. En Grecia sobrevivieron varios Estados latinos; la mayor parte acabaría anexionada por los otomanos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que en la guerra de Troya surgieron dos cristianismos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según esa lectura, uno era real o familiar, de los parientes de Cristo, y llegó al poder después de 1204; el otro era apostólico y popular, de Pedro y Pablo, y acabó imponiéndose."
+      }
+     ]
+    },
+    {
+     "titulo": "Cisma, memoria y lecturas modernas",
+     "cuando": "1261 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos presentan la Cuarta Cruzada como el golpe que solidificó el cisma entre el cristianismo de Oriente y Occidente. El Imperio bizantino restaurado quedó reducido a Constantinopla, el noroeste de Anatolia y parte de los Balcanes, con el tesoro agotado y sin recursos; los historiadores lo consideran una herida irreparable que contribuyó a su caída final ante los otomanos en 1453. El papa Juan Pablo II expresó dos veces su pesar por aquellos hechos: en 2001 escribió al arzobispo de Atenas, Christodoulos, y en 2004 al patriarca ecuménico Bartolomé I, que aceptó las disculpas en abril de 2004. El medievalista Steven Runciman escribió en 1954 que nunca hubo un crimen mayor contra la humanidad que la Cuarta Cruzada. Hay además un debate académico sobre si la captura de Constantinopla fue el objetivo real de la expedición: la posición tradicional sostiene que sí, y Donald Queller y Thomas Madden la impugnaron en su libro de 1997."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo inglés sobre Andrónico I recoge, entre las lecturas posteriores de su figura, que la «Nueva Cronología», teoría pseudohistórica y conspirativa del matemático ruso Anatoly Fomenko, sostiene que Andrónico fue el modelo más probable de la figura histórica de Jesús."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La toma de 1204 consta. En lo buscado no aparece Rusia dirigiendo la cruzada ni relación con Andrónico."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los tres artículos leídos dice que Rusia dirigiera las cruzadas a finales del siglo XII ni que lo hiciera para vengar a Andrónico-Cristo. La dirección de la Cuarta Cruzada que describen es la de Bonifacio de Montferrato y el dogo Enrico Dandolo, con jefes y contingentes de Francia, Flandes, Montferrato, el Sacro Imperio y Venecia; Rusia no aparece. Tampoco se menciona a Andrónico I como «Cristo» ni como objeto de una venganza."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Nada de lo leído menciona una guerra de Troya en relación con el cristianismo, ni dos cristianismos —uno real o familiar, de los parientes de Cristo, y otro apostólico y popular, de Pedro y Pablo—, ni que el primero llegara al poder después de 1204. Los artículos describen la rivalidad entre el cristianismo latino y el ortodoxo bizantino, que el saqueo agravó, no dos ramas con esos orígenes. La versión oficial de la ficha advierte de que las dos ramas del cristianismo y la venganza por Andrónico-Cristo son tesis sin respaldo en lo consultado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El único vínculo posterior leído entre Andrónico y Cristo es la teoría de Fomenko, que el propio artículo califica de pseudohistórica y conspirativa y que no habla de Rusia ni de las cruzadas. Queda abierto de dónde procede la lectura de la ficha, y siguen en debate académico los objetivos reales de la Cuarta Cruzada."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -41022,40 +41594,119 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pier Luigi de Borgia",
       "url": "https://en.wikipedia.org/wiki/Pier_Luigi_de_Borgia,_1st_Duke_of_Gand%C3%ADa",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Pedro Luis de Borja",
       "url": "https://es.wikipedia.org/wiki/Pedro_Luis_de_Borja",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Ducado de Gandía",
+      "url": "https://es.wikipedia.org/wiki/Ducado_de_Gand%C3%ADa",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Pedro Luis de Borja (c. 1468-1488), primogénito ilegítimo del cardenal Rodrigo de Borja, fue legitimado por Sixto IV en 1481 y reconocido como hijo suyo en enero de 1483."
+     "titulo": "El señorío antes de los Borja",
+     "cuando": "1323 – 1470",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El señorío de Gandía lo creó Jaime II de Aragón en 1323 y lo concedió a Pedro de Aragón y Anjou; Martín I de Aragón lo elevó a ducado en 1399. Alfonso de Aragón el Viejo, que ya era marqués de Villena y conde de Ribagorza y Denia, lo heredó de su padre. Su hijo Alfonso de Aragón el Joven impulsó el cultivo de la caña de azúcar y la industria, edificó el Palacio Ducal y el Monasterio de San Jerónimo de Cotalba, reformó la colegiata y sostuvo una corte con escritores como Ausiàs March, Joanot Martorell y Joan Roís de Corella."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Al morir Alfonso el Joven sin descendencia, un pleito por la sucesión llevó Gandía a Hugo de Cardona y Gandía. En 1433 lo recibió el infante Juan, que en 1439 lo cedió a su hijo, el príncipe Carlos de Viana; al morir este en 1461 pasó a la corona. En 1470 el rey tenía una deuda con la ciudad de Valencia y Gandía actuaba como prenda."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el rey de Aragón había dado Gandía a los Láscaris ya en 1296, mediante un documento de Jaime II que estaría en el Archivo de la Corona de Aragón, y remite a un trabajo de 2011. Esa donación no figura en la versión recogida por la Wikipedia española, que sitúa la creación del señorío en 1323."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Según la versión oficial de la ficha, Fernando II de Aragón le vendió Gandía el 3 de diciembre de 1485 y ese año se concedió el título; la Wikipedia en inglés habla de un ducado restablecido como favor al padre. En su testamento de agosto de 1488 Pedro Luis dejó el ducado a su hermano Juan y un legado a su hermana Lucrecia."
+     "titulo": "Pedro Luis de Borja, hijo del cardenal",
+     "cuando": "1468 – diciembre de 1485",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pedro Luis de Borja nació en Roma hacia 1468. Era hijo primogénito e ilegítimo del cardenal Rodrigo de Borja, futuro papa Alejandro VI, y de una mujer cuyo nombre no se conoce. El papa Sixto IV lo legitimó por bula el 5 de noviembre de 1481 y el 29 de enero de 1483 lo reconoció como hijo de Rodrigo. En 1484 su padre compró para él la baronía de Llombay, y en 1485 ya ejercía su dominio sobre posesiones en Valencia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Antes de ser duque compró grandes propiedades en la zona mediante un acuerdo económico con los marqueses de Moya, Andrés de Cabrera y Beatriz de Bobadilla: debía entregar al marqués una cantidad que algunas fuentes consideran pequeña y aceptar ciertos derechos de la corona y de Valencia sobre las tierras. Algunas fuentes dicen que su padre le dio 50 000 ducados para comprar el territorio. Luchó con el ejército cristiano en la guerra de Granada, en Ronda."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 3 de diciembre de 1485, Fernando II de Aragón le vendió Gandía en Alcalá de Henares y ese año le concedió el título de duque; la Wikipedia española precisa que el ducado fue creado el 20 de diciembre de 1485 y que la operación se hizo después de satisfacer la deuda que el rey tenía con Valencia desde 1470. La Wikipedia en inglés lo describe como un ducado restablecido en favor de su padre."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria discrepa de esas fechas: sostiene que la compra por Rodrigo Borgia fue en 1483 y que en realidad ocurrió en 1668, con dos saltos de 185 y 370 años relacionados con el origen del Vaticano del siglo XVII. La versión oficial de la ficha advierte de que la fecha de 1483 no coincide con la escritura documentada y de que la datación en 1668 es solo una tesis."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Antes de ser duque compró grandes propiedades en la zona mediante un acuerdo económico con los marqueses de Moya."
+     "titulo": "Primer duque y sucesión",
+     "cuando": "1485 – 1497",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pedro Luis fue el primer duque de Gandía entre 1485 y 1488. Estaba prometido con María Enríquez de Luna, prima del rey Fernando II, pero murió en Roma en 1488 sin descendencia y sin haberse casado. En su testamento del 14 de agosto de 1488 cedió el ducado a su hermano menor Juan y legó 10 000 florines a su hermana Lucrecia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Juan de Borja, segundo duque (c. 1474 – 14 de junio de 1497), se casó en septiembre de 1493 con María Enríquez de Luna, la viuda de su hermano. Fue asesinado en Roma en 1497. Le sucedió su hijo Juan de Borja Enríquez de Luna (1495–1543), tercer duque, que quedó huérfano muy joven y heredó el título. Se casó con Juana de Aragón y Gurrea, hija de Alonso de Aragón, arzobispo de Zaragoza e hijo ilegítimo de Fernando II, y fueron padres de Francisco de Borja."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el rey de Aragón dio Gandía a los Láscaris en 1296 (documento de Jaime II en el Archivo de la Corona de Aragón) y la compra de Rodrigo Borgia en 1483 sería en realidad de 1668, con saltos de fechas ligados al origen del Vaticano; cita a Láscaris Comneno (2011)."
+     "titulo": "Francisco de Borja y la grandeza del título",
+     "cuando": "1510 – 1592",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco de Borja nació en Gandía el 28 de octubre de 1510 y murió en Roma el 30 de septiembre de 1572. Fue cuarto duque de Gandía, primer marqués de Lombay y virrey de Cataluña. Se casó con la portuguesa Leonor de Castro, camarera mayor de la emperatriz Isabel, y emprendió la segunda muralla de Gandía y una etapa de auge cultural y político. Cuatro años después de la muerte de su mujer, en 1550, ingresó en la Compañía de Jesús y renunció al ducado en favor de su hijo Carlos de Borja y Aragón (1530–1592), quinto duque y segundo marqués de Lombay. El heredero del ducado llevaba el título de marqués de Lombay."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1520 el emperador Carlos V concedió al ducado la grandeza de primera clase. La Wikipedia española la relaciona con la ayuda militar del duque contra los sublevados de Valencia y Gandía durante las Germanías y lo incluye entre los veinticinco Grandes de España de Primera Creación."
+      }
+     ]
+    },
+    {
+     "titulo": "Del azúcar a la crisis y el cambio de casa",
+     "cuando": "1609 – 1834",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XVI el azúcar fue clave en las rentas de los duques. En 1609 Felipe III ordenó la expulsión de los moriscos, que dañó la producción azucarera de Gandía porque se perdió la mano de obra especializada. Hasta entonces el azúcar suponía más del 50 % de las rentas del duque: de unas 69 000 libras anuales percibidas antes de 1609 se pasó a poco más de 15 000 en los treinta años siguientes, y en 1699 a 28 500. El ducado entró así en una larga crisis durante todo el siglo XVII."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre los duques de esa etapa estuvieron Francisco Tomás de Borja Centelles (1551–1595), sexto; Carlos Francisco de Borja-Centelles y Fernández de Velasco (1573–1632), séptimo; Francisco Diego Pascual de Borja-Centelles y Doria-Carreto (1596–1664), octavo; Francisco Carlos de Borja-Centelles y Doria-Colonna (1626–1665), noveno; y Pascual Francisco de Borja y Centellas Ponce de León (1653–1716), décimo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Con Luis Ignacio Francisco Juan de Borja-Centelles y Fernández de Córdoba (1673–?), undécimo duque, se acabó la línea masculina primogénita de los Borja. Le sucedió María Ana Antonia Luisa de Borja-Centelles y Fernández de Córdoba (1676–1748), duodécima duquesa. Después el título pasó a Francisco Alfonso Pimentel y Borja (1707–1763), decimotercero, y a María Josefa Alonso Pimentel Téllez-Girón (1750–1834), decimocuarta."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El ducado de los Borja en 1485 consta. En lo buscado no aparecen los Láscaris, la donación de 1296 ni la datación en 1668; el documento de Jaime II y la obra citada no se han abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El ducado de los Borja en 1485 consta. En las fuentes consultadas hoy no aparecen los Láscaris, ni la donación de 1296, ni la datación de la compra en 1668: el documento de Jaime II y el trabajo de 2011 que cita esa lectura no se han abierto. Tampoco se ha comprobado de dónde salen los saltos de 185 y 370 años."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha exacta de la muerte de Pedro Luis no es uniforme en la Wikipedia en español: el inicio del artículo da el 3 de septiembre de 1488 y el cuerpo, el 27 de agosto. El año, 1488, sí coincide."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -41896,40 +42547,126 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Old Cairo",
       "url": "https://en.wikipedia.org/wiki/Old_Cairo",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Cairo",
       "url": "https://en.wikipedia.org/wiki/Cairo",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Sheehan: Babylon of Egypt (JSTOR)",
       "url": "https://www.jstor.org/stable/j.ctt15m7hfq",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (es): El Cairo",
+      "url": "https://es.wikipedia.org/wiki/El_Cairo",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Babilonia de Egipto",
-     "nivel": "hecho",
-     "texto": "En torno al año 300 Diocleciano levantó junto al Nilo la fortaleza llamada Babilonia, en lo que hoy es el Viejo Cairo; la zona estaba habitada desde la antigüedad egipcia, cerca de Menfis."
+     "titulo": "Menfis, Heliópolis y la fortaleza de Babilonia",
+     "cuando": "Imperio Antiguo – siglo IV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La zona del actual El Cairo fue estratégica durante el antiguo Egipto por su situación entre el valle y el delta del Nilo y por ser cruce de rutas entre el norte de África y el Levante. Menfis, capital de Egipto durante el Imperio Antiguo y ciudad importante hasta el período ptolemaico, estaba a corta distancia al sudoeste del Cairo actual. Heliópolis, otro centro religioso destacado, ocupaba lo que hoy son los distritos de Matariya y Ain Shams; fue destruida en gran parte por las invasiones persas de 525 y 343 a. C. y quedó parcialmente abandonada a finales del siglo I a. C. La zona estuvo habitada desde la antigüedad egipcia, cerca de Menfis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hacia el cambio del siglo IV, mientras Menfis perdía importancia, los romanos levantaron una gran fortaleza en la orilla oriental del Nilo: Babilonia, construida por el emperador Diocleciano (r. 285–305) a la entrada del canal que unía el Nilo con el mar Rojo y que había abierto antes Trajano (r. 98–115). El puesto comercial de Babilonia se menciona ya en el año 50 a. C. Aunque en la zona no se conservan estructuras anteriores al siglo VII salvo las fortificaciones romanas, las pruebas históricas sugieren que existió una ciudad considerable: su obispo Ciro participó en el Segundo Concilio de Éfeso en el 449.\n\nLa guerra bizantino-sasánida de 602 a 628 dejó el asentamiento en parte desierto, pero el lugar siguió siendo el corazón de la comunidad copta ortodoxa. Allí se encuentran las iglesias más antiguas que se conservan en El Cairo, como la de Santa Bárbara y la de los santos Sergio y Baco, de finales del siglo VII o principios del VIII, dentro del recinto que hoy se llama Viejo Cairo o Cairo copto. Del conjunto de la fortaleza de Babilonia quedan en pie partes de las murallas, las torres y la puerta."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Babilonia es El Cairo en los mapas antiguos."
+      }
+     ]
     },
     {
-     "titulo": "De Fustat a El Cairo",
-     "nivel": "hecho",
-     "texto": "Tras la conquista árabe de 641 se fundó Fustat junto a la fortaleza; en 969 los fatimíes fundaron El Cairo, que luego fue el centro principal con ayubíes y mamelucos, entre los siglos XII y XVI."
+     "titulo": "Fustat, los fatimíes y la fundación de El Cairo",
+     "cuando": "639 – 973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La conquista musulmana del Egipto bizantino, dirigida por Amr ibn al-As, se extendió de 639 a 642. La fortaleza de Babilonia fue sitiada en septiembre de 640 y cayó en abril de 641. En 641 o a principios de 642, tras la rendición de Alejandría, Amr ibn al-As fundó junto a Babilonia un nuevo asentamiento, Fustat («la tienda»), que fue guarnición y nueva capital administrativa de Egipto. A petición del califa Umar, la capital se trasladó allí desde Alejandría, y los musulmanes reabrieron el antiguo canal de Trajano para llevar grano a Medina. En la ciudad se erigió la mezquita de Amr ibn al-As, la más antigua de Egipto y de África, aunque el edificio actual es resultado de ampliaciones posteriores."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 750, tras la caída de los omeyas, los abasíes crearon al noreste de Fustat su propia capital provincial, al-Askar. En 868 el gobernador Ahmad ibn Tulun se hizo de facto independiente y en 870 fundó al-Qata'i, también al noreste, con su gran mezquita (876–879). En 905 los abasíes recuperaron el control directo y arrasaron al-Qata'i salvo la mezquita.\n\nEn 969 el califato fatimí conquistó Egipto. El califa al-Mu'izz ordenó a su general Jawhar al-Saqili construir una nueva ciudad fortificada al noreste de Fustat y de al-Qata'i; las obras duraron cuatro años y la ciudad se llamó primero al-Mansuriyya. El artículo español da 972 como año de su fundación. Al llegar al-Mu'izz desde Mahdia (Túnez) en 973, la rebautizó Qāhirat al-Mu'izz, de donde viene el nombre de El Cairo; según el artículo inglés, la ciudad se convirtió entonces en sede oficial y capital del califato fatimí. En la nueva ciudad se levantó la mezquita de Al-Azhar, que con los siglos sería un gran centro de estudios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El nombre El Cairo deriva de al-Qāhira, «la vencedora» o «la triunfante». Los egipcios la llaman a menudo Maṣr, el nombre árabe de Egipto. Entre los nombres coptos de la ciudad está Tikešrōmi, que unos derivan de «rompedor de hombres» y otros relacionan con qaṣr ar-rūm («castillo romano»), otro nombre de la fortaleza de Babilonia. El nombre de Babilonia corresponde, pues, a la fortaleza romana junto a la que se fundó Fustat, no a una ciudad llamada así en la Antigüedad."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Babilonia es El Cairo en los mapas antiguos, desde el siglo XII partió de allí un proyecto de imperio mundial, Egipto fue necrópolis de sus líderes entre los siglos XIV y XVI y no hubo faraones, sino linajes de Osiris-Cristo."
+     "titulo": "El Cairo, centro de poder, saber y comercio",
+     "cuando": "siglo XII – 1517",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1168 el visir fatimí Shawar mandó incendiar Fustat, mal fortificada, para impedir su toma por el rey cruzado Amalarico; la ciudad no desapareció, pero empezó su declive y El Cairo pasó a ser el nuevo centro económico. En 1169 los fatimíes nombraron visir a Saladino, que en 1171 tomó el poder y fundó la dinastía ayubí, con capital en El Cairo y alineada con el califato suní abasí. En 1176 comenzó la Ciudadela de El Cairo, sede del gobierno hasta mediados del siglo XIX, que abrió la antigua ciudad palatina fatimí a los egipcios comunes y a los mercaderes extranjeros. En 1250, durante la Séptima Cruzada, el poder pasó de los ayubíes a los mamelucos, soldados comprados de jóvenes esclavos y criados para el ejército del sultán. Entre 1250 y 1517 el trono mameluco pasó de un mameluco a otro en un sistema de sucesión no hereditario y frecuentemente violento; el sultanato fue sin embargo una gran potencia regional, venció a los mongoles en Ain Yalut (1260) y eliminó los últimos estados cruzados del Levante."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los mamelucos fueron también grandes constructores y dejaron un rico legado arquitectónico en El Cairo, con complejos religiosos y funerarios en terrenos de los antiguos palacios fatimíes. La ciudad prosperó como centro de estudios islámicos y encrucijada de la ruta de las especias. Bajo el sultán al-Nasir Muhammad (1293–1341, con interregnos) alcanzó su auge de población y riqueza: hacia 1340 tenía cerca de medio millón de habitantes y era la ciudad más grande al oeste de China. Ibn Battuta la describió en 1326 como el distrito principal de Egipto. Pero la peste negra la golpeó más de cincuenta veces entre 1348 y 1517; solo en sus primeras oleadas murieron unas 200.000 personas, y en el siglo XV su población había bajado a entre 150.000 y 300.000 habitantes. A la mortandad se sumó la inestabilidad política entre 1348 y 1412, aunque entonces se levantó el mayor monumento religioso mameluco, la madrasa-mezquita del sultán Hasan. Los sultanes Barbsay (1422–1438) y Qaytbay (1468–1496) tuvieron reinados relativamente largos y prósperos; Qaytbay fue uno de los grandes mecenas artísticos de la época. Después la crisis se agravó y la apertura de la ruta marítima del cabo de Buena Esperanza por Vasco da Gama (1497–1499) permitió a los comerciantes de especias evitar El Cairo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los otomanos derrotaron al sultán al-Ghuri en la batalla de Marj Dabiq (1516) y conquistaron Egipto en 1517. Selim I lo convirtió en provincia con capital en El Cairo. En los siglos XVI y XVII la ciudad siguió siendo centro económico y cultural: canalizó el café de Yemen y los tejidos de la India hacia Anatolia, el norte de África y los Balcanes, y Al-Azhar se convirtió en la escuela islámica preeminente. Hacia 1557 se estableció allí la primera imprenta de Oriente Medio, en hebreo. Bajo los otomanos El Cairo fue la segunda ciudad del Imperio, tras Constantinopla, aunque cuando llegó Napoleón en 1798 su población era inferior a 300.000 habitantes, un 40 % menos que en el apogeo mameluco de mediados del siglo XIV."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que desde el siglo XII partió de Egipto un proyecto de imperio mundial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros autores afirman que Egipto fue entre los siglos XIV y XVI centro cultural y religioso y necrópolis de los líderes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que no hubo faraones, sino linajes de Osiris-Cristo momificados para su juicio final."
+      }
+     ]
+    },
+    {
+     "titulo": "Del Egipto moderno al museo",
+     "cuando": "1798 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la breve ocupación francesa (1798–1801), Muhammad Alí Pachá fue nombrado virrey en 1805 y gobernó hasta 1848; se le considera el fundador del Egipto moderno. Su nieto Ismail Pachá (1863–1879) modernizó El Cairo con avenidas al estilo de París, teatro y ópera; la deuda provocada por sus obras sirvió de pretexto a la intervención europea, culminada con la invasión británica de 1882. Egipto fue declarado protectorado británico en 1914 y alcanzó la independencia en 1922. En 1952, tras los disturbios del «incendio de El Cairo», que destruyeron casi 700 comercios, cines, casinos y hoteles del centro, los británicos se marcharon y la ciudad se convirtió en capital soberana. El presidente Gamal Abdel Nasser reurbanizó la plaza de Tahrir y la Corniche del Nilo. En 1979 la UNESCO declaró Patrimonio de la Humanidad el centro histórico, con el nombre de «El Cairo Histórico»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la plaza de Tahrir se concentraron en enero y febrero de 2011 las protestas de la revolución egipcia contra el presidente Hosni Mubarak; más de 50.000 manifestantes ocuparon la plaza el 25 de enero y Mubarak dimitió el 11 de febrero. En 2021 se abrió en Fustat el Museo Nacional de la Civilización Egipcia, con 50.000 piezas de las culturas faraónica, grecorromana, cristiana y musulmana. Ese año se trasladaron allí las 22 momias reales del antiguo Egipto que estaban en el Museo Egipcio de la plaza de Tahrir."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que la historia del siglo XIX convirtió a aquellos linajes momificados en 4.000 años de faraones."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El nombre de Babilonia para ese lugar consta. En lo buscado no aparece la necrópolis imperial, y negar los faraones choca con la antigüedad que recogen las fuentes."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los tres artículos leídos menciona un proyecto de imperio mundial iniciado en Egipto en el siglo XII, una necrópolis imperial de los siglos XIV–XVI ni linajes de Osiris-Cristo momificados para un juicio final. La versión oficial de la ficha ya advierte de que el faraonismo como linajes de Osiris y la necrópolis imperial de los siglos XIV–XVI son tesis sin respaldo en lo consultado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos sí apoyan que El Cairo fue un gran centro cultural y religioso islámico entre los siglos XIII y XVI, con Al-Azhar y los complejos mamelucos, pero no que fuera necrópolis de líderes. El artículo español menciona una antigua necrópolis de Menfis junto a Guiza, con sus pirámides, y no una necrópolis imperial de los siglos XIV–XVI. Las únicas momias reales que mencionan los textos son las 22 del antiguo Egipto trasladadas en 2021 al museo. Menfis fue capital durante el Imperio Antiguo, Heliópolis fue un centro religioso destruido por los persas y el museo exhibe arte faraónico: negar los faraones choca con esa antigüedad."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco queda comprobado que los mapas antiguos llamaran Babilonia a El Cairo. Los artículos llaman Babilonia a la fortaleza romana y derivan El Cairo de al-Qāhira; uno de los nombres coptos de la ciudad sí se ha relacionado con el «castillo romano», otro nombre de la fortaleza. Queda abierto de dónde salen los 4.000 años de faraones y qué historiografía del siglo XIX los habría convertido en ese relato, porque los artículos leídos no lo tratan."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -42818,35 +43555,125 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Preste Juan",
       "url": "https://es.wikipedia.org/wiki/Preste_Juan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Pedro de Covillana",
+      "url": "https://es.wikipedia.org/wiki/Pedro_de_Covillana",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Bartolomeu Dias",
+      "url": "https://es.wikipedia.org/wiki/Bartolomeu_Dias",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La leyenda de un rey cristiano en Oriente o en África oriental, el Preste Juan, pesó en la política y la navegación portuguesas."
+     "titulo": "La leyenda del Preste Juan",
+     "cuando": "siglos XII – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Preste Juan (Presbyter Ioannes) era el nombre que los relatos europeos medievales daban a un supuesto gobernante cristiano del Lejano Oriente, a la vez patriarca, presbítero y rey. La leyenda surgió en el periodo de las Cruzadas, entre los siglos XII y XIII. En 1145 el obispo Otón de Frisinga la puso por escrito en su Chronicon a partir de un informe del obispo Hugo de Gebal: Juan, descendiente de los Reyes Magos, habría derrotado a los reyes musulmanes de Persia y quería avanzar hacia Jerusalén, pero se lo impidió el Tigris."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Primero se imaginó que el Preste Juan residía en la India; tras la llegada de los mongoles se le situó en Asia Central, y finalmente los exploradores portugueses creyeron identificarlo con Etiopía, un enclave cristiano aislado entre musulmanes. La leyenda pesó en la política y la navegación portuguesas: cuando en el siglo XV entraron en contacto con Etiopía, tomaron al negus por el mítico Preste Juan."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1487 Juan II envió a Pêro da Covilhã y Afonso de Paiva por el Mediterráneo y Egipto en busca de las especias y del Preste Juan en Etiopía. Fueron por Barcelona, Nápoles, Rodas, Alejandría y El Cairo; en 1488 bajaron por el mar Rojo hasta Adén, donde se separaron. En paralelo, Bartolomeu Dias dobló el extremo sur de África en 1488."
+     "titulo": "Preparativos y misiones anteriores",
+     "cuando": "1485 – mayo de 1487",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1485 Juan II de Portugal envió por tierra a António de Lisboa y Pedro Montarroio en busca del Preste Juan; como no conocían el árabe, no pasaron de Tierra Santa. Ese mismo año mandó a Pêro da Covilhã al Magreb para firmar tratados de paz y amistad con los reyes de Fez y Tremecén."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Pêro da Covilhã había nacido en Covillana hacia 1450. Sirvió como mozo de espuelas y escudero de Alfonso V, combatió a su lado en Toro en 1476 y, ya con Juan II, espió a los nobles que conspiraban contra el rey. En 1487 el rey le envió junto con Afonso de Paiva en busca de noticias del reino del Preste Juan y de la ruta a la India. Iban disfrazados de comerciantes, entrenados por cosmógrafos reales y por el rabino de Beja. Partieron a caballo de Santarém el 7 de mayo de 1487 hacia Valencia, cruzaron el sur de la península hasta Barcelona, a donde llegaron el 14 de junio, y de allí en barco a Nápoles y a las islas griegas en diez días cada tramo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el 10 de octubre de 1486 Juan II mandó dos misiones al Preste Juan para una alianza contra los turcos. La versión oficial de la ficha sitúa el envío en mayo de 1487 y advierte de que la fecha de 1486 difiere en meses."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El objetivo comercial era conocer en origen el negocio de las especias; los enviados llevaban cuatrocientos cruzados de oro y una carta de crédito para banqueros europeos."
+     "titulo": "El viaje por tierra: de Santarém a Adén",
+     "cuando": "1487 – 1488",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desembarcaron en Rodas, que era la última tierra cristiana que pisarían. Pasaron a Alejandría, donde compraron mercancías para dar consistencia a su disfraz de comerciantes y enfermaron de fiebres del Nilo. El lugarteniente del sultán incautó sus bienes dándolos por muertos; cuando se recuperaron, se los restituyó. Siguieron la ruta de las especias en sentido inverso: Rosetta, El Cairo y una caravana por la ribera oriental del mar Rojo, con paso por Suez, El Tor, el Sinaí, Medina y La Meca, donde tuvieron que orar como musulmanes para no delatarse."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Llegaron a Adén en 1488 y allí se separaron. Quedaron citados en El Cairo para uno de los primeros noventa días de 1491. Afonso de Paiva marchó a Etiopía en busca del Preste Juan y Pêro da Covilhã partió rumbo a la India."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el 10 de octubre de 1486 Juan II mandó dos misiones para aliarse contra los turcos, lo que marca el arranque de la colonización europea del mundo."
+     "titulo": "Seguir el dinero: las especias y el oro",
+     "cuando": "1488 – 1491",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El objetivo comercial era conocer en origen el negocio de las especias. Los enviados llevaban cuatrocientos cruzados de oro y una carta de crédito para banqueros europeos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Covilhã llegó en noviembre de 1488 a Calicut. Allí un mercader le explicó el recorrido de las especias: la canela venía de Ceilán y la nuez moscada de Malasia, y Calicut era el centro donde confluían para embarcar hacia el mar Rojo y, finalmente, Venecia. Visitó Cananor, Goa y Ormuz. En diciembre de 1489 partió de Ormuz hacia la costa oriental africana y recorrió Malindi, Kilwa, Mozambique y Sofala. Anotó que, doblado el extremo de África, desde Sofala y Malindi se alcanzaba fácilmente Calicut; por ese informe se supone que Vasco da Gama decidió en su viaje de 1498 cruzar el océano Índico directamente hacia Calicut."
+      }
+     ]
+    },
+    {
+     "titulo": "En paralelo: Bartolomeu Dias y el cabo de Buena Esperanza",
+     "cuando": "1487 – diciembre de 1488",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mientras iban por tierra, el rey Juan II confió a Bartolomeu Dias una pequeña flota para recorrer África por el sur, con el fin público de obtener noticias del Preste Juan y el propósito no declarado de averiguar hasta dónde llegaban las costas del sur de África y si era posible una ruta marítima a la India. Dias partió de Lisboa a finales de julio o principios de agosto de 1487 con dos carabelas de 50 toneladas y una nave de provisiones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A principios de 1488, tras un violento temporal, Dias dobló el extremo sur de África y llegó al océano Índico. Su punto más lejano fue el 12 de marzo de 1488; la tripulación se negó a proseguir por la falta de provisiones y el mal estado de las naves. En el regreso vio el cabo que llamó de las Tormentas, y el rey lo rebautizó como cabo de Buena Esperanza porque abría una ruta hacia el este para llegar a la India a comprar especias. Dias regresó a Lisboa en diciembre de 1488 tras dieciséis meses y diecisiete días de viaje."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria presenta el envío de estas misiones como el arranque de la colonización europea del mundo, a la vez que Portugal bordea África por el sur y da nombre al cabo de Buena Esperanza. La versión oficial de la ficha considera que el inicio de la colonización mundial es una interpretación, no un hecho comprobado."
+      }
+     ]
+    },
+    {
+     "titulo": "El regreso pactado en El Cairo y los años en Etiopía",
+     "cuando": "1491 – 1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de enero de 1491 Covilhã acudió a la cita en El Cairo y, en lugar de Afonso de Paiva, encontró al rabino Abraham de Beja y a José de Lamego. Le dijeron que Paiva había muerto a principios de mes de peste, sin poder contar su viaje, y le dieron noticias del nacimiento de su hijo y de que Bartolomeu Dias había doblado el cabo de las Tormentas. Covilhã escribió un informe al rey, que llevó Lamego, y partió de nuevo hacia Ormuz con el rabino; luego volvió a Adén y tomó un barco hasta Zeila, ya en la costa de Etiopía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue bien recibido por el emperador Alexandre, descendiente del Preste Juan, y comprobó que el mítico reino era un pueblo pobre, amenazado por sus vecinos musulmanes, incapaz de ayudar a Portugal y necesitado de ayuda. Nahu, sucesor de Alexandre, le impidió salir por la costumbre de no dejar marchar a los extranjeros. Recibió tierras, se afincó como señor feudal, se casó de nuevo y tuvo numerosa descendencia. Con la muerte de Nahu en 1508 fue consejero de la reina Elena; a indicación suya la reina envió al embajador Mateus a Lisboa entre 1512 y 1514, que regresó en 1520 con dos frailes portugueses, uno de ellos Francisco Álvares. En 1521 recibió al embajador Rodrigo de Lima. Entregó su relato a Francisco Álvares, que lo incorporó a Verdadeira Informação das Terras do Preste João das Índias, editado en Lisboa en 1540. Nunca regresó a Portugal; su muerte se supone hacia 1530."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las misiones constan, con salida en mayo de 1487 según lo leído. Que iniciaran la colonización mundial es interpretación del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las misiones constan, con salida en mayo de 1487 según lo leído. Ninguna fuente consultada hoy usa la noción de colonización para presentarlas ni las sitúa en el arranque de la colonización europea del mundo; la versión oficial de la ficha lo considera una interpretación."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La Wikipedia española no es del todo coherente sobre la misión terrestre: el artículo de Covilhã da como compañero a Afonso de Paiva y la partida en 1487, mientras el de Bartolomeu Dias habla de una misión secreta en 1486 con João Afonso da Aveiro. Tampoco consta en lo leído una confirmación documental del 10 de octubre de 1486 ni de que fueran dos misiones."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -45146,30 +45973,91 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Empire of Nicaea",
       "url": "https://en.wikipedia.org/wiki/Empire_of_Nicaea",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Rurik",
+      "url": "https://en.wikipedia.org/wiki/Rurik",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Vladimir-Suzdal",
+      "url": "https://en.wikipedia.org/wiki/Vladimir-Suzdal",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Riúrik fue un jefe varego que en 862 ganó el control de Ládoga, se asentó cerca de Nóvgorod y murió en 879; fundó la dinastía que gobernó la Rus de Kiev y luego Moscú hasta el siglo XVI. Eneas pertenece a la tradición mitológica grecorromana."
+     "titulo": "Eneas y Riúrik: el mito y la crónica",
+     "cuando": "Antigüedad – 879",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eneas es un héroe troyano de la tradición mitológica grecorromana. Riúrik fue un caudillo varego, o varangio, de los rus, tenido por semilegendario. La Crónica Primaria, compilada hacia 1113 y atribuida tradicionalmente a Néstor, cuenta que las tribus eslavas y finesas orientales expulsaron a los varegos hacia 860-862, se enfrentaron entre sí y decidieron invitar a gobernar a Riúrik, que llegó con sus hermanos menores Sineus y Truvor y un gran séquito.\n\nLa crónica lo presenta como uno de los rus, un pueblo varego que la mayoría de los historiadores considera de origen escandinavo, procedente de la zona costera de la Suecia oriental. El Códice Laurenciano (1377) dice que se estableció primero en Nóvgorod; el Códice Hipatiano (década de 1420), que primero estuvo en Ládoga y después pasó a Nóvgorod, donde murió. La tradición lo sitúa en el poder en 862 y fija su muerte en 879. La historiografía ha debatido su existencia histórica y algunos lo han identificado con Rorik de Dorestad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En contradicción con la versión oficial, una lectura minoritaria sostiene que Eneas no fue solo un personaje mitológico: el troyano habría emigrado a Rusia, la tierra de sus antepasados, y las crónicas rusas lo habrían identificado con Riúrik. Este habría agrupado bajo su mando los principados rusos y levantado un Estado poderoso que se extendía del Volga al norte del mar Negro, con la intención de recuperar el Imperio."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La fractura del Imperio bizantino en 1204 dio lugar a estados sucesores: el Imperio de Nicea, creado por la familia Láscaris, el de Trebisonda y el Despotado de Epiro. Nicea reclamó la continuidad imperial y recuperó Constantinopla en 1261."
+     "titulo": "La Rus de Kiev y la dinastía ruríkida",
+     "cuando": "879 – 1240",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la Crónica Primaria, Riúrik legó su reino a su pariente Oleg, a quien encomendó la tutela de su hijo pequeño Ígor. Oleg trasladó la capital a Kiev, dio muerte a quienes la gobernaban y fundó la Rus de Kiev, que quedó en manos de los sucesores de Riúrik: su hijo Ígor y los descendientes de este.\n\nLa dinastía ruríkida gobernó la Rus de Kiev y sus principados y, más tarde, el zarato ruso hasta la muerte de Fiódor I en 1598; el último ruríkida que reinó como zar fue Basilio IV, hasta 1610. Numerosas familias nobles se consideran descendientes suyos por línea masculina y la tradición ve en Riúrik al fundador de la monarquía rusa. El Estado de Kiev persistió hasta la invasión mongola de 1240.\n\nLa historiografía acepta en una u otra forma el relato de la Crónica Primaria como reflejo de hechos reales, aunque la historicidad de Riúrik sigue siendo objeto de debate."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en 1261 el gobernador de Nicea tomó Constantinopla con ayuda de la Horda, sus familias huyeron y se formaron estados sucesores como Nicea y Vladímir-Súzdal; el troyano Eneas llegó a Rusia, donde aparece en las crónicas como Rurik, y unió los principados."
+     "titulo": "Vladímir-Súzdal, un principado ruso bajo los mongoles",
+     "cuando": "1125 – 1238",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Gran Principado de Vladímir, conocido como Vladímir-Súzdal y antes de 1157 como Principado de Súzdal, era un principado ruso con capital en Vladímir. Se formó durante la desintegración de la Rus de Kiev. Yuri Dolgoruki trasladó su capital de Rostóv a Súzdal en 1125, y su hijo André la pasó a Vladímir y en 1169 hizo saquear Kiev, con lo que el poder político se desplazó al nordeste. El gran príncipe de Vladímir llegó a ser el principal entre los príncipes rusos.\n\nDurante la invasión mongola de 1237-1238 murió Yuri II; su hermano Yaroslav II y los demás príncipes se sometieron al dominio mongol. Vladímir pasó a ser vasallo del Imperio mongol y luego de la Horda de Oro, que nombraba al gran príncipe. El principado se fragmentó en más de una docena de estados, entre ellos Rostóv y Yaroslavl."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En contradicción con la versión oficial, algunos autores incluyen a Vladímir-Súzdal entre los estados que sucedieron al Imperio bizantino, y le atribuyen capitales sucesivas en Rostóv y Yaroslavl."
+      }
+     ]
+    },
+    {
+     "titulo": "1204: la fractura de Constantinopla y los estados sucesores",
+     "cuando": "1204 – 1261",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1204, durante la Cuarta Cruzada, fuerzas de Europa occidental y de Venecia ocuparon y saquearon Constantinopla. La aristocracia bizantina que huyó fundó tres estados griegos herederos: el Imperio de Nicea, el mayor de ellos, establecido por la familia Láscaris en el noroeste de Anatolia; el Imperio de Trebisonda, que se había declarado independiente unas semanas antes del saqueo, y el Despotado de Epiro. Los cruzados y Venecia crearon a su vez el Imperio latino. Nicea, la más cercana al Imperio latino, era la mejor situada para intentar restablecer el Imperio bizantino.\n\nNicea se tuvo por continuación directa de Bizancio: Teodoro I Láscaris asumió en 1205 los títulos tradicionales de los emperadores bizantinos y en 1208 un concilio eclesiástico eligió un nuevo patriarca ortodoxo de Constantinopla, que lo coronó. Epiro disputó esa primacía tras tomar Tesalónica en 1224 y hubo de renunciar a su reclamación en 1242; Trebisonda retiró la suya en el tratado de 1282. Juan III Ducas Vataces defendió el trono frente a los Láscaris y al Imperio latino, amplió el territorio por el Egeo y los Balcanes y en 1235 se alió con Bulgaria.\n\nEn 1258 murió Teodoro II Láscaris y le sucedió su hijo Juan IV, todavía un niño, bajo la regencia del general Miguel Paleólogo. Este se proclamó coemperador como Miguel VIII en 1259 y venció en 1259 a una invasión combinada en Pelagonia. En 1260 Miguel inició el asalto de Constantinopla y se alió con Génova; en julio de 1261 su general Alejo Estrategópulo, aprovechando que el grueso del ejército latino combatía fuera, logró que le abrieran las puertas de la ciudad. Miguel fue reconocido emperador semanas después y restauró el Imperio bizantino."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En contradicción con la versión oficial, hay quien sostiene que Constantinopla cayó en 1261 ante el gobernador de Nicea, auxiliado por la Horda; que sus familias huyeron y que de ahí nacieron estados sucesores como Nicea y Vladímir-Súzdal. Esa conquista, según esta lectura, habría decidido la guerra de Troya —llamada la «primera guerra mundial» de la Edad Media, de carácter religioso— y habría puesto fin al Imperio."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de 1261: el imperio restaurado y el avance turco",
+     "cuando": "1261 – 1337",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras 1261, Constantinopla volvió a ser la capital del Imperio bizantino. Las riquezas de los antiguos territorios de Nicea se usaron para reconstruir la capital y financiar las guerras en Europa contra los estados latinos y Epiro; los soldados se trasladaron de Asia Menor a Europa y la antigua frontera quedó relativamente indefensa ante las incursiones turcas.\n\nMiguel VIII usurpó al legítimo Juan IV Láscaris, que quedó en Nicea y fue cegado por orden del emperador el 25 de diciembre de 1261, el día de su undécimo cumpleaños. El patriarca Arsenio excomulgó a Miguel VIII por ello. Hacia 1300 casi todo el antiguo Imperio de Nicea había sido conquistado por los turcos; el fin de la Bizancio asiática llegó con la caída de Bursa en 1326, Nicea en 1331 y Nicomedia en 1337."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La existencia de los estados sucesores consta, aunque nacieron en 1204 y no en 1261. En lo leído no hay vínculo entre Eneas y Rurik ni se cuenta Vladímir-Súzdal entre los sucesores."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas hoy da un vínculo histórico entre Eneas y Riúrik ni respalda que las crónicas rusas los identifiquen. Los estados sucesores de Bizancio —Nicea, Epiro y Trebisonda— nacieron en 1204, no en 1261, y Vladímir-Súzdal era un principado ruso, no bizantino. Las fuentes leídas tampoco dicen que la Horda ayudara a Nicea a tomar Constantinopla en 1261: atribuyen la empresa a Miguel VIII, aliado de Génova, y a su general Alejo Estrategópulo. Sigue debatiéndose la historicidad de Riúrik."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -50477,12 +51365,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): La Garduña (sociedad secreta)",
       "url": "https://es.wikipedia.org/wiki/La_Gardu%C3%B1a_(sociedad_secreta)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Garduña",
       "url": "https://en.wikipedia.org/wiki/Gardu%C3%B1a",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -50500,24 +51388,89 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Según el relato, se habría formado en Toledo hacia 1412 a partir de bandas que robaban en casas de musulmanes y judíos con la excusa de colaborar con la Inquisición o en connivencia con ella."
+     "titulo": "Toledo y el relato de su origen",
+     "cuando": "1412 – 1420",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Garduña es, según la versión que difunde la tradición, una sociedad criminal secreta supuestamente medieval de la península ibérica. El relato la hace nacer en Toledo a partir de bandas incontroladas de jaques que extorsionaban, asaltaban y robaban las casas de musulmanes y judíos, con la excusa de colaborar con la Inquisición o denunciándolos para adquirir después sus bienes en subasta amañada en connivencia con ella.\n\nLas fuentes no coinciden en la fecha: unas la sitúan hacia 1412 y otras hacia 1417, con estatutos aprobados en Toledo en 1420. El nombre viene de la garduña (Martes foina), un depredador nocturno sigiloso de vista, oído y olfato finos.\n\nLa leyenda añade que a un ermitaño llamado Apolinario se le apareció la Virgen para pedirle que reuniera en su nombre a personas guiadas por la Biblia y dispuestas a defender el catolicismo. La sociedad habría nacido en el contexto de las germanías o fraternidades criminales, a menudo organizadas como cofradías religiosas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que a la mafia se le atribuye un origen medieval en la península ibérica, donde actuaba la Garduña, una sociedad secreta dedicada a matar herejes."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La tradición la describe como sociedad secreta con juramentos, nueve grados y cuartel general en Sevilla. Un supuesto «Libro Mayor» se habría hallado en 1821 al detener a su jefe, y los dirigentes habrían sido ejecutados en 1822; el libro y las pruebas se habrían perdido en un incendio de la Audiencia de Sevilla en 1918. Sus fuentes son muy discutidas y varios historiadores cuestionan que existiera, porque solo hay testimonios literarios: León Arsenal e Hipólito Sanchiz remontan todas a «Misterios de la Inquisición española», firmado por Víctor de Féréal, texto novelado que consideran propaganda anticlerical."
+     "titulo": "La hermandad que describe la tradición",
+     "cuando": "siglo XV – comienzos del siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tradición la pinta como una sociedad secreta y esotérica, con juramentos y ritos de iniciación, que habría copiado su estructura de una cofradía religiosa: una hermandad en cierto modo simétrica y opuesta a la Santa Hermandad policial. Supuestamente no tenía documentos escritos ni estatutos; las normas se transmitían por la iniciación y las subidas de grado, y la traición se pagaba con la vida.\n\nLa cúpula era un directorio secreto de altos protectores al que solo tenía acceso el Hermano Mayor o Gran Maestre, de alta condición social, con capataces a sus órdenes. Había una Garduña por ciudad y las más poderosas eran las de Sevilla y otras ciudades portuarias. Sus miembros se repartían en nueve grados y tres clases: la inferior, de fuelles o aprendices (soplones, chivatos, coberteras y sirenas); los floreadores, ladrones; y los punteadores, asesinos que se ayudaban de duelistas llamados guapos. Por debajo estaban los postulantes, que ayudaban y recaudaban contribuciones. Se reconocían por tres puntos tatuados en la palma de la mano.\n\nEl relato dice que sacaba su gente de marginados, galeotes, soldados pobres, pícaros, estafadores, cuatreros, seminaristas y curas expulsados y estudiantes pobres; que operaba con casi total impunidad, con gobernadores, jueces, alcaldes y hasta directores de prisión entre sus colaboradores; y que a comienzos del siglo XIX actuaba bajo la tapadera de una asociación piadosa, San Hernando de los Afligidos. La regla máxima que se le atribuye era «Antes mártires que confesores»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria ve en el personaje de Monipodio, de Rinconete y Cortadillo, un personaje real al que Cervantes habría conocido."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, a la mafia se le atribuye un origen medieval en la península ibérica, donde actuaba la Garduña, sociedad secreta dedicada a matar herejes."
+     "titulo": "Sevilla y el dinero de América",
+     "cuando": "siglos XVI – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la leyenda, la Garduña se desarrolló sobre todo en Sevilla, adonde iban a parar las perlas, gemas, esmeraldas, oro y plata de la recién descubierta América, con el auge de la industria del lujo, la banca y la criminalidad asociada a la riqueza. La tradición le atribuye saqueos, incendios y asesinatos en la comarca sevillana contra quien se oponía a sus planes, y una hueste de miles de asociados.\n\nLa palabra aparece con sentido delincuencial en el Tesoro de la Lengua Castellana o española de Sebastián de Covarrubias (1673) y en los Avisos de Jerónimo de Barrionuevo (1658), donde un cochero era «de los de la Garduña», es decir, de un gremio de pícaros y ladrones. Alonso de Castillo Solórzano tituló La garduña de Sevilla (1642) a una novela picaresca sobre la ladrona Rufina, pero en el título el animal es solo prototipo de la ladrona; más centrada en el hampa está La hija de la Celestina, la ingeniosa Elena (1612), de Alonso Jerónimo de Salas Barbadillo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la Garduña fue el origen de muchas sociedades criminales posteriores, como la Camorra napolitana, porque nació en una época en que Nápoles y sus territorios pertenecían a la Corona española."
+      }
+     ]
+    },
+    {
+     "titulo": "El Libro Mayor y el proceso de Sevilla",
+     "cuando": "1821 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión tradicional cuenta que la sociedad, en principio sin documentos escritos, habría tenido un Libro Mayor, escrito por la vanidad de sus últimos Hermanos Mayores en tono heroico. Se habría encontrado en 1821 en la casa del Hermano Mayor, Francisco Cortina, al ser este arrestado por asesinato por el oficial de cazadores Manuel de Cuendías.\n\nA consecuencia del hallazgo habrían sido juzgados y ejecutados, colgados en la plaza Mayor de Sevilla el 25 de noviembre de 1822, el Hermano Mayor o Gran Maestre, sus lugartenientes y otros garduñistas reconocidos: dieciséis en total. El incendio de la Audiencia de Sevilla en 1918 destruyó el libro y todas las pruebas que allí se guardaban.\n\nEl libro atribuido recoge las reglas de la hermandad: buen ojo, buen oído, buenas piernas y poca lengua; recibir bajo protección a las mujeres perseguidas por la Justicia; los chivatos no podían montar negocios por su cuenta en el primer año de noviciado; los punteadores se encargaban de los asuntos de más cuantía; los floreadores vivían de un tercio de sus negocios y dejaban algo para las ánimas del Purgatorio; los encubridores cobraban el diez por ciento de todas las sumas; las sirenas se quedaban los regalos de los nobles."
+      }
+     ]
+    },
+    {
+     "titulo": "La leyenda de los tres caballeros y las mafias italianas",
+     "cuando": "siglo XV – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La leyenda, divulgada por algunos cantos de mala vida y por ritos de la mafia calabresa, cuenta que las mafias italianas fueron creadas por tres caballeros españoles de la Garduña, Osso, Mastrosso y Carcagnosso, que en el siglo XV huyeron de Toledo tras vengar con sangre el honor ultrajado de una hermana. Se refugiaron en la isla de Favignana, cerca de Sicilia, y allí permanecieron 29 años, 11 meses y 29 días, tiempo en que copiaron las reglas y el código de la Garduña. Al separarse, Osso las llevó a Sicilia (la Cosa Nostra), Mastrosso a Calabria (la 'Ndrangheta) y Carcagnosso a Campania (la Camorra)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otras lecturas insinúan que la supuesta sociedad se recicló o al menos influyó después en grupos como la Camorra, la Cosa Nostra o la piratería caribeña."
+      }
+     ]
+    },
+    {
+     "titulo": "El debate sobre su existencia",
+     "cuando": "1850 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las fuentes que hablan de la Garduña son muy discutidas y varios historiadores modernos cuestionan que existiera, porque solo hay testimonios literarios. Hay cierto consenso en que existieron formas de crimen organizado, pero limitadas a ciudades importantes, sin una estructura mayor y articulada. La larga duración, influencia e impunidad que se le achacan hacen difícil creer que pasara por la historia sin dejar tantos restos y menciones como otras organizaciones de duración similar, la masonería, las tríadas chinas o la Camorra italiana. Novelas del Siglo de Oro como Rinconete y Cortadillo, de Cervantes, o El Buscón, de Quevedo, mencionan sociedades de malhechores, pero no parecen grupos de ámbito nacional sino de una sola ciudad. Las fuentes que remiten al archivo de Toledo o a los juicios de Sevilla no citan documentos concretos y rastreables, o no se ha investigado lo suficiente; hay estudios sobre el mundo criminal de la Sevilla del Siglo de Oro, como los de Antonio Domínguez Ortiz.\n\nJulio Caro Baroja duda de la existencia real de la documentación citada por el proceso sevillano del siglo XIX. León Arsenal e Hipólito Sanchiz, en su Historia de las sociedades secretas españolas, afirman que todas las fuentes sobre la Garduña se basan en «Misterios de la Inquisición española y otras sociedades secretas de España», firmado por Víctor de Fereal —quizá seudónimo de la francesa madame de Suberwick— con notas de Manuel de Cuendías, que sería el mismo oficial responsable del arresto del último Hermano Mayor. El texto, publicado en 1850, está escrito de forma novelada y sería propaganda anticlerical más que una fuente fiable; sus autores produjeron además textos románticos sobre España al estilo de la Carmen de Mérimée y panfletos anticlericales."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Que la leyenda circula consta; que la sociedad existiera no está probado. La fecha de fundación varía: 1417 según la Wikipedia en inglés, que sitúa estatutos en 1420, y hacia 1412 según la española."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la leyenda circula consta; que la sociedad existiera no está probado. No hay documentación contemporánea que la acredite y los historiadores la consideran una leyenda o una invención literaria. La fecha de fundación varía: hacia 1417, con estatutos de 1420, según unas fuentes, y hacia 1412 según otras. Tampoco se ha rastreado documentación concreta en los archivos de Toledo o de Sevilla, y la existencia real de los papeles del proceso sevillano del siglo XIX está en duda. El destino de la supuesta sociedad tras 1822 sigue siendo un misterio."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -64312,30 +65265,91 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Mongol invasions of Georgia",
       "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Georgia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Invasión mongola de Europa",
+      "url": "https://es.wikipedia.org/wiki/Invasión_mongola_de_Europa",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Mongol invasion of Europe",
+      "url": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los mongoles de Subutai y Jebe ya habían derrotado a georgianos y armenios en incursiones tempranas antes de pasar a la Rus."
+     "titulo": "Primeras incursiones en el Cáucaso",
+     "cuando": "1220 – 1223",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los mongoles aparecieron por primera vez en el Cáucaso en 1220, cuando los generales Subutai y Jebe perseguían al sah Muhammad II de Khwarazm. Derrotaron a los ejércitos georgianos y armenios en Khunan y en Bardav y después marcharon al norte, por Alania y las estepas del sur de Rusia, donde vencieron a la coalición ruso-kipchak en la batalla del río Kalka (1223).\n\nLos mongoles de Subutai y Jebe ya habían derrotado a georgianos y armenios en esas incursiones tempranas antes de pasar a la Rus. La conquista a gran escala del Cáucaso no llegó hasta 1236."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La conquista del Cáucaso empezó en 1236; Georgia reconoció al gran kan en 1243 y quedó sometida a tributo, y el dominio mongol allí duró hasta finales de la década de 1330. En Europa tomaron Kiev, arrasaron Sandomierz, Lublin y Cracovia, vencieron a Enrique el Piadoso en Liegnitz y a Bela IV en Mohi y devastaron Hungría en 1241. Al morir el gran kan Ogodei se retiraron."
+     "titulo": "La conquista mongola del Cáucaso",
+     "cuando": "1236 – 1243",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1236 comenzó la conquista a gran escala del Cáucaso y del este de Anatolia, dirigida por el general Chormaqan. La mayoría de los nobles georgianos y armenios se sometió; la reina Rusudán tuvo que trasladarse de Tiflis a Kutaisi y el único gran señor que resistió, el príncipe Ivane I Jaqeli, acabó rindiéndose en 1238. En 1239 las tropas mongolas tomaron Ani y Kars, en la Gran Armenia.\n\nEn 1243 el atabeg Avag pactó la sumisión de Georgia, que reconoció al gran kan como señor y quedó obligada a pagar un tributo anual de 50 000 piezas de oro y a servir militarmente a los mongoles. En 1256 Georgia quedó encuadrada en el Ilkanato, con centro en Persia, y los mongoles gobernaron de forma indirecta a través del monarca georgiano, confirmado por el gran kan."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, hacia 1323 los mongoles entraron en el Cáucaso, destruyeron Ani hacia 1336, tomaron Kiev hacia 1338, devastaron Polonia y hacia 1341 vencieron a Enrique de Silesia y entraron en Hungría."
+     "titulo": "La invasión de Europa",
+     "cuando": "1237 – 1242",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1235 el gran kan Ogodei ordenó a Batu Kan conquistar la Rus. Las tropas llegaron a Riazán en diciembre de 1237, la saquearon y derrotaron a los ejércitos rusos; en 1239 saquearon Pereyáslavl y Chernígov, y el 6 de diciembre de 1240 tomaron Kiev. Desde allí Batu envió una pequeña avanzada hacia Polonia.\n\nLa invasión de Europa central la planificó y ejecutó Subutai, con mando supremo de Batu Kan y otros príncipes de su familia e intervención de Kadan. Los mongoles atacaron con tres ejércitos: uno venció en Legnica (9 de abril de 1241) a una fuerza combinada de polacos y alemanes mandada por Enrique el Piadoso, duque de Silesia; otro cruzó los Cárpatos y un tercero siguió el Danubio. Tras reunirse, derrotaron al rey Bela IV de Hungría en Mohi, a orillas del río Sajó, el 11 de abril de 1241, y devastaron Hungría. En su avance arrasaron Sandomierz, Lublin y Cracovia, y a comienzos de 1242 las campañas llegaron a Dalmacia y Moravia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, tras tomar Kiev, Batu avanzó en tres columnas hacia Polonia, Silesia y Hungría, destruyó Cracovia y otras ciudades, venció a los teutónicos y a las tropas germano-polacas y, en Hungría, batió al rey Bela con una emboscada en una llanura entre colinas. La versión oficial confirma las tres columnas y la derrota de Enrique el Piadoso, pero sitúa la batalla en Legnica y la atribuye a polacos y alemanes, sin mencionar a los teutónicos ni la emboscada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recoge también que el cronista Mateo de París anotó en 1237 la caída del precio del arenque en Yarmouth, porque los comerciantes extranjeros dejaron de comprar por miedo a la invasión mongola, y que el emperador Federico II fue la excepción, pues se carteaba con Batu. Los artículos consultados hoy no permiten comprobar esos dos extremos."
+      }
+     ]
+    },
+    {
+     "titulo": "La retirada mongola y las incursiones posteriores",
+     "cuando": "1241 – 1287",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gran kan Ogodei murió en diciembre de 1241. Cuando la noticia llegó a Europa, los príncipes de la sangre volvieron a Mongolia para elegir nuevo kan, en contra del criterio de Subutai, y los planes de seguir hacia Austria e Italia se abandonaron; los mongoles se concentraron en la conquista de China. La historiografía discute si la campaña del este de Europa tuvo importancia macrohistórica; para la mayoría de los historiadores militares fue sobre todo una advertencia que aseguraba la frontera occidental de las conquistas rusas.\n\nDespués de la gran campaña hubo nuevas incursiones a menor escala. En 1259, al mando de Burundai y Nogai, un ejército de unos 20 000 hombres saqueó Lublin, Sandomierz, Cracovia y Bytom, entre otras ciudades, y obtuvo un gran botín para financiar la guerra de Berke contra Hulagu. En 1285 Nogai volvió a intentarlo en Hungría, tomó Transilvania y fue detenido cerca de Pest por Ladislao IV; también hubo ataques en Bulgaria (1271, 1274, 1280 y 1285), en Lituania (1275 y 1277) y en Tracia (1265)."
+      }
+     ]
+    },
+    {
+     "titulo": "El final del dominio mongol en Georgia",
+     "cuando": "1299 – 1330s",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras décadas de tributos, revueltas nobles y monarcas rivales, casi todas las tropas mongolas se retiraron de Georgia en la década de 1320, aunque el dominio mongol en el Cáucaso se prolongó hasta finales de la década de 1330. El rey Jorge V el Brillante (1299–1302 y 1314–1346), con el apoyo del visir chupánida Chupan, reunificó el reino al anexionarse Imericia en 1330-1331; la caída de Chupan en 1327 lo dejó sin su valedor en la corte mongola. El ilkan Abu Sa'id había eximido de impuestos a Ani y a los distritos vecinos y murió en 1335. El reino georgiano se reunificó brevemente antes de desintegrarse con las invasiones de Timur entre 1386 y 1403."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Frente a esa cronología, una lectura minoritaria retrasa la invasión casi cien años. Sostiene que hacia 1323 los «mongoles» (grandes) entraron en el Cáucaso, que hacia 1336 arrasaron la Gran Armenia y destruyeron Ani, que hacia 1338 tomaron Kiev, que hacia 1340 devastaron Polonia y que hacia 1341 derrotaron a Enrique de Silesia cerca de Wrocław y entraron en Hungría. Según esa lectura, la «Gran Armenia» sería la «Gran Romea». La versión oficial y los artículos consultados sitúan esos mismos episodios, con otras fechas, entre 1236 y 1241."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La secuencia que describe el autor coincide con la de 1236-1242, casi un siglo antes. En lo leído no aparece una segunda invasión entre 1323 y 1341; que en los años treinta del XIV acaba el dominio mongol en el Cáucaso sí consta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La secuencia que describe esa lectura coincide, casi un siglo después, con la campaña de 1236–1242 que documentan la ficha y los artículos leídos. En lo consultado no aparece ninguna segunda invasión mongola del Cáucaso y de Europa entre 1323 y 1341; lo que sí consta es que en los años treinta del siglo XIV terminó el dominio mongol en el Cáucaso. Tampoco se ha podido comprobar aquí la anécdota del precio del arenque en Yarmouth en 1237 ni la correspondencia de Federico II con Batu."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -64795,35 +65809,92 @@ window.CRONO = {
      {
       "titulo": "Ivan I of Moscow, Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Ivan_I_of_Moscow",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Iván I de Rusia",
       "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_I_de_Rusia",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Batu Khan",
+      "url": "https://en.wikipedia.org/wiki/Batu_Khan",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Prester John",
+      "url": "https://en.wikipedia.org/wiki/Prester_John",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién era",
-     "nivel": "hecho",
-     "texto": "Iván I, llamado Kalitá, «bolsa de dinero», nació hacia 1288 y fue príncipe de Moscú desde 1325."
+     "titulo": "El Preste Juan, un rey legendario",
+     "cuando": "1165 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Preste Juan (en latín Presbyter Ioannes) era un patriarca, presbítero y rey cristiano postulado. Las historias populares en Europa entre los siglos XII y XVII hablaban de un patriarca y rey nestoriano que gobernaría una nación cristiana perdida entre paganos y musulmanes en Oriente; los relatos lo adornaban como descendiente de los Reyes Magos y señor de un reino lleno de riquezas, maravillas y criaturas extrañas. Primero se lo imaginó en la India; al conocerse el Imperio mongol se lo situó en Asia Central, y con el tiempo los exploradores portugueses creyeron que era el rey de Etiopía.\n\nEl origen de la leyenda se asocia a una carta que el emperador bizantino Manuel I Comneno recibió en 1165, firmada por «Juan, soberano cristiano y señor de señores», que describía un reino riquísimo en Asia central; la misiva era probablemente falsa. En 1177 el papa Alejandro III le envió una carta por medio de su médico Felipe. En 1221 un obispo de Acre contó que el rey David, hijo o nieto del Preste Juan, había conquistado Persia; el rey David resultó ser el mongol Gengis Kan. Más tarde se identificó al Preste Juan con Toghrul, rey de los keraitas y padre adoptivo de Gengis Kan, entre otras hipótesis."
+      }
+     ]
     },
     {
-     "titulo": "Su gobierno",
-     "nivel": "hecho",
-     "texto": "Ayudó al kan Özbeg de la Horda de Oro a sofocar la revuelta de Tver, fue gran príncipe desde 1331, recaudó el tributo de otros príncipes, enriqueció Moscú y atrajo al metropolitano de la Iglesia rusa. Murió en 1340."
+     "titulo": "Batu Kan y la Horda de Oro",
+     "cuando": "hacia 1205 – 1255",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Batu Kan (hacia 1205–1255) fue un gobernante mongol y fundador de la Horda de Oro, parte integrante del Imperio mongol surgido después de la muerte de Gengis Kan. Era hijo de Jochi y, oficialmente, nieto de Gengis Kan, aunque la paternidad de Jochi es muy incierta. Su ulus gobernó durante unos 250 años sobre la Rus de Kiev, la Bulgaria del Volga, Cumania y el Cáucaso.\n\nEn 1235 el gran kan Ögedei le encargó la conquista de Occidente; al frente de un ejército que mandaba en campaña Subutai, invadió la Bulgaria del Volga en 1236 y entre 1237 y 1238 arrasó los principados rusos, entre ellos Riazán, Kolomna, Moscú y Vladimir. En diciembre de 1240 tomó Kiev y en 1241 venció en Centroeuropa; los mongoles se retiraron en la primavera de 1242 tras la muerte de Ögedei. Batu se estableció a orillas del Volga, no logró ser gran kan y consolidó sus conquistas. Murió en 1255, tras dejar los asuntos de Estado a su hijo Sartaq; le sucedió este y después su hermano Berke."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Iván Kalitá, o Batu Kan, nieto de Gengis, fundó en Italia Roma y el Vaticano e instituyó a los papas; sería también el Preste Juan."
+     "titulo": "Iván Kalitá, príncipe de Moscú",
+     "cuando": "hacia 1288 – 1331",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván I Danílovich, llamado Kalitá («bolsa de dinero»), nació hacia 1288. Era el cuarto hijo de Daniel de Moscú, primer príncipe de Moscú y fundador de la rama moscovita de la dinastía Rúrik, y nieto de Alejandro Nevski. Se desconoce la fecha exacta de su nacimiento y la identidad de su madre; un texto litúrgico del siglo XVII insinúa que se llamaba Agripina. Su primer cargo conocido fue representar a su padre en Nóvgorod en 1296.\n\nEn 1325, tras el asesinato de su hermano mayor Yuri, heredó el principado de Moscú. El título de gran príncipe pasó a Alejandro de Tver y al año siguiente el kan Özbeg de la Horda de Oro mandó ejecutar a Dmitri de Tver. La versión oficial de la ficha resume que Iván fue príncipe de Moscú desde 1325 y vasallo del kan Özbeg. En 1327, tras la sublevación de Tver contra el dominio mongol, Iván, junto con Alejandro de Súzdal, fue enviado por Özbeg para sofocarla y apresar a Alejandro de Tver; este escapó. En 1328 el kan dividió el gran principado entre Iván y Alejandro de Súzdal, y cuando este murió, a finales de 1331, Iván quedó como gran príncipe de Vladimir."
+      }
+     ]
+    },
+    {
+     "titulo": "Gran príncipe, tributo y riqueza de Moscú",
+     "cuando": "1331 – 1340",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como gran príncipe, Iván pudo recaudar el tributo de los demás príncipes rusos y usó los fondos para desarrollar Moscú. Özbeg le encomendó reunir el tributo y los impuestos de todas las ciudades rusas y él los entregó puntualmente. Iván utilizó su dinero para conseguir que los mongoles liberaran cautivos y fueran a vivir a su dominio. También se benefició de la riqueza de Nóvgorod, a la que presionó para obtener pagos.\n\nAl comienzo de su reinado se alió con el metropolitano Pedro, jefe de la Iglesia rusa, que trasladó su residencia principal de Vladimir a Moscú; su sucesor Teognosto también apoyó el ascenso de Moscú y autorizó la construcción de nuevas iglesias de piedra, como la Catedral de la Dormición, empezada en 1326. Moscú se convirtió así en el centro espiritual del cristianismo ortodoxo ruso. A Iván se le atribuye la compra o incorporación de otros principados (Beloozero, Galich, Úglich), aunque algunos historiadores lo discuten, y casó a sus hijas con príncipes vecinos.\n\nEn 1339, el príncipe de Tver, Alejandro, y su hijo fueron ejecutados en la Horda, lo que puso fin a treinta y cinco años de lucha entre Moscú y Tver por la supremacía. Iván murió en Moscú el 31 de marzo de 1340 y fue enterrado en la iglesia del Arcángel; le sucedió su hijo Simeón. Sobre su apodo, Kalitá, unos relatos lo explican por su generosidad con los pobres, porque llevaba una bolsa de monedas; otros, como el historiador Vasili Kliuchevski, lo consideran irónico y propio de un hombre tacaño. La crónica de la Trinidad lo alabó por la paz de cuarenta años que habría traído su política de apaciguamiento con los mongoles; el historiador Nikolái Karamzín lo llamó «recolector de las tierras rusas» y «astuto»."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión que lo hace Batu Kan, fundador de Roma y del Vaticano",
+     "cuando": "1328 – 1340",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha afirma que Iván I Kalitá no fundó Roma ni el Vaticano y que no se le identifica con Batu Kan ni con el Preste Juan en las fuentes consultadas; añade que Roma y el papado son muchos siglos anteriores a él. En los tres artículos leídos hoy no aparece relación alguna entre Iván Kalitá y la fundación de Roma, del Vaticano o del papado, ni entre él y Batu Kan, que murió en 1255, o el Preste Juan, figura legendaria."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria identifica a Iván I Kalitá con Batu Kan, al que hace nieto de Gengis y sitúa al frente de un gobierno que dura de 1328 a 1340. Añade que se trata de la misma figura conocida como Preste Juan y que un solo personaje aparece escindido en varios a lo largo de la historia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Esa misma versión le atribuye la creación en Italia de Roma y del Vaticano, convertidos en centro del poder europeo, y la institución de los papas, de modo que habría reunido en su persona las dignidades de rey y de sumo sacerdote. El topónimo «Vati-cano» procedería, según ella, de «Batu Kan»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Roma y el papado son muchos siglos anteriores a Iván. En lo leído no aparece su identidad con Batu ni con el Preste Juan."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos no ofrecen ningún apoyo a la identificación de Iván Kalitá con Batu Kan ni con el Preste Juan: Batu murió en 1255 y el Preste Juan es una figura legendaria de los siglos XII a XVII. Tampoco explican de dónde viene la etimología «Vati-cano» = «Batu Kan» ni la atribución de la fundación de Roma y del Vaticano a Iván; la versión oficial lo niega. Queda sin resolver qué origen tiene esa lectura y qué otras identificaciones propone."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -69152,7 +70223,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: War of the League of Cambrai",
       "url": "https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Gran Enciclopèdia Catalana: lliga de Cambrai",
@@ -69161,6 +70232,117 @@ window.CRONO = {
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Antecedentes: la Romaña, Venecia y Maximiliano",
+     "cuando": "1503 – 1508",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la primera guerra de Italia (1494-1498), el papa Alejandro VI, con ayuda francesa, había consolidado el dominio papal sobre Italia central apoderándose de la Romaña. Su hijo ilegítimo César Borgia, como gonfaloniero de las tropas papales, expulsó a los Bentivoglio de Bolonia y estaba a punto de fundar un estado duradero cuando Alejandro murió el 18 de agosto de 1503. César no pudo hacerse dueño de Roma; los ejércitos francés y español se acercaron para influir en el cónclave. La elección de Pío III, que murió pronto, y después la de Julio II le quitaron sus títulos. Los señores desposeídos de la Romaña ofrecieron someterse a la República de Venecia a cambio de ayuda para recuperar sus dominios; el Senado veneciano lo aceptó y a finales de 1503 ya poseía Rímini, Faenza y otras ciudades.\n\nJulio II, que había asegurado el mando de las tropas papales arrestándolo, exigió a Venecia la devolución de las ciudades. La República estaba dispuesta a reconocer la soberanía papal sobre esos puertos del Adriático y a pagar un tributo anual, pero se negó a entregarlas. El Papa concluyó entonces una alianza con Francia y el Sacro Imperio contra Venecia, que se disolvió pronto: la muerte de Isabel I de Castilla el 26 de noviembre de 1504 hizo agua el Tratado de Blois (1504). Aun así, Venecia accedió a abandonar varias ciudades salvo Rímini, Faenza y Cervia. Julio II no quedó satisfecho, pero no tenía fuerzas suficientes; durante los dos años siguientes se ocupó de reconquistar Bolonia y Perugia, que entre tanto habían asumido una independencia de hecho. En 1507 volvió a reclamar las ciudades; ante un nuevo rechazo del Senado, animó al emperador Maximiliano I a atacar la República."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Maximiliano I se proclamó emperador en Trento el 4 de febrero de 1508 y, usando como pretexto el viaje a Roma para su coronación, entró en territorio veneciano con un gran ejército ese mismo mes y avanzó hacia Vicenza; fue derrotado por un ejército veneciano mandado por Bartolomeo d'Alviano en la batalla de Cadore (2 de marzo de 1508). Una segunda incursión tirolina fracasó aún más: Alviano desbarató al ejército imperial y se apoderó de Gorizia, de la Istria austriaca, de Trieste, Fiume y de la parte occidental de Carniola, y obligó a Maximiliano a firmar una tregua con Venecia. En la primavera de 1508 la República provocó a Julio II al nombrar a su propio candidato para la vacante sede episcopal de Vicenza; el Papa llamó entonces a todas las naciones cristianas a unirse a una expedición para someter Venecia.\n\nEn verano, Venecia pactó con Maximiliano una tregua separada de tres años sin conocimiento de Luis XII de Francia. El francés, que lo consideró una traición, buscó castigar a los venecianos y empezó a contemplar una alianza francoalemana contra ella."
+      }
+     ]
+    },
+    {
+     "titulo": "La Liga de Cambrai y el desastre de Agnadello",
+     "cuando": "10 de diciembre de 1508 – 14 de mayo de 1509",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 10 de diciembre de 1508, representantes del Papado, de Francia, del Sacro Imperio y de Fernando II de Aragón concluyeron la Liga de Cambrai contra la República de Venecia. El acuerdo preveía el desmembramiento completo del territorio veneciano en Italia y su reparto entre los firmantes: Maximiliano recuperaría Gorizia, Trieste y la Istria oriental, y recibiría Verona, Vicenza, Padua y el Friuli; Francia anexaría Brescia, Crema, Bérgamo y Cremona a sus posesiones milanesas; Fernando se quedaría con Otranto; y el resto, incluidas Rímini y Rávena, se añadiría a los Estados Pontificios. La versión oficial de la ficha da el 10 de diciembre (alguna fuente dice el 8) y precisa que Julio II no entró oficialmente en la Liga hasta marzo de 1509."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ya en enero de 1509 el embajador francés abandonó Venecia y en abril el rey francés declaró formalmente la guerra a la República; el 27 de abril el papa Julio II lanzó el interdicto contra los venecianos. El Senado veneciano reunió un ejército de unos 50.000 hombres en Pontevico, junto al Oglio. El 9 de mayo Luis XII cruzó el Adda al frente de un ejército francés de unos 40.000 soldados y avanzó rápidamente por territorio veneciano. Para detenerlo Venecia había contratado un ejército de condotieros al mando de los primos Orsini, Bartolomeo d'Alviano y Niccolò di Pitigliano, pero no contaba con que los dos no se ponían de acuerdo sobre cómo frenar a los franceses.\n\nEl 14 de mayo Alviano presentó batalla a los franceses en Agnadello. Superado en número, pidió refuerzos a su primo, que respondió con la orden de interrumpir el combate y siguió su camino. Alviano desobedeció y continuó la lucha; su ejército acabó rodeado y destruido. Pitigliano evitó encontrarse con Luis, pero sus mercenarios, al oír la derrota, desertaron en masa a la mañana siguiente y tuvo que retirarse a Treviso con los restos del ejército veneciano. El derrumbe veneciano fue completo: Luis XII ocupó el territorio hasta Brescia sin resistencia apreciable y Venecia perdió en tierra firme todo lo que había acumulado durante el siglo anterior; Padua, Verona y Vicenza, que quedaron sin defensa, pronto se rindieron a Maximiliano. Julio II invadió la Romaña y tomó Rávena con ayuda de Alfonso de Este, duque de Ferrara, que se había unido a la Liga y se hizo con el Polesine."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Liga de Cambrai fue «la primera alianza de todo el mundo contra Venecia». La misma lectura añade que poco después Venecia se interesó por Inglaterra y que su traslado a Ámsterdam y Londres ya estaba en marcha; otra lectura relaciona esos acontecimientos con el inicio de la Reforma y con las imprentas venecianas. Ninguna de estas proyecciones aparece en el artículo consultado, que se ciñe a la guerra de 1508-1516."
+      }
+     ]
+    },
+    {
+     "titulo": "La reacción veneciana y el viraje del Papa",
+     "cuando": "julio de 1509 – febrero de 1510",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los nuevos gobernadores imperiales pronto fueron impopulares. A mediados de julio de 1509 los ciudadanos de Padua, ayudados por destacamentos de caballería veneciana mandados por Andrea Gritti, se sublevaron; la guarnición de lansquenetes era demasiado escasa y el 17 de julio Padua volvió al control veneciano. El éxito de la revuelta empujó a Maximiliano a moverse: a primeros de agosto un gran ejército imperial, con cuerpos franceses y españoles, salió de Trento hacia el Véneto, pero la falta de caballos y la desorganización retrasaron el asedio y dieron tiempo a Pitigliano a concentrar tropas. La artillería abrió brechas en las murallas, pero los defensores resistieron hasta que Maximiliano, impaciente, levantó el sitio el 1 de octubre y se retiró al Tirol.\n\nA mediados de noviembre Pitigliano pasó a la ofensiva y recuperó Vicenza, Este, Feltre y Belluno; fracasó ante Verona, pero de paso destruyó un ejército papal mandado por Francesco II Gonzaga. Angelo Trevisan organizó un ataque fluvial contra Ferrara, que terminó en nueva derrota veneciana en la batalla de Polesella: los barcos venecianos, fondeados en el Po, fueron hundidos por la artillería ferraresa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Con escasez de dinero y hombres, el Senado envió una embajada a Julio II. Las condiciones del Papa eran duras: la República perdía su tradicional poder de nombrar clero en su territorio y toda jurisdicción sobre los súbditos papales en Venecia, debía devolver las ciudades de la Romaña que habían provocado la guerra y pagar reparaciones por los gastos de su conquista. El Senado discutió dos meses y las aceptó en febrero de 1510. Sin embargo, antes incluso de pedir la absolución al Papa, el Consejo de los Diez resolvió en privado que las había aceptado por la fuerza, que eran inválidas y que Venecia las incumpliría en cuanto pudiera. La paz entre el Papa y Venecia se concluyó el 15 de febrero de 1510 y el 24 de febrero Julio II revocó oficialmente el interdicto que había lanzado en 1509."
+      }
+     ]
+    },
+    {
+     "titulo": "Julio II cambia de bando: la Liga Santa",
+     "cuando": "1510 – 1512",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al hacer la paz con Venecia, el Papa abandonó de hecho la Liga de Cambrai, aunque los demás miembros siguieron en guerra contra la República. Julio II se inquietó por la creciente presencia francesa en Italia; además, estaba enfrentado a Alfonso de Este por una licencia de monopolio de la sal en los Estados Pontificios y por las incursiones del duque para asegurar el Polesine. Concibió entonces el plan de apoderarse de Ferrara, aliada de Francia, y añadirla a los Estados Pontificios. Como sus propias fuerzas no bastaban, contrató un ejército de mercenarios suizos para atacar a los franceses en Milán e invitó a Venecia a aliarse con él contra Luis XII; la República, acosada por una nueva ofensiva francesa, aceptó.\n\nEl Papa cambió así de bando: se unió a Venecia contra Francia, sin entrar en conflicto directo con los otros miembros de la Liga de Cambrai, el Imperio y España. Hacia julio de 1510 la alianza véneta-papal estaba a la ofensiva. Fracasó un primer ataque contra Génova, en manos francesas; las tropas venecianas de Lucio Malvezzo expulsaron a los franceses de Vicenza a principios de agosto y una fuerza conjunta mandada por Francesco Maria della Rovere, duque de Urbino, tomó Módena el 17 de agosto. Julio II excomulgó a Alfonso de Este y se trasladó a Bolonia para estar cerca cuando cayera Ferrara."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El ejército francés, que los suizos dejaron pasar tras ser sobornados por Luis XII, marchó hacia el centro de Italia. A principios de octubre Carlos II de Amboise avanzó sobre Bolonia; el 18 de octubre estaba a pocos kilómetros. Los boloñeses eran hostiles al Papado y no ofrecieron resistencia; Julio II se quedó solo con un destacamento de caballería veneciana y excomulgó a Amboise, a quien el embajador inglés convenció para no atacar al Papa; Amboise se retiró a Ferrara. En diciembre de 1510 un ejército papal tomó Concordia y puso sitio a Mirandola; Amboise murió, el Papa tomó el mando en persona y Mirandola cayó en enero de 1511. Alfonso de Este destruyó mientras tanto a las fuerzas venecianas en el Po y aisló de nuevo Bolonia; Julio II se retiró a Rávena. En mayo de 1511 un ejército francés mandado por Gian Giacomo Trivulzio se acercó: los boloñeses se sublevaron, expulsaron al cardenal Alidosi y abrieron las puertas a los franceses. El Papa culpó al duque de Urbino, que, sintiéndose tratado injustamente, mató a Alidosi ante la guardia papal.\n\nPara romper la Liga de Cambrai, el Papa negoció por separado con el emperador Maximiliano y con Fernando de Aragón; en 1511 la alianza se debilitó aún más porque España decidió abandonarla. El 4 de octubre de 1511 Julio II proclamó una nueva liga, la Santa Liga, contra Francia, formada al principio por los Estados Pontificios, Venecia y España. Se concibió para frenar las ambiciones francesas en Italia; se le unió Enrique VIII de Inglaterra, que buscaba ampliar sus posiciones en el norte de Francia y firmó con Fernando el Tratado de Westminster el 17 de noviembre de 1511. El emperador Maximiliano se resistía a romper con Francia; evitó entrar en la Santa Liga, pero aceptó la mediación papal y en 1512 pactó una tregua con los venecianos, ratificada el 20 de mayo, con lo que terminó su participación en la guerra anti-veneciana."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra contra Francia y el reparto fallido",
+     "cuando": "1512 – 1513",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luis XII y su aliado Alfonso de Este continuaron la guerra contra Venecia y sus nuevos aliados. El rey francés nombró comandante a su sobrino Gastón de Foix, que contuvo el avance español sobre Bolonia y saqueó Brescia, sublevada contra Francia y guarnecida por tropas venecianas. Foix y Alfonso de Este pusieron cerco a Rávena, último baluarte papal en la Romaña, para forzar una batalla decisiva; el español Ramón de Cardona acudió a socorrerla y fue derrotado en la batalla de Rávena, el Domingo de Pascua de 1512. La muerte de Foix dejó a los franceses al mando de Jacques de La Palice, que se contentó con saquear Rávena, con miles de civiles masacrados.\n\nEn mayo de 1512 la posición francesa se había deteriorado. Julio II contrató otro ejército de mercenarios suizos que bajó hacia Milán con Maximiliano Sforza, decidido a recuperar el ducado para su familia. Las guarniciones francesas abandonaron la Romaña, donde el duque de Urbino tomó Bolonia y Parma, y se replegaron hacia Lombardía. En agosto los suizos, junto con el ejército veneciano, expulsaron a Trivulzio de Milán y proclamaron duque a Sforza; La Palice tuvo que retirarse por los Alpes. Por entonces el inglés Thomas Grey, marqués de Dorset, fracasó en su expedición a Aquitania: Fernando de Aragón no le prestó la ayuda prometida y el ejército inglés se amotinó por falta de comida, cerveza y paga."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A finales de agosto de 1512 los miembros de la Santa Liga se reunieron en Mantua con representantes de Maximiliano para discutir la situación italiana y el reparto de lo arrebatado a los franceses. Acordaron pronto lo relativo a Florencia, que había irritado a Julio II por permitir que Luis XII convocara en su territorio el Concilio de Pisa: a petición del Papa, Ramón de Cardona entró en Toscana, derrotó a los florentinos, derribó la República e instaló como gobernante a Juliano de Médici; en la campaña, los españoles tomaron y saquearon Prato. En el reparto territorial, en cambio, surgieron discrepancias de fondo. Julio II y los venecianos insistían en que Maximiliano Sforza conservara el ducado de Milán, mientras Maximiliano y Fernando maniobraban para instalar allí a un pariente. El Papa exigía la anexión de Ferrara a los Estados Pontificios y Fernando se oponía, pues quería una Ferrara independiente que contrapesara al Papado. El emperador se negó a ceder territorio imperial, que en su opinión incluía casi todo el Véneto, y firmó con el Papa un acuerdo para excluir por completo a Venecia del reparto definitivo. Cuando la República protestó, Julio II amenazó con resucitar contra ella la Liga de Cambrai, pero murió el 21 de febrero de 1513; el cardenal Giovanni de Médici fue elegido papa con el nombre de León X."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1513 Venecia se volvió hacia Luis XII y firmó con él un tratado para repartirse todo el norte de Italia. A finales de mayo un ejército francés mandado por Louis de La Trémoille cruzó los Alpes y avanzó sobre Milán, mientras Bartolomeo d'Alviano marchaba hacia el oeste desde Padua. Sforza era impopular, visto como títere de los suizos, y los franceses atravesaron Lombardía sin apenas resistencia; La Trémoille tomó Milán y sitió a los suizos que quedaban en Novara, pero la llegada de un ejército suizo de socorro le derrotó en Novara el 6 de junio de 1513. Los suizos persiguieron a los franceses hasta Dijon antes de dejarse sobornar.\n\nLa derrota de Novara abrió para la alianza francesa una serie de descalabros. Enrique VIII de Inglaterra tomó Thérouanne, derrotó a La Palice en la batalla de las Espuelas (16 de agosto de 1513) y capturó Tournai. En Navarra, la resistencia a la invasión de Fernando se hundió y el aragonés consolidó su dominio. Jacobo IV de Escocia invadió Inglaterra a instancias de Luis XII, pero murió y su ejército fue destruido en Flodden el 9 de septiembre de 1513; Escocia salió de la guerra. Mientras tanto, Alviano, sin apoyo francés, se replegó al Véneto perseguido por el ejército español de Cardona; los españoles no tomaron Padua, pero se adentraron hasta tener a la vista Venecia. El bombardeo de la ciudad resultó poco eficaz y Cardona, sin barcos para cruzar la laguna, dio media vuelta. Alviano lo persiguió y lo enfrentó junto a Vicenza el 7 de octubre de 1513: en la batalla de La Motta el ejército veneciano fue derrotado, con muchos nobles muertos ante las murallas. En noviembre el Papa propuso negociar la paz entre venecianos y el emperador, y en diciembre insistió ante el emperador y los electores para acabar las hostilidades; Cardona y Alviano siguieron escaramuceando en el Friuli durante 1513 y 1514."
+      }
+     ]
+    },
+    {
+     "titulo": "Francisco I y el regreso al statu quo",
+     "cuando": "1514 – enero de 1517",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 13 de marzo de 1514 se firmó en Orleans una tregua de un año entre Francia, de un lado, y el emperador Maximiliano y Fernando de Aragón, del otro; el 7 de agosto del mismo año Francia e Inglaterra hicieron la paz. La muerte de Luis XII el 1 de enero de 1515 llevó al trono a Francisco I, que asumió el título de duque de Milán en su coronación y se dispuso a recuperar sus posesiones italianas. El 27 de junio renovó la alianza con Venecia. En julio había reunido un ejército en el Delfinado; una fuerza combinada suiza y papal se situó al norte de Milán para bloquear los pasos alpinos, pero Francisco, siguiendo el consejo de Gian Giacomo Trivulzio, evitó los pasos principales y marchó por el valle de Stura. La vanguardia francesa sorprendió a la caballería milanesa en Villafranca; el 13 y 14 de septiembre, en Marignano, Francisco derrotó decisivamente a los suizos, con la llegada oportuna de Alviano la mañana del 14. El 4 de octubre tomó Milán y destronó a Sforza. En diciembre de 1515 se iniciaron las negociaciones de paz."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 1516 murió Fernando II de Aragón y le sucedió su nieto, el futuro Carlos V, soberano de todos los reinos españoles y del sur de Italia. Interesado en asegurar el reino de Nápoles, Carlos negoció con Francisco: reconoció las pretensiones francesas sobre Milán y el francés las españolas sobre Nápoles. El Tratado de Noyon se concluyó en agosto de 1516 y sacó a España de la guerra. Maximiliano resistió con un nuevo intento de invadir Lombardía que fracasó; en otoño negoció con Francisco. El Tratado de Bruselas, del 6 de diciembre de 1516, aceptó la ocupación francesa de Milán y confirmó las pretensiones venecianas sobre el resto de las posesiones imperiales en Lombardía, salvo Cremona: la guerra terminaba con una vuelta al statu quo de 1508. Maximiliano aceptó la tregua con Venecia y ya en enero de 1517 se aplicaban las claves del tratado: cesaron las operaciones y Verona se rindió a los venecianos. En Venecia se celebró el fin de la guerra entre enero y marzo de 1517.\n\nLa paz duró solo cuatro años. La rivalidad creciente entre las casas de Valois y Habsburgo y la elección de Carlos V como emperador en 1519 pronto llevaron a la guerra de Italia de 1521-1526."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo consultado no detalla quién pagó la guerra ni con qué cuentas: no hay cifras de los costes para Venecia, Francia, el Papado o el Imperio, ni de los préstamos o sobornos que menciona, como el que apartó a los suizos. Tampoco se han leído las obras que cita en su bibliografía (Finlay, 1982; Mallett, 1984)."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha exacta de la constitución de la Liga sigue sin resolverse en las fuentes leídas: la versión oficial de la ficha da el 10 de diciembre de 1508 y anota que alguna fuente dice el 8, mientras que el artículo en inglés se limita a dar el 10. Tampoco aclara el artículo en qué consistió exactamente la entrada oficial de Julio II en marzo de 1509 frente a la conclusión de diciembre."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Quedan como tesis, sin comprobación en el artículo leído, la afirmación de que la Liga fue «la primera alianza de todo el mundo contra Venecia», el interés veneciano por Inglaterra poco después, un traslado de Venecia a Ámsterdam y Londres ya en marcha y la relación de todo ello con el inicio de la Reforma y con las imprentas venecianas. El artículo no menciona ni la Reforma ni las imprentas."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -73795,30 +74977,91 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Zarato ruso",
       "url": "https://es.wikipedia.org/wiki/Zarato_ruso",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Grand Principality of Moscow",
+      "url": "https://en.wikipedia.org/wiki/Grand_Principality_of_Moscow",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Bastion fort",
+      "url": "https://en.wikipedia.org/wiki/Bastion_fort",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Según Treccani, desde 1328, con Iván Kalitá, Moscú empezó su expansión; con Iván III (1462-1505) se unificó la gran Moscovia y en 1480 quedó derrotada definitivamente la Horda de Oro."
+     "titulo": "Moscú antes de ser capital",
+     "cuando": "1147 – 1303",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Moscú aparece mencionada por primera vez en las crónicas en 1147, como parte del principado de Rostov-Suzdal. En la segunda mitad del siglo XII ganó importancia y hacia la década de 1150 se convirtió en una fortaleza (gorod). Durante las invasiones mongolas de 1237–1238 fue saqueada tras la destrucción de Riazán, y no vuelve a figurar en las crónicas hasta finales del siglo XIII.\n\nEl primer príncipe de Moscú fue Daniel (r. 1263–1303), hijo menor de Alejandro Nevski, que recibió la ciudad y sus tierras como patrimonio y fundó una rama local de los Rúrik. Hacia el cambio de siglo Moscú era ya uno de los principados dirigentes del Gran Principado de Vladímir, junto con Tver. Daniel venció a Riazán en 1301 e incorporó Kolomna y Serpujóv; después, sus hijos tomaron Mozhaisk en 1304. El territorio casi se triplicó y comprendía todo el río Moscova con sus afluentes, con acceso a Vladímir y a una extensa red fluvial para el comercio.\n\nHeródoto escribió en el siglo V a. C., muchos siglos antes de que Moscú existiera y de que las crónicas la mencionaran en 1147."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Iván IV subió al trono de zar en 1547 y transformó el Estado. Tras su reinado, la Época de los Problemas trajo luchas de boyardos, revueltas y la ocupación extranjera del Kremlin."
+     "titulo": "Iván Kalitá, el tributo y la sede del metropolita",
+     "cuando": "1303 – 1389",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A la muerte de Daniel, su hijo Yuri (r. 1303–1325) disputó el título de gran príncipe a Miguel de Tver. El kan de la Horda de Oro, que tenía la soberanía sobre los príncipes rusos, le concedió el título en 1318, pero Yuri lo perdió cuatro años más tarde. Iván I (r. 1325–1340), apodado Kalitá («bolsa de dinero»), recuperó el título de gran príncipe, recaudó el tributo para el kan entre los demás príncipes rusos y usó los fondos para desarrollar Moscú. Compró los principados de Beloozero, Galich y Úglich y derrotó a Tver.\n\nLa versión oficial de la ficha sitúa en 1328 la proclamación de Moscú como capital del principado bajo Iván Kalitá y en 1431 el paso a sede del metropolita de la Iglesia rusa. La Wikipedia en inglés data el traslado de la residencia del metropolita Pedro a Moscú en 1325, no menciona 1328 ni 1431 para la sede eclesiástica y cuenta que su sucesor, el metropolita Teognosto, siguió apoyando el ascenso de Moscú; la Catedral de la Dormición, empezada en piedra, se terminó en sus primeros años. Las fechas exactas de la capitalidad y de la sede varían, pues, según la fuente.\n\nLos hijos de Iván I, Simeón (1340–1353) e Iván II (1353–1359), mantuvieron el título. Dmitri Donskói (1359–1389), que subió al trono con nueve años, venció a los tártaros en la batalla de Kulikovo (1380), lo que aumentó enormemente el prestigio de Moscú; los principados siguieron, sin embargo, bajo soberanía mongola y Tojtamish saqueó Moscú en 1382. Dmitri unió de forma definitiva los tronos de Vladímir y Moscú y los legó a su hijo Basilio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en el siglo XVI Moscú pasó a ser la capital, con arquitectos traídos de todas partes; Heródoto la describiría como un laberinto egipcio, la Biblia como la Jerusalén restaurada, y las fortalezas en estrella serían obra tártara."
+     "titulo": "Iván III y Vasili III: la formación del Estado moscovita",
+     "cuando": "1462 – 1533",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván III (1462–1505) heredó un Estado que ya era el centro político y religioso de Rusia y lo convirtió en el núcleo de una monarquía unificada: derrotó al ejército de Nóvgorod en 1471, la sometió definitivamente en 1478 y acabó con su sistema de gobierno; incorporó Tver en 1485 y otros principados. Su victoria sobre los tártaros en 1480 marca tradicionalmente el fin de la soberanía tártara. Fue el primer gobernante moscovita que usó el título de zar en su correspondencia y se proclamó soberano de toda Rusia. En 1472 se casó con Sofía Paleólogo, sobrina del último emperador bizantino Constantino XI, y su corte adoptó títulos, rituales y emblemas bizantinos, como el águila bicéfala. En 1492 el metropolita Zósimo llamó por primera vez a Moscú ciudad imperial, y hacia 1510 el monje Filoféi de Pskov la llamó «Tercera Roma», sucesora de Roma y Constantinopla tras la caída de esta en 1453.\n\nVasili III (1505–1533) completó la anexión de los principados restantes: Pskov en 1510, Riazán en 1521 y Smolensk en 1514. Bajo Iván III y sus sucesores trabajaron en Rusia maestros italianos del Renacimiento, entre 1475 y 1539. Aristóteles Fioravanti construyó la Catedral de la Dormición del Kremlin (1475–1479) tomando como modelo la de Vladímir; en el Kremlin se levantaron ocho iglesias nuevas y el ladrillo sustituyó a la piedra caliza. En la pintura de iconos, la escuela moscovita había tenido su gran nombre en Andréi Rubliov."
+      }
+     ]
+    },
+    {
+     "titulo": "Iván IV, primer zar de Rusia",
+     "cuando": "1533 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván IV se convirtió en gran príncipe de Moscú en 1533, con tres años. Las familias boyardas Shuiski y Belski se disputaron la regencia hasta que él asumió el trono en 1547. Ese año fue coronado zar con un ritual inspirado en los emperadores bizantinos, y el Estado tomó el nombre de Zarato ruso. «Zar» era la adaptación eslava de «César» y lo situaba a la altura del emperador bizantino. Su sobrenombre, Grozni, se traduce a menudo por «Terrible», pero valía más bien por «formidable, que inspira temor». En la década de 1550 promulgó un nuevo código de leyes, renovó el ejército y reorganizó el gobierno local.\n\nMoscovia creció de 2,8 a 5,4 millones de kilómetros cuadrados entre 1533 y 1584: Iván IV conquistó y anexó el janato de Kazán en 1552 y el de Astracán, controlando el Volga y abriendo paso a Asia Central. La expansión hacia el Báltico fracasó: desde 1558 sostuvo una guerra de veinticinco años en Livonia contra Polonia-Lituania, Suecia y Dinamarca. Los tártaros de Crimea devastaron repetidamente la región de Moscú hasta la batalla de Molodi. El comerciante inglés Richard Chancellor llegó por el mar Blanco en 1553 y siguió por tierra hasta Moscú; a su regreso se formó la Compañía Moscovita.\n\nDesde 1565 Iván IV dividió el país entre su dominio privado (la opríchnina) y el reino público (la zémschina) y desató diez años de terror contra boyardos, comerciantes y gente común, con la matanza de Nóvgorod en 1570. El comercio disminuyó, los campesinos huyeron y las medidas para retenerlos acercaron la servidumbre legal; el zar abandonó la opríchnina en 1572. Los historiadores no han determinado si su giro se debió a diferencias políticas, a rencores personales o a un desequilibrio mental.\n\nLe sucedió su hijo Fiódor I, sin interés por gobernar; el poder quedó en manos de su cuñado Borís Godunov. En 1589 se proclamó el Patriarcado de Moscú, culmen de la independencia de la Iglesia ortodoxa rusa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores dicen que fue en el Quinientos cuando Moscú pasó a ser capital, y que para levantarla se recurrió a constructores llegados de los más diversos lugares. Frente a ello, la versión oficial de la ficha y la Wikipedia en inglés sitúan a la ciudad como centro político y religioso mucho antes: capital del principado bajo Iván Kalitá y sede del metropolita, y ya centro político y religioso de Rusia al comenzar el reinado de Iván III (1462). Los maestros extranjeros documentados son italianos del Renacimiento, como Aristóteles Fioravanti, activos en Rusia entre 1475 y 1539; lo leído no dice que llegaran de todas partes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien pone en boca de Heródoto la comparación de Moscú con un «laberinto egipcio» y afirma que las Escrituras la saludan como una Jerusalén recuperada. La versión oficial responde que Heródoto escribió en el siglo V a. C., muchos siglos antes de que Moscú existiera, y la Wikipedia en inglés sitúa la primera mención de la ciudad en las crónicas en 1147; en lo leído no aparece ninguna comparación de Moscú con un laberinto egipcio ni con una Jerusalén restaurada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura atribuye a los tártaros la construcción de los fuertes estrellados que hay dispersos por el planeta. La Wikipedia en inglés atribuye el desarrollo de ese tipo de fortificación —el fuerte de bastiones o trace italienne— a Italia, a finales del siglo XV y principios del XVI, en respuesta a la artillería, y su difusión desde Italia en las décadas de 1530 y 1540; no menciona a los tártaros ni a los mongoles en esa historia."
+      }
+     ]
+    },
+    {
+     "titulo": "El Tiempo de los Problemas",
+     "cuando": "1598 – 1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1598 murió Fiódor sin heredero y se extinguió la dinastía Rúrik. El Zemski Sobor proclamó zar a Borís Godunov, aunque varias facciones de boyardos no lo reconocieron. Las malas cosechas provocaron la hambruna de 1601–1603 y apareció un hombre que decía ser el zarévich Dmitri, hijo de Iván IV muerto en 1591: el Falso Dmitri I, apoyado por Polonia, entró en Moscú y fue coronado zar en 1605 tras el asesinato de Fiódor II, hijo de Godunov.\n\nRusia entró en la Época de los Problemas: guerra civil, luchas entre facciones boyardas, intervención de Polonia y Suecia, revueltas populares como la de Iván Bolótnikov y ocupación extranjera del Kremlin. El Falso Dmitri I fue derrocado y en 1606 se proclamó zar al boyardo Vasili Shuiski; el Falso Dmitri II se alió con los polacos. En 1609 Polonia intervino oficialmente, capturó a Shuiski y ocupó el Kremlin; en 1610 un grupo de boyardos reconoció como zar a Vladislao IV de Polonia. En 1611 un ejército de voluntarios, financiado por los mercaderes Stróganov y bendecido por la Iglesia ortodoxa, expulsó a los polacos del Kremlin bajo el príncipe Dmitri Pozharski y Kuzmá Minin. En 1613 un Zemski Sobor proclamó zar al boyardo Mijaíl Fiódorovich Románov, inicio de trescientos años de la dinastía Románov."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Moscú era centro del principado desde el siglo XIV. Heródoto escribió unos mil ochocientos años antes; en lo buscado no aparece nada sobre las otras identificaciones."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha oficial da por establecido que Heródoto escribió en el siglo V a. C. y que Moscú se fundó muchos siglos después, y sitúa la capitalidad en 1328 y la sede del metropolita en 1431; la Wikipedia en inglés data el traslado de la sede en 1325, de modo que la cronología exacta de la capitalidad y de la sede no coincide entre las fuentes leídas. No se ha comprobado que el siglo XVI fuera el momento en que Moscú se convirtió en capital, que acudieran arquitectos «de todas partes», ni las identificaciones de Moscú con un laberinto egipcio o con la Jerusalén restaurada, ni que las fortalezas en estrella fueran obra tártara: son afirmaciones de algunos autores que las fuentes consultadas no recogen."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -74824,35 +76067,78 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mongol conquest of Western Xia",
       "url": "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Gengis Kan",
       "url": "https://es.wikipedia.org/wiki/Gengis_Kan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Temuyín, nacido entre 1155 y 1167 (c. 1162 es la fecha usual), unió las tribus mongolas, fue el primer gran kan y emprendió campañas sobre China y Asia central."
+     "titulo": "Quién fue: de Temuyín a Gengis Kan",
+     "cuando": "c. 1162 – 1206",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gengis Kan nació con el nombre de Temuyín, hijo de Yesugei, jefe del clan Borjigin, y de Hoelun. La fecha y el lugar de su nacimiento no son seguros: las fuentes dan fechas entre 1155 y 1182, y la historiografía moderna se inclina por 1162, la que recoge la Historia de Yuan; Rashid al-Din daba 1155. Tras la muerte de su padre, su familia pasó penalidades en la estepa.\n\nHacia 1206 había sometido a sus rivales mongoles, entre ellos los tártaros, los keraitas y los naimanos, y fue proclamado kan de toda Mongolia y primer Gran Kan del Imperio mongol. Implantó la Yassa, una ley general que regulaba la vida ciudadana, y adoptó el alfabeto uigur como sistema de escritura."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Murió el 18 o el 25 de agosto de 1227, mientras sus tropas asediaban la capital de los Xia occidentales; la muerte se guardó en secreto y la ciudad cayó al mes siguiente. Rashid al-Din y la Historia de Yuan hablan de una enfermedad, quizá malaria, y circularon otras leyendas. Fue trasladado a Mongolia y enterrado en la montaña Burkhan Khaldun o cerca, en un lugar elegido por él que quedó vedado."
+     "titulo": "Las conquistas",
+     "cuando": "1205 – 1225",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gengis Kan atacó primero a los Xia occidentales, un reino tangut del noroeste de China. Tras incursiones desde 1205, en 1209-1210 sitió su capital, Yinchuan; el emperador Xiangzong aceptó ser vasallo y le entregó a su hija Chaka en matrimonio. En 1211 atacó la dinastía Jin del norte de China, tomó Zhongdu (la actual Pekín) en 1215 y los Jin acabaron trasladando su capital al sur.\n\nDespués sometió el kanato de Kara-Kitai y conquistó el Imperio corasmio, después de que el gobernador de Otrar atacara una caravana mongola y el sha hiciera matar a sus embajadores. En 1219 los Xia se negaron a aportar tropas para esa campaña, y Gengis Kan preparó contra ellos una expedición punitiva en 1225. Al final de su vida, el Imperio mongol ocupaba buena parte de Asia Central y China."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Gengis Kan murió joven hacia 1343, asesinado, fue embalsamado y enterrado en la necrópolis de Guiza, y fue desdoblado en varios personajes, entre ellos san Jorge y Rurik."
+     "titulo": "La última campaña y la muerte",
+     "cuando": "1225 – agosto de 1227",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1225 Gengis Kan lanzó una segunda invasión contra los Xia occidentales con un ejército de unos 180.000 hombres. Sus tropas tomaron Khara-Khoto y otras ciudades y en 1227 pusieron cerco a Yinchuan, la capital. El emperador Mozhu negociaba la rendición cuando Gengis Kan murió en agosto de 1227.\n\nLa Historia de Yuan, documento oficial encargado durante la dinastía Ming, cuenta que cayó enfermo el 18 de agosto y murió el 25; por eso a menudo se da una de esas dos fechas. La causa exacta es incierta: Rashid al-Din y la Historia de Yuan hablan de una enfermedad, quizá malaria; la Historia secreta de los mongoles, de una caída del caballo durante una cacería; la Crónica de Galitzia y Volinia, de muerte en combate contra los Xia, y Marco Polo, de la infección de una herida de flecha. Crónicas mongolas posteriores añaden la leyenda de una princesa de Xia que lo habría apuñalado. Un estudio de 2021 propuso la peste bubónica.\n\nSu muerte se mantuvo en secreto para no poner en peligro la campaña. En septiembre de 1227 Yinchuan capituló, Mozhu fue ejecutado y la ciudad fue saqueada; los mongoles profanaron también las tumbas imperiales de los Xia y acabaron con su Estado."
+      }
+     ]
+    },
+    {
+     "titulo": "Otra cronología: el Gengis Kan del siglo XIV",
+     "cuando": "hacia 1343",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Gengis Kan murió joven hacia 1343, asesinado, según algunos informes por conspiradores, y que, como otros grandes reyes del imperio, fue embalsamado y enterrado en el antiguo cementerio imperial de Egipto, la necrópolis de Guiza. Esta lectura sitúa su vida y su muerte a comienzos del siglo XIV, más de un siglo después de la fecha que dan las fuentes académicas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria afirma además que Gengis Kan fue canonizado varias veces, bajo los nombres de san Jorge y san Jorge Vsevolódovich, y que los historiadores desdoblaron a un único Gengis Kan en varios personajes: san Jorge, Rurik del siglo IX, Boleslao I el Bravo y el propio Gengis Kan. Sostiene que hubo un solo Gengis Kan y que su vida y su muerte fueron a comienzos del siglo XIV. Todo ello choca con la versión oficial y con las fuentes consultadas, que lo sitúan en el siglo XIII y no recogen esas identificaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "El entierro y la tumba perdida",
+     "cuando": "1227",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Años antes de morir, Gengis Kan pidió ser enterrado sin marcas, según la costumbre de su tribu. Su cuerpo fue devuelto a Mongolia, presumiblemente a su región natal de Khentii, y muchos suponen que fue enterrado cerca del río Onón y de la montaña Burjan Jaldun, en la cordillera de Jenti. La leyenda dice que la escolta funeraria mató a todo el que se cruzó en su camino para ocultar el lugar. El mausoleo construido mucho después es un monumento conmemorativo, no su tumba."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes leídas fechan la muerte más de un siglo antes y sitúan el entierro en Mongolia. La causa y el lugar exacto de la tumba siguen sin saberse; en lo buscado no aparece nada sobre Egipto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La causa exacta de la muerte de Gengis Kan sigue siendo un misterio y el paradero de su tumba continúa sin conocerse; buscarla es uno de los grandes retos de la arqueología. Ninguna de las fuentes consultadas menciona Egipto, Guiza, un entierro imperial allí ni una canonización suya, y ninguna lo hace morir hacia 1343. Las identificaciones con Rurik, Boleslao I el Bravo o san Jorge no tienen respaldo en lo leído."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -75937,35 +77223,105 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Iglesia del Oriente",
       "url": "https://es.wikipedia.org/wiki/Iglesia_del_Oriente",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Musulmán",
       "url": "https://es.wikipedia.org/wiki/Musulm%C3%A1n",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Islam",
+      "url": "https://es.wikipedia.org/wiki/Islam",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "La Iglesia de Oriente",
-     "nivel": "hecho",
-     "texto": "La Iglesia de Oriente, de rito siríaco y con base en Mesopotamia, dejó de estar en comunión con Roma tras la condena de Nestorio en Éfeso (431); «nestoriana» es un nombre dado desde fuera y hoy tenido por impropio."
+     "titulo": "La Iglesia del Oriente: de Edesa a la ruptura con Roma",
+     "cuando": "siglo I – 486",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Iglesia del Oriente, de rito siríaco oriental y con base en Mesopotamia, se fundó en el siglo I; según la tradición la establecieron los apóstoles Tomás y Bartolomé junto con Tadeo de Edesa. En el siglo III ya había comunidades cristianas en el Imperio parto desde Mesopotamia hasta la región de Guilán. Adoptó la doctrina difisita del nestorianismo, que subraya la separación de las naturalezas divina y humana de Jesús, y fue una de las tres ramas principales del cristianismo oriental."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sufrió persecución bajo los sasánidas entre 341 y 379, con miles de mártires; tras la muerte de Sapor II llegó un periodo de tolerancia. En el siglo V el Estado sasánida la aceptó a condición de que se distanciara de las Iglesias del Imperio romano. En el concilio de Seleucia-Ctesifonte (410) se integró oficialmente al Imperio sasánida y los obispos se comprometieron a rezar por el rey de reyes; en el sínodo de Markabta (424) se declaró independiente de la estructura eclesiástica del Imperio romano. La encabezaba el patriarca o catholicós de Oriente, con sede en Seleucia-Ctesifonte."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los clérigos de la Iglesia del Oriente no participaron en el concilio de Éfeso (431), que condenó a Nestorio, y aceptaron oficialmente sus enseñanzas en el sínodo de Seleucia (486); la ruptura con Roma se consolidó durante el cisma nestoriano (431-544). La Iglesia ha sido llamada «nestoriana» por las Iglesias occidentales durante siglos, pero sus fieles no se dan ese nombre: veneran a Nestorio como padre y santo junto a Teodoro de Mopsuestia y Diodoro de Tarso. Nestorio rechazó el título de Theotokos (Madre de Dios) para María y prefirió el de Christotokos (Madre de Cristo), y Cirilo de Alejandría combatió esa postura. Tras Éfeso, esa tradición se refugió en la escuela de Edesa, encabezada por el obispo Ibas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Al ser expulsados de Edesa por los miafisitas, los cristianos persas volvieron a su patria. Entre sus dirigentes estuvo Bar Sauma, metropolitano de Nisibis y consejero del rey Peroz (457-484). En el concilio de Acacio (484) la cristología difisita quedó codificada como postura oficial de la Iglesia del Oriente."
+      }
+     ]
     },
     {
-     "titulo": "Su expansión",
-     "nivel": "hecho",
-     "texto": "Desde el siglo VII se extendió hasta China, bajo dominio musulmán, con prohibición de convertir musulmanes y pago de la yizia; entre los siglos IX y XIV fue la Iglesia de mayor extensión geográfica, y después quedó reducida sobre todo a la zona de Mosul y los lagos Van y Urmia."
+     "titulo": "Bajo el dominio musulmán y el nombre «musulmán»",
+     "cuando": "siglo VII – siglo XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El islam se originó históricamente a principios del siglo VII en la Meca, en la península arábiga, en torno a la predicación de Mahoma (c. 570–632). «Musulmán» es una palabra de origen árabe: muslim significa «el sometido o entregado a la voluntad de Dios», y el que se entrega voluntariamente a Dios. El artículo sobre el islam define al musulmán como quien se adhiere a esa religión y acepta a Mahoma como último profeta."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante el siglo VII la Iglesia del Oriente se propagó desde la frontera de los imperios romano y persa hasta China. Gracias a los misioneros nestorianos, se calcula que el 40-45 % del Imperio sasánida era cristiano. Bajo el califato omeya los cristianos pasaron a ser ciudadanos de segunda clase: tenían prohibido convertir a musulmanes y debían pagar la yizia para ser humillados y sometidos (Corán 9:29). Los musulmanes constituían la élite de la nueva sociedad y los cristianos no podían denunciarlos ni testificar contra ellos. Por eso continuaron su labor misionera entre los no musulmanes, sobre todo en Asia Central, Egipto, la India e Irán."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre los siglos IX y XIV la Iglesia del Oriente fue la Iglesia de mayor extensión geográfica; en el siglo XIV se la consideraba la Iglesia misionera más exitosa del mundo, aunque no recibía apoyo de ningún Estado. Después quedó reducida sobre todo a la zona de Mosul y de los lagos Van y Urmia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que «musulmán» vendría de Mosul y que los primeros musulmanes fueron nestorianos; añade que la separación del islam se llevó después a un pasado de unos seiscientos años atrás. Esa tesis no coincide con la versión oficial: la palabra procede del árabe muslim, «sometido a Dios», y el islam se originó a principios del siglo VII, no en el siglo XIV."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los nestorianos expulsados de Bizancio difundieron el cristianismo en Asia en la segunda mitad del siglo XIV, «musulmán» viene de Mosul y los primeros musulmanes fueron nestorianos."
+     "titulo": "El siglo XIV: persecución y derrumbe",
+     "cuando": "1291 – siglo XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los gobernantes mongoles Ahmad (1291–1295) y Oljaitu (1304–1316), que habían sido bautizados en la Iglesia del Oriente, se convirtieron al islam por motivos políticos y persiguieron la fe en la que habían nacido. Los regímenes islámicos posteriores toleraron cada vez menos la existencia de cristianos. La peor persecución se atribuye a la conquista de Tamerlán, a la que se presenta como causa de la destrucción total de la Iglesia de Asia. Al perder sus iglesias y monasterios, la mayoría de los supervivientes de lo que hoy es Irak y Siria huyeron a Kurdistán y Hakkari, donde vivieron hasta finales del siglo XIX y principios del XX."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sitúa en la segunda mitad del siglo XIV a una secta nestoriana expulsada de Bizancio que habría difundido el cristianismo por Asia. Choca con la versión oficial de la ficha: la Iglesia del Oriente rompió con Roma tras Éfeso (431), su expansión bajo dominio musulmán se remonta al siglo VII y en el siglo XIV sufrió persecución y quedó arruinada."
+      }
+     ]
+    },
+    {
+     "titulo": "Cisma, genocidio y diáspora",
+     "cuando": "1552 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El cisma de 1552 llevó a una serie de divisiones internas que desembocaron en la Iglesia católica caldea, en plena comunión con la Santa Sede, y en la Iglesia asiria del Oriente. La Iglesia caldea cuenta hoy con unos 650 000 fieles y tiene su sede en Bagdad. Los líderes de la Iglesia asiria y la Iglesia católica firmaron una declaración cristológica común en la que afirmaron profesar la misma doctrina cristológica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hacia la Primera Guerra Mundial la Iglesia perdió un tercio de sus fieles asesinados por los Jóvenes Turcos, en lo que se conoce como genocidio asirio; antes habían sufrido violencia de los kurdos a finales del siglo XIX. También fueron perseguidos y asesinados en la masacre de Simele de 1933 y tras la guerra del Golfo de 1991. La devastación de la población asiria hizo que muchos supervivientes emigraran de Oriente Medio hacia Occidente, donde hoy vive la mitad de los cristianos asirios."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La palabra viene del árabe «muslim», sometido a Dios, y el islam es del siglo VII. La relación con Mosul no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La palabra viene del árabe muslim, «sometido a Dios», y el islam es de principios del siglo VII. En los artículos consultados hoy sobre el islam, el musulmán y la Iglesia del Oriente no aparece ninguna relación del término «musulmán» con Mosul, ni que los primeros musulmanes fueran nestorianos. Tampoco consta una expulsión de los nestorianos desde Bizancio en la segunda mitad del siglo XIV."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La antigua ficha ya advirtió de que la fuente enciclopédica que manejaba no daba ningún vínculo entre el término «musulmán» y Mosul. La afirmación de que la separación del islam se trasladó a un pasado de unos seiscientos años sigue sin fuente comprobada en lo leído."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -81440,7 +82796,7 @@ window.CRONO = {
      {
       "titulo": "Communisme pré-marxiste",
       "url": "https://fr.wikipedia.org/wiki/Communisme_pr%C3%A9-marxiste",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "The Bourgeois Revolution (edición del Manifiesto comunista)",
@@ -81450,7 +82806,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Pre-Marxist communism",
       "url": "https://en.wikipedia.org/wiki/Pre-Marxist_communism",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Christian communism",
+      "url": "https://en.wikipedia.org/wiki/Christian_communism",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -81480,24 +82841,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Se han buscado ideas comunistas antiguas en los pitagóricos, en «La República» de Platón y, quizá con más razón, en la comunidad de bienes de la Iglesia primitiva que describen los Hechos de los Apóstoles."
+     "titulo": "Antecedentes: griegos, hebreos y cristianos",
+     "cuando": "Antigüedad – siglo XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La búsqueda de ideas comunistas antes del siglo XIX se ha fijado en los pitagóricos, que vivían en una sola casa y tenían los bienes en común, y en «La República» de Platón, donde la prohibición de la propiedad privada y de la familia afectaba solo a las clases superiores. También se ha señalado a los esenios y a una secta del desierto de Judea por sus intentos de sociedad comunitaria.\n\nQuizá con más fundamento se cita a la Iglesia cristiana primitiva que describen los Hechos de los Apóstoles: los primeros creyentes de Jerusalén vendían sus bienes y repartían lo obtenido según la necesidad, y nadie consideraba suya exclusivamente ninguna posesión. Varios historiadores ven ahí una forma temprana de comunismo; algunos cristianos sostienen que Jesús lo enseñó y que los apóstoles lo practicaron. El ideal de vida en común (koinonia) se mantuvo en el monacato.\n\nEn la Edad Media hubo intentos radicales: los valdenses, surgidos hacia el siglo XII en Lyon, tenían los bienes en común y fueron perseguidos; hacia 1300 Fra Dolcino encabezó a los dulcinianos, que propugnaban acabar con el feudalismo, disolver la jerarquía de la Iglesia y compartirlo todo. En la revuelta campesina inglesa, el sacerdote John Ball habría defendido que todo debía ser común. La Iglesia católica romana intentó poner fin a la guerra promoviendo comunas."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En el siglo XVI Tomás Moro describió en «Utopía» una sociedad de propiedad común, y Müntzer encabezó un movimiento anabaptista en la guerra de los campesinos alemanes; en la guerra civil inglesa destacaron los cavadores (diggers). Entre finales del XVIII y mediados del XIX el término se desarrolla con Fourier, Blanqui, Proudhon, Saint-Simon, Weitling o Cabet; a Owen a veces se le cuenta entre ellos, y sus seguidores popularizaron la palabra en inglés."
+     "titulo": "Reforma, utopías y comunidades de bienes",
+     "cuando": "1420 – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1420 los taboritas, una facción radical husita de Bohemia, fundaron Tábor para vivir como la Iglesia primitiva: tenían todo en común, rechazaban al rey y al señor y proclamaban la igualdad entre hombres y mujeres, que por primera vez recibieron educación; la comunidad duró hasta 1437.\n\nEn el siglo XVI el humanista inglés Tomás Moro, venerado como santo por la Iglesia católica, describió en «Utopía» una sociedad de propiedad común gobernada por la razón. En la guerra de los campesinos alemanes, Thomas Müntzer dirigió un amplio movimiento anabaptista de inspiración comunista; los huteritas practicaron también una forma de comunismo basada en la Biblia. Durante la guerra civil inglesa hubo grupos que defendieron ideas comunistas, sobre todo los cavadores (diggers) de Gerrard Winstanley, partidarios de una comunidad agraria; Cromwell y los grandes propietarios fueron cuando menos ambivalentes y a menudo hostiles. En el siglo XVIII los shakers practicaron un comunalismo religioso."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el modelo social comunista nace del cristianismo (órdenes, Moro, reducciones, Taparelli, Rosmini) y no de ninguna tradición ajena."
+     "titulo": "La Ilustración y el nacimiento de la palabra",
+     "cuando": "1755 – 1840",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XVIII la crítica a la propiedad privada entró en la Ilustración. Jean-Jacques Rousseau, de formación calvinista e influido por el jansenismo católico, atacó en su «Discurso sobre el origen de la desigualdad» (1755) los males que atribuía a la propiedad privada, y en «El contrato social» (1762) defendió la soberanía popular. En 1779 Victor d'Hupay redactó un proyecto de comunidad filosófica para Marsella en el que se prohibía la propiedad privada, y en una carta de 1782 se llamó a sí mismo «communiste»: es el primer uso registrado de esa palabra.\n\nDurante la Revolución francesa, Babeuf conspiró en la «Conspiración de los Iguales» de 1796 para instaurar un régimen de propiedad común, igualdad y reparto de bienes; fue detenido y ejecutado. La palabra «comunismo» entró en inglés de la mano de Goodwyn Barmby, y en Francia empezó a usarse como nombre de doctrina hacia 1840 entre socialistas como Théodore Dézamy, Étienne Cabet y Jean-Jacques Pillot. Los seguidores de Cabet crearon el movimiento icariano, que fundó comunidades de propiedad comunitaria no religiosa en varios estados de Estados Unidos; la última se disolvió en 1898."
+      }
+     ]
+    },
+    {
+     "titulo": "El comunismo moderno y el Manifiesto de 1848",
+     "cuando": "finales del XVIII – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre finales del siglo XVIII y mediados del XIX se desarrolla el pensamiento al que suele llamarse socialismo utópico o comunismo premarxista: Charles Fourier, Louis Blanqui, Pierre-Joseph Proudhon, Pierre Leroux, Thomas Hodgskin, Henri de Saint-Simon, Wilhelm Weitling y Étienne Cabet, además de Robert Owen, a quien a veces se cuenta entre los comunistas. Los owenitas, en inglés, popularizaron la palabra «communism». Weitling dirigió la Liga de los Justos, de inspiración cristiana, cuyo fin era establecer el reino de Dios en la Tierra sobre la base del amor al prójimo, la igualdad y la justicia. Friedrich Engels analizó la guerra de los campesinos alemanes y a Müntzer, y de ahí sacó, junto con Marx, la conclusión de que la revolución comunista la dirigiría un proletariado urbano y no un ejército campesino.\n\nEl comunismo moderno se configuró como corriente política en el siglo XIX, dentro del socialismo utópico de Owen y Fourier y, sobre todo, con Karl Marx y Friedrich Engels, autores del «Manifiesto comunista» (1848). En él definieron el comunismo como movimiento político. La historiografía reconoce precedentes comunitarios y religiosos —entre ellos la comunidad de bienes de la Iglesia primitiva—, pero no hace derivar el movimiento comunista de las órdenes católicas. El propio movimiento nació del auge de la clase obrera de la Revolución Industrial, cuando los socialistas culparon al capitalismo de crear un proletariado urbano pobre frente a la riqueza de los grandes empresarios."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de un origen católico",
+     "cuando": "siglos XIII – XIX",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el modelo social comunista nace del cristianismo y no de ninguna tradición ajena. Esta lectura lo deriva de las órdenes religiosas, de la «Utopía» de Tomás Moro, de las reducciones y del pensamiento de Taparelli y Rosmini.\n\nChoca con la versión oficial: la historiografía sitúa el comunismo moderno en el siglo XIX, en el socialismo utópico y sobre todo en Marx y Engels (1848), y admite los precedentes comunitarios y religiosos, como la comunidad de bienes de la Iglesia primitiva, pero no deriva de ellos el movimiento comunista ni lo hace nacer de las órdenes católicas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los antecedentes cristianos constan como uno entre varios, junto a los griegos y a los ilustrados. En lo buscado no aparece que el comunismo moderno derive de las órdenes católicas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los antecedentes cristianos constan como uno entre varios, junto a los griegos y a los ilustrados. En lo leído no aparece que el comunismo moderno derive de las órdenes católicas.\n\nLos tres artículos consultados no mencionan a Taparelli ni a Rosmini ni las reducciones como eslabones de esa cadena; tampoco permiten fijar una fecha única para el comienzo de las ideas comunistas en el cristianismo, pues los historiadores no se ponen de acuerdo sobre ella. Queda abierto si esas tradiciones influyeron en el comunismo moderno y en qué medida."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -90745,12 +92145,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Reforma protestante",
       "url": "https://es.wikipedia.org/wiki/Reforma_protestante",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Reformation",
       "url": "https://en.wikipedia.org/wiki/Reformation",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Jesuits",
+      "url": "https://en.wikipedia.org/wiki/Jesuits",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -90768,29 +92173,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "A finales de la Edad Media la Iglesia y el papado estaban muy metidos en la política y hubo intentos previos de reforma; la imprenta amplificó la protesta."
+     "titulo": "Antecedentes: una Iglesia metida en la política",
+     "cuando": "siglos XIV – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los siglos finales de la Edad Media la Iglesia católica y el papado estaban profundamente metidos en la política de Europa occidental. Las intrigas políticas, el creciente poder y la riqueza de la Iglesia, la simonía, la venta de indulgencias y otros abusos del clero socavaban su autoridad espiritual, aunque para la gente común siguiera siendo una fuente de consuelo religioso. La imprenta de tipos móviles de Gutenberg, que publicó una Biblia latina en dos volúmenes hacia 1450, multiplicó la difusión de textos religiosos y de las lenguas vernáculas.\n\nHubo intentos de reforma antes de Lutero: las congregaciones laicas de beguinas y begardos, la Devotio moderna, y reformadores como Pedro Valdo, John Wyclif y Jan Hus. El humanista Erasmo de Róterdam propuso una reforma católica que criticaba las supersticiones populares y recomendaba imitar a Cristo. El Gran Cisma de Occidente reforzó el deseo general de reformar la Iglesia. En 1517, el V Concilio de Letrán se disolvió sin resolver los problemas que pronto salieron a la luz."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1517 Lutero hizo públicas sus tesis contra las indulgencias, vendidas para costear San Pedro. Nacieron iglesias luteranas, reformadas y anglicanas; la respuesta católica, con Trento y la Compañía de Jesús, fue la Contrarreforma, y las guerras de religión llegaron hasta 1648."
+     "titulo": "El detonante: las indulgencias y las 95 tesis",
+     "cuando": "1515 – 1517",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las indulgencias eran la remisión de penas que la Iglesia concedía a los pecadores arrepentidos; su venta era desde hacía tiempo una fuente de ingresos papales. El papa León X anunció en 1515 una indulgencia plenaria para financiar la nueva basílica de San Pedro. Siguiendo el consejo del banquero Jakob Fugger, puso al frente de la campaña en Alemania al eclesiástico Alberto de Brandeburgo. El dominico Johann Tetzel, comisario de indulgencias desde enero de 1517, empleó métodos de venta especialmente agresivos; se le atribuye la idea de que, en cuanto cae la moneda en el cofre, un alma sale del purgatorio. Federico el Sabio, príncipe elector de Sajonia, prohibió la campaña porque le privaba de unos ingresos que había dedicado a su colección de reliquias.\n\nEl 31 de octubre de 1517 el fraile agustino y teólogo Martín Lutero escribió a Alberto de Brandeburgo denunciando que los predicadores de las indulgencias engañaban a los fieles, y le adjuntó sus Noventa y cinco tesis. La tradición añade que las clavó en la puerta de la iglesia de Wittenberg; muchos historiadores actuales consideran mítico ese episodio, y los ataques de Lutero a las indulgencias no constan en sus escritos hasta dos años después. Las tesis se difundieron con gran rapidez gracias a la imprenta."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La venta de indulgencias fue el detonante económico."
+     "titulo": "La ruptura con Roma",
+     "cuando": "1518 – 1522",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lutero llevó su crítica más lejos: negó que la salvación se ganara con obras y la atribuyó a la fe, y atacó la autoridad del papa. El cardenal Cayetano intentó en Augsburgo, en octubre de 1518, que se retractara; no lo consiguió. En 1521 el papa León X lo excomulgó. El emperador Carlos V lo citó ante la Dieta de Worms en abril de 1521, donde Lutero se negó a retractarse si no le convencían con la Biblia. El imperio lo proscribió, pero su protector Federico el Sabio lo hizo secuestrar el 4 de mayo y lo escondió en el castillo de Wartburg. Allí, en diez meses, Lutero tradujo el Nuevo Testamento al alemán, publicado en 1522. La imprenta fue decisiva: Lutero fue responsable de cerca de una quinta parte de todo lo impreso en Alemania en el primer tercio del siglo XVI."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, empezó en 1517 y la Compañía de Jesús evitó que el Vaticano lo perdiera todo."
+     "titulo": "La Reforma se extiende por Europa",
+     "cuando": "1522 – 1563",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De la ruptura nacieron iglesias luteranas, reformadas y anglicanas. El movimiento se diversificó. Ulrico Zuinglio predicó en Suiza una reforma más radical en lo político y lo religioso, y Juan Calvino organizó en Ginebra una Iglesia con pastores, consistorio y una moral estricta; en su «Institución de la religión cristiana» (1536) defendió la doble predestinación. Surgieron también reformadores radicales, como los anabautistas, combatidos tanto por católicos como por protestantes. En Alemania, la guerra de los campesinos (1524-1525) y la guerra de Esmalcalda (1546-1547) mezclaron religión y poder. La Dieta de Augsburgo de 1530 fijó la Confesión de Augsburgo de los luteranos; la Paz de Augsburgo de 1555 dejó a cada príncipe elegir entre catolicismo y luteranismo (cuius regio, eius religio). En Inglaterra, Enrique VIII rompió con Roma y nació la Iglesia anglicana, que bajo Isabel I buscó una vía media; en Escocia, John Knox impulsó el presbiterianismo. Los príncipes y monarcas fueron decisivos para crear iglesias cristianas de ámbito estatal."
+      }
+     ]
+    },
+    {
+     "titulo": "La respuesta católica: Trento y la Compañía de Jesús",
+     "cuando": "1540 – 1563",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Iglesia católica reaccionó. El Concilio de Trento se reunió en tres etapas entre 1545 y 1563: reafirmó la tradición apostólica como fuente de fe junto a la Biblia, el valor de las buenas obras y la autoridad del papa; reformó la formación de obispos y sacerdotes y creó seminarios. La Compañía de Jesús fue la orden más influyente de la reforma católica y la que más ayudó a la Contrarreforma; la fundó Ignacio de Loyola y la aprobó Paulo III en 1540. Ignacio, noble vasco y antiguo militar, y seis compañeros habían hecho votos en Montmartre en 1534; la Compañía se definió como una orden para defender y propagar la fe, con voto especial de obediencia al papa. Los jesuitas se dedicaron sobre todo a la enseñanza: hacia 1556 tenían 74 colegios en tres continentes, y su colegio romano preparaba sacerdotes para rebatir la teología protestante en Alemania, Bohemia, Polonia y Hungría. Su celo contuvo la difusión del protestantismo en la Mancomunidad de Polonia-Lituania y en el sur de Alemania."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Reforma comenzó en 1517 y que la Compañía de Jesús evitó que el Vaticano lo perdiera todo. La versión oficial acepta el inicio en 1517 y que los jesuitas fueron la orden que más ayudó a la Contrarreforma, pero no afirma que salvaran al Vaticano de perderlo todo: eso es una valoración."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerras de religión y paz de Westfalia",
+     "cuando": "1562 – 1648",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La división religiosa desembocó en guerras. En Francia, las ocho guerras de religión entre católicos y hugonotes ensangrentaron el país de 1562 a 1598; Enrique IV, tras convertirse al catolicismo, las cerró con el Edicto de Nantes (1598), que reconoció derechos a los protestantes. En los Países Bajos, la guerra de los Ochenta Años (1568-1648) enfrentó a Felipe II con los rebeldes protestantes. La guerra de los Treinta Años (1618-1648) devastó gran parte de Alemania y mató entre el 25 % y el 40 % de su población: la Casa de Habsburgo católica y sus aliados lucharon contra los príncipes protestantes alemanes, apoyados en diversos momentos por Dinamarca, Suecia y Francia. La Paz de Westfalia (1648) confirmó el principio de que cada príncipe fijaba la religión de su Estado (cuius regio, eius religio), añadió el calvinismo a las opciones y garantizó culto privado y público a las minorías. El papa Inocencio X rechazó los tratados, pero los soberanos católicos y protestantes lo ignoraron, y el papado perdió su poder político paneuropeo.\n\nLas estimaciones de muertos por las guerras de religión europeas varían: la introducción de la Wikipedia en inglés habla de entre siete y diecisiete millones, mientras otro pasaje, limitado a las guerras francesas y a la de los Treinta Años, da entre seis y dieciséis millones."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El papel de los jesuitas en la Contrarreforma consta; medir cuánto se salvó por ellos es una valoración."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El papel de los jesuitas en la Contrarreforma consta; medir cuánto se salvó por ellos es una valoración. Tampoco hay acuerdo entre los historiadores sobre la fecha exacta en que terminó la Reforma: se proponen 1555 (Paz de Augsburgo), 1648 (Paz de Westfalia) e incluso que nunca terminó, y algunos adelantan su inicio a 1516, con Zuinglio. Que Lutero clavara las tesis en la puerta de Wittenberg es, para muchos historiadores actuales, un relato mítico, y su ataque a las indulgencias no aparece por escrito hasta dos años después."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -97434,35 +98887,97 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Santa Sofía",
       "url": "https://es.wikipedia.org/wiki/Santa_Sof%C3%ADa",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Hagia Sophia",
       "url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Saint Sophia Cathedral, Kyiv",
+      "url": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral,_Kyiv",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "El edificio",
-     "nivel": "hecho",
-     "texto": "Santa Sofía de Constantinopla, dedicada a la Santa Sabiduría, sustituyó a iglesias anteriores destruidas, la primera consagrada en 360."
+     "titulo": "De la primera iglesia a la basílica de Justiniano",
+     "cuando": "360 – 532",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Santa Sofía, dedicada a la Santa Sabiduría de Dios, ocupa el mismo solar de Estambul desde el siglo IV. La primera iglesia, llamada «Iglesia Grande», fue inaugurada el 15 de febrero del 360 bajo Constancio II; era una basílica de columnas, galerías y techo de madera. Unos disturbios relacionados con el destierro del patriarca Juan Crisóstomo la dejaron quemada y arruinada en el 404.\n\nEl emperador Teodosio II levantó la segunda, inaugurada el 10 de octubre de 415. Durante la revuelta de Niká, un incendio la destruyó por completo entre el 13 y el 14 de enero de 532. El 23 de febrero de ese mismo año Justiniano I mandó construir la tercera basílica, mucho mayor, y encargó el diseño al matemático Antemio de Tralles y al geómetra Isidoro de Mileto."
+      }
+     ]
     },
     {
-     "titulo": "Su historia",
-     "nivel": "hecho",
-     "texto": "Justiniano la hizo levantar entre 532 y 537 con Antemio de Tralles e Isidoro de Mileto, y se le atribuye la frase «Salomón, te he superado». Fue mezquita desde la conquista de 1453, museo en el siglo XX y hoy de nuevo mezquita; Sinan, en el XVI, quiso competir con ella en las mezquitas otomanas."
+     "titulo": "La obra de Justiniano y la comparación con Salomón",
+     "cuando": "532 – 562",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La construcción empleó a más de diez mil personas y materiales traídos de todo el Imperio: pórfido de Egipto, mármol verde de Tesalia, piedra amarilla de Siria. Según la Wikipedia española, se aprovecharon columnas helenísticas del templo de Artemisa en Éfeso; la inglesa precisa que solo se reutilizó el pórfido egipcio y que la mayoría de los mármoles se hicieron para este edificio. El historiador Juan el Lidio atribuye al prefecto del pretorio Focas el gasto inicial de 4000 libras romanas de oro, obtenidas, según unos, por medios honestos y, según otros, injustos.\n\nJustiniano inauguró la basílica el 27 de diciembre de 537. Procopio de Cesarea cuenta que, al verla acabada, el emperador exclamó: «Salomón, te he superado». Es una frase atribuida, no una identificación del templo con el de Salomón. La cúpula principal se agrietó por los terremotos de 553 y 557 y se derrumbó en 558; Isidoro el Joven la rehízo con materiales más ligeros y más alta, hasta los 55,6 metros interiores, con 40 nervios y entre 32,7 y 33,5 metros de diámetro. La obra se reinauguró en 562. Como sede del patriarca de Constantinopla y escenario de las coronaciones imperiales, fue la catedral con mayor superficie del mundo durante casi mil años."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Yaroslav el Sabio levantó Santa Sofía en Kiev, el Templo de Salomón sería la de Constantinopla, obra de Solimán, mezquita desde el XVIII, y Salamanca significaría «ciudad de Salomón»."
+     "titulo": "La Santa Sofía de Kiev",
+     "cuando": "1011 – 1240",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Kiev, la Santa Sofía es la catedral metropolitana mandada construir bajo el reinado de Yaroslav el Sabio. La fecha de fundación está discutida: la Crónica Primaria la sitúa en 1037, la de Nóvgorod en 1017, y la hipótesis de la historiadora Nadiia Nikitenko, aceptada por la UNESCO y por el Gobierno ucraniano, la adelanta a 1011. Yaroslav fue enterrado allí en un sarcófago de mármol. Fue una de las mayores iglesias de Europa del siglo XI y conserva mosaicos y frescos de esa centuria.\n\nEn noviembre de 1240 los mongoles de Batu Kan sitiaron Kiev: la catedral resultó dañada y saqueada, pero no destruida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Yaroslav el Sabio, al que identifica con Batu y con Iván Kalitá, intentó trasladar la capital a Kiev y levantó allí Santa Sofía. Choca con la versión oficial: la catedral figura bajo Yaroslav el Sabio, y fueron los mongoles de Batu Kan quienes la dañaron en 1240."
+      }
+     ]
+    },
+    {
+     "titulo": "Cisma, cruzada y conquista otomana",
+     "cuando": "1054 – 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Santa Sofía, el cardenal Humberto excomulgó a Miguel I Cerulario en 1054, acto que suele considerarse el inicio del Gran Cisma. La Cuarta Cruzada tomó Constantinopla en 1204: la iglesia fue saqueada, muchas reliquias salieron hacia Occidente y el edificio fue catedral católica hasta 1261, cuando los bizantinos recuperaron la ciudad.\n\nEl 29 de mayo de 1453 los otomanos conquistaron Constantinopla. El sultán Mehmed II ordenó convertir Santa Sofía en mezquita; se retiraron campanas, altar, iconostasio y vasos, y se enlucieron muchos mosaicos. La iglesia fue saqueada y quienes se refugiaron en ella sufrieron cautiverio o muerte. El sultán asistió a la primera oración del viernes el 1 de junio de 1453 y el templo se convirtió en la primera mezquita imperial de Estambul, dotada como waqf con la mayoría de las casas de alrededor y la zona del futuro palacio de Topkapi. Las cartas imperiales de 1520 y 1547 añadieron tiendas y partes del Gran Bazar; en 1478 se contaban 2360 tiendas, 1300 casas y otros locales cuyos ingresos iban a la fundación."
+      }
+     ]
+    },
+    {
+     "titulo": "Suleimán, Sinán y las restauraciones otomanas",
+     "cuando": "1520 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XVI el sultán Solimán el Magnífico (1520-1566) no construyó Santa Sofía: trajo dos enormes candelabros de su conquista de Hungría y los colocó a ambos lados del mihrab. Fue en su reinado cuando se cubrieron con yeso los mosaicos del nártex y de la puerta imperial que representan a Jesús, María y emperadores bizantinos. Con Selim II, el arquitecto Mimar Sinan reforzó el edificio con contrafuertes y levantó dos grandes minaretes en el extremo occidental, la tribuna del sultán y el mausoleo de Selim II (1576-1577). El edificio recibió además otros minaretes, mihrab y minbar. Santa Sofía sirvió de modelo a muchas mezquitas otomanas, como la de Solimán; de Sinan se recuerda que en el siglo XVI quiso competir con ella. Más tarde Mahmud I añadió en 1739 una madrasa, una cocina para pobres y una biblioteca, y en 1740 una fuente de abluciones. Entre 1847 y 1849 los hermanos Fossati restauraron el edificio con 800 obreros y consolidaron la cúpula."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el Templo de Salomón sería la Santa Sofía de Constantinopla, obra de Solimán el Magnífico en el siglo XVI y mezquita desde el siglo XVIII. La misma lectura afirma que Salamanca significa «ciudad de Salomón». Choca con la versión oficial: el edificio actual es de 532-537, bajo Justiniano, y es mezquita desde 1453; del siglo XVI son las obras de ornamento y refuerzo de Solimán y Sinán."
+      }
+     ]
+    },
+    {
+     "titulo": "Museo, mezquita y reapertura",
+     "cuando": "1931 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1931 la mezquita se cerró al público y en 1935 Mustafa Kemal Atatürk la convirtió en museo. En 2020, tras años de campañas para devolverle el uso religioso, el Consejo de Estado anuló la decisión de 1935 y el presidente Recep Tayyip Erdoğan firmó un decreto que la volvió mezquita. La UNESCO, Grecia, el patriarca Cirilo I de Moscú y otras voces lo criticaron; la reapertura al culto musulmán se celebró en julio de 2020. Los mosaicos cristianos se cubren con cortinas durante las oraciones, y en 2024 volvieron a abrirse las galerías superiores a los visitantes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha del VI y la conversión en 1453 contradicen la atribución a Solimán y al siglo XVIII. La comparación con Salomón consta como frase atribuida, no como identidad de edificios."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha del siglo VI y la conversión en 1453 contradicen la atribución a Solimán y al siglo XVIII. La comparación con Salomón consta como una frase atribuida a Justiniano, no como identidad de edificios.\n\nNinguna de las fuentes leídas identifica a Yaroslav el Sabio con Batu ni con Iván Kalitá, ni remite el nombre de Salamanca a «ciudad de Salomón»: esa etimología no se ha contrastado. Tampoco hay acuerdo sobre la fecha exacta de fundación de la Santa Sofía de Kiev (1011, 1017 o 1037)."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -98866,12 +100381,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Iván III de Rusia",
       "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_III_de_Rusia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Double-headed eagle",
       "url": "https://en.wikipedia.org/wiki/Double-headed_eagle",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Frederick III, Holy Roman Emperor",
+      "url": "https://en.wikipedia.org/wiki/Frederick_III,_Holy_Roman_Emperor",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -98885,24 +100405,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El sello de Iván III llevaba a san Jorge matando al dragón, símbolo del principado de Moscú; la heráldica rusa se remonta a los sellos privados de los soberanos."
+     "titulo": "El águila bicéfala antes de Moscú",
+     "cuando": "Edad del Bronce – siglo XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El águila de dos cabezas es un símbolo iconográfico de la Edad del Bronce, con precedentes en el Próximo Oriente antiguo (Mesopotamia e hititas) y en la Grecia micénica. Tras un hueco de más de dos mil años reapareció en la Edad Media: se documenta en un tejido de posible origen hispano-musulmán, en Bulgaria, Francia y Serbia, y en el Sacro Imperio. Los Paleólogos de Bizancio la usaron como emblema imperial en el último siglo de su dinastía, posiblemente derivada del águila romana. Desde el siglo XIII se difundió también entre los selyúcidas, mamelucos y albaneses. En el Sacro Imperio el águila bicéfala se generalizó en los siglos XV y XVI, a partir del águila imperial de una sola cabeza, y llegó a simbolizar la unión de la dignidad imperial con la monarquía española."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1472 Iván III se casó con Sofía Paleóloga, sobrina del último emperador bizantino, y tras el matrimonio apareció en el sello estatal el águila bicéfala como símbolo de la herencia de Bizancio. Más tarde el escudo cambió varias veces."
+     "titulo": "Iván III, el soberano de toda Rus",
+     "cuando": "1440 – 1505",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván III Vasílievich nació en Moscú el 22 de enero de 1440, hijo de Basilio II y de María Yaroslavna. Fue gran príncipe de Moscovia de 1462 a 1505. Cuadruplicó el territorio de su Estado por conquista, compra, herencia y confiscación; sometió Nóvgorod —guerra desde 1470, paz en 1471 y sumisión definitiva en 1478—, incorporó Tver en 1485 y otras tierras, y en 1478 tomó el título de «Soberano de toda Rus». En 1480 dejó de pagar el tributo a la Horda de Oro y su victoria en el río Ugrá restauró formalmente la independencia rusa. Reconstruyó el Kremlin, compiló un nuevo código legal (el Sudébnik) y creó instituciones autocráticas. Al morir, el 27 de octubre de 1505, Moscovia era ya el núcleo del futuro Estado ruso."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, desde Iván III desaparecen de los sellos las inscripciones incomprensibles, y el sello de Federico III es idéntico al suyo porque bajo ese nombre se describe al mismo zar."
+     "titulo": "Federico III de Habsburgo",
+     "cuando": "1452 – 1493",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Federico III de Habsburgo nació en Innsbruck el 21 de septiembre de 1415 y murió en Linz el 19 de agosto de 1493. Fue emperador del Sacro Imperio Romano Germánico de 1452 a 1493, el primero de la Casa de Habsburgo y el último coronado por el papa en Roma, el 19 de marzo de 1452. Gobernaba un ámbito político distinto del ruso: sus bases estaban en Austria, su reinado se centró en reunir los dominios hereditarios de los Habsburgo y en asegurar la sucesión de su hijo Maximiliano I, elegido rey de los romanos en 1486. El matrimonio de Maximiliano con María de Borgoña abrió a los Habsburgo la herencia borgoñona. En el Sacro Imperio, el águila bicéfala se generalizó en los siglos XV y XVI. Los sellos de ambas cancillerías son piezas separadas y no consta que se identificaran entre sí."
+      }
+     ]
+    },
+    {
+     "titulo": "El matrimonio con Sofía Paleóloga y el águila rusa",
+     "cuando": "1469 – 1472",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras morir su primera esposa, María de Tver, en 1467, Iván III se casó en 1472 con Sofía Paleóloga, también llamada Zoe, hija de Tomás Paleólogo, déspota de Morea y hermano del emperador Constantino XI, y por tanto sobrina del último emperador bizantino. La boda fue sugerida en 1469 por el papa Paulo II, que esperaba atar Moscovia a la Santa Sede; la princesa se convirtió a la ortodoxia y frustró ese deseo. De su corte trajo a Moscú ideas imperiales: se adoptó la etiqueta ceremonial de Constantinopla y, con ella, el águila bicéfala imperial.\n\nTras el matrimonio, el águila bicéfala apareció en el sello estatal como símbolo de la herencia de Bizancio; más tarde el escudo cambió varias veces. La Wikipedia en inglés confirma que el uso de símbolos del águila bicéfala pasó al Gran Ducado de Moscú tras la segunda boda de Iván III, en 1472."
+      }
+     ]
+    },
+    {
+     "titulo": "Los sellos y la lectura del zar único",
+     "cuando": "1472 – 1654",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El sello de Iván III llevaba a san Jorge matando al dragón, símbolo del principado de Moscú; la heráldica rusa se remonta a los sellos privados de los soberanos. La adopción del águila bicéfala quedó documentada en sus sellos. El águila fue elemento principal del escudo del Imperio ruso (1721-1917), modificado de diversos modos desde el reinado de Iván III; tomó su forma rusa definitiva con Pedro el Grande, siguió siendo un motivo importante en la heráldica de la dinastía Románov, fue abolida por los bolcheviques en 1917 y restaurada en 1993."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que desde Iván III desaparecen de los sellos las inscripciones incomprensibles y que los documentos llevan fecha y lugar. Añade que el sello de Federico III es idéntico al de Iván III porque bajo el nombre de Federico III se describe al mismo zar Iván III."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que el sello de Iván IV de 1539 sería idéntico al de Iván III, y que en el sello del zarévich Dmitri Ivánovich el águila de alas levantadas aparece casi cincuenta años antes de 1654, año en que oficialmente entra en el escudo ruso. Estas afirmaciones chocan con la versión oficial: Iván III y Federico III fueron dos gobernantes distintos, con cancillerías y sellos separados, y no consta que sus sellos se identificaran entre sí."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La adopción del águila consta. En las fuentes leídas no aparece Federico III ni la comparación de sellos; compartir el emblema no identifica a las personas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La adopción del águila bicéfala por Iván III consta. En las fuentes leídas no aparece una comparación de sus sellos con los de Federico III ni con el sello de Iván IV de 1539 o el del zarévich Dmitri Ivánovich; compartir el emblema no identifica a las personas ni prueba que unos sellos sean copia de otros.\n\nNo se ha podido comprobar si desaparecieron las inscripciones incomprensibles o si los documentos empezaron a llevar fecha y lugar desde Iván III, ni si el águila de alas levantadas se anticipó casi cincuenta años a 1654. Tampoco consta que Federico III sea otra denominación de Iván III."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -102358,29 +103925,95 @@ window.CRONO = {
       "titulo": "Pirate flags decoded, Royal Museums Greenwich",
       "url": "https://www.rmg.co.uk/stories/maritime-history/pirate-flags-decoded",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Jolly Roger",
+      "url": "https://en.wikipedia.org/wiki/Jolly_Roger",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Knights Templar",
+      "url": "https://en.wikipedia.org/wiki/Knights_Templar",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Brethren of the Coast",
+      "url": "https://en.wikipedia.org/wiki/Brethren_of_the_Coast",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "La bandera",
-     "nivel": "hecho",
-     "texto": "La «Jolly Roger» se asocia a la calavera y las tibias sobre negro."
+     "titulo": "La Orden del Temple: frailes, soldados y banqueros",
+     "cuando": "1118 – 1307",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de los Pobres Caballeros de Cristo y del Templo de Salomón, conocida como caballeros templarios, era una orden militar de la fe católica, una de las más importantes de la cristiandad occidental. Se fundó en 1118 para defender a los peregrinos que iban a Jerusalén y tuvo su sede en el monte del Templo; duró casi dos siglos, en plena Edad Media. La Iglesia la respaldó con bulas como Omne datum optimum, de Inocencio II.\n\nLos templarios, con su manto blanco y cruz roja, fueron uno de los cuerpos de combate más diestros de las Cruzadas. También tuvieron un gran peso en las finanzas cristianas: los hermanos no combatientes, que podían ser hasta el 90 % de los miembros, gestionaban una amplia infraestructura económica por toda la cristiandad, con técnicas financieras innovadoras que fueron una forma temprana de banca y una red de casi 1000 encomiendas y fortificaciones en Europa y Tierra Santa. Llegaron a poseer flotas de barcos —destinados sobre todo al comercio— y, en un momento dado, la isla entera de Chipre; el artículo inglés los llama «la primera corporación multinacional del mundo». Ya eran políticamente poderosos en Tierra Santa a finales del siglo XII. Tras la pérdida de Acre en 1291 y de sus últimas plazas, trasladaron su sede a Limasol, en Chipre."
+      }
+     ]
     },
     {
-     "titulo": "Su uso",
-     "nivel": "hecho",
-     "texto": "Según el Museo Marítimo de Greenwich, muchos piratas de finales del XVII y principios del XVIII tenían banderas propias con símbolos de muerte, para comunicarse con los barcos atacados, amenazarlos y forzar su rendición."
+     "titulo": "El final del Temple: arrestos, disolución y leyendas",
+     "cuando": "1307 – 1319",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El viernes 13 de octubre de 1307, el rey Felipe IV de Francia hizo arrestar simultáneamente a Jacques de Molay y a decenas de templarios franceses. Las acusaciones, muy politizadas y sin pruebas reales, incluían herejía e idolatría; muchos acusados confesaron bajo tortura. El papa Clemente V ordenó el 22 de noviembre de 1307 a todos los monarcas cristianos que arrestaran a los templarios y se incautaran de sus bienes. En el concilio de Viena de 1312, Clemente V disolvió oficialmente la orden con la bula Vox in excelso y trasladó la mayor parte de sus bienes a los hospitalarios con Ad providam. El gran maestre Jacques de Molay y Geoffroi de Charney se retractaron de sus confesiones y fueron quemados vivos en París el 18 de marzo de 1314. El pergamino de Chinon (1308), encontrado en 2001 por Barbara Frale, muestra que el papa había absuelto a los templarios de las herejías antes de disolver la orden; la posición actual de la Iglesia católica considera injusta la persecución.\n\nTras la disolución, los templarios que quedaron fueron arrestados y juzgados —casi ninguno fue declarado culpable—, absorbidos por otras órdenes militares o pensionados. Entre 1317 y 1319 sus caballeros y bienes se integraron en la portuguesa Orden de Cristo y en la española Orden de Montesa. El artículo inglés señala que, aparte de esas dos órdenes, no hay conexiones históricas entre los templarios y ninguna otra organización moderna, y que su desaparición brusca dio lugar a especulaciones y leyendas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que muchos templarios se hicieron piratas, que los corsarios célebres siguieron sus normas o fundaron logias menores —como los Hermanos de la Costa o una secta libertaria de Madagascar— y que, robando, crearon después los paraísos fiscales. Esta lectura se apoya en Ernesto Frers y en David Hatcher Childress, para quien el nombre «Jolly Roger» viene de Roger II de Sicilia, presentado como un templario enfrentado al papa."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, muchos templarios se hicieron piratas y los corsarios célebres siguieron sus normas o fundaron logias, como los Hermanos de la Costa."
+     "titulo": "Los Hermanos de la Costa y la piratería del Caribe",
+     "cuando": "siglo XVII – 1730",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Hermanos de la Costa o Brethren of the Coast fueron una coalición laxa de piratas y bucaneros activa en los siglos XVII y XVIII en el Atlántico, el mar Caribe y el golfo de México. Operaban sobre todo en la isla de la Tortuga, frente a Haití, y en Port Royal, en Jamaica. Era un sindicato de capitanes con patentes de corso que regulaba sus empresas dentro de la comunidad de corsarios y con sus benefactores externos; eran principalmente marinos mercantes particulares de origen protestante, ingleses y franceses.\n\nComenzaron como refugiados en La Española, en su mayoría hugonotes franceses y protestantes británicos, que traficaban con barcos visitantes a cambio de armas; los españoles los expulsaron. Vivían en algo parecido a una república y a sus filas se unieron aventureros de varias nacionalidades, españoles, marineros africanos, esclavos fugados y proscritos. Los ingleses tuvieron su auge hacia 1650, cuando se apoderaron de la Tortuga a los españoles. Su declive llegó con la paz entre Guillermo de Orange y España y con el Tratado de Madrid de 1670, en que Inglaterra renunció al corso en el Caribe y España le reconoció Jamaica; algunos continuaron como organización puramente criminal, en el origen de la llamada edad de oro de la piratería.\n\nEn cuanto al gobierno, los Hermanos se regían por códigos de conducta que favorecían la toma de decisiones legislativa, la autoridad jerárquica, los derechos individuales y el reparto equitativo de ingresos. Se suele atribuir a Henry Morgan la codificación de su organización."
+      }
+     ]
+    },
+    {
+     "titulo": "La bandera negra: primeros usos y la calavera",
+     "cuando": "1585 – 1720",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los primeros usos registrados del símbolo de la calavera y las tibias en banderas navales son del siglo XVII. Existen menciones a que Francis Drake izó una bandera negra ya en 1585, pero su historicidad se ha cuestionado. Hay constancia de banderas negras lisas en 1612, las de Peter Easton, y luego en el capitán Martel (1716), Charles Vane, Richard Worley (1718) y Howell Davis (1719). El 6 de diciembre de 1687 un cuaderno de bitácora conservado en la Biblioteca Nacional de Francia recoge un uso de calavera y tibias sobre bandera roja, en tierra. Antes de 1700 los piratas usaban banderas negras lisas junto a la roja, y los emblemas aparecieron en el siglo XVIII. El artículo inglés apunta que el símbolo pudo nacer entre los piratas berberiscos, aunque una referencia de 1625 los sitúa en banderas verdes.\n\nEl uso temprano de una bandera negra con calavera, tibias y reloj de arena se atribuye al capitán pirata Emanuel Wynn en 1700, según fuentes secundarias basadas en el relato del capitán John Cranby, del HMS Poole; la versión oficial de la ficha fija en julio de 1700 el primer uso documentado de la bandera negra con calavera y tibias. La bandera con calavera y tibias sobre negro, la más identificada hoy como Jolly Roger, la usaron en la década de 1710 capitanes como Samuel Bellamy, Edward England y John Taylor, y en la década de 1720 se convirtió en la bandera pirata más común, aunque siguieron usándose otros diseños."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El historiador Marcus Rediker sostiene que la mayoría de los piratas activos entre 1716 y 1726 pertenecía a uno de dos grandes grupos interconectados, lo que explicaría la rápida difusión de la bandera negra pirata y su estandarización hacia 1730."
+      }
+     ]
+    },
+    {
+     "titulo": "«Jolly Roger»: el nombre y su uso en el combate",
+     "cuando": "1710 – 1730",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nombre «Jolly Roger» está documentado al menos desde 1724, en A General History of the Pyrates, de Charles Johnson, publicado en Gran Bretaña; la versión oficial de la ficha coincide en esa fecha. Johnson menciona a Bartholomew Roberts (junio de 1721) y a Francis Spriggs (diciembre de 1723) como piratas que llamaban así a su bandera, aunque los diseños de ambos eran muy distintos y ninguno llevaba calavera y tibias, lo que sugiere que el nombre ya era genérico para las banderas negras. Richard Hawkins, capturado por piratas en 1724, describió una bandera negra con un esqueleto que atravesaba un corazón con una lanza, llamada Jolly Roger. También aparece «Old Roger» en una noticia de 1723; Old Roger era un nombre familiar del diablo o de la muerte, de modo que el nombre podría referirse al diablo o a la calavera. Se ha dicho que venía de «joli rouge» (rojo hermoso), por la bandera roja de los corsarios franceses, o de un supuesto pirata indio Alí Rajá; los historiadores descartan ambas etimologías por falta de referencias de la época."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la práctica, los piratas no izaban la Jolly Roger todo el tiempo. La bandera comunicaba su identidad y daba al barco atacado la oportunidad de rendirse sin luchar. La bandera negra indicaba que se daría cuartel a quien se rindiera; la roja, que no se daría cuartel. Los piratas se acercaban a menudo con bandera falsa o sin insignias hasta tener cerca su presa, y entonces izaban la negra, a veces con un cañonazo de advertencia. Ante la Jolly Roger, la tripulación que se rendía arriaba su propia bandera. En junio de 1720, cuando Bartholomew Roberts entró en el puerto de Trepassey, en Terranova, con banderas negras, las tripulaciones de las 22 embarcaciones que había allí abandonaron sus barcos en pánico. Como la Jolly Roger era prueba de ser pirata, solo un pirata se atrevía a desplegarla. Tras la guerra de sucesión española de 1714 muchos corsarios se hicieron piratas y adornaron sus banderas rojas y negras con diseños propios."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La Orden del Temple se disolvió en 1312, unos cuatro siglos antes de esas banderas. En lo leído no aparece continuidad alguna."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La Orden del Temple fue disuelta en 1312, unos cuatro siglos antes de las primeras banderas piratas documentadas. Los artículos leídos no dan ninguna continuidad entre ambas: ni los Hermanos de la Costa ni la «Jolly Roger» se vinculan a los templarios, y la Wikipedia inglesa afirma que, aparte de las órdenes de Cristo y de Montesa, no hay conexión histórica entre los templarios y ninguna organización moderna. No hay rastro tampoco de la supuesta secta libertaria de Madagascar ni de que el robo pirata diese origen a paraísos fiscales. La versión oficial considera leyenda la vinculación con los templarios y con Roger II de Sicilia. Sobre el origen del nombre, las fuentes difieren y ninguna lo da por resuelto: el artículo inglés descarta el «joli rouge» y otras etimologías, mientras la versión oficial lo deja como incierto. Tampoco es seguro que la bandera con calavera y tibias de Emanuel Wynn fuera la primera: el artículo inglés dice que se le atribuye según fuentes secundarias y sitúa usos del símbolo ya en el siglo XVII."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -103722,7 +105355,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: María de Antioquía (pretendiente)",
       "url": "https://en.wikipedia.org/wiki/Maria_of_Antioch_(pretender)",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Reino de Jerusalén",
@@ -103737,7 +105370,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Monarch of Jerusalem",
       "url": "https://en.wikipedia.org/wiki/Monarch_of_Jerusalem",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): René of Anjou",
@@ -103788,6 +105421,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Baldwin II of Jerusalem",
       "url": "https://en.wikipedia.org/wiki/Baldwin_II_of_Jerusalem",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (es): Anexo:Reyes de Jerusalén",
+      "url": "https://es.wikipedia.org/wiki/Anexo:Reyes_de_Jerusal%C3%A9n",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -103805,34 +105443,89 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El reino de Jerusalén, nacido de las cruzadas, acumuló en el siglo XIII pretensiones rivales; en 1269 María de Antioquía reclamó el trono frente a Hugo III de Chipre sin ser atendida."
+     "titulo": "El reino de Jerusalén",
+     "cuando": "1099 – 1187",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El reino de Jerusalén nació de la Primera Cruzada. En 1099 Godofredo de Bouillón fue elegido primer gobernante latino y tomó el título de «Advocatus Sancti Sepulchri» (protector del Santo Sepulcro), no el de rey; su hermano Balduino I fue el primero en usarlo y en ser coronado como tal, en la iglesia del Santo Sepulcro, en 1100.\n\nLa monarquía era en parte electiva y en parte hereditaria: el rey era elegido o al menos ratificado por la Haute Cour (la corte de los barones), donde era un «primus inter pares». El reino importó del feudalismo francés; el rey tenía feudos propios y mandaba el ejército, aunque podía delegar en el condestable. Con el tiempo fue perdiendo poder frente a sus barones, en parte por la juventud de muchos reyes y por la frecuencia de regentes procedentes de la nobleza. Hubo también cinco reinas que gobernaron por derecho propio o como co-gobernantes junto a sus maridos."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1277 Carlos de Anjou compró el título a un pretendiente; nunca pisó Acre y su representante fue rechazado por la nobleza local. La pretensión quedó ligada al reino de Nápoles, feudo papal, por lo que los papas solían refrendar ambos títulos. Alfonso V de Aragón ganó Nápoles a Renato de Anjou en 1442 (la inglesa sobre el título dice 1441) y desde entonces lo reclamaron los reyes de España; sigue en uso y lo ostenta Felipe VI."
+     "titulo": "Acre, el Imperio Latino y la disputa por la corona",
+     "cuando": "1187 – 1268",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída de Jerusalén en 1187, la capital se trasladó a Acre, donde estuvo hasta 1291, aunque las coronaciones se hacían en Tiro. Los cruzados recuperaron Jerusalén en la Sexta Cruzada (1229–1239 y 1241–1244) y volvieron a perderla.\n\nLa corona fue muchas veces un título nominal en manos de príncipes europeos que no vivían en Acre. El emperador Federico II se coronó rey de Jerusalén por decisión propia. En 1264 Hugo de Brienne reclamó la regencia y, de forma indirecta, su lugar en la sucesión; la Haute Cour lo rechazó en favor de su primo Hugo de Antioquía, el futuro Hugo III de Chipre y I de Jerusalén. Cuando el joven Conradino fue ejecutado por orden de Carlos I de Sicilia en 1268, el título pasó a los Lusignan. Federico de Meissen, landgrave de Turingia, usó brevemente el título tras la muerte de Conradino, como nieto de Federico II; nunca fue reconocido.\n\nEl Imperio Latino existió de 1204 a 1261, en el siglo XIII. Su último emperador, Balduino II de Constantinopla, no es el Balduino II que reinó en Jerusalén entre 1118 y 1131."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según una lectura minoritaria, el Imperio Latino habría nacido ya en los primeros años del siglo XII y su postrer emperador, Balduino II, habría sido rey de Jerusalén. Esa versión discrepa de la cronología oficial: el Imperio Latino duró de 1204 a 1261 y su último emperador fue Balduino II de Constantinopla, distinto del Balduino II que reinó en Jerusalén entre 1118 y 1131."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "También lo reclamaron Otón de Habsburgo, hasta 1958, y los reyes de Italia, hasta 1946."
+     "titulo": "María de Antioquía vende su derecho",
+     "cuando": "1267 – 1291",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "María de Antioquía (c. 1220 – después del 10 de diciembre de 1307), hija de Bohemundo IV de Antioquía y de Melisenda de Chipre, reclamó el trono de Jerusalén. En 1267 presentó ante la Haute Cour su derecho a ejercer la regencia en nombre de Conradino; el tribunal se inclinó por su sobrino Hugo III de Chipre cuando ella abandonó la vista. Muerto Conradino en 1268, María exigió ser coronada y perturbó la coronación de Hugo, que solo se celebró el 24 de septiembre de 1269 en Tiro. El papa Gregorio X la recibió y en 1272 autorizó a unos prelados a investigar la disputa sucesoria; la curia sabía que el derecho de María era mejor, pero se le respondió que solo la Haute Cour podía decidir, y hacia 1276 ella pidió que se archivara el caso porque era demasiado pobre para seguir.\n\nEn marzo de 1277 María vendió su derecho a Carlos I de Sicilia (Carlos de Anjou) a cambio de pagos anuales de 4000 libras tornesas y 10 000 besantes sarracenos procedentes de Acre. La venta era inédita y violaba las leyes de sucesión del reino. Carlos envió a Roger de San Severino como bailío; este llegó a Acre con credenciales firmadas por Carlos, María y el papa Juan XXI, tomó la ciudad y obtuvo el homenaje forzado de los barones. Carlos nunca fue aceptado de forma universal. Roger fue llamado en 1282 por las Vísperas sicilianas y dejó en su lugar a Odón de Poilechien, de escasos medios, a quien expulsó Enrique II de Chipre al llegar a coronarse. En 1291 los mamelucos tomaron Acre y acabaron con el reino.\n\nLa cronología de la cesión no es unánime: una lista basada en É. Léonard la fecha en 1269 y sitúa en 1277 la confirmación del papa. El historiador Philip B. Baldwin subraya que Carlos de Anjou no compró el derecho de María hasta 1277, ya muerto Gregorio X, y que la idea de que ese papa lo impulsó no se sostiene sin pruebas sólidas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa en 1277 la cesión de los derechos de María de Antioquía a Carlos I de Anjou, de modo que la pretensión al trono de Jerusalén pasó a los angevinos."
+      }
+     ]
+    },
+    {
+     "titulo": "De Nápoles a la Corona de Aragón",
+     "cuando": "1277 – 1529",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pretensión quedó ligada al reino de Nápoles, feudo papal, por lo que los papas solían conceder o refrendar el título de Jerusalén junto con el de Nápoles. Los sucesores de Carlos I de Anjou lo poseyeron hasta Juana I. Juana adoptó a su primo Luis I de Anjou, pero otro primo, Carlos III de Durazzo, se apoderó del reino de Nápoles. Luis I transmitió el título a sus descendientes hasta Renato I de Anjou y su sobrino Carlos V de Anjou. A partir de ahí la sucesión quedó disputada entre los descendientes de Renato II de Lorena —pasó a los duques de Lorena y luego a los Habsburgo-Lorena— y los reyes Luis XI, Carlos VIII y Luis XII de Francia.\n\nEl reino de Nápoles pasó a los reyes de Aragón, que se convirtieron en soberanos de España en 1516. Alfonso V de Aragón ganó Nápoles a Renato de Anjou en 1442 (la fuente inglesa sobre el título dice 1441) y Fernando el Católico recuperó el reino en 1503–1504. Desde entonces lo reclamaron los reyes de España. Los Valois franceses reconocieron en la Paz de las Damas del 3 de agosto de 1529 a los soberanos españoles, desde Carlos I, como reyes de Jerusalén y de las Dos Sicilias."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fija en 1504 la incorporación del título de Jerusalén a la Corona de Aragón por Fernando el Católico, y de ahí su paso a los reyes de España."
+      }
+     ]
+    },
+    {
+     "titulo": "Las ramas que se repartieron el título",
+     "cuando": "1474 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La línea chipriota de los Lusignan se extinguió por vía masculina con Jacobo III de Chipre, muerto en 1474. De ella deriva la de Saboya, desde Carlos I de Saboya (1482–1490), sobrino de la reina Carlota de Chipre. Los duques de Saboya no usaron el título hasta el siglo XVIII, cuando Víctor Amadeo II fue rey de Sicilia (1713); después fueron reyes de Cerdeña y de Italia, y los reyes de Italia lo mantuvieron hasta 1946.\n\nLos Habsburgo-Lorena lo usaron oficialmente hasta 1918; Otón de Habsburgo lo reclamó hasta 1958. Entre 1759 y 1860, los reyes de Cerdeña, Nápoles y España y los emperadores de Habsburgo-Lorena ocuparon el título de rey de Jerusalén. Tras la guerra de sucesión española, Felipe V cedió Nápoles a Carlos VI en el Tratado de Utrecht (1713), pero conservó los títulos históricos de los reyes españoles, incluido el de Jerusalén. El 12 de mayo de 1738 el papa Clemente XII concedió la investidura al infante Carlos de Borbón. Cuando este dejó Nápoles por España, la rama napolitana de Borbón-Dos Sicilias siguió usando el título, igual que los Borbones españoles.\n\nEn 1948 el rey Abdullah I de Jordania fue coronado rey de Jerusalén por el arzobispo copto."
+      }
+     ]
     },
     {
      "titulo": "El título hoy",
-     "nivel": "hecho",
-     "texto": "La Constitución (art. 56.2) y el Real Decreto 1368/1987 (art. 1.1) permiten al rey usar los demás títulos que correspondan a la Corona, sin enumerarlos. El jurista Fernando García-Mercadal, en su discurso de ingreso en la Real Academia Matritense de Heráldica y Genealogía (1998), clasifica «Rey de Jerusalén» entre los títulos de recuerdo histórico, de territorios que no se administran, y recoge que Alfonso XIII lo llevaba en el Almanaque de Gotha de 1941.\n\nSobre 1277, el historiador Philip B. Baldwin subraya que Carlos de Anjou no compró el derecho de María hasta esa fecha, ya muerto Gregorio X, y que la idea de que ese papa lo impulsó se sostiene sin pruebas sólidas."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, María de Antioquía vendió sus derechos a Carlos de Anjou en 1277, Fernando el Católico unió el título a la Corona de Aragón en 1504 y la Corona española está supeditada al Vaticano."
+     "cuando": "1941 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa cita a Juan Carlos I y a Felipe VI entre quienes reclaman el título; la española dice que el actual derecho al trono de Jerusalén está en disputa entre el rey de España, Felipe VI, y los pretendientes al trono del Reino de las Dos Sicilias: Pedro de Borbón-Dos Sicilias y Orleans, duque de Calabria, y Carlos de Borbón de las Dos Sicilias, duque de Castro. Aimón de Saboya lo ostenta por la línea saboyana. Las tres ramas pretendientes al trono de Francia —legitimistas, orleanistas y bonapartistas— también reclaman el título.\n\nLa Constitución (art. 56.2) y el Real Decreto 1368/1987 (art. 1.1) permiten al rey usar los demás títulos que correspondan a la Corona, sin enumerarlos. El jurista Fernando García-Mercadal, en su discurso de ingreso en la Real Academia Matritense de Heráldica y Genealogía (1998), clasifica «Rey de Jerusalén» entre los títulos de recuerdo histórico, de territorios que no se administran —un título «pro memoria», sin jurisdicción—, y recoge que Alfonso XIII lo llevaba en el Almanaque de Gotha de 1941."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien considera que el rey de España conserva hoy este título y que la cruz de Jerusalén figura en su heráldica. La misma opinión sostiene que la Corona española depende del Vaticano; la versión oficial replica que esa dependencia es una tesis de esa lectura y que aquí solo consta que Nápoles era feudo papal."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La cadena del título consta en líneas generales. No se han leído Runciman ni Léonard directamente. La condición de feudo papal se refiere a Nápoles; en lo leído no aparece que hoy la Corona dependa del Vaticano por este título."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cadena del título consta en líneas generales, pero no se han leído directamente Runciman ni Léonard. La condición de feudo papal se refiere a Nápoles; en lo leído no aparece que hoy la Corona española dependa del Vaticano por este título.\n\nNo está claro que María de Antioquía cobrara íntegra su pensión: Carlos II se la confirmó, pero la fuente inglesa duda de que la recibiera toda. Esa misma fuente apunta, sin afirmarlo, que los templarios la apoyaron quizá porque la consideraban una gobernante débil o porque esperaban que vendiera el reino a Carlos, y que la venta, más que el deseo de reinar, pudo ser el motivo principal de su reclamación."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -103980,35 +105673,78 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Reconquest of Constantinople",
       "url": "https://en.wikipedia.org/wiki/Reconquest_of_Constantinople",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Reconquista de Constantinopla",
       "url": "https://es.wikipedia.org/wiki/Reconquista_de_Constantinopla",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Desde 1204 Constantinopla era capital del Imperio latino. Tras vencer en Pelagonia en 1259, Miguel VIII Paleólogo, emperador de Nicea, quedó libre para recuperarla; al Imperio latino apenas le quedaban la ciudad y sus alrededores."
+     "titulo": "De la cuarta cruzada al Imperio de Nicea",
+     "cuando": "1204 – 1222",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1204, durante la cuarta cruzada, el emperador bizantino Alejo III Ángelo huyó de Constantinopla. Alejo IV Ángelo y su padre Isaac II Ángelo ocuparon el trono, pero Alejo IV no pudo cumplir lo prometido a cruzados y venecianos y llegó a quemar bienes de la Iglesia para pagarles en oro. Alejo V Ducas mató a ambos y rompió las promesas; cruzados y venecianos entraron entonces en la ciudad y la saquearon. Constantino Láscaris fue coronado en Santa Sofía, pero huyó con su hermano Teodoro a Nicea, en Bitinia. Los vencedores fundaron el Imperio latino de Constantinopla.\n\nLos latinos no dominaron todo el territorio bizantino: surgieron el Despotado de Epiro, el Imperio de Trebisonda y el Imperio de Nicea. Este era el más cercano al Imperio latino y el mejor situado para restaurar Bizancio. Teodoro I Láscaris arrebató a Balduino I buena parte del noroeste de Anatolia, derrotó a un ejército de Trebisonda y en 1206 se coronó emperador en Nicea. En los años siguientes hubo treguas y alianzas cambiantes con el Imperio latino y con los selyúcidas; Teodoro nombró un nuevo patriarca de Constantinopla en Nicea. Murió en 1222 y le sucedió su yerno Juan III Ducas Vatatzés."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1261 tropas de Nicea mandadas por Alejo Estrategópulo supieron que la guarnición latina y la flota veneciana aliada estaban fuera, en una incursión contra una isla del mar Negro, y aprovecharon para tomar la ciudad. Acababan 57 años de ocupación y se restauró el Imperio bizantino con los Paleólogo, que la conservaron hasta 1453."
+     "titulo": "Los preparativos de Miguel VIII",
+     "cuando": "1259 – julio de 1261",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1259 Miguel VIII Paleólogo venció en la batalla de Pelagonia a una coalición contraria a Nicea y quedó con las manos libres para recuperar Constantinopla. Para entonces al Imperio latino solo le quedaban la ciudad y sus alrededores, aislados de los demás estados latinos de Grecia y del Despotado de Epiro.\n\nYa en 1260 Miguel VIII atacó Constantinopla: un caballero latino hecho prisionero en Pelagonia, con casa dentro de las murallas, había prometido abrirle una puerta, pero no lo cumplió, y el asalto a Galata fracasó. En marzo de 1261 se alió con Génova. El general Alejo Estrategópulo, que llevaba meses estudiando la ciudad, fue enviado en julio con una pequeña fuerza de avanzada de 800 soldados, la mayoría cumanos, a vigilar a los búlgaros y reconocer las defensas latinas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el gobernador de Nicea tomó Constantinopla con ayuda de la Horda, lo que decidió la guerra de Troya, una «primera guerra mundial» religiosa, y acabó con el Imperio."
+     "titulo": "La toma de Constantinopla",
+     "cuando": "24 – 25 de julio de 1261",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al llegar la fuerza nicena a Selimbria (Silivri), a unos 48 kilómetros al oeste de Constantinopla, unos campesinos locales le informaron de que toda la guarnición latina y la flota veneciana aliada estaban ausentes, de incursión contra la isla nicena de Dafnusia, en el mar Negro. Estrategópulo dudó: temía que su pequeña fuerza fuera destruida si los latinos volvían pronto, y la acción excedía sus órdenes; al final decidió no desperdiciar la ocasión.\n\nEn la noche del 24 al 25 de julio de 1261 sus hombres se acercaron a las murallas y se ocultaron en un monasterio junto a la Puerta de la Fuente. Un destacamento, guiado por lugareños, entró por un pasaje secreto, atacó las murallas desde dentro y abrió la puerta a las tropas nicenas. Los latinos fueron sorprendidos y, tras una breve lucha, los nicenos dominaron las murallas terrestres de Teodosio. Los habitantes latinos, desde el emperador Balduino II, corrieron a los puertos del Cuerno de Oro para escapar. Los hombres de Estrategópulo incendiaron los edificios y almacenes venecianos de la costa para impedir su desembarco; la llegada a tiempo de la flota veneciana permitió a muchos latinos evacuar a las zonas de Grecia aún en poder de los latinos. Así terminó la ocupación latina, que había durado 57 años."
+      }
+     ]
+    },
+    {
+     "titulo": "Otra lectura de la toma",
+     "cuando": "1261",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1261 fue el gobernador de Nicea quien tomó Constantinopla, con ayuda de la Horda, y que aquello decidió la guerra de Troya, descrita como una «primera guerra mundial» medieval y de carácter religioso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que la toma acabó con el Imperio, que sus familias huyeron y que se formaron estados sucesores como Nicea y Vladímir-Suzdal, con capital en Rostov y luego en Yaroslavl. Estas tesis chocan con la versión oficial y con las fuentes consultadas, que presentan la toma como la restauración del Imperio bizantino y no mencionan ni la Horda, ni la guerra de Troya, ni estados sucesores en Vladímir-Suzdal."
+      }
+     ]
+    },
+    {
+     "titulo": "La restauración del Imperio bizantino",
+     "cuando": "agosto de 1261 – 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 15 de agosto de 1261, día de la Dormición de la Theotokos, Miguel VIII entró en triunfo en Constantinopla y fue coronado en Santa Sofía. Se impuso sobre los derechos de Juan IV Láscaris, el niño emperador del que había sido tutor; el muchacho fue cegado y encarcelado. Pocas semanas más tarde Miguel VIII quedó reconocido emperador y restauró el Imperio bizantino, que bajo los Paleólogo conservó la ciudad casi dos siglos, hasta su caída ante los otomanos en 1453.\n\nLos habitantes del Imperio restaurado tuvieron al de Nicea por su verdadero sucesor, aunque seguían existiendo el Imperio de Trebisonda y el Principado de Acaya. Acaya fue reconquistada; Trebisonda siguió independiente hasta la conquista otomana. El Imperio restaurado hubo de hacer frente a la nueva amenaza de los turcos otomanos, que sustituyeron a los selyúcidas derrotados."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha y Nicea coinciden. El resultado leído fue restaurar el imperio, no acabar con él, y en los pasajes buscados no aparecen la Horda ni Troya."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha de la toma y el papel protagonista de Nicea están comprobados en las fuentes. En cambio, ninguna de las consultadas menciona ayuda de una «Horda», una guerra de Troya medieval ni estados sucesores en Vladímir-Suzdal con capital en Rostov o Yaroslavl, y tampoco respaldan que el Imperio acabara en 1261: fue restaurado. De dónde salen esas afirmaciones es algo que no se ha podido comprobar con lo leído."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -107819,12 +109555,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Yuri de Moscú",
       "url": "https://es.wikipedia.org/wiki/Yuri_de_Mosc%C3%BA",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Yury of Moscow",
       "url": "https://en.wikipedia.org/wiki/Yury_of_Moscow",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Gengis Kan",
+      "url": "https://es.wikipedia.org/wiki/Gengis_Kan",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -107838,29 +109579,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Yuri (Gueorgui) Danílovich (1281-1325), hijo mayor del primer príncipe de Moscú y hermano de Iván Kalitá, fue príncipe de Moscú desde 1303 y disputó a Miguel de Tver el título de gran príncipe de Vladímir, que concedía el kan."
+     "titulo": "Gengis Kan, el conquistador mongol",
+     "cuando": "c. 1162 – 1227",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gengis Kan, nacido Temuyín, nació hacia 1162 en Dulun Boldak y murió el 18 de agosto de 1227 en Yinchuan. La Wikipedia española recoge un abanico de fechas de nacimiento entre 1155 y 1182, aunque la investigación moderna se inclina por 1162.\n\nFue un guerrero y conquistador mongol que unificó las tribus nómadas del norte de Asia y fundó el Imperio mongol, del que fue primer Gran Kan. Bajo su mando los mongoles conquistaron territorios desde Europa oriental hasta el océano Pacífico y sometieron, entre otros, el Imperio Jin, el reino tangut y el Imperio corasmio. La Wikipedia española lo considera el padre fundador de Mongolia y le atribuye el establecimiento de la ley mongola y la adopción del alfabeto uigur. La versión oficial de la ficha subraya que no tiene relación con la dinastía moscovita."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Pasó dos años en la Horda de Oro, selló alianza con Uzbek Kan casándose con su hermana Konchaka y en 1317 fue nombrado gran príncipe de Vladímir. Al volver con fuerzas mongolas fue derrotado por Tver; su esposa murió presa y él acusó a Miguel de envenenarla. Murió en 1325."
+     "titulo": "Yuri Danílovich y la disputa por Vladímir",
+     "cuando": "1281 – 1314",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Yuri (o Gueorgui) Danílovich nació en 1281. Era hijo mayor de Daniel, primer príncipe de Moscú y progenitor de los Daniilóvich, y hermano mayor de Iván Kalitá. A la muerte de su padre, en 1303, se convirtió en príncipe de Moscú, cargo que ocupó hasta 1325. Su primera acción militar conocida fue la defensa de Pereslavl-Zaleski frente al gran duque Andrés III.\n\nMuerto Andrés, Yuri disputó el título de gran príncipe de Vladímir —la posición suprema entre los príncipes del noreste— a Miguel Yaroslavich de Tver, su tío. Como su padre nunca había sido gran príncipe, Yuri carecía de derecho legítimo al título según la tradición sucesoria. En 1304 el kan de la Horda de Oro, Tokhta, concedió el título a Miguel, que acudió a Sarái para ser elevado. Yuri se rebeló, pero dos campañas de Tver en 1305 y 1308 lo obligaron a aceptar la decisión del kan; el ejército de Tver llegó a asediar Pereslavl y la propia Moscú."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entretanto, Yuri ordenó asesinar al príncipe Constantino de Riazán, que había sido capturado por su padre en 1302 y seguía preso en Moscú; mientras Riazán quedaba conmocionada, anexionó a Moscú la fortaleza clave de Kolomna. También capturó Mozhaisk, que antes pertenecía a los príncipes de Smolensk. Hacia 1314 había conseguido el apoyo del metropolitano Pedro y una alianza militar con Nóvgorod contra Tver."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El ascenso de Moscú dependió del favor del kan en su rivalidad con Tver."
+     "titulo": "El favor del kan: matrimonio y título de gran príncipe",
+     "cuando": "1315 – 1318",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1315 Yuri marchó a la Horda de Oro. Tras pasar dos años allí, se alió con Uzbeg Kan y se casó con su hermana Konchaka, una princesa tártara que se convirtió a la ortodoxia rusa con el nombre bautismal de Agafiia; el matrimonio no tuvo hijos. Uzbeg depuso a Miguel y nombró a Yuri gran príncipe de Vladímir.\n\nDe vuelta a Rusia con una gran fuerza mongola, Yuri se acercó a Tver, pero su ejército fue derrotado y su hermano Borís y su esposa cayeron prisioneros. Yuri huyó a Nóvgorod y pidió la paz. Su esposa, retenida como rehén en Tver, murió; Yuri anunció que había sido envenenada por orden de Miguel. Uzbeg Kan reunió a ambos príncipes en Sarái y, tras un juicio, ordenó ejecutar a Miguel el 22 de noviembre de 1318. Yuri, que dependía del favor del kan y se benefició de él, obtuvo el título de gran príncipe de Vladímir, que ejerció entre 1318 y 1322 según la versión oficial y la Wikipedia inglesa; la española fecha su comienzo en 1317. En 1319 regresó a Vladímir."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que en 1318 el príncipe de Moscú Gueorgui Danílovich —a quien identifica con Gengis Kan— retomó el movimiento iniciado por Eneas-Rurik y empezó la unión de Rusia. Esa afirmación choca con la versión oficial y con las fuentes leídas: Gengis Kan murió en 1227 y Yuri Danílovich nació en 1281."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en 1318 el príncipe de Moscú Yuri, que identifica con Gengis Kan, empezó la unión de Rusia."
+     "titulo": "El tributo, la caída y la muerte",
+     "cuando": "1319 – 1325",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como gran príncipe, Yuri tuvo que reunir el tributo ruso para la Horda, tarea que encontró mucha oposición: Uzbeg envió no menos de cuatro expediciones punitivas a los principados del noreste entre 1320 y 1322 para imponer su autoridad conjunta. Yuri fue resistido por otros príncipes y por la población, que consideraban ilegítimo su nombramiento. Dmitri de Tver, «el de los Ojos Terribles», hijo y sucesor de Miguel, se le opuso abiertamente.\n\nEn 1322 Dmitri viajó a Sarái y convenció al kan de que Yuri se había apropiado de gran parte del tributo debido a la Horda; Uzbeg le concedió a él la patente de gran príncipe de Vladímir y llamó a Yuri a juicio. Antes de cualquier investigación formal, Dmitri mató a Yuri; ocho meses después también fue ejecutado por la Horda. La Wikipedia española fecha la muerte de Yuri el 21 de noviembre de 1325."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Poco antes de morir, Yuri dirigió el ejército de Nóvgorod contra los suecos y fundó un fuerte en la desembocadura del Nevá. En 1323 firmó el tratado de Oréjovo y, siguiendo hacia el este, conquistó Veliki Ústiug ese mismo año."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después: la unificación posterior",
+     "cuando": "1326 – siglos XIV–XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A principios de 1326 los restos de Yuri fueron devueltos a Moscú y enterrados por los obispos de la Iglesia ortodoxa rusa encabezados por el metropolitano Pedro. La Wikipedia española sostiene que a él debe Moscú su primera elevación.\n\nEl ascenso de Moscú dependió del favor del kan de la Horda de Oro en su rivalidad con Tver. La versión oficial subraya que la unificación de los principados rusos en torno a Moscú fue un proceso posterior, de los siglos XIV a XVI, no un supuesto comienzo en 1318 ni obra de Gengis Kan."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que con Yuri Moscú subió de rango. Gengis Kan había muerto en 1227; en lo leído nada permite identificar a los dos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que con Yuri Moscú subió de rango: obtuvo el título de gran príncipe de Vladímir y su ciudad ganó peso. Gengis Kan había muerto en 1227 y Yuri Danílovich vivió entre 1281 y 1325; ninguna de las fuentes leídas hoy permite identificar a los dos ni relaciona a Gengis Kan con la dinastía moscovita. Tampoco se aclara de dónde procede la idea de un movimiento iniciado por Eneas-Rurik, ni las fuentes coinciden en el año inicial del título de gran príncipe de Yuri (1317 o 1318)."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -108989,12 +110776,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Universidad de Padua",
-      "url": "https://es.wikipedia.org/wiki/Universidad_de_Padua"
+      "url": "https://es.wikipedia.org/wiki/Universidad_de_Padua",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«University of Padua», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/topic/University-of-Padua",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): University of Padua",
+      "url": "https://en.wikipedia.org/wiki/University_of_Padua",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -109010,6 +110803,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La fundación: de Bolonia a Padua",
+     "cuando": "1222 – 1399",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Universidad de Padua se fundó en 1222, cuando el obispo Giordano y el magistrado Giovanni Rusca concedieron refugio a un grupo numeroso de estudiantes y profesores que abandonaban la Universidad de Bolonia en busca de una mayor libertad académica. La versión inglesa precisa que esos estudiantes y profesores se habían establecido antes en Vicenza y que escuelas de derecho y medicina con alumnos de diversas naciones existían cerca de Padua ya antes de 1222; el traslado definitivo a Padua se produjo después.\n\nAl principio contaba solo con una facultad de leyes, que comprendía derecho civil, derecho canónico y teología; hacia 1250 comenzó la enseñanza de la medicina. En 1399 se estableció la escuela de artes y ciencias —astronomía, dialéctica, filosofía, gramática, medicina y retórica—. Para entonces la institución se había dividido en una Universitas Iuristarum y una Universitas Artistarum, y en 1373 el papa Urbano V había creado la Universitas Theologorum. Los estudiantes se agrupaban por su origen en dos «naciones»: los italianos (cismontanos) y los extranjeros (ultramontanos)."
+      }
+     ]
+    },
+    {
+     "titulo": "La libertad paduana bajo Venecia",
+     "cuando": "1405 – 1543",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1405 Padua pasó a depender de la República de Venecia. La Wikipedia española atribuye en parte a la protección veneciana la libertad e independencia que hicieron florecer la investigación en medicina, astronomía, filosofía y derecho; la versión inglesa sitúa ese auge entre los siglos XV y XVIII. En esa etapa la universidad adoptó el lema Universa Universis Patavina Libertas. La versión oficial añade que era conocida por su tolerancia con estudiantes protestantes.\n\nLa Wikipedia inglesa recuerda que fue una de las universidades más prominentes de la Europa moderna temprana, célebre por el rigor de su lógica y su ciencia aristotélicas, y que junto a Bolonia desempeñó un papel central en el Renacimiento italiano. Entre sus alumnos estuvo Nicolás Copérnico. Su historia fue turbulenta: el artículo inglés registra interrupciones de la enseñanza en 1237–1261, 1509–1517 y 1848–1850."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la Universidad estaba controlada por la nobleza negra veneciana y que fue el germen de todo el modelo."
+      }
+     ]
+    },
+    {
+     "titulo": "Vesalio, el jardín botánico y el Palacio Bo",
+     "cuando": "1543 – 1595",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El anatomista Andreas Vesalio ocupó la cátedra de cirugía y anatomía y en 1543 publicó sus descubrimientos en De Humani Corporis Fabrica, obra que despertó un gran interés por las disecciones e impulsó la creación de teatros anatómicos en otras ciudades europeas.\n\nEn 1545 la universidad creó el jardín botánico de Padua, abierto al público ese año; la Wikipedia española lo presenta como el segundo del mundo, después del de Pisa, y la inglesa discute que sea el más antiguo porque los Médici habían creado uno en Pisa en 1544. Ese mismo año el Palacio Bo se convirtió en su sede principal; antes había pertenecido a un carnicero, y por eso la universidad tomó como símbolo una cabeza de buey. Desde 1595 —la introducción inglesa da 1594— el anfiteatro anatómico de Padua, el teatro anatómico permanente más antiguo que se conserva en Europa, atrajo a artistas y científicos que estudiaban el cuerpo humano en disecciones públicas."
+      }
+     ]
+    },
+    {
+     "titulo": "Galileo y la fama europea",
+     "cuando": "1592 – 1678",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Galileo Galilei ocupó la cátedra de matemáticas de Padua entre 1592 y 1610. Por sus aulas pasó también William Harvey, el anatomista que describió el funcionamiento del corazón y del sistema circulatorio. La universidad era por entonces uno de los grandes centros científicos de Europa, con especial peso de la medicina, la astronomía, la filosofía y el derecho.\n\nEl 25 de junio de 1678 Elena Lucrezia Cornaro Piscopia, noble veneciana y matemática, se convirtió en la primera mujer a la que se concedió un doctorado en filosofía."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en Padua se formaron los venecianos que forjaron el imperio actual y que allí se produjo un giro hacia el materialismo y lo empírico tras el cual se perdió la dimensión espiritual. Quienes defienden esta lectura reconocen que les falta información."
+      }
+     ]
+    },
+    {
+     "titulo": "La universidad contemporánea",
+     "cuando": "1873 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1873 la Universidad se integró entre las universidades del Reino de Italia y desde entonces ha sido una de las más prestigiosas del país. En 1943 su rector, Concetto Marchesi, llamó públicamente a los estudiantes a rebelarse y luchar contra el fascismo, lo que le obligó a huir a Suiza. Por sus actividades en la lucha de liberación contra el nazifascismo es la única universidad italiana con la medalla de oro al valor militar.\n\nEn los últimos decenios desplegó su actividad por todo el Véneto: en 1990 nació en Vicenza el Instituto de Ingeniería y en 1995 se abrió el centro Agripolis de Legnaro. Tenía unos 65.000 estudiantes en 2003 y unos 72.000 en 2021, repartidos en 32 departamentos y ocho escuelas, y forma parte del grupo Coimbra. Su presupuesto para 2023 era de 831 millones de euros: 545 millones procedían de aportaciones del ministerio, la Unión Europea, administraciones locales y otras entidades, y 232 millones eran ingresos propios, de los que 106 millones correspondían a matrículas y 125 millones a la investigación."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas documentan la dependencia de Venecia desde 1405, la protección veneciana, el lema de libertad y la tolerancia con estudiantes protestantes. No dicen que la universidad estuviera controlada por una «nobleza negra» veneciana ni que fuera el germen de un modelo universal de poder. Tampoco mencionan que allí se formaran los venecianos que forjaron el imperio actual ni un giro hacia el materialismo con pérdida de la dimensión espiritual: los artículos destacan el rigor de la lógica aristotélica y el auge de la medicina y la anatomía. Quienes sostienen esas lecturas admiten que les falta información. Sigue abierta la comparación sobre cuál es el jardín botánico más antiguo, y las fechas del teatro anatómico varían entre 1594 y 1595."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -110171,17 +112033,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Alexander Garden Obelisk",
       "url": "https://en.wikipedia.org/wiki/Alexander_Garden_Obelisk",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Utopía (Tomás Moro)",
       "url": "https://es.wikipedia.org/wiki/Utop%C3%ADa_(Tom%C3%A1s_Moro)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Utopia (book)",
       "url": "https://en.wikipedia.org/wiki/Utopia_(book)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -110203,24 +112065,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Moro escribió la obra a raíz de su estancia en Flandes en una embajada. La primera parte es un diálogo sobre política y economía que alude a la Inglaterra de su tiempo."
+     "titulo": "El autor y la escritura de la obra",
+     "cuando": "1478 – 1516",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tomás Moro (1478-1535) fue un humanista católico inglés, autor de una obra de ficción y sátira sociopolítica escrita en latín. Llegó a ser canciller de Enrique VIII y fue ejecutado en 1535.\n\nMoro empezó a escribir «Utopía» durante su estancia como embajador en Flandes, en los Países Bajos, en mayo de 1515. Primero redactó la introducción y la descripción de la sociedad, que sería la segunda mitad del libro; a su vuelta a Inglaterra escribió el «diálogo del consejo», que sería el Libro primero. La obra quedó terminada en septiembre de 1516 y se la entregó a Erasmo de Róterdam. Sus ideas humanistas y su conocimiento de los textos clásicos, sobre todo de Platón, influyen en la sociedad que describe; también se ha señalado la inspiración de los relatos de viajes del Nuevo Mundo, en particular los de Américo Vespucio."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Se publicó en 1516. El viajero Rafael Hitlodeo critica males de Europa, como la afición de los reyes a la guerra o la pena de muerte por robo, y la segunda parte describe la isla de Utopía, una comunidad pacífica con propiedad común de los bienes y autoridades elegidas por voto."
+     "titulo": "El Libro primero: el diálogo sobre la Inglaterra de su tiempo",
+     "cuando": "1516",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Libro primero es un diálogo de carácter político, económico y civil con marco filosófico, ambientado en Flandes y referido a la Inglaterra contemporánea. Moro narra su encuentro en Amberes con el viajero Rafael Hitlodeo, presentado por su amigo Pedro Egidio (Peter Giles). Con ellos discute cómo aconsejar mejor a un príncipe; Moro intenta convencer a Rafael de que podría ser un buen consejero real, pero este responde que sus opiniones son demasiado radicales y que no le escucharían.\n\nRafael critica los males de la Europa de su tiempo: la afición de los reyes a emprender guerras y el dinero perdido en empresas estériles, la pena de muerte por robo —que, dice, solo invita al ladrón a matar al testigo— y los cercados de tierras comunales, que arrojan a la miseria y al hambre a quienes se quedan sin acceso a la tierra porque se dedica a las ovejas. El personaje se sitúa en la tradición de Platón al afirmar que, para gobernar bien, los reyes deben filosofar. El propio Moro defiende que el filósofo participe en la política y trabaje dentro de sistemas imperfectos para mejorarlos. El apellido Hitlodeo se ha traducido como «dispensador de tonterías» o «muy versado en tonterías»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue la base sobre la que Marx y Hegel construyeron su tesis."
+     "titulo": "El Libro segundo: la isla de la propiedad común",
+     "cuando": "1516",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Libro segundo es la descripción que hace Rafael Hitlodeo de la isla de Utopía, donde dice haber vivido cinco años. Moro la sitúa en el Nuevo Mundo y relaciona los viajes de Rafael con los de Américo Vespucio: sugiere que fue uno de los veinticuatro hombres que Vespucio dejó seis meses en Cabo Frío (Brasil) en sus «Cuatro viajes» de 1507. La isla tiene forma de media luna y doscientas millas de ancho en su parte central; era una península y el rey Utopo, su fundador, mandó excavar un canal de quince millas para separarla del continente. Tiene cincuenta y cuatro ciudades de extensión semejante; la capital, Amaurota, está en el centro. Las casas son iguales, tienen dos puertas y se sortean entre los ciudadanos cada diez años; no hay cerraduras.\n\nNo existe propiedad privada: los bienes se guardan en almacenes y cada cual pide lo que necesita. La agricultura es la ocupación principal; todos la aprenden y deben vivir en el campo, trabajando en ella dos años seguidos, mujeres y hombres por igual. Cada ciudadano debe aprender además un oficio esencial: tejeduría, carpintería, metalurgia o albañilería. Todos los capacitados trabajan, con lo que se elimina el desempleo y la jornada se reduce a seis horas. El tiempo libre se dedica al estudio, las conferencias y los placeres del espíritu y del cuerpo; la felicidad se considera el fin último de la vida y la virtud, vivir conforme a la naturaleza. La ropa es sencilla e igual para todos; el oro sirve para cadenas de los criminales y para usos deshonrosos, y las joyas las llevan los niños. Existe la esclavitud: los esclavos son criminales del propio país o extranjeros condenados, prisioneros de guerra o pobres."
+      }
+     ]
+    },
+    {
+     "titulo": "El Libro segundo: gobierno, religión y costumbres",
+     "cuando": "1516",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gobierno de Utopía se basa en el voto. Cada treinta familias o granjas eligen anualmente a un jefe, el sifogrante; cada grupo de diez sifograntes con sus treinta familias depende de un traníboro, también elegido cada año. Los doscientos sifograntes de cada ciudad eligen por votación secreta al príncipe entre cuatro candidatos propuestos por el pueblo, uno por cada cuarto de la ciudad; el cargo es vitalicio salvo que se le deponga por sospecha de tiranía. Los traníboros se reúnen con el príncipe en el Senado y llevan cada vez a dos sifograntes distintos. Tratar asuntos de la república fuera del Senado se castiga con la muerte, para evitar conspiraciones y tiranía; las cuestiones importantes se llevan a las familias y el sifogrante transmite luego la opinión común. Existe un Senado para toda la isla con sede en la capital. Las leyes son pocas y sencillas, y no hay abogados.\n\nEn materia religiosa hay libertad y tolerancia: conviven cultos al sol, a la luna, a los planetas, a los antepasados y monoteístas, y se condenan las conversiones forzosas y la violencia religiosa. A los ateos se les desprecia y se les permite vivir, pero se los considera peligrosos para el Estado porque no temen castigo ni esperan premio tras la muerte; se intenta convencerlos hablando con los sacerdotes. Rafael dice que sus enseñanzas empezaban a extender el cristianismo en la isla. Hay sacerdotes —pocas viudas pueden serlo—, se permite el divorcio y el matrimonio de los sacerdotes, las relaciones prematrimoniales se castigan con celibato forzoso de por vida y el adulterio con esclavitud; la eutanasia es admisible con aprobación del Estado y hay hospitales gratuitos. Se come en comedores comunes, donde cada día sirve una familia distinta, con la mejor comida para ancianos y administradores. Los utópicos desaconsejan la caza, el juego, el maquillaje y la astrología, y tienen prohibido reírse de los lisiados. No desean la guerra: solo ayudan militarmente a los países amigos agraviados y procuran capturar al enemigo antes que matarlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Publicación, título y primeras ediciones",
+     "cuando": "1516 – 1551",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La obra se publicó en 1516, en Lovaina, bajo la edición de Erasmo; revisada por Moro, se imprimió en Basilea en noviembre de 1518. El título latino completo es «Libellus vere aureus, nec minus salutaris quam festivus, de optimo rei publicae statu deque nova insula Utopia» («Librillo verdaderamente dorado, no menos beneficioso que entretenido, sobre el mejor estado de una república y sobre la nueva isla de Utopía»). La primera edición incluía un mapa de la isla grabado en madera, el alfabeto utópico, versos de Pieter Gillis, Gerard Geldenhouwer y Cornelius Grapheus y una epístola de Moro dedicándosela a Gillis; las cartas previas, entre personas reales, buscaban dar verosimilitud al relato. La primera traducción inglesa, de Ralph Robinson, apareció en 1551, dieciséis años después de la ejecución de Moro.\n\nEl nombre «Utopía» deriva del griego ou- («no») y topos («lugar»): significa «ningún lugar» y subraya lo ficticio de la isla. Moro había pensado primero en Nusquama, equivalente latino de «no-lugar». En inglés se confunde con Eutopía («buen lugar»), y en un añadido a su libro el propio Moro alude a esa confusión. El término «utopía» pasó a designar cualquier lugar o estado imaginado en el que todo es perfecto, y su antónimo «distopía» los lugares de sufrimiento o injusticia; sin embargo, Moro no le atribuye explícitamente a la palabra el sentido de perfección o de objetivo inalcanzable."
+      }
+     ]
+    },
+    {
+     "titulo": "Influencia, socialismos y lecturas en disputa",
+     "cuando": "siglos XVI – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El socialismo utópico se usó para describir las primeras concepciones del socialismo, y se han trazado conexiones entre los escritos de Karl Marx y la obra de Moro: ambos identifican la propiedad privada con la opresión de clase y defienden la propiedad comunal de la tierra y de los medios de producción; los dos desaprobaban la pena de muerte y concebían una vida plena en una sociedad con propiedad comunal. Teóricos marxistas posteriores tendieron a ver las ideas de Moro como demasiado simplistas y poco arraigadas en principios realistas.\n\nLa influencia no fue solo literaria. Vasco de Quiroga organizó en Michoacán (México) una sociedad directamente inspirada en la obra: los «hospitales» de Santa Fe, con tierras comunales, aprendizaje de un oficio junto a la agricultura, jornadas de seis horas y reparto igualitario de los beneficios. En la literatura se citan como deudoras de «Utopía» «La ciudad del Sol», de Tommaso Campanella; «Christianopolis», de Johann Valentin Andreae; «Nueva Atlántida», de Francis Bacon, y «Cándido», de Voltaire.\n\nEn 1918, tras la Revolución de Octubre, el obelisco del Jardín de Alejandro, en Moscú, erigido en 1914 para el tricentenario de los Románov, fue reformado: se quitaron los nombres de los zares y se sustituyeron por diecinueve nombres de pensadores y figuras políticas socialistas aprobados por Lenin, entre ellos el de Tomás Moro. El monumento, inaugurado en octubre de 1918, se presentó como el primero del nuevo Estado socialista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La intención de Moro sigue siendo discutida. Una parte de los estudiosos ve «Utopía» como una crítica de la Inglaterra y de la Iglesia católica de su tiempo; otros señalan que muchas soluciones del Libro segundo contradicen las creencias del propio Moro, que nunca defendió la verdad de aquella sociedad perfecta, y algunos la leen como una sátira de los ideales humanistas o como un ejercicio irónico. Una interpretación influyente sostiene que el personaje de Hitlodeo encarna la postura platónica y el propio Moro la vía pragmática ciceroniana: el comunismo ideal le parecía imposible de realizar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que «Utopía», publicada en 1516 por el humanista católico Tomás Moro —cuyo nombre aparece escrito «Moreau» en algunas transcripciones—, fue la base sobre la que Marx y Hegel construyeron su tesis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión académica no respalda esa filiación hegeliana: no hay prueba de que Hegel usara «Utopía» como base. El artículo sobre la obra menciona conexiones entre Marx y las ideas de «Utopía», pero no esa dependencia respecto a Hegel."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La propiedad común consta, y según la versión oficial se la cita como precursora del pensamiento socialista. En lo buscado no aparece nada que muestre que Hegel partiera de ella."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La propiedad común en la ficción consta y la obra se cita como precursora del pensamiento socialista. En cambio, no hay prueba de que Hegel la tomara como base ni de que Marx y Hegel construyeran su tesis sobre ella: en lo leído no aparece nada que lo muestre. Tampoco hay acuerdo sobre la intención última de Moro —ideal, sátira, ironía o crítica de su tiempo— ni sobre hasta qué punto el socialismo posterior debe a la obra algo más que una inspiración literaria."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -111798,12 +113721,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Mendicant orders",
       "url": "https://en.wikipedia.org/wiki/Mendicant_orders",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Orden mendicante",
       "url": "https://es.wikipedia.org/wiki/Orden_mendicante",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Apostolic poverty",
+      "url": "https://en.wikipedia.org/wiki/Apostolic_poverty",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -111821,24 +113749,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La pobreza monástica",
-     "nivel": "hecho",
-     "texto": "La renuncia a bienes personales acompaña al monacato desde sus orígenes, aunque la comunidad podía tener rentas amplias."
+     "titulo": "La renuncia monástica y la pobreza apostólica",
+     "cuando": "orígenes del monacato – 1215",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La renuncia a los bienes personales acompaña al monacato desde sus orígenes, aunque la comunidad monástica podía tener rentas amplias y poseer tierras, edificios y otras riquezas.\n\nEn los siglos XII y XIII se difundió la doctrina de la pobreza apostólica: el clero debía vivir sin propiedad ni dinero, como los apóstoles. El movimiento valdense, iniciado en los años 1170 por Pedro Valdo, un rico comerciante que repartió sus bienes entre los pobres y predicó la pobreza, fue declarado herético en el IV Concilio de Letrán (1215). Los humiliati, surgidos de un comerciante de lana, formaron comunidades laicas que compartían sus bienes y también acabaron siendo considerados heréticos."
+      }
+     ]
     },
     {
-     "titulo": "Las órdenes mendicantes",
-     "nivel": "hecho",
-     "texto": "A comienzos del siglo XIII franciscanos (1209) y dominicos (1216) la endurecieron, viviendo de la limosna; san Francisco prohibió incluso la propiedad colectiva. El concilio de Lyon de 1274 reconoció cuatro grandes órdenes mendicantes, y hubo disputa entre franciscanos y dominicos sobre la pobreza de Cristo."
+     "titulo": "El nacimiento de las órdenes mendicantes",
+     "cuando": "1193 – 1274",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las órdenes mendicantes partían de un modelo distinto del monástico: no vivían de rentas propias, sino de la limosna; no se enclaustraban en monasterios apartados, sino que se establecían en ciudades para predicar, y sus miembros hacían votos de pobreza, castidad y obediencia. Por el voto de pobreza renunciaban a la propiedad de bienes materiales y ponían lo que tenían a disposición de la comunidad.\n\nLa Orden Trinitaria, fundada por Juan de Mata en 1193 y aprobada en 1198 por Inocencio III, fue un antecedente. En 1209 ese mismo papa aprobó la Orden de los Frailes Menores, los franciscanos, que seguían a Francisco de Asís y once compañeros más; san Francisco prohibió incluso la propiedad colectiva. En 1216 fue aprobada la Orden de los Predicadores, los dominicos, dirigida por Domingo de Guzmán para vivir en pobreza y predicar frente al avance de los cátaros en el sur de Francia. En 1244 Inocencio IV reunió a los ermitaños de la Toscana en la Orden de San Agustín, unificada definitivamente en 1256, y en 1247 los carmelitas recibieron una nueva regla. El II Concilio de Lyon (1274) reconoció cuatro grandes órdenes mendicantes: carmelitas, franciscanos (1209), dominicos (1216) y agustinos (1244)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la pobreza y la negación de la propiedad privada se inculcaron a franciscanos, dominicos y jesuitas, y que esa renuncia se remonta al siglo XIII, apoyándose en la propia enciclopedia católica."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la negación de la propiedad se inculcó a franciscanos, dominicos y jesuitas, y el voto jesuita disuelve la propiedad individual como pide el Manifiesto comunista."
+     "titulo": "La disputa por la pobreza de Cristo",
+     "cuando": "hacia 1210 – 1323",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La doctrina de la pobreza absoluta de Cristo, asociada sobre todo a los franciscanos, sostenía que Cristo y los apóstoles no tuvieron propiedad alguna, ni individual ni compartida. Hubo además disputa entre franciscanos y dominicos sobre la pobreza de Cristo; el artículo consultado sobre la pobreza apostólica se centra en el choque entre los franciscanos espirituales, partidarios del rigor, y la Santa Sede.\n\nAl crecer la orden y necesitar atender a frailes enfermos o ancianos y costear los estudios, se recurrió a fideicomisos y procuradores: los bienes se ponían a nombre de un patrono o de la Santa Sede y los frailes solo tenían su uso. Nicolás III confirmó en 1279, con la bula Exiit qui seminat, que la propiedad de los franciscanos correspondía a la Santa Sede. La controversia estalló entre 1322 y 1323: Juan XXII suprimió ese arreglo con la bula Ad conditorem canonum y, con Cum inter nonnullos, declaró errónea y herética la idea de que Cristo y los apóstoles no hubieran poseído nada. Protestaron el ministro general Miguel de Cesena, Guillermo de Ockham y Bonagratia de Bérgamo, después de que el capítulo de Perugia hubiera defendido en 1322 que la pobreza absoluta de Cristo era católica."
+      }
+     ]
+    },
+    {
+     "titulo": "La Compañía de Jesús y el voto de pobreza",
+     "cuando": "1540 – siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Compañía de Jesús, aprobada por Paulo III en 1540, exige a sus miembros el voto de pobreza y la renuncia total a la propiedad privada. Los jesuitas fueron considerados durante un tiempo orden mendicante, antes de ser clasificados como orden de clérigos regulares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el voto jesuita disuelve la propiedad individual tal como pedía el Manifiesto comunista."
+      }
+     ]
+    },
+    {
+     "titulo": "El comunismo moderno",
+     "cuando": "siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La historiografía sitúa el origen del comunismo moderno en la crítica social e industrial del siglo XIX, no en la pobreza religiosa medieval."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El voto y su origen mendicante constan. Es una renuncia voluntaria dentro de una orden; en lo leído no hay vínculo histórico con el comunismo del siglo XIX."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El voto de pobreza y su origen mendicante constan. Se trata de una renuncia voluntaria dentro de una orden religiosa, no de la abolición de la propiedad como programa político. Los artículos consultados no permiten fijar una fecha única para el origen del monacato ni detallan la disputa entre franciscanos y dominicos que recoge la ficha; tampoco comprueban el vínculo que la lectura minoritaria establece con el Manifiesto comunista."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -113391,9 +115366,102 @@ window.CRONO = {
       "titulo": "Britannica (versión para estudiantes)",
       "url": "https://kids.britannica.com/students/article/Abraham-Ortelius/332111",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Abraham Ortelius",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Ortelius",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Abraham Ortelius",
+      "url": "https://es.wikipedia.org/wiki/Abraham_Ortelius",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Quién fue: familia, Amberes y oficios",
+     "cuando": "1527 – 1560",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Abraham Ortelius (también Ortels, Orthellius o Wortels) nació en Amberes, entonces en los Países Bajos españoles, el 4 o el 14 de abril de 1527; la ficha oficial anota que los registros dan días distintos, pero coinciden en el año. Fue cartógrafo, geógrafo y cosmógrafo. La familia Ortels o Wortels procedía de Augsburgo, ciudad libre del Sacro Imperio Romano Germánico. Su abuelo, Willem Ortels, era farmacéutico y se había trasladado a Amberes en 1460; la familia, que vivía en la calle Kipdorp, tenía una posición desahogada. El padre de Abraham, Leonard Ortelius, hablaba griego y latín, trabajaba con su cuñado Jacob van Meteren en la traducción de la Biblia inglesa de Miles Coverdale y era un anticuario próspero; en 1535 ambos fueron procesados por poseer libros sospechosos, pero el registro no encontró nada y el caso se sobreseyó. Al morir el abuelo, el tío Jacobus van Meteren volvió de su exilio en Inglaterra para cuidar de Abraham, que quedó muy unido a su primo Emanuel van Meteren. El artículo en español añade que estudió griego, latín y matemáticas y que se estableció en su ciudad natal como librero y cartógrafo.\n\nComenzó como grabador de mapas: en 1547 ingresó en el gremio de San Lucas de Amberes como iluminador de mapas. Complementaba sus ingresos con el comercio de libros, grabados y mapas, y sus viajes incluían visitas anuales a la feria del libro de Fráncfort, donde conoció a Gerardus Mercator en 1554. En 1560, al viajar con Mercator por Tréveris, Lorena y Poitiers, se sintió atraído, en gran parte por influencia suya, por la carrera de geógrafo científico."
+      }
+     ]
+    },
+    {
+     "titulo": "Los primeros mapas y el Theatrum Orbis Terrarum",
+     "cuando": "1564 – 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de su atlas publicó varios mapas: en 1564 su primer mapa, un planisferio mural de ocho hojas en el que identificó Regio Patalis con Locach como prolongación hacia el norte de Terra Australis hasta Nueva Guinea (el único ejemplar conservado está en la biblioteca de la Universidad de Basilea); en 1565 un mapa de Egipto en dos hojas; en 1567 un mapa de Asia en ocho hojas y en 1568 un plano del castillo de Brittenburg, además de un mapa de España en seis hojas.\n\nEl 20 de mayo de 1570 Gilles Coppens de Diest publicó en Amberes el Theatrum Orbis Terrarum («Teatro del Mundo»), considerado el primer atlas moderno. Según el artículo en inglés constaba de 53 mapas; el artículo en español dice que la primera versión tenía 70 mapas: 56 de zonas de Europa, 10 de Asia y África y uno de cada continente. La versión oficial de la ficha se queda con el año 1570 y con que el atlas es el primero moderno. Antes de terminar 1572 salieron tres ediciones en latín, además de una holandesa, una francesa y una alemana; se hicieron veinticinco ediciones antes de la muerte de Ortelius en 1598 y varias más hasta cerca de 1612, señal de que la demanda se mantuvo.\n\nLa mayoría de los mapas eran reproducciones. El propio Ortelius incluyó una lista de sus autores: 87 nombres en el primer Theatrum, que llegaron a 183 en la edición latina de 1601. La obra tomaba como precedente y prototipo una colección de 38 mapas de tierras europeas y de Asia, África, Tartaria y Egipto reunida con el dinero y los agentes de su amigo y mecenas Gillis Hooftman (1521-1581), señor de Cleydael y Aertselaar; la mayoría se había impreso en Roma. Según el artículo en español, Ortelius seleccionó los mejores mapas disponibles, los redibujó con un formato uniforme y les dio un orden lógico: mapamundi, Europa, Asia, África y Nuevo Mundo. El éxito del atlas se debió sobre todo a su tamaño y formato. El artículo en inglés señala que la publicación en 1570 se considera a menudo el comienzo oficial de la edad de oro de la cartografía neerlandesa, y que con Gemma Frisius y Mercator, Ortelius es considerado uno de los fundadores de la escuela cartográfica y geográfica de los Países Bajos."
+      }
+     ]
+    },
+    {
+     "titulo": "El negocio editorial y el geógrafo del rey",
+     "cuando": "1573 – 1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1573 publicó diecisiete mapas suplementarios con el título Additamentum Theatri Orbis Terrarum; siguieron otros cuatro Additamenta, el último en 1597. El mismo año publicó, con Philippe Galle, Deorum dearumque capita... ex Museo Ortelii, catálogo de su colección de monedas, medallas y antigüedades. El Theatrum inspiró la obra en seis volúmenes Civitates orbis terrarum, editada por Georg Braun e ilustrada por Frans Hogenberg con la ayuda del propio Ortelius; en 1577 viajó a Inglaterra para visitar a su amigo John Dee en Mortlake. En 1575 fue nombrado geógrafo del rey de España Felipe II a recomendación de Arias Montano, que respondió de su ortodoxia; el cargo le permitió acceder a los conocimientos acumulados por exploradores españoles y portugueses. Viajó por los Países Bajos de los Habsburgo, Alemania (1560, 1575-1576), Francia (1559-1560), Inglaterra e Irlanda (1576) e Italia (1578 y quizá entre 1550 y 1558). En Inglaterra trató, entre otros, a William Camden, Richard Hakluyt, Thomas Penny y Humphrey Llwyd, que contribuyó con un mapa de Inglaterra y Gales a la edición del Theatrum de 1573.\n\nEn 1579 sacó su Nomenclator Ptolemaicus y comenzó el Parergon, serie de mapas de historia antigua sagrada y profana. En 1584 publicó en la imprenta de Plantin su Itinerarium per nonnullas Galliae Belgicae partes, relato de un viaje por Bélgica y el Rin hecho en 1575. En 1589 publicó Maris Pacifici, el primer mapa dedicado al océano Pacífico que se imprimió. Entre sus últimas obras están una edición de César (1593) y Aurei saeculi imago... (1596); en 1598 ayudó a Welser en su edición de la Tabla Peutinger. En 1596 recibió un homenaje de Amberes parecido al que después se tributó a Rubens."
+      }
+     ]
+    },
+    {
+     "titulo": "La sospecha de la deriva continental",
+     "cuando": "1578 – 1596 (confirmada en el siglo XX)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1578 publicó Synonymia geographica, base de un tratamiento crítico de la geografía antigua, reeditada en forma ampliada como Thesaurus geographicus en 1587 y de nuevo ampliada en 1596. En la edición de 1596 Ortelius consideró la posibilidad de la deriva continental, hipótesis solo confirmada siglos después. Fue el primero en subrayar la semejanza geométrica entre las costas de América y de Europa y África y en proponer la deriva continental como explicación; sugirió que las Américas habían sido «arrancadas de Europa y África [...] por terremotos e inundaciones» y que las huellas de la ruptura se ven al considerar atentamente las costas de los tres continentes. Su propuesta pasó inadvertida hasta finales del siglo XX; se repitió en los siglos XVIII y XIX, por ejemplo en Antonio Snider-Pellegrini, y después en Alfred Wegener, que publicó su hipótesis en 1912. Cuando en los años sesenta se acumularon pruebas geofísicas y geológicas de la expansión del fondo oceánico, la deriva continental quedó establecida; tras más de tres siglos, la suposición de Ortelius se vio confirmada."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, entierro y memoria",
+     "cuando": "1598 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ortelius murió en Amberes el 28 de junio de 1598 y fue enterrado en la iglesia de la abadía de San Miguel, con muestras públicas de duelo. La inscripción de su tumba dice «Quietis cultor sine lite, uxore, prole» («sirvió quieto, sin acusación, mujer e hijos»). No tuvo hijos; en contra de lo que se cree, nunca vivió en la casa Mercator-Ortelius, sino en la de su hermana. Es conocido como el Ptolomeo del siglo XVI. Sus mapas originales son apreciados por los coleccionistas y se venden con frecuencia por decenas de miles de dólares; también hay facsímiles. Un mapa suyo de América del Norte y del Sur forma parte de un gran rompecabezas comercializado por Ravensburger, de cuatro mapas del mundo."
+      }
+     ]
+    },
+    {
+     "titulo": "Las fechas de los mapas: la lectura de la «I» o «J»",
+     "cuando": "1574 – 1610 (lectura posterior)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha da por buenas las cifras ordinarias: la primera edición del Theatrum Orbis Terrarum es de 1570 y hubo ediciones hasta 1612. El artículo en inglés fecha la edición príncipe el 20 de mayo de 1570 y añade que se hicieron veinticinco ediciones antes de la muerte de Ortelius, en 1598, y varias más hasta 1612. Los artículos consultados no mencionan a Hulsius ni a Geelkercken ni una lectura de las cifras como letras."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, en el Theatrum Orbis Terrarum de Ortelius (que esa lectura fecha en 1574), en el mapa de Hulsius (1598) y en el de Geelkercken (1610), la cifra que precede a las fechas no sería un «1» sino una «I» o una «J» de Iesus; de ser así, las fechas reales serían 574, 598, 499, 579, 587 y 632. Esta lectura choca con la versión oficial de la ficha y con los artículos consultados, que datan las ediciones con cifras ordinarias."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La lectura de la «I» o «J» de Iesus no se ha comprobado sobre los mapas originales ni sobre facsímiles: los dos artículos consultados no la mencionan ni hablan de Hulsius o Geelkercken. Queda sin verificar si esas cifras son letras o números."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El número de mapas de la primera edición del Theatrum no coincide: 53 según el artículo en inglés y 70 según el español (56 de Europa, 10 de Asia y África y uno de cada continente). Tampoco coinciden los días de nacimiento (4 o 14 de abril de 1527), aunque sí el año. No se ha consultado el atlas original para dirimirlo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído el Thesaurus geographicus de 1596 ni las biografías y estudios citados en la bibliografía (Binding, Depuydt, entre otros); por tanto, no se puede precisar más la formulación de 1596 sobre la deriva continental ni quién pudo conocerla antes de Wegener."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -115140,12 +117208,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Alfonso_Tostado",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Alonso Fernández de Madrigal",
       "url": "https://es.wikipedia.org/wiki/Alonso_Fern%C3%A1ndez_de_Madrigal",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerra justa",
+      "url": "https://es.wikipedia.org/wiki/Guerra_justa",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -115163,24 +117236,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Madrigal de las Altas Torres hacia 1400-1410, estudió artes, teología y leyes en Salamanca, fue rector del colegio de San Bartolomé, ocupó varias cátedras, entre ellas la de Biblia, y fue obispo de Ávila en 1454-1455. Sabía latín, griego y hebreo."
+     "titulo": "Quién fue: orígenes y formación",
+     "cuando": "c. 1400-1410 – 1441",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alfonso Fernández de Madrigal, conocido como el Tostado o el Abulense, nació en Madrigal de las Altas Torres, en tierras abulenses. La fecha varía según la fuente: hacia 1400 o hacia 1410. Era hijo de Alfonso Tostado e Isabel de Ribera; según una fuente, el apodo «Tostado» aludía a la tez curtida por el sol de un labrador. Estudió gramática con los franciscanos y luego en la Universidad de Salamanca filosofía, teología, leyes civil y canónica, griego y hebreo. Fue colegial y luego rector del Colegio Mayor de San Bartolomé. Se graduó de maestro en Artes y en Teología y obtuvo el título de bachiller en Derecho.\n\nRegentó las cátedras de Artes y de Filosofía moral antes de 1436 y también la de Poesía cuando era maestrescuela. Probablemente sustituyó en 1440 a Guillermo de Murcia en la cátedra de Biblia, que obtuvo en propiedad hacia el otoño de 1441; ya era profesor de teología antes de junio de 1443. Conocía el latín, el griego y el hebreo, y a los 22 años ya daba clases ante auditorios numerosos."
+      }
+     ]
     },
     {
-     "titulo": "El choque con Roma",
-     "nivel": "hecho",
-     "texto": "Juan II lo envió a defender la superioridad del concilio sobre el papa; en 1443 expuso en Siena proposiciones ante Eugenio IV, tres le desagradaron y el cardenal Torquemada recibió el encargo de refutarlas."
+     "titulo": "El concilio de Basilea, Siena y el choque con Roma",
+     "cuando": "1442 – 1446",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1442 el rey Juan II de Castilla lo comisionó para viajar a Italia y asistir al concilio de Basilea, a fin de defender la doctrina conciliarista, la superioridad del concilio sobre el papa. No llegó a pasar de Italia: en 1443 expuso en Siena 21 proposiciones ante el papa Eugenio IV. Tres de ellas desagradaron al pontífice, que encargó al cardenal español Juan de Torquemada, teólogo tomista, que las refutara; no lo consiguió. Una fuente añade que fue denunciado ante el papa por haber defendido a un hereje y unas proposiciones temerarias, y que en una carta explicativa aseguró al pontífice su ortodoxia.\n\nA su vuelta, en enero de 1444, ingresó brevemente en la cartuja de Scala Dei; tres meses después Juan II lo nombró su consejero y pasó a la corte. En Salamanca fue maestrescuela desde enero de 1446."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que su obra sobre la guerra justa se publicó en Venecia en 1596."
+     "titulo": "Una obra ingente",
+     "cuando": "1436 – 1455",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Tostado escribió una obra enorme en latín, en su mayor parte extensos comentarios a libros de la Biblia: Génesis, Éxodo, Levítico, Números, Deuteronomio, Josué, Jueces, Rut, Reyes, Crónicas y Mateo. Su comentario Postilla Brevis in Pentateuchum sigue inédito. Escribió además prólogos e introducciones propios, comentó los prólogos de san Jerónimo, y compuso Super Ecce virgo (Is 7,14) y De Trinitate. Son de 1436 De optima politia, donde defiende la democracia como la mejor forma de gobierno, y De statu animarum. Al rey Juan II dedicó el Breviloquio de amor e amiciçia (h. 1437-1441), y a la reina el Libro de las paradoxas (h. 1437). En el Defensorium trium conclusionum sostuvo la superioridad de los concilios sobre el papa, y en De maleficis mulieribus (1440) defendió la posibilidad de que las brujas volaran.\n\nSus contemporáneos lo tuvieron por un asombro de sabiduría, y de su fama nació el dicho «saber o haber escrito más que el Tostado». Entre sus discípulos estuvieron Pulgar, Palencia y Ximénez de Prexano. Se le cita como una de las primeras señales del fin de la era precrítica de los estudios bíblicos, por su comentario al Deuteronomio, donde se preguntó si Moisés pudo escribir proféticamente esas palabras o si las escribieron Esdras y Josué. Su obra influyó en el comentarista judío de la Biblia Isaac Abravanel (1437-1508)."
+      }
+     ]
+    },
+    {
+     "titulo": "Obispo de la sede abulense y muerte",
+     "cuando": "1454 – 1455",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1454, un año antes de su muerte, fue nombrado obispo de la sede abulense a instancias del rey. Sucedió a Alonso I de Fonseca al pasar este a ser arzobispo de Sevilla en febrero de 1454. Ocupó la silla hasta su muerte, ocurrida el 3 de septiembre de 1455 en Bonilla de la Sierra.\n\nEstá enterrado en la catedral abulense, en un suntuoso sepulcro obra de Vasco de la Zarza, realizado hacia 1511 (otra fuente da 1518) por iniciativa del obispo Alonso Carrillo de Albornoz; es a la vez retablo y altar."
+      }
+     ]
+    },
+    {
+     "titulo": "La impresión póstuma y su huella",
+     "cuando": "1455 – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su ingente obra latina se imprimió póstumamente en Venecia: una edición en quince grandes volúmenes publicada entre 1507 y 1530. Otras fuentes citan ediciones venecianas de 1505-1531, 1596, 1615 y 1723 y una edición de Colonia de 1613-1615; la fuente inglesa habla de trece volúmenes en folio impresos en Venecia en 1507 y 1547, veinticuatro en 1615 y veintisiete en 1728."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1596 vio la luz en Venecia la obra del Tostado acerca de la guerra justa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su obra se imprimió póstumamente en Venecia, pero la edición concreta de 1596 no se ha comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas confirman que sus obras se imprimieron póstumamente en Venecia y que hubo una edición veneciana en 1596, pero no mencionan ninguna obra suya dedicada específicamente a la guerra justa. El artículo sobre la guerra justa no lo cita y se ocupa de san Agustín, santo Tomás de Aquino y, ya en el siglo XVI, de Francisco de Vitoria. No se ha comprobado, pues, que la edición de 1596 contuviera un tratado suyo sobre esa materia. La fecha de nacimiento varía entre hacia 1400 y hacia 1410, y las fuentes discrepan sobre el número de volúmenes y los años de las ediciones."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -116702,35 +118818,92 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Andronikos I Komnenos (nacimiento hacia 1118-1120, muerte 12-9-1185)",
       "url": "https://en.wikipedia.org/wiki/Andronikos_I_Komnenos",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Andrónico I Comneno",
       "url": "https://es.wikipedia.org/wiki/Andr%C3%B3nico_I_Comneno",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Constantinopla hacia 1118, sobrino de Juan II y nieto de Alejo I Comneno. Llevó una vida aventurera, con proscripciones, cárceles y exilios."
+     "titulo": "Quién fue y su vida aventurera",
+     "cuando": "hacia 1118 – 1180",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Andrónico I Comneno nació en Constantinopla hacia 1118; algunas fuentes retrasan la fecha hasta 1118-1120 y el año exacto se desconoce. Era hijo del sebastocrátor Isaac Comneno, hermano del emperador Juan II, y de Kata de Georgia: sobrino de Juan II y nieto de Alejo I Comneno. Se crió y estudió junto a su primo Manuel, hijo menor de Juan II, con quien compartió años de caza y campañas. En 1141, durante una cacería, fue capturado por los selyúcidas y pasó un año preso en Iconio; al pagarse su rescate volvió a la corte. Cuando Juan II murió en 1143 le sucedió Manuel I, no el hermano mayor de este.\n\nAndrónico fue favorito de Manuel, pero su carrera fue agitada. En 1151-1152 fracasó al frente de una expedición contra el armenio Thoros II de Cilicia; se le acusó de conspirar con Hungría y de intentar asesinar al emperador, y en 1155 fue encarcelado en el palacio de Constantinopla. Escapó hacia 1158-1159 y fue recapturado; en 1164 huyó de nuevo, pasó por Halych, donde lo acogió el príncipe Yaroslav, y regresó a Constantinopla en 1168 tras ayudar a Manuel en su campaña contra Hungría.\n\nDespués, desterrado otra vez en Cilicia, sedujo a Filipa de Antioquía y huyó a Jerusalén, donde el rey Amalarico le dio Beirut. Luego sedujo a la reina viuda Teodora, con quien se exilió en Damasco y viajó por tierras de Georgia y Persia. A comienzos de 1180 se entregó a las autoridades imperiales y, humillado y encadenado, imploró el perdón de Manuel. El emperador lo perdonó y lo confinó en Oene, en Paflagonia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Usurpó el trono a Alejo II y reinó desde 1183. Empezó con una administración honrada, pero su populismo y su autoritarismo lo enfrentaron a la aristocracia y respondió con un régimen de terror. En 1185, con la amenaza normanda, un motín alzó a Isaac II Ángelo y Andrónico murió de forma atroz el 12 de septiembre."
+     "titulo": "La conquista del poder",
+     "cuando": "1180 – 1183",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Manuel I murió el 24 de septiembre de 1180. Le sucedió su hijo Alejo II Comneno, un niño de unos once años, bajo la regencia de su madre, María de Antioquía, que tomó como favorito y amante al protosebastos Alejo Comneno y le delegó el gobierno. Su origen latino y su trato con los mercaderes italianos le granjearon el odio popular, y la oposición se organizó en torno a la hija de Manuel, María, y su marido el césar Rainiero de Montferrato. El intento de conspiración fracasó, pero el descontento siguió.\n\nAndrónico se presentó como defensor de los derechos de Alejo II frente a los malos tutores. En la primavera de 1182 marchó sobre Constantinopla; los generales enviados contra él se pasaron a su bando y la regencia se hundió. En la capital estalló la matanza de los latinos: casas y almacenes de occidentales fueron saqueados, sus habitantes muertos y el legado papal decapitado. Los cronistas hablan de unos treinta mil muertos, cifra que se considera exagerada; muchos italianos huyeron por mar y se hicieron piratas. Andrónico no alentó la matanza, pero tampoco la impidió.\n\nYa dueño de la capital, asumió la regencia en nombre de Alejo II y eliminó a sus rivales: el protosebastos fue cegado y exiliado, María de Antioquía acabó estrangulada por orden suya y el césar Rainiero y la princesa María murieron de forma súbita entre sospechas de envenenamiento. En septiembre de 1183 se hizo coronar coemperador y pocos meses después Alejo II fue estrangulado y su cuerpo arrojado al mar. Andrónico se casó con la viuda de su víctima, Inés de Francia, de unos trece años, e hizo coemperador a su hijo Juan."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Jesucristo fue en realidad Andrónico I, depuesto y crucificado en 1185 en Beykoz, identificado con el Gólgota."
+     "titulo": "El reinado: reformas contra la aristocracia y régimen de terror",
+     "cuando": "1183 – 1185",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Andrónico se presentó como un rey de los campesinos y atacó el poder de la aristocracia terrateniente y de los altos funcionarios. Su gobierno frenó la corrupción administrativa: se puso fin a la venta de cargos, los funcionarios pasaron a ser elegidos por su capacidad y remunerados para reducir el soborno, se nombraron jueces honrados y se castigó a los recaudadores abusivos. Mandó construir un nuevo acueducto para la capital, combatió el saqueo de los barcos naufragados y mejoró la situación del campesinado y de las provincias. Sus medidas fueron recibidas con entusiasmo por la gente común.\n\nContra la nobleza respondió con una represión cada vez más dura. Su gobierno degeneró en un régimen de terror: detenciones arbitrarias, condenas injustas, ejecuciones crueles, espías por todas partes y purgas que alcanzaron a sus propios parientes. El cronista Nicetas Coniates lo llamó «Misophaes» (aborrecedor de la luz) por los muchos enemigos que mandó cegar. Hubo revueltas en Bitinia en 1183-1184, encabezadas entre otros por Isaac Ángelo, sofocadas con dureza: en Nicea y Prusa hubo destierros, cegueras y empalamientos. En 1185 el gobernador de Chipre, Isaac Comneno, se proclamó independiente y Andrónico no pudo dominarlo. Hungría invadió por el norte y el serbio Esteban Nemanja aseguró la independencia de su país; Andrónico contraatacó y firmó la paz con Venecia en la primavera de 1185."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída y la muerte atroz",
+     "cuando": "1185",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1185 Alejo Comneno, sobrino y copero de Manuel, pidió ayuda a Guillermo II de Sicilia contra Andrónico. Los normandos desembarcaron en los Balcanes, tomaron Dirraquio el 24 de junio y saquearon Tesalónica el 24 de agosto, con más de siete mil civiles muertos. El desastre quebró el apoyo popular que Andrónico aún tenía en Constantinopla.\n\nEl 11 de septiembre de 1185 ordenó arrestar a Isaac Ángelo, emparentado con los Comneno. Isaac mató al sicario Esteban Hagiocristoforites, se refugió en Santa Sofía y fue proclamado emperador por el pueblo y coronado por el patriarca. Andrónico intentó huir en barco a Crimea con su esposa Inés y su amante Maraptike, pero el viento le fue contrario y fue capturado en la costa de Bitinia. Ya prisionero, fue obligado a postrarse ante Isaac. La multitud lo paseó montado en un camello sarnoso y lo golpeó, le tiró piedras y excrementos y agua hirviendo; en el hipódromo le cortaron las manos, le arrancaron el pelo y los dientes y le sacaron un ojo. Después fue colgado por los pies entre dos columnas. Un soldado italiano lo remató clavándole la espada en las entrañas y murió el 12 de septiembre de 1185. Su cadáver quedó insepulto; su hijo y coemperador Juan fue asesinado por sus propias tropas y otro hijo, Manuel, fue cegado."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: el fin de los Comneno y el giro de los Ángelos",
+     "cuando": "1185 – 1204",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La caída de Andrónico acabó con el gobierno de la dinastía Comneno, que dominaba el Imperio bizantino desde 1081, y abrió paso a la dinastía de los Ángelos (1185-1204). Los emperadores posteriores hicieron doctrina oficial que Andrónico había sido un tirano y modificaron textos anteriores para presentarlo como usurpador; en los escritos del canonista Teodoro Balsamón las referencias a él como basileus fueron sustituidas por tyrannos. Sus reformas y políticas fueron revertidas por los Ángelos, lo que contribuyó al colapso de la autoridad central, y con ellos aumentó el poder de la aristocracia. El historiador Paul Magdalino sugirió en 1993 que su reinado dejó precedentes que hicieron posible la Cuarta Cruzada (1202-1204), como una política exterior más hostil a los latinos y la costumbre de los parientes imperiales de buscar intervención extranjera. Sus descendientes por el hijo mayor, Manuel, fundaron en 1204 el Imperio de Trebisonda, donde los Comneno siguieron gobernando hasta 1461. Varios estudiosos han sugerido que la tragedia de Shakespeare Tito Andrónico se inspiró libremente en su vida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los historiadores no coinciden sobre su legado: unos han cargado sobre su gobierno brutal el declive de Bizancio, mientras que otros sostienen que sus purgas se cebaron sobre todo en la clase dirigente de Constantinopla y no dañaron tanto la estabilidad a largo plazo; sus reformas interiores, en general sensatas, se habrían impuesto con demasiada prisa y su caída violenta habría acabado con la posibilidad de corregir el sistema."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura que lo identifica con Jesucristo",
+     "cuando": "1185 – actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Jesucristo fue en realidad Andrónico I Comneno, emperador depuesto y crucificado en 1185 en Beykoz, identificado con el Gólgota, junto al Bósforo. Sus reformas contra la corrupción le habrían ganado el odio de la nobleza y habrían acabado con la dinastía Comneno y con el inicio de los Ángelos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión académica no lo identifica con Jesucristo ni sitúa su muerte en Beykoz como crucifixión del Gólgota: esa identificación no tiene respaldo académico. Según las fuentes, Andrónico fue ejecutado por una turba en Constantinopla el 12 de septiembre de 1185, más de mil años después de la fecha convencional de la muerte de Jesús, y no fue crucificado. El artículo de Wikipedia en inglés menciona que la pseudohistórica «Nueva Cronología» del matemático ruso Anatoly Fomenko sostiene que Andrónico fue el modelo más probable de la figura histórica de Jesús."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las reformas, el odio de la nobleza y la caída de 1185 constan. En lo leído no hay nada que lo identifique con Jesús ni sitúe su muerte en Beykoz; la identificación contradice la datación convencional en más de mil años."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las reformas, el odio de la nobleza y la caída de 1185 constan. En lo leído hoy no hay nada que identifique a Andrónico con Jesús ni que sitúe su muerte en Beykoz: la identificación contradice la datación convencional en más de mil años. Sigue abierto el año exacto de su nacimiento, hacia 1118 o 1120, y hasta qué punto su represión contribuyó a la crisis posterior del Imperio."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -118506,6 +120679,83 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: los años de formación",
+     "cuando": "1313/1314 – 1339",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bártolo de Sassoferrato (en italiano Bartolo da Sassoferrato; en latín Bartolus a Saxoferrato) nació en 1313 en Rave di Venatura, un pueblo del territorio de Sassoferrato, en la región de las Marcas, donde aún se conserva su casa. Sassoferrato indica su lugar de nacimiento y no su apellido, aunque fue el primer jurista que reintrodujo en el derecho el uso del nomen gentilicium. Su padre, Franciscus Severi, era abogado; su madre pertenecía a la familia Alfani. La fecha exacta de nacimiento no es del todo segura: el artículo en español da 1313, el inglés 1313/14 y la ficha oficial 1314.\n\nAl notar su gran inteligencia, a los diez años sus padres lo enviaron al convento de San Francisco de Sassoferrato, donde tuvo por maestro al fraile menor Pedro de Asís, a quien más tarde recordaría con emoción en sus lecciones de Perusa. El fraile marchó después a Venecia y fundó allí Santa María de la Piedad, un hogar para niños abandonados junto a San Marcos que todavía existe. A los catorce años Bártolo se trasladó a estudiar derecho civil en las universidades de Perusa y Bolonia; figura entre sus maestros Iacopo Bottrigari, Cino de Pistoya (Cinus) en Perusa, y Oldradus y Belviso en Bolonia. El 10 de noviembre de 1334, con apenas veintiún años, completó los estudios y recibió el grado de legum doctor con la tradicional imposición de la toga y el anillo."
+      }
+     ]
+    },
+    {
+     "titulo": "El maestro de los comentaristas",
+     "cuando": "1339 – 1355",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1339 Bártolo comenzó a dar lecciones de derecho en Pisa y después en Perusa. Elevó el nivel de la facultad de derecho de Perusa hasta equipararlo al de Bolonia, y la ciudad lo nombró ciudadano honorario en 1348. Fue discípulo de Raniero Arsendi y de Cino de Pistoya y llegó a ser el máximo exponente de la escuela de los comentaristas o postglosadores, además de uno de los juristas más ilustres de la Europa continental del siglo XIV. Entre sus alumnos de Perusa estuvieron Baldo de Ubaldis y sus hermanos Ángel y Pedro de Ubaldis.\n\nEn 1355 el emperador Carlos IV lo nombró su consiliarius en la corte imperial de Praga, donde se reunieron numerosos italianos, entre ellos Petrarca, Cola di Rienzo y Giovanni de Marignolli. A pesar de su corta vida dejó una obra enorme: comentarios sobre todas las partes del Corpus iuris civilis de Justiniano, numerosos tratados sobre materias concretas y al menos cuatrocientas opiniones jurídicas (consilia) encargadas por particulares o jueces."
+      }
+     ]
+    },
+    {
+     "titulo": "El jurista de los conflictos: represalias, estatutos y signos",
+     "cuando": "1339 – 1357",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bártolo desarrolló muchos conceptos jurídicos nuevos que pasaron a la tradición jurídica europea. Destacó en zonas de conflictos jurisdiccionales, un campo muy importante en la Italia del siglo XIV, donde cada ciudad-estado tenía sus propios estatutos y costumbres. Se le considera uno de los fundadores del derecho internacional privado, y su Tractatus represaliarum es un texto fundacional de esa disciplina. En él trata el derecho de represalias en diez cuestiones: la legalidad de las represalias, las razones que las justifican, su aspecto jurisdiccional, el método de concesión, la legitimidad activa y la pasiva, la extensión del derecho de recurso a los bienes del infractor, las veces, los modos y las posibles soluciones. La obra busca apoyos filosóficos y teológicos para fundamentar la ley del talión en un clima de gran incertidumbre política y militar, y la filología duda de su datación: Bártolo la cita como obra terminada en otros textos, frente a la fecha de compilación definitiva de 1354 y su muerte en 1357.\n\nEscribió además De fluminibus seu Tyberiadis, sobre el derecho relativo a los ríos, y De insigniis et armis, donde trató no solo el derecho de las armas heráldicas, sino también problemas del derecho de marcas. En el derecho penal se recuerda De quaestionibus; en el canónico, De minoritis; en el de los particulares, De successione y De praescriptionibus; y en el procesal, De iurisdictione, De arbitris, De natura actionis y De citatione. También escribió sobre la legitimidad de los gobiernos municipales, las divisiones partidistas y los regímenes de los pequeños tiranos de Italia. Su pensamiento político equilibró el respeto al Sacro Imperio Romano Germánico con la defensa de la legitimidad de los gobiernos locales italianos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Él y su discípulo Baldo de Ubaldis definieron un conjunto de normas que reforzaban la independencia y la autonomía recíprocas de las ciudades-estado del norte de Italia, pero que se convirtieron en la piedra angular de una disciplina común establecida por el Sacro Imperio Romano Germánico: las ciudades eran autónomas en su interior, pero sus relaciones mutuas estaban regidas por el emperador."
+      }
+     ]
+    },
+    {
+     "titulo": "La política: el emperador, las ciudades y los tiranos",
+     "cuando": "siglo XIV (hasta 1357)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre las obras de derecho público de Bártolo figuran De regimine civitatis, De tyranno y De statutis. La ficha oficial resume que escribió sobre los pequeños tiranos de las ciudades italianas en el tratado De tyranno. Los artículos consultados citan ese tratado y el interés de Bártolo por los regímenes de los pequeños tiranos, pero no describen su contenido."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Bártolo de Sassoferrato llamó tiranía encubierta a la que se da cuando manda de verdad quien está oculto tras un gobernante aparente, y que la tecnología permitiría hoy esa tiranía. Los artículos consultados no recogen esa doctrina ni la expresión «tiranía encubierta»; la atribución queda sin comprobar."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y fama: el legado de Bártolo",
+     "cuando": "1357 – siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bártolo murió en Perusa el 13 de julio de 1357, a los 43 años, y fue enterrado en la iglesia de San Francisco con un monumento cuya inscripción dice «Ossa Bartoli». Ya famoso en vida, fue considerado después el mayor jurista desde el renacimiento del derecho romano y recibió los títulos de lucerna iuris, monarcha iuris e in legibus ut terrestre numen. Sus obras se difundieron desde los incunables napolitanos y venecianos por todas las facultades de derecho europeas, donde se estudiaban a la par que los textos del derecho romano. En el siglo XV su fama creció aún más: se le llamó «oráculo de Apolo» y «espejo de la ley», y algunos historiógrafos lo compararon con Cicerón, Homero y Virgilio. Un siglo más tarde las universidades de Bolonia, Padua y Turín establecieron cursos sobre él.\n\nLos estatutos españoles de 1427/1433 y los portugueses de 1446 dispusieron que, en casos de jurisprudencia dudosa, prevalecerían los comentarios de Bártolo y que todo juez debía adherirse a ellos. Incluso en Inglaterra, donde su sistema no era aplicable, se le tuvo en gran estima y dejó huella en juristas como Alberico Gentili y Richard Zouche. Su nombre pasó a la lengua: la palabra castellana «bártulos» procede del de este jurista, cuyos libros eran de uso común en las universidades. También dio nombre a personajes de abogados pedantes de la comedia del arte, como don Bartolo en «El barbero de Sevilla» y «Las bodas de Fígaro».\n\nNo faltaron las críticas. El humanista y jurista francés Jacobo Cujas dirigió fuertes reproches a Bártolo y a sus seguidores dentro de su desafío general al mos italicus, el método tradicional de las facultades de derecho italianas, en favor del mos gallicus humanista y de un enfoque rigurosamente filológico de los textos justinianos. También Alberico Gentili criticó esa perspectiva. Lorenzo Valla fue expulsado en 1431 de la Universidad de Pavía por su crítica al estilo latino de Bártolo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha podido comprobar en las fuentes leídas hoy la existencia de la llamada «tiranía encubierta» ni la definición que se le atribuye («manda de verdad quien está oculto tras el gobernante visible»). La cita de la ficha está marcada como sin comprobar: el tratado De tyranno existe, pero el pasaje no se ha abierto. Los artículos de Wikipedia consultados no describen el contenido del tratado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de nacimiento varían entre 1313 (artículo en español), 1313/14 (artículo en inglés) y 1314 (ficha oficial). La datación del Tractatus represaliarum es dudosa para los filólogos, y no se han leído las ediciones críticas ni las obras originales citadas en la bibliografía."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La idea de que la tecnología permitiría hoy una tiranía encubierta es una proyección contemporánea que no procede de las fuentes históricas consultadas. Tampoco hay en ellas un retrato del uso que Bártolo hizo de las «armas» o de la heráldica, ni una biografía completa de sus años en la corte de Praga."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -118541,12 +120791,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Bartolomé de las Casas",
       "url": "https://es.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
-      "consultado": "2026-12-09"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Real Academia de la Historia (DB~e): Bartolomé de las Casas",
       "url": "https://dbe.rah.es/biografias/11148/bartolome-de-las-casas",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Wikipedia (en): Bartolomé de las Casas",
+      "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Brevísima relación de la destrucción de las Indias",
+      "url": "https://es.wikipedia.org/wiki/Brev%C3%ADsima_relaci%C3%B3n_de_la_destrucci%C3%B3n_de_las_Indias",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -118565,24 +120825,79 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Trayectoria",
-     "nivel": "hecho",
-     "texto": "Llegó a La Española como laico y participó en la conquista; en 1515 renunció a su encomienda y defendió ante Fernando el Católico los derechos de los nativos. Su Historia de las Indias se publicó en 1875."
+     "titulo": "De Sevilla a La Española: el encomendero",
+     "cuando": "1474/1484 – 1514",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bartolomé de las Casas nació en Sevilla en 1474 o en 1484. La fecha tradicional era 1474; las investigaciones de Helen Rand Parish y Harold E. Weidman, en 1976, señalaron como más probable el 11 de noviembre de 1484, en Triana. Era hijo del comerciante Pedro de las Casas, que participó con Colón en su segundo viaje. Posiblemente estudió «ambos derechos» en Salamanca desde 1490. Llegó a La Española el 15 de abril de 1502 con la expedición de Nicolás de Ovando, como laico y doctrinero, y fue también encomendero: combatió en la guerra de Higüey a las órdenes de Diego Velázquez de Cuéllar y administró una encomienda en la Concepción de la Vega. En 1506 regresó a Sevilla, recibió órdenes menores, en 1507 fue ordenado sacerdote en Roma y en 1510 cantó su primera misa en América.\n\nEn diciembre de 1511 oyó en La Española el sermón de Adviento de fray Antonio de Montesinos, que denunciaba los abusos de los encomenderos; como aún tenía repartimiento, se le negó la absolución. Permaneció al margen del pleito entre frailes y encomenderos. En la primavera de 1512 marchó a Cuba como capellán de Pánfilo de Narváez. En 1513 fue testigo de la matanza de Caonao, que intentó detener sin éxito. En 1514 recibió un nuevo repartimiento de indios en Canarreo, que explotó para sacar oro con su socio Pedro de Rentería. Poco después, impresionado por las advertencias de unos dominicos, cambió de actitud: el 15 de agosto de 1514, en Sancti Spíritus, pronunció un sermón, criticó el trato a los indios y cedió todas sus encomiendas."
+      }
+     ]
     },
     {
-     "titulo": "Esclavos africanos",
-     "nivel": "hecho",
-     "texto": "En sus primeros escritos defendió usar esclavos africanos en lugar de indígenas; después se retractó."
+     "titulo": "El protector de los indios y las colonizaciones pacíficas",
+     "cuando": "1515 – 1539",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1515 embarcó hacia Sevilla con Montesinos. El arzobispo Diego de Deza lo recomendó y pudo entrevistarse con Fernando el Católico, ya enfermo; el rey murió en enero de 1516. El cardenal Cisneros lo escuchó y en 1516 le nombró «procurador o protector universal de todos los indios de las Indias». Ese año escribió el Memorial de los agravios, remedios y denuncias y viajó con tres frailes jerónimos, pero la experiencia fracasó por la resistencia de los encomenderos.\n\nIntentó después colonizar pacíficamente con campesinos: en 1520 partió hacia Cumaná, en la costa de Venezuela, con setenta colonos; la misión fue atacada y destruida en enero de 1522. Entonces entró en la Orden de los Dominicos: profesó en 1523 y pasó una década de estudio y predicación. En el convento compartió y mejoró el trabajo de los religiosos que elaboraban estudios de derecho sobre los justos títulos de la Corona y el estatuto de los indios como hombres libres. En 1527 empezó su Historia de las Indias.\n\nEn Guatemala dirigió desde 1537 la conquista pacífica de la Vera Paz: obtuvo el compromiso escrito, ratificado en 1539, de que los nativos de Tezulutlán no serían dados en encomienda sino que serían vasallos de la Corona, y con otros dominicos evangelizó a los mayas mediante cánticos y predicación. En 1540 volvió a España."
+      }
+     ]
     },
     {
-     "titulo": "Uso posterior",
-     "nivel": "hecho",
-     "texto": "Sus escritos circularon mucho por Europa, también entre las potencias rivales de la monarquía hispánica."
+     "titulo": "Las Leyes Nuevas y el obispado de Chiapas",
+     "cuando": "1540 – 1547",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1540 Las Casas retornó a España; en 1542 presentó ante el Consejo de Indias y una comisión real un relato de los abusos que sería el germen de la Brevísima. El 20 de noviembre de 1542 Carlos V promulgó las Leyes Nuevas: prohibían la esclavitud de los indios, ordenaban liberarlos de los encomenderos y ponerlos bajo la protección directa de la Corona, y disponían que en tierras nuevas intervinieran dos religiosos. La aplicación encontró grandes dificultades: la Wikipedia en español resume que nunca entraron en vigor y se derogaron al año siguiente, y la inglesa data la derogación final el 20 de octubre de 1545.\n\nEn 1543 se le ofreció el obispado de Cuzco, que rechazó, y aceptó el de Chiapas, del que fue primer obispo residente; fue consagrado en Sevilla el 30 de marzo de 1544. Viajó a América con treinta misioneros. Ya en su diócesis, en marzo de 1545 negó la absolución a los encomenderos que no liberaran a sus indios y no devolvieran sus bienes; chocó con los colonos y con el obispo de Guatemala. En 1546 dejó Chiapas y no volvió. En 1547, al pasar por Lisboa, dominicos portugueses le informaron de las brutales capturas de esclavos en África; desde entonces condenó la esclavitud de los negros como igual de injusta que la de los indios, después de haber defendido antes el uso de esclavos africanos en lugar de los indígenas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una corriente de opinión le atribuye la creación de las Leyes de Indias y el nacimiento de la Escuela de Salamanca. Lo leído matiza: sus gestiones contribuyeron a las Leyes Nuevas de 1542, pero la legislación de Indias venía de antes —las primeras normas nacieron de las juntas de Burgos de 1512 y 1513, convocadas tras los sermones de los dominicos— y las Leyes Nuevas pronto se derogaron. La Escuela de Salamanca venía elaborando estudios de derecho antes de su campaña; la Wikipedia en español dice que Las Casas compartió y mejoró el trabajo de esos religiosos, y que junto a Francisco de Vitoria se le considera fundador del derecho internacional moderno; la inglesa lo presenta como conocido por el establecimiento de la escuela, sin precisar su papel."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "No hay certeza de que aprendiera alguna lengua indígena; la exactitud de sus cifras no se trata aquí. Segunda fuente añadida el 11-12-2026."
+     "titulo": "Valladolid y la Brevísima relación",
+     "cuando": "1548 – 1552",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en España fue acusado repetidamente de traición, y la Corona ordenó quemar todos los ejemplares de su Confesionario en 1548. En 1550–1551 disputó en Valladolid con Juan Ginés de Sepúlveda sobre la legitimidad de la conquista: Sepúlveda sostenía que ciertos indios eran incapaces de gobernarse y podían ser sometidos por la fuerza; Las Casas defendía que eran plenamente humanos, que la guerra era injusta y que solo la evangelización pacífica daba títulos legítimos. Los jueces no llegaron a un veredicto y ambos se proclamaron vencedores; las obras de Sepúlveda no obtuvieron autorización para publicarse.\n\nEn 1552 Las Casas llegó a Sevilla y publicó la Brevísima relación de la destrucción de las Indias, escrita en 1542 y dedicada al príncipe Felipe, junto con otros tratados. La edición salió de la imprenta de Sebastián Trujillo sin pasar por censura previa y se imprimió con dinero que la Corona le pagaba por sus servicios. La Inquisición española la expurgó en 1659 y la prohibió en 1660. La primera traducción fue la neerlandesa de 1578; siguieron ediciones en francés (1578), inglés (1583) y alemán (1599). El libro se convirtió en pieza de la llamada leyenda negra, fue reeditado por grupos críticos con el poder español y los grabados de Theodor de Bry difundieron sus imágenes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que su correspondencia con el monarca era privada, que no pensaba darla a la imprenta y que acabó en poder de los Orange. Las fuentes leídas no mencionan a los Orange ni esas cartas. La Wikipedia en inglés dice que la Brevísima, escrita en 1542 y dirigida al príncipe Felipe, se publicó en Sevilla en 1552, y que su primera traducción, la neerlandesa de 1578, apareció durante la persecución de los protestantes neerlandeses por la Corona española."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que su campaña detuvo el avance conquistador. La Wikipedia en inglés recuerda que en 1550 el rey ordenó suspender las conquistas mientras se decidía en Valladolid si la guerra era justa, pero que sus órdenes apenas se respetaron: conquistadores como Pedro de Valdivia siguieron guerreando en Chile, en 1556 se autorizó de nuevo la expansión y una década después España inició la conquista de Filipinas. El efecto de su doctrina fue, pues, limitado."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años y la memoria",
+     "cuando": "1552 – 1875",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Instalado en España, Las Casas siguió actuando como procurador de los indios ante la corte y su influencia en los asuntos de Indias fue grande. En 1555 su antiguo adversario franciscano Toribio de Benavente, Motolinía, escribió una carta contra él, sin éxito. En 1561 terminó su Historia de las Indias y la cedió al Colegio de San Gregorio de Valladolid con la condición de que no se publicara hasta pasados cuarenta años; no se imprimió hasta 1875. En 1565 otorgó su último testamento y legó su biblioteca al colegio. Murió en Madrid el 18 de julio de 1566; fue enterrado en la basílica de Nuestra Señora de Atocha, y sus restos se han perdido.\n\nSu reputación ha sido muy controvertida. Después de su muerte sus ideas se volvieron tabú en España y se le vio como un extremista casi herético, mientras que sus relatos fueron usados como armas políticas por potencias rivales. En el siglo XIX y comienzos del XX, historiadores españoles lo llamaron paranoico y traidor. Otros lo consideran el primer defensor de los derechos humanos y precursor del derecho internacional moderno, junto a Francisco de Vitoria. En 2001 la Iglesia católica inició su proceso de canonización."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien defiende su buena fe, pero le reprocha haber agrandado los hechos. La Wikipedia en español recoge acusaciones de historiadores sobre cifras inverosímiles o infladas, y a la vez estudios demográficos que cifran en un 80–90 % el descenso de la población indígena en los primeros años, debido sobre todo a las enfermedades europeas. Añade que los historiadores modernos tienden a descartar sus cifras numéricas, pero mantienen la imagen general de una conquista violenta y abusiva, y que exagerar e inflar las cifras era la norma en los relatos del siglo XVI."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay certeza de que Las Casas aprendiera alguna lengua indígena. La exactitud de sus cifras sobre la población indígena sigue discutida: muchos historiadores las consideran exageradas y no se ha establecido su valor. Tampoco aparece en lo leído que sus cartas al rey cayeran en manos de los Orange. La fecha de su nacimiento sigue siendo dudosa entre 1474 y 1484, y se desconoce el paradero de sus restos."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -118797,12 +121112,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Benito Arias Montano",
       "url": "https://es.wikipedia.org/wiki/Benito_Arias_Montano",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Benito Arias Montano",
       "url": "https://en.wikipedia.org/wiki/Benito_Arias_Montano",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Real Monasterio de San Lorenzo de El Escorial",
+      "url": "https://es.wikipedia.org/wiki/Real_Monasterio_de_San_Lorenzo_de_El_Escorial",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -118815,29 +121135,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Fregenal de la Sierra hacia 1525-1527, hebraísta y humanista; acudió a Trento sin voto y Felipe II lo nombró capellán real en 1566. Dirigió la Biblia Políglota de Amberes con Plantino."
+     "titulo": "Formación de un humanista",
+     "cuando": "1525 – 1562",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Benito Arias Montano nació en Fregenal de la Sierra hacia 1525–1527, hijo de Benito Arias, vecino de la localidad y notario apostólico. La identidad de su madre no puede establecerse con certeza. En 1541, con catorce años y recién muerto su padre, se trasladó a Sevilla, donde se preparó con Diego Vázquez de Alderete y compuso su primera obra, sobre el valor y la correspondencia de las monedas antiguas castellanas con las nuevas.\n\nA los dieciocho años estudió Artes y Filosofía en el colegio de Santa María de Jesús de la Universidad de Sevilla, hasta 1547. Allí conoció a Juan de Ovando, Diego de Espinosa y Mateo Vázquez de Leca, y al humanista y poeta latino Juan de Quirós, que le enseñó a hacer versos latinos y le despertó el amor por los Salmos. En junio de 1548 pasó a la Universidad de Alcalá de Henares para estudiar Teología; amplió conocimientos de medicina, filosofía, latín, griego, árabe, hebreo y sirio. Allí trató a Cipriano de la Huerga, Ambrosio de Morales y fray Luis de León. Ya ordenado sacerdote, en 1559 se retiró a la peña de Alájar (Huelva), hoy llamada Peña de Arias Montano, para estudiar las Escrituras.\n\nEn 1562 obtuvo el hábito de la Orden de Santiago en el convento de San Marcos de León, con lo que se integraba en las redes nobiliarias y de servicio a la Corona. Ese mismo año acompañó al obispo de Segovia, Martín Pérez de Ayala, al Concilio de Trento, en su fase final; no era padre conciliar con voto, pero intervino en los debates sobre exégesis bíblica y lenguas sagradas. En 1566 Felipe II lo nombró capellán real."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sobre su origen, la historiografía tradicional, apoyada en expedientes de limpieza de sangre, sostuvo que la familia Arias Montano procedía de un linaje hidalgo de origen montañés. Investigaciones más recientes, basadas en documentación fiscal, notarial e inquisitorial, sostienen que el linaje Arias de Fregenal pertenecía a un grupo judeoconverso y que las declaraciones sobre un supuesto origen hidalgo eran estrategias de ocultación social."
+      }
+     ]
     },
     {
-     "titulo": "Poder",
-     "nivel": "hecho",
-     "texto": "Trabajó para la política de la monarquía: por su relación con el secretario Zayas participó en redes de información y consejo sobre Flandes, la Santa Sede y la incorporación de Portugal."
+     "titulo": "La Biblia Políglota de Amberes",
+     "cuando": "1568 – 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Felipe II le encomendó la dirección de una nueva edición políglota de la Biblia, destinada a superar a la Complutense. Arias Montano se trasladó a Amberes, uno de los grandes centros editoriales de Europa, y trabajó con el impresor Cristóbal Plantino. El proyecto, desarrollado entre 1568 y 1572, dio lugar a la Biblia Regia o Biblia Políglota de Amberes, impresa por Plantino en ocho volúmenes con textos en hebreo, caldeo, griego y latín; está considerada una de las cumbres del humanismo bíblico del siglo XVI. Arias fue responsable de gran parte del contenido, además de la superintendencia general. Incorporó mejoras en la disposición de los textos y en el aparato crítico, con la revisión de la versión interlineal latina de Sanctes Pagnino y extensos tratados sobre la Masorah hebrea, la cronología bíblica, la geografía de Palestina y la cultura material del mundo antiguo.\n\nEl uso intensivo de fuentes hebreas y su relación con la Vulgata suscitaron recelos. León de Castro, profesor de lenguas semíticas en Salamanca, lo denunció ante Roma y luego ante la Inquisición española por haber alterado el texto bíblico, hacer un uso demasiado liberal de los escritos rabínicos y confirmar a los judíos en sus creencias con sus paráfrasis caldeas. La obra sufrió un prolongado examen doctrinal. En 1572 Arias Montano viajó a Roma para defender personalmente su utilidad y ortodoxia; Gregorio XIII la aprobó por motu proprio. La Wikipedia en inglés resume que la Inquisición censuró la obra por las referencias rabínicas de la Políglota y añade que, tras varios viajes a Roma, Arias fue declarado libre de las acusaciones en 1580.\n\nEn la imprenta de Plantino publicó además los Rhetoricorum libri IV (1569), los Humanae salutis monumenta (1571), su versión poética latina de los Salmos (1573) y la traducción del Itinerarium Benjaminis Tudelensis (1575). Diseñó también un mapamundi incluido en la Políglota, uno de los primeros mapas que presentaron Tierra del Fuego como isla."
+      }
+     ]
     },
     {
-     "titulo": "Problemas",
-     "nivel": "hecho",
-     "texto": "La Inquisición censuró su obra por las referencias rabínicas de la Políglota."
+     "titulo": "El Escorial, la biblioteca y el servicio a la Monarquía",
+     "cuando": "1575 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras publicar la Biblia Regia, Arias Montano volvió a Roma en 1575 y reunió documentos y libros de sus viajes por los Países Bajos. La documentación escurialense registra su llegada al monasterio el 1 de marzo de 1577 por mandato de Felipe II. Se le considera el primer bibliotecario de la Real Biblioteca Laurentina, entre 1576 y 1584: no solo custodió los libros, sino que intervino en la selección de fondos, la disposición de las colecciones y la definición del programa intelectual de la Librería regia; elaboró su primer catálogo y escogió algunas de las obras más importantes. La biblioteca, proyectada por Juan de Herrera, reunió más de 40 000 volúmenes. La versión oficial de la ficha dice que organizó la biblioteca de El Escorial y que se le ha relacionado con la Familia Caritatis de Hendrik Niclaes, relación que las dos biografías de Wikipedia leídas hoy no mencionan.\n\nEl Real Monasterio de San Lorenzo de El Escorial es un complejo que incluye palacio real, basílica, panteón, biblioteca, colegio y monasterio. Se construyó entre 1563 y 1584; lo idearon Felipe II y su arquitecto Juan Bautista de Toledo, y después intervinieron Juan de Herrera, Juan de Minjares, Giovanni Battista Castello y Francisco de Mora. La primera piedra se colocó el 23 de abril de 1563 y la última el 13 de septiembre de 1584.\n\nEn 1578 viajó a Lisboa y desde allí informó a Gabriel de Zayas sobre el clima político portugués y la percepción local de los proyectos de Felipe II, en vísperas de la incorporación de Portugal a la Monarquía en 1580. Por esos años se mantuvo en los círculos eclesiásticos y cortesanos y llegó a tener voto consultivo en el Concilio provincial de Toledo. Su relación con el secretario Zayas lo sitúa en redes de información y consejo sobre Flandes, la Santa Sede y Portugal; diversos estudios le atribuyen influencia en debates sobre el gobierno del duque de Alba en Flandes y las relaciones con la Santa Sede. Según la Wikipedia en inglés, rechazó los honores episcopales que le ofreció el rey y solo salió de su retiro para supervisar la biblioteca de El Escorial y enseñar lenguas semíticas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que ningún edificio se acerca tanto al templo de Salomón como El Escorial. La Wikipedia en español dice que el origen arquitectónico de su planta es muy controvertido: descartada la forma de parrilla, que solo apareció cuando Herrera cerró la fachada principal, la planta parece basarse en las descripciones del Templo de Salomón de la Biblia y del historiador judeo-romano Flavio Josefo. La misma fuente precisa que evocar el Templo de Jerusalén no fue la causa principal del proyecto, aunque sí el modelo arquitectónico que se tomó como idea, y que las estatuas de David y Salomón y los frescos de Salomón en la biblioteca y en la celda del prior subrayaban el paralelismo con los reyes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según otra lectura, el rey Prudente contó con el consejo de Arias Montano para edificar El Escorial. Lo leído confirma que Arias Montano llegó al monasterio por mandato del rey y que desempeñó un papel decisivo en la Biblioteca Laurentina y en su programa intelectual, pero no lo presenta como asesor de la arquitectura del edificio, atribuida a Juan Bautista de Toledo, Juan de Herrera y otros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa la formación de Arias Montano en los Países Bajos, dentro de la Familia Caritatis, una sociedad clandestina que, según esa versión, habría infundido la cábala en el trazado sagrado del monasterio. El ser bibliotecario, otro extremo de la tesis, coincide con la versión oficial. La ficha oficial solo dice que se le ha relacionado con la Familia Caritatis de Hendrik Niclaes; las biografías de Wikipedia leídas hoy no mencionan que se formara en Holanda ni en esa sociedad. La Wikipedia en español recoge que muchos autores, siguiendo un artículo de René Taylor, han buscado connotaciones ocultistas y mágicas en la comparación con el templo bíblico, lo que considera difícil por la religiosidad de Felipe II, y que las connotaciones esotéricas del Templo de Salomón no aparecieron hasta dos siglos después, con la masonería; no habla de cábala ni de geometría sagrada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La teoría más aceptada sobre El Escorial, según la Wikipedia en español, es que la semejanza con el Templo de Jerusalén y las estatuas de David y Salomón en la fachada buscaban subrayar la presencia real de Dios en la Eucaristía, idea negada por los protestantes y defendida en el Concilio de Trento."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano dice que, formado en la Familia Caritatis, asesoró la geometría sagrada de El Escorial, donde fue bibliotecario."
+     "titulo": "Sevilla, la Sierra y los últimos años",
+     "cuando": "1586 – 1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1586 Arias Montano se instaló de nuevo en Sevilla, sin romper sus vínculos con la corte: la correspondencia muestra que entre 1586 y 1589 Felipe II y su entorno político siguieron reclamándolo, mientras él mantenía su actividad intelectual y editorial desde Andalucía. Repartió su tiempo entre Sevilla, la Sierra de Aracena y espacios de retiro como la Peña de Arias Montano en Alájar y el monasterio cartujo de Santa María de las Cuevas. La tradición local lo sitúa también en Aracena, donde habría promovido la fundación de una cátedra de Latinidad. Su última etapa estuvo marcada por el alejamiento de la corte y la concentración en el estudio, la escritura, la dirección espiritual y la administración de sus beneficios eclesiásticos.\n\nMurió en Sevilla el 6 de julio de 1598. Su figura quedó asociada a la doble condición de erudito al servicio de la monarquía y de humanista retirado, entre la corte, el monasterio y la sierra. Dejó una amplia obra bíblica, teológica y poética latina, en gran parte impresa por Plantino: comentarios a los doce Profetas, a los Evangelios, a los Hechos de los Apóstoles, a Isaías y a los Salmos, obras como De Optimo Imperio y De Varia Republica, el Dictatum Christianum y una traducción en verso latino de los Salmos desde el original hebreo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su relación con la Familia Caritatis se ha planteado; que llevara cábala a la geometría del monasterio no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Arias Montano fue bibliotecario de El Escorial y responsable de organizar su Biblioteca Laurentina está confirmado por la ficha oficial y por las biografías de Wikipedia; también que en la planta del monasterio pesaron modelos bíblicos del Templo de Salomón. Su relación con la Familia Caritatis de Hendrik Niclaes se ha planteado, pero las biografías leídas hoy no la mencionan. No aparece en lo leído que se formara en Holanda en esa sociedad secreta, que ella llevara la cábala a la geometría sagrada del monasterio ni que fuera asesor de Felipe II en la construcción. Sigue abierto hasta qué punto la semejanza de El Escorial con el Templo de Salomón tuvo connotaciones ocultistas; la historiografía discutió ese punto."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -122464,12 +124828,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Dante Alighieri",
       "url": "https://es.wikipedia.org/wiki/Dante_Alighieri",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Dante Alighieri",
       "url": "https://en.wikipedia.org/wiki/Dante_Alighieri",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -122482,24 +124846,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Florencia hacia mayo de 1265, de familia güelfa; murió en Rávena el 14 de septiembre de 1321."
+     "titulo": "Quién fue: Florencia, 1265",
+     "cuando": "1265 – 1290",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dante Alighieri, filósofo, poeta y escritor italiano, probablemente bautizado Durante di Alighiero degli Alighieri, nació en Florencia hacia mayo de 1265. La fecha exacta se desconoce y se deduce de alusiones autobiográficas de la «Vita nuova» y de la «Divina comedia»; unos versos del «Paraíso» apuntan que nació bajo el signo de Géminis. La familia era güelfa: su padre, Alighiero di Bellincione, era un comerciante y prestamista güelfo blanco, y su madre, Bella degli Abati, murió cuando Dante tenía entre cinco y siete años. El padre volvió a casarse con Lapa di Chiarissimo Cialuffi y tuvo dos hijos más, Francesco y Tana.\n\nSiendo niño conoció a Beatriz Portinari, hija de Folco Portinari, de la que se enamoró «a primera vista»; a los doce años se comprometió con Gemma Donati, con la que se casaría en 1291 y tendría hijos, entre ellos Jacopo, Pietro y Antonia. Aprendió poesía toscana, admiró a Guido Guinizelli y a los trovadores provenzales, y estudió a los clásicos latinos, sobre todo a Virgilio; se presume que se educó en casa y fue discípulo de Brunetto Latini. El amor por Beatriz le llevó a dar su impronta al «dolce stil nuovo»; cuando ella murió en 1290 buscó refugio en la literatura latina y se dedicó a la filosofía en escuelas religiosas como Santa María Novella."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Combatió en Campaldino en 1289 y en 1300 fue uno de los seis magistrados más altos de Florencia, cuando Bonifacio VIII preparaba la ocupación de la ciudad. Fue desterrado. Escribió la «Divina comedia» y, en latín, «De Monarchia», que defiende una monarquía universal autónoma y la separación entre Iglesia y Estado."
+     "titulo": "El político: Campaldino, priorato y destierro",
+     "cuando": "1289 – 1302",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dante combatió con la caballería güelfa florentina en la batalla de Campaldino (11 de junio de 1289) contra los gibelinos de Arezzo y contribuyó a la victoria. Para poder ocupar cargos públicos se inscribió hacia 1295 en el gremio de médicos y boticarios; fue miembro del Consejo Especial del Pueblo (1295-1296), del Consejo de los Ciento (1296-1297) y, en 1300, uno de los seis priores, los magistrados más altos de Florencia.\n\nTras derrotar a los gibelinos, los güelfos se dividieron en blancos, el partido de Dante, dirigidos por Vieri dei Cerchi, y negros, encabezados por Corso Donati y partidarios del papa. Bonifacio VIII preparaba la ocupación de Florencia. En 1301 Dante fue enviado como embajador a Roma y el papa lo retuvo allí; el 1 de noviembre de 1301 Carlos de Valois entró en Florencia con los güelfos negros. Dante fue condenado el 27 de enero de 1302 a dos años de exilio y a una gran multa, y el 10 de marzo de 1302 al exilio perpetuo, con la amenaza de ser quemado vivo si volvía a la ciudad. Su mujer, Gemma, permaneció en Florencia para evitar la confiscación de los bienes."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, güelfo por familia, era gibelino por ideas, y dejó testimonio de la corrupción del papado."
+     "titulo": "El exilio y las obras de madurez",
+     "cuando": "1302 – 1318",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el destierro Dante participó en varias tentativas de los güelfos blancos, aliados con los gibelinos, para recuperar Florencia, pero fracasaron por traiciones y divisiones. Pasó por Verona como huésped de los Della Scala, estuvo en Bolonia entre 1304 y 1306 y también residió en Sarzana y Lucca. En 1310 Enrique VII de Luxemburgo marchó a Italia; Dante le escribió cartas en las que le animaba a destruir a los güelfos negros y vio en él la ocasión de volver. Cuando Enrique VII murió en 1313 se esfumó esa esperanza. En 1315 Florencia ofreció la amnistía a los desterrados a cambio de pagar una multa y hacer penitencia pública; Dante se negó y su condena se confirmó y se extendió a sus hijos.\n\nEn esos años escribió en latín el «De vulgari eloquentia» (hacia 1303-1305), defensa de la lengua vulgar y estudio de sus variedades; el «Convivio» (hacia 1303-1309), comentario filosófico en prosa toscana a sus canciones, que dejó incompleto; y el tratado político «De Monarchia» (hacia 1311-1313), que defiende una monarquía universal autónoma para garantizar la unidad y la paz. En el «De Monarchia» sostiene que la autoridad del emperador procede directamente de Dios y no depende del papa. También compuso églogas latinas, epístolas —entre ellas la XIII a Cangrande della Scala sobre el sentido de la «Comedia»— y una colección de poesías sueltas, las «Rime»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Dante, güelfo por familia, era gibelino por ideas, y que fue su «De Monarchia» la que mostró esa inclinación. Algunos autores añaden que, escribiendo en el siglo XIV, dejó testimonio del cambio y de la corrupción del papado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las fuentes académicas constatan su origen güelfo y que el «De Monarchia» defiende una monarquía universal autónoma y la autoridad divina del emperador, no sujeta al papa: una reivindicación de la autonomía del poder civil."
+      }
+     ]
+    },
+    {
+     "titulo": "La Divina comedia",
+     "cuando": "1304 – 1321",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La «Divina comedia» es una epopeya alegórica en tercetos encadenados, escrita en dialecto toscano entre 1304 y la muerte de Dante. En vida se tituló «Comedia»; el adjetivo «Divina» lo añadió Giovanni Boccaccio. Se divide en tres cánticas —Infierno, Purgatorio y Paraíso—, cada una de ellas en treinta y tres cantos compuestos de tercetos. Narra el viaje de Dante, guiado primero por el poeta Virgilio y después por Beatriz, por el Infierno, el Purgatorio y el Paraíso. Dante personifica al hombre, Beatriz la fe y Virgilio la razón; el número tres, símbolo de la Trinidad, ordena la obra.\n\nLa obra puede leerse en sus cuatro sentidos: literal, moral, alegórico y anagógico. Dante la escribió en una lengua que llamó «italiana», basada sobre todo en el dialecto toscano pero con elementos del latín y de otros dialectos, con la voluntad de llegar a lectores de toda Italia. Dejó el «Infierno» ya publicado en 1317; el «Paraíso» probablemente se terminó antes de su muerte y pudo publicarse después. Miguel Asín Palacios destacó la importancia de la escatología musulmana, y en especial de la «Escala de Mahoma», en la estructura del Infierno dantesco."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años y la muerte",
+     "cuando": "1318 – 1321",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1318 Dante aceptó la invitación del príncipe Guido Novello da Polenta y se estableció en Rávena. Allí terminó el «Paraíso». Murió en Rávena el 14 de septiembre de 1321, a los cincuenta y seis años, probablemente de malaria, cuando regresaba de una misión diplomática en Venecia. Fue enterrado en la iglesia de San Pier Maggiore, luego llamada San Francisco de Asís; en 1483 el pretor de Venecia Bernardo Bembo le erigió una tumba.\n\nEn 1329 el cardenal Bertrand du Pouget, sobrino del papa Juan XXII, declaró herética la «Monarquía» y quiso que sus huesos se quemaran; intercedieron Ostasio I da Polenta y Pino della Tosa para evitar la destrucción de los restos. Florencia lamentó más tarde el destierro: en 1829 construyó para él una tumba en la basílica de Santa Croce, pero está vacía, porque el cuerpo sigue en Rávena. En la fachada se lee «Honrad al más alto poeta»."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: el legado",
+     "cuando": "1321 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La «Divina comedia» es considerada una de las cumbres de la literatura universal y una obra clave de la transición del pensamiento medieval al renacentista. Dante es tenido por el «padre del idioma italiano» y por el «Poeta Supremo»; su uso del dialecto florentino contribuyó a fijar el italiano moderno y abrió camino a escritores como Petrarca y Boccaccio, las «tres coronas» de la literatura italiana. Se le atribuye el primer uso de la «terza rima», el esquema de rima encadenado en tercetos. Su primera biografía fue escrita por Giovanni Boccaccio.\n\nSu influencia se dejó sentir en la literatura (Chaucer, Milton, Tennyson, Borges, Eliot), en las artes plásticas (Botticelli, Miguel Ángel, Blake, Doré, Dalí, Rodin) y en la arquitectura (el Palacio Barolo, en Buenos Aires); el cráter lunar Dante lleva su nombre. La Sociedad Dante Alighieri, dedicada a difundir la lengua italiana, se fundó en Roma en 1889. En 1921, por el sexto centenario de su muerte, el papa Benedicto XV lo elogió en la encíclica «In praeclara summorum»; en 1965 Pablo VI dedicó a su figura el motu proprio «Altissimi cantus». En 2008 el ayuntamiento de Florencia aprobó una moción que revocaba su condena."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos protestantes ingleses del siglo XVI, como John Bale y John Foxe, lo consideraron un proto-protestante por su oposición al papa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El origen güelfo y el ideario imperial de «De Monarchia» constan. Llamarlo gibelino es una lectura de sus ideas; la fuente subraya su defensa de la autonomía del poder civil."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen güelfo y el ideario imperial de «De Monarchia» constan. Llamarlo gibelino es una lectura de sus ideas: las fuentes subrayan su defensa de la autonomía del poder civil y no consta una militancia gibelina. Las dataciones de algunas obras varían entre fuentes, se discute cuándo concibió exactamente la «Divina comedia» y no se sabe si el «Paraíso» llegó a publicarse en vida. La atribución del «Qaestio de aqua et terra» es posiblemente apócrifa, y no hay prueba de que Dante viajara a París o a Oxford."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -123272,35 +125697,97 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Dmitry Donskoy",
       "url": "https://en.wikipedia.org/wiki/Dmitry_Donskoy",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Dmitri Donskói",
       "url": "https://es.wikipedia.org/wiki/Dmitri_Donsk%C3%B3i",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Battle of Kulikovo",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kulikovo",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Moscú el 12 de octubre de 1350, hijo de Iván II, quedó príncipe a los nueve años y fue gran príncipe de Vladímir desde 1363."
+     "titulo": "Quién fue: infancia y camino al trono",
+     "cuando": "1350 – 1367",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dmitri Ivánovich nació en Moscú el 12 de octubre de 1350. Fue el hijo mayor de Iván II de Moscú y de su segunda esposa, Alexandra Veliamínova, hija de Vasili Veliamínov, jefe militar de Moscú. Su padre murió el 13 de noviembre de 1359, cuando Dmitri tenía nueve años.\n\nDurante su minoría, el poder efectivo quedó en manos de los consejeros del padre, encabezados por Veliamínov. El metropolitano Alejo se ocupó de su educación y ejerció una influencia importante en el gobierno."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Dmitri quedó príncipe de Moscú en 1359 y fue gran príncipe de Vladímir desde 1362-1363 hasta su muerte. La Horda de Oro estaba sumida en la agitación política tras el asesinato de Berdi Beg en 1359. En 1360 el kan Nawruz Beg transfirió el gran principado de Vladímir a Dmitri Konstantínovich de Súzdal, y Nóvgorod lo invitó a reinar. En 1362 Dmitri Ivánovich obtuvo el yarlik de otro kan rival, Murad; los boyardos de Moscú, él y su primo Vladímir Andréievich de Sérpujov reunieron un ejército y expulsaron de Vladímir a Dmitri Konstantínovich, que renunció a su reclamación. En 1363 Dmitri Ivánovich fue coronado en Vladímir.\n\nEntre 1363 y 1365 ayudó a Dmitri Konstantínovich a recuperar el trono de Nizhni Nóvgorod, lo que selló la paz entre ambos principados. En enero de 1366 se casó con la hija menor de Dmitri Konstantínovich, Eudoxia. En 1367 reconstruyó por primera vez en piedra el kremlin de Moscú."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Dobló el territorio moscovita, fue el primer príncipe de Moscú que desafió abiertamente a los tártaros y venció a Mamái en Kulikovo en 1380. El kan Toqtamish arrasó después Moscú; Dmitri le juró lealtad y recuperó el cargo de recaudador. Unió de forma permanente los tronos de Moscú y Vladímir. Murió en 1389 y la Iglesia ortodoxa lo canonizó en 1988."
+     "titulo": "El poder frente a Lituania y Tver",
+     "cuando": "1367 – 1375",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las nuevas murallas de piedra permitieron a Moscú resistir dos asedios de Algirdas de Lituania, en 1368 y 1370; un tercer intento en 1372 acabó con el tratado de Liubutsk. En 1375 Dmitri resolvió a su favor el conflicto con Miguel II de Tver por Vladímir. Miguel reconoció a Dmitri como su «hermano mayor» y, por el tratado firmado el 1 de septiembre de 1375, prometió ayudarle en caso de guerra con los tártaros; otros príncipes del norte de Rusia también reconocieron su autoridad y le aportaron tropas.\n\nMamái, un general mongol que no era descendiente de Gengis Kan, se hizo con el poder en la mitad occidental de la Horda de Oro; entronizó kans títeres, como Abdulá Kan en 1361 y Muhammad Bolak tras su muerte en 1370. En 1371 concedió a Miguel de Tver el yarlik del gran principado de Vladímir, pero Dmitri logró que se le devolviera y las tropas moscovitas impidieron que el nuevo «gran príncipe» entrara en Vladímir."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Kulikovo fue una guerra civil religiosa entre dos ramas del cristianismo, un icono de Yaroslavl mostraría pistolas y después se fundó Moscú."
+     "titulo": "La ruptura con Mamái",
+     "cuando": "1374 – 1379",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Horda de Oro estaba gravemente debilitada por la guerra civil y las rivalidades dinásticas. Dmitri Ivánovich fue el primer príncipe de Moscú que desafió abiertamente la autoridad mongola en Rusia: seguía percibiendo el yarlik del kan para recaudar tributos, pero desde 1374 dejó de pagar a Mamái, lo que dio paso a seis años de enfrentamiento. El conflicto abierto empezó ese año; se cree que la ilegitimidad de los kans títeres de Mamái resultaba ya demasiado evidente y que este le exigía cada vez más dinero, pues perdía la guerra por el trono de la Horda.\n\nEn los años siguientes los tártaros atacaron a los aliados de Dmitri. Las tropas moscovitas cruzaron el Oká, devastaron en 1376 la Bulgaria del Volga, aliada de la Horda, y tomaron Bolgar en 1377. Ese mismo año los tártaros de Mamái derrotaron al ejército de Nizhni Nóvgorod en el río Pianá y atacaron Nizhni Nóvgorod y Riazán. En 1378 Mamái envió contra Dmitri una fuerza al mando de Murza Begich, que fue derrotada en la batalla del río Vozha."
+      }
+     ]
+    },
+    {
+     "titulo": "Kulikovo, 1380",
+     "cuando": "1380",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1380, Mamái llevó personalmente un gran ejército contra Moscú, aliado con Jogaila de Lituania y con el príncipe de Riazán. Dmitri reunió el suyo en Kolomna; allí los embajadores de Mamái le exigieron un tributo mayor y él aceptó pagar solo lo estipulado en su contrato anterior. La batalla se libró el 8 de septiembre de 1380 en el campo de Kulikovo, junto al río Don, y la ganaron las huestes de Dmitri, desde entonces llamado Donskói («del Don»).\n\nEl combate se abrió con un duelo entre dos campeones, el ruso Alejandro Peresvet y el de la Horda Temir-Murza, que se mataron mutuamente. Cuando los tártaros parecían imponerse, el regimiento de emboscada, mandado por Vladímir el Audaz y Dmitri Bobrok, atacó por sorpresa el flanco y deshizo su formación. Dmitri sobrevivió herido y agotado. Los relatos de la batalla son tardíos y contienen errores, y las cifras de guerreros que dan las crónicas resultan inverosímiles; no se conoce el número real de combatientes. Una fuente cuenta que Sergio de Radonezh lo bendijo antes de la batalla y le envió a los monjes guerreros Peresvet y Osliablia; otra señala que la entrevista casi con certeza no ocurrió."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En contradicción con la versión oficial, hay quien sostiene que en el choque de 1380 —la batalla de Kulikovo, donde Dmitri Donskói venció a Mamái— se dirimió en realidad una guerra civil religiosa entre las dos ramas del cristianismo, con triunfo de la apostólica. La misma lectura afirma que un icono de Yaroslavl descubierto en 1959 representa pistolas y pendones con idéntica figura del Salvador, y que la fundación de Moscú fue posterior a todo ello."
+      }
+     ]
+    },
+    {
+     "titulo": "Mamái cae, Toqtamish vuelve a someter Moscú",
+     "cuando": "1380 – 1389",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mamái fue destronado por un general mongol rival, Toqtamish, que reunió bajo su mando la Horda de Oro. En 1382 Toqtamish reafirmó el dominio mongol sobre Rusia y arrasó y quemó Moscú por la resistencia de Dmitri frente a Mamái. Dmitri le juró lealtad a él y a la Horda de Oro y fue reinstalado como principal recaudador de tributos y gran príncipe de Vladímir.\n\nEn sus últimos años Dmitri reforzó su autoridad entre los príncipes rusos: a finales de su reinado había doblado el territorio del principado de Moscovia y unido de forma permanente los tronos de Moscú y Vladímir. Murió en Moscú el 19 de mayo de 1389. Fue el primer gran príncipe que legó sus títulos a su hijo Basilio I sin consultar al kan."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que dejó",
+     "cuando": "1380 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La victoria de Kulikovo no acabó con la dominación mongola, pero se la considera tradicionalmente el punto de inflexión desde el que menguó la influencia mongola y empezó a crecer el poder de Moscú. El fin del vasallaje ruso al kan se sitúa en 1480, con la gran resistencia en el río Ugrá, un siglo después de la batalla. En la historiografía rusa, Dmitri Donskói es un héroe nacional y una figura central de la Rusia medieval. La Iglesia ortodoxa rusa lo canonizó el 6 de junio de 1988 y su fiesta es el 19 de mayo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La victoria consta. En lo buscado no aparecen la guerra religiosa ni el icono, y Moscú existía antes: Dmitri ya era su príncipe."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La victoria de 1380 y las fechas de su vida constan en las fuentes leídas. En cambio, no aparece en ellas la guerra civil religiosa entre dos ramas del cristianismo, ni el icono de Yaroslavl con pistolas y estandartes, ni su descubrimiento en 1959. Moscú existía mucho antes: Dmitri ya era su príncipe y la ciudad tenía kremlin de piedra desde 1367. Las fuentes no coinciden sobre si Sergio de Radonezh lo bendijo antes de la batalla, y no se conoce con certeza el número de combatientes."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -127052,12 +129539,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Felipe II de España",
       "url": "https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Philip II of Spain",
       "url": "https://en.wikipedia.org/wiki/Philip_II_of_Spain",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Real Monasterio de San Lorenzo de El Escorial",
+      "url": "https://es.wikipedia.org/wiki/Real_Monasterio_de_San_Lorenzo_de_El_Escorial",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -127099,24 +129591,117 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Hijo de Carlos I e Isabel de Portugal, nacido en Valladolid el 21 de mayo de 1527; murió en El Escorial el 13 de septiembre de 1598."
+     "titulo": "El príncipe: familia, formación y primer matrimonio",
+     "cuando": "1527 – 1554",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Felipe II nació en Valladolid el 21 de mayo de 1527, hijo de Carlos I de España y de Isabel de Portugal. Fue hermano de María de Austria y Juana de Austria; por vía paterna era nieto de Juana I de Castilla y Felipe I, y por vía materna de Manuel I de Portugal y María de Aragón. Se le llamó «el Prudente».\n\nEn 1534 la emperatriz Isabel escogió a Silíceo como maestro del príncipe y en 1535 Carlos V nombró ayo a Juan de Zúñiga y Avellaneda. Felipe aprendió latín y griego; no recibió enseñanza formal de francés ni de italiano, aunque llegó a entenderlos. En 1543 fue nombrado gobernador de España, asesorado por tres consejeros veteranos, y ejerció el cargo hasta 1548. En 1540 era duque de Milán y en 1554 rey de Nápoles y Sicilia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 25 de julio de 1554 se casó con la reina María I de Inglaterra e Irlanda y reinó junto a ella, como rey consorte, hasta la muerte de ella en 1558. Las cláusulas matrimoniales eran muy rígidas para garantizar la independencia inglesa y el matrimonio no tuvo descendencia. Al morir María en 1558, Felipe abandonó Inglaterra y renunció a sus derechos al trono; la sucedió Isabel I."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Rey de España desde 1556, de Portugal desde 1580 y rey consorte de Inglaterra de 1554 a 1558. Se veía como defensor de la Europa católica, venció en Lepanto y financió a la Liga Católica francesa. Terminó El Escorial en 1584, creó su biblioteca, que organizó Benito Arias Montano, y un gabinete de alquimia. Declaró bancarrotas en 1557, 1560, 1569, 1575 y 1596."
+     "titulo": "Rey de España y guerras con Francia",
+     "cuando": "1555 – 1559",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1555 Carlos V abdicó en Felipe los Países Bajos y en 1556 le cedió las coronas de España, Sicilia, Cerdeña y las Indias; la renuncia al Franco Condado se produjo ese mismo año. Felipe ya desempeñaba funciones de gobierno desde 1544. Una vez rey fijó su residencia en Madrid y potenció su papel como capital de todos sus reinos.\n\nEn 1557 venció a Francia en la batalla de San Quintín, el 10 de agosto, fiesta de san Lorenzo, y en 1558 en Gravelinas. La Paz de Cateau-Cambrésis (1559) terminó con las guerras italianas y Francia reconoció la supremacía española; se pactó su matrimonio con Isabel de Valois."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En recuerdo de San Quintín mandó edificar el monasterio de El Escorial, con planta en forma de parrilla que simboliza el martirio de san Lorenzo. Profundamente devoto, se veía a sí mismo como defensor de la Europa católica contra el Imperio otomano y la Reforma protestante."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, levantó El Escorial, la construcción que más se parece al templo de Salomón, asesorado por Arias Montano."
+     "titulo": "El Escorial, la fe y el saber",
+     "cuando": "1557 – 1584",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Escorial se construyó entre 1563 y 1584. El complejo —palacio real, basílica, panteón, biblioteca, colegio y monasterio— fue ideado por Felipe II y el arquitecto Juan Bautista de Toledo; intervinieron después Juan de Herrera, Juan de Minjares, Giovanni Battista Castello «el Bergamasco» y Francisco de Mora. Se le llamó la «octava maravilla del mundo» y en su Cripta Real se enterraron casi todos los reyes españoles posteriores. El 13 de septiembre de 1584 se dieron por concluidas oficialmente las obras, aunque la basílica no se terminó hasta 1586. En la portada de la basílica se colocaron estatuas de David y Salomón.\n\nEntre las razones de la fundación, el artículo sobre el monasterio enumera la acción de gracias por San Quintín, la devoción a san Lorenzo, la necesidad de un centro unificador de la fe surgida del Concilio de Trento y el deseo de tener una morada donde enterrar a su familia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la biblioteca reunió unos 40.000 volúmenes —1.800 títulos árabes— y varios miles de manuscritos; los libros prohibidos se guardaban en una sala de la planta superior. La organizó el humanista Benito Arias Montano, que elaboró su primer catálogo y seleccionó obras importantes, y la ordenó por lenguas y en 74 materias, 21 de ellas científicas. Hizo también un Gabinete de Alquimia y fundó en 1583 la Academia de Matemáticas y Delineación, dirigida por Juan de Herrera.\n\nEn su afán por imponer la ortodoxia católica intensificó la Inquisición: prohibió a los estudiantes estudiar fuera del reino y los libros impresos por españoles en el exterior, y autorizó la quema de al menos 70.000 volúmenes. El arzobispo de Toledo Bartolomé Carranza pasó 17 años preso por la Inquisición. La versión inglesa añade que, pese a ello, el rey coleccionaba libros prohibidos para su biblioteca y que su reinado evitó en España las guerras de religión que desgarraron otros territorios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El origen arquitectónico de la planta es muy controvertido. Según una interpretación recogida por la Wikipedia, la planta se basaría en las descripciones del Templo de Salomón de la Biblia y de Flavio Josefo, aunque las necesidades del complejo obligaron a duplicar las dimensiones iniciales y evocar el Templo de Jerusalén no fue la causa principal de la fundación. Muchos autores, siguiendo un famoso artículo de René Taylor, han buscado connotaciones ocultistas y mágicas; otros lo consideran difícil dada la inflexible religiosidad de Felipe II. La teoría más aceptada hoy es que la semejanza con el Templo de Jerusalén y las estatuas de David y Salomón buscaban subrayar la presencia real de Dios en la Eucaristía, idea negada por los protestantes y defendida en Trento."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quienes sostienen que Felipe II levantó El Escorial, la construcción que más se parece al templo de Salomón, asesorado por Arias Montano."
+      }
+     ]
+    },
+    {
+     "titulo": "Flandes, el Turco y Portugal",
+     "cuando": "1566 – 1583",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los Países Bajos, gobernados por su hermana Margarita de Parma desde 1559, los nobles reclamaban más autonomía y los protestantes respeto a su religión. Felipe quiso aplicar los acuerdos de Trento y la tensión desembocó en la guerra de los Ochenta Años. Tras las revueltas calvinistas de 1566 optó por la fuerza y envió al duque de Alba, cuya durísima represión incluyó la ejecución de los condes de Egmont y Horn en 1568. Le siguieron en el gobierno Luis de Requesens, Juan de Austria y Alejandro Farnesio. En 1581 varias provincias del norte abjuraron del rey; Farnesio recuperó gran parte del sur, pero la guerra continuó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el Mediterráneo, la flota turca había vencido a los cristianos en Los Gelves en 1560; los turcos fueron rechazados en el sitio de Malta de 1565. En 1570 conquistaron Chipre a Venecia y el papa Pío V consiguió el apoyo de Felipe para formar la Liga Santa, que venció a la flota otomana en Lepanto el 7 de octubre de 1571. Juan de Austria tomó Túnez en 1573 y los turcos lo reconquistaron en 1574; en 1585 se firmó la paz con el Imperio otomano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1567 una pragmática limitó las libertades religiosas y culturales de los moriscos de Granada y provocó la rebelión de las Alpujarras, que Juan de Austria redujo militarmente; Felipe ordenó expulsar a los moriscos de Granada y dispersarlos por otras provincias.\n\nEn Portugal, tras las muertes sin descendencia de Sebastián I en 1578 y del cardenal Enrique I, el prior de Crato se autoproclamó rey en 1580. Felipe envió al duque de Alba; su victoria en Alcántara le abrió Lisboa y fue proclamado rey de Portugal el 12 de septiembre de 1580 como Felipe I, jurado por las Cortes de Tomar el 15 de abril de 1581. Reinó Portugal desde Madrid y convirtió al duque de Alba en condestable y virrey."
+      }
+     ]
+    },
+    {
+     "titulo": "La Armada, Francia y los últimos años",
+     "cuando": "1584 – 1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1584, durante la guerra de los Ochenta Años, firmó el Tratado de Joinville y financió durante la siguiente década la Liga Católica francesa contra los hugonotes. Intervino en las guerras de religión francesas al lado del partido católico; en 1590 se propuso colocar como reina de Francia a su hija Isabel Clara Eugenia, pero los Estados Generales no la reconocieron en 1593 y Enrique IV se convirtió al catolicismo. La Paz de Vervins de 1598 restableció la paz de Cateau-Cambrésis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1588 envió la Grande y Felicísima Armada para invadir la Inglaterra protestante, derrocar a Isabel I y restablecer allí el catolicismo; la flota fue rechazada y dispersada por las tormentas. La guerra con Inglaterra continuó, con victorias y fracasos de ambos lados, hasta el Tratado de Londres de 1604, ya bajo Felipe III. El fracaso de la Armada facilitó la libertad de comercio inglés y neerlandés y la colonización inglesa de Norteamérica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Felipe murió el 13 de septiembre de 1598 en el monasterio de El Escorial, a los setenta y un años. Sus últimos años los pasó postrado por la gota; se hizo trasladar en litera desde Madrid y murió con un crucifijo en una mano y un cirio encendido en la otra. Fue enterrado en el mismo monasterio y le sucedió su hijo Felipe III. Poco antes, el 6 de mayo de 1598, cedió los Países Bajos a su hija Isabel Clara Eugenia y a su yerno el archiduque Alberto."
+      }
+     ]
+    },
+    {
+     "titulo": "Las cuentas del imperio: deuda, bancarrotas e impuestos",
+     "cuando": "1557 – 1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Hacienda real declaró bancarrotas en 1557, 1560, 1569, 1575 y 1596, según la introducción de la Wikipedia española y la inglesa; la sección de Finanzas de la española habla de tres suspensiones de pagos (1557, 1575 y 1596) y la inglesa de cuatro. La Wikipedia española cifra en unos veinte millones de ducados la deuda que Felipe heredó de su padre y dice que dejó a su sucesor una cinco veces mayor; la inglesa habla de unos 36 millones heredados y de un déficit anual de un millón. Los ingresos de la Corona se doblaron al poco de llegar Felipe al poder y al final de su reinado eran cuatro veces mayores que al comienzo: la carga fiscal sobre Castilla se cuadruplicó y la plata americana alcanzó valores históricos.\n\nLa Corona dependía de los adelantos a gran interés de banqueros neerlandeses y genoveses y de los ingresos de América, que suponían entre el 10 % y el 20 % anual de la riqueza de la Corona. Los mayores gastos eran los Países Bajos y el Mediterráneo, juntos unos seis millones de ducados al año. La bancarrota de 1575 llegó tras interrumpirse la ruta de la lana castellana por la guerra; en 1577 se pactó con banqueros genoveses un «Remedio General» que consolidó la deuda a largo plazo con juros al 7 %. En 1590 las Cortes aprobaron los «millones», ocho millones de ducados anuales durante seis años para una nueva Armada y la guerra. En 1597 volvió a suspenderse el pago. La presión fiscal arruinó a las ciudades castellanas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La mayoría de los historiadores relaciona la pobreza del final del reinado con la carga del Imperio y el papel de defensor de la cristiandad. Apenas hubo un respiro en el esfuerzo militar: al final había tres frentes simultáneos, los Países Bajos, Inglaterra y Francia. Pese a todo, la Wikipedia española resume que bajo Felipe II España alcanzó la cúspide de su poder, aunque no logró reprimir el protestantismo ni derrotar la rebelión holandesa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos historiadores sostienen que sus políticas interiores gravaron a los reinos españoles y contribuyeron a su decadencia en el siglo siguiente. La valoración de su reinado y de su persona es tema controvertido: sus partidarios lo presentaron como un caballero arquetípico, piadoso y virtuoso, y sus enemigos como un monstruo fanático, despótico y cruel. Parte de esa imagen se formó en vísperas de su muerte, cuando muchos príncipes y líderes europeos se oponían a España como pilar de la Contrarreforma."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que Arias Montano organizó la biblioteca. En lo buscado no aparecen Salomón ni su asesoramiento en la arquitectura."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que Arias Montano organizó la biblioteca de El Escorial y elaboró su primer catálogo, y que el monasterio recibió estatuas de David y Salomón y frescos con ese rey. Los artículos leídos no dicen que Arias Montano asesorara a Felipe II en la arquitectura del edificio ni que interviniera en su diseño; su papel documentado es bibliotecario. La idea de que El Escorial es la construcción que más se parece al Templo de Salomón es una interpretación: el artículo sobre el monasterio considera controvertido el origen de la planta y recuerda que evocar el Templo de Jerusalén no fue la causa principal de la fundación. Las fuentes tampoco coinciden en el número de bancarrotas ni en la deuda heredada, y el juicio histórico sobre el rey sigue dividido."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -127917,6 +130502,21 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Fernando Vázquez de Menchaca",
       "url": "https://es.wikipedia.org/wiki/Fernando_V%C3%A1zquez_de_Menchaca",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Fernando Vázquez de Menchaca",
+      "url": "https://es.wikipedia.org/wiki/Fernando_Vázquez_de_Menchaca",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Fernando Vázquez de Menchaca",
+      "url": "https://en.wikipedia.org/wiki/Fernando_Vázquez_de_Menchaca",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Escuela de Salamanca",
+      "url": "https://es.wikipedia.org/wiki/Escuela_de_Salamanca",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -127938,24 +130538,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jurista y humanista nacido en Valladolid en 1512 y muerto en Sevilla en 1569, miembro de la Escuela de Salamanca."
+     "titulo": "Quién fue: origen y formación",
+     "cuando": "1512 – 1548",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fernando Vázquez de Menchaca nació probablemente en Valladolid en 1512 y murió en Sevilla en 1569. Fue un jurista y humanista español, miembro de la Escuela de Salamanca, hidalgo y miembro de una familia de jueces y administradores. Estudió Derecho en las universidades de Valladolid y Salamanca, donde se graduó hacia 1548.\n\nLa Escuela de Salamanca, surgida en torno a la Universidad de Salamanca a partir de Francisco de Vitoria, renovó la teología tomista y abordó los problemas morales y jurídicos del siglo XVI, entre ellos los derivados de la expansión imperial y de la conquista de América. En ese ambiente se formó Vázquez de Menchaca."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Estudió la prescripción como origen jurídico de la propiedad, sobre la idea de que por derecho natural al principio todo era común, y sostuvo que los mares no se pueden apropiar, lo que inspiró a Grocio. Sus argumentos republicanos los usaron los rebeldes holandeses y Samuel Rutherford."
+     "titulo": "Juez, funcionario y tratadista",
+     "cuando": "hacia 1548 – 1569",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vázquez de Menchaca desempeñó diversos cargos como juez y funcionario, también en la corte de Felipe II, y fue miembro del Consejo de Indias y de la Orden de Santiago. Publicó seis tratados entre 1559 y 1564; entre ellos está De successionum creatione, progressu et resolutione, impreso en Salamanca en 1559.\n\nSu obra principal, Controversiarum illustrium aliarumque usu frequentium libri tres, se publicó probablemente por primera vez en Venecia en 1564. Murió en Sevilla en 1569."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Locke es «casi un calco» de Vázquez de Menchaca."
+     "titulo": "La propiedad: prescripción y derecho natural",
+     "cuando": "1559 – 1564",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vázquez de Menchaca estudió la prescripción como la forma jurídica que da origen a la propiedad, es decir, la norma que concede la posesión de un bien a quien lleva tiempo disfrutándolo. Partía de la vieja idea escolástica de que en los primeros estadios de la humanidad todo era común por derecho natural, sin división de propiedades. Esa división se efectuó por un derecho de gentes secundario, un derecho que para él tenía una consideración semejante a la del derecho civil."
+      }
+     ]
+    },
+    {
+     "titulo": "Mares, soberanía y consentimiento",
+     "cuando": "hacia 1564",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su tratado de 1564 sostuvo que la autoridad política deriva del consentimiento de los gobernados. Los hombres forman sociedades por inclinación natural, de modo que la autoridad política es un aspecto del derecho natural; defendió derechos naturales como la libertad y la igualdad y una versión de la teoría del contrato social. La sociedad doméstica y la internacional se basaban, a su juicio, en pactos y tratados, y como los hombres crean la sociedad para su propia utilidad, el pueblo conservaba un poder inalienable para controlar a sus gobernantes.\n\nTambién discutió la imposibilidad de apropiarse de los mares, tema que fue fuente de inspiración para Grocio. La versión oficial añade que Grocio lo cita en De iure belli ac pacis; a través de él, sus planteamientos se difundieron durante el siglo XVII en la discusión europea sobre la libertad de los mares."
+      }
+     ]
+    },
+    {
+     "titulo": "Influencia y legado",
+     "cuando": "siglo XVII – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tanto los rebeldes holandeses como Samuel Rutherford emplearon los argumentos republicanos de Vázquez para defender sus causas. Fue leído por pensadores europeos como Althusius y Grocio, y su pensamiento influyó en Hugo Grocio y Samuel von Pufendorf. El estudioso Salvador Rus Rufino lo sitúa en la tradición del humanismo católico. Existen debates sin resolver sobre la trascendencia de su pensamiento: si continuaba la Escuela de Salamanca y el medievo o si era precursor del pensamiento moderno. El estudioso Francisco Carpintero Benítez lo consideró un precedente valioso de la tendencia iusnaturalista representada por Hobbes, Locke y Rousseau."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Locke es «casi un calco» de Vázquez de Menchaca."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fuente lo señala como precedente del iusnaturalismo de Hobbes, Locke y Rousseau. Que Locke lo copiara no se ha comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Locke lo copiara no se ha comprobado. La fuente señala a Vázquez de Menchaca como precedente del iusnaturalismo de Hobbes, Locke y Rousseau, pero los artículos leídos no permiten afirmar una dependencia directa de Locke respecto de él: documentan la influencia en Grocio y en Pufendorf y no establecen una relación directa entre ambos. Tampoco está resuelto si su pensamiento fue continuista con la Escuela de Salamanca y el medievo o si inauguraba ya el pensamiento moderno."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -128145,7 +130788,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Leonardo de Pisa",
       "url": "https://es.wikipedia.org/wiki/Leonardo_de_Pisa",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Sucesión de Fibonacci",
+      "url": "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Golden spiral",
+      "url": "https://en.wikipedia.org/wiki/Golden_spiral",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -128157,6 +130810,117 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y cómo aprendió los números árabes",
+     "cuando": "Hacia 1170 – 1202",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leonardo de Pisa (c. 1170 – después de 1240), llamado también Leonardo Pisano, Leonardo Bigollo Pisano o simplemente Fibonacci, fue un matemático italiano de la República de Pisa, considerado «el matemático occidental de mayor talento de la Edad Media». Su padre, Guglielmo, dirigía un puesto de comercio en Bugía, en el norte de África (hoy Bejaia, Argelia), y según algunas versiones era cónsul de Pisa. De niño, Leonardo viajó con él para ayudarle y allí aprendió el sistema de numeración árabe."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Consciente de la superioridad de los numerales árabes —sistema decimal, notación posicional y un dígito para el valor nulo, el cero—, viajó por los países del Mediterráneo para estudiar con matemáticos árabes. El apodo de su padre era Bonacci; a Leonardo se le llamó después «Fibonacci», por «filius Bonacci» (hijo de Bonacci), y ese apodo solo se hizo permanente en el siglo XIX, por influencia del matemático francés Édouard Lucas. El término Bigollus, derivado del toscano bighellone, es difícil de traducir y tiene matices despectivos; se ha interpretado en el sentido de quien está absorto en sus pensamientos y viaja lejos de lo terreno."
+      }
+     ]
+    },
+    {
+     "titulo": "El Liber abaci: cero, posición y cálculo comercial",
+     "cuando": "1202 – 1228",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1202, a los 32 años, Leonardo publicó lo que había aprendido en el «Liber abaci» —«abaci» en el sentido de aritmética, no del ábaco como instrumento; en español, «El libro del cálculo»—. El libro mostraba la utilidad del nuevo sistema de numeración aplicándolo a la contabilidad comercial, la conversión de pesos y medidas, el cálculo, los intereses, el cambio de moneda y otras aplicaciones. En sus páginas describe el cero, la notación posicional, la descomposición en factores primos y los criterios de divisibilidad. Fue recibido con entusiasmo entre el público culto e influyó profundamente en el pensamiento matemático europeo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El «Liber abaci» fue revisado y considerablemente aumentado en 1228; consta de quince capítulos. Uno importante está dedicado a las fracciones graduales, de cuyas propiedades se sirve para una teoría de los números fraccionarios que después aplica a cálculos concretos. Las fracciones se presentan a la manera egipcia, como suma de fracciones con numeradores unitarios y denominadores no repetidos; incluye una tabla de descomposición en fracciones unitarias que se lee de derecha a izquierda, como en las lenguas semíticas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el «Liber abaci» presentó también la sucesión que hoy lleva su nombre, ejemplificada con la solución a un problema de cría de conejos. La sucesión comienza con dos números naturales —según la referencia, 0 y 1, o 1 y 1— y cada término es la suma de los dos anteriores: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34... La Wikipedia española advierte de que con ese ejemplo nació el mito de que así la descubrió, pues antes ya estaba descrita en la matemática de la India, en conexión con la prosodia sánscrita: se atribuye en parte a Pingala (hacia el año 200) y se asocia después con Virahanka (hacia 700), Gopāla (hacia 1135) y Hemachandra (hacia 1150); otra fuente citada propone a Pingala (hacia el 450) como precursor."
+      }
+     ]
+    },
+    {
+     "titulo": "En la corte de Federico II: el Liber Quadratorum",
+     "cuando": "1225",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leonardo fue huésped del emperador Federico II de Sicilia, interesado en las matemáticas y en la ciencia. En 1225 publicó su cuarto libro, el más famoso, el «Liber Quadratorum» («El libro de los números cuadrados»), a raíz de un desafío del matemático de la corte Teodoro de Antioquía: encontrar un cuadrado tal que, sumándole o restándole cinco, diera en ambos casos otro número cuadrado. El libro comienza con los rudimentos sobre números cuadrados conocidos desde la Antigua Grecia y avanza resolviendo proposiciones hasta dar solución a ese problema de análisis indeterminado. En la parte original introduce unos números que llama «congruentes» —el menor es 24— y una identidad conocida como identidad de Fibonacci que permite pasar con facilidad de un triángulo rectángulo a otro. Consta de veinte proposiciones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus demostraciones son retóricas y usan segmentos de recta como representación de cantidades; algunas no están rigurosamente demostradas, sino que proceden por inducción incompleta y ejemplos prácticos, aunque su dominio algorítmico es excelente y lo que afirma puede demostrarse con herramientas actuales. Entre sus demás obras están «Practica Geometriae» (siete capítulos sobre figuras planas y sólidas, áreas, volúmenes, el teorema de Pitágoras y triángulos semejantes, con un apéndice sobre raíces cuadradas y cúbicas), «Flos» (quince problemas, tres de ellos planteados por Juan de Palermo en un concurso ante el emperador y resueltos solo por Fibonacci) y una «Carta a Teodoro» con dos problemas. La «Practica Geometriae» está dedicada a Dominicus Hispanus, traductor de la corte de Federico II."
+      }
+     ]
+    },
+    {
+     "titulo": "Años finales y reconocimiento",
+     "cuando": "1240 – siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1240 la República de Pisa le concedió un salario permanente, bajo su nombre alternativo de Leonardo Bigollo, en agradecimiento a sus servicios asesorando a la ciudad en materias de contabilidad y enseñando a sus ciudadanos. No hay más referencias sobre su vida después de esa fecha; se cree que murió en Pisa. La Wikipedia lo da por muerto «después de 1240»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El apodo Fibonacci no se hizo permanente hasta el siglo XIX, bajo la influencia de Édouard Lucas. Lucas descubrió muchas propiedades de la sucesión y es responsable de haberla denominado como se la conoce hoy; también el astrónomo Johannes Kepler describió los números de Fibonacci."
+      }
+     ]
+    },
+    {
+     "titulo": "La sucesión después: número áureo, naturaleza y aplicaciones",
+     "cuando": "1753 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1753 el matemático escocés Robert Simson descubrió que la relación entre dos números de Fibonacci sucesivos, f(n+1)/f(n), se acerca al número áureo φ cuando n tiende a infinito. La sucesión tiene numerosas aplicaciones en ciencias de la computación, matemática, tendencias bursátiles y teoría de juegos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Aparece en múltiples configuraciones biológicas: en las ramas de los árboles, la disposición de las hojas en el tallo, las flores de alcachofa y girasol, las inflorescencias del brécol romanesco, las piñas de las coníferas, la reproducción de varias especies, la estructura espiral del caparazón de algunos moluscos como el nautilo, la dinámica de los huracanes, la organización de las galaxias y las proporciones del cuerpo humano. La fuente española advierte, sin embargo, de que se han hecho muchas invocaciones infundadas a la aparición de los números de Fibonacci aprovechando su relación con el número áureo. En los girasoles, por ejemplo, la afirmación de que tienen 55 espirales en una dirección y 89 en la otra solo es cierta en ciertos rangos de radio, generalmente raros; un modelo de H. Vogel de 1979 explica la distribución de las semillas según espirales de Fermat con un ángulo de divergencia de unos 137,51°, relacionado con el número áureo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los zánganos de una colmena tienen un árbol genealógico que sigue la sucesión: un zángano tiene una madre, dos abuelos, tres bisabuelos, cinco tatarabuelos, ocho... La Wikipedia recoge además un análisis histórico-matemático que ha sugerido que fueron los criadores de abejas de Bejaia, importante exportadora de cera en tiempos de Leonardo, quienes inspiraron sus números, más que el modelo de los conejos."
+      }
+     ]
+    },
+    {
+     "titulo": "La espiral áurea y la lectura simbólica",
+     "cuando": "Siglo XX – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En geometría, la espiral áurea es una espiral logarítmica cuyo factor de crecimiento es φ, la razón o número áureo: se ensancha en un factor φ por cada cuarto de giro. Puede aproximarse partiendo de un rectángulo cuyas proporciones son la razón áurea y dividiéndolo en un cuadrado y otro rectángulo semejante; uniendo con cuartos de círculo las esquinas de los cuadrados se obtiene una curva muy parecida, aunque no es una espiral logarítmica exacta. La espiral de Fibonacci es otra aproximación algo distinta: parte de un rectángulo dividido en dos cuadrados y va añadiendo cuadrados del tamaño del lado mayor; como la relación entre números de Fibonacci consecutivos se acerca a la razón áurea, la curva se parece cada vez más a la aproximación anterior a medida que se añaden cuadrados. Un experimento en línea con 106 participantes encontró que se prefería la espiral áurea (79,2 %) frente a la de Fibonacci (20,8 %), sobre todo por la continuidad de su curvatura."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La misma fuente advierte de que a veces se afirma erróneamente que las galaxias espirales y las conchas de náutilo crecen según la espiral áurea y que, por tanto, se relacionan con φ y con la serie de Fibonacci. En realidad, muchas conchas de moluscos, incluido el náutilo, tienen crecimiento en espiral logarítmica, pero con ángulos distintos del de la espiral áurea; las galaxias espirales se modelizan con espirales logarítmicas, arquimédicas o hiperbólicas cuyos ángulos varían con la distancia al centro. La filotaxis a veces se relaciona con la razón áurea, pero las espirales de las cabezas de girasol se acercan más a espirales de Fermat que a logarítmicas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la sucesión de Fibonacci y su espiral áurea son la espiral del tiempo. Las fuentes leídas no hacen esa afirmación: presentan la espiral áurea como una construcción geométrica definida por el número áureo y recuerdan que la espiral de Fibonacci solo la aproxima; tampoco respaldan que rija el crecimiento de las galaxias o de las conchas de náutilo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas da base matemática ni empírica a la idea de que la sucesión o la espiral áurea sean «la espiral del tiempo»; es una lectura simbólica. Tampoco está demostrado que la espiral áurea rija el crecimiento de las galaxias o del náutilo, como repite la literatura popular.\n\nQueda abierta la hipótesis sobre el origen del problema: la Wikipedia recoge la sugerencia de que lo inspiraran las abejas de Bejaia y no los conejos, sin darla por probada."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No constan en el artículo leído las fechas de algunas obras —«Practica Geometriae», «Flos», la «Carta a Teodoro»— ni el lugar exacto de la muerte: solo se cree que fue en Pisa después de 1240. La lista de apariciones biológicas de la sucesión también se presenta con reservas, porque parte de esas invocaciones son infundadas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128271,12 +131035,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Francesco_Giorgi",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Zorzi, Francesco», Dizionario Biografico degli Italiani (Treccani)",
       "url": "https://www.treccani.it/enciclopedia/francesco-zorzi_(Dizionario-Biografico)/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (it): Francesco Zorzi",
+      "url": "https://it.wikipedia.org/wiki/Francesco_Zorzi",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Rosicrucianism",
+      "url": "https://en.wikipedia.org/wiki/Rosicrucianism",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -128296,6 +131070,95 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: el franciscano veneciano",
+     "cuando": "1466 – 1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francesco Giorgi Veneto, también llamado Francesco Zorzi, Franciscus Georgius o François Georges de Venice, nació en Venecia en 1466 y murió en Asolo en 1540. Fue religioso, teólogo y filósofo italiano, fraile franciscano y cabalista cristiano. Entró en la orden franciscana, enseñó exégesis bíblica en las escuelas de la Observancia y fue durante mucho tiempo guardián del convento de San Francesco della Vigna de Venecia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue seguidor del neoplatonismo florentino, en especial de Marsilio Ficino y de Giovanni Pico della Mirandola, y gran conocedor de la cábala judía. La Wikipedia en inglés explica que llamarlo cabalista cristiano no significa solo que le influyera vagamente la literatura cabalística, sino que creía que la cábala podía probar, o ya había probado, la verdad del cristianismo. La Cambridge History of Renaissance Philosophy lo describe como «idiosincrásico»."
+      }
+     ]
+    },
+    {
+     "titulo": "De harmonia mundi y la exégesis bíblica",
+     "cuando": "1525 – 1536",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1525 apareció impresa en Venecia su primera obra, De harmonia mundi totius cantica tria. En ella propuso una idea del universo creado según un sistema universal de proporción, que puede estudiarse como leyes matemáticas empleadas por los arquitectos. La Wikipedia italiana dice que en la obra se mezclaban el agustinismo, el origenismo, el escotismo y una interpretación cristiana de la cábala."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1536 aparecieron también en Venecia los In Scripturam sacram Problemata, un enorme repertorio de preguntas y respuestas sobre problemas de exégesis bíblica en el que se combinan conocimientos enciclopédicos y la convicción de que había que renovar el conocimiento y el estudio de la Escritura. La Wikipedia italiana destaca que en esta obra se hace un uso masivo del Sefer ha-Zohar, el texto más importante de la tradición cabalística."
+      }
+     ]
+    },
+    {
+     "titulo": "La cábala aplicada a la arquitectura",
+     "cuando": "1510 – 1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su primera obra arquitectónica fue la iglesia de la Madonna dei Miracoli en Motta di Livenza, de 1510, que varios críticos, entre ellos John McAndrew y Manfredo Tafuri, consideraron vagamente codussiana. Después hizo modificar las proporciones de la iglesia de San Francesco della Vigna en colaboración con Jacopo Sansovino, aplicando los números de la cábala en pies venecianos. Con el dux Andrea Gritti contribuyó a impulsar la renovatio urbis que llevó también a Venecia a Sansovino; antes había trabajado allí Codussi."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre sus obras permanecieron mucho tiempo inéditas L'Elegante Poema y su Comentario sobre el Poema, editados por primera vez en 1991 a partir del único manuscrito conservado en la Biblioteca Nacional de Nápoles."
+      }
+     ]
+    },
+    {
+     "titulo": "Enrique VIII y la sospecha de herejía",
+     "cuando": "1525 – 1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la Wikipedia italiana, Zorzi, franciscano observante, fue consultor de Enrique VIII y encontró las razones para sostener el divorcio propuesto por el rey, motivo después de la excomunión y de la ruptura de la Iglesia católica que dio lugar a la anglicana. La misma fuente añade que Zorzi tuvo que retractarse de ciertas opiniones bajo pena de excomunión y le atribuye fuertes derivas protestantes dentro de la República de Venecia. Recuerda también su presencia en Motta di Livenza, localidad natal de Girolamo Aleandro, el prelado que propuso la excomunión de Lutero en la Dieta de Worms."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que dejó: lectores, rosacruces y la Royal Society",
+     "cuando": "siglo XVI – 1660",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Dee, el erudito inglés, poseyó un ejemplar de De harmonia mundi, según la Wikipedia en inglés. La misma fuente añade que otro ejemplar figura entre los libros de Sir Thomas Browne y que pudo llegarle por legado de Arthur Dee. El libro de Giorgi se discute ampliamente en The Occult Philosophy in the Elizabethan Age, de Frances Yates, donde se estudia su cábala cristiana."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El rosacrucismo surgió en la Europa moderna temprana, a principios del siglo XVII, después de la publicación de textos anónimos que anunciaban una nueva sociedad secreta: la Fama Fraternitatis (1614), la Confessio Fraternitatis (1615) y las Bodas químicas de Christian Rosenkreutz (1616), aparecidas en Alemania. La Wikipedia en inglés sobre el rosacrucismo señala que el primer manifiesto recibió la influencia de Heinrich Khunrath, influido a su vez por John Dee, y que la red de sabios del siglo XVI entre la que estaba Dee dio lugar al Invisible College, precursor de la Royal Society fundada en 1660. Giorgi había muerto en 1540, más de un siglo antes de esa fundación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el agente veneciano Giorgi (Zorzi) llevó a Inglaterra un rosacrucismo «adulterado» sobre el que se fundó la Royal Society."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que antes de Sarpi Venecia ya tenía agentes en Inglaterra, como «Sorsi» y John Dee."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los tres artículos leídos hoy llama a Giorgi agente veneciano ni lo sitúa llevando el rosacrucismo a Inglaterra. El rosacrucismo se data a principios del siglo XVII, con los manifiestos de 1614-1616, después de su muerte en 1540, y la Royal Society se fundó en 1660. La Wikipedia en inglés sobre el rosacrucismo no menciona a Giorgi ni presenta la Royal Society como fundada sobre el rosacrucismo; sí enlaza a John Dee con el primer manifiesto, a través de Khunrath, y con el Invisible College. Consta que Dee poseyó un ejemplar de De harmonia mundi, pero no que fuera agente veneciano ni que Giorgi viajara a Inglaterra."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No aparece «Sorsi» en las fuentes consultadas, ni consta quién era o si tenía relación con Giorgi. La posible familiaridad de Shakespeare con los escritos cabalísticos de Giorgi es una teoría de Daniel Banes recogida por la Wikipedia en inglés, no un hecho comprobado. La obra de Frances Yates se cita pero no se ha consultado."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128548,12 +131411,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Francisco de Borja",
       "url": "https://es.wikipedia.org/wiki/Francisco_de_Borja",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Francis Borgia",
       "url": "https://en.wikipedia.org/wiki/Francis_Borgia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Compañía de Jesús",
+      "url": "https://es.wikipedia.org/wiki/Compañía_de_Jesús",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -128566,29 +131434,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Gandía en 1510, bisnieto del papa Alejandro VI y del rey Fernando el Católico, creció en la corte de Carlos V; fue duque de Gandía y virrey de Cataluña. Viudo, renunció a sus títulos y se hizo jesuita."
+     "titulo": "Nacimiento, linaje y corte",
+     "cuando": "1510 – 1539",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco de Borja y Aragón nació en Gandía (Valencia) el 28 de octubre de 1510 y murió en Roma el 30 de septiembre de 1572. Fue hijo de Juan de Borja y Enríquez de Luna, III duque de Gandía, y de Juana de Aragón y Gurrea. Por parte de padre era bisnieto del papa Alejandro VI (Rodrigo de Borja); por la de su madre, hija natural de Alonso de Aragón, arzobispo de Zaragoza e hijo ilegítimo de Fernando II de Aragón, descendía del rey Fernando el Católico. Llegó a ser IV duque de Gandía, I marqués de Lombay, grande de España y virrey de Cataluña.\n\nRecibió su primera instrucción en Zaragoza hacia 1520, con el matemático Gaspar Lax. De niño quiso hacerse monje, pero su familia lo envió a la corte de Carlos V; en 1522 estaba en el palacio de Tordesillas al servicio de la reina Juana I. En 1528 su padre le dio la mitad de la baronía de Llombay y el título de barón, y el emperador lo nombró gentilhombre de su casa. En 1529 se casó con Leonor de Castro, dama de la emperatriz Isabel, con quien tuvo ocho hijos.\n\nLa muerte de la emperatriz Isabel de Portugal en Toledo, el 1 de mayo de 1539, marcó su vida: Borja organizó la comitiva que llevó el cuerpo a Granada y, al ver descompuesto su rostro, habló de la caducidad de las grandezas. Desde entonces recordó cada año esa fecha como la de su conversión. Ese mismo año Carlos V lo nombró virrey de Cataluña."
+      }
+     ]
     },
     {
-     "titulo": "Su generalato",
-     "nivel": "hecho",
-     "texto": "Tercer general (1565-1572): creó noviciados como San Andrés del Quirinal, inició la remodelación del Gesù y mandó misiones a Florida, México y Perú y más a Brasil."
+     "titulo": "La fundación de la Compañía de Jesús",
+     "cuando": "1534 – 1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Compañía de Jesús fue fundada en 1534 por el español Ignacio de Loyola, acompañado por Francisco Javier, Pedro Fabro, Diego Laínez, Alfonso Salmerón, Nicolás de Bobadilla y Simão Rodrigues. La aprobación pontificia la ejecutó Paulo III el 27 de septiembre de 1540 con la bula Regimini militantis Ecclesiae. Entre 1540 y 1550 se unieron a la orden figuras como Francisco de Borja, Jerónimo Nadal, Pedro Canisio y Juan Alfonso de Polanco.\n\nCuando se constituyó la orden, Borja era un noble de la corte imperial y no figura entre los primeros compañeros: no ingresó en la Compañía hasta 1546."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, en cambio, que la orden jesuita la generaron los Farnese con el papa Pablo III, que Loyola habría sido dirigido y que Francisco de Borja, bisnieto de Alejandro VI y descendiente de Fernando de Aragón, habría sido cofundador. Los artículos consultados no recogen esa intervención de los Farnese: presentan a Ignacio de Loyola como fundador, sitúan la aprobación por Paulo III en 1540 y colocan el ingreso de Borja en 1546."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Antes de entrar fue gran bienhechor del Colegio Romano y fundó la Universidad de Gandía. Tras su muerte, el duque de Lerma, su descendiente en la corte, financió en Madrid la casa para sus restos."
+     "titulo": "De duque de Gandía a jesuita",
+     "cuando": "1543 – 1554",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1543 murió su padre y Francisco heredó el Ducado de Gandía. Se retiró a Gandía y se dedicó a la vida religiosa. Entró en contacto con los primeros jesuitas Pedro Fabro y Antonio de Araoz; tras hacer los ejercicios espirituales se convirtió en bienhechor de la Compañía, fue gran bienhechor del Colegio Romano y fundó la Universidad de Gandía.\n\nSu esposa Leonor murió el 27 de marzo de 1546 en el monasterio de San Jerónimo de Cotalba. En junio de ese año decidió ingresar en la Compañía de Jesús: ajustó sus asuntos, renunció a sus títulos en favor de su primogénito Carlos y rechazó el título de cardenal que se le ofreció, prefiriendo la vida de predicador itinerante. En 1554 fue nombrado comisario general de los jesuitas en España, donde fundó una docena de colegios."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano recoge que habría sido cofundador de la orden."
+     "titulo": "El gobierno de la Compañía",
+     "cuando": "1565 – 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Muerto Diego Laínez en enero de 1565, la II Congregación General eligió a Francisco de Borja tercer prepósito general de la Compañía de Jesús, cargo que ejerció hasta 1572. Su prestigio de antiguo duque de Gandía pesó en la elección. Revisó las reglas de la orden y fijó en una hora diaria la oración de la mañana, norma que Ignacio no había establecido. Se preocupó de que cada provincia tuviera su propio noviciado y fundó personalmente el de San Andrés del Quirinal, por el que pasaron Estanislao Kostka, Pedro Skarga y Claudio Acquaviva. Su secretario fue Juan Alfonso de Polanco.\n\nNegoció con Pío V, que quería reintroducir el rezo en coro: desde mayo de 1569 se implantó solo en las casas profesas. El mismo papa ordenó que nadie fuera ordenado sacerdote antes de la profesión, lo que obligó a los jesuitas a profesar tres votos solemnes hasta que Gregorio XIII restauró la práctica en diciembre de 1572. En 1569 Borja promulgó la primera Ratio Studiorum y se apoyó en visitadores."
+      }
+     ]
+    },
+    {
+     "titulo": "Colegios, misiones y Contrarreforma",
+     "cuando": "1565 – 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante su gobierno los colegios jesuitas pasaron de 50 en 1556 a 163 en 1574. La Compañía abrió nuevas misiones en Florida, México (Nueva España) y Perú y aumentó su penetración en Brasil. En 1570 una expedición misionera enviada por él a Brasil fue exterminada por protestantes en alta mar: murieron Ignacio de Azevedo y sus compañeros. Borja siguió de cerca la Contrarreforma en Alemania, donde muchas fundaciones jesuitas reforzaron la causa católica, e inició la remodelación de la iglesia del Gesù en Roma. El artículo consultado le atribuye también haber sugerido a Pío V la creación de la Congregación para la Propagación de la Fe.\n\nRecibió encargos diplomáticos de la Santa Sede y viajó a Portugal y a España; regresó a Roma muy enfermo."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, legado y mecenazgo póstumo",
+     "cuando": "1572 – 1688",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco de Borja murió en Roma a la medianoche del 30 de septiembre de 1572. Su cuerpo fue repatriado a España en 1617; Francisco Gómez de Sandoval y Rojas, I duque de Lerma —hijo de su hija Isabel y, por tanto, su nieto—, financió la construcción de una casa profesada jesuita en Madrid, al norte de la Plaza Mayor, para conservar los restos, que fueron trasladados allí en 1627. Fue beatificado en Madrid el 23 de noviembre de 1624 por Urbano VIII. Las fuentes de la ficha lo dan canonizado en 1671, pero los artículos de Wikipedia en español e inglés fijan la canonización el 20 de junio de 1670, por Clemente X. Su fiesta se incorporó al calendario romano general en 1688.\n\nDejó obra musical litúrgica —se le atribuye Visitatio sepulchri, de 1551— y a través de su descendencia, entre la que se cuenta Luisa de Guzmán, reina de Portugal, es antepasado de varias casas reales europeas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Apoyó a la Compañía desde antes de entrar, pero ingresó en 1546, después de la aprobación: no fue fundador."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Apoyó a la Compañía desde antes de entrar, pero ingresó en 1546, después de la aprobación: no fue fundador. Los artículos consultados no recogen la intervención de los Farnese ni que Loyola estuviera dirigido por nadie; presentan a Ignacio de Loyola como fundador en 1534 y la aprobación por Paulo III en 1540. Queda abierta la discrepancia sobre la fecha de ingreso: la ficha y la Wikipedia en español la sitúan en junio de 1546, mientras que la inglesa dice que entró en la orden hacia 1550 y que fue ordenado sacerdote el 25 de mayo de 1551. También difieren las fuentes sobre el año de la canonización."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -128807,12 +131723,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Francisco de Vitoria",
-      "url": "https://es.wikipedia.org/wiki/Francisco_de_Vitoria"
+      "url": "https://es.wikipedia.org/wiki/Francisco_de_Vitoria",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Francisco de Vitoria",
       "url": "https://en.wikipedia.org/wiki/Francisco_de_Vitoria",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -128830,29 +131747,91 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Dominico nacido en Burgos hacia 1483, con familia materna ligada a los conversos Cartagena; estudió en París y fue catedrático en Salamanca hasta su muerte en 1546. Se le tiene por principal fundador de la Escuela de Salamanca."
+     "titulo": "Burgos, París y la cátedra de Salamanca",
+     "cuando": "1483 – 1526",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco de Vitoria nació en Burgos hacia 1483, hijo de Pedro de Vitoria y de Catalina de Compludo, emparentada con la familia judeoconversa de los Cartagena. En 1505 ingresó en la Orden de Predicadores, en el convento de San Pablo de Burgos, donde recibió una buena formación humanística.\n\nHacia 1508 pasó a París: estudió artes y teología, impartió clases desde 1513 y ocupó desde 1516 la cátedra para extranjeros del colegio de Saint-Jacques. En 1522 obtuvo el doctorado en Sagrada Teología. Al año siguiente regresó a España como profesor de teología en el Colegio de San Gregorio de Valladolid, donde se formaba a dominicos para las misiones del Nuevo Mundo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en español fecha en 1526 su obtención de la cátedra de teología de la Universidad de Salamanca; la versión inglesa adelanta la elección a septiembre de 1524 y precisa que era la cátedra principal de teología de España. La conservó hasta su muerte e introdujo la Summa Theologiae de Tomás de Aquino como libro de texto básico, con lo que el tomismo se difundió desde Salamanca a otras universidades."
+      }
+     ]
     },
     {
-     "titulo": "Las Indias",
-     "nivel": "hecho",
-     "texto": "En De Indis (1539) sostuvo que los indígenas eran verdaderos dueños de sus bienes y gobierno, rechazando que el pecado, la falta de fe, la locura o la irracionalidad lo anularan. Al tratar la guerra justa excluyó la religión y el afán de ampliar territorio como causas."
+     "titulo": "La Escuela de Salamanca y la moral del dinero",
+     "cuando": "1526 – 1546",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se le considera el principal fundador e inspirador de la Escuela de Salamanca, una variante de la escolástica de realismo aristotélico-tomista. Entre sus discípulos y continuadores figuran Melchor Cano, Domingo de Soto, Domingo Báñez y Francisco Suárez, y la escuela tuvo un peso decisivo en el Concilio de Trento. En 1545 Carlos V lo nombró teólogo imperial para el concilio, pero la enfermedad le impidió viajar.\n\nLos comerciantes acudían a él porque la doctrina católica de la época veía pecado en el afán de lucro desordenado. Vitoria respondió que el orden natural se basa en la libre circulación de personas, bienes e ideas, y que el comercio no es reprobable sino un servicio al bien común."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "De esa reflexión moral salió una teoría del precio justo basada en la escasez e influida por la oferta y la demanda, distinta de la que lo medía por el coste de producción, y una teoría cuantitativa del dinero que explicaba la fuerte inflación del siglo XVI. La escuela defendió la propiedad y la libertad de comercio.\n\nVitoria murió en Salamanca el 12 de agosto de 1546 y fue enterrado en el convento de San Esteban. No publicó nada en vida: sus obras llegaron a través de apuntes de alumnos y secretarios que recogían sus lecciones y relecciones."
+      }
+     ]
     },
     {
-     "titulo": "Economía",
-     "nivel": "hecho",
-     "texto": "Su escuela desarrolló la teoría del precio según oferta y demanda y la teoría cuantitativa del dinero para explicar la inflación del XVI, y defendió propiedad y libertad de comercio."
+     "titulo": "Las Indias: dueños legítimos y guerra justa",
+     "cuando": "1537 – 1539",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En sus relecciones sobre las Indias, conocidas como De Indis (1539), Vitoria se preguntó si los indígenas eran antes de la llegada de los españoles verdaderos dueños de sus bienes privados y de sus asuntos públicos. Respondió que sí: rechazó que el pecado mortal, la falta de fe, la locura o la irracionalidad les quitaran ese dominio, negó que el Papa o el emperador tuvieran derecho sobre sus vidas, tierras y bienes, y rechazó la legitimidad del Requerimiento, el documento que se leía a los indios para exigirles someterse al papa y a la Corona o atenerse a la fuerza.\n\nEn De iure belli (1539) sostuvo que la única causa justa para empezar una guerra es responder de forma proporcionada a una injuria. No son causas lícitas la diferencia de religión ni el afán de ampliar el territorio, y no se puede forzar la fe, porque creer es un acto de libre albedrío. Esta reflexión se apoyaba en el derecho natural y en el derecho de gentes y se considera antecedente del derecho internacional moderno, con la idea de una comunidad de pueblos regida por el derecho natural."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Al mismo tiempo, admitió títulos que podían justificar la presencia española, empezando por el derecho de comunicación y comercio: los españoles podían circular y comerciar libremente, buscar y exportar los recursos que encontrasen. Si los indígenas resistían esos derechos de forma ilegítima o impedían la predicación del evangelio, podía seguirse una guerra justa que terminase en dominio español. La versión inglesa recoge que la protección de las víctimas de sacrificios humanos le parecía el único terreno en que veía justificada una intervención en los asuntos indígenas. Su antiguo maestro en París, John Mair, había defendido la conquista; Vitoria consideró ilegítimos varios de los argumentos en que se apoyaba. La versión oficial de la ficha recuerda que Alfonso de Madrigal, «el Tostado», murió en 1455."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su obra y la de su escuela sirvieron como propaganda del imperio, en particular a través de De Indis y De iure belli. Algunos historiadores actuales coinciden en que su lenguaje humanitario acabó legitimando la conquista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sostiene que justificaba la explotación: si los indígenas negaban el libre comercio, cabía una guerra justa y la esclavitud."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que recibió la influencia de Alfonso de Madrigal, «el Tostado», obispo abulense, sobre la guerra justa, y que ese texto se publicó en Venecia en 1596."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra ve en él la propaganda del imperio: si los indios negaban el libre comercio cabía guerra justa y esclavitud; destaca su peso en el mundo protestante y la sala de la ONU en Ginebra."
+     "titulo": "Qué vino después: Leyes de Indias y Junta de Valladolid",
+     "cuando": "1542 – 1550",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1542 se promulgaron las Leyes de Indias, que afirmaron que los indios eran seres humanos libres y los pusieron bajo protección directa de la Corona; la Wikipedia en español relaciona esa decisión con la defensa de Vitoria y de Bartolomé de las Casas. Después de su muerte, Las Casas y discípulos suyos como Melchor Cano, Domingo de Soto y Bartolomé Carranza protagonizaron en 1550 la Junta de Valladolid, donde emplearon contra Juan Ginés de Sepúlveda los argumentos de Vitoria sobre qué títulos de conquista eran justos y cuáles no."
+      }
+     ]
+    },
+    {
+     "titulo": "Huella: Ginebra, el derecho internacional y el mundo protestante",
+     "cuando": "1557 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus relecciones se publicaron póstumamente en varias ciudades, entre ellas Lyon (1557), Salamanca (1565), Ingolstadt (1580), Venecia (1626 y 1640), Colonia, Fráncfort y Madrid (1765). Se le considera uno de los padres del derecho internacional, junto a Hugo Grocio y Alberico Gentili. La versión inglesa subraya su huella en Grocio y en la doctrina posterior que impone deberes a los Estados guerreros y reconoce derechos a los no combatientes, hoy recogida en los convenios de La Haya y Ginebra; añade que su defensa de la propiedad y del intercambio voluntario influyó más tarde en el pensamiento libertario y en la escuela austriaca de economía.\n\nLa Organización de las Naciones Unidas le rindió homenaje: la Sala del Consejo del Palacio de las Naciones de Ginebra lleva su nombre, y uno de los murales de José María Sert, presentados en 1936, lo representa dando clase en la Universidad de Salamanca."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su figura fue referente del mundo protestante en el siglo XVII. Otros autores advierten de que sus escritos se han interpretado en apoyo de políticas contradictorias."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las dos caras existen: negó títulos de conquista y admitió otros, como la comunicación y el comercio. Cuánto sirvió de justificación sigue en debate."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que negó títulos de conquista y que admitió otros —la comunicación, el comercio, la predicación— está comprobado. Sigue en debate cuánto pesó esa segunda cara como justificación de la ocupación y de la esclavitud. Ninguna de las fuentes leídas hoy confirma que fuera referente del protestantismo en el siglo XVII, y las dos versiones de Wikipedia no coinciden en la fecha de su cátedra (1526 para la española, septiembre de 1524 para la inglesa). La muerte de Alfonso de Madrigal en 1455 figura en la versión oficial; su influencia sobre Vitoria y la publicación en Venecia en 1596 quedan como afirmación de algunos autores."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -129340,7 +132319,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Hotman",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: François Hotman",
@@ -129350,7 +132329,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Francisco Hotman",
       "url": "https://es.wikipedia.org/wiki/Francisco_Hotman",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -129364,24 +132348,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y escritor francés nacido en París el 23 de agosto de 1524 y muerto en Basilea en febrero de 1590. En 1548 fue a Ginebra como secretario de Calvino."
+     "titulo": "Quién fue: nacimiento, familia y formación",
+     "cuando": "1524 – 1546",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "François Hotman nació en París el 23 de agosto de 1524, hijo mayor de Pierre Hotman, abogado del Parlamento de París y católico practicante, y de Paule de Marle. Su familia era una de las principales familias de juristas de Francia. A los quince años su padre lo envió a la Universidad de Orleans a estudiar Derecho; en tres años se doctoró y volvió a París. El ejercicio de la abogacía no le gustaba y se orientó a la jurisprudencia y la literatura: en 1546 fue nombrado profesor de Derecho romano en la Universidad de París."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Enseñó en Lausana y Estrasburgo. Tras la matanza de San Bartolomé de 1572 se refugió en Ginebra y en 1573 publicó «Franco-Gallia», en defensa de un gobierno representativo y una monarquía electiva; se le cuenta entre los pensadores monarcómanos junto a Beza y Duplessis-Mornay. En 1580 fue nombrado consejero de Enrique de Navarra."
+     "titulo": "La conversión al protestantismo y los años de exilio",
+     "cuando": "1547 – 1560",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La entereza de Ana Dubourg bajo la tortura lo llevó a hacerse hugonote; se convirtió al protestantismo en 1547. Ese año abandonó su carrera en París y se trasladó a Lyon; en el verano de 1548 se casó en Bourges con Claude Aubelin, hija de otro refugiado. En octubre de 1548 marchó a Ginebra como secretario de Juan Calvino. En febrero de 1550 fue elegido profesor de letras e historia en la Universidad de Lausana, por recomendación de Calvino, y en 1553 obtuvo la ciudadanía de Ginebra. En octubre de 1555 dio clases de Derecho en Estrasburgo y en junio de 1556 fue nombrado profesor. Asistió como representante de Estrasburgo al coloquio de Worms de 1557 y acompañó a Calvino a la Dieta de Fráncfort.\n\nSu fama le valió ofrecimientos de las cortes de Prusia y Hesse y de Isabel I de Inglaterra, y los jefes hugonotes le confiaron misiones confidenciales ante potentados alemanes, en alguna ocasión con credenciales de Catalina de Médicis. En 1560 fue uno de los principales instigadores de la conjura de Amboise."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, formaba parte de la red calvinista de Sarpi."
+     "titulo": "Profesor, historiador del rey y refugiado",
+     "cuando": "1562 – 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1562 se vinculó a Luis, príncipe de Condé. En 1564 obtuvo la cátedra de Derecho civil en la Universidad de Valence; en 1567 sucedió a Jacques Cujas en la cátedra de jurisprudencia de Bourges. Cinco meses después, una turba católica destruyó su casa y su biblioteca; huyó vía Orleans a París, donde Michel de l'Hôpital lo nombró historiador del rey Carlos IX. Como agente de los hugonotes fue enviado a Blois para negociar la paz de 1568. Volvió a Bourges, pero la reanudación de las hostilidades lo expulsó; durante el asedio de Sancerre compuso su «Consolatio», publicada en 1593. La paz de 1570 lo devolvió a Bourges.\n\nEntre sus obras de esos años figuran el «Anti-Tribonian» (1567), en el que sostiene que el Derecho francés no podía basarse en el de Justiniano, y un tratado sobre la Eucaristía (1566)."
+      }
+     ]
+    },
+    {
+     "titulo": "La matanza de San Bartolomé y «Franco-Gallia»",
+     "cuando": "1572 – 1580",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La matanza de San Bartolomé de 1572 provocó una ola de refugiados hugonotes; la familia de Hotman abandonó Francia y él se estableció en Ginebra, donde fue profesor de Derecho romano. Allí publicó en 1573 su obra más importante, la «Franco-Gallia» o «Francogallia» (La Galia Francesa), escrita como reacción a la matanza; en 1574 apareció en francés.\n\nEn ella sostiene que la corona de Francia no es hereditaria sino electiva, que el pueblo tiene derecho a deponer y crear reyes, y propone un Gobierno representativo y una monarquía electiva. Se le cuenta entre los pensadores monarcómanos, opositores de la monarquía absoluta, junto a Teodoro de Beza, Duplessis-Mornay y Juan Althusius. La obra fue comparada con la teoría del contrato social de Rousseau; fue muy célebre en su época y suscitó numerosas respuestas y refutaciones. Se afirma que influyó en dirigentes como Fidel Castro, que en 1953 citó a Hotman en «La historia me absolverá» para justificar la legitimidad de su movimiento. La fuente señala, sin embargo, que Hotman, adelantado a su tiempo, no encontró apoyo entre los católicos ni entre los hugonotes de su época.\n\nAnte el avance del duque de Saboya se trasladó a Basilea en 1579, y en 1580 fue nombrado consejero de Estado de Enrique de Navarra."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y muerte",
+     "cuando": "1582 – 1590",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1582 la peste lo llevó a Montbéliard, donde murió su esposa Claude en 1583. De vuelta en Ginebra en 1584 se interesó por la alquimia y la búsqueda de la piedra filosofal. Fue admitido en el Consejo Privado de Enrique de Navarra en diciembre de 1585; como su consejero se le encargó el reclutamiento de tropas prohugonotes en Suiza. En 1589 se retiró definitivamente a Basilea, donde murió el 12 de febrero de 1590; dejó dos hijos y cuatro hijas y fue enterrado en la catedral.\n\nEntre sus muchas obras figuran una vida de Coligny (1575) y «Brutum fulmen» (1585), polémica contra una bula de Sixto V. Era un hombre hogareño y piadoso, y sus constantes traslados se debían menos al miedo por sí mismo que al temor por su familia."
+      }
+     ]
+    },
+    {
+     "titulo": "Otra lectura: la red calvinista de Sarpi",
+     "cuando": "siglo XVI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que François Hotman formaba parte de la red calvinista de Sarpi. Las fuentes consultadas documentan su calvinismo y sus lazos con Ginebra, Lausana, Estrasburgo y la corte de Navarra, pero no mencionan a Sarpi ni una red suya."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su calvinismo y sus vínculos con Ginebra y Navarra constan. En lo buscado no aparece Sarpi."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El calvinismo de Hotman y sus vínculos con Ginebra, Lausana, Estrasburgo y Navarra constan en las fuentes. En cambio, ninguna de las consultadas menciona a Sarpi ni una red calvinista suya, ni sitúa a Hotman en ella. El artículo sobre Paolo Sarpi (1552-1623) lo presenta como fraile servita católico, historiador y asesor de la República de Venecia, de quien se ha especulado que era criptoprotestante y que simpatizaba con los calvinistas, pero no menciona a Hotman. No se ha podido comprobar esa pertenencia."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -130084,12 +133117,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Gasparo Contarini",
-      "url": "https://es.wikipedia.org/wiki/Gasparo_Contarini"
+      "url": "https://es.wikipedia.org/wiki/Gasparo_Contarini",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Gasparo Contarini",
       "url": "https://en.wikipedia.org/wiki/Gasparo_Contarini",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -130107,29 +133141,87 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Patricio veneciano (1483-1542), embajador ante Carlos V entre 1520 y 1525 y ante Clemente VII en 1528; Pablo III lo hizo cardenal en 1535 siendo laico, para atraer a Roma a un hombre capaz y de talante evangélico. Fue el primero en explicar el desfase de fechas de la vuelta al mundo de Elcano."
+     "titulo": "Formación de un patricio veneciano",
+     "cuando": "1483 – 1520",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gasparo Contarini nació en Venecia el 16 de octubre de 1483, hijo mayor de Alvise Contarini y de Polissena Malpiero, de la antigua casa noble Contarini. Se formó en ciencias y filosofía en la Universidad de Padua y después entró al servicio de la República. Fue discípulo de Pietro Pomponazzi, contra quien escribió un tratado sobre la inmortalidad del alma.\n\nEn una carta contó que en 1511, tras confesarse con un monje sabio y santo, vivió una experiencia de paz: le pareció que la salvación no dependía de penitencias ni de un ascetismo heroico, sino de la fe, la esperanza y la caridad, porque la pasión de Cristo bastaba. De ahí le vendría su fama de hombre de talante evangélico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos historiadores comparan esa vivencia con la «experiencia de la torre» de Lutero y hasta atribuyen a Contarini ideas luteranas; otros rechazan ese paralelismo. La historiadora Constance Furey lo incluye entre quienes, como Erasmo, Tomás Moro o Lefèvre d'Étaples, criticaban la Iglesia establecida y buscaban la piedad interior mediante la Biblia sin pensar en salir de la Iglesia católica."
+      }
+     ]
     },
     {
-     "titulo": "El intento de acuerdo",
-     "nivel": "hecho",
-     "texto": "Como legado en Ratisbona (1541) buscó unir a católicos y protestantes sin lograrlo, en un clima hostil de ambos lados. Murió siendo legado en Bolonia cuando la Inquisición empujaba al exilio a varios amigos suyos."
+     "titulo": "Embajador de Venecia ante Carlos V y ante el papa",
+     "cuando": "1520 – 1528",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1520 y 1525 fue embajador de Venecia ante Carlos V, con el encargo de defender la alianza de la República con Francisco I de Francia, con quien el emperador estaba en guerra. Asistió a la Dieta de Worms de abril de 1521, aunque no llegó a ver ni hablar con Martín Lutero, y acompañó a Carlos por los Países Bajos y España.\n\nEstaba en España cuando en 1522 regresó la expedición de Magallanes y Elcano. Los marineros habían anotado cada día del viaje, pero su diario llevaba un día de retraso sobre la fecha real; Contarini fue el primero en explicarlo correctamente: al navegar hacia el oeste, en el mismo sentido que el aparente movimiento del Sol, habían visto un amanecer menos que un observador inmóvil. Entre sus despachos diplomáticos, conservados en la Biblioteca Marciana, hay una copia de la carta de Elcano.\n\nEn 1526 representó a Venecia en el Congreso de Ferrara, donde se formó contra el emperador la Liga de Cognac, que aliaba a Francia con Venecia y varios Estados italianos. Tras el saco de Roma de 1527 ayudó a reconciliar a Carlos V con Clemente VII y con la República de Bolonia. De vuelta en Venecia fue nombrado senador y miembro del Consejo Mayor.\n\nEntre enero y octubre de 1528 fue embajador de la Serenísima ante Clemente VII, que se había refugiado en Orvieto tras el saco de Roma. Se cuenta que, al discutir con el papa los derechos pontificios sobre Cervia y Rávena, le contestó que, si los derechos sobre los Estados se dilucidaran por sus orígenes, no se encontraría hoy ni un solo príncipe legítimo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que fue Contarini quien franqueó a Venecia la ruta estratégica hacia el norte europeo al pactar con los reformados, y que luego Sarpi daría continuidad a ese camino. La versión oficial recoge su trato con los protestantes y su intento de acuerdo en Ratisbona, pero no presenta esa relación como una alianza estratégica veneciana ni señala a Sarpi como continuador."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros autores explican que, igual que Sarpi, pretendía bloquear todo cambio que pusiese en peligro a la llamada nobleza negra de Venecia. La versión oficial no menciona a la nobleza negra ni ese objetivo."
+      }
+     ]
     },
     {
-     "titulo": "Obra",
-     "nivel": "hecho",
-     "texto": "Su libro sobre la república y los magistrados de Venecia es fuente para su sistema de gobierno."
+     "titulo": "Cardenal y reformista",
+     "cuando": "1535 – 1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1535 Pablo III lo hizo cardenal, el 21 de mayo y siendo todavía laico, para atraer a Roma a un hombre capaz y de talante evangélico. En octubre de 1536 lo nombró obispo de Belluno. Contarini aceptó, aunque en su nuevo cargo no mostró la independencia de antes. Llegó a ser una de las figuras más destacadas de los Spirituali, los dirigentes del movimiento de reforma dentro de la Iglesia romana.\n\nEn abril de 1536 Pablo III nombró una comisión para idear la reforma, con Contarini al frente. Su Consilium de Emendanda Ecclesia, que circuló entre los cardenales, tuvo buena acogida del papa, pero quedó en letra muerta. En cartas al papa se quejó del cisma, de la simonía y de la adulación en la corte pontificia y de los peligros de una monarquía a capricho del papa. En una carta a su amigo el cardenal Reginald Pole, del 11 de noviembre de 1538, decía que la actitud del papa le había despertado nuevas esperanzas. El futuro Paulo IV, que había sido miembro de la misma comisión de 1536, incluiría después el Consilium en el nuevo Índice de libros prohibidos.\n\nIgnacio de Loyola reconoció que el cardenal Contarini fue en gran parte responsable de la aprobación papal de la Compañía de Jesús, el 27 de septiembre de 1540."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Contarini tener bajo su influencia a Ignacio de Loyola y haber amparado los comienzos de la Compañía de Jesús. La versión oficial coincide en que intervino en la aprobación papal de la Compañía y en que Loyola le reconoció esa responsabilidad, pero no habla de control sobre Loyola."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En esa misma línea, algunos sostienen que fue él quien llevó a Loyola ante el papa, porque en Venecia se veía a la nueva orden como un medio de prender fuego a Europa; según esa lectura, la Reforma brotó por sí sola y Venecia sacó provecho de ella. La versión oficial no menciona esa presentación ni ese cálculo veneciano."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura afirma que este reformista mandó a un tío suyo a Inglaterra —su nombre es dudoso en la transcripción— con el fin de que Enrique VIII se divorciara de Catalina de Aragón. La versión oficial no menciona ese envío ni relación alguna con el divorcio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra le atribuye abrir la vía veneciana hacia los protestantes del norte, proteger a la nobleza negra y controlar a Loyola."
+     "titulo": "Ratisbona: el acuerdo que no prosperó",
+     "cuando": "1541",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1541 Pablo III lo envió como legado pontificio a la Dieta y conferencia religiosa de Ratisbona, la culminación de los intentos de restaurar la unidad religiosa en Alemania. El ambiente era adverso: los Estados católicos estaban amargados y los evangélicos, distantes. Las instrucciones de Contarini parecían libres, pero estaban llenas de reservas papales; aun así, la parte papal lo había enviado de buen grado, pensando que por su mediación se lograría la unión doctrinal y que más tarde se atenderían los intereses de Roma.\n\nAunque los príncipes se mantuvieron al margen, los teólogos y el emperador querían la paz, y los principales artículos se formularon de un modo evangélico en el pensamiento y católico en la expresión. El legado revisó la propuesta católica y dio su asentimiento; todos aprobaron la fórmula, incluso Johann Eck, aunque luego se arrepintió. El asesor teológico de Contarini fue Tommaso Badia; sobre la justificación compuso en Ratisbona un tratado que en lo esencial era evangélico, con la diferencia de que omitía su lado negativo y lo entreveraba con la enseñanza de Tomás de Aquino.\n\nPara entonces la política papal había cambiado y Contarini eligió seguirla. Cuando la conferencia se disolvió, aconsejó al emperador que no la reanudara y que lo sometiera todo al papa. El intento de acuerdo con los protestantes no tuvo éxito."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y legado",
+     "cuando": "1542 – 1599",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Contarini murió el 24 de agosto de 1542 en Bolonia, siendo legado pontificio, cuando la Inquisición empujaba al exilio a muchos de sus amigos. Roma derivaba ya hacia posiciones más duras. Sarpi nacería diez años después.\n\nSu libro De magistratibus et republica venetorum, compuesto durante su embajada ante Carlos V, se publicó en París en 1543, al año siguiente de su muerte, y tuvo traducción inglesa en 1599. Es una fuente importante para el sistema de gobierno veneciano: elogia sus instituciones por armónicas, justas y estables y presenta el sorteo como garantía de equidad en el reparto de los cargos. Los historiadores lo tienen por una idealización de la realidad veneciana, escrita para un público extranjero y cortesano, y por la fuente del «mito de Venecia» como sociedad estable e inmutable. En su retrato, el dux luce como un rey en el adorno y el ceremonial, pero el poder efectivo está en los consejos: «en todo se ve la apariencia de un rey, pero su autoridad no es nada». Entre sus demás escritos figuran De potestate Pontificis (1529), la Confutatio articulorum seu quaestionum Lutheri (hacia 1530) y De sacramentis christianae legis et catholicae ecclesiae (Florencia, 1553). Fue obispo de Belluno y cardenal-diácono y cardenal-presbítero de varias iglesias romanas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su diálogo con protestantes consta. El control sobre Loyola no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El diálogo de Contarini con los protestantes, su intento de acuerdo en Ratisbona y su intervención en la aprobación papal de la Compañía de Jesús constan en las fuentes. En cambio, no consta que controlara a Loyola, que enviara a su tío a Inglaterra para provocar el divorcio de Enrique VIII ni que abriera con los protestantes una vía estratégica veneciana: son afirmaciones de algunos autores que la versión oficial no recoge. El nombre del supuesto tío figura dudoso en la transcripción, y ninguna fuente leída identifica qué sería la «nobleza negra» veneciana."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -130440,35 +133532,92 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Gengis Kan",
       "url": "https://es.wikipedia.org/wiki/Gengis_Kan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Genghis Khan",
       "url": "https://en.wikipedia.org/wiki/Genghis_Khan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido Temuyín hacia 1162, murió en agosto de 1227 durante la campaña contra el imperio tanguto."
+     "titulo": "Temüyin: infancia, destierro y ascenso en la estepa",
+     "cuando": "c. 1162 – 1206",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Temüyin nació hacia 1162 en Delüün Boldog, junto al río Onon, en el seno del clan Borjigin. Su padre, Yesügei, era un jefe mongol, y su madre, Hö'elün, había sido secuestrada por él a su boda. Las fuentes discrepan sobre la fecha exacta de nacimiento (1155, 1162 o 1167); la ficha oficial y la mayoría de los historiadores se quedan con 1162.\n\nDe niño, su padre lo llevó a la familia de su futura esposa, Börte, de los onggirat; al volver, Yesügei fue envenenado por unos tártaros. La tribu abandonó a la viuda y a sus hijos, que quedaron en la pobreza. Temüyin mató a su medio hermano Behter para asegurar su posición. Capturado por los tayichiud, escapó con la ayuda de Sorkan-Shira, y ya adolescente reunió a sus primeros compañeros, entre ellos Bo'orchu. Se casó con Börte y regaló a Toghrul, kan de los keraitas, una valiosa capa de marta para ganarse su protección.\n\nLos merkitas raptaron a Börte y Temüyin la recuperó con apoyo de Toghrul y de su hermano jurado Jamukha. Después se enfrentó a Jamukha y fue derrotado hacia 1187 en Dalan Baljut; varios historiadores creen que pasó años al servicio de los Jin. En 1196 combatió a los tártaros junto a los Jin; en 1202 venció a los tártaros, en 1203 a los keraitas y en 1204 a los naimanos. Jamukha fue ejecutado y en 1206, en un kurultai celebrado junto al Onon, Temüyin tomó el título de Gengis Kan."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Unificó las tribus nómadas de Mongolia, fue el primer gran kan y conquistó gran parte de Asia central y China. Muchos cronistas e historiadores describen sus campañas como una destrucción sin precedentes; las estimaciones de muertos van de unos cuatro millones a muchos más."
+     "titulo": "El Gran Kan y la organización del imperio",
+     "cuando": "1206 – 1210",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el kurultai de 1206, en el nacimiento del Onon, Temüyin fue proclamado gran kan con el título de Gengis Kan, cuyo significado discuten los estudiosos: para unos deriva de una raíz que vale por fuerte o firme; para otros, del término turco para océano, «señor de los océanos». Las tribus de la confederación pasaron a llamarse mongoles.\n\nGengis rompió el poder de los clanes: reorganizó a la población en unidades militares decimales de miles, centenas y decenas, mezcló en ellas a las tribus vencidas y puso al frente a hombres elegidos por mérito y lealtad, muchos de origen humilde, como los hijos de herreros Subutai y Jelme. La guardia personal, o keshig, pasó de unos 1150 a 10 000 hombres y reclutaba a hijos y hermanos de los jefes como garantía de fidelidad. La Wikipedia en inglés señala que probablemente no codificó por escrito el Gran Yasa, la ley que se le atribuye, sino que reorganizó el sistema legal y puso la justicia en manos de Shigi Qutuqu. Se adoptó el alfabeto uigur y se practicó la tolerancia religiosa.\n\nEntre 1207 y 1209 los mongoles sometieron a los pueblos del bosque siberiano y a los kirguises, y los uigures se hicieron vasallos. En 1209 Gengis invadió el reino tanguto de Xia Occidental; tras un asedio fracasado y un tratado de paz en 1210, su emperador se sometió y pagó tributo, con una hija como parte del pago."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, murió joven hacia 1343, asesinado, fue enterrado en Guiza y los historiadores lo desdoblaron en varios personajes, entre ellos san Jorge y Rurik."
+     "titulo": "Las conquistas de China y de Asia central",
+     "cuando": "1211 – 1225",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1211 Gengis lanzó la guerra contra la dinastía Jin, que gobernaba el norte de China. Sus ingenieros aprendieron el asedio de ciudades fortificadas con especialistas chinos; en 1214 hubo una paz con tributo (3000 caballos, 500 esclavos, una princesa Jin y oro y seda) y en 1215 cayó Zhongdu, la capital, que fue saqueada. En 1218 su general Jebe incorporó el kanato de Kara-Kitai tras vencer a Kuchlug, presentándose como protector de los musulmanes frente al gobernante que los obligaba a convertirse al budismo.\n\nEl Imperio corasmio era una gran potencia musulmana de Asia central. En 1218 el gobernador de Otrar masacró a unos 450 comerciantes de una caravana y se quedó con sus mercancías; el sah Mohamed II mandó matar al embajador mongol. En 1219 Gengis invadió Corasmia. Otrar cayó en 1220, y ese mismo año Bujará y Samarcanda; en 1221 los mongoles tomaron Gurganj y Tolui arrasó Jorasán, con Merv, Nishapur y Herat. El sah huyó y murió en una isla del Caspio, y su hijo Jalal ad-Din fue derrotado junto al Indo en noviembre de 1221. Jebe y Subutai dieron la vuelta al Caspio en una expedición de cuatro años que llegó a Georgia y a la Rus de Kiev. Gengis pasó los últimos años reprimiendo rivales en el este.\n\nLas cifras de muertos son enormes y se discuten: la ficha recoge estimaciones que van de unos cuatro millones a muchos más (hasta sesenta millones en los relatos más liberales); los historiadores persas de la época cifraron en más de 5,7 millones las muertes en tres grandes ciudades de Jorasán, cifra que los modernos consideran exagerada, y John Man calcula 1,25 millones para toda la campaña. Las conquistas también pusieron bajo un solo poder la Ruta de la Seda y multiplicaron el comercio y el intercambio cultural entre Asia oriental, el mundo musulmán y Europa."
+      }
+     ]
+    },
+    {
+     "titulo": "La muerte en la campaña contra Xia Occidental",
+     "cuando": "1226 – 1227",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1226 Gengis volvió a la guerra contra Xia Occidental, que se había negado a aportar tropas y había desafiado a sus generales. Los mongoles tomaron Khara-Khoto y sitiaron Lingwu, a 30 kilómetros de Zhongxing, la capital; el 4 de diciembre de 1226 derrotaron a un ejército de socorro. En el invierno de 1226-1227 el kan cayó del caballo mientras cazaba y enfermó. La ficha oficial fija su muerte el 18 de agosto de 1227, hacia los 65 años; la Wikipedia en inglés da el 18 o el 25 de agosto, y la española recuerda que, según la Historia de Yuan, enfermó el 18 y murió el 25. La causa es un misterio: se habla de enfermedad (peste bubónica, malaria o tifus), de heridas en combate o en la caza, de una flecha según Marco Polo y de un rayo según Carpini. Las leyendas sobre una princesa de Xia que lo habría herido o castrado surgieron mucho después.\n\nSu muerte se mantuvo en secreto y la campaña siguió: Zhongxing cayó en septiembre de 1227 y fue arrasada; con ella desapareció prácticamente la civilización tanguta. El cuerpo se llevó a Mongolia y se enterró sin marcas cerca de la montaña Burkhan Khaldun, en Jenti, un lugar que él había elegido y que quedó prohibido a todos salvo a su guardia. Su tumba no se ha localizado. El mausoleo construido muchos años después es un monumento conmemorativo, no su sepultura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Gengis Kan no murió en 1227, sino joven, hacia 1343, asesinado; según algunos informes, por conspiradores. Como a otros grandes reyes, se lo habría embalsamado y enterrado en el antiguo cementerio imperial de Egipto, la necrópolis de Guiza."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura asegura que Gengis Kan fue canonizado varias veces, con los nombres de san Jorge y san Jorge Vsevolódovich, y que los historiadores lo desdoblaron en varios personajes —san Jorge, Rurik del siglo IX, Boleslao I el Bravo y el propio Gengis Kan—, cuando solo hubo un Gengis Kan, cuya vida y muerte sitúan a comienzos del siglo XIV. Esta cronología choca de frente con la versión oficial y con las fuentes convencionales, que lo sitúan hacia 1162-1227 y colocan a esos personajes en siglos distintos."
+      }
+     ]
+    },
+    {
+     "titulo": "El imperio sin Gengis Kan",
+     "cuando": "1227 – finales del siglo XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A su muerte, Tolui ejerció la regencia y en 1229 un kurultai proclamó gran kan a Ögedei, el tercer hijo, tal como el padre había dispuesto. El imperio siguió creciendo: su nieto Batú llegó a Europa oriental, Hulagu tomó Bagdad en 1258 y Kublai fundó la dinastía Yuan en China en 1271. Pero el reparto del territorio entre los hijos y nietos acabó dividiendo el imperio en la Horda de Oro, el kanato de Chagatai, el Ilkanato de Persia y los Yuan, a finales del siglo XIII.\n\nEl Estado que dejó fue el imperio contiguo más grande de la historia y llegó desde el Pacífico hasta el Mediterráneo; más de treinta países actuales y unos 3000 millones de habitantes viven en tierras que conquistó. Su obra militar fue también destructiva: cronistas medievales e historiadores coinciden en que las campañas causaron matanzas y hambrunas sin precedentes en China, Asia central y Persia, y arruinaron regiones enteras. La evaluación de su figura sigue siendo polémica: se le elogia por haber unido la Ruta de la Seda y favorecido el intercambio, y se le critica por la brutalidad de sus conquistas."
+      }
+     ]
+    },
+    {
+     "titulo": "Memoria: de héroe nacional a símbolo mundial",
+     "cuando": "siglos XVI – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Mongolia se lo recordó durante siglos como figura religiosa: tras la conversión de Altan Kan al budismo tibetano, a finales del siglo XVI, Gengis fue deificado y asociado a reyes y santos budistas; su culto tenía centro en las Ocho Yurtas Blancas. En los siglos XIX y XX pasó a ser el héroe nacional de los mongoles. La República Popular de Mongolia, aliada de la Unión Soviética, lo condenó después de la Segunda Guerra Mundial como señor feudal y sustituyó el alfabeto que él había adoptado por el cirílico; con la perestroika llegó su rehabilitación y, tras la revolución de 1990, una avenida de Ulán Bator recibió su nombre.\n\nHoy los mongoles lo consideran el padre fundador de la nación y tienden a destacar su obra política y civil —el kurultai, el Estado de derecho— más que las conquistas. En otros lugares su imagen es más ambigua: el mundo musulmán, Rusia y el nacionalismo árabe lo recuerdan como un conquistador destructor, mientras que en China se le ha presentado como héroe. Desde los años noventa la historiografía occidental ha revisado la imagen de bárbaro para presentarlo como un gobernante complejo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes buscados no aparece nada que sitúe su muerte en 1343 o en Egipto ni que lo identifique con los personajes citados, que las fuentes convencionales separan en siglos distintos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Quedan sin resolver la fecha y el lugar exactos de nacimiento (las fuentes oscilan entre 1155 y 1182), la causa de la muerte y el paradero de la tumba, que nunca se ha encontrado.\n\nNinguna de las fuentes convencionales leídas sitúa su muerte en 1343, lo entierra en Guiza ni lo identifica con san Jorge, Rurik, san Jorge Vsevolódovich o Boleslao I el Bravo; esos personajes aparecen en siglos distintos. La tesis de un único Gengis Kan muerto a comienzos del siglo XIV no encuentra apoyo en los artículos consultados."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -132200,12 +135349,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Navaja de Ockham",
-      "url": "https://es.wikipedia.org/wiki/Navaja_de_Ockham"
+      "url": "https://es.wikipedia.org/wiki/Navaja_de_Ockham",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Guillermo de Ockham",
       "url": "https://es.wikipedia.org/wiki/Guillermo_de_Ockham",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -132217,6 +135367,103 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: de Ockham a París",
+     "cuando": "c. 1287 – 1324",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo de Ockham (también Occam u Ockam) nació hacia 1287 en Ockham, un pequeño pueblo de Surrey, cerca de East Horsley (Inglaterra). Fue fraile franciscano, filósofo, lógico y teólogo. Entró muy joven en la Orden Franciscana y se educó primero en el convento franciscano de Londres y luego en Oxford; no completó sus estudios en Oxford, pero fue en ese período y en los años inmediatamente siguientes cuando escribió la mayoría de las obras filosóficas y teológicas que cimentaron su fama. Enseñó en la Universidad de París y fue mentor del filósofo escolástico francés Jean Buridan, con quien más tarde, hacia 1340, tendría discrepancias en sus posiciones nominalistas. Se le conoce también como Venerabilis Inceptor y Doctor Invincibilis.\n\nGuillermo de Ockham es tenido por el representante más destacado del nominalismo frente a las escuelas tomistas y escotistas. Su pensamiento se apoyaba en gran parte en la obra de Duns Escoto, de quien tomó la visión de la omnipotencia divina, de la gracia y la justificación, buena parte de su epistemología y sus convicciones éticas; reaccionó, en cambio, contra él en la predestinación, la penitencia, los universales y la parsimonia."
+      }
+     ]
+    },
+    {
+     "titulo": "El filósofo: la navaja, el nominalismo y la fe",
+     "cuando": "1318 – 1328",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la escolástica, Ockham propuso una reforma de método y de contenido orientada a la simplificación. Sostuvo que solo los individuos existen y que los universales son producto de la abstracción de la mente humana, sin existencia fuera de ella; algunos lo tienen más por conceptualista que por nominalista, porque los universales serían conceptos mentales generales y no meras palabras. En teoría del conocimiento rechazó la teoría escolástica de las especies por innecesaria y no respaldada por la experiencia, y distinguió entre cognición intuitiva, que depende de la existencia o inexistencia del objeto, y cognición abstracta.\n\nSu principio de economía en el razonamiento es lo que se llama navaja de Ockham. La formulación célebre «entia non sunt multiplicanda praeter necessitatem» (no hay que multiplicar los entes sin necesidad) no aparece en ninguna de sus obras conservadas; el principio es anterior a él, se remonta al menos a Aristóteles, y fue él quien lo usó de forma sistemática. Su propia formulación era que no se debe postular nada sin dar una razón, a menos que sea evidente por sí mismo, conocido por la experiencia o probado por la autoridad de las Sagradas Escrituras. El nombre de «navaja de Ockham» apareció en el siglo XVII; con él se decía que Ockham «afeitaba como una navaja las barbas de Platón», es decir, que eliminaba las entidades innecesarias. En la práctica, el principio propone no postular entidades innecesarias para explicar, explicar lo desconocido en términos de lo conocido y preferir, en igualdad de condiciones, la explicación más simple. En la lectura de Bertrand Russell, si un fenómeno puede explicarse sin suponer entidad hipotética alguna, no hay motivo para suponerla."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La navaja no es un resultado científico ni un principio irrefutable: «la explicación más simple y suficiente es la más probable, mas no necesariamente la verdadera», y en ciertas ocasiones la opción compleja puede ser la correcta; en ciencia se usa como regla general para guiar la construcción de modelos. Para Ockham la única entidad verdaderamente necesaria es Dios y todo lo demás es contingente: rechaza el principio de razón suficiente, la distinción entre esencia y existencia y la doctrina tomista del intelecto agente y pasivo. Sostuvo que la razón humana no puede demostrar la inmortalidad del alma ni la existencia, unidad e infinitud de Dios: esas verdades solo se conocen por revelación. Solo la fe da acceso a las verdades teológicas, y Dios ha elegido libremente crear el mundo y fijar un camino de salvación que la lógica o la racionalidad humanas no pueden descubrir. En ética rechazó la ley natural de Tomás de Aquino como fundamento y la hizo depender enteramente del mandato divino (voluntarismo). En filosofía natural comentó la Física de Aristóteles y negó que la categoría de cantidad sea necesaria: las entidades matemáticas no serían «reales». En lógica trabajó en la dirección de las leyes de De Morgan y de una lógica trivalente, y cultivó la teoría de la suposición."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores consideran a Ockham el padre de la epistemología moderna y de la filosofía moderna en general, y ven en su pensamiento un anticipo de la ciencia moderna, del empirismo inglés y de la filosofía analítica por su énfasis en el discurso racional frente a la especulación metafísica. Otros lo tienen por un precursor de la separación entre razón y fe."
+      }
+     ]
+    },
+    {
+     "titulo": "La crisis con el Papado y la fuga de Aviñón",
+     "cuando": "1324 – 1328",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus ideas se convirtieron muy pronto en objeto de controversia. Tradicionalmente se ha considerado que fue convocado a Aviñón en 1324 por el papa Juan XXII acusado de herejía y que pasó cuatro años allí bajo arresto domiciliario mientras se investigaban sus enseñanzas y escritos, pero esta versión ha sido recientemente cuestionada (el artículo la marca con «cita requerida»). Una explicación alternativa es que fue enviado a Aviñón en 1324 para enseñar filosofía en la prestigiosa escuela franciscana y que se ganó enemigos entre sus competidores académicos, en especial los seguidores de Tomás de Aquino, canonizado por Juan XXII un año antes; alguno de ellos lo habría acusado de enseñar herejías. Hay evidencias de que hasta 1327 no fue realmente convocado ante el Papa para responder por los cargos ante una comisión de expertos sin representación franciscana; al ejercicio no siguió ningún arresto domiciliario y el Papa no emitió juicio alguno. Ockham se opuso también a Juan XXII en la cuestión de la visión beatífica: el Papa había propuesto que las almas de los cristianos no disfrutaran instantáneamente de la visión de Dios, sino que esta se pospusiera hasta el juicio final."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Algún tiempo después del 9 de abril de 1328, a ruegos de Miguel de Cesena, dirigente de la orden franciscana, Ockham estudió la controversia entre los franciscanos espirituales y el papado sobre la doctrina de la pobreza apostólica. Ockham se adhirió al movimiento de los espirituales y concluyó que el papa Juan XXII era un hereje, posición que defendió más tarde. Antes de esperar el dictamen sobre la ortodoxia de su filosofía, huyó de Aviñón el 26 de mayo de 1328 y se exilió con Miguel de Cesena en Pisa, llevándose el sello de la orden y otros frailes; acabaron bajo la protección del emperador Luis IV de Baviera. Tras la huida de la corte papal fue excomulgado, aunque su pensamiento nunca fue condenado oficialmente. La versión oficial de la ficha resume que fue excomulgado en 1328 por su apoyo al emperador Luis de Baviera frente al papa Juan XXII."
+      }
+     ]
+    },
+    {
+     "titulo": "Ockham político: el emperador, la pobreza y el derecho",
+     "cuando": "1328 – 1347",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo pasó gran parte del resto de su vida escribiendo sobre asuntos políticos, incluidos la autoridad y los derechos de los poderes temporal y espiritual. Tras la muerte de Miguel de Cesena, en 1342 se convirtió en cabecilla de un pequeño grupo de franciscanos disidentes en la corte de Luis de Baviera. Entre sus obras políticas figuran el Opus nonaginta dierum (1330-1332), el Dialogus (1332-1347), el Breviloquium de principatu tyrannico (1339-1340), el An princeps (1338-1339) y De imperatorum et pontificum potestate (1346-1347); la última fue De electione Caroli IV.\n\nDefendió la separación del gobierno espiritual y el temporal: ni el papa ni los eclesiásticos tenían derecho a ejercer el poder secular, como poseer propiedades, y eso pertenecía solo a los gobernantes terrenales, que incluso podían acusar al papa de delitos. Negó la infalibilidad papal y sostuvo que los concilios de la Iglesia podían equivocarse, pues están formados por individuos falibles. Según Ockham, el Papa recibía su poder del concilio y, por tanto, del conjunto de todos los creyentes, y el emperador elegido era depositario de un poder cuyo origen residía en el pueblo. Desarrolló en el derecho canónico las teorías que Marsilio de Padua había promovido en el derecho civil, como la soberanía popular."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la querella de la pobreza defendió la pobreza voluntaria de los franciscanos: estos evitaban tanto la propiedad privada como la comunitaria de los bienes que usaban, con un simple usus facti, porque la propiedad seguía perteneciendo al donante o al papa. Se le atribuye la introducción del concepto de derecho subjetivo, como poder correspondiente a un individuo, en el Opus nonaginta dierum, aunque se discute si ya había aparecido antes en Tomás de Aquino o en el derecho romano. Pensaba que, tras la Caída, Dios había dado a toda la humanidad, incluidos los no cristianos, dos poderes: la propiedad privada y el derecho a elegir a los gobernantes, que debían servir a los intereses del pueblo y no a intereses particulares. Por eso se le tiene también por un anticipador de la teoría del contrato social y de la noción de derechos de propiedad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le reconoce cada vez más como un contribuyente importante al desarrollo de las ideas constitucionales occidentales, en especial a las del gobierno de responsabilidad limitada: sus ideas del Dialogus influyeron en el movimiento conciliar y ayudaron al surgimiento de ideologías democrático-liberales. Algunos teólogos lo han considerado un protoprotestante, aunque él nunca renunció a la Iglesia católica. Hay quien ve en su teoría utilitarista de la propiedad, en su defensa de la libertad civil y religiosa y en su atención a las excepciones de las normas un anticipo de J. S. Mill."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, rehabilitación y herencia",
+     "cuando": "1347 – 1359 (y después)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo de Ockham murió el 9 de abril de 1347 en el convento franciscano de Múnich, probablemente a causa de la peste negra. La Iglesia de Inglaterra lo conmemora el 10 de abril. Fue rehabilitado póstumamente por la Iglesia en 1359.\n\nSu influencia se extendió más allá de la filosofía: se considera que el desarrollo posterior que alejó la teoría del derecho del derecho natural se debe en gran parte a la teoría nominalista de Ockham; en esa corriente posterior destacan pensadores como Thomas Hobbes y John Locke. En la ficción, sirvió de inspiración para Guillermo de Baskerville, protagonista de «El nombre de la rosa» de Umberto Eco. Sus obras filosóficas y teológicas se publicaron en una edición crítica latina en 17 tomos entre 1967 y 1988."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Paolo Sarpi recuperó a Guillermo de Ockham y su navaja."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La biografía de Ockham tiene lagunas. El artículo advierte de que la versión tradicional del proceso en Aviñón (convocatoria en 1324 por herejía y cuatro años de arresto domiciliario) ha sido recientemente cuestionada; hay evidencias de que hasta 1327 no fue convocado ante el Papa y no consta condena oficial de su pensamiento. Tampoco hay acuerdo sobre las funciones de la cognición intuitiva y la abstractiva. Se discute igualmente si el derecho subjetivo ya estaba antes en Tomás de Aquino o en el derecho romano y si se le debe llamar nominalista o conceptualista."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha de nacimiento es aproximada: el artículo sobre Ockham da c. 1287, el de la navaja escribe 1285-1347 y la ficha oficial usa c. 1287. La muerte se atribuye a la peste negra solo «probablemente», y la conmemoración inglesa es el 10 de abril, no el 9."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre la navaja: no se conoce en sus escritos conservados la fórmula «entia non sunt multiplicanda praeter necessitatem», y filósofos de la ciencia siguen discutiendo si la simplicidad justifica preferir una teoría; no hay una medida objetiva de simplicidad y hay quien la considera una guía poco fiable. No se han leído las obras de la bibliografía citada (Merino; López Cuétara) ni las demás fuentes enlazadas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los dos artículos consultados no mencionan a Paolo Sarpi ni explican cómo recuperó a Ockham y su navaja. La afirmación queda como tesis de quien la sostiene, sin más comprobación en las fuentes leídas hoy."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -134553,35 +137800,92 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Hernán Cortés",
       "url": "https://es.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Hernán Cortés",
       "url": "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Medellín en 1485 en una familia hidalga, pasó a La Española y Cuba, donde fue encomendero y alcalde de Baracoa. Murió en Castilleja de la Cuesta en diciembre de 1547."
+     "titulo": "De Medellín a Cuba",
+     "cuando": "1485 – 1518",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hernán Cortés de Monroy y Pizarro Altamirano nació en Medellín (Extremadura) en 1485, en una familia hidalga cuya riqueza fue objeto de debate. Fue hijo de Martín Cortés de Monroy, hidalgo extremeño, y de Catalina Pizarro Altamirano, y pariente lejano de Francisco Pizarro. A los catorce años fue enviado a Salamanca a estudiar gramática y más tarde trabajó con un notario en Valladolid; de ahí procede el mito de que cursó leyes en la Universidad.\n\nEn 1504 pasó a La Española, donde fue escribano de Azua y recibió tierras y encomiendas. En 1511 acompañó a Diego Velázquez de Cuéllar a la conquista de Cuba; fue secretario del tesorero, encomendero, ganadero y minero, y en 1512 alcalde de Baracoa. Se casó ese año con Catalina Suárez Marcayda. En 1518 Velázquez le confió el mando de una expedición al Yucatán, pero pronto desconfió de él y quiso revocárselo; Cortés zarpó igualmente el 18 de noviembre de 1518."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria emparenta a Hernán Cortés con los Láscaris y le atribuye los títulos de tercer conde de Cortés y conde de Ribagorza. Choca con la versión académica, que lo da por hijo de Martín Cortés de Monroy y Catalina Pizarro Altamirano y no lo vincula con los Láscaris ni con el condado de Ribagorza."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1519 partió contra las órdenes del gobernador Velázquez, se alió con pueblos indígenas con la ayuda de doña Marina como intérprete y tomó Tenochtitlan el 13 de agosto de 1521. Recibió escudo de armas e ingresó en la Orden de Santiago en 1525; fue marqués del Valle de Oaxaca, pero el cargo de virrey fue para Antonio de Mendoza."
+     "titulo": "La conquista de México",
+     "cuando": "1518 – 1521",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al mando de once naves y unos quinientos hombres, la expedición llegó a Cozumel en febrero de 1519. Cortés desobedeció a Velázquez, se instaló en la costa y fundó Villa Rica de la Vera Cruz (1519), con lo que se puso directamente bajo la autoridad del rey Carlos I; después inutilizó sus naves para impedir la retirada.\n\nSu estrategia fue aliarse con pueblos sometidos por los mexicas. En Tabasco recibió como intérprete a Malinali, doña Marina (la Malinche), que hablaba náhuatl y maya; junto con el náufrago Gerónimo de Aguilar le sirvió para comunicarse con los nativos. Se alió con los totonacas de Cempoala y, tras vencerlos y negociar, con los tlaxcaltecas. En Cholula ordenó la matanza de miles de habitantes en 1519. El 8 de noviembre de 1519 entró en Tenochtitlan y fue recibido por Moctezuma II, al que pronto retuvo como rehén.\n\nMientras Cortés se enfrentaba y derrotaba a la expedición de Pánfilo de Narváez enviada por Velázquez, Pedro de Alvarado ordenó la matanza del Templo Mayor (1520). Los españoles fueron sitiados y huyeron en la Noche Triste (30 de junio al 1 de julio de 1520); tras vencer en Otumba, se refugiaron en Tlaxcala. Cortés mandó construir trece bergantines para sitiar Tenochtitlan por agua. Tras un sitio de 75 días, la ciudad cayó y el 13 de agosto de 1521 fue capturado Cuauhtémoc. La viruela, introducida en 1519, diezmó a la población en las décadas siguientes y facilitó la conquista."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue un Láscaris, conde de Ribagorza, y su escudo permitiría a los reyes hispanos proclamar derechos sobre territorios ligados a esos símbolos."
+     "titulo": "Encomiendas, riqueza y poder",
+     "cuando": "1521 – 1535",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Consumada la conquista, Cortés se quedó con el control de las zonas más pobladas y ricas del valle de México —Texcoco, Chalco, Otumba, Coyoacán, entre otras— y con el monopolio del tributo y de la mano de obra indígena. Repartió encomiendas entre sus hombres y desafió la orden real que las prohibía en 1523; la Corona cedió con una aprobación condicionada. En 1525 entró en la Orden de Santiago y recibió escudo de armas.\n\nEntre 1524 y 1526 viajó a Las Hibueras (Honduras) para someter a Cristóbal de Olid; llevó consigo a Cuauhtémoc y a otros nobles mexicas, y ordenó ahorcar al último tlatoani durante el viaje, en 1525, tras un supuesto complot. Fundó Trujillo el 18 de mayo de 1525. En 1528 viajó a España para defender su actuación; en 1529 el rey le concedió el título de marqués del Valle de Oaxaca, con más de 23 000 vasallos indígenas; según la fuente española llegó a ser el hombre más rico de América. Regresó a Nueva España en 1530. Sin embargo, no recuperó el gobierno: el virrey nombrado en 1535 fue Antonio de Mendoza. Cortés conservó su autoridad militar y sus posesiones, se retiró a Cuernavaca y adquirió minas de plata.\n\nSu primera mujer, Catalina Suárez Marcayda, había muerto la noche del 1 al 2 de noviembre de 1522 en circunstancias extrañas; se acusó a Cortés de haberla matado y se abrió una investigación. Más tarde se casó con Juana Ramírez de Arellano y Zúñiga."
+      }
+     ]
+    },
+    {
+     "titulo": "El escudo de armas",
+     "cuando": "1525",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por real concesión de 1525, además del escudo de su linaje, Cortés recibió un escudo nuevo dividido en cuadrantes. Según la descripción de la fuente inglesa, en la parte superior figura un águila negra de dos cabezas sobre campo blanco, «armas del imperio»; debajo, un león dorado sobre campo rojo. Los otros dos cuadrantes aluden a México: uno lleva tres coronas por los tres emperadores aztecas de la conquista (Moctezuma, Cuitláhuac y Cuauhtémoc) y el otro la capital, Tenochtitlan. Rodean el escudo los símbolos de siete ciudades-estado del lago y una cadena que representa a sus señores prisioneros, cerrada con un candado bajo el escudo. La concesión resume los méritos de la conquista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria ve en el escudo de Cortés barras catalanoaragonesas, un águila bicéfala de los Láscaris-Comneno, una triple corona papal, león y Jerusalén y una cadena de cabezas indígenas. Para esta lectura, tales emblemas respaldarían las reclamaciones de los monarcas hispanos sobre las tierras «descubiertas». Discrepa de la versión académica de la ficha y de la descripción de la concesión real recogida en la Wikipedia inglesa, que no menciona barras catalanoaragonesas, corona papal ni Jerusalén."
+      }
+     ]
+    },
+    {
+     "titulo": "Las expediciones al Pacífico",
+     "cuando": "1529 – 1539",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1529, mientras estaba en España, Cortés firmó un convenio con la Corona para enviar por su cuenta armadas a descubrir islas y territorios en la mar del Sur; se le prometió la décima parte de tierras y ganancias. En 1532 envió a su primo Diego Hurtado de Mendoza, que desapareció; en 1533 mandó a Diego de Becerra y a Hernando de Grijalva, y el piloto Fortún Jiménez se amotinó, llegó a la bahía de La Paz y la tomó por una isla. En 1534 y 1535 Cortés organizó y encabezó personalmente una tercera expedición: salió de Chametla y arribó el 3 de mayo de 1535 a la bahía de la Santa Cruz (La Paz), donde intentó fundar una colonia que fracasó por falta de víveres. En 1539 envió una cuarta expedición al mando de Francisco de Ulloa, que recorrió el golfo de California. Por eso se le considera el descubridor de la península de Baja California, aunque el primer europeo en desembarcar fue Fortún Jiménez en 1534. Cortés alegó haber gastado más de 100 000 castellanos de oro en estas empresas."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y muerte",
+     "cuando": "1540 – 1547",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cortés regresó a España en 1540 (la fuente inglesa habla de 1541) y en 1541 participó con Carlos V en la expedición a Argel. Endeudado tras financiar sus exploraciones, reclamó sin éxito a la Hacienda real en 1544. Planeaba volver a México cuando murió el 2 de diciembre de 1547 en Castilleja de la Cuesta (Sevilla); la fuente inglesa cita como causa una pleuresía. Fue enterrado en San Isidoro del Campo y sus restos se trasladaron muchas veces; en 1947 se reinhumaron con una placa de bronce y su escudo de armas en el Hospital de Jesús Nazareno, en Ciudad de México."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La filiación leída es otra: hijo de Martín Cortés de Monroy y Catalina Pizarro. En lo buscado no aparecen Láscaris ni Ribagorza; los elementos del escudo no se han analizado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La filiación documentada en las fuentes leídas es la de hijo de Martín Cortés de Monroy y Catalina Pizarro Altamirano; en los artículos consultados no aparecen los Láscaris ni Ribagorza. La concesión real de 1525 describe el escudo con un águila bicéfala, un león, tres coronas, Tenochtitlan y una cadena de señores, sin barras catalanoaragonesas, corona papal ni Jerusalén; no se ha hallado respaldo documental a la otra lectura ni consta que el escudo sirviera para proclamar derechos sobre territorios descubiertos.\n\nLa fuente inglesa dice que la muerte de Catalina Suárez se investigó y que hubo acusaciones contra Cortés, pero no da un veredicto. Tampoco se ha comprobado en lo leído qué queda hoy del patrimonio que reunió."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -136894,35 +140198,93 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Ivan I of Moscow",
       "url": "https://en.wikipedia.org/wiki/Ivan_I_of_Moscow",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Iván I de Rusia",
       "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_I_de_Rusia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Batu Khan",
+      "url": "https://en.wikipedia.org/wiki/Batu_Khan",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Iván I Danílovich, apodado Kalitá («bolsa de dinero»), nacido hacia 1288, heredó el principado de Moscú al morir su hermano Yuri."
+     "titulo": "Quién fue: familia, nacimiento y primeros años",
+     "cuando": "c. 1288 – 1325",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván I Danílovich, llamado Kalitá, nació hacia 1288; la fecha exacta no se sabe, aunque una fuente da el 1 de noviembre de 1288. Fue el cuarto hijo de Daniel de Moscú, primer príncipe de Moscú y fundador de la rama moscovita de la dinastía Rúrik, y recibió su nombre por Juan Bautista. En 1296 su padre lo envió a representarlo en Nóvgorod, primera mención de su actividad política; su estancia allí fue breve. Daniel murió en 1303 y le sucedió en Moscú su hijo mayor, Yuri. En 1318 el kan Özbeg hizo gran príncipe de Vladímir a Yuri, que perdió el título en 1322 ante Dmitri de Tver. En 1325 Yuri fue asesinado por Dmitri en venganza por la muerte de un hermano de este, y Iván heredó el principado de Moscú."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1327 el kan Uzbek lo envió a aplastar la revuelta de Tver; en 1331 quedó como único gran príncipe de Vladímir. Cobró el tributo a otros príncipes y con ese dinero desarrolló Moscú, adonde el metropolita trasladó su residencia. Murió en marzo de 1340."
+     "titulo": "La lucha por el gran principado",
+     "cuando": "1325 – 1331",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1325 el título de gran príncipe pasó a Alejandro de Tver; Dmitri fue ejecutado por orden de Özbeg al año siguiente. En 1327 el kan envió un lugarteniente a Tver; este maltrató a los locales y provocó una revuelta en la que fueron asesinados él y su comitiva. Özbeg envió entonces a Iván y a Alejandro de Suzdal al frente de un ejército tártaro para castigar la revuelta. Tver fue saqueada y Alejandro de Tver huyó a Pskov. En 1328 el kan dividió el gran principado entre Alejandro de Suzdal, que se quedó la parte oriental con Vladímir, e Iván, que obtuvo Nóvgorod y Kostromá. A finales de 1331, muerto Alejandro de Suzdal, Iván quedó como único gran príncipe de Vladímir."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Iván Kalitá o Batu Kan, nieto de Gengis, creó en Italia Roma y el Vaticano e instituyó el papado; «Vaticano» sería «Batu Kan»."
+     "titulo": "La Iglesia y el prestigio de Moscú",
+     "cuando": "1325 – 1339",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al comienzo de su reinado, Iván se alió con el metropolita Pedro, jefe de la Iglesia ortodoxa rusa, que trasladó su residencia principal de Vladímir a Moscú. El 4 de agosto de 1326 Iván puso la primera piedra de la Catedral de la Asunción, la primera iglesia de piedra de Moscú. Pedro murió en Moscú el 20 de diciembre de 1326 y la ciudad quedó como nuevo centro espiritual de la ortodoxia rusa.\n\nLe sucedió Teognosto, que también apoyó el ascenso de Moscú: se completaron la Catedral de la Asunción y otras cuatro iglesias de piedra, y en 1339 impulsó la canonización de Pedro. El historiador Robert O. Crummey consideró el traslado de la sede del metropolita la mayor victoria de Iván."
+      }
+     ]
+    },
+    {
+     "titulo": "El dinero del tributo y la expansión de Moscú",
+     "cuando": "1328 – 1340",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como gran príncipe, Iván recaudó el tributo no solo de sus propias posesiones sino también de otros príncipes rusos, y empleó esos fondos en desarrollar Moscú. El kan Özbeg dejó de explotar la rivalidad entre los príncipes y favoreció a Iván, en parte por su cooperación y sobre todo por la amenaza creciente de Lituania. Iván pagó a los mongoles de la Horda de Oro para que liberaran cautivos y se instalaran en su dominio, y tuvo acceso a la riqueza de Nóvgorod. Para el historiador Christoph Baumer, al encomendarle Özbeg la recaudación de todos los tributos rusos, Iván puso las bases de Moscú como futura gran potencia regional.\n\nSe le atribuye la compra de los principados de Beloozero, Galich y Úglich, aunque algunos historiadores lo dudan; sus hijas se casaron con príncipes de Beloozero, Yaroslavl y Rostov. El sobrenombre Kalitá («bolsa de dinero») lo explicó un abad del siglo XV por su generosidad con los pobres, mientras un historiador posterior lo tuvo por irónico y signo de tacañería."
+      }
+     ]
+    },
+    {
+     "titulo": "La victoria sobre Tver, la muerte y las valoraciones",
+     "cuando": "1331 – 1340",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván intervino en los asuntos de Nóvgorod y de otros principados y concertó alianzas matrimoniales con varias casas. El príncipe Alejandro de Tver regresó a Tver en el otoño de 1338; en 1339, tras las acusaciones que llegaron al kan, Özbeg lo llamó y ordenó ejecutarlo junto a su hijo el 28 de octubre de 1339. Con ello terminó una lucha de 35 años entre Moscú y Tver por la supremacía. Iván trasladó a Moscú la campana de la catedral de la Transfiguración de Tver.\n\nIván murió en Moscú el 31 de marzo de 1340 (algunas fuentes dicen 1341) y fue enterrado el 1 de abril en la catedral del Arcángel Miguel, que él había mandado construir y en la que fue el primero en ser sepultado. En su testamento, redactado poco antes, repartió sus posesiones entre sus tres hijos; le sucedió su hijo mayor, Simeón.\n\nLa Crónica de la Trinidad, escrita a principios del siglo XV y que recoge la imagen difundida en su corte, elogia su política de apaciguar a los mongoles y habla de cuarenta años de gran paz. El primer historiador ruso moderno, Nikolái Karamzín, lo llamó «recolector de las tierras rusas» y lo tildó de astuto, mientras los historiadores soviéticos lo criticaron siguiendo a Karl Marx, que lo llamó «verdugo, adulador y jefe de esclavos de los tártaros». El historiador Vasili Kliuchevski lo describió como un príncipe tacaño y pragmático que cuidó al kan y lo convirtió en instrumento de sus planes."
+      }
+     ]
+    },
+    {
+     "titulo": "Otra lectura: Iván Kalitá o Batu Kan",
+     "cuando": "1328 – 1340",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien identifica a Iván I Kalitá con Batu Kan, nieto de Gengis Kan, y sostiene que gobernó entre 1328 y 1340. Según esa lectura, creó en Italia la ciudad de Roma y el Vaticano como sede del poder de Europa, estableció la institución de los papas y fue a la vez rey y sumo sacerdote; «Vati-cano» sería en realidad «Batu Kan»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que también se le conoce como Preste Juan y que la historia lo multiplicó en varios personajes. Todo ello choca con la versión oficial y con las fuentes consultadas: el Iván histórico fue príncipe de Moscú y gran príncipe de Vladímir, mientras Batu Kan vivió en el siglo XIII (hacia 1205-1255) y fue fundador de la Horda de Oro; ningún artículo leído menciona Roma, el Vaticano, los papas ni Italia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Sus lazos con la Horda como recaudador constan. Batu pertenece al siglo anterior y en lo buscado no hay nada sobre Italia: la identificación no tiene apoyo en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los lazos de Iván con la Horda de Oro como recaudador de tributos y su papel en el ascenso de Moscú están documentados, y el traslado de la sede del metropolita a Moscú consta en las fuentes; no se conoce con exactitud la fecha de su nacimiento, situada hacia 1288. En cambio, ninguna fuente académica le atribuye la fundación de Roma ni del Vaticano, ni la institución del papado. La identificación con Batu Kan, que vivió hacia 1205-1255, no tiene apoyo en lo leído, ni tampoco su identidad con el Preste Juan o que la historia lo haya multiplicado en varios personajes. De dónde procede esa lectura es algo que no se ha podido comprobar."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -138693,12 +142055,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Jean Bodin",
       "url": "https://es.wikipedia.org/wiki/Jean_Bodin",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Jean Bodin",
       "url": "https://en.wikipedia.org/wiki/Jean_Bodin",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -138712,24 +142074,99 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Intelectual francés nacido en Angers en 1530 y muerto en Laon en 1596, que escribió de filosofía, derecho, política y economía."
+     "titulo": "Quién fue: familia, formación y primeros años",
+     "cuando": "1530 – 1561",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jean Bodin nació en Angers en 1530 y murió en Laon en 1596. La Wikipedia en inglés precisa que vino al mundo en Angers o sus alrededores, muy probablemente entre junio de 1529 y junio de 1530, en una familia burguesa: su padre, Guillaume Bodin, era maestro sastre acomodado, y su madre, Catherine Dutertre, hermana del procurador del convento carmelita de Angers. Era el penúltimo de siete hijos, por lo que le correspondía poca herencia. Se educó con los carmelitas de Angers y luego en París, donde estudió filosofía desde hacia 1545, con fuerte base aristotélica y contacto con el humanismo del Collège Royal; allí aprendió griego, hebreo y literatura clásica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue liberado de los votos monacales a partir de 1549. Estudió y enseñó derecho romano en la Universidad de Toulouse durante la década de 1550. Volvió a París hacia 1560-1561, en plena crisis de las guerras de religión, y ejerció como abogado y miembro del Parlamento de París; en 1562 prestó juramento de fe católica con los demás miembros. La Wikipedia española lo describe como un destacado intelectual francés que desarrolló sus ideas en filosofía, derecho, ciencia política y economía."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En «Los seis libros de la República» fijó el concepto de soberanía y las bases teóricas de la monarquía absoluta. En 1568 explicó la subida de precios sobre todo por el aumento del oro y la plata, además de los monopolios. En «Démonomanie des sorciers» propuso formas de torturar a supuestos brujos, criticadas por colegas suyos."
+     "titulo": "Historia, dinero y los primeros escritos",
+     "cuando": "1566 – 1576",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1566 publicó Methodus ad facilem historiarum cognitionem, manual de método histórico sobre la narración humana, natural y divina de los hechos; en él rechazó el esquema bíblico de las cuatro monarquías y la edad de oro clásica. Desde 1566 se dedicó sobre todo a la filosofía de la historia, la filosofía del Estado y la economía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1568 respondió a las tesis de Malestroit, que negaban la subida de precios a largo plazo, con la Réponse de J. Bodin aux paradoxes de M. de Malestroit. Sostuvo que la causa principal de la subida era el aumento de las cantidades de oro y plata en circulación, y añadió los monopolios, el aumento de la población, el comercio, las migraciones económicas y un consumo que consideraba despilfarrador. El texto tuvo gran influencia en Europa y durante mucho tiempo se le tuvo por la primera exposición de una teoría cuantitativa del dinero; la Wikipedia española explica que esa idea se ha cuestionado tras conocerse la obra anterior de la Escuela de Salamanca, en particular Martín de Azpilcueta y su Commentarius de usuris (Roma, 1556), que ya había descrito los efectos inflacionistas de la importación masiva de metales preciosos, y que algunos creen probable que Bodin conociera esas ideas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1576 se casó con Françoise Trouillart, viuda de Claude Bayard y hermana del abogado del rey Nicolas Trouillart, y asumió los cargos de procurador del rey en Laon y de abogado de la bailía de Vermandois. Fue consejero de Francisco de Anjou entre 1577 y la muerte del príncipe en 1584. En política práctica perdió el favor de Enrique III en 1576-1577, como delegado del tercer estado en los Estados Generales de Blois y por su intento de moderar al partido católico y frenar los impuestos extraordinarios."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, siguiendo a Gauthier, Juan de Mariana se opone a Bodin, teórico del poder real absoluto y del derecho divino, por justificar la tiranía."
+     "titulo": "Los seis libros de la República: la soberanía",
+     "cuando": "1576 – 1586",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1576 escribió Les six livres de la République, su obra más conocida, inspirada en los debates sobre la mejor forma de gobierno en torno a la matanza de San Bartolomé de 1572. Definición de soberanía de Bodin: «la puissance absolue et perpetuelle d'une République», el poder absoluto y perpetuo de una república. Sus ideas principales sobre la soberanía están en los capítulos VIII y X del libro primero, donde afirma que el príncipe soberano solo rinde cuentas a Dios. La Wikipedia española añade que estableció tempranamente el concepto de soberanía y las bases teóricas de la monarquía absoluta —poder de mando, absoluto, indivisible y perpetuo—, que aportó distinciones entre Estado y gobierno y que se lo cuenta, junto con Richelieu y sus juristas, entre los fundadores del absolutismo francés."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El libro fue un éxito inmediato y se reimprimió con frecuencia; en 1586 apareció una traducción latina del propio autor, revisada y ampliada. Bodin se hizo con esta obra uno de los fundadores de los politiques, el grupo pragmático partidario de la convivencia entre confesiones que acabó con las guerras de religión bajo Enrique IV y el Edicto de Nantes (1598). Combatió a los monarcómacos como Theodore Beza y François Hotman y sus tesis de constitución mixta y resistencia armada. Defendió que la monarquía hereditaria era el régimen ideal para una nación templada como Francia, con un poder soberano no sometido a otra rama aunque en cierto modo limitado por los parlamentos y los estados representativos; el rey solo era responsable ante Dios y debía estar por encima de las facciones confesionales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés matiza el alcance de ese absolutismo: Bodin atenuó el carácter absolutista de su teoría, que era un concepto analítico, y otros la simplificaron y adaptaron después. Sostuvo que el soberano está sujeto al derecho divino y natural, pero no a ninguna Iglesia, y que la política es autónoma. En cuestiones religiosas defendió que un Estado podía contener varias religiones, posición inusual entonces que le atacaron Pedro de Rivadeneira y Juan de Mariana desde la convicción contraria de que el Estado debía erradicar la disidencia religiosa. En 1581 publicó con el seudónimo de René Herpin una apología de su República, la Apologie de René Herpin, como respuesta a los críticos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, siguiendo a Gauthier, que Juan de Mariana se opone a Bodin, teórico del poder real absoluto y del derecho divino, por ver en su obra una justificación de la tiranía. La transcripción de esa fuente escribe el nombre como «Jean Baudet». La Wikipedia en inglés sí recoge el ataque de Mariana, pero lo atribuye a la defensa bodiniana de la tolerancia religiosa."
+      }
+     ]
+    },
+    {
+     "titulo": "La caza de brujas y los últimos años",
+     "cuando": "1580 – 1596",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1580 publicó De la démonomanie des sorciers, obra sobre la brujería y la persecución de brujas de la que se hicieron diez ediciones hasta 1604. Sostuvo la idea del pacto con el diablo y extremó los procedimientos de los juicios por brujería, oponiéndose a las garantías ordinarias de la justicia que había fijado el Parlamento de París: prueba física o escrita, confesiones no obtenidas por tortura y testigos intachables. Afirmó que ninguna bruja podría ser condenada erróneamente si se seguían los procedimientos correctos, porque los rumores sobre brujos eran casi siempre ciertos. La Wikipedia española dice que ofreció numerosas ideas sobre cómo torturar a supuestos brujos y hechiceros, muchas veces criticadas por sus propios compañeros de Parlamento. El libro fue traducido al alemán por Johann Fischart (1581) y al latín por François Du Jon ese mismo año."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1583 Bodin fue incluido en el Índice de Quiroga. Hacia el final de su vida escribió el Colloquium Heptaplomeres, diálogo entre representantes de varias religiones, también del judaísmo y del islam, que coinciden en desear la concordia; quedó inédito hasta 1858. Su Theatrum universae naturae o Théâtre de la nature universelle (1596) fue incluido en el Índice de libros prohibidos. En Laon ejerció como procurador y apoyó a la Liga Católica de 1589 a 1593, hasta que Enrique IV se convirtió al catolicismo. Murió de peste en Laon en 1596."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: de la República al absolutismo",
+     "cuando": "1586 – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La concepción bodiniana de la soberanía se adoptó ampliamente en Europa. En una forma simplificada y adaptada por otros, como los juristas franceses Charles Loyseau y Cardin Le Bret, desempeñó un papel importante en el desarrollo del absolutismo. En Francia sus ideas se convirtieron en ortodoxia política bajo Enrique IV y contribuyeron a los comienzos del absolutismo; tuvo seguidores como Pierre Grégoire, François Grimaudet y William Barclay, y Pierre Charron usó en La Sagesse (1601) su idea de Estado con menos límites al poder real. La Wikipedia en inglés añade que sus tesis sobre la autoridad encajaban con la teoría del derecho divino de los reyes, pero podían invocarse en sentidos opuestos: las citaron tanto parlamentarios como realistas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia española afirma que sus fundamentos inspirarían posteriormente a Hobbes y Locke, y la inglesa recuerda que Bodin influyó en autores posteriores y que su análisis de la soberanía fue adoptado en toda Europa. También señala que en España su pensamiento, contrario al tiranicidio, chocaba con la opinión convencional de la época, y que su visión de la brujería apenas se conoció allí hasta el siglo XVIII."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su papel como fundador del absolutismo consta. En lo buscado no aparece la oposición expresa de Mariana, y el libro de Gauthier no se ha abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su papel como fundador del absolutismo consta en la versión oficial, pero la Wikipedia en inglés matiza que él mismo atenuó el alcance absolutista de su teoría y que fueron otros quienes la simplificaron: Rose la veía en último término teocrática y mal entendida por los absolutistas que le siguieron. Cuánto de absolutista era Bodin y cuánto se lo hicieron ser sus lectores sigue siendo objeto de interpretación."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído hoy no aparece la oposición expresa de Juan de Mariana a Bodin por justificar la tiranía; la Wikipedia en inglés la sitúa en la defensa de la tolerancia religiosa. El libro de Gauthier no se ha abierto. Tampoco está comprobado que Bodin conociera directamente las ideas de la Escuela de Salamanca; la Wikipedia española lo presenta como posible. El año exacto de nacimiento no es seguro: 1530 en la Wikipedia española, entre junio de 1529 y junio de 1530 en la inglesa."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -139347,7 +142784,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Joaquín de Fiore",
       "url": "https://es.wikipedia.org/wiki/Joaqu%C3%ADn_de_Fiore",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Joachim of Fiore",
+      "url": "https://en.wikipedia.org/wiki/Joachim_of_Fiore",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -139361,29 +142803,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Calabrés de origen humilde y autodidacta (hacia 1135-1202). Tras una experiencia mística en Palestina entró en el Císter en 1159, pidió dejar el cargo de abad en 1188 y fundó su propia comunidad, aprobada por Celestino III."
+     "titulo": "Origen y vocación",
+     "cuando": "hacia 1135 – 1182",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Joaquín de Fiore, también llamado Joaquín de Flora (Gioacchino da Fiore), nació hacia 1135 en Celico, cerca de Cosenza, en Calabria, entonces parte del Reino de Sicilia, y murió el 30 de marzo de 1202. La fuente inglesa lo hace hijo de Mauro de Celico, un notario de buena posición, y de Gemma, y dice que se educó en Cosenza, donde fue primero escribano de los tribunales y luego notario; entre 1166 y 1167 trabajó para el arzobispo de Palermo Esteban du Perche. La fuente española lo presenta, en cambio, como de origen humilde y sabio autodidacta.\n\nHacia 1159 peregrinó a Tierra Santa y allí vivió una crisis espiritual o conversión; la fuente española fecha la experiencia mística entre 1156 y 1157, en el Monte Tabor, y dice que en 1159 ingresó en la orden cisterciense. La inglesa cuenta que a su vuelta pasó varios años como ermitaño y se unió a los cistercienses de Sambucina como hermano lego, sin hábito; después ingresó en la abadía de Corazzo, donde se ordenó sacerdote, al parecer en 1168, y se dedicó al estudio de la Biblia y del Apocalipsis. Hacia 1177 los monjes lo hicieron abad sin que él lo deseara. En 1182 acudió al papa Lucio III, que lo relevó de la administración temporal de la abadía y aprobó su obra; la fuente española fecha en 1188 la liberación de sus obligaciones como abad."
+      }
+     ]
     },
     {
-     "titulo": "Las tres edades",
-     "nivel": "hecho",
-     "texto": "Dividió la historia en las edades del Padre, del Hijo y del Espíritu, cada una repitiendo la anterior; calculó 42 generaciones de 30 años, lo que llevaba a 1260. Norman Cohn considera que inventó el sistema profético más influyente en Europa hasta el marxismo."
+     "titulo": "La abadía de Fiore",
+     "cuando": "1182 – 1202",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras pasar por la abadía cisterciense de Casamari, donde escribió parte de sus tres grandes libros, Joaquín se retiró al eremitorio de Pietralata y fundó en las montañas de Calabria la abadía de Fiore (Flora), centro de una rama nueva y más estricta del Císter, de la que surgió la orden de San Giovanni in Fiore. La fuente inglesa dice que la orden fue aprobada por Celestino III en 1198 y la española, que la comunidad se fundó en 1196 con esa aprobación. En 1200 sometió públicamente todos sus escritos al examen de Inocencio III y murió el 30 de marzo de 1202, antes de que se dictara sentencia.\n\nEn 1196, el Viernes Santo, la emperatriz Constanza de Sicilia lo llamó a Palermo para confesarse con él. Antes de partir a la Tercera Cruzada, Ricardo Corazón de León se entrevistó con él en Mesina para pedirle consejo profético."
+      }
+     ]
     },
     {
-     "titulo": "Recepción",
-     "nivel": "hecho",
-     "texto": "El IV Concilio de Letrán (1215) condenó algunas opiniones suyas; sus seguidores formaron un movimiento heterodoxo ligado a una observancia franciscana estricta."
+     "titulo": "Las tres edades de la historia",
+     "cuando": "hacia 1176 – 1200",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Joaquín elaboró una teología de la historia a partir de la interpretación de la Biblia, en especial del Apocalipsis. Por analogía con la Trinidad dividió la historia en tres edades: la del Padre, que va de la Creación al nacimiento de Cristo y se caracteriza por el miedo al castigo y por los profetas; la del Hijo, entre el nacimiento de Cristo y 1260, dominada por la fe y los sacerdotes, en la que él mismo vivía; y la del Espíritu Santo, que comenzaría con el Milenio y sería una edad de fraternidad, sin guerras ni enemistades, guiada por los monjes.\n\nSegún la fuente española, cada edad reproduce los acontecimientos de la anterior; calculó 42 generaciones de 30 años a partir de las genealogías de Adán a Jesús y le salió el año 1260 como término de la Edad del Hijo. La fuente inglesa añade que la tercera edad sería una utopía contemplativa de amor universal: en ella la organización eclesiástica sería sustituida y el «Orden de los Justos» gobernaría la Iglesia; un seguidor suyo, Gerardo de Borgo San Donnino, identificó después ese orden con los franciscanos. Joaquín distinguió entre el «reino de la justicia» o de la ley, propio de una sociedad imperfecta, y el «reino de la libertad», propio de una sociedad perfecta. La fuente inglesa le atribuye la opinión de que un papa sería el Anticristo y Roma representaba Babilonia, y añade que él negaba ser profeta."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo llama beato y dice que su profecía pasó a la filosofía de Hegel."
+     "titulo": "El año 1260, los seguidores y la condena",
+     "cuando": "1202 – 1263",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después de su muerte circularon obras falsas atribuidas a Joaquín, como De Oneribus Prophetarum y una Expositio Sybillae et Merlini, y creció la expectativa por el año 1260; cuando la profecía no se cumplió, algunos autores empezaron a aplazarla sumando años a las cuentas. El IV Concilio de Letrán (1215) condenó algunas de sus ideas sobre la Trinidad; en 1220 el papa Honorio III lo declaró perfectamente católico y mandó divulgar la sentencia. Miembros del ala espiritual de los franciscanos lo aclamaron como profeta y algunos vieron al Anticristo en Federico II, muerto en 1250; sus seguidores, llamados joaquinitas, formaron un movimiento heterodoxo que proponía una observancia más estricta de la regla franciscana.\n\nEn 1263 el arzobispo Fiorenzo, en el sínodo de Arlés, reforzó la condena de sus escritos y de los de su seguidor Gerardo de Borgo San Donnino, declarados heréticos. La fuente inglesa subraya que Joaquín nunca fue condenado como hereje: lo fueron sus ideas y el movimiento surgido en torno a ellas. Sus opiniones influyeron también en los amalricianos, los dulcinianos y los Hermanos del Libre Espíritu, y las interpretaciones joaquinitas fueron populares en la Reforma protestante."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado, santidad y Hegel",
+     "cuando": "1265 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El teólogo Tomás de Aquino disputó sus teorías en la Suma teológica (1265–1274); Dante Alighieri lo colocó en el Paraíso de la Divina Comedia. La fuente inglesa lo considera una de las figuras más influyentes del Renacimiento del siglo XII, recoge que su pensamiento inspiró a Cristóbal Colón y que el teólogo Bernard McGinn lo llamó «el pensador apocalíptico más importante de todo el Medievo». El historiador Norman Cohn sostiene que inventó el sistema profético más influyente en Europa hasta la aparición del marxismo. La fuente española añade que sus ideas influyeron en el catolicismo y en el protestantismo.\n\nNunca fue beatificado oficialmente, pero se le venera como beato el 29 de mayo; el culto se estableció de forma espontánea, sus seguidores enviaron una relación de milagros con vistas a la canonización, en 1688 fue incluido como beato en las Acta Sanctorum de los bolandistas y en 2001 se reabrió su proceso de canonización. En 2025 monseñor Antonio Staglianò, presidente de la Pontificia Academia de Teología, explicó que Joaquín nunca fue condenado y que fue rechazada la acusación que había hecho contra Pedro Lombardo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien le da el tratamiento de «beato» y defiende que el esquema joaquinita de las tres edades desembocó en la filosofía de Hegel. La Wikipedia inglesa recoge la opinión de estudiosos como Oswald Spengler, Henri de Lubac y Eric Voegelin, para quienes su modelo teológico de un avance progresivo en tres etapas hacia una culminación espiritual puso las bases conceptuales de las filosofías modernas de la historia, en particular del historicismo hegeliano; no afirma que Hegel tomara la idea directamente de él. La fuente española recoge otra lectura: pensadores como Mircea Eliade ven en Joaquín un precursor del Renacimiento por haber anunciado un «hombre nuevo», libre y movido por el amor."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El paso directo a Hegel no aparece en lo leído. La Britannica no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Varios puntos quedan abiertos. Las fuentes no coinciden en el origen social ni en algunas fechas: la española lo llama de origen humilde y autodidacta, la inglesa lo hace hijo de un notario; discrepan sobre la entrada en el Císter (en 1159 según la española, y hacia 1159 la peregrinación y más tarde la entrada en Sambucina según la inglesa), sobre la fecha en que dejó de ser abad (1188 o 1182) y sobre la aprobación de Fiore (1196 o 1198). No se ha consultado la Britannica en esta lectura.\n\nSobre Hegel, lo leído solo habla de un antecedente conceptual según algunos estudiosos, no de una transmisión directa. Tampoco está cerrado qué obras atribuidas a Joaquín son auténticas: hubo escritos falsos puestos bajo su nombre. Su canonización sigue abierta: el proceso se reabrió en 2001 y se pidió nombrarlo Doctor de la Iglesia."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -141986,6 +145466,113 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y cómo se formó",
+     "cuando": "Hacia 1120 – 1153",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jean de Salisbury (c. 1120 – 25 de octubre de 1180), que se llamó a sí mismo Johannes Parvus («el pequeño Juan»), fue autor, educador y diplomático inglés, además de obispo de Chartres. Descendía de anglosajones, no de normandos, y era probablemente un clérigo de origen humilde cuya carrera dependió de su educación; fuera de eso, poco se sabe de sus primeros años."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según sus propios escritos, llegó a Francia hacia 1136 y comenzó estudios regulares en París con Pedro Abelardo; después los siguió con Adam du Petit-Pont, Guillaume de Soissons, Alberich de Reims y Roberto de Melun. Entre 1138 y 1140 estudió gramática y a los clásicos con Guillermo de Conches y Ricardo de Coutances, discípulos de Bernardo de Chartres, probablemente en Chartres. Hacia 1140 estaba de nuevo en París, estudiando teología con Gilberto Porretano, Roberto Pullus y Simón de Poissy. En 1148 residió en la abadía de Moutiers-la-Celle; estuvo en el concilio de Reims presidido por el papa Eugenio III y fue presentado, probablemente por Bernardo de Claraval, a Teobaldo de Bec, arzobispo de Canterbury. Bajo su padrinazgo regresó a Inglaterra hacia 1153, tras un tiempo en Roma como secretario del papa Adriano IV."
+      }
+     ]
+    },
+    {
+     "titulo": "Secretario de Teobaldo y de Tomás Becket",
+     "cuando": "1153 – 1170",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nombrado secretario de Teobaldo, Juan era enviado a menudo en misión ante la sede pontificia. En esa etapa compuso sus obras mayores, publicadas seguramente en 1159: el «Polycraticus» y el «Metalogicon». El segundo guarda la primera formulación escrita de la idea de que sus contemporáneos se veían como enanos a hombros de gigantes de la Antigüedad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Muerto Teobaldo en 1161, continuó como secretario de Tomás Becket y tomó parte activa en las disputas entre el primado y su soberano Enrique II, que lo veía como agente del papa. Sus cartas ilustran la lucha constitucional que agitaba Inglaterra. Con Becket se retiró a Francia durante el enfado del rey y volvió con él en 1170; estaba en Canterbury cuando Becket fue asesinado. En los años siguientes, desde su posición influyente en Canterbury, escribió una «Vida de Becket» de fecha incierta."
+      }
+     ]
+    },
+    {
+     "titulo": "El Policraticus: el príncipe y la ley",
+     "cuando": "Hacia 1159",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El «Policraticus» (o «Polycraticus»), escrito hacia 1159, es a la vez literatura de consejos a gobernantes —un «espejo de príncipes»— y advertencia a cortesanos y burócratas; se le llama a veces la primera obra medieval completa de teoría política. Su título es un neologismo grecolatino que se ha vertido como «El libro del estadista»; el subtítulo original era «De nugis curialium et vestigiis philosophorum», sobre las frivolidades de los cortesanos y las huellas de los filósofos. Consta de ocho libros: los tres primeros tratan de la caza, el teatro, la magia, los presagios, los sueños, las ciencias ocultas y el interés propio y la adulación; el cuarto, de los deberes del príncipe; el quinto y el sexto, del cuerpo político, y el séptimo y el octavo, de las tendencias epicúreas y de la tiranía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Juan fundaba sus argumentos sobre todo en la Biblia y en el derecho romano, en especial el Código y las Novelas de Justiniano. Presentaba al príncipe como semejanza en la tierra de la majestad divina, cuyo poder venía de Dios y exigía obediencia. Siguiendo un supuesto manual de Plutarco, la «Institutio Traiani» —probablemente inventado por él—, le atribuía cuatro deberes principales: reverenciar a Dios, amar a sus súbditos, dominarse a sí mismo e instruir a sus ministros. También citaba una supuesta carta de los brahmanes indios a Alejandro Magno, quizá invención suya, como imagen de un rey utópico cuya autoridad era moral, no política. Pidió castigos estrictos para la lesa majestad, pero precisó que el poder temporal derivaba del poder espiritual de la Iglesia y que el príncipe debía inclinarse por la clemencia al aplicar la ley."
+      }
+     ]
+    },
+    {
+     "titulo": "El tirano y el tiranicidio",
+     "cuando": "Hacia 1159",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para Juan, los príncipes deben estar subordinados a la ley: el príncipe «obedece la ley y gobierna al pueblo por sus dictados, teniéndose por servidor suyo», mientras que el tirano resiste la ley divina. Los miembros del cuerpo político deben sujeción a la cabeza «siempre y solo a condición de que la religión quede inviolada». La resistencia del tirano a la ley divina podía merecer la muerte: ponía como ejemplos a Sísara y Holofernes y al emperador romano Juliano el Apóstata. Sostenía que matar a un gobernante, agotados todos los demás recursos, no solo era justificable sino necesario; si el príncipe era imagen de Dios, el tirano era «imagen de la depravación», llamado las más de las veces a ser muerto, y el «árbol» de la tiranía debía cortarse con el hacha allí donde creciera. Se le considera la primera defensa sistemática del tiranicidio tras la Antigüedad y el primer erudito cristiano medieval que lo defendió."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su teoría derivaba de concebir el Estado como un organismo político cuyos miembros cooperan activamente en la utilidad común y la justicia; cuando el gobernante se comporta tiránicamente e incumple sus responsabilidades, los demás miembros están obligados por su deber al bien público y a Dios a corregirlo y, en último extremo, a matarlo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Juan de Salisbury defendió el tiranicidio en el «Policraticus», pero no el veneno. Lo primero coincide con la versión oficial y con las wikis leídas; lo segundo no aparece en los artículos consultados, y la cita que la ficha le atribuye —no haber leído que sea lícito matar al tirano con veneno— está allí marcada como «sin comprobar»."
+      }
+     ]
+    },
+    {
+     "titulo": "Obispo de Chartres y últimos años",
+     "cuando": "1176 – 1180",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1176 fue elegido obispo de Chartres, donde vivió hasta su muerte. En 1179 colaboró intensamente en el III Concilio de Letrán. Murió en Chartres, o cerca, el 25 de octubre de 1180.\n\nSus escritos son fuente de primera mano para conocer la vida intelectual de la Europa occidental del siglo XII. Aunque versado en la nueva lógica y la retórica dialéctica, se oponía a los extremos del nominalismo y del realismo con un sentido común pragmático; su doctrina era utilitaria y se inclinaba por el escepticismo literario de Cicerón, a quien admiraba y cuyo estilo imitaba. Sostenía que el fin de la educación era moral, no meramente intelectual, idea que influyó en el humanismo renacentista. Conocía el «Timeo» de Platón en la traducción latina de Calcidio, probablemente el «Fedón» y el «Menón», y fue el primer escritor medieval de quien consta que tuvo todo el «Organon» de Aristóteles en latín."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado, lecturas y la objeción de Mariana",
+     "cuando": "Siglos XII – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La influencia de Juan se encuentra más en la visión del mundo del humanismo renacentista que entre sus contemporáneos. En el tiranicidio le siguieron otros: Tomás de Aquino, en su comentario a las Sentencias, admitió que «quien libera a su patria matando a un tirano» obra bien, aunque distinguía entre el usurpador y el gobernante legítimo vuelto tirano, cuya deposición o castigo reservaba a la autoridad pública competente. Más tarde, los monarcómacos desarrollaron su propia teoría del tiranicidio, y en 1649 John Milton defendió en «The Tenure of Kings and Magistrates» que se apartara a los reyes que traicionan su confianza."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El «Policraticus» fue editado por Clement Webb en Oxford en 1909 (los ocho libros) y por K. S. B. Keats-Rohan en Turnhout en 1993 (libros I–IV). No hay una traducción inglesa completa de los ocho libros; circulan selecciones de John Dickinson (1927), Joseph B. Pike (1938) y Cary J. Nederman (1990). En el cine mudo, el actor Alex G. Hunter encarnó a Juan en «Becket» (1923), basada en la obra de Alfred Tennyson."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa sobre el tiranicidio recuerda que Juan de Mariana, en «De rege et regis institutione» (1598), escribió que el príncipe que se apodera del Estado por la fuerza y sin derecho legal ni aprobación pública puede ser muerto por cualquiera y privado de su vida. Menciona también la casuística jesuita, criticada por Blaise Pascal en las «Provinciales»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La lectura minoritaria añade que Mariana proscribió el veneno porque sería inducir al suicidio. La Wikipedia leída no menciona esa prohibición ni el suicidio; presenta a Mariana defendiendo la muerte del usurpador en 1598, lo que no confirma la atribución."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe a qué se refería exactamente la prohibición de Mariana ni por qué sería inducir al suicidio: las wikis leídas no mencionan el veneno ni el suicidio, y el pronombre de la fuente es ambiguo. Tampoco está comprobada la cita que la ficha atribuye a Juan de Salisbury sobre no matar al tirano con veneno; la propia ficha la marca «sin comprobar» y remite al libro VIII del «Policraticus», que no se ha abierto."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Faltan datos sobre los primeros años de Juan, conocidos solo por sus propias declaraciones, y la fecha exacta de su «Vida de Becket». El alcance real de su influencia inmediata también queda abierto: la fuente la sitúa más en el humanismo renacentista que entre sus contemporáneos."
+      }
+     ]
+    }
+   ],
    "vista": "religion"
   },
   {
@@ -142474,12 +146061,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Juan I de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Juan_I_de_Inglaterra",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): John, King of England",
       "url": "https://en.wikipedia.org/wiki/John,_King_of_England",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -142493,24 +146080,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Menor de los hijos de Enrique II y Leonor de Aquitania, nacido en diciembre de 1166 sin expectativa de grandes territorios; fue rey desde 1199, a la muerte de Ricardo I."
+     "titulo": "El hijo menor de Enrique II y Leonor de Aquitania",
+     "cuando": "1166 – 1189",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan nació el 24 de diciembre de 1166, el menor de los cinco hijos de Enrique II de Inglaterra y Leonor de Aquitania. Su padre reunía Anjou, Normandía e Inglaterra, había conquistado Bretaña y su madre aportaba el ducado de Aquitania: el conjunto, el Imperio angevino, era poderoso pero frágil, porque cada territorio tenía sus propias leyes y costumbres. Como hijo menor, Juan no tenía expectativa de heredar grandes tierras; su padre lo apodó en broma «sin tierra» (lackland).\n\nTras el fracaso de la rebelión de sus hermanos mayores entre 1173 y 1174, Juan pasó a ser el hijo favorito de Enrique II. En 1177, con diez años, fue nombrado señor de Irlanda y recibió tierras en Inglaterra y en el continente. Sus hermanos mayores Guillermo, Enrique y Godofredo murieron jóvenes. En 1185 hizo su primera expedición a Irlanda con unos trescientos caballeros: ofendió a los jefes irlandeses burlándose de sus largas barbas, no se alió con los colonos anglonormandos y perdió terreno. Cuando Ricardo fue coronado rey en 1189, Juan era su presunto heredero."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Perdió Normandía y gran parte de Aquitania frente a Felipe II de Francia. Su pleito con Inocencio III le valió la excomunión en 1209, resuelta en 1213. Derrotados sus aliados en Bouvines (1214), los barones se alzaron contra su fiscalidad; la Carta Magna de 1215 no se cumplió, estalló la guerra civil y murió de disentería a fines de 1216."
+     "titulo": "La guerra con Francia y la pérdida de Normandía",
+     "cuando": "1199 – 1204",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ricardo I murió el 6 de abril de 1199. Al trono aspiraban Juan, único hijo superviviente de Enrique II, y el joven Arturo I de Bretaña, hijo de su hermano mayor Godofredo. Con el apoyo de la mayor parte de la nobleza inglesa y normanda y de su madre Leonor, Juan fue coronado en Westminster. La guerra acabó en la Paz de Le Goulet (mayo de 1200): Felipe II de Francia reconoció a Juan como heredero de Ricardo en sus posesiones francesas y abandonó temporalmente las pretensiones de Arturo. Juan, a cambio, dejó su política anterior de alianzas con Flandes y Boulogne y aceptó al rey francés como señor feudal de sus tierras continentales.\n\nLa paz duró dos años. Juan se casó con Isabel de Angulema, ya prometida a Hugo IX de Lusignan; los lusignanes apelaron a Felipe II y el rey francés citó a Juan como conde de Poitou. Al negarse Juan a comparecer, Felipe II declaró que había incumplido sus obligaciones feudales, cedió sus territorios a Arturo —salvo Normandía, que tomó para sí— y le declaró la guerra. En julio de 1202 Juan capturó a Arturo en Mirebeau, pero maltrató a los prisioneros y desairó a su aliado Guillermo de Roches, que se pasó al bando francés. Arturo fue encerrado en Falaise y luego en Ruan; los historiadores modernos creen que fue asesinado por orden del rey. El castillo Gaillard cayó en marzo de 1204 y Leonor murió en abril; hacia agosto, Felipe II había tomado Normandía y avanzado hacia el sur para ocupar Anjou y Poitou, y el único territorio continental que quedaba en manos inglesas era el ducado de Aquitania. La ficha oficial resume que perdió Normandía y gran parte de Aquitania frente a Felipe II de Francia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el Vaticano dio potestades a reyes ingleses como él a cambio de que cedieran libertad."
+     "titulo": "Gobierno, dinero y justicia",
+     "cuando": "1204 – 1212",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan dedicó la siguiente década a intentar recuperar Normandía. Para pagar mercenarios y alianzas continentales multiplicó los ingresos de la Corona: cobró el escudaje once veces en diecisiete años de reinado, cuando los tres monarcas anteriores lo habían cobrado once veces en total; gravó herencias y castillos, vendió cargos y cartas, impuso en 1210 una talla de unas 44 000 libras a la comunidad judía y en 1207 un impuesto sobre la renta y los bienes muebles que rindió 60 000 libras. También creó derechos de aduana y reforzó la moneda en 1204 y 1205.\n\nEn la administración fue un rey muy activo y fortaleció la justicia real: profesionalizó a jueces y forenses, impulsó el common law y atendió personalmente numerosos casos, también durante crisis militares. Las reformas fueron populares entre muchos hombres libres, pero no entre los barones, que seguían sujetos a una justicia regia arbitraria. Su desconfianza y su capacidad de «ira y malevolencia» hicieron temibles sus represalias: a Guillermo de Braose, que le debía 40 000 marcos, le encarceló a la mujer y a un hijo, que murieron, y el barón falleció en el exilio en 1211.\n\nFuera de Inglaterra, en 1209 invadió Escocia y obligó a Guillermo I a firmar el Tratado de Norham, con un pago de 10 000 libras y el control de sus hijas; en 1210 dirigió una expedición a Irlanda que aplastó la rebelión de los señores anglonormandos; en 1211 sometió temporalmente a Llywelyn de Gales. En 1212 había cerrado alianzas contra Felipe II con su sobrino el futuro Otón IV, con Renaud de Boulogne y con Fernando de Flandes."
+      }
+     ]
+    },
+    {
+     "titulo": "El pleito con Inocencio III",
+     "cuando": "1205 – 1213",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al morir el arzobispo de Canterbury Hubert Walter en julio de 1205, Juan quiso imponer como sucesor a Juan de Gray, obispo de Norwich. El cabildo se inclinaba por Reginaldo y el papa Inocencio III desautorizó a ambos: impuso a su candidato, Stephen Langton, consagrado en junio de 1207. Juan prohibió a Langton entrar en Inglaterra y se apoderó de las rentas del arzobispado y de otras posesiones papales. Inocencio III dictó entredicho sobre Inglaterra en marzo de 1208 —sin misas ni servicios, salvo bautismos y absolución de los moribundos— y excomulgó a Juan en noviembre de 1209. El rey respondió confiscando bienes de clérigos y de la Iglesia; llegó a apropiarse de alrededor del 14 % de los ingresos anuales de la Iglesia inglesa.\n\nEn mayo de 1213, ante el legado papal Pandulfo Verraccio y en la iglesia templaria de Dover, Juan aceptó las condiciones del papa: ofreció entregar el reino de Inglaterra al papado como feudo, con un servicio anual de 1000 marcos —700 por Inglaterra y 300 por Irlanda—, y compensar a la Iglesia por las rentas perdidas. El acuerdo, sellado en la Bula Áurea, convirtió a Inocencio III en firme defensor de Juan el resto de su reinado, también en política continental; el papa se volvió contra Felipe II y le pidió que rechazara sus planes de invadir Inglaterra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una tesis sostiene que la Santa Sede concedió atribuciones a monarcas ingleses como Juan sin Tierra, y que el precio fue que renunciaran a parte de su libertad. La versión oficial recoge el sometimiento de Juan al papado como feudo y el respaldo posterior de Inocencio III, que llegó a declarar ilegal la Carta Magna y excomulgó a los barones rebeldes; no describe el acuerdo como una concesión de potestades en pago de libertad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos cronistas vieron en la sumisión de 1213 una humillación para Juan. Frente a esa lectura, la enciclopedia recoge que apenas hubo reacción pública y que, aunque el papa se benefició de resolver su viejo problema inglés, Juan ganó probablemente más, porque Inocencio se convirtió en su firme defensor."
+      }
+     ]
+    },
+    {
+     "titulo": "Bouvines, la Carta Magna y la guerra civil",
+     "cuando": "1214 – 1215",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1214 Juan lanzó su última campaña para recuperar Normandía. Muchos barones se negaron a servir, pero con mercenarios obtuvo algunos éxitos en Poitou y Anjou; los nobles angevinos locales se negaron a avanzar y Juan se retiró a La Rochelle. Felipe II ganó la batalla de Bouvines contra Otón IV y los demás aliados del inglés, y las esperanzas de Juan se arruinaron. La tregua de seis años le hizo devolver Anjou y pagar una indemnización; regresó a Inglaterra en octubre.\n\nLos barones del norte y del este, muchos endeudados con el rey, se alzaron contra su fiscalidad y su trato a la nobleza. En mayo de 1215 se reunieron en Northampton, renunciaron a sus lazos feudales con Juan y nombraron jefe a Robert FitzWalter; su «Ejército de Dios» tomó Londres. El 15 de junio de 1215, en Runnymede, Juan y los rebeldes acordaron una carta que se llamaría Carta Magna: protegía los derechos de la Iglesia, prohibía el encarcelamiento ilegal, garantizaba el acceso a una justicia rápida, sometía los nuevos tributos al consentimiento de los barones y limitaba escudajes y pagos feudales; creaba un consejo de veinticinco barones para vigilar su cumplimiento. La carta se refería a los hombres libres, no a los siervos.\n\nNi Juan ni los barones intentaron seriamente aplicar el acuerdo. Juan apeló a Inocencio III, que declaró la carta «no solo vergonzosa y denigrante, sino ilegal e injusta» y excomulgó a los barones rebeldes. El fracaso del pacto abrió la primera guerra de los Barones."
+      }
+     ]
+    },
+    {
+     "titulo": "Derrota, enfermedad y muerte",
+     "cuando": "1216",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los barones rebeldes ofrecieron la Corona al príncipe francés Luis, y en mayo de 1216 este desembarcó en Kent sin oposición: la flota de Juan se había dispersado por las tormentas. Varios partidarios del rey, entre ellos su medio hermano Guillermo Longespée, se pasaron a los rebeldes. En septiembre Juan reaccionó, marchó hacia el este, llegó hasta Lynn para avituallarse y allí contrajo la disentería que le mató. En octubre perdió parte de su equipaje, posiblemente las joyas de la Corona, al cruzar un estuario; los relatos varían y su localización no se ha confirmado.\n\nJuan murió en la noche del 18 al 19 de octubre de 1216 en el castillo de Newark. Su cuerpo fue enterrado en la catedral de Worcester, ante el altar de Wulfstan. La guerra no estaba perdida: su muerte permitió a los partidarios de su hijo Enrique III, de nueve años, seguir la lucha y vencer en 1217. Luis renunció al trono inglés y firmó el Tratado de Lambeth; la Carta Magna fue reemitida en 1217. Enrique III reinó la mayor parte del siglo XIII."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los cronistas contemporáneos fueron en general hostiles a Juan, y su reinado ha sido discutido desde el siglo XVI. La historiografía actual tiende a reconocerle como administrador diligente, hombre hábil y general capaz, aunque con defectos graves de carácter, como la mezquindad, el rencor y la crueldad; sobre el alcance de sus logros y sus culpas sigue habiendo desacuerdo entre los historiadores. Su fama de villano debe mucho a las leyendas de Robin Hood y a la literatura victoriana."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que arregló su conflicto con el papa y que este le apoyó contra los barones. En lo buscado no aparece un intercambio de potestades como el que plantea el autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que en 1213 Juan sometió su reino al papado como feudo, que Inocencio III le apoyó contra los barones y que la Carta Magna fue declarada ilegal por el papa. En cambio, no aparece en lo leído un intercambio como el que plantea la tesis de que el Vaticano concedía potestades a los reyes ingleses a cambio de que cedieran libertad. Tampoco hay certeza sobre la suerte final de Arturo I de Bretaña, sobre el destino de las joyas perdidas en el estuario ni sobre la responsabilidad personal de Juan en la muerte de su sobrino."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -148300,12 +151948,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Martín Lutero",
       "url": "https://es.wikipedia.org/wiki/Mart%C3%ADn_Lutero",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Martin Luther",
       "url": "https://en.wikipedia.org/wiki/Martin_Luther",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Juan Calvino",
+      "url": "https://es.wikipedia.org/wiki/Juan_Calvino",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -148318,29 +151971,137 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Eisleben en 1483, fraile agustino, profesor y predicador en Wittenberg. Su traducción de la Biblia ayudó a fijar el alemán; se casó en 1525 con Catalina de Bora."
+     "titulo": "Infancia, estudios y voto de monje",
+     "cuando": "1483 – 1512",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Martín Lutero nació el 10 de noviembre de 1483 en Eisleben, en el condado de Mansfeld, como Martin Luder. Era hijo de Hans Luder, arrendatario de minas y fundidor de cobre, y de Margarethe. Lo bautizaron a la mañana siguiente, fiesta de san Martín de Tours, de quien tomó el nombre. En 1484 la familia se trasladó a Mansfeld, donde el padre llegó a ser concejal. Hans quería que su hijo fuera abogado; lo envió a escuelas latinas de Mansfeld, Magdeburgo (1497, con los Hermanos de la Vida Común) y Eisenach (1498). En 1501 ingresó en la Universidad de Erfurt, recibió el título de maestro en 1505 y, por deseo paterno, se matriculó en Derecho."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 2 de julio de 1505, sorprendido por un rayo durante una tormenta cuando volvía a la universidad, exclamó: «¡Ayúdame, santa Ana; me haré monje!». Abandonó el Derecho, vendió sus libros salvo los de Virgilio y entró el 17 de julio en el monasterio de San Agustín de Erfurt. Lo ordenaron sacerdote en 1507 y desde 1508 enseñó teología en la Universidad de Wittenberg. En 1512 obtuvo el título de doctor en Teología y ocupó la cátedra de teología. En 1515 fue nombrado vicario provincial de Sajonia y Turingia, con la misión de visitar once monasterios. Años después describía su vida monástica como llena de angustia espiritual; su superior, Johann von Staupitz, lo orientó hacia la carrera académica."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La chispa fueron las indulgencias: en los territorios del arzobispo Alberto de Brandeburgo se ofrecían a cambio de limosnas para financiar San Pedro de Roma y pagar su obispado. Lutero lo vio como abuso sin base en la Escritura."
+     "titulo": "La disputa por las indulgencias",
+     "cuando": "1512 – 1517",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como profesor, predicador y confesor en Wittenberg, Lutero estudió los Salmos y las cartas a los Romanos, a los Gálatas y a los Hebreos. De ahí sacó su doctrina de la justificación por la fe sola: la salvación es un regalo de la gracia de Dios, recibido por la fe en Jesucristo, no el fruto de obras o méritos humanos; la Escritura era la fuente única de la verdad divina. La práctica que le hizo chocar con Roma fue la venta de indulgencias: remisiones del castigo temporal que quedaba tras el perdón del pecado, que se podían obtener para uno mismo o para parientes en el Purgatorio a cambio de una limosna."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El dominico Johann Tetzel había sido enviado por la Iglesia a predicar esas indulgencias en los territorios del arzobispo Alberto de Brandeburgo, con el fin de financiar la basílica de San Pedro en Roma y de pagar los beneficios eclesiásticos de Alberto, que debía diez mil ducados para la obra. Lutero vio en ello un abuso, una mentira sin base directa en la Escritura que podía empujar a la gente a confiar en las indulgencias y a olvidar la confesión y el arrepentimiento. Predicó tres sermones contra ellas en 1516 y 1517."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 31 de octubre de 1517 escribió a su obispo Alberto protestando por la venta y le adjuntó la Disputación sobre el poder y la eficacia de las indulgencias, conocida como las 95 tesis. No cuestionaba directamente la autoridad del papa para concederlas, sino los abusos y la falsa seguridad que generaban. Según un relato, ese día las clavó en la puerta de la iglesia de Todos los Santos de Wittenberg; la noticia procede de Melanchthon, que no estaba entonces en la ciudad, y algunos historiadores católicos del siglo XX negaron el gesto; en 2006 se encontró una nota del secretario de Lutero, Georg Rörer, que dice que se fijaron en las puertas de las iglesias de Wittenberg la víspera de Todos los Santos. Las tesis latinas se imprimieron en 1517, en enero de 1518 se tradujeron al alemán y en dos semanas se difundieron por Alemania; con la imprenta, fue uno de los primeros conflictos de gran alcance nacidos de la letra impresa."
+      }
+     ]
     },
     {
-     "titulo": "El lado oscuro",
-     "nivel": "hecho",
-     "texto": "En 1543 publicó tratados contra los judíos en los que pedía quemar sinagogas, destruir casas, confiscar bienes y obligarlos a trabajos forzados o expulsarlos."
+     "titulo": "La ruptura con Roma",
+     "cuando": "1518 – 1521",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alberto no respondió y en diciembre de 1517 remitió las tesis a Roma. El papa León X encargó al dominico Silvestre Mazzolini que examinara el asunto; Lutero se entrevistó en octubre de 1518 con el cardenal Cayetano en Augsburgo y en enero de 1519 con el nuncio Karl von Miltitz en Altenburgo, sin acuerdo duradero. En el debate de Leipzig, entre junio y julio de 1519, frente al teólogo Johann Eck, Lutero negó que el papa tuviera el derecho exclusivo de interpretar la Escritura y que papas y concilios fueran infalibles; Eck lo comparó con Jan Hus. En 1520 publicó sus tres grandes escritos de ruptura: A la nobleza cristiana de la nación alemana (agosto), Sobre el cautiverio babilónico de la Iglesia y Sobre la libertad cristiana (20 de noviembre). En el primero llamó al laicado a reformar la Iglesia y al papa «Anticristo»; en el segundo redujo los sacramentos al bautismo y la eucaristía y negó que la misa fuera un sacrificio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 15 de junio de 1520 la bula Exsurge Domine le advirtió de excomunión si en sesenta días no se retractaba de 41 proposiciones entresacadas de sus escritos. Lutero quemó públicamente la bula en Wittenberg el 10 de diciembre de 1520. El 3 de enero de 1521, con la bula Decet Romanum Pontificem, León X lo excomulgó. Aunque las medidas no se aplicaron de inmediato por la actitud del papa y del nuevo emperador Carlos V, Lutero fue llamado a la Dieta de Worms: se presentó el 17 de abril —el artículo español dice el 16— y, preguntado si retiraba sus libros, respondió al día siguiente que no podía ni quería retractarse de nada, porque ir contra la conciencia no era seguro. La frase «¡No puedo hacer otra cosa; esta es mi postura!» se le atribuye por tradición, pero los estudiosos dudan de que la pronunciara: no aparece en las actas de los testigos y se añadió en versiones posteriores. El 25 de mayo de 1521 el Edicto de Worms lo declaró proscrito y hereje, prohibió sus obras y ordenó su arresto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien niega que Lutero fuera una creación de los venecianos, pero sostiene que después lo «movieron»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra no lo cree creación de los venecianos, pero sí que luego lo «movieron»; con el calvinismo la ruptura con Roma habría sido total."
+     "titulo": "Wartburg y la Biblia alemana",
+     "cuando": "1521 – 1522",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta de Worms, Lutero desapareció: su protector Federico el Sabio había organizado una falsa captura por jinetes enmascarados el 4 de mayo de 1521 y lo llevó al castillo de Wartburg, cerca de Eisenach. Vivió allí cerca de un año como el caballero Jörg, con barba y atuendo seglar. En ese destierro escribió La abrogación de la misa privada, negó la obligación de confesarse, sostuvo en Sobre los votos monásticos que los votos de monje y monja podían romperse sin pecado y arremetió contra el arzobispo Alberto hasta que este detuvo la venta de indulgencias. Empezó a traducir al alemán el Nuevo Testamento, valiéndose de la edición griega de Erasmo. Se publicó en septiembre de 1522."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Wittenberg, mientras tanto, Andreas Karlstadt y el exagustino Gabriel Zwilling lanzaron reformas más radicales: suprimieron misas privadas, atacaron imágenes de las iglesias y desafiaron a la autoridad. Hubo disturbios y tras la Navidad llegaron los «profetas de Zwickau». Lutero volvió en secreto el 6 de marzo de 1522 y durante ocho días, desde el 9 de marzo, predicó ocho sermones en los que pidió paciencia y confianza en la palabra de Dios frente a la violencia y frenó las reformas precipitadas."
+      }
+     ]
+    },
+    {
+     "titulo": "Matrimonio, guerra de los campesinos y nueva Iglesia",
+     "cuando": "1523 – 1529",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1523 Lutero ayudó a escapar del convento cisterciense de Nimbschen a doce monjas, escondidas en barriles de arenque; una de ellas era Catalina de Bora. Se casaron el 13 de junio de 1525; ella tenía 26 años y él 41. Se instalaron en el antiguo monasterio agustino de Wittenberg, regalo del elector Juan el Constante. Tuvieron seis hijos: Hans (1526), Elisabeth (1527, muerta en la infancia), Magdalena (1529, muerta en 1542 en brazos de su padre), Martín (1531), Pablo (1533) y Margaretha (1534). El matrimonio de Lutero, ya excomulgado y proscrito, dio respaldo al matrimonio de los clérigos, aunque sorprendió a muchos. El dinero solía escasear; Catalina cultivaba tierras, administraba la casa y acogía pensionistas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1524 y 1525 estalló la guerra de los campesinos, al principio en Suabia, Franconia y Turingia. Muchos campesinos, endeudados y agobiados por los señores, interpretaron que la crítica de Lutero a la jerarquía eclesiástica respaldaba su rebeldía; Thomas Müntzer acaudilló las revueltas. Lutero simpatizó al principio con algunas de sus quejas y en 1525 respondió a los Doce Artículos, pero les ordenó obedecer a las autoridades y, tras comprobar la destrucción de conventos y bibliotecas, escribió Contra los campesinos asaltantes y asesinos, en el que llamó a la nobleza a aplastarlos como perros rabiosos. Los príncipes Felipe I de Hesse y Jorge de Sajonia los derrotaron en Frankenhausen el 15 de mayo de 1525, donde murieron unos 6000 sublevados; Müntzer fue ejecutado. Las estimaciones de víctimas oscilan entre 100.000 y 130.000. Muchos campesinos lo consideraron traidor; después Lutero escribió que él había matado a los campesinos durante la rebelión."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1525 y 1529 Lutero organizó su iglesia: en 1526 publicó la Misa alemana, que daba el cáliz a los laicos e incluía cantos en alemán, aunque conservó muchos ritos; en 1529 escribió el Catecismo Menor para el pueblo y el Mayor para los pastores; ya en 1529 había compuesto el himno «Castillo fuerte es nuestro Dios». En octubre de 1529 participó en el coloquio de Marburgo con Zuinglio y otros reformadores suizos: llegaron a un acuerdo en catorce de los quince puntos, pero no en la presencia real de Cristo en la eucaristía. En la Dieta de Espira de 1529, los príncipes y ciudades luteranas protestaron contra la retirada de la tolerancia; de ahí viene el nombre de «protestantes»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que, junto al imperio anglo, con Lutero apareció otra corriente cristiana."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, Calvino y el legado",
+     "cuando": "1530 – 1564",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1530, proscrito por el Imperio, Lutero no pudo asistir a la Dieta de Augsburgo y se quedó en la fortaleza de Coburgo; desde allí influyó en la Confesión de Augsburgo que presentó Melanchthon el 25 de junio ante Carlos V. En 1534 se publicó por fin la Biblia completa en alemán, en seis tomos, con 117 grabados de Lucas Cranach; Lutero y su equipo —Melanchthon, Bugenhagen, Caspar Creuziger y otros— continuaron retocándola hasta el final, y la edición de 1545 fue la última que vio en vida. Su Nuevo Testamento de 1522 ya había tenido una difusión enorme. La Biblia de Lutero no fue la primera en alemán, pero su lenguaje claro y directo, basado en el dialecto de la cancillería sajona, contribuyó a fijar una norma culta del alemán y sirvió de modelo a traducciones posteriores."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1543, tres años antes de morir, publicó los tratados antijudíos Sobre los judíos y sus mentiras y Sobre el nombre sagrado y la estirpe de Cristo. En ellos llamó a los judíos «pueblo del diablo» y pidió incendiar sus sinagogas y escuelas rabínicas, destruir sus libros de oración, prohibir a los rabinos predicar y enseñar, arrasar sus casas, confiscar sus bienes y su dinero y obligarlos al trabajo forzado o a la expulsión. El último sermón que dio, tres días antes de morir, fue otra advertencia contra los judíos. La disputa sobre si su influjo anticipó el antisemitismo nazi dura hasta hoy: unos historiadores ven en sus escritos una inspiración del antisemitismo moderno; otros, como Uwe Siemon-Netto, rechazan esa continuidad; varias iglesias luteranas han repudiado desde los años ochenta esos textos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Lutero, que padecía graves dolencias desde años atrás, viajó en enero de 1546 a Eisleben para mediar en una disputa de herencias y pleitos de la familia de los condes de Mansfeld. Murió allí el 18 de febrero de 1546, a los 62 años: el artículo español da las tres de la mañana y el inglés, las 2:45. Fue enterrado en la iglesia del Palacio de Wittenberg. Circuló entonces la versión de que había muerto angustiado o incluso suicida, que el artículo español califica de falsedad histórica. La excomunión de 1521 seguía en vigor en el momento de su muerte y la Iglesia católica no la ha levantado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ruptura de Lutero con Roma ya era jurídicamente completa en 1521: excomulgado y declarado proscrito. Juan Calvino, nacido en Noyon (Francia) en 1509, se formó como abogado humanista, se separó de la Iglesia católica hacia 1530 y huyó a Basilea, donde en 1536 publicó la Institución de la religión cristiana. Ese año fue llevado a Ginebra por Guillaume Farel para proseguir allí la Reforma; tras exiliarse en Estrasburgo, volvió en 1541 y murió en Ginebra en 1564. Calvino siguió a Lutero en el pecado original, la autoridad de la Escritura, la gracia y la justificación por la fe, pero difirió de él en la eucaristía —entendía la presencia de Cristo en sentido espiritual— y en la eclesiología, y desarrolló con fuerza propia las doctrinas de la predestinación y de la soberanía de Dios. Las doctrinas calvinistas se extendieron por iglesias reformadas, presbiterianas y congregacionalistas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Lutero fue el artífice principal de la Reforma protestante y, gracias a la imprenta, sus escritos circularon por toda Alemania: entre 1500 y 1530 representaron una quinta parte de todo lo impreso en el país. La reacción católica fue la Contrarreforma. Sus traducciones y sus himnos contribuyeron a la literatura y a la música alemanas; su matrimonio con Catalina de Bora sirvió de modelo al clero protestante casado; no fundó una iglesia en el sentido institucional, pero su predicación dio forma a las iglesias luteranas. También dejó escritos sobre educación y sobre la obediencia al poder secular. Su antisemitismo, su papel en la guerra de los campesinos y su actitud hacia quienes disentían son parte del balance que hacen los artículos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que con el calvinismo la ruptura con Roma se hizo total."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Una maniobra veneciana para dirigirlo no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los tres artículos leídos menciona a Venecia, a los venecianos ni a un «imperio anglo» en relación con Lutero, ni dice que alguien lo dirigiera o lo moviera tras su ruptura con Roma. La versión oficial de la ficha tampoco recoge esa maniobra. Lo que consta es la trayectoria de un fraile agustino, profesor en Wittenberg, que actuó como teólogo y reformador religioso."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la ruptura con Roma se cerrara «del todo» con el calvinismo choca con las fechas: Lutero ya había sido excomulgado en 1521 y declarado proscrito por el Imperio, y Calvino, nacido en 1509, se separó de la Iglesia católica hacia 1530. Los artículos describen a Calvino como continuador de la Reforma y sistematizador de la teología reformada, con desacuerdos con Lutero en la eucaristía y en otros puntos, no como quien completó la ruptura del alemán."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto si Lutero clavó realmente las 95 tesis en la puerta de la iglesia: la tradición procede de Melanchthon y de una nota posterior de su secretario Rörer, y algunos historiadores lo niegan. También se discute si las palabras «Aquí estoy; no puedo hacer otra cosa» fueron suyas; el artículo inglés señala que las pruebas son poco fiables. Y sigue el debate histórico sobre cuánto de su antijudaísmo influyó en la Alemania nazi."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -151078,12 +154839,23 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Nicolás de Cusa",
-      "url": "https://es.wikipedia.org/wiki/Nicolás_de_Cusa"
+      "url": "https://es.wikipedia.org/wiki/Nicolás_de_Cusa",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Cusanus, Nicolaus [Nicolas of Cusa]», Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/cusanus/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Nicholas of Cusa",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_of_Cusa",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Paolo Sarpi",
+      "url": "https://es.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -151095,6 +154867,119 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen, estudios y primeros servicios",
+     "cuando": "1401 – 1430",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nicolás de Cusa (Nicolaus von Kues) nació en 1401 en Kues (Cusa), en el suroeste de Alemania. Era el segundo de cuatro hijos del naviero y propietario de barcas Johan Cryfts o Krebs y de Katherina Roemer. Estudió griego y hebreo, además de filosofía, teología, matemáticas y astronomía.\n\nPasó por la escuela de los Hermanos de la Vida Común en Deventer y en 1416 se matriculó en Artes en la Universidad de Heidelberg como clérigo de la diócesis de Tréveris. Poco después se doctoró en Derecho canónico en la Universidad de Padua (1423), donde hizo amistad con el matemático Paolo Toscanelli y conoció a los futuros cardenales Julián Cesarini y Domenico Capranica. En 1425 entró en la Universidad de Colonia: allí estudió las doctrinas de Alberto Magno, el platonismo y Ramón Llull y trabó amistad con el teólogo escolástico Heymeric de Campo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1426 fue secretario del legado papal Orsini, lo que le abrió el círculo de los humanistas y la política eclesiástica; también fue secretario del arzobispo elector de Tréveris Otto de Ziegenhain. En 1427 viajó a Roma como delegado episcopal y en 1428 estudió en París las obras de Ramón Llull; rechazó una oferta de la recién creada Universidad de Lovaina. Fue un gran buscador de manuscritos antiguos: descubrió textos de Cicerón y, en 1429, un códice con dieciséis comedias de Plauto que entregó al cardenal Orsini. Ordenado presbítero en 1430, empezó a destacar como diplomático y teólogo."
+      }
+     ]
+    },
+    {
+     "titulo": "Basilea: del conciliarismo al apoyo al papa",
+     "cuando": "1431 – 1440",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1431 participó en el Concilio de Basilea, donde trabó amistad con Juan de Segovia. Entre 1432 y 1436 defendió el conciliarismo, la superioridad del concilio general sobre el papa. En la asamblea representó a Ulrich von Manderscheid, uno de los candidatos al arzobispado de Tréveris, y escribió De concordantia catholica (1434), una síntesis sobre Iglesia e Imperio que equilibraba la jerarquía con el consentimiento. Sostenía que el gobierno se funda en el consentimiento de los gobernados y propuso un método para elegir al emperador muy parecido al que hoy se conoce como voto Borda. También intervino en la cuestión husita, predicó la cruzada contra los turcos y medió entre Francia e Inglaterra."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La radicalización antipapal del concilio le desconcertó: hacia 1437 se reconcilió con las tesis del papa Eugenio IV y se convirtió en su apoyo intelectual más relevante. Argumentó que Basilea no contaba con el consentimiento de toda la Iglesia, sobre todo de los príncipes, y que la Iglesia se despliega desde Pedro, lo que le permitió defender al papa sin renunciar a la reforma. Ya en 1433 había identificado como falsa la Donación de Constantino, la pretendida donación hecha al papa, falsedad que confirmó unos años después Lorenzo Valla; también denunció la falsedad de las Decretales pseudoisidorianas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1437 y 1438 formó parte de la delegación enviada a Constantinopla para traer al emperador bizantino y a sus representantes al concilio papal de Florencia (1439), que buscó la unión con la Iglesia ortodoxa; la unión acordada duró muy poco. Él contó que la idea de su tratado De docta ignorantia, terminado el 12 de febrero de 1440, le vino en una experiencia de iluminación divina durante el viaje de vuelta en barco desde Constantinopla."
+      }
+     ]
+    },
+    {
+     "titulo": "Cardenal, obispo y reformador en el Imperio",
+     "cuando": "1446 – 1460",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Era legado papal en Alemania desde 1446 y el papa Nicolás V lo nombró cardenal en 1448 por sus méritos. El artículo en inglés data en 1450 su nombramiento como obispo-príncipe de Brixen, en el Tirol; el español coloca ambos nombramientos en 1448. En todo caso, el duque Segismundo de Austria no aceptó su nombramiento. Como legado en los países germánicos se empeñó en reformar la Iglesia: celebró un concilio provincial en Salzburgo, envió visitadores a monasterios benedictinos y agustinos, pasó por Viena, Núremberg, Érfurt y Magdeburgo, prohibió en algunos lugares cultos supersticiosos y visitó el monasterio de Windesheim y las ciudades de Utrecht, Haarlem, Nimega, Maastricht y Lieja. Su Gran Legación de 1450 a 1452 le llevó a recorrer casi 3000 millas —unos 4800 kilómetros— predicando, enseñando y reformando. El papa anuló algunos de sus decretos y fracasó su intento de acabar con las peregrinaciones a las hostias sangrantes de Wilsnack."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Como obispo, entre 1452 y 1458, intentó imponer reformas y recuperar las rentas perdidas de la diócesis, y chocó por ello con el duque Segismundo de Austria, que lo encarceló en 1460. El papa Pío II excomulgó a Segismundo y puso entredicho en sus tierras; Nicolás pudo volver a Roma, pero ya no regresó a su diócesis. Segismundo cedió unos días después de la muerte de Nicolás. En 1459, Pío II lo nombró camarlengo del Colegio Cardenalicio y vicario general —el artículo inglés precisa que lo fue en los Estados Pontificios— y le encargó la Reformatio generalis, un tratado de reforma general de la Iglesia que no se aplicó. El artículo español le atribuye la invención de las lentes cóncavas para tratar la miopía."
+      }
+     ]
+    },
+    {
+     "titulo": "La docta ignorancia y un universo sin centro",
+     "cuando": "1440 – 1464",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su obra más conocida, De docta ignorantia (1440), es un tratado de epistemología y metafísica. Sostiene que la mente humana finita no puede conocer plenamente a la mente divina infinita, pero sí puede hacerse consciente de sus límites y alcanzar así una «ignorancia docta» o instruida. Todo conocimiento va de lo conocido a lo desconocido mediante proporciones, y como no hay proporción perfecta entre lo medido y la medida, la ciencia humana es conjetural (De coniecturis, 1441–1442). Dios es la coincidencia de los opuestos, el Máximo absoluto e inalcanzable; el intelecto humano es imagen de Dios y tiende a Él sin poder aprehenderlo. La obra muestra la influencia del neoplatonismo y de la teología negativa, y cita con frecuencia a Pseudo-Dionisio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "De su idea de un Dios infinito y uno deduce que el mundo también es infinito: no habría centro del universo, la Tierra no sería su centro, no habría un lugar privilegiado ni quietud, sino movimiento en todo, incluido el Sol. Especuló además con la pluralidad de mundos, idea que más de un siglo después retomó Giordano Bruno, que lo había leído. Se le reconocen aportaciones matemáticas, una propuesta de reforma del calendario juliano —no realizada hasta la reforma gregoriana de 1582— y observaciones médicas: las lentes cóncavas para la miopía y el conteo de las pulsaciones con ayuda de un reloj de agua."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1449 respondió con la Apología de la docta ignorancia a las acusaciones de herejía y panteísmo del teólogo escolástico de Heidelberg John Wenck; algunos lo sospecharon de panteísmo. Tras la caída de Constantinopla en manos de los turcos (1453) escribió De pace fidei, donde imagina un concilio en el cielo con representantes de todas las religiones que acuerdan una sola fe en distintos ritos y reconoce valor a las demás religiones. Su postura era comerciar con los otomanos y aceptar sus conquistas, no reconquistar Constantinopla. En 1461, a petición de Pío II, escribió Cribratio Alkorani, un examen del Corán que reconocía a judíos y musulmanes una parte de la verdad. Rechazó que los seres humanos pudieran tener relaciones carnales con demonios o adoptar formas de animales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, para Cusa, el ser humano puede conocer la razón de la creación, y que Paolo Sarpi quiso destruir esa visión."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, fortuna y legado",
+     "cuando": "1458 – 2001",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En sus últimos años escribió De beryllo (1458), De possest (1460), De non aliud (1462), De venatione sapientiae (1462), De ludo globi (1463), Compendium (1463) y De apice theoriae (1464), entre otros tratados. Murió en Todi (Umbría) el 11 de agosto de 1464. Fue sepultado en la iglesia romana de San Pietro in Vincoli; su sepultura se perdió, pero se conserva su monumento con la imagen del cardenal. Según su voluntad, su corazón reposa en la capilla del Cusanusstift de Kues, la institución benéfica que fundó y a la que legó toda su herencia; sigue siendo hoy un hogar para ancianos y guarda muchos de sus manuscritos. El cráter lunar Cusanus lleva su nombre."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus obras se publicaron en el siglo XVI en París y Basilea. Jacques Lefèvre d'Étaples lo citó y editó su Opera en París en 1514, y también lo citó Charles de Bovelles. Giordano Bruno lo citó y se cree que influyó en Leibniz; no hubo, en cambio, una escuela cusana, y sus obras fueron en gran parte desconocidas hasta el siglo XIX. En el siglo XX Ernst Cassirer lo aclamó como «primer pensador moderno» y lo hizo centro de la filosofía italiana del Renacimiento; Eugenio Garin y Paul Oskar Kristeller cuestionaron esa tesis y negaron casi cualquier vínculo considerable con Marsilio Ficino o Giovanni Pico. Sigue el debate sobre si fue esencialmente medieval o renacentista. En 2001 se celebró en cuatro continentes el sexto centenario de su nacimiento. La versión oficial de la ficha lo describe como filósofo, matemático y cardenal alemán, autor de La docta ignorancia (1440) y figura clave del paso de la filosofía medieval a la moderna; el artículo español lo llama además padre de la filosofía alemana."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus opiniones sobre el Imperio, que quería reformar y fortalecer, se citaron en los siglos XVI y XVII contra las pretensiones de poder temporal de los papas. Los escritores protestantes citaban con gusto a un cardenal contra Roma, aunque rechazaban sus escritos contra los husitas porque daban a la Iglesia demasiado poder para interpretar la Escritura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el humanismo de Cusa está detrás de la idea de Estado nación y que era el gran peligro para la nobleza veneciana."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores añaden que los escritos de Paolo Sarpi sirvieron para frenar el humanismo que representaba Cusa."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las tres fuentes de Wikipedia leídas hoy menciona a Paolo Sarpi en relación con Nicolás de Cusa ni habla de una nobleza veneciana que viera en su humanismo un peligro. La cronología impide un trato personal: Sarpi nació en Venecia en 1552 y murió en 1623, casi un siglo después de la muerte de Cusa en 1464. No consta qué escritos de Sarpi habrían frenado ese humanismo, ni que Sarpi leyera a Cusa."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco está demostrado en lo leído que el humanismo de Cusa esté detrás de la idea de Estado nación. La versión oficial de la ficha advierte de que vincularlo con el origen del Estado nación es una lectura propia de ciertos autores, no un consenso. Los artículos consultados no lo relacionan con el Estado nación ni con la nobleza veneciana."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda por precisar si la tesis de que el ser humano puede conocer la razón de la creación resume bien a Cusa: los artículos consultados insisten en que la mente finita no puede conocer plenamente a Dios, que el Absoluto es inalcanzable y que la ciencia humana es conjetural. Tampoco está documentada en lo leído una relación directa entre Sarpi y esa visión de Cusa, ni la clase de vínculo que se atribuye a sus escritos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -161561,7 +165446,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Tomás Moro",
       "url": "https://es.wikipedia.org/wiki/Tom%C3%A1s_Moro",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Thomas More",
@@ -161584,24 +165469,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jurista y humanista nacido en Londres el 7 de febrero de 1478; pensó en hacerse monje y siguió como laico con prácticas ascéticas. Entró en el Parlamento en 1504."
+     "titulo": "Quién fue: infancia y formación",
+     "cuando": "1478 – 1504",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tomás Moro nació en Londres el 7 de febrero de 1478, hijo mayor del jurista sir John More y de Agnes Graunger. Cursó sus primeros estudios en la escuela de San Antonio y en 1486 pasó a servir como paje al cardenal John Morton, arzobispo de Canterbury y lord canciller. En 1492 ingresó en el Canterbury College de Oxford, donde estudió dos años con los humanistas Thomas Linacre y William Grocyn, pero se marchó sin graduarse. En 1494 pasó a estudiar leyes en el New Inn y en 1496 en Lincoln's Inn; hacia 1502 fue admitido como abogado.\n\nHacia 1501 ingresó en la Tercera Orden de San Francisco y vivió como laico en un convento cartujo hasta 1504, entregado al estudio religioso. Llegó a pensar en hacerse monje, pero decidió seguir siendo laico: se presentó a las elecciones al Parlamento en 1504 y en 1505 se casó con Jane Colt. Toda su vida conservó prácticas ascéticas, como llevar un cilicio en la pierna."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Publicó «Utopía» en Lovaina en 1516, sobre una sociedad ideal en una isla. Fue lord canciller de Enrique VIII de 1529 a 1532; al oponerse al matrimonio con Ana Bolena y rechazar el Acta de Supremacía fue condenado por traición y decapitado el 6 de julio de 1535. Pío XI lo canonizó en 1935 y Juan Pablo II lo hizo patrón de gobernantes y políticos en 2000."
+     "titulo": "«Utopía» y los primeros años en la política",
+     "cuando": "1504 – 1517",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Parlamento de 1504 Moro se opuso a la petición de dinero de Enrique VII y logró que la subvención pedida se redujera; el rey no se lo perdonó y encarceló en la Torre a su padre hasta que pagó una multa de 100 libras. A partir de 1510 fue subalguacil de Londres y se ganó fama de funcionario honesto y eficaz. En 1514 fue maestro de peticiones y consejero privado, y en 1515 formó parte de una embajada comercial en Flandes.\n\nEn 1516 se publicó en Lovaina, en latín y por gestión de Erasmo de Róterdam, «Utopía», su obra más conocida. Es un relato enmarcado que contrasta la conflictiva Europa de su tiempo con una isla imaginaria, Utopía, donde la propiedad comunal sustituye a la propiedad privada, las leyes son sencillas, hombres y mujeres reciben la misma educación y hay una tolerancia religiosa casi total. En 1517 entró al servicio de Enrique VIII como maestro de peticiones y miembro del Consejo Real."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Tomás Moro como un humanista católico y autor de «Utopía», y sostiene que ese libro es un antecedente del comunismo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue un humanista católico cuya «Utopía» es precedente del comunismo."
+     "titulo": "Al servicio de Enrique VIII",
+     "cuando": "1517 – 1529",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1517 Moro fue diplomático y consejero del rey. En 1520 ayudó a Enrique VIII a redactar la «Assertio Septem Sacramentorum», en defensa de los sacramentos; en 1521 fue nombrado caballero, y en 1523 presidente de la Cámara de los Comunes. En 1525 se trasladó a Chelsea y fue canciller del ducado de Lancaster. En 1529, tras la caída del cardenal Wolsey, fue nombrado lord canciller, el primer laico en el cargo desde hacía varios siglos.\n\nEn esa etapa acumuló cargos y honores; como canciller resolvió los casos con rapidez y en 1532 fue responsable de introducir en la legislación el Estatuto de Alcantarillado. Escribió además obras contra Lutero y contra Tyndale. Durante su cancillería fueron quemadas en la hoguera seis personas por herejía, aunque el alcance de su responsabilidad en esas condenas es discutido."
+      }
+     ]
+    },
+    {
+     "titulo": "La ruptura con el rey",
+     "cuando": "1530 – 1534",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1530 Moro no firmó la carta de nobles y prelados que pedía al papa la anulación del matrimonio de Enrique VIII con Catalina de Aragón. El conflicto por la supremacía entre el papado y el rey fue creciendo: en 1531 un decreto exigió al clero reconocer al rey como jefe supremo de la Iglesia de Inglaterra, y Moro se negó a firmar el juramento de supremacía. El 16 de mayo de 1532 dimitió como lord canciller, aunque conservó el favor real.\n\nEn 1533 no asistió a la coronación de Ana Bolena. En 1534 se negó a prestar el juramento de la Ley de Sucesión y el Acta de Supremacía: aunque aceptaba el derecho del Parlamento a declarar reina a Ana, rechazaba la validez espiritual del segundo matrimonio del rey y la autoridad de la Corona sobre la Iglesia. Fue encarcelado en la Torre de Londres el 17 de abril de 1534. En prisión escribió obras devocionales, como el «Diálogo de consuelo contra la tribulación»."
+      }
+     ]
+    },
+    {
+     "titulo": "El proceso, la ejecución y el reconocimiento",
+     "cuando": "1535 – 2000",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El juicio de Moro se celebró el 1 de julio de 1535 ante un tribunal encabezado por el nuevo lord canciller, Thomas Audley. Fue acusado de alta traición por violar la Ley de Traición de 1534, declarado culpable y decapitado en Tower Hill el 6 de julio de 1535. Su cuerpo fue sepultado sin nombre en la capilla de San Pedro ad Vincula, dentro de la Torre de Londres, y su cabeza fue exhibida en el puente de Londres.\n\nLa Iglesia católica lo considera un mártir de la Reforma. Fue beatificado por León XIII el 29 de diciembre de 1886 y canonizado por Pío XI el 19 de mayo de 1935. Desde 1980 la Comunión anglicana lo conmemora también como mártir. El 31 de octubre de 2000, Juan Pablo II lo declaró «patrón celestial de los estadistas y políticos»."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: la huella de «Utopía»",
+     "cuando": "1516 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Utopía» dio lugar a la ficción utópica y distópica posterior. Teóricos marxistas como Karl Kautsky la consideraron una crítica de la explotación económica y social de la Europa premoderna, y el nombre de Moro figuró entre los pensadores elogiados por el comunismo soviético. La obra inspiró también a socialistas como William Morris. Muchos autores, en cambio, consideran que el comunismo de su Utopía es puramente satírico."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su catolicismo y la consideración de precursor del socialismo utópico constan en la fuente. Que de él derive el comunismo moderno es una lectura más amplia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El catolicismo de Moro y su fama de precursor del socialismo utópico constan en las fuentes consultadas; que de «Utopía» derive el comunismo moderno es una lectura más amplia, y el carácter satírico de la comunidad ideal sigue discutiéndose. Tampoco está cerrado el alcance de su responsabilidad en las condenas por herejía de su cancillería. El lugar de nacimiento en Milk Street procede de biógrafos posteriores, sin confirmación contemporánea."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -163063,35 +167001,83 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: William Montagu, 2nd Earl of Salisbury",
       "url": "https://en.wikipedia.org/wiki/William_Montagu,_2nd_Earl_of_Salisbury",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Guillermo de Montaigu (1328-1397)",
       "url": "https://es.wikipedia.org/wiki/Guillermo_de_Montaigu_(1328-1397)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Montagu Norman, 1st Baron Norman",
+      "url": "https://en.wikipedia.org/wiki/Montagu_Norman,_1st_Baron_Norman",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Noble inglés nacido en Donyatt (Somerset) el 25 de junio de 1328, hijo mayor del primer conde de Salisbury; heredó el título en 1344. Fue además rey de Man. Murió en 1397."
+     "titulo": "Nacimiento, herencia y Jarretera",
+     "cuando": "1328 – 1348",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Montagu (o Montacute), segundo conde de Salisbury, cuarto barón Montagu y caballero de la Jarretera, nació el 25 de junio de 1328 en Donyatt (Somerset). Era el hijo mayor de William Montagu, primer conde de Salisbury, y de Catherine Grandison. Al morir su padre en 1344 heredó los títulos de conde y de rey de Mann; la fuente inglesa lo llama el segundo rey de un reino independiente de Man. El 13 de julio de 1346 fue armado caballero. En 1348, cuando ya estaba casado con una prima hermana del rey, fue uno de los caballeros admitidos en la fundación de la Orden de la Jarretera. Una de sus hermanas, Philippa (muerta el 5 de enero de 1382), se casó con Roger Mortimer, segundo conde de March."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró en la Orden de la Jarretera en su fundación, en 1348. Mandó tropas en Francia, incluida la retaguardia del Príncipe Negro en Poitiers (1356), negoció el tratado de Brétigny y estuvo en el consejo del rey. Su primer matrimonio, con Juana de Kent, quedó anulado por el enlace secreto anterior de ella."
+     "titulo": "El matrimonio anulado con Juana de Kent",
+     "cuando": "hacia 1340 – 1349",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A principios de la década de 1340, William se casó con Juana de Kent, prima hermana del rey y princesa de Inglaterra. Ambos tenían la misma edad y estaban en su primera adolescencia. Él lo hizo de buena fe, sin saber que Juana, a los doce años, se había casado en secreto con Thomas Holland antes de que este partiese de Inglaterra a una cruzada. Cuando Holland volvió en 1348 declaró que Juana era su mujer y pidió que se la devolvieran. La investigación concluyó que el matrimonio con Holland era válido y, por tanto, el de William inválido. William intentó entorpecer el proceso interfiriendo con los representantes de Juana y reteniéndola para que no testimoniara; solo la liberó tras una segunda petición de Holland y la orden de la Iglesia. Juana declaró que había consentido el matrimonio con Holland y que se había consumado. El papa anuló en 1349 el matrimonio de William con Juana. No se sabe si vivieron juntos durante aquellos años, porque no hay registros. En octubre de 1361 Juana se casó con Eduardo, el Príncipe Negro."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue cofundador de la Orden de la Jarretera dentro del linaje que atribuye a Montagu Norman."
+     "titulo": "Las campañas de Francia",
+     "cuando": "1346 – 1360",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con veintiún años, William mostró dotes de mando militar. Sirvió como comandante de las fuerzas inglesas en Francia en muchos de los años siguientes: en 1355 mandó la retaguardia del ejército de Eduardo, el Príncipe Negro, y de nuevo estuvo en la retaguardia en la batalla de Poitiers (1356); sirvió también en 1357, 1359 y 1360. Más tarde, en 1360, fue uno de los comisionados que negociaron el Tratado de Brétigny. La fuente inglesa lo describe como comandante del ejército inglés en las campañas francesas de Eduardo III durante la guerra de los Cien Años."
+      }
+     ]
+    },
+    {
+     "titulo": "Consejo del rey, vejez y muerte",
+     "cuando": "1360 – 1397",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tratado abrió un periodo de calma en el que William sirvió en el consejo del rey, trabajando de cerca con Eduardo III. Volvió al campo de batalla en 1369, en la expedición de Juan de Gante al norte de Francia, y luego en otras incursiones y comisiones para negociar treguas con los franceses. Ayudó a Ricardo II a sofocar la rebelión de Wat Tyler y en 1385 acompañó a Ricardo II en su expedición a Escocia.\n\nSe casó en segundas nupcias con Elizabeth, hija de John de Mohun, noveno lord Mohun de Dunster. Vivieron en Bisham Manor, en Berkshire, y tuvieron un hijo y dos hijas. El hijo, sir William Montacute, se casó con lady Elizabeth FitzAlan, hija de Richard Fitzalan, undécimo conde de Arundel, pero murió en un torneo en 1383 sin descendencia. En 1392–1393 William vendió el señorío de la isla de Man a William le Scrope de Bolton. Murió el 3 de junio de 1397 y el condado lo heredó su sobrino John Montagu, tercer conde de Salisbury."
+      }
+     ]
+    },
+    {
+     "titulo": "El linaje atribuido a Montagu Norman",
+     "cuando": "1871 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Montagu Collet Norman, primer barón Norman (6 de septiembre de 1871 – 4 de febrero de 1950), fue un banquero inglés, gobernador del Banco de Inglaterra entre 1920 y 1944. Era el hijo mayor de Frederick Norman y de Lina Susan Penelope Collet, hija de Mark Wilks Collet, primer baronet y también gobernador del Banco de Inglaterra. La familia Norman era conocida en la banca; su hermano Ronald Collet Norman y su sobrino Mark Norman fueron banqueros destacados. Se educó en Eton y pasó un año en el King's College de Cambridge. El artículo inglés sobre él no menciona ningún parentesco con William de Montagu ni con los condes de Salisbury."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo pone en el linaje que atribuye a Montagu Norman, y lo presenta como segundo conde de Salisbury y uno de los fundadores de la Orden de la Jarretera. Esa atribución no está respaldada por la versión oficial ni por los artículos leídos: el banquero era hijo de Frederick Norman y de Lina Collet, y su biografía no menciona a los Montagu ni a los condes de Salisbury."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su condición de caballero fundador consta. El vínculo genealógico con Montagu Norman no se ha comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La condición de William de Montague como uno de los caballeros fundadores de la Orden de la Jarretera en 1348 consta en las dos wikipedias. En cambio, el vínculo genealógico con Montagu Norman no se ha comprobado: la biografía de este no lo menciona y no se ha consultado ninguna fuente que lo documente. Tampoco se sabe si William y Juana de Kent llegaron a vivir juntos durante su matrimonio, porque no hay registros."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -178631,15 +182617,109 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Paracelsus (en)",
       "url": "https://en.wikipedia.org/wiki/Paracelsus",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Michaleas, Laios, Tsoucalas y Androutsos, «Theophrastus Bombastus Von Hohenheim (Paracelsus) (1493–1541)», Toxicology Reports (2021)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7920879/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Paracelso",
+      "url": "https://es.wikipedia.org/wiki/Paracelso",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Paracelso, médico y alquimista del Renacimiento",
+     "cuando": "1493 – 1541",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Theophrastus Bombast von Hohenheim, conocido como Paracelso, nació el 10 de noviembre de 1493 en Einsiedeln, cerca del paso de Etzel, en el cantón suizo de Schwyz, y murió el 24 de septiembre de 1541 en Salzburgo. Fue médico, alquimista, teólogo laico y filósofo del Renacimiento alemán. Su padre, Wilhelm, químico y médico, lo educó en botánica, medicina, mineralogía, minería y filosofía natural; estudió después en Basilea y Viena y se doctoró en Ferrara hacia 1515 o 1516. La Wikipedia española lo recuerda como alquimista, médico y astrólogo suizo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1517 y 1524 viajó por Europa como cirujano militar. En 1527 fue médico de la ciudad de Basilea y dio clase en alemán, no en latín; criticó a los médicos y boticarios de la ciudad y quemó públicamente obras de Galeno y Avicena. Dejó Basilea en 1528 y llevó vida itinerante. Completada su «Paragranum» hacia 1530, en 1531 dedicó a Joachim Vadian el «Opus Paramirum»; en 1536 publicó «Die große Wundarzney». Rechazó en gran parte las filosofías de Aristóteles y Galeno y la teoría de los cuatro humores, aunque aceptó los cuatro elementos como base sobre la que construir."
+      }
+     ]
+    },
+    {
+     "titulo": "Su medicina: química, dosis y astros",
+     "cuando": "1526 – 1536",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paracelso fue uno de los primeros profesores de medicina que reconocieron que el médico necesitaba química. Usó productos químicos y minerales para curar, practicó la terapia química y el urianálisis químico, y sostuvo que los órganos funcionaban alquímicamente, separando lo puro de lo impuro. Frente a los cuatro humores de Galeno, habló de tres —sal, azufre y mercurio— y definió la enfermedad como la separación de uno de ellos de los otros dos. Para atacar la sífilis empleó dosis medidas de mercurio; también se sirvió del azufre y del mercurio para combatir enfermedades."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se le atribuyen el uso del láudano, el nombre del zinc («zincum», hacia 1526) y la máxima «sola dosis facit venenum»: solo la dosis hace al veneno. Sostuvo que sustancias venenosas en dosis grandes podían ser curativas en dosis pequeñas. Practicó la astrología y escribió secciones sobre talismanes astrológicos para curar; concibió el firmamento dentro del cuerpo humano («Astrum in corpore») y llamó a esa constelación individual «Ascendente» u horóscopo. En 1536 defendió en «Die große Wundarzney» limpiar las heridas en vez de aplicarles sustancias nocivas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tria prima: azufre, mercurio y sal",
+     "cuando": "Hacia 1530",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Del estudio de los elementos, Paracelso tomó la idea de tres principios o «tria prima» para explicar la naturaleza de los medicamentos, que creía compuestos de ellos: el azufre, combustible; el mercurio, fluido y cambiante, y la sal, sólida y permanente. La primera mención del modelo mercurio-azufre-sal está en el «Opus Paramirum», fechado hacia 1530 (la biografía del artículo lo da por completado en 1531). Paracelso tomó la importancia de estos tres cuerpos de la alquimia medieval, donde ocupaban un lugar destacado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Lo demostraba quemando un trozo de madera: el fuego era obra del azufre, el humo era el mercurio y la ceniza que quedaba era la sal. Creía que los tres principios contenían los venenos que contribuyen a todas las enfermedades y que cada enfermedad tenía tres curas distintas según cuál de ellos estuviera afectado. También le servían para explicar la medicina porque cada propiedad existía en muchas formas físicas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa añade que la tria prima definía la identidad humana: la sal representaba el cuerpo; el mercurio, el espíritu (imaginación, juicio moral y facultades mentales superiores), y el azufre, el alma (emociones y deseos). El resumen de la ficha recoge otra correspondencia —azufre-espíritu, mercurio-alma y sal-cuerpo—, que es la que defiende la lectura recogida como tesis."
+      }
+     ]
+    },
+    {
+     "titulo": "Lectura simbólica y astrológica de la tria prima",
+     "cuando": "Hacia 1530 – actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta la alquimia como un sistema basado en tres principios: el azufre (espíritu, fuego, masculino), el mercurio (alma, acuoso, femenino, el flujo temporal que hay que «fijar») y la sal (cuerpo), y sostiene que ese ternario cobró importancia a partir de Paracelso. La versión oficial confirma que Paracelso adoptó la tria prima, pero describe el azufre como lo combustible, el mercurio como lo fluido y cambiante y la sal como lo sólido y permanente, sin asignarles esos géneros ni ese sentido astrológico. La Wikipedia inglesa invierte además las correspondencias anímicas: sal-cuerpo, mercurio-espíritu y azufre-alma."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura propone ligar azufre, mercurio y sal con el Sol, la Luna y el Ascendente. Las fuentes leídas confirman que Paracelso fue astrólogo practicante y que dio al Ascendente un lugar central en su idea del «Astrum in corpore», pero no contienen esa correlación concreta con los tres principios; la ficha la recoge como propuesta de un autor, no como hecho."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Paracelso: ediciones, seguidores y críticas",
+     "cuando": "1541 – 1661",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paracelso murió en Salzburgo en 1541 sin publicar buena parte de su obra. Sus manuscritos se perdieron, pero Johannes Huser editó en Basilea muchas de sus obras entre 1589 y 1591. Las reimpresiones se multiplicaron entre finales del siglo XVI y comienzos del XVII y el movimiento paracelsiano se extendió; una farmacopea del Real Colegio de Médicos de Londres de 1618 incluía remedios «paracelsianos». En el mismo periodo abundó la escritura pseudo-paracelsiana, hasta el punto de que los biógrafos no pueden separar tradición y leyenda. La Wikipedia española señala además que el personaje de Fausto, en la obra de Goethe de 1808, tiene influencia de Paracelso."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1661 Robert Boyle publicó «The Sceptical Chymist». En ese diálogo rechazó tanto los tres principios de Paracelso —sal, azufre y mercurio— como los cuatro elementos aristotélicos, y en general cualquier sistema con un número predeterminado de elementos; sus argumentos se dirigían sobre todo a la teoría paracelsiana por ser la que más se apoyaba en la experiencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con exactitud cuándo se redactó el «Opus Paramirum»: la ficha y un pasaje del artículo inglés datan la primera mención de la tria prima hacia 1530, mientras la biografía del mismo artículo dice que lo completó en 1531.\n\nTampoco está claro si la identificación de azufre, mercurio y sal con espíritu, alma y cuerpo fue la de Paracelso o una sistematización posterior: las fuentes leídas dan correspondencias distintas y aquí no se han consultado los textos originales."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay en las fuentes leídas ninguna prueba de que Paracelso asociara los tres principios con el Sol, la Luna y el Ascendente. La propuesta queda como lectura simbólica sin confirmar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -179059,7 +183139,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Vitalismo",
       "url": "https://es.wikipedia.org/wiki/Vitalismo",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Vitalism",
+      "url": "https://en.wikipedia.org/wiki/Vitalism",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Montpellier vitalism",
+      "url": "https://en.wikipedia.org/wiki/Montpellier_vitalism",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -179083,6 +183173,99 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Raíces: del pneuma a la Edad Moderna",
+     "cuando": "Antigüedad – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El vitalismo es una corriente filosófica que sitúa la vida en el centro de toda reflexión, rechaza el mecanicismo científico y el racionalismo puro y postula que los seres vivos poseen una fuerza o impulso vital que los distingue de lo inanimado y no está sujeto a las leyes fisicoquímicas generales. A ese impulso se le llama «élan vital», término acuñado por Henri Bergson en 1907. Los vitalistas trazan una frontera entre lo vivo y lo inerte: la muerte sería la pérdida de ese impulso, no solo el deterioro de la organización del sistema."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En medicina, muchas tradiciones curativas han explicado la enfermedad como un desequilibrio de las fuerzas vitales: en la tradición hipocrática europea se asociaron a los cuatro humores, y en Asia se habló de qi o prana. La idea de un principio vital en los seres vivos se remonta al menos al antiguo Egipto; los estoicos dieron al pneuma el papel del logos y Galeno creía que los pulmones lo tomaban del aire. En la Europa medieval el pneuma ayudó a formar las teorías del éter. En la Edad Moderna hubo vitalistas como el anatomista inglés Francis Glisson (1597-1677) y el médico italiano Marcello Malpighi (1628-1694)."
+      }
+     ]
+    },
+    {
+     "titulo": "La escuela de Montpellier y el siglo XVIII",
+     "cuando": "Segunda mitad del siglo XVIII – 1800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El vitalismo médico se desarrolló ante el fracaso del mecanicismo cartesiano para explicar la singularidad de lo orgánico. Su forma más conocida fue la de la facultad de Montpellier, en el sur de Francia, durante la segunda mitad del siglo XVIII, con Paul Joseph Barthez (1734-1806) y Théophile de Bordeu (1722-1776) entre sus principales figuras; entre sus antecedentes se cita a Paracelso. La escuela surgió influida por médicos y filósofos de su tiempo, interpretaba la enfermedad como una disfunción de todo el organismo y persistió más de un siglo en la Universidad de Montpellier, institución conocida por su apertura a las ideas filosóficas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los vitalistas de Montpellier veían a los organismos vivos como unidades indivisibles animadas por un «principio vital» que no se reducía a la actividad física de los órganos, aunque también se distinguía del alma pensante. Era una posición intermedia entre el mecanicismo de principios del siglo XVIII y el vitalismo animista que se atribuye a Stahl, así como entre el materialismo y el espiritualismo. El término «vitalismo» se introdujo en esa estela: lo usó Charles-Louis Dumas, decano de la Facultad de Medicina de Montpellier, en sus «Principes de Physiologie» (1800). A finales del siglo XVIII la escuela gozaba de prestigio en Francia y competía con la de París, más materialista y partidaria de una medicina «organicista» centrada en el estudio de los órganos. La versión oficial de la ficha añade que París acabó imponiéndose."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en el siglo XVIII la principal escuela médica europea era vitalista y que arrancaba sobre todo de Paracelso. La versión oficial de la ficha coincide en presentar el vitalismo de Montpellier como su forma más conocida y cita a Paracelso entre sus antecedentes, pero no afirma que fuera la principal escuela de Europa ni que dependiera directamente de él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura minoritaria afirma que esa corriente influyó en Hahnemann y en la obra científica de Goethe sobre los arquetipos de la naturaleza. Las fuentes leídas confirman que Hahnemann figura entre los representantes del vitalismo y que su homeopatía postula una fuerza vital inmaterial; sobre Goethe, ninguna de ellas lo menciona."
+      }
+     ]
+    },
+    {
+     "titulo": "Médicos, naturalistas y magnetismo animal",
+     "cuando": "1759 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre los representantes del vitalismo figuran el médico alemán Georg Ernst Stahl (1659-1734), el escocés John Hunter (1728-1799), el alemán Samuel Hahnemann (1755-1843), fundador de la homeopatía, el francés Xavier Bichat (1771-1802), François Magendie (1783-1855) y el químico sueco Jöns Jacob Berzelius (1779-1848). Bichat trabajó en el Hôtel-Dieu de París y fue un referente de la tradición vitalista francesa; Hunter habló de un «principio viviente» añadido a la mecánica. Otros naturalistas explicaron la formación de los organismos por fuerzas formativas internas: Caspar Friedrich Wolff con su «vis essentialis» (1759) y Johann Friedrich Blumenbach con su «Bildungstrieb» (1781), tras comprobar que un Hydra cortado regenera sus partes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La homeopatía de Hahnemann sostenía una visión inmaterial de la enfermedad: trastornos dinámicos del principio vital que anima el cuerpo humano. Otra teoría vitalista popular del siglo XVIII fue el magnetismo animal de Franz Mesmer (1734-1815), que postulaba una fuerza presente solo en seres humanos y animales. Dos comisiones nombradas por Luis XVI, una presidida por Benjamin Franklin y con Lavoisier entre sus miembros, examinaron sus efectos y concluyeron que el fluido sin imaginación era impotente, mientras la imaginación sin fluido podía producirlos."
+      }
+     ]
+    },
+    {
+     "titulo": "La química y la fisiología experimental: el declive",
+     "cuando": "1828 – finales del siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El químico alemán Friedrich Wöhler sintetizó urea a partir de compuestos inorgánicos en 1828. La Wikipedia en español afirma que esa síntesis descartó la hipótesis vitalista; la inglesa matiza que las fuentes actuales no respaldan la creencia popular de que el vitalismo muriera con Wöhler, idea que el historiador Peter Ramberg llama «mito de Wöhler» y que atribuye a un relato divulgativo de 1931. Antes, Berzelius había sostenido que un compuesto orgánico se distinguía por requerir organismos en su síntesis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En fisiología, Johannes Peter Müller defendió posiciones vitalistas en su «Handbuch der Physiologie» (1833-1844), texto de referencia durante buena parte del siglo XIX; Louis Pasteur (1822-1895), tras refutar la generación espontánea, interpretó la fermentación como una «acción vital». Frente a ellos, la medicina experimental de Claude Bernard se impuso y el vitalismo médico decayó. La versión oficial de la ficha resume que Montpellier rivalizaba con la escuela de París, más mecanicista, que acabó ganando. En 1912 Jacques Loeb publicó «The Mechanistic Conception of Life», y la crítica señaló que los vitalistas no habían descartado las explicaciones mecanicistas."
+      }
+     ]
+    },
+    {
+     "titulo": "El vitalismo filosófico y su lugar actual",
+     "cuando": "1907 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Henri Bergson (1859-1941) acuñó en 1907 el término «élan vital»; la Wikipedia española cita también a Friedrich Nietzsche, Hans Driesch (1867-1941), Teilhard de Chardin, José Ortega y Gasset —su «raciovitalismo»—, Pierre Lecomte du Noüy y Wilhelm Reich, que llamó «orgón» al impulso vital. Driesch sostuvo que sus experimentos con embriones divididos mostraban que la vida no se rige por leyes fisicoquímicas; Johannes Reinke y Oscar Hertwig defendieron un neovitalismo. La ficha oficial resume que en el siglo XIX el vitalismo médico decayó ante la medicina experimental y quedó como idea filosófica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La biología dominante considera el vitalismo una teoría superada o pseudocientífica, y hacia 1931 los biólogos lo habían abandonado casi unánimemente. Se criticó que invocara nombres sin explicar nada, como la «virtud dormitiva» del opio o la «qualidad» del agua. Francis Crick lo rechazó en 1967. En la actualidad, Georges Canguilhem y Jane Bennett han reactivado posiciones vitalistas como complementarias, no contrarias, a la comprensión científica; la Wikipedia inglesa menciona además el debate semántico sobre si el emergentismo debe agruparse con los conceptos vitalistas, y recuerda que terapias alternativas como la homeopatía o el «toque terapéutico» mantienen concepciones de fuerza vital."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto si puede decirse que Wöhler mató al vitalismo: las dos wikis leídas difieren en el peso que dan a la síntesis de urea, y la inglesa recuerda que historiadores como Peter Ramberg consideran exagerada esa creencia.\n\nTampoco está zanjado si las posturas vitalistas actuales de Canguilhem y Bennett son complementarias a la ciencia o una manera de reetiquetar problemas sin explicar; ni si el emergentismo debe agruparse con el vitalismo, cuestión que la propia fuente llama semántica."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre la lectura minoritaria, ninguna de las fuentes leídas demuestra que el vitalismo fuera la principal escuela médica europea del siglo XVIII ni que influyera en Goethe, a quien no mencionan. El influjo sobre Hahnemann solo se puede documentar por ahora como su condición de representante del vitalismo y por su homeopatía de fuerza vital inmaterial."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
