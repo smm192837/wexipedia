@@ -4176,7 +4176,7 @@ window.CRONO = {
      "nota": "Protagonista."
     },
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": "Desenlace en 1929."
     },
     {
@@ -23293,7 +23293,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": ""
     },
     {
@@ -35597,7 +35597,9 @@ window.CRONO = {
    "tipo": "hecho",
    "titulo": "La «Corporación Vaticano»",
    "carril": "religion",
-   "temas": [],
+   "temas": [
+    "politica-economia"
+   ],
    "fecha": null,
    "resumen": "La Santa Sede es el gobierno de la Iglesia católica; el Estado de la Ciudad del Vaticano nació con los Pactos de Letrán, firmados el 11 de febrero de 1929 por el cardenal Gasparri y Mussolini, jefe del Gobierno del rey Víctor Manuel III.",
    "segun": [
@@ -35672,6 +35674,30 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=KIdt_RtP-q8&t=5257s",
      "resumen": "Nocera describe una figura de su libro con el Vaticano en el centro, apoyado por la City de Londres y el Distrito de Columbia, y con las órdenes vaticanas a nivel operacional.",
      "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "entrevista-jorge-guerra",
+     "ubicacion": "min. 36:31",
+     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=2191s",
+     "resumen": "El Vaticano es Estado soberano gracias a Mussolini, a quien puso ahí la casa de Saboya, luego expulsada de Italia y ya readmitida.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "entrevista-ruben-ndm",
+     "ubicacion": "min. 2:02:17",
+     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=7337s",
+     "resumen": "Los Saboya crearon el Vaticano como Estado soberano a través de Mussolini.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "mussolini-de-ateo-a-titere-del-vaticano",
+     "ubicacion": "P10",
+     "url": null,
+     "resumen": "Afirma que el 11 de febrero de 1929 Pío XI y Mussolini suscribieron los Pactos de Letrán, que reconocían a Italia y a la Ciudad del Vaticano, restablecían las relaciones rotas desde 1870 y asignaban al nuevo Estado 44 hectáreas en la colina vaticana.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -35739,6 +35765,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ciudad del Vaticano",
       "url": "https://es.wikipedia.org/wiki/Ciudad_del_Vaticano",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Lateran Treaty",
+      "url": "https://en.wikipedia.org/wiki/Lateran_Treaty",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Víctor Manuel III de Italia",
+      "url": "https://es.wikipedia.org/wiki/Víctor_Manuel_III_de_Italia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -35752,16 +35788,16 @@ window.CRONO = {
      "nota": "La fecha 1607 del esquema."
     },
     {
-     "id": "pactos-de-letran",
-     "nota": ""
-    },
-    {
      "id": "corpus-iuris-civilis",
      "nota": ""
     },
     {
      "id": "carta-magna-vasallaje",
      "nota": "Inglaterra, feudo papal en 1213."
+    },
+    {
+     "id": "casa-de-saboya",
+     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -35772,23 +35808,19 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Los Estados Pontificios, el poder temporal de los papas, se iniciaron en 756 con el papa Esteban II. En 1213 el rey Juan sin Tierra hizo de Inglaterra un feudo del papado; la Bula de Oro de 1356, en cambio, regula la elección del emperador germánico y no a Inglaterra. El 4 de mayo de 1493 el papa Alejandro VI concedió la bula menor Inter caetera a Fernando e Isabel, reyes de Castilla y Aragón: fijó un meridiano al oeste del cual las tierras «halladas y por hallar» pertenecerían a los Reyes Católicos."
+       "texto": "Los Estados Pontificios, el poder temporal de los papas, se iniciaron en 756 con el papa Esteban II. En 1213 el rey Juan sin Tierra hizo de Inglaterra un feudo del papado; la Bula de Oro de 1356, en cambio, regula la elección del emperador germánico y no a Inglaterra.\n\nEl 4 de mayo de 1493 el papa Alejandro VI concedió la bula menor Inter caetera a Fernando e Isabel, reyes de Castilla y Aragón: fijó un meridiano al oeste del cual las tierras «halladas y por hallar» pertenecerían a los Reyes Católicos. La bula no menciona a Portugal y excluye los territorios que ya perteneciesen a algún príncipe cristiano al 25 de diciembre de 1492."
       },
       {
        "nivel": "hecho",
-       "texto": "La bula no menciona a Portugal y excluye los territorios que ya perteneciesen a algún príncipe cristiano al 25 de diciembre de 1492. No nació en el vacío: el cardenal valenciano Rodrigo Borgia, elegido papa el 11 de agosto de 1492 como Alejandro VI, tenía desde 1472 una relación estrecha con Fernando e Isabel, a quienes como legado había favorecido en su reconocimiento como herederos al trono; Fernando le correspondió con cargos eclesiásticos y con favores para sus hijos. Tras el viaje de Colón, las llamadas bulas alejandrinas —varios documentos de 1493, entre ellos Inter caetera— se emitieron mientras Castilla y Portugal negociaban quién controlaría las tierras recién alcanzadas."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Inter caetera II lleva fecha de 4 de mayo de 1493, aunque se cree redactada en junio, después de que los Reyes Católicos juzgaran insuficiente el breve del día 3. Frente a aquel, que solo reservaba a Castilla las tierras descubiertas por navegantes castellanos, la nueva bula trazó el meridiano a cien leguas al oeste de las Azores y de Cabo Verde; los geógrafos discrepan sobre su ubicación exacta y sobre la medida de la legua. El texto original se conserva en el Archivo de Indias de Sevilla. El contexto era el reparto atlántico acordado antes por Castilla y Portugal en el Tratado de Alcáçovas (1479) y la rivalidad abierta por la llegada de Colón a América."
+       "texto": "No nació en el vacío: el cardenal valenciano Rodrigo Borgia, elegido papa el 11 de agosto de 1492 como Alejandro VI, tenía desde 1472 una relación estrecha con Fernando e Isabel, a quienes como legado había favorecido en su reconocimiento como herederos al trono; Fernando le correspondió con cargos eclesiásticos y con favores para sus hijos. Tras el viaje de Colón, las llamadas bulas alejandrinas —varios documentos de 1493, entre ellos Inter caetera— se emitieron mientras Castilla y Portugal negociaban quién controlaría las tierras recién alcanzadas.\n\nInter caetera II lleva fecha de 4 de mayo de 1493, aunque se cree redactada en junio, después de que los Reyes Católicos juzgaran insuficiente el breve del día 3. Frente a aquel, que solo reservaba a Castilla las tierras descubiertas por navegantes castellanos, la nueva bula trazó el meridiano a cien leguas al oeste de las Azores y de Cabo Verde; los geógrafos discrepan sobre su ubicación exacta y sobre la medida de la legua. El texto original se conserva en el Archivo de Indias de Sevilla. El contexto era el reparto atlántico acordado antes por Castilla y Portugal en el Tratado de Alcáçovas (1479) y la rivalidad abierta por la llegada de Colón a América."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que los linajes papales —se citan los Massimo, Orsini, Colonna y Sforza— crearon el Vaticano y que, mediante bulas, se atribuyeron por voluntad divina la propiedad de la tierra y de sus seres vivos. Según esta lectura, el sistema se apoyaría en las bulas, el derecho canónico y el derecho romano, y el poder se cedería en forma de «fideicomiso». Dentro del Vaticano no habría católicos, sino familias que desde la Edad Media se disputan el trono de Roma para enriquecerse."
+       "texto": "Hay quien sostiene que el Vaticano fue una creación de linajes papales —menciona a los Massimo, los Orsini, los Colonna y los Sforza—, que se habrían servido de las bulas para atribuirse, por voluntad divina, la propiedad de la tierra y de los seres vivos. En esa lectura, el sistema se asentaría sobre las bulas, el derecho canónico y el derecho romano, y el poder se transferiría a modo de «fideicomiso». En esa misma línea, dentro del Vaticano no habría católicos, sino familias que se disputan el trono de Roma desde la Edad Media para enriquecerse."
       },
       {
        "nivel": "tesis",
-       "texto": "Otra variante presenta a Roma como heredera del Imperio romano según el llamado «testamento de Justiniano», afirma que las bulas de oro reclamaban la propiedad de Inglaterra y sostiene que el Papa reclama a la vez la tierra y la infalibilidad."
+       "texto": "Otra variante afirma que Roma recogió la herencia del Imperio romano en virtud del llamado «testamento de Justiniano», que unas bulas de oro le reclamaban Inglaterra y que el pontífice reivindica a un tiempo el dominio de la tierra y la infalibilidad."
       },
       {
        "nivel": "hecho",
@@ -35797,65 +35829,59 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "La Cuestión Romana y el pacto con Mussolini",
-     "cuando": "1860 – 1985",
+     "titulo": "La Cuestión Romana, los Pactos de Letrán y los Saboya",
+     "cuando": "1860 – 2002",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1860 el ejército del rey de Italia Víctor Manuel II conquistó los Estados Pontificios y dejó a la Santa Sede solo Roma y su región costera, durante el pontificado de Pío IX. En 1870 Víctor Manuel tomó Roma en gran parte gracias a la guerra franco-prusiana y la proclamó capital de su reino. El papa y la Santa Sede quedaron sometidos en la práctica a la soberanía italiana: era la «Cuestión romana». Los papas se recluyeron durante 59 años y las relaciones con Italia estuvieron rotas hasta 1929."
+       "texto": "En 1860 el ejército del rey de Italia Víctor Manuel II conquistó los Estados Pontificios y dejó a la Santa Sede solo Roma y su región costera, durante el pontificado de Pío IX. En 1870 Víctor Manuel tomó Roma en gran parte gracias a la guerra franco-prusiana y la proclamó capital de su reino. El papa y la Santa Sede quedaron sometidos en la práctica a la soberanía italiana: era la «Cuestión romana». Los papas se recluyeron durante 59 años y las relaciones con Italia estuvieron rotas hasta 1929.\n\nDurante la unificación italiana, el Reino de Italia ocupó Romaña en 1860 y el Lacio, con Roma, en 1870. Desaparecieron los Estados Pontificios. Los papas sabían que Roma era irrevocablemente la capital de Italia y no querían gobernarla; buscaban la independencia, un territorio que no perteneciera a ningún otro soberano. La Ley de Garantías de 1871 ofreció a Pío IX y a sus sucesores el uso, no la soberanía, de los palacios Vaticano y Laterano y una renta anual de 3.250.000 liras. La Santa Sede rechazó el arreglo porque la jurisdicción espiritual del papa exigía una independencia clara de cualquier poder político; desde entonces cada papa se consideró «prisionero en el Vaticano»."
       },
       {
        "nivel": "hecho",
-       "texto": "El 11 de febrero de 1929 el cardenal Pietro Gasparri, secretario de Estado, firmó en nombre de Pío XI, y Benito Mussolini, jefe del Gobierno del rey Víctor Manuel III, los Pactos de Letrán. Eran tres instrumentos: un tratado que reconocía la soberanía de la Santa Sede y creaba el Estado de la Ciudad del Vaticano; un concordato sobre las relaciones civiles y religiosas entre Italia y la Iglesia; y una convención financiera que compensaba a la Santa Sede por las pérdidas de 1870 y le reconocía la extraterritorialidad y la inmunidad fiscal de palacios apostólicos, basílicas e institutos."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El concordato dio a la Iglesia católica el rango de iglesia oficial del Estado italiano y un poder sustancial en la enseñanza: la religión católica podía imponerse incluso en centros estatales, el crucifijo volvió a escuelas y tribunales y las escuelas confesionales recibieron ventajas. A cambio, el papa debía enviar al Gobierno los candidatos a obispos y arzobispos, los obispos debían jurar lealtad a Italia antes de tomar posesión y el clero no podía participar en política; Italia ajustó el matrimonio y el divorcio a las reglas de la Iglesia. Para Pío XI, tratado y concordato eran inseparables: «simul stabunt aut simul peribunt»."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El nuevo Estado tiene 0,44 km² (44 hectáreas) y una población de 882 habitantes: es el más pequeño del mundo en extensión y población. Su primer gobernador fue el numismático Camillo Serafini, desde 1929 hasta su muerte en 1952. Los Pactos estuvieron en vigor hasta el 3 de junio de 1985: el acuerdo firmado en Roma el 18 de febrero de 1984, ratificado por ley italiana el 25 de marzo de 1985, suprimió la designación de Italia como Estado católico y la obligación de enseñar el cristianismo en la escuela pública."
+       "texto": "Tras la Primera Guerra Mundial, Italia vivió una crisis económica y disturbios sociales, y se extendió el miedo a una revolución comunista. En 1919 Benito Mussolini, antiguo director de «Avanti!», había fundado los Fasci italiani di combattimento. A finales de octubre de 1922 los camisas negras marcharon sobre Roma. El primer ministro Luigi Facta preparó el estado de sitio, pero el rey Víctor Manuel III se negó a firmarlo y Facta dimitió. El 29 de octubre de 1922 el rey confió a Mussolini la tarea de formar Gobierno. El Parlamento le dio 316 votos a favor, 116 en contra y 7 abstenciones. Según el historiador Renzo De Felice, sin el compromiso con la monarquía es muy improbable que el fascismo hubiera podido llegar al poder.\n\nEl artículo sobre Víctor Manuel III lo describe como escéptico en materia religiosa y partidario de la separación entre Iglesia y Estado; consideraba la cuestión romana resuelta con la Ley de Garantías. Añade que la firma de los Pactos de Letrán de 1929 se atribuye más a la iniciativa de Benito Mussolini que al monarca, que habría hecho caer un proyecto de Orlando en la posguerra. Las negociaciones entre la Santa Sede y el Gobierno fascista empezaron en 1926."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que el Vaticano es un Estado soberano gracias a Mussolini, a quien la casa de Saboya habría puesto al frente del Gobierno; varios autores coinciden en que la soberanía nació de aquel pacto con el fascismo italiano."
+       "texto": "Algunos sostienen que el Vaticano debe su soberanía a Mussolini, encumbrado por la casa de Saboya, dinastía que luego sería expulsada de Italia y más tarde readmitida. Otros van más lejos y atribuyen a los Saboya la creación del Estado vaticano por mediación del propio Mussolini. Varios autores coinciden en que la soberanía surgió de aquel pacto con el fascismo italiano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos leídos confirman que fue el rey quien nombró jefe de Gobierno a Mussolini en 1922 y que los Pactos de Letrán se firmaron en 1929, pero no presentan a la dinastía como creadora del Estado vaticano: el artículo sobre Víctor Manuel III dice que el monarca era reacio a las reivindicaciones políticas de la Iglesia y que la iniciativa de los Pactos se atribuye más a Mussolini que a él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 11 de febrero de 1929, en el Palacio de Letrán, firmaron los Pactos el cardenal Pietro Gasparri, secretario de Estado, en nombre del papa Pío XI, y el primer ministro Benito Mussolini, en nombre del rey Víctor Manuel III. El Parlamento italiano los ratificó el 7 de junio de 1929. Los textos suelen presentarse como tres tratados: una conciliación política de 27 artículos, una convención financiera de 3 artículos y un concordato de 45 artículos; la Santa Sede presenta la convención financiera como anexo del tratado de conciliación y cuenta dos documentos.\n\nEl tratado político reconoció la plena soberanía de la Santa Sede sobre el Estado de la Ciudad del Vaticano, que así quedó creado, y puso fin a la cuestión romana. El papa se comprometió a mantener una neutralidad perpetua en las relaciones internacionales y a abstenerse de mediar en controversias salvo si todas las partes se lo pedían. El artículo primero reafirmó que la religión católica, apostólica y romana era la única religión del Estado. Los acuerdos restablecieron las relaciones entre Italia y la Santa Sede, rotas desde 1870. Para conmemorar el acuerdo, Mussolini mandó construir la Via della Conciliazione, que uniría simbólicamente el Vaticano con el centro de Roma.\n\nEl nuevo Estado tiene 0,44 km² (44 hectáreas) y una población de 882 habitantes: es el más pequeño del mundo en extensión y población. Su primer gobernador fue el numismático Camillo Serafini, desde 1929 hasta su muerte en 1952."
       },
       {
        "nivel": "tesis",
-       "texto": "Otros describen una figura con el Vaticano en el centro, apoyada por la City de Londres y el Distrito de Columbia, y con las órdenes vaticanas en el plano operativo. En la misma dirección, hay quien afirma que el poder anglo-veneciano no destruyó al Vaticano, sino que lo reconquistó, porque en sus archivos estarían los documentos que lo hacen dueño del mundo."
+       "texto": "Una lectura afirma que aquellos Pactos los firmaron Pío XI y Mussolini el 11 de febrero de 1929; que con ellos se reconocía a Italia y a la Ciudad del Vaticano, se reanudaban las relaciones interrumpidas en 1870 y se adjudicaban al nuevo Estado 44 hectáreas en la colina vaticana."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos confirman la fecha, la creación del Estado y el restablecimiento de las relaciones, y el de la Ciudad del Vaticano añade que el nuevo Estado se creó con 44 hectáreas; precisan, sin embargo, que quienes firmaron fueron Gasparri en nombre de Pío XI y Mussolini en nombre del rey, no el papa en persona."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Víctor Manuel III abdicó el 9 de mayo de 1946 en su hijo Humberto II. El referéndum del 2 de junio de 1946 eligió la República; el rey salió hacia Egipto y murió en Alejandría el 28 de diciembre de 1947. La Constitución republicana, firmada un día antes de su muerte, ordenó confiscar los bienes en Italia de los antiguos reyes y sus consortes. Los varones de la casa de Saboya tuvieron prohibida la entrada en Italia entre 1946 y 2002. En 2017 los restos de Víctor Manuel III fueron repatriados y enterrados en el santuario de Vicoforte, junto a su esposa Elena."
       }
      ]
     },
     {
-     "titulo": "Quién manda: el Papa, la Curia y los príncipes del solio",
-     "cuando": "1929 – hoy",
+     "titulo": "Seguir el dinero: concordato, patrimonio y Banco Ambrosiano",
+     "cuando": "1929 – 2023",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El papa es jefe de Estado y soberano de la Ciudad del Vaticano y concentra la plenitud de los poderes ejecutivo, legislativo y judicial; por eso el Estado se clasifica como una teocracia en forma de monarquía electiva. Administra el territorio mediante la Pontificia Comisión para el Estado de la Ciudad del Vaticano, compuesta por cardenales nombrados para un quinquenio, y delega el ejecutivo en su presidente, que desde 2001 recibe también el título de presidente de la Gobernación. Durante la sede vacante, el Colegio Cardenalicio solo puede dictar leyes urgentes y temporales y elige en cónclave al nuevo pontífice."
+       "texto": "El concordato reguló las relaciones civiles y religiosas entre el Gobierno italiano y la Iglesia bajo el lema «Iglesia libre en Estado libre». La Santa Sede se comprometió a enviar al Gobierno los candidatos a obispos y arzobispos, los obispos debían jurar lealtad al Estado antes de tomar posesión y se prohibió al clero participar en política. Italia ajustó sus leyes de matrimonio y divorcio a las reglas de la Iglesia —solo los matrimonios católicos tuvieron efectos civiles plenos— y declaró exentos del servicio militar a los clérigos, además de restablecer los capellanes castrenses. Pío XI consideraba el concordato inseparable del tratado: si se tergiversaba uno, se violaba el otro («simul stabunt aut simul peribunt»).\n\nLos pactos dieron a la Iglesia católica el estatus de iglesia oficial del Estado italiano y un peso sustancial en la educación: la enseñanza de la religión católica podía imponerse incluso en los centros estatales, volvió el crucifijo a las escuelas y también a los tribunales de justicia, y se dieron ventajas a los colegios confesionales. La Constitución italiana de 1948 reconoció que las relaciones entre el Estado y la Iglesia católica se regulaban por los Pactos de Letrán. Las leyes raciales italianas de 1938, que prohibían el matrimonio entre judíos y no judíos, incluidos los católicos, se consideraron desde el Vaticano una violación del concordato, que reservaba a la Iglesia la regulación del matrimonio de los católicos."
       },
       {
        "nivel": "hecho",
-       "texto": "La nacionalidad vaticana no se obtiene por nacimiento, sino por concesión; se añade a la de origen y se pierde al dejar de ejercer las funciones que la justifican. En junio de 2023 residían en el Vaticano 764 personas, de las cuales 246 tenían la ciudadanía vaticana, 104 de ellos guardias suizos. La seguridad interior corresponde a la Guardia Suiza y a la Gendarmería vaticana; la exterior, a Italia."
+       "texto": "La convención financiera se aceptó como arreglo definitivo de todas las reclamaciones de la Santa Sede por la pérdida de su poder temporal sobre los Estados Pontificios en 1870; la suma pactada fue en realidad menor que la que Italia había ofrecido en 1871. El tratado llevaba cuatro anexos: el mapa del territorio del Estado de la Ciudad del Vaticano; mapas de edificios con privilegio de extraterritorialidad y exención de expropiación e impuestos, propiedad de la Santa Sede pero situados en Italia fuera de la Ciudad del Vaticano; mapas de edificios exentos de expropiación e impuestos pero sin extraterritorialidad; y la propia convención financiera. Se reconocieron también la extraterritorialidad y la inmunidad fiscal de palacios apostólicos, basílicas e institutos eclesiásticos."
       },
       {
        "nivel": "hecho",
-       "texto": "El mayor honor que podía recibir un laico en la corte papal era el título de príncipe asistente al solio. Lo ostentaron los jefes de los Colonna y, de 1735 a 1958, los Orsini; Pío XII se lo retiró a Filippo Orsini en 1958 y en 1962 entró en él Alessandro Torlonia. El motu proprio de Pablo VI de 28 de marzo de 1968 suprimió en la Capilla el cargo y el nombre de «Príncipes asistentes al solio», mantuvo a los «Asistentes al solio» en la Familia laica y declaró que ningún cargo es hereditario. Según Wikipedia en inglés, Aspreno Colonna y Torlonia conservaron el título personalmente hasta sus muertes, en 1987 y 2017, y hoy está en desuso."
+       "texto": "Los Pactos estuvieron plenamente en vigor hasta el 3 de junio de 1985. El acuerdo se revisó en 1984 —protocolo adicional firmado en Roma el 18 de febrero de 1984— y la modificación se ratificó el 3 de junio de 1985 por la Ley n.º 121 de 25 de marzo de 1985. Italia dejó de definirse como Estado católico, se suprimió la obligación de enseñar religión cristiana en la escuela pública y se proclamó la igualdad legal de los demás credos. La revisión también terminó con el reconocimiento estatal de títulos nobiliarios y distinciones de caballero concedidos por la Santa Sede y con el derecho del Estado a presentar objeciones políticas al nombramiento de obispos diocesanos.\n\nLa revisión del concordato de 1984 acabó con el apoyo financiero estatal exclusivo a la Iglesia y lo sustituyó por el «otto per mille»: los contribuyentes italianos destinan obligatoriamente el 0,8 % de su impuesto sobre la renta a un grupo religioso reconocido por Italia o a un programa estatal de asistencia social. Para acceder a esos fondos, una confesión debe firmar con el primer ministro una «intesa», ratificada por el Parlamento. En 2023 había trece grupos religiosos con acceso; quedaban fuera, entre otros, los testigos de Jehová y el islam."
       },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la Iglesia no se gobierna sola: la gobernarían los príncipes romanos que la habitan —Massimo, Pallavicini, Colonna y Orsini— y por eso los dirigentes del mundo, aunque no sean católicos, acudirían antes que a nadie al Papa. La misma lectura afirma que la Curia estaría supervisada por los príncipes Colonna y Torlonia como asistentes al solio pontificio."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Otros autores llevan la tesis más lejos: el dueño del planeta sería la corporación vaticana, no las familias. Estas no serían dueñas, sino que vigilarían que la institución conserve los documentos que le dan derecho a gobernar."
-      }
-     ]
-    },
-    {
-     "titulo": "El dinero: patrimonio, donaciones y el Banco Ambrosiano",
-     "cuando": "1979 – 2019",
-     "partes": [
       {
        "nivel": "hecho",
        "texto": "El Vaticano no se sostiene con la actividad productiva de su territorio —venta de recuerdos, libros, sellos y entradas a museos—, sino con los ingresos de la organización católica en todo el mundo: aportaciones de Estados con concordatos de financiación, donaciones de católicos y beneficios de empresas, escuelas, universidades y bancos de la Iglesia. Aparte de las propiedades inmobiliarias, exentas del impuesto sobre bienes inmuebles, las empresas vaticanas —supermercado, gasolinera, farmacia y tienda de ropa— vierten sus beneficios en las arcas del Estado. Los ingresos de los impuestos eclesiásticos y ciertos gastos quedan fuera del balance estatal y van directamente a diócesis y congregaciones."
@@ -35866,33 +35892,47 @@ window.CRONO = {
       },
       {
        "nivel": "hecho",
-       "texto": "Las finanzas estatales dependen también de las donaciones —una media de unos 85 millones de euros al año—, de la venta de monedas de euro y sellos y del alquiler de unas 2400 propiedades fuera del Vaticano. El artículo añade que el Vaticano posee oro depositado en Nueva York y que se le atribuyen 850 propiedades por un valor estimado de 1500 millones de euros. En 2013 se interrumpieron los pagos con tarjeta en sus comercios por dudas sobre el cumplimiento de las normas internacionales contra el blanqueo; se restablecieron semanas después. En 2008 el presupuesto tenía 356,8 millones de dólares de gastos y 355,5 millones de ingresos; entre 2009 y 2010 pasó de unas pérdidas de 8 millones de euros a un superávit de más de 34 millones."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En 2014, con Francisco, se crearon el Consejo para la Economía, la Secretaría para la Economía y el Auditor General para supervisar la gestión económica de la Santa Sede y del Estado. El Consejo tiene quince miembros: ocho cardenales u obispos y siete laicos expertos en finanzas."
+       "texto": "Las finanzas estatales dependen también de las donaciones —una media de unos 85 millones de euros al año—, de la venta de monedas de euro y sellos y del alquiler de unas 2400 propiedades fuera del Vaticano. El Vaticano posee oro depositado en Nueva York y se le atribuyen 850 propiedades por un valor estimado de 1500 millones de euros. En 2013 se interrumpieron los pagos con tarjeta en sus comercios por dudas sobre el cumplimiento de las normas internacionales contra el blanqueo; se restablecieron semanas después. En 2008 el presupuesto tenía 356,8 millones de dólares de gastos y 355,5 millones de ingresos; entre 2009 y 2010 pasó de unas pérdidas de 8 millones de euros a un superávit de más de 34 millones.\n\nEn 2014, con Francisco, se crearon el Consejo para la Economía, la Secretaría para la Economía y el Auditor General para supervisar la gestión económica de la Santa Sede y del Estado. El Consejo tiene quince miembros: ocho cardenales u obispos y siete laicos expertos en finanzas."
       }
      ]
     },
     {
-     "titulo": "La red: sacerdotes, diócesis y diplomacia",
+     "titulo": "Quién manda: el Papa, la Curia y los príncipes del solio",
+     "cuando": "1929 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El papa es jefe de Estado y soberano de la Ciudad del Vaticano y concentra la plenitud de los poderes ejecutivo, legislativo y judicial; por eso el Estado se clasifica como una teocracia en forma de monarquía electiva. Administra el territorio mediante la Pontificia Comisión para el Estado de la Ciudad del Vaticano, compuesta por cardenales nombrados para un quinquenio, y delega el ejecutivo en su presidente, que desde 2001 recibe también el título de presidente de la Gobernación. Durante la sede vacante, el Colegio Cardenalicio solo puede dictar leyes urgentes y temporales y elige en cónclave al nuevo pontífice. En 2023 Francisco promulgó una nueva Ley Fundamental del Estado, en vigor desde el 7 de junio de ese año; en 2025 murió y le sucedió León XIV, elegido el 8 de mayo de 2025.\n\nLa nacionalidad vaticana no se obtiene por nacimiento, sino por concesión; se añade a la de origen y se pierde al dejar de ejercer las funciones que la justifican. En junio de 2023 residían en el Vaticano 764 personas, de las cuales 246 tenían la ciudadanía vaticana, 104 de ellos guardias suizos. La seguridad interior corresponde a la Guardia Suiza y a la Gendarmería vaticana; la exterior, a Italia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El mayor honor que podía recibir un laico en la corte papal era el título de príncipe asistente al solio. Lo ostentaron los jefes de los Colonna y, de 1735 a 1958, los Orsini; Pío XII se lo retiró a Filippo Orsini en 1958 y en 1962 entró en él Alessandro Torlonia. El motu proprio de Pablo VI de 28 de marzo de 1968 suprimió en la Capilla el cargo y el nombre de «Príncipes asistentes al solio», mantuvo a los «Asistentes al solio» en la Familia laica y declaró que ningún cargo es hereditario. Aspreno Colonna y Torlonia conservaron el título personalmente hasta sus muertes, en 1987 y 2017, y hoy está en desuso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Iglesia no se gobierna sola, sino que estaría en manos de las familias principescas romanas que la rodean —Massimo, Pallavicini, Colonna y Orsini—; por ese motivo, los dirigentes del mundo, aunque no profesen el catolicismo, acudirían al Papa antes que a nadie. La misma lectura sitúa a los Colonna y a los Torlonia, en su calidad de asistentes al solio pontificio, como supervisores de la Curia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros autores llevan la tesis más lejos: quien dominaría el planeta sería la corporación vaticana en cuanto institución, no las familias. A estas les correspondería más bien una tarea de vigilancia: cuidar que la corporación conserve los documentos que respaldan su derecho a gobernar."
+      }
+     ]
+    },
+    {
+     "titulo": "La red: sacerdotes, diócesis, diplomacia y poder",
      "cuando": "1978 – hoy",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La Santa Sede —no el Estado de la Ciudad del Vaticano— dirige la Iglesia católica y mantiene las relaciones diplomáticas; el Estado es su soporte territorial. La red diplomática se remonta a los legados de finales del siglo XI y a las nunciaturas del XVI. En 1978, al comenzar el pontificado de Juan Pablo II, la Santa Sede mantenía relaciones diplomáticas plenas con 84 Estados; al terminarlo eran 174. En enero de 2014 eran 180 los países con relaciones bilaterales. Las embajadas ante la Santa Sede están en Roma, porque el Vaticano no puede albergarlas."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En 2023 la Iglesia católica tenía unos 407.000 sacerdotes en el mundo."
+       "texto": "La Santa Sede —no el Estado de la Ciudad del Vaticano— dirige la Iglesia católica y mantiene las relaciones diplomáticas; el Estado es su soporte territorial. La red diplomática se remonta a los legados de finales del siglo XI y a las nunciaturas del XVI. En 1978, al comenzar el pontificado de Juan Pablo II, la Santa Sede mantenía relaciones diplomáticas plenas con 84 Estados; al terminarlo eran 174. En enero de 2014 eran 180 los países con relaciones bilaterales. Las embajadas ante la Santa Sede están en Roma, porque el Vaticano no puede albergarlas.\n\nEn 2023 la Iglesia católica tenía unos 407.000 sacerdotes en el mundo."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que los cerca de 400.000 sacerdotes repartidos por el mundo se enteran de todo y que esa información es el verdadero poder."
+       "texto": "Hay quien sostiene que los aproximadamente 400.000 sacerdotes dispersos por el mundo se enteran de todo y que el dominio de esa información constituye el poder real."
       },
       {
        "nivel": "tesis",
-       "texto": "Otros autores describen a la Santa Sede como la mayor red de inteligencia del mundo: el ojo que todo lo ve, con los obispos supervisando sus distritos y los jesuitas como espías. Sostienen además que su personalidad jurídica le permitiría saltarse las constituciones y que por eso ningún cura abusador iría a la cárcel."
+       "texto": "Otros autores retratan a la Santa Sede como la mayor agencia de inteligencia del planeta: un ojo que alcanza a verlo todo, con obispos que vigilan cada distrito y jesuitas que actuarían como espías. Añaden que su condición de sujeto jurídico le permitiría soslayar las constituciones, de modo que ningún sacerdote abusador acabaría en prisión."
       },
       {
        "nivel": "hecho",
@@ -35900,7 +35940,11 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "La misma corriente afirma que el Vaticano provoca los procesos y que, años después, un papa los condena para quedar como el bueno, y que en sus archivos están los documentos que lo harían dueño del mundo."
+       "texto": "En esa misma corriente se afirma que el Vaticano suscita los procesos y que, cuando pasa el tiempo, un pontífice los condena para presentarse como el bueno; que sus archivos atesoran los títulos con los que se arrogaría la propiedad del mundo, y que por eso el poder anglo-veneciano prefirió no destruirlo y reconquistarlo en su provecho."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura dibuja una estructura cuyo núcleo es el Vaticano, con el respaldo de la City londinense y del Distrito de Columbia y las órdenes vaticanas actuando sobre el terreno."
       }
      ]
     },
@@ -35910,11 +35954,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El 30 de marzo de 2023 el Vaticano repudió la llamada «doctrina del descubrimiento», el argumento que se apoyaba en bulas como Inter caetera para legitimar la apropiación de tierras indígenas. Afirmó que esas bulas no reflejaban la igual dignidad de los pueblos indígenas y que nunca se consideraron expresión de la fe católica. La agencia Associated Press lo presentó como un reconocimiento de la complicidad de la Iglesia en los abusos coloniales."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Las bulas del siglo XV como Inter caetera respaldaron el reparto colonial de tierras, pero hoy no tienen valor jurídico. El repudio llegó más de cinco siglos después de la concesión de Alejandro VI."
+       "texto": "El 30 de marzo de 2023 el Vaticano repudió la llamada «doctrina del descubrimiento», el argumento que se apoyaba en bulas como Inter caetera para legitimar la apropiación de tierras indígenas. Afirmó que esas bulas no reflejaban la igual dignidad de los pueblos indígenas y que nunca se consideraron expresión de la fe católica. La agencia Associated Press lo presentó como un reconocimiento de la complicidad de la Iglesia en los abusos coloniales.\n\nLas bulas del siglo XV como Inter caetera respaldaron el reparto colonial de tierras, pero hoy no tienen valor jurídico. El repudio llegó más de cinco siglos después de la concesión de Alejandro VI."
       }
      ]
     },
@@ -35932,9 +35972,16 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Queda por establecer quién gana realmente con el patrimonio y las donaciones descritos y qué parte de los equilibrios de poder descansa en los linajes que las tesis nombran. Los datos económicos consultados hablan de propiedades, donaciones y del caso del Banco Ambrosiano, no de una propiedad del mundo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Mussolini firmó en nombre del rey, y el artículo sobre Víctor Manuel III atribuye la iniciativa de los Pactos más a Mussolini que al monarca, a quien describe como reacio a las reivindicaciones políticas de la Iglesia. Que la dinastía de Saboya creara el Estado vaticano es, por tanto, una interpretación de los autores, no un hecho documentado; los artículos leídos no permiten medir cuánto pesó la Corona en la decisión. Sigue sin constar en los artículos consultados el importe exacto de la compensación financiera. El artículo leído hoy sobre la Ciudad del Vaticano sí confirma las 44 hectáreas; la fecha de 2002 para el fin de la prohibición de entrada de los varones Saboya procede de la ficha oficial y no del artículo sobre Víctor Manuel III."
       }
      ]
     }
+   ],
+   "alias": [
+    "pactos-de-letran"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -39169,7 +39216,7 @@ window.CRONO = {
      "nota": "Una de las medidas."
     },
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": "Antecedente del acuerdo."
     }
    ],
@@ -51473,62 +51520,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "figuras-chladni",
-   "tipo": "hecho",
-   "titulo": "Figuras de Chladni",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1787,
-    "fuente": "oficial"
-   },
-   "resumen": "Patrones que forma una sustancia granulada (arena) sobre una superficie plana cuando esta vibra en un modo propio; Chladni los hizo visibles.",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "charla-teoria-del-todo-1",
-     "ubicacion": "min. 1:02:47",
-     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3767s",
-     "resumen": "Según el autor, Chladni frotaba con un arco de violín una placa con sal y veía surgir figuras distintas según el sonido; antes lo había hecho «un tal Hooke, creo recordar». Para él, es la prueba de cómo el tiempo da forma al éter.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: las figuras de Chladni son los patrones que forma una sustancia granulada sobre una superficie plana que vibra en un modo propio. Cuando una onda mecánica se propaga por un objeto extendido, las condiciones de contorno pueden inducir la resonancia de algunos componentes en frecuencia de la perturbación, y el granulado dibuja el resultado. Ernst Chladni publicó sus figuras en 1787 (Entdeckungen über die Theorie des Klanges), con un arco de violín sobre una placa cubierta de arena. Robert Hooke había observado patrones parecidos con harina el 8-7-1680 y los presentó a la Royal Society; Galileo, según algunas fuentes, ya había visto patrones en una placa de latón. La lectura de las figuras como «el tiempo dando forma al éter» es del autor. Época y lugar: Alemania, en la Ilustración (1787).",
-    "fuentes": [
-     {
-      "titulo": "Ernst Chladni (Wikipedia, resultado de búsqueda)",
-      "url": "https://en.wikipedia.org/wiki/Ernst_Chladni",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Futility Closet: Chladni Figures",
-      "url": "https://www.futilitycloset.com/2013/10/27/chladni-figures/",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (es): Figuras de Chladni",
-      "url": "https://es.wikipedia.org/wiki/Figuras_de_Chladni",
-      "consultado": "2026-11-24"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "hans-jenny",
-     "nota": ""
-    },
-    {
-     "id": "teoria-tres-ejes-realidad",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "fin-estados-pontificios-1870",
    "tipo": "hecho",
    "titulo": "El fin de los Estados Pontificios (1870)",
@@ -51601,7 +51592,7 @@ window.CRONO = {
      "nota": "Proceso."
     },
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": "Solución en 1929."
     },
     {
@@ -60194,94 +60185,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "guerra-pugachov-1773",
-   "tipo": "hecho",
-   "titulo": "Guerra de Pugachov y fin de la Gran Tartaria (1773-1775)",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [],
-   "fecha": {
-    "desde": 1773,
-    "hasta": 1775
-   },
-   "resumen": "La rebelión de Pugachov (1773-1775) fue una revuelta de cosacos, siervos y pueblos no rusos contra Catalina II, aplastada por el Imperio ruso; Pugachov fue ejecutado en Moscú en enero de 1775.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 397, 416-418, 436",
-     "url": null,
-     "resumen": "Según el autor, la victoria de los Romanov sobre Razin y luego sobre Pugachov (1773-1775) fue la derrota final de la Horda y de la Gran Tartaria, con capital en Tobolsk; hasta entonces el oeste de Norteamérica pertenecía a la Tartaria moscovita; los Romanov se apropiaron de Alaska y los fuertes de la Horda quedaron abandonados.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "gran-imperio-mongol-horda-rusa",
-     "nota": ""
-    },
-    {
-     "id": "yemelian-pugachov",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "La rebelión de Pugachov (1773-1775) fue una revuelta de cosacos, siervos y pueblos no rusos contra Catalina II, aplastada por el Imperio ruso; Pugachov fue ejecutado en Moscú en enero de 1775. Las fuentes consultadas no la presentan como el fin de ninguna «Gran Tartaria» ni dicen que Rusia arrebatara Alaska a un estado tártaro: la colonización rusa de Alaska empieza bajo Catalina.",
-    "fuentes": [
-     {
-      "titulo": "Pugachev's Rebellion (Wikipedia, resultado de búsqueda)",
-      "url": "https://www.wikipedia.org/wiki/Pugachev_Uprising",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Encyclopedia.com: Pugachev Revolt (1773-1775)",
-      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pugachev-revolt-1773-1775",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia (es): Levantamiento de Pugachov",
-      "url": "https://es.wikipedia.org/wiki/Levantamiento_de_Pugachov",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (en): Pugachev's Rebellion",
-      "url": "https://en.wikipedia.org/wiki/Pugachev's_Rebellion",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "En el siglo XVIII empeoró la situación de los siervos: Pedro I cedió pueblos enteros a nobles y Catalina II reforzó la autoridad de la nobleza sobre ellos a cambio de apoyo político. Entre 1762 y 1769 hubo más de cincuenta revueltas campesinas; en 1767 se prohibió a los campesinos pedir directamente a la emperatriz. Subieron los impuestos y la inflación, y Rusia estaba en guerra con el Imperio otomano.\n\nLa insurrección la organizaron los cosacos del Yaik (Ural). Su jefe, Yemelián Pugachov, antiguo teniente del ejército, se presentó como el zar Pedro III, marido de Catalina, y proclamó el fin de la servidumbre."
-    },
-    {
-     "titulo": "Quiénes lo siguieron",
-     "nivel": "hecho",
-     "texto": "Cosacos, campesinos, viejos creyentes y pueblos de la frontera oriental: baskires, tártaros del Volga y del Kama, mordvinos, maris, udmurtos y chuvasios, algunos movidos por el rechazo a la conversión forzada a la ortodoxia. Las lealtades no eran uniformes. Los rebeldes llegaron a controlar buena parte del territorio entre el Volga y los Urales y atacaron Kazán en julio de 1774."
-    },
-    {
-     "titulo": "Derrota y consecuencias",
-     "nivel": "hecho",
-     "texto": "El gobierno reaccionó tarde. A finales del verano de 1774 el ejército, con el general Michelsohn, aplastó la revuelta cerca de Tsaritsyn, y Panin dirigió represalias. Pugachov fue entregado por sus propios cosacos y ejecutado en Moscú en enero de 1775.\n\nCatalina recortó los privilegios cosacos, puso más guarniciones y reorganizó las provincias. Fue la mayor revuelta campesina de la historia de Rusia; Pushkin la llevó a La hija del capitán (1836)."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la victoria de los Romanov sobre Razin y después sobre Pugachov fue la derrota final de la Horda y de la Gran Tartaria, con capital en Tobolsk; hasta entonces el oeste de Norteamérica habría pertenecido a la Tartaria moscovita; los Romanov se apropiaron de Alaska y los fuertes de la Horda quedaron abandonados."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las dos versiones leídas describen una rebelión social, cosaca y de pueblos no rusos dentro del Imperio. No mencionan un Estado llamado Gran Tartaria, una capital en Tobolsk ni nada sobre Alaska o Norteamérica.\n\nLo que sí consta es la participación de baskires y tártaros. Pendiente: de dónde saca el autor el mapa político que describe."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
    "id": "guerra-razin-1671",
    "tipo": "hecho",
    "titulo": "Guerra de Razin contra los Romanov",
@@ -62037,123 +61940,6 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
-  },
-  {
-   "id": "historia-natural-buffon",
-   "tipo": "hecho",
-   "titulo": "La «Historia natural» de Buffon",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1749,
-    "hasta": 1804,
-    "fuente": "oficial"
-   },
-   "resumen": "Obra en 44 volúmenes del conde de Buffon (el primero de 1749) con la que quiso reunir todo el saber humano sobre el mundo natural.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "directo-ciencia-manipulada",
-     "ubicacion": "min. 35:02",
-     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2102s",
-     "resumen": "Hacia 1750 Buffon escribió 44 tomos en los que ya se preguntaba cómo aparecen las especies, viendo rasgos comunes en el desarrollo embrionario. La nueva especie no estaría grabada en los genes, sino que se manifestaría según el entorno.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: Georges-Louis Leclerc, conde de Buffon (1707-1788), fue un naturalista, botánico, biólogo, cosmólogo, matemático y escritor francés. En 1749 se publicó el primer volumen de su «Histoire naturelle», en 44 volúmenes (los ocho últimos salieron entre 1789 y 1804, tras su muerte), con la que pretendió compendiar todo el saber humano sobre el mundo natural. Influyó en la enciclopedia de Diderot. La «Historia natural, general y particular» empezó a publicarse en 1749. Buffon sacó 36 volúmenes hasta 1789 (murió en 1788) y Lacépède añadió 8 más hasta 1804: 44 en total. La fecha que da el autor (hacia 1750) es la del comienzo. Época y lugar: Francia, en la Ilustración (1749).",
-    "fuentes": [
-     {
-      "titulo": "Encyclopedia.com: Comte de Buffon",
-      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/comte-de-buffon",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Linda Hall Library: Buffon",
-      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georges-louis-leclerc-comte-de-buffon/",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Wikipedia (es): Georges-Louis Leclerc de Buffon",
-      "url": "https://es.wikipedia.org/wiki/Georges-Louis_Leclerc_de_Buffon",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Georges-Louis Leclerc, Comte de Buffon",
-      "url": "https://en.wikipedia.org/wiki/Georges-Louis_Leclerc,_Comte_de_Buffon",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "buffon",
-     "nota": "Artur Sala menciona a Conde de Buffon en este episodio."
-    },
-    {
-     "id": "catastrofismo",
-     "nota": "Según Artur Sala, Buffon y Cuvier forman la escuela francesa de biología anterior a Darwin."
-    }
-   ],
-   "estado": "aprobado",
-   "citas": [],
-   "detalle": [
-    {
-     "titulo": "De Montbard al Jardín del Rey",
-     "cuando": "1707 – 1749",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Georges-Louis Leclerc, conde de Buffon, nació en Montbard, en Borgoña, el 7 de septiembre de 1707 y murió en París el 16 de abril de 1788. Fue naturalista, botánico, biólogo, cosmólogo, matemático y escritor francés. Estudió en el colegio jesuita de Dijon, se licenció en Derecho en 1726 y en 1728 pasó a Angers para estudiar Matemáticas, Medicina y Botánica. Viajó por Francia e Italia con el duque de Kingston, añadió «de Buffon» a su nombre y contaba con una fortuna heredada de unas 80 000 libras francesas, con la que se instaló en París para dedicarse a la ciencia.\n\nEn 1734 fue elegido miembro de la Academia de Ciencias Francesa por sus trabajos de cálculo infinitesimal y probabilidad. En 1739 fue nombrado director del Jardín del Rey, en París. Compró terrenos y nuevas plantas y animales, y lo transformó en museo y centro de investigación, ampliando el parque con especies de todo el mundo. Se le encargó una descripción metódica de las colecciones del gabinete real; de ahí nacería la Historia natural."
-      }
-     ]
-    },
-    {
-     "titulo": "La Historia natural: treinta y seis tomos y ocho añadidos",
-     "cuando": "1749 – 1804",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1749 apareció el primer volumen de la Histoire naturelle, générale et particulière, avec la description du Cabinet du Roi, la «Historia natural, general y particular». Buffon dirigió la obra durante el resto de su vida: publicó 36 volúmenes hasta 1788. Murió ese año y Bernard de Lacépède añadió ocho volúmenes, aparecidos entre 1789 y 1804; en total, 44. El proyecto pretendía compendiar todo el saber humano sobre el mundo natural y abarcar los tres reinos, pero quedó limitado a los reinos animal y mineral, y dentro de los animales solo trató aves y cuadrúpedos; dejó fuera las plantas, los insectos, los peces y los moluscos.\n\nFue una empresa colectiva. Buffon se reservaba las visiones de conjunto y las hipótesis sobre la estructura del mundo y las transformaciones de la materia; las descripciones de animales, que le aburrían, las confiaba a colaboradores como Louis Jean-Marie Daubenton, Philibert Guéneau de Montbeillard y Gabriel-Léopold Bexon, junto a numerosos artistas. La obra, escrita con un estilo muy celebrado, se tradujo a muchas lenguas y se leyó en toda Europa; su enfoque influyó en la Enciclopedia de Denis Diderot. En 1752 se casó con Marie-Françoise de Saint-Belin-Malain, que murió en 1769, y en 1773 recibió el título de conde de Buffon."
-      }
-     ]
-    },
-    {
-     "titulo": "La Tierra, la generación y las especies",
-     "cuando": "1744 – 1788",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Buffon se ocupó de la Tierra desde su teoría geológica: explicó la estratificación por la acción del agua (neptunismo), añadió después la formación por el fuego (plutonismo) y en las Époques de la Nature (1778) consideró el fuego el agente principal de las transformaciones geológicas. En esa obra, escrita a los setenta y un años, dividió la historia de la naturaleza en siete épocas: la formación de la Tierra; las grandes cordilleras; una inundación continental; la retirada de las aguas y la vida terrestre; una fauna tropical en el norte; la separación de los continentes, y la aparición del hombre. Sostuvo que el Génesis no debía interpretarse literalmente y que sus siete días correspondían a esas siete épocas. También sugirió que los planetas podrían proceder de choques de cometas contra el Sol. A partir del enfriamiento del hierro calculó que la Tierra tenía al menos 50 000 años, cifra que después elevó a 75 000 y aun hasta 168 000.\n\nEn embriología defendió una teoría epigenetista frente al preformacionismo dominante. Postuló la existencia de «moléculas orgánicas», primitivas e incorruptibles, que constituirían todos los seres vivos: en la generación, las sobrantes de ambos progenitores se reúnen y organizan según un «molde interior» que impone la forma al nuevo ser, y el crecimiento se produce por intususcepción. Rechazó la sistemática de Linneo por artificial, aunque propuso un concepto de especie basado en la permanencia de los caracteres a lo largo de las generaciones y en la imposibilidad de que dos especies distintas tengan descendencia fértil.\n\nSu transformismo quedó limitado al interior de las especies. Especuló con un tipo original del que podrían haber descendido los demás animales, pero rechazó esa hipótesis por la constancia de las especies y la esterilidad de los híbridos. Las «degeneraciones» podían afectar al tipo original de una especie por influencia sobre todo del clima. Observó que distintas regiones tienen plantas y animales diferentes pese a ambientes similares, y sugirió que las especies pueden mejorar o degenerar tras dispersarse de un centro de creación. En el volumen 14 llegó a sostener que todos los cuadrúpedos del mundo habían desarrollado a partir de un conjunto original de solo treinta y ocho cuadrúpedos."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sitúa ya hacia 1750 la redacción de los 44 tomos y sostiene que en ellos Buffon se preguntaba cómo aparecen las especies, al observar rasgos comunes en el desarrollo embrionario. Añade que, según esa lectura, la nueva especie no estaría inscrita en los genes, sino que se manifestaría según el entorno. Esa lectura no encaja con la versión oficial: en 1749 se publicó el primer volumen, Buffon murió en 1788 y los ocho últimos tomos los añadió Lacépède entre 1789 y 1804. Los artículos leídos lo presentan más bien defendiendo un transformismo limitado al interior de las especies, con variaciones por el clima, y sin una doctrina de nuevas especies inscritas en los genes."
-      }
-     ]
-    },
-    {
-     "titulo": "Censuras, polémicas y herencia",
-     "cuando": "1751 – siglo XIX",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El 15 de enero de 1751 la Facultad de Teología de la Sorbona envió a Buffon una carta en la que le exigía retractarse de su cronología de la Tierra. Para evitar problemas, se disculpó por carta y explicó que había sido una «pura suposición filosófica»; incluyó ambas cartas al principio del cuarto volumen de la Historia natural, en 1753, y siguió publicando. En su vejez dio cifras mayores sin temor a nuevas censuras. La Facultad también condenó sus ideas sobre la historia de la Tierra, poco relacionadas con el relato bíblico, y su teoría de la reproducción contraria a la preexistencia. En el terreno de las polémicas, mantuvo una larga disputa con Thomas Jefferson y otros estudiosos norteamericanos porque creía que en América prevalecía un estado de evolución retardada para las plantas, los animales y los indígenas; reconoció su error cuando recibió un espécimen de alce.\n\nEn cuanto a su lugar en la historia de la biología, los artículos recogen valoraciones encontradas. Ernst Mayr lo llamó «padre de todo el pensamiento en historia natural de la segunda mitad del siglo XVIII» y dijo que no fue biólogo evolutivo, pero sí padre del evolucionismo; Charles Darwin lo consideró el primer autor moderno que trató la evolución con espíritu científico, aunque sus opiniones fluctuaron mucho. Sus ideas influyeron en las siguientes generaciones de naturalistas, en particular en Jean-Baptiste Lamarck, Georges Cuvier y el propio Darwin. La idea de que fue un evolucionista convencido que se corrigió por miedo a la Iglesia ya no es aceptada por los especialistas: rechazó el transformismo por razones racionales, como la constancia de las especies y la falta de eslabones intermedios."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Queda abierto el alcance exacto de su anticipación evolucionista. Mayr lo proclama padre del evolucionismo aunque no biólogo evolutivo, y Darwin le atribuye haber tratado la evolución con espíritu científico, pero Buffon afirmó la constancia de las especies y rechazó el transformismo general. Tampoco se ha establecido aquí cuánto hay de hipótesis y de concesión en sus retractaciones ante la Sorbona.\n\nNo se ha documentado en lo leído una explicación de la nueva especie basada en «genes» ni en una herencia grabada que se manifieste según el entorno; su embriología se apoyaba en moléculas orgánicas y en un molde interior. Tampoco se ha fijado la cuota exacta de autoría de cada volumen: la ficha da 36 tomos publicados en vida y ocho añadidos por Lacépède, y la Wikipedia en español advierte de que las descripciones de animales solían confiarse a colaboradores. No se han consultado los volúmenes originales."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
   },
   {
    "id": "holocausto",
@@ -67539,142 +67325,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "ivan-kalita-batu-khan-vaticano",
-   "tipo": "hecho",
-   "titulo": "Iván Kalitá (Batu Kan) funda Roma y el Vaticano",
-   "carril": "religion",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": {
-    "desde": 1328,
-    "hasta": 1340
-   },
-   "resumen": "Iván I Kalitá (c. 1288-31-3-1340) fue príncipe de Moscú desde 1325 y gran príncipe de Vladimir desde 1331, vasallo del kan Özbeg de la Horda de Oro; enriqueció Moscú recaudando tributo.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 181-185",
-     "url": null,
-     "resumen": "Según el autor, Iván I Kalitá o Batu Kan, nieto de Gengis y gobernante entre 1328 y 1340, creó en Italia la ciudad de Roma y el Vaticano como sede del poder de Europa y estableció la institución de los papas, siendo a la vez rey y sumo sacerdote; «Vati-cano» sería «Batu Kan», y también se le conoce como Preste Juan; la historia lo multiplicó en varios personajes.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "gran-imperio-mongol-horda-rusa",
-     "nota": ""
-    },
-    {
-     "id": "ivan-i-kalita",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Iván I Kalitá (c. 1288-31-3-1340) fue príncipe de Moscú desde 1325 y gran príncipe de Vladimir desde 1331, vasallo del kan Özbeg de la Horda de Oro; enriqueció Moscú recaudando tributo. No fundó Roma ni el Vaticano ni se le identifica con Batu Kan ni con el Preste Juan en las fuentes consultadas.",
-    "fuentes": [
-     {
-      "titulo": "Ivan I, Britannica",
-      "url": "https://www.britannica.com/biography/Ivan-I",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Ivan I of Moscow, Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Ivan_I_of_Moscow",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (es): Iván I de Rusia",
-      "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_I_de_Rusia",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (en): Batu Khan",
-      "url": "https://en.wikipedia.org/wiki/Batu_Khan",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Prester John",
-      "url": "https://en.wikipedia.org/wiki/Prester_John",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "El Preste Juan, un rey legendario",
-     "cuando": "1165 – siglo XVII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El Preste Juan (en latín Presbyter Ioannes) era un patriarca, presbítero y rey cristiano postulado. Las historias populares en Europa entre los siglos XII y XVII hablaban de un patriarca y rey nestoriano que gobernaría una nación cristiana perdida entre paganos y musulmanes en Oriente; los relatos lo adornaban como descendiente de los Reyes Magos y señor de un reino lleno de riquezas, maravillas y criaturas extrañas. Primero se lo imaginó en la India; al conocerse el Imperio mongol se lo situó en Asia Central, y con el tiempo los exploradores portugueses creyeron que era el rey de Etiopía.\n\nEl origen de la leyenda se asocia a una carta que el emperador bizantino Manuel I Comneno recibió en 1165, firmada por «Juan, soberano cristiano y señor de señores», que describía un reino riquísimo en Asia central; la misiva era probablemente falsa. En 1177 el papa Alejandro III le envió una carta por medio de su médico Felipe. En 1221 un obispo de Acre contó que el rey David, hijo o nieto del Preste Juan, había conquistado Persia; el rey David resultó ser el mongol Gengis Kan. Más tarde se identificó al Preste Juan con Toghrul, rey de los keraitas y padre adoptivo de Gengis Kan, entre otras hipótesis."
-      }
-     ]
-    },
-    {
-     "titulo": "Batu Kan y la Horda de Oro",
-     "cuando": "hacia 1205 – 1255",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Batu Kan (hacia 1205–1255) fue un gobernante mongol y fundador de la Horda de Oro, parte integrante del Imperio mongol surgido después de la muerte de Gengis Kan. Era hijo de Jochi y, oficialmente, nieto de Gengis Kan, aunque la paternidad de Jochi es muy incierta. Su ulus gobernó durante unos 250 años sobre la Rus de Kiev, la Bulgaria del Volga, Cumania y el Cáucaso.\n\nEn 1235 el gran kan Ögedei le encargó la conquista de Occidente; al frente de un ejército que mandaba en campaña Subutai, invadió la Bulgaria del Volga en 1236 y entre 1237 y 1238 arrasó los principados rusos, entre ellos Riazán, Kolomna, Moscú y Vladimir. En diciembre de 1240 tomó Kiev y en 1241 venció en Centroeuropa; los mongoles se retiraron en la primavera de 1242 tras la muerte de Ögedei. Batu se estableció a orillas del Volga, no logró ser gran kan y consolidó sus conquistas. Murió en 1255, tras dejar los asuntos de Estado a su hijo Sartaq; le sucedió este y después su hermano Berke."
-      }
-     ]
-    },
-    {
-     "titulo": "Iván Kalitá, príncipe de Moscú",
-     "cuando": "hacia 1288 – 1331",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Iván I Danílovich, llamado Kalitá («bolsa de dinero»), nació hacia 1288. Era el cuarto hijo de Daniel de Moscú, primer príncipe de Moscú y fundador de la rama moscovita de la dinastía Rúrik, y nieto de Alejandro Nevski. Se desconoce la fecha exacta de su nacimiento y la identidad de su madre; un texto litúrgico del siglo XVII insinúa que se llamaba Agripina. Su primer cargo conocido fue representar a su padre en Nóvgorod en 1296.\n\nEn 1325, tras el asesinato de su hermano mayor Yuri, heredó el principado de Moscú. El título de gran príncipe pasó a Alejandro de Tver y al año siguiente el kan Özbeg de la Horda de Oro mandó ejecutar a Dmitri de Tver. La versión oficial de la ficha resume que Iván fue príncipe de Moscú desde 1325 y vasallo del kan Özbeg. En 1327, tras la sublevación de Tver contra el dominio mongol, Iván, junto con Alejandro de Súzdal, fue enviado por Özbeg para sofocarla y apresar a Alejandro de Tver; este escapó. En 1328 el kan dividió el gran principado entre Iván y Alejandro de Súzdal, y cuando este murió, a finales de 1331, Iván quedó como gran príncipe de Vladimir."
-      }
-     ]
-    },
-    {
-     "titulo": "Gran príncipe, tributo y riqueza de Moscú",
-     "cuando": "1331 – 1340",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Como gran príncipe, Iván pudo recaudar el tributo de los demás príncipes rusos y usó los fondos para desarrollar Moscú. Özbeg le encomendó reunir el tributo y los impuestos de todas las ciudades rusas y él los entregó puntualmente. Iván utilizó su dinero para conseguir que los mongoles liberaran cautivos y fueran a vivir a su dominio. También se benefició de la riqueza de Nóvgorod, a la que presionó para obtener pagos.\n\nAl comienzo de su reinado se alió con el metropolitano Pedro, jefe de la Iglesia rusa, que trasladó su residencia principal de Vladimir a Moscú; su sucesor Teognosto también apoyó el ascenso de Moscú y autorizó la construcción de nuevas iglesias de piedra, como la Catedral de la Dormición, empezada en 1326. Moscú se convirtió así en el centro espiritual del cristianismo ortodoxo ruso. A Iván se le atribuye la compra o incorporación de otros principados (Beloozero, Galich, Úglich), aunque algunos historiadores lo discuten, y casó a sus hijas con príncipes vecinos.\n\nEn 1339, el príncipe de Tver, Alejandro, y su hijo fueron ejecutados en la Horda, lo que puso fin a treinta y cinco años de lucha entre Moscú y Tver por la supremacía. Iván murió en Moscú el 31 de marzo de 1340 y fue enterrado en la iglesia del Arcángel; le sucedió su hijo Simeón. Sobre su apodo, Kalitá, unos relatos lo explican por su generosidad con los pobres, porque llevaba una bolsa de monedas; otros, como el historiador Vasili Kliuchevski, lo consideran irónico y propio de un hombre tacaño. La crónica de la Trinidad lo alabó por la paz de cuarenta años que habría traído su política de apaciguamiento con los mongoles; el historiador Nikolái Karamzín lo llamó «recolector de las tierras rusas» y «astuto»."
-      }
-     ]
-    },
-    {
-     "titulo": "La versión que lo hace Batu Kan, fundador de Roma y del Vaticano",
-     "cuando": "1328 – 1340",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La versión oficial de la ficha afirma que Iván I Kalitá no fundó Roma ni el Vaticano y que no se le identifica con Batu Kan ni con el Preste Juan en las fuentes consultadas; añade que Roma y el papado son muchos siglos anteriores a él. En los tres artículos leídos hoy no aparece relación alguna entre Iván Kalitá y la fundación de Roma, del Vaticano o del papado, ni entre él y Batu Kan, que murió en 1255, o el Preste Juan, figura legendaria."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura minoritaria identifica a Iván I Kalitá con Batu Kan, al que hace nieto de Gengis y sitúa al frente de un gobierno que dura de 1328 a 1340. Añade que se trata de la misma figura conocida como Preste Juan y que un solo personaje aparece escindido en varios a lo largo de la historia."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Esa misma versión le atribuye la creación en Italia de Roma y del Vaticano, convertidos en centro del poder europeo, y la institución de los papas, de modo que habría reunido en su persona las dignidades de rey y de sumo sacerdote. El topónimo «Vati-cano» procedería, según ella, de «Batu Kan»."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Los artículos leídos no ofrecen ningún apoyo a la identificación de Iván Kalitá con Batu Kan ni con el Preste Juan: Batu murió en 1255 y el Preste Juan es una figura legendaria de los siglos XII a XVII. Tampoco explican de dónde viene la etimología «Vati-cano» = «Batu Kan» ni la atribución de la fundación de Roma y del Vaticano a Iván; la versión oficial lo niega. Queda sin resolver qué origen tiene esa lectura y qué otras identificaciones propone."
-      }
-     ]
-    }
-   ],
-   "vista": "religion"
-  },
-  {
    "id": "ivanka-trump-marcas-china-2019",
    "tipo": "hecho",
    "titulo": "Marcas de Ivanka Trump aprobadas en China",
@@ -68165,7 +67815,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "variolizacion-lady-montagu-1718",
+     "id": "lady-mary-wortley-montagu",
      "nota": ""
     },
     {
@@ -74593,7 +74243,7 @@ window.CRONO = {
      "nota": "Ley de asociaciones secretas."
     },
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": "El acercamiento al Vaticano."
     }
    ],
@@ -79864,182 +79514,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "nobleza-espanola",
-   "tipo": "hecho",
-   "titulo": "Nobleza española y nobleza negra",
-   "carril": "politica-economia",
-   "temas": [],
-   "pais": [
-    "espana"
-   ],
-   "fecha": null,
-   "resumen": "Vínculos entre la nobleza española y la italiana.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "entrevista-ruben-ndm",
-     "ubicacion": "min. 1:14:15",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=4455s",
-     "resumen": "Los Osorio están en la Península desde el Imperio romano y siempre al lado del monarca.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 1:14:44",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=4484s",
-     "resumen": "La casa de Alba, ligada a los Spencer y a la nobleza británica; la duquesa tenía más títulos que la reina de Inglaterra.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 1:45:58",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6358s",
-     "resumen": "La nobleza española está casada entre sí y sus casas principales con la nobleza negra italiana; por aquí andan los Corsini.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "El linaje Osorio está documentado desde los siglos X–XI. Cayetana Fitz-James Stuart, duquesa de Alba, figuraba en el Guinness como la noble con más títulos. Los Fitz-James Stuart descienden de Jacobo II de Inglaterra.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Casa de Alba",
-      "url": "https://es.wikipedia.org/wiki/Casa_de_Alba",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (es): Casa de Osorio",
-      "url": "https://es.wikipedia.org/wiki/Casa_de_Osorio",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (es): Cayetana Fitz-James Stuart",
-      "url": "https://es.wikipedia.org/wiki/Cayetana_Fitz-James_Stuart",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (es): Casa de Fitz-James Stuart",
-      "url": "https://es.wikipedia.org/wiki/Casa_de_Fitz-James_Stuart",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (es): Nobleza Negra",
-      "url": "https://es.wikipedia.org/wiki/Nobleza_Negra",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "nobleza-negra",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Los Osorio: raíces en León y servicio a la corona",
-     "cuando": "siglos X – XV",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La casa de Osorio es una casa noble española originaria del reino de León que desciende del conde Osorio Martínez. El resumen oficial de la ficha sitúa su documentación en los siglos X–XI. De ella salieron los condes de Lemos, grandes de España de primera clase, los marqueses de Astorga y los condes de Trastámara, entre otros. El matrimonio de Pedro Álvarez Osorio, I conde de Trastámara, con Urraca de Moscoso y Castro, II condesa de Altamira, dio origen al apellido compuesto Osorio de Moscoso.\n\nEl artículo recuerda que Piferrer y Sandoval elogiaban la antigüedad del linaje; Sandoval escribía que los reyes casaban con sus hijas y ellos con las hijas de los reyes. La familia ya había sido ennoblecida en los siglos XIV y XV: en 1369 Enrique II de Castilla concedió el título de conde de Villalobos a Álvaro Pérez Osorio, y en 1465 Enrique IV concedió los títulos de duque de Aguiar y marqués de Astorga, con grandeza de España, a su descendiente Álvaro Osorio de Rojas Manrique."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los Osorio descienden de los reyes de Castilla y de León, en particular de los Enríquez, almirantes de Castilla. Alfonso Enríquez vinculó a su familia al cargo de almirante y casó con Juana de Mendoza, que le aportó grandes riquezas. El título de Alba de Liste fue creado el 8 de agosto de 1459 a favor de Enrique Enríquez.\n\nLa rama primogénita está representada por el duque de Alburquerque; son ramas cadetes las de los marqueses de Astorga y Cerralbo, los condes de Altamira y Cabra (Osorio de Moscoso) y los vizcondes de Quintanilla de Flórez. El linaje entroncó con la realeza europea: Leonor Álvarez de Toledo y Osorio fue abuela paterna de María de Médici, esposa de Enrique IV de Francia, y por esa vía los Osorio figuran entre los antepasados de los Borbones, de los Habsburgo-Lorena y de la casa de Saboya."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los Osorio enlazaron además con los Alba. Juana Osorio y Pimentel sucedió a su padre Luis Pimentel y Pacheco en el marquesado de Villafranca del Bierzo, título que Isabel la Católica le había otorgado en 1486, y se casó con Pedro Álvarez de Toledo y Zúñiga, virrey de Nápoles e hijo de los duques de Alba."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que los Osorio están en la península desde el Imperio romano y que siempre han estado al lado del monarca."
-      }
-     ]
-    },
-    {
-     "titulo": "Los Álvarez de Toledo y el ducado de Alba",
-     "cuando": "siglos XIV – XVIII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La casa de Alba de Tormes, conocida como casa de Alba, es una casa nobiliaria española originaria de la corona de Castilla que se remonta al siglo XIV. Su nombre viene del ducado de Alba de Tormes, título con grandeza de España otorgado a los Álvarez de Toledo, del linaje de la casa de Toledo. Los Álvarez de Toledo obtuvieron en el siglo XIV los señoríos de Oropesa y Valdecorneja como recompensa por sus servicios a Enrique II de Castilla, y su ascenso se debió sobre todo al apoyo prestado a la corona en sus conflictos con la nobleza castellana.\n\nEn 1429 Gutierre Álvarez de Toledo, obispo de Palencia y arzobispo de Sevilla y Toledo, obtuvo de Juan II el señorío de Alba de Tormes, cerca de Salamanca. Lo heredó su sobrino Fernando Álvarez de Toledo y Sarmiento, a quien Juan II hizo conde de Alba de Tormes en 1438; su hijo García Álvarez de Toledo, marqués de Coria y conde de Salvatierra, fue el primer duque de Alba de Tormes, por concesión de Enrique IV en 1472. El segundo duque, Fadrique Álvarez de Toledo y Enríquez, recibió de Carlos I la grandeza de España en 1520; el tercero, Fernando Álvarez de Toledo, fue el Gran Duque de Alba."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La casa correspondió a los Álvarez de Toledo durante trescientos años, hasta la muerte sin descendencia de María del Pilar Teresa Cayetana de Silva y Álvarez de Toledo, la XIII duquesa. Pasó entonces al linaje de los Fitz-James Stuart, en la persona de Carlos Miguel Fitz-James Stuart y Silva, sobrino-bisnieto de Fernando de Silva y Álvarez de Toledo, XII duque de Alba y abuelo de la XIII duquesa. La casa de Berwick es una rama ilegítima de la casa de Estuardo de Escocia, con ducado de Berwick en Inglaterra y de Liria y Jérica en España. Los Fitz-James Stuart descienden de James FitzJames, hijo de Jacobo II de Inglaterra y de Arabella Churchill, duque de Berwick.\n\nCon el tiempo, por herencias y matrimonios, los Alba entroncaron con la dinastía portuguesa y con importantes casas nobiliarias españolas; tuvieron como ancestros al conde-duque de Olivares y a los duques de Veragua, y con estos últimos a Cristóbal Colón. Desde la unión con los Fitz-James Stuart, junto a las armas de los Álvarez de Toledo figuran los emblemas heráldicos de Inglaterra, Escocia e Irlanda."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien afirma que la casa de Alba está ligada a los Spencer y a la nobleza británica."
-      }
-     ]
-    },
-    {
-     "titulo": "Alba: títulos, riqueza, arte y memoria",
-     "cuando": "siglos XVI – XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Los títulos propios de la casa de Alba son el ducado de Alba de Tormes y el ducado de Huéscar, pero su jefe ostenta muchos más por incorporación de otras casas nobiliarias mediante matrimonios y herencias: Lemos, Olivares, El Carpio, Híjar, Berwick-Liria y Jérica, Villanueva del Fresno y Villanueva del Río, entre otras. Con el tiempo se convirtió en la casa noble europea con mayor cantidad de títulos en su haber y en la principal estirpe de la nobleza española. De sus diecinueve duques, solo tres veces la titularidad estuvo en manos de una mujer.\n\nCayetana Fitz-James Stuart, XVIII duquesa de Alba, figuraba en el libro Guinness como la noble con más títulos reconocidos del mundo. Constituyó el 14 de mayo de 1975 la Fundación Casa de Alba, dedicada a conservar y difundir el patrimonio histórico-artístico y documental de la casa, con sede en el Palacio de Liria."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El artículo describe una de las fortunas más grandes de España: palacios, tierras agrícolas, propiedades inmobiliarias, sociedades, participaciones bursátiles y una extraordinaria colección de arte. Su valor supera los 600 millones de euros y alcanza los 3500 millones si se suman los bienes de la Fundación Casa de Alba; se calcula que posee unas 34 000 hectáreas. Los terrenos agrícolas los administran sociedades cuyos accionistas son miembros de la familia, como Euroexplotaciones Agrarias, Eurotécnica Agraria e Inversiones Princesa, domiciliadas en el Palacio de Liria. Esas explotaciones recibieron 1,8 millones de euros de ayudas de la Política Agrícola Común entre 2001 y 2002 y, según el artículo, unos 3 millones anuales.\n\nEn septiembre de 1991 la Junta de Extremadura expropió por interés social las fincas Cabra Alta y Cabra Baja, en Badajoz, y la duquesa recibió 400 millones de pesetas (2 404 048 euros) de indemnización. En enero de 2024 un informe de la Confederación Hidrográfica del Guadalquivir afirmó que se habían extraído grandes cantidades de agua de ocho pozos ilegales en una finca de la casa en Aznalcázar (Sevilla), lo que habría afectado a los acuíferos de Doñana."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La colección de arte está entre las mayores de España. El Palacio de Liria de Madrid conserva la mayor parte de los fondos: más de 30 000 libros, la Biblia de Alba de 1433, 21 documentos autógrafos de Cristóbal Colón y pinturas de Tiziano, Rubens, Goya, Murillo, El Greco o Rembrandt. La pinacoteca la inició Fernando Álvarez de Toledo y Pimentel. En el siglo XVIII la enriqueció la XIII duquesa, María del Pilar Teresa Cayetana de Silva y Álvarez de Toledo, amiga y modelo de Goya, con obras como «La duquesa de Alba en blanco». A su muerte la colección se desmembró: algunas obras pasaron a Manuel de Godoy y otras se legaron a allegados; se perdieron la «Venus del espejo» de Velázquez y la «Madonna de Alba» de Rafael, y el nuevo duque Carlos Miguel recibió apenas una treintena de obras. Después compró piezas italianas de Fra Angélico, Perugino y Tiziano, y encargó obras a Ingres.\n\nEn el siglo XX Cayetana Fitz-James reforzó la colección con impresionistas franceses como Renoir, Fantin-Latour y Boudin, y con obras de Guardi, Corot, Picasso, Dalí o Chagall. Tras su muerte varias piezas se repartieron entre sus herederos y algunas se vendieron; el Museo del Prado adquirió en enero de 2016 una tabla de Fra Angélico. La casa posee más de veinte palacios y castillos, algunos cedidos a instituciones públicas."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien dice que la duquesa de Alba tenía más títulos que la reina de Inglaterra."
-      }
-     ]
-    },
-    {
-     "titulo": "La nobleza negra italiana: lealtad al papa y fin de un privilegio",
-     "cuando": "1870 – 1977",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La expresión «nobleza negra» (en italiano, Nobiltà nera) designa a una facción de la nobleza italiana que permaneció al lado del papa Pío IX después de que las tropas del rey Víctor Manuel II entraran en Roma en septiembre de 1870 y pusieran fin a los Estados Pontificios. El papa se encerró en el Vaticano y se declaró «prisionero»; una parte de la aristocracia romana rechazó toda alianza con el nuevo Reino de Italia y mantuvo cerradas las puertas de sus casas como señal de duelo. De ahí vino el nombre. Aquellas familias tenían cargos honoríficos y hereditarios de la Santa Sede y de ella procedían sus títulos y privilegios.\n\nLa reclusión duró casi sesenta años, hasta los Pactos de Letrán del 11 de febrero de 1929, que crearon el Estado de la Ciudad del Vaticano; las familias obtuvieron entonces la doble ciudadanía vaticana e italiana. El papa Pío XI les permitió formar parte de la Guardia Noble, hasta entonces reservada a los vástagos de las familias de los antiguos Estados Pontificios. En 1931 Pío XI rechazó la petición del rey de España Alfonso XIII de abrir la Guardia Noble a las demás familias de la aristocracia católica europea."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Entre las familias que el artículo incluye en la nobleza negra están los Massimo y los Ruspoli y la de Eugenio Pacelli, futuro Pío XII; también los Boncompagni, Ludovisi, Ottoboni, Caetani, Cesarini, Sforza, Doria, Pamphili, Sciarra, Lovatelli, Odescalchi, Pallavicini, Orsini, Borghese, Chigi, Aldobrandini, Altieri, Colonna, Barberini, Rospigliosi o Pignatelli, entre otras.\n\nEl 14 de septiembre de 1970 el papa Pablo VI suprimió la mayor parte de los cuerpos armados del Vaticano, salvo la Guardia Suiza; con ello desapareció el último bastión de la nobleza negra y sus antiguos privilegios, matrículas de la Ciudad del Vaticano, estatus jurídico particular y títulos honoríficos. En mayo de 1977 una parte de esa nobleza, encabezada por la princesa Elvina Pallavicini, se unió al obispo tradicionalista Marcel Lefebvre."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la nobleza española está casada entre sí y que sus casas principales han enlazado con la nobleza negra italiana, y sitúa a los Corsini en ese círculo."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "El récord de títulos de la duquesa de Alba y el vínculo británico de los Fitz-James Stuart constan en la ficha y en los artículos leídos, que sitúan a la casa de Berwick como rama ilegítima de los Estuardo. En cambio, en los pasajes consultados no aparecen un origen romano de los Osorio ni los Corsini entre las familias de la nobleza negra."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "El artículo de la casa de Alba la llama la casa noble europea con más títulos, pero no menciona a los Spencer ni compara sus títulos con los de la reina de Inglaterra. Los artículos leídos no documentan matrimonios concretos de casas principales españolas con la nobleza negra italiana: la única relación que traen entre ambas es la negativa de Pío XI a Alfonso XIII en 1931."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "Las diferencias entre la versión oficial y algunas afirmaciones son, por tanto, de grado: el carácter antiguo del linaje Osorio está fuera de duda, pero su presencia en la península se documenta desde la Edad Media y no desde el Imperio romano; el enlace con la nobleza británica consta por los Estuardo, no por los Spencer en lo leído."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "gobiernos",
-   "vista": "politica"
-  },
-  {
    "id": "nobleza-negra",
    "tipo": "hecho",
    "titulo": "La nobleza negra",
@@ -80275,6 +79749,30 @@ window.CRONO = {
      "url": null,
      "resumen": "Al tomar Italia, Napoleón habría actuado como agente de la «nobleza negra», que ganó poder y eliminó rivales gracias a él, y por eso emparentó con los Bonaparte.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "entrevista-ruben-ndm",
+     "ubicacion": "min. 1:14:15",
+     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=4455s",
+     "resumen": "Los Osorio están en la Península desde el Imperio romano y siempre al lado del monarca.",
+     "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "entrevista-jorge-guerra",
+     "ubicacion": "min. 1:14:44",
+     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=4484s",
+     "resumen": "La casa de Alba, ligada a los Spencer y a la nobleza británica; la duquesa tenía más títulos que la reina de Inglaterra.",
+     "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "entrevista-jorge-guerra",
+     "ubicacion": "min. 1:45:58",
+     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6358s",
+     "resumen": "La nobleza española está casada entre sí y sus casas principales con la nobleza negra italiana; por aquí andan los Corsini.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -80299,6 +79797,26 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Pallavicini family",
       "url": "https://en.wikipedia.org/wiki/Pallavicini_family",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia: Casa de Alba",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Alba",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Casa de Osorio",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Osorio",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Cayetana Fitz-James Stuart",
+      "url": "https://es.wikipedia.org/wiki/Cayetana_Fitz-James_Stuart",
+      "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Casa de Fitz-James Stuart",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Fitz-James_Stuart",
+      "consultado": "2026-11-27"
      }
     ]
    },
@@ -80327,116 +79845,158 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Las casas antes de tener nombre",
-     "cuando": "Edad Media – 1869",
+     "titulo": "Raíces medievales de dos aristocracias",
+     "cuando": "siglos X – XV",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La Wikipedia inglesa sitúa el origen de esta nobleza siglos antes de que existiera la etiqueta: procedía de la clase baronal de Roma y de familias poderosas que se trasladaron a la ciudad para aprovechar sus vínculos con el Vaticano. Apoyaron a los papas en el gobierno de los Estados Pontificios y en la administración de la Santa Sede, y muchos de sus miembros llegaron a ser clero de alto rango e incluso papas.\n\nEntre las familias cuyos antepasados incluyen papas y que aún existen, la Wikipedia inglesa cita a los Colonna, Massimo, Orsini, Ruspoli, Pallavicini, Theodoli, Sacchetti, Borghese, Odescalchi y Boncompagni-Ludovisi; cuenta entre las extintas a los Savelli, Caetani, Aldobrandini y Conti. La versión española añade, entre otras, a los Boncompagni, Ludovisi, Ottoboni, Caetani, Cesarini, Sforza, Doria, Pamphili, Sciarra, Schiaratura y Lovatelli, y a ramas de los Odescalchi y los Pallavicini. Entre los miembros destacados se citan Arnaldo De Rosette, obispo de Asti; Eugenio Pacelli, que llegaría a ser Pío XII; el financiero Ernesto Pacelli, y Prospero Colonna, alcalde de Roma."
+       "texto": "La expresión «nobleza negra» es posterior a las casas que agrupa. Su origen está siglos antes de que existiera la etiqueta: procedía de la clase baronal de Roma y de familias poderosas que se trasladaron a la ciudad para aprovechar sus vínculos con el Vaticano. Apoyaron a los papas en el gobierno de los Estados Pontificios y en la administración de la Santa Sede, y muchos de sus miembros fueron clero de alto rango e incluso papas.\n\nEntre las familias con antepasados papales que siguen existiendo, la ficha cita a los Colonna, Massimo, Orsini, Ruspoli, Pallavicini, Theodoli, Sacchetti, Borghese, Odescalchi y Boncompagni-Ludovisi; entre las extintas, a los Savelli, Caetani, Aldobrandini y Conti. La Wikipedia española añade a los Boncompagni, Ludovisi, Ottoboni, Caetani, Cesarini, Sforza, Doria, Pamphili, Sciarra, Schiaratura y Lovatelli, y ramas de los Odescalchi y los Pallavicini. La ficha menciona como miembros destacados al obispo de Asti Arnaldo De Rosette, al futuro Pío XII Eugenio Pacelli, al financiero Ernesto Pacelli y al alcalde de Roma Prospero Colonna."
       },
       {
        "nivel": "hecho",
-       "texto": "Los Pallavicini ilustran esa antigüedad. La Wikipedia inglesa presenta la casa como una antigua familia noble italiana fundada por Oberto II Pelavicino, de la casa franca de los Obertenghi. Su primer miembro documentado es Oberto I, muerto en 1148, y el primer feudo de los Pallavicino lo recibió Oberto II en 1162 de manos del emperador Federico Barbarroja. Varias ramas proceden de Guglielmo, muerto en 1217, con feudos entre Parma y Piacenza. Una rama ligada a los descendientes de Guy y Rubino prosperó en el Imperio latino nacido de la Cuarta Cruzada (1204): gobernó el marquesado de Bodonitsa entre 1204 y 1358 y, después de 1224, fue la familia más poderosa del antiguo reino de Tesalónica. Su influencia decayó tras la muerte de Alberto en 1311. La casa tuvo también rama genovesa y varios dogos en Génova, como Agostino Pallavicini (1649), Gian Carlo Pallavicino (1794) y Alerame Maria Pallavicini (1805), además de un comerciante, financiero y diplomático en Inglaterra, sir Horatio Pallavicino (hacia 1540-1600)."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien desconfía de las fuentes con más de trescientos años y sostiene que la mayoría de estas familias proceden del Mar Negro y del este de Europa —de ahí, quizá, el nombre de «nobleza negra»—, mientras que otras vendrían de Egipto, Siria o Irán: a los Pallavicini se les atribuye en concreto un origen iraní."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Otros autores llevan el origen a Venecia y hablan de linajes papales y fenicios. Una lectura más amplia no la circunscribe a Roma: la dice también veneciana, lombarda, genovesa, pisana y florentina, con sus bancos, y sostiene que controla a los jesuitas o que se aceptan mutuamente, aunque quien lo afirma sospecha que los jesuitas actúan ya por su cuenta y podrían acabar con ella. Esa misma lectura dice que vigila Suiza."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que solo son nobleza negra las familias papales y que la nobleza europea no lo es. Otros distinguen dos grupos: la nobleza papal, cuyos títulos proceden de contar con papas en la familia, y la nobleza del antiguo Sacro Imperio germánico, donde citan a los Hohenzollern y a los Hesse."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "El núcleo se cifra en unas treinta familias. Varios autores señalan como cabeza a los Massimo y como núcleo a los Massimo, Colonna y Pallavicini; también afirman que los Massimo encabezan la agenda del nuevo orden mundial. Las listas no son idénticas: una incluye a Massimo, Orsini, Pallavicini, Colonna, Caetani, Aldobrandini —emparentados con los Rothschild—, Borbón-Parma y Borbón-Dos Sicilias, herederos de los Farnese; otra reúne como familias patricias romanas a Torlonia, Sforza, Theodoli, Ruspoli, Pallavicini, Orsini, Medici, Odescalchi, Massimo, Lucchesi Palli, Caetani, Del Drago, Colonna, Chigi, Lancellotti, Borghese, Ludovisi y Aldobrandini, y una tercera nombra a Orsini, Borja, Lancellotti, Caetani, Colonna, Aldobrandini, Somaglia, Conti, Medici, Este y Pamphili. Algunos de esos relatos sitúan a los Pallavicini en Inglaterra ya en la Edad Media, a vástagos de los Orsini en el sur de Asia y a algún Massimo establecido en Londres; añaden que esas familias colocan marionetas en el poder terrenal y reservan su linaje para el papado."
+       "texto": "Los Pallavicini son una antigua casa noble italiana fundada por Oberto II Pelavicino, de la casa franca de los Obertenghi. Su primer miembro documentado fue Oberto I, muerto en 1148, y Oberto II recibió su primer feudo en 1162 de Federico Barbarroja. Varias ramas procedieron de Guglielmo, muerto en 1217, con feudos entre Parma y Piacenza. Una rama ligada a los descendientes de Guy y Rubino prosperó en el Imperio latino nacido de la Cuarta Cruzada (1204): gobernó el marquesado de Bodonitsa entre 1204 y 1358 y desde 1224 fue la familia más poderosa del antiguo reino de Tesalónica. Su influencia decayó tras la muerte de Alberto en 1311."
       },
       {
        "nivel": "hecho",
-       "texto": "El Estatuto Albertino de 1848 fue la constitución del Reino de Cerdeña y después del Reino de Italia, no un estatuto nobiliario."
+       "texto": "En León, la casa de Osorio desciende del conde Osorio Martínez y procede originariamente del reino de León; la ficha sitúa su documentación en los siglos X–XI. De ella salieron los condes de Lemos, grandes de España de primera clase, los marqueses de Astorga y los condes de Trastámara, entre otros. El matrimonio de Pedro Álvarez Osorio, I conde de Trastámara, con Urraca de Moscoso y Castro, II condesa de Altamira, originó el apellido Osorio de Moscoso. Piferrer y Sandoval elogiaban la antigüedad del linaje; Sandoval escribía que los reyes casaban con sus hijas y ellos con las hijas de los reyes.\n\nLos Osorio ya estaban ennoblecidos en los siglos XIV y XV. Enrique II de Castilla concedió en 1369 el condado de Villalobos a Álvaro Pérez Osorio, y Enrique IV concedió en 1465 los títulos de duque de Aguiar y marqués de Astorga, con grandeza de España, a su descendiente Álvaro Osorio de Rojas Manrique. Descendían de los reyes de Castilla y de León, en particular de los Enríquez, almirantes de Castilla: Alfonso Enríquez vinculó a su familia al cargo de almirante y se casó con Juana de Mendoza, que le aportó grandes riquezas. El título de Alba de Liste fue creado el 8 de agosto de 1459 a favor de Enrique Enríquez.\n\nLa rama primogénita está representada por el duque de Alburquerque; son ramas cadetes las de los marqueses de Astorga y Cerralbo, los condes de Altamira y Cabra (Osorio de Moscoso) y los vizcondes de Quintanilla de Flórez. Leonor Álvarez de Toledo y Osorio fue abuela paterna de María de Médici, esposa de Enrique IV de Francia, y por esa vía los Osorio figuran entre los antepasados de los Borbones, los Habsburgo-Lorena y la casa de Saboya. Juana Osorio y Pimentel sucedió a su padre Luis Pimentel y Pacheco en el marquesado de Villafranca del Bierzo, título que Isabel la Católica le había otorgado en 1486, y se casó con Pedro Álvarez de Toledo y Zúñiga, virrey de Nápoles e hijo de los duques de Alba."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La casa de Alba de Tormes debe su nombre al ducado de Alba de Tormes, título con grandeza de España otorgado a los Álvarez de Toledo. Estos obtuvieron en el siglo XIV los señoríos de Oropesa y Valdecorneja como recompensa por sus servicios a Enrique II de Castilla; su ascenso se debió sobre todo al apoyo prestado a la corona en sus conflictos con la nobleza castellana. En 1429 Gutierre Álvarez de Toledo, obispo de Palencia y arzobispo de Sevilla y Toledo, obtuvo de Juan II el señorío de Alba de Tormes, cerca de Salamanca. Lo heredó su sobrino Fernando Álvarez de Toledo y Sarmiento, a quien Juan II hizo conde de Alba de Tormes en 1438. Su hijo García Álvarez de Toledo, marqués de Coria y conde de Salvatierra, fue el primer duque en 1472 por concesión de Enrique IV."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien mira con recelo todo relato que se apoye en documentos de más de tres siglos. Desde esa desconfianza se afirma que el grueso de estas casas tendría raíces en la Europa oriental y en la ribera del mar Negro —acaso el motivo del apelativo—, y que otras llegarían de tierras egipcias, sirias o persas; en concreto, se ha dicho que los Pallavicini serían de origen iraní. Frente a ello, otra corriente rastrea el linaje hasta la Venecia de los papas y de los fenicios.\n\nQuien sostiene esto amplía el mapa: a la veneciana suma las casas lombardas, genovesas, pisanas y florentinas, siempre con la banca detrás. Añade que también se vigila Suiza y que los jesuitas están bajo su control o que ambos mantienen un entendimiento mutuo. El mismo informante sospecha que la orden sigue ya sus propios fines y que podría volverse contra la nobleza y derribarla."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Las definiciones no coinciden. Hay quien sostiene que solo son nobleza negra las familias papales y que la nobleza europea no lo es. Otros separan dos clases: la de las casas papales, encumbradas por haber tenido pontífices entre sus antepasados, y la procedente del Sacro Imperio germánico, con los Hohenzollern y los Hesse como ejemplos. Esta segunda opinión choca con la anterior."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El núcleo se cifra en unas treinta familias. Varios autores sitúan a los Massimo arriba del todo y como núcleo a los Massimo, Colonna y Pallavicini, y afirman que los Massimo encabezan la agenda del nuevo orden mundial. Las listas no son idénticas. Una reúne a Massimo, Orsini, Pallavicini, Colonna, Caetani, Aldobrandini —emparentados con los Rothschild—, Borbón-Parma y Borbón-Dos Sicilias, herederos de los Farnese. Otra agrupa como patricias romanas a los Torlonia, los Sforza, los Theodoli, los Ruspoli, los Pallavicini, los Orsini, los Medici, los Odescalchi, los Massimo, los Lucchesi Palli, los Caetani, los Del Drago, los Colonna, los Chigi, los Lancellotti, los Borghese, los Ludovisi y los Aldobrandini. Una tercera nombra a Orsini, Borja, Lancellotti, Caetani, Colonna, Aldobrandini, Somaglia, Conti, Medici, Este y Pamphili.\n\nAlgunos de esos relatos sitúan a los Pallavicini en Inglaterra ya en la Edad Media, a vástagos de los Orsini en el sur de Asia y a algún Massimo establecido en Londres. Les atribuyen colocar marionetas en el poder terrenal y reservar su linaje para el papado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para varios autores, la política moderna arranca en el Trescientos. En esa centuria sitúan a la vez la contienda francoinglesa de los Cien Años, la gran mortandad que llamamos peste negra —cuyas hambrunas, según ellos, fueron presentadas como epidemia—, los banqueros italianos Bardi y Peruzzi y la letra de cambio. Esta última habría terminado por convertirse en préstamos con interés abusivo de la nobleza negra a coronas europeas. El presente, añaden, guarda parecido con aquel mundo.\n\nRetrocediendo aún más, otros colocan el comienzo en el siglo XI. En su esquema, dos plazas, Venecia y Génova, albergan un oligopolio sobre los intercambios, las materias primas y el transporte; desde ahí se sometería a los Estados con préstamos e influencia clandestina, con la mafia, los sindicatos y la masonería como correas de transmisión. Los mismos autores aplican ese molde al FMI de 2020: primero habría alentado medidas que desencadenaron la crisis y después habría prestado para ejercer el control.\n\nLa Wikipedia española recoge, atribuida a John Coleman y Jan van Helsing, otra teoría de una «nobleza negra veneciana»: una poderosa clase mercantil que consolidó su dominio sobre la República entre 1063 y 1123, transformó el Estado en oligarquía aristocrática entre 1171 y 1172 mediante el Gran Consejo, que se reservó nombrar al dux, y a la que se sumó la oligarquía genovesa, con privilegios comerciales exclusivos compartidos desde el siglo XII."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La documentación medieval no impide que otros lleven a los Osorio hasta tiempos del Imperio romano y aseguren que esta casa estuvo siempre pegada al trono."
+      }
+     ]
+    },
+    {
+     "titulo": "Papado, dinero y arte entre los siglos XVI y XIX",
+     "cuando": "siglos XVI – 1869",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Pallavicini tuvieron también rama genovesa y varios dogos, como Agostino Pallavicini (1649), Gian Carlo Pallavicino (1794) y Alerame Maria Pallavicini (1805), además del comerciante, financiero y diplomático en Inglaterra Horatio Pallavicino (hacia 1540–1600).\n\nEn la casa de Alba, el segundo duque, Fadrique Álvarez de Toledo y Enríquez, recibió de Carlos I la grandeza de España en 1520, y el tercero, Fernando Álvarez de Toledo, fue el Gran Duque de Alba. La casa correspondió a los Álvarez de Toledo durante trescientos años, hasta la muerte sin descendencia de la XIII duquesa, María del Pilar Teresa Cayetana de Silva y Álvarez de Toledo. Pasó entonces a los Fitz-James Stuart, en Carlos Miguel Fitz-James Stuart y Silva, sobrino-bisnieto de Fernando de Silva y Álvarez de Toledo, XII duque y abuelo de la XIII duquesa.\n\nLos Fitz-James Stuart descienden de James FitzJames, hijo de Jacobo II de Inglaterra y de Arabella Churchill, duque de Berwick; la casa de Berwick es una rama ilegítima de los Estuardo de Escocia, con ducados de Berwick en Inglaterra y de Liria y Jérica en España. Por herencias y matrimonios los Alba entroncaron con la dinastía portuguesa y con importantes casas españolas, tuvieron como ancestros al conde-duque de Olivares y a los duques de Veragua, y con estos a Cristóbal Colón. Desde la unión con los Fitz-James Stuart figuran junto a las armas de los Álvarez de Toledo los emblemas de Inglaterra, Escocia e Irlanda."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los títulos propios de la casa son el ducado de Alba de Tormes y el ducado de Huéscar, pero su jefe ostenta muchos más incorporados por matrimonios y herencias: Lemos, Olivares, El Carpio, Híjar, Berwick-Liria y Jérica, Villanueva del Fresno y Villanueva del Río, entre otros. Llegó a ser la casa noble europea con más títulos y la principal estirpe de la nobleza española. De sus diecinueve duques, solo en tres ocasiones la titularidad estuvo en manos de una mujer.\n\nLa pinacoteca de los Alba la inició Fernando Álvarez de Toledo y Pimentel. En el siglo XVIII la enriqueció la XIII duquesa, amiga y modelo de Goya, con obras como «La duquesa de Alba en blanco». A su muerte la colección se desmembró: algunas piezas pasaron a Manuel de Godoy y otras se legaron a allegados; se perdieron la «Venus del espejo» de Velázquez y la «Madonna de Alba» de Rafael, y Carlos Miguel recibió apenas una treintena de obras. Después compró piezas italianas de Fra Angélico, Perugino y Tiziano y encargó obras a Ingres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa a los Torlonia dentro de la nobleza negra y les atribuye una fortuna gigantesca, amasada a lo largo de los siglos XVIII y XIX mientras llevaban las cuentas y los caudales de la Santa Sede."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores recuerdan que de estas casas salieron pontífices, como Pablo III, Alessandro Farnese. Para otros, bajo el impulso de esta nobleza habrían nacido numerosas organizaciones reservadas: la Compañía de Jesús, los rosacruces, la masonería, los Caballeros de Colón y los de Malta, los templarios y Skull and Bones. En su opinión, esa nobleza maneja a los jesuitas o negocia con ellos; otras versiones invierten la jerarquía y colocan a los jesuitas a las órdenes del Vaticano y de la nobleza. Las lecturas, pues, no coinciden sobre quién manda."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En su lectura de la conquista napoleónica de Italia, algunos ven a Bonaparte como ejecutor de los intereses de la nobleza negra: con él habría crecido el poder de esas casas, que además se habrían deshecho de competidores, y de ahí el parentesco con los Bonaparte."
       },
       {
        "nivel": "tesis",
        "texto": "Hay quien presenta los llamados Estatutos Albertinos como la norma que concedió privilegios a ese núcleo de unas treinta familias."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Estatuto Albertino de 1848 fue la constitución del Reino de Cerdeña y luego del Reino de Italia, no un estatuto nobiliario."
       }
      ]
     },
     {
-     "titulo": "1870: la toma de Roma y el luto de los palacios",
+     "titulo": "1870: el Papa prisionero y el luto de los palacios",
      "cuando": "1870 – 1929",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El 20 de septiembre de 1870 el ejército del Reino de Italia, encabezado por la Casa de Saboya, entró en Roma, tomó el Palacio del Quirinal —entonces residencia del papa— y puso de facto fin a los Estados Pontificios. Según la Wikipedia española, las tropas del rey Víctor Manuel II obligaron a la Curia Romana a retirarse al Palacio Apostólico del Vaticano; un plebiscito posterior refrendó la anexión de Roma y del Lacio al nuevo Reino de Italia.\n\nPío IX no reconoció la anexión: se encerró en el Vaticano y se declaró «prisionero» durante los casi sesenta años que separan 1870 de los Pactos de Letrán de 1929, para no dar apariencia de aceptar al nuevo Estado. Parte de la aristocracia romana se solidarizó con él, rechazó cualquier alianza con el Reino de Italia y mantuvo cerradas las puertas de sus palacios como señal de duelo. De ahí el nombre. En 1875, durante el Año Santo, Pío IX también mantuvo cerradas las cuatro basílicas romanas en señal de protesta.\n\nLa Wikipedia inglesa incluye además bajo el término a cualquiera que el papa ennobleciera entre 1870 y 1929. Muchas de esas casas, ya conocidas como «nobleza negra», tenían cargos honoríficos y hereditarios de la Santa Sede; sus títulos y privilegios procedían del papado, que solía nombrar a sus miembros chambelanes privados o gentilhombres de la Guardia Palatina."
+       "texto": "El 20 de septiembre de 1870 el ejército del Reino de Italia, encabezado por la Casa de Saboya, entró en Roma, tomó el Palacio del Quirinal —entonces residencia del papa— y puso de facto fin a los Estados Pontificios. Las tropas de Víctor Manuel II obligaron a la Curia Romana a retirarse al Palacio Apostólico del Vaticano; un plebiscito posterior refrendó la anexión de Roma y del Lacio al nuevo Reino de Italia.\n\nPío IX no reconoció la anexión: se encerró en el Vaticano y se declaró «prisionero» durante casi sesenta años, hasta 1929, para no dar apariencia de aceptar al nuevo Estado. Parte de la aristocracia romana se solidarizó con él, rechazó toda alianza con el Reino de Italia y mantuvo cerradas las puertas de sus palacios como señal de duelo. De ahí viene el nombre. En 1875, durante el Año Santo, Pío IX también mantuvo cerradas las cuatro basílicas romanas en protesta.\n\nMuchas de aquellas familias, conocidas ya como «nobleza negra», tenían cargos honoríficos y hereditarios de la Santa Sede: sus títulos y privilegios procedían del papado, que solía nombrar a sus miembros chambelanes privados o gentilhombres de la Guardia Palatina. Una definición más amplia incluye también a cualquiera que el papa ennobleciera entre 1870 y 1929."
       },
       {
        "nivel": "tesis",
-       "texto": "Frente a esta versión, hay quien rechaza por falsa la definición habitual: la de las familias que siguieron junto a Pío IX tras la entrada de Víctor Manuel II en Roma en 1870 y cerraron sus palacios en señal de luto. Otros sostienen que, a partir de 1870, muchas de esas casas siguieron desempeñando dignidades vitalicias y transmisibles de la Santa Sede, entre ellas las de camarero secreto y guardia palatina."
+       "texto": "Esa explicación no convence a todos. Hay quien la da por falsa y rechaza que el grupo se defina por haber permanecido al lado de Pío IX cuando las tropas de Víctor Manuel II entraron en Roma (1870) y por haber echado el cerrojo a sus viviendas como duelo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Ni siquiera la entrada de las tropas habría puesto fin a todo. Hay quien afirma que luego, en 1870 y después, numerosas casas conservaron cargos de la Santa Sede con carácter vitalicio y transmisible, como los de camarero secreto o los de guardia palatina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para algunos, tanto las estirpes procedentes de los papas como la nobleza del resto de Europa eligieron cuidar su posición antes que arruinarse junto a los poderes de antaño, los llamados «nacionalcatólicos». Esa elección hace que, según estos autores, cueste clasificarlas en el lado acertado de la historia."
       }
      ]
     },
     {
-     "titulo": "De los Pactos de Letrán a la reforma de Pablo VI",
+     "titulo": "Letrán, la Guardia Noble y el fin de los privilegios",
      "cuando": "1929 – 1977",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Los Pactos de Letrán, firmados el 11 de febrero de 1929, crearon el Estado independiente de la Ciudad del Vaticano y concedieron a las familias de la nobleza negra la doble ciudadanía, vaticana e italiana. El tratado reconoció en el Reino de Italia los títulos nobiliarios concedidos por el papa. Pío XI autorizó a la nobleza negra a formar parte de la Guardia Noble —hasta entonces reservada a los vástagos de las familias de los antiguos Estados Pontificios—; en 1931 rechazó la petición de Alfonso XIII de abrirla a la aristocracia católica europea. En la Segunda Guerra Mundial, la Guardia Noble protegió al papa junto a la Guardia Suiza.\n\nEl papa Pablo VI reformó el entramado con el motu proprio Pontificalis Domus (1968): cambió el nombre de Corte Pontificia por el de Casa Pontificia y suprimió muchos cargos que ocupaba la nobleza negra, reducidos a títulos honoríficos sin función concreta. Muchos de esos oficios habían servido para administrar los Estados Pontificios perdidos en 1870. También se retiraron privilegios como las matrículas vaticanas. La Wikipedia española fija en una carta de Pablo VI al cardenal Jean-Marie Villot, del 14 de septiembre de 1970, la abolición del grueso de los cuerpos armados vaticanos salvo la Guardia Suiza; con ellos se extinguían los últimos privilegios, matrículas, estatus jurídico particular y títulos honoríficos.\n\nEn mayo de 1977, una parte de la nobleza negra, encabezada por la princesa Elvina Pallavicini, se acercó al arzobispo tradicionalista Marcel Lefebvre. La Wikipedia inglesa menciona además el escándalo que siguió a las declaraciones del diplomático y escritor Roger Peyrefitte, quien atribuyó a miembros de la nobleza negra la acusación de que el papa estaba relacionado con un actor."
+       "texto": "Los Pactos de Letrán, firmados el 11 de febrero de 1929, crearon el Estado independiente de la Ciudad del Vaticano y concedieron a las familias de la nobleza negra la doble ciudadanía, vaticana e italiana. El tratado reconoció en el Reino de Italia los títulos nobiliarios concedidos por el papa. Pío XI autorizó a la nobleza negra a formar parte de la Guardia Noble —hasta entonces reservada a los vástagos de las familias de los antiguos Estados Pontificios—; en 1931 rechazó la petición de Alfonso XIII de abrirla a la aristocracia católica europea. En la Segunda Guerra Mundial la Guardia Noble protegió al papa junto a la Guardia Suiza.\n\nPablo VI reformó el entramado con el motu proprio Pontificalis Domus (1968): cambió el nombre de Corte Pontificia por el de Casa Pontificia y suprimió muchos cargos que ocupaba la nobleza negra, reducidos a títulos honoríficos sin función concreta. Muchos de esos oficios habían servido para administrar los Estados Pontificios perdidos en 1870. También se retiraron privilegios como las matrículas vaticanas. La Wikipedia española fija en una carta de Pablo VI al cardenal Jean-Marie Villot, del 14 de septiembre de 1970, la abolición del grueso de los cuerpos armados vaticanos salvo la Guardia Suiza; con ellos se extinguían los últimos privilegios: matrículas, estatus jurídico particular y títulos honoríficos.\n\nEn mayo de 1977 una parte de la nobleza negra, encabezada por la princesa Elvina Pallavicini, se acercó al arzobispo tradicionalista Marcel Lefebvre. La ficha menciona además el escándalo que siguió a las declaraciones del diplomático y escritor Roger Peyrefitte, quien atribuyó a miembros de la nobleza negra la acusación de que el papa estaba relacionado con un actor."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Un enlace sí comprobado es el de David René James de Rothschild, nacido en 1942, que se casó en 1974 con la princesa Olimpia Aldobrandini, según el archivo de los Rothschild recogido en la ficha. Al año siguiente, el 14 de mayo de 1975, Cayetana Fitz-James Stuart, XVIII duquesa de Alba, constituyó la Fundación Casa de Alba para conservar y difundir el patrimonio histórico-artístico y documental de la casa, con sede en el Palacio de Liria."
       },
       {
        "nivel": "tesis",
-       "texto": "Algunos autores sostienen que los Torlonia, de la nobleza negra, se hicieron inmensamente ricos entre los siglos XVIII y XIX gestionando el dinero de la Santa Sede. Otros afirman que los linajes papales y la aristocracia europea prefirieron conservar su estatus antes que hundirse con los viejos poderes «nacionalcatólicos», por lo que, dicen, su sitio en el proceso histórico es difícil de situar en el bando correcto."
+       "texto": "Algunos autores elevan a norma lo que ven en enlaces como el de David de Rothschild y Olimpia Aldobrandini: según ellos, las grandes casas toman cónyuge entre quienes les están subordinados."
       }
      ]
     },
     {
-     "titulo": "Quién manda detrás: papas, jesuitas y sociedades",
-     "cuando": "siglo XVI – 2018",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores subrayan que de estas familias salieron papas: Pablo III fue Alejandro Farnese. Hay quien sostiene que la nobleza negra ha ido creando sociedades secretas —jesuitas, rosacruces, masonería, Caballeros de Colón, de Malta, templarios y Skull and Bones— y que controla a los jesuitas o pacta con ellos. Otras versiones afirman que los jesuitas trabajan bajo el Vaticano y la nobleza negra."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores sostienen que, al tomar Italia, Napoleón actuó como agente de la nobleza negra: gracias a él ganó poder y eliminó rivales, y por eso emparentó con los Bonaparte."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Para ordenar y comprobar familia por familia a los «13 linajes» de Springmeier, que no les cuadraban, algunos recurrieron a la investigación de un bloguero anónimo, Au Bas Ceus, que apareció en Reddit hacia 2018. Ese grupo le dedicó unos ocho vídeos antes de dejarlo. Hay quien habla de los Cecil como controlados por los Pallavicini venecianos."
-      }
-     ]
-    },
-    {
-     "titulo": "Seguir el dinero: bancos, deuda y pantallas",
-     "cuando": "siglo XI – 2020",
+     "titulo": "Los Alba y los Osorio: patrimonio, títulos y memoria",
+     "cuando": "siglo XX – 2026",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Un dato concreto que sí se comprueba es el parentesco por matrimonio: David René James de Rothschild, nacido en 1942, se casó en 1974 con la princesa Olimpia Aldobrandini."
+       "texto": "Cayetana Fitz-James Stuart, XVIII duquesa de Alba, figuraba en el libro Guinness como la noble con más títulos reconocidos del mundo. El artículo de la casa de Alba la describe como una de las fortunas más grandes de España: palacios, tierras agrícolas, propiedades inmobiliarias, sociedades, participaciones bursátiles y una colección de arte. Su valor supera los 600 millones de euros y alcanza los 3500 millones si se suman los bienes de la Fundación Casa de Alba. Se calcula que posee unas 34 000 hectáreas y más de veinte palacios y castillos, algunos cedidos a instituciones públicas. Su actual titular es Carlos Fitz-James Stuart y Martínez de Irujo, XIX duque de Alba de Tormes.\n\nLos terrenos agrícolas los administran sociedades cuyos accionistas son miembros de la familia, como Euroexplotaciones Agrarias, Eurotécnica Agraria e Inversiones Princesa, domiciliadas en el Palacio de Liria. Esas explotaciones recibieron 1,8 millones de euros de la Política Agrícola Común entre 2001 y 2002; el artículo cifra en unos 3 millones anuales la subvención actual. En septiembre de 1991 la Junta de Extremadura expropió por interés social las fincas Cabra Alta y Cabra Baja, en Badajoz, explotadas desde 1940 por una asociación de arrendatarios de Zahínos; la duquesa recibió 400 millones de pesetas (2 404 048 euros) de indemnización.\n\nEn enero de 2024 un informe de la Confederación Hidrográfica del Guadalquivir, solicitado por el Juzgado Mixto número 5 de Sanlúcar la Mayor, afirmaba que se habían extraído grandes cantidades de agua de ocho pozos ilegales en una finca de la casa en Aznalcázar (Sevilla), lo que habría afectado a los acuíferos de Doñana."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La colección de arte está entre las mayores de España. El Palacio de Liria conserva más de 30 000 libros, la Biblia de Alba de 1433, 21 documentos autógrafos de Cristóbal Colón y pinturas de Tiziano, Rubens, Goya, Murillo, El Greco o Rembrandt. En el siglo XX Cayetana Fitz-James la reforzó con impresionistas franceses como Renoir, Fantin-Latour y Boudin, y con obras de Guardi, Corot, Picasso, Dalí y Chagall. Tras su muerte varias piezas se repartieron entre sus herederos y algunas se vendieron; el Museo del Prado adquirió en enero de 2016 una tabla de Fra Angélico."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que desde el siglo XI funciona, con sede en Venecia y en Génova, un oligopolio de mercados, materias primas y transporte que controla a los gobiernos mediante la deuda y la infiltración —mafia, sindicatos y masonería—. Para esos autores, en 2020 el FMI habría hecho lo mismo: políticas que causaron crisis y préstamos para controlar. La Wikipedia española recoge además, atribuida a John Coleman y Jan van Helsing, otra teoría de una «nobleza negra veneciana»: una poderosa clase mercantil que consolidó su dominio sobre la República de Venecia entre 1063 y 1123, transformó el Estado en oligarquía aristocrática entre 1171 y 1172 con la creación del Gran Consejo, que se reservó nombrar al dux, y a la que se sumó la oligarquía de Génova, con privilegios comerciales compartidos desde el siglo XII."
+       "texto": "Hay quien sostiene que los Alba emparentan con los Spencer dentro de la aristocracia del Reino Unido, y también que la duquesa acumulaba un número de títulos superior al de la soberana británica."
       },
       {
        "nivel": "tesis",
-       "texto": "Varios autores llevan el nacimiento del mundo actual al siglo XIV: entonces coinciden la Guerra de los Cien Años, la peste negra —con hambrunas que se habrían hecho pasar por peste—, la banca italiana representada por los Bardi y los Peruzzi y la letra de cambio, que habría acabado en préstamos usurarios de la nobleza negra a reyes de toda Europa. Ahí, dicen, nace la política moderna."
+       "texto": "Otros autores dibujan un entramado de alianzas: dentro de España, las casas nobles se unirían mediante matrimonios entre ellas, y las más destacadas habrían enlazado con las grandes familias de la nobleza negra italiana. En ese círculo colocan a los Corsini."
+      }
+     ]
+    },
+    {
+     "titulo": "Las lecturas de una red oculta",
+     "cuando": "siglo XX – 2026",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Tomando como referencia a Eustace Mullins y a autores afines, una corriente emparenta a los antiguos cananeos y fenicios con esta aristocracia, y hace de ella la matriz de las potencias neerlandesa, británica y estadounidense. El apellido Rothschild, que asocian con «escudo rojo», y el de Rockefeller cumplirían, dicen, la función de una tapadera. El propio Mullins y quienes lo repiten llegan a emparentar por la etimología las palabras César, káiser y jázaro.\n\nUna versión todavía más amplia considera meras fachadas de linajes fenicios asentados en el entorno veneciano a los sabateo-frankistas, los sionistas, Jabad Lubavitch, los templarios y los jesuitas, además de Rockefeller y Rothschild."
       },
       {
        "nivel": "tesis",
-       "texto": "Siguiendo a Eustace Mullins y a otros, hay quien une por linaje a cananeos y fenicios con la nobleza negra, y a esta con los imperios holandés, británico y estadounidense; Rothschild («escudo rojo») y Rockefeller serían pantallas. Otras versiones van más lejos: sabateo-frankistas, sionistas, Jabad Lubavitch, templarios, jesuitas, Rockefeller y Rothschild serían fachadas de familias de origen fenicio pasadas al mundo veneciano. Con Mullins, algunos emparentan etimológicamente César, káiser y jázaro."
+       "texto": "En cambio, otros autores discuten la restricción a las estirpes papales y extienden la pertenencia a la casa de Hannover y al linaje de los güelfos, de los que harían descender a Isabel II, Carlos y Guillermo. Para estos relatos, grandes empresarios actuales —Bezos, Gates, Buffett, Slim y también los Oppenheimer— actuarían como hombres de paja de esa nobleza. A los Cecil los colocarían bajo la tutela de los Pallavicini de Venecia."
       },
       {
        "nivel": "tesis",
-       "texto": "Otros autores afirman que Isabel II, Carlos y Guillermo descienden de los güelfos y de Hannover, que sería nobleza negra; Bezos, Gates, Buffett y Slim serían testaferros de esa nobleza, igual que los Oppenheimer. Los Cecil estarían controlados por los Pallavicini venecianos."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos sostienen que las familias se relacionan por matrimonio con sus subalternos y ponen como ejemplo el enlace del banquero David de Rothschild con la princesa Olimpia Aldobrandini."
+       "texto": "Los «13 linajes» propuestos por Springmeier no acababan de encajarles. Para poner orden y verificar casa por casa, algunos acudieron entonces a un bloguero que firma con seudónimo, Au Bas Ceus; su trabajo, difundido en Reddit hacia 2018, les convenció más. Ese círculo publicó sobre él cerca de ocho vídeos y después pasó página."
       }
      ]
     },
@@ -80445,10 +80005,20 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El sentido histórico del término está documentado y las familias existen; lo que no consta es que formen una red de poder mundial. Ninguna de las lecturas hechas hoy describe tal red ni halla un origen fenicio para estas casas: la Wikipedia inglesa sitúa el origen de los Pallavicini en los Obertenghi y no aparece fuente alguna de un origen iraní ni del Mar Negro. Las listas de familias varían de unos autores a otros, y las afirmaciones de Au Bas Ceus, una identidad anónima, no se pueden verificar. Los relatos sobre una élite oculta de ese tipo, sobre todo cuando incluyen a financieros judíos, repiten esquemas conspirativos y no aportan prueba."
+       "texto": "El sentido histórico del término y la existencia de las casas están documentados; que formen una red de poder mundial no consta. Ninguna de las fuentes leídas hoy ni las anteriores que recoge la ficha describe tal red coordinada, y las lecturas que apelan a una élite oculta —sobre todo cuando señalan a financieros judíos— repiten esquemas conspirativos sin aportar prueba.\n\nLas afirmaciones sobre los orígenes remotos no resisten igual: los Pallavicini proceden, según la casa y la ficha, de los Obertenghi lombardos, y no aparece fuente de un origen iraní ni del Mar Negro; los Osorio constan como linaje originario del reino de León, documentado desde los siglos X–XI, no desde el Imperio romano. Au Bas Ceus es un seudónimo anónimo y lo que se le atribuye no se puede verificar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "En España, el enlace británico de los Alba es el de los Estuardo y los Fitz-James Stuart, no el de los Spencer en lo leído. El Guinness recoge los títulos de la duquesa, pero el artículo no la compara con la reina de Inglaterra. No aparecen los Corsini entre las familias de la nobleza negra en las listas consultadas.\n\nTampoco se documentan matrimonios concretos de las casas principales españolas con la nobleza negra italiana: la relación que traen las fuentes entre ambas noblezas es la negativa de Pío XI a Alfonso XIII en 1931. El enlace de David de Rothschild con Olimpia Aldobrandini está comprobado, pero un caso aislado no demuestra que las familias se casen con sus subalternos ni que exista una red oculta."
       }
      ]
     }
+   ],
+   "alias": [
+    "nobleza-espanola"
+   ],
+   "pais": [
+    "espana"
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
@@ -82577,77 +82147,6 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Los objetivos descritos son militares, científicos y de soberanía. En lo leído no hay combate ni base alemana."
-    }
-   ],
-   "naturaleza": "conflictos-belicos",
-   "vista": "politica"
-  },
-  {
-   "id": "operacion-leon-ascendente",
-   "tipo": "hecho",
-   "titulo": "Operación León Ascendente",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 2025,
-    "fuente": "oficial"
-   },
-   "resumen": "Ataque contra Irán en junio de 2025.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 1:52:26",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6746s",
-     "resumen": "Trump declaró la guerra a Irán con esta operación en junio, un mes después de que el nuevo papa tomara el nombre de León XIV: todo es un teatro.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Nombre de la ofensiva aérea de Israel contra Irán iniciada el 13 de junio de 2025. EE. UU. bombardeó instalaciones nucleares iraníes el 22 de junio. León XIV fue elegido el 8 de mayo de 2025.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Iran–Israel war",
-      "url": "https://en.wikipedia.org/wiki/Iran–Israel_war"
-     },
-     {
-      "titulo": "Wikipedia (en): Twelve-Day War",
-      "url": "https://en.wikipedia.org/wiki/Twelve-Day_War",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "papa-leon-xiv",
-     "nota": ""
-    },
-    {
-     "id": "guerra-iran-2026",
-     "nota": ""
-    }
-   ],
-   "estado": "borrador",
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Israel consideraba una amenaza el programa nuclear iraní, que creció tras la salida de EE. UU. del acuerdo en 2018; ambos países arrastraban años de enfrentamientos."
-    },
-    {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 13 de junio de 2025 Israel atacó por sorpresa instalaciones militares y nucleares de Irán y mató a mandos, científicos y políticos, además de civiles; Irán respondió con cientos de misiles y drones. El 22 EE. UU. bombardeó instalaciones nucleares y el 23 Irán atacó su base de Catar; la guerra, de doce días, terminó con un alto el fuego anunciado por Trump. León XIV había sido elegido el 8 de mayo."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Trump declaró la guerra a Irán con esta operación un mes después de que el nuevo papa tomara el nombre de León XIV: todo es un teatro."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La operación la lanzó Israel y EE. UU. se sumó nueve días después. La coincidencia del nombre «León» con el del papa no prueba relación, y nada leído apoya que fuera un teatro."
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -85759,198 +85258,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "pactos-de-letran",
-   "tipo": "hecho",
-   "titulo": "Pactos de Letrán",
-   "carril": "religion",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": {
-    "desde": 1929,
-    "fuente": "oficial"
-   },
-   "resumen": "Nacimiento del Estado de la Ciudad del Vaticano.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 36:31",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=2191s",
-     "resumen": "El Vaticano es Estado soberano gracias a Mussolini, a quien puso ahí la casa de Saboya, luego expulsada de Italia y ya readmitida.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "entrevista-ruben-ndm",
-     "ubicacion": "min. 2:02:17",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=7337s",
-     "resumen": "Los Saboya crearon el Vaticano como Estado soberano a través de Mussolini.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "mussolini-de-ateo-a-titere-del-vaticano",
-     "ubicacion": "P10",
-     "url": null,
-     "resumen": "Afirma que el 11 de febrero de 1929 Pío XI y Mussolini suscribieron los Pactos de Letrán, que reconocían a Italia y a la Ciudad del Vaticano, restablecían las relaciones rotas desde 1870 y asignaban al nuevo Estado 44 hectáreas en la colina vaticana.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Firmados el 11 de febrero de 1929 por Mussolini, en nombre de Víctor Manuel III de Saboya, y el cardenal Gasparri. El rey había nombrado a Mussolini jefe de Gobierno en 1922. Los varones de la casa de Saboya tuvieron prohibida la entrada en Italia entre 1946 y 2002.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Pactos de Letrán",
-      "url": "https://es.wikipedia.org/wiki/Pactos_de_Letrán",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Lateran Treaty",
-      "url": "https://en.wikipedia.org/wiki/Lateran_Treaty",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (es): Víctor Manuel III de Italia",
-      "url": "https://es.wikipedia.org/wiki/Víctor_Manuel_III_de_Italia",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "corporacion-vaticano",
-     "nota": ""
-    },
-    {
-     "id": "casa-de-saboya",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "La cuestión romana: de los Estados pontificios a la ruptura",
-     "cuando": "1860 – 1929",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Durante la unificación italiana, el Reino de Italia invadió y ocupó Romaña en 1860 y el Lacio, con Roma, en 1870. Desaparecieron los Estados Pontificios y comenzó la «cuestión romana»: durante sesenta años las relaciones entre el papado y el Gobierno italiano fueron hostiles. Los papas sabían que Roma era irrevocablemente la capital de Italia y no querían gobernarla; buscaban la independencia, un territorio que no perteneciera a ningún otro soberano."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La Ley de Garantías de 1871 ofreció a Pío IX y a sus sucesores el uso, no la soberanía, de los palacios Vaticano y Laterano y una renta anual de 3.250.000 liras. La Santa Sede rechazó el arreglo porque la jurisdicción espiritual del papa exigía una independencia clara de cualquier poder político; desde entonces cada papa se consideró «prisionero en el Vaticano»."
-      }
-     ]
-    },
-    {
-     "titulo": "El rey nombra a Mussolini",
-     "cuando": "1922 – 1926",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Tras la Primera Guerra Mundial, Italia vivió una crisis económica y disturbios sociales, y se extendió el miedo a una revolución comunista. En 1919 Benito Mussolini, antiguo director de «Avanti!», había fundado los Fasci italiani di combattimento. A finales de octubre de 1922 los camisas negras marcharon sobre Roma. El primer ministro Luigi Facta preparó el estado de sitio, pero el rey Víctor Manuel III se negó a firmarlo y Facta dimitió. El 29 de octubre de 1922 el rey confió a Mussolini la tarea de formar Gobierno. El Parlamento le dio 316 votos a favor, 116 en contra y 7 abstenciones. Según el historiador Renzo De Felice, sin el compromiso con la monarquía es muy improbable que el fascismo hubiera podido llegar al poder."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El artículo sobre Víctor Manuel III describe al rey como escéptico en materia religiosa y partidario de la separación entre Iglesia y Estado; consideraba la cuestión romana resuelta con la Ley de Garantías. Añade que la firma de los Pactos de Letrán de 1929 se atribuye más a la iniciativa de Benito Mussolini que al monarca, que habría hecho caer un proyecto de Orlando en la posguerra. Las negociaciones entre la Santa Sede y el Gobierno fascista empezaron en 1926."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos sostienen que el Vaticano es un Estado soberano gracias a Mussolini, a quien la casa de Saboya puso al frente del Gobierno; la dinastía fue después expulsada de Italia y más tarde readmitida."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Otros afirman que los Saboya crearon el Estado soberano del Vaticano a través de Mussolini."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los artículos leídos confirman que fue el rey quien nombró jefe de Gobierno a Mussolini en 1922 y que los Pactos de Letrán se firmaron en 1929, pero no presentan a la dinastía como creadora del Estado vaticano: el artículo sobre Víctor Manuel III dice que el monarca era reacio a las reivindicaciones políticas de la Iglesia y que la iniciativa de los Pactos se atribuye más a Mussolini que a él."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que se firmó el 11 de febrero de 1929",
-     "cuando": "1926 – 1929",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El 11 de febrero de 1929, en el Palacio de Letrán, firmaron los Pactos el cardenal Pietro Gasparri, secretario de Estado, en nombre del papa Pío XI, y el primer ministro Benito Mussolini, en nombre del rey Víctor Manuel III. El Parlamento italiano los ratificó el 7 de junio de 1929. Los textos suelen presentarse como tres tratados: una conciliación política de 27 artículos, una convención financiera de 3 artículos y un concordato de 45 artículos; la Santa Sede presenta la convención financiera como anexo del tratado de conciliación y cuenta dos documentos."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El tratado político reconoció la plena soberanía de la Santa Sede sobre el Estado de la Ciudad del Vaticano, que así quedó creado, y puso fin a la cuestión romana. El papa se comprometió a mantener una neutralidad perpetua en las relaciones internacionales y a abstenerse de mediar en controversias salvo si todas las partes se lo pedían. El artículo primero reafirmó que la religión católica, apostólica y romana era la única religión del Estado. Los acuerdos restablecieron las relaciones entre Italia y la Santa Sede, rotas desde 1870. Para conmemorar el acuerdo, Mussolini mandó construir la Via della Conciliazione, que uniría simbólicamente el Vaticano con el centro de Roma."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Según otra lectura, el 11 de febrero de 1929 Pío XI y Mussolini suscribieron los Pactos de Letrán, que reconocían a Italia y a la Ciudad del Vaticano, restablecían las relaciones rotas desde 1870 y asignaban al nuevo Estado 44 hectáreas en la colina vaticana."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los artículos confirman la fecha, la creación del Estado y el restablecimiento de las relaciones, pero precisan que quienes firmaron fueron Gasparri en nombre de Pío XI y Mussolini en nombre del rey, no el papa en persona. Tampoco mencionan la cifra de 44 hectáreas ni una asignación territorial con ese número: dicen que el tratado reconoció la soberanía de la Santa Sede sobre la Ciudad del Vaticano y que incluía mapas de su territorio."
-      }
-     ]
-    },
-    {
-     "titulo": "Seguir el dinero: compensación, anexos y rentas",
-     "cuando": "1929 – 1984",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La convención financiera se aceptó como arreglo definitivo de todas las reclamaciones de la Santa Sede por la pérdida de su poder temporal sobre los Estados Pontificios en 1870; la suma pactada fue en realidad menor que la que Italia había ofrecido en 1871. El tratado llevaba cuatro anexos: el mapa del territorio del Estado de la Ciudad del Vaticano; mapas de edificios con privilegio de extraterritorialidad y exención de expropiación e impuestos, propiedad de la Santa Sede pero situados en Italia fuera de la Ciudad del Vaticano; mapas de edificios exentos de expropiación e impuestos pero sin extraterritorialidad; y la propia convención financiera. El artículo en español añade que se reconocieron la extraterritorialidad y la inmunidad fiscal a palacios apostólicos, basílicas e institutos eclesiásticos."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La revisión del concordato de 1984 acabó con el apoyo financiero estatal exclusivo a la Iglesia y lo sustituyó por el «otto per mille»: los contribuyentes italianos destinan obligatoriamente el 0,8 % de su impuesto sobre la renta a un grupo religioso reconocido por Italia o a un programa estatal de asistencia social. Para acceder a esos fondos, una confesión debe firmar con el primer ministro una «intesa», ratificada por el Parlamento. En 2023 había trece grupos religiosos con acceso; quedaban fuera, entre otros, los testigos de Jehová y el islam."
-      }
-     ]
-    },
-    {
-     "titulo": "Seguir el poder: el concordato y la escuela",
-     "cuando": "1929 – 1985",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El concordato reguló las relaciones civiles y religiosas entre el Gobierno italiano y la Iglesia bajo el lema «Iglesia libre en Estado libre». La Santa Sede se comprometió a enviar al Gobierno los candidatos a obispos y arzobispos, los obispos debían jurar lealtad al Estado antes de tomar posesión y se prohibió al clero participar en política. Italia ajustó su legislación matrimonial a las reglas de la Iglesia —solo los matrimonios católicos tuvieron efectos civiles plenos— y declaró exentos del servicio militar a los clérigos, además de restablecer los capellanes castrenses. Pío XI consideraba el concordato inseparable del tratado: si se tergiversaba uno, se violaba el otro."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los pactos dieron a la Iglesia católica el estatus de iglesia oficial del Estado italiano y un peso sustancial en la educación: la enseñanza de la religión católica podía imponerse incluso en los centros estatales, volvió el crucifijo a las escuelas y también a los tribunales de justicia, y se dieron ventajas a los colegios confesionales. La Constitución italiana de 1948 reconoció que las relaciones entre el Estado y la Iglesia católica se regulaban por los Pactos de Letrán. Las leyes raciales italianas de 1938, que prohibían el matrimonio entre judíos y no judíos, incluidos los católicos, se consideraron desde el Vaticano una violación del concordato, que reservaba a la Iglesia la regulación del matrimonio de los católicos."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El acuerdo se revisó en 1984 —protocolo adicional firmado en Roma el 18 de febrero de 1984— y la modificación se ratificó el 3 de junio de 1985 por la Ley n.º 121 de 25 de marzo de 1985. Italia dejó de definirse como Estado católico, se suprimió la obligación de enseñar religión cristiana en la escuela pública y se proclamó la igualdad legal de los demás credos. La revisión también terminó con el reconocimiento estatal de títulos nobiliarios y distinciones de caballero concedidos por la Santa Sede y con el derecho del Estado a presentar objeciones políticas al nombramiento de obispos diocesanos."
-      }
-     ]
-    },
-    {
-     "titulo": "Los Saboya después: exilio y readmisión",
-     "cuando": "1946 – 2002",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Víctor Manuel III abdicó el 9 de mayo de 1946 en su hijo Humberto II. El referéndum del 2 de junio de 1946 eligió la República; el rey salió hacia Egipto y murió en Alejandría el 28 de diciembre de 1947. La Constitución republicana, firmada un día antes de su muerte, ordenó confiscar los bienes en Italia de los antiguos reyes y sus consortes. Los varones de la casa de Saboya tuvieron prohibida la entrada en Italia entre 1946 y 2002. En 2017 los restos de Víctor Manuel III fueron repatriados y enterrados en el santuario de Vicoforte, junto a su esposa Elena."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El artículo sobre Víctor Manuel III no menciona el plazo de la prohibición de entrada ni su levantamiento; solo relata la abdicación, la salida hacia el exilio y la muerte. La fecha de 2002 figura en la ficha oficial."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Mussolini firmó en nombre del rey, y el artículo sobre Víctor Manuel III atribuye la iniciativa de los Pactos más a Mussolini que al monarca, a quien describe como reacio a las reivindicaciones políticas de la Iglesia. Que la dinastía de Saboya creara el Estado vaticano es, por tanto, una interpretación de los autores, no un hecho documentado; los artículos leídos no permiten medir cuánto pesó la Corona en la decisión. Tampoco consta en ellos la cifra de 44 hectáreas ni el importe exacto de la compensación financiera, y la fecha de 2002 para el fin de la prohibición de entrada de los varones Saboya procede de la ficha y no de los artículos consultados."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "tratados-y-escritos",
-   "vista": "religion"
-  },
-  {
    "id": "pactos-de-madrid-1953",
    "tipo": "hecho",
    "titulo": "Los Pactos de Madrid con Estados Unidos (1953)",
@@ -86141,6 +85448,23 @@ window.CRONO = {
      "resumen": "El presentador resume su libro La república tecnológica: las tecnológicas deben aliarse con el Estado.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "nuevo-orden-europeo",
+     "ubicacion": "min. 50:06",
+     "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=3006s",
+     "resumen": "Según el autor, Thiel parece un nuevo rico frente a la vieja riqueza, pero lo aupó el Estado.",
+     "contradice": []
+    },
+    {
+     "autor": "alberto-avila-salazar",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 1:35:39",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=5739s",
+     "resumen": "Le llama la atención su obsesión con el Apocalipsis y deduce que debe de sentirse bastante invulnerable.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -86154,7 +85478,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Palantir",
       "url": "https://en.wikipedia.org/wiki/Palantir",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Palantir Technologies",
@@ -86185,6 +85509,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Peter Thiel",
       "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia: Peter Thiel",
+      "url": "https://es.wikipedia.org/wiki/Peter_Thiel",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -86196,73 +85525,135 @@ window.CRONO = {
     {
      "id": "jeffrey-epstein",
      "nota": ""
-    },
-    {
-     "id": "peter-thiel",
-     "nota": ""
     }
    ],
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quiénes la fundaron",
-     "cuando": "1967 – 2002",
+     "titulo": "Fráncfort, América y Stanford: la formación de Peter Thiel",
+     "cuando": "1967 – 1996",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Peter Thiel nació en Fráncfort en 1967 y se crio entre Estados Unidos y Namibia. Tras estudiar en Stanford cofundó PayPal en 1998 y la dirigió hasta venderla a eBay en 2002 por 1500 millones de dólares.\n\nAlex Karp nació en Nueva York el 2 de octubre de 1967, hijo de un pediatra judío y de una artista afroamericana, y se crio en Filadelfia. Conoció a Thiel en la facultad de Derecho de Stanford: Thiel lo recuerda como «el socialista» frente a él, «el capitalista». Se doctoró en teoría social en la Universidad Goethe de Fráncfort (2002), trabajó en el Instituto Sigmund Freud de esa ciudad y fundó la gestora Caedmon Group."
+       "texto": "Peter Andreas Thiel nació el 11 de octubre de 1967 en Fráncfort del Meno, en Hesse, hijo de Klaus Friedrich Thiel, ingeniero químico, y Susanne Thiel. La familia emigró a Estados Unidos cuando él tenía un año. Su padre cambió de empresa minera y eso llevó a una infancia itinerante: vivieron en Cleveland, pasaron por Sudáfrica y África del Sudoeste, hoy Namibia, durante el apartheid y regresaron en 1977 a Foster City, California. Thiel asistió a siete escuelas primarias; en una de habla alemana en Swakopmund, con uniformes y castigos corporales, dijo después que adquirió el rechazo a la uniformidad que asoció con su individualismo y su libertarismo. De niño era aficionado a la ciencia ficción y a Tolkien."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Estudió filosofía en Stanford y se graduó en 1989. En 1987 cofundó el Stanford Review, periódico conservador y libertario financiado por Irving Kristol, que dirigió como primer editor hasta su graduación. Después hizo Derecho en Stanford, donde obtuvo el título de Juris Doctor en 1992 y conoció a René Girard, cuya teoría mimética le influyó. Entre 1992 y 1993 fue letrado ayudante del juez James Larry Edmondson, luego abogado de valores en Sullivan & Cromwell, pasó por Credit Suisse como operador de derivados y escribió discursos para William Bennett. En 1996 volvió a California, reunió aproximadamente un millón de dólares entre amigos y familiares y creó Thiel Capital Management."
+      }
+     ]
+    },
+    {
+     "titulo": "PayPal, Clarium y la fortuna que financió Palantir",
+     "cuando": "1998 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1998 Thiel aportó los primeros 100 000 dólares a Fieldlink, la empresa de Max Levchin que, con Luke Nosek y Thiel, se convirtió en Confinity y lanzó PayPal en 1999. El negocio quería resolver las limitaciones de los pagos con tarjeta mediante una cartera digital; en 2000 se fusionó con X.com, la compañía de servicios financieros de Elon Musk. PayPal salió a Bolsa el 15 de febrero de 2002 y en octubre de ese año eBay la compró por 1500 millones de dólares. Thiel fue consejero delegado hasta la venta; su participación del 3,7 % valía entonces unos 55 millones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Con 10 millones procedentes de la operación creó Clarium Capital Management, un fondo macroglobal de divisas, tipos, materias primas y acciones. Acertó con la caída del dólar en 2003 y en 2005 ganó un 57,1 %. Sus activos pasaron de más de 7000 millones de dólares en el primer trimestre de 2008 a 350 millones en 2011, después del desplome financiero y de que se retiraran muchos inversores; dos tercios de lo que quedaba era dinero de Thiel. La venta de PayPal no solo lo hizo rico: le dio el capital y la red de socios desde los que lanzó nuevas compañías y fondos."
+      }
+     ]
+    },
+    {
+     "titulo": "Palantir: el capital de Thiel y el impulso del Estado",
+     "cuando": "2003 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Palantir se fundó en Palo Alto en 2003, cuando los atentados del 11-S habían abierto el debate sobre los poderes de vigilancia. La fundaron Peter Thiel, Alex Karp, Stephen Cohen, Joe Lonsdale y Nathan Gettings. Thiel le puso el nombre de las piedras videntes de Tolkien y quería aplicar a la lucha antiterrorista un análisis de datos parecido al que PayPal usaba contra el fraude.\n\nAlex Karp nació en Nueva York el 2 de octubre de 1967, hijo de un pediatra judío y de una artista afroamericana, y se crio en Filadelfia. Estudió Filosofía en Haverford College (1989) y Derecho en Stanford (1992), donde conoció a Thiel, que lo recuerda como «el socialista» frente a él, «el capitalista». Se doctoró en teoría social en la Universidad Goethe de Fráncfort (2002), trabajó en el Instituto Sigmund Freud de esa ciudad y fundó la gestora Caedmon Group."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2004 Thiel pagó el prototipo de Nathan Gettings, Joe Lonsdale y Stephen Cohen y fichó a Karp como consejero delegado; Thiel es presidente desde entonces. Los fondos de capital riesgo apenas se interesaron: según The Wall Street Journal, Thiel y su fondo pusieron casi todos los 30 millones iniciales e In-Q-Tel, el fondo de inversión ligado a la CIA, unos 2 millones. In-Q-Tel le abrió la puerta de los analistas de inteligencia, y durante dos años la empresa rehízo su producto según lo que ellos pedían. Los fundadores no cedieron puestos en el consejo a los inversores, In-Q-Tel incluida."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2010 el vicepresidente Joe Biden atribuyó a Palantir la detección de fraudes en los fondos del estímulo económico y anunció que la capacidad se ampliaría a otras agencias. En 2013 unos papeles filtrados situaban al menos a doce organismos federales como clientes, entre ellos la CIA, la NSA, el FBI, el Departamento de Seguridad Nacional, los CDC, los Marines y la Fuerza Aérea. Ese año la compañía se valoraba en 9000 millones de dólares y en 2015 en 20 000 millones."
       },
       {
        "nivel": "tesis",
-       "texto": "Una lectura minoritaria ve en que Thiel naciera en Hesse y Karp se formara en Fráncfort una señal de qué familias mueven los hilos cuando multimillonarios y tecnócratas llegan al poder."
-      }
-     ]
-    },
-    {
-     "titulo": "Cómo nació: dinero de Thiel y de la CIA",
-     "cuando": "2003 – 2009",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Palantir se fundó en Palo Alto en 2003. Thiel le puso el nombre de la piedra vidente de Tolkien y quería aplicar al antiterrorismo un software parecido al que PayPal usaba contra el fraude. En 2004 pagó el prototipo de Nathan Gettings, Joe Lonsdale y Stephen Cohen y fichó a Karp como consejero delegado.\n\nLos fondos de capital riesgo apenas se interesaron: Thiel y su fondo pusieron casi todos los 30 millones iniciales e In-Q-Tel, el fondo de inversión ligado a la CIA, unos 2 millones. In-Q-Tel le abrió la puerta de los analistas de inteligencia, y durante dos años la empresa rehízo su producto según lo que ellos pedían. Los fundadores no cedieron puestos en el consejo a los inversores, In-Q-Tel incluida."
+       "texto": "Hay quien lee el origen hesense de Thiel y el paso de Karp por la Universidad Goethe de Fráncfort como una pista de las familias que, a su juicio, manejan los hilos cuando los multimillonarios y los tecnócratas ocupan el poder."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien liga la empresa, desde su origen, a la inteligencia militar y al control de la información."
-      }
-     ]
-    },
-    {
-     "titulo": "Seguir el dinero: los gobiernos como clientes",
-     "cuando": "2010 – 2020",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 2010 la Casa Blanca le atribuyó la detección de fraudes en los fondos del estímulo económico. En 2013 sus clientes incluían al menos doce organismos del Gobierno de EE. UU.: la CIA, la NSA, el FBI, el Departamento de Seguridad Nacional, los CDC y varias ramas del ejército. Ese año se valoró en 9000 millones de dólares, y en 2015 en 20 000 millones.\n\nEn agosto de 2020 trasladó su sede a Denver y el 30 de septiembre empezó a cotizar en la Bolsa de Nueva York. Antes de salir a bolsa nunca había dado beneficios; anunció su primer trimestre con beneficios en febrero de 2023."
-      }
-     ]
-    },
-    {
-     "titulo": "El libro y el manifiesto",
-     "cuando": "2025 – abril de 2026",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Karp y Nicholas Zamiska publicaron «The Technological Republic» («La república tecnológica»), que defiende que las empresas tecnológicas deben ponerse al servicio de la defensa de su país. En abril de 2026 Palantir difundió en X un resumen del libro en 22 puntos sobre defensa, deber nacional, cultura y tecnología, que recibió fuertes críticas."
+       "texto": "Hay quien liga a la empresa, ya desde su origen, con la inteligencia militar y con el dominio de la información. Algunos comentaristas añaden que esa fama se alimentó tanto del vínculo temprano con la CIA como de una imagen que los propios fundadores cultivaron."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien lee el manifiesto como un argumento de venta al Gobierno de EE. UU.: herramientas para hacer la guerra fuera y someter a los propios gobernados. Lo enlazan con la «tiranía encubierta» que describió el jurista medieval Bártolo de Sassoferrato, la de quien manda oculto tras un gobernante aparente, que la tecnología haría hoy posible."
+       "texto": "Una lectura presenta a Thiel como un advenedizo frente a la vieja riqueza, pero sostiene que fue el Estado quien lo encumbró."
       }
      ]
     },
     {
-     "titulo": "Hoy",
-     "cuando": "2023 – 2026",
+     "titulo": "La fortuna se multiplica: Facebook, Founders Fund y Thiel Fellowship",
+     "cuando": "2004 – octubre de 2026",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En noviembre de 2023 el sistema de salud inglés (NHS England) le adjudicó por 330 millones de libras una plataforma que une los datos de los pacientes; la Asociación Médica Británica lo criticó por la privacidad y por los contratos de Palantir con el ejército israelí. En noviembre de 2024 la Marina de EE. UU. le dio un contrato de casi 1000 millones de dólares, y en 2025 la OTAN adquirió su sistema Maven. En febrero de 2026 anunció que trasladaba la sede a Miami.\n\nLas organizaciones de libertades civiles la acusan de extender la vigilancia estatal y de practicar la «policía predictiva»; Karp lo niega, y otros recuerdan que Palantir no recoge datos: analiza los que ya tienen sus clientes."
+       "texto": "En agosto de 2004 Thiel se convirtió en el primer inversor externo de Facebook: pagó 500 000 dólares por alrededor de una décima parte de la compañía —un 10,2 % según el artículo en inglés y un 10,7 % según el español y la ficha—, entró en su consejo y, cuando esta salió a Bolsa en 2012, vendió acciones por más de 1000 millones de dólares. Permaneció en el consejo hasta 2022."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2005 creó Founders Fund con los socios de PayPal Ken Howery y Luke Nosek; el fondo se orientó después a tecnología dura y a compañías de defensa, y entre sus inversiones figuran Airbnb, Spotify, SpaceX, Stripe, Palantir y Anduril. Con el tiempo añadió otros vehículos, como Valar Ventures en 2010, Thiel Capital en 2011 y Mithril Capital en 2012. En octubre de 2026 Forbes estimaba su patrimonio en 37 700 millones de dólares."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2010 creó la Thiel Fellowship, que concede al año 100 000 dólares durante dos años —200 000 desde 2025— a veinte jóvenes menores de 23 años para que abandonen la universidad y funden sus propias empresas. La fundación también ha financiado investigación y proyectos filantrópicos, y él ha respaldado a organizaciones de derechos humanos y a medios de defensa de los periodistas. El grueso de su fortuna, sin embargo, procede de sus participaciones empresariales y de sus fondos de inversión."
+      }
+     ]
+    },
+    {
+     "titulo": "Palantir en bolsa y al servicio de los gobiernos",
+     "cuando": "2020 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 2020 Palantir trasladó su sede a Denver y el 30 de septiembre empezó a cotizar en la Bolsa de Nueva York mediante una colocación directa, con el símbolo PLTR. Antes de salir a bolsa nunca había ganado dinero: su primer trimestre con beneficio neto conforme a los principios contables estadounidenses fue el primero de 2023, con 31 millones de dólares."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 2023 el sistema de salud inglés (NHS England) le adjudicó por 330 millones de libras una plataforma que une los datos de los pacientes; la Asociación Médica Británica lo criticó por la privacidad y por los contratos de Palantir con el ejército israelí. En noviembre de 2024 la Marina de EE. UU. le dio un contrato de casi 1000 millones de dólares; en marzo de 2025 la OTAN adquirió su sistema Maven; en julio de 2025 el Ejército estadounidense le abrió un acuerdo marco de hasta 10 000 millones a diez años. En febrero de 2026 anunció que trasladaba la sede a Miami."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las organizaciones de libertades civiles la acusan de extender la vigilancia estatal y de practicar la «policía predictiva»; Karp lo niega, y otros recuerdan que Palantir no recoge datos: analiza los que ya tienen sus clientes. La Wikipedia en inglés añade que la empresa ha sido criticada por su papel en la ampliación de la vigilancia mediante inteligencia artificial y reconocimiento facial, y que algunos señalan que no recoge ni almacena los datos, sino que ayuda a analizarlos. También registra que el estado alemán de Hesse fue el primero en implantar su software, con el nombre de Hessendata, desde 2017, y que la polémica alemana alude a los orígenes germanos de Thiel y Karp y a sus supuestas relaciones con actores políticos y económicos de estados como Hesse."
+      }
+     ]
+    },
+    {
+     "titulo": "El poder, el Apocalipsis y «La república tecnológica»",
+     "cuando": "2006 – abril de 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thiel se define como libertario conservador, aunque distintos autores lo han llamado también autoritario tecnolibertario o reaccionario plutocrático. En el ensayo «La educación de un libertario» (2009) escribió que ya no creía compatibles la libertad y la democracia; el artículo español resume su temor a que la democracia de masas acabe con las libertades que, a su juicio, sostienen la innovación y el crecimiento. En 2016 apoyó a Donald Trump, fue delegado y orador en la convención republicana y donó 1,25 millones de dólares a su campaña. En 2022 gastó 32 millones en apoyar a dieciséis candidatos al Senado y a la Cámara de Representantes, entre ellos Blake Masters y J. D. Vance, vinculados a su red. La prensa recogió en 2023 que había perdido el interés por la democracia y en 2024 se mostró crítico con Trump, aunque en 2025 valoró que su segundo Gobierno desregulase ámbitos como la energía nuclear."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo inglés lo describe como cristiano y estudioso de René Girard; creció en un hogar evangélico y en 2011 calificó sus creencias de heterodoxas. En sus conferencias ha tratado el Anticristo, el Armagedón y el Apocalipsis, incluida una serie privada de septiembre de 2025 en San Francisco. Considera creíbles amenazas como la degradación ambiental, la guerra nuclear o las armas biológicas, pero sitúa en un Gobierno mundial el peligro más cercano al Anticristo; ve dos amenazas conjuntas, la del Anticristo y la del Armagedón como colapso de la civilización por una guerra global, y describe el papel del Katechon, una fuerza que lo retiene. El artículo español resume su «Armagedón tecnológico» como el miedo a la tecnología que, a su juicio, termina alimentando un poder regulador totalitario. En 2025 llamó «legionarios del Anticristo» a la activista Greta Thunberg y al investigador en seguridad de la inteligencia artificial Eliezer Yudkowsky."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su interés por vencer a la muerte es anterior y práctico: en 2006 se comprometió a donar 3,5 millones de dólares a la investigación contra el envejecimiento mediante el premio Methuselah Mouse y para febrero de 2017 había aportado más de siete millones. Declaró estar inscrito para ser criopreservado por la fundación Alcor y ha expresado interés por la parabiosis. En 2014 dijo que su mayor logro pendiente era avanzar en la investigación antienvejecimiento."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Alex Karp y Nicholas Zamiska publicaron «The Technological Republic» («La república tecnológica»), que defiende que las empresas tecnológicas deben ponerse al servicio de la defensa de su país. En abril de 2026 Palantir difundió en X un resumen del libro en 22 puntos sobre defensa, deber nacional, cultura y tecnología, que recibió fuertes críticas. La Wikipedia en inglés describe el manifiesto como una lectura de la proliferación bélica de la inteligencia artificial con la lógica de la disuasión de la Guerra Fría, que advierte de que los adversarios seguirán adelante pase lo que pase y que fue criticado por presentar el desarrollo de armas de inteligencia artificial como inevitable y necesario para la hegemonía estadounidense."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume «La república tecnológica» como una propuesta de alianza entre las tecnológicas y el Estado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quienes leen el manifiesto como un argumento de venta al Gobierno de EE. UU. ven en él herramientas para guerrear fuera y para someter a los propios gobernados, y lo relacionan con la «tiranía encubierta» de la que habló el jurista medieval Bártolo de Sassoferrato: la de quien manda en la sombra tras un gobernante aparente, algo que la tecnología haría posible hoy."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien se fija en su obsesión con el Apocalipsis y deduce de ella que Thiel debe de sentirse bastante invulnerable."
       }
      ]
     },
@@ -86271,7 +85662,19 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El vínculo con la inteligencia de EE. UU. está comprobado: inversión de In-Q-Tel y clientes como la CIA y la NSA. En cambio, ninguna fuente leída relaciona la empresa con la casa de Hesse: un lugar de nacimiento o de estudios no lo prueba."
+       "texto": "El vínculo estatal de Palantir está documentado: In-Q-Tel, ligado a la CIA, invirtió unos 2 millones de dólares, los analistas de inteligencia participaron en el diseño durante dos años y los contratos públicos son cuantiosos. Eso da apoyo parcial a la idea de que el Estado impulsó a Thiel. Pero la mayor parte del coste inicial de Palantir, unos 30 millones, la pusieron Thiel y su fondo, y él ya era rico tras vender PayPal. Los artículos no permiten separar cuánto de su fortuna procede del gasto público y cuánto de sus inversiones privadas, ni demuestran que deba su posición solo al Estado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La tesis de que se siente invulnerable a partir de su obsesión apocalíptica es una inferencia sobre su vida interior, no un hecho comprobado. Las fuentes registran sus conferencias sobre el Anticristo y el Armagedón y sus donaciones a la investigación contra el envejecimiento, pero no miden sus sentimientos ni permiten saber si esa combinación expresa confianza en su propia seguridad."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se ha examinado aquí si el apoyo a candidatos republicanos produjo beneficios concretos a sus empresas. La ficha y los artículos constatan donaciones y contratos, no una cadena causal entre ambos. La diferencia porcentual de la participación inicial en Facebook, 10,2 % u 10,7 %, refleja discrepancias entre las versiones y no afecta a la conclusión de que fue el primer inversor externo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre Hesse, la versión oficial indica que no hay relación documentada con la casa de Hesse: ni el nacimiento de Thiel en Fráncfort ni el doctorado de Karp en la Universidad Goethe lo prueban. La Wikipedia inglesa sí registra que el estado federado de Hesse fue el primero en introducir el software de Palantir, en 2017, y que la polémica alemana menciona los orígenes germanos de ambos y supuestas relaciones con actores de estados como Hesse; eso se refiere al estado y no a la casa nobiliaria."
       }
      ]
     }
@@ -86279,7 +85682,8 @@ window.CRONO = {
    "citas": [],
    "alias": [
     "manifiesto-palantir-2026",
-    "alex-karp"
+    "alex-karp",
+    "peter-thiel"
    ],
    "naturaleza": "banca",
    "vista": "economia"
@@ -115172,7 +114576,7 @@ window.CRONO = {
      "nota": "(propuesta del cronista)"
     },
     {
-     "id": "variolizacion-lady-montagu-1718",
+     "id": "lady-mary-wortley-montagu",
      "nota": "(propuesta del cronista)"
     }
    ],
@@ -115261,169 +114665,11 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "variolizacion-lady-montagu-1718",
+     "id": "lady-mary-wortley-montagu",
      "nota": ""
     }
    ],
    "estado": "borrador",
-   "vista": "ciencia"
-  },
-  {
-   "id": "variolizacion-lady-montagu-1718",
-   "tipo": "hecho",
-   "titulo": "Variolación y Lady Montagu",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1718
-   },
-   "fecha_autor": "1714 y 1718",
-   "resumen": "Lady Montagu da a conocer en Inglaterra la inoculación turca.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "web-ndm-1",
-     "ubicacion": "artículo «La vacunación como método eugenésico diseñado por templarios y aristócratas masones» (08-12-2021)",
-     "url": null,
-     "resumen": "Afirma que en 1714 el gobierno británico creó la «falsa noticia» de la variolación turca, que Lady Montagu la promovió en 1718 y que murieron muchos inoculados, con 25.000 muertes más en Londres.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la llegada a Inglaterra de la variolación, la inoculación de viruela, que Lady Mary Wortley Montagu conoció en Turquía y aplicó a su hijo en 1718. Lady Mary Wortley Montagu conoció la variolación en Turquía (1716-1718) e hizo inocular a su hijo en 1718; la difundió en Inglaterra tras la epidemia de 1721. La variolación reducía mucho la mortalidad frente a la viruela natural (se citan cifras de 1-2 % frente a cerca de 30 %), pero tenía riesgos. No consta la cifra de muertes que da el autor. Época y lugar: Imperio otomano e Inglaterra, en la Edad Moderna, bajo el reinado de Jorge I.",
-    "fuentes": [
-     {
-      "titulo": "EBSCO: First Widespread Smallpox Inoculations",
-      "url": "https://www.ebsco.com/research-starters/history/first-widespread-smallpox-inoculations",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia: Variolation",
-      "url": "https://Www.wikipedia.org/wiki/Variolation",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (en): Variolation",
-      "url": "https://en.wikipedia.org/wiki/Variolation",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Lady Mary Wortley Montagu",
-      "url": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Variolización",
-      "url": "https://es.wikipedia.org/wiki/Variolizaci%C3%B3n",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Edward Jenner",
-      "url": "https://en.wikipedia.org/wiki/Edward_Jenner",
-      "consultado": "2026-11-26"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "jenner-vacuna-viruela",
-     "nota": ""
-    },
-    {
-     "id": "lady-mary-wortley-montagu",
-     "nota": "(propuesta del cronista)"
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Qué era y de dónde venía",
-     "cuando": "Siglos XI – 1714",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La variolización, inoculación de la viruela o variolación consistía en introducir en rasguños superficiales de la piel costras molidas o líquido de las pústulas de un enfermo de viruela, para provocar una infección leve que dejara inmunidad. Moría entre el 1 y el 2 % de los inoculados, frente a cerca del 30 % de quienes cogían la viruela de forma natural. Las pústulas aparecían y remitían en unas dos a cuatro semanas, y el inoculado podía contagiar a otros.\n\nEl uso más antiguo documentado es el chino: desde el siglo XVI y, según algunas fuentes, desde el XI, se soplaba por la nariz polvo de costras secas. El emperador Kangxi lo aprobó e hizo inocular a sus hijos y a sus tropas. También se practicaba en la India, en África y en Oriente Próximo. En la India hay relatos del siglo XVIII sobre su gran antigüedad, pero están discutidos: no se ha encontrado el texto antiguo que los respalde. En Gales, unas cartas de médicos de 1722 indican su uso desde hacia 1600 cerca del puerto de Haverfordwest. En Turquía se practicaba desde el siglo XVI y en Constantinopla la administraban sobre todo mujeres mayores con experiencia; allí se valoraba porque protegía a las esclavas caucásicas de las marcas que dejaba la enfermedad."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En 1700 la Royal Society de Londres recibió dos informes sobre la práctica china, uno de Martin Lister y otro del médico Clopton Havers, y no hizo nada. El médico Emmanuel Timoni describió el método que había visto en Constantinopla en una carta que se publicó en las «Philosophical Transactions» en 1714 y se leyó ante la Royal Society; el también griego Iacob Pylarino lo dio a conocer por esos años. En Boston, el pastor Cotton Mather conoció la operación por Onésimo, un esclavo africano, y en 1714 leyó el artículo de Timoni."
-      }
-     ]
-    },
-    {
-     "titulo": "Lady Montagu: de Constantinopla a Londres",
-     "cuando": "1713 – 1721",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Lady Mary Wortley Montagu nació en 1689, hija del duque de Kingston. Su hermano murió de viruela en 1713 y ella la contrajo en 1715: sobrevivió, pero le quedaron cicatrices en la cara. En 1716 acompañó a su marido, Edward Wortley Montagu, nombrado embajador británico ante la Sublime Puerta, a Viena y luego a Adrianópolis y Constantinopla.\n\nEn abril de 1717 escribió desde el Imperio otomano a su amiga Sarah Chiswell una carta en la que describía la inoculación que practicaban allí mujeres mayores. En marzo de 1718 hizo inocular en la embajada a su hijo Edward, de casi cinco años, con ayuda del cirujano de la embajada, Charles Maitland. El niño fue el primer inglés en someterse a la operación. Ese año nació su hija Mary y la familia regresó a Londres."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En abril de 1721, durante una epidemia de viruela en Inglaterra, Maitland inoculó a su propia hija, de cuatro años, en presencia de médicos de la corte. Fue la primera operación de ese tipo realizada en Inglaterra. Montagu la publicitó, pero se encontró con una gran resistencia de la medicina establecida, que veía la técnica como un remedio popular."
-      }
-     ]
-    },
-    {
-     "titulo": "La prueba de Newgate y la corte",
-     "cuando": "1721 – 1722",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En agosto de 1721 Maitland propuso probar la inoculación con presos de la cárcel de Newgate condenados a muerte, a cambio de la libertad si sobrevivían. Un artículo habla de seis presos y otro de siete. Todos sobrevivieron y quedaron libres; después se les expuso a la viruela. El experimento fue un éxito y atrajo la atención de la familia real.\n\nMontagu convenció a Carolina de Ansbach, princesa de Gales, para que probara el tratamiento. En abril de 1722 el cirujano Claudius Amyand inoculó con éxito a sus hijas Amelia y Carolina. En septiembre de 1722 Montagu publicó con seudónimo un artículo que describía la inoculación y la defendía frente al miedo general. Otras casas reales siguieron el ejemplo: en 1768 Catalina la Grande de Rusia se hizo inocular con su hijo Pablo."
-      }
-     ]
-    },
-    {
-     "titulo": "Médicos, negocio y extensión",
-     "cuando": "1721 – 1796",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La inoculación se consolidó como tratamiento médico en Inglaterra. Parte de su éxito se apoyó en la observación estadística, que la mostraba más segura que la viruela natural, reforzada por la suposición de que protegía de por vida. En 1738 se incluyó en la segunda edición de la «Cyclopædia» de Chambers y en 1754 recibió el respaldo del Real Colegio de Médicos; Inglaterra llegó a ser el centro internacional de la práctica.\n\nLos médicos intentaron monopolizar un remedio sencillo convenciendo al público de que solo un profesional podía aplicarlo. Empezaron a sangrar antes al paciente, a menudo hasta hacerle desmayar, y a preferir incisiones profundas, lo que también disuadía a los aficionados."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La familia Sutton, cirujanos de Suffolk, revolucionó la práctica. El patriarca, Robert Sutton, tras un fracaso en uno de sus hijos en 1757, buscó un método más suave; hacia 1762 anunciaba «Un nuevo método de inocular la viruela». Lo mantuvo en secreto y solo lo compartió con sus tres hijos. Su método consistía en un rasguño superficial, en elegir donantes con casos leves y en no sangrar ni purgar. Crearon una red de casas de inoculación y clínicas y ofrecieron franquicias a otros inoculadores a cambio de parte de los beneficios, con la condición de no revelar el secreto. En 1770 decían haber tratado a más de 300.000 personas. Daniel Sutton, el hijo mayor, reveló el secreto en su libro «The Inoculator», publicado en 1796."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En Boston, el cirujano Zabdiel Boylston, apoyado por Cotton Mather, inoculó a 300 pacientes con seis muertes, frente a 1000 muertes entre 6000 enfermos de viruela natural; viajó a Londres en 1724 y fue elegido miembro de la Royal Society en 1726. En 1775 George Washington ordenó inocular al Ejército Continental.\n\nEn Rusia, Thomas Dimsdale inoculó en 1769 a Catalina la Grande, a su hijo de catorce años y a más de 140 personas de la corte. Fue nombrado barón y recibió 10.000 libras, 2000 para gastos y una renta anual de 500; la zarina había dispuesto relevos de caballos para huir si el resultado era malo. En Francia, una epidemia de viruela en París en 1752 que casi mató al heredero del trono hizo que la práctica se aceptara al verlo inoculado."
-      }
-     ]
-    },
-    {
-     "titulo": "Riesgos y final",
-     "cuando": "1783 – 1840",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La inoculación no era segura: los inoculados desarrollaban una viruela real y podían infectar a otros. Hubo un número pequeño de muertes y complicaciones, incluidas infecciones graves. En 1783 murió por ella el príncipe Octavio, hijo de Jorge III.\n\nDesde la década de 1760 se estudió el uso de materia de la viruela vacuna. Edward Jenner vacunó en 1796 al niño James Phipps y en 1798 publicó pruebas de que protegía contra la viruela, era más seguro y podía mantenerse por traspaso de brazo a brazo. La vacunación fue sustituyendo a la variolación, que decayó y fue prohibida en varios países; Rusia lo hizo en 1805. La ficha recoge que el Gobierno británico la prohibió en 1840."
-      }
-     ]
-    },
-    {
-     "titulo": "La lectura que lo atribuye a una maniobra del Gobierno",
-     "cuando": "1714 – 1721",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que en 1714 el Gobierno británico fabricó la «falsa noticia» de la variolación turca, que Lady Montagu la promovió en 1718 y que los inoculados murieron en gran número, hasta el punto de que Londres sufrió 25.000 muertes más. Esa lectura choca con la versión oficial y con los artículos consultados: en 1714 consta la publicación del relato de Timoni en las «Philosophical Transactions», la práctica se documenta en China, la India, África, Oriente Próximo y Gales antes del siglo XVIII, y ninguna fuente leída la presenta como una invención del Gobierno. Que hubo muertes sí consta; la cifra de 25.000 no aparece en lo leído."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Las fuentes leídas no explican de dónde sale la cifra de 25.000 muertes atribuida a la inoculación en Londres ni respaldan que el Gobierno británico inventara la noticia en 1714. Tampoco coinciden en el número de presos de Newgate: seis en un artículo y siete en otro. Para comprobar la cifra habría que acudir a los registros de mortalidad de Londres de esos años; es una hipótesis de trabajo, no un dato."
-      }
-     ]
-    }
-   ],
    "vista": "ciencia"
   },
   {
@@ -125129,7 +124375,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": ""
     },
     {
@@ -125795,6 +125041,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2102s",
      "resumen": "Uno de los padres franceses de la biología del s. XVIII.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-ciencia-manipulada",
+     "ubicacion": "min. 35:02",
+     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2102s",
+     "resumen": "Hacia 1750 Buffon escribió 44 tomos en los que ya se preguntaba cómo aparecen las especies, viendo rasgos comunes en el desarrollo embrionario. La nueva especie no estaría grabada en los genes, sino que se manifestaría según el entorno.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -125819,35 +125073,57 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Georges-Louis Leclerc, Comte de Buffon",
       "url": "https://en.wikipedia.org/wiki/Georges-Louis_Leclerc,_Comte_de_Buffon",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Encyclopedia.com: Comte de Buffon",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/comte-de-buffon",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Linda Hall Library: Buffon",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/georges-louis-leclerc-comte-de-buffon/",
+      "consultado": "2026-11-12"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "historia-natural-buffon",
-     "nota": "Artur Sala lo menciona en «La «Historia natural» de Buffon»."
+     "id": "catastrofismo",
+     "nota": "Según Artur Sala, Buffon y Cuvier forman la escuela francesa de biología anterior a Darwin."
     }
    ],
    "estado": "aprobado",
    "citas": [],
    "detalle": [
     {
-     "titulo": "Quién fue: de Montbard a París",
-     "cuando": "1707 – 1734",
+     "titulo": "De Montbard al Jardín del Rey",
+     "cuando": "1707 – 1749",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Georges-Louis Leclerc nació el 7 de septiembre de 1707 en Montbard, Borgoña, hijo de Benjamin François Leclerc, pequeño funcionario de la gabela de la sal, y de Anne-Christine Marlin, también de familia de funcionarios. En 1714 heredó una fortuna considerable de su padrino Georges Blaisot; su padre compró entonces la finca que incluía la aldea de Buffon y trasladó a la familia a Dijón. Estudió en el colegio jesuita de Godrans de Dijón desde los diez años y Derecho en la Universidad de Dijón entre 1723 y 1726. En 1728 marchó a Angers a estudiar matemáticas y medicina; allí conoció en 1730 a Evelyn Pierrepont, joven duque de Kingston, con quien viajó año y medio por el sur de Francia e Italia. La Wikipedia española menciona además un duelo que le habría obligado a abandonar Angers.\n\nEn 1732, tras la muerte de su madre, volvió a Dijón para asegurar su herencia; añadió «de Buffon» a su nombre, recompró la aldea que su padre había vendido y reunió una fortuna de unas 80.000 libras. En 1734 fue admitido en la Academia Francesa de Ciencias por sus trabajos de cálculo infinitesimal y probabilidad; el problema de la aguja de Buffon lleva su nombre."
+       "texto": "Georges-Louis Leclerc nació el 7 de septiembre de 1707 en Montbard, Borgoña, hijo de Benjamin François Leclerc, pequeño funcionario de la gabela de la sal, y de Anne-Christine Marlin, también de familia de funcionarios. En 1714 heredó una fortuna considerable de su padrino Georges Blaisot; su padre compró entonces la finca que incluía la aldea de Buffon y trasladó a la familia a Dijón. Estudió en el colegio jesuita de Godrans de Dijón desde los diez años y Derecho en la Universidad de Dijón entre 1723 y 1726, donde se licenció. En 1728 marchó a Angers a estudiar matemáticas, medicina y botánica; allí conoció en 1730 a Evelyn Pierrepont, joven duque de Kingston, con quien viajó año y medio por el sur de Francia e Italia. La Wikipedia española menciona además un duelo que le habría obligado a abandonar Angers."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1732, tras la muerte de su madre, volvió a Dijón para asegurar su herencia; añadió «de Buffon» a su nombre, recompró la aldea que su padre había vendido y reunió una fortuna de unas 80.000 libras. En 1734 fue admitido en la Academia Francesa de Ciencias por sus trabajos de cálculo infinitesimal y probabilidad; el problema de la aguja de Buffon lleva su nombre.\n\nEn 1739 fue nombrado director del Jardin du Roi de París, cargo que conservó hasta su muerte. Con ayuda del conde de Maurepas y por encargo de describir las colecciones del gabinete real, convirtió el jardín en un gran centro de investigación y museo, comprando terrenos y plantas y animales de todo el mundo."
       }
      ]
     },
     {
-     "titulo": "Director del Jardin du Roi y autor de la Historia natural",
-     "cuando": "1739 – 1788",
+     "titulo": "La «Historia natural»: treinta y seis tomos y ocho añadidos",
+     "cuando": "1749 – 1804",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1739 fue nombrado director del Jardin du Roi de París, cargo que conservó hasta su muerte. Con ayuda del conde de Maurepas y por encargo de describir las colecciones del gabinete real, convirtió el jardín en un gran centro de investigación y museo, comprando terrenos y plantas y animales de todo el mundo. En 1749 empezó a publicar la «Histoire naturelle, générale et particulière, avec la description du Cabinet du Roi»; en vida dio a luz treinta y seis volúmenes en cuarto, y la Wikipedia española cuenta 44 volúmenes en total, con ocho adicionales aparecidos entre 1789 y 1804 y continuados por Bernard de Lacépède. La versión oficial la presenta como el primer intento moderno de reunir en una sola obra todo lo que se sabía de historia natural, geología y antropología. La obra dejó fuera las plantas, los insectos, los peces y los moluscos; los volúmenes sobre cuadrúpedos y aves se deben en parte a colaboradores como Louis Jean-Marie Daubenton, Philibert Guéneau de Montbeillard y Gabriel-Léopold Bexon, y a numerosos artistas. Se tradujo a muchos idiomas y se leyó en toda Europa.\n\nEn 1753 fue elegido miembro de la Academia Francesa, en 1768 de la American Philosophical Society y en 1782 de la Academia Estadounidense de las Artes y las Ciencias. En 1752 se casó con Marie-Françoise de Saint-Belin-Malain, que murió en 1769; su hijo, nacido en 1764, fue guillotinado el 10 de julio de 1794. En 1773 se le otorgó el título de conde de Buffon (la Wikipedia inglesa sitúa en 1772 la elevación de sus tierras de Borgoña a condado). Murió en París el 16 de abril de 1788."
+       "texto": "En 1749 apareció el primer volumen de la «Histoire naturelle, générale et particulière, avec la description du Cabinet du Roi» («Historia natural, general y particular»). Buffon dirigió la obra durante el resto de su vida: en vida dio a luz treinta y seis volúmenes en cuarto; murió en 1788 y Bernard de Lacépède añadió ocho volúmenes aparecidos entre 1789 y 1804, hasta un total de 44. La Wikipedia inglesa habla de treinta y seis tomos en cuarto publicados en vida y de volúmenes adicionales basados en sus notas aparecidos en las dos décadas siguientes, con un volumen añadido en 1789. La versión oficial la presenta como el primer intento moderno de reunir en una sola obra todo lo que se sabía de historia natural, geología y antropología. El proyecto quería abarcar los tres reinos, pero quedó limitado a los reinos animal y mineral, y dentro de los animales solo trató aves y cuadrúpedos: dejó fuera las plantas, los insectos, los peces y los moluscos.\n\nFue una empresa colectiva. Buffon se reservaba las visiones de conjunto y las hipótesis sobre la estructura del mundo y las transformaciones de la materia; las descripciones de animales, que le aburrían, las confiaba a colaboradores como Louis Jean-Marie Daubenton, Philibert Guéneau de Montbeillard y Gabriel-Léopold Bexon, junto a numerosos artistas. La obra, escrita con un estilo muy celebrado, se tradujo a muchas lenguas y se leyó en toda Europa; su enfoque influyó en la Enciclopedia de Denis Diderot."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1752 se casó con Marie-Françoise de Saint-Belin-Malain, que murió en 1769; su hijo, nacido en 1764, fue guillotinado el 10 de julio de 1794. En 1753 fue elegido miembro de la Academia Francesa, en 1768 de la American Philosophical Society y en 1782 de la Academia Estadounidense de las Artes y las Ciencias. En 1773 se le otorgó el título de conde de Buffon (la Wikipedia inglesa sitúa en 1772 la elevación de sus tierras de Borgoña a condado). Murió en París el 16 de abril de 1788."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa ya hacia 1750 la redacción de los 44 tomos y sostiene que en ellos Buffon se interrogaba sobre el nacimiento de las especies a partir de rasgos compartidos en el desarrollo embrionario. Añade que, según esa lectura, la especie nueva surgiría conforme al medio, sin un rasgo impreso de antemano en los genes. Esa lectura no encaja con la versión oficial: en 1749 se publicó el primer volumen, Buffon murió en 1788 y los ocho últimos tomos los añadió Lacépède entre 1789 y 1804. Los artículos leídos lo presentan más bien defendiendo un transformismo limitado al interior de las especies, con variaciones por el clima, y sin una doctrina de nuevas especies inscritas en los genes."
       }
      ]
     },
@@ -125857,7 +125133,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Buffon expuso sus ideas geológicas en la «Historia y teoría de la Tierra», que la Wikipedia española fecha en 1744 y la inglesa en 1749, dentro del primer volumen de la Historia natural. Atribuyó en un principio la formación de los estratos al agua (neptunismo) y desde 1745 añadió a esa explicación la formación por el fuego (plutonismo), que más tarde reconoció como agente principal de las transformaciones geológicas. En «Les époques de la Nature» (1778) dividió la historia de la Tierra en siete épocas: formación del globo, grandes cordilleras, inundación continental, retirada de las aguas, fauna tropical en el norte, separación de los continentes y aparición del hombre. Sostenía que el relato del Génesis no debía leerse literalmente y que los siete días eran las siete épocas.\n\nBasándose en el tiempo de enfriamiento del hierro calculó que la Tierra tenía al menos 50.000 años, y después afinó la cifra hasta 75.000 o incluso 168.000 años; sugirió que los planetas se formaron por colisiones de cometas contra el Sol. La Facultad de Teología de la Sorbona le exigió el 15 de enero de 1751 que se retractara; Buffon se disculpó por carta diciendo que era una «pura suposición filosófica» e incluyó ambas cartas en el cuarto volumen de su obra en 1753, pero siguió publicando y afinaría sus cálculos. Según la Wikipedia inglesa, los volúmenes iniciales fueron condenados por la Sorbona y él publicó una retractación, aunque continuó publicando los volúmenes sin cambios."
+       "texto": "Buffon expuso sus ideas geológicas en la «Historia y teoría de la Tierra», que la Wikipedia española fecha en 1744 y la inglesa en 1749, dentro del primer volumen de la Historia natural. Atribuyó en un principio la formación de los estratos al agua (neptunismo) y desde 1745 añadió a esa explicación la formación por el fuego (plutonismo), que más tarde reconoció como agente principal de las transformaciones geológicas. En «Les époques de la Nature» (1778) dividió la historia de la Tierra en siete épocas: formación del globo, grandes cordilleras, inundación continental, retirada de las aguas, fauna tropical en el norte, separación de los continentes y aparición del hombre. Sostenía que el relato del Génesis no debía leerse literalmente y que los siete días eran las siete épocas.\n\nBasándose en el tiempo de enfriamiento del hierro calculó que la Tierra tenía al menos 50.000 años, y después afinó la cifra hasta 75.000 o incluso 168.000 años; sugirió que los planetas se formaron por colisiones de cometas contra el Sol."
       }
      ]
     },
@@ -125867,21 +125143,29 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En biología, Buffon defendió una teoría epigenetista frente al preformacionismo y postuló «moléculas orgánicas» que se organizan gracias a un «molde interior». Ordenó los seres vivos en una escala gradual y defendió la unidad del plan estructural de los vertebrados. Rechazó la sistemática de Linneo por artificial y propuso un concepto de especie basado en la permanencia de los caracteres y en la esterilidad de los híbridos; admitió transformaciones dentro de las especies por influencia del clima y la degeneración, pero rechazó el transformismo general. En su «Histoire naturelle» constató que regiones con ambientes semejantes tienen plantas y animales distintos, principio de la biogeografía conocido como ley de Buffon; sugirió que las especies podían mejorar o degenerar al dispersarse y que los cuadrúpedos del mundo procedían de treinta y ocho tipos originales, y conjeturó que el cambio climático pudo facilitar su expansión. También afirmó que los animales comunes al Viejo y al Nuevo Mundo eran más pequeños en América, error que Thomas Jefferson le combatió enviándole un alce. En antropología fue monogenista: toda la humanidad tiene un solo origen y las diferencias físicas proceden del clima y la dieta."
+       "texto": "En biología, Buffon defendió una teoría epigenetista frente al preformacionismo dominante y postuló «moléculas orgánicas» primitivas e incorruptibles que se organizan gracias a un «molde interior»; el crecimiento se produce por intususcepción. Ordenó los seres vivos en una escala gradual, de tipo funcional más que morfológico, y defendió la unidad del plan estructural de los vertebrados. Rechazó la sistemática de Linneo por artificial y propuso un concepto de especie basado en la permanencia de los caracteres y en la esterilidad de los híbridos; admitió transformaciones dentro de las especies por influencia del clima y la degeneración, pero rechazó el transformismo general. Especuló con un tipo original del que podrían haber descendido los demás animales, pero descartó esa idea por la constancia de las especies y la esterilidad de los híbridos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En su «Histoire naturelle» constató que regiones con ambientes semejantes tienen plantas y animales distintos, principio de la biogeografía conocido como ley de Buffon; sugirió que las especies podían mejorar o degenerar al dispersarse y que los cuadrúpedos del mundo procedían de treinta y ocho tipos originales, y conjeturó que el cambio climático pudo facilitar su expansión. También afirmó que los animales comunes al Viejo y al Nuevo Mundo eran más pequeños en América, error que Thomas Jefferson le combatió enviándole un alce. En antropología fue monogenista: toda la humanidad tiene un solo origen y las diferencias físicas proceden del clima y la dieta."
       }
      ]
     },
     {
-     "titulo": "Legado y valoración",
-     "cuando": "1788 – actualidad",
+     "titulo": "Censuras, polémicas y legado",
+     "cuando": "1751 – actualidad",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Buffon fue enterrado en una capilla junto a la iglesia de Sainte-Urse de Montbard; durante la Revolución su tumba fue profanada. Su «Histoire naturelle» influyó en la Enciclopedia de Diderot y en naturalistas posteriores como Lamarck, Cuvier y Darwin. Ernst Mayr dijo de él que fue «el padre de todo el pensamiento en historia natural de la segunda mitad del siglo XVIII» y que, sin ser biólogo evolutivo, fue el padre del evolucionismo; Darwin lo citó en ediciones tardías de «El origen de las especies» como el primero que trató de la evolución con espíritu científico, aunque sus opiniones fluctuaron. La Wikipedia española señala que la idea de que Buffon era un evolucionista convencido que se retractó por miedo a la Iglesia ya no la aceptan los expertos."
+       "texto": "La Facultad de Teología de la Sorbona le exigió el 15 de enero de 1751 que se retractara; Buffon se disculpó por carta diciendo que era una «pura suposición filosófica» e incluyó ambas cartas en el cuarto volumen de su obra en 1753, pero siguió publicando y afinaría sus cálculos. La Facultad también condenó sus ideas sobre la historia de la Tierra, poco relacionadas con el relato bíblico, y su teoría de la reproducción contraria a la preexistencia. Según la Wikipedia inglesa, los volúmenes iniciales fueron condenados por la Sorbona y él publicó una retractación, aunque continuó publicando los volúmenes sin cambios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el terreno de las polémicas, mantuvo una larga disputa con Thomas Jefferson y otros estudiosos norteamericanos porque creía que en América prevalecía un estado de evolución retardada para las plantas, los animales y los indígenas; reconoció su error cuando recibió un espécimen de alce.\n\nFue enterrado en una capilla junto a la iglesia de Sainte-Urse de Montbard; durante la Revolución su tumba fue profanada. Su «Histoire naturelle» influyó en la Enciclopedia de Diderot y en naturalistas posteriores como Lamarck, Cuvier y Darwin. Ernst Mayr dijo de él que fue «el padre de todo el pensamiento en historia natural de la segunda mitad del siglo XVIII» y que, sin ser biólogo evolutivo, fue el padre del evolucionismo; Darwin lo citó en ediciones tardías de «El origen de las especies» como el primero que trató de la evolución con espíritu científico, aunque sus opiniones fluctuaron. La Wikipedia española señala que la idea de que Buffon era un evolucionista convencido que se retractó por miedo a la Iglesia ya no la aceptan los expertos: rechazó el transformismo por razones racionales, como la constancia de las especies y la falta de eslabones intermedios."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien lo considera una de las figuras capitales que dieron origen a la biología francesa del siglo XVIII."
+       "texto": "Hay quien lo cuenta entre los padres de la biología francesa del siglo XVIII y lo considera una de las figuras capitales que la originaron."
       }
      ]
     },
@@ -125890,10 +125174,13 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Los datos biográficos y científicos proceden de las dos wikis; no se han consultado la Britannica ni la Encyclopedia.com que figuran en la ficha. Los artículos difieren en la fecha de la «Teoría de la Tierra» (1744 o 1749), en el número de volúmenes y en el año del condado. Sobre su condición de evolucionista, las lecturas siguen discutiendo hasta dónde llegó su transformismo."
+       "texto": "Los datos biográficos y científicos proceden de las dos wikis; no se han consultado la Britannica ni la Encyclopedia.com que figuran en la ficha, ni los volúmenes originales de la obra. Los artículos difieren en la fecha de la «Teoría de la Tierra» (1744 o 1749), en el número de volúmenes y en el año del condado. Sobre su condición de evolucionista, las lecturas siguen discutiendo hasta dónde llegó su transformismo: Mayr lo proclama padre del evolucionismo aunque no biólogo evolutivo, y Darwin le atribuye haber tratado la evolución con espíritu científico, pero Buffon afirmó la constancia de las especies y rechazó el transformismo general. Tampoco se ha establecido cuánto hay de hipótesis y de concesión en sus retractaciones ante la Sorbona.\n\nNo se ha documentado en lo leído una explicación de la nueva especie basada en «genes» ni en una herencia grabada que se manifieste según el entorno; su embriología se apoyaba en moléculas orgánicas y en un molde interior. Tampoco se ha fijado la cuota exacta de autoría de cada volumen: la ficha da 36 tomos publicados en vida y ocho añadidos por Lacépède, y la Wikipedia en español advierte de que las descripciones de animales solían confiarse a colaboradores."
       }
      ]
     }
+   ],
+   "alias": [
+    "historia-natural-buffon"
    ],
    "vista": "ciencia"
   },
@@ -127167,7 +126454,7 @@ window.CRONO = {
      "nota": "Rusia participó en los repartos."
     },
     {
-     "id": "guerra-pugachov-1773",
+     "id": "yemelian-pugachov",
      "nota": "La mayor revuelta de su reinado."
     },
     {
@@ -130288,7 +129575,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "operacion-leon-ascendente",
+     "id": "papa-leon-xiv",
      "nota": ""
     }
    ],
@@ -131812,7 +131099,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "peter-thiel",
+     "id": "palantir",
      "nota": ""
     }
    ],
@@ -132746,7 +132033,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "figuras-chladni",
+     "id": "hans-jenny",
      "nota": ""
     }
    ],
@@ -140630,178 +139917,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "gunther-enderlein",
-   "tipo": "persona",
-   "titulo": "Günther Enderlein",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1872,
-    "hasta": 1968,
-    "fuente": "oficial"
-   },
-   "resumen": "Zoólogo y entomólogo alemán.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "directo-ciencia-manipulada",
-     "ubicacion": "min. 1:16:37",
-     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=4597s",
-     "resumen": "Un antes y un después para el análisis de sangre en campo oscuro.",
-     "contradice": []
-    },
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "trioria-del-todo-libro",
-     "ubicacion": "pp. 126-127",
-     "url": null,
-     "resumen": "Según el autor, el zoólogo alemán Enderlein (1872-1968), inspirado en Béchamp, observó con microscopio de campo oscuro unos coloides albuminosos de la sangre, los protitos, equivalentes a las microzimas, y describió su ciclo coloide-bacteria-hongo, regido por el pH del medio interno: a mayor acidez, más virulentos; a pH normal ligeramente alcalino, involucionan a formas inocuas.",
-     "contradice": [],
-     "coincide": [
-      "artur-sala"
-     ]
-    }
-   ],
-   "oficial": {
-    "resumen": "Zoólogo y entomólogo alemán (7-7-1872 – 11-8-1968), conocido por su teoría del pleomorfismo de los microbios («Bakterien-Cyklogenie», 1925) y por remedios usados en medicina alternativa. Sus hipótesis sobre el pleomorfismo y el cáncer se consideran refutadas.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Günther Enderlein",
-      "url": "https://en.wikipedia.org/wiki/G%C3%BCnther_Enderlein",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (de): Günther Enderlein",
-      "url": "https://de.wikipedia.org/wiki/G%C3%BCnther_Enderlein",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "pleomorfismo",
-     "nota": "Artur Sala lo menciona en «Pleomorfismo: Enderlein y Naessens»."
-    }
-   ],
-   "estado": "aprobado",
-   "citas": [],
-   "detalle": [
-    {
-     "titulo": "Quién fue: el zoólogo de los insectos",
-     "cuando": "1872 – 1937",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Günther Enderlein nació en Leipzig en 1872, hijo del maestro Traugott Wilhelm Enderlein, y murió el 11 de agosto de 1968 en Wentorf, cerca de Hamburgo. Las dos enciclopedias consultadas no coinciden en el día de nacimiento: la inglesa da el 7 de julio y la alemana el 7 de agosto. Estudió en Leipzig y Berlín y se doctoró en zoología en 1898; en 1924 se habilitó y obtuvo el título de profesor, aunque no consta que ejerciera la docencia. De 1900 a 1906 fue asistente del Museo de Historia Natural de Berlín y de 1906 a 1919 conservador del museo municipal de Stettin; de 1919 a 1937 fue conservador del museo zoológico de la Universidad de Berlín. Al estallar la Primera Guerra Mundial se presentó voluntario en 1914 en el departamento médico del II Cuerpo de Ejército, en Stettin, y sirvió con rango y sueldo de médico militar pese a ser biólogo y no médico de carrera."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Fue un zoólogo y entomólogo de prestigio internacional por su trabajo con insectos: publicó cerca de 500 trabajos científicos, sobre todo de insectos, y trató la taxonomía y la sistemática de numerosas familias de dípteros y también de Psocoptera, con géneros descritos por él como Prionoglaris y Trichadenotecnum. Algunos insectos llevan su nombre, como el género Enderleinella, los piojos Enderleinellus y Proenderleinellus o la familia Enderleinellidae. Se interesó en especial por los simúlidos (Simuliidae). Su forma de distinguir especies por caracteres externos le valió disputas entre los científicos de su tiempo, recogidas por Zwick en 1995. En 1928 fundó en Viena el Archiv für klassifikatorische und phylogenetische Entomologie y fue editor de otras colecciones: el Archiv für Entwicklungsgeschichte der Bakterien (1931–1944), Immunobiologica (1946–1954) y AKMON (1955–1959). En Alemania se hizo famoso, más que por los insectos, por sus ideas sobre el pleomorfismo y el origen del cáncer."
-      }
-     ]
-    },
-    {
-     "titulo": "La ciclogenia de las bacterias",
-     "cuando": "1916 – años treinta",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Sus primeros estudios bacteriológicos aparecieron en 1916, sobre el agente de la difteria, junto con un resumen introductorio de su obra principal, «Bakterien-Cyklogenie», que por la guerra no se publicó hasta 1925. Casi al mismo tiempo y con independencia de él, el bacteriólogo agrícola estadounidense Felix Löhnis publicó «Life Cycles of the Bacteria». Enderlein partió de Béchamp —de quien el artículo inglés dice que al parecer acuñó el término pleomorfismo—, del contemporáneo Wilhelm von Brehmer (1883–1958) y de sus propias observaciones microscópicas. Sostuvo que todo microorganismo pasa por un ciclo de desarrollo, la «ciclogenia» o «cicloide» bacteriana, y creó una terminología propia tan complicada que hoy hay pasajes de sus textos prácticamente incomprensibles."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Según el artículo inglés, los protitos —también llamados simbiontes o endobiontes— son diminutos coloides de proteínas de 1 a 10 nanómetros que, para Enderlein, están presentes en todo animal y planta, son inofensivos y necesarios para la salud y pueden transmitirse por la placenta antes del nacimiento. Distinguió simbiontes ácidos y alcalinos. Las partículas menores controlarían a los organismos mayores que surgen de ellas, las bacterias y hongos patógenos (que llamaba «valentes»), y podrían destruirlos por fusión; tras la muerte del huésped sobreviven y participan en su descomposición. La ruptura de la convivencia simbiótica entre las partículas pequeñas y los organismos mayores desencadenaría la «mochlosis», situación de peligro que llevaría a la enfermedad y que se vería favorecida por una manera equivocada de pensar y vivir."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Enderlein describió una escalera de formas: los protitos más primitivos formarían cadenas unidimensionales, los filitos; estas podrían constituir redes bidimensionales y luego tridimensionales solo por encima de pH 7,3, cosa que en un ambiente sano no ocurriría; las redes de filitos darían lugar a partículas mayores, los simprotitos y los chondritos, del tamaño de un virus (15–300 nm), que según él se veían al microscopio de campo oscuro, y después a los michitos o núcleos bacterianos. Distinguió formas apatógenas (protito, filito, simprotito, chondrito, microchondrito) y patógenas o «dinamovalentes» (macrosimprotito, macrochondrito, red de filitos, michito, cistito, tecito, bacterias como estreptococos, estafilococos o Mycobacterium tuberculosis, amebito, zoíto). Relacionó dos ciclos concretos con enfermedades: el del hongo Mucor racemosus con trastornos de la sangre, de la columna y con el reumatismo, y el del Aspergillus niger con enfermedades del pulmón, la tuberculosis y el cáncer. Decía que las bacterias se multiplican por división asexual o por fusión sexual de dos núcleos, y que bacterias y hongos pueden regresar a partículas inofensivas solo en un huésped sano, proceso que quizá favorecerían unos fármacos «chondritínicos»."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura de Enderlein sostiene que, inspirado en Béchamp, observó con microscopio de campo oscuro unos coloides albuminosos de la sangre, los protitos, equivalentes a las microzimas, y describió su ciclo coloide-bacteria-hongo."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "La misma lectura dice que ese ciclo está regido por el pH del medio interno: a mayor acidez, las formas serían más virulentas; con un pH normal ligeramente alcalino, involucionarían hacia formas inocuas."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los artículos consultados describen los protitos como coloides de proteínas y el ciclo con muchas etapas, y sitúan las redes de filitos solo por encima de pH 7,3; no emplean la expresión «ciclo coloide-bacteria-hongo» ni formulan la relación de que a más acidez haya más virulencia. Las hipótesis de Enderlein sobre el pleomorfismo y el cáncer se dan hoy por refutadas."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Como terapia recomendó una dieta vegetariana cruda y desarrolló remedios que la Wikipedia inglesa llama homeopáticos, como Mucokehl y Utilin, para dolencias desde la tuberculosis al cáncer. Él los llamaba «isopáticos»: contendrían los mismos simbiontes de los que depende el ser humano y favorecerían la vuelta de las formas más desarrolladas a la forma de chondrito, de modo que la enfermedad se curaría con los mismos agentes que la producen. Descartaba los antibióticos de la medicina científica porque, decía, dañan también a los simbiontes inocuos. La llamada terapia Sanum, basada en esas ideas, ha sido tachada de charlatanería."
-      }
-     ]
-    },
-    {
-     "titulo": "La sangre en campo oscuro",
-     "cuando": "Años veinte – 1968",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Enderlein postuló que el examen de sangre sin tratar, tomada del capilar, al microscopio de campo oscuro permitía diagnosticar muchas enfermedades; el método se conoce como «microscopía de campo oscuro según Enderlein», «diagnóstico de sangre nativa según Enderlein» o «análisis de sangre vital». Es un concepto diagnóstico de medicina alternativa que supone que los componentes observados en la sangre —por ejemplo, eritrocitos agregados— indican ciertas enfermedades o incluso la tendencia al cáncer, y que permitiría ver los «microorganismos que viven en la sangre». Enderlein afirmaba que esos microorganismos eran precursores de bacterias y hongos que a su vez llevaban al cáncer. El procedimiento es también la base del llamado «tratamiento isopático según Enderlein», del que aseguraba éxitos en enfermedades crónicas como el cáncer."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Otra tesis le atribuye un antes y un después en el análisis de sangre en campo oscuro."
-      }
-     ]
-    },
-    {
-     "titulo": "Seguir el dinero: Sanum, IBICA y el cáncer",
-     "cuando": "1933 – 1975",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Según la Wikipedia inglesa, desde 1933 fue jefe de producción de una pequeña empresa farmacéutica, Sanum; la alemana sitúa ese paso tras su jubilación en 1937. En 1944 fundó en Berlín su propia empresa, IBICA (siglas de Immunobiologica), que después trasladó a Hamburgo. Ya era fabricante de productos farmacéuticos y publicaba sus propias colecciones, como Immunobiologica y AKMON."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En 1952 saltó a la prensa por las investigaciones contra el controvertido remedio contra el cáncer que comercializaba, Endobiont-Chondritin; el instituto que lo fabricaba tuvo que cerrar temporalmente. La reforma de la legislación farmacéutica de 1961 hizo que en 1972 la IBICA no obtuviera la renovación de la autorización de sus productos y tuviera que dejar de fabricar; la empresa se cerró en 1974. Enderlein había muerto el 11 de agosto de 1968 en Wentorf, cerca de Hamburgo. En 1975 Heinrich Kehlbeck adquirió las instalaciones y fusionó la IBICA con Sanum-Werke para formar Sanum-Kehlbeck, en Hoya."
-      }
-     ]
-    },
-    {
-     "titulo": "Cómo se juzgó y qué dejó",
-     "cuando": "Años treinta – hoy",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El pleomorfismo se discutió mucho antes y después. La Wikipedia alemana dice que hacia 1870 se impuso el concepto de monomorfismo del botánico Ferdinand Cohn, cuya primera clasificación bacteriana sigue vigente en su estructura básica, y que con los trabajos de Louis Pasteur y Robert Koch esa postura se impuso también en la bacteriología médica; según ella, el pleomorfismo ya estaba considerado doctrina refutada en los años treinta. La inglesa, en cambio, dice que el concepto monomórfico de Pasteur fue aceptado por la comunidad científica en los años cincuenta. Las dos dan por refutadas hoy las hipótesis de Enderlein."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La genética moderna permite distinguir diferencias entre organismos: las bacterias, procariotas sin núcleo, no están emparentadas con los hongos, eucariotas con núcleo, y los genes de células de tumores humanos no coinciden con genes bacterianos ni fúngicos. Solo en torno al 15 % de las enfermedades tumorales intervienen virus oncógenos, que tampoco recorren el ciclo descrito por Enderlein. También se le critica que dibujara sus observaciones microscópicas en una época en que ya había fotografía objetiva."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Sobre el análisis de sangre, la Wikipedia alemana lo califica de concepto alternativo científicamente insostenible: con él no pueden hacerse diagnósticos fiables, en particular de cáncer, y su eficacia no está demostrada ni sus supuestos son plausibles. El crítico Edzard Ernst decía que daría muy probablemente falsos positivos y falsos negativos y que, como método no fiable, solo sirve para impresionar a los pacientes y sacarles el dinero. En el diagnóstico médico-hematológico la microscopía de campo oscuro no tiene papel alguno, y los éxitos que Enderlein se atribuía en enfermedades crónicas se consideran refutados. Que se hallen bacterias en baja concentración en la sangre de una persona sana está hoy admitido, aunque en parte proceden de gérmenes de la piel que entran en la muestra al extraerla."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "A pesar de las refutaciones, algunos de sus conceptos siguen siendo populares en la medicina alternativa, que lo cita; sus ideas sirven de base a la terapia Sanum, una forma de homeopatía tachada de charlatanería. Según el artículo inglés, la empresa Sanum-Kehlbeck sigue activa. Del entomólogo queda otra herencia: los insectos y los géneros zoológicos que llevan su nombre."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Que en la sangre de una persona sana puedan hallarse bacterias en baja concentración no demuestra el ciclo que describió Enderlein: parte de esos microbios procede de la piel al extraer la muestra. Tampoco se ha leído la obra original «Bakterien-Cyklogenie» ni el estudio biográfico de Elke Krämer (2006), de modo que los detalles de su teoría y de su vida proceden de las enciclopedias y de los datos de esta ficha, no de esas fuentes primarias."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "Las dos enciclopedias discrepan sobre su fecha de nacimiento (7 de julio para la inglesa, 7 de agosto para la alemana), sobre cuándo pasó a la industria farmacéutica (desde 1933 para la inglesa, tras jubilarse en 1937 para la alemana) y hasta en la transcripción del título de su obra principal («Bakterien-Cyklogenie» en la inglesa y la ficha, «Bakterien-Cyclogenie» en la bibliografía alemana). No se ha consultado documentación primaria que lo aclare."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "h-g-wells",
    "tipo": "persona",
    "titulo": "H. G. Wells",
@@ -141271,6 +140386,14 @@ window.CRONO = {
      "resumen": "Según el autor, los patrones de la cimática y de los ferrofluidos muestran que el campo, es decir el éter, da forma a la materia según el número áureo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-1",
+     "ubicacion": "min. 1:02:47",
+     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=3767s",
+     "resumen": "Según el autor, Chladni frotaba con un arco de violín una placa con sal y veía surgir figuras distintas según el sonido; antes lo había hecho «un tal Hooke, creo recordar». Para él, es la prueba de cómo el tiempo da forma al éter.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -141300,15 +140423,26 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Cymatics",
       "url": "https://en.wikipedia.org/wiki/Cymatics",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Ernst Chladni (Wikipedia, resultado de búsqueda)",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Chladni",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Futility Closet: Chladni Figures",
+      "url": "https://www.futilitycloset.com/2013/10/27/chladni-figures/",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Figuras de Chladni",
+      "url": "https://es.wikipedia.org/wiki/Figuras_de_Chladni",
+      "consultado": "2026-11-24"
      }
     ]
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "figuras-chladni",
-     "nota": ""
-    },
     {
      "id": "teoria-tres-ejes-realidad",
      "nota": ""
@@ -141316,12 +140450,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "alias": [
-    "cimatica-hans-jenny"
+    "cimatica-hans-jenny",
+    "figuras-chladni"
    ],
    "detalle": [
     {
-     "titulo": "Antes de Jenny: el sonido que dibuja patrones",
-     "cuando": "Hacia 1630 – 1787",
+     "titulo": "Antes de Jenny: Galileo, Hooke y las figuras de Chladni",
+     "cuando": "Hacia 1630 – siglo XIX",
      "partes": [
       {
        "nivel": "hecho",
@@ -141330,6 +140465,14 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Uno de los primeros en registrar que un cuerpo oscilante dibuja patrones regulares fue Galileo Galilei: hacia 1630 según el artículo en inglés y en 1632 según el español. El 8 de julio de 1680 Robert Hooke frotó con un arco el borde de una placa de vidrio cubierta de harina y vio aparecer figuras nodales. En el siglo XVIII el físico y músico alemán Ernst Chladni estudió los modos de vibración de membranas y placas espolvoreando polvo fino —licopodio, harina o arena— sobre la superficie vibrante: el polvo se desplaza y se acumula en las líneas nodales. Chladni las presentó sistemáticamente en 1787 en su libro «Entdeckungen über die Theorie des Klanges» («Descubrimientos sobre la teoría del sonido»); esas figuras se siguen llamando figuras de Chladni.\n\nPara una superficie homogénea, los modos normales y sus líneas nodales están determinados por la forma del cuerpo y por la manera en que está sujeto. Más tarde, Michael Faraday descubrió que los líquidos de un cuenco también forman patrones regulares al vibrar, las ondas de Faraday."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Chladni frotando con el arco de un violín una placa cubierta de sal y viendo aparecer figuras que cambian con el sonido, y recuerda que antes lo había hecho Hooke."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para esa lectura, esas figuras son la prueba de que el tiempo da forma al éter."
       }
      ]
     },
@@ -141344,7 +140487,7 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "Kymatik: Jenny pone nombre a la cimática",
+     "titulo": "Kymatik: Jenny da nombre a la cimática y hace vibrar la materia",
      "cuando": "1967 – 1972",
      "partes": [
       {
@@ -141357,14 +140500,12 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Algunos autores subrayan que entre la demostración de Chladni y el nombre de cimática pasó más de un siglo, y atribuyen a Jenny el bautizo del fenómeno."
-      }
-     ]
-    },
-    {
-     "titulo": "El experimento: polvo, ondas y un oscilador",
-     "cuando": "1967 – 1972",
-     "partes": [
+       "texto": "Algunos autores subrayan que entre la demostración de Chladni y el nombre de cimática transcurrió más de un siglo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura atribuye a Jenny el honor de haber bautizado el fenómeno como cimática."
+      },
       {
        "nivel": "hecho",
        "texto": "Jenny hacía evolucionar imágenes armónicas sometiendo sustancias inertes a ondas sonoras oscilantes. Esparcía polvos, pastas y líquidos sobre una placa metálica conectada a un oscilador capaz de producir un amplio espectro de frecuencias; las sustancias se ordenaban en estructuras con formas geométricas características de la frecuencia emitida. Usó osciladores de cristal y un aparato que llamó tonoscopio.\n\nEn uno de sus experimentos extendió arena de cuarzo sobre una membrana negra de tambor de 60 centímetros de diámetro y la hizo vibrar cantando fuerte a través de un tubo de cartón: la arena dibujó patrones simétricos de Chladni. Los tonos bajos daban imágenes más bien simples y claras; los agudos, estructuras más complejas. Los dos volúmenes, de 1967 y 1972, documentaron con texto y fotografías estos efectos."
@@ -141375,11 +140516,15 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que en tres dimensiones, es decir, con agua y sonido, aparecen la geometría sagrada y los sólidos platónicos: las formas con las que el tiempo genera la materia. Esa lectura choca con la versión oficial de la ficha, según la cual los patrones se explican con la física clásica de las ondas y la cimática entendida como «geometría sagrada» generadora de materia es una interpretación, no un hecho establecido."
+       "texto": "Una lectura afirma que en tres dimensiones, con agua y sonido, surgen la geometría sagrada y los sólidos platónicos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para esa misma lectura, esas formas son las que usa el tiempo para generar la materia."
       },
       {
        "nivel": "hecho",
-       "texto": "Los artículos leídos no mencionan los sólidos platónicos ni la geometría sagrada como resultado de estos experimentos, ni una generación de materia por el tiempo; describen patrones nodales en placas, membranas y líquidos."
+       "texto": "La versión oficial de la ficha choca con ella: explica los patrones por la física clásica de las ondas y considera la cimática como «geometría sagrada» generadora de materia una interpretación, no un hecho establecido. Los artículos leídos no mencionan los sólidos platónicos ni la geometría sagrada como resultado de estos experimentos, ni una generación de materia por el tiempo; describen patrones nodales en placas, membranas y líquidos."
       }
      ]
     },
@@ -141393,11 +140538,11 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Algunos autores sostienen que los patrones de la cimática y de los ferrofluidos muestran que el campo —es decir, el éter— da forma a la materia según el número áureo. La versión oficial no respalda esa lectura: se apoya en la física clásica de las ondas."
+       "texto": "Algunos autores sostienen que los patrones de la cimática y de los ferrofluidos muestran que el campo —es decir, el éter— da forma a la materia según el número áureo."
       },
       {
        "nivel": "hecho",
-       "texto": "Los artículos leídos no mencionan ferrofluidos, éter ni número áureo. Explican los patrones por modos de vibración y frecuencias; el artículo en inglés atribuye a Jenny la idea de un campo invisible de energía vibratoria que generaría las formas, sin llamarlo éter ni relacionarlo con el número áureo."
+       "texto": "La versión oficial de la ficha no respalda esa lectura: se apoya en la física clásica de las ondas. Los artículos leídos no mencionan ferrofluidos, éter ni número áureo. Explican los patrones por modos de vibración y frecuencias; el artículo en inglés atribuye a Jenny la idea de un campo invisible de energía vibratoria que generaría las formas, sin llamarlo éter ni relacionarlo con el número áureo."
       }
      ]
     },
@@ -145233,7 +144378,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "nobleza-espanola",
+     "id": "nobleza-negra",
      "nota": ""
     },
     {
@@ -145571,7 +144716,9 @@ window.CRONO = {
    "titulo": "Iván I Kalitá",
    "carril": "politica-economia",
    "naturaleza": "gobiernos",
-   "temas": [],
+   "temas": [
+    "politica-economia"
+   ],
    "fecha": {
     "desde": 1288,
     "hasta": 1340,
@@ -145593,7 +144740,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "ivan-kalita-batu-khan-vaticano",
+     "id": "gran-imperio-mongol-horda-rusa",
      "nota": ""
     }
    ],
@@ -145620,83 +144767,104 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Batu Khan",
       "url": "https://en.wikipedia.org/wiki/Batu_Khan",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Ivan I, Britannica",
+      "url": "https://www.britannica.com/biography/Ivan-I",
+      "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Prester John",
+      "url": "https://en.wikipedia.org/wiki/Prester_John",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue: familia, nacimiento y primeros años",
-     "cuando": "c. 1288 – 1325",
+     "titulo": "El Preste Juan, el rey legendario que se buscó en Oriente",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Iván I Danílovich, llamado Kalitá, nació hacia 1288; la fecha exacta no se sabe, aunque una fuente da el 1 de noviembre de 1288. Fue el cuarto hijo de Daniel de Moscú, primer príncipe de Moscú y fundador de la rama moscovita de la dinastía Rúrik, y recibió su nombre por Juan Bautista. En 1296 su padre lo envió a representarlo en Nóvgorod, primera mención de su actividad política; su estancia allí fue breve. Daniel murió en 1303 y le sucedió en Moscú su hijo mayor, Yuri. En 1318 el kan Özbeg hizo gran príncipe de Vladímir a Yuri, que perdió el título en 1322 ante Dmitri de Tver. En 1325 Yuri fue asesinado por Dmitri en venganza por la muerte de un hermano de este, y Iván heredó el principado de Moscú."
+       "texto": "El Preste Juan (Presbyter Ioannes) es una figura postulada: un patriarca, presbítero y rey cristiano. Entre los siglos XII y XVII circularon por Europa relatos sobre un gobernante nestoriano que regiría una nación cristiana perdida entre paganos y musulmanes en Oriente. Las narraciones lo adornaban como descendiente de los Reyes Magos y señor de un reino lleno de riquezas, maravillas y criaturas extrañas. Primero se lo imaginó en la India; al conocerse el Imperio mongol se lo situó en Asia Central, y con el tiempo los exploradores portugueses creyeron que era el rey de Etiopía.\n\nEl origen de la leyenda se asocia a una carta que el emperador bizantino Manuel I Comneno recibió en 1165, firmada por «Juan, soberano cristiano y señor de señores», que describía un reino riquísimo en Asia central y era probablemente falsa. En 1177 el papa Alejandro III le envió una carta por medio de su médico Felipe. En 1221 un obispo de Acre contó que el rey David, hijo o nieto del Preste Juan, había conquistado Persia; el rey David resultó ser el mongol Gengis Kan. Más tarde se identificó al Preste Juan con Toghrul, rey de los keraitas y padre adoptivo de Gengis Kan, entre otras hipótesis."
       }
-     ]
+     ],
+     "cuando": "1165 – siglo XVII"
     },
     {
-     "titulo": "La lucha por el gran principado",
-     "cuando": "1325 – 1331",
+     "titulo": "Batu Kan, fundador de la Horda de Oro",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1325 el título de gran príncipe pasó a Alejandro de Tver; Dmitri fue ejecutado por orden de Özbeg al año siguiente. En 1327 el kan envió un lugarteniente a Tver; este maltrató a los locales y provocó una revuelta en la que fueron asesinados él y su comitiva. Özbeg envió entonces a Iván y a Alejandro de Suzdal al frente de un ejército tártaro para castigar la revuelta. Tver fue saqueada y Alejandro de Tver huyó a Pskov. En 1328 el kan dividió el gran principado entre Alejandro de Suzdal, que se quedó la parte oriental con Vladímir, e Iván, que obtuvo Nóvgorod y Kostromá. A finales de 1331, muerto Alejandro de Suzdal, Iván quedó como único gran príncipe de Vladímir."
+       "texto": "Batu Kan (hacia 1205–1255) fue un gobernante mongol y fundador de la Horda de Oro, parte integrante del Imperio mongol surgido después de la muerte de Gengis Kan. Era hijo de Jochi y, oficialmente, nieto de Gengis Kan, aunque la paternidad de Jochi es muy incierta. Su ulus gobernó durante unos 250 años sobre la Rus de Kiev, la Bulgaria del Volga, Cumania y el Cáucaso.\n\nEn 1235 el gran kan Ögedei le encargó la conquista de Occidente; al frente de un ejército que mandaba en campaña Subutai, invadió la Bulgaria del Volga en 1236 y entre 1237 y 1238 arrasó los principados rusos, entre ellos Riazán, Kolomna, Moscú y Vladímir. En diciembre de 1240 tomó Kiev y en 1241 venció en Centroeuropa; los mongoles se retiraron en la primavera de 1242 tras la muerte de Ögedei.\n\nBatu se estableció a orillas del Volga, no logró ser gran kan y consolidó sus conquistas. Llegó a ser virrey del oeste y a ejercer como hacedor de reyes al impulsar la elección de Möngke, sin desafiar abiertamente al gran kan. Dejó los asuntos de Estado a su hijo Sartaq y murió en 1255; le sucedió este y después su hermano Berke."
       }
-     ]
+     ],
+     "cuando": "hacia 1205 – 1255"
     },
     {
-     "titulo": "La Iglesia y el prestigio de Moscú",
-     "cuando": "1325 – 1339",
+     "titulo": "Iván I Danílovich: de príncipe de Moscú a recaudador del kan",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Al comienzo de su reinado, Iván se alió con el metropolita Pedro, jefe de la Iglesia ortodoxa rusa, que trasladó su residencia principal de Vladímir a Moscú. El 4 de agosto de 1326 Iván puso la primera piedra de la Catedral de la Asunción, la primera iglesia de piedra de Moscú. Pedro murió en Moscú el 20 de diciembre de 1326 y la ciudad quedó como nuevo centro espiritual de la ortodoxia rusa.\n\nLe sucedió Teognosto, que también apoyó el ascenso de Moscú: se completaron la Catedral de la Asunción y otras cuatro iglesias de piedra, y en 1339 impulsó la canonización de Pedro. El historiador Robert O. Crummey consideró el traslado de la sede del metropolita la mayor victoria de Iván."
+       "texto": "Iván I Danílovich, llamado Kalitá («bolsa de dinero»), nació hacia 1288; la fecha exacta no se sabe. Fue el cuarto hijo de Daniel de Moscú, primer príncipe de Moscú y fundador de la rama moscovita de la dinastía Rúrik, y nieto de Alejandro Nevski. Recibió su nombre por Juan Bautista. La identidad de su madre no se conoce; un texto litúrgico del siglo XVII insinúa que se llamaba Agripina. En 1296 su padre lo envió a representarlo en Nóvgorod, la primera mención de su actividad política; su estancia allí fue breve.\n\nDaniel murió en 1303 y le sucedió en Moscú su hijo mayor, Yuri. En 1318 el kan Özbeg de la Horda de Oro hizo gran príncipe de Vladímir a Yuri, que perdió el título en 1322 ante Dmitri de Tver. En 1325 Dmitri asesinó a Yuri en venganza por la muerte de un hermano de Dmitri, y Iván heredó el principado de Moscú. El título de gran príncipe pasó a Alejandro de Tver; Dmitri fue ejecutado por orden de Özbeg al año siguiente.\n\nEn 1327 el kan envió un lugarteniente a Tver. Este maltrató a los locales y provocó una revuelta en la que fueron asesinados él y su comitiva. Özbeg envió entonces a Iván y a Alejandro de Suzdal al frente de un ejército tártaro para castigar la revuelta. Tver fue saqueada y Alejandro de Tver huyó a Pskov. En 1328 el kan dividió el gran principado: Alejandro de Suzdal se quedó la parte oriental, con Vladímir, e Iván obtuvo Nóvgorod y Kostromá. A finales de 1331, muerto Alejandro de Suzdal, Iván quedó como único gran príncipe de Vladímir; era vasallo de Özbeg."
       }
-     ]
+     ],
+     "cuando": "hacia 1288 – 1331"
     },
     {
-     "titulo": "El dinero del tributo y la expansión de Moscú",
-     "cuando": "1328 – 1340",
+     "titulo": "La Iglesia, el tributo y el ascenso de Moscú",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Como gran príncipe, Iván recaudó el tributo no solo de sus propias posesiones sino también de otros príncipes rusos, y empleó esos fondos en desarrollar Moscú. El kan Özbeg dejó de explotar la rivalidad entre los príncipes y favoreció a Iván, en parte por su cooperación y sobre todo por la amenaza creciente de Lituania. Iván pagó a los mongoles de la Horda de Oro para que liberaran cautivos y se instalaran en su dominio, y tuvo acceso a la riqueza de Nóvgorod. Para el historiador Christoph Baumer, al encomendarle Özbeg la recaudación de todos los tributos rusos, Iván puso las bases de Moscú como futura gran potencia regional.\n\nSe le atribuye la compra de los principados de Beloozero, Galich y Úglich, aunque algunos historiadores lo dudan; sus hijas se casaron con príncipes de Beloozero, Yaroslavl y Rostov. El sobrenombre Kalitá («bolsa de dinero») lo explicó un abad del siglo XV por su generosidad con los pobres, mientras un historiador posterior lo tuvo por irónico y signo de tacañería."
+       "texto": "Al comienzo de su reinado, Iván se alió con el metropolita Pedro, jefe de la Iglesia ortodoxa rusa, que trasladó su residencia principal de Vladímir a Moscú. El 4 de agosto de 1326 Iván puso la primera piedra de la Catedral de la Asunción, la primera iglesia de piedra de Moscú. Pedro murió en Moscú el 20 de diciembre de 1326 y la ciudad quedó como nuevo centro espiritual de la ortodoxia rusa. Le sucedió Teognosto, que también apoyó el ascenso de Moscú: se completaron la Asunción y otras cuatro iglesias de piedra, y en 1339 impulsó la canonización de Pedro. El historiador Robert O. Crummey consideró el traslado de la sede del metropolita la mayor victoria de Iván.\n\nComo gran príncipe, Iván recaudó el tributo no solo de sus propias posesiones sino también de otros príncipes rusos, y empleó esos fondos en desarrollar Moscú. Özbeg dejó de explotar la rivalidad entre los príncipes y favoreció a Iván, en parte por su cooperación y sobre todo por la amenaza creciente de Lituania. Iván pagó a los mongoles de la Horda de Oro para que liberaran cautivos y se instalaran en su dominio, entregó puntualmente las exacciones y tuvo acceso a la riqueza de Nóvgorod, a la que presionó para obtener pagos. Para el historiador Christoph Baumer, al encomendarle Özbeg la recaudación de todos los tributos rusos, Iván puso las bases de Moscú como futura gran potencia regional.\n\nSe le atribuye la compra de los principados de Beloozero, Galich y Úglich, aunque algunos historiadores lo dudan; sus hijas se casaron con príncipes de Beloozero, Yaroslavl y Rostov. El sobrenombre Kalitá («bolsa de dinero») lo explicó un abad del siglo XV por su generosidad con los pobres, mientras un historiador posterior lo tuvo por irónico y signo de tacañería."
       }
-     ]
+     ],
+     "cuando": "1326 – 1340"
     },
     {
-     "titulo": "La victoria sobre Tver, la muerte y las valoraciones",
-     "cuando": "1331 – 1340",
+     "titulo": "La victoria sobre Tver, la muerte y los juicios sobre Iván",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Iván intervino en los asuntos de Nóvgorod y de otros principados y concertó alianzas matrimoniales con varias casas. El príncipe Alejandro de Tver regresó a Tver en el otoño de 1338; en 1339, tras las acusaciones que llegaron al kan, Özbeg lo llamó y ordenó ejecutarlo junto a su hijo el 28 de octubre de 1339. Con ello terminó una lucha de 35 años entre Moscú y Tver por la supremacía. Iván trasladó a Moscú la campana de la catedral de la Transfiguración de Tver.\n\nIván murió en Moscú el 31 de marzo de 1340 (algunas fuentes dicen 1341) y fue enterrado el 1 de abril en la catedral del Arcángel Miguel, que él había mandado construir y en la que fue el primero en ser sepultado. En su testamento, redactado poco antes, repartió sus posesiones entre sus tres hijos; le sucedió su hijo mayor, Simeón.\n\nLa Crónica de la Trinidad, escrita a principios del siglo XV y que recoge la imagen difundida en su corte, elogia su política de apaciguar a los mongoles y habla de cuarenta años de gran paz. El primer historiador ruso moderno, Nikolái Karamzín, lo llamó «recolector de las tierras rusas» y lo tildó de astuto, mientras los historiadores soviéticos lo criticaron siguiendo a Karl Marx, que lo llamó «verdugo, adulador y jefe de esclavos de los tártaros». El historiador Vasili Kliuchevski lo describió como un príncipe tacaño y pragmático que cuidó al kan y lo convirtió en instrumento de sus planes."
+       "texto": "El príncipe Alejandro de Tver regresó a Tver en el otoño de 1338. En 1339, tras las acusaciones que llegaron al kan, Özbeg lo llamó y ordenó ejecutarlo junto a su hijo el 28 de octubre de 1339. Con ello terminó una lucha de 35 años entre Moscú y Tver por la supremacía, e Iván trasladó a Moscú la campana de la catedral de la Transfiguración de Tver. Las crónicas no coinciden sobre la responsabilidad: la de Tver no implica a Iván, la Primera de Nóvgorod culpa tanto a Iván como a Özbeg y la de la Trinidad exonera a Iván.\n\nIván murió en Moscú el 31 de marzo de 1340 (algunas fuentes dicen 1341) y fue enterrado el 1 de abril en la catedral del Arcángel Miguel, que él había mandado construir y en la que fue el primero en ser sepultado. En su testamento, redactado poco antes y aprobado por el kan, repartió sus posesiones y Moscú en tercios entre sus tres hijos; le sucedió su hijo mayor, Simeón.\n\nLa Crónica de la Trinidad, escrita a principios del siglo XV y que recoge la imagen difundida en su corte, elogia su política de apaciguar a los mongoles y habla de cuarenta años de gran paz. El primer historiador ruso moderno, Nikolái Karamzín, lo llamó «recolector de las tierras rusas» y lo tildó de astuto, mientras los historiadores soviéticos lo criticaron siguiendo a Karl Marx, que lo llamó «verdugo, adulador y jefe de esclavos de los tártaros». Vasili Kliuchevski lo describió como un príncipe tacaño y pragmático que cuidó al kan y lo convirtió en instrumento de sus planes."
       }
-     ]
+     ],
+     "cuando": "1338 – después de 1340"
     },
     {
-     "titulo": "Otra lectura: Iván Kalitá o Batu Kan",
-     "cuando": "1328 – 1340",
+     "titulo": "La lectura minoritaria: Iván Kalitá sería Batu Kan, fundador de Roma y del Vaticano",
      "partes": [
       {
        "nivel": "tesis",
-       "texto": "Hay quien identifica a Iván I Kalitá con Batu Kan, nieto de Gengis Kan, y sostiene que gobernó entre 1328 y 1340. Según esa lectura, creó en Italia la ciudad de Roma y el Vaticano como sede del poder de Europa, estableció la institución de los papas y fue a la vez rey y sumo sacerdote; «Vati-cano» sería en realidad «Batu Kan»."
+       "texto": "Una lectura minoritaria identifica a Iván I Kalitá con Batu Kan, nieto de Gengis Kan, y sostiene que gobernó entre 1328 y 1340. Añade que también se le conoce como el Preste Juan y que con el tiempo habría sido desdoblado en varias figuras distintas."
       },
       {
        "nivel": "tesis",
-       "texto": "La misma lectura añade que también se le conoce como Preste Juan y que la historia lo multiplicó en varios personajes. Todo ello choca con la versión oficial y con las fuentes consultadas: el Iván histórico fue príncipe de Moscú y gran príncipe de Vladímir, mientras Batu Kan vivió en el siglo XIII (hacia 1205-1255) y fue fundador de la Horda de Oro; ningún artículo leído menciona Roma, el Vaticano, los papas ni Italia."
+       "texto": "La misma lectura le atribuye la creación en Italia de la ciudad de Roma y del Vaticano como sede del poder de Europa, y la institución de los papas: habría sido a la vez rey y sumo sacerdote. Según esa versión, «Vati-cano» procedería de «Batu Kan»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial niega esa lectura y los artículos leídos no ofrecen apoyo alguno. El Iván histórico fue príncipe de Moscú y gran príncipe de Vladímir; el Batu Kan documentado vivió hacia 1205–1255, fue fundador de la Horda de Oro y murió antes de que naciera Iván, hacia 1288. Roma y el papado son muchos siglos anteriores a ambos, y ninguno de los textos consultados menciona que Iván creara Roma o el Vaticano, instituyera el papado, se le conociera como el Preste Juan o fuera desdoblado en varias figuras distintas."
       }
-     ]
+     ],
+     "cuando": "1328 – 1340"
     },
     {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Los lazos de Iván con la Horda de Oro como recaudador de tributos y su papel en el ascenso de Moscú están documentados, y el traslado de la sede del metropolita a Moscú consta en las fuentes; no se conoce con exactitud la fecha de su nacimiento, situada hacia 1288. En cambio, ninguna fuente académica le atribuye la fundación de Roma ni del Vaticano, ni la institución del papado. La identificación con Batu Kan, que vivió hacia 1205-1255, no tiene apoyo en lo leído, ni tampoco su identidad con el Preste Juan o que la historia lo haya multiplicado en varios personajes. De dónde procede esa lectura es algo que no se ha podido comprobar."
+       "texto": "Los lazos de Iván con la Horda de Oro como recaudador de tributos y su papel en el ascenso de Moscú están documentados, y el traslado de la sede del metropolita consta en las fuentes. No se conoce con exactitud la fecha de su nacimiento, situada hacia 1288."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente consultada atribuye a Iván la fundación de Roma o del Vaticano ni la institución del papado. La identificación con Batu Kan no tiene apoyo en lo leído, ni tampoco su identidad con el Preste Juan, figura legendaria de los siglos XII a XVII, ni que se lo haya desdoblado en varias figuras con el tiempo. Tampoco se ha comprobado de dónde procede la lectura, de dónde saldría la etimología «Vati-cano» = «Batu Kan» ni qué otras identificaciones propone."
       }
      ]
     }
+   ],
+   "alias": [
+    "ivan-kalita-batu-khan-vaticano"
    ],
    "vista": "politica"
   },
@@ -153399,6 +152567,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Dice que su prestigio sirvió para difundir la variolación y que murieron muchos inoculados.",
      "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "web-ndm-1",
+     "ubicacion": "artículo «La vacunación como método eugenésico diseñado por templarios y aristócratas masones» (08-12-2021)",
+     "url": null,
+     "resumen": "Afirma que en 1714 el gobierno británico creó la «falsa noticia» de la variolación turca, que Lady Montagu la promovió en 1718 y que murieron muchos inoculados, con 25.000 muertes más en Londres.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -153413,30 +152589,78 @@ window.CRONO = {
       "titulo": "Wikipedia: Lady Mary Wortley Montagu",
       "url": "https://es.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "EBSCO: First Widespread Smallpox Inoculations",
+      "url": "https://www.ebsco.com/research-starters/history/first-widespread-smallpox-inoculations",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia: Variolation",
+      "url": "https://Www.wikipedia.org/wiki/Variolation",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Variolation",
+      "url": "https://en.wikipedia.org/wiki/Variolation",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia: Variolización",
+      "url": "https://es.wikipedia.org/wiki/Variolizaci%C3%B3n",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Edward Jenner",
+      "url": "https://en.wikipedia.org/wiki/Edward_Jenner",
+      "consultado": "2026-11-26"
+     },
+     {
+      "titulo": "Wikipedia (es): Mary Montagu",
+      "url": "https://es.wikipedia.org/wiki/Mary_Montagu",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "variolizacion-lady-montagu-1718",
-     "nota": "(propuesta del cronista)"
+     "id": "jenner-vacuna-viruela",
+     "nota": ""
     }
    ],
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Infancia, formación autodidacta y matrimonio",
-     "cuando": "1689 – 1716",
+     "titulo": "Qué era la variolación y de dónde venía",
+     "cuando": "Siglos XI – 1714",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Lady Mary Pierrepont nació el 15 de mayo de 1689 en Holme Pierrepont Hall, Nottinghamshire, según la Wikipedia inglesa, y fue bautizada el 26 de mayo en Covent Garden, Londres; la española da Nottingham como lugar de nacimiento y el 26 de mayo como fecha, y la ficha oficial, Londres. Era la hija mayor de Evelyn Pierrepont, primer duque de Kingston-upon-Hull, y de Mary Feilding; su madre murió en 1697 y su padre no se ocupó de su educación. Aprendió por su cuenta en la biblioteca de Thoresby Hall, se enseñó latín con un diccionario y una gramática y a los trece años lo manejaba como la mayoría de los hombres. Escribió poesía desde joven y mantuvo correspondencia con los obispos Thomas Tenison y Gilbert Burnet.\n\nSe carteó primero con Anne Wortley; tras la muerte de Anne en noviembre de 1709, la correspondencia con su hermano Edward Wortley Montagu, hijo de Sidney Wortley Montagu, continuó sin intermediarios. Su padre rechazó la boda porque Wortley no quiso vincular su patrimonio al primer hijo varón, lo que le habría costado unas 10.000 libras. Ante la presión paterna para que se casara con Clotworthy Skeffington, se fugó con Edward. La licencia de matrimonio está fechada el 17 de agosto de 1712 y la boda tuvo lugar probablemente el 23 de agosto de ese año. Su hijo Edward nació en Westminster el 16 de mayo de 1713. Su marido fue diputado por Westminster desde 1715 y comisario del Tesoro, y Lady Mary brilló en la corte de Jorge I. Su hermano había muerto de viruela en 1713 y ella misma contrajo la enfermedad en diciembre de 1715: sobrevivió, pero le quedó la cara desfigurada."
+       "texto": "La variolización —también llamada inoculación de la viruela o variolación— consistía en introducir en rasguños superficiales de la piel costras molidas o líquido de las pústulas de un enfermo de viruela, para provocar una infección leve que dejara inmunidad. Moría entre el 1 y el 2 % de los inoculados, frente a cerca del 30 % de quienes cogían la viruela de forma natural. Las pústulas aparecían y remitían en unas dos a cuatro semanas, y el inoculado podía contagiar a otros.\n\nEl uso más antiguo documentado es el chino: desde el siglo XVI y, según algunas fuentes, desde el XI, se soplaba por la nariz polvo de costras secas. El emperador Kangxi lo aprobó e hizo inocular a sus hijos y a sus tropas. También se practicaba en la India, en África y en Oriente Próximo. En la India hay relatos del siglo XVIII sobre su gran antigüedad, pero están discutidos: no se ha encontrado el texto antiguo que los respalde. En Gales, unas cartas de médicos de 1722 indican su uso desde hacia 1600 cerca del puerto de Haverfordwest. En Turquía se practicaba desde el siglo XVI y en Constantinopla la administraban sobre todo mujeres mayores con experiencia; allí se valoraba porque protegía a las esclavas caucásicas de las marcas que dejaba la enfermedad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Europa occidental, el artículo sobre la variolación cita un primer indicio en la Escuela Médica Salernitana, con la mención de la inserción de pústulas infectadas en las venas de niños en el «Regimen Sanitatis Salernitanum», fechado antes de 1050 o en los siglos XII y XIII. En 1700 la Royal Society de Londres recibió dos informes sobre la práctica china, uno de Martin Lister y otro del médico Clopton Havers, y no hizo nada. El médico Emmanuel Timoni describió el método que había visto en Constantinopla en una carta que se publicó en las «Philosophical Transactions» en 1714 y se leyó ante la Royal Society; el también griego Iacob Pylarino lo dio a conocer por esos años. En Boston, el pastor Cotton Mather conoció la operación por Onésimo, un esclavo africano, y en 1714 leyó el artículo de Timoni."
       }
      ]
     },
     {
-     "titulo": "Embajada en Constantinopla y las cartas turcas",
+     "titulo": "Lady Mary: infancia, matrimonio y viruela",
+     "cuando": "1689 – 1716",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lady Mary Pierrepont nació el 15 de mayo de 1689 en Holme Pierrepont Hall, Nottinghamshire, según la Wikipedia inglesa, y fue bautizada el 26 de mayo en Covent Garden, Londres; la española da Nottingham como lugar de nacimiento y el 26 de mayo como fecha, y la ficha oficial, Londres. Era la hija mayor de Evelyn Pierrepont, primer duque de Kingston-upon-Hull, y de Mary Feilding; su madre murió en 1697 y su padre no se ocupó de su educación. Aprendió por su cuenta en la biblioteca de Thoresby Hall, se enseñó latín con un diccionario y una gramática y a los trece años lo manejaba como la mayoría de los hombres. Escribió poesía desde joven y mantuvo correspondencia con los obispos Thomas Tenison y Gilbert Burnet."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se carteó primero con Anne Wortley; tras la muerte de Anne en noviembre de 1709, la correspondencia con su hermano Edward Wortley Montagu, hijo de Sidney Wortley Montagu, continuó sin intermediarios. Su padre rechazó la boda porque Wortley no quiso vincular su patrimonio al primer hijo varón, lo que le habría costado unas 10.000 libras. Ante la presión paterna para que se casara con Clotworthy Skeffington, se fugó con Edward. La licencia de matrimonio está fechada el 17 de agosto de 1712 y la boda tuvo lugar probablemente el 23 de agosto de ese año. Su hijo Edward nació en Westminster el 16 de mayo de 1713. Su marido fue diputado por Westminster desde 1715 y comisario del Tesoro, y Lady Mary brilló en la corte de Jorge I. Su hermano había muerto de viruela en 1713 y ella misma contrajo la enfermedad en diciembre de 1715: sobrevivió, pero le quedó la cara desfigurada."
+      }
+     ]
+    },
+    {
+     "titulo": "Embajada en Constantinopla y cartas turcas",
      "cuando": "1716 – 1718",
      "partes": [
       {
@@ -153446,36 +152670,60 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "La variolación: de Turquía a Inglaterra",
+     "titulo": "El injerto: de Turquía a Inglaterra",
      "cuando": "1717 – 1722",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En marzo de 1717, en Constantinopla, Lady Mary presenció la inoculación contra la viruela, la variolación, que ella llamó «injerto», y la describió en cartas, entre ellas la «Carta a un amigo» del 1 de abril de 1717. La práctica consistía en introducir en la piel arañada de una persona sana pus de una pústula leve de viruela para provocar un caso más benigno y la inmunidad. En marzo de 1718 hizo inocular a su hijo, de casi cinco años, con ayuda del cirujano de la embajada, Charles Maitland; fue el primer inglés sometido a la operación.\n\nDe vuelta en Londres promovió la práctica, pero topó con una fuerte resistencia del estamento médico, que la consideraba un tratamiento popular. En abril de 1721, con una epidemia de viruela en Inglaterra, hizo inocular a su hija por Maitland y publicitó el hecho: fue la primera operación de ese tipo hecha en Inglaterra. Persuadió a Carolina de Ansbach, princesa de Gales, para que la probara. En agosto de 1721 siete presos condenados a muerte en la cárcel de Newgate se ofrecieron a la variolación a cambio de salvar la vida: todos sobrevivieron y fueron liberados. Las hijas de la princesa, Amelia y Carolina, fueron inoculadas con éxito en abril de 1722. En septiembre de 1722 Lady Mary publicó bajo seudónimo un artículo en defensa de la inoculación. En 1768 Catalina la Grande de Rusia se hizo inocular junto a su hijo."
+       "texto": "En marzo de 1717, en Constantinopla, Lady Mary presenció la inoculación contra la viruela, la variolación, que ella llamó «injerto», y la describió en cartas, entre ellas la «Carta a un amigo» del 1 de abril de 1717, dirigida a Sarah Chiswell. La práctica consistía en introducir en la piel arañada de una persona sana pus de una pústula leve de viruela para provocar un caso más benigno y la inmunidad. En marzo de 1718 hizo inocular a su hijo, de casi cinco años, con ayuda del cirujano de la embajada, Charles Maitland; fue el primer inglés sometido a la operación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Londres promovió la práctica, pero topó con una fuerte resistencia del estamento médico, que la consideraba un tratamiento popular. En abril de 1721, con una epidemia de viruela en Inglaterra, hizo inocular a su hija, de cuatro años, por Maitland y publicitó el hecho: fue la primera operación de ese tipo hecha en Inglaterra. Persuadió a Carolina de Ansbach, princesa de Gales, para que la probara. En agosto de 1721 se variolizó en la cárcel de Newgate a presos condenados a muerte a cambio de salvar la vida; después se les expuso a la viruela. Todos sobrevivieron y fueron liberados. Los artículos discrepan en el número de presos: siete según la Wikipedia inglesa sobre Lady Mary y seis según la de la variolación. Las hijas de la princesa, Amelia y Carolina, fueron inoculadas con éxito en abril de 1722 por el cirujano Claudius Amyand. En septiembre de 1722 Lady Mary publicó bajo seudónimo un artículo en defensa de la inoculación."
       },
       {
        "nivel": "tesis",
-       "texto": "Una lectura minoritaria, recogida en un artículo que califica la vacunación de método eugenésico ideado por templarios y aristócratas masones, afirma que la fama de Lady Mary sirvió de altavoz a la variolación y que numerosos inoculados perdieron la vida. Los artículos leídos vinculan su prestigio e influencia con la difusión de la práctica y reconocen riesgos y alguna muerte, pero no dan la cifra de «muchos» muertos ni mencionan a templarios, masones o eugenesia."
+       "texto": "Una lectura minoritaria califica la vacunación de método eugenésico ideado por templarios y aristócratas masones; dentro de ella se sostiene que el renombre de Lady Mary amplificó la difusión de la variolación y que fueron muchos los inoculados que fallecieron. Los artículos y la versión oficial vinculan su fama e influencia con la difusión de la práctica y reconocen riesgos y alguna muerte, pero no dan la cifra de «muchos» muertos ni mencionan a templarios, masones o eugenesia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Gobierno británico lanzó en 1714 una «falsa noticia» sobre el injerto procedente de Turquía, que Lady Mary lo propició en 1718 y que fueron tantos los fallecidos entre los inoculados que Londres registró 25.000 muertes adicionales. Esa lectura choca con la versión oficial y con los artículos consultados: en 1714 consta la publicación del relato de Timoni en las «Philosophical Transactions»; la práctica se documenta en China, la India, África, Oriente Próximo y Gales antes del siglo XVIII, y ninguna fuente leída la presenta como una invención del Gobierno. Que hubo muertes sí consta; la cifra de 25.000 no aparece en lo leído."
       }
      ]
     },
     {
-     "titulo": "Escritora, viajera y exilio",
-     "cuando": "1724 – 1762",
+     "titulo": "Médicos, negocio y extensión de la variolación",
+     "cuando": "1721 – 1796",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La inoculación se consolidó como tratamiento médico en Inglaterra. Parte de su éxito se apoyó en la observación estadística, que la mostraba más segura que la viruela natural, reforzada por la suposición de que protegía de por vida. En 1738 se incluyó en la segunda edición de la «Cyclopædia» de Chambers y en 1754 recibió el respaldo del Real Colegio de Médicos; Inglaterra llegó a ser el centro internacional de la práctica.\n\nLos médicos intentaron monopolizar un remedio sencillo convenciendo al público de que solo un profesional podía aplicarlo. Empezaron a sangrar antes al paciente, a menudo hasta hacerle desmayar, y a preferir incisiones profundas, lo que también disuadía a los aficionados."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La familia Sutton, cirujanos de Suffolk, revolucionó la práctica. El patriarca, Robert Sutton, tras un fracaso en uno de sus hijos en 1757, buscó un método más suave; hacia 1762 anunciaba «Un nuevo método de inocular la viruela». Lo mantuvo en secreto y solo lo compartió con sus tres hijos. Su método consistía en un rasguño superficial, en elegir donantes con casos leves y en no sangrar ni purgar. Crearon una red de casas de inoculación y clínicas y ofrecieron franquicias a otros inoculadores a cambio de parte de los beneficios, con la condición de no revelar el secreto. En 1770 decían haber tratado a más de 300.000 personas. Daniel Sutton, el hijo mayor, reveló el secreto en su libro «The Inoculator», publicado en 1796."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Boston, el cirujano Zabdiel Boylston, apoyado por Cotton Mather, inoculó a 300 pacientes con seis muertes, frente a 1000 muertes entre 6000 enfermos de viruela natural; viajó a Londres en 1724 y fue elegido miembro de la Royal Society en 1726. En 1775 George Washington ordenó inocular al Ejército Continental.\n\nEn Rusia, Thomas Dimsdale inoculó a Catalina la Grande —en 1769, según el artículo inglés sobre la variolación; la ficha da 1768—, a su hijo de catorce años, el futuro zar Pablo, y a más de 140 personas de la corte. Fue nombrado barón y recibió 10.000 libras, 2000 para gastos y una renta anual de 500; la zarina había dispuesto relevos de caballos para huir si el resultado era malo. En Francia, una epidemia de viruela en París en 1752 que casi mató al heredero del trono hizo que la práctica se aceptara al verlo inoculado."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, riesgos, vacuna y legado",
+     "cuando": "1724 – actualidad",
      "partes": [
       {
        "nivel": "hecho",
        "texto": "Lady Mary escribió poesía y ensayos, a menudo en coplas heroicas, que circulaban en manuscrito entre su círculo. Entre sus poemas figuran «Constantinople» (1718) y «Epistle from Mrs. Yonge to her Husband» (1724), sobre la doble moral que castigaba a la mujer divorciada. En 1734 respondió al poema de Jonathan Swift «The Lady's Dressing Room» con «The Reasons that Induced Dr. S. to Write a Poem Call'd the Lady's Dressing Room». En 1737 y 1738 publicó anónimamente el periódico político «The Nonsense of Common-Sense», favorable al gobierno de Robert Walpole. Mantuvo amistad con Alexander Pope, John Gay, Mary Astell y otros; la relación con Pope se agrió y este la atacó en «The Dunciad» (1728) y en escritos posteriores.\n\nEn julio de 1739 dejó Inglaterra y a su marido; siguieron escribiéndose, pero no se volvieron a ver. Se instaló primero en Venecia, cerca del conde Francesco Algarotti, con quien mantuvo una relación que terminó en 1741; vivió después en Florencia, Roma, Génova, Aviñón desde 1742, Brescia y Lovere. Una dolorosa enfermedad de la piel la desfiguró. Enterada de la muerte de su marido en enero de 1761, regresó a Inglaterra y llegó a Londres en enero de 1762. En junio se supo que padecía cáncer; murió el 21 de agosto de 1762 en su casa de Great George Street, Londres, y fue enterrada en Grosvenor Chapel."
-      }
-     ]
-    },
-    {
-     "titulo": "Qué dejó: cartas póstumas y legado",
-     "cuando": "1763 – actualidad",
-     "partes": [
+      },
       {
        "nivel": "hecho",
-       "texto": "La inoculación no era siempre segura: los inoculados desarrollaban una viruela real y podían contagiar a otros, y hubo un pequeño número de muertes y complicaciones, incluidas infecciones graves. Edward Jenner desarrolló después una técnica más segura con la vacuna de la viruela bovina, y la vacunación fue desplazando a la variolación. La campaña de la Organización Mundial de la Salud basada en la vacunación erradicó la viruela en 1979.\n\nLas «Cartas de la Embajada Turca» se publicaron en Londres en 1763, un año después de su muerte, en tres volúmenes y a partir de una copia manuscrita entregada por ella al pastor Benjamin Sowden en Róterdam. La primera edición se agotó y tuvo gran éxito; Tobias Smollett y Voltaire las elogiaron. En 1767 el editor John Cleland añadió cinco cartas falsas. Su hija, Mary Stuart, condesa de Bute, se enfadó por la publicación y en 1794 quemó el diario de su madre.\n\nEn la historiografía literaria se la tiene por una de las autoras que describieron la sociedad otomana desde dentro, y se la considera inspiración de viajeras y escritoras posteriores y de parte del orientalismo. Un obelisco en Wentworth Castle la recuerda como quien en 1720 introdujo la inoculación de la viruela en Inglaterra desde Turquía. La Wikipedia inglesa señala que su obra, pese a su fama, no ha sido reconocida en toda su amplitud."
+       "texto": "La inoculación no era siempre segura: los inoculados desarrollaban una viruela real y podían contagiar a otros, y hubo un pequeño número de muertes y complicaciones, incluidas infecciones graves. En 1783 murió por ella el príncipe Octavio, hijo de Jorge III. Desde la década de 1760 se estudió el uso de materia de la viruela vacuna. Edward Jenner vacunó en 1796 al niño James Phipps y en 1798 publicó pruebas de que protegía contra la viruela, era más seguro y podía mantenerse por traspaso de brazo a brazo. La vacunación fue sustituyendo a la variolación, que decayó y fue prohibida en varios países; Rusia lo hizo en 1805 y el Gobierno británico en 1840, según la ficha. La campaña de la Organización Mundial de la Salud basada en la vacunación erradicó la viruela en 1979."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las «Cartas de la Embajada Turca» se publicaron en Londres en 1763, un año después de su muerte, en tres volúmenes y a partir de una copia manuscrita entregada por ella al pastor Benjamin Sowden en Róterdam. La primera edición se agotó y tuvo gran éxito; Tobias Smollett y Voltaire las elogiaron. En 1767 el editor John Cleland añadió cinco cartas falsas. Su hija, Mary Stuart, condesa de Bute, se enfadó por la publicación y en 1794 quemó el diario de su madre.\n\nEn la historiografía literaria se la tiene por una de las escritoras que describieron la sociedad otomana desde dentro, y se la considera inspiración de viajeras y escritoras posteriores y de parte del orientalismo. Un obelisco en Wentworth Castle la recuerda como quien en 1720 introdujo la inoculación de la viruela en Inglaterra desde Turquía. La Wikipedia inglesa señala que su obra, pese a su fama, no ha sido reconocida en toda su amplitud."
       }
      ]
     },
@@ -153484,10 +152732,13 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "No se ha leído el artículo que sostiene la lectura eugenésica de la vacunación: sus afirmaciones sobre muchos muertos no aparecen cuantificadas ni confirmadas en los artículos consultados. Queda abierto cuántos inoculados murieron o sufrieron complicaciones graves en la difusión inglesa de la variolación. Tampoco consta en lo leído que Lady Mary tuviera algún papel en una trama nobiliaria o masónica."
+       "texto": "No se ha leído el artículo que sostiene la lectura eugenésica de la vacunación: sus afirmaciones sobre muchos muertos no aparecen cuantificadas ni confirmadas en los artículos consultados. Queda abierto cuántos inoculados murieron o sufrieron complicaciones graves en la difusión inglesa de la variolación. Tampoco consta en lo leído que Lady Mary tuviera algún papel en una trama nobiliaria o masónica.\n\nLas fuentes leídas no explican de dónde sale la cifra de 25.000 muertes atribuida a la inoculación en Londres ni respaldan que el Gobierno británico inventara la noticia en 1714. Tampoco coinciden en el número de presos de Newgate: seis en un artículo y siete en otro. Para comprobar la cifra habría que acudir a los registros de mortalidad de Londres de esos años; es una hipótesis de trabajo, no un dato.\n\nQueda además sin aclarar de quién era la niña de cuatro años inoculada por Maitland en abril de 1721: los artículos ingleses leídos hoy y el relato anterior de la ficha principal dicen que era la hija de Lady Mary, mientras el detalle antiguo de la ficha absorbida dice que era la propia hija de Maitland. También varía el año de la inoculación de Catalina la Grande: la ficha da 1768 y el artículo inglés sobre la variolación da 1769."
       }
      ]
     }
+   ],
+   "alias": [
+    "variolizacion-lady-montagu-1718"
    ],
    "vista": "ciencia"
   },
@@ -163645,6 +162896,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=3942s",
      "resumen": "Hoy el papa gris sería un miembro de la familia Orsini, al que llama «Pepe Orsini», figura intermedia que según algunos teóricos sería la persona más poderosa del mundo; el papa blanco, Francisco y ahora León XIV; el papa negro, Arturo Sosa Abascal, venezolano, elegido general de los jesuitas en 2016. Los tres hablan español y tendrían un culto a Saturno. Para 13 familias habría tres papas.",
      "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "entrevista-jorge-guerra",
+     "ubicacion": "min. 1:52:26",
+     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6746s",
+     "resumen": "Trump declaró la guerra a Irán con esta operación en junio, un mes después de que el nuevo papa tomara el nombre de León XIV: todo es un teatro.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -163684,128 +162943,108 @@ window.CRONO = {
       "titulo": "Wikipedia (en): List of attacks during the Twelve-Day War",
       "url": "https://en.wikipedia.org/wiki/List_of_attacks_during_the_Twelve-Day_War",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia: Iran–Israel war",
+      "url": "https://en.wikipedia.org/wiki/Iran–Israel_war"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "operacion-leon-ascendente",
+     "id": "guerra-iran-2026",
      "nota": ""
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "detalle": [
     {
      "titulo": "Quién es: de Chicago a Chiclayo y al cardenalato",
-     "cuando": "1955 – abril de 2025",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Robert Francis Prevost nació el 14 de septiembre de 1955 en el Mercy Hospital de Chicago, hijo de Louis Marius Prevost, administrador escolar, y de Mildred Martínez, bibliotecaria. Se crio en Dolton (Illinois), en la parroquia de Santa María de la Asunción, y estudió matemáticas y filosofía en la Universidad Villanova, donde se graduó en 1977. Ingresó en el noviciado de los agustinos el 1 de septiembre de 1977 y fue ordenado sacerdote el 19 de junio de 1982. En 1987 obtuvo el doctorado en derecho canónico en la Pontificia Universidad de Santo Tomás de Aquino, en Roma."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Misionero en Perú desde 1985, fue vicario parroquial y canciller en Chulucanas, formador y prior en Trujillo, vicario judicial y profesor de derecho canónico en el seminario de esa arquidiócesis. Entre 2001 y 2013 fue prior general de la Orden de San Agustín, tras haber sido elegido en 2001 y reelegido en 2007. Habla inglés, español, italiano, francés, portugués y quechua, y lee latín y alemán."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El papa Francisco lo nombró el 3 de noviembre de 2014 obispo titular de Sufar y administrador apostólico de Chiclayo; tomó posesión el 7 de noviembre, fue consagrado el 12 de diciembre y en 2015 fue nombrado obispo de Chiclayo, cargo que ocupó hasta 2023. Ese año obtuvo la nacionalidad peruana. En 2017, dos días después del indulto a Alberto Fujimori, criticó la medida y dijo que el expresidente debía pedir perdón personalmente por las grandes injusticias por las que había sido sentenciado. Se opuso al aborto, a la eutanasia, a la ideología de género y a la excarcelación de senderistas, promovió marchas por la vida y se solidarizó con los migrantes venezolanos. En 2023 criticó el trato de la presidenta Dina Boluarte a los manifestantes y dijo que las muertes en las protestas le causaban mucho dolor."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Sobre los abusos sexuales de sacerdotes declaró: «Si eres víctima de abuso sexual de un sacerdote, denúncialo». El 30 de enero de 2023 Francisco lo nombró prefecto del Dicasterio para los Obispos y presidente de la Pontificia Comisión para América Latina, con dignidad de arzobispo ad personam; asumió el 12 de abril. El 30 de septiembre de 2023 fue creado cardenal con el título de Santa Mónica. El 6 de febrero de 2025 fue promovido al orden de los obispos, con la sede suburbicaria de Albano, y tras la muerte de Francisco, el 21 de abril, perdió sus cargos en la Curia."
+       "texto": "Robert Francis Prevost nació el 14 de septiembre de 1955 en Chicago, hijo de Louis Marius Prevost, administrador escolar, y de Mildred Martínez, bibliotecaria. Se crio en Dolton (Illinois) y estudió matemáticas y filosofía en la Universidad Villanova, donde se graduó en 1977. Ese año ingresó en el noviciado de los agustinos y el 19 de junio de 1982 fue ordenado sacerdote. En 1987 obtuvo el doctorado en derecho canónico en la Pontificia Universidad de Santo Tomás de Aquino, en Roma.\n\nMisionero en Perú desde 1985, fue vicario parroquial y canciller en Chulucanas, formador y prior en Trujillo, y vicario judicial y profesor en el seminario de esa arquidiócesis. Entre 2001 y 2013 fue prior general de la Orden de San Agustín, tras ser elegido en 2001 y reelegido en 2007. Habla inglés, español, italiano, francés, portugués y quechua, y lee latín y alemán.\n\nEl papa Francisco lo nombró obispo titular de Sufar y administrador apostólico de Chiclayo el 3 de noviembre de 2014; tomó posesión el 7 de noviembre, fue consagrado el 12 de diciembre y en 2015 pasó a ser obispo de Chiclayo hasta 2023. En 2017 criticó el indulto a Alberto Fujimori y dijo que el expresidente debía pedir perdón personalmente. Se opuso al aborto, la eutanasia y la ideología de género, promovió marchas por la vida y se solidarizó con los migrantes venezolanos. En 2023 reprochó a Dina Boluarte el trato a los manifestantes y dijo que las muertes en las protestas le causaban mucho dolor.\n\nEl 30 de enero de 2023 Francisco lo nombró prefecto del Dicasterio para los Obispos y presidente de la Pontificia Comisión para América Latina, con dignidad de arzobispo ad personam; asumió el 12 de abril y el 30 de septiembre fue creado cardenal con el título de Santa Mónica. Tras la muerte de Francisco, el 21 de abril de 2025 cesó en sus cargos de la Curia."
       }
-     ]
+     ],
+     "cuando": "1955 – 2023"
     },
     {
-     "titulo": "Las acusaciones de encubrimiento",
-     "cuando": "2023 – 2025",
+     "titulo": "Denuncias de encubrimiento y elección como León XIV",
      "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Red de Sobrevivientes de Abuso Sexual por Sacerdotes (SNAP) acusó a Prevost de haber encubierto abusos sexuales infantiles durante su gestión como provincial agustino en Chicago y como obispo de Chiclayo. La diócesis lo niega y afirma que envió las denuncias a Roma. La fiscalía peruana archivó el caso en 2023 por prescripción y el dicasterio vaticano también lo archivó en agosto de ese año: archivar por prescripción no decide el fondo y ninguna de las acusaciones está probada. Prevost ha dicho sentirse muy mal por la lentitud de la justicia canónica.\n\nEl periodista Pedro Salinas, que investigó el caso del Sodalicio de Vida Cristiana, defendió a Prevost, lo consideró un respaldo de las víctimas y calificó las denuncias de SNAP como una represalia de sectores vinculados al Sodalicio. José Enrique Escardó, uno de los primeros denunciantes del Sodalicio, también salió en su defensa. Otros periodistas señalaron que medios ultraconservadores y trumpistas buscaban desacreditarlo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 8 de mayo de 2025, a las 18:08 (UTC+2), en la cuarta ronda de votaciones del segundo día del cónclave, el cardenal Prevost fue elegido papa. El protodiácono Dominique Mamberti anunció desde el balcón de San Pedro el nombre de León XIV. Es el primer papa estadounidense, el primero de la Orden de San Agustín, el primer norteamericano y el primer angloparlante desde Adriano IV, y el segundo papa de América tras Francisco; también es el primero con más de una nacionalidad. Los observadores consideraban poco realista un papa estadounidense por la condición de superpotencia de su país.\n\nExplicó que tomó el nombre de León XIII por su encíclica Rerum novarum sobre la cuestión social en la primera revolución industrial, porque, dijo, la Iglesia debe responder hoy a otra revolución industrial: la inteligencia artificial. En su primera aparición pública agradeció el legado de Francisco, dirigió un mensaje de paz y habló en español a Chiclayo. El presidente Donald Trump lo felicitó y millones de peruanos celebraron la elección."
+      },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que llegó al papado, como otros, con un expediente oculto: el encubrimiento de casos de pederastia."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La Red de Sobrevivientes de Abuso Sexual por Sacerdotes (SNAP) acusó a Prevost de haber encubierto casos de abuso sexual infantil durante su gestión como provincial de los agustinos en Chicago y como obispo de Chiclayo. La diócesis lo niega y dice que envió las denuncias a Roma; la fiscalía peruana archivó el caso en 2023 por prescripción y el dicasterio vaticano también lo archivó en agosto de 2023. Archivar por prescripción no resuelve el fondo del asunto y ninguna de las acusaciones contra él está probada. Prevost ha dicho sentirse muy mal por la lentitud de la justicia canónica."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El periodista Pedro Salinas, que investigó el caso del Sodalicio de Vida Cristiana, defendió a Prevost, lo consideró un respaldo de las víctimas y calificó las denuncias de SNAP como una represalia de sectores vinculados al Sodalicio; José Enrique Escardó, uno de los primeros denunciantes del Sodalicio, también salió en su defensa. Otros periodistas señalaron que medios ultraconservadores y trumpistas buscaban desacreditarlo."
+       "texto": "Hay quien sostiene que, al igual que otros pontífices, llegó al papado con un historial de encubrimiento de pederastia que se habría mantenido en secreto."
       }
-     ]
+     ],
+     "cuando": "2023 – 8 de mayo de 2025"
     },
     {
-     "titulo": "Elección y primeros actos como León XIV",
-     "cuando": "8 – 18 de mayo de 2025",
+     "titulo": "Primeros actos de un papa mediático",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El 8 de mayo de 2025, a las 18:08 (UTC+2), en la cuarta ronda de votaciones del segundo día del cónclave, el cardenal Prevost fue elegido papa. El cardenal protodiácono Dominique Mamberti anunció el nombre de León XIV desde el balcón central de la basílica de San Pedro. Es el primer papa estadounidense, el primero de la Orden de San Agustín, el primero norteamericano y el primer angloparlante desde Adriano IV; también el primero con más de una nacionalidad y el segundo de América, tras Francisco. Su elección fue inesperada para los observadores, que veían poco realista un papa estadounidense por la condición de superpotencia de su país."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Explicó que tomó el nombre de León XIII por su encíclica Rerum novarum, que abordó la cuestión social en la primera revolución industrial, y porque, según dijo, la Iglesia debe responder hoy a otra revolución industrial: la de la inteligencia artificial. En su primera aparición pública agradeció el legado de Francisco, dirigió un mensaje de paz y habló en español a Chiclayo; el presidente de Estados Unidos, Donald Trump, lo felicitó, y millones de peruanos celebraron la elección. El 9 de mayo celebró su primera misa en la Capilla Sixtina. El 11 de mayo se manifestó contra la guerra en Ucrania y en Gaza y proclamó «No más guerras». El 13 de mayo abrió la cuenta de Instagram @pontifex, que en 72 horas reunió casi 13 millones de seguidores, y al día siguiente abrió nueve cuentas en X. El 18 de mayo fue la misa de inauguración, con delegaciones de más de 150 países; en ella ofreció el Vaticano como sede de negociaciones entre Kiev y Moscú y recibió el palio y el anillo del Pescador."
+       "texto": "El 9 de mayo celebró su primera misa como papa en la Capilla Sixtina, ante los cardenales. El 11 de mayo, tras rezar el Regina Caeli, recordó la tragedia de la Segunda Guerra Mundial, pidió el cese del fuego en Ucrania y Gaza y proclamó «No más guerras». El 13 de mayo abrió la cuenta de Instagram @pontifex, que en 72 horas reunió casi 13 millones de seguidores, y al día siguiente abrió nueve cuentas en X, una por idioma.\n\nEl 18 de mayo se celebró la misa de inauguración, con delegaciones de más de 150 países y, según estimaciones, 200 000 fieles. León XIV recibió el palio y el anillo del Pescador. En la homilía pidió construir un mundo de paz y clamó por Ucrania, Gaza y Birmania; ante el cuerpo diplomático ofreció el Vaticano como sede de negociaciones entre Kiev y Moscú."
       }
-     ]
+     ],
+     "cuando": "9 – 18 de mayo de 2025"
     },
     {
      "titulo": "«León ascendente»: la guerra de los doce días",
-     "cuando": "junio de 2025",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El 13 de junio de 2025 Israel bombardeó por sorpresa instalaciones militares y nucleares de Irán bajo el nombre de operación «León ascendente» (Rising Lion); la ofensiva fue ejecutada por las Fuerzas de Defensa de Israel y el Mossad y mató a jefes militares, científicos nucleares y civiles. Irán respondió con más de 550 misiles balísticos y más de 1000 drones, que alcanzaron centros civiles, un hospital y al menos doce instalaciones militares, energéticas y gubernamentales. El 22 de junio Estados Unidos interceptó ataques iraníes y bombardeó tres instalaciones nucleares iraníes; Irán respondió disparando contra una base estadounidense en Qatar. El 24 de junio, bajo presión de Estados Unidos, Israel e Irán acordaron un alto el fuego. Las estimaciones citadas sitúan los muertos en Irán entre 1060 y 1190; Israel contabilizó 28 muertos por los ataques iraníes. El 28 de febrero de 2026 Israel y Estados Unidos volvieron a atacar Irán y comenzó una nueva guerra."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El conflicto tuvo como trasfondo décadas de guerra indirecta entre Irán e Israel, el programa nuclear iraní y el acuerdo de 2015 del que Trump retiró a Estados Unidos en 2018; después Irán acumuló uranio enriquecido y limitó la vigilancia del Organismo Internacional de Energía Atómica. El día antes de los ataques, la junta del organismo había declarado a Irán incumplidor de sus obligaciones nucleares."
+       "texto": "El conflicto tenía detrás décadas de guerra indirecta entre Irán e Israel y el programa nuclear iraní. El acuerdo de 2015 levantó sanciones a cambio de congelar ese programa; Trump retiró a Estados Unidos en 2018 y, desde entonces, Irán acumuló uranio enriquecido y limitó la vigilancia del Organismo Internacional de Energía Atómica (OIEA). El 12 de junio de 2025, el día anterior a los ataques, la junta del OIEA aprobó una resolución promovida por Estados Unidos, Reino Unido, Francia y Alemania que declaró a Irán incumplidor de sus obligaciones nucleares, por primera vez desde 2005. Irán sostenía que su programa era pacífico; el OIEA advirtió de que no podía asegurar que lo fuera exclusivamente y calculaba que disponía de uranio enriquecido suficiente para unas nueve armas, sin prueba de un empeño sistemático por fabricarlas.\n\nEl 13 de junio de 2025 Israel atacó por sorpresa instalaciones militares y nucleares de Irán con la operación «León ascendente» (Rising Lion), anunciada por el primer ministro Benjamin Netanyahu y ejecutada por las Fuerzas de Defensa de Israel y el Mossad. Murieron jefes militares, científicos nucleares y civiles. Irán respondió con más de 550 misiles balísticos y más de 1000 drones, que alcanzaron centros civiles, un hospital y al menos doce instalaciones militares, energéticas y gubernamentales.\n\nEl 22 de junio Estados Unidos se sumó a la ofensiva y bombardeó con bombarderos B-2 y misiles Tomahawk tres instalaciones nucleares iraníes: Fordow, Natanz e Isfahan. Irán respondió el día 23 disparando contra la base estadounidense de Al Udeid, en Catar. El 24 de junio, bajo presión de Estados Unidos, Israel e Irán acordaron un alto el fuego. Las estimaciones citadas sitúan los muertos en Irán entre 1060 y 1190, con miles de heridos y decenas de miles de desplazados; Israel contabilizó 28 muertos por los ataques iraníes.\n\nLas evaluaciones del daño nuclear discreparon. La inteligencia inicial estadounidense sostuvo que los ataques solo habían retrasado el programa unos meses, mientras el Pentágono afirmó después que lo había frenado entre uno y dos años; también quedó incierta la ubicación de parte del uranio enriquecido. Irán suspendió su cooperación con el OIEA. El 28 de febrero de 2026 Israel y Estados Unidos volvieron a atacar Irán y comenzó una nueva guerra."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien presenta la operación «León ascendente» como lanzada por Trump un mes después de que el nuevo papa tomara el nombre de León XIV."
+       "texto": "Una lectura atribuye a Trump el lanzamiento de la ofensiva contra Irán, que sitúa un mes después de que el nuevo papa adoptara el nombre de León XIV."
       },
       {
-       "nivel": "hecho",
-       "texto": "La versión oficial de la ficha atribuye la ofensiva a Israel y sitúa el bombardeo estadounidense de instalaciones nucleares el 22 de junio, dos semanas después."
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que la guerra fue un montaje teatral. Choca con la versión oficial de la ficha y con la crónica de Wikipedia, que atribuyen el inicio de la ofensiva a Israel el 13 de junio y sitúan la intervención estadounidense nueve días después; ninguna fuente leída demuestra que la coincidencia de nombre y fechas respondiera a un plan."
       }
-     ]
+     ],
+     "cuando": "13 – 24 de junio de 2025"
     },
     {
-     "titulo": "2026: el voto por correo, la inteligencia artificial y la salud",
-     "cuando": "2026",
+     "titulo": "Votar, publicar y enfermar en 2026",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 2026 León XIV votó por correo en las elecciones de medio mandato de Estados Unidos y se convirtió, según la Wikipedia, en el primer papa que ejerce su derecho al voto como ciudadano de un país. Expresó su deseo de votar también en las elecciones peruanas, pero no pudo porque Perú no tiene voto por correo. El 15 de mayo de 2026 publicó su primera encíclica, Magnifica humanitas, sobre la preservación de la persona humana en la era de la inteligencia artificial."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En la oración del Ángelus del 11 de octubre de 2026 anunció que se le había detectado un nódulo pulmonar. Fue operado el 13 de octubre y se le extirpó el lóbulo inferior del pulmón derecho; el nódulo mostraba signos de adenocarcinoma pulmonar. Recibió el alta el 17 de octubre y retomó sus actividades, con seguimiento médico."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores subrayan que fue el primer papa estadounidense y el primero en votar, por correo, y lo presentan próximo a Trump, a quien describen como figura cesarista. La misma lectura dice que su salud es delicada."
+       "texto": "En 2026 León XIV votó por correo en las elecciones de medio mandato de Estados Unidos, según Wikipedia el primer papa que ejerce su derecho al voto como ciudadano de un país. Expresó su deseo de votar también en las elecciones peruanas, pero no pudo porque Perú no tiene voto por correo. El 15 de mayo de 2026 publicó su primera encíclica, Magnifica humanitas, dedicada a la preservación de la persona humana en la era de la inteligencia artificial.\n\nEn la oración del Ángelus del 11 de octubre de 2026 anunció que se le había detectado un nódulo pulmonar. Fue operado el 13 de octubre y se le extirpó el lóbulo inferior del pulmón derecho; el nódulo mostraba signos de adenocarcinoma pulmonar. Recibió el alta el 17 de octubre y retomó sus actividades habituales con seguimiento médico."
       }
-     ]
+     ],
+     "cuando": "2026"
     },
     {
-     "titulo": "Las lecturas simbólicas: el tarot y los tres papas",
-     "cuando": "2025 – 2026",
+     "titulo": "Las lecturas simbólicas: el Hierofante y los tres papas",
      "partes": [
       {
        "nivel": "tesis",
-       "texto": "Hay quien lee en su número —el 14 reducido a 5— la carta del Hierofante del tarot: sería el sumo sacerdote encargado de digitalizar el catolicismo y de unir al complejo militar (el Pentágono), a Silicon Valley y a Roma, con Washington como nueva Roma, en relación con Apocalipsis 13:11."
+       "texto": "Algunos autores subrayan que ha sido el primer pontífice nacido en Estados Unidos y el primero en votar por correo, y lo presentan próximo a Trump, a quien describen como figura cesarista. La misma lectura califica su salud de delicada."
       },
       {
        "nivel": "tesis",
-       "texto": "Otros describen tres papas. El papa gris sería un miembro de la familia Orsini al que llaman «Pepe Orsini», figura intermedia que algunos teóricos consideran la persona más poderosa del mundo; el papa blanco sería Francisco y ahora León XIV; y el papa negro, Arturo Sosa Abascal, venezolano, elegido general de los jesuitas en 2016. Los tres hablarían español y tendrían un culto a Saturno: para trece familias habría tres papas."
+       "texto": "Otra lectura interpreta el número —el 14 reducido a 5— como la carta del Hierofante del tarot y ve en León XIV al sumo sacerdote que tendría la misión de digitalizar el catolicismo y enlazar el complejo militar (el Pentágono), Silicon Valley y Roma, con Washington convertida en nueva Roma, en relación con Apocalipsis 13:11."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros describen tres papas. El papa gris sería un miembro de la familia Orsini al que llaman «Pepe Orsini», figura intermedia que, según algunos teóricos, sería la persona más poderosa del mundo; el papa blanco sería Francisco y ahora León XIV; y el papa negro, Arturo Sosa Abascal, venezolano, elegido general de los jesuitas en 2016. Los tres hablarían español y tendrían un culto a Saturno: para trece familias habría tres papas."
       },
       {
        "nivel": "hecho",
-       "texto": "La ficha oficial confirma que Arturo Sosa, venezolano, es superior general de los jesuitas desde 2016. Las lecturas del tarot, del papa gris y de las trece familias no están documentadas en las fuentes consultadas."
+       "texto": "La ficha oficial confirma que Arturo Sosa, venezolano, es superior general de los jesuitas desde 2016. Wikipedia registra la elección de León XIV como primer papa estadounidense y su voto por correo en 2026; también lo describe como moderado o centrista, con votos en primarias demócratas y republicanas sin afiliación a un partido, y recoge sus críticas a políticas migratorias de Trump. Ninguna de las fuentes consultadas documenta el plan de digitalización del catolicismo, un papa gris miembro de los Orsini, un culto a Saturno ni un reparto de tres papas entre trece familias."
       }
-     ]
+     ],
+     "cuando": "2025 – 2026"
     },
     {
      "titulo": "Lo que queda abierto",
@@ -163816,14 +163055,17 @@ window.CRONO = {
       },
       {
        "nivel": "hipotesis",
-       "texto": "Las lecturas simbólicas no vienen respaldadas por las fuentes consultadas: ni el número catorce ni el nombre León XIV prueban un plan de digitalización del catolicismo, ni existe documentación sobre un papa gris miembro de los Orsini, un culto a Saturno o un reparto de tres papas entre trece familias."
+       "texto": "Las lecturas simbólicas no tienen respaldo en las fuentes consultadas: ni el número catorce ni el nombre León XIV prueban un plan de digitalización del catolicismo, ni constan un papa gris miembro de los Orsini, un culto a Saturno o un reparto de tres papas entre trece familias. La afirmación de que su salud era delicada no se corresponde con los datos disponibles: en octubre de 2026 fue operado de un nódulo pulmonar y recibió el alta el día 17. Tampoco está documentado un vínculo entre la elección papal y la operación «León ascendente»; la coincidencia de nombre y fechas no lo demuestra."
       },
       {
        "nivel": "hipotesis",
-       "texto": "Hay coincidencia de nombre y de fechas entre la elección papal y la operación «León ascendente», pero ninguna fuente leída demuestra que una y otra estuvieran conectadas ni que Trump lanzara la ofensiva. La lectura de su salud como delicada no se corresponde con los datos disponibles: en octubre de 2026 fue operado de un nódulo pulmonar y recibió el alta el día 17."
+       "texto": "Nada de lo leído apoya que la guerra fuera un teatro. Tampoco se sabe con certeza cuánto se frenó el programa nuclear iraní: las estimaciones oscilan entre unos meses y uno o dos años, y la localización y el estado de su acervo de uranio enriquecido quedaron sin verificar después de que Irán suspendiera la cooperación con el OIEA."
       }
      ]
     }
+   ],
+   "alias": [
+    "operacion-leon-ascendente"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -164915,164 +164157,6 @@ window.CRONO = {
    "vista": "religion"
   },
   {
-   "id": "peter-thiel",
-   "tipo": "persona",
-   "titulo": "Peter Thiel",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1967,
-    "hasta": null,
-    "fuente": "oficial"
-   },
-   "vivo": true,
-   "resumen": "Empresario e inversor germano-estadounidense.",
-   "segun": [
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "nuevo-orden-europeo",
-     "ubicacion": "min. 50:06",
-     "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=3006s",
-     "resumen": "Según el autor, Thiel parece un nuevo rico frente a la vieja riqueza, pero lo aupó el Estado.",
-     "contradice": []
-    },
-    {
-     "autor": "alberto-avila-salazar",
-     "obra": "ilustracion-oscura-saliendo-caverna",
-     "ubicacion": "min. 1:35:39",
-     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=5739s",
-     "resumen": "Le llama la atención su obsesión con el Apocalipsis y deduce que debe de sentirse bastante invulnerable.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Peter Thiel (Fráncfort del Meno, 11-10-1967), empresario estadounidense, cofundó PayPal (1998) y Palantir (2003), fue el primer inversor externo de Facebook (2004) y fundó el fondo Founders Fund (2005).",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Peter Thiel",
-      "url": "https://es.wikipedia.org/wiki/Peter_Thiel",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (es): Peter Thiel",
-      "url": "https://es.wikipedia.org/wiki/Peter_Thiel",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Peter Thiel",
-      "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Palantir",
-      "url": "https://en.wikipedia.org/wiki/Palantir",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "palantir",
-     "nota": ""
-    },
-    {
-     "id": "casa-de-hesse",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Fráncfort, América y Stanford: los años de formación",
-     "cuando": "1967 – 1996",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Peter Andreas Thiel nació el 11 de octubre de 1967 en Fráncfort del Meno, en Hesse, hijo de Klaus Friedrich Thiel, ingeniero químico, y Susanne Thiel. La familia emigró a Estados Unidos cuando él tenía un año. Su padre cambió de empresa minera y eso llevó a una infancia itinerante: vivieron en Cleveland, pasaron por Sudáfrica y África del Sudoeste, hoy Namibia, durante el apartheid y regresaron en 1977 a Foster City, California. Thiel asistió a siete escuelas primarias; en una de habla alemana en Swakopmund, con uniformes y castigos corporales, dijo después que adquirió el rechazo a la uniformidad que asoció con su individualismo y su libertarianismo. De niño era aficionado a la ciencia ficción y a Tolkien.\n\nEstudió filosofía en Stanford y se graduó en 1989. En 1987 cofundó el Stanford Review, periódico conservador y libertario financiado por Irving Kristol, que dirigió como primer editor hasta su graduación. Después hizo Derecho en Stanford, donde obtuvo el título de Juris Doctor en 1992 y conoció a René Girard, cuya teoría mimética le influyó. Entre 1992 y 1993 fue letrado ayudante del juez James Larry Edmondson, luego abogado de valores en Sullivan & Cromwell, pasó por Credit Suisse como operador de derivados y escribió discursos para William Bennett. En 1996 volvió a California, reunió aproximadamente un millón de dólares entre amigos y familiares y creó Thiel Capital Management."
-      }
-     ]
-    },
-    {
-     "titulo": "PayPal, la salida a Bolsa y Clarium",
-     "cuando": "1998 – 2011",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1998 Thiel aportó los primeros 100.000 dólares a Fieldlink, la empresa de Max Levchin que, con Luke Nosek y Thiel, se convirtió en Confinity y lanzó PayPal en 1999. El negocio quería resolver las limitaciones de los pagos con tarjeta mediante una cartera digital; en 2000 se fusionó con X.com, la compañía de servicios financieros de Elon Musk. PayPal salió a Bolsa el 15 de febrero de 2002 y en octubre de ese año eBay la compró por 1500 millones de dólares. Thiel fue consejero delegado hasta la venta; su participación del 3,7 % valía entonces unos 55 millones.\n\nCon 10 millones procedentes de la operación creó Clarium Capital Management, un fondo macroglobal de divisas, tipos, materias primas y acciones. Acertó con la caída del dólar en 2003 y en 2005 ganó un 57,1 %. Sus activos pasaron de más de 7000 millones de dólares en el primer trimestre de 2008 a 350 millones en 2011, después del desplome financiero y de que se retiraran muchos inversores; dos tercios de lo que quedaba era dinero de Thiel. La venta de PayPal no solo lo hizo rico: le dio el capital y la red de socios desde los que lanzó nuevas compañías y fondos."
-      }
-     ]
-    },
-    {
-     "titulo": "Palantir: capital privado y demanda del Estado",
-     "cuando": "2003 – actualidad",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 2003, cuando los atentados del 11-S habían abierto el debate sobre los poderes de vigilancia, Thiel incorporó Palantir en Palo Alto junto a Alex Karp, Stephen Cohen, Joe Lonsdale y Nathan Gettings. El nombre viene de las piedras videntes de Tolkien y la idea era aplicar a la lucha antiterrorista un análisis de datos semejante al que PayPal usaba contra el fraude. En 2004 Thiel pagó el prototipo y fichó a Karp como consejero delegado; él es presidente desde entonces. Los fondos de capital riesgo mostraron poco interés. Según The Wall Street Journal, Thiel y su fondo costearon la mayor parte de los 30 millones iniciales, mientras In-Q-Tel, firma de capital riesgo vinculada a la CIA, aportó unos 2 millones. Los fundadores conservaron el control y se negaron a dar puestos en el consejo a los inversores, también a In-Q-Tel.\n\nEl apoyo oficial no se quedó en el dinero. In-Q-Tel presentó a la empresa a analistas de inteligencia y, durante dos años, Palantir rehízo su producto según sus exigencias. En 2010 el vicepresidente Joe Biden atribuyó a Palantir ayuda para detectar fraude en el fondo de estímulo y anunció que la capacidad se ampliaría a otras agencias. En 2013 unos papeles filtrados situaban al menos a doce organismos federales como clientes, entre ellos la CIA, la NSA, el FBI, el Departamento de Seguridad Nacional, los CDC, los Marines y la Fuerza Aérea. Ese año la compañía se valoraba en 9000 millones de dólares y en 2015 en 20.000 millones."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Palantir cotizó en la Bolsa de Nueva York el 30 de septiembre de 2020, después de trasladar su sede a Denver en agosto; no había ganado dinero antes y su primer trimestre con beneficio neto conforme a los principios contables estadounidenses fue el primero de 2023, con 31 millones. El gasto público siguió creciendo: en noviembre de 2023 el NHS inglés le adjudicó 330 millones de libras por una plataforma de datos de pacientes, criticada por la asociación médica británica por la privacidad y por los contratos de la empresa con el ejército israelí; en noviembre de 2024 la Marina de Estados Unidos le concedió un contrato de casi 1000 millones; en marzo de 2025 la OTAN adquirió su sistema Maven; y en julio de 2025 el Ejército estadounidense le abrió un acuerdo marco de hasta 10.000 millones a diez años. La empresa anunció en febrero de 2026 el traslado de su sede a Miami. Organizaciones de libertades civiles la acusan de ampliar la vigilancia y la «policía predictiva»; Karp lo rechaza y otros señalan que la compañía analiza datos ya recogidos por sus clientes, no los recoge ella."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura presenta a Thiel como un nuevo rico frente a la vieja riqueza; añade que, pese a esa apariencia, fue el Estado quien lo encumbró."
-      }
-     ]
-    },
-    {
-     "titulo": "Facebook, Founders Fund y la fortuna ampliada",
-     "cuando": "2004 – actualidad",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En agosto de 2004 Thiel se convirtió en el primer inversor externo de Facebook: pagó 500.000 dólares por alrededor de una décima parte de la compañía, entró en su consejo y, cuando esta salió a Bolsa en 2012, vendió acciones por más de 1000 millones. Las versiones discrepan en el decimal: 10,2 % en el artículo inglés y 10,7 % en el español y en la ficha. Permaneció en el consejo hasta 2022. En 2005 creó Founders Fund con los socios de PayPal Ken Howery y Luke Nosek; el fondo se orientó después a tecnología dura y a compañías de defensa, y entre sus inversiones figuran Airbnb, Spotify, SpaceX, Stripe, Palantir y Anduril. Con el tiempo añadió otros vehículos, como Valar Ventures en 2010, Thiel Capital en 2011 y Mithril Capital en 2012. En octubre de 2026 Forbes estimaba su patrimonio en 37.700 millones de dólares.\n\nEn 2010 creó la Thiel Fellowship, que concede al año 100.000 dólares durante dos años —200.000 desde 2025— a veinte jóvenes menores de 23 años para que abandonen la universidad y funden sus propias empresas. La fundación también ha financiado investigación y proyectos filantrópicos, y él ha respaldado a organizaciones de derechos humanos y a medios de defensa de los periodistas. El grueso de su fortuna, sin embargo, procede de sus participaciones empresariales y de sus fondos de inversión."
-      }
-     ]
-    },
-    {
-     "titulo": "Libertad, Apocalipsis y larga vida",
-     "cuando": "2006 – actualidad",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Thiel se define como libertario conservador, aunque distintos autores lo han llamado también autoritario tecnolibertario o reaccionario plutocrático. En el ensayo «La educación de un libertario» (2009) escribió que ya no creía compatibles la libertad y la democracia; el artículo español resume su temor a que la democracia de masas acabe con las libertades que, a su juicio, sostienen la innovación y el crecimiento. En 2016 apoyó a Donald Trump, fue delegado y orador en la convención republicana y donó 1,25 millones de dólares a su campaña. En 2022 gastó 32 millones en apoyar a dieciséis candidatos al Senado y a la Cámara de Representantes, entre ellos Blake Masters y J. D. Vance, vinculados a su red. La prensa recogió en 2023 que había perdido el interés por la democracia y en 2024 se mostró crítico con Trump, aunque en 2025 valoró que su segundo Gobierno desregulase ámbitos como la energía nuclear."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El artículo inglés lo describe como cristiano y estudioso de René Girard; creció en un hogar evangélico y en 2011 calificó sus creencias de heterodoxas. En sus conferencias ha tratado el Anticristo, el Armagedón y el Apocalipsis, incluida una serie privada de septiembre de 2025 en San Francisco. Considera creíbles amenazas como la degradación ambiental, la guerra nuclear o las armas biológicas, pero sitúa en un Gobierno mundial el peligro más cercano al Anticristo; ve dos amenazas conjuntas, la del Anticristo y la del Armagedón como colapso de la civilización por una guerra global, y describe el papel del Katechon, una fuerza que lo retiene. El artículo español resume su «Armagedón tecnológico» como el miedo a la tecnología que, a su juicio, termina alimentando un poder regulador totalitario. En 2025 llamó «legionarios del Anticristo» a la activista Greta Thunberg y al investigador en seguridad de la inteligencia artificial Eliezer Yudkowsky."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Su interés por vencer a la muerte es anterior y práctico: en 2006 se comprometió a donar 3,5 millones de dólares a la investigación contra el envejecimiento mediante el premio Methuselah Mouse y para febrero de 2017 había aportado más de siete millones. Declaró estar inscrito para ser criopreservado por la fundación Alcor y ha expresado interés por la parabiosis. En 2014 dijo que su mayor logro pendiente era avanzar en la investigación antienvejecimiento."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien se fija en su obsesión con el Apocalipsis y deduce de ella que debe de sentirse bastante invulnerable."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "El vínculo estatal de Palantir está documentado: In-Q-Tel, ligado a la CIA, invirtió unos 2 millones de dólares, los analistas de inteligencia participaron en el diseño durante dos años y los contratos públicos son cuantiosos. Eso da apoyo parcial a la idea de que el Estado impulsó a Thiel. Pero la mayor parte del coste inicial de Palantir, unos 30 millones, la pusieron Thiel y su fondo, y él ya era rico tras vender PayPal. Los artículos no permiten separar cuánto de su fortuna procede del gasto público y cuánto de sus inversiones privadas, ni demuestran que deba su posición solo al Estado.\n\nLa tesis de que se siente invulnerable a partir de su obsesión apocalíptica es una inferencia sobre su vida interior, no un hecho comprobado. Las fuentes registran sus conferencias sobre el Anticristo y el Armagedón y sus donaciones a la investigación contra el envejecimiento, pero no miden sus sentimientos ni permiten saber si esa combinación expresa confianza en su propia seguridad.\n\nTampoco se ha examinado aquí si el apoyo a candidatos republicanos produjo beneficios concretos a sus empresas. La ficha y los artículos constatan donaciones y contratos, no una cadena causal entre ambos. La diferencia porcentual de la participación inicial en Facebook, 10,2 % u 10,7 %, refleja discrepancias entre las versiones y no afecta a la conclusión de que fue el primer inversor externo."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "banca",
-   "vista": "economia"
-  },
-  {
    "id": "philip-k-dick",
    "tipo": "persona",
    "titulo": "Philip K. Dick",
@@ -165525,7 +164609,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": "Los firmó."
     },
     {
@@ -165872,7 +164956,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "pactos-de-letran",
+     "id": "corporacion-vaticano",
      "nota": "Los firmó."
     },
     {
@@ -168242,7 +167326,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "figuras-chladni",
+     "id": "hans-jenny",
      "nota": ""
     },
     {
@@ -175261,7 +174345,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "guerra-pugachov-1773",
+     "id": "gran-imperio-mongol-horda-rusa",
      "nota": ""
     }
    ],
@@ -175293,6 +174377,26 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Pugachev's Rebellion",
       "url": "https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Pugachev's Rebellion (Wikipedia, resultado de búsqueda)",
+      "url": "https://www.wikipedia.org/wiki/Pugachev_Uprising",
+      "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Encyclopedia.com: Pugachev Revolt (1773-1775)",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pugachev-revolt-1773-1775",
+      "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (es): Levantamiento de Pugachov",
+      "url": "https://es.wikipedia.org/wiki/Levantamiento_de_Pugachov",
+      "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Pugachev's Rebellion",
+      "url": "https://en.wikipedia.org/wiki/Pugachev's_Rebellion",
+      "consultado": "2026-11-27"
      }
     ]
    },
@@ -175312,7 +174416,25 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "De desertor a pretendiente",
+     "titulo": "Por qué estalló y quiénes lo siguieron",
+     "cuando": "1762 – 1774",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El reinado de Catalina II confirmó la autoridad de los nobles sobre los siervos a cambio de su cooperación política; Pedro I había cedido aldeas enteras a nobles favorecidos. Los siervos dejaron de estar atados a la tierra para estarlo a su dueño, y los señores, muchos de ellos vueltos a sus fincas después de 1762, impusieron reglas más duras. El decreto de 1767 prohibió a los campesinos dirigir peticiones directamente a la emperatriz; aumentaron los impuestos indirectos y la inflación, y hubo malas cosechas, plagas y epidemias, como la de Moscú de 1771. Entre 1762 y 1769 hubo más de cincuenta revueltas campesinas. La guerra ruso-turca de 1768-1774 mantenía al Ejército en el sur y dejaba mal atendidas las regiones del Volga y los Urales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Pugachov se ganó a las masas empobrecidas proclamándose directamente el zar Pedro III y prometiendo el fin de la servidumbre, tierra propia y liberación de los señores. No prometió a los campesinos una libertad total: concedía alivios temporales, los veía como siervos del Estado que debían servir como cosacos, y a los nobles como servidores asalariados del zar. Los cosacos del Yaik, en su mayoría viejos creyentes, se oponían a la modernización y a la pérdida de su autonomía; a ellos se unieron campesinos rusos, trabajadores de las factorías de los Urales, tártaros del Volga y del Kama, baskires, chuvasios, mordvinos, maris, udmurtos, ortodoxos y disidentes religiosos, y otros pueblos indígenas como los kalmukos y los kazajos, cada uno con motivos propios. Destacó el caudillo baskir Salawat Yuláiev. Las lealtades no eran uniformes: los mordvinos, maris, udmurtos y chuvasios se movilizaron en parte por el rechazo a la conversión forzada a la ortodoxia, los tártaros por el impuesto de capitación y sus obligaciones militares, y los baskires por la defensa de sus tierras y su modo de vida nómada frente a los colonos rusos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los decretos (ukases) del pretendiente se escribieron en ruso y en tártaro por curas y mulás —Pugachov era analfabeto— y prometían tierra, sal, grano y menores impuestos a los que le sirvieran y castigo a los que no. Parte del clero local, ortodoxo y de otras confesiones, apoyó la revuelta.\n\nEl levantamiento empezó como una insurrección organizada de los cosacos del Yaik al mando de un ex oficial del Ejército Imperial y se convirtió en una guerra popular. Llegó a poner en peligro la estabilidad del gobierno en la región del Volga, aunque al principio las autoridades le hicieron poco caso: Catalina lo tomó a broma y puso un precio de unos 500 rublos a su cabeza, que en noviembre de 1774 era de más de 28 000. Pugachov se pintó la cara sobre un retrato de Catalina y dejó solo los ojos de la zarina, como humillación, y creó una burocracia civil y militar improvisada copiando la estructura zarista."
+      }
+     ]
+    },
+    {
+     "titulo": "De desertor a pretendiente de Pedro III",
      "cuando": "1770 – septiembre de 1773",
      "partes": [
       {
@@ -175322,24 +174444,6 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La idea de hacerse pasar por el difunto emperador Pedro III se le ocurrió pronto, antes de llegar a los cosacos del Yaik; había otro impostor campesino reciente, Fedot Bogmolov, y Rusia tenía ya una historia de impostores. Disfrazado de comerciante rico, tanteó a los cosacos de Yaitsk proponiéndoles una emigración masiva a Turquía; cuando la mayoría pareció dispuesta, juzgó llegado el momento de sublevarse. Poco después lo detuvieron otra vez y lo tuvieron cinco meses en Kazán, de donde se fugó para volver a Yaitsk. Prometiendo devolver a los cosacos varios privilegios y restaurar la Vieja Fe, consiguió apoyo para hacerse pasar por Pedro III. La historia de su gran parecido con el zar, derrocado y asesinado en 1762 por los partidarios de su esposa, la futura Catalina II, procede de una leyenda posterior; Pugachov contaba que él y sus principales seguidores habían escapado de las garras de Catalina. Aprovechándose de los rumores de que el emperador seguía vivo, se apropió de su nombre; fue uno de los muchos impostores que fingieron ser Pedro III y el más famoso de ellos. En septiembre de 1773 inició la revuelta abierta."
-      }
-     ]
-    },
-    {
-     "titulo": "Por qué estalló y quién la apoyó",
-     "cuando": "1762 – 1774",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El reinado de Catalina II confirmó la autoridad de los nobles sobre los siervos a cambio de su cooperación política; Pedro I había cedido aldeas enteras a nobles favorecidos. Los siervos dejaron de estar atados a la tierra para estarlo a su dueño, y los señores, muchos de ellos vueltos a sus fincas después de 1762, impusieron reglas más duras. El decreto de 1767 prohibió a los campesinos dirigir peticiones directamente a la emperatriz; aumentaron los impuestos indirectos y la inflación, y hubo malas cosechas, plagas y epidemias, como la de Moscú de 1771. Entre 1762 y 1769 hubo más de cincuenta revueltas campesinas. La guerra ruso-turca de 1768-1774 mantenía al Ejército en el sur y dejaba mal atendidas las regiones del Volga y los Urales."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Pugachov se ganó a las masas empobrecidas proclamándose directamente el zar Pedro III y prometiendo el fin de la servidumbre, tierra propia y liberación de los señores. No prometió a los campesinos una libertad total: concedía alivios temporales, los veía como siervos del Estado que debían servir como cosacos, y a los nobles como servidores asalariados del zar. Los cosacos del Yaik, en su mayoría viejos creyentes, se oponían a la modernización y a la pérdida de su autonomía; a ellos se unieron campesinos rusos, trabajadores de las factorías de los Urales, tártaros, baskires, chuvasios, ortodoxos y disidentes religiosos, y otros pueblos indígenas como los kalmukos y los kazajos, cada uno con motivos propios. Destacó el caudillo baskir Salawat Yuláiev. Los decretos (ukases) del pretendiente se escribieron en ruso y en tártaro por curas y mulás —Pugachov era analfabeto— y prometían tierra, sal, grano y menores impuestos a los que le sirvieran y castigo a los que no. Parte del clero local, ortodoxo y de otras confesiones, apoyó la revuelta."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El levantamiento empezó como una insurrección organizada de los cosacos del Yaik al mando de un ex oficial del Ejército Imperial y se convirtió en una guerra popular. Llegó a poner en peligro la estabilidad del gobierno en la región del Volga, aunque al principio las autoridades le hicieron poco caso: Catalina lo tomó a broma y puso un precio de unos 500 rublos a su cabeza, que en noviembre de 1774 era de más de 28 000. Pugachov se pintó la cara sobre un retrato de Catalina y dejó solo los ojos de la zarina, como humillación, y creó una burocracia civil y militar improvisada copiando la estructura zarista."
       }
      ]
     },
@@ -175367,21 +174471,33 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En agosto de 1774 el general Johann von Michelsohn derrotó duramente a los rebeldes cerca de Tsaritsyn, con 9000 o 10 000 muertos o prisioneros; el 21 de agosto los cosacos del Don dejaron de reconocer a Pugachov como Pedro III. La Wikipedia española y la biografía inglesa sitúan la derrota en agosto de 1774; el artículo inglés sobre la rebelión dice que el 5 de septiembre de 1774 Pugachov fracasó ante Tsaritsyn y fue derrotado en la estepa situada aguas abajo. La versión oficial de la ficha dice que Suvórov lo derrotó y que los propios cosacos lo entregaron. Las wikipedias leídas atribuyen la derrota militar decisiva a Michelsohn y presentan a Suvórov como quien lo mandó encerrar en una jaula metálica y lo envió primero a Simbirsk y luego a Moscú.\n\nTraicionado por sus propios soldados en septiembre de 1774, después de que se ofrecieran 10 000 rublos de plata por él, sus cosacos lo entregaron a las autoridades el 14 de septiembre de 1774 en Yaitsk. Las represalias del general Panin tras la toma de Penza fueron feroces. En Moscú lo juzgó un tribunal especial. El veredicto preveía una muerte cruel, arrancarle las vísceras, pero Catalina ordenó que fuera rápida: fue decapitado públicamente el 21 de enero de 1775 (10 de enero del calendario juliano) y su cuerpo fue descuartizado y quemado, con las cenizas esparcidas. La Wikipedia inglesa concreta que la ejecución fue en la plaza de Bolotnaya y que, tras la decapitación, el cuerpo fue descuartizado en público."
+       "texto": "En agosto de 1774 el general Johann von Michelsohn derrotó duramente a los rebeldes cerca de Tsaritsyn, con 9000 o 10 000 muertos o prisioneros; el 21 de agosto los cosacos del Don dejaron de reconocer a Pugachov como Pedro III. La Wikipedia española y la ficha sitúan la derrota en agosto de 1774; el artículo inglés sobre la rebelión dice que el 5 de septiembre de 1774 Pugachov fracasó ante Tsaritsyn y fue derrotado en la estepa situada aguas abajo. La versión oficial de la ficha dice que Suvórov lo derrotó y que los propios cosacos lo entregaron. Las wikipedias leídas atribuyen la derrota militar decisiva a Michelsohn y presentan a Suvórov como quien lo mandó encerrar en una jaula metálica y lo envió primero a Simbirsk y luego a Moscú.\n\nTraicionado por sus propios soldados en septiembre de 1774, después de que se ofrecieran 10 000 rublos de plata por él, sus cosacos lo entregaron a las autoridades el 14 de septiembre de 1774 en Yaitsk. Las represalias del general Panin tras la toma de Penza fueron feroces."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Moscú lo juzgó un tribunal especial. El veredicto preveía una muerte cruel, arrancarle las vísceras, pero Catalina ordenó que fuera rápida: fue decapitado públicamente el 21 de enero de 1775 (10 de enero del calendario juliano) y su cuerpo fue descuartizado y quemado, con las cenizas esparcidas. La Wikipedia inglesa concreta que la ejecución fue en la plaza de Bolotnaya y que, tras la decapitación, el cuerpo fue descuartizado en público."
       }
      ]
     },
     {
-     "titulo": "Qué dejó: castigo, reformas y memoria",
+     "titulo": "Qué dejó: castigo, reformas, memoria y la lectura de la Horda",
      "cuando": "1775 – siglo XX",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Fue el mayor levantamiento campesino de la historia del Imperio ruso. Aunque el campesinado que había formado su ejército terminó siendo mayormente indultado, hubo feroces represalias contra sus líderes. Catalina II, que pensaba reformar la administración provincial, renunció a otras reformas por causa de la revuelta, sobre todo a los intentos de emancipar a los siervos. Redujo además los privilegios de los cosacos, estableció más guarniciones, multiplicó las provincias, dividió ciertos poderes entre varias agencias e introdujo funcionarios elegidos.\n\nEl escritor Aleksandr Radíshchev, en su «Viaje de San Petersburgo a Moscú», atacó el gobierno y la servidumbre y se refirió a Pugachov y su revuelta como una advertencia. Los dirigentes de la Revolución rusa de 1917 lo consideraron un héroe nacional y vieron en la suya una continuación de la rebelión; durante el poder soviético se le rindieron homenajes, su aldea natal fue rebautizada en su honor en 1917, varias ciudades le dedicaron calles y la plaza central de Uralsk lleva su nombre. En 1991 se abrió en Uralsk su casa museo. La expresión «Pugachovs de la Universidad» se usó para describir a la generación del movimiento nihilista ruso, y «pugachovschina» pasó a designar una tendencia a la rebeldía. Aleksandr Pushkin escribió «La historia de Pugachov» y llevó la rebelión a su novela «La hija del capitán» (1836); la revuelta ha dado también películas y novelas."
+       "texto": "Fue el mayor levantamiento campesino de la historia del Imperio ruso. Aunque el campesinado que había formado su ejército terminó siendo mayormente indultado, hubo feroces represalias contra sus líderes. Catalina II, que pensaba reformar la administración provincial, renunció a otras reformas por causa de la revuelta, sobre todo a los intentos de emancipar a los siervos. Redujo además los privilegios de los cosacos, estableció más guarniciones, multiplicó las provincias, dividió ciertos poderes entre varias agencias e introdujo funcionarios elegidos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El escritor Aleksandr Radíshchev, en su «Viaje de San Petersburgo a Moscú», atacó el gobierno y la servidumbre y se refirió a Pugachov y su revuelta como una advertencia. Los dirigentes de la Revolución rusa de 1917 lo consideraron un héroe nacional y vieron en la suya una continuación de la rebelión; durante el poder soviético se le rindieron homenajes, su aldea natal fue rebautizada en su honor en 1917, varias ciudades le dedicaron calles y la plaza central de Uralsk lleva su nombre. En 1991 se abrió en Uralsk su casa museo. La expresión «Pugachovs de la Universidad» se usó para describir a la generación del movimiento nihilista ruso, y «pugachovschina» pasó a designar una tendencia a la rebeldía. Aleksandr Pushkin escribió «La historia de Pugachov» y llevó la rebelión a su novela «La hija del capitán» (1836); la revuelta ha dado también películas y novelas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo inglés sobre la rebelión añade que las tropas de Pugachov sufrieron falta de alimentos y pólvora y que muchos combatientes desertaron, incluido un general que se marchó con su unidad. También recoge que sus seguidores idealizaban una sociedad sencilla y estable con un soberano justo y una relación directa con él, sin señores ni intermediarios."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que la victoria de los Romanov sobre Razin primero y sobre Pugachov después (1773-1775) fue la derrota final de la Horda y de la Gran Tartaria, con capital en Tobolsk; que hasta entonces el oeste de Norteamérica pertenecía a la Tartaria moscovita; que los Romanov se apropiaron de Alaska y que los fuertes de la Horda quedaron abandonados. La versión oficial de la ficha advierte de que la versión académica no describe la derrota de Pugachov como derrota final de la Horda y la Gran Tartaria: esa lectura es una tesis particular. Las wikipedias leídas hoy no mencionan a la Horda, a la Gran Tartaria, a Tobolsk ni a Alaska en relación con Pugachov."
+       "texto": "Hay quien sostiene que, al imponerse a Razin primero y a Pugachov más tarde, entre 1773 y 1775, los Romanov consumaron la derrota definitiva de la Horda y de la Gran Tartaria, cuya capital habría sido Tobolsk; que hasta entonces el oeste de Norteamérica habría pertenecido a la Tartaria moscovita; que los Romanov se habrían apropiado de Alaska y que los fuertes de la Horda habrían quedado abandonados. La versión oficial de la ficha advierte de que la versión académica no describe la derrota de Pugachov como derrota final de la Horda y la Gran Tartaria: esa lectura es una tesis particular. Las wikipedias leídas hoy no mencionan a la Horda, a la Gran Tartaria, a Tobolsk ni a Alaska en relación con Pugachov; la versión oficial añade que la colonización rusa de Alaska empieza bajo Catalina."
       }
      ]
     },
@@ -175390,10 +174506,13 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "No se ha encontrado en las fuentes leídas hoy la Gran Tartaria, ni Tobolsk como su capital, ni la Horda, ni ningún dato sobre Alaska o el oeste de Norteamérica. Tampoco consta el día de su nacimiento, que solo se data hacia 1742 (la ficha admite un margen de dos años).\n\nLas fuentes discrepan en la fecha de la toma de Kazán (12 de julio de 1774 según la Wikipedia española, 23 de julio según la inglesa) y en el papel de Suvórov: la versión oficial de la ficha dice que Suvórov lo derrotó, mientras las wikipedias leídas atribuyen la derrota en el campo de batalla a Michelsohn y presentan a Suvórov como quien lo trasladó a Moscú. La fecha del fracaso ante Tsaritsyn también varía entre agosto y septiembre de 1774."
+       "texto": "No se ha encontrado en las fuentes leídas la Gran Tartaria, ni Tobolsk como su capital, ni la Horda, ni ningún dato sobre Alaska o el oeste de Norteamérica; tampoco consta el día de su nacimiento, que solo se data hacia 1742 (la ficha admite un margen de dos años). Las dos versiones leídas describen una rebelión social, cosaca y de pueblos no rusos dentro del Imperio; lo que sí consta es la participación de baskires y tártaros. Queda pendiente de dónde sale el mapa político que describe la lectura de la Horda.\n\nLas fuentes discrepan en la fecha de la toma de Kazán (12 de julio de 1774 según la Wikipedia española, 23 de julio según la inglesa) y en el papel de Suvórov: la versión oficial de la ficha dice que Suvórov lo derrotó, mientras el relato anterior atribuía la derrota en el campo de batalla a Michelsohn y presentaba a Suvórov como quien lo trasladó a Moscú. La fecha del fracaso ante Tsaritsyn también varía entre agosto y septiembre de 1774."
       }
      ]
     }
+   ],
+   "alias": [
+    "guerra-pugachov-1773"
    ],
    "vista": "politica"
   },
@@ -175996,204 +175115,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
-   "id": "agua-cristal-liquido-esther-del-rio",
-   "tipo": "saber",
-   "titulo": "Agua cristal-líquido y clatratos (Esther del Río)",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": null,
-   "resumen": "La idea, que un autor atribuye a la doctora Esther del Río, de que el agua del cuerpo es un cristal líquido que guarda y transmite información. La física del agua no acepta que el agua líquida conserve una estructura que guarde información: la red de enlaces de hidrógeno se reorganiza en picosegundos, y ese es el argumento principal contra la «memoria del agua».",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "trioria-del-todo-libro",
-     "ubicacion": "pp. 138-139",
-     "url": null,
-     "resumen": "Según el autor, la doctora mexicana Esther del Río descubrió que el agua del cuerpo es un cristal-líquido que adopta forma de clatratos de 37 moléculas (icosaedro truncado) y transmite información lumínica y eléctrica a gran velocidad, sobre todo en el tejido conjuntivo. Con la edad se pierde la capacidad de formarla, lo que desorientaría a las células, y ella habría desarrollado un mecanismo para fabricar agua cristal-líquido que se puede beber. Fuera del cuerpo, el agua formaría clusters que retienen la firma electromagnética de las sustancias, lo que explicaría la homeopatía, las esencias florales y los cristales de Emoto.",
-     "contradice": [],
-     "coincide": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "misterio-del-agua",
-     "ubicacion": "min. 29:50",
-     "url": null,
-     "resumen": "Elogia a la doctora mexicana Esther del Río por explicar bien los clatratos y los macroclusters que forma el agua.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la idea, que un autor atribuye a la doctora Esther del Río, de que el agua del cuerpo es un cristal líquido que guarda y transmite información. La física del agua no acepta que el agua líquida conserve una estructura que guarde información: la red de enlaces de hidrógeno se reorganiza en picosegundos, y ese es el argumento principal contra la «memoria del agua». En esta búsqueda no se encontró ninguna fuente independiente sobre el trabajo de Esther del Río, sobre los clatratos de 37 moléculas en el cuerpo ni sobre un producto «agua cristal-líquido» con respaldo clínico.",
-    "fuentes": [
-     {
-      "titulo": "Martin Chaplin, Water Structure and Science: «Memory of water»",
-      "url": "https://water.lsbu.ac.uk/water/memory_of_water.html",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Citizendium: Memory of water",
-      "url": "https://citizendium.org/wiki/Water_memory",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (es): Memoria del agua",
-      "url": "https://es.wikipedia.org/wiki/Memoria_del_agua",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Water memory",
-      "url": "https://en.wikipedia.org/wiki/Water_memory",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Water cluster",
-      "url": "https://en.wikipedia.org/wiki/Water_cluster",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "memoria-del-agua",
-     "nota": "El autor usa el agua cristal-líquido para explicar la memoria del agua"
-    },
-    {
-     "id": "homeopatia",
-     "nota": "Según el autor, explicaría la homeopatía"
-    },
-    {
-     "id": "red-ferroso-ferrica-chakras",
-     "nota": "Mismo hallazgo de Esther del Río: el agua rodea la red de magnetitas"
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "La hipótesis del agua cristal-líquido atribuida a Esther del Río",
-     "cuando": "Siglo XX – XXI. Fecha sin precisar.",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La ficha presenta como doctora mexicana a Esther del Río y le atribuye la idea de que el agua del cuerpo es un cristal líquido que guarda y transmite información. La versión oficial añade que, en la búsqueda realizada para documentarla, no se encontró ninguna fuente independiente sobre el trabajo de Esther del Río, sobre los clatratos de 37 moléculas en el cuerpo ni sobre un producto llamado «agua cristal-líquido» con respaldo clínico. Los tres artículos de Wikipedia leídos hoy tampoco la mencionan."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la doctora mexicana Esther del Río descubrió que el agua del cuerpo es un cristal líquido que adopta la forma de clatratos de 37 moléculas, un icosaedro truncado, y que transmite información lumínica y eléctrica a gran velocidad, sobre todo en el tejido conjuntivo."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "El mismo relato añade que con la edad se pierde la capacidad de formar esa estructura, lo que desorientaría a las células, y que ella habría desarrollado un mecanismo para fabricar agua cristal-líquido que se puede beber."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Según esa versión, fuera del cuerpo el agua formaría clústeres que retienen la firma electromagnética de las sustancias; eso explicaría la homeopatía, las esencias florales y los cristales de Masaru Emoto."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Otros autores elogian a la doctora mexicana Esther del Río por explicar bien los clatratos y los macroclústeres que forma el agua."
-      }
-     ]
-    },
-    {
-     "titulo": "Los clústeres de agua y la estructura del agua líquida",
-     "cuando": "Siglos XX – XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En química, un clúster de agua es una agrupación discreta de moléculas de agua unidas por enlaces de hidrógeno. Muchos se han predicho con modelos teóricos y algunos se han detectado experimentalmente en el hielo, en el agua líquida a granel, en fase gaseosa, en mezclas diluidas con disolventes no polares y como agua de hidratación en redes cristalinas. El más sencillo es el dímero (H2O)2."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los modelos teóricos predicen clústeres cíclicos (H2O)n para n de 3 a 60 y estructuras más complejas, como un clúster fullereno (H2O)28 y una red icosaédrica de 280 moléculas de agua, de unos 3 nm, formada por capas icosaédricas anidadas; también hay modelos de más de 700 moléculas, aún no observados experimentalmente. Otros modelos intentan explicar las propiedades del agua líquida a partir de la formación de clústeres, pero ninguno ha reproducido todavía el máximo de densidad que se mide experimentalmente."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La observación de esas estructuras en el seno del agua líquida es difícil por su corta vida: los enlaces de hidrógeno se rompen y se vuelven a formar continuamente en escalas más rápidas que 200 femtosegundos. La versión oficial de la ficha expresa la conclusión así: la red de enlaces de hidrógeno se reorganiza en picosegundos, y por eso la física del agua no acepta que el agua líquida conserve una estructura capaz de guardar información; es el argumento principal contra la «memoria del agua»."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los experimentos confirman los clústeres sobre todo en la fase gaseosa, en mezclas diluidas de agua con disolventes no polares como el benceno o con helio líquido, y en hidratos cristalinos. La geometría del mismo hexámero cambia según el entorno: plana en helio líquido, en silla en disolventes orgánicos y en jaula en fase gaseosa."
-      }
-     ]
-    },
-    {
-     "titulo": "El reto de la ultradilución: Benveniste y Nature",
-     "cuando": "1988",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La homeopatía prepara sus remedios mediante diluciones sucesivas en agua: de una sustancia o extracto puro se toma una parte y se le añade en proporción 1:10 en agua, se agita hasta homogeneizar y se repite el proceso. En la práctica se realizan como mínimo 30 pasos, lo que se llama C30; son frecuentes diluciones mayores como C200. Un litro de agua contiene unas 34·10²⁴ moléculas, de modo que a partir de C24 la probabilidad de que quede al menos una molécula de la sustancia activa es prácticamente cero, y en C200 del orden de 10⁻¹⁷⁵. La «memoria del agua» es la conjetura, no demostrada, de que las moléculas de agua almacenan las propiedades curativas del compuesto aunque este ya no esté."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El principal valedor de la idea fue el inmunólogo francés Jacques Benveniste, que trabajaba con su equipo en el Instituto Nacional de la Salud y de la Investigación Médica (INSERM). Queriendo mostrar la plausibilidad de los remedios homeopáticos con independencia de los intereses homeopáticos, su equipo diluyó una solución de anticuerpos humanos en agua hasta que prácticamente no podía quedar ninguna molécula; aun así, sostuvo que los basófilos humanos respondían a esas soluciones como si se hubieran encontrado con el anticuerpo original, dentro de una reacción alérgica. El efecto se observó solo cuando la solución se agitaba violentamente durante la dilución. Benveniste no ofreció entonces explicación teórica, y fue un periodista quien llamó al fenómeno «memoria del agua»."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El trabajo se envió a la revista Nature. La junta editorial temía que publicarlo diera credibilidad a los practicantes de la homeopatía aunque los resultados no se replicaran, y a la vez le preocupaba que la investigación fuera simplemente errónea; tampoco veía motivo objetivo para rechazarlo porque en ese momento no se había detectado ningún fallo metodológico. Se llegó a un compromiso: el artículo salió en Nature, volumen 333, el 30 de junio de 1988, acompañado de un editorial del editor John Maddox que advertía de que las personas prudentes debían por el momento suspender el juicio y señalaba leyes fundamentales de la física y la química que se violarían si aquello fuera cierto. Maddox exigió repetir los experimentos bajo la supervisión de un grupo por él elegido: él mismo, el mago e investigador de lo paranormal James Randi y el químico Walter W. Stewart, del Instituto Nacional de Salud de Estados Unidos."
-      }
-     ]
-    },
-    {
-     "titulo": "La repetición fallida: doble ciego y autoengaño",
-     "cuando": "Julio de 1988 – 1993",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En la primera serie de experimentos supervisados se siguió el procedimiento original y los resultados coincidieron con los publicados. Maddox advirtió, sin embargo, que durante el proceso los investigadores sabían qué tubos contenían originalmente anticuerpos y cuáles no. Se hizo entonces una segunda tanda en doble ciego: los cuadernos de laboratorio se fotografiaron, se grabó toda la actividad, los tubos se intercambiaron y codificaron en secreto, y Randi llegó a envolver las etiquetas en papel, meterlas en un sobre y pegarlas al techo para que el equipo no las pudiera leer. En esa segunda serie no se apreció ningún efecto de memoria."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En el número siguiente, de julio de 1988, Nature publicó el informe de la supervisión: no hay base sustancial para afirmar que el anti-IgE a altas diluciones, por factores de hasta 10¹²⁰, conserve su eficacia biológica, y la hipótesis de que el agua pueda imprimirse con la memoria de solutos anteriores es «tan innecesaria como fantástica». El informe no acusó de fraude; concluyó que el laboratorio había fomentado y alimentado un autoengaño sobre la interpretación de sus datos y atribuyó el resultado inicial con toda probabilidad al efecto de la expectación del observador. Maddox señaló que dos de los investigadores del equipo de Benveniste cobraban de la compañía homeopática francesa Boiron. Benveniste replicó que Boiron también había pagado el hotel del equipo de Maddox y comparó la revisión con una caza de brujas o una persecución macartista. Más tarde, uno de sus coautores, Francis Beauvais, admitió que los ensayos sin doble ciego solían arrojar resultados «correctos», pero que los ciegos eran casi siempre aleatorios: algunos controles resultaban activos y algunas muestras supuestamente activas no tenían efecto."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los intentos independientes de reproducir el efecto siguieron fracasando. Un estudio publicado en Experientia en 1992 no halló efecto, y en 1993 Nature publicó un trabajo que describía varios experimentos de seguimiento sin el resultado esperado. En 1999 un equipo internacional dirigido por Madeleine Ennis, de la Universidad Queen's de Belfast, afirmó haber replicado los resultados. Randi transfirió entonces su premio de un millón de dólares al programa Horizon de la BBC, que repitió el experimento bajo la supervisión de John Enderby, vicepresidente de la Royal Society, y no observó memoria del agua. El programa 20/20 de la cadena ABC tampoco logró reproducir los resultados de Ennis, que alegó que esas pruebas no habían seguido sus protocolos."
-      }
-     ]
-    },
-    {
-     "titulo": "Réplicas posteriores, transmisión remota y otras promesas del agua",
-     "cuando": "1997 – 2010",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Benveniste mantuvo la hipótesis y la amplió. En 1997 se publicó un trabajo que afirmaba que el efecto podía transmitirse por líneas telefónicas; después aparecieron dos artículos más en 1999 y otro en 2000 en Medical Hypotheses, revista no revisada por pares, sobre transmisión remota. Su teoría era que la «memoria» del agua homeopática consiste en una firma electromagnética que puede captarse con una bobina de cobre, digitalizarse y transmitirse por cable o por Internet a un recipiente de agua común. En 1999 Time contó que el físico Brian Josephson, premio Nobel, había desafiado a la American Physical Society a supervisar una prueba aleatoria y de doble ciego de esa transmisión; la sociedad aceptó cubrir los gastos y Randi ofreció sumar su premio de un millón de dólares. Según Randi, ni Benveniste ni Josephson siguieron adelante con el desafío. Una prueba independiente financiada por el Departamento de Defensa de Estados Unidos no encontró efecto alguno; los resultados positivos solo se daban cuando manejaba el equipo uno de los investigadores de Benveniste, extremo que él mismo admitió."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En 2003 Louis Rey, químico de Lausana, publicó que muestras congeladas de disoluciones de litio y de cloruro de sodio preparadas según el método homeopático y expuestas a radiación daban picos de termoluminiscencia distintos de los del agua pura. Rey sostuvo que eso sugería redes de enlaces de hidrógeno diferentes. Los resultados no se han replicado y no se aceptan en general; incluso Benveniste los criticó porque no eran ciegos. En enero de 2009 Luc Montagnier, virólogo premio Nobel que había dirigido el equipo descubridor del VIH, afirmó que el ADN de bacterias y virus patógenos muy diluido en agua emite ondas de radio que él podía detectar. Lo publicó en una revista que él mismo había creado y que aceptó el trabajo tres días después del envío, aparentemente sin revisión convencional. El aparato detector lo había desarrollado Benveniste, y una investigación independiente encargada por DARPA, con la cooperación del equipo de Benveniste, no pudo reproducir los efectos de las señales digitales. En 2010 Montagnier aceptó dirigir un nuevo instituto de investigación en la Universidad Jiaotong de Shanghái y sostuvo que sus hallazgos eran muy reproducibles y que esperaba confirmación de otros laboratorios."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La revista Homeopathy dedicó un número especial a la memoria del agua. En su editorial, Peter Fisher reconoció que el método original de Benveniste no da resultados reproducibles y dijo que la memoria del agua era un mal recuerdo que proyectaba una larga sombra sobre la homeopatía. Los artículos del número propusieron teorías muy distintas: intercambio electromagnético de información entre moléculas, ruptura de la simetría temporal, termoluminiscencia, entrelazamiento descrito por una nueva teoría cuántica, formación de peróxido de hidrógeno y formación de clatratos, entre otras. Algunas de esas explicaciones exigirían derribar buena parte de la física del siglo XX."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "No constan fechas ni datos biográficos de Esther del Río. Los tres artículos de Wikipedia leídos hoy no la mencionan, ni mencionan clatratos de 37 moléculas en el cuerpo, macroclústeres informativos, un mecanismo para fabricar agua cristal-líquido potable ni un producto de ese nombre con respaldo clínico. La ficha oficial ya había dejado constancia de que en su búsqueda no halló fuentes independientes sobre ninguno de esos puntos."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "Tampoco hay prueba reproducible de que el agua líquida conserve información de solutos, de que el agua del cuerpo sea un cristal líquido con función informativa ni de que los clústeres retengan firmas electromagnéticas que expliquen la homeopatía, las esencias florales o los cristales de Emoto. Los artículos describen el agua líquida como una red de enlaces de hidrógeno que se rompen y reforman en escalas inferiores a 200 femtosegundos; la memoria del agua se considera pseudociencia y la comunidad científica no la acepta."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "La teoría de los clústeres sigue abierta en otro sentido: hay modelos teóricos y observaciones en gases, hielos y mezclas diluidas, pero ningún modelo de clústeres del agua líquida reproduce aún todas sus propiedades. Los modelos describen agrupaciones finitas como (H2O)28 o redes icosaédricas de 280 moléculas en condiciones específicas; no hay en lo leído una estructura de 37 moléculas que actúe como descripción aceptada del agua del cuerpo. Los supuestos efectos terapéuticos del agua cristal-líquido y las afirmaciones de transmisión remota de Benveniste o Montagnier no han sido confirmados de forma independiente."
-      }
-     ]
-    }
-   ],
    "vista": "ciencia"
   },
   {
@@ -177857,7 +176778,7 @@ window.CRONO = {
      "nota": "Artur Sala menciona a Georges Cuvier en este episodio."
     },
     {
-     "id": "historia-natural-buffon",
+     "id": "buffon",
      "nota": "Según Artur Sala, Buffon y Cuvier forman la escuela francesa de biología anterior a Darwin."
     }
    ],
@@ -183762,7 +182683,7 @@ window.CRONO = {
      "nota": "El conjuntivo y la fascia como soporte de la somatización"
     },
     {
-     "id": "agua-cristal-liquido-esther-del-rio",
+     "id": "memoria-del-agua",
      "nota": "El agua cristal-líquido abunda en el tejido conjuntivo, según el autor"
     }
    ],
@@ -183880,6 +182801,24 @@ window.CRONO = {
      "resumen": "Afirma que el agua, tras ser bombeada con turbina, cristaliza peor (en hielo o en cristalización sensible de Steiner) que agua vorticizada, y que por tanto guarda memoria de tratos mecánicos y no solo de palabras o emociones.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "trioria-del-todo-libro",
+     "ubicacion": "pp. 138-139",
+     "url": null,
+     "resumen": "Según el autor, la doctora mexicana Esther del Río descubrió que el agua del cuerpo es un cristal-líquido que adopta forma de clatratos de 37 moléculas (icosaedro truncado) y transmite información lumínica y eléctrica a gran velocidad, sobre todo en el tejido conjuntivo. Con la edad se pierde la capacidad de formarla, lo que desorientaría a las células, y ella habría desarrollado un mecanismo para fabricar agua cristal-líquido que se puede beber. Fuera del cuerpo, el agua formaría clusters que retienen la firma electromagnética de las sustancias, lo que explicaría la homeopatía, las esencias florales y los cristales de Emoto.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "misterio-del-agua",
+     "ubicacion": "min. 29:50",
+     "url": null,
+     "resumen": "Elogia a la doctora mexicana Esther del Río por explicar bien los clatratos y los macroclusters que forma el agua.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -183949,6 +182888,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Masaru Emoto",
       "url": "https://en.wikipedia.org/wiki/Masaru_Emoto",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Citizendium: Memory of water",
+      "url": "https://citizendium.org/wiki/Water_memory",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Water cluster",
+      "url": "https://en.wikipedia.org/wiki/Water_cluster",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -183969,51 +182918,51 @@ window.CRONO = {
     {
      "id": "nikolai-kozyrev",
      "nota": "El autor liga el agua a los campos de torsión de la teoría de Kozyrev"
+    },
+    {
+     "id": "red-ferroso-ferrica-chakras",
+     "nota": "Mismo hallazgo de Esther del Río: el agua rodea la red de magnetitas"
     }
    ],
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Qué es la memoria del agua y de dónde salió",
-     "cuando": "1980 – 1988",
+     "titulo": "La hipótesis y el artículo de Nature",
+     "cuando": "1980 – 30 de junio de 1988",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La «memoria del agua» es la idea de que el agua conserva alguna huella de lo que ha estado disuelto en ella, incluso cuando, tras diluir y agitar muchas veces, los cálculos indican que ya no queda ninguna molécula del soluto. La expresión la puso un periodista que informaba del trabajo de Jacques Benveniste en 1988; el artículo original no daba una explicación y solo apuntaba que el agua podría actuar como molde del anticuerpo, por ejemplo mediante una red de enlaces de hidrógeno o campos eléctricos y magnéticos.\n\nEn las preparaciones homeopáticas la dilución es sucesiva: se toma una parte de sustancia y se mezcla con agua en proporción 1:10, se agita, se vuelve a tomar una parte y se repite. Es habitual llegar como mínimo a C30 y con frecuencia a C200. Un litro de agua contiene del orden de 34 × 10^24 moléculas; a partir de C24 la probabilidad de que quede al menos una molécula del principio activo es prácticamente cero, y en C200 es del orden de 10^–175. La hipótesis pretende explicar así cómo un remedio podría actuar sin contener nada de la sustancia original. La comunidad científica no la acepta: contradice la química física conocida y se considera pseudociencia. Lo comprobado es más limitado: hubo un artículo que afirmó el efecto en 1988, pero las repeticiones controladas no lo confirmaron; la Wikipedia en inglés resume que nadie ha reproducido los resultados de Benveniste en condiciones controladas."
+       "texto": "La «memoria del agua» es la idea de que el agua conserva alguna huella de lo que ha tenido disuelto aunque, tras diluir y agitar muchas veces, ya no quede ninguna molécula del soluto. La expresión la puso un periodista que informaba del trabajo de Jacques Benveniste en 1988; el artículo original no daba una explicación y solo apuntaba que el agua podría actuar como molde del anticuerpo, por ejemplo mediante una red de enlaces de hidrógeno o campos eléctricos y magnéticos.\n\nEn las preparaciones homeopáticas la dilución es sucesiva: se toma una parte de sustancia y se mezcla con agua en proporción 1:10, se agita, se vuelve a tomar una parte y se repite. Es habitual llegar como mínimo a C30 y con frecuencia a C200. Un litro de agua contiene del orden de 34 × 10^24 moléculas; a partir de C24 la probabilidad de que quede al menos una molécula del principio activo es prácticamente cero, y en C200 es del orden de 10^–175. La hipótesis pretende explicar así cómo un remedio podría actuar sin contener nada de la sustancia original. La comunidad científica no la acepta: contradice la química física conocida y se considera pseudociencia. Lo comprobado es más limitado: hubo un artículo que afirmó el efecto en 1988, pero las repeticiones controladas no lo confirmaron; la Wikipedia en inglés resume que nadie ha reproducido los resultados de Benveniste en condiciones controladas."
       },
       {
        "nivel": "hecho",
        "texto": "El inmunólogo francés Jacques Benveniste (1935–2004) dirigía la unidad 200 del INSERM, creada en 1980 y dedicada a la inmunología de la alergia y la inflamación. En 1981–1982 preparó allí su tesis el médico homeópata Bernard Poitevin, que empezó a experimentar con altas diluciones; Elisabeth Davenas y Francis Beauvais obtuvieron resultados parecidos. La Wikipedia en inglés cuenta que alguien del equipo pasó un remedio homeopático por la prueba de alergia y dio positivo.\n\nLa prueba observaba si unos glóbulos blancos, los basófilos, se desgranulaban ante un anticuerpo, el anti-IgE. El equipo francés, junto con grupos de Israel, Canadá e Italia, sostuvo que disoluciones extremas seguían provocando esa respuesta, y que el efecto solo se veía cuando la solución se agitaba con fuerza durante la dilución. Benveniste lo comparó con agitar la llave de un coche en el río, tomar unas gotas aguas abajo y arrancar con ellas el motor. Entonces no ofreció ninguna explicación teórica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Nature publicó el trabajo el 30 de junio de 1988, en el número 333. A su comité editorial le preocupaba que dar publicidad a un efecto así reforzara a los practicantes de homeopatía, pero rechazarlo sin motivo parecía insostenible porque en aquel momento no se vio ningún fallo metodológico. Según el periodista Philip Ball, tras una revisión larga los evaluadores exigieron ver el efecto repetido en otros tres laboratorios y esos resultados independientes nunca llegaron a publicarse; la Wikipedia en español afirma que antes de publicar se replicó en Milán, Toronto, Tel Aviv y Marsella. La revista añadió una reserva editorial y un editorial de su director, John Maddox, titulado «Cuándo creer lo increíble», que pedía suspender el juicio mientras no hubiera réplicas y describía las leyes de la física y la química que el hallazgo parecía violar. Maddox puso como condición que un grupo independiente presenciara la repetición."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La investigación estuvo financiada en parte por los laboratorios homeopáticos Boiron hasta 1989. La Wikipedia en francés identifica como investigadores del grupo Boiron a Davenas, Philippe Belon, Jean Sainte-Laudy y Poitevin, y señala que el artículo no declaraba conflictos de intereses. El informe de Nature hizo constar que los sueldos de dos coautores se pagaban mediante un contrato entre la unidad y Boiron. Benveniste contestó que la financiación por la industria, homeopática o no, es habitual, y afirmó que la misma empresa había pagado el hotel del equipo de Nature. La Wikipedia en español añade que hubo quien criticó a los visitantes por no declarar su relación con el comité escéptico CSICOP."
       }
      ]
     },
     {
-     "titulo": "Nature publica el artículo y se conoce quién financiaba el laboratorio",
-     "cuando": "30 de junio de 1988",
+     "titulo": "La prueba supervisada: el efecto desaparece cuando se ocultan las muestras",
+     "cuando": "julio de 1988 – 1993",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Nature publicó el trabajo el 30 de junio de 1988, en el número 333. A su comité editorial le preocupaba que dar publicidad a un efecto así reforzara a los practicantes de homeopatía, pero rechazarlo sin motivo parecía insostenible porque en aquel momento no se vio ningún fallo metodológico. Según el periodista Philip Ball, tras una revisión larga los evaluadores exigieron ver el efecto repetido en otros tres laboratorios y esos resultados independientes nunca llegaron a publicarse; la Wikipedia en español afirma que antes de publicar se replicó en Milán, Toronto, Tel Aviv y Marsella. La revista añadió una reserva editorial y un editorial de su director, John Maddox, titulado «Cuándo creer lo increíble», que pedía suspender el juicio mientras no hubiera réplicas y describía las leyes de la física y la química que el hallazgo parecía violar. Maddox puso como condición que un grupo independiente presenciara la repetición.\n\nLa investigación estuvo financiada en parte por los laboratorios homeopáticos Boiron hasta 1989. La Wikipedia en francés identifica como investigadores del grupo Boiron a Davenas, Philippe Belon, Jean Sainte-Laudy y Poitevin, y señala que el artículo no declaraba conflictos de intereses. El informe de Nature hizo constar que los sueldos de dos coautores se pagaban mediante un contrato entre la unidad y Boiron. Benveniste contestó que la financiación por la industria, homeopática o no, es habitual, y afirmó que la misma empresa había pagado el hotel del equipo de Nature. La Wikipedia en español añade que hubo quien criticó a los visitantes por no declarar su relación con el comité escéptico CSICOP."
-      }
-     ]
-    },
-    {
-     "titulo": "La prueba supervisada: el efecto desaparece cuando las muestras se ocultan",
-     "cuando": "julio de 1988",
-     "partes": [
+       "texto": "Una semana después llegaron al laboratorio John Maddox, Walter Stewart, químico dedicado a investigar fraudes, y James Randi, ilusionista. En las primeras series, en las que se sabía qué tubo era cuál, los resultados salieron en general favorables. Después se codificaron las muestras en secreto, se fotografiaron los cuadernos, se grabó el laboratorio y el código se guardó en un sobre pegado al techo; la versión española añade que Randi envolvió las etiquetas en papel de aluminio. En esas series ciegas el efecto desapareció.\n\nLas versiones difieren en el recuento. La Wikipedia en inglés habla de siete intentos, con tres de los cuatro primeros algo favorables; la española dice que fueron favorables los tres primeros y también el cuarto, que el equipo visitante no aceptó. En todo caso, el informe de Maddox concluyó que no hay base sustancial para afirmar que el anti-IgE a altas diluciones, por factores de hasta 10^120, conserve su eficacia biológica y que la hipótesis de que el agua conserve la memoria de solutos anteriores es tan innecesaria como fantástica. No acusó de fraude: primero se especuló con que alguien del laboratorio estuviera gastando una broma a Benveniste y después se concluyó que el laboratorio había alimentado un autoengaño sobre la interpretación de sus datos. El informe señaló también que el control estadístico era deficiente, que se excluían datos que no encajaban y que el fenómeno no era reproducible."
+      },
       {
        "nivel": "hecho",
-       "texto": "Una semana después llegaron al laboratorio John Maddox, Walter Stewart, químico dedicado a investigar fraudes, y James Randi, ilusionista. En las primeras series, en las que se sabía qué tubo era cuál, los resultados salieron en general favorables. Después se codificaron las muestras en secreto, se fotografiaron los cuadernos, se grabó el laboratorio y el código se guardó en un sobre pegado al techo; la versión española añade que Randi envolvió las etiquetas en papel de aluminio. En esas series ciegas el efecto desapareció.\n\nLas versiones difieren en el recuento. La Wikipedia en inglés habla de siete intentos, con tres de los cuatro primeros algo favorables; la española dice que fueron favorables los tres primeros y también el cuarto, que el equipo visitante no aceptó. En todo caso, el informe de Maddox concluyó que no hay base sustancial para afirmar que el anti-IgE a altas diluciones conserve su eficacia biológica y que la hipótesis de que el agua conserve la memoria de solutos anteriores es tan innecesaria como fantástica. No acusó de fraude: primero se especuló con que alguien del laboratorio estuviera gastando una broma a Benveniste y después se concluyó que el laboratorio había alimentado un autoengaño sobre la interpretación de sus datos. El informe señaló también que el control estadístico era deficiente, que se excluían datos que no encajaban y que el fenómeno no era reproducible.\n\nEn el mismo número Benveniste comparó la visita con una caza de brujas y con el macartismo, reprochó a un equipo sin biólogos haber creado un clima de sospecha, se quejó de Stewart y sugirió que Randi distraía al técnico con trucos de magia; luego matizó que los trucos habían sido bien recibidos. Atribuyó los fallos a controles erráticos, exceso de trabajo y un diseño impuesto, y se negó a retractarse. Maddox respondió que el procedimiento se había acordado de antemano y que las objeciones llegaron después del fracaso: dijo «siento que no encontráramos nada más interesante» y que los resultados iniciales se debían con toda probabilidad al efecto de la expectativa del observador. El artículo no se retiró. El debate siguió en las cartas de Nature durante varios números hasta que la junta editorial lo dio por cerrado, y continuó en la prensa francesa; en septiembre Benveniste debatió en directo con Randi en el programa británico After Dark.\n\nUno de los coautores, Francis Beauvais, reconoció años después que las pruebas sin ocultar solían dar lo esperado —muestras ultradiluidas activas y controles no—, mientras que en las ciegas los resultados eran casi siempre aleatorios: algunos controles aparecían activos y algunas muestras supuestamente activas no tenían efecto."
-      }
-     ]
-    },
-    {
-     "titulo": "Réplicas, «biología digital» y ensayos militares",
-     "cuando": "1991 – 2009",
-     "partes": [
+       "texto": "En el mismo número Benveniste comparó la visita con una caza de brujas y con el macartismo, reprochó a un equipo sin biólogos haber creado un clima de sospecha, se quejó de Stewart y sugirió que Randi distraía al técnico con trucos de magia; luego matizó que los trucos habían sido bien recibidos. Atribuyó los fallos a controles erráticos, exceso de trabajo y un diseño impuesto, y se negó a retractarse. Maddox respondió que el procedimiento se había acordado de antemano y que las objeciones llegaron después del fracaso: dijo «siento que no encontráramos nada más interesante» y que los resultados iniciales se debían con toda probabilidad al efecto de la expectativa del observador. El artículo no se retiró. El debate siguió en las cartas de Nature durante varios números hasta que la junta editorial lo dio por cerrado, y continuó en la prensa francesa; en septiembre Benveniste debatió en directo con Randi en el programa británico After Dark.\n\nUno de los coautores, Francis Beauvais, reconoció años después que las pruebas sin ocultar solían dar lo esperado —muestras ultradiluidas activas y controles no—, mientras que en las ciegas los resultados eran casi siempre aleatorios: algunos controles aparecían activos y algunas muestras supuestamente activas no tenían efecto."
+      },
       {
        "nivel": "hecho",
-       "texto": "Un estudio publicado en Experientia en 1992 no halló efecto. En 1993 Nature publicó el de S. J. Hirst y otros: siguiendo lo más fielmente posible el método original no encontraron ningún cambio ligado a la dilución, aunque reconocían en sus datos una variación que no supieron explicar. En 1991 Benveniste había publicado nuevos resultados, supervisados por el estadístico Alfred Spira, en los informes de la Academia de Ciencias francesa, rebajados a «derecho de réplica». El periodista Michel de Pracontal observó que los positivos se concentraban en las muestras leídas por Davenas.\n\nEn 1999 un ensayo europeo con participación de Madeleine Ennis, de la Queen's University de Belfast, dijo haber reproducido el efecto; entre sus firmantes figuran Belon y Sainte-Laudy. Ennis publicó en 2001 otro trabajo favorable con un recuento automatizado y en 2004 apareció en Inflammation Research una nueva conclusión a favor. Una prueba para el programa Horizon de la BBC, supervisada por John Enderby, vicepresidente de la Royal Society, siguió el procedimiento de Ennis y no encontró efecto; Ennis sostuvo que no se había respetado su protocolo. El programa estadounidense 20/20 también lo intentó sin éxito. Las Wikipedias en francés e inglés no coinciden en la fecha ni en quién participó en el ensayo televisado. La inglesa añade que Randi había pasado su oferta de un millón de dólares al programa, que Brian Josephson, premio Nobel de Física, dio su apoyo público a Benveniste, que en 2003 el químico Louis Rey, de Lausana, informó de picos de termoluminiscencia distintos en muestras congeladas de disoluciones homeopáticas de litio y cloruro sódico expuestas a radiación —resultado que nunca se replicó y que el propio Benveniste criticó porque no era ciego—, y que en 2009 el virólogo Luc Montagnier, premio Nobel por el descubrimiento del VIH, afirmó en una revista que él mismo había creado y que aceptó el trabajo tres días después de recibirlo que el ADN de bacterias y virus muy diluido emite ondas de radio. El aparato empleado lo había desarrollado Benveniste, y una prueba independiente encargada por DARPA no logró reproducir ningún efecto de las señales digitales.\n\nEn los años noventa Benveniste sostuvo que la información podía grabarse como señal electromagnética, digitalizarse y enviarse a otra muestra de agua: por teléfono en 1997 y más tarde por internet. Ese año fundó la empresa DigiBio para desarrollarlo y comercializarlo. La Wikipedia en inglés cuenta que, tras el trabajo de 1997, publicó otros en 1999 y 2000 en la controvertida Medical Hypotheses, no revisada por pares, sobre transmisión remota; que el físico Robert Park lo criticó y Josephson desafió a la American Physical Society a supervisar una prueba a doble ciego por internet; la APS aceptó y ofreció cubrir los gastos, Randi añadió su premio de un millón de dólares, pero según Randi no siguieron adelante. A petición de la agencia de investigación militar estadounidense DARPA, un equipo coordinado por Wayne Jonas, homeópata y entonces director del centro público de medicina complementaria, intentó replicar el bloqueo de la coagulación con una señal grabada; Benveniste y su laboratorio participaron. El resultado, publicado en 2006 en el FASEB Journal, fue que no había efectos replicables. Los positivos aparecían solo cuando manejaba el equipo un colaborador concreto de Benveniste (Jamal Aïssa, según la Wikipedia en francés); los autores no detectaron manipulación ni contaminación que lo explicara, pero tampoco las descartaron. Benveniste admitió haber notado que ciertas personas obtenían efectos digitales y otras no."
+       "texto": "Un estudio publicado en Experientia en 1992 no halló efecto. En 1993 Nature publicó el de S. J. Hirst y otros: siguiendo lo más fielmente posible el método original no encontraron ningún cambio ligado a la dilución, aunque reconocían en sus datos una variación que no supieron explicar. En 1991 Benveniste había publicado nuevos resultados, supervisados por el estadístico Alfred Spira, en los informes de la Academia de Ciencias francesa, rebajados a «derecho de réplica». El periodista Michel de Pracontal observó que los positivos se concentraban en las muestras leídas por Davenas."
       }
      ]
     },
@@ -184023,21 +182972,55 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La objeción principal es que los enlaces de hidrógeno entre moléculas de agua se rompen y se rehacen en una billonésima de segundo, sin tiempo para guardar una forma. Otra: no se explica por qué el agua no recordaría todo lo que ha tocado antes. La Wikipedia en inglés subraya que la memoria del agua contradice el conocimiento de la química física y que las pocas explicaciones propuestas no forman una teoría aceptada. Martin Chaplin y los homeópatas responden que la teoría solo alude al agua diluida y agitada a propósito. Para Brian Josephson, Chaplin y Rustum Roy, esas críticas ignoran la ciencia del agua como material; algunos autores proponen agregados o nanoestructuras, y otros niegan que se hayan observado.\n\nEn el propio campo homeopático, Peter Fisher, director de la revista Homeopathy, admitió que el método de Benveniste no da resultados reproducibles y que el episodio perjudicó la imagen de la homeopatía. La Wikipedia en inglés recoge que un número especial de esa revista, dedicado al problema, reunió teorías muy distintas —intercambio electromagnético de información entre moléculas, ruptura de la simetría temporal, termoluminiscencia, entrelazamiento descrito por una nueva teoría cuántica, formación de peróxido de hidrógeno o de clatratos— y que algunas exigirían derribar buena parte de la física del siglo XX. Fisher lo resumió diciendo que la memoria del agua es un mal recuerdo que proyecta una larga sombra sobre la homeopatía y que muchos científicos la asocian con ciencia pobre o incluso fraudulenta."
+       "texto": "La objeción principal es que los enlaces de hidrógeno entre moléculas de agua se rompen y se rehacen en una billonésima de segundo, sin tiempo para guardar una forma. Otra: no se explica por qué el agua no recordaría todo lo que ha tocado antes. La Wikipedia en inglés subraya que la memoria del agua contradice el conocimiento de la química física y que las pocas explicaciones propuestas no forman una teoría aceptada. Martin Chaplin y los homeópatas responden que la teoría solo alude al agua diluida y agitada a propósito. Para Brian Josephson, Chaplin y Rustum Roy, esas críticas ignoran la ciencia del agua como material; algunos autores proponen agregados o nanoestructuras, y otros niegan que se hayan observado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el propio campo homeopático, Peter Fisher, director de la revista Homeopathy, admitió que el método de Benveniste no da resultados reproducibles y que el episodio perjudicó la imagen de la homeopatía. La Wikipedia en inglés recoge que un número especial de esa revista, dedicado al problema, reunió teorías muy distintas —intercambio electromagnético de información entre moléculas, ruptura de la simetría temporal, termoluminiscencia, entrelazamiento descrito por una nueva teoría cuántica, formación de peróxido de hidrógeno o de clatratos— y que algunas exigirían derribar buena parte de la física del siglo XX. Fisher lo resumió diciendo que la memoria del agua es un mal recuerdo que proyecta una larga sombra sobre la homeopatía y que muchos científicos la asocian con ciencia pobre o incluso fraudulenta. Para la mayoría de los científicos, la única evidencia es el trabajo defectuoso de Benveniste; entre los homeópatas, en cambio, la noción se tomó en serio como posible explicación de sus remedios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el agua bombeada con turbina cristaliza peor —tanto al congelarse como en la cristalización sensible de Steiner— que el agua vorticizada, y deduce de ello que el agua guarda memoria también de los tratos mecánicos y no solo de las palabras o las emociones."
       }
      ]
     },
     {
-     "titulo": "Emoto, los cristales de hielo y las lecturas alternativas",
+     "titulo": "Réplicas favorables, «biología digital» y ensayos militares",
+     "cuando": "1997 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1999 un ensayo europeo con participación de Madeleine Ennis, de la Queen's University de Belfast, dijo haber reproducido el efecto; entre sus firmantes figuran Belon y Sainte-Laudy. Ennis publicó en 2001 otro trabajo favorable con un recuento automatizado y en 2004 apareció en Inflammation Research una nueva conclusión a favor. Una prueba para el programa Horizon de la BBC, supervisada por John Enderby, vicepresidente de la Royal Society, siguió el procedimiento de Ennis y no encontró efecto; Ennis sostuvo que no se había respetado su protocolo. El programa estadounidense 20/20 también lo intentó sin éxito. Las Wikipedias en francés e inglés no coinciden en la fecha ni en quién participó en el ensayo televisado. La inglesa añade que Randi había pasado su oferta de un millón de dólares al programa y que Brian Josephson, premio Nobel de Física, dio su apoyo público a Benveniste."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En los años noventa Benveniste sostuvo que la información podía grabarse como señal electromagnética, digitalizarse y enviarse a otra muestra de agua: por teléfono en 1997 y más tarde por internet. Su idea era que la «memoria» del agua homeopática era una firma electromagnética que podía captarse con una bobina de cobre, digitalizarse y transmitirse por cable o por internet a un recipiente de agua común. Ese año fundó la empresa DigiBio para desarrollarlo y comercializarlo. La Wikipedia en inglés cuenta que, tras el trabajo de 1997, publicó otros en 1999 y 2000 en la controvertida Medical Hypotheses, no revisada por pares, sobre transmisión remota; que el físico Robert Park lo criticó y Josephson desafió a la American Physical Society a supervisar una prueba a doble ciego por internet; la APS aceptó y ofreció cubrir los gastos, Randi añadió su premio de un millón de dólares, pero según Randi no siguieron adelante."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A petición de la agencia de investigación militar estadounidense DARPA, un equipo coordinado por Wayne Jonas, homeópata y entonces director del centro público de medicina complementaria, intentó replicar el bloqueo de la coagulación con una señal grabada; Benveniste y su laboratorio participaron. El resultado, publicado en 2006 en el FASEB Journal, fue que no había efectos replicables. Los positivos aparecían solo cuando manejaba el equipo un colaborador concreto de Benveniste (Jamal Aïssa, según la Wikipedia en francés); los autores no detectaron manipulación ni contaminación que lo explicara, pero tampoco las descartaron. Benveniste admitió haber notado que ciertas personas obtenían efectos digitales y otras no."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2003 Louis Rey, químico de Lausana, publicó que muestras congeladas de disoluciones homeopáticas de litio y de cloruro sódico expuestas a radiación daban picos de termoluminiscencia distintos de los del agua pura, lo que según él sugería redes de enlaces de hidrógeno diferentes. El resultado nunca se replicó, no se acepta en general y el propio Benveniste lo criticó porque no era ciego. En enero de 2009 Luc Montagnier, virólogo premio Nobel por el descubrimiento del VIH, afirmó que el ADN de bacterias y virus patógenos muy diluido en agua emite ondas de radio que él podía detectar. Lo publicó en una revista que él mismo había creado y que aceptó el trabajo tres días después de recibirlo, aparentemente sin revisión convencional. El aparato detector lo había desarrollado Benveniste, y una prueba independiente encargada por DARPA no logró reproducir ningún efecto de las señales digitales. En 2010 aceptó dirigir un nuevo instituto de investigación en la Universidad Jiaotong de Shanghái y sostuvo que sus hallazgos eran muy reproducibles y que esperaba confirmación de otros laboratorios."
+      }
+     ]
+    },
+    {
+     "titulo": "Masaru Emoto, los cristales de hielo y las lecturas alternativas",
      "cuando": "1943 – 2014",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Masaru Emoto nació en Yokohama el 22 de julio de 1943 y murió el 17 de octubre de 2014. Se graduó en Relaciones Internacionales por la Universidad de la Ciudad de Yokohama, trabajó en la oficina de Nagoya del diario Yomiuri Shimbun y en 1986 fundó la empresa International Health Medical. En 1989 obtuvo los derechos exclusivos para comercializar el Magnetic Resonance Analyzer, un aparato patentado por Ronald Weinstock que, según sus promotores, detectaba el campo magnético del pelo humano y diagnosticaba casi cualquier enfermedad; Emoto lo rebautizó como Vibration-o-Meter, se hizo operador y montó un negocio de vibraciones. En 1992 se hizo doctor en Medicina Alternativa por la Open International University for Alternative Medicine, una universidad de la India que vendía títulos ilegítimos y fue cerrada. Fue presidente emérito de la International Water For Life Foundation, una fundación sin ánimo de lucro de Oklahoma City.\n\nDesde 1999 publicó varios volúmenes de «Mensajes del agua», con fotografías de cristales de hielo y experimentos como el del arroz en agua durante treinta días. Sostenía que el agua es el plano de nuestra realidad y que las energías y vibraciones emocionales cambian su estructura física: exponía el agua en vasos a palabras, imágenes o música, la congelaba y examinaba con microscopio lo agradable o desagradable que resultaban los cristales. Afirmaba que el agua de manantial da formas geométricas hermosas y la contaminada estructuras deformes o aleatorias, y que luces ultravioleta o ciertas ondas electromagnéticas podían borrar esas diferencias. Su libro «The Hidden Messages in Water» (2004) fue un superventas del New York Times.\n\nDean Radin publicó en 2006, con Emoto y colaboradores, un ensayo a doble ciego en la revista Explore: un grupo en Japón se concentró en la fotografía de algunas botellas y las imágenes de sus cristales fueron valoradas como más bellas por voluntarios que no sabían cuál era cuál. Brian Dunning (Skeptoid) critica que un colaborador de Emoto elegía dónde mirar y qué fotos enviar, de modo que casi todos los pasos dependían de preferencias personales. Hubo un segundo ensayo, a triple ciego, publicado en el Journal of Scientific Exploration: unas 1.900 personas en Austria y Alemania dirigieron su intención a agua guardada en California y más de 2.500 jueces puntuaron las fotos; según el resumen que reproduce Radin, las imágenes del agua tratada se valoraron como más bellas que las de control (p = 0,03, a una cola), y Radin rechaza expresamente que ese ensayo diera negativo. La Wikipedia en inglés data en 2008 la publicación de resultados de Emoto en esa revista, firmados con Takashige Kizu, del instituto de Emoto, y con Dean Radin y Nancy Lund, del Institute of Noetic Sciences. Añade que comentaristas le critican por controles insuficientes, por no dar detalles de sus experimentos y por diseñarlos de forma que permiten manipulación o error; el bioquímico William Reville escribió que es muy improbable que haya realidad tras las afirmaciones de Emoto, y el médico Harriet A. Hall que es difícil ver cómo alguien podría confundirlo con ciencia. En 2003 James Randi le invitó a su premio de un millón de dólares si reproducía el experimento en condiciones pactadas; no recibió respuesta. Radin reconoce en el primer ensayo un efecto menor que el que sugieren los libros de Emoto, y en lo consultado no consta una confirmación independiente."
+       "texto": "Masaru Emoto nació en Yokohama el 22 de julio de 1943 y murió el 17 de octubre de 2014. Se graduó en Relaciones Internacionales por la Universidad de la Ciudad de Yokohama, trabajó en la oficina de Nagoya del diario Yomiuri Shimbun y en 1986 fundó la empresa International Health Medical. En 1989 obtuvo los derechos exclusivos para comercializar el Magnetic Resonance Analyzer, un aparato patentado por Ronald Weinstock que, según sus promotores, detectaba el campo magnético del pelo humano y diagnosticaba casi cualquier enfermedad; Emoto lo rebautizó como Vibration-o-Meter, se hizo operador y montó un negocio de vibraciones. En 1992 se hizo doctor en Medicina Alternativa por la Open International University for Alternative Medicine, una universidad de la India que vendía títulos ilegítimos y fue cerrada. Fue presidente emérito de la International Water For Life Foundation, una fundación sin ánimo de lucro de Oklahoma City."
       },
       {
-       "nivel": "tesis",
-       "texto": "Algunos divulgadores sostienen que el agua guarda información de los campos de torsión descritos por Dankachov, y que ahí estaría quizá el secreto de la homeopatía. En esa lectura, la memoria del agua quedaría respaldada por los experimentos de Benveniste, por las fotografías de cristales de hielo de Masaru Emoto y por los agregados o clusters que describe David Schweitzer. El mismo enfoque añade la radiónica de Malcolm Rae, que según esta versión habría producido medicamentos homeopáticos sin sustancia mediante tarjetas con patrones de forma y color, y presenta el cuarzo de Marcel Vogel (1917–1991) como un amplificador de información."
+       "nivel": "hecho",
+       "texto": "Desde 1999 publicó varios volúmenes de «Mensajes del agua», con fotografías de cristales de hielo y experimentos como el del arroz en agua durante treinta días. Sostenía que el agua es el plano de nuestra realidad y que las energías y vibraciones emocionales cambian su estructura física: exponía el agua en vasos a palabras, imágenes o música, la congelaba y examinaba con microscopio lo agradable o desagradable que resultaban los cristales. Afirmaba que el agua de manantial da formas geométricas hermosas y la contaminada estructuras deformes o aleatorias, y que luces ultravioleta o ciertas ondas electromagnéticas podían borrar esas diferencias. Su libro «The Hidden Messages in Water» (2004) fue un superventas del New York Times."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Dean Radin publicó en 2006, con Emoto y colaboradores, un ensayo a doble ciego en la revista Explore: un grupo en Japón se concentró en la fotografía de algunas botellas y las imágenes de sus cristales fueron valoradas como más bellas por voluntarios que no sabían cuál era cuál. Brian Dunning (Skeptoid) critica que un colaborador de Emoto elegía dónde mirar y qué fotos enviar, de modo que casi todos los pasos dependían de preferencias personales. Hubo un segundo ensayo, a triple ciego, publicado en el Journal of Scientific Exploration: unas 1900 personas en Austria y Alemania dirigieron su intención a agua guardada en California y más de 2500 jueces puntuaron las fotos; según el resumen que reproduce Radin, las imágenes del agua tratada se valoraron como más bellas que las de control (p = 0,03, a una cola), y Radin rechaza expresamente que ese ensayo diera negativo. La Wikipedia en inglés data en 2008 la publicación de resultados de Emoto en esa revista, firmados con Takashige Kizu, del instituto de Emoto, y con Dean Radin y Nancy Lund, del Institute of Noetic Sciences. Añade que comentaristas le critican por controles insuficientes, por no dar detalles de sus experimentos y por diseñarlos de forma que permiten manipulación o error; el bioquímico William Reville escribió que es muy improbable que haya realidad tras las afirmaciones de Emoto, y el médico Harriet A. Hall que es difícil ver cómo alguien podría confundirlo con ciencia. En 2003 James Randi le invitó a su premio de un millón de dólares si reproducía el experimento en condiciones pactadas; no recibió respuesta. Radin reconoce en el primer ensayo un efecto menor que el que sugieren los libros de Emoto, y en lo consultado no consta una confirmación independiente."
       },
       {
        "nivel": "tesis",
@@ -184045,7 +183028,37 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Y hay quien afirma que el agua bombeada con turbina cristaliza peor —tanto al congelarse como en la cristalización sensible de Steiner— que el agua vorticizada, de donde deduce que el agua guarda memoria también de los tratos mecánicos y no solo de las palabras o las emociones."
+       "texto": "Una corriente divulgativa afirma que el agua almacena información de los campos de torsión que habría descrito Dankachov y que esa sería quizá la clave de la homeopatía. Como aval aduce los experimentos de Benveniste, las fotografías de cristales de hielo de Masaru Emoto y los agregados o clústeres descritos por David Schweitzer. La misma corriente suma la radiónica de Malcolm Rae, que habría elaborado remedios homeopáticos sin sustancia con tarjetas de patrones de forma y color, y el cuarzo de Marcel Vogel (1917–1991), que sería un amplificador de información."
+      }
+     ]
+    },
+    {
+     "titulo": "Los clústeres de agua y el cristal líquido atribuido a Esther del Río",
+     "cuando": "Siglos XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En química, un clúster de agua es una agrupación discreta de moléculas de agua unidas por enlaces de hidrógeno. Muchos se han predicho con modelos teóricos y algunos se han detectado experimentalmente en el hielo, en el agua líquida a granel, en fase gaseosa, en mezclas diluidas con disolventes no polares y como agua de hidratación en redes cristalinas. El más sencillo es el dímero (H2O)2.\n\nLos modelos teóricos predicen clústeres cíclicos (H2O)n para n de 3 a 60 y estructuras más complejas, como un clúster fullereno (H2O)28 y una red icosaédrica de 280 moléculas de agua, de unos 3 nm, formada por capas icosaédricas anidadas (con capas de 280 y 100 moléculas); también hay modelos de más de 700 moléculas, aún no observados experimentalmente. Otros modelos intentan explicar las propiedades del agua líquida a partir de la formación de clústeres, pero ninguno ha reproducido todavía el máximo de densidad que se mide experimentalmente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los experimentos confirman los clústeres sobre todo en la fase gaseosa, en mezclas diluidas de agua con disolventes no polares como el benceno o con helio líquido, y en hidratos cristalinos. La geometría del mismo hexámero cambia según el entorno: plana en helio líquido, en silla en disolventes orgánicos y en jaula en fase gaseosa. La observación de esas estructuras en el seno del agua líquida es difícil por su corta vida: los enlaces de hidrógeno se rompen y se vuelven a formar continuamente en escalas más rápidas que 200 femtosegundos. La física del agua no acepta que el agua líquida conserve una estructura capaz de guardar información; es el argumento principal contra la «memoria del agua»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura atribuye a la doctora mexicana Esther del Río haber descubierto que el agua del cuerpo es un cristal líquido organizado en clatratos de 37 moléculas —un icosaedro truncado— que transmitiría información lumínica y eléctrica a gran velocidad, sobre todo en el tejido conjuntivo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que con la edad se pierde la capacidad de formar esa estructura, lo que desorientaría a las células, y que Esther del Río habría desarrollado un mecanismo para fabricar agua cristal-líquido que se puede beber."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según ese relato, fuera del cuerpo el agua formaría clústeres que retienen la firma electromagnética de las sustancias, lo que explicaría la homeopatía, las esencias florales y los cristales de Emoto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay también quien elogia a la doctora mexicana Esther del Río por explicar bien los clatratos y los macroclústeres que forma el agua."
       }
      ]
     },
@@ -184054,10 +183067,33 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "En lo leído no consta una confirmación independiente aceptada de que el agua conserve memoria de lo disuelto. El patrón que recogen las fuentes es llamativo: en la visita de 1988 el efecto aparecía sin ocultar las muestras y se perdía al ocultarlas, y en la prueba de 2006 dependía de quién manejaba el equipo. Hay informes favorables (1999, 2001, 2004 y los ensayos de Radin sobre la valoración estética de las fotos de Emoto), pero Radin reconoce en el primero un efecto menor que el que sugieren los libros de Emoto, Dunning critica la selección subjetiva de las imágenes y no se ha leído una confirmación independiente. Tampoco hay una explicación física aceptada: no se sabe si llega a formarse alguna nanoestructura ni cómo podría durar. Es una lectura de trabajo, no un dato comprobado.\n\nSobre el dinero: el interés de Boiron está documentado. En lo leído no consta quién pagaba a los grupos que no reprodujeron el efecto, salvo en la réplica de 2006, financiada por el Departamento de Defensa estadounidense y hecha con participación de Benveniste. Sobre Dankachov, Schweitzer, Rae y Vogel no se ha leído ninguna fuente que respalde lo que se les atribuye. Quedan por consultar el artículo original de 1988, el informe de Maddox, el libro de Michel Schiff (a favor) y el de Pracontal (en contra) y los dos ensayos de Radin; esta vez se leyeron la entrada española e inglesa sobre la memoria del agua y la inglesa sobre Masaru Emoto."
+       "texto": "En lo leído no consta una confirmación independiente aceptada de que el agua conserve memoria de lo disuelto. El patrón que recogen las fuentes es llamativo: en la visita de 1988 el efecto aparecía sin ocultar las muestras y se perdía al ocultarlas, y en la prueba de 2006 dependía de quién manejara el equipo. Hay informes favorables (1999, 2001, 2004 y los ensayos de Radin sobre la valoración estética de las fotos de Emoto), pero Radin reconoce en el primero un efecto menor que el que sugieren los libros de Emoto, Dunning critica la selección subjetiva de las imágenes y no se ha leído una confirmación independiente. Tampoco hay una explicación física aceptada: no se sabe si llega a formarse alguna nanoestructura ni cómo podría durar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre el dinero, el interés de Boiron está documentado. En lo leído no consta quién pagaba a los grupos que no reprodujeron el efecto, salvo en la réplica de 2006, financiada por el Departamento de Defensa estadounidense y hecha con participación de Benveniste."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre Dankachov, Schweitzer, Rae y Vogel no se ha leído ninguna fuente que respalde lo que se les atribuye. Tampoco hay prueba reproducible de que el agua líquida conserve información de solutos, de que el agua del cuerpo sea un cristal líquido con función informativa ni de que los clústeres retengan firmas electromagnéticas que expliquen la homeopatía, las esencias florales o los cristales de Emoto."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No constan fechas ni datos biográficos de Esther del Río. Los artículos de Wikipedia leídos no la mencionan, ni mencionan clatratos de 37 moléculas en el cuerpo, macroclústeres informativos, un mecanismo para fabricar agua cristal-líquido potable ni un producto con ese nombre y respaldo clínico; la búsqueda registrada en la ficha oficial tampoco encontró fuentes independientes sobre esos puntos. Los supuestos efectos terapéuticos del agua cristal-líquido y las afirmaciones de transmisión remota de Benveniste o Montagnier no han sido confirmados de forma independiente."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La teoría de los clústeres sigue abierta en otro sentido: hay modelos teóricos y observaciones en gases, hielos y mezclas diluidas, pero ningún modelo de clústeres del agua líquida reproduce aún todas sus propiedades. Los modelos describen agrupaciones finitas como (H2O)28 o redes icosaédricas de 280 moléculas en condiciones específicas; no hay en lo leído una estructura de 37 moléculas que actúe como descripción aceptada del agua del cuerpo. La memoria del agua se considera pseudociencia y la comunidad científica no la acepta; los artículos describen el agua líquida como una red de enlaces de hidrógeno que se rompen y reforman en menos de 200 femtosegundos."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Quedan por consultar el artículo original de 1988, el informe de Maddox, el libro de Michel Schiff (a favor) y el de Pracontal (en contra) y los dos ensayos de Radin; esta vez se leyeron las entradas inglesas sobre la memoria del agua, Masaru Emoto y los clústeres de agua."
       }
      ]
     }
+   ],
+   "alias": [
+    "agua-cristal-liquido-esther-del-rio"
    ],
    "vista": "ciencia"
   },
@@ -186052,6 +185088,25 @@ window.CRONO = {
      "resumen": "Según Román, el pleomorfismo (descubierto por Enderlein) es el cambio de forma de bacterias y células para metabolizar y eliminar tóxicos como el arsénico, y lo aplica a la tuberculosis, la cándida y el cáncer.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-ciencia-manipulada",
+     "ubicacion": "min. 1:16:37",
+     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=4597s",
+     "resumen": "Un antes y un después para el análisis de sangre en campo oscuro.",
+     "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "trioria-del-todo-libro",
+     "ubicacion": "pp. 126-127",
+     "url": null,
+     "resumen": "Según el autor, el zoólogo alemán Enderlein (1872-1968), inspirado en Béchamp, observó con microscopio de campo oscuro unos coloides albuminosos de la sangre, los protitos, equivalentes a las microzimas, y describió su ciclo coloide-bacteria-hongo, regido por el pH del medio interno: a mayor acidez, más virulentos; a pH normal ligeramente alcalino, involucionan a formas inocuas.",
+     "contradice": [],
+     "coincide": [
+      "artur-sala"
+     ]
     }
    ],
    "oficial": {
@@ -186065,7 +185120,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Günther Enderlein",
       "url": "https://en.wikipedia.org/wiki/G%C3%BCnther_Enderlein",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Pleomorfismo (microbiología)",
@@ -186080,11 +185135,16 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): 714-X",
       "url": "https://en.wikipedia.org/wiki/714-X",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Antoine Béchamp",
       "url": "https://en.wikipedia.org/wiki/Antoine_B%C3%A9champ",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (de): Günther Enderlein",
+      "url": "https://de.wikipedia.org/wiki/G%C3%BCnther_Enderlein",
       "consultado": "2026-12-19"
      }
     ]
@@ -186093,10 +185153,6 @@ window.CRONO = {
     {
      "id": "microzimas-bechamp",
      "nota": "Según Artur Sala, las microzimas de Béchamp son la base del pleomorfismo."
-    },
-    {
-     "id": "gunther-enderlein",
-     "nota": "Artur Sala menciona a Günther Enderlein en este episodio."
     },
     {
      "id": "gaston-naessens",
@@ -186127,25 +185183,21 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Pierre Jacques Antoine Béchamp nació en Bassing (Francia) el 16 de octubre de 1816, hijo de un molinero, y murió el 15 de abril de 1908. De niño, entre los 7 y los 18 años, vivió en Bucarest con un tío que trabajaba en la embajada francesa. Se formó en la Universidad de Estrasburgo, donde se doctoró en ciencias en 1853 y en medicina en 1856, y regentó una farmacia. En 1854 obtuvo la cátedra de química de esa universidad, que antes había ocupado Louis Pasteur; en 1856 pasó a Montpellier, donde siguió hasta 1876, y después fue decano de la Facultad Católica de Medicina de Lille. Su disputa con Pasteur llegó a provocar intentos de incluir su obra en el Índice de Libros Prohibidos; se jubiló bajo esa presión en 1886, regentó un tiempo una farmacia con su hijo y se instaló en París, donde la Sorbona le dio un laboratorio pequeño. Tuvo entre sus alumnos al médico Victor Galippe. Murió a los 91 años con su obra sumida en la oscuridad científica, mientras se imponía la teoría de los gérmenes de Pasteur; el obituario del British Medical Journal lo recordó como un nombre ligado a viejas controversias que no valía la pena reavivar."
+       "texto": "Pierre Jacques Antoine Béchamp nació en Bassing (Francia) el 16 de octubre de 1816, hijo de un molinero, y murió el 15 de abril de 1908. Entre los siete y los dieciocho años vivió en Bucarest con un tío que trabajaba en la embajada francesa. Se formó en la Universidad de Estrasburgo, donde se doctoró en ciencias en 1853 y en medicina en 1856, y regentó una farmacia. En 1854 obtuvo la cátedra de química de esa universidad, que antes había ocupado Louis Pasteur; en 1856 pasó a Montpellier, donde siguió hasta 1876, y después fue decano de la Facultad Católica de Medicina de Lille. Su disputa con Pasteur llegó a provocar intentos de incluir su obra en el Índice de Libros Prohibidos; se jubiló bajo esa presión en 1886, regentó un tiempo una farmacia con su hijo y se instaló en París, donde la Sorbona le dio un laboratorio pequeño. Tuvo entre sus alumnos al médico Victor Galippe. Murió a los 91 años con su obra sumida en la oscuridad científica, mientras se imponía la teoría de los gérmenes de Pasteur; el obituario del British Medical Journal lo recordó como un nombre ligado a viejas controversias que no valía la pena reavivar.\n\nSe le reconocen aportaciones químicas: desarrolló la reducción que lleva su nombre, un método barato para producir anilina que permitió a William Henry Perkin poner en marcha la industria de los tintes sintéticos, y sintetizó el primer fármaco orgánico arsenical, el ácido arsanílico, del que Paul Ehrlich obtendría después el salvarsan, primer quimioterápico. Su rivalidad con Pasteur comenzó por quién había explicado antes la fermentación por microorganismos, continuó por la pebrina del gusano de seda y acabó entrando en la validez de la teoría de los gérmenes."
       },
       {
        "nivel": "hecho",
-       "texto": "A Béchamp se le reconocen aportaciones químicas: desarrolló la reducción que lleva su nombre, un método barato para producir anilina que permitió a William Henry Perkin poner en marcha la industria de los tintes sintéticos, y sintetizó el primer fármaco orgánico arsenical, el ácido arsanílico, del que Paul Ehrlich obtendría después el salvarsan, primer quimioterápico. Su rivalidad con Pasteur comenzó por quién había explicado antes la fermentación por microorganismos, continuó por la pebrina del gusano de seda y acabó entrando en la validez de la teoría de los gérmenes."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Béchamp afirmó que unas «granulaciones moleculares» de los líquidos biológicos eran las unidades elementales de la vida. Las llamó microzimas y les atribuyó producir enzimas y células y evolucionar, en condiciones favorables, hacia organismos multicelulares. Negó que las bacterias pudieran invadir a un animal sano y enfermarlo: para él, unas condiciones desfavorables del huésped y del ambiente desestabilizan las microzimas propias y descomponen el tejido produciendo bacterias patógenas. La teoría celular y la de los gérmenes se impusieron y el consenso científico actual rechaza las teorías granulares; la microzímica sobrevive en pequeños grupos, sobre todo de medicina alternativa. El artículo recoge que quienes hoy difunden estas ideas, también llamados negacionistas de la teoría de los gérmenes, sostienen que Béchamp fue injustamente ignorado y acusan a Pasteur de haber plagiado y suprimido su trabajo, citando obras como «Béchamp or Pasteur: A Lost Chapter in the History of Biology», de Ethel Douglas Hume, de los años veinte."
+       "texto": "Béchamp afirmó que unas «granulaciones moleculares» de los líquidos biológicos eran las unidades elementales de la vida. Las llamó microzimas y les atribuyó producir enzimas y células y evolucionar, en condiciones favorables, hacia organismos multicelulares. Negó que las bacterias pudieran invadir a un animal sano y enfermarlo: para él, unas condiciones desfavorables del huésped y del ambiente desestabilizan las microzimas propias y descomponen el tejido produciendo bacterias patógenas.\n\nLa teoría celular y la de los gérmenes se impusieron y el consenso científico actual rechaza las teorías granulares; la microzímica sobrevive en pequeños grupos, sobre todo de medicina alternativa. El artículo recoge que quienes hoy difunden estas ideas, también llamados negacionistas de la teoría de los gérmenes, sostienen que Béchamp fue injustamente ignorado y acusan a Pasteur de haber plagiado y suprimido su trabajo, citando obras como «Béchamp or Pasteur: A Lost Chapter in the History of Biology», de Ethel Douglas Hume, de los años veinte."
       }
      ]
     },
     {
-     "titulo": "Dos teorías opuestas sobre los microbios",
+     "titulo": "El choque entre monomorfistas y pleomorfistas",
      "cuando": "Finales del siglo XIX – años veinte",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En las primeras décadas del siglo XX, «pleomorfismo» nombraba una idea fuerte: que las bacterias cambian de forma, de sistema biológico o de método reproductivo según las señales del ambiente. La teoría monomórfica, apoyada por Louis Pasteur, Rudolf Virchow, Ferdinand Cohn y Robert Koch, se convirtió en el paradigma dominante: se acepta casi universalmente que cada célula bacteriana procede de otra anterior de tamaño y forma prácticamente iguales. El término dividió a los microbiólogos en dos escuelas. Entre los pleomorfistas figuran Antoine Béchamp, Ernst Almquist, Günther Enderlein, Albert Calmette, Gaston Naessens, Royal Raymond Rife y Lida Mattman. El artículo en inglés presenta a Béchamp como proponente histórico ya en el siglo XIX, es decir, antes que Enderlein. En 1997 Milton Wainwright escribía que el pleomorfismo bacteriano no tenía amplia aceptación entre los microbiólogos modernos de entonces."
+       "texto": "En las primeras décadas del siglo XX, «pleomorfismo» nombraba una idea fuerte: que las bacterias cambian de forma, de sistema biológico o de método reproductivo según las señales del ambiente. La teoría monomórfica, apoyada por Louis Pasteur, Rudolf Virchow, Ferdinand Cohn y Robert Koch, se convirtió en el paradigma dominante: cada célula bacteriana procede de otra anterior de tamaño y forma prácticamente iguales. El término dividió a los microbiólogos en dos escuelas. Entre los pleomorfistas figuran Antoine Béchamp, Ernst Almquist, Günther Enderlein, Albert Calmette, Gaston Naessens, Royal Raymond Rife y Lida Mattman. El artículo en inglés presenta a Béchamp como proponente histórico ya en el siglo XIX, antes que Enderlein; en 1997 Milton Wainwright escribía que el pleomorfismo bacteriano no tenía amplia aceptación entre los microbiólogos modernos de entonces."
       },
       {
        "nivel": "hecho",
@@ -186153,43 +185205,85 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Una lectura presenta el asunto como dos teorías opuestas. Del lado del monomorfismo de Pasteur estaría la idea de que cada microbio tiene una forma fija, de que los gérmenes llegan de fuera y causan la enfermedad y de que la sangre sana es estéril, de donde procederían los antibióticos. Del lado del pleomorfismo de Béchamp, un mismo microorganismo cambiaría de forma según el medio, el pH y el oxígeno; los gérmenes serían un síntoma y las microzimas estarían siempre en la sangre, dispuestas a volverse patógenas si se altera el medio. La salida, para esta lectura, sería restablecer el medio interior sano."
+       "texto": "Una lectura presenta el asunto como dos teorías opuestas. Del lado del monomorfismo de Pasteur estaría la idea de que cada microbio tiene una forma fija, de que los gérmenes llegan de fuera y causan la enfermedad y de que la sangre sana es estéril, de donde partirían los antibióticos. Del lado del pleomorfismo de Béchamp, un mismo microorganismo cambiaría de forma según el medio, el pH y el oxígeno; los gérmenes harían las veces de síntoma y las microzimas estarían siempre en la sangre, dispuestas a volverse patógenas si se altera el medio. La salida, para esta lectura, sería restablecer el medio interior sano."
       },
       {
-       "nivel": "tesis",
-       "texto": "Otros autores llevan el pleomorfismo hasta el origen de la vida: consideran probable que la vida esté en esas partículas —las microzimas de Béchamp, los biones de Reich, los somátidos de Naessens, los protitos de Enderlein—, una teoría que, dicen, la ciencia relegó a hipótesis descartada. En esa visión el cuerpo es un ecosistema y un vehículo de la Conciencia."
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha y los artículos consultados no respaldan ese planteamiento: el monomorfismo de Pasteur, Koch y Virchow se impuso y hoy solo se acepta un pleomorfismo limitado; las hipótesis de Enderlein se consideran refutadas."
       }
      ]
     },
     {
-     "titulo": "Günther Enderlein y la ciclogenia",
-     "cuando": "1872 – 1968",
+     "titulo": "Günther Enderlein: del museo de insectos a la ciclogenia",
+     "cuando": "1872 – años treinta",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Günther Enderlein nació en Leipzig en 1872 y murió en 1968. Fue zoólogo y publicó más de 500 trabajos, sobre todo de insectos. Desde 1933 dirigió la producción de un pequeño laboratorio farmacéutico, Sanum, y en 1944 fundó en Berlín su propia empresa, IBICA; ambas se fusionaron en 1975 en Sanum-Kehlbeck."
+       "texto": "Günther Enderlein nació en Leipzig en 1872, hijo del maestro Traugott Wilhelm Enderlein, y murió el 11 de agosto de 1968 en Wentorf, cerca de Hamburgo. Las dos enciclopedias consultadas no coinciden en el día de nacimiento: la inglesa da el 7 de julio y la alemana el 7 de agosto. Estudió en Leipzig y Berlín y se doctoró en zoología en 1898; en 1924 se habilitó y obtuvo el título de profesor, aunque no consta que ejerciera la docencia. De 1900 a 1906 fue asistente del Museo de Historia Natural de Berlín y de 1906 a 1919 conservador del museo municipal de Stettin; de 1919 a 1937 fue conservador del museo zoológico de la Universidad de Berlín. Al estallar la Primera Guerra Mundial se presentó voluntario en 1914 en el departamento médico del II Cuerpo de Ejército, en Stettin, y sirvió con rango y sueldo de médico militar pese a ser biólogo y no médico de carrera.\n\nFue un zoólogo y entomólogo de prestigio internacional: publicó cerca de 500 trabajos científicos, sobre todo de insectos, y trató la taxonomía y la sistemática de numerosas familias de dípteros y de Psocoptera, con géneros descritos por él como Prionoglaris y Trichadenotecnum. Algunos insectos llevan su nombre, como el género Enderleinella, los piojos Enderleinellus y Proenderleinellus o la familia Enderleinellidae. Se interesó en especial por los simúlidos (Simuliidae). Su forma de distinguir especies por caracteres externos le valió disputas entre los científicos de su tiempo, recogidas por Zwick en 1995. En 1928 fundó en Viena el Archiv für klassifikatorische und phylogenetische Entomologie y fue editor de otras colecciones: el Archiv für Entwicklungsgeschichte der Bakterien (1931–1944), Immunobiologica (1946–1954) y AKMON (1955–1959). En Alemania se hizo famoso, más que por los insectos, por sus ideas sobre el pleomorfismo y el origen del cáncer."
       },
       {
        "nivel": "hecho",
-       "texto": "En 1925 publicó «Bakterien-Cyklogenie». Partiendo de Béchamp, de Wilhelm von Brehmer y de sus observaciones al microscopio, sostuvo que en todo animal y planta hay partículas proteicas diminutas e inofensivas, los protitos, de 1 a 10 nanómetros, que recorren un ciclo de formas hasta convertirse en bacterias u hongos patógenos si se rompe la convivencia; a esa ruptura la llamó «mochlosis». Describió sobre todo dos ciclos, el del hongo Mucor racemosus y el del Aspergillus niger, y los relacionó con enfermedades de la sangre, del pulmón y con el cáncer. Recomendó una dieta vegetariana cruda y desarrolló remedios homeopáticos como Mucokehl y Utilin. Sus hipótesis sobre el pleomorfismo y el cáncer se consideran refutadas; la llamada terapia Sanum, basada en ellas, se ha descartado como charlatanería, aunque sigue presente en la medicina alternativa."
+       "texto": "Sus primeros estudios bacteriológicos aparecieron en 1916, sobre el agente de la difteria, junto con un resumen introductorio de su obra principal, «Bakterien-Cyklogenie», que por la guerra no se publicó hasta 1925. Casi al mismo tiempo y con independencia de él, el bacteriólogo agrícola estadounidense Felix Löhnis publicó «Life Cycles of the Bacteria». Enderlein partió de Béchamp —de quien el artículo inglés dice que al parecer acuñó el término pleomorfismo—, del contemporáneo Wilhelm von Brehmer (1883–1958) y de sus propias observaciones microscópicas. Sostuvo que todo microorganismo pasa por un ciclo de desarrollo, la «ciclogenia» o «cicloide» bacteriana, y creó una terminología propia tan complicada que hoy hay pasajes de sus textos prácticamente incomprensibles.\n\nSegún el artículo inglés, los protitos —también llamados simbiontes o endobiontes— son diminutos coloides de proteínas de 1 a 10 nanómetros que, para Enderlein, están presentes en todo animal y planta, son inofensivos y necesarios para la salud y pueden transmitirse por la placenta antes del nacimiento. Distinguió simbiontes ácidos y alcalinos. Las partículas menores controlarían a los organismos mayores que surgen de ellas, las bacterias y hongos patógenos (que llamaba «valentes»), y podrían destruirlos por fusión; tras la muerte del huésped sobreviven y participan en su descomposición. La ruptura de la convivencia simbiótica entre las partículas pequeñas y los organismos mayores desencadenaría la «mochlosis», situación de peligro que llevaría a la enfermedad y que se vería favorecida por una manera equivocada de pensar y vivir."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Enderlein describió una escalera de formas: los protitos más primitivos formarían cadenas unidimensionales, los filitos; estas podrían constituir redes bidimensionales y luego tridimensionales solo por encima de pH 7,3, cosa que en un ambiente sano no ocurriría; las redes de filitos darían lugar a partículas mayores, los simprotitos y los chondritos, del tamaño de un virus (15–300 nm), que según él se veían al microscopio de campo oscuro, y después a los michitos o núcleos bacterianos. Distinguió formas apatógenas (protito, filito, simprotito, chondrito, microchondrito) y patógenas o «dinamovalentes» (macrosimprotito, macrochondrito, red de filitos, michito, cistito, tecito, bacterias como estreptococos, estafilococos o Mycobacterium tuberculosis, amebito, zoíto). Relacionó dos ciclos concretos con enfermedades: el del hongo Mucor racemosus con trastornos de la sangre, de la columna y con el reumatismo, y el del Aspergillus niger con enfermedades del pulmón, la tuberculosis y el cáncer. Decía que las bacterias se multiplican por división asexual o por fusión sexual de dos núcleos, y que bacterias y hongos pueden regresar a partículas inofensivas solo en un huésped sano, proceso que quizá favorecerían unos fármacos «chondritínicos»."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien atribuye a Enderlein el descubrimiento del pleomorfismo y lo describe como el cambio de forma de bacterias y células para metabolizar y eliminar tóxicos como el arsénico. Esa lectura lo aplica después a la tuberculosis, la cándida y el cáncer."
+       "texto": "Una lectura atribuye a Enderlein, inspirado en Béchamp, haber observado con el microscopio de campo oscuro unos coloides albuminosos de la sangre, los protitos, equivalentes a las microzimas, y haber descrito un ciclo coloide-bacteria-hongo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura dice que ese ciclo estaba regido por el pH del medio interno: a mayor acidez, las formas serían más virulentas; con un pH normal ligeramente alcalino, involucionarían hacia formas inocuas."
       },
       {
        "nivel": "hecho",
-       "texto": "Los artículos leídos no respaldan esa prioridad ni esas aplicaciones: el de microbiología sitúa a Béchamp como proponente ya en el siglo XIX y pone a Enderlein entre varios pleomorfistas del XX; no menciona el arsénico ni el empleo frente a la tuberculosis, la cándida o el cáncer, y las hipótesis de Enderlein sobre el pleomorfismo y el cáncer se dan por refutadas."
+       "texto": "Los artículos consultados describen los protitos como coloides de proteínas y el ciclo con muchas etapas, y sitúan las redes de filitos solo por encima de pH 7,3; no emplean la expresión «ciclo coloide-bacteria-hongo» ni formulan que a más acidez haya más virulencia. Las hipótesis de Enderlein sobre el pleomorfismo y el cáncer se dan hoy por refutadas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Enderlein el descubrimiento del pleomorfismo y describe este como el cambio de forma de bacterias y células para metabolizar y eliminar tóxicos como el arsénico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura lleva ese mecanismo a la tuberculosis, la cándida y el cáncer."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos leídos hoy no respaldan esa prioridad ni esas aplicaciones: el de microbiología sitúa a Béchamp como proponente ya en el siglo XIX y pone a Enderlein entre varios pleomorfistas del XX; no menciona el arsénico ni el empleo frente a la tuberculosis, la cándida o el cáncer, y las hipótesis de Enderlein sobre el pleomorfismo y el cáncer se dan por refutadas."
       }
      ]
     },
     {
-     "titulo": "Gaston Naessens, Reich y el 714-X",
+     "titulo": "La sangre en campo oscuro y el negocio de Sanum e IBICA",
+     "cuando": "Años veinte – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enderlein postuló que el examen de sangre sin tratar, tomada del capilar, al microscopio de campo oscuro permitía diagnosticar muchas enfermedades; el método se conoce como «microscopía de campo oscuro según Enderlein», «diagnóstico de sangre nativa según Enderlein» o «análisis de sangre vital». Es un concepto diagnóstico de medicina alternativa que supone que los componentes observados en la sangre —por ejemplo, eritrocitos agregados— indican ciertas enfermedades o incluso la tendencia al cáncer, y que permitiría ver los «microorganismos que viven en la sangre». Enderlein afirmaba que esos microorganismos eran precursores de bacterias y hongos que a su vez llevaban al cáncer. El procedimiento es también la base del llamado «tratamiento isopático según Enderlein», del que aseguraba éxitos en enfermedades crónicas como el cáncer."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien dice que su método marcó un antes y un después en el análisis de sangre en campo oscuro."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Como terapia recomendó una dieta vegetariana cruda y desarrolló remedios que la Wikipedia inglesa llama homeopáticos, como Mucokehl y Utilin, para dolencias desde la tuberculosis al cáncer. Él los llamaba «isopáticos»: contendrían los mismos simbiontes de los que depende el ser humano y favorecerían la vuelta de las formas más desarrolladas a la forma de chondrito, de modo que la enfermedad se curaría con los mismos agentes que la producen. Descartaba los antibióticos de la medicina científica porque, decía, dañan también a los simbiontes inocuos. La llamada terapia Sanum, basada en esas ideas, ha sido tachada de charlatanería."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según la Wikipedia inglesa, desde 1933 fue jefe de producción de una pequeña empresa farmacéutica, Sanum; la alemana sitúa ese paso tras su jubilación en 1937. En 1944 fundó en Berlín su propia empresa, IBICA (siglas de Immunobiologica), que después trasladó a Hamburgo. Ya era fabricante de productos farmacéuticos y publicaba sus propias colecciones, como Immunobiologica y AKMON.\n\nEn 1952 saltó a la prensa por las investigaciones contra el controvertido remedio contra el cáncer que comercializaba, Endobiont-Chondritin; el instituto que lo fabricaba tuvo que cerrar temporalmente. La reforma de la legislación farmacéutica de 1961 hizo que en 1972 la IBICA no obtuviera la renovación de la autorización de sus productos y tuviera que dejar de fabricar; la empresa se cerró en 1974. En 1975 Heinrich Kehlbeck adquirió las instalaciones y fusionó la IBICA con Sanum-Werke para formar Sanum-Kehlbeck, en Hoya."
+      }
+     ]
+    },
+    {
+     "titulo": "Naessens, Reich y el 714-X",
      "cuando": "Años veinte – 2006",
      "partes": [
       {
        "nivel": "tesis",
-       "texto": "Una lectura de esta corriente sostiene que Béchamp dejó las bases y que entre los años veinte y cuarenta, con mejores microscopios ópticos, siguieron su camino Enderlein, que analizaba la sangre en campo oscuro, Naessens y Wilhelm Reich, con los biones. La misma lectura subraya que todos terminaron mal: Naessens con dos juicios y Reich perseguido."
+       "texto": "Hay quien sostiene que Béchamp puso los cimientos y que en las décadas de 1920 a 1940, con microscopios ópticos mejores, continuaron su estela Enderlein —que estudiaba la sangre en campo oscuro—, Naessens y Wilhelm Reich, que aportó sus biones. Esa misma lectura recalca que todos acabaron mal: Naessens afrontó dos juicios y Reich fue perseguido."
       },
       {
        "nivel": "hecho",
@@ -186197,29 +185291,41 @@ window.CRONO = {
       },
       {
        "nivel": "hecho",
-       "texto": "El producto, 714-X, se vende como remedio contra el cáncer y otras enfermedades, y sus vendedores afirman que contrarresta el daño de los «somátidos», una supuesta forma de vida desconocida para la ciencia. No hay pruebas científicas de que sirva contra ningún cáncer ni estudios publicados en humanos; la FDA prohibió su importación y venta como fraude sanitario, y un análisis halló un 94 % de agua y menos de un 0,01 % de alcanfor. En Canadá se puede conseguir por vía médica mediante un programa de acceso especial que un juez federal restableció en 2006 con condiciones."
+       "texto": "El producto, 714-X, se vende como remedio contra el cáncer y otras enfermedades, y sus vendedores afirman que contrarresta el daño de los «somátidos», una supuesta forma de vida desconocida para la ciencia. No hay pruebas científicas de que sirva contra ningún cáncer ni estudios publicados en humanos; la FDA prohibió su importación y venta como fraude sanitario, y un análisis halló un 94 % de agua y menos de un 0,01 % de alcanfor. En Canadá se puede conseguir por vía médica mediante un programa de acceso especial que un juez federal restableció en 2006 con condiciones.\n\nEl artículo en inglés añade que el nombre 714-X lo ideó Naessens por sus iniciales y su año de nacimiento, 1924; que suele administrarse inyectado en el sistema linfático a través de la ingle o inhalado con un nebulizador; que no hay estudios publicados sobre su seguridad o eficacia en humanos y que los pocos estudios animales disponibles no muestran efecto beneficioso. La American Cancer Society declaró que no hay evidencia científica de que 714-X sea eficaz contra ningún cáncer ni otra enfermedad. En 1996 Charles Pixley fue juzgado y encarcelado por defenderlo y distribuirlo en Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura extiende el pleomorfismo hasta el origen mismo de la vida: tiene por probable que esta resida en las partículas de esa corriente —microzimas de Béchamp, biones de Reich, somátidos de Naessens, protitos de Enderlein—, una teoría que, a su juicio, la ciencia arrinconó como hipótesis descartada. En esa visión, el cuerpo es un ecosistema y un vehículo de la Conciencia."
       },
       {
        "nivel": "hecho",
-       "texto": "Los artículos consultados hoy no mencionan a Wilhelm Reich ni a sus biones; el nombre de Reich solo aparece en la lectura que los vincula a la estirpe pleomorfista."
+       "texto": "Los artículos consultados hoy no mencionan a Wilhelm Reich ni a sus biones; el nombre de Reich solo aparece en la lectura que lo vincula a la estirpe pleomorfista. Tampoco respaldan las ideas fuertes de Béchamp ni los ciclos de Enderlein o Naessens: la teoría celular y la de los gérmenes se impusieron, la microbiología actual rechaza las teorías granulares y las hipótesis de Enderlein sobre el pleomorfismo y el cáncer se dan por refutadas."
       }
      ]
     },
     {
-     "titulo": "Lo que acepta hoy la microbiología",
-     "cuando": "1997 – 2026",
+     "titulo": "Lo que acepta hoy la microbiología y lo que descarta",
+     "cuando": "Años treinta – 2026",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En la microbiología actual, el pleomorfismo (del griego pleon, «más», y morfe, «forma») es la capacidad de algunos microorganismos de alterar su morfología, sus funciones biológicas o sus modos de reproducción en respuesta a las condiciones ambientales. Se ha observado en miembros de la familia Deinococcaceae. La definición moderna en bacteriología se basa en la variación de la morfología o de los métodos funcionales de la célula individual, no en un cambio heredable de esos caracteres como antes se creía."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Se acepta como ejemplo claro Helicobacter pylori, que existe en forma de hélice y en forma cocoide, y se ha descrito diferenciación en Legionella pneumophila, la bacteria intracelular responsable de la enfermedad del legionario. Corynebacterium y Coccobacillus están considerados géneros pleomórficos, y los bacilos difteroides, bacterias nosocomiales pleomórficas. La nutrición influye: Deinococcus radiodurans muestra pleomorfismo según el contenido de nutrientes del entorno. El artículo menciona además un estudio que halló bacterias pleomórficas en la sangre de personas sanas. En los virus, las apariencias distintas no son verdadero pleomorfismo, porque cada virión no cambia de forma: lo suceden viriones de otra forma. Ocurre en la familia Plasmaviridae y se ha descrito en un grupo de virus de haloarqueas."
+       "texto": "En la microbiología actual, el pleomorfismo (del griego pleon, «más», y morfe, «forma») es la capacidad de algunos microorganismos de alterar su morfología, sus funciones biológicas o sus modos de reproducción en respuesta a las condiciones ambientales. Se ha observado en miembros de la familia Deinococcaceae. La definición moderna en bacteriología se basa en la variación de la morfología o de los métodos funcionales de la célula individual, no en un cambio heredable de esos caracteres como antes se creía.\n\nSe acepta como ejemplo claro Helicobacter pylori, que existe en forma de hélice y en forma cocoide, y se ha descrito diferenciación en Legionella pneumophila, la bacteria intracelular responsable de la enfermedad del legionario. Corynebacterium y Coccobacillus están considerados géneros pleomórficos, y los bacilos difteroides, bacterias nosocomiales pleomórficas. La nutrición influye: Deinococcus radiodurans muestra pleomorfismo según el contenido de nutrientes del entorno. El artículo menciona además un estudio que halló bacterias pleomórficas en la sangre de personas sanas. En los virus, las apariencias distintas no son verdadero pleomorfismo, porque cada virión no cambia de forma: lo suceden viriones de otra forma. Ocurre en la familia Plasmaviridae y se ha descrito en un grupo de virus de haloarqueas."
       },
       {
        "nivel": "hecho",
        "texto": "El concepto sigue siendo discutido. Muchos científicos lo ven como respuesta de la bacteria a la presión del ambiente —por ejemplo, perder marcadores antigénicos ante los antibióticos— o como unas formas que evolucionan sucesivamente hacia otras más complejas; la «provolución pleomórfica», componente del «paradigma ambimórfico» de Stuart Grace, toma en cuenta las dos explicaciones. El artículo en español lleva marcas de «cita requerida» en la frase sobre la definición moderna y en la que afirma que se ha demostrado recientemente que ciertas bacterias cambian drásticamente de forma: son puntos que ese artículo deja sin referencia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El pleomorfismo se discutió mucho antes y después. La Wikipedia alemana dice que hacia 1870 se impuso el concepto de monomorfismo del botánico Ferdinand Cohn, cuya primera clasificación bacteriana sigue vigente en su estructura básica, y que con los trabajos de Louis Pasteur y Robert Koch esa postura se impuso también en la bacteriología médica; según ella, el pleomorfismo ya estaba considerado doctrina refutada en los años treinta. La inglesa, en cambio, dice que el concepto monomórfico de Pasteur fue aceptado por la comunidad científica en los años cincuenta. Las dos dan por refutadas hoy las hipótesis de Enderlein.\n\nLa genética moderna permite distinguir diferencias entre organismos: las bacterias, procariotas sin núcleo, no están emparentadas con los hongos, eucariotas con núcleo, y los genes de células de tumores humanos no coinciden con genes bacterianos ni fúngicos. Solo en torno al 15 % de las enfermedades tumorales intervienen virus oncógenos, que tampoco recorren el ciclo descrito por Enderlein. También se le critica que dibujara sus observaciones microscópicas en una época en que ya había fotografía objetiva."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre el análisis de sangre, la Wikipedia alemana lo califica de concepto alternativo científicamente insostenible: con él no pueden hacerse diagnósticos fiables, en particular de cáncer, y su eficacia no está demostrada ni sus supuestos son plausibles. El crítico Edzard Ernst decía que daría muy probablemente falsos positivos y falsos negativos y que, como método no fiable, solo sirve para impresionar a los pacientes y sacarles el dinero. En el diagnóstico médico-hematológico la microscopía de campo oscuro no tiene papel alguno, y los éxitos que Enderlein se atribuía en enfermedades crónicas se consideran refutados. Que se hallen bacterias en baja concentración en la sangre de una persona sana está hoy admitido, aunque en parte proceden de gérmenes de la piel que entran en la muestra al extraerla."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A pesar de las refutaciones, algunos de sus conceptos siguen siendo populares en la medicina alternativa, que lo cita; sus ideas sirven de base a la terapia Sanum, una forma de homeopatía tachada de charlatanería. Según el artículo inglés, la empresa Sanum-Kehlbeck sigue activa. Del entomólogo queda otra herencia: los insectos y los géneros zoológicos que llevan su nombre."
       }
      ]
     },
@@ -186228,14 +185334,21 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Que ciertas bacterias cambien de forma no demuestra los ciclos de Béchamp, Enderlein o Naessens, en los que partículas diminutas se convierten en bacterias y hongos. Son dos afirmaciones distintas y la prueba de la primera no sirve para la segunda. Para contrastar la tesis fuerte habría que seguir en cultivo cerrado y con identificación genética si un mismo organismo recorre esas formas; en lo leído hoy no consta ningún trabajo así."
+       "texto": "Que ciertas bacterias cambien de forma no demuestra los ciclos de Béchamp, Enderlein o Naessens, en los que partículas diminutas se convierten en bacterias y hongos. Son dos afirmaciones distintas y la prueba de la primera no sirve para la segunda. Para contrastar la tesis fuerte habría que seguir en cultivo cerrado y con identificación genética si un mismo organismo recorre esas formas; en lo leído hoy no consta ningún trabajo así. Que en la sangre de una persona sana puedan hallarse bacterias en baja concentración tampoco demuestra el ciclo que describió Enderlein: parte de esos microbios procede de la piel al extraer la muestra."
       },
       {
        "nivel": "hipotesis",
        "texto": "Tampoco consta en lo leído hoy que Enderlein descubriera el pleomorfismo, que el cambio de forma sirva para eliminar arsénico o tratar la tuberculosis, la cándida o el cáncer, ni que Wilhelm Reich y sus biones formen parte del debate científico. El artículo sobre Béchamp sugiere, sin afirmarlo, que su idea del «terreno» podría tener relación con la investigación emergente sobre el microbioma; es una posibilidad abierta, no una prueba."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se ha leído la obra original «Bakterien-Cyklogenie» ni el estudio biográfico de Elke Krämer (2006), de modo que los detalles de su teoría y de su vida proceden de las enciclopedias y de los datos de la ficha, no de esas fuentes primarias. Las dos enciclopedias discrepan sobre su fecha de nacimiento (7 de julio para la inglesa, 7 de agosto para la alemana), sobre cuándo pasó a la industria farmacéutica (desde 1933 para la inglesa, tras jubilarse en 1937 para la alemana) y hasta en la transcripción del título de su obra principal («Bakterien-Cyklogenie» en la inglesa y la ficha, «Bakterien-Cyclogenie» en la bibliografía alemana). No se ha consultado documentación primaria que lo aclare."
       }
      ]
     }
+   ],
+   "alias": [
+    "gunther-enderlein"
    ],
    "vista": "ciencia"
   },
@@ -187681,7 +186794,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "agua-cristal-liquido-esther-del-rio",
+     "id": "memoria-del-agua",
      "nota": "El agua cristal-líquido rodea a las magnetitas y distribuye la energía"
     },
     {
@@ -189734,10 +188847,6 @@ window.CRONO = {
     },
     {
      "id": "simbolos-dos-vortices",
-     "nota": ""
-    },
-    {
-     "id": "figuras-chladni",
      "nota": ""
     },
     {
