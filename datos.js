@@ -17461,6 +17461,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Inter Gravissimas",
       "url": "https://es.wikipedia.org/wiki/Inter_Gravissimas",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Calendario gregoriano",
+      "url": "https://es.wikipedia.org/wiki/Calendario_gregoriano",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -17469,34 +17474,65 @@ window.CRONO = {
    ],
    "detalle": [
     {
-     "titulo": "El problema",
-     "nivel": "hecho",
-     "texto": "El calendario juliano, fijado por Julio César, se había ido desfasando respecto al movimiento aparente del Sol, lo que afectaba a la fecha de la Pascua."
+     "titulo": "El problema del calendario juliano",
+     "cuando": "46 a. C. – 1563",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Julio César implantó en el 46 a. C. un calendario de 365,25 días, con un bisiesto cada cuatro años. El año trópico real dura unos 365,2422 días, y esos once minutos de más por año acumularon unos diez días entre el Concilio de Nicea (325), que había fijado la Pascua según el equinoccio del 21 de marzo, y 1582, cuando el equinoccio cayó el 11 de marzo. El Concilio de Trento acordó corregirlo para ordenar el calendario litúrgico."
+      }
+     ]
+    },
+    {
+     "titulo": "Los estudios de Salamanca y la comisión",
+     "cuando": "1515 – 1580",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El calendario gregoriano partió de un estudio de científicos de la Universidad de Salamanca en 1515, al que no se hizo caso, y de otro en 1578, del que salió el calendario actual, aunque el mérito se atribuyó a otros. En Roma se formó la Comisión del Calendario: el principal autor de la reforma fue Luis Lilio, que murió en 1576, y la completó el jesuita Cristóbal Clavio. El matemático español Pedro Chacón redactó el Compendium con el dictamen de Lilio. Se tomó como duración del año la de las Tablas alfonsíes y la reforma se aprobó el 14 de septiembre de 1580."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien liga la reforma a la Universidad de Salamanca y a los Alba, y a un encuentro de Gregorio XIII con Felipe II cuando el futuro papa fue a Toledo por el proceso contra Carranza."
+      }
+     ]
     },
     {
      "titulo": "La reforma",
-     "nivel": "hecho",
-     "texto": "Gregorio XIII firmó la bula el 24 de febrero de 1582. Se suprimieron diez días (al 4 de octubre de 1582 siguió el 15), se devolvió el equinoccio hacia el 21 de marzo y se fijaron nuevas tablas pascuales."
+     "cuando": "24 de febrero – octubre de 1582",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gregorio XIII promulgó la bula Inter gravissimas el 24 de febrero de 1582. Al jueves 4 de octubre de 1582 siguió el viernes 15: desaparecieron diez días. La nueva regla mantiene un bisiesto cada cuatro años salvo los múltiplos de 100 que no lo sean de 400, con lo que el año medio es de 365,2425 días."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria tacha el calendario de falsificado y sostiene que el pueblo no entendió el engaño."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La bula previó que los diez días suprimidos no contaran al calcular vencimientos de préstamos, impuestos y similares."
-    },
-    {
-     "titulo": "Alcance",
-     "nivel": "hecho",
-     "texto": "Se adoptó poco a poco y hoy rige en casi todo el mundo; las iglesias ortodoxas que no la aplicaron a su liturgia hablan del «nuevo estilo»."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
+     "titulo": "Quién lo adoptó",
+     "cuando": "1582 – 1752",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los primeros en adoptarlo fueron el Imperio español y el portugués, y enseguida los países de influencia católica. Los países protestantes, anglicanos y ortodoxos tardaron años o siglos: Gran Bretaña y sus colonias americanas, hasta 1752. Hoy es la base del año civil en casi todo el mundo, aunque las iglesias ortodoxas, salvo la de Finlandia, mantienen el juliano en su liturgia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura coincide con la versión oficial en que España, Italia y Portugal fueron los primeros en adoptarlo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha de adopción varió de un país a otro; aquí no se detalla."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy menciona a los Alba, el viaje a Toledo ni que el calendario fuera un engaño. Tampoco se ha vuelto a comprobar hoy la cláusula de la bula sobre vencimientos de préstamos e impuestos, por lo que queda fuera del relato."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -26036,7 +26072,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): East India Company",
       "url": "https://en.wikipedia.org/wiki/East_India_Company",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Dutch East India Company",
@@ -26070,29 +26106,97 @@ window.CRONO = {
    ],
    "detalle": [
     {
-     "titulo": "Antecedentes: de la Armada a las primeras expediciones",
-     "nivel": "hecho",
-     "texto": "Según la fuente, la derrota de la Armada Invencible en 1588 impulsó la empresa marítima inglesa. Varios comerciantes pidieron a Isabel I permiso para enviar una escuadra directamente a Oriente; en 1591 tres naves hicieron el primer viaje por el cabo de Buena Esperanza hacia el Índico, y el capitán James Lancaster, con el Bonaventure, llegó al cabo Comorín y a la península malaya y volvió en 1594. Otra expedición, financiada por sir Robert Dudley, perdió sus tres naves. El primer inglés en llegar al norte de la India fue el comerciante John Mildenhall, que viajó por tierra entre 1599 y 1606 y visitó al emperador Akbar."
+     "titulo": "Antecedentes: corsarios y especias",
+     "cuando": "1577 – 1599",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1577 Francis Drake salió a saquear asentamientos españoles en Sudamérica, cruzó el Pacífico y llegó a las Molucas, las islas de las especias, donde cargó clavo y nuez moscada. Volvió en 1580 y sus inversores obtuvieron un rendimiento de alrededor del 5000 %.\n\nCon Inglaterra en guerra con España y Portugal desde 1585, Isabel I recurrió al corso. Tras la derrota de la Armada en 1588, comerciantes de Londres le pidieron permiso para navegar al Índico. En 1591 James Lancaster, con el Bonaventure y otras dos naves pagadas por la Compañía de Levante, dobló el cabo de Buena Esperanza, atacó naves españolas y portuguesas en la península malaya y volvió en 1594. En 1592 Walter Raleigh y el conde de Cumberland capturaron la carraca portuguesa Madre de Deus, cargada de joyas, plata y especias y con un derrotero de las rutas de China, India y Japón. En 1596 se perdieron otras tres naves inglesas en el mar."
+      }
+     ]
     },
     {
-     "titulo": "La fundación y la carta real de 1600",
-     "nivel": "hecho",
-     "texto": "El 24 de septiembre de 1599 un grupo de comerciantes londinenses formó una sociedad para comerciar directamente con las Indias Orientales y no depender del monopolio holandés de las especias; suscribieron un capital de 30.133 libras y pidieron el apoyo de la Corona. El 31 de diciembre de 1600 Isabel I les concedió por carta real, como «gobernador y compañía de mercaderes londinenses que comercian con las Indias Orientales», un monopolio de quince años para comerciar con la India y los países más allá del cabo de Buena Esperanza hasta el estrecho de Magallanes (salvo lo poseído por príncipes cristianos amigos de la Corona), con la facultad de comprar tierras, hacer estatutos y castigar con multas o prisión. Se prohibía a todos los súbditos ingleses comerciar en esa zona sin permiso, bajo pena de perder naves y carga. Se la dirigía con un gobernador y un comité de 24 miembros elegidos cada julio; se la eximía de derechos de exportación en los cuatro primeros viajes y se le permitía llevar hasta 30.000 libras en plata española u otras monedas extranjeras en el primer viaje. La carta podía revocarse con dos años de aviso si el negocio no beneficiaba al reino, y renovarse si lo hacía. La fuente la describe como una «empresa regulada», y no aún una sociedad anónima, con 217 suscriptores y un capital de 68.373 libras."
+     "titulo": "La fundación: quién puso el dinero",
+     "cuando": "1599 – 1600",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1599 un grupo de comerciantes y navegantes, entre ellos el alcalde de Londres Stephen Soame, Thomas Smythe y Richard Hakluyt, se comprometió a invertir 30 133 libras en un viaje a las Indias Orientales y acordó pedir apoyo a la reina; luego subieron la suma a 68 373 libras.\n\nEl 31 de diciembre de 1600 Isabel I atendió la petición del conde de Cumberland y otros 218 socios, entre ellos Lancaster, dos antiguos alcaldes de Londres, Edward Michelborne y el noble William Cavendish. La carta creó el «gobernador y compañía de mercaderes de Londres que comercian con las Indias Orientales» y le dio por quince años el monopolio del comercio inglés entre el cabo de Buena Esperanza y el estrecho de Magallanes. Quien comerciara allí sin licencia perdía nave y carga, mitad para la Corona y mitad para la compañía. Thomas Smythe fue el primer gobernador, con 24 directores que respondían ante la junta de propietarios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la inglesa (1600) y la holandesa (1602) fueron las primeras sociedades anónimas, públicas solo en apariencia, con los verdaderos accionistas escondidos tras testaferros, que ambas eran de su corona y que dependían de los Estados Pontificios. Otra lectura afirma que para entrar y ascender en la compañía había que pasar por una logia masónica, y que así se difundía una «nueva religión»."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído da la lista de socios pero no menciona testaferros, dependencia del papado ni requisito masónico: nada de eso queda comprobado."
+      }
+     ]
     },
     {
-     "titulo": "Los «viajes separados» (1601-1612)",
-     "nivel": "hecho",
-     "texto": "La fuente distingue tres épocas: de 1600 a 1612 los «viajes separados», con cada viaje financiado por suscriptores distintos y liquidado al regreso de las naves, un sistema que resultó defectuoso por lo lento de la liquidación y porque los viajes competían entre sí; de 1612 a 1661 las «acciones conjuntas», con suscripción por varios viajes o por años; y desde 1661 la compraventa de acciones, más cercana a las modernas sociedades anónimas. En el primer viaje (1601), Lancaster zarpó con cuatro naves de Torbay, llegó a Aceh el 5 de junio de 1602, y en Bantén, sin cosecha de pimienta, capturó un galeón portugués y cargó especias en otras islas; los beneficios fueron enormes, pero los suscriptores no cobraron hasta 1609 (un 95 %). El segundo (1604) reunió solo 11.000 libras frente a 28.602 del primero. El tercero (1607) llevó la nave Hector a Surat, la primera en recalar en el oeste de la India; su capitán William Hawkins viajó a Agra con una carta de Jacobo I, y se retiró tras dos años y medio sin conseguir una factoría estable por la oposición portuguesa. El rendimiento fue del 234 %. En el cuarto viaje (1608) solo se equiparon dos naves, y en el quinto (1609) una, con ganancia conjunta con el tercero del 254 %. El sexto (1610), con 82.000 libras, tuvo tres naves a las órdenes de Henry Middleton; este fue capturado en Moka y en represalia capturó naves en Dabul y en el mar Rojo."
+     "titulo": "Primeros viajes y la pugna con los holandeses",
+     "cuando": "1601 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lancaster mandó el primer viaje en 1601 a bordo del Red Dragon. En el estrecho de Malaca tomó la carraca portuguesa São Thomé, cargada de pimienta, y con el botín abrió factorías en Bantén (Java) y las Molucas. Al volver en 1603 Jacobo I lo armó caballero. Siguieron viajes en 1604, 1607 y 1608.\n\nLa Compañía Neerlandesa de las Indias Orientales, mejor financiada y con apoyo de su Gobierno, se impuso en las islas de las especias. En 1623 los holandeses atacaron la factoría inglesa de Ambon, y la compañía abandonó las Molucas para volcarse en la India. Según el artículo, sus primeros beneficios vinieron sobre todo de la piratería entre potencias europeas rivales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha señalado que las cruces del escudo de la compañía son templarias."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El escudo concedido en 1600 llevaba tres naves con velas cargadas de cruces rojas; el de 1698, una cruz roja sobre campo blanco y la divisa «bajo los auspicios del rey y del Parlamento de Inglaterra». El artículo leído no las relaciona con el Temple."
+      }
+     ]
     },
     {
-     "titulo": "Competencia con los holandeses y la carta de 1609",
-     "nivel": "hecho",
-     "texto": "Según la fuente, los resultados de los dos primeros viajes eran pobres frente a la Compañía Neerlandesa, que tenía 540.000 libras de capital y grandes flotas anuales, y los economistas ingleses condenaban un comercio que cambiaba el tesoro del reino por mercaderías: en los dos primeros viajes se enviaron mercancías por 8.002 libras y plata y monedas por 32.902. La Corona estaba descontenta porque zarpaban menos naves de las previstas. En 1604 Jacobo I autorizó a Edward Michelborne a comerciar donde la compañía no estuviera, y sus actos de piratería en Bantén comprometieron a la empresa; la fuente lo cita entre las causas de la represalia holandesa que acabó en la tragedia de Ambon. En 1609 el rey emitió una nueva carta real con monopolio a perpetuidad, con revocación mediante tres años de aviso, y la compañía empezó a construir sus propias naves en Deptford: ese año se botó el Trades Increase, de 1.100 toneladas."
+     "titulo": "Asentarse en la India",
+     "cuando": "1608 – 1708",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las naves de la compañía llegaron a Surat en 1608; en 1612 vencieron a los portugueses en Swally y en 1613 abrieron allí su primera factoría permanente. En 1615 Jacobo I envió a Thomas Roe ante el emperador mogol Jahangir, que concedió derechos para residir y abrir factorías. Siguieron Madrás (1639) y, en 1647, 23 factorías con 90 empleados. Portugal cedió Bombay a Inglaterra como parte de la dote de Catalina de Braganza al casarse con Carlos II.\n\nNo todo fue pacífico: en 1686 la compañía atacó al gobernador mogol de Bengala, el emperador Aurangzeb sitió Bombay y en 1690 la compañía se rindió, pagó una gran indemnización y pidió perdón.\n\nEn 1694 una ley abrió el comercio a otras firmas y en 1697 se creó una compañía rival con respaldo estatal; los grandes accionistas de la vieja suscribieron 315 000 libras en la nueva y la dominaron. En 1708 ambas se fusionaron en la Compañía Unida, que prestó 3 200 000 libras al Tesoro a cambio de privilegios exclusivos."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente trata la Compañía Británica de las Indias Orientales y llega, en el texto que leí, hasta 1612; no cubre la conquista de la India, el comercio del opio ni la disolución de 1858-1874, y no he leído su sección sobre la Compañía Neerlandesa, que es la otra mitad de la ficha. Siguiendo la regla de seguir el dinero y el poder, queda abierto quiénes eran los 217 suscriptores iniciales, cómo se repartían las ganancias entre ellos y la Corona, y qué papel tuvo la plata española en el comercio. No consta aquí y queda como tema abierto, no como dato."
+     "titulo": "Seguir el dinero: de comerciante a gobierno",
+     "cuando": "1757 – 1842",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de junio de 1757 Robert Clive venció en Plassey al nabab de Bengala, Siraj ud-Daula, gracias sobre todo a un acuerdo previo con su comandante Mir Jafar, al que puso de nabab; la compañía obtuvo un pago de 3 millones de libras. En 1765 el emperador Shah Alam II le dio la diwani: el derecho a recaudar los impuestos de Bengala, Bihar y Orissa. Desde entonces pagó sus compras en la India con impuestos locales en lugar de enviar plata desde Gran Bretaña.\n\nBajo su gobierno usó la tortura para cobrar impuestos y gestionó mal la hambruna de Bengala de 1770, en la que murieron unos 10 millones de personas. Llegó a tener ejércitos de unos 260 000 soldados, el doble que el ejército británico en algunos momentos.\n\nEn 1772–1773 una crisis de crédito ligada a la especulación con sus acciones hundió entre 20 y 30 bancos europeos; el Banco de Inglaterra y el Gobierno le prestaron dinero y le abrieron el mercado de té de las colonias americanas, lo que llevó al motín del té de Boston (1773)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde la década de 1770 vendió opio a comerciantes chinos a cambio de té y porcelana. La dinastía Qing lo prohibió en 1796 y 1800, pero el contrabando británico siguió; la destrucción de miles de cajas de opio llevó a la primera guerra del opio (1839) y al tratado de Nankín (1842), que dio a Gran Bretaña Hong Kong. En la India el opio se cultivaba bajo monopolio y con contratos forzosos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores subrayan que el comercio del opio fue una de las bases de la compañía."
+      }
+     ]
+    },
+    {
+     "titulo": "Fin de la compañía",
+     "cuando": "1833 – 1874",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1833 la compañía cedió sus activos comerciales en la India al Gobierno británico, que asumió sus deudas, pagaderas con impuestos cobrados en la India; a cambio, los accionistas recibieron un dividendo garantizado del 10,5 % anual durante cuarenta años, también pagado desde la India. Tras la rebelión de 1857, la ley de 1858 pasó sus territorios, administración y ejércitos a la Corona. Siguió existiendo para gestionar el té hasta que una ley de 1873 la disolvió el 1 de junio de 1874, tras un último dividendo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída confirma testaferros ocultos, dependencia de los Estados Pontificios, cruces templarias ni la exigencia de ser masón para hacer carrera. Tampoco se ha leído hoy la historia de la Compañía Neerlandesa (cerrada, según la ficha, en 1799), ni el reparto exacto de beneficios entre los socios y la Corona."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -50842,7 +50946,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Guerra de sucesión española",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_espa%C3%B1ola",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "EBSCO Research Starters, Mark C. Herman, «War of the Spanish Succession» (2023)",
@@ -50892,54 +50996,57 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "La guerra que repartió el Imperio español: Felipe V se quedó España y América, pero perdió los Países Bajos e Italia; Gran Bretaña ganó Gibraltar y Menorca."
+     "titulo": "Antecedentes: un rey sin hijos y los repartos a sus espaldas",
+     "cuando": "1692 – 1700",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos II, último Habsburgo español, no tenía descendencia. Borbones y Austrias alegaban derechos por línea femenina, y la cuestión legal era enrevesada, como ha señalado el historiador Joaquim Albareda. La opción que menos inquietaba a las potencias era el niño José Fernando de Baviera, y Carlos II lo nombró heredero en 1696.\n\nLuis XIV impulsó el primer tratado de partición, firmado en La Haya en 1698 sin contar con España. José Fernando murió en febrero de 1699, con seis años, y se firmó un segundo tratado de partición, también a espaldas de España. En Madrid se enfrentaban el partido del archiduque Carlos, con la reina Mariana de Neoburgo y el embajador imperial, y el que encabezaba el cardenal Portocarrero, que acabó apoyando a Felipe de Anjou, nieto de Luis XIV, porque la corte rechazaba que se troceara la monarquía. Carlos II murió en noviembre de 1700 y su testamento nombró heredero a Felipe; Luis XIV lo aceptó."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que no fue una guerra de sucesión, sino el choque entre dos linajes herederos del imperio bizantino, que identifica con los Anjou y los Habsburgo, por el dominio de Europa occidental, con la Inquisición y los jesuitas como instrumentos de un proyecto de reconstrucción simbólica de la historia. Esta lectura fecha la guerra en 1705-1715, a diferencia de la fecha oficial (1701-1714)."
+      }
+     ]
     },
     {
-     "titulo": "Tratados y coste",
-     "nivel": "hecho",
-     "texto": "La Gran Alianza se formó en septiembre de 1701 y declaró la guerra a Francia en mayo de 1702. Utrecht se firmó en abril de 1713 y Baden en septiembre de 1714. Gran Bretaña obtuvo Gibraltar, Menorca y el asiento de negros; Austria, los Países Bajos españoles, Nápoles, Milán y Cerdeña. Según el autor, Francia quedó cerca de la bancarrota en 1715."
+     "titulo": "Seguir el dinero: el comercio de Indias",
+     "cuando": "1701 – 1703",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luis XIV escribió a su embajador en Madrid que el principal objeto de la guerra era el comercio de Indias y sus riquezas. Felipe V abrió enseguida la América española a decenas de barcos franceses, rompiendo el monopolio que tenía la Casa de Contratación de Sevilla. El 27 de agosto de 1701 dio el asiento de negros, el monopolio de la trata de esclavos con América, a la Compagnie de Guinée, de la que Luis XIV y Felipe V poseían la mitad del capital.\n\nFrente a Felipe V y Francia se formó la Gran Alianza (La Haya, 7 de septiembre de 1701), con Austria, Inglaterra y las Provincias Unidas, que declaró la guerra en mayo de 1702; Portugal y Saboya se sumaron en 1703. Inglaterra, según el artículo, buscaba sobre todo el desgaste de ambos bandos y puntos estratégicos para su comercio."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Financiación de cada bando."
+     "titulo": "La guerra en Europa y en España",
+     "cuando": "1704 – 1710",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1704 el archiduque desembarcó en Lisboa, los anglo-holandeses tomaron Gibraltar y los aliados vencieron en Blenheim (13 de agosto). En 1706 la derrota de Ramillies hizo perder casi todos los Países Bajos españoles.\n\nEn España la guerra se volvió civil: borbónicos sobre todo en Castilla y austracistas sobre todo en la Corona de Aragón. El 25 de abril de 1707 los borbónicos vencieron en Almansa y los decretos de Nueva Planta abolieron los fueros de Valencia y Aragón. En 1708 se perdieron Orán, Cerdeña y Menorca por la superioridad naval anglo-holandesa. En 1709 una grave crisis económica y financiera dejó a Francia casi sin poder seguir, y Luis XIV rechazó las condiciones de paz de La Haya. En 1710 el archiduque ocupó Madrid por segunda vez, pero las victorias borbónicas de Brihuega y Villaviciosa (diciembre) inclinaron la guerra a favor de Felipe V."
+      }
+     ]
     },
     {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "Carlos II, último rey de España de la Casa de Austria, no tenía descendencia. Las potencias negociaron a sus espaldas dos tratados de partición de la monarquía. El heredero que Carlos II había escogido en 1696, José Fernando de Baviera, murió en febrero de 1699 con seis años.\n\nEn la corte de Madrid se enfrentaron un partido favorable al archiduque Carlos de Austria, con la reina Mariana de Neoburgo y el embajador del Imperio, y otro que acabó apoyando a Felipe de Anjou, nieto de Luis XIV, encabezado por el cardenal Portocarrero. El segundo se impuso: el testamento nombró heredero a Felipe, en parte porque la corte española rechazaba el reparto de los territorios.\n\nCarlos II murió el 1 de noviembre de 1700. Luis XIV, que había firmado meses antes el segundo tratado de partición, optó por aceptar el testamento."
-    },
-    {
-     "titulo": "Quién intervino y qué se jugaba",
-     "nivel": "hecho",
-     "texto": "De un lado, Felipe V, con Francia y la mayor parte de Castilla. Del otro, el archiduque Carlos con la Gran Alianza: Austria, Inglaterra, las Provincias Unidas, Prusia y la mayoría de los estados alemanes (tratado de La Haya, 7 de septiembre de 1701), a la que se sumaron en 1703 Portugal y Saboya. La Alianza declaró la guerra en mayo de 1702.\n\nEstaba en juego el imperio español, con los Países Bajos españoles, buena parte de Italia y América, y con él el equilibrio entre potencias. Inglaterra y las Provincias Unidas temían que Francia se quedara con el comercio americano; las concesiones de Felipe V a una compañía francesa en la trata de esclavos pesaron en la formación de la coalición."
-    },
-    {
-     "titulo": "La guerra dentro de España",
-     "nivel": "hecho",
-     "texto": "En 1705 el grupo catalán de los vigatans firmó con Inglaterra el pacto de Génova (20 de junio) y el archiduque entró en Barcelona. La guerra europea se convirtió también en guerra civil: borbónicos sobre todo en Castilla, austracistas sobre todo en la Corona de Aragón.\n\nEl 25 de abril de 1707 los borbónicos vencieron en Almansa. Se abolieron los fueros de Valencia y de Aragón con los decretos de Nueva Planta. Barcelona capituló tras el asalto del 11 de septiembre de 1714 y Mallorca se rindió en 1715."
-    },
-    {
-     "titulo": "Cómo acabó",
-     "nivel": "hecho",
-     "texto": "En 1711 murió el emperador José I y el archiduque heredó el Imperio. El gobierno británico dejó de ver sentido a la guerra: unir España y Austria era tan mal recibido como unir España y Francia. Siguieron los tratados de Utrecht (1713), Rastatt y Baden (1714).\n\nFelipe V conservó España y América y renunció al trono francés. Los Países Bajos católicos, Nápoles, Cerdeña y Milán pasaron a Carlos VI; Sicilia, a Saboya. Gran Bretaña obtuvo Gibraltar, Menorca, el asiento de esclavos y el navío de permiso en las Indias. La paz entre Felipe V y Carlos VI no se firmó hasta el tratado de Viena de 1725."
-    },
-    {
-     "titulo": "Represión y exilio",
-     "nivel": "hecho",
-     "texto": "Felipe V confiscó bienes a los austracistas, sobre todo en la Corona de Aragón. El historiador Joaquim Albareda cifra el exilio austracista entre 25.000 y 30.000 personas y lo considera el primer exilio político de la historia de España. También hubo partidarios de Felipe V expulsados de esos territorios entre 1705 y 1707."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la guerra, que fecha en 1705-1715, no fue un conflicto sucesorio sino un pulso entre dos linajes del imperio romano-griego, los Ángelus (Anjou) y los Láscaris-Comneno (Habsburgo), por el control de Europa occidental; la Inquisición y los jesuitas habrían sido los brazos de un proyecto de reconstrucción simbólica e histórica."
+     "titulo": "Cómo acabó y quién ganó",
+     "cuando": "1711 – 1715",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1711 murió el emperador José I y el archiduque Carlos heredó el Imperio. Unir España y Austria era tan mal visto como unir España y Francia, y el nuevo gobierno británico dejó de ver sentido a la guerra; para entonces solo los subsidios británicos mantenían a sus aliados combatiendo. Luis XIV negoció en secreto con Londres, a espaldas de Felipe V.\n\nEl 11 de abril de 1713 se firmó el primer tratado de Utrecht y el 10 de julio el que cedió a Gran Bretaña Menorca y Gibraltar; además obtuvo el derecho de asiento en la trata de esclavos y el navío de permiso en las Indias. Francia le había cedido Terranova, Acadia, San Cristóbal y la bahía de Hudson. Felipe V siguió como rey de España y América y renunció al trono francés; la monarquía perdió sus posesiones europeas, entre ellas los Países Bajos y gran parte de Italia. Siguieron los tratados de Rastatt y Baden (1714). Barcelona capituló en 1714 y Mallorca en 1715, y las instituciones propias de la Corona de Aragón desaparecieron."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no consta que Anjou ni Habsburgo se identifiquen con esos linajes bizantinos, y la ficha no tiene fuente para ello.\n\nLectura de trabajo de Nexus: lo que sí está documentado es una disputa por territorios y comercio, con el asiento de esclavos entre las ganancias del acuerdo final. Queda por seguir quién financió cada bando; en lo leído solo aparece que los subsidios británicos mantenían a los aliados en la guerra al final."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída identifica a los Anjou y los Habsburgo con linajes bizantinos ni atribuye a la Inquisición y a los jesuitas un papel en la guerra. Sobre el dinero, lo leído solo precisa los subsidios británicos al final y el reparto del asiento; no consta quién prestó a cada corona."
+      }
+     ]
     }
    ],
    "alias": [
@@ -52055,6 +52162,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Twelve-Day War",
       "url": "https://en.wikipedia.org/wiki/Twelve-Day_War",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): 2026 Iran war",
+      "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -52072,48 +52184,78 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tras la guerra de doce días de junio de 2025, EE. UU. e Irán negociaban de nuevo sobre el programa nuclear sin acuerdo."
+     "cuando": "1953 – febrero de 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 un golpe apoyado por Estados Unidos y el Reino Unido derribó al primer ministro Mosaddeq, que había nacionalizado el petróleo. La revolución de 1979 creó la república islámica, que rompió con Washington e Israel. En enero de 2020 Trump ordenó matar al general Qasem Soleimani, y tras el 7 de octubre de 2023 Israel combatió a las milicias aliadas de Irán en toda la región. En junio de 2025 hubo una guerra de doce días entre Israel e Irán, y en septiembre la ONU restableció sus sanciones, lo que hundió la moneda iraní en diciembre.\n\nEn enero y febrero de 2026 Estados Unidos reunió en la zona su mayor despliegue militar desde la invasión de Irak de 2003, mientras seguían las negociaciones sobre el programa nuclear iraní."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 28 de febrero de 2026 ataques conjuntos de EE. UU. e Israel mataron al líder supremo Alí Jameneí y a altos cargos. Irán respondió contra Israel, el Golfo y bases estadounidenses y cerró Ormuz; el 8 de marzo fue elegido Mojtaba Jameneí. El 8 de abril empezó un alto el fuego, prorrogado y roto en parte, con conversaciones en Pakistán y después en Catar; en noviembre seguía negociándose la reapertura del estrecho."
+     "titulo": "El ataque y la respuesta iraní",
+     "cuando": "28 de febrero – 7 de abril de 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 28 de febrero Estados Unidos e Israel lanzaron cientos de ataques aéreos sobre Irán (operaciones «Furia Épica» y «León Rugiente») que mataron al líder supremo Alí Jameneí y a otros altos cargos. Washington alegó el cambio de régimen, impedir el arma nuclear y la represión de manifestantes; entre sus motivos se citan también los recursos de petróleo y gas. Los críticos lo consideran una guerra de agresión contra el derecho internacional, y el secretario general de la ONU y muchos países la condenaron.\n\nIrán respondió con misiles y drones contra Israel, bases estadounidenses y aliados del Golfo, y bloqueó el estrecho de Ormuz, sobre el que reclamó soberanía. Emiratos, Arabia Saudí, Kuwait y Baréin atacaron a su vez a Irán; Hezbolá reanudó la guerra con Israel, que ocupó el sur del Líbano, y los hutíes entraron en marzo. Mojtaba Jameneí, hijo del líder muerto, fue elegido líder supremo. China y los aliados europeos de la OTAN se negaron a ayudar militarmente a reabrir Ormuz."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que detrás de la guerra está la familia Pallavicini, a la que atribuye origen iraní. Otros recogen declaraciones de políticos estadounidenses según las cuales Washington entró porque Israel iba a atacar de todos modos y arrastró a un presidente dispuesto a seguirle; subrayan que el ataque llegó mientras Irán negociaba y había aceptado no acumular reservas nucleares, y que los objetivos declarados cambiaron varias veces en pocas semanas, de destruir el programa nuclear a proclamar la victoria. También se acusa a buena parte de la prensa española de repetir el relato estadounidense."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída menciona a los Pallavicini. Las citas concretas de políticos estadounidenses que se atribuyen a esta etapa no se han comprobado hoy."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El estrecho se volvió fuente de ingresos y de pulso monetario: en marzo Irán estudió dejar pasar petroleros si la carga se pagaba en yuanes, luego anunció peajes en criptomonedas y en abril su banco central habló de cobrarlos en metálico, sin precisar divisa. EE. UU. y el Golfo rechazan cualquier peaje."
+     "titulo": "Treguas, bloqueo y peajes",
+     "cuando": "abril – agosto de 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 8 de abril empezó un alto el fuego de dos semanas mediado por Pakistán. Se resintió enseguida por los bombardeos israelíes sobre el Líbano; Irán reanudó el bloqueo y las conversaciones de Islamabad (12-13 de abril) fracasaron. El 13 de abril la Armada estadounidense empezó a bloquear los puertos iraníes y a interceptar los barcos que pagaban peaje a Irán. El 21 de abril Washington anunció un alto el fuego indefinido y el 17 de junio ambos países firmaron un memorando para acabar la guerra y levantar los dos bloqueos. Tras choques breves volvieron a la tregua el 28 de junio, pero el 8 de julio se rompió por los ataques iraníes a buques. En agosto los combates se calmaron mientras Omán y Catar negociaban por detrás."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la provocaron los Pallavicini, beneficia a China, abrirá dos bloques y el peaje en yuanes digitales amenaza al petrodólar. Guillermo Mas Arellano, con sus invitados, acusa a la prensa española de repetir la agenda estadounidense, cita a políticos de EE. UU. según los cuales Israel arrastró al país, enumera objetivos cambiantes, compara gastos militares y advierte del riesgo para las desalinizadoras del Golfo."
+     "titulo": "La guerra de desgaste en Ormuz",
+     "cuando": "septiembre – noviembre de 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre se reanudaron los ataques. Entre finales de septiembre y octubre la Guardia Revolucionaria atacó decenas de petroleros, a veces con minas lapa. En noviembre Irán dijo que Ormuz seguiría cerrado hasta que Washington levantara el bloqueo naval y pagara reparaciones; a mediados de mes el tráfico comercial seguía un 65 % por debajo de antes de la guerra, con 136 incidentes marítimos desde febrero. Trump aplazó nuevos bombardeos hasta después de las elecciones de noviembre, en las que los republicanos perdieron el Congreso.\n\nIrán, muy inferior en aviación y marina, apostó por una estrategia descentralizada de misiles, drones y minas. En cinco meses la guerra gastó buena parte de los misiles de precisión y más de la mitad de los interceptores Patriot de Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos analistas destacan la asimetría de costes: drones iraníes de pocos miles de dólares frente a interceptores de millones fabricados en pequeñas cantidades, y unas pocas minas en los dos canales navegables bastarían para cerrar el estrecho. Advierten además de que un ataque a las desalinizadoras del Golfo dejaría sin agua a Arabia Saudí y Emiratos en días y provocaría millones de desplazados."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién paga y quién gana",
+     "cuando": "2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Pentágono calculaba en noviembre un coste militar de 48 300 millones de dólares para Estados Unidos. La guerra causó la mayor interrupción del suministro de petróleo de la historia, inflación y una crisis mundial del coste de la vida. Según el mando estadounidense, el bloqueo privó a Irán de 25 000 millones en ingresos petroleros hasta octubre, y en diciembre el FMI estimaba que sus exportaciones de crudo por mar habían caído a cero. Asesores de Trump le recomendaron en noviembre mantener la presión económica sin guerra abierta ni acuerdo. China y Rusia vetaron en la ONU una resolución para proteger el tráfico por Ormuz."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la gran beneficiada es China, que la guerra dejará el mundo en dos bloques y que la economía decisiva será la energía para centros de datos e inteligencia artificial. Esa misma lectura afirma que el peaje de Ormuz se cobra en yuanes digitales, lo que podría hundir el petrodólar y llevar a China al primer puesto económico. Otros comparan los presupuestos militares, muy superiores en Estados Unidos a los de Rusia y China, y usan la subida de la prima del bono estadounidense como termómetro del conflicto."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El inicio, la muerte de Jameneí y la batalla por Ormuz constan. Los Pallavicini no aparecen en nada leído; que el peaje se cobre en yuanes digitales no está confirmado. Las citas y cifras del programa no se han comprobado. Es un conflicto en curso."
-    },
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Irán es muy inferior en aviación y marina a EE. UU. e Israel y domina la orilla norte del estrecho de Ormuz."
-    },
-    {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En la guerra abierta el 28 de febrero de 2026 respondió con misiles y drones contra Israel, los países del Golfo y bases estadounidenses, atacó barcos y bloqueó Ormuz; EE. UU. hundió buques iraníes y lanzó en mayo una operación con aviones, barcos y drones para liberar el paso. Según la versión oficial, Irán compensa su desventaja con drones baratos, misiles y minas, y sus adversarios gastan interceptores mucho más caros."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Irán usa drones de 3.000 a 20.000 dólares frente a interceptores de millones y producción limitada, y unas minas en dos canales de dos millas bastan para cerrar Ormuz."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La estrategia de desgaste es coherente con lo leído. Las cifras de coste y el detalle de las minas no aparecen en la cronología consultada; la guerra seguía abierta, así que el balance puede cambiar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La guerra sigue abierta y el balance puede cambiar. La fuente leída hoy confirma que Irán cobraba peajes, pero no en qué moneda: que se paguen en yuanes digitales no está comprobado. Tampoco se han comprobado las cifras de gasto militar, de la prima del bono ni de desplazados que dan algunos autores."
+      }
+     ]
     }
    ],
    "alias": [
@@ -75083,7 +75225,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Palantir Technologies",
-      "url": "https://en.wikipedia.org/wiki/Palantir_Technologies"
+      "url": "https://en.wikipedia.org/wiki/Palantir_Technologies",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Palantir",
@@ -75108,12 +75251,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Alex_Karp",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Alex Karp",
       "url": "https://es.wikipedia.org/wiki/Alex_Karp",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Peter Thiel",
+      "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -75134,49 +75282,75 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Peter Thiel, ya rico tras vender PayPal, quiso aplicar al contraterrorismo las técnicas de análisis de datos; el nombre viene de la piedra vidente de Tolkien."
+     "titulo": "Quiénes la fundaron",
+     "cuando": "1967 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Peter Thiel nació en Fráncfort en 1967 y se crio entre Estados Unidos y Namibia. Tras estudiar en Stanford cofundó PayPal en 1998 y la dirigió hasta venderla a eBay en 2002 por 1500 millones de dólares.\n\nAlex Karp nació en Nueva York el 2 de octubre de 1967, hijo de un pediatra judío y de una artista afroamericana, y se crio en Filadelfia. Conoció a Thiel en la facultad de Derecho de Stanford: Thiel lo recuerda como «el socialista» frente a él, «el capitalista». Se doctoró en teoría social en la Universidad Goethe de Fráncfort (2002), trabajó en el Instituto Sigmund Freud de esa ciudad y fundó la gestora Caedmon Group."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria ve en que Thiel naciera en Hesse y Karp se formara en Fráncfort una señal de qué familias mueven los hilos cuando multimillonarios y tecnócratas llegan al poder."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Se fundó en 2003 en Palo Alto con Alex Karp, Stephen Cohen, Joe Lonsdale y Nathan Gettings; hoy cotiza en bolsa y tiene sede en Miami. Desarrolla plataformas de integración y análisis de datos como Gotham, para agencias, y Foundry y Metropolis, para empresas. Sus primeros clientes fueron agencias de inteligencia de EE. UU.; hoy incluye gobiernos, el ministerio de Defensa israelí y compañías privadas."
+     "titulo": "Cómo nació: dinero de Thiel y de la CIA",
+     "cuando": "2003 – 2009",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Palantir se fundó en Palo Alto en 2003. Thiel le puso el nombre de la piedra vidente de Tolkien y quería aplicar al antiterrorismo un software parecido al que PayPal usaba contra el fraude. En 2004 pagó el prototipo de Nathan Gettings, Joe Lonsdale y Stephen Cohen y fichó a Karp como consejero delegado.\n\nLos fondos de capital riesgo apenas se interesaron: Thiel y su fondo pusieron casi todos los 30 millones iniciales e In-Q-Tel, el fondo de inversión ligado a la CIA, unos 2 millones. In-Q-Tel le abrió la puerta de los analistas de inteligencia, y durante dos años la empresa rehízo su producto según lo que ellos pedían. Los fundadores no cedieron puestos en el consejo a los inversores, In-Q-Tel incluida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien liga la empresa, desde su origen, a la inteligencia militar y al control de la información."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La CIA colaboró dando acceso a sus analistas e invirtiendo a través de su filial In-Q-Tel. Alemania frenó su uso federal en 2023 aunque algunos estados lo emplean."
+     "titulo": "Seguir el dinero: los gobiernos como clientes",
+     "cuando": "2010 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2010 la Casa Blanca le atribuyó la detección de fraudes en los fondos del estímulo económico. En 2013 sus clientes incluían al menos doce organismos del Gobierno de EE. UU.: la CIA, la NSA, el FBI, el Departamento de Seguridad Nacional, los CDC y varias ramas del ejército. Ese año se valoró en 9000 millones de dólares, y en 2015 en 20 000 millones.\n\nEn agosto de 2020 trasladó su sede a Denver y el 30 de septiembre empezó a cotizar en la Bolsa de Nueva York. Antes de salir a bolsa nunca había dado beneficios; anunció su primer trimestre con beneficios en febrero de 2023."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, que Thiel naciera en Hesse y Karp se formara en la Universidad Goethe muestra qué familias mueven los hilos al poner de presidentes a multimillonarios y tecnócratas."
+     "titulo": "El libro y el manifiesto",
+     "cuando": "2025 – abril de 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Karp y Nicholas Zamiska publicaron «The Technological Republic» («La república tecnológica»), que defiende que las empresas tecnológicas deben ponerse al servicio de la defensa de su país. En abril de 2026 Palantir difundió en X un resumen del libro en 22 puntos sobre defensa, deber nacional, cultura y tecnología, que recibió fuertes críticas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee el manifiesto como un argumento de venta al Gobierno de EE. UU.: herramientas para hacer la guerra fuera y someter a los propios gobernados. Lo enlazan con la «tiranía encubierta» que describió el jurista medieval Bártolo de Sassoferrato, la de quien manda oculto tras un gobernante aparente, que la tecnología haría hoy posible."
+      }
+     ]
+    },
+    {
+     "titulo": "Hoy",
+     "cuando": "2023 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 2023 el sistema de salud inglés (NHS England) le adjudicó por 330 millones de libras una plataforma que une los datos de los pacientes; la Asociación Médica Británica lo criticó por la privacidad y por los contratos de Palantir con el ejército israelí. En noviembre de 2024 la Marina de EE. UU. le dio un contrato de casi 1000 millones de dólares, y en 2025 la OTAN adquirió su sistema Maven. En febrero de 2026 anunció que trasladaba la sede a Miami.\n\nLas organizaciones de libertades civiles la acusan de extender la vigilancia estatal y de practicar la «policía predictiva»; Karp lo niega, y otros recuerdan que Palantir no recoge datos: analiza los que ya tienen sus clientes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los dos datos biográficos constan; ninguna relación con la casa de Hesse aparece en lo leído, y un lugar de nacimiento o de estudios no la prueba. El vínculo con la inteligencia sí es comprobable."
-    },
-    {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario estadounidense (Nueva York, 2-10-1967), hijo de un pediatra judío y de una artista afroamericana, criado en Filadelfia y con dislexia desde niño; estudió en Haverford, Derecho en Stanford (1992) y se doctoró en teoría social en la Universidad Goethe de Fráncfort (2002)."
-    },
-    {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue investigador en el Instituto Sigmund Freud de Fráncfort, invirtió una herencia y creó en Londres la gestora Caedmon. En 2004 cofundó Palantir con Peter Thiel, compañero de Stanford, y es su consejero delegado; fue el ejecutivo de cotizada mejor pagado en 2020. Estuvo en los consejos de Axel Springer y BASF. Sostiene que las tecnológicas deben apoyar al ejército de EE. UU., respalda con firmeza a Israel y se ha descrito como socialista y progresista; sus declaraciones suelen ser polémicas."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Karp se formó en la Universidad Goethe de Fráncfort, en Hesse."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El dato consta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El vínculo con la inteligencia de EE. UU. está comprobado: inversión de In-Q-Tel y clientes como la CIA y la NSA. En cambio, ninguna fuente leída relaciona la empresa con la casa de Hesse: un lugar de nacimiento o de estudios no lo prueba."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -84313,12 +84487,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Supresión de la Compañía de Jesús",
       "url": "https://es.wikipedia.org/wiki/Supresi%C3%B3n_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Sollicitudo omnium ecclesiarum",
       "url": "https://es.wikipedia.org/wiki/Sollicitudo_omnium_ecclesiarum",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Sollicitudo omnium ecclesiarum",
@@ -84344,54 +84518,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Entre 1773 y 1814",
-     "nivel": "hecho",
-     "texto": "La orden no desapareció: siguió en Rusia y Prusia, y hubo actividad en China y Estados Unidos; en Rusia Catalina la Grande permitió un noviciado."
+     "titulo": "Antecedentes: la orden sin papa",
+     "cuando": "1773 – 1801",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clemente XIV suprimió la Compañía en 1773 por presión de las monarquías católicas. La orden siguió en Prusia y en el Imperio ruso, que no reconoció el breve, y tuvo actividad en China y Estados Unidos; en Rusia Catalina la Grande permitió un noviciado."
+      }
+     ]
     },
     {
-     "titulo": "La restauración",
-     "nivel": "hecho",
-     "texto": "Pío VII, de vuelta en Roma tras el cautiverio, la restableció en 1814 para sus antiguas provincias, y los jesuitas reanudaron su trabajo."
+     "titulo": "Primeros pasos de Pío VII",
+     "cuando": "1801 – 1804",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 7 de marzo de 1801, con el breve Catholicae Fidei, Pío VII aprobó la existencia de la orden en Rusia, y su vicario general, Franciszek Kareu, fue declarado superior general allí. En 1804, a petición de Fernando IV, la restableció en Nápoles y Sicilia con la bula Per alias; con la conquista francesa de 1806 los jesuitas napolitanos huyeron a Roma."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el poder",
-     "nivel": "hecho",
-     "texto": "La supresión había sido obra de la presión de las monarquías católicas sobre el papado; la vuelta se produce al caer el orden napoleónico."
+     "titulo": "El regreso del papa y la bula",
+     "cuando": "1808 – 7 de agosto de 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la invasión francesa de Roma, Pío VII fue llevado a Francia en 1808 y no volvió hasta el 24 de mayo de 1814. El 7 de agosto de 1814, en la casa profesa de la Compañía en Roma, promulgó la bula Sollicitudo omnium ecclesiarum, que restauró la orden en todo el mundo. Ese mismo día se nombró superior general a Tadeusz Brzozowski."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta la restauración como un pacto: el papa habría devuelto la vida a la Compañía a cambio de su protección."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el papa la restablece a cambio de protección; desde entonces impone sus normas en el Vaticano, empieza a absorber la Iglesia (culminando en 1870) y más tarde la infiltrarían la masonería y la CIA."
+     "titulo": "Seguir el dinero",
+     "cuando": "1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la bula, el cardenal camarlengo Bartolomeo Pacca leyó un quirógrafo del papa que devolvía a la Compañía todo su patrimonio que no se hubiera vendido o enajenado desde 1773."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1814 – siglo XX",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que desde 1814 los jesuitas impusieron sus normas en el Vaticano y empezaron a absorber la Iglesia católica, proceso que habría culminado en 1870; después, a finales del XIX, habría entrado la masonería y, en la Segunda Guerra Mundial, la CIA mediante acuerdos con el papa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El pacto y la absorción son tesis del autor sin apoyo en lo leído. La CIA se creó en 1947, y los papas del siglo XIX condenaron la masonería, como León XIII en 1884."
-    },
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Suprimida en 1773, la Compañía siguió en el Imperio ruso, que no reconoció el breve. Pío VII aprobó esa existencia el 7 de marzo de 1801 con Catholicae Fidei y en 1804 la restableció en Nápoles y Sicilia a petición del rey."
-    },
-    {
-     "titulo": "El regreso del papa",
-     "nivel": "hecho",
-     "texto": "Llevado a Francia, Pío VII no volvió a Roma hasta el 24 de mayo de 1814."
-    },
-    {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "El 7 de agosto de 1814 promulgó la bula en la casa profesa de la Compañía en Roma y la restableció en toda la Iglesia."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes difieren en el número del rey de Nápoles que la pidió en 1804 (Fernando I o IV), según se cuente como rey de las Dos Sicilias o de Nápoles."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy habla de un pacto de protección ni de una absorción de la Iglesia por la Compañía. La versión oficial de la ficha recuerda que los papas del XIX condenaron la masonería y que la CIA no existía en la Segunda Guerra Mundial, pero eso no se ha vuelto a comprobar hoy. Las fuentes difieren en el número del rey de Nápoles de 1804 (Fernando I o IV), según se cuente como rey de las Dos Sicilias o de Nápoles."
+      }
+     ]
     }
    ],
    "alias": [
@@ -86251,7 +86438,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Revolución inglesa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_inglesa",
-      "consultado": "2026-11-29"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "National Army Museum (Reino Unido): British Civil Wars",
@@ -86262,6 +86449,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters, G. L. Swygart, «English Civil Wars» (2022)",
       "url": "https://www.ebsco.com/research-starters/history/english-civil-wars",
       "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
+     },
+     {
+      "titulo": "Wikipedia (en): English Civil War",
+      "url": "https://en.wikipedia.org/wiki/English_Civil_War",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -86292,34 +86484,67 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "El pulso por los impuestos",
-     "nivel": "hecho",
-     "texto": "El rey necesitaba la aprobación del Parlamento para crear impuestos: ese era su principal poder de negociación frente a la Corona."
+     "titulo": "Antecedentes: el rey, el Parlamento y la Iglesia",
+     "cuando": "1603 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Inglaterra era una monarquía en la que el Parlamento se reunía y disolvía a voluntad del rey, pero con un poder clave: el monarca necesitaba su aprobación para crear impuestos nuevos. La Cámara de los Comunes representaba a la gentry, la nobleza baja y la burguesía alta, y sin su cooperación no había nuevos tributos.\n\nEn 1603 murió Isabel I sin hijos y subió al trono Jacobo I, primer Estuardo, defensor del derecho divino de los reyes. En lo religioso, la Iglesia de Inglaterra era un equilibrio frágil entre catolicismo y calvinismo: los puritanos querían una iglesia sin obispos y otros grupos querían recuperar elementos católicos. Jacobo y su hijo Carlos intentaron uniformar las iglesias de Inglaterra y Escocia.\n\nCarlos I reinó desde 1625. Su boda con la católica Enriqueta María de Francia irritó a sus súbditos protestantes. En 1628, a cambio de un subsidio, aceptó la Petición de Derechos del Parlamento."
+      }
+     ]
     },
     {
-     "titulo": "Religión",
-     "nivel": "hecho",
-     "texto": "A la disputa política se sumaban la reina católica y la convicción de Carlos en su derecho divino y su autoridad sobre la Iglesia de Inglaterra."
+     "titulo": "Seguir el dinero: gobernar sin Parlamento",
+     "cuando": "1629 – 1640",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos I gobernó once años sin Parlamento, periodo que sus críticos llamaron la «tiranía de los once años». Sin poder crear impuestos, evitó la guerra, hizo la paz con Francia y España y buscó ingresos por otras vías: multas por costumbres antiguas, como no haber acudido a ser armado caballero en su coronación, y el impuesto naval (ship money), que entre 1634 y 1636 extendió a los condados del interior, donde nunca se había cobrado. John Hampden se negó a pagarlo; en 1638 siete jueces fallaron a favor del rey y cinco en contra.\n\nEl intento de imponer su liturgia en Escocia provocó una rebelión. Para pagar la guerra convocó en febrero de 1640 el Parlamento Corto, que, encabezado por John Pym, puso condiciones, y lo disolvió en semanas. En agosto los escoceses vencieron en Newburn y ocuparon el norte; Carlos tuvo que pagar los gastos de su ejército y convocar en noviembre de 1640 el Parlamento Largo."
+      }
+     ]
     },
     {
-     "titulo": "El gobierno sin Parlamento",
-     "nivel": "hecho",
-     "texto": "Entre 1629 y 1640 Carlos I gobernó sin Parlamento y recaudó con medidas impopulares como el impuesto naval. La derrota ante los escoceses le obligó a convocarlo. Fue ejecutado el 30 de enero de 1649."
+     "titulo": "El Parlamento Largo y la ruptura",
+     "cuando": "1640 – 1642",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Parlamento Largo exigió garantías a cambio de fondos. Suprimió la Cámara Estrellada, prohibió el impuesto naval, aprobó en 1641 que debía reunirse al menos cada tres años y condenó a muerte al conde de Strafford y al arzobispo William Laud, aliados del rey. A comienzos de enero de 1642, tras fracasar al intentar detener a cinco diputados de los Comunes, Carlos dejó Londres y se fue al norte."
+      }
+     ]
     },
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "La guerra entre el rey y el Parlamento que acabó con la ejecución de Carlos I en 1649 y con la república de Cromwell. Es el primer gran conflicto constitucional europeo."
+     "titulo": "Las guerras civiles",
+     "cuando": "1642 – 1651",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cada bando tenía su territorio. El rey se apoyaba en el campo y en las zonas menos desarrolladas del norte, el oeste y Gales, con ciudades como York, Chester y Oxford. El Parlamento tenía los centros industriales, los puertos, el sur y el este más ricos, Londres y la mayoría de las ciudades, y la Armada real se puso de su lado.\n\nLos realistas ganaron al principio. En 1644 el Parlamento, ayudado por los escoceses, venció en Marston Moor. En 1645 reorganizó sus tropas en el Nuevo Ejército Modelo, con Thomas Fairfax al mando y Oliver Cromwell como segundo, y destruyó los ejércitos del rey en Naseby (14 de junio) y Langport (10 de julio).\n\nCarlos, prisionero, se alió con los escoceses y reabrió la guerra en 1648; Cromwell los derrotó en Preston. En diciembre el ejército expulsó a los diputados contrarios y el Parlamento resultante (el «Parlamento rabadilla») creó un tribunal que condenó al rey por alta traición. Carlos I fue decapitado ante el palacio de Whitehall el 30 de enero de 1649.\n\nCromwell aplastó después a los realistas en Irlanda, con la matanza de Drogheda (unos 3500 muertos, civiles y sacerdotes incluidos), y en Escocia, donde Carlos II había sido coronado. La victoria de Worcester, el 3 de septiembre de 1651, cerró la guerra.\n\nUna estimación prudente cifra los muertos en unos 190 000, con las enfermedades, sobre unos cinco millones de habitantes; en algún momento sirvió en armas un 25 % de los varones adultos de Gran Bretaña."
+      }
+     ]
     },
     {
-     "titulo": "El dinero del conflicto",
-     "nivel": "hecho",
-     "texto": "El rey no podía imponer nuevos impuestos sin el Parlamento y recurría a préstamos forzosos. Gobernó sin él de 1629 a 1640 y lo convocó al necesitar fondos contra Escocia. El Parlamento controlaba la marina; creó el Ejército Nuevo en 1645. Carlos I fue ejecutado el 30 de enero de 1649."
+     "titulo": "República y Protectorado",
+     "cuando": "1649 – 1660",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la ejecución se proclamó la única república de la historia inglesa. Se abolió la Cámara de los Lores y el poder quedó en el ejército y los Comunes. Desde 1653 Cromwell gobernó como lord protector, en lo que el artículo leído describe como una dictadura militar puritana. Se aprobaron las Actas de Navegación; en 1655 se permitió el regreso de los judíos, y en 1658, en alianza con Francia, Inglaterra tomó Dunkerque a España. En 1657 Cromwell rechazó el título de rey.\n\nMurió en 1658 y su hijo Richard renunció al poco. Con el impulso del general George Monck se proclamó rey a Carlos II y en 1660 se restauró la monarquía; nueve de los regicidas que seguían en el país fueron ejecutados."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo en castellano interpreta la república como el triunfo de la burguesía mercantil puritana y de los intereses comerciales sobre el Gobierno."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quién financió a cada bando."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo leído explica cómo se financiaba el rey antes de la guerra y qué regiones ricas apoyaban a cada bando, pero no detalla quién prestó dinero a cada uno durante la guerra ni cómo se pagó el Nuevo Ejército Modelo."
+      }
+     ]
     }
    ],
    "alias": [
@@ -90836,7 +91061,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Federal Reserve Act",
       "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Britannica: Federal Reserve System",
@@ -90861,7 +91086,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Titanic conspiracy theories",
       "url": "https://en.wikipedia.org/wiki/Titanic_conspiracy_theories",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "PolitiFact: el hundimiento fue un accidente (26-1-2023)",
@@ -90872,6 +91097,11 @@ window.CRONO = {
       "titulo": "Lead Stories: el Titanic y la Reserva Federal (2022)",
       "url": "https://leadstories.com/hoax-alert/2022/05/fact-check-no-evidence-titanic-was-intentionally-sunk-to-create-federal-reserve.html",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): Paul Warburg",
+      "url": "https://en.wikipedia.org/wiki/Paul_Warburg",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -90898,79 +91128,79 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué es y cómo está hecha",
-     "nivel": "hecho",
-     "texto": "El Sistema de la Reserva Federal, la Fed, es el banco central de Estados Unidos. Es un consorcio público-privado: la parte pública es la Junta de Gobernadores, una agencia del Gobierno con sede en Washington D. C., y la parte privada, los doce Bancos de la Reserva repartidos por el país. Su mandato es mantener los precios estables y maximizar el empleo, es decir, buscar un nivel adecuado de inflación y de empleo, que tienen una relación inversa. Custodia parte de las reservas de los bancos miembros: los nacionales y los estatales que se asocian voluntariamente.\n\nLa ley de 1913 preveía entre ocho y doce bancos regionales privados; se crearon doce, cada uno con sus sucursales, su consejo de administración y sus límites de distrito. La Junta de Gobernadores tiene siete miembros, designados por el presidente y confirmados por el Senado. La ley creó además un comité asesor de doce miembros y una moneda nacional única, el billete de la Reserva Federal (Federal Reserve Note), para tener una oferta monetaria «flexible». La Ley Bancaria de 1933 creó el Comité Federal de Mercado Abierto, que supervisa las operaciones de mercado abierto, y una reforma posterior fijó el mandato de máximo empleo, precios estables y tipos de interés a largo plazo moderados."
+     "titulo": "Antecedentes: dos bancos que no duraron",
+     "cuando": "1791 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la independencia, el sistema financiero estaba fragmentado y el Gobierno cargaba con deudas de guerra. Alexander Hamilton quería un banco central fuerte; Thomas Jefferson desconfiaba de él porque, a su juicio, minaría la democracia y serviría al comercio del Norte frente a la agricultura del Sur.\n\nEl Primer Banco de los Estados Unidos se fundó en 1791 con una carta de veinte años; el Gobierno era su mayor accionista pero no lo gestionaba. Su carta no se renovó en 1811 por un voto. El Segundo Banco se creó en 1816, tras la guerra de 1812, y su carta expiró en 1836. Durante casi ochenta años el país no tuvo banco central; antes de la Fed ningún sistema de banca central duró más de veinticinco años.\n\nTras varios pánicos, sobre todo el de 1907, que J. P. Morgan contuvo casi en solitario, se extendió en los dos partidos la idea de que hacía falta un banco central que diera liquidez en las crisis y una moneda más flexible."
+      }
+     ]
     },
     {
-     "titulo": "Antes de 1913: dos bancos que no duraron",
-     "nivel": "hecho",
-     "texto": "Estados Unidos había tenido banca central antes. Tras la guerra de independencia el sistema financiero estaba muy fragmentado y el Gobierno cargaba con grandes deudas de guerra. Alexander Hamilton defendía una institución centralizada y fuerte que ordenara el sistema monetario, gestionara los ingresos y pagos del Estado y diera crédito al sector público y al privado; Thomas Jefferson desconfiaba de un banco central porque, decía, minaría la democracia, y él y los congresistas del Sur temían que sirviera a los intereses comerciales del Norte a costa de la agricultura sureña, cuyo crédito daban los bancos locales.\n\nEl Primer Banco de los Estados Unidos se fundó en 1791 con una carta de veinte años. El Gobierno era el mayor accionista, pero no podía participar en la gestión. Recibía depósitos, emitía billetes, daba préstamos a corto plazo al Gobierno, hacía de cámara de compensación de la deuda pública y podía regular a los bancos estatales para evitar el exceso de billetes. Mucha gente lo consideró un apoyo a las finanzas del Estado, pero era una fuente de polémica: los jeffersonianos lo veían inconstitucional y demasiado poderoso. En 1811 su carta no se renovó por un solo voto en la Cámara y en el Senado. Tras la guerra de 1812, la inestabilidad económica hizo necesario un segundo banco, que se creó en 1816 con otra carta de veinte años."
+     "titulo": "El plan Aldrich y Jekyll Island",
+     "cuando": "1908 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Ley Aldrich-Vreeland de 1908 creó la Comisión Monetaria Nacional, presidida por el senador republicano Nelson Aldrich. Aldrich consultaba desde 1908 al banquero de origen alemán Paul Warburg. En noviembre de 1910 lo invitó, con otros banqueros influyentes, a una reunión secreta en la isla de Jekyll (Georgia), donde se redactó un proyecto de banco central.\n\nEl 9 de enero de 1912 la Comisión presentó al Congreso el plan Aldrich: una Asociación Nacional de Reserva con quince sucursales y 46 directores, casi todos banqueros, que daría préstamos de emergencia, imprimiría dinero y sería agente fiscal del Gobierno. Los estados rurales y del oeste lo rechazaron por temor a que sirviera al «Money Trust» de Nueva York, y entre mayo de 1912 y enero de 1913 el Comité Pujo del Congreso investigó ese supuesto trust y sus consejos entrelazados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores insisten en que, rechazado el plan, sus promotores lo reunieron en secreto y lo volvieron a presentar con otro nombre después de las elecciones."
+      }
+     ]
+    },
+    {
+     "titulo": "El Titanic",
+     "cuando": "abril de 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el hundimiento del Titanic, el 15 de abril de 1912, murieron John Jacob Astor IV, Benjamin Guggenheim e Isidor Straus. J. P. Morgan, dueño de la naviera a través de International Mercantile Marine y partícipe en la creación de la Fed, canceló su pasaje alegando enfermedad. La idea de que el barco se hundió para eliminar a opositores de la Reserva Federal aparece en un libro de 2002 y se difundió desde 2017; los especialistas la rechazan. No hay pruebas de esa oposición: Astor y Guggenheim nunca se pronunciaron sobre el tema y Straus apoyaba la reforma bancaria, aunque discrepaba de algunos puntos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en el Titanic murieron hombres que se habrían opuesto a la Fed, que no fue casualidad que esta llegara después y que el hundimiento fue un rito ligado a Wilson y a su asesor Edward Mandell House, a quien presentan como arquitecto de la Fed y de la Sociedad de Naciones. Las fuentes oficiales no respaldan ninguna de estas afirmaciones."
+      }
+     ]
     },
     {
      "titulo": "La ley de 1913",
-     "nivel": "hecho",
-     "texto": "La Ley de la Reserva Federal la aprobó el 63.º Congreso y la firmó el presidente Woodrow Wilson el 23 de diciembre de 1913. Tras las elecciones de 1912, en las que los demócratas ganaron el Congreso y la presidencia, Wilson, el congresista Carter Glass y el senador Robert Latham Owen presentaron la propuesta. Estaba tejida por un debate entre quienes preferían un banco central de control privado, como los partidarios del anterior Plan Aldrich, y quienes querían control del Gobierno, entre ellos progresistas como William Jennings Bryan. Wilson hizo del proyecto una prioridad de su programa de política interior, la «Nueva Libertad», y el Congreso lo aprobó casi tal como se presentó. Venía de una serie de pánicos financieros que habían hecho desear un control central del sistema monetario.\n\nLa ley obligó a todos los bancos con carta nacional a ser miembros del sistema. Debían comprar acciones no transferibles de su banco regional y dejar en él cierta cantidad de reservas sin interés. A cambio podían descontar préstamos en la «ventanilla de descuento» de su banco regional y recibían un dividendo del 6 % anual sobre esas acciones, además de otros servicios. Los bancos estatales podían entrar de forma voluntaria y quedaban en parte supervisados por la Fed. Desde 1980 todas las entidades de depósito deben mantener reservas en la Reserva Federal."
+     "cuando": "1912 – 23 de diciembre de 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1912 los demócratas ganaron la presidencia y las dos cámaras con un programa contrario al plan Aldrich y al «Money Trust». Wilson, aconsejado por Louis Brandeis, buscó un término medio entre progresistas como William Jennings Bryan y conservadores como Aldrich: decía que el sistema debía ser «público, no privado». El congresista Carter Glass y el senador Robert Owen pactaron un compromiso: bancos privados controlarían doce Bancos de la Reserva regionales, pensados para restar peso a Wall Street, y el control del conjunto quedaría en una junta nombrada por el presidente.\n\nLa Cámara aprobó el proyecto en septiembre de 1913. En el Senado, Wilson logró los votos justos para tumbar una enmienda del banquero Frank Vanderlip que daba más control a la banca privada, y la ley pasó por 54 a 34. Wilson la firmó el 23 de diciembre de 1913. El texto final se parecía mucho al plan Aldrich; el historiador Elmus Wicker escribe que los banqueros de Nueva York obtuvieron todo salvo el control directo.\n\nWarburg entró en la primera Junta de la Reserva Federal en 1914 y fue su vicepresidente de 1916 a 1918."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una tesis repetida dice que la Fed es una institución privada creada por un puñado de hombres, entre ellos Warburg, que la habría presidido el primero, y que detrás de ella están ocho familias de Nueva York. Las fuentes leídas sitúan a Warburg como miembro y vicepresidente de la Junta, no como su primer presidente."
+      }
+     ]
     },
     {
-     "titulo": "Cómo actúa: tres herramientas",
-     "nivel": "hecho",
-     "texto": "La política monetaria usa tres instrumentos. Las operaciones de mercado abierto son el más importante: cuando la Fed compra instrumentos financieros pone más dinero en circulación y los tipos de interés tienden a bajar, y cuando vende saca dinero y los tipos suben. Todas se llevan a cabo en el Open Market Desk del Banco de la Reserva Federal de Nueva York, con contratos de recompra y con transacciones permanentes, para mantener el tipo de los fondos federales cerca del objetivo. El segundo instrumento es regular la cantidad de reservas: si la Fed exige más reservas, los bancos pueden prestar menos y el crédito se encarece. El tercero es la tasa de descuento, el interés al que los bancos piden prestado a la Fed a corto plazo, que es superior al de los bancos comerciales.\n\nLa Junta de Gobernadores es una agencia independiente: sus decisiones no tienen que aprobarlas el presidente ni el Congreso, no recibe dinero del Congreso y su mandato abarca varias legislaturas. Sin embargo, está sujeta a la ley de libertad de información, envía un informe semestral al Congreso y el presidente puede destituir a un gobernador según el título 12 del Código de Estados Unidos. La independencia es real en ciertas decisiones, porque, de no serlo, los gobiernos fijarían tipos más bajos para su propia deuda, pero en la práctica no es tan absoluta como en la teoría."
-    },
-    {
-     "titulo": "Qué dicen sus críticos",
-     "nivel": "tesis",
-     "texto": "La Fed ha tenido críticos desde 1913, y la fuente recoge varias líneas, cada una con su nombre. Milton Friedman la criticó por contribuir a las recesiones y por su papel en la Gran Depresión, y apoyó, con otras 157 universidades estadounidenses, el plan de reforma monetaria de 1936 que postuló Irving Fisher. Ron Paul pide más rendición de cuentas y la auditoría de la Fed, y que sea abolida y sustituida por un retorno al patrón oro. Rand Paul sostiene que sirve de forma desproporcionada a los intereses de la élite bancaria, dado el pasado de muchos de sus cargos en la banca y las finanzas, con conflictos de intereses y políticas que favorecen a Wall Street. La escuela austriaca, con Ludwig von Mises y Murray Rothbard, cree que el paso a la moneda fiduciaria desestabilizó el sistema monetario.\n\nMuchos críticos señalan también la salida del patrón oro en 1971, que según ellos contribuyó a presiones inflacionarias a largo plazo y a la devaluación del dólar, y la gestión de la crisis de 2008, cuyo rescate a grandes bancos habría generado riesgo moral y habría agravado el colapso. Ron Paul sostiene que sus políticas antes de la crisis y durante el rescate beneficiaron de forma desproporcionada al sector financiero y cargaron los costes sobre los ciudadanos comunes. Son tesis con su nombre, no hechos de la ficha."
+     "titulo": "Cómo está hecha y quién gana",
+     "cuando": "1913 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Fed es un sistema mixto. La parte pública es la Junta de Gobernadores, siete miembros nombrados por el presidente y confirmados por el Senado. La parte privada son los doce Bancos de la Reserva, cuyos accionistas son los bancos miembros. Los bancos nacionales están obligados a entrar, comprar acciones no transferibles de su banco regional y dejar reservas sin interés; a cambio pueden pedir prestado en la ventanilla de descuento y cobran un dividendo del 6 % anual. La ley creó también el billete de la Reserva Federal.\n\nLa Junta no necesita la aprobación del presidente ni del Congreso para sus decisiones y no recibe dinero del Congreso, aunque envía informes semestrales y el presidente puede destituir a un gobernador. La Ley Bancaria de 1933 creó el Comité Federal de Mercado Abierto. Sus herramientas son las operaciones de mercado abierto, hechas en la Reserva de Nueva York, las reservas obligatorias y la tasa de descuento. Su mandato es precios estables y máximo empleo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la Fed nunca ha sido auditada en serio, que financió primero a Inglaterra y Francia en la Gran Guerra y luego a Estados Unidos cuando entró en ella, y que el oro del zar llegó a Nueva York en 1922 como pago de la revolución bolchevique. Otros la sitúan como primer eslabón de una cadena: dos guerras mundiales, Bretton Woods con el FMI, el Banco Mundial y los paraísos fiscales, la ONU, Israel, las escuelas de negocios católicas y la globalización.\n\nFuera de estos autores, economistas y políticos con nombre la han criticado desde 1913: Milton Friedman por su papel en la Gran Depresión, la escuela austriaca (Mises, Rothbard) por el dinero fiduciario, Ron Paul por su falta de auditoría y Rand Paul por servir a la élite bancaria. El debate sobre si es un cártel de bancos privados protegido por el Estado viene de la propia ley."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quién manda de verdad en la Fed depende de cómo se defina «mandar». Los hechos que constan son que la Junta es pública, que los doce bancos regionales son entidades privadas cuyos accionistas son los bancos miembros, y que los gobernadores los nombra el presidente y los confirma el Senado. Lo que no consta en estas fuentes es cuánta influencia efectiva tienen los bancos miembros sobre las decisiones de tipos, y por eso las tesis de sus críticos (élite bancaria, Wall Street) se pueden formular pero no comprobar con lo que hay aquí.\n\nSiguiendo la regla de seguir el dinero y el poder, lo comprobable sería mirar quién ha sido nombrado, de qué instituciones venía y qué decisiones tomó. Eso queda para fichas de personas y episodios concretos. Esta ficha deja la pregunta abierta, como hipótesis de Nexus y no como dato."
-    },
-    {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La Reserva Federal se creó el 23 de diciembre de 1913, cuando el presidente Woodrow Wilson firmó la Ley de la Reserva Federal aprobada por el 63.º Congreso. La ley creó el banco central de Estados Unidos y un nuevo billete, el Federal Reserve Note, para tener una oferta monetaria «flexible».\n\nEl sistema es mixto: una agencia pública, la Junta de Gobernadores, con sede en Washington, y doce bancos regionales de la Reserva, que son la parte privada. Su mandato es mantener los precios estables y maximizar el empleo, dos objetivos con relación inversa."
-    },
-    {
-     "titulo": "Los antecedentes: dos bancos centrales y el pánico de 1907",
-     "nivel": "hecho",
-     "texto": "Estados Unidos ya había tenido banco central dos veces. El Primer Banco de los Estados Unidos se creó en 1791 con carta por veinte años, con Hamilton a favor y Jefferson en contra, que lo veía como una amenaza para la democracia y un instrumento del comercio del norte; no se renovó en 1811 por un voto de diferencia. El Segundo Banco se creó en 1816, tras la guerra de 1812, y Jackson dejó que su carta expirara en 1836; se liquidó en 1841.\n\nDurante casi ochenta años el país no tuvo banco central. Tras varios pánicos, sobre todo el de 1907, se extendió la idea de que hacía falta una reforma bancaria y monetaria que diera reservas líquidas en las crisis y permitiera expandir y contraer el crédito según la estación."
-    },
-    {
-     "titulo": "La Comisión Monetaria Nacional y el plan Aldrich",
-     "nivel": "hecho",
-     "texto": "La Ley Aldrich-Vreeland de 1908 creó la Comisión Monetaria Nacional (1909-1912), que en enero de 1912 presentó al Congreso un informe con recomendaciones y un borrador de 59 secciones. Era el plan Aldrich, llamado así por el senador republicano Nelson W. Aldrich: una Asociación Nacional de Reserva con 15 sucursales regionales y 46 directores, en su mayoría banqueros, que haría préstamos de emergencia, imprimiría dinero y actuaría como agente fiscal del Gobierno.\n\nSe cree que el esquema se diseñó en una reunión secreta en la isla de Jekyll en noviembre de 1910, a la que asistieron Aldrich y otros financieros muy conectados. El plan daba poco poder al Gobierno y por eso lo rechazaban los estados rurales y del oeste, que temían que se convirtiera en un instrumento de los banqueros de Nueva York."
-    },
-    {
-     "titulo": "La oposición y la campaña de 1912",
-     "nivel": "hecho",
-     "texto": "Entre mayo de 1912 y enero de 1913 el Comité Pujo, una subcomisión del Congreso, investigó el presunto «Money Trust» y sus consejos entrelazados. En las elecciones de 1912 los demócratas ganaron la Casa Blanca y las dos cámaras, con un programa contrario al plan Aldrich y favorable a proteger al público de la «dominación del Money Trust».\n\nEl plan final, sin embargo, se parecía bastante al de Aldrich. Wilson lo convirtió en prioridad de su agenda de «Nueva Libertad», y el Congreso lo aprobó en lo esencial como se presentó. La ley la impulsaron el propio Wilson, el congresista Carter Glass y el senador Robert Latham Owen."
-    },
-    {
-     "titulo": "La ley: doce bancos y una junta",
-     "nivel": "hecho",
-     "texto": "La ley preveía entre ocho y doce bancos regionales privados; se crearon doce, cada uno con sucursales, consejo de administración y distrito. La Junta de la Reserva Federal, de siete miembros nombrados por el presidente y confirmados por el Senado, sería el órgano de gobierno. También se crearon un Comité Asesor Federal de doce miembros y el billete de la Reserva Federal.\n\nLos bancos nacionales estaban obligados a ser miembros y a comprar acciones no transferibles de su banco regional y a mantener reservas no remuneradas. Los bancos estatales podían entrar voluntariamente. Los socios tenían derecho a préstamos en la ventanilla de descuento y a un dividendo anual del 6 % sobre sus acciones."
-    },
-    {
-     "titulo": "La Junta y la política monetaria",
-     "nivel": "hecho",
-     "texto": "La Junta de Gobernadores es una agencia gubernamental independiente, sujeta a la Ley de Libertad de Información, pero sus decisiones no tienen que aprobarlas el presidente ni el Congreso; no recibe dinero del Congreso y sus mandatos duran varias legislaturas. El presidente puede destituir a un miembro según el título 12 del Código de Estados Unidos.\n\nLa política monetaria tiene tres herramientas: operaciones de mercado abierto (comprar o vender instrumentos para inyectar o retirar dinero), la regulación de las reservas y la tasa de descuento. La más importante es el mercado abierto, que se gestiona en el Open Market Desk del Banco de la Reserva de Nueva York. En 1933 una enmienda creó el Comité Federal de Mercado Abierto, y otra posterior fijó el mandato de máximo empleo, precios estables y tipos moderados a largo plazo."
-    },
-    {
-     "titulo": "Las críticas",
-     "nivel": "hecho",
-     "texto": "La Reserva Federal ha recibido críticas desde su creación. Unas se centran en su política monetaria, la falta de transparencia y su posible papel en la inestabilidad financiera: se dice que las políticas expansivas pueden provocar inflación, burbujas de activos y distorsiones. Milton Friedman la criticó por contribuir a las recesiones y por su papel en la Gran Depresión.\n\nLas figuras libertarias, como Ron Paul, piden auditorías y transparencia, y algunos sostienen que la Fed sirve a la élite bancaria por la trayectoria financiera de muchos de sus cargos. Otros critican la salida del patrón oro en 1971, que habría contribuido a la inflación y a la devaluación del dólar, y la gestión de la crisis de 2008, por el riesgo moral de los rescates. La escuela austriaca (Mises, Rothbard) considera que el dinero fiduciario desestabilizó el sistema."
-    },
-    {
-     "titulo": "El dinero: quién manda en la Fed",
-     "nivel": "hecho",
-     "texto": "El diseño de 1913 reparte el poder entre lo público y lo privado: los doce bancos regionales son propiedad de los bancos miembros, que compran acciones no transferibles y cobran un dividendo fijo, mientras la Junta de Gobernadores, nombrada por el presidente, fija la política. Los bancos nacionales están obligados a pertenecer al sistema y a mantener reservas no remuneradas.\n\nEse equilibrio fue el resultado de la disputa de 1912 entre quienes querían un banco central privado, como el plan Aldrich, y quienes querían control público, como los progresistas. La solución final se pareció más al plan Aldrich de lo que su programa electoral prometía, con la diferencia de la Junta pública y los doce distritos."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto cuánto pesó realmente cada grupo en el texto final y hasta qué punto la reunión de Jekyll Island determinó el diseño, que la fuente presenta como «generalmente creído» y no como hecho documentado. También sigue el debate sobre los efectos de la Fed en la inflación y en las crisis, donde las posiciones económicas se mezclan con las políticas.\n\nPara seguir el dinero harían falta los papeles de la Comisión Monetaria Nacional, las actas del Comité Pujo y los registros de suscripción de acciones de los doce bancos, que esta ficha no ha consultado. Tampoco se ha leído la historia completa de la Reserva Federal ni las actas del Congreso de 1913."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe cuánta influencia real tienen los bancos accionistas sobre las decisiones de tipos ni cuánto pesó cada grupo en el texto final de 1913. Ninguna fuente leída hoy comprueba la financiación de los aliados por la Fed, el oro del zar, las ocho familias ni la falta de auditorías; quedan como afirmaciones de autores sin contrastar."
+      }
+     ]
     }
    ],
    "alias": [
@@ -91645,7 +91875,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): League of Nations",
       "url": "https://en.wikipedia.org/wiki/League_of_Nations",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Sociedad de las Naciones",
+      "url": "https://es.wikipedia.org/wiki/Sociedad_de_las_Naciones",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -91675,59 +91910,80 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Qué fue y por qué se creó",
-     "nivel": "hecho",
-     "texto": "La Sociedad de las Naciones fue un organismo internacional creado por el Tratado de Versalles el 28 de junio de 1919 para establecer las bases de la paz tras la Primera Guerra Mundial. Se basaba en la seguridad colectiva, el arbitraje de los conflictos y el desarme; su Pacto (los 26 primeros artículos del Tratado) se redactó desde el 18 de enero de 1919 por iniciativa del presidente estadounidense Woodrow Wilson, a partir de uno de sus Catorce Puntos. La primera asamblea fue el 15 de noviembre de 1920 en Ginebra con 42 países, y llegó a tener 57. Surgió de la opinión pública de Francia, el Reino Unido y Estados Unidos, convencida de que una organización mundial evitaría repetir una guerra con millones de muertos, la caída de cuatro imperios y las deudas, y de que los pactos de la diplomacia tradicional, incluidos los secretos, habían fracasado. Tenía dos objetivos: preservar la paz por acción colectiva (con arbitraje y, si hacía falta, sanciones económicas y luego militares) y promover la cooperación económica y social. En las negociaciones, Japón propuso incluir la «igualdad racial» y fue frustrado por Australia y, con menos intensidad, Estados Unidos y el Reino Unido; la fuente recoge la opinión de un historiador japonés de que el interés de Tokio era proteger su posición y no la igualdad universal."
-    },
-    {
-     "titulo": "Éxitos y fracasos",
-     "nivel": "hecho",
-     "texto": "Resolvió pacíficamente algunos conflictos de poca importancia: las islas Åland (1920, para Finlandia), la Alta Silesia (1921, reparto entre Alemania y Polonia), la invasión griega de Bulgaria (1925), la provincia de Mosul (a favor del Reino Unido) y arbitrajes en la guerra del Chaco (1932) y la de Leticia (1938). Tuvo su apogeo entre 1924 y 1929: el Tratado de Locarno (1925), el ingreso de Alemania (1926) y el Pacto Briand-Kellogg (1928). En los conflictos en que las grandes potencias tenían intereses, fracasó: en Vilna (1922) y en el incidente de Corfú (1923) la Conferencia de Embajadores rechazó la solución de la Sociedad por la presión de Mussolini; en 1923 no pudo condenar la ocupación francesa del Ruhr; en 1931, ante la invasión japonesa de Manchuria, la Comisión Lytton propuso la retirada y una autonomía, y Japón salió de la Sociedad en 1933 y convirtió Manchukuo en un Estado satélite; en 1935 las sanciones a Italia por la invasión de Abisinia no incluyeron carbón, petróleo ni acero y se levantaron tras la conquista en 1936. También custodió en Ginebra las cajas del Prado durante la guerra civil española, hasta 1939."
-    },
-    {
-     "titulo": "Territorios administrados y mandatos",
-     "nivel": "hecho",
-     "texto": "El Tratado de Versalles le encomendó la administración temporal de territorios: la cuenca del Sarre, bajo una comisión de cinco miembros durante quince años, tras los cuales más del 90 % votó volver a Alemania (1935), y la ciudad libre de Dánzig, con un Alto Comisionado desde 1920 hasta la invasión alemana de 1939. Los territorios extraeuropeos de los imperios alemán y otomano pasaron a mandatos, supervisados por una Comisión Permanente: los de tipo A (Palestina, Transjordania y Mesopotamia para el Reino Unido; Siria y Líbano para Francia), los de tipo B (Tanganica para los británicos, Ruanda-Urundi para Bélgica, Camerún y Togo divididos entre franceses y británicos) y los de tipo C (el África del Sudoeste alemana para Sudáfrica, Nueva Guinea, Samoa y Nauru para Australia y Nueva Zelanda)."
-    },
-    {
-     "titulo": "Por qué fracasó",
-     "nivel": "hecho",
-     "texto": "La fuente señala varias razones: el Senado de Estados Unidos rechazó el Tratado y el país nunca ingresó; se excluyó a Alemania y Turquía (castigo a los vencidos, tras declararse la «responsabilidad exclusiva» alemana) y durante años a la Unión Soviética (ingresó en 1934 y fue expulsada en 1939); la Sociedad nunca tuvo autoridad para imponer sus resoluciones: Paraguay salió y ganó la guerra del Chaco pese a un fallo favorable a Bolivia; Alemania y Japón la abandonaron en 1933 e Italia en 1937. Francia y el Reino Unido prefirieron una política de apaciguamiento y asuntos como la reocupación alemana de Renania no llegaron a la Sociedad, que en la guerra civil española fue sustituida en parte por el Comité de No Intervención. Se disolvió el 18 de abril de 1946 y, según la fuente, ni siquiera fue mencionada por los redactores de la Carta de la ONU, ya que los vencedores prefirieron crear una organización enteramente nueva."
-    },
-    {
-     "titulo": "Lo que añade Britannica",
-     "nivel": "hecho",
-     "texto": "Britannica la define como organización de cooperación internacional establecida por las potencias aliadas al terminar la Primera Guerra Mundial. Su Pacto, con los principios de seguridad colectiva, se redactó en la Conferencia de Paz de París (1919) y quedó incorporado al Tratado de Versalles; preveía asamblea, consejo y secretaría, y creó un sistema de mandatos coloniales, con sede en Ginebra. Quedó debilitada porque Estados Unidos, que no ratificó Versalles, no ingresó, y se desacreditó al no impedir la expansión japonesa en China, la conquista italiana de Etiopía y la anexión alemana de Austria. Cesó sus actividades en la Segunda Guerra Mundial y fue sustituida en 1946 por la ONU."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo de una enciclopedia abierta; no he leído sus apartados sobre estructura, lenguas oficiales y lista de miembros. Siguiendo la regla de seguir el dinero y el poder, queda abierto quién financió la Sociedad, qué papel tuvieron los intereses bancarios y petroleros en la forma de las sanciones y los mandatos (por ejemplo el petróleo de Mosul) y cómo se repartió el poder entre Francia y el Reino Unido en sus decisiones. No consta aquí y queda como tema abierto, no como dato."
-    },
-    {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Kant propuso en 1795 una liga de naciones para controlar los conflictos, y el Concierto de Europa posterior a Napoleón ensayó la cooperación para evitar la guerra."
+     "cuando": "1795 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1795 Kant propuso en «La paz perpetua» una liga de naciones que controlara los conflictos entre Estados. Las Convenciones de La Haya de 1899 y 1907 fijaron reglas de guerra y de arreglo pacífico de disputas. Durante la Primera Guerra Mundial, pensadores británicos y estadounidenses empezaron a diseñar una organización internacional para evitar otra guerra, y el presidente Woodrow Wilson recogió la idea en sus Catorce Puntos de enero de 1918."
+      }
+     ]
     },
     {
      "titulo": "Creación y fines",
-     "nivel": "hecho",
-     "texto": "Fue la primera organización intergubernamental mundial dedicada a la paz. Su Pacto se firmó el 28 de junio de 1919 como parte del Tratado de Versalles y entró en vigor el 10 de enero de 1920. Buscaba la seguridad colectiva, el desarme y el arbitraje, y se ocupaba de trabajo, salud, tráfico de personas y drogas, armas y minorías. Wilson recibió el Nobel como su arquitecto, pero no logró que su país entrara."
+     "cuando": "1919 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Pacto de la Sociedad se negoció en la Conferencia de Paz de París. Sus principales redactores fueron el británico Robert Cecil y el sudafricano Jan Smuts, sobre propuestas de Wilson y su asesor Edward House. Formó los primeros artículos del Tratado de Versalles, firmado el 28 de junio de 1919, y entró en vigor el 10 de enero de 1920. El primer consejo se reunió en París el 16 de enero de 1920 y la sede pasó a Ginebra, donde la primera asamblea se celebró el 15 de noviembre de 1920 con 42 países.\n\nSus fines eran evitar guerras mediante la seguridad colectiva, el desarme y el arbitraje, y ocuparse de trabajo, salud, tráfico de personas y drogas, comercio de armas y minorías. Tenía asamblea (un voto por Estado), consejo y secretaría permanente, y de ella dependían el Tribunal Permanente de Justicia Internacional y la Organización Internacional del Trabajo.\n\nJapón propuso incluir en el Pacto la «igualdad racial»; Australia, y en menor medida Estados Unidos y el Reino Unido, lo impidieron.\n\nWilson recibió el Nobel de la Paz en octubre de 1919, pero el Senado de su país, con la oposición republicana dirigida por Henry Cabot Lodge, no alcanzó los dos tercios para ratificar el tratado (49 a 35 en marzo de 1920). Estados Unidos nunca entró."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que su objetivo declarado era evitar otra guerra mundial. Hay quien sostiene que la paz fue una excusa para crearla."
+      }
+     ]
     },
     {
-     "titulo": "Debilidades y final",
-     "nivel": "hecho",
-     "texto": "No tenía fuerza armada propia y dependía de las potencias vencedoras, reacias a usarla o a sancionar; Mussolini se burló de ella durante la guerra de Etiopía. Expulsó a la URSS en diciembre de 1939 por invadir Finlandia. Cesó el 18 de abril de 1946, cuando muchos de sus órganos pasaron a la ONU. El consenso académico es que fracasó en la paz pero abrió vías en derecho internacional, seguridad colectiva y estabilización financiera."
+     "titulo": "Mandatos y territorios",
+     "cuando": "1920 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las colonias alemanas y las provincias árabes del Imperio otomano no se anexionaron directamente: se repartieron como mandatos que gobernaban potencias vencedoras bajo supervisión de una Comisión Permanente. Catorce territorios quedaron en manos de siete potencias, entre ellas el Reino Unido (Palestina, Irak), Francia (Siria y Líbano), Bélgica y Sudáfrica (África del Sudoeste). La Sociedad gobernó además el Sarre durante quince años, hasta que un plebiscito lo devolvió a Alemania en 1935, y la ciudad libre de Dánzig de 1920 a 1939."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera afirma que se creó con excusas de paz, que durante casi treinta años se alimentó de los recursos de los países sin lograrla y que después se le cambió el nombre."
+     "titulo": "Éxitos y fracasos",
+     "cuando": "1920 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Resolvió conflictos menores: las islas Åland para Finlandia (1920), la Alta Silesia (1921), la invasión griega de Bulgaria (1925) y Mosul (1926), que quedó en Irak, bajo mandato británico, a condición de que el Reino Unido conservara el mandato veinticinco años más. Creó en 1923 una Organización Económica y Financiera y un informe suyo de ese año sentó las bases contra la doble imposición internacional. En 1936 custodió en Ginebra las cajas del Prado hasta 1939.\n\nFracasó cuando chocaba con grandes potencias. En 1923 Mussolini ocupó Corfú y la decisión pasó a la Conferencia de Embajadores; ese mismo año no pudo condenar la ocupación francesa del Ruhr. En 1931 Japón ocupó Manchuria; el informe Lytton pidió devolverla a China, la asamblea lo aprobó 42 a 1 en 1933 y Japón abandonó la Sociedad. En 1935 Italia invadió Abisinia: las sanciones no incluyeron el petróleo ni cerraron el canal de Suez, controlado por Gran Bretaña, y se levantaron en julio de 1936. Londres y París temían empujar a Mussolini hacia Hitler.\n\nAlemania y Japón salieron en 1933, Italia en 1937 y España en 1939. La URSS entró en 1934 y fue expulsada en diciembre de 1939 por invadir Finlandia. No tenía fuerza armada propia y dependía de que las potencias quisieran actuar contra Estados amigos o en contra de su interés."
+      }
+     ]
     },
     {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El fracaso en la paz y el traspaso de órganos a la ONU constan. Que la ONU sea la misma institución es una simplificación: es otra organización, heredera en parte.\n\nPendiente: cómo se financiaba."
+     "titulo": "Quién pagaba y quién mandaba",
+     "cuando": "1920 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El presupuesto lo controlaba la asamblea, que también pagaba el Tribunal Permanente y supervisaba el de la OIT. Al liquidarse, la Sociedad devolvió los fondos de reserva a los países que los habían aportado. El poder real estaba en Francia y el Reino Unido, potencias mandatarias y miembros permanentes del consejo, sin Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que durante casi tres décadas vivió de los recursos de los países miembros sin conseguir la paz que prometía."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída da las cuotas de cada país ni dice si intereses bancarios o petroleros pesaron en las sanciones o en los mandatos, como el de Irak con Mosul."
+      }
+     ]
+    },
+    {
+     "titulo": "Final y paso a la ONU",
+     "cuando": "1939 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la Segunda Guerra Mundial solo mantuvo en Ginebra servicios reducidos de refugiados y trabajo, con un centenar de funcionarios. En Teherán (1943) los aliados acordaron crear las Naciones Unidas. La última asamblea, del 8 al 18 de abril de 1946, liquidó la Sociedad: traspasó a la ONU bienes por unos 22 millones de dólares, entre ellos el Palacio de las Naciones y los archivos. Su disolución legal fue el 31 de julio de 1947. La OIT y otros órganos siguieron dentro de la ONU, pero los redactores de la Carta de la ONU ni la mencionaron: los vencedores prefirieron una organización nueva. El consenso académico es que fracasó en la paz pero abrió camino al derecho internacional y a la seguridad colectiva."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que al final de la guerra simplemente se le cambió el nombre por el de Naciones Unidas. Las fuentes oficiales lo matizan: fue otra organización, heredera solo en parte."
+      }
+     ]
     }
    ],
    "alias": [
@@ -93031,7 +93287,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Supresión de la Compañía de Jesús",
       "url": "https://es.wikipedia.org/wiki/Supresi%C3%B3n_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Dominus ac Redemptor",
@@ -93058,64 +93314,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Desde 1759 la orden fue expulsada de Portugal, Francia, Nápoles y Sicilia, Malta, Parma y el Imperio español. Los historiadores señalan varios factores, entre ellos su intervención en política y su cercanía al papa, que despertaban recelo en estados celosos de su independencia."
+     "titulo": "Antecedentes: las expulsiones",
+     "cuando": "1759 – 1767",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1759 los jesuitas fueron expulsados de las grandes monarquías católicas: Portugal y Brasil (1759), Francia (1762-1764), Nápoles, Sicilia, Malta, Parma y el Imperio español (1767). En España la Pragmática Sanción de Carlos III se ejecutó el 2 de abril de 1767: soldados cercaron al amanecer las 146 casas de la orden y salieron 2641 jesuitas de España y 2630 de las Indias.\n\nLos historiadores señalan varias causas: la orden intervenía en política, estaba muy unida al papa y era vista como un poder supranacional por unas monarquías que querían centralizar y secularizar el poder. En Francia pesaron además el jansenismo y el librepensamiento."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa el comienzo de la supresión en 1767 y atribuye las expulsiones a la actividad antimonárquica de los jesuitas, que habría llevado a los reyes católicos a presionar al papa."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Presionado por Carlos III, los demás borbones y Portugal, Clemente XIV suprimió la Compañía el 21 de julio de 1773 y convirtió a sus miembros en clero secular."
+     "titulo": "La presión sobre el papa",
+     "cuando": "1767 – 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clemente XIII resistió la presión de Carlos III, de los otros borbones y de Portugal. Su sucesor, Clemente XIV, elegido en 1769, tenía poco aprecio a la orden. Carlos III dirigió la ofensiva: sustituyó a su primer enviado en Roma, el arzobispo Tomás Azpuro, por José Moñino, que llegó en junio de 1772 con amplios poderes y acosó al papa, primero con buenas maneras y después con amenazas de represalias.\n\nEn sus cartas Carlos III decía que la Compañía fomentaba la división y sostenía máximas dañinas para los soberanos. El historiador Antonio Domínguez Ortiz concluye que sus motivos fueron políticos y ligados al trauma del Motín de Esquilache, del que sus ministros culparon a los jesuitas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la Orden de Malta, rival de los jesuitas, apoyó la represión."
+      }
+     ]
     },
     {
-     "titulo": "Supervivencia",
-     "nivel": "hecho",
-     "texto": "En Prusia y Rusia los soberanos no acataron el breve y la orden sobrevivió, de forma precaria, hasta 1814; Catalina la Grande permitió un noviciado nuevo."
+     "titulo": "El breve Dominus ac Redemptor",
+     "cuando": "21 de julio de 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con el breve Dominus ac Redemptor, fechado el 21 de julio de 1773, Clemente XIV suprimió la Compañía y convirtió a sus miembros en clero secular. El artículo en castellano sitúa su promulgación en agosto de 1773."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los autores que tratan el asunto coinciden con la versión oficial en la fecha del 21 de julio de 1773 como final del proceso."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La expulsión permitió a los gobiernos incautar bienes de la Compañía; no consta cuánto pesó eso como motivo."
+     "titulo": "Seguir el dinero y el poder",
+     "cuando": "1772 – 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos III premió a quienes lograron la extinción: Moñino recibió el título de conde de Floridablanca y pasó a ser su ministro de confianza, y hubo mercedes para José Nicolás de Azara, el cardenal Zelada, el confesor del papa y otros colaboradores."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sitúa el inicio en 1767 y el final en 1773, dice que la Orden de Malta apoyó la represión, que se refugiaron en Prusia y Rusia y que los reinos católicos los expulsaron por actividades antimonárquicas."
+     "titulo": "La supervivencia en Prusia y Rusia",
+     "cuando": "1773 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Prusia y Rusia se negaron a acatar el breve y acogieron a jesuitas, que sobrevivieron allí de forma precaria; hubo también actividad en China y Estados Unidos. En Rusia Catalina la Grande permitió un noviciado nuevo. Pío VII restauró la orden el 7 de agosto de 1814."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden con la versión oficial en que la orden se refugió en Prusia y Rusia, donde se desoyó al papa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El refugio en Prusia y Rusia consta. El proceso empezó en 1759, antes de lo que indica el autor. El papel de la Orden de Malta no aparece en los pasajes leídos."
-    },
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los jesuitas habían salido de Portugal, Francia, España y Parma. Clemente XIII se negó a suprimirlos pese a la presión de las cortes borbónicas; la cuestión pesó en el cónclave de 1769, que eligió a Clemente XIV, franciscano."
-    },
-    {
-     "titulo": "El proceso",
-     "nivel": "hecho",
-     "texto": "El nuevo papa intentó apaciguar a los enemigos tratando con dureza a la orden: no recibió al general Lorenzo Ricci y le prohibió admitir novicios. No bastó, y países católicos llegaron a amenazar con romper con Roma."
-    },
-    {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "El breve del 21 de julio de 1773 suprimió la Compañía para preservar la paz de la Iglesia. Centenares de escuelas se cerraron o pasaron a otras órdenes o al Estado."
-    },
-    {
-     "titulo": "Dónde no se aplicó",
-     "nivel": "hecho",
-     "texto": "Prusia y Rusia, no católicas, prohibieron publicar el breve y mandaron a los jesuitas seguir con sus clases."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Es una decisión tomada bajo presión de las coronas; cuánto había además de convicción propia del papa se discute."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy menciona a la Orden de Malta como impulsora de la supresión. Las expulsiones empezaron en 1759, antes de 1767. Por qué Carlos III se empeñó tanto no está claro: el historiador Manuel Danvila no llegó a conclusión. Las fuentes no dicen cuánto pesó el patrimonio de la orden como motivo."
+      }
+     ]
     }
    ],
    "alias": [
