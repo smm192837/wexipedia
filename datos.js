@@ -65682,7 +65682,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Sicilian Mafia",
       "url": "https://en.wikipedia.org/wiki/Sicilian_Mafia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -65703,29 +65703,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El terreno: fin del feudalismo y unidad",
-     "nivel": "hecho",
-     "texto": "La mafia nació en el siglo XIX del paso del feudalismo al capitalismo y de la unión con Italia. Con el régimen feudal la nobleza tenía casi toda la tierra y aplicaba la ley con ejércitos privados y tribunales señoriales. Desde 1812 los barones vendieron o arrendaron tierras; tras 1860 el Estado repartió suelo público y eclesiástico. Los propietarios pasaron de 2.000 en 1812 a 20.000 en 1861."
+     "titulo": "El terreno: fin del feudalismo y unidad de Italia",
+     "cuando": "1812 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mafia nació en el siglo XIX, con el paso de Sicilia del feudalismo al capitalismo y su unión con Italia. En el régimen feudal la nobleza tenía casi toda la tierra y aplicaba la ley con ejércitos privados y tribunales señoriales. Desde 1812 los barones fueron vendiendo o arrendando sus fincas y, tras la anexión de 1860, el Estado repartió mucha tierra pública y eclesiástica: los propietarios pasaron de 2.000 en 1812 a 20.000 en 1861.\n\nHabía más pleitos, contratos y bienes que proteger, los barones habían disuelto sus tropas y el nuevo Estado no daba abasto: a menudo había menos de 350 policías en activo para toda la isla. En los pueblos, las élites locales formaron «compañías de armas», muchas veces con antiguos bandidos, que recuperaban lo robado a cambio de una comisión. El historiador Salvatore Lupo las considera una protomafia. Propietarios y comerciantes recurrieron a protectores al margen de la ley, que acabaron organizándose en los primeros clanes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye el desarrollo de la mafia a la constitución siciliana de 1812, que abolió el feudalismo e implantó un derecho de inspiración inglesa. Otra versión la sitúa tras la caída del reino de Sicilia, como una organización para proteger a los grandes terratenientes que habría quedado en manos de los príncipes italianos."
+      }
+     ]
     },
     {
-     "titulo": "Un Estado débil",
-     "nivel": "hecho",
-     "texto": "Había más pleitos, contratos y bienes que proteger, los barones disolvieron sus tropas y la nueva autoridad no daba abasto: a menudo menos de 350 policías en activo para toda la isla. Crecieron el bandolerismo y el robo. Propietarios y comerciantes recurrieron a árbitros y protectores al margen de la ley, que se organizaron en los primeros clanes.\n\nEn los pueblos se formaron «compañías de armas», a menudo con antiguos delincuentes, para perseguir ladrones y recuperar lo robado a cambio de una comisión. Salvatore Lupo las considera una protomafia."
+     "titulo": "El negocio de la protección",
+     "cuando": "1860 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue sobre todo un fenómeno del oeste de la isla. Allí las fincas eran más pequeñas y sus dueños, a menudo ausentes, contrataban a un mafioso que protegía varias a la vez y podía cobrar caro. Sus primeros clientes fueron citricultores y ganaderos, fáciles de robar o sabotear. Estudios recientes relacionan su aparición con los municipios ricos en azufre, con la demanda de naranjas y limones y, más tarde, con la reacción de terratenientes y políticos contra las ligas campesinas socialistas (los Fasci) de los años 1890.\n\nEn 1865 un informe del prefecto de Palermo la llamó por primera vez «mafia», y en 1876 Leopoldo Franchetti la describió como una «industria de la violencia». Pronto compró protección política: con muy poco censo electoral, un jefe podía controlar muchos votos. Entre 1898 y 1900 el jefe de policía de Palermo, Ermanno Sangiorgi, identificó 670 mafiosos en ocho clanes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos sitúan la cuna en barriadas como Brancaccio, en Palermo, y la enlazan con la familia noble Massimo, que lleva también el apellido Brancaccio; hay quien afirma que el barrio toma de ella su nombre. Otros van más allá: la Cosa Nostra, sus ramas estadounidenses y la llamada «mafia judía» estarían dirigidas por familias de la nobleza italiana, alemana y austriaca, y las mafias serían las venas por las que circula el sistema."
+      }
+     ]
     },
     {
-     "titulo": "Dónde y con qué negocios",
-     "nivel": "hecho",
-     "texto": "Fue sobre todo un fenómeno del oeste de Sicilia, muy ligado a los cultivos de cítricos y a la ganadería, fáciles de sabotear. Un estudio de 2015 relaciona su aparición con los municipios con azufre, la principal exportación. Leopoldo Franchetti la llamó en 1876 «industria de la violencia»; Diego Gambetta, en 1993, cartel de empresas de protección."
+     "titulo": "Represión fascista y regreso con los aliados",
+     "cuando": "1925 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1925 Mussolini envió a Palermo al prefecto Cesare Mori con poderes especiales. Hacia 1928 había más de 11.000 detenidos, con torturas y rehenes; las acusaciones recaían en campesinos pobres y arrendatarios (gabellotti) y se evitaban con los grandes propietarios. La mafia quedó reducida, pero no desapareció.\n\nTras el desembarco aliado de 1943, el gobierno militar nombró alcaldes a varios que resultaron ser mafiosos, como Calogero Vizzini, presentables como opositores y anticomunistas. Frente a la reforma agraria de la posguerra la mafia asesinó a muchos socialistas; al final muchos terratenientes prefirieron vender tierras a mafiosos, que pagaban más que el Estado."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés sostiene que la dirigen familias de la nobleza, que nació en Brancaccio y que los Massimo, Torlonia y Borghese son dueños de organizaciones en varios países. Giuseppe Nocera la sitúa tras la caída del reino, para proteger a grandes terratenientes, controlada por príncipes. Jorge Guerra la atribuye a la constitución de 1812 y la cree manejada por la nobleza negra. Las acusaciones contra personas concretas están en «Según los autores» y no tienen prueba en la ficha."
+     "titulo": "De la tierra a la ciudad y la droga",
+     "cuando": "1950 – 1985",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El poder mafioso se desplazó del campo a la ciudad. En el auge de la construcción de Palermo, dos cargos ligados a la mafia, Vito Ciancimino y Salvatore Lima, controlaron las obras públicas, y entre 1959 y 1963 cerca del 80 % de las licencias fue a cinco personas, probables testaferros. En 1957 el estadounidense Joseph Bonanno impulsó el negocio de la heroína con los clanes sicilianos. En los años setenta llegaron el contrabando de tabaco y las refinerías de heroína: en 1982 controlaban alrededor del 80 % de la heroína del noreste de Estados Unidos.\n\nDesde 1981 los Corleoneses de Salvatore Riina se impusieron en una guerra con cientos de muertos y atacaron a policías, periodistas y cargos públicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Maxiproceso, atentados y declive",
+     "cuando": "1986 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con las confesiones de Tommaso Buscetta, los jueces Giovanni Falcone y Paolo Borsellino armaron el maxiproceso (1986-1987): 475 acusados y 338 condenas, confirmadas en 1992. Ese año la mafia asesinó a ambos. En 1993 cayó Riina y hubo atentados en Florencia, Milán y Roma. En 1999 un tribunal de apelación sostuvo que Giulio Andreotti había mantenido una relación estable con la organización, sin condenarlo por haber prescrito.\n\nBernardo Provenzano cambió la violencia por la discreción y fue detenido en 2006; Matteo Messina Denaro, en 2023. Debilitada, cedió a la 'Ndrangheta calabresa la mayor parte del tráfico de drogas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la idea de su desaparición desde 2000 es un engaño, que hacia 2007-2014 ingresaba del orden de 90.000 millones de euros o más de 100.000 millones al año, según estimaciones atribuidas a entidades y agencias italianas, y que sería el mayor negocio del mundo. Según la misma corriente, las demás mafias le pagan tributo, el clan Graviano de Brancaccio obedecería a Roma y habría participado en los asesinatos de Falcone, Borsellino y el sacerdote Puglisi."
+      }
+     ]
+    },
+    {
+     "titulo": "Las tesis sobre quién manda",
+     "cuando": "Debate actual",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Varios relatos coinciden en que por encima de los clanes está la llamada nobleza negra romana, aunque no en qué familia. Unos señalan a los Massimo como dueños de la Cosa Nostra siciliana y estadounidense y del propio Vaticano; otros a los Torlonia y los Borghese como propietarios de familias de Estados Unidos, de la Camorra y de cárteles mexicanos, con blanqueo en casinos de Las Vegas; y a los Borbones se les atribuyen también esos cárteles. Se añade que la mafia trabaja con el Vaticano y protege a arzobispos acusados de abusos, que los Lucchese neoyorquinos descienden de los Lucchesi Palli y que ciertas figuras públicas estadounidenses, de la política y del deporte, actuarían como agentes suyos. Son afirmaciones sin prueba documental; las que señalan a personas concretas no deben darse por ciertas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo documentado apoya parte del cuadro: el fin del feudalismo en 1812 y la protección de propietarios están en el origen. No consta que la nobleza la dirigiera ni la dirija, ni nada sobre Brancaccio o los Massimo como fundadores.\n\nLectura de trabajo de Nexus: al seguir el dinero, el origen descrito es un mercado de protección en cítricos, ganado y azufre. Pendiente: quién poseía esas fincas y minas y a quién pagaban."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo documentado respalda una parte del cuadro: el fin del feudalismo en 1812 y la protección de propietarios están en el origen. El artículo leído no dice que la nobleza dirigiera la organización ni menciona a los Massimo, los Torlonia o los Borghese. La propia historia es difícil de rastrear porque los mafiosos no dejan archivos. Queda por saber quién poseía las fincas y minas protegidas y cuánto pagaba a quién."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -124933,12 +124989,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Hjalmar_Schacht",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Hjalmar Schacht",
       "url": "https://es.wikipedia.org/wiki/Hjalmar_Schacht",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -124976,23 +125037,78 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Financiero alemán (1877-1970), doctor en Economía por Kiel en 1899; entró en el Dresdner Bank en 1903."
+     "cuando": "1877 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hjalmar Horace Greeley Schacht nació el 22 de enero de 1877 en Tingleff, Schleswig-Holstein (hoy Dinamarca), de un padre que había pasado años en Estados Unidos y de una baronesa nacida en Dinamarca. Se doctoró en Kiel en 1900 con una tesis sobre el mercantilismo y entró en el Dresdner Bank en 1903, del que fue subdirector de 1908 a 1915. En 1908 ingresó en la masonería, en la logia Urania zur Unsterblichkeit.\n\nEn la Bélgica ocupada de la Primera Guerra Mundial organizaba la financiación de las compras alemanas, y fue destituido cuando se descubrió que había canalizado a través de su antiguo banco remesas de casi 500 millones de francos en bonos belgas. Ayudó a fundar el Partido Democrático Alemán."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que era masón del Rito Escocés y que por esa vía estaba conectado con la masonería inglesa y con el Banco de Inglaterra."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En la ocupación de Bélgica fue apartado por favorecer contactos con su antiguo banco. Presidente del Reichsbank (1923-1930), estabilizó el marco y colaboró en el plan Young. Ayudó a Hitler a reunir fondos y en 1932 promovió una petición de industriales para nombrarlo canciller. Volvió al Reichsbank y fue ministro de Economía (1934-1937), con gasto oculto, controles y bonos Mefo. Cesado en 1939, acabó preso en Dachau; en Núremberg fue absuelto."
+     "titulo": "El marco, Montagu Norman y el Reichsbank",
+     "cuando": "1923 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1923 fue nombrado comisario de la moneda y participó en la introducción del Rentenmark, que frenó la hiperinflación; el 22 de diciembre pasó a presidir el Reichsbank. En 1926 aportó fondos para la formación de IG Farben.\n\nTrabó amistad con Montagu Norman, gobernador del Banco de Inglaterra, que llegó a ser padrino de un nieto suyo. En julio de 1927 se reunió en una casa de Long Island con Norman, Benjamin Strong (Reserva Federal de Nueva York) y Charles Rist (Banco de Francia), primer paso hacia el «club» de bancos centrales que Norman quería crear."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés y Jorge Guerra lo señalan como creador del BPI con Norman; Guerra añade que era masón del Rito Escocés conectado con el Banco de Inglaterra, que The New York Times lo llamó «piloto de hierro de las finanzas nazis» y que fue de los directores del BPI acusados."
+     "titulo": "El Banco de Pagos Internacionales",
+     "cuando": "1929 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1929 colaboró en el plan Young sobre las reparaciones de guerra. En las negociaciones fue el primero en usar el nombre de «banco de pagos internacionales» y defendió que concediera créditos de desarrollo, lo que rechazaron Francia y la banca privada. El BPI se constituyó en Roma el 27 de febrero de 1930, con los gobernadores de los bancos centrales fundadores, entre ellos Schacht, Norman y Émile Moreau. Dimitió del Reichsbank el 7 de marzo de 1930, en desacuerdo con los cambios al plan."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en presentarlo como uno de los creadores del BPI: uno sitúa el origen en una reunión en Roma entre Schacht y Norman. Lo leído confirma Roma y la presencia de ambos, pero como parte de un grupo más amplio de banqueros centrales."
+      }
+     ]
+    },
+    {
+     "titulo": "Con Hitler",
+     "cuando": "1930 – enero de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1930 y 1932 se acercó a los nazis. Nunca se afilió al partido, pero ayudó a recaudar fondos para él, y en noviembre de 1932 organizó con Wilhelm Keppler una petición de industriales y financieros a Hindenburg para que nombrara canciller a Hitler. Volvió al Reichsbank en marzo de 1933 y fue ministro de Economía desde agosto de 1934. Financió el gasto del Estado con los bonos Mefo y negoció acuerdos comerciales pagaderos en marcos.\n\nChocó con Göring por el gasto militar y la dirección de la economía: dejó el ministerio en noviembre de 1937 y Hitler lo cesó del Reichsbank el 20 de enero de 1939. Siguió como ministro sin cartera hasta enero de 1943. En marzo de 1939, ya fuera él del cargo, el BPI transfirió al Reichsbank 23 toneladas de oro checoslovaco, con la aprobación de Norman."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha recordado que la prensa estadounidense, en concreto The New York Times, lo habría llamado genio del resurgir alemán y timonel de hierro de las finanzas nazis; la atribución es dudosa, porque no se ha localizado el origen."
+      }
+     ]
+    },
+    {
+     "titulo": "Resistencia, Núremberg y después",
+     "cuando": "1938 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tuvo contactos con la resistencia y en 1938 participó en planes de golpe; desde 1941 no intervino activamente. Tras el atentado de julio de 1944 fue detenido y pasó por Ravensbrück, Flossenbürg y Dachau. En Núremberg se le juzgó por conspiración y crímenes contra la paz y fue absuelto el 1 de octubre de 1946, pese a la oposición soviética. Un tribunal de desnazificación lo condenó a ocho años de trabajos forzados y salió libre en apelación en 1948.\n\nDespués asesoró a Onassis y a gobiernos como el de Indonesia, y en 1953 fundó un banco que dirigió hasta 1963. Murió en Múnich el 3 de junio de 1970."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo incluye entre cinco directores del BPI acusados de crímenes de guerra a partir de 1945. En su caso, lo comprobado es que la acusación de Núremberg no era por crímenes de guerra."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El apoyo financiero y político a Hitler y la amistad con Norman están documentados. En lo leído no aparece la masonería.\n\nVer las fichas del BPI."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su pertenencia a la masonería consta, pero la fuente leída no dice que fuera del Rito Escocés ni que eso lo uniera al Banco de Inglaterra; la amistad con Norman está documentada sin necesidad de esa explicación. No se han comprobado la cita atribuida a The New York Times ni la lista de cinco directores acusados."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
