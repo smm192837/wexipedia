@@ -95,7 +95,7 @@
       ${(c.conclusiones || []).length ? seccion("Conclusiones", items(c.conclusiones)) : ""}
       ${(c.provocaciones || []).length ? seccion("Preguntas incómodas (de Nexus)", c.provocaciones.map(p => `<div class="cv-item cv-reto"><b>${esc(p.a)}</b><p>${esc(p.texto)}</p>${enlaces(p.fichas)}</div>`).join("")) : ""}
       ${(c.decidiria || []).length ? seccion("Qué lo decidiría", `<div class="cv-item">${pildora("hipótesis de Nexus / tema abierto")}<ul>${c.decidiria.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>`) : ""}
-      <div class="cv-sec"><h3>Lo que sigue abierto</h3><div class="cv-item">${pildora(c.abierto_nivel)}<p>${esc(c.abierto)}</p></div></div></div>`;
+      <div class="cv-sec"><h3>Lo que sigue abierto</h3><div class="cv-item">${pildora(c.abierto_nivel)}<p>${esc(c.abierto)}</p></div></div>${(c.fuentes || []).length ? `<details class="cv-sec"><summary>Fuentes</summary><ul>${c.fuentes.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a></li>`).join("")}</ul></details>` : ""}</div>`;
   }
   window.CONTROVERSIAS_APP = {
     render(hash, el) {

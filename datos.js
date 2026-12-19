@@ -2494,6 +2494,299 @@ window.CRONO = {
    ],
    "abierto": "Cuánto de su trabajo merecía una replicación seria antes de quemarlo y de descartarlo, y cuánto fue un juicio por la medicina y la política de la Guerra Fría. Sin fuente que decida.",
    "abierto_nivel": "hipótesis de Nexus / tema abierto"
+  },
+  {
+   "id": "complejo-militar-industrial",
+   "nombre": "El complejo militar-industrial",
+   "desde": 1961,
+   "hasta": 2026,
+   "que_es": "Debate sobre cuánto pesa en la política de Estados Unidos la alianza entre el ejército y la industria que lo suministra. Eisenhower popularizó la expresión al advertir contra esa influencia en su discurso de despedida, el 17 de enero de 1961.",
+   "que_es_nivel": "hecho comprobado",
+   "que_es_fichas": [],
+   "bandos": [
+    {
+     "id": "defensa",
+     "nombre": "Defensa nacional",
+     "tesis": "El vínculo entre ejército, contratistas y política responde a la necesidad de defensa frente a rivales y se controla por vías democráticas.",
+     "nivel": "tesis de un autor",
+     "fichas": []
+    },
+    {
+     "id": "critica",
+     "nombre": "Crítica del complejo",
+     "tesis": "Ambas partes ganan con el gasto (unos obtienen armas, otros cobran por ellas) y forman un interés que influye en las decisiones públicas; es la advertencia que Eisenhower hizo desde la presidencia.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "discurso-eisenhower-complejo-militar-industrial"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "Eisenhower advirtió además de que la financiación federal podía dominar la ciencia y de que una élite científico-técnica podía capturar la política pública.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "discurso-eisenhower-complejo-militar-industrial"
+     ]
+    }
+   ],
+   "abierto": "Cuánto del gasto militar responde a amenazas y cuánto a quienes viven de él. Guillermo Masarellano sitúa el discurso en 1955 y ante el Consejo de Seguridad; la fecha comprobada es 1961 y fue televisado.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "fuentes": [
+    {
+     "titulo": "Wikipedia (es): Complejo industrial-militar",
+     "url": "https://es.wikipedia.org/wiki/Complejo_industrial-militar",
+     "consultado": "2026-12-20"
+    },
+    {
+     "titulo": "Wikipedia (es): Discurso de despedida de Dwight D. Eisenhower",
+     "url": "https://es.wikipedia.org/wiki/Discurso_de_despedida_de_Dwight_D._Eisenhower",
+     "consultado": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "arpanet-internet",
+   "nombre": "ARPANET: internet y el origen militar",
+   "desde": 1963,
+   "hasta": 2026,
+   "que_es": "ARPANET fue la red creada por encargo del Departamento de Defensa de Estados Unidos, a través de ARPA (hoy DARPA), para comunicar instituciones académicas y estatales; fue la base de internet.",
+   "que_es_nivel": "hecho comprobado",
+   "que_es_fichas": [],
+   "bandos": [
+    {
+     "id": "oficial",
+     "nombre": "Historia técnica",
+     "tesis": "Fue una red de investigación; la idea de que se construyó para sobrevivir a un ataque nuclear es, para sus protagonistas, un mito: se diseñó para aguantar fallos de nodos poco fiables.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "arpanet"
+     ]
+    },
+    {
+     "id": "autor",
+     "nombre": "Rubén NDM",
+     "tesis": "Internet fue un proyecto de DARPA, agencia que el autor presenta como controlada por la familia Bush.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "arpanet"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "El origen militar de la financiación es un hecho; también lo es que Paul Baran trabajaba en redes capaces de resistir ataques nucleares, con fines militares.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "arpanet"
+     ]
+    }
+   ],
+   "abierto": "Cuánto control conserva sobre la red quien la financió. No hay fuente consultada que sostenga el control de DARPA por la familia Bush.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "fuentes": [
+    {
+     "titulo": "Wikipedia (es): ARPANET",
+     "url": "https://es.wikipedia.org/wiki/ARPANET",
+     "consultado": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "lifelog-facebook",
+   "nombre": "LifeLog y Facebook",
+   "desde": 2003,
+   "hasta": 2026,
+   "que_es": "LifeLog fue un proyecto de DARPA, anunciado en 2003, para registrar en una base de datos toda la vida de una persona: compras, correos, llamadas, lecturas, lugares y datos del cuerpo. Se canceló el 4 de febrero de 2004, entre críticas por la privacidad, el mismo día en que se lanzó Facebook.",
+   "que_es_nivel": "hecho comprobado",
+   "que_es_fichas": [],
+   "bandos": [
+    {
+     "id": "oficial",
+     "nombre": "Sin relación probada",
+     "tesis": "LifeLog se canceló sin llegar a desplegarse y Facebook nació como red de estudiantes de Harvard. La coincidencia de fecha no demuestra relación.",
+     "nivel": "hecho comprobado",
+     "fichas": []
+    },
+    {
+     "id": "sospecha",
+     "nombre": "La continuidad",
+     "tesis": "Facebook habría acabado haciendo, con datos que la gente entrega voluntariamente, lo que LifeLog se proponía. Es una tesis que circula; ningún autor de Wexipedia la tiene registrada.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": []
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "Registrar la vida de millones de personas vale dinero y poder, lo haga un Estado o una empresa.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": []
+    }
+   ],
+   "abierto": "Si hubo personas, dinero o tecnología que pasaran de un proyecto al otro. No se ha encontrado fuente que lo pruebe.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "fuentes": [
+    {
+     "titulo": "Wikipedia (en): DARPA LifeLog",
+     "url": "https://en.wikipedia.org/wiki/DARPA_LifeLog",
+     "consultado": "2026-12-20"
+    },
+    {
+     "titulo": "Wikipedia (es): Facebook",
+     "url": "https://es.wikipedia.org/wiki/Facebook",
+     "consultado": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "geoingenieria",
+   "nombre": "Geoingeniería: clima y sospecha",
+   "desde": 1960,
+   "hasta": 2026,
+   "que_es": "La geoingeniería es la modificación deliberada y a gran escala del clima para frenar el calentamiento: reflejar parte de la luz del sol o retirar dióxido de carbono. La han estudiado, entre otros, la NASA y la Royal Society.",
+   "que_es_nivel": "hecho comprobado",
+   "que_es_fichas": [],
+   "bandos": [
+    {
+     "id": "oficial",
+     "nombre": "Investigación climática",
+     "tesis": "Son técnicas en estudio. Un trabajo de 2014 concluyó que las más comunes son ineficaces o tienen efectos secundarios graves, y que no se podrían detener sin provocar un cambio climático rápido.",
+     "nivel": "hecho comprobado",
+     "fichas": []
+    },
+    {
+     "id": "autor",
+     "nombre": "Rubén NDM",
+     "tesis": "Sostiene que se envenena a la población por el aire con geoingeniería, además de por los alimentos.",
+     "nivel": "tesis de un autor",
+     "fichas": []
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "Quien controle una técnica así decidiría sobre el clima de todos, también de quienes no la quieren.",
+     "nivel": "hipótesis de Nexus / tema abierto",
+     "fichas": []
+    }
+   ],
+   "abierto": "Si debe investigarse o prohibirse, y quién decidiría su uso. La afirmación de que ya se usa para envenenar a la población no tiene fuente que la compruebe.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "fuentes": [
+    {
+     "titulo": "Wikipedia (es): Geoingeniería",
+     "url": "https://es.wikipedia.org/wiki/Geoingeniería",
+     "consultado": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "agente-naranja",
+   "nombre": "El Agente Naranja",
+   "desde": 1962,
+   "hasta": 2026,
+   "que_es": "Entre 1962 y 1971 el ejército de Estados Unidos roció Vietnam, el este de Laos y partes de Camboya con casi ochenta millones de litros de herbicidas y defoliantes. El Agente Naranja, el más usado, fabricado sobre todo por Monsanto y Dow Chemical, estaba contaminado con una dioxina extremadamente tóxica.",
+   "que_es_nivel": "hecho comprobado",
+   "que_es_fichas": [],
+   "bandos": [
+    {
+     "id": "eeuu",
+     "nombre": "Estados Unidos y fabricantes",
+     "tesis": "El objetivo era quitar cobertura a la guerrilla. El Gobierno de Estados Unidos considera poco fiables las cifras vietnamitas, y el juez Jack Weinstein no vio base legal para las demandas de las víctimas vietnamitas.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "guerra-de-vietnam"
+     ]
+    },
+    {
+     "id": "vietnam",
+     "nombre": "Vietnam y las víctimas",
+     "tesis": "Vietnam calcula tres millones de víctimas y medio millón de niños con malformaciones; la Cruz Roja de Vietnam, hasta un millón de personas con discapacidad o problemas de salud.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "guerra-de-vietnam"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "La dioxina del herbicida se conoció públicamente en 1969; antes ya había indicios científicos de los daños del 2,4,5-T.",
+     "nivel": "hecho comprobado",
+     "fichas": []
+    }
+   ],
+   "abierto": "Cuántas víctimas causó y quién debe responder de ellas en Vietnam.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "fuentes": [
+    {
+     "titulo": "Wikipedia (es): Agente Naranja",
+     "url": "https://es.wikipedia.org/wiki/Agente_Naranja",
+     "consultado": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "universidades-flexner",
+   "nombre": "La época Flexner: ¿se compraron las universidades?",
+   "desde": 1902,
+   "hasta": 1964,
+   "que_es": "En 1910 Abraham Flexner publicó, con el auspicio de la Fundación Carnegie, un informe que pidió endurecer la enseñanza médica en Estados Unidos y Canadá. En esos años la General Education Board, creada en 1902 con dinero de John D. Rockefeller, financió universidades y facultades de medicina.",
+   "que_es_nivel": "hecho comprobado",
+   "que_es_fichas": [],
+   "bandos": [
+    {
+     "id": "oficial",
+     "nombre": "Reforma científica",
+     "tesis": "El informe subió el nivel de una enseñanza con muchas escuelas deficientes, que vivían de las matrículas, y propuso el modelo de Johns Hopkins con profesores a tiempo completo.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "informe-flexner",
+      "abraham-flexner"
+     ]
+    },
+    {
+     "id": "autores",
+     "nombre": "Jorge Guerra, Rubén NDM e Ignacio Román",
+     "tesis": "Las fundaciones de Rockefeller y Carnegie usaron el informe y su dinero para imponer la medicina de fármacos y cerrar las alternativas; a esto se le llama aquí la compra de las universidades.",
+     "nivel": "tesis de un autor",
+     "fichas": [
+      "informe-flexner",
+      "rockefeller-monopolio-petroquimica-medicina"
+     ]
+    }
+   ],
+   "en_juego": [
+    {
+     "texto": "Rockefeller llegó a dar 180 millones de dólares a la General Education Board; en 1934 repartía 5,5 millones al año.",
+     "nivel": "hecho comprobado",
+     "fichas": []
+    },
+    {
+     "texto": "Tras el informe, cerca de la mitad de las facultades se fusionaron o cerraron, entre ellas las de medicinas alternativas y casi todas las de estudiantes negros salvo dos.",
+     "nivel": "hecho comprobado",
+     "fichas": [
+      "informe-flexner"
+     ]
+    }
+   ],
+   "abierto": "Cuánto de la reforma fue mejora y cuánto control por el dinero. Que se donó con condiciones que orientaban las facultades es el núcleo discutible; que eso buscara un monopolio farmacéutico es la tesis de los autores.",
+   "abierto_nivel": "hipótesis de Nexus / tema abierto",
+   "fuentes": [
+    {
+     "titulo": "Wikipedia (en): Flexner Report",
+     "url": "https://en.wikipedia.org/wiki/Flexner_Report",
+     "consultado": "2026-12-20"
+    },
+    {
+     "titulo": "Wikipedia (en): General Education Board",
+     "url": "https://en.wikipedia.org/wiki/General_Education_Board",
+     "consultado": "2026-12-20"
+    },
+    {
+     "titulo": "Wikipedia (es): Informe Flexner",
+     "url": "https://es.wikipedia.org/wiki/Informe_Flexner",
+     "consultado": "2026-12-20"
+    }
+   ]
   }
  ],
  "autores": [
