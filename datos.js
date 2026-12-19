@@ -15262,6 +15262,9 @@ window.CRONO = {
      "texto": "Más de doscientas galeras cristianas se enfrentaron a casi trescientas otomanas; murió el almirante Alí Bajá. Los otomanos se rehicieron pronto."
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -19615,6 +19618,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "vista": "ciencia"
   },
@@ -25699,6 +25705,9 @@ window.CRONO = {
      "texto": "Discrepancia: Britannica dice que retuvieron la provincia (que llama de Caracas) hasta 1555; la primera fuente, que perdieron el gobierno en 1546."
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "economia"
   },
   {
@@ -30018,6 +30027,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -57684,6 +57696,9 @@ window.CRONO = {
      "texto": "El estudio no presenta la guerra como continuación de la de Devolución y la franco-neerlandesa, ni dice que Francia atacara el oeste del Imperio en 1683; esos encuadres siguen solo en la fuente de Wikipedia."
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -58428,6 +58443,9 @@ window.CRONO = {
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. La fuente que he leído llega hasta las campañas de 1759-1760 y los datos generales; no cubre en detalle el frente colonial, la entrada de España ni las condiciones del Tratado de París. Siguiendo la regla de seguir el dinero y el poder, queda abierto quién financió a cada coalición y cómo se pagó la guerra, lo que se relaciona con la deuda británica y con los impuestos coloniales que se discutirían después. No consta aquí y queda como tema abierto, no como dato."
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "vista": "politica"
   },
@@ -88105,6 +88123,9 @@ window.CRONO = {
      "texto": "Quiénes eran los acreedores y qué intereses azucareros pesaron."
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -92635,6 +92656,9 @@ window.CRONO = {
      "texto": "Proceso y apoyos; la fuente es católica."
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "religion"
   },
   {
@@ -92850,6 +92874,9 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "pais": [
+    "espana"
+   ],
    "vista": "ciencia"
   },
   {
@@ -93387,6 +93414,9 @@ window.CRONO = {
      ]
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -93865,6 +93895,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -97224,6 +97257,9 @@ window.CRONO = {
      "nivel": "hipotesis",
      "texto": "La cifra de artículos varía según la fuente (34, 35 o 36)."
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "vista": "politica"
   },
@@ -109744,6 +109780,9 @@ window.CRONO = {
      "texto": "Cifras de deuda."
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -109896,6 +109935,9 @@ window.CRONO = {
      "nivel": "hipotesis",
      "texto": "Detalle de las concesiones."
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "vista": "politica"
   },
@@ -110591,6 +110633,9 @@ window.CRONO = {
      "nivel": "hipotesis",
      "texto": "El estudio no menciona Lorena entre lo comprendido en la tregua ni que el Imperio aceptara la administración francesa de Alsacia; esos extremos siguen solo en la fuente de Wikipedia."
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "vista": "politica"
   },
@@ -113649,6 +113694,9 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "pais": [
+    "espana"
+   ],
    "vista": "ciencia"
   },
   {
@@ -113678,6 +113726,9 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "pais": [
+    "espana"
+   ],
    "vista": "ciencia"
   },
   {
@@ -114195,6 +114246,9 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "pais": [
+    "espana"
+   ],
    "vista": "ciencia"
   },
   {
@@ -115420,6 +115474,9 @@ window.CRONO = {
      "nivel": "hipotesis",
      "texto": "Las apariciones son una tradición de fe: los documentos más antiguos que se citan son posteriores a 1531 (1548 y 1556). Falta una fuente académica sobre el origen del culto."
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "vista": "religion"
   },
@@ -128276,6 +128333,9 @@ window.CRONO = {
      ]
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -135921,6 +135981,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
@@ -149906,6 +149969,9 @@ window.CRONO = {
      "texto": "En agosto de 1688 se arruinó con el hundimiento de las compañías holandesas de las Indias. El lugar de nacimiento sigue discutido."
     }
    ],
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -151265,6 +151331,9 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "pais": [
+    "espana"
+   ],
    "vista": "politica"
   },
   {
@@ -152363,6 +152432,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -157391,6 +157463,9 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "pais": [
+    "espana"
+   ],
    "vista": "religion"
   },
   {
@@ -157808,6 +157883,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
@@ -170150,6 +170228,9 @@ window.CRONO = {
      "nivel": "hipotesis",
      "texto": "El año de nacimiento: lo más aceptado es 4 a. C.; la IEP lo sitúa entre 8 y 1 a. C. y el cuerpo del artículo de Wikipedia (es) baraja 1, 4 o 5 d. C. Sobre la conjura de Pisón, Wikipedia habla de una acusación quizá falsa y la IEP admite que bien pudo participar. Desde su época se le reprochó que su riqueza y su vida política contradecían lo que enseñaba; los estudiosos lo valoran de modos distintos. La correspondencia con san Pablo es falsa."
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "vista": "ciencia"
   },
