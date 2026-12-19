@@ -5317,7 +5317,7 @@ window.CRONO = {
     "resumen": "La Agenda 2030 para el Desarrollo Sostenible se aprobó por la Asamblea General el 25-9-2015 (resolución A/RES/70/1) con 17 objetivos y 169 metas. Que su fin real sea un gobierno mundial no forma parte de la versión académica. El papa Francisco habló ante la Asamblea General la mañana del 25-9-2015, antes de que se adoptara la Agenda por aclamación; Obama aparece en el archivo de la ONU con un discurso fechado el 27-9-2015, en la misma cumbre. El presupuesto ordinario de la ONU para el bienio 2018-2019 se aprobó en unos 5.400 millones de dólares (5.396 según la ONU), la cifra que maneja Nocera.",
     "fuentes": [
      {
-      "titulo": "La Agenda para el Desarrollo Sostenible - Desarrollo Sostenible",
+      "titulo": "ONU: Agenda 2030",
       "url": "https://www.un.org/sustainabledevelopment/es/development-agenda/",
       "consultado": "2026-11-23"
      },
@@ -15978,7 +15978,7 @@ window.CRONO = {
     "resumen": "BlackRock se fundó en 1988 y es la mayor gestora de activos del mundo; con Vanguard y State Street es accionista institucional de muchas grandes empresas. En noviembre de 2022 su filial de asesoría firmó un memorando con el Ministerio de Economía de Ucrania para diseñar un marco de inversión para la reconstrucción, y en 2025 Bloomberg informó de que había paralizado la búsqueda de inversores para ese fondo. Los activos que gestiona (15,3 billones de dólares en 2026, según Wikipedia) son de sus clientes: compararlos con los activos de una empresa o con el PIB de un país no mide lo mismo, y esos múltiplos no se han comprobado.",
     "fuentes": [
      {
-      "titulo": "Wikipedia (es): BlackRock",
+      "titulo": "Wikipedia: BlackRock",
       "url": "https://es.wikipedia.org/wiki/BlackRock",
       "consultado": "2026-12-19"
      },
@@ -49611,12 +49611,12 @@ window.CRONO = {
     "resumen": "En una charla TED de febrero de 2010 sobre emisiones de CO2, Bill Gates dijo que con mejor sanidad y vacunas se podría reducir el crecimiento de la población en un 10-15 %. Las verificaciones (PolitiFact, AAP) explican que se refería a bajar el ritmo de crecimiento al caer la mortalidad infantil y con ella la natalidad, no a reducir la población existente.",
     "fuentes": [
      {
-      "titulo": "Bill Gates didn’t say he wanted to use vaccines to reduce the population – PolitiFact",
+      "titulo": "PolitiFact (11-10-2021)",
       "url": "https://politifact.com/factchecks/2021/oct/11/blog-posting/bill-gates-didnt-say-he-wanted-use-vaccines-reduce/",
       "consultado": "2026-11-14"
      },
      {
-      "titulo": "Bill Gates vaccination TedTalk hasn't been 'scrubbed' | AAP",
+      "titulo": "AAP FactCheck (6-11-2024)",
       "url": "https://www.aap.com.au/factcheck/bill-gates-vaccination-tedtalk-hasnt-been-scrubbed/",
       "consultado": "2026-11-14"
      },
@@ -96654,7 +96654,7 @@ window.CRONO = {
     "resumen": "Conflicto de 1939 a 1945, iniciado con la invasión alemana de Polonia. Los historiadores explican sus causas por el expansionismo de la Alemania nazi, Italia y Japón, las consecuencias de la Primera Guerra Mundial y la crisis de los años treinta; no por un plan para crear un organismo supraestatal (la ONU nació en 1945, al acabar). El Vaticano y Suiza fueron neutrales, pero no los únicos: también España, Portugal, Irlanda, Suecia y Turquía, entre otros.",
     "fuentes": [
      {
-      "titulo": "Wikipedia: Segunda Guerra Mundial",
+      "titulo": "HISTORY: los países neutrales de la Segunda Guerra Mundial",
       "url": "https://es.wikipedia.org/wiki/Segunda_Guerra_Mundial",
       "consultado": "2026-12-19"
      },
@@ -117294,7 +117294,7 @@ window.CRONO = {
       "consultado": "2026-11-04"
      },
      {
-      "titulo": "Wikipedia (es): Bernardo de Lippe-Biesterfeld",
+      "titulo": "Wikipedia: Bernardo de Lippe-Biesterfeld",
       "url": "https://es.wikipedia.org/wiki/Bernardo_de_Lippe-Biesterfeld",
       "consultado": "2026-12-19"
      },
@@ -117999,7 +117999,7 @@ window.CRONO = {
     "resumen": "Carlo de Borbón-Dos Sicilias, duque de Castro (nacido en 1963), es uno de los dos pretendientes a la jefatura de la Casa de Borbón-Dos Sicilias y, con ella, al gran maestrazgo de la Orden Constantiniana, una orden dinástica católica de caballería. Se lo disputa la rama española, la de Pedro, duque de Calabria, que es la que reconocen el Gobierno y la Casa Real de España. La casa heredó derechos de los Farnese a través de Isabel de Farnesio, madre de Carlos III, y los Chigi llevan el título de príncipes de Farnese. Las fuentes de referencia no le atribuyen ningún papel sobre los jesuitas.",
     "fuentes": [
      {
-      "titulo": "Wikipedia (en): Prince Carlo, Duke of Castro",
+      "titulo": "Wikipedia: Prince Carlo, Duke of Castro",
       "url": "https://en.wikipedia.org/wiki/Prince_Carlo,_Duke_of_Castro",
       "consultado": "2026-12-19"
      },
@@ -118009,7 +118009,7 @@ window.CRONO = {
       "consultado": "2026-12-19"
      },
      {
-      "titulo": "His Royal Highness Prince Carlo of Bourbon Two Sicilies, Duke of Castro",
+      "titulo": "Real Casa di Borbone delle Due Sicilie: biografía del duque de Castro",
       "url": "https://realcasadiborbone.it/en/?p=38033",
       "consultado": "2026-11-12"
      },
@@ -121094,7 +121094,7 @@ window.CRONO = {
       "consultado": "2026-11-12"
      },
      {
-      "titulo": "Wikipedia (es): Donald Trump",
+      "titulo": "Wikipedia: Donald Trump",
       "url": "https://es.wikipedia.org/wiki/Donald_Trump"
      },
      {
@@ -122432,7 +122432,7 @@ window.CRONO = {
       "consultado": "2026-11-04"
      },
      {
-      "titulo": "Wikipedia (es): Elon Musk",
+      "titulo": "Wikipedia: Elon Musk",
       "url": "https://es.wikipedia.org/wiki/Elon_Musk",
       "consultado": "2026-12-19"
      },
@@ -128022,7 +128022,7 @@ window.CRONO = {
       "consultado": "2026-11-14"
      },
      {
-      "titulo": "Wikipedia (en): George Orwell",
+      "titulo": "Wikipedia: George Orwell",
       "url": "https://en.wikipedia.org/wiki/George_Orwell",
       "consultado": "2026-12-19"
      },
@@ -131042,7 +131042,7 @@ window.CRONO = {
       "consultado": "2026-11-14"
      },
      {
-      "titulo": "Wikipedia (es): Henry Kissinger",
+      "titulo": "Wikipedia: Henry Kissinger",
       "url": "https://es.wikipedia.org/wiki/Henry_Kissinger",
       "consultado": "2026-12-19"
      },
@@ -134762,7 +134762,7 @@ window.CRONO = {
     "resumen": "Jair Messias Bolsonaro, nacido en 1955; capitán retirado y presidente de Brasil de 2019 a 2022. En septiembre de 2025 el Supremo Tribunal Federal lo condenó a 27 años y 3 meses de prisión por intentar un golpe de Estado tras perder las elecciones de 2022; agotados los recursos, empezó a cumplir la pena. Un miembro de la casa de Orléans-Braganza, Luiz Philippe, fue diputado de su partido y sonó como su candidato a vicepresidente en 2018, así que el autor acierta en parte. Vivo según las fuentes consultadas.",
     "fuentes": [
      {
-      "titulo": "Wikipedia (en): Jair Bolsonaro",
+      "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Jair_Bolsonaro",
       "consultado": "2026-11-04"
      },
@@ -134777,7 +134777,7 @@ window.CRONO = {
       "consultado": "2026-11-13"
      },
      {
-      "titulo": "Príncipe acena com disposição em ser vice na chapa de Jair Bolsonaro",
+      "titulo": "Estado de Minas: el príncipe Luiz Philippe, posible vice de Bolsonaro (2018)",
       "url": "https://www.em.com.br/app/noticia/politica/2018/07/26/interna_politica,975976/amp.html",
       "consultado": "2026-11-13"
      },
@@ -135864,7 +135864,7 @@ window.CRONO = {
     "resumen": "Murió en agosto de 2019 en una cárcel de Nueva York; la autopsia oficial concluyó suicidio, y el Departamento de Justicia lo reafirmó en 2025. La princesa heredera Mette-Marit de Noruega lamentó públicamente haber tenido contacto con él. No hay relación documentada con el señorío de Eppstein.",
     "fuentes": [
      {
-      "titulo": "Wikipedia (es): Jeffrey Epstein",
+      "titulo": "Wikipedia: Jeffrey Epstein",
       "url": "https://es.wikipedia.org/wiki/Jeffrey_Epstein",
       "consultado": "2026-12-19"
      },
@@ -139851,12 +139851,12 @@ window.CRONO = {
     "resumen": "Comandante de la unidad de asalto naval Decima MAS en la Segunda Guerra Mundial y después en la República de Saló. Al acabar la guerra, el oficial de la OSS James Angleton lo sacó de Milán vestido con uniforme estadounidense y lo llevó a Roma, lo que lo salvó de los partisanos; en eso el autor acierta, igual que en que prologó «Los hombres y las ruinas» de Evola y en que sus memorias salieron en inglés en 1954 («Sea Devils»; en italiano, en 1950). Fue presidente honorario del MSI (1951–1953). En 1970 preparó un golpe de Estado neofascista que se suspendió a última hora (el «golpe Borghese») y murió exiliado en Cádiz en 1974. No consta que dirigiera la red Gladio, ni hay pruebas de los abusos que se atribuyen a su círculo.",
     "fuentes": [
      {
-      "titulo": "Wikipedia (en): Junio Valerio Borghese",
+      "titulo": "Wikipedia: Junio Valerio Borghese (en)",
       "url": "https://en.wikipedia.org/wiki/Junio_Valerio_Borghese",
       "consultado": "2026-12-19"
      },
      {
-      "titulo": "Wikipedia (es): Junio Valerio Borghese",
+      "titulo": "Wikipedia: Junio Valerio Borghese",
       "url": "https://es.wikipedia.org/wiki/Junio_Valerio_Borghese"
      },
      {
@@ -143956,7 +143956,7 @@ window.CRONO = {
     "resumen": "Mario Draghi, nacido en Roma el 3-9-1947; gobernador del Banco de Italia, presidente del BCE (2011–2019) y primer ministro (2021–2022). Estudió en el instituto jesuita Massimo de Roma. Vivo según las fuentes consultadas.",
     "fuentes": [
      {
-      "titulo": "Wikipedia (en): Mario Draghi",
+      "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Mario_Draghi",
       "consultado": "2026-12-19"
      },
@@ -146217,7 +146217,7 @@ window.CRONO = {
       "consultado": "2026-11-13"
      },
      {
-      "titulo": "Wikipedia (es): Mohamed VI de Marruecos",
+      "titulo": "Wikipedia: Mohamed VI",
       "url": "https://es.wikipedia.org/wiki/Mohamed_VI_de_Marruecos",
       "consultado": "2026-12-19"
      },
@@ -148441,7 +148441,7 @@ window.CRONO = {
       "consultado": "2026-12-19"
      },
      {
-      "titulo": "Wikipedia (es): Pablo Escobar",
+      "titulo": "Wikipedia: Pablo Escobar",
       "url": "https://es.wikipedia.org/wiki/Pablo_Escobar",
       "consultado": "2026-12-19"
      },
@@ -150490,12 +150490,12 @@ window.CRONO = {
     "resumen": "Peter Thiel (Fráncfort del Meno, 11-10-1967), empresario estadounidense, cofundó PayPal (1998) y Palantir (2003), fue el primer inversor externo de Facebook (2004) y fundó el fondo Founders Fund (2005).",
     "fuentes": [
      {
-      "titulo": "Wikipedia (en): Peter Thiel",
+      "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Peter_Thiel",
       "consultado": "2026-12-19"
      },
      {
-      "titulo": "Wikipedia (es): Peter Thiel",
+      "titulo": "Wikipedia: Peter Thiel",
       "url": "https://es.wikipedia.org/wiki/Peter_Thiel",
       "consultado": "2026-12-19"
      },
@@ -157389,7 +157389,7 @@ window.CRONO = {
       "consultado": "2026-11-13"
      },
      {
-      "titulo": "Wikipedia (es): Torrebruno",
+      "titulo": "Wikipedia: Torrebruno",
       "url": "https://es.wikipedia.org/wiki/Torrebruno",
       "consultado": "2026-12-19"
      },
@@ -169252,7 +169252,7 @@ window.CRONO = {
     "resumen": "Qué es: en microbiología el pleomorfismo es la capacidad de algunos microorganismos de alterar su forma, sus funciones biológicas o su modo de reproducción según las condiciones del ambiente; se ha observado, por ejemplo, en la familia Deinococcaceae. La definición moderna habla de variación de la morfología o de los métodos funcionales de la célula, no de un cambio de estos caracteres como se creía antes. El pleomorfismo de Béchamp y Enderlein («Bakterien-Cyklogenie», 1925) sostenía que los microbios cambian de forma en un ciclo. Se impuso el monomorfismo de Pasteur, Koch y Virchow: cada bacteria procede de otra igual. Hoy se acepta solo un pleomorfismo limitado (por ejemplo, Helicobacter pylori). Las hipótesis de Enderlein se consideran refutadas.",
     "fuentes": [
      {
-      "titulo": "Wikipedia (en): Pleomorphism (microbiology)",
+      "titulo": "Wikipedia: Pleomorphism (microbiology)",
       "url": "https://en.wikipedia.org/wiki/Pleomorphism_(microbiology)",
       "consultado": "2026-12-19"
      },
