@@ -1,0 +1,94 @@
+/* Las cuatro puertas al final del Eje principal y las páginas «Autores» y «España, relato»
+   (20-12-2026, smiguel1). Autores: solo datos de autores/autores.json. España: los relatos por época
+   de fichas/epocas-espana.json, seguidos. */
+(function () {
+  "use strict";
+  const D = window.CRONO;
+  if (!D) return;
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const F = Object.fromEntries((D.fichas || []).map(f => [f.id, f]));
+  const ano = n => n < 1 ? `${1 - n} a.C.` : n;
+
+  const css = document.createElement("style");
+  css.textContent = `
+.puertas { position: relative; max-width: 1100px; margin: 0 auto; padding: 24px 18px 70px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.puerta { display: block; background: var(--hoja); border: 1px solid var(--linea); border-top: 4px solid var(--acento); border-radius: 8px; padding: 16px; color: var(--tinta); text-decoration: none; }
+.puerta:hover { border-color: var(--acento); }
+.puerta b { display: block; font-family: var(--f-lectura); font-size: 19px; margin-bottom: 6px; }
+.puerta span { font-size: 13px; color: var(--tenue); }
+.pg { max-width: 820px; margin: 0 auto; padding: 22px 18px 60px; }
+.pg h1 { font-family: var(--f-lectura); font-size: 28px; margin: 14px 0 6px; }
+.pg h2 { font-family: var(--f-lectura); font-size: 21px; margin: 30px 0 2px; }
+.pg p { font-family: var(--f-lectura); font-size: 17px; line-height: 1.6; }
+.pg a { color: var(--acento); }
+.pg .anos { font-family: var(--f-num); font-size: 13px; color: var(--tenue); }
+.pg .indice { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
+.pg .indice button { font: 12.5px var(--f-ui); color: var(--tinta); background: var(--hoja); border: 1px solid var(--linea); border-radius: 12px; padding: 3px 10px; cursor: pointer; }
+.pg .fuentes-pg { font-size: 12.5px; color: var(--tenue); }
+@media (max-width: 800px) { .puertas { grid-template-columns: 1fr 1fr; } }`;
+  document.head.appendChild(css);
+
+  const PUERTAS = [
+    ["#/autores", "Autores", "Quiénes son y de qué tratan."],
+    ["#/transitos", "Mapa de tránsitos", "Los planetas lentos por los signos."],
+    ["#/controversias", "Controversias", "Cada debate, sus bandos y lo que sigue abierto."],
+    ["#/relato-espana", "España", "Su historia contada de corrido, época a época."]
+  ];
+  const escena = document.getElementById("escena");
+  if (escena) escena.insertAdjacentHTML("beforeend", `<nav class="puertas" aria-label="Más secciones">${PUERTAS.map(([h, t, d]) =>
+    `<a class="puerta" href="${h}"><b>${t}</b><span>${d}</span></a>`).join("")}</nav>`);
+
+  // Cuántas fichas recogen algo de cada autor: se cuenta al pintar, sobre los datos compilados.
+  const cuantas = id => (D.fichas || []).filter(f => (f.segun || []).some(s => s.autor === id)).length;
+  const a = id => { const x = (D.autores || []).find(y => y.id === id), n = cuantas(id);
+    return `<strong>${esc(x ? x.nombre : id)}</strong>${n ? ` <span class="anos">(${n} fichas)</span>` : ""}`; };
+  const RELATO_AUTORES = () => [
+    ["El poder y el dinero en la historia", [
+      `Wexipedia empezó con un grupo pequeño de autores de confianza y la lista sigue abierta. La confianza sirve para elegir a quién se estudia; no da por buena cada afirmación. Por eso cada ficha arranca con la versión oficial y lo de cada autor queda en su anexo.`,
+      `${a("jorge-guerra")} es autor de la trilogía «La Nobleza Negra» y de un canal de historia con vídeos y directos. Recorre Venecia, el Vaticano, los jesuitas y la banca.`,
+      `${a("ruben-ndm")}, divulgador de Avilés, lleva el canal y la web «Nuevo Desorden Mundial», donde trata la Compañía de Jesús, las familias papales y la banca.`,
+      `${a("guillermo-masarellano")}, escritor y divulgador, dirige el canal «Pura Virtud: Cine y Literatura». De sus programas salen aquí el nuevo orden europeo, el IV Reich y la guerra de Irán.`,
+      `${a("giuseppe-nocera")}, napolitano residente en Colombia, escribe sobre las fuentes del poder: aristocracias, nobleza y realeza.`,
+      `${a("jose-ignacio-del-castillo")}, economista especializado en el ciclo económico, aporta la historia de la banca central.`,
+      `${a("javier-torrox")}, ensayista, es autor de «Tiranicidio».`]],
+    ["La ciencia en disputa", [
+      `${a("artur-sala")}, físico por la Universidad Autónoma de Barcelona, estudia lo que llama «ciencia manipulada»: Béchamp frente a Pasteur, el abandono del éter y la obra de Wilhelm Reich. Ha escrito «Magna Ciencia».`,
+      `${a("ignacio-roman")}, biólogo, defiende la teoría del terreno frente a la teoría microbiana de la enfermedad.`,
+      `${a("nacho-lopez-cabanas")}, psicólogo de Bilbao, propone la «Trioría del Todo», que reúne física, tradiciones y psique.`,
+      `${a("sergio-trallero")} escribe desde la filosofía perenne sobre lo real y los planetas, y habla de una astrología «sacra».`]],
+    ["Coloquios sobre élites, universidad y ocultismo", [
+      `Del programa «Saliendo de la Caverna» llegan ${a("pit-saliendo-de-la-caverna")}, que lo presenta, y sus invitados ${a("adrian-super-sapiens")} y ${a("julio-saliendo-de-la-caverna")}.`,
+      `También de allí: ${a("alberto-avila-salazar")}, que escribe sobre lo oculto y el cine; ${a("jordi-barea")}, del canal Hermanos Barea; ${a("iru-landucci")}, divulgador argentino; y ${a("ibn-asad")}, autor de «La danza final de Kali».`]],
+    ["Quien levanta el archivo", [
+      `${a("smiguel1")} dirige Wexipedia. Sus propias ideas entran marcadas como tesis suyas, con la versión oficial al lado.`]]
+  ];
+
+  // Cómo se conoce cada tramo, además del nombre de la época.
+  const TAMBIEN = { "edad-media": "Reconquista", "reyes-catolicos": "Reconquista y Renacimiento", "austrias-mayores": "Renacimiento",
+    "borbones": "Ilustración", "restauracion": "Primera Guerra Mundial y entreguerras", "republica": "Entreguerras",
+    "guerra-civil": "Entreguerras", "franquismo": "Segunda Guerra Mundial y posguerra" };
+  const tambien = e => { const k = Object.keys(TAMBIEN).find(k => e.id.includes(k)); return k ? TAMBIEN[k] : ""; };
+  const enlazar = t => esc(t).replace(/\{\{([^|}]+)\|([^}]+)\}\}/g, (m, id, txt) => F[id] ? `<a href="#/${id}">${txt}</a>` : txt);
+  const volver = `<a href="#/eje">← Eje principal</a>`;
+
+  function autores() {
+    return `<div class="pg">${volver}<h1>Los autores</h1>${RELATO_AUTORES().map(([t, ps]) =>
+      `<h2>${t}</h2>${ps.map(p => `<p>${p}</p>`).join("")}`).join("")}</div>`;
+  }
+  function espana() {
+    const E = (D.epocas_espana || []).filter(e => e.relato);
+    return `<div class="pg">${volver}<h1>España, un relato</h1>
+      <div class="indice">${E.map(e => `<button type="button" data-ep="${esc(e.id)}">${esc(tambien(e) || e.corto || e.nombre)} · ${ano(e.desde)}</button>`).join("")}</div>
+      ${E.map(e => `<section id="ep-${esc(e.id)}"><h2>${esc(e.nombre)}</h2><div class="anos">${ano(e.desde)} – ${ano(e.hasta)}${tambien(e) ? ` · ${tambien(e)}` : ""}</div>
+        ${e.relato.parrafos.map(t => `<p>${enlazar(t)}</p>`).join("")}
+        <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || []).map(x =>
+          `<li>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}</li>`).join("")}</ul></details></section>`).join("")}</div>`;
+  }
+  window.PAGINAS = {
+    render(hash, el) {
+      el.innerHTML = hash.startsWith("#/autores") ? autores() : espana();
+      el.scrollTop = 0;
+      el.querySelectorAll("[data-ep]").forEach(b => b.onclick = () => el.querySelector(`#ep-${b.dataset.ep}`).scrollIntoView({ behavior: "smooth" }));
+    }
+  };
+})();

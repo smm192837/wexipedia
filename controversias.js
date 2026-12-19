@@ -65,7 +65,7 @@
   document.head.appendChild(css);
 
   function lista() {
-    return `<div class="cv-cuerpo"><h1>Controversias de ciencia</h1><a class="cv-f" href="#/ciencia">Verlas en el eje científico →</a>
+    return `<div class="cv-cuerpo"><h1>Controversias de ciencia</h1><a class="cv-f" href="#/eje">← Eje principal</a>
       <div class="cv-que">Cada controversia enfrenta a los bandos, dice qué estaba en juego y deja lo que sigue abierto. Cada afirmación lleva su nivel: ${pildora("hecho comprobado")} ${pildora("tesis de un autor")} ${pildora("tesis de SMiguel1")} ${pildora("hipótesis de Nexus / tema abierto")}</div>
       <div class="cv-lista">${C.map(c => `<a class="cv-tarj" href="#/controversias/${esc(c.id)}"><h2>${esc(c.nombre)}</h2>
         <div class="cv-anos">${c.desde}–${c.hasta}</div>
@@ -84,7 +84,7 @@
     return suyos.length ? `<h4>${g}</h4>${items(suyos)}` : "";
   }).join("");
   function detalle(c) {
-    return `<div class="cv-cuerpo"><a class="cv-f" href="#/ciencia">← Eje controversial</a><h1>${esc(c.nombre)}</h1>
+    return `<div class="cv-cuerpo"><a class="cv-f" href="#/controversias">← Todas las controversias</a><h1>${esc(c.nombre)}</h1>
       <div class="cv-anos">${c.desde}–${c.hasta}</div>
       <div class="cv-que">${pildora(c.que_es_nivel)}<br>${esc(c.que_es)}${enlaces(c.que_es_fichas)}</div>
       <div class="cv-bandos">${c.bandos.map((b, i) => `<div class="cv-bando cv-b${i}"><h2>${esc(b.nombre)}</h2>${pildora(b.nivel)}<p>${esc(b.tesis)}</p>${enlaces(b.fichas)}</div>`).join("")}</div>

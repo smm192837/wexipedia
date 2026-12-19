@@ -716,7 +716,7 @@ button, input, select { font: inherit; color: inherit; }
 .cv-banda small { display: block; margin-top: 3px; font: 400 11px var(--f-num); color: var(--tenue); }
 </style>
 
-<header id="cima"><div class="marca"><h1>Bienvenido a Wexipedia</h1><p>Cronología rigurosa basada en autores</p></div><div id="cima-nav"></div></header>
+<header id="cima"><div class="marca"><h1>Bienvenido a Wexipedia</h1><p>Cronología basada en autores</p></div><div id="cima-nav"></div></header>
 
 <div class="app">
   <header class="barra">
@@ -786,12 +786,13 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => (p !== "anual" || window.CALENDARIO) && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220000636"></script>
-<script src="cielo.js?v=20261220000636"></script>
-<script src="datos.js?v=20261220000636"></script>
-<script src="transitos-datos.js?v=20261220000636"></script>
-<script src="transitos.js?v=20261220000636"></script>
-<script src="controversias.js?v=20261220000636"></script>
+<script src="cielo-datos.js?v=20261220001031"></script>
+<script src="cielo.js?v=20261220001031"></script>
+<script src="datos.js?v=20261220001031"></script>
+<script src="transitos-datos.js?v=20261220001031"></script>
+<script src="transitos.js?v=20261220001031"></script>
+<script src="controversias.js?v=20261220001031"></script>
+<script src="paginas.js?v=20261220001031"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -2072,7 +2073,7 @@ function enControversias(f) {
   const usa = c => ["bandos", "en_juego", "cronologia", "comparacion", "razonamiento", "conclusiones", "provocaciones"]
     .some(k => (c[k] || []).some(x => (x.fichas || []).includes(f.id)));
   const l = (window.CRONO.controversias || []).filter(usa);
-  return window.VER_CONTROVERSIAS && l.length ? `<p class="nota">En controversia: ${l.map(c => `<a href="#/controversias/${esc(c.id)}">${esc(c.nombre)}</a>`).join(" · ")}</p>` : "";
+  return l.length ? `<p class="nota">En controversia: ${l.map(c => `<a href="#/controversias/${esc(c.id)}">${esc(c.nombre)}</a>`).join(" · ")}</p>` : "";
 }
 // Relato de una época de España (09-12-2026): prosa narrada con solo hechos con fuente; {{id|texto}} enlaza a la ficha.
 function abrirRelato(id) {
@@ -2175,11 +2176,10 @@ function mostrarEje(desde) {
 }
 function alCambiarHash() {
   const oculto = location.hash || "";
-  if ((!window.VER_CONTROVERSIAS && /^#\/(controversias|ciencia)/.test(oculto)) || (!window.VER_CASTELLANO && oculto.startsWith("#/espana"))) history.replaceState(null, "", "#/eje");
-  // La lista suelta de controversias ya es un eje (19-12-2026); cada controversia conserva su página.
-  if (/^#\/controversias\/?$/.test(location.hash || "")) history.replaceState(null, "", "#/ciencia");
-  if (!window.VER_TRANSITOS && (location.hash || "").startsWith("#/transitos")) history.replaceState(null, "", "#/eje");
+  if ((!window.VER_CONTROVERSIAS && oculto.startsWith("#/ciencia")) || (!window.VER_CASTELLANO && oculto.startsWith("#/espana"))) history.replaceState(null, "", "#/eje");
   const h = location.hash || "";
+  // Páginas a las que se entra desde el final del eje (20-12-2026).
+  if (/^#\/(autores|relato-espana)/.test(h)) { marcarPestana(""); mostrarControversias(""); window.PAGINAS.render(h, controversiasEl); return; }
   marcarPestana(h.startsWith("#/transitos/ano") && window.CALENDARIO ? "anual" : h.startsWith("#/transitos") ? "mapa" : /^#\/(controversias|ciencia)/.test(h) ? "ciencia" : h.startsWith("#/espana") ? "espana" : "eje");
   if (h.startsWith("#/controversias")) { mostrarControversias(h); return; }   // tercer eje (06-12-2026)
   if (h.startsWith("#/transitos")) {   // pestaña aparte otra vez (2026-12-01): mapa de color de los tránsitos
