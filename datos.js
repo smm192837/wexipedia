@@ -5878,7 +5878,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Mayer Amschel Rothschild",
       "url": "https://en.wikipedia.org/wiki/Mayer_Amschel_Rothschild",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Suppression of the Society of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Rothschild family",
+      "url": "https://en.wikipedia.org/wiki/Rothschild_family",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -5901,33 +5911,88 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "La supresión de los jesuitas",
-     "nivel": "hecho",
-     "texto": "Los jesuitas fueron expulsados del Imperio portugués (1759), de Francia (1762-1764) y del Imperio español (1767), entre otros territorios. Presionado sobre todo por Carlos III de España y los demás monarcas borbónicos, Clemente XIV suprimió la Compañía con el breve Dominus ac Redemptor, de 1773.\n\nLos historiadores citan varios motivos: su peso político, su cercanía al papa y el recelo de monarquías que querían centralizar el poder. En Rusia y Prusia no se acató el breve y la orden sobrevivió allí de forma precaria. Pío VII la restauró en 1814."
+     "cuando": "1759 – 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los jesuitas fueron expulsados del Imperio portugués (1759), de Francia (1764) y del Imperio español (1767), así como de Nápoles, Sicilia y Parma, entre otros territorios. El 21 de julio de 1773 Clemente XIV suprimió la Compañía con el breve «Dominus ac Redemptor», que abolía también sus casas, colegios, granjas y propiedades. Los historiadores citan varios factores: su cercanía al papa, su peso político y el empeño de las monarquías en centralizar y secularizar el poder."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué pasó con sus bienes",
+     "cuando": "1759 – 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En varios países quien se quedó con el patrimonio fue el Estado. Portugal lo secuestró en 1759; la Corona española confiscó sus bienes y en México subastó sus haciendas en beneficio del erario; en Malta se incautaron y sirvieron para fundar la universidad; la Corona británica reclamó los de Canadá. Un historiador citado, Charles Gibson, advierte que no se sabe hasta qué punto ese botín fue un motivo de las expulsiones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la orden puso a salvo su riqueza: como no podía dejarla en bancos católicos, la habría confiado a los Rothschild, y coincidirían en el tiempo las expulsiones y el ascenso de la familia."
+      }
+     ]
     },
     {
      "titulo": "Dónde estaban entonces los Rothschild",
-     "nivel": "hecho",
-     "texto": "En 1773 Mayer Amschel Rothschild tenía unos 29 años, comerciaba con monedas en Fráncfort y desde 1769 era proveedor de la corte de Guillermo de Hesse. El crecimiento fuerte llegó después de la Revolución francesa, gestionando pagos británicos por el alquiler de soldados de Hesse. La sociedad M. A. Rothschild e hijos se formó en 1810."
+     "cuando": "1757 – 1798",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mayer Amschel Rothschild nació en el gueto de Fráncfort en 1744 (o 1743). Su padre comerciaba con mercancías y cambio y suministraba monedas al príncipe de Hesse. Mayer aprendió desde 1757 en la casa de banca Oppenheimer de Hannover, volvió en 1763, se especializó en monedas raras y en 1769 fue nombrado agente de corte del heredero de Hesse. El negocio creció deprisa después de la Revolución francesa, al gestionar pagos británicos por el alquiler de soldados de Hesse."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores razonan que un hombre tan joven (tenía unos 23 años en 1767 y 32 en 1776) no pudo prosperar así sin ayuda de alguien del entorno jesuita, y que habría entrado «metido» por la orden en el ámbito austrohúngaro. Se trata de una deducción: ellos mismos no aportan un documento."
+      }
+     ]
     },
     {
-     "titulo": "Relación posterior con Londres y los Estados Pontificios",
-     "nivel": "hecho",
-     "texto": "Nathan Rothschild llegó a Inglaterra en 1798 y fundó casa en la City de Londres. La rama de Nápoles concedió préstamos importantes a los Estados Pontificios, a varios reyes de Nápoles, a Parma y a Toscana. Alfred de Rothschild fue consejero del Banco de Inglaterra desde 1869, durante veinte años."
+     "titulo": "Londres, Napoleón y el Vaticano",
+     "cuando": "1798 – 1832",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nathan Rothschild llegó a Inglaterra en 1798 y fundó banca en la City. Entre 1813 y 1815 la familia movió oro y fondos para financiar a Wellington y los subsidios británicos a los aliados contra Napoleón. En 1825-1826 el banco de Londres suministró moneda al Banco de Inglaterra y evitó una crisis de liquidez. La casa de Nápoles prestó a los Estados Pontificios, y en 1832 el papa Gregorio XVI recibió a Carl von Rothschild por un préstamo de 400 000 libras."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el control ejercido sobre Napoleón permitió entregar a los Rothschild el Banco de Inglaterra, y que como premio recibieron además parte del tesoro del Vaticano."
+      }
+     ]
     },
     {
-     "titulo": "Las teorías sobre la familia",
-     "nivel": "hecho",
-     "texto": "Desde hace más de dos siglos la familia es objeto de teorías de conspiración, como que controla la riqueza y las finanzas del mundo o que alentó guerras, muchas de origen antisemita."
+     "titulo": "La Compañía vuelve",
+     "cuando": "1801 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La orden no llegó a desaparecer: en Rusia, Catalina II prohibió publicar el breve y en Prusia Federico II tampoco lo difundió. Pío VII la restauró en 1814, cuando ya no reinaban los monarcas que habían pedido su supresión."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, tras la supresión los jesuitas, que no podían usar bancos católicos, se aliaron con los Rothschild; argumenta con la edad de Mayer (23 y 32 años) que alguien de entorno jesuita debió ayudarlo. El control sobre Napoleón habría permitido darles el Banco de Inglaterra, además de una parte del tesoro del Vaticano. Concluye que la alianza sigue activa y que los Rothschild controlan hoy la economía bajo influencia veneciana y jesuita."
+     "titulo": "La tesis hoy",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde hace más de dos siglos los Rothschild son objeto de teorías de conspiración, como que controlan la riqueza y las finanzas del mundo o que alientan guerras. El historiador Niall Ferguson ha discutido la segunda: a mediados del XIX tenían grandes carteras de deuda pública y las guerras hacían caer su valor."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores concluyen que la alianza sigue viva y que los Rothschild y sus franquicias dirigen hoy la economía bajo la influencia de la nobleza veneciana y de los jesuitas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparece ningún trato entre jesuitas y Rothschild, ningún depósito de riqueza de la orden ni control familiar del Banco de Inglaterra o del tesoro vaticano. Lo documentado son préstamos a los Estados Pontificios en el siglo XIX y un puesto de consejero en el Banco de Inglaterra, que no es lo mismo que controlarlos.\n\nLectura de trabajo de Nexus: para sostener la tesis haría falta documentación contable o contractual de la orden entre 1773 y 1814. Pendiente saber qué pasó con los bienes de los jesuitas al suprimirse; el artículo leído no lo cuenta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída recoge un trato entre los jesuitas y los Rothschild ni un depósito de bienes de la orden. Lo documentado apunta en otra dirección: buena parte del patrimonio acabó en manos de las coronas. Prestar al papa o auxiliar al Banco de Inglaterra no equivale a controlarlos. Haría falta documentación contable de la orden entre 1773 y 1814."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -40798,9 +40863,79 @@ window.CRONO = {
       "titulo": "PMLA: Private Library of Voltaire at Leningrad",
       "url": "https://resolve-he.cambridge.org/core/journals/pmla/article/private-library-of-voltaire-at-leningrad/F586E5B897189EED5DF5837F803FE011",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (es): Denis Diderot",
+      "url": "https://es.wikipedia.org/wiki/Denis_Diderot",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Denis Diderot",
+      "url": "https://en.wikipedia.org/wiki/Denis_Diderot",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Voltaire",
+      "url": "https://en.wikipedia.org/wiki/Voltaire",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1750 – 1765",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Diderot dirigió con d'Alembert la «Enciclopedia», cuyo prospecto publicó en 1750 y que fue prohibida formalmente en 1759. No se había enriquecido con sus libros y pasaba apuros para reunir la dote de su hija Angélique. Catalina II, que reinaba en Rusia desde 1762 y llevaba años leyendo a Voltaire, mantenía correspondencia con los ilustrados franceses."
+      }
+     ]
+    },
+    {
+     "titulo": "La compra a Diderot",
+     "cuando": "1765 – 1766",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La emperatriz compró la biblioteca de Diderot, de unos 3000 volúmenes, por 15 000 libras, y le ofreció además 1000 libras al año como bibliotecario; llegó a pagarle cincuenta años por adelantado. La fuente en inglés fecha la compra en 1766 y la ficha oficial en 1765."
+      }
+     ]
+    },
+    {
+     "titulo": "El viaje a San Petersburgo",
+     "cuando": "1773 – 1774",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el invierno de 1773, con 60 años, Diderot viajó invitado a San Petersburgo. Pasó unos cinco meses en la corte, donde conversó con Catalina y escribió para ella ensayos varias veces por semana."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores cuentan que hacia 1773-1774 Diderot y Voltaire se desprendieron a la vez de sus bibliotecas en favor de la emperatriz."
+      }
+     ]
+    },
+    {
+     "titulo": "La biblioteca de Voltaire",
+     "cuando": "1778",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Voltaire murió el 30 de mayo de 1778 y la emperatriz compró entonces su biblioteca; según la ficha oficial, a su sobrina, por 30 000 rublos. Se trasladó a San Petersburgo, se instaló en el Ermitage y hoy se conserva entera en la Biblioteca Nacional de Rusia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas documentadas no respaldan una venta conjunta en 1773-1774: la de Diderot es de 1765-1766 y la de Voltaire es posterior a su muerte, así que no la vendió él. Lo que sí cae en esos años es la estancia de Diderot en Rusia."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -59623,7 +59758,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Guerra de Independencia de los Estados Unidos",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Independencia_de_los_Estados_Unidos",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Financial costs of the American Revolutionary War",
+      "url": "https://en.wikipedia.org/wiki/Financial_costs_of_the_American_Revolutionary_War",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -59633,29 +59773,71 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "La guerra de Independencia de los Estados Unidos (19 de abril de 1775 - 3 de septiembre de 1783) fue un conflicto armado que formó parte de la Revolución de las Trece Colonias, en el que las fuerzas independentistas, organizadas como el Ejército Continental y comandadas por George Washington, derrotaron al ejército británico. Se libró en América del Norte, el Caribe y el océano Atlántico y terminó con el Tratado de París, por el que Gran Bretaña reconoció la independencia de los Estados Unidos."
+     "titulo": "Cómo se llegó",
+     "cuando": "1763 – 1775",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras vencer a Francia en la guerra de los Siete Años (1763), la metrópoli y las Trece Colonias chocaron por las leyes del timbre y de Townshend: los colonos pagaban sin estar representados en el Parlamento que decidía. Siguieron los boicots, la matanza de Boston (1770), el motín del té (1773) y las Leyes Intolerables (1774). En abril de 1775 el intento británico de desarmarlos acabó en los combates de Lexington y Concord."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se llegó: impuestos y representación",
-     "nivel": "hecho",
-     "texto": "Tras la victoria británica sobre los franceses en la guerra de los Siete Años, en 1763, surgieron tensiones y disputas entre Gran Bretaña y las Trece Colonias por varias cuestiones, entre ellas las leyes del timbre y las de Townshend. Los colonos se sentían injustamente tratados, porque aportaban riqueza e impuestos a la metrópoli pero no tenían medios para decidir sobre esos impuestos, y se sentían marginados y no representados. La ocupación militar británica condujo a la Masacre de Boston en 1770, y el Parlamento británico impuso las Leyes Intolerables a mediados de 1774, tras incidentes como el motín del té del año anterior. Un intento británico de desarmar a los estadounidenses dio lugar a las batallas de Lexington y Concord en abril de 1775, que fueron el comienzo de la guerra.\n\nEn junio el Segundo Congreso Continental convirtió las milicias independentistas en el Ejército Continental y nombró comandante en jefe a George Washington; en agosto de 1775 el Parlamento británico declaró a las colonias en estado de rebelión. La Resolución de Lee se aprobó en Filadelfia el 2 de julio de 1776 y la Declaración de Independencia se ratificó por unanimidad el 4 de julio de 1776."
+     "titulo": "La guerra",
+     "cuando": "1775 – 1781",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Segundo Congreso Continental creó el Ejército Continental y puso al mando a George Washington; el 4 de julio de 1776 se ratificó la Declaración de Independencia. Washington expulsó a los británicos de Boston, perdió Nueva York y respondió en Trenton y Princeton. La rendición de Burgoyne en Saratoga (1777) convenció a Francia y España de que la independencia era viable. En 1781 Cornwallis se rindió en Yorktown ante una fuerza francesa y estadounidense."
+      }
+     ]
     },
     {
-     "titulo": "Las campañas",
-     "nivel": "hecho",
-     "texto": "Tras un asedio exitoso, las fuerzas de Washington expulsaron al ejército británico de Boston en marzo de 1776, y el comandante británico William Howe respondió con la campaña de Nueva York y Nueva Jersey: capturó la ciudad de Nueva York en noviembre. Washington respondió cruzando clandestinamente el río Delaware y logró pequeñas pero significativas victorias en Trenton y Princeton. En el verano de 1777, cuando Howe estaba a punto de capturar Filadelfia, el Congreso Continental huyó a Baltimore. En octubre de 1777 una fuerza británica del norte, bajo el mando de John Burgoyne, tuvo que rendirse en Saratoga, una victoria estadounidense decisiva para convencer a Francia y a España de que unos Estados Unidos independientes eran viables. En 1779, la expedición Sullivan emprendió una campaña de tierra quemada contra los iroqueses, mayormente aliados de los británicos, aunque las incursiones indígenas en la frontera continuaron.\n\nEl sustituto de Howe, Henry Clinton, quiso llevar la guerra al sur (Virginia, las Carolinas y Georgia), donde se había organizado un sistema esclavista. A pesar de cierto éxito inicial, el general Charles Cornwallis fue asediado en Yorktown por una fuerza franco-estadounidense en septiembre y octubre de 1781 y tuvo que rendirse en octubre."
+     "titulo": "Francia y España",
+     "cuando": "1776 – 1779",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francia firmó la alianza en febrero de 1778 y envió tropas y flotas. España ayudó primero en secreto desde 1776, con Unzaga y luego Bernardo de Gálvez, entró en la guerra con Francia por el Tratado de Aranjuez (1779) sin aliarse formalmente con los colonos, y abrió un frente en el sur."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que ambas apoyaron a los rebeldes como revancha contra Inglaterra por lo que sus virreinatos y colonias les hacían perder."
+      }
+     ]
     },
     {
-     "titulo": "El papel de Francia y España",
-     "nivel": "hecho",
-     "texto": "Francia firmó un acuerdo comercial con los rebeldes, seguido de un Tratado de Alianza en febrero de 1778, y ayudó a los revolucionarios con tropas de tierra al mando de Rochambeau y del marqués de La Fayette y con flotas bajo marinos como Guichen, De Grasse y d'Estaing. España se alió con Francia contra Gran Bretaña en el Tratado de Aranjuez, en 1779, aunque no se alió formalmente con los estadounidenses; contribuyó antes de forma clandestina, desde la primavera y el verano de 1776, gracias a Luis de Unzaga y Amézaga y luego a su cuñado Bernardo de Gálvez, y de forma abierta tras Saratoga, con las armas y los suministros proporcionados por los navíos del comerciante Diego de Gardoqui, pariente del gobernador Unzaga, y abriendo un frente en el flanco sur.\n\nLa guerra británica contra Francia y España continuó otros dos años, aunque los combates cesaron en gran parte en América del Norte. En el Tratado de París, ratificado el 3 de septiembre de 1783, Gran Bretaña reconoció la soberanía e independencia de los Estados Unidos. Los Tratados de Versalles resolvieron los conflictos de Gran Bretaña con Francia y España: Gran Bretaña cedió Tobago, Senegal y pequeños territorios en la India a Francia, y Menorca, Florida Occidental y Florida Oriental a España."
+     "titulo": "Quién pagó",
+     "cuando": "1775 – 1783",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Congreso no podía cobrar impuestos: imprimió moneda deprisa, que se depreció, y vivió de préstamos. Francia prestó en secreto los dos primeros años, y entre Francia, España y los Países Bajos prestaron más de diez millones de dólares. La inflación llegó al 29,78 % en 1778. La factura fue enorme para todos: Francia gastó 1300 millones de libras y Gran Bretaña 250 millones de libras esterlinas, y acabó con una deuda de ese orden."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados. Siguiendo la regla de seguir el dinero y el poder, hay dos hechos que se enlazan con otras fichas: el origen del conflicto en los impuestos y la representación, y el coste de la guerra, que llevó a una deuda naciente que la ficha de `deuda-naciente-eeuu-1783-1813` y la de Hamilton y la asunción de deudas recogen. Quién financió a los rebeldes y a qué precio, además de la ayuda en armas de Francia y España, no consta con cifras en esta fuente. Queda como tema abierto, no como dato."
+     "titulo": "La paz y la deuda",
+     "cuando": "1783 – años 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1783 Gran Bretaña reconoció la independencia en el Tratado de París y, en los tratados de Versalles, cedió Menorca y las Floridas a España y Tobago y Senegal a Francia. La deuda estadounidense se encauzó en los años 1790 con Alexander Hamilton y el Primer Banco de los Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el primer modelo bancario del nuevo país iba contra los intereses «anglovenecianos», que habrían acabado controlándolo hasta llegar a la Reserva Federal."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ayuda, los préstamos y la deuda están documentados. Ninguna fuente leída respalda que una red angloveneciana acabara controlando la banca de Estados Unidos."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -67436,7 +67618,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Chabad",
       "url": "https://en.wikipedia.org/wiki/Chabad",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Menachem Mendel Schneerson",
+      "url": "https://en.wikipedia.org/wiki/Menachem_Mendel_Schneerson",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -67450,34 +67637,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "La fundó en 1775 el rabino Schneur Zalman de Liadí en Liozno, entonces Imperio ruso (hoy Bielorrusia), tras la primera partición de Polonia. El nombre son las siglas hebreas de sabiduría, entendimiento y conocimiento, por su énfasis en la contemplación intelectual y la teología cabalística."
+     "titulo": "La fundación",
+     "cuando": "1775",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El rabino Schneur Zalman de Liadí, discípulo de Dov Ber de Mezeritch, fundó el movimiento en 1775 en Liozno, entonces Imperio ruso y hoy Bielorrusia, poco después de la primera partición de Polonia. El nombre reúne las iniciales hebreas de sabiduría, entendimiento y conocimiento: un jasidismo que insiste en la contemplación intelectual y la teología cabalística."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo describe como una rama pequeña pero muy influyente, nacida en Ucrania en el siglo XVIII."
+      }
+     ]
     },
     {
-     "titulo": "Traslados",
-     "nivel": "hecho",
-     "texto": "Con el sexto Rebbe el centro estuvo en Riga y Varsovia; la Segunda Guerra Mundial lo llevó a Estados Unidos y desde 1940 está en Crown Heights, Brooklyn."
+     "titulo": "De Liubávich a Brooklyn",
+     "cuando": "1813 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El segundo rebe, Dov Ber, trasladó la sede en 1813 a Liubávich, en la actual Rusia, que da nombre a la rama. Allí estuvo un siglo, hasta que en 1915 el quinto rebe se marchó a Rostov del Don. Desde 1940 el centro está en Crown Heights, en Brooklyn."
+      }
+     ]
     },
     {
-     "titulo": "Qué es hoy",
-     "nivel": "hecho",
-     "texto": "Bajo Menachem Mendel Schneerson se volvió una red mundial volcada en acercar a judíos de toda condición. Tras su muerte en 1994 no se nombró sucesor, y la creencia de parte de sus fieles en que es el Mesías ha generado polémica dentro del judaísmo."
+     "titulo": "El séptimo rebe",
+     "cuando": "1951 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Menachem Mendel Schneerson asumió el cargo el 17 de enero de 1951 y declaró que su misión era traer al Mesías. Envió emisarios por todo el mundo para acercar a los judíos a la práctica religiosa. Lo visitaron o consultaron dirigentes israelíes como Begin, Rabin, Peres y Netanyahu, aunque él insistía en no intervenir en política. Netanyahu contó que, siendo embajador ante la ONU en 1984, el rebe le dijo que sirviera como una vela en una casa de oscuridad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el rebe instó a Netanyahu a acelerar la venida del Mesías."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Cada centro local se financia con su comunidad: los emisarios recaudan y no reciben fondos de la sede."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano (en voz de Iván), es una rama pequeña e influyente fundada en Ucrania en el siglo XVIII cuyo Rebe instó a Netanyahu a acelerar la venida del Mesías."
+     "titulo": "Después de Schneerson",
+     "cuando": "1994 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió sin nombrar sucesor. Muchos esperaron que se revelara como el Mesías y parte de sus fieles sigue creyéndolo, lo que ha causado polémica. Los centros locales no reciben fondos de la sede: cada emisario recauda lo suyo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El lugar de fundación documentado está en la actual Bielorrusia, no en Ucrania. La conversación con Netanyahu no aparece en lo leído. La Britannica no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El lugar de fundación documentado está en la actual Bielorrusia, no en Ucrania. Que Netanyahu consultara al rebe consta; la petición de acelerar la llegada del Mesías no aparece en lo leído hoy."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -93078,6 +93292,16 @@ window.CRONO = {
       "titulo": "Encyclopedia of Western Colonialism since 1450 (Gale), en Encyclopedia.com, «Túpac Amaru, Rebellion of»",
       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/tupac-amaru-rebellion",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Rebelión de Túpac Amaru II",
+      "url": "https://es.wikipedia.org/wiki/Rebelión_de_Túpac_Amaru_II",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Túpac Amaru II",
+      "url": "https://es.wikipedia.org/wiki/Túpac_Amaru_II",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -93096,19 +93320,71 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "La mayor insurrección indígena de la América colonial, detonada por las reformas fiscales borbónicas y reprimida con una dureza ejemplar."
+     "titulo": "El cacique",
+     "cuando": "1738 – 1780",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "José Gabriel Condorcanqui nació en Surimana, Cuzco, el 19 de marzo de 1738, de linaje inca. Estudió con los jesuitas en el colegio para hijos de caciques, hablaba español, quechua y latín, heredó el curacazgo y vivía del transporte con mulas. Desde 1776 pleiteó por el marquesado de Oropesa."
+      }
+     ]
     },
     {
      "titulo": "Impuestos y reparto",
-     "nivel": "hecho",
-     "texto": "El 10 de noviembre de 1780 se ejecutó al corregidor Antonio de Arriaga. Pesaban dos subidas de la alcabala en los años 1770, nuevas aduanas (Arequipa, La Paz, Cochabamba), el reparto forzoso de mercancías, a veces al doble o triple de la cuota legal, y la mita de Potosí. Las estimaciones que recoge hablan de unos cien mil muertos en el conjunto de las sublevaciones (Túpac Amaru, Túpac Katari y los Katari)."
+     "cuando": "años 1770",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los corregidores obligaban a los indios a comprar mercancías a precios altos, el reparto, a veces al doble o triple de la cuota legal. A ello se sumaban el tributo, la mita de las minas de Potosí, dos subidas de la alcabala y nuevas aduanas, que golpeaban también a caciques y comerciantes mestizos."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quién cobraba el reparto y desarrollo de la represión."
+     "titulo": "El levantamiento",
+     "cuando": "noviembre de 1780",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 4 de noviembre de 1780 apresó al corregidor de Tinta, Antonio de Arriaga, le hizo firmar una carta con la que obtuvo 22 000 pesos, oro, mosquetes y mulas, y lo ahorcó el día 10 en Tungasuca. Proclamó la abolición del reparto, de la mita y de los corregidores. La rebelión ganó en Sangarará; no la siguieron todos los nobles indígenas, y varios caciques combatieron contra él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que no quería separar sus dominios de España, sino acabar con los abusos de militares y encomenderos."
+      }
+     ]
+    },
+    {
+     "titulo": "La derrota",
+     "cuando": "1781 – 1783",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El virrey Jáuregui y el visitador Areche movilizaron tropas. El 18 de mayo de 1781 fue ejecutado en el Cuzco: quisieron descuartizarlo vivo con caballos, no lo lograron y sus restos se repartieron para escarmiento. Se prohibieron el quechua, el traje indígena y la memoria incaica. Túpac Katari sitió dos veces La Paz y fue ejecutado en noviembre de 1781; Diego Cristóbal Túpac Amaru lo fue en 1783. Testimonios de la época hablan de más de cien mil indios muertos en los dos virreinatos; es una cifra sin recuento comprobado."
+      }
+     ]
+    },
+    {
+     "titulo": "La memoria",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La rebelión empezó contra abusos fiscales y derivó en un movimiento indígena y mestizo que quería restaurar un imperio inca, con llamadas a la unión con criollos y mestizos. Buena parte de lo que se contó sobre su vida bebía de documentos de sus rivales por el marquesado, con datos falsos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores añaden que la propaganda indigenista lo utilizó después."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se discute su meta. La fuente describe una evolución hacia la restauración inca, lo que no encaja del todo con verlo solo como una protesta contra los abusos dentro de la monarquía."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -137609,7 +137885,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Georg Wilhelm Friedrich Hegel",
       "url": "https://es.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Georg Wilhelm Friedrich Hegel",
+      "url": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -137621,6 +137902,79 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Formación",
+     "cuando": "1770 – 1800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hegel nació en Stuttgart el 27 de agosto de 1770; su padre era secretario de la hacienda del duque de Wurtemberg. A los dieciocho años entró en el seminario protestante de Tubinga, donde compartió habitación con Hölderlin y Schelling. No quería ser pastor: probablemente lo eligió porque lo pagaba el Estado. Después fue preceptor en Berna (1793-1796) y en Fráncfort. Se consideró luterano toda la vida, aunque su forma de entender el cristianismo cambió."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo describe como un teólogo cristiano cuyo pensamiento viene de la mística de Eckhart y de Böhme y que integró la profecía de las edades de Joaquín de Fiore."
+      }
+     ]
+    },
+    {
+     "titulo": "Jena y la «Fenomenología»",
+     "cuando": "1801 – 1816",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1801 llegó a Jena de la mano de Schelling como profesor sin sueldo. Terminaba la «Fenomenología del espíritu» (1807) cuando Napoleón derrotó a Prusia a las puertas de la ciudad en octubre de 1806. Sin dinero, se marchó en 1807 a Bamberg y luego a Núremberg. Entre 1812 y 1816 publicó la «Ciencia de la lógica»."
+      }
+     ]
+    },
+    {
+     "titulo": "Heidelberg y la cátedra de Berlín",
+     "cuando": "1816 – 1831",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1816 pasó a Heidelberg, donde publicó la «Enciclopedia de las ciencias filosóficas», y después a la cátedra de Berlín, la cima de su carrera. Allí publicó la «Filosofía del derecho» y dio cursos sobre historia, arte, religión e historia de la filosofía. Murió en Berlín el 14 de noviembre de 1831."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué sostuvo",
+     "cuando": "1807 – 1831",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Quiso superar las oposiciones de la filosofía moderna con un sistema que explicara la realidad como un todo, el idealismo absoluto. En su centro está el «espíritu»: la humanidad que llega a conocerse en un proceso histórico. Su dialéctica examina cada idea desde sus propios criterios, descubre sus contradicciones y las resuelve en una unidad superior que las anula y las conserva a la vez. Afirmó que la historia universal es el progreso en la conciencia de la libertad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos estudiosos ven en la estructura en tres tiempos de su sistema una deuda grande con la tradición hermética, en particular con Jakob Böhme."
+      }
+     ]
+    },
+    {
+     "titulo": "La herencia disputada",
+     "cuando": "1831 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A su muerte, sus seguidores se dividieron. La derecha defendió la ortodoxia protestante y el orden de la Restauración; la izquierda, con Feuerbach, Marx y Engels, usó su dialéctica para criticar la religión y la sociedad. Marx la volvió materialista. Parte de la investigación reciente discute que esa división en dos bandos sea tan limpia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo señala como mentor de Marx."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La influencia sobre Marx es intelectual y está documentada, pero Hegel murió en 1831 y ninguna fuente leída dice que fuera su maestro en persona. Sobre Joaquín de Fiore y Eckhart, las fuentes leídas hoy no permiten confirmar ni descartar la filiación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -138098,7 +138452,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Georges Cuvier",
       "url": "https://es.wikipedia.org/wiki/Georges_Cuvier",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Georges Cuvier",
+      "url": "https://en.wikipedia.org/wiki/Georges_Cuvier",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -138110,6 +138469,71 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1769 – 1795",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Georges Cuvier nació el 23 de agosto de 1769 en Montbéliard, población de habla francesa que entonces pertenecía al ducado de Wurtemberg. Estudió en la Karlsschule de Stuttgart (1784-1788) y después fue preceptor en Normandía de una familia noble protestante, lejos de lo peor de la Revolución. Sus escritos llegaron a Étienne Geoffroy Saint-Hilaire y en 1795 entró en el Museo Nacional de Historia Natural de París. Fue luterano toda su vida y trataba la fe como un asunto privado."
+      }
+     ]
+    },
+    {
+     "titulo": "Las extinciones y la anatomía comparada",
+     "cuando": "1796 – 1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comparando mandíbulas y dientes, sostuvo que el mamut y el mastodonte eran especies distintas de los elefantes actuales y ya desaparecidas, y que el megaterio era un perezoso gigante extinguido. Hasta entonces la extinción era para muchos una especulación discutida; él consiguió que la comunidad científica la admitiera. Su «principio de correlación» sostenía que las partes de un animal dependen unas de otras, de modo que de una pieza se puede deducir mucho del resto. Con ello puso las bases de la paleontología de vertebrados y de la anatomía comparada."
+      }
+     ]
+    },
+    {
+     "titulo": "Catástrofes contra evolución",
+     "cuando": "1796 – 1830",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De sus fósiles dedujo que había existido un mundo anterior destruido por alguna catástrofe, y con los años concluyó que habían sido varias. Fue la figura más influyente del catastrofismo en la geología de principios del siglo XIX. Rechazó la transformación gradual de las especies que proponían Lamarck y Geoffroy Saint-Hilaire: según él, los fósiles no mostraban formas que pasaran poco a poco a otras, y un órgano no podía cambiar aislado sin que el animal dejara de ser viable. En 1817 publicó «El reino animal», que ordenaba los animales en cuatro grandes planes: vertebrados, moluscos, articulados y radiados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como el padre de la visión catastrofista sobre el origen de las especies."
+      }
+     ]
+    },
+    {
+     "titulo": "Ciencia y Estado",
+     "cuando": "1808 – 1832",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hizo carrera con todos los regímenes: la Revolución, el Imperio, la Restauración y la Monarquía de Julio. Napoleón lo puso en 1808 en el consejo de la Universidad imperial, en 1814 entró en el Consejo de Estado, en 1819 fue hecho par y desde 1822 dirigió las facultades protestantes de teología. Fue secretario perpetuo en el Instituto. También examinó, junto a otros naturalistas franceses, a Sarah Baartman, una africana que vivía en cautividad y abandono. Murió en París el 13 de mayo de 1832."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1832 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El uniformismo de Charles Lyell, que explica el pasado con fuerzas que se observan hoy actuando muy despacio, desplazó al catastrofismo. Desde finales del siglo XX, el estudio de las extinciones masivas ha reavivado el interés por su obra."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que hubo especies extinguidas quedó establecido; su explicación de cómo aparecieron las nuevas no se sostuvo. Lo leído no permite decir que propusiera una teoría propia y completa sobre el origen de las especies."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -147008,12 +147432,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Chief_Seattle",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Jefe Seattle",
       "url": "https://es.wikipedia.org/wiki/Jefe_Seattle",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -147025,6 +147449,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "c. 1780 – 1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Si'ahl nació hacia 1780, hijo de un jefe suquamish y de una madre duwamish; el lugar se discute, y él mismo decía que fue la isla de Blake. Creció hablando las dos variantes del lushootseed, ganó fama de guerrero y en 1847 estuvo entre los jefes de la guerra contra los chemakum, que quedaron casi aniquilados. Hacia 1848, tras la muerte de un hijo en combate, se bautizó como católico."
+      }
+     ]
+    },
+    {
+     "titulo": "Los colonos y el tratado",
+     "cuando": "1850 – 1855",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eligió acomodarse a la llegada de los colonos y trabó amistad con «Doc» Maynard; la ciudad de Seattle lleva su nombre. En 1855 fue el primer firmante del tratado de Point Elliott por los suquamish y los pueblos del río Duwamish, que cedió unos 2,5 millones de acres."
+      }
+     ]
+    },
+    {
+     "titulo": "El discurso",
+     "cuando": "1854 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1854 habló en su lengua ante el gobernador Isaac Stevens. Henry Smith tomó notas y en 1887, treinta y tres años después, publicó una reconstrucción en el «Seattle Sunday Star». No hay forma de confirmar las palabras exactas: el texto es verosímil, pero adornado e incompleto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo cita como testimonio de la idea de una trama que lo une todo: la tierra no pertenece al hombre y el hombre es solo un hilo de la trama de la vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Las versiones modernas",
+     "cuando": "años 1960 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años sesenta William Arrowsmith rehízo el texto en lenguaje actual, y la versión ecologista más difundida es obra de Ted Perry, guionista de una película de 1972 sobre ecología."
+      }
+     ]
+    },
+    {
+     "titulo": "El final",
+     "cuando": "1865 – 1866",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1865 una ordenanza obligó al jefe a dejar la ciudad que llevaba su nombre. Se fue a la reserva de Port Madison, donde murió el 7 de junio de 1866; su entierro combinó ritos católicos y suquamish."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La frase sobre la trama de la vida pertenece a las versiones ecologistas tardías; no puede atribuirse con seguridad a Si'ahl."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -154290,7 +154779,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Lord William Bentinck",
       "url": "https://en.wikipedia.org/wiki/Lord_William_Bentinck",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -154309,23 +154798,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar y administrador británico (1774-1839), segundo hijo del duque de Portland, que fue primer ministro."
+     "cuando": "1774 – 1803",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Henry Cavendish-Bentinck nació el 14 de septiembre de 1774. Fue militar y administrador colonial británico, segundo hijo del duque de Portland, que llegó a ser primer ministro."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Gobernador de Madrás (1803-1807), destituido tras el motín de Vellore. Mandó las tropas británicas en Sicilia y luego en Nápoles y Génova, donde actuó a favor del autogobierno contra la política de Londres, que lo frenó y lo retiró. Fue el primer gobernador general de la India (1828-1835): prohibió el sati en Bengala, impulsó el inglés como lengua de enseñanza y recortó gastos."
+     "titulo": "Madrás",
+     "cuando": "1803 – 1807",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gobernó Madrás hasta que sus órdenes sobre la indumentaria de las tropas indias, dictadas sin tacto, provocaron un motín. Londres lo destituyó."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el conde Giuseppe Gaetani y Landolina fue diputado del parlamento siciliano por voluntad de Bentinck, que impulsó la constitución de 1812."
+     "titulo": "Sicilia y la constitución de 1812",
+     "cuando": "1811 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1811 llegó como representante británico a la corte de Palermo y como jefe de las tropas. Sicilia era una pieza estratégica en la guerra contra Napoleón y Londres recelaba de que la reina María Carolina tratara con Francia. Bentinck presionó por una constitución, apartó a la reina de Palermo, y el Parlamento reunido el 18 de junio de 1812 la aprobó el 20 de julio, sobre borradores del príncipe de Belmonte y otros nobles sicilianos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el conde Giuseppe Gaetani y Landolina fue diputado de ese parlamento por voluntad de Bentinck, a quien presentan como gobernador de Sicilia e impulsor de la constitución."
+      }
+     ]
+    },
+    {
+     "titulo": "La aventura italiana",
+     "cuando": "1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde Sicilia pasó a Nápoles, donde firmó de mala gana un armisticio con Murat, y desembarcó en Livorno. Fomentó el autogobierno en Sicilia y en el norte de Italia contra la política de su propio gobierno, fue uno de los primeros en imaginar una Italia unida y acabó retirado."
+      }
+     ]
+    },
+    {
+     "titulo": "La India",
+     "cuando": "1828 – 1835",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras años en el Parlamento volvió a la India como primer gobernador general de todos los dominios de la Compañía de las Indias Orientales. Prohibió en 1829 el sati, la quema de viudas, en Bengala; la prohibición fue recurrida y el Consejo Privado la confirmó. Persiguió el infanticidio femenino e impulsó reformas educativas. Murió en París el 17 de junio de 1839."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El papel de Bentinck en Sicilia consta, y que actuaba a veces contra su propio gobierno. En lo leído no aparece Gaetani."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su papel en la constitución siciliana está documentado, aunque su cargo era el de representante y jefe militar británico. La fuente leída no menciona a Gaetani."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",

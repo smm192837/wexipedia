@@ -108,7 +108,7 @@
     const h = cabecera(null, "MAPA", PUB ? "" :
       `Una columna por planeta y el tiempo en vertical, como en el eje: ${MAPA_B} arriba y ${MAPA_A} abajo. ` +
       `Cada bloque es un signo con lo que dura el tránsito. La línea roja marca hoy. Pulsa un bloque para ver los hechos de Wexipedia de esa ventana. ` +
-      `<a href="#" id="m-hoy">Ir a hoy</a>`) + (PUB ? "" :
+      `<a href="#" id="m-hoy">Ir a hoy</a>`) + (PUB || !window.CALENDARIO ? "" :
       `<form class="a-barra" id="m-ano"><label>Ver un año día a día (cruces, lunas y eclipses): <input type="number" min="${ANO_A}" max="${ANO_B}" value="${HOY.getFullYear()}"></label>` +
       `<button type="submit" class="chip">Abrir</button><span class="t-nota">También pulsando en la regla de años.</span></form>`);
     let ley = PUB ? "" : `<div class="m-ley" role="group" aria-label="Signos">` + SIG.map((x, i) =>
@@ -468,7 +468,7 @@
     const r = p.split("/").filter(Boolean);
     const cont = document.getElementById("transitos");
     if (!cont) return;
-    if (r[0] === "transitos" && r[1] === "ano") {
+    if (window.CALENDARIO && r[0] === "transitos" && r[1] === "ano") {
       const y = Math.max(ANO_A, Math.min(ANO_B, parseInt(r[2], 10) || HOY.getFullYear()));
       cont.innerHTML = ano(y, q);
       cont.scrollTo(0, 0);
@@ -482,7 +482,7 @@
     if (r[0] !== "transitos" || !r[1] || !PL[r[1]] || !r[2]) {
       cont.innerHTML = mapa();
       const eje = cont.querySelector(".m-eje");
-      if (eje) eje.onclick = e => irAno(Math.floor(MAPA_B - (e.clientY - eje.getBoundingClientRect().top) / PX));
+      if (eje && window.CALENDARIO) eje.onclick = e => irAno(Math.floor(MAPA_B - (e.clientY - eje.getBoundingClientRect().top) / PX));
       const fa = document.getElementById("m-ano");
       if (fa) fa.onsubmit = e => { e.preventDefault(); irAno(parseInt(fa.querySelector("input").value, 10) || HOY.getFullYear()); };
       const cabT = cont.querySelector(".t-cab"), mc = document.getElementById("m-cab");

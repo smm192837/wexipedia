@@ -595,7 +595,7 @@ button, input, select { font: inherit; color: inherit; }
 .t-seg-ahora { box-shadow: 0 0 0 2px var(--acento); z-index: 2; }
 /* Mapa de color de los tránsitos (2026-12-01): una columna por planeta y el tiempo en vertical. */
 /* Vista de un año (2026-12-01): día, cielo calculado y hechos, en filas alineadas por fecha. */
-.m-eje { cursor: pointer; }
+.m-eje { cursor: default; }
 .a-enlace { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--acento); }
 .a-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 12px; font-size: 13px; }
 .a-barra .chip { background: transparent; color: var(--tinta); padding: 4px 10px; cursor: pointer; font: inherit; }
@@ -772,16 +772,18 @@ button, input, select { font: inherit; color: inherit; }
 
 <script>
 // Las pestañas, iguales en todas las pantallas (08-12-2026; España entre Controversias y Calendario, 09-12-2026)
+// Calendario oculto (19-12-2026, smiguel1). Para recuperarlo: CALENDARIO = true.
+window.CALENDARIO = false;
 window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transitos/ano/" + new Date().getFullYear(), mapa: "#/transitos", ciencia: "#/controversias" })[p];
-window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
+window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "anual" || window.CALENDARIO)
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261219232458"></script>
-<script src="cielo.js?v=20261219232458"></script>
-<script src="datos.js?v=20261219232458"></script>
-<script src="transitos-datos.js?v=20261219232458"></script>
-<script src="transitos.js?v=20261219232458"></script>
-<script src="controversias.js?v=20261219232458"></script>
+<script src="cielo-datos.js?v=20261219233117"></script>
+<script src="cielo.js?v=20261219233117"></script>
+<script src="datos.js?v=20261219233117"></script>
+<script src="transitos-datos.js?v=20261219233117"></script>
+<script src="transitos.js?v=20261219233117"></script>
+<script src="controversias.js?v=20261219233117"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -852,7 +854,7 @@ const colorFicha = f => f.color ? `var(--c-${f.color})` : color(vistaDe(f));
 window.colorDeFicha = id => porId[id] ? colorFicha(porId[id]) : "var(--linea)";   // lo usa transitos.js (vista de un año)
 // Del panel de una ficha al cielo de su año (Tránsitos). Marca el día si la ficha lo tiene.
 function enlaceAno(f) {
-  if (!f.fecha || f.tipo === "persona") return "";
+  if (!window.CALENDARIO || !f.fecha || f.tipo === "persona") return "";
   const c = CIELO && CIELO.dias && CIELO.dias[f.id];
   const y = c ? Number(String(c.fecha).split("-")[0]) : f.ini;
   if (!(y >= 1600 && y <= 2099)) return "";
@@ -2165,7 +2167,7 @@ function mostrarEje(desde) {
 }
 function alCambiarHash() {
   const h = location.hash || "";
-  marcarPestana(h.startsWith("#/transitos/ano") ? "anual" : h.startsWith("#/transitos") ? "mapa" : /^#\/(controversias|ciencia)/.test(h) ? "ciencia" : h.startsWith("#/espana") ? "espana" : "eje");
+  marcarPestana(h.startsWith("#/transitos/ano") && window.CALENDARIO ? "anual" : h.startsWith("#/transitos") ? "mapa" : /^#\/(controversias|ciencia)/.test(h) ? "ciencia" : h.startsWith("#/espana") ? "espana" : "eje");
   if (h.startsWith("#/controversias")) { mostrarControversias(h); return; }   // tercer eje (06-12-2026)
   if (h.startsWith("#/transitos")) {   // pestaña aparte otra vez (2026-12-01): mapa de color de los tránsitos
     mostrarTransitos();
