@@ -18250,7 +18250,8 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: Carta Magna",
-      "url": "https://es.wikipedia.org/wiki/Carta_Magna"
+      "url": "https://es.wikipedia.org/wiki/Carta_Magna",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: John, King of England",
@@ -18260,6 +18261,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Magna Carta",
       "url": "https://en.wikipedia.org/wiki/Magna_Carta",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Juan I de Inglaterra",
+      "url": "https://es.wikipedia.org/wiki/Juan_I_de_Inglaterra",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -18272,24 +18278,61 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Juan sin Tierra, muy impopular entre sus barones, se había declarado vasallo del papa en 1213 y confiaba en la ayuda de Inocencio III."
+     "titulo": "Antecedentes: la pugna por Canterbury",
+     "cuando": "1205 – 1212",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A la muerte del arzobispo Hubert Walter, Juan sin Tierra quería en Canterbury a su fiel John de Gray, y el cabildo había elegido en secreto a su subprior Reginald. Inocencio III descartó a ambos, nombró a Stephen Langton y lo consagró en junio de 1207. Juan le prohibió entrar en Inglaterra y se quedó con las tierras del arzobispado.\n\nEl papa respondió con un entredicho sobre Inglaterra en marzo de 1208, que suspendía casi todos los servicios religiosos, y excomulgó al rey en noviembre de 1209. Juan aprovechó para confiscar tierras de clérigos y cobrar multas: la crisis le dio dinero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que a reyes como Juan sin Tierra, Enrique I o Guillermo se les concedieron potestades a cambio de ceder libertad, y sitúa ese trato en los siglos XII a XIV."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Los barones renunciaron a sus lazos feudales y tomaron Londres. La carta, redactada en primer lugar por el arzobispo Stephen Langton, se otorgó en Runnymede el 15 de junio de 1215: protegía derechos de la Iglesia, a los barones frente a detenciones ilegales, el acceso a la justicia y limitaba las cargas feudales, con un consejo de veinticinco barones. Ninguna parte cumplió; en carta del 24 de agosto el papa la declaró vergonzosa, ilegal y nula por arrancada a la fuerza, y sus comisionados excomulgaron a los rebeldes. Siguió la primera guerra de los Barones; la regencia de Enrique III la volvió a promulgar en 1216, recortada."
+     "titulo": "El vasallaje de 1213",
+     "cuando": "mayo de 1213",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ante la amenaza de una invasión francesa, Juan aceptó en mayo de 1213 las condiciones del papa ante el legado Pandulf Verraccio, en la iglesia templaria de Dover. Sometió el reino de Inglaterra al papado con un tributo feudal anual de 1000 marcos (700 por Inglaterra y 300 por Irlanda) y prometió compensar a la Iglesia por lo perdido. El acuerdo quedó en la Bula de Oro.\n\nQuién ganó: el papa resolvió el conflicto, pero el rey probablemente salió mejor parado, porque Inocencio III pasó a defenderlo y exigió a Felipe II de Francia que no invadiera. Juan dejó de pagar la compensación a finales de 1214, con dos tercios sin abonar, y el papa no lo reclamó."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, a reyes como Juan sin Tierra se les dieron potestades a cambio de ceder libertad, y desde la Carta Magna el Vaticano estuvo detrás de la City. Según Giuseppe Nocera, la Carta supone la entrega de Inglaterra al Estado Pontificio, con privilegios para la City, y es base jurídica de EE. UU."
+     "titulo": "La Carta Magna y su anulación",
+     "cuando": "1215",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la derrota de Bouvines (1214), los barones del norte y del este se rebelaron contra la presión fiscal del rey. En mayo de 1215 renunciaron a sus lazos feudales y tomaron Londres. El 15 de junio, en Runnymede, la mediación de Langton produjo la carta: protegía los derechos de la Iglesia, a los hombres libres frente a la prisión ilegal, el acceso a la justicia, exigía el consentimiento de los barones para nuevos impuestos y creaba un consejo de veinticinco barones. Londres debía devolverse al rey.\n\nNinguna parte la cumplió: los rebeldes no entregaron Londres. Juan pidió ayuda al papa alegando que la carta violaba sus derechos de señor feudal desde 1213, e Inocencio III la declaró vergonzosa, ilegal e injusta y excomulgó a los barones. Siguió la primera guerra de los Barones, con apoyo francés a los rebeldes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que desde la Carta Magna el Vaticano controla la City de Londres. Una lectura parecida ve en la carta la entrega de Inglaterra al Estado Pontificio, con privilegios para la City (cláusulas 13 y 27), y la considera la base jurídica de los Estados Unidos."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1216 – 1787",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan murió en 1216. La regencia de Enrique III volvió a promulgar la carta ese año, recortada; en 1217 entró en la paz de Lambeth y tomó el nombre de Carta Magna. Enrique III la reeditó en 1225 a cambio de impuestos, y Eduardo I la confirmó como ley en 1297.\n\nEn el siglo XVII juristas como Edward Coke la usaron contra el derecho divino de los Estuardo. Influyó en los colonos de las Trece Colonias y en la Constitución de Estados Unidos de 1787."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El vasallaje de 1213 y la influencia posterior en la Constitución estadounidense constan. El papa anuló la carta de 1215 y los londinenses apoyaron a los rebeldes que él excomulgó: eso no encaja con leerla como la entrega de Inglaterra a Roma."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El vasallaje de 1213 y la influencia en la Constitución estadounidense constan. Pero el papa anuló la carta de 1215 y excomulgó a los rebeldes que ocupaban Londres: eso no encaja con leerla como la entrega de Inglaterra a Roma. Ninguna fuente leída dice que el Vaticano esté detrás de la City."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -19494,7 +19537,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Casa de Habsburgo",
-      "url": "https://es.wikipedia.org/wiki/Casa_de_Habsburgo"
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Habsburgo",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): House of Habsburg",
@@ -19527,29 +19571,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La familia procede de un castillo de Argovia, en la actual Suiza, que dio nombre al linaje; el conde Radbot (c. 985-1045) se hizo con él como vasallo del duque de Suabia."
+     "titulo": "Origen: de condes a reyes",
+     "cuando": "siglo XI – 1273",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El linaje toma el nombre de un modesto castillo de Argovia, en la actual Suiza (Habichtsburg, «castillo del halcón»). El conde Radbot (c. 985–1045) lo controló como vasallo del duque de Suabia. Con matrimonios y alianzas la familia fue ampliando tierras, y en 1273 Rodolfo I, que ya dominaba parte de Alsacia y Argovia, fue elegido rey de romanos en el vacío que dejó la muerte de Federico II de Hohenstaufen."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Rodolfo I fue elegido rey de romanos en 1273 y venció a Ottokar II de Bohemia, con lo que la casa ganó Austria y Estiria, entre otras tierras. Desde 1438 ocupó casi sin interrupción el trono del Sacro Imperio hasta su disolución en 1806. Con Carlos V se dividió en dos ramas: la española se extinguió en 1700 y la austriaca, en línea masculina, en 1780, continuada por los Habsburgo-Lorena. Reinó en Hungría y Bohemia hasta 1918, en España de 1516 a 1700 y en México de 1864 a 1867."
+     "titulo": "Austria y el trono imperial",
+     "cuando": "1273 – 1519",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rodolfo I venció a Ottokar II de Bohemia y la casa ganó Austria, Estiria, Carniola y Carintia, que serían su núcleo. Desde 1438 ocuparon de forma continua el trono del Sacro Imperio, con Federico III (elegido en 1452) como hito."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Su expansión se apoyó en una política de matrimonios: Borgoña con Maximiliano I, España con Juana, y Portugal heredado por Felipe II en 1580."
+     "titulo": "Seguir el dinero: los matrimonios",
+     "cuando": "1477 – 1580",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El poder se acumuló por herencias. Maximiliano I se casó con María, heredera de Borgoña y de los Países Bajos; su hijo Felipe el Hermoso, con Juana, heredera de España y de su imperio. Así Carlos V reunió España, el sur de Italia, Austria y los Países Bajos. En 1580 Felipe II heredó Portugal y sus colonias."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, los Habsburgo fueron los verdaderos ideólogos del «plan Kalergi» y la monarquía de Liechtenstein es en realidad Habsburgo. Según Jorge Guerra, han aspirado siempre a reinar en México y su imperio desapareció con la Gran Guerra."
+     "titulo": "Dos ramas y los Habsburgo-Lorena",
+     "cuando": "1556 – 1806",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras Carlos V la casa se dividió. La rama española reinó de 1516 a 1700 y se extinguió con Carlos II sin descendencia, lo que abrió la guerra de Sucesión Española. La austriaca se extinguió por línea masculina en 1780 con María Teresa; sus hijos con Francisco de Lorena fundaron la casa de Habsburgo-Lorena, que heredó nombre y armas y mantuvo el trono imperial hasta disolver el Sacro Imperio en 1806."
+      }
+     ]
+    },
+    {
+     "titulo": "México y el final",
+     "cuando": "1804 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fueron emperadores de Austria de 1804 a 1918 y reyes de Hungría, Croacia y Bohemia hasta 1918. Maximiliano, hermano de Francisco José, aceptó el trono de México empujado por los conservadores mexicanos, la Iglesia y Napoleón III; cuando Francia retiró sus tropas, los liberales de Benito Juárez lo derrotaron y lo fusilaron en Querétaro en 1867. El jefe actual de la familia es Carlos de Habsburgo-Lorena, hijo del archiduque Otto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los Habsburgo han aspirado siempre a reinar en México, y quien recuerda que su imperio cayó con la Primera Guerra Mundial, junto al alemán, el ruso y el otomano.\n\nUna lectura minoritaria afirma que la familia fue la verdadera ideóloga del llamado «plan Kalergi» y que la monarquía de Liechtenstein, la de mayor renta por habitante, es en realidad Habsburgo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El imperio mexicano de Maximiliano y el fin en 1918 constan. En lo buscado no aparece Kalergi. La casa de Liechtenstein toma su nombre de un castillo propio en la Baja Austria y se trata como dinastía distinta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El imperio mexicano de Maximiliano y el fin del imperio en 1918 constan. Ninguna fuente leída relaciona a la casa con el «plan Kalergi», y lo leído no dice que Liechtenstein sea una rama Habsburgo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -21561,7 +21643,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Casa de Farnesio",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Farnesio",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): House of Farnese",
@@ -21594,29 +21676,69 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La familia se remonta hacia el año 984 y toma su nombre de una de sus posesiones más antiguas, Castrum Farneti. Subió con Ranuccio el Viejo, protegido del papa Eugenio IV, y enlazó con los Orsini y los Caetani."
+     "titulo": "Orígenes: guerreros al servicio del papa",
+     "cuando": "984 – 1450",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La familia se remonta hacia el año 984 y toma el nombre de una de sus posesiones más antiguas, Castrum Farneti. En el siglo XII eran feudatarios menores en la zona de Tuscania y Orvieto, y varios lucharon por el bando güelfo y por los papas: un Ranuccio contra Manfredo de Sicilia en 1254, un Niccolò en Benevento (1266). En 1354 el cardenal Albornoz les dio Valentano por su ayuda militar; en 1362 un Pietro mandaba el ejército florentino contra Pisa, y en 1368 Niccolò Farnese puso a salvo al papa Urbano V."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien los define como un linaje militar."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Dio al papa Pablo III y gobernó el ducado de Parma de 1545 a 1731. Construyó o adquirió el Palacio Farnesio de Roma, la villa de Caprarola, la iglesia del Gesù y el palacio de la Pilotta. Al morir sin heredero directo Antonio Farnesio en 1731, el ducado pasó a Carlos de Borbón, hijo de Isabel de Farnesio y Felipe V y luego rey de España."
+     "titulo": "Ascenso en Roma y el papa Pablo III",
+     "cuando": "1450 – 1549",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La lealtad al papado les dio privilegios ante la Cámara Apostólica y los igualó a los Orsini, Colonna o Savelli. Ranuccio el Viejo, protegido de Eugenio IV, casó a sus hijos con una Orsini y una Caetani; de esta última línea nacieron Giulia Farnese, amante de Alejandro VI, y Alessandro, que fue papa como Pablo III (1534–1549)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que fueron los Farnese, y no solo Loyola, quienes establecieron oficialmente a los jesuitas, y citan el matrimonio de Ranuccio Farnese con Margarita Aldobrandini."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Su ascenso se apoyó en el favor papal y en matrimonios con las grandes familias romanas."
+     "titulo": "Duques de Parma",
+     "cuando": "1545 – 1731",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1545 a 1731 gobernaron el ducado de Parma y Piacenza, empezando por Pier Luigi, hijo de Pablo III. Protegieron las artes: construyeron o adquirieron el Palacio Farnesio de Roma, la villa de Caprarola, la iglesia del Gesù, sede madre de los jesuitas, y el palacio de la Pilotta en Parma."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una tesis afirma que la fortaleza pentagonal de Caprarola sirvió de modelo arquitectónico al Pentágono de EE. UU."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, la Farnesina es de los Farnese y Carlos de Borbón de Sicilia es su descendiente directo. Según Rubén Avilés, fueron un linaje militar, su título pasó a los Borbones italianos, establecieron oficialmente a los jesuitas y su fortaleza de Caprarola fue la base del Pentágono."
+     "titulo": "Herencia borbónica",
+     "cuando": "1731 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antonio Farnesio murió en 1731 sin hijos y el ducado pasó a Carlos de Borbón, hijo de su sobrina Isabel de Farnesio y de Felipe V, después rey de Nápoles y de España (Carlos III)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores ligan esa herencia con el presente: los Borbón-Dos Sicilias serían descendientes directos de los Farnese, linajes templarios y soberanos de la Orden Constantiniana que supervisarían a los jesuitas. Hay quien afirma además que la Farnesina, sede del ministerio italiano de Exteriores, es propiedad de los Farnese."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La herencia a los Borbones por Isabel de Farnesio consta. La iglesia del Gesù se liga a la familia, pero en lo buscado no aparece que ella estableciera a los jesuitas ni nada sobre el Pentágono. El palacio de la Farnesina, sede de Exteriores, empezó a construirse en 1937 pensado para el partido fascista y toma el nombre de unos terrenos que habían sido de Pablo III; en lo leído no consta que sea de los Farnese."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La herencia por Isabel de Farnesio y la relación con el Gesù constan. Ninguna fuente leída dice que la familia estableciera a los jesuitas, que vigile hoy la orden ni que Caprarola inspirara el Pentágono. La Farnesina debe su nombre a unos terrenos de Pablo III; en lo leído no consta que pertenezca a la familia, extinguida en 1731."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -21799,7 +21921,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Casa de Grimaldi",
-      "url": "https://es.wikipedia.org/wiki/Casa_de_Grimaldi"
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Grimaldi",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): House of Grimaldi",
@@ -21809,7 +21932,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Historia de Mónaco",
       "url": "https://es.wikipedia.org/wiki/Historia_de_M%C3%B3naco",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): History of Monaco",
@@ -21832,29 +21955,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La familia desciende de Grimaldo, estadista genovés que fue cónsul de Génova en el siglo XII; sus descendientes se hicieron una de las familias poderosas de la ciudad, en el bando güelfo."
+     "titulo": "Antecedentes: una familia de Génova",
+     "cuando": "1162 – 1276",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La familia desciende de Grimaldo, estadista genovés de la época de las primeras cruzadas, cónsul de Génova en 1162, 1170 y 1184. Sus descendientes dirigieron expediciones marítimas por el Mediterráneo, el mar Negro y el mar del Norte y se hicieron una de las familias más poderosas de la ciudad.\n\nEn las luchas de Génova se aliaron con los Fieschi en el bando güelfo. Derrotados, fueron desterrados en 1271 y se refugiaron en sus plazas de Liguria y Provenza; pactaron con Carlos de Anjou, rey de Nápoles, para volver, y en 1276 aceptaron una paz negociada bajo el papa."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Según la tradición, Francisco Grimaldi tomó Mónaco en 1297 con sus hombres disfrazados de franciscanos; la Wikipedia en inglés considera el relato en gran parte anecdótico. Francia ocupó Mónaco durante la Revolución, desde 1792 o 1793 según la fuente, hasta 1814-1815; el Congreso de Viena restableció el principado. Desde 1731 reinan por línea femenina los Goyon-Matignon."
+     "titulo": "La toma de Mónaco",
+     "cuando": "1297 – 1419",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1297 Francisco Grimaldi tomó el castillo de Mónaco con sus soldados vestidos de franciscanos, según la tradición. Güelfos y gibelinos se lo disputaron después, porque era una buena base contra Génova. En 1353 la flota genovesa de Antonio Grimaldi fue derrotada por venecianos y aragoneses frente a Cerdeña. En 1395 los Grimaldi aprovecharon las discordias genovesas para volver a ocupar Mónaco; la familia, que según la historia del principado acabó comprándolo, legitimó su dominio en 1419."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Los Grimaldi dieron a Génova dogos, cardenales, ministros y militares."
+     "titulo": "Seguir el poder: protectores y Génova",
+     "cuando": "1506 – 1641",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mónaco sobrevivió buscando protectores: Francia (1409 y 1641) y España (1512), que lo ocupó en 1605. En 1506–1507 Luciano Grimaldi resistió un asedio genovés con ayuda francesa.\n\nEn Génova la familia siguió con peso: desde 1528 fue uno de los 28 alberghi de la república y dio dogos, cardenales, ministros, gobernadores, banqueros y caballeros de Malta."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, los Grimaldi pactaron la unificación de Italia con los Saboya y los Pallavicini. Según Jorge Guerra, crearon Mónaco con dinero que se llevaron del sur de Italia."
+     "titulo": "Revolución, Cerdeña y Francia",
+     "cuando": "1793 – 1865",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francia ocupó Mónaco en 1793, durante la Revolución, hasta 1815. El Tratado de París de 1814 restauró a Honorato IV y dejó el principado bajo la tutela de Víctor Manuel I de Cerdeña, confirmada en 1815. En 1848 Menton y Roquebrune se separaron; Francia las compró y en 1861 reconoció la soberanía de Mónaco. En 1865 firmaron un convenio de aduanas. Hoy el jefe de la casa es Alberto II."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sitúan a los Grimaldi, con los Saboya y los Pallavicini, entre las familias que pactaron la unificación de Italia. Otros afirman que fundaron Mónaco con el dinero que sacaron del sur de Italia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El origen genovés y el señorío de Mónaco constan. En los pasajes buscados no aparece un pacto sobre la unificación italiana ni dinero traído del sur."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen genovés y el gobierno de Mónaco desde 1297 constan. Ninguna fuente leída habla de un pacto de los Grimaldi para unificar Italia ni de dinero traído del sur; según lo leído, Mónaco ya era de la familia siglos antes de la unificación."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -22306,12 +22457,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Orsini family",
       "url": "https://en.wikipedia.org/wiki/Orsini_family",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (it): Principe assistente al Soglio pontificio",
       "url": "https://it.wikipedia.org/wiki/Principe_assistente_al_Soglio_pontificio",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): Charles Thomas, Prince of Löwenstein-Wertheim-Rosenberg",
+      "url": "https://en.wikipedia.org/wiki/Charles_Thomas,_Prince_of_L%C3%B6wenstein-Wertheim-Rosenberg",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -22337,24 +22493,71 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El linaje puede remontarse a un Ursus de Paro registrado en Roma en 998; la leyenda familiar lo hace descender de la dinastía Julio-Claudia."
+     "titulo": "Orígenes y leyenda",
+     "cuando": "siglos VII – XI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según su propia leyenda, los Orsini descienden de la dinastía Julio-Claudia y de un Ursus, conde de Tívoli, probablemente del siglo IX; el nombre viene de ese «Orso». La genealogía familiar los hace bajar de un Cajo Orso Orsini de hacia el año 600 y les atribuye cinco papas: Esteban II y Pablo I en el siglo VIII, y después Celestino III, Nicolás III y Benedicto XIII. A principios del siglo XI aparece un Bobone, antepasado directo de la rama documentada."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Su auge empezó con Celestino III (1191-1198), cuyos repartos a sus sobrinos fundaron el patrimonio de la familia. Dieron además a Nicolás III y Benedicto XIII, muchos cardenales y condotieros. Fueron güelfos, partidarios del papa, en rivalidad secular con los Colonna, y forman parte de la «nobleza negra» romana. Tuvieron el cargo de príncipes asistentes al solio hasta 1958. El sucesor, Alessandro Torlonia, fue llamado en 1962 por Juan XXIII para acompañar a Aspreno Colonna y quedó confirmado como asistente al solio; desde su muerte, en 2017, la dignidad no se ha vuelto a conferir. Karl, príncipe de Löwenstein-Wertheim-Rosenberg, fue miembro de las SA en la época nazi y presidió el Comité Central de los Católicos Alemanes de 1948 a 1967."
+     "titulo": "El ascenso: papas, sobrinos y feudos",
+     "cuando": "1191 – 1280",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giacinto Bobone fue elegido papa en 1191 como Celestino III. Fue uno de los primeros grandes papas nepotistas: hizo cardenales a dos sobrinos y permitió a un primo comprar los feudos de Vicovaro, Licenza, Roccagiovine y Nettuno, núcleo del poder territorial de la familia. Matteo Rosso el Grande fue el señor efectivo de Roma entre 1241 y 1243, expulsó de la ciudad a los Colonna y extendió sus tierras de Avellino a Pitigliano; la familia militaba en el bando güelfo, el del papa. Su hijo Giovanni Gaetano fue papa en 1277 como Nicolás III, nombró conde de Romaña a su sobrino Bertoldo e hizo cardenales a dos sobrinos y a un hermano.\n\nEn total la casa dio 34 cardenales y numerosos condotieros, y forma parte de la «nobleza negra», las familias romanas que sostuvieron a los papas en el gobierno de los Estados Pontificios."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, detrás de los rosacruces estaban los Orsini, unidos a los Rosenberg; habrían tenido ramificaciones criminales, negocios diversos y un papel en el pánico por el ébola, y vincula a la rama Löwenstein con el banco Merck Finck y los Rothschild de Viena. Giuseppe Nocera los cita entre las familias con poder y Jorge Guerra señala que en 1958 los Torlonia les sucedieron como asistentes al solio."
+     "titulo": "La rivalidad con los Colonna y el solio pontificio",
+     "cuando": "1511 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La enemistad con los Colonna duró siglos, hasta que una bula papal la cortó en 1511; en 1571 los jefes de ambas casas se casaron con sobrinas del papa como gesto de reconciliación. Pietro Francesco Orsini fue papa en 1724 como Benedicto XIII. Su sobrino Beroaldo, ya príncipe del Sacro Imperio, recibió de su sucesor la dignidad de príncipe asistente al solio pontificio, que la familia tuvo hasta 1958. En el siglo XIX el duque Domenico se casó con una Torlonia (1823) y fue ministro de la Guerra de los Estados Pontificios (1850)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que en 1958 los Torlonia sucedieron a los Orsini como príncipes asistentes al solio, cargo que estos tenían desde 1735."
+      }
+     ]
+    },
+    {
+     "titulo": "Los Rosenberg, los Löwenstein y el dinero",
+     "cuando": "1812 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Löwenstein-Wertheim-Rosenberg son una casa alemana distinta, descendiente del elector palatino Federico el Victorioso. Su rama católica se llamaba Löwenstein-Wertheim-Rochefort y cambió el nombre a Rosenberg tras perder Rochefort en 1812–1813. Ninguna fuente leída hoy la une por sangre a los Orsini."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que los Orsini se unieron a los Rosenberg de Bohemia, nobleza negra de orientación jesuita, y que juntos estaban detrás del rosacrucismo: los grupos cambian, pero las familias permanecen. Se les atribuyen además ramificaciones en bandas criminales de Cleveland, Calabria y Córcega y negocios que llegarían hasta los Memphis Grizzlies, y se ve en los osos de su escudo la huella del apellido.\n\nLa misma lectura liga a la casa Löwenstein-Wertheim-Rosenberg con el banco alemán Merck Finck, que se quedó durante la guerra con el banco vienés de los Rothschild y que habría dirigido Alois Konstantin. A su padre Karl lo describe como miembro de las SA, financiador en la República de Weimar de prensa católica favorable al fascismo y presidente después de la guerra del comité central de los católicos alemanes, con títulos vaticanos; recuerda que Thomas Bernhard denunció esa connivencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Siglo XXI",
+     "cuando": "2000 – hoy",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores sitúan a los Orsini entre las familias que conservan hoy mucho poder. Una tesis más extrema les atribuye haber difundido el pánico por el ébola a principios de siglo para forzar vacunaciones masivas que beneficiaban a empresas suyas, y ve en ello un precedente de lo ocurrido en 2020."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El fin del cargo en 1958 consta. En lo buscado no aparecen los rosacruces, el ébola ni los negocios criminales. Los Löwenstein-Wertheim-Rosenberg son una casa alemana distinta de los Orsini; Merck Finck no sale en el artículo leído sobre Karl.\n\nEl nombramiento de Torlonia en 1962 solo consta en la Wikipedia en italiano (que cita un breve del 24-11-1962 que no se ha podido leer): sin fuente primaria."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El poder papal y territorial de los Orsini en la Edad Media y su cargo junto al solio hasta 1958 están documentados. No se sabe de dónde sale la fecha de 1735 para ese cargo: la fuente leída hoy no la da. Ninguna fuente leída hoy menciona a los rosacruces, el ébola, bandas criminales ni Merck Finck en relación con la familia; esos datos no se han podido comprobar hoy."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -24440,7 +24643,8 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: City of London",
-      "url": "https://en.wikipedia.org/wiki/City_of_London"
+      "url": "https://en.wikipedia.org/wiki/City_of_London",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Londinium",
@@ -24465,29 +24669,69 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Hacia el año 43 las legiones romanas establecieron Londinium donde hoy está la City; su puente sobre el Támesis la convirtió en nudo de caminos y puerto comercial hasta su abandono en el siglo V. No se han hallado señales de un asentamiento anterior de importancia. Tácito la alabó como centro de comercio."
+     "titulo": "Londinium, una fundación romana",
+     "cuando": "43 – 410",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las legiones romanas fundaron Londinium hacia los años 43–47 donde hoy está la City. Las excavaciones no han hallado un asentamiento anterior de importancia, de modo que el origen puramente romano no se discute. El puente sobre el Támesis, levantado ya hacia el año 50, la convirtió en nudo de caminos y gran puerto comercial; en su apogeo tuvo entre 45 000 y 60 000 habitantes de todo el Imperio. Entre 190 y 225 se construyó la muralla, cuyo trazado se parece a los límites actuales de la City. En 410 Roma se retiró de Britania y la ciudad quedó casi deshabitada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores subrayan esa continuidad: una creación del Imperio romano que habría sobrevivido a todo durante casi dos mil años, ya citada por Tácito como centro de comercio."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1067 Guillermo el Conquistador concedió una carta a los ciudadanos. De su «comuna» salió la City of London Corporation: obtuvieron en 1189 el derecho a nombrar alcalde con el consentimiento del rey y desde 1215 a elegirlo. La libertad de la City consta desde 1237 y va ligada a los gremios (livery companies). Londres se mantuvo con los barones contra Juan sin Tierra y por ello cayó bajo la censura de la Iglesia: en 1215 los delegados papales mandaron excomulgar a los rebeldes, con los londinenses los primeros."
+     "titulo": "La comuna medieval y su autogobierno",
+     "cuando": "1067 – 1215",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras Hastings, Guillermo el Conquistador no logró cruzar el puente de Londres ni vencer a los londinenses, y en 1067 concedió a los ciudadanos una carta: fue uno de los pocos lugares donde los ingleses conservaron cierta autoridad, y la ciudad quedó fuera del Domesday Book. Hacia 1141 el conjunto de los ciudadanos se consideraba una sola comunidad; esa comuna es el origen de la City of London Corporation. En 1189 obtuvieron el derecho a nombrar alcalde con el consentimiento del rey y desde 1215, el año de la Carta Magna, a elegirlo directamente. La City se organiza desde entonces en 25 barrios antiguos, cada uno con su regidor."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que desde la Carta Magna la City fue conformada por el Vaticano y que es, en el fondo, una creación vaticana."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La City es hoy uno de los grandes centros financieros del mundo, con el Banco de Inglaterra, la Bolsa de Londres y una fuerte industria del seguro."
+     "titulo": "Gremios, libertades y la «gran negativa»",
+     "cuando": "1381 – 1835",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los gremios (livery companies) eligen a través del Common Hall al lord mayor y a los sheriffs, un sistema basado en la representación de los oficios. Solo quienes tienen la libertad de la City (freemen) pueden presentarse a su consejo. En los años 1630 la Corona pidió a la Corporación que extendiera su jurisdicción a los alrededores y esta se negó, lo que explica en parte que conserve una estructura de gobierno única. La ley de corporaciones municipales de 1835 no la reformó, y sus elecciones mantienen todavía un voto empresarial que supera al de los residentes.\n\nEl escudo, de registro antiguo, une la cruz roja de San Jorge con la espada del martirio de San Pablo; el lema latino «Domine dirige nos» («Señor, guíanos») consta desde 1633. Dentro de sus límites, el Inner Temple y el Middle Temple son enclaves con derechos propios, fuera del gobierno de la Corporación y de la jurisdicción del obispo de Londres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ven en las insignias y en el uso del latín un vínculo con los templarios. También se destaca que la City se gobierna a sí misma, no responde al gobierno británico y tiene ciudadanía propia, y que entre sus freemen figuran los Borbón-Dos Sicilias."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la City la creó Roma, sus insignias remiten a los templarios y desde la Carta Magna la conformó el Vaticano, con los Rothschild al frente de sus banqueros. Rubén Avilés la presenta como monopolio del comercio de un imperio británico sionista y destaca a un Falcó y a los Borbón-Dos Sicilias; Guillermo Mas Arellano sostiene que manda por encima de Wall Street; Giuseppe Nocera subraya que se gobierna a sí misma."
+     "titulo": "Seguir el dinero: el centro financiero",
+     "cuando": "1565 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales del siglo XVI Londres ya era un gran centro de banca y comercio internacional. Thomas Gresham fundó la Royal Exchange en 1565; el Banco de Inglaterra se instaló frente a ella en 1734, y desde 1691 el café de Lloyd's en Lombard Street dio origen al mayor mercado de seguros del mundo. Hoy la City compite con el Lower Manhattan de Nueva York por ser el primer centro financiero mundial: allí están la Bolsa de Londres, Lloyd's, el Banco de Inglaterra y más de 500 bancos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que la City manda por encima de Wall Street: detrás de Estados Unidos e Israel estaría Gran Bretaña, y su oligarquía sobreviviría aunque sacrifique Estados. Hay quien la describe como el instrumento con que un imperio británico de carácter sionista monopoliza el comercio a través de la Corporación y sus unas 110 livery companies, con los banqueros internacionales, encabezados por los Rothschild, en su centro; se señala también que un hermano de Tamara Falcó, casado con una Corsini, ocupa allí un alto cargo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El origen romano y el gobierno propio constan. En los pasajes leídos sobre la Carta Magna, el papado actúa contra Londres, lo contrario de una City creada por el Vaticano. No aparecen en lo buscado los templarios ni los Rothschild."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen romano, el gobierno propio y el peso financiero están comprobados. Ninguna fuente leída hoy liga la City al Vaticano, a los templarios o a los Rothschild como dueños, ni dice que mande sobre Estados Unidos o Israel: son tesis sin prueba documental. El escudo remite oficialmente a San Jorge y San Pablo, no a los templarios."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -26592,7 +26836,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Compañía de Jesús",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -26646,43 +26890,82 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Ignacio de Loyola y seis compañeros, entre ellos Francisco Javier, Fabro y Laínez, hicieron votos en 1534; Pablo III aprobó la orden en septiembre de 1540. Los primeros se dispersaron enseguida: Rodrigues a Portugal, Javier a Oriente, Fabro por Europa."
+     "cuando": "1529 – 1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ignacio de Loyola, noble vasco que había combatido por Carlos I en Navarra, estudiaba en París desde 1529 y compartía cuarto con Pedro Fabro y Francisco Javier. Con ellos y con Laínez, Salmerón, Bobadilla y Simão Rodrigues hizo votos de pobreza, castidad y peregrinación a Jerusalén en Montmartre el 15 de agosto de 1534. La guerra entre Venecia y los otomanos les impidió viajar a Tierra Santa; fueron a Roma y Pablo III aprobó la orden en septiembre de 1540.\n\nSu documento fundacional habla de «militar para Dios bajo el estandarte de la cruz», de ahí el apodo de «soldados de Dios». La orden suprimió prácticas medievales para ganar movilidad, puso un mando muy centralizado con un general vitalicio y añadió a los votos una obediencia especial al papa en las misiones. Cuando murió Loyola, en 1556, eran unos mil."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que no fue una orden religiosa sino una organización militar disfrazada, y en que detrás de Loyola estaban otros: los Farnese a través de Pablo III, o nombres venecianos como Contarini, que lo habrían dirigido. Hay quien hace de Francisco de Borja un cofundador y quien sostiene que, por herencia de los Farnese, la supervisan hoy los Borbón-Dos Sicilias. Una lectura minoritaria, con una cronología alternativa, desplaza la fundación a fechas de otro calendario."
+      }
+     ]
     },
     {
-     "titulo": "Gobierno",
-     "nivel": "hecho",
-     "texto": "El órgano supremo es la Congregación General, que se reúne al morir el general o para asuntos graves. El superior general tiene la curia en Roma."
+     "titulo": "Gobierno, colegios y Contrarreforma",
+     "cuando": "1540 – 1700",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El órgano supremo es la Congregación General, que se reúne a la muerte del general o para asuntos graves; el general gobierna desde la curia de Roma con asistentes y consejeros. Salmerón y Laínez fueron teólogos en el Concilio de Trento, y Pedro Canisio fundó colegios que devolvieron al catolicismo regiones de Alemania, Polonia, Hungría y Austria.\n\nFrancisco de Borja, duque de Gandía, fue el tercer general (1565–1572); los colegios pasaron de 50 en 1556 a 163 en 1574. Las misiones llegaron a Brasil, Perú, México, Canadá, India, China (Matteo Ricci, 1583) y Japón, y formaron las reducciones guaraníes. Entre sus miembros hubo teólogos y juristas como Francisco Suárez y Luis de Molina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores sostienen que el poder de la orden está en la información: cada jesuita informa de todo a sus superiores, y su objetivo desde el principio fue educar a las élites (presidentes, monarcas, militares, economistas) en colegios y universidades, también en España. Hay quien cita como ejemplos a Draghi, formado en un colegio jesuita de Roma ligado a los Massimo, y a Trump, y quien afirma que la corte de un rey Leopoldo tenía más de trescientos jesuitas. Se añade que salvó al papado frente a la Reforma y que jesuitas como Lessius y Suárez, de la escuela de Salamanca, pensaron el dinero, los seguros y el derecho internacional. Una tesis atribuye a la orden la idea moderna de que somos fruto del azar, vinculada al copernicanismo; otra, que convenció al mundo de que la Tierra gira sin pruebas en su época, y que conoció otro plano de realidad por las plantas de América."
+      }
+     ]
     },
     {
-     "titulo": "Expansión",
-     "nivel": "hecho",
-     "texto": "Fundó colegios a petición de ciudades, participó en Trento y en la reforma católica y desarrolló misiones en India, China, Japón, Canadá y las reducciones sudamericanas."
+     "titulo": "Expulsiones y supresión",
+     "cuando": "1759 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los gobiernos del despotismo ilustrado quisieron acabar con ella por su defensa del papado, su poder financiero y su influencia política; tenía en contra a absolutistas, jansenistas y filósofos franceses. Portugal la expulsó en 1759 por obra del marqués de Pombal; Francia la disolvió en 1763 tras la quiebra del jesuita Lavalette en Martinica; Carlos III la expulsó de los dominios españoles en 1767 y se incautaron sus bienes, aunque no apareció el tesoro en efectivo que se esperaba.\n\nPresionado por Francia, España, Portugal y Nápoles, Clemente XIV la suprimió el 21 de julio de 1773 con el breve «Dominus ac Redemptor»; su general, Lorenzo Ricci, fue encarcelado en Sant'Angelo sin juicio. La Iglesia la restauró en 1814."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores leen las expulsiones al revés: la orden habría trabajado para derribar a los monarcas ligados al papado y sustituirlos por repúblicas en manos de la nobleza negra veneciana. Una variante dice que no era una infiltración veneciana, pero que su ideario antiabsolutista coincidía con el modelo angloveneciano en un «matrimonio de conveniencia» del que el jesuita corriente no es consciente. Otra sostiene que formó en sus universidades a los líderes criollos independentistas de Iberoamérica, frente a la tesis hispanista. Se afirma también que ha sido expulsada de todas partes, Rusia incluida."
+      }
+     ]
     },
     {
-     "titulo": "Conflictos",
-     "nivel": "hecho",
-     "texto": "Chocó con la Inglaterra isabelina, Luis XIV, el regalismo español, la Alemania de Bismarck, gobiernos liberales y regímenes comunistas. Expulsada desde 1759 de buena parte de Europa y sus colonias, suprimida en 1773, volvió en 1814."
+     "titulo": "Siglos XIX y XX",
+     "cuando": "1814 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la restauración volvió a chocar con gobiernos liberales, con la Alemania de Bismarck y con regímenes comunistas. Entre 1965 y 2016 la dirigieron Pedro Arrupe, Peter Hans Kolvenbach y Adolfo Nicolás; en 2016 fue elegido el venezolano Arturo Sosa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la acusa de haber tramado en el siglo XIX, con apoyo de banqueros masones, el desmantelamiento de los reinos europeos; de haber montado la revolución soviética contra los Romanov (planteado como hipótesis); de estar en los dos bandos de las guerras mundiales y de haber infiltrado la masonería. Otros añaden que crea guerrillas en América, que usa ideologías como la teología de la liberación según le conviene, que opera desde 1942 con ONG y controla la educación y la UNESCO, y que su cúpula no tiene religión ni ideología convencional."
+      }
+     ]
     },
     {
-     "titulo": "Hoy",
-     "nivel": "hecho",
-     "texto": "Trabaja en 112 países; con 15.306 miembros en 2020 la fuente la da como la mayor orden religiosa católica, centrada en educación, investigación, acción social y misión."
-    },
-    {
-     "titulo": "Seguir el poder",
-     "nivel": "hipotesis",
-     "texto": "Educar élites y aconsejar a gobernantes da influencia real, y eso explica parte de las expulsiones; no demuestra un mando secreto sobre estados, bancos o servicios."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra, Rubén Avilés, Guillermo Mas Arellano, Giuseppe Nocera y Artur Sala la presentan como ejército o servicio de inteligencia de Roma, vinculado a la nobleza negra, la banca, las revoluciones y el adoctrinamiento; el detalle de cada tesis está en «Según los autores»."
+     "titulo": "Hoy: la orden y el poder",
+     "cuando": "2020 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabaja en 112 países; con 15 306 miembros en 2020, 11 049 de ellos sacerdotes, es la mayor orden católica. Se dedica a la educación, la investigación, la acción social y las misiones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores la describen como el brazo de inteligencia del Vaticano y de la nobleza negra, con el «papa negro» al frente, infiltrada en la banca, el derecho, la educación, los medios y los ejércitos; algunos dicen que el MI6 y la CIA se copiaron de su modelo y que sus exalumnos dominan la CIA, el Pentágono y la Casa Blanca. Se añade que la expulsaron de Irak antes de 2003, que heredó de los templarios el poder de crear dinero y que con ellos estuvo en el origen de la banca veneciana. Una visión dentro de estas tesis sostiene que por encima del general manda otro y que la meta sería llevar al papa a Jerusalén y romper con la nobleza negra. Circula además una frase que la compara con una espada cuya empuñadura está en Roma, atribuida a un magistrado francés sin fuente."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes confirman la red educativa, la obediencia al general y al papa y las expulsiones. Las tesis de control global no tienen respaldo en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo comprobado es la red educativa, la obediencia al general y al papa, la influencia política y las expulsiones, que explican parte de su fama. Ninguna fuente leída respalda que dirija estados, bancos, servicios secretos o revoluciones, que haya emitido dinero (la banca veneciana es anterior a ella) ni que los Farnese o Venecia controlaran a Loyola. La frase de la espada no aparece en las obras de su supuesto autor."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -27410,12 +27693,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia (referencia de prueba, sin contrastar)",
-      "url": "https://es.wikipedia.org/wiki/Concilio_de_Trento"
+      "url": "https://es.wikipedia.org/wiki/Concilio_de_Trento",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Council of Trent",
       "url": "https://en.wikipedia.org/wiki/Council_of_Trent",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -27430,33 +27719,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El Quinto Concilio de Letrán cerró en marzo de 1517 sin abordar la crisis que estallaría meses después con las 95 tesis. En Alemania se pidió un concilio, con el apoyo de Carlos V; Clemente VII se opuso, de acuerdo con Francisco I. Pablo III intentó reunirlo en Mantua y en Vicenza antes de lograrlo."
+     "cuando": "1518 – 1544",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1518 los protestantes alemanes pedían un concilio, y Carlos V quería cerrar la división religiosa para hacer frente a los turcos. La Dieta de Worms (1521) fracasó y los príncipes alemanes, católicos y protestantes, siguieron reclamándolo. Clemente VII se resistió y la oposición de Francisco I de Francia lo bloqueó, porque el concilio necesitaba el acuerdo de los grandes monarcas.\n\nPablo III, Alessandro Farnese, se comprometió a reunirlo. Lo convocó en Mantua para 1537 y en Vicenza en 1538 mientras negociaba en Niza la paz entre Carlos V y Francisco I; lo frenaron los prelados reacios, la Liga de Esmalcalda, Enrique VIII y Francisco I, y la irritación del emperador ante la neutralidad del papa."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Se abrió en Trento el 13 de diciembre de 1545 y tuvo veinticinco sesiones en tres periodos hasta 1563, con un traslado a Bolonia en 1547 por una epidemia. Los protestantes no acudieron."
+     "titulo": "Tres periodos y tres papas",
+     "cuando": "1545 – 1563",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se abrió en Trento, ciudad del Sacro Imperio regida por el príncipe-obispo Cristoforo Madruzzo, el 13 de diciembre de 1545, con veinticinco obispos y cinco generales de órdenes. En marzo de 1547 se trasladó a Bolonia por una epidemia y en 1549 se suspendió; Pablo III murió ese año. Julio III lo reabrió en Trento en mayo de 1551, pero el ataque de Mauricio de Sajonia contra Carlos V lo cortó en abril de 1552. Pablo IV no lo continuó. Pío IV lo reabrió el 18 de enero de 1562 y lo cerró el 4 de diciembre de 1563, en el periodo más importante.\n\nEl emperador invitó a los protestantes con salvoconducto en los tres periodos, pero solo tenían voz, sin voto, y no participaron. Los jesuitas Laínez, Salmerón y Francisco Torres fueron teólogos decisivos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria, con una cronología propia desplazada unos dos siglos, sitúa la convocatoria y el cierre del concilio en otras fechas y lo liga a la fundación de los jesuitas por Pablo III Farnese, creados para difundir un proyecto papal heredado del Preste Juan."
+      }
+     ]
     },
     {
      "titulo": "Qué decidió",
-     "nivel": "hecho",
-     "texto": "Fijó la doctrina sobre Escritura y tradición, sacramentos, justificación e indulgencias, reafirmó el celibato y la autoridad papal, ordenó crear seminarios y marcó la disciplina de la Contrarreforma. Desde entonces los párrocos deben llevar registros."
+     "cuando": "1545 – 1563",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fijó la doctrina sobre la Escritura y la tradición, los siete sacramentos, la justificación por la fe unida a las obras (frente a Lutero) y contra la predestinación de Calvino; reafirmó la misa, los santos y el purgatorio. Exigió obispos idóneos y residentes, prohibió acumular beneficios, ordenó crear seminarios y confirmó el celibato. Los párrocos debían predicar, dar catequesis y llevar registros de bautismos, matrimonios y defunciones.\n\nReforzó la jerarquía y afirmó la supremacía del papa como «Pastor Universal de toda la Iglesia» y, de forma implícita, su superioridad sobre los concilios. Sus normas se difundieron con el Catecismo del Concilio y vinieron acompañadas del Índice de libros prohibidos y de la Inquisición."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura minoritaria subraya que en el concilio el papa se proclamó pastor universal y reforzó la jerarquía."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero y el poder",
-     "nivel": "hecho",
-     "texto": "El calendario del concilio dependió de las guerras entre Carlos V y Francisco I y de la desconfianza del emperador ante la neutralidad del papa; dificultades económicas en Mantua obligaron a moverlo en 1537."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la historia del concilio escrita por Sarpi anunció la ruptura definitiva con Roma y con España. Rubén Avilés usa una cronología propia en la que 1748 equivale a 1563 y sostiene que allí el papa se proclamó pastor universal."
+     "titulo": "Qué vino después: la historia de Sarpi",
+     "cuando": "1592 – 1619",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1592 se publicó una edición definitiva de la Biblia. El fraile servita veneciano Paolo Sarpi, que había defendido a Venecia frente al interdicto papal de 1605–1607, publicó en Londres en 1619 su «Historia del Concilio de Trento», muy crítica con la Iglesia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en esa historia de Sarpi el anuncio definitivo de la ruptura de Venecia con Roma y con España."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fechas oficiales constan por documentación abundante; la cronología desplazada que propone Avilés no tiene apoyo en las fuentes leídas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas y decisiones del concilio están bien documentadas; la cronología desplazada no tiene apoyo en las fuentes leídas. Que la obra de Sarpi marcara una ruptura de Venecia con España es una interpretación: lo leído solo confirma su tono polémico y que se publicó en Londres."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -40074,7 +40394,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Escuela de Salamanca",
-      "url": "https://es.wikipedia.org/wiki/Escuela_de_Salamanca"
+      "url": "https://es.wikipedia.org/wiki/Escuela_de_Salamanca",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): School of Salamanca",
@@ -40129,28 +40450,78 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Se llama así al renacimiento del pensamiento, sobre todo teológico y jurídico, que siguió a la labor de Francisco de Vitoria en Salamanca. Ya en 1517 mercaderes españoles de Amberes consultaron a Vitoria, entonces en la Sorbona, sobre la legitimidad de comerciar para enriquecerse."
+     "cuando": "1517 – 1526",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1517, mercaderes españoles de Amberes consultaron a Francisco de Vitoria, entonces en la Sorbona, si era moralmente lícito comerciar para enriquecerse. Desde ahí Vitoria y otros teólogos se ocuparon de la economía. En el Renacimiento la escolástica estaba en decadencia frente al humanismo, y Salamanca, a partir de Vitoria, renovó el tomismo para reconciliarlo con el nuevo orden social y económico."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Sus miembros reformularon el derecho natural y estudiaron la guerra justa, la propiedad y la economía. Azpilcueta observó que donde los metales preciosos eran escasos los precios eran más bajos que donde abundaban; con Luis de Alcalá y Luis de Molina desarrolló una teoría del valor. Su influjo llegó a universidades de otros países y a América. En los años cincuenta del siglo XX, Schumpeter reivindicó su aportación al origen de la ciencia económica."
+     "titulo": "Quiénes fueron",
+     "cuando": "1526 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se llama así al grupo de teólogos y juristas formado en torno a la labor de Vitoria en Salamanca: Domingo de Soto, Luis de Alcalá, Martín de Azpilcueta, Tomás de Mercado, Francisco Suárez o Luis de Molina, entre otros. Se distingue a veces una rama dominica salmantina y otra jesuita, la de Coímbra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, sin aportar documento, que la escuela se financió con dinero de bancos de Augsburgo, Amberes, Génova y Lombardía, en manos de familias como los Doria y los Spinola y bajo control veneciano, cuando la Corona de Felipe II estaba en bancarrota. Una versión más matizada limita ese favor a los intereses jesuitas y venecianos a una corriente dentro de la escuela, y reconoce que es un tema sin estudiar a fondo. También se dice que Azpilcueta fue amigo de Paolo Sarpi y lo protegió de la curia, y que relató un debate ante Carlos V sobre la licitud de matar al rey."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El problema que estudiaron nació del comercio y de la llegada de metales de América: qué precio es justo y si es lícito ganar dinero comerciando."
+     "titulo": "Derecho, poder y conquista",
+     "cuando": "s. XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Separaron el poder civil del espiritual: el rey no manda sobre las almas ni el papa tiene poder temporal. Varios sostuvieron que la soberanía reside en el pueblo, que la transmite al príncipe con condiciones; para Suárez el poder es contractual y la forma natural de gobierno, la democracia. Vitoria desarrolló una teoría moderna del derecho de gentes y la guerra justa.\n\nAnte la conquista de América, Vitoria negó que las bulas de Alejandro VI o la autoridad del emperador dieran dominio sobre las Indias y reconoció a los indios la propiedad de sus tierras y el derecho a rechazar la conversión forzosa; aceptó, en cambio, títulos como el derecho a viajar, comerciar y predicar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores, siguiendo a una historiadora francesa, ven en ella el origen del derecho natural de las declaraciones de derechos de 1789 y 1793 y de la idea de una sociedad de derechos y libertades nacida de la conquista. Otros la presentan como precursora católica del liberalismo, con una división de poderes propia y como fuente del derecho mercantil. En sentido crítico se sostiene que los derechos de los indígenas valían mientras no estorbaran la expropiación, y que los jesuitas de la escuela jugaban a dos caras."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, bancos de Augsburgo, Amberes y Génova, de familias de la nobleza negra, financiaron la escuela con la Corona en bancarrota; fue cuna de un liberalismo contrario al monopolio hispano e influyó en Suárez, Grocio, Law, Quesnay, Smith y las declaraciones de derechos."
+     "titulo": "Dinero, valor y precio",
+     "cuando": "s. XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Azpilcueta observó que donde escaseaban los metales preciosos llegados de América los precios eran más bajos que donde abundaban. Luis de Alcalá, Diego de Covarrubias y Molina desarrollaron una teoría subjetiva del valor: el precio justo es el que se alcanza de mutuo acuerdo en un comercio libre, sin monopolio ni engaño. Molina defendió la propiedad privada porque los bienes se cuidan mejor con dueño."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se atribuye a sus miembros la defensa de la licitud de cambiar dinero con beneficio y el estudio, por parte del jesuita Lessius, de los mercados de Amberes, los seguros y el interés."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1588 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su influjo llegó a otras universidades europeas y a América. La polémica sobre la gracia y el libre albedrío, abierta por la «Concordia» de Molina (1588), enfrentó a dominicos y jesuitas hasta 1607. En el siglo XX el movimiento en torno a Vitoria alimentó el derecho internacional, y Joseph Schumpeter, en su «Historia del análisis económico» (1954), consagró el nombre de escuela de economistas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien prolonga su influencia, a través de Suárez, hasta Grocio, Gentili, Althusius, Pufendorf y Locke, y en economía hasta John Law, Quesnay, Adam Smith y el Banco de Ámsterdam."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La aportación económica y jurídica consta. Que Sarpi y Azpilcueta se conocieran en Roma se apoya en una sola fuente; la amistad y la protección ante la curia que afirma el autor no se han hallado. En los pasajes buscados no aparece que la financiaran banqueros; la cadena de influencias hasta 1789 queda sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída dice quién financió la escuela ni menciona banqueros. La amistad entre Azpilcueta y Sarpi, la protección ante la curia y la cadena de influencias hasta 1789 o el Banco de Ámsterdam siguen sin comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -48098,7 +48469,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Guardia Suiza Pontificia",
       "url": "https://es.wikipedia.org/wiki/Guardia_Suiza_Pontificia",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Swiss Guard",
@@ -48121,29 +48492,61 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los suizos eran mercenarios muy cotizados tras las guerras de Borgoña; Sixto IV ya se había aliado con la Confederación en el siglo XV."
+     "titulo": "Antecedentes: mercenarios a sueldo",
+     "cuando": "s. XV – 1505",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sixto IV firmó una alianza con la Confederación Suiza, construyó cuarteles en Roma y contrató mercenarios suizos; Inocencio VIII renovó el pacto para usarlos contra el duque de Milán y Alejandro VI los empleó en su alianza con Francia. En las guerras italianas estos soldados combatían unas veces para Francia y otras para el papa o el Imperio. Su fama venía de las guerras de Borgoña."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Julio II creó la Guardia el 21 de enero de 1506 con 150 hombres. En el saco de Roma, el 6 de mayo de 1527, murieron 147 de 189 mientras Clemente VII escapaba. Se disolvió y restableció varias veces, entre ellas en 1799-1800 y 1809-1814; hoy son 135."
+     "titulo": "Fundación",
+     "cuando": "1506",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Julio II, que había conocido a los mercenarios como cardenal, pidió soldados a la nobleza suiza y creó la Guardia el 21 de enero de 1506 con 150 hombres. Sus colores son los de la casa Della Rovere, la del papa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores sostienen que el Vaticano y los cantones suizos están unidos por un contrato desde hace siglos y que por eso la Guardia protege al papa; van más allá y presentan Suiza como una especie de Estado pontificio. Una de esas lecturas sitúa además el nacimiento de la Suiza papal y de la Guardia en 1814, tras la caída de Napoleón, lo que choca con la fecha de fundación."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El vínculo nació como reclutamiento de soldados a sueldo."
+     "titulo": "El saco de Roma",
+     "cuando": "6 de mayo de 1527",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando las tropas de Carlos V, unos diez mil lansquenetes y cinco o seis mil españoles al mando del condestable de Borbón, asaltaron Roma, la Guardia luchó ante San Pedro hasta el altar mayor. Sobrevivieron 42 de 189; rodearon a Clemente VII y lo sacaron por el Passetto di Borgo hasta el castillo de Sant'Angelo. Su capitán, Caspar Röist, fue asesinado en su casa. Cada 6 de mayo juran los nuevos alabarderos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés y Jorge Guerra, el Vaticano y los cantones tienen un contrato secular, Suiza sería un Estado pontificio y lo señalan la bandera cuadrada y las llaves de Ginebra y UBS. Rubén Avilés fecha además en 1814 el nacimiento de la Suiza papal y de la Guardia."
+     "titulo": "Hoy",
+     "cuando": "1910 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es el ejército profesional más pequeño del mundo: 135 soldados, varones suizos, católicos, solteros, de 19 a 30 años y con instrucción en el ejército suizo. El uniforme actual lo diseñó el comandante Jules Répond (1910-1921) inspirándose en Rafael, no en Miguel Ángel."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Como señales de esa dependencia se citan que Suiza y el Vaticano sean los únicos Estados con bandera cuadrada, la llave del escudo de Ginebra y las llaves del logotipo del banco UBS."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La Guardia es de 1506, tres siglos antes de 1814. La relación de reclutamiento consta; las banderas y las llaves no demuestran dependencia política."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El vínculo comprobado es de reclutamiento de soldados a sueldo; la fuente leída hoy no habla de banderas, de Ginebra ni de UBS, y nada en ella indica dependencia política de Suiza respecto al papa."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -57717,12 +58120,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Inquisición española",
       "url": "https://es.wikipedia.org/wiki/Inquisici%C3%B3n_espa%C3%B1ola",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Spanish Inquisition",
       "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -57736,28 +58139,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Hubo tribunales inquisitoriales en Europa desde el siglo XII. En Castilla se alegaron prácticas judaizantes entre conversos."
+     "cuando": "siglo XII – 1478",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La inquisición no fue invento español. La episcopal nació a finales del siglo XII con la bula Ad abolendam de Lucio III contra los albigenses, y la pontificia en 1231-1233 con Gregorio IX. En la península solo se implantó en la Corona de Aragón, y a mediados del siglo XV estaba casi olvidada. En Castilla la herejía la perseguían los reyes con leyes seculares.\n\nTras siglos de convivencia relativamente pacífica, los pogromos de 1391, alentados por el arcediano de Écija Ferrán Martínez, causaron conversiones masivas de judíos. Desde el siglo XV los conversos, o cristianos nuevos, formaron un grupo social propio, visto con recelo."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Los Reyes Católicos fundaron el Santo Oficio en 1478, bajo control de la Corona; funcionó hasta su abolición definitiva en 1834. Se estiman unas 150.000 causas y entre 3.000 y 5.000 ejecuciones, sobre todo en los primeros cincuenta años; hubo penitencias, azotes, destierro, galeras y cárcel."
+     "titulo": "La fundación",
+     "cuando": "1478 – 1480",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sixto IV la autorizó en 1478 y los Reyes Católicos nombraron en 1480 a los primeros inquisidores, Miguel de Morillo y Juan de San Martín. Bajo control directo de la Corona, a diferencia de la inquisición medieval sometida al papa, se convirtió en un instrumento eficaz del poder del Estado. Su fin era vigilar la fe de los conversos del judaísmo y del islam."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué hizo",
+     "cuando": "1480 – 1834",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Persiguió a unas 150.000 personas. Entre 3.000 y 5.000 fueron entregadas al brazo secular para ser ejecutadas, sobre todo en los primeros cincuenta años y casi siempre en la hoguera. Otras penas fueron penitencia, azotes públicos, destierro, galeras y cárcel. Se extendió al sur de Italia y a América y persiguió también alumbrados, protestantes, brujería, blasfemia, bigamia, sodomía y masonería. Al no haber libertad de culto, su jurisdicción alcanzaba en la práctica a casi todos los súbditos.\n\nA su sombra vinieron la expulsión de entre 40.000 y 100.000 judíos en 1492, los estatutos de limpieza de sangre y la de unos 300.000 moriscos a comienzos del siglo XVII."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su mala fama es exagerada: mató a muy poca gente, lo más grave solía ser la condena a galeras, había reos que blasfemaban para que los juzgara ella y no un tribunal civil, y las inquisiciones británica y alemana fueron peores. Otra lectura le da un papel mucho mayor: a través de los jesuitas y de la Contrarreforma habría llegado a dominar el Vaticano, y Reforma y Contrarreforma serían dos cabezas de una misma águila, una con valores mercantiles y otra que conservó el poder de Roma."
+      }
+     ]
     },
     {
      "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Se financiaba con las confiscaciones de bienes de los reos, lo que favorecía abusos."
+     "cuando": "1480 – 1834",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El historiador Joseph Pérez señala que muchas penas llevaban la confiscación de todos los bienes del reo, y que el lucro era un aspecto importante de ellas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, mató a muy poca gente, lo más grave solía ser la galera y las peores fueron la británica y la alemana. Según Guillermo Mas Arellano, llegó a dominar el Vaticano mediante jesuitas y Contrarreforma."
+     "titulo": "El final",
+     "cuando": "1808 – 1834",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón la abolió por decreto el 4 de diciembre de 1808, en plena guerra de la Independencia. La abolición definitiva en toda la Monarquía llegó el 15 de julio de 1834, en la regencia de María Cristina de Borbón."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las cifras son mucho menores que las de la leyenda y que las ejecuciones por brujería en Europa, pero incluyen miles de muertes. En lo buscado no aparece que dominara el Vaticano."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las cifras leídas hoy son mucho menores que las de la leyenda, pero suponen miles de ejecuciones y cientos de miles de perseguidos y expulsados. Ninguna fuente leída compara su dureza con la de otros países ni dice que dominara el Vaticano."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -73293,7 +73734,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Orden de la Jarretera",
-      "url": "https://es.wikipedia.org/wiki/Orden_de_la_Jarretera"
+      "url": "https://es.wikipedia.org/wiki/Orden_de_la_Jarretera",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Order of the Garter",
@@ -73320,24 +73762,51 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Se sabe poco con certeza sobre su origen porque los registros más antiguos se perdieron en incendios. Se cuenta la leyenda de la liga caída en un baile y otra teoría ve un intento de revivir la Mesa Redonda de Arturo."
+     "titulo": "Antecedentes: un origen mal documentado",
+     "cuando": "antes de 1348",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se sabe muy poco con certeza sobre el origen y la finalidad de la orden y sobre el sentido de sus emblemas, porque sus registros más antiguos se perdieron en sucesivos incendios.\n\nLa leyenda más conocida cuenta que, en un baile, a una dama se le cayó la liga y Eduardo III la recogió y se la puso, diciendo «Honi soit qui mal y pense», que quedó como lema. Unos dicen que la dama era Juana de Kent; otros, Catherine Montacute, condesa de Salisbury. Muchos historiadores creen que esta historia nació en Francia para desacreditar la orden. Otra teoría ve en ella un intento de revivir la Mesa Redonda del rey Arturo, cuyas fiestas y justas gustaban a la corte."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Eduardo III la fundó hacia 1348. La orden medieval la formaban el rey, el Príncipe Negro y sus compañeros; entre los primeros figura William Montacute, segundo conde de Salisbury (1328-1397). Es la orden de caballería más antigua e importante del Reino Unido. Admite como extranjeros a monarcas de otros estados, y las incorporaciones son un regalo personal del soberano."
+     "titulo": "La fundación",
+     "cuando": "1348",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eduardo III fundó la orden en 1348, inspirado en la leyenda de la Mesa Redonda. Según una lectura recogida por las fuentes, su fin real era agrupar a caballeros que habían servido a Inglaterra en la guerra de los Cien Años y que lo apoyaran en su pretensión al trono de Francia; el lema iría contra quien se opusiera a esa reclamación.\n\nEntre los primeros caballeros figura William Montacute, segundo conde de Salisbury (1328-1397)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que este Montacute (Montagu) fue cofundador de la orden y lo sitúan en un linaje que llegaría hasta banqueros del siglo XX. Hay quien va más allá y sostiene que los Montagu eran de origen templario, que la orden fue la continuación de los templarios de Londres y que esa familia se ligó después a la banca y al sionismo británico."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los templarios no desaparecieron, sino que se convirtieron en órdenes como esta, fundada por los Montagu, de origen templario, y por eso el rey de España trabajaría para la corona británica. Jorge Guerra sitúa al segundo conde de Salisbury como cofundador en el linaje que atribuye a Montagu Norman."
+     "titulo": "Cómo funciona: un regalo del soberano",
+     "cuando": "1348 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es la orden de caballería más importante y antigua del Reino Unido, cima de su sistema de honores. La forman el monarca, el príncipe de Gales y veinticuatro compañeros. Hay además miembros supernumerarios: caballeros y damas reales (de la familia real) y caballeros y damas extranjeros, que son monarcas de otros estados.\n\nNo depende del primer ministro: solo el soberano concede la entrada, como regalo personal. Salvo las concesiones supernumerarias, se da a quienes han prestado servicios excepcionales al Reino Unido. Los nuevos miembros se anuncian el 23 de abril, día de san Jorge, patrono de la orden y de Inglaterra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, como el rey de España es caballero de la Jarretera, en la práctica trabaja para la corona británica."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La presencia de un Montacute entre los primeros caballeros consta. En lo buscado no aparecen los templarios, y entrar como caballero extranjero no implica servicio a la corona británica según lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que un Montacute estuvo entre los primeros caballeros consta. Ninguna fuente leída hoy relaciona la orden con los templarios, disueltos en 1312, ni da a los Montacute origen templario. Tampoco consta que ser caballero extranjero, una distinción supernumeraria concedida a monarcas, suponga servir a la corona británica."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -73708,7 +74177,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Knights Templar",
       "url": "https://en.wikipedia.org/wiki/Knights_Templar",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -73725,29 +74194,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La fundaron en 1118 o 1119 nueve caballeros franceses con Hugo de Payns para proteger a los peregrinos a Jerusalén; la regla se aprobó en Troyes en 1129."
+     "titulo": "Fundación en Jerusalén",
+     "cuando": "1118 – 1129",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la primera cruzada, en 1119 el caballero francés Hugo de Payns propuso al rey Balduino II de Jerusalén y al patriarca Warmundo crear una orden religiosa que protegiera a los peregrinos; se aprobó probablemente en el concilio de Nablus de 1120. Su sede estaba en el Monte del Templo, sobre lo que se creía las ruinas del Templo de Salomón, de ahí su nombre: Pobres Compañeros de Cristo y del Templo de Salomón. Bernardo de Claraval, sobrino de uno de los fundadores, los apoyó, y en el concilio de Troyes de 1129 recibieron su regla y el manto blanco."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria ve en los templarios a los primeros sionistas, por su empeño en conquistar Jerusalén por las armas, y sitúa en las cruzadas y en la toma de Jerusalén el inicio de un saqueo y apropiación de tierras que se repetiría después en América. Se recuerda también que el salmo «Non nobis, Domine» fue su lema de guerra, en banderas y edificios."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Fue una de las órdenes militares más poderosas, extendida por Francia, Alemania, Inglaterra y la península ibérica. En 1307 Felipe IV mandó apresar a muchos templarios, que confesaron bajo tortura, y en 1312 Clemente V, presionado, la disolvió. En Aragón y Castilla los bienes pasaron a órdenes como Montesa, Santiago o Calatrava, y en Portugal Dionisio I la rehízo como Orden de Cristo."
+     "titulo": "Seguir el dinero: la primera gran red financiera",
+     "cuando": "1150 – siglo XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hasta el 90 % de sus miembros no combatía: gestionaba una enorme infraestructura económica. Aunque cada hermano hacía voto de pobreza, la orden controlaba grandes riquezas; los nobles que marchaban a la cruzada dejaban sus bienes a su cargo. Desde 1150 emitió cartas de crédito: el peregrino depositaba sus valores en una encomienda y los recuperaba en Tierra Santa. Fue una forma temprana de banca y quizá el primer uso de cheques. Tuvo casi mil encomiendas y fortalezas, tierras, viñedos, flotas y, durante un tiempo, toda la isla de Chipre; se la ha llamado la primera multinacional.\n\nEn la península ibérica luchó desde mediados del siglo XII contra los reinos musulmanes: obtuvo plazas como Calatrava la Vieja o Coria en Castilla, absorbió en Aragón la Orden de Montjoy y defendió castillos como Tomar en Portugal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que crearon la banca internacional y en que, junto a los jesuitas y la llamada nobleza negra, siempre tuvieron interés en la banca y en los servicios secretos."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Acumuló la mayor riqueza entre los reinos y ofreció servicios bancarios; el rey que la persiguió le debía mucho dinero."
+     "titulo": "Un Estado dentro del Estado",
+     "cuando": "finales del siglo XIII – 1306",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Perdida Tierra Santa, su misión militar se debilitó, pero la orden seguía presente en toda Europa, no dependía de los gobiernos locales y su ejército cruzaba libremente las fronteras: era un «Estado dentro del Estado», lo que creaba tensiones con la nobleza. En 1305 el papa Clemente V, instalado en Aviñón, propuso fusionarla con los hospitalarios; ni Jacques de Molay ni el maestre hospitalario lo aceptaron, y en 1306 el papa los convocó en Francia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que esa negativa a unirse a los hospitalarios fue una de las causas de su proscripción."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la persecución es un cuento: siguieron en las órdenes hispanas, fueron los primeros sionistas y los jesuitas heredaron su papel. Según Guillermo Mas Arellano, templarios y jesuitas han ido junto a la nobleza negra, con interés en la banca. Jorge Guerra discute un origen judío de las monarquías."
+     "titulo": "Detención y disolución",
+     "cuando": "1307 – 1314",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El viernes 13 de octubre de 1307 Felipe IV de Francia mandó detener a la vez a De Molay y a decenas de templarios franceses, acusados de herejía, idolatría y sodomía; confesaron bajo tortura. Según algunos historiadores, el rey, muy endeudado con la orden por su guerra con Inglaterra, quiso librarse de sus deudas. El pergamino de Chinon, hallado en el Archivo Vaticano en 2001, muestra que Clemente V los absolvió de herejía en 1308. Aun así, amenazado por Felipe, el papa disolvió la orden en el concilio de Vienne (1312) y entregó casi todos sus bienes a los hospitalarios. De Molay se retractó y murió en la hoguera en París el 18 de marzo de 1314. Hoy la Iglesia considera injusta aquella persecución."
+      }
+     ]
+    },
+    {
+     "titulo": "Herederos en la península y leyendas",
+     "cuando": "1317 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fuera de Francia casi ningún templario fue condenado: unos pasaron a otras órdenes y otros fueron pensionados. Los bienes no fueron a los hospitalarios en Castilla, Aragón y Portugal. Entre 1317 y 1319 caballeros y propiedades pasaron a la Orden de Montesa en la Corona de Aragón y a la Orden de Cristo en Portugal, creada por Dionisio I, que se negó a perseguirlos. Aparte de estas dos, no hay ningún vínculo histórico entre los templarios y organizaciones modernas, que empezaron a usar su nombre en el siglo XVIII; la masonería adoptó un «Orden del Temple» entre sus grados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la persecución es un cuento: en España nunca se les persiguió y siguieron vivos en las órdenes de Montesa, Calatrava y Santiago, que habrían heredado su papel, de modo que el Imperio de Carlos V pertenecería a los mismos grupos y la rivalidad entre España y el imperio anglosajón sería superficial. También se afirma que los jesuitas heredaron su papel, que los Borbones tienen origen templario y que por eso son reyes de Jerusalén, y que hoy una «Orden del Templo» figura entre los organismos consultivos de Naciones Unidas.\n\nEn un debate paralelo sobre linajes, se rechaza que los judíos desciendan de Carlos Martel o de Guillermo de Tolosa, aunque se admite que gran parte de las monarquías europeas sí desciende de Martel."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La persecución en Francia y la disolución constan; que otras órdenes recibieran bienes y personas no la desmiente. En lo buscado no aparece que los jesuitas heredaran su papel ni la nobleza negra."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La persecución en Francia y la disolución están documentadas; que Montesa y la Orden de Cristo recibieran caballeros y bienes no la desmiente. Calatrava y Santiago eran órdenes anteriores e independientes. Ninguna fuente leída hoy respalda que los jesuitas heredaran su papel, un origen templario de los Borbones ni su presencia en Naciones Unidas."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -74399,12 +74918,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Historicity of Jesus",
-      "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus"
+      "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Historicidad de Jesús",
       "url": "https://es.wikipedia.org/wiki/Historicidad_de_Jes%C3%BAs",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Caesar's Messiah",
+      "url": "https://en.wikipedia.org/wiki/Caesar%27s_Messiah",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -74412,24 +74937,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La cuestión",
-     "nivel": "hecho",
-     "texto": "El cristianismo surge en torno a Jesús de Nazaret en la Judea del siglo I; se discute qué episodios de los evangelios son históricos."
+     "titulo": "Antecedentes: los orígenes del monoteísmo",
+     "cuando": "antes del siglo I",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que las grandes religiones no surgieron solas: los mismos grupos que habrían creado los mitos de Babilonia (Tammuz, Nimrod) y la tríada egipcia de Isis, Osiris y Horus habrían ideado después el judaísmo, el cristianismo y el islam, porque los ciclos de poder necesitan renovarse. En esa lectura el sistema funciona siempre con dos caras (Estado y mercado, izquierda y derecha). También se plantea, sin darlo por confirmado, que detrás del judaísmo y del islam habría una misma casta sacerdotal ligada al culto a Saturno, y que el monoteísmo nació en Persia, con Zoroastro, y en Egipto, con Akenatón."
+      }
+     ]
     },
     {
-     "titulo": "El estado de los estudios",
-     "nivel": "hecho",
-     "texto": "Hay un consenso casi universal entre los estudiosos en que Jesús existió, apoyado en fuentes cristianas y no cristianas como Josefo y Tácito; sobre su retrato hay poco acuerdo. La teoría de que nunca existió, formulada en el XIX, es marginal. Los milagros y la resurrección se consideran cuestión de fe."
+     "titulo": "Jesús de Nazaret en Judea",
+     "cuando": "hacia 26 – 36",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El consenso de los estudiosos es que Jesús de Nazaret existió en el reino herodiano de Judea, en concreto en Galilea, en el siglo I, y que sobre su vida y enseñanzas se construyó después el cristianismo. De su vida solo dos hechos tienen un acuerdo casi universal: que lo bautizó Juan el Bautista y que fue crucificado por orden del prefecto romano Poncio Pilato, que gobernó entre 26 y 36. Hay además cierto acuerdo sobre un esquema básico de su vida."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, que no conoce el libro de Atwill, el cristianismo fue creado. Guillermo Mas Arellano sostiene que los mismos que crearon antiguos mitos inventaron judaísmo, cristianismo e islam como caras de un sistema, y plantea sin confirmarlo un culto a Saturno detrás."
+     "titulo": "Las primeras fuentes",
+     "cuando": "siglo I – principios del II",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hay al menos catorce fuentes independientes de distintos autores en el siglo siguiente a la crucifixión. Las más antiguas son las cartas de Pablo, contemporáneo de Jesús que trató a testigos directos desde mediados de los años 30. Después vienen los evangelios y fuentes no cristianas como el historiador judío Flavio Josefo y el historiador y senador romano Tácito. La muerte y resurrección de Jesús aparecen ya en uno de los credos más antiguos recogidos por Pablo.\n\nLos investigadores usan criterios como el de la vergüenza: la Iglesia primitiva no habría inventado la muerte infamante de su fundador."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la creación romana",
+     "cuando": "70 – 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2005 Joseph Atwill publicó El Mesías de César, que atribuye los evangelios a un círculo de la dinastía Flavia (Vespasiano, Tito y Domiciano), con Josefo, Berenice y Tiberio Julio Alejandro como redactores. Según el libro, tras aplastar a los zelotes en la guerra judía del año 70, los emperadores quisieron frenar la militancia judía con una religión pacifista y sumisa a Roma. La obra fue rechazada incluso por los pocos historiadores que niegan la existencia de Jesús, como Richard Carrier."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien coincide en lo esencial con esa idea, sin conocer el libro: el cristianismo habría sido creado de forma deliberada y no habría surgido de un movimiento espontáneo."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dice la investigación moderna",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde el siglo XVIII ha habido tres «búsquedas del Jesús histórico». La teoría del mito de Cristo, formulada en el XIX, sostiene que Jesús fue una figura solo mitológica; tiene estatus marginal y lleva más de un siglo sin apoyo en los estudios críticos. Los especialistas sí distinguen el «Cristo de la fe» del Nuevo Testamento y de la teología posterior de un «Jesús histórico» mínimo, del que casi nada puede saberse. Los milagros y la resurrección se consideran cuestión de fe."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La existencia histórica de Jesús es la posición académica. En los pasajes buscados no aparece una fabricación deliberada de las religiones; es tesis de los autores."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La mayoría de los episodios de los evangelios no tienen consenso histórico. Ninguna fuente leída hoy respalda una fabricación deliberada del cristianismo, ni un origen común de las religiones en un culto a Saturno: son tesis sin prueba documental."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -92983,7 +93551,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sucesión de Fibonacci",
       "url": "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -92995,6 +93563,51 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: la India",
+     "cuando": "hacia 200 – 1150",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de llegar a Occidente, la sucesión ya estaba descrita en la matemática de la India, ligada a la prosodia sánscrita (el recuento de ritmos de sílabas largas y breves). Susantha Goonatilake atribuye su desarrollo en parte a Pingala (hacia el año 200) y lo asocia después con Virahanka (hacia 700), Gopala (hacia 1135) y Hemachandra (hacia 1150); Parmanand Singh cita a Pingala como precursor."
+      }
+     ]
+    },
+    {
+     "titulo": "Fibonacci y el Liber Abaci",
+     "cuando": "1170 – 1240",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leonardo de Pisa, llamado Fibonacci (1170–1240), aprendió la matemática indoarábiga en Alejandría, Argel, Bujía y otras ciudades del sur del Mediterráneo, y la divulgó en Europa: los numerales árabes, la notación posicional y el cero, con aplicaciones a la contabilidad.\n\nEn su Liber Abaci (1202) presentó la sucesión con el problema de la cría de conejos: cada mes el número de parejas es la suma de los dos meses anteriores (0, 1, 1, 2, 3, 5, 8, 13, 21…). De ahí viene el mito de que él la descubrió."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "siglos XVII – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kepler describió estos números. En 1753 el escocés Robert Simson comprobó que el cociente entre dos términos sucesivos se acerca a la razón áurea (φ) a medida que avanza la sucesión. Édouard Lucas, en el siglo XIX, descubrió muchas de sus propiedades y le dio el nombre actual.\n\nHoy se usa en informática, matemática y teoría de juegos, y aparece en configuraciones biológicas como la disposición de las hojas, las piñas o las flores del girasol. En el siglo XX la emplearon compositores como Béla Bartók y Olivier Messiaen."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la espiral áurea derivada de la sucesión es una «espiral del tiempo» que se repite en girasoles, conchas o alas, y que el término 144 (12×12) marca un salto de octava: la evolución avanzaría como una espiral de octavas.\n\nOtra lectura afirma que las líneas de campo de un imán, vistas en tres dimensiones, siguen esa espiral, igual que las descargas de alto voltaje y dieléctricas, y que la física no lo recoge porque trabaja con modelos en dos dimensiones."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación entre la sucesión, la razón áurea y ciertas formas naturales es matemática y está documentada. Ninguna fuente leída habla de una «espiral del tiempo», de octavas en el término 12 ni de que los campos magnéticos sigan la espiral de Fibonacci."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -93658,7 +94271,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Orden de Montesa",
       "url": "https://es.wikipedia.org/wiki/Orden_de_Montesa",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -93676,24 +94289,51 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los templarios arraigaron en la Corona de Aragón desde el siglo XII; en 1312 la supresión se les aplicó pese a las protestas de Jaime II."
+     "titulo": "Antecedentes: el Temple en Aragón",
+     "cuando": "1118 – 1312",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden del Temple nació en Jerusalén en 1118 para proteger los Santos Lugares y a los peregrinos. Con apoyo papal se extendió por Europa y en la Corona de Aragón recibió castillos como Monzón y tierras en el reino de Valencia por su papel en la conquista.\n\nEn 1307 Felipe IV de Francia acusó a los templarios de crímenes y herejía y, con la presión sobre el papa Clemente V, fueron arrestados y juzgados; muchos murieron. Jaime II de Aragón no creyó las acusaciones, pero obedeció: los templarios resistieron en Monzón y fueron capturados. La orden se disolvió en 1312."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que tras la supresión el papa dejó en Aragón una fracción templaria que pasó a Calatrava y a Montesa y que sería la raíz de la Compañía de Jesús."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Jaime II pidió formar con sus bienes una orden propia, para no reforzar al Hospital. Juan XXII aprobó Montesa el 10 de junio de 1317, con bienes templarios y hospitalarios de Valencia, regla del Císter y dependencia de Calatrava, de la que salieron sus primeros miembros. El maestrazgo se unió a la Corona con Felipe II."
+     "titulo": "Cómo nació Montesa",
+     "cuando": "1312 – 1320",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jaime II no quería que los bienes templarios engordaran a la Orden del Hospital y envió a Vidal de Vilanova a pedir una orden propia con sede en Montesa. Clemente V no accedió; su sucesor Juan XXII la aprobó en 1317. Recibió los bienes del Temple y del Hospital en Valencia, más el castillo y la villa de Montesa y la alquería de Vallada cedidos por el rey, y adoptó la regla del Císter.\n\nEl primer maestre, Guillem de Eril, recibió el hábito en Barcelona en 1319 tras roces con el maestre de Calatrava; murió ese año y en 1320 le sucedió Arnau de Soler. La fuente subraya la sintonía entre rey y papa: la elección quedó en manos de un hombre de confianza del rey."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que las fechas de estas órdenes están desplazadas y que en realidad corresponden a los siglos XVI y XVII: la intervención del Temple en 1677 en lugar de 1307, Calatrava en 1528, Montesa en 1687 y la Orden de Cristo en 1689. Según esa lectura, Montesa y Cristo surgieron del Tratado de Tordesillas como herederas del Temple en Aragón y Portugal, y unidas a una «alianza del Templo de Salomón» que enlazaba Trebisonda con Aviñón darían origen a las naciones europeas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el papa dejó en Aragón una fracción templaria que pasó a Calatrava y Montesa y es la raíz de la Compañía de Jesús. Según Rubén Avilés, estas órdenes y sus fechas corresponden en realidad a los siglos XVI y XVII."
+     "titulo": "Quién tuvo el poder: la orden y la Corona",
+     "cuando": "1393 – 1587",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1393 una bula permitió armar caballeros a sus miembros, con prueba de nobleza. En 1400 absorbió la Orden de San Jorge de Alfama. Participó en la guerra de Granada. Los Reyes Católicos empezaron a incorporar los maestrazgos a la Corona para controlar sus tierras y ejércitos; los castellanos quedaron unidos en 1523.\n\nEl último maestre fue Pedro Luis Garcerán de Borja, hermano de san Francisco de Borja. Condenado por la Inquisición en 1572, se ganó después a Felipe II y negoció la incorporación de Montesa a la Corona, que se hizo con una bula de Sixto V el 8 de diciembre de 1587. Como premio recibió la encomienda mayor de Calatrava y el virreinato de Cataluña."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El traspaso de bienes a Montesa consta; Calatrava es anterior. En lo buscado no aparece relación con los jesuitas, y las fechas desplazadas no tienen apoyo en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El traspaso de bienes templarios a Montesa consta; Calatrava es anterior y distinta. El único vínculo con los jesuitas que aparece en lo leído es familiar: el último maestre era hermano de Francisco de Borja. Ninguna fuente leída apoya una cadena templarios–jesuitas ni las fechas desplazadas."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -110361,7 +111001,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Carlos I de España",
       "url": "https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -110416,23 +111056,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Gante el 24 de febrero de 1500, hijo de Juana I y Felipe el Hermoso, heredó el patrimonio borgoñón y austriaco por un lado y Castilla, Aragón y sus dominios por otro. Murió en Yuste en 1558."
+     "cuando": "1500 – 1516",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos de Habsburgo nació en Gante el 24 de febrero de 1500, hijo de Juana I de Castilla y de Felipe el Hermoso. Reunió por primera vez en una persona la herencia borgoñona y austriaca y los reinos hispánicos con sus dominios. En 1516, a la muerte de Fernando el Católico, los Estados Generales de los Países Bajos aprobaron 400.000 florines de oro para su viaje a España; reinó desde entonces junto a su madre, que solo lo era de nombre."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Rey de España desde 1516 y emperador desde 1520, revivió la idea de monarquía universal. La elección le costó 852.000 florines en sobornos a los príncipes, de los que banqueros de Augsburgo como los Fugger pusieron 544.000. Guerreó contra Francia, los otomanos y la Reforma endeudado con banqueros alemanes e italianos y apoyado en la plata de América. Aceptó la Paz de Augsburgo, abdicó en 1555-1556 y dividió la herencia entre su hijo Felipe y su hermano Fernando."
+     "titulo": "La corona imperial, comprada con crédito",
+     "cuando": "1519 – 1522",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para ser elegido emperador frente a Francisco I de Francia se pagaron 852.000 florines en sobornos a los príncipes electores, con lo que aseguró cuatro votos; el rey francés solo pudo ofrecer 300.000. Casi dos tercios, 544.000 florines, los adelantaron banqueros de Augsburgo como los Fugger; el resto, los Welser y la banca italiana.\n\nEn la Dieta de Worms (1521) declaró proscrito a Lutero. En Castilla venció a los comuneros en Villalar y el ejército acabó también con las Germanías. Revitalizó la idea medieval de monarquía universal y gobernó sin capital fija: hizo cuarenta viajes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo considera, siguiendo a una historiadora francesa, el último gran defensor de la monarquía universal católica, la idea que la escuela jesuita de Juan de Mariana vendría a contradecir."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, su imperio del águila bicéfala pertenecía a los mismos grupos de poder que el angloimperio. Según Jorge Guerra, siguiendo a Gauthier, fue el último gran defensor de la monarquía universal católica."
+     "titulo": "Guerras y deudas",
+     "cuando": "1521 – 1555",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasó la mayor parte de su reinado en guerra: contra Francia (Pavía, 1525, con Francisco I prisionero; saco de Roma por las tropas imperiales en 1527), contra los otomanos (Túnez, 1535; fracaso de Argel, 1541) y contra los príncipes protestantes (Mühlberg, 1547). Para pagarlas pidió prestado a banqueros alemanes e italianos y lo devolvió con la riqueza de los Países Bajos y la plata de Nueva España y Perú, lo que provocó una inflación generalizada. En 1528 arrendó Venezuela a los Welser de Augsburgo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que su imperio, el del águila bicéfala, pertenecía a los mismos grupos de poder que más tarde el imperio británico."
+      }
+     ]
+    },
+    {
+     "titulo": "Abdicación y retiro",
+     "cuando": "1555 – 1558",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Incapaz de unir a católicos y luteranos, aceptó la Paz de Augsburgo (1555), que dejó a cada príncipe elegir confesión. En las abdicaciones de Bruselas (1555-1556) dejó el Imperio a su hermano Fernando y España y las Indias a su hijo Felipe II, con lo que nacieron las dos ramas de los Habsburgo. Se retiró a Yuste en 1557 y murió allí el 21 de septiembre de 1558; en su testamento reconoció a Juan de Austria."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La idea de monarquía universal consta. En lo buscado no aparece nada sobre grupos comunes con un poder inglés."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La dependencia de los banqueros consta; ninguna fuente leída vincula su imperio con los grupos que después dominaron Inglaterra."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -111512,7 +112189,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Cristóbal Colón",
       "url": "https://es.wikipedia.org/wiki/Crist%C3%B3bal_Col%C3%B3n",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Christopher Columbus",
@@ -111534,23 +112211,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Navegante nacido, según la hipótesis más extendida, en Génova hacia 1451; su origen se discute y circulan teorías alternativas (catalana, mallorquina, gallega, entre otras), en general rechazadas por los principales expertos. Murió en Valladolid en 1506."
+     "cuando": "1451 – 1484",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cristóbal Colón fue navegante y gobernante de las Indias al servicio de la Corona de Castilla. Su origen se discute; según la hipótesis más extendida nació en Génova, posiblemente el 31 de octubre de 1451. La mayoría de los especialistas se apoya en su testamento de 1498 y en documentos de Génova y Savona; las teorías alternativas sobre su cuna no tienen aceptación académica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Colón era en realidad Pedro Madruga, conde de Caminha y caballero de la Orden de Cristo, que habría ocultado su nombre y se habría llevado mapas de navegación. Añade que los Madruga eran parientes de los Colonna, familia que en 1935 se habría unido a la casa de Alba."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Sin éxito en Portugal, logró en 1492 el apoyo de Isabel I; zarpó de Palos el 3 de agosto y llegó a las Bahamas el 12 de octubre. Hizo cuatro viajes. Como gobernador fue acusado de brutalidad y destituido; los taínos sufrieron tributo, repartimientos y venta como esclavos."
+     "titulo": "El proyecto y quién sabía qué",
+     "cuando": "1484 – 1492",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Colón sostenía que se podía llegar a Asia navegando hacia el oeste por el Atlántico. Calculaba una Tierra más pequeña de lo que es y una Asia más extensa, lo que acortaba la distancia. Tras la caída de Constantinopla en 1453 el comercio con Oriente se había encarecido. No convenció a Juan II de Portugal y pasó a Castilla, donde en 1492 logró el apoyo de Isabel la Católica.\n\nColón decía haber reunido datos sobre tierras habitadas al otro lado del océano. La llamada teoría del prenauta supone que un marino moribundo, quizá Alonso Sánchez de Huelva, le confió el secreto en las islas portuguesas; algunos estudiosos ven su mejor prueba en las Capitulaciones de Santa Fe, que hablan de «lo que ha descubierto» y le dan privilegios inéditos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, y lo presenta él mismo como sospecha, que Venecia y el papado ya sabían de América antes de 1492, que los Borja, a los que atribuye origen templario, lo sabían mejor, y que por eso Rodrigo Borgia, ya papa Alejandro VI, dio la bula de la conquista. Venecia, según esa lectura, no tenía medios para cruzar el Atlántico."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue en realidad Pedro Madruga, conde de Caminha, caballero de la Orden de Cristo que se llevó mapas y ocultó su nombre, emparentado con los Colonna."
+     "titulo": "Los viajes",
+     "cuando": "1492 – 1504",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera expedición salió de Palos de la Frontera el 3 de agosto de 1492 y llegó a Guanahani, en las Bahamas, el 12 de octubre. Hizo cuatro viajes y fue el primero en establecer una ruta de ida y vuelta regular por el Atlántico, aunque pudo haber contactos anteriores. Nunca aceptó del todo que no había llegado a Asia."
+      }
+     ]
+    },
+    {
+     "titulo": "El gobierno de La Española y la caída",
+     "cuando": "1493 – 1506",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como gobernador fue acusado por sus contemporáneos de brutalidad. Los taínos de La Española pagaron tributo, fueron repartidos entre los colonos y vendidos como esclavos; algunos historiadores niegan las acusaciones de genocidio que otros le hacen. Sus choques con la Corona y sus administradores acabaron con su arresto y expulsión de la isla en 1500, y con un largo pleito de él y sus herederos por los beneficios que reclamaban. Murió en Valladolid el 20 de mayo de 1506."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo buscado no aparece Pedro Madruga. La fuente recoge una hipótesis gallega y dice que los documentos en que se apoyó en su origen fueron tenidos por falsos o manipulados."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy menciona a Pedro Madruga ni un parentesco con los Colonna. Tampoco consta en ellas que Venecia, el papado o los Borja supieran de América antes de 1492. Qué datos previos tenía Colón sigue discutido: la teoría del prenauta no está probada."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -112137,6 +112851,16 @@ window.CRONO = {
       "titulo": "«Petau, Denis», Enciclopedia Italiana (Treccani, 1935)",
       "url": "https://www.treccani.it/enciclopedia/denis-petau_(Enciclopedia-Italiana)/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Denis Pétau",
+      "url": "https://en.wikipedia.org/wiki/Denis_P%C3%A9tau",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Anno Domini",
+      "url": "https://en.wikipedia.org/wiki/Anno_Domini",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -112152,6 +112876,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y cómo se formó",
+     "cuando": "1583 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Denis Pétau, en latín Dionysius Petavius, nació en Orleans el 21 de agosto de 1583. Estudió en la Universidad de París, donde defendió sus tesis de maestría en griego y no en latín, y siguió las clases de teología de la Sorbona. En París se hizo amigo de Isaac Casaubon, bibliotecario real, y pasaba su tiempo libre estudiando manuscritos griegos. Fue ordenado diácono y canónigo en Orleans y en 1603 obtuvo una cátedra en la Universidad de Bourges, que dejó en 1605 para entrar en la Compañía de Jesús."
+      }
+     ]
+    },
+    {
+     "titulo": "Jesuita y profesor",
+     "cuando": "1605 – 1644",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enseñó retórica en Reims (1609), La Flèche (1613) y el Colegio de Clermont de París (1618). Desde 1622 dio teología positiva durante veintidós años y sucedió a Fronton du Duc como bibliotecario (1623). Solo salió de Francia dos veces: en 1629, invitado por Felipe IV a enseñar historia eclesiástica en Madrid, y en 1639, cuando Urbano VIII quiso hacerlo cardenal en Roma. Editó a Sinesio, Temistio, Juliano, Nicéforo y Epifanio, y polemizó con dureza contra Grocio, Saumaise y Arnauld."
+      }
+     ]
+    },
+    {
+     "titulo": "La cronología: De doctrina temporum",
+     "cuando": "1627 – 1657",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Continuando el trabajo de José Justo Escalígero, publicó en 1627 el Opus de doctrina temporum, que superó al De emendatione temporum de Escalígero (1583), y después las Tabulae chronologicae (1628–1657). Un resumen, el Rationarium temporum (1633), se tradujo al francés, inglés e italiano y se fue ampliando hasta 1849. Presumía de haber contado ocho mil errores en los Annales de Baronio. Su obra cronológica le dio fama en vida, aunque hace mucho que está superada.\n\nLa cuenta de años anno Domini la ideó Dionisio el Exiguo en Roma en 525 y se generalizó en el siglo IX; Beda ya usaba una fórmula para los años anteriores a la Encarnación. Petavio, con De doctrina temporum, popularizó en 1627 la expresión ante Christum para los años anteriores a la era."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que Petavio, junto con Escalígero, fue uno de los artífices de una cronología inventada: habría recibido el encargo de rehacer y falsear la historia anterior a su tiempo. Hay quien le atribuye además la invención del sistema antes de Cristo / después de Cristo y el cálculo de que la Tierra tenía unos seis mil años, apoyado en la cronología bíblica de Escalígero, y subraya lo imperfectos que eran entonces los métodos matemáticos y astronómicos. Las fuentes oficiales discrepan en un punto: el sistema anno Domini es del siglo VI y Petavio solo difundió la fórmula para los años anteriores."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y lo que dejó",
+     "cuando": "1643 – 1652",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A los sesenta años dejó la enseñanza y se dedicó a los Dogmata theologica, de los que salieron cinco volúmenes (1643–1650) y que quedaron sin terminar. Es el primer intento sistemático de tratar la evolución de la doctrina cristiana desde la historia. Murió en París el 11 de diciembre de 1652. Un cráter de la Luna lleva su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy menciona un encargo para falsear la historia ni el cálculo de la edad de la Tierra atribuido a Petavio; esos puntos quedan sin comprobar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -117193,6 +117972,11 @@ window.CRONO = {
       "titulo": "RAH (DBE): Pedro Téllez Girón",
       "url": "https://dbe.rah.es/biografias/8570/pedro-tellez-giron",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Francisco de Quevedo",
+      "url": "https://es.wikipedia.org/wiki/Francisco_de_Quevedo",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -117202,6 +117986,75 @@ window.CRONO = {
      "atribuida_a": "Francisco de Quevedo",
      "verificacion": "sin-comprobar",
      "fuente": "Política de Dios, gobierno de Cristo: texto no abierto"
+    }
+   ],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1580 – 1611",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco Gómez de Quevedo nació en Madrid el 14 de septiembre de 1580 en una familia de hidalgos de origen cántabro con cargos en palacio: su madre era dama de la reina y su padre, secretario de María de Austria y luego de la reina Ana. Nació cojo y muy miope, y quedó huérfano de padre a los seis años. Estudió con los jesuitas en el Colegio de San Pedro y San Pablo de Madrid, teología en Alcalá sin llegar a ordenarse y luego en Valladolid. Ya en 1599 viajó a Sevilla y Osuna con Pedro Téllez Girón, futuro duque de Osuna.\n\nEntre 1606 y 1611 vivió en la corte de Madrid dedicado a escribir: los primeros Sueños, sátiras, la España defendida y el Discurso de las privanzas. Mantuvo toda su vida una enemistad con Góngora."
+      }
+     ]
+    },
+    {
+     "titulo": "Con Osuna en Italia y la conjura de Venecia",
+     "cuando": "1613 – 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Italia, Osuna, virrey de Sicilia y después de Nápoles, le encargó organizar la Hacienda del virreinato. Entró en la Academia de los Ociosos de Nápoles y cumplió otras misiones, algunas de espionaje contra la República de Venecia, aunque según la biografía actual no de forma tan directa como se creyó. Como premio, por recomendación de Osuna, obtuvo el hábito de Santiago en 1618.\n\nEse año Venecia acusó a Osuna de urdir una conjura contra la República, y a Quevedo de cómplice; en Venecia se quemó su efigie. Él lo negó. Hay investigaciones que dudan de que estuviera en Venecia en esas fechas, por un registro notarial que lo sitúa en Madrid."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que, acusado de espía en la conjura de 1618, huyó de Venecia disfrazado de mendigo, y que en su sátira Mundo caduco acusó a los venecianos de ser católicos solo de fachada y de pactar con los turcos. Varios coinciden en que Quevedo veía a Venecia como una falsa ortodoxia. La duda sobre su presencia en Venecia choca con el relato de la huida."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída de Osuna y el destierro",
+     "cuando": "1619 – 1622",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando cayó Osuna, Quevedo lo defendió ante el Consejo de Estado, pero fue arrastrado como hombre de su confianza: lo desterraron entre 1619 y 1621, con una breve prisión en Uclés, a la Torre de Juan Abad, señorío que su madre le había comprado con sus ahorros y que los vecinos no le reconocieron; el pleito se resolvió a favor de su sobrino tras su muerte. Allí escribió parte de su mejor poesía y se volvió al estoicismo de Séneca y Epicteto."
+      }
+     ]
+    },
+    {
+     "titulo": "Al servicio de Olivares y la Política de Dios",
+     "cuando": "1621 – 1639",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Felipe IV volvió a la política y se ganó a Olivares escribiendo libelos a su favor; acompañó al rey a Andalucía (1624) y Aragón (1626). La primera parte de Política de Dios, gobierno de Cristo, escrita hacia 1617, se imprimió en 1626 con el subtítulo «y tiranía de Satanás»; la segunda, de hacia 1635, salió en 1655. En 1630 defendió las medidas económicas de Olivares en El chitón de las tarabillas; luego se distanció de él. Fue un antijudío feroz: Execración contra los judíos (1633) encierra además un ataque velado a Olivares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee en Política de Dios una advertencia al tirano: le anuncia el castigo divino sin aclarar si llegará en esta vida, lo que podría ser una alusión encubierta al tiranicidio. Se señala también que estas ideas políticas de Quevedo son poco conocidas incluso entre lectores atentos de su obra."
+      }
+     ]
+    },
+    {
+     "titulo": "Prisión en San Marcos y muerte",
+     "cuando": "1639 – 1645",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 7 de diciembre de 1639 fue detenido sin proceso y encerrado en el convento de San Marcos de León, en relación con un memorial contra Olivares aparecido bajo la servilleta del rey. Una carta de Olivares hallada por J. H. Elliott mostró en 1972 que lo había denunciado su amigo el duque del Infantado como confidente de los franceses. Salió en junio de 1643, enfermo, se retiró a la Torre de Juan Abad y murió en Villanueva de los Infantes el 8 de septiembre de 1645."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza si Quevedo estuvo en Venecia en 1618. La huida disfrazado de mendigo no aparece en el artículo leído hoy, ni la cita sobre el castigo del tirano se ha comprobado en el texto de Política de Dios."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -118288,7 +119141,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Galileo Galilei",
-      "url": "https://es.wikipedia.org/wiki/Galileo_Galilei"
+      "url": "https://es.wikipedia.org/wiki/Galileo_Galilei",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "R. Naylor, «Paolo Sarpi and the first Copernican tidal theory», British Journal for the History of Science (2014)",
@@ -118309,6 +119163,89 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y cómo se formó",
+     "cuando": "1564 – 1589",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Galileo Galilei nació en Pisa el 15 de febrero de 1564, el mayor de siete hermanos, hijo del músico y matemático Vincenzo Galilei, de una familia de baja nobleza que vivía del comercio. A los diez años pasó al convento de Santa María de Vallombrosa, de donde su padre lo sacó cuando el chico pensaba hacerse religioso. Estudió medicina, filosofía y matemáticas en la Universidad de Pisa y en 1583 se inició en la matemática con Ostilio Ricci, alumno de Tartaglia. Volvió a Florencia sin título.\n\nBuscando cátedra trató con el jesuita Christopher Clavius y con Guidobaldo del Monte, que lo recomendó a Fernando I de Médici: en 1589 entró como profesor de matemáticas en Pisa por 60 escudos de oro al año."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su formación fue jesuita, algo que la biografía oficial no recoge: lo educaron los monjes de Vallombrosa y la universidad pisana."
+      }
+     ]
+    },
+    {
+     "titulo": "Padua y Venecia",
+     "cuando": "1592 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1592 pasó a la Universidad de Padua, en territorio de la República de Venecia, donde la Inquisición tenía poca fuerza, y enseñó allí hasta 1610. Andaba corto de dinero: daba clases particulares a alumnos ricos alojados en su casa y dependía de la ayuda de protectores y amigos. Entre ellos estaban Paolo Sarpi y Giovanfrancesco Sagredo.\n\nEn 1604 estudió el movimiento acelerado y observó una nova; en 1606 construyó un termoscopio, el primer aparato para comparar de forma objetiva el calor y el frío."
+      }
+     ]
+    },
+    {
+     "titulo": "El telescopio y el dinero",
+     "cuando": "1609 – 1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1609 supo por un antiguo alumno que en Holanda Hans Lippershey había hecho un anteojo para ver de lejos. Con esa descripción construyó el suyo, y el 21 de agosto presentó al Senado de Venecia, desde el campanario de San Marcos, uno de ocho o nueve aumentos. Cedió los derechos a la República, interesada en el uso militar; a cambio le confirmaron de por vida la plaza de Padua y le doblaron el sueldo. No dominaba la óptica y sus aparatos eran de calidad desigual.\n\nEl 7 de enero de 1610 vio cuatro satélites girando alrededor de Júpiter y los publicó en el Sidereus nuncius (4 de marzo de 1610). Los llamó «astros mediceos» en honor de Cosme II de Médici; los nombres actuales se deben a Simon Marius. Ese año, contra el consejo de Sarpi y Sagredo, aceptó ser primer matemático y filósofo del gran duque de Toscana. A finales de 1610 observó manchas en el Sol, que publicó en 1612; el jesuita Christoph Scheiner se atribuyó el hallazgo y la polémica fue agria."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que Galileo no descubrió casi nada propio: Sarpi y su círculo lo habrían convertido en figura pública poniendo a su nombre hallazgos ajenos. Atribuyen el telescopio a Zacharias Janssen, el termómetro a Sagredo, la mecánica a Santorio y Salviati, las lunas de Júpiter a Kepler y Simon Marius, el compás geométrico a Baldassarre Capra, las manchas solares a Scheiner y la teoría de las mareas a Marco Antonio de Dominis. La versión oficial discrepa en buena parte: le reconoce la mejora del telescopio, aunque no su invención, y la primera publicación de las lunas de Júpiter; la prioridad de las manchas sí estuvo disputada con Scheiner."
+      }
+     ]
+    },
+    {
+     "titulo": "La primera censura",
+     "cuando": "1616",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 8 de febrero de 1616 envió al cardenal Orsini su teoría de las mareas, que atribuía al movimiento de la Tierra; era errónea y chocaba con su propio principio de inercia. El 16 de febrero el Santo Oficio examinó la doctrina copernicana y la declaró absurda en filosofía y herética; la Inquisición y Paulo V lo ratificaron el 25 y 26 de febrero. Galileo no fue citado a declarar ni condenado entonces."
+      }
+     ]
+    },
+    {
+     "titulo": "El proceso de 1633",
+     "cuando": "1632 – 1633",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 1632 publicó en Florencia, con la protección de Urbano VIII y de Fernando II de Médici, el Diálogo sobre los dos máximos sistemas del mundo, que defendía a Copérnico con el argumento de las mareas, equivocado, y el de las manchas solares, acertado. Tenía enemigos poderosos entre los jesuitas del Colegio Romano, como Scheiner y Orazio Grassi.\n\nComo el libro había pasado la censura, se le acusó de violar la prohibición de 1616, con un acta que no firmaron ni Bellarmino ni él. Interrogado el 9 de abril de 1633 y presionado con amenazas de tortura, confesó; el 22 de junio, en Santa Maria sopra Minerva, se le leyó la condena a prisión perpetua y abjuró. El papa la cambió por arresto domiciliario. Muchos en la época, Descartes entre ellos, vieron detrás una venganza de los jesuitas."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y lo que dejó",
+     "cuando": "1633 – 1642",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Confinado en su casa, escribió los Discursos sobre dos nuevas ciencias, publicados en Leiden en 1638, que asentaron la mecánica como ciencia. Quedó ciego en 1638 y murió en Arcetri el 8 de enero de 1642. Se le ha llamado padre de la física y de la ciencia moderna."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se recuerda que Hobbes lo tenía por el mayor filósofo de todos los tiempos. Otra lectura sostiene que se le presenta como materialista cuando en realidad era hermético, cabalista e iniciado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído hoy no trata el pleito del compás con Capra, el papel de Sarpi en la teoría de las mareas ni el supuesto hermetismo de Galileo; ninguna de esas tesis queda comprobada ni descartada aquí."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -123019,7 +123956,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Ignacio de Loyola",
-      "url": "https://es.wikipedia.org/wiki/Ignacio_de_Loyola"
+      "url": "https://es.wikipedia.org/wiki/Ignacio_de_Loyola",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Ignatius of Loyola",
@@ -123047,29 +123985,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Gentilhombre del virrey de Navarra, herido en Pamplona en 1521; la lectura durante la convalecencia lo cambió. Meses de ascesis en Manresa dieron forma a los Ejercicios espirituales."
+     "titulo": "Quién fue: el soldado",
+     "cuando": "1491 – 1521",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Íñigo López de Loyola nació en Loyola (Azpeitia) en 1491. Fue soldado antes que sacerdote: en mayo de 1521, como gentilhombre del virrey de Navarra, cayó herido en Pamplona frente a navarros y franceses. Las lecturas religiosas de la convalecencia cambiaron su vida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta ante todo como militar español fundador de una organización militar, más que como un religioso."
+      }
+     ]
     },
     {
-     "titulo": "Estudios y compañeros",
-     "nivel": "hecho",
-     "texto": "Estudió en París desde 1528, donde reunió a seis compañeros; hicieron votos en Montmartre el 15 de agosto de 1534. Fue el primer general desde 1541 y murió en 1556; canonizado en 1622."
+     "titulo": "Conversión, procesos y estudios",
+     "cuando": "1522 – 1535",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Camino de Jerusalén se detuvo en Montserrat y Manresa, donde empezó a dar forma a los Ejercicios espirituales. De vuelta de Tierra Santa estudió y predicó; fue procesado en Alcalá y en Salamanca y se le prohibió predicar hasta estudiar cuatro años. Siguió en París, donde aparece como Ignatius desde 1531 y se hizo maestro en artes en 1534. Allí se le unieron Pedro Fabro, Francisco Javier y otros, y en Montmartre hicieron voto de pobreza, de peregrinar a Jerusalén o, si no era posible, de ponerse a disposición del papa."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Vivió con estrecheces, pidiendo ayuda en viajes a Flandes y Londres; entre sus benefactoras desde los años veinte estaban las catalanas Isabel Roser e Isabel de Josa."
+     "titulo": "Roma y la fundación de la Compañía",
+     "cuando": "1537 – 1541",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra con los otomanos impidió el viaje a Tierra Santa. En Roma le acusaron de ser un fugitivo de la Inquisición; pidió un proceso formal y fue declarado inocente. En noviembre de 1538 él y sus compañeros se pusieron a disposición del papa, y Pablo III aprobó la Compañía de Jesús, que añade a los votos habituales uno especial de obediencia al papa. En 1541 sus compañeros lo eligieron general por unanimidad; lo rechazó y solo aceptó en una segunda votación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que no actuó solo ni por inspiración: lo habrían dirigido otros. Unos señalan a los Farnese y a Pablo III como verdaderos creadores de la orden; otros, al cardenal Contarini y al poder veneciano, que habría llevado su proyecto ante el papa, con dinero de los Borgia aragoneses. Según esa lectura, la Compañía sirvió desde entonces a la nobleza negra veneciana."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta dirigido por Contarini y el poder veneciano, con un sistema de poder basado en recibir información de cada jesuita; Rubén Avilés, como militar; Guillermo Mas Arellano recoge que pudo ser dirigido."
+     "titulo": "General de la Compañía: un poder de información",
+     "cuando": "1541 – 1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gobernó la Compañía quince años desde Roma. Al morir, el 31 de julio de 1556, tenía más de mil miembros en más de cien casas, sobre todo colegios, repartidas en doce provincias. Los Ejercicios espirituales se publicaron en 1548. Fue canonizado en 1622."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que exigía a cada jesuita, estuviera donde estuviera, que le escribiera y se lo contara todo, y que de ahí nació un poder basado en la información. La misma lectura le atribuye la frase de que, con un niño unos años, lo haría «uno de los nuestros», como lema para formar alumnos al servicio del sistema."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Fue soldado antes de religioso y la correspondencia con sus súbditos era parte de su gobierno. El control veneciano no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy habla de que lo dirigieran los Farnese, Contarini o Venecia, ni de financiación de los Borgia. La frase del niño no tiene fuente primaria y se considera atribución dudosa. Tampoco se ha leído hoy cómo era su correspondencia con los jesuitas."
+      }
+     ]
     }
    ],
    "citas": [
@@ -126587,7 +127561,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Johannes Kepler",
       "url": "https://es.wikipedia.org/wiki/Johannes_Kepler",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -126603,6 +127577,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y cómo se formó",
+     "cuando": "1571 – 1594",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Johannes Kepler nació en Weil der Stadt (Wurtemberg) el 27 de diciembre de 1571, en una familia luterana venida a menos: su abuelo había sido alcalde, su padre era soldado mercenario y su madre, Katharina, llevaba una casa de huéspedes y hacía de curandera y herbolaria. Fue un niño enfermizo, con la vista dañada por la viruela, y con dotes muy tempranas para el cálculo.\n\nPasó por los seminarios protestantes de Adelberg y Maulbronn y en 1589 entró en la Universidad de Tubinga, donde Michael Maestlin le enseñó el sistema de Copérnico. Quería ser pastor luterano, pero en 1594 aceptó una plaza de profesor de matemáticas en la escuela protestante de Graz."
+      }
+     ]
+    },
+    {
+     "titulo": "Graz: astrología y armonía",
+     "cuando": "1594 – 1600",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Graz publicó almanaques con predicciones astrológicas, aunque rechazaba parte de sus reglas. En 1596 sacó el Mysterium cosmographicum, donde intentaba explicar las distancias de los planetas con los cinco poliedros perfectos encajados unos en otros: una visión religiosa y pitagórica de la armonía del cosmos. En 1600 tuvo que dejar Austria por un edicto del archiduque Fernando contra los protestantes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que se le presenta como materialista cuando en realidad era hermético, cabalista e iniciado. La biografía oficial recoge su religiosidad profunda y su trabajo como astrólogo, no su pertenencia a corrientes iniciáticas."
+      }
+     ]
+    },
+    {
+     "titulo": "Praga: matemático imperial",
+     "cuando": "1600 – 1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En octubre de 1600 se fue a Praga invitado por Tycho Brahe, que tenía el mejor observatorio de la época pero no le dejaba ver sus datos. Al morir Tycho lo sustituyó como matemático imperial de Rodolfo II, a quien también servía como consejero astrológico, y a través de la familia de Tycho obtuvo sus observaciones de Marte. Con ellas vio que las órbitas eran elípticas: las dos primeras leyes salieron en Astronomia nova (1609).\n\nEn 1604 observó una supernova, hoy llamada estrella de Kepler. En 1609 propuso que la Luna causa las mareas; Galileo se burló de la idea y el tiempo dio la razón a Kepler. En 1611 diseñó un telescopio que mejoraba el de Galileo, con lente convexa en el ocular."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el descubrimiento de las lunas de Júpiter, que se atribuye a Galileo, fue en realidad de Kepler y de Simon Marius. La versión oficial dice que Galileo fue el primero en publicarlas y que Kepler confirmó la observación."
+      }
+     ]
+    },
+    {
+     "titulo": "Linz, el proceso de su madre y el dinero",
+     "cuando": "1612 – 1630",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1612 murieron su primera mujer y dos hijos; se volvió a casar en Linz, donde vivió muchos años. En 1615 su madre fue acusada de brujería; Kepler pasó seis años defendiéndola ante los tribunales y pagó su año de encierro en la torre de Güglingen. Fue liberada en 1621 y murió seis meses después. En 1619 publicó su tercera ley en Harmonices mundi, y ese año la Congregación del Índice prohibió su Epitome astronomiae copernicanae.\n\nEn 1627 publicó las Tablas Rudolfinas, usadas más de un siglo para calcular posiciones de los astros. La Corona le debía dinero desde hacía años: en 1628 entró al servicio de Wallenstein, que le prometió en vano cobrarlo. Murió en Ratisbona el 15 de noviembre de 1630, buscando empleo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído hoy no habla de que Kepler observara las lunas de Júpiter antes que Galileo ni de vínculos herméticos o cabalísticos; esas tesis no quedan comprobadas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -126716,6 +127749,11 @@ window.CRONO = {
       "titulo": "Wikipedia: John Dee",
       "url": "https://en.wikipedia.org/wiki/John_Dee",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): John Dee",
+      "url": "https://es.wikipedia.org/wiki/John_Dee",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -126730,6 +127768,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1527 – 1558",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Dee nació en Londres el 13 de julio de 1527 en una familia galesa llegada a la ciudad con Enrique VII; su padre, Roland, era mercero y cortesano menor. Estudió en el St. John's College de Cambridge (1542–1546) y fue miembro fundador del Trinity College, donde un efecto escénico para una obra de Aristófanes le dio fama de mago para toda la vida.\n\nA finales de los años 1540 estudió en Lovaina, disertó en París sobre Euclides, aprendió con Gemma Frisius y trabó amistad con el cartógrafo Mercator. En 1555 fue arrestado por calcular horóscopos de la reina María I y de la princesa Isabel; la acusación subió a traición, pero se exculpó ante la Cámara Estrellada. En 1556 propuso a la reina una biblioteca nacional; no se aceptó y formó la suya en Mortlake, que llegó a ser la mayor de Inglaterra."
+      }
+     ]
+    },
+    {
+     "titulo": "Consejero de Isabel I e idea del imperio",
+     "cuando": "1558 – 1580",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Isabel subió al trono en 1558, Dee pasó a ser su consejero en astrología y ciencia y eligió la fecha de su coronación. Trató a sus ministros Francis Walsingham y William Cecil y tuvo el patronazgo de Robert Dudley, Philip Sidney y Christopher Hatton. Asesoró técnicamente a los viajes de descubrimiento ingleses.\n\nEn 1564 escribió la «Monas Hieroglyphica», interpretación cabalística de un glifo de su invención, y en 1570 el prefacio matemático a la traducción inglesa de Euclides, su obra más difundida. En los «General and Rare Memorials» (1576–1577) defendió un imperio marítimo inglés; se le atribuye el primer uso en inglés de «Imperio británico» e «Islas británicas». En 1580 sostuvo que el príncipe galés Madog había descubierto América, para dar a Isabel prioridad sobre España en el Nuevo Mundo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como un taumaturgo que manejaba fuerzas ocultas al servicio del poder, y quien lo pone como modelo de los asesores de los gobernantes. Una lectura relaciona un emblema de la inteligencia británica con un sello suyo; en la televisión británica (programa QI, BBC, 2010) se dijo que el código «007» de James Bond venía de su glifo, sin más prueba en lo leído."
+      }
+     ]
+    },
+    {
+     "titulo": "Los ángeles y el viaje por Europa central",
+     "cuando": "1582 – 1589",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A comienzos de los años 1580, descontento con su influencia, Dee buscó hablar con ángeles mediante un médium. En 1582 conoció a Edward Kelley, que decía verlos en la piedra; Dee registró las sesiones y creyó recibir libros en lengua «enoquiana».\n\nEn 1583 el noble polaco Albert Łaski lo llevó con Kelley a Polonia, pero estaba arruinado. Vivieron errantes por Europa central; Dee tuvo audiencias con el emperador Rodolfo II y con el rey Esteban Báthory. Algunos historiadores polacos han sospechado fines políticos en esa reunión por sus lazos con Isabel. En 1587 Kelley dijo que un ángel ordenaba compartir las esposas; Dee aceptó, cortó las sesiones y no volvió a verlo. Regresó a Inglaterra en 1589."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una tesis lo cuenta entre los agentes de Venecia en Inglaterra que habrían preparado el traslado del poder veneciano hacia el norte de Europa."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años",
+     "cuando": "1589 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al volver encontró su biblioteca de Mortlake saqueada. Isabel lo nombró en 1595 director del Christ's College de Mánchester, donde tuvo poco control. Con Jacobo I, indiferente a lo sobrenatural, perdió todo apoyo; murió pobre en Mortlake a finales de 1608 o principios de 1609, cuidado por su hija Katherine."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su servicio a la corona inglesa y sus viajes están documentados. Ninguna fuente leída lo presenta como agente de Venecia ni liga un emblema de la inteligencia británica a su sello; lo del «007» es una afirmación televisiva sin fuente comprobada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -127960,6 +129057,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Joseph Justus Scaliger",
       "url": "https://es.wikipedia.org/wiki/Joseph_Justus_Scaliger",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Joseph Justus Scaliger",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Justus_Scaliger",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -127971,6 +129073,51 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1540 – 1572",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Joseph Justus Scaliger nació en Agen (Francia) el 5 de agosto de 1540, hijo del humanista y médico italiano Julio César Scaliger, que le enseñó latín en casa. Solo tuvo tres años de escuela, en Burdeos, cortados por la peste en 1555. En la Universidad de París aprendió griego casi por su cuenta y después hebreo y árabe; su maestro principal fue Jean Dorat.\n\nDesde 1563 acompañó al noble Louis de Chasteigner en viajes por Italia, Inglaterra y Escocia, y durante ellos se hizo protestante. Estudió derecho con Jacques Cujas en Valence (1570–1572) y aprovechó su biblioteca de quinientos manuscritos."
+      }
+     ]
+    },
+    {
+     "titulo": "Ginebra y la obra cronológica",
+     "cuando": "1572 – 1593",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la matanza de San Bartolomé (1572) huyó con otros hugonotes a Ginebra, donde dio clases en la Academia; en 1574 volvió a Francia y vivió veinte años con los Chasteigner, sin apuros económicos. Editó a autores latinos con reglas fijas de crítica textual.\n\nCon su edición de Manilio (1579) y «De emendatione temporum» (1583) amplió la historia antigua más allá de griegos y romanos: incluyó a persas, babilonios, egipcios y judíos, y sostuvo que sus relatos y sistemas de fechas debían compararse críticamente, con ayuda de la astronomía de Copérnico. En el «Thesaurus temporum» (1606) reconstruyó la Crónica perdida de Eusebio y reunió todos los restos cronológicos conocidos en griego y latín."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que con él (y con el jesuita Dionisio Petavio) se inventó o reescribió buena parte de la cronología, ajustada a la Biblia o a pasajes bíblicos manipulados, y en que esa es la base de la historia que se enseña. Hay quien sitúa esa labor dentro de una reescritura hecha por clérigos de Roma entre los siglos XIII y XVII y quien, con un calendario propio, coloca «De emendatione temporum» en otra fecha; todos ven en esa obra el primer compendio que alinea la Biblia con las civilizaciones antiguas."
+      }
+     ]
+    },
+    {
+     "titulo": "Leiden y el choque con los jesuitas",
+     "cuando": "1593 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1593 aceptó suceder a Justo Lipsio en la Universidad de Leiden sin obligación de dar clases y con un buen sueldo. Influyó en jóvenes como Grotius y Daniel Heinsius y se ganó enemigos por su sarcasmo. Los historiadores Christie y Sandys señalan que a veces partió de hipótesis débiles, entendió mal la astronomía antigua y no era matemático.\n\nSu crítica histórica ponía en duda documentos en los que se apoyaban los polemistas católicos, y los jesuitas lo vieron como un obstáculo. En 1601 Gaspar Scioppius, a su servicio, publicó un libro contra su pretensión de descender de los príncipes de Verona; el golpe fue serio. Murió en Leiden el 21 de enero de 1609."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su papel como fundador de la cronología científica y sus fallos de método constan. Ninguna fuente leída dice que inventara fechas o manipulara la Biblia; tampoco que trabajara para Roma: era protestante y los jesuitas lo combatieron."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -133667,7 +134814,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Martín de Azpilcueta",
       "url": "https://es.wikipedia.org/wiki/Mart%C3%ADn_de_Azpilcueta",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -133693,23 +134840,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Canonista, teólogo y economista navarro, el «Doctor Navarro», nacido en Barásoain el 13 de diciembre de 1492, pariente de Francisco Javier. Murió en Roma en junio de 1586."
+     "cuando": "1492 – 1524",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Martín de Azpilcueta y Jaureguízar, el «Doctor Navarro», nació en Barásoain (Reino de Navarra) el 13 de diciembre de 1492, en una familia noble agramontesa de origen baztanés. Era primo segundo de la madre de san Francisco Javier.\n\nEstudió Artes, Filosofía y Teología en Alcalá (1509-1516) y Derecho Canónico en Toulouse, donde obtuvo la cátedra de Cánones en 1518, con 26 años; enseñó también en Cahors. Ordenado sacerdote, volvió a Navarra en 1523 y tomó en Roncesvalles el hábito de canónigo regular de san Agustín."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Enseñó en Salamanca desde 1524 y en Coimbra de 1538 a 1555. Defendió ante la Inquisición al arzobispo Carranza, a cuyo proceso se trasladó a Roma con ochenta años. Formuló en 1556 una teoría cuantitativa del dinero, trató el dinero como una mercancía más y legitimó el interés frente a la prohibición de la usura."
+     "titulo": "Salamanca y Coímbra",
+     "cuando": "1524 – 1555",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1524 pasó a Salamanca, donde tuvo que doctorarse de nuevo y fue catedrático catorce años. Carlos V le ofreció una plaza en el Consejo Real de Navarra y una canonjía en Pamplona, que rehusó. El emperador le oyó una vez disertar sobre el origen democrático del poder. Entre sus discípulos estuvo Diego de Covarrubias.\n\nEn 1538, por orden del emperador, se trasladó a la nueva Universidad de Coímbra: Juan III de Portugal le dio la cátedra de Prima de Cánones y una renta de 850 ducados anuales. Fue consejero, confesor y consultor de la Inquisición, rechazó un obispado y se jubiló en 1554."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, según el propio Azpilcueta, profesores de Salamanca debatieron ante Carlos V si era lícito matar al rey. La biografía consultada solo habla de una disertación sobre el origen democrático del poder, de modo que esa versión no coincide con la oficial."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue amigo y protector de Sarpi frente a la curia, el mayor economista salmantino, y defendió que cambiar dinero con beneficio es lícito."
+     "titulo": "El dinero y la usura",
+     "cuando": "1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1556 publicó en Salamanca el «Comentario resolutorio de usuras», junto al «Manual de confesores y penitentes». Estudió los efectos de la llegada de metales preciosos de América y es tenido por el primer formulador de la teoría cuantitativa del dinero: el poder de compra del dinero varía de un país a otro según abunden o escaseen los metales. Sostuvo que toda mercancía se encarece cuando la demanda es fuerte y la oferta escasa, y que el dinero es una mercancía más, cuyo préstamo se paga con interés.\n\nEn lo político defendió la supremacía del poder popular frente al absolutismo, el derecho de gentes, la separación entre papado y reyes, y se opuso a la tortura judicial y a los abusos de la conquista de América."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores lo presentan como el mayor economista de la escuela salmantina y subrayan que defendió la licitud de cambiar dinero con beneficio. Una lectura va más allá: el «Comentario resolutorio de usuras» sería la obra fundacional del capitalismo, y Adam Smith habría repetido sus ideas. Esto último no aparece en las fuentes oficiales leídas."
+      }
+     ]
+    },
+    {
+     "titulo": "La defensa de Carranza y Roma",
+     "cuando": "1561 – 1586",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1561 fue nombrado defensor de Bartolomé de Carranza, arzobispo de Toledo, encarcelado por la Inquisición en 1559. Cuando el proceso pasó a Roma en 1567 lo siguió y allí vivió sus últimos diecinueve años. Gregorio XIII dictó sentencia en 1576: Carranza quedó como «vehementemente sospechoso» de herejía y murió días después.\n\nEn Roma fue consultor de la Penitenciaría a propuesta de Pío V y Carlos Borromeo, y le consultaron Gregorio XIII y Sixto V. Fue propuesto dos veces para cardenal, pero Felipe II lo impidió a través de su embajador. Murió en Roma el 21 de junio de 1586, con 93 años; sus obras completas se publicaron en Venecia en 1598."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fue amigo de Paolo Sarpi y que lo protegió frente a la curia romana."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su defensa del cambio con beneficio consta. En lo buscado no aparece Sarpi; la amistad queda sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída menciona a Sarpi: la amistad y la protección quedan sin comprobar. Tampoco se ha comprobado la filiación directa entre sus tesis y las de Adam Smith, ni el supuesto debate sobre el tiranicidio ante Carlos V."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -137129,6 +138317,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Black nobility",
       "url": "https://en.wikipedia.org/wiki/Black_nobility",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Paulo III",
+      "url": "https://es.wikipedia.org/wiki/Paulo_III",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Ignacio de Loyola",
+      "url": "https://es.wikipedia.org/wiki/Ignacio_de_Loyola",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -137150,28 +138348,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Alessandro Farnese (1468-1549), formado en Pisa y en la corte de Lorenzo de Médici, papa desde 1534, poco después del saco de Roma. Fue mecenas de Miguel Ángel y Copérnico le dedicó su tratado."
+     "cuando": "1468 – 1534",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alessandro Farnese nació en Canino (Lacio) el 29 de febrero de 1468, hijo de Pedro Luis I Farnese y de Giovanna Caetani. Los Farnese eran terratenientes del lago de Bolsena; su abuelo Ranuccio había sido capitán general de la Iglesia. Se formó en la Universidad de Pisa y en la corte de Lorenzo de Médici, donde trabó amistad con el futuro León X.\n\nEntró en la Curia en 1491 y en 1493 Alejandro VI lo hizo cardenal. Su hermana Giulia era supuestamente amante de ese papa, y por eso lo llamaban con burla «cuñado de los Borgia». De joven clérigo tuvo una amante, Silvia Ruffini, y al menos cuatro hijos; Julio II legitimó a los dos mayores en 1505 para que heredaran los bienes de la familia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo cuentan entre las familias de la llamada nobleza negra que llegaron al trono de Pedro, y atribuyen a esa nobleza la creación de sociedades secretas y órdenes, de los jesuitas a la masonería."
+      }
+     ]
     },
     {
-     "titulo": "Poder y dinero",
-     "nivel": "hecho",
-     "texto": "Buscó la paz entre Carlos V y Francisco I, apoyó una Liga Santa contra los otomanos y convocó Trento en 1545. Su nepotismo engrandeció a su familia, con hijos legitimados antes de su pontificado; nuevos impuestos provocaron en 1540 la Guerra de la Sal, que sometió a Perugia."
+     "titulo": "Papa: guerra, Contrarreforma y Trento",
+     "cuando": "1534 – 1549",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue elegido el 13 de octubre de 1534, poco después del saco de Roma de 1527, con la Reforma protestante y los otomanos en avance. Promovió la paz entre Carlos V y Francisco I y logró una Liga Santa contra los turcos, que fracasó en Préveza. Abrió la Contrarreforma: reconoció nuevas órdenes como los jesuitas y los barnabitas y, por impulso de Carlos V, convocó el Concilio de Trento en 1545. Fue mecenas de Miguel Ángel, y Copérnico le dedicó su tratado."
+      }
+     ]
     },
     {
-     "titulo": "Órdenes y tribunales",
-     "nivel": "hecho",
-     "texto": "Aprobó la Compañía de Jesús en 1540 y las ursulinas en 1544."
+     "titulo": "La aprobación de los jesuitas",
+     "cuando": "1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reconoció a la Compañía de Jesús, fundada por Ignacio de Loyola y sus compañeros, que se habían puesto a disposición del papa en 1538."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores sostienen que la Compañía fue obra de los Farnese con este papa, que la habrían establecido como una orden militar bajo el Vaticano con la bula Regimini militantis Ecclesiae, y que Loyola habría sido dirigido. Una de esas lecturas suma como cofundador a Francisco de Borja, bisnieto de Alejandro VI; otra llega hasta hoy y afirma que antiguos alumnos y profesores jesuitas dominan la CIA, el Pentágono y la Casa Blanca."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo sitúa en la nobleza negra y recoge que los Farnese habrían generado a los jesuitas; Rubén Avilés ve en la Compañía una orden militar creada por ellos."
+     "titulo": "Seguir el dinero: el nepotismo",
+     "cuando": "1534 – 1549",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su llegada al papado y su dedicación a los intereses de su casa fueron lo que más aumentó la riqueza y el poder de los Farnese. Ese nepotismo, que favoreció a su hijo Pedro Luis, luego duque de Parma, frustró en parte sus propios esfuerzos políticos. Murió en Roma el 10 de noviembre de 1549."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La aprobación consta; la fundación fue de Loyola y sus compañeros. La nobleza negra como grupo es un nombre posterior a 1870."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy tratan a Loyola y sus compañeros como fundadores y al papa como quien aprobó la orden; no dicen que la crearan los Farnese ni que Francisco de Borja fuera cofundador. Tampoco recogen un vínculo actual de los jesuitas con la CIA o el Pentágono."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -137721,7 +138951,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Paracelso",
       "url": "https://es.wikipedia.org/wiki/Paracelso",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paracelsus",
+      "url": "https://en.wikipedia.org/wiki/Paracelsus",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -137733,6 +138968,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "c. 1493 – 1516",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Theophrastus Bombast von Hohenheim nació hacia 1493 en Einsiedeln (Suiza), hijo del médico y alquimista suabo Wilhelm Bombast von Hohenheim. Su madre murió probablemente en 1502 y el padre se trasladó a Villach (Carintia), donde le enseñó botánica, medicina, mineralogía y minería. De joven trabajó como analista en minas.\n\nEstudió medicina en Basilea desde los 16 años y luego en Viena, y se doctoró en Ferrara hacia 1515-1516. Eligió el nombre de Paracelso, «igual a Celso», el médico romano."
+      }
+     ]
+    },
+    {
+     "titulo": "Cirujano errante y Basilea",
+     "cuando": "1517 – 1528",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue cirujano militar al servicio de Venecia en 1522 y probablemente recorrió guerras de los Países Bajos al norte de Europa. En 1526 lo llamaron a Basilea para tratar al impresor Johann Froben, y Erasmo de Róterdam, testigo de la cura, mantuvo correspondencia con él.\n\nEn 1527 fue médico de la ciudad y profesor en la universidad. Daba las clases en alemán y no en latín, invitó a barberos, cirujanos y boticarios, y el 23 de junio de 1527 quemó en público el «Canon» de Avicena. Sus ataques a médicos y boticarios le crearon enemigos y, ante un pleito que no podía ganar, dejó Basilea en febrero de 1528."
+      }
+     ]
+    },
+    {
+     "titulo": "Su medicina",
+     "cuando": "1528 – 1541",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dio a la química y a los minerales un papel central en los remedios y rompió con la tradición de Galeno. Se le atribuyen la máxima «la dosis hace el veneno», el nombre del zinc, el término «sinovial», el uso del láudano y la primera descripción de una enfermedad laboral. Su obra principal publicada en vida fue «La gran cirugía» (1536). Mezcló todo ello con la astrología: el cuerpo humano como microcosmos con su propio firmamento.\n\nHacia 1530, en el «Opus paramirum», formuló los tres principios (tria prima): azufre (lo combustible), mercurio (lo fluido) y sal (lo sólido). Según la fuente inglesa consultada, la sal representaba el cuerpo, el mercurio el espíritu y el azufre el alma. Murió en Salzburgo el 24 de septiembre de 1541."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que el ternario azufre-mercurio-sal cobró gran peso a partir de él y lo ven como clave de su antropología, aunque con un reparto distinto al de la fuente oficial: el espíritu sería el azufre y el alma el mercurio. Desde esa clave se sostiene que la tradición occidental separó ciencia y alquimia, viendo como simples médicos, físicos o escritores a figuras como Arnau de Vilanova, Newton o Ramon Llull. También se le presenta como la gran figura de la medicina vitalista europea."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1589 – 1661",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras su muerte, el paracelsismo sirvió para atacar la física galénica. Johannes Huser editó sus obras en Basilea entre 1589 y 1591, y en 1618 la farmacopea del Real Colegio de Médicos de Londres ya incluía remedios paracelsianos. Robert Boyle, en «El químico escéptico», rechazó los tres principios igual que los cuatro elementos aristotélicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza quiénes fueron sus maestros: se dijo que Tritemio lo instruyó, pero no hay constancia de que coincidieran. La asignación de alma y espíritu en los tres principios varía según la fuente."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -138098,7 +139388,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Paulo V",
-      "url": "https://es.wikipedia.org/wiki/Paulo_V"
+      "url": "https://es.wikipedia.org/wiki/Paulo_V",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Pablo V",
@@ -138130,33 +139421,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Camillo Borghese (Roma, 1552-1621), de familia sienesa, doctor en derecho en Padua, legado ante Felipe II y cardenal desde 1596. Papa de 1605 a 1621."
+     "cuando": "1552 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Camillo Borghese nació en Roma el 17 de septiembre de 1552 en una familia noble de origen sienés. Su padre, Marcantonio, era decano de los abogados consistoriales. Estudió filosofía en Perugia y se doctoró en derecho en Padua; heredó el cargo de su padre y fue vicelegado de Sixto V en Bolonia.\n\nEn 1593 Clemente VIII lo envió como legado extraordinario ante Felipe II. Fue cardenal desde el 15 de junio de 1596, obispo de Iesi en 1597 y cardenal vicario de Roma en 1603. El 16 de mayo de 1605 fue elegido papa y tomó el nombre de Paulo V en recuerdo de Paulo III, protector de su padre."
+      }
+     ]
     },
     {
-     "titulo": "Venecia",
-     "nivel": "hecho",
-     "texto": "Defensor de la jurisdicción eclesiástica, chocó con Venecia por leyes que prohibían traspasar inmuebles al clero, entre otras, y lanzó el entredicho en 1606."
+     "titulo": "El choque con Venecia",
+     "cuando": "1605 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Insistió en la jurisdicción de la Iglesia y chocó con varios Estados, sobre todo con Venecia, que había aprobado dos leyes: una prohibía traspasar bienes raíces al clero y otra exigía permiso civil para levantar iglesias nuevas. El papa excomulgó al dux y al senado y puso la ciudad en entredicho en 1606. Venecia expulsó a jesuitas, teatinos y capuchinos; el clero secular se quedó con la República.\n\nEspaña y Francia se negaron a mandar tropas y mediaron por vía diplomática. En 1607 el papa levantó las censuras y volvieron capuchinos y teatinos, no los jesuitas. Las leyes venecianas no se retiraron."
+      }
+     ]
     },
     {
-     "titulo": "Pontificado",
-     "nivel": "hecho",
-     "texto": "Beatificó a Teresa, Loyola, Neri, Javier e Isidro y se fundaron en su tiempo institutos de enseñanza y caridad."
+     "titulo": "Seguir el dinero: el poder de los Borghese",
+     "cuando": "1605 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Practicó el nepotismo como otros papas del siglo XVII. Su sobrino, el cardenal Scipione Borghese, consolidó la posición de la familia. Terminó las obras de la basílica de San Pedro, que habían durado un siglo, restauró el acueducto que lleva su nombre (Aqua Paola), enriqueció la Biblioteca Vaticana y protegió a pintores como Guido Reni.\n\nEn el fondo del pleito con Venecia estaban los bienes inmuebles del clero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que en 1605 fundó el Banco di Santo Spirito pensando en el provecho de su propia familia, y que su nombre grabado en la fachada de San Pedro es la marca de la alianza entre los Borghese y el Vaticano. Se recuerda también que la casa llegó a tener un papa propio y cuatro cardenales."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La disputa con Venecia tenía en el centro los bienes raíces del clero."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés dice que fundó el Banco del Santo Spirito en 1605 para su familia y ve en su nombre en San Pedro el sello Borghese; Jorge Guerra recuerda el papa y los cuatro cardenales de la casa."
+     "titulo": "Pontificado y final",
+     "cuando": "1605 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Canonizó a Carlos Borromeo y a Francisca Romana, y beatificó a Teresa de Jesús, Ignacio de Loyola, Felipe Neri, Francisco Javier e Isidro Labrador; en su tiempo se fundaron muchos institutos de enseñanza y caridad. Conoció y respaldó, a través de comisionados romanos, la expulsión de los moriscos de España.\n\nAl empezar la guerra de los Treinta Años animó a los príncipes católicos contra Federico del Palatinado. Tras la victoria católica de la Montaña Blanca (8 de noviembre de 1620) sufrió una parálisis durante la procesión de acción de gracias y murió en Roma el 28 de enero de 1621."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El beneficio familiar del banco no aparece en los pasajes leídos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído hoy no menciona la fundación del Banco di Santo Spirito ni que sirviera a la familia Borghese; ese punto queda sin comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -159206,6 +160520,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Phalaris",
       "url": "https://en.wikipedia.org/wiki/Phalaris",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Tiranicidio",
+      "url": "https://es.wikipedia.org/wiki/Tiranicidio",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -159228,6 +160547,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen griego y romano",
+     "cuando": "514 a. C. – siglo I",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La palabra nace en Atenas. Harmodio y Aristogitón mataron en 514 a. C. a Hiparco, hermano del tirano Hipias, y pasaron a ser «los tiranicidas», honrados como héroes de la libertad. Desde entonces «tirano» es un término peyorativo sin criterio objetivo: muchos gobernantes fueron tiranos para sus enemigos y no para sus partidarios.\n\nLa justificación aparece en Plutarco, en el De officiis de Cicerón y en Séneca. Platón opone el tirano violento al verdadero rey; Aristóteles observa que quien mata a un tirano suele buscar provecho propio y que son raros los que actúan sin interés. En 353 a. C. Clearco de Heraclea fue muerto por un grupo encabezado por su propio filósofo de corte. En 44 a. C. Bruto apuñaló a Julio César, y varios emperadores posteriores, como Calígula (41) y Domiciano (96), murieron a manos de su entorno."
+      }
+     ]
+    },
+    {
+     "titulo": "El debate cristiano y medieval",
+     "cuando": "siglos IV – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los teólogos cristianos discutieron si la Biblia lo permitía: unos pasajes (Macabeos, Hechos 5:29) parecían avalarlo y otros (Romanos 13, 1 Pedro 2) pedían obediencia. En la Edad Media pesó la Ciudad de Dios de san Agustín, que mandaba obedecer a la autoridad secular.\n\nJuan de Salisbury fue el primer pensador cristiano medieval que lo defendió, en el Policraticus (hacia 1159): si el gobernante traiciona el bien común, el resto del cuerpo político debe corregirlo y, en último término, matarlo. Tomás de Aquino distinguió entre el usurpador, al que trataba con más permisividad, y el rey legítimo que se vuelve tirano, cuyo castigo reservaba a la autoridad pública.\n\nEn 1408 el teólogo Jean Petit justificó con ejemplos bíblicos el asesinato de Luis de Orleans, ordenado por su patrón Juan sin Miedo, duque de Borgoña. Su tesis fue condenada en el concilio de Constanza."
+      }
+     ]
+    },
+    {
+     "titulo": "Monarcómacos, Mariana y Milton",
+     "cuando": "1556 – 1649",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Ponet sostuvo en 1556 que el pueblo custodia la ley natural y divina y que el rey que traiciona esa confianza pierde su poder, incluso por la fuerza. Los monarcómacos desarrollaron una teoría del tiranicidio que Juan de Mariana recogió en De rege et regis institutione (1598): el príncipe que se apodera del Estado por la fuerza y sin derecho puede ser muerto por cualquiera. La casuística jesuita elaboró una teoría parecida, que criticó Pascal en las Provinciales. En 1649 Milton defendió el tiranicidio en The Tenure of Kings and Magistrates."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como el último paso del derecho de resistencia a la opresión, solo tras haber intentado deponer al gobernante por otras vías. En la línea de Mariana, se sostiene que el tirano debe temer: no se trata de incitar a matarlo, sino de que sepa que su poder tiene un límite."
+      }
+     ]
+    },
+    {
+     "titulo": "Revoluciones y magnicidios",
+     "cuando": "1776 – 1989",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea pasó a la independencia de Estados Unidos: Virginia adoptó como lema «Sic semper tyrannis» a propuesta de George Mason, y Lincoln creía justificado matar a un tirano cuando el pueblo ha agotado los medios legales y pacíficos. El propio Lincoln fue asesinado en 1865 por John Wilkes Booth, que lo consideraba un tirano y se comparó con Bruto.\n\nEl concepto sirve de justificación moral a lo que el derecho llama magnicidio. Se ha ligado a revoluciones: Robespierre guillotinado en 1794, Nicolás II ejecutado por los bolcheviques en 1918, Ceaușescu fusilado tras un juicio sumario en 1989. Hoy dar muerte a un gobernante no tiene cobertura legal."
+      }
+     ]
+    },
+    {
+     "titulo": "El debate actual",
+     "cuando": "2020 – hoy",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la tiranía es la forma natural del poder: todo poder se vuelve tiránico si nada lo frena, y la tiranía no es de derechas ni de izquierdas, porque el poder se sirve de ambas ideologías. Hay quien añade que los países occidentales viven hoy en tiranía y señala como detonante las vulneraciones constitucionales durante la COVID-19. Un libro reciente sobre el tema ha sido presentado como una de las obras de pensamiento político más relevantes publicadas en España en estos años."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay criterio objetivo para decidir quién es tirano, y esa es la objeción central de la doctrina: casi todo magnicida se ha presentado como tiranicida. Ninguna fuente leída hoy respalda que las democracias occidentales actuales sean tiranías; es una tesis, no un hecho comprobado."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
