@@ -779,16 +779,16 @@ button, input, select { font: inherit; color: inherit; }
 window.CALENDARIO = false;
 // Tránsitos oculto (19-12-2026, smiguel1). Para recuperarlo: VER_TRANSITOS = true.
 window.VER_TRANSITOS = false;
-window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transitos/ano/" + new Date().getFullYear(), mapa: "#/transitos", ciencia: "#/controversias" })[p];
-window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => (p !== "anual" || window.CALENDARIO) && (p !== "mapa" || window.VER_TRANSITOS))
+window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transitos/ano/" + new Date().getFullYear(), mapa: "#/transitos", ciencia: "#/ciencia" })[p];
+window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje cronológico"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => (p !== "anual" || window.CALENDARIO) && (p !== "mapa" || window.VER_TRANSITOS))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261219234307"></script>
-<script src="cielo.js?v=20261219234307"></script>
-<script src="datos.js?v=20261219234307"></script>
-<script src="transitos-datos.js?v=20261219234307"></script>
-<script src="transitos.js?v=20261219234307"></script>
-<script src="controversias.js?v=20261219234307"></script>
+<script src="cielo-datos.js?v=20261219234638"></script>
+<script src="cielo.js?v=20261219234638"></script>
+<script src="datos.js?v=20261219234638"></script>
+<script src="transitos-datos.js?v=20261219234638"></script>
+<script src="transitos.js?v=20261219234638"></script>
+<script src="controversias.js?v=20261219234638"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -2171,6 +2171,8 @@ function mostrarEje(desde) {
   }
 }
 function alCambiarHash() {
+  // La lista suelta de controversias ya es un eje (19-12-2026); cada controversia conserva su página.
+  if (/^#\/controversias\/?$/.test(location.hash || "")) history.replaceState(null, "", "#/ciencia");
   if (!window.VER_TRANSITOS && (location.hash || "").startsWith("#/transitos")) history.replaceState(null, "", "#/eje");
   const h = location.hash || "";
   marcarPestana(h.startsWith("#/transitos/ano") && window.CALENDARIO ? "anual" : h.startsWith("#/transitos") ? "mapa" : /^#\/(controversias|ciencia)/.test(h) ? "ciencia" : h.startsWith("#/espana") ? "espana" : "eje");
@@ -2180,7 +2182,7 @@ function alCambiarHash() {
     if (window.TRANSITOS_APP) window.TRANSITOS_APP.render(h);
     return;
   }
-  if (h.startsWith("#/ciencia")) { mostrarEje(); ponerEje(true); return; }
+  if (h.startsWith("#/ciencia")) { mostrarEje(); ponerEje(true); if (L) escena.scrollTop = L.T(2022); return; }   // eje controversial: se abre donde empiezan las bandas
   if (h.startsWith("#/espana")) { mostrarEje(); ponerEje(false, true); return; }   // pestaña España (09-12-2026)
   if (h.startsWith("#/eje")) {
     const qs = h.split("?")[1] || "";

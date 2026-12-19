@@ -84,7 +84,7 @@
     return suyos.length ? `<h4>${g}</h4>${items(suyos)}` : "";
   }).join("");
   function detalle(c) {
-    return `<div class="cv-cuerpo"><a class="cv-f" href="#/controversias">← Todas las controversias</a><h1>${esc(c.nombre)}</h1>
+    return `<div class="cv-cuerpo"><a class="cv-f" href="#/ciencia">← Eje controversial</a><h1>${esc(c.nombre)}</h1>
       <div class="cv-anos">${c.desde}–${c.hasta}</div>
       <div class="cv-que">${pildora(c.que_es_nivel)}<br>${esc(c.que_es)}${enlaces(c.que_es_fichas)}</div>
       <div class="cv-bandos">${c.bandos.map((b, i) => `<div class="cv-bando cv-b${i}"><h2>${esc(b.nombre)}</h2>${pildora(b.nivel)}<p>${esc(b.tesis)}</p>${enlaces(b.fichas)}</div>`).join("")}</div>
