@@ -5597,17 +5597,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Casa de Alba",
       "url": "https://es.wikipedia.org/wiki/Casa_de_Alba",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Conquista de Toledo (1085)",
       "url": "https://es.wikipedia.org/wiki/Conquista_de_Toledo_(1085)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Escuela de Traductores de Toledo",
       "url": "https://es.wikipedia.org/wiki/Escuela_de_Traductores_de_Toledo",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -5621,24 +5621,53 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Alfonso VI conquistó la taifa de Toledo en 1085."
+     "titulo": "Toledo y la conquista de 1085",
+     "cuando": "siglos XI – XII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Toledo era la capital de la taifa del mismo nombre. Su emir Al-Qádir, nieto de Al-Mamún, se vio en apuros frente a otros reinos musulmanes y pidió ayuda a Alfonso VI de León; parte de la población musulmana rechazaba la alianza con León, mientras mozárabes y judíos la respaldaban. En 1082 las tropas leonesas entraron en la ciudad y colocaron a Al-Qádir como rey vasallo. Tras un asedio de cuatro años, Toledo se rindió pacíficamente el 6 de mayo de 1085: se garantizó a los musulmanes sus personas y bienes y que siguieran en posesión de la mezquita mayor, y los toledanos se comprometieron a abandonar fortalezas y alcázar. Alfonso VI entró en la ciudad el 25 de mayo.\n\nLa conquista hizo más poderoso al reino de León y dio pie a la inversión de fuerzas entre cristianos y musulmanes en la península. La versión oficial subraya que el nombre de Toledo es muy anterior a cualquier príncipe griego."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Según el Censo-Guía de Archivos, la Casa de Alba remonta sus orígenes a Pedro, conde de Carrión, en el siglo XI, y tiene su primer hito en Garcí Álvarez de Toledo, señor de Valdecorneja (1359-1370). Fernán Álvarez de Toledo recibió el condado de Alba y su hijo fue el primer duque de Alba de Tormes en 1472. El nombre de Escuela de Traductores de Toledo designa las traducciones hechas allí desde el siglo XII."
+     "titulo": "La Escuela de Traductores de Toledo",
+     "cuando": "siglos XII – XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nombre «Escuela de Traductores de Toledo» designa, desde el siglo XII, el conjunto de procesos de traducción e interpretación de textos clásicos greco-latinos de tradición alejandrina que se habían vertido del árabe o del hebreo al latín, sirviéndose del romance castellano como lengua intermedia, o directamente a lenguas vulgares. La conquista de Toledo en 1085 y la tolerancia de los reyes castellanos con musulmanes y judíos facilitaron ese intercambio. En el siglo XII se tradujeron obras filosóficas y teológicas: Domingo Gundisalvo escribía en latín los comentarios de Aristóteles que el judío converso Juan Hispalense le trasladaba al castellano. El arzobispo Raimundo de Sauvetat auspició proyectos de traducción; en 1146 la expulsión de los judíos de Andalucía llevó a muchos a Toledo.\n\nLa actividad continuó en la primera mitad del siglo XIII, bajo Fernando III, y en la segunda mitad Alfonso X el Sabio institucionalizó el centro, orientado sobre todo a la astronomía, la medicina y la ciencia. También se fundaron estudios en Sevilla y en Murcia (1269). El artículo advierte de que más que de una escuela única conviene hablar de varias iniciativas en lugares distintos, y recoge la controversia: en 2009 el catedrático de Traducción e Interpretación Julio César Santoyo puso en duda que existiera una escuela como tal. Adujo que el nombre apareció tardíamente, a comienzos del siglo XIX en Francia y en 1881 en España, y que las trayectorias de los traductores no coinciden en el tiempo; para él hubo traducciones individuales y sucesivas de muy pocos traductores, no una escuela ni siquiera un grupo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los Alba serían Comneno: el primer «Toledo» fue Pedro Comneno, príncipe griego nacido en 1053, que ocupó la ciudad y le dio nombre; cita a Láscaris Comneno y a Miniati, y atribuye a la familia la creación de la Escuela de Traductores en el siglo XVI."
+     "titulo": "La Casa de Alba: del señorío al ducado",
+     "cuando": "siglos XIV – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial resume que el ducado de Alba de Tormes fue creado en 1472 por Enrique IV de Castilla en favor de García Álvarez de Toledo, heredero de un linaje castellano documentado desde el siglo XIV, y que la casa no tiene vinculación acreditada con la dinastía bizantina de los Comneno. El artículo sobre la casa de Alba explica que los Álvarez de Toledo, de la casa de Toledo, obtuvieron en el siglo XIV los señoríos de Oropesa y Valdecorneja como recompensa por sus servicios al rey Enrique II de Castilla, y que su ascenso se consolidó en el siglo XV por el apoyo a la corona en sus conflictos con la nobleza castellana.\n\nEn 1429 Gutierre Álvarez de Toledo, obispo de Palencia y arzobispo de Sevilla y Toledo, obtuvo de Juan II el señorío de Alba de Tormes, cerca de Salamanca. Lo heredó su sobrino Fernando Álvarez de Toledo y Sarmiento, a quien Juan II hizo conde de Alba de Tormes en 1438. El hijo de este, García Álvarez de Toledo, marqués de Coria y conde de Salvatierra, fue el I duque de Alba de Tormes en 1472 por concesión de Enrique IV de Castilla. El ducado lleva Grandeza de España; el II duque, Fadrique Álvarez de Toledo y Enríquez, la recibió de Carlos I en 1520, y el III fue Fernando Álvarez de Toledo, el Gran Duque de Alba.\n\nEl Censo-Guía de Archivos citado por la ficha remonta los orígenes de la casa a Pedro, conde de Carrión, en el siglo XI, y nombra como primer hito a Garcí Álvarez de Toledo, señor de Valdecorneja (1359–1370). Según esa fuente, Fernán Álvarez de Toledo recibió el condado de Alba y su hijo fue el primer duque en 1472. La casa pasó después a los Fitz-James Stuart, duques de Berwick, al morir sin descendencia la XIII duquesa; su titular actual es Carlos Fitz-James Stuart y Martínez de Irujo, XIX duque. Su patrimonio incluye una de las mayores fortunas y colecciones de arte de España."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura minoritaria: Alba, Comneno y Toledo",
+     "cuando": "siglos XI – XVI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que los Alba son en realidad Comneno. Según esta versión, el primer «Toledo» no era de allí, sino Pedro Comneno, príncipe del Imperio Griego nacido en 1053, que ocupó la ciudad y le dio su nombre. La misma lectura atribuye a la familia la creación de la Escuela de Traductores de Toledo en el siglo XVI y remite como fuentes a Láscaris Comneno (2011, 1960, 1955) y a Miniati (1663).\n\nEsa versión choca con la documentación recogida en los artículos y en la ficha: el Toledo cristiano se rindió a Alfonso VI en 1085, la Casa de Alba es una casa nobiliaria castellana originaria de la corona de Castilla documentada desde el siglo XIV y la Escuela de Traductores se fecha desde el siglo XII, cuatro siglos antes de la creación que la tesis le atribuye."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparece ningún Comneno. El archivo menciona un Pedro del siglo XI como origen de la casa, pero conde de Carrión; la coincidencia de nombre y época no prueba la identidad. La Escuela de Traductores es anterior en cuatro siglos a la fecha del autor. Las obras que cita no se han abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En los artículos y documentos leídos hoy no aparece ningún Comneno relacionado con los Alba ni con Toledo. El archivo citado menciona a un Pedro del siglo XI como posible origen de la casa, pero lo llama conde de Carrión; la coincidencia de nombre y de época con Pedro Comneno no prueba que sean la misma persona. La Escuela de Traductores está documentada desde el siglo XII, cuatro siglos antes del siglo XVI en que la tesis sitúa su creación, y además su existencia como institución única es discutida. Las obras que cita la tesis —Láscaris Comneno (2011, 1960, 1955) y Miniati (1663)— no se han abierto; sin ellas, la afirmación de que el nombre de Toledo venga de un príncipe griego sigue sin respaldo en lo consultado."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -7410,6 +7439,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Asesinato de Julio César",
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_Julio_César",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Assassination of Julius Caesar",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Julius Caesar",
+      "url": "https://en.wikipedia.org/wiki/Julius_Caesar",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -7421,6 +7460,105 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "De las Galias al Rubicón",
+     "cuando": "58 – 49 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cayo Julio César nació el 12 o 13 de julio del 100 a. C. y murió el 15 de marzo del 44 a. C. Fue general, estadista y autor romano; ejerció la dictadura de la República casi ininterrumpidamente desde el 49 a. C. hasta su asesinato. En el 60 a. C. formó con Craso y Pompeyo el Primer Triunvirato, una alianza política informal que dominó la vida romana varios años.\n\nDurante las guerras de las Galias, unos ocho años de campañas concluidas hacia el 51 a. C., César conquistó la región de la Galia —aproximadamente la actual Francia—, invadió Britania y construyó un puente sobre el Rin. Sus victorias y la lealtad de su ejército veterano amenazaron con eclipsar a Pompeyo; la alianza se rompió y hacia el 50 a. C. Pompeyo se había alineado con el Senado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Senado ordenó a César que entregara el mando militar y volviera a Roma como civil. A comienzos de enero del 49 a. C., hacia el día 10 u 11, César cruzó el Rubicón —el río que marcaba la frontera norte de Italia— al frente de una sola legión, la XIII Gemina, y marchó sobre Roma: comenzaba la guerra civil. La contienda quedó efectivamente decidida con su victoria en Munda el 17 de marzo del 45 a. C. Pompeyo había sido derrotado en Farsalia el 9 de agosto del 48 a. C., huyó a Egipto y murió al llegar a Alejandría; Catón se quitó la vida en Útica el 46 a. C., tras la derrota de Tapso, antes que aceptar el perdón. Ninguno de los dos pudo intervenir en la conjura del 44 a. C."
+      }
+     ]
+    },
+    {
+     "titulo": "Dictador perpetuo: reformas, honores y el miedo al rey",
+     "cuando": "49 – febrero de 44 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Convertido en árbitro de Roma, César perdonó a muchos enemigos y emprendió reformas y obras públicas. Sustituyó el calendario republicano lunisolar por el calendario juliano solar, redujo la ración de trigo que recibía el pueblo, asentó a sus veteranos en nuevas colonias fuera de Italia, aumentó el Senado de 600 a 900 miembros y concedió la ciudadanía romana a comunidades de Hispania y del norte de la actual Italia. También concedió honores y cargos a sus partidarios; el favoritismo y la corrupción de algunos se toleraron para asegurar apoyos.\n\nRecibió honores extraordinarios: su retrato en monedas —el primero de un romano vivo—, el derecho a vestir ropa real, una silla dorada en el Senado, estatuas en templos públicos y el cambio de nombre del mes Quintilis por Julio. Eran símbolos de monarquía divina que suscitaban recelo. Desde la primera dictadura del 49 a. C. fue nombrado dictador varias veces; en el 46 a. C. recibió una dictadura anual y, poco antes del 15 de febrero del 44 a. C., asumió el título de dictador perpetuo. La versión oficial lo resume así: fue nombrado poco antes dictador perpetuo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tres gestos recientes irritaron especialmente a sus adversarios. Cuando una delegación del Senado fue a presentarle honores en el templo de Venus Genetrix, hacia marzo del 45 a. C. o comienzos del 44, César no se levantó a recibirla; según Suetonio, o porque lo sujetaba Lucio Cornelio Balbo o porque se negó, y la impresión fue que ya no respetaba al Senado. En enero del 44 a. C. apareció una diadema en su estatua de los Rostra; los tribunos de la plebe Gayo Epidio Marulo y Lucio Cesetio Flavio la retiraron. El día 26, cuando unos lo aclamaron como rey, Marulo y Flavio mandaron arrestar al que lo voceó; César los acusó de buscarle oposición y los depuso del cargo y del Senado. El pueblo, que veía a los tribunos como sus protectores, se enfureció.\n\nEl 15 de febrero del 44 a. C., en las Lupercales, Marco Antonio subió a los Rostra y ciñó una diadema a la cabeza de César. La mayoría de la gente respondió con silencio; César se la quitó, Antonio volvió a ponérsela y, ante la misma reacción, César la apartó para sacrificarla a Júpiter Óptimo Máximo y dijo que solo Júpiter era rey entre los romanos. Muchos sospecharon que tanteaba el apoyo a una coronación. Según Suetonio, lo que decidió el asesinato fue sobre todo el temor a que César se hiciera rey."
+      }
+     ]
+    },
+    {
+     "titulo": "La conjura",
+     "cuando": "22 de febrero – 14 de marzo de 44 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La conjura empezó la tarde del 22 de febrero del 44 a. C. con una conversación entre Gayo Casio Longino y su cuñado Marco Junio Bruto. Concluyeron que había que impedir que César se convirtiera en rey. Los conjurados tenían como jefes a Marco Junio Bruto, Gayo Casio Longino y Décimo Junio Bruto Albino. Reclutaron con preguntas aparentemente inocentes a senadores que rondaban los cuarenta años, prefiriendo amigos a conocidos y evitando a los jóvenes imprudentes y a los ancianos débiles. Las fuentes antiguas hablan de sesenta u ochenta conjurados; esta última cifra puede ser un error de copia. Bruto quería que el magnicidio pareciera la supresión legítima de un tirano por el bien de la patria, y que en él participaran muchas de las principales figuras de Roma.\n\nEntre los conjurados destacados estaban Pacuvio Labeo, que se sumó el 2 de marzo; Décimo Bruto, que lo hizo el 7 de marzo tras ser abordado por Labeo y Casio; Cayo Trebonio, Tulio Címber, Minucio Basilo, los hermanos Casca y Poncio Aquila, humillado personalmente por César. Según Nicolás de Damasco, había soldados, oficiales y asociados civiles de César; algunos se movían por su autoritarismo, pero muchos por motivos interesados, como los celos por no verse suficientemente recompensados o por el dinero entregado a antiguos pompeyanos. No se reunían en público: se veían en casas particulares y en pequeños grupos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se pensó en reclutar a Cicerón, pero lo descartaron por demasiado cauteloso y con más de sesenta años. A Marco Antonio lo rechazaron: Trebonio confesó que lo había tanteado el verano anterior y que Antonio se negó. Si Antonio no estaba de su parte, algunos propusieron matarlo también. Los optimates querían acabar además con los partidarios de César y revertir sus reformas; los cesarianos aceptaban eliminar a Antonio pero no una purga de los suyos. Bruto se impuso: solo había que matar a César. Matar a sus seguidores habría parecido una purga política de los antiguos pompeyanos; respetando las reformas conservarían el apoyo del pueblo y de los soldados.\n\nLos conjurados sopesaron atacar a César en la Vía Sacra, durante las elecciones consulares —derribándolo desde un puente al agua, donde esperarían otros con dagas— o en unos juegos de gladiadores, donde las armas no llamarían la atención. Eligieron una sesión del Senado: solo entraban senadores, mientras que en público César solía hacerse acompañar por amigos imponentes y de aspecto peligroso. Matar a un tirano ante el Senado podía presentarse como un acto noble por la patria, no como un complot político. César pensaba salir el 18 de marzo hacia una campaña contra los partos; la última sesión antes de esa fecha era el 15 de marzo, los idus. Según Plutarco, un vidente le advirtió de que su vida corría peligro hasta los idus; Suetonio lo identifica con el arúspice Espurina. El 1 de marzo, al ver a Casio hablar con Bruto, César dijo a un ayudante que desconfiaba de él. Dos días antes del crimen, Casio propuso a los conjurados que, si alguien los descubría, se mataran con sus propias dagas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que los republicanos quisieron consumar el magnicidio a la vista de todos, dentro de la curia y junto a la estatua de Pompeyo."
+      }
+     ]
+    },
+    {
+     "titulo": "Los idus de marzo: el asesinato en la curia de Pompeyo",
+     "cuando": "15 de marzo de 44 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 15 de marzo del 44 a. C., los conjurados —unos sesenta según Eutropio— acudieron a la sesión programada del Senado en la Curia de Pompeyo, sobre las escaleras del teatro de Pompeyo. Décimo Bruto apostó a sus gladiadores, que competían en los juegos del teatro, en el pórtico contiguo para asegurar el golpe y proteger a los conjurados. César no acudió al principio: Calpurnia, su esposa, lo convenció para quedarse después de soñar que moría. Marco Antonio fue enviado a despachar al Senado y lo detuvieron Trebonio o Décimo Bruto; Décimo Bruto visitó a César y le hizo cambiar de opinión preguntándole si alguien de su talla haría caso de los sueños de una mujer y de los augurios de hombres necios. De camino, César dijo a Espurina que los idus habían llegado y que seguía vivo; el arúspice respondió que aún no habían pasado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Al tomar asiento, el conjurado Lucio Tulio Címber le presentó una petición para que se revocara el destierro de su hermano; los demás rodearon a César como si lo apoyaran. César apartó a Címber; este le tiró del hombro y le bajó la toga. César exclamó «¡Pero esto es violencia!» y agarró el brazo de Publio Servilio Casca antes de que le acertara en el cuello; Casca llamó a su hermano Cayo, que le dio una puñalada en el costado. En pocos instantes le atacaban con dagas desde todas partes: Casio en la cara, Buciliano en la espalda o detrás de la cabeza y Décimo Bruto en el muslo. Cegado por la sangre, César bajó los escalones y cayó junto a la estatua de Pompeyo el Grande, donde volvieron a arrojarse sobre él y murió. Le dieron 23 puñaladas; según la autopsia —la primera de la que hay registro— solo una, la segunda, junto a las costillas, fue mortal: murió sobre todo por pérdida de sangre. Su cadáver quedó un tiempo sin tocar y unos esclavos se lo llevaron en una litera, con un brazo colgando."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las últimas palabras son objeto de disputa. Dión Casio y Suetonio dicen que César no dijo nada, pero recogen que otros le atribuyeron «καὶ σύ, τέκνον» («¿Tú también, hijo?»). Plutarco afirma que murió en silencio, cubriéndose con la toga al ver a Bruto entre los conjurados. Según Plutarco, Bruto quiso dirigirse a los senadores que no estaban implicados, pero estos huyeron. Según Suetonio, los conjurados salieron y marcharon por la ciudad proclamando que Roma volvía a ser libre; los ciudadanos, escondidos en sus casas, recibieron la noticia en silencio."
+      }
+     ]
+    },
+    {
+     "titulo": "El funeral, el testamento y la guerra",
+     "cuando": "44 – 42 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El asesinato no restauró la República. En el Foro se colocó una estatua de cera de César con sus 23 heridas; la multitud se enfureció contra los asesinos y quemó la Curia de Pompeyo. Dos días después del crimen, Marco Antonio reunió al Senado y logró un compromiso: los asesinos no serían castigados y todos los nombramientos de César seguirían vigentes. El funeral de César, celebrado en el Foro, y el discurso de Antonio excitaron al pueblo contra los conjurados y desataron violencia durante meses; los asesinos acabaron huyendo de Roma.\n\nCésar había instituido heredero único en su testamento a su sobrino nieto Cayo Octavio, de 18 años, y lo había adoptado; le legó su nombre y una enorme fortuna, y el testamento incluía un generoso donativo para la plebe. Octavio dejó sus estudios en Apolonia y regresó a Italia. El 27 de noviembre del 43 a. C., la Lex Titia creó oficialmente el Segundo Triunvirato, formado por Marco Antonio, Octavio y Lépido. En el 42 a. C. el Senado deificó a César como Divus Iulius y Octavio pasó a llamarse Divi filius; el cometa que brilló siete días en el 44 a. C. se tomó por señal de su apoteosis. Los triunviros reinstauraron las proscripciones para eliminar a sus adversarios y financiar sus legiones en la guerra civil contra Bruto y Casio; en el 42 a. C. los vencieron en Filipos."
+      }
+     ]
+    },
+    {
+     "titulo": "De la guerra civil al Principado",
+     "cuando": "42 – 27 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Segundo Triunvirato fue inestable por los celos y ambiciones de sus miembros. Marco Antonio pasó buena parte del tiempo en Oriente; Lépido, favorable a Antonio, se sintió oscurecido por sus dos colegas. Tras la revuelta siciliana de Sexto Pompeyo, estalló la disputa por el reparto de tierras entre Lépido y Octavio: este acusó a Lépido de usurpar el poder y en el 36 a. C. lo desterró en Circeii y le quitó todos los cargos salvo el de pontífice máximo; sus provincias pasaron a Octavio. Antonio se casó con Cleopatra, la amante de César, y se apoyó en Egipto para dominar Roma. En la guerra de Accio, Octavio venció en el 31 a. C.; Antonio y Cleopatra huyeron a Alejandría y se suicidaron en el 30 a. C. En el 27 a. C. Octavio recibió el nombre de Augusto y se convirtió en amo único del mundo romano; estableció el Principado como primer emperador. La República no se restauró: el asesinato de César condujo al Imperio."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las últimas palabras de César siguen discutiéndose: Dión Casio y Suetonio afirman que no dijo nada y solo atribuyen a otros el «¿Tú también, hijo?»; Plutarco cuenta que se cubrió la cabeza con la toga y guardó silencio. Las fuentes no permiten decidir si habló y, de haberlo hecho, si sus palabras eran una pregunta, una exclamación o una acusación."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco es seguro el número exacto de conjurados —entre sesenta y ochenta según las fuentes, con la posibilidad de un error de copia—; solo se conocen unos veinte nombres y de algunos no se sabe nada. Los motivos últimos de la conjura mezclan en los relatos antiguos la defensa de la República con agravios personales, celos y recelos por el poder o el dinero; las fuentes no permiten separar con precisión cuánto pesó cada uno. Según Suetonio, el miedo a que César se coronara rey fue la causa principal, pero la intención real de César al rechazar la diadema no está establecida."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -8171,6 +8309,21 @@ window.CRONO = {
       "titulo": "Smithsonian Magazine: los astrónomos chinos y el eclipse de 2134 a. C.",
       "url": "https://www.smithsonianmag.com/history/were-two-chinese-astronomers-were-beheaded-for-failing-to-predict-an-eclipse-2134-bce-the-story-may-be-a-myth-but-it-underscores-the-real-risks-of-interpreting-celestial-events-180989715/",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Chinese astronomy",
+      "url": "https://en.wikipedia.org/wiki/Chinese_astronomy",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Book of Documents",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Documents",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Solar eclipse of October 22, 2137 BC",
+      "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_October_22,_2137_BC",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -8181,6 +8334,87 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El Libro de los Documentos y el relato de Xi y He",
+     "cuando": "Leyenda: h. 2134 a. C. · Texto: siglos IV–III a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Libro de los Documentos (Shūjīng), uno de los Cinco Clásicos, es una colección de prosa retórica atribuida a figuras de la antigua China y sirvió de fundamento a la filosofía política china durante más de dos milenios. Los capítulos sobre Yu el Grande y la dinastía Xia pretenden recoger material del segundo milenio a. C., pero la mayoría de los estudiosos cree que se escribieron durante el período de los Reinos Combatientes (siglos IV–III a. C.).\n\nEl artículo sobre el eclipse recoge una anécdota ampliamente repetida a propósito de este eclipse, uno de los primeros registrados en la historia, que se encuentra en el Libro de los Documentos: dos astrónomos de la corte, Hsi y Ho (Xi y He en pinyin), no habrían predicho el eclipse ni avisado al emperador Zhong Kang, o no habrían celebrado los ritos prescritos para el eclipse, porque estaban bebiendo; por ello fueron ejecutados. Otra mención del mismo libro dice: «En el primer día (luna nueva) del final del otoño (el octavo mes), el Sol y la Luna no pudieron convivir pacíficamente en el cielo». La ficha oficial resume que Xi y He, funcionarios, fueron ejecutados por descuidar un eclipse."
+      }
+     ]
+    },
+    {
+     "titulo": "El eclipse del 22 de octubre de 2137 a. C.",
+     "cuando": "22 de octubre de 2137 a. C. (fecha propuesta)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial recoge fuentes que sitúan el relato hacia 2134 a. C., no en el siglo II a. C. El artículo de Wikipedia sobre el eclipse, en cambio, fecha el eclipse documentado el 22 de octubre de 2137 a. C. y lo describe como un eclipse solar anular ocurrido en el nodo ascendente de la órbita lunar, con una magnitud de 0,9736. Fue visible en los actuales Kirguistán, Tayikistán, China y Taiwán, y de forma parcial en gran parte del norte, el centro y el este de Asia y en Oceanía.\n\nLa fecha de 2137 a. C. fue propuesta por Theodor von Oppolzer para el eclipse recogido en el Libro de los Documentos. Otras fechas propuestas históricamente son el 7 de mayo de 2165 a. C., el 12 de mayo de 1905 a. C., 2110 a. C. y 2159 a. C. El artículo considera preferible la de 2137 a. C. porque el eclipse se registraría en la constelación china Fang (Room), parte de la actual Scorpius, y sería el único que concuerda con el lugar de observación y con la posición del Sol en el cielo."
+      }
+     ]
+    },
+    {
+     "titulo": "Los chinos ante los eclipses: observación y cálculo",
+     "cuando": "ca. 1300 a. C. – 220 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La astronomía china se remonta a la dinastía Shang y se afinó a lo largo de más de 3.000 años. En huesos oraculares de Anyang, del Shang medio, se han hallado nombres de estrellas que datan de hacia 1300 a. C., y el sistema de las veintiocho mansiones se configuró hacia el reinado de Wu Ding (1250–1192 a. C.). Los registros detallados de observaciones celestes comenzaron en el período de los Reinos Combatientes (siglo IV a. C.) y florecieron bajo los Han (202 a. C.–220 d. C.) con la publicación de catálogos estelares. La astronomía china era ecuatorial, centrada en las estrellas circumpolares; Joseph Needham describió a los antiguos chinos como los observadores más constantes y precisos de fenómenos celestes antes de los astrónomos islámicos.\n\nLa astronomía servía sobre todo para medir el tiempo con un calendario lunisolar —en el que había que insertar meses intercalares— y para la adivinación astrológica. Los astrónomos de la corte dejaron unas 1.600 observaciones de eclipses solares y lunares desde el 750 a. C. Ya Shi Shen, activo en el siglo IV a. C., conocía el papel de la Luna en el eclipse solar y daba instrucciones para predecir eclipses solares a partir de las posiciones relativas de la Luna y el Sol. Jing Fang (78–37 a. C.) sostenía que la Luna brillaba por reflejo del Sol; Wang Chong (27–97 d. C.) rechazó esa idea y advirtió de que no era nueva. En el Ling Xian (120 d. C.), Zhang Heng (78–139 d. C.) explicó el eclipse lunar por la obstrucción de la propia Tierra y el solar por el paso de la Luna a través de la trayectoria del Sol."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial afirma que en la época del relato, hacia 2134 a. C., no se sabía predecir eclipses y que se logró con cierto éxito bajo la dinastía Han. El artículo sobre astronomía china ofrece un hito anterior: ya en el siglo IV a. C., Shi Shen daba instrucciones para predecir eclipses solares."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión del siglo II a. C.: astrónomos, no astrólogos",
+     "cuando": "Siglo II a. C. (versión divulgada)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial no sitúa el relato en el siglo II a. C., sino hacia 2134 a. C., y no lo da por histórico: recoge que un sinólogo citado por Smithsonian lo considera claramente mítico y que los historiadores dudan de su fiabilidad. El artículo sobre el eclipse lo describe como eclipse solar anular, no lunar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien transmite, como algo que le contaron, que un emperador de la China del siglo II a. C. mandó ejecutar a sus astrónomos —no a sus astrólogos—, pues el cálculo del eclipse de Luna incumbía a los primeros. La versión choca con la versión oficial y con el artículo sobre el eclipse: ambos sitúan el relato en el siglo XXII a. C., y el segundo lo identifica además como un eclipse solar."
+      }
+     ]
+    },
+    {
+     "titulo": "El debate moderno: mito, rebelión o dios solar",
+     "cuando": "Siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial recoge que un sinólogo citado por Smithsonian considera el relato claramente mítico y que los historiadores dudan de su fiabilidad. El artículo sobre el eclipse añade que su autenticidad se ha puesto en cuestión del todo y que los nombres de los astrónomos podrían referirse en realidad al dios solar Xihe."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Otras fuentes citadas en el artículo sobre el eclipse disputan la ejecución: sostienen que los acusados participaron en una rebelión muchos años después del eclipse. Las hay que hablan de un único astrónomo, Hsi-Ho, también jefe de una tribu poderosa, y sugieren que el eclipse pudo ser el pretexto para eliminarlo. Ninguna de estas versiones alternativas se da por establecida en las fuentes leídas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe si Xi y He existieron, si eran dos personas o una, ni si hubo ejecución. La autenticidad del relato está cuestionada; un sinólogo citado por Smithsonian lo considera mítico y otros relatos lo niegan o lo reinterpretan."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha tampoco es unánime: la ficha oficial recoge 2134 a. C.; el artículo sobre el eclipse se inclina por el 22 de octubre de 2137 a. C. y menciona también 2165, 1905, 2110 y 2159 a. C. Y no coinciden del todo las fuentes sobre cuándo empezó a predecirse: la ficha oficial lo sitúa con cierto éxito bajo la dinastía Han; el artículo sobre astronomía china atribuye ya al siglo IV a. C. instrucciones de Shi Shen para predecir eclipses solares."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo consultado no aparece ningún respaldo para la versión del siglo II a. C. ni para un eclipse de Luna en relación con Xi y He; el artículo sobre el eclipse lo identifica como eclipse solar anular."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -9342,7 +9576,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Atomismo",
       "url": "https://es.wikipedia.org/wiki/Atomismo",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Leucipo de Mileto",
+      "url": "https://es.wikipedia.org/wiki/Leucipo_de_Mileto",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Demócrito",
+      "url": "https://es.wikipedia.org/wiki/Dem%C3%B3crito",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -9354,6 +9598,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El problema del cambio y los antecedentes del atomismo",
+     "cuando": "Siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El atomismo es una teoría filosófica que apareció en la Antigua Grecia durante el siglo V a. C.; la versión oficial añade que también surgió en la India, quizá mucho antes. Según la enciclopedia hispana, en Grecia nació como un intento de superar las dificultades lógicas para explicar el cambio de las cosas que planteaba la escuela eleática. Parménides y Zenón sostenían que no podía haber movimiento porque exigiría un vacío, que es nada, y la nada no puede existir; Meliso de Samos afirmó que todo es inmóvil y que el vacío no se encuentra entre las cosas existentes. Los atomistas aceptaron que el movimiento requiere vacío, pero partieron de que el movimiento existe y es observable. La enciclopedia hispana relaciona el atomismo con el pluralismo de Anaxágoras, cuyas homeomerías considera antecedente inmediato, y de Empédocles, que componía casi todas las cosas con cuatro elementos. Leucipo es considerado por Aristóteles y Diógenes Laercio el fundador del atomismo, aunque Sexto Empírico atribuía a Mosco de Sidón la invención del átomo.\n\nLa enciclopedia hispana añade que en la India se dieron ideas atomistas en Aruni, Pakudha Kaccāyana, las escuelas Chárvaka y Ajivika y las escuelas nyaya y vaiśeṣika; algunos estudiosos comparan estas doctrinas con las de Demócrito y discuten una posible difusión cultural."
+      }
+     ]
+    },
+    {
+     "titulo": "Leucipo de Mileto: un maestro del que se sabe poco",
+     "cuando": "Siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leucipo de Mileto fue un filósofo griego presocrático del siglo V a. C., natural de Mileto, en Jonia, y fundador del atomismo. Se trasladó a Elea, donde habría sido discípulo de Zenón de Elea y maestro de Demócrito; algunas fuentes sitúan hacia 440 o 430 a. C. la fundación de una escuela en Abdera asociada a su alumno. No se conserva ninguna de sus obras: se le atribuyen Megas Diakosmos (Gran ordenación del cosmos) y Peri Nou (Sobre la inteligencia). Su pensamiento llega por doxógrafos como Aristóteles, Simplicio, Sexto Empírico y Diógenes Laercio, y la versión oficial recuerda que casi todo lo que se sabe del primer atomista viene por Aristóteles y otros. El mismo Epicuro y su discípulo Hermarco dudaron de que Leucipo hubiera existido; hoy el consenso entre los historiadores es que fue un personaje histórico, aunque sus doctrinas son casi imposibles de separar de las de Demócrito. Aristóteles y Teofrasto le atribuyen expresamente la invención del atomismo.\n\nSe discute su ciudad de nacimiento —Mileto es lo más probable, pero también se han propuesto Abdera, Melos, Elea y Clazómenas— y si fue discípulo de Parménides, Zenón o Pitágoras. Se le atribuye haber puesto en duda que cualquier trozo de materia, por pequeño que sea, pueda dividirse siempre en trozos más pequeños, y haber sostenido que todo lo que es está formado por entidades indivisibles, los átomos, que se desplazan por el espacio vacío. En términos aristotélicos, aceptó que el verdadero ser no admite vacío y que no puede haber movimiento sin él, pero, dado que el movimiento existe, postuló un no-ser como espacio donde ocurre. El vacío es porque existe, aunque su naturaleza sea «precisamente no ser nada»."
+      }
+     ]
+    },
+    {
+     "titulo": "Demócrito de Abdera: el discípulo y su obra",
+     "cuando": "c. 460 – c. 370 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Demócrito de Abdera (c. 460 – c. 370 a. C.) fue un filósofo y polímata griego, discípulo de Leucipo, fundador del atomismo con él y maestro de Protágoras. Nació en Abdera, en Tracia, según Apolodoro en la olimpiada de 460–457 a. C. y según Trasilo en 470 a. C.; su padre, Hegesístrato o Atenócrito, pertenecía a una familia noble. Estudió con magos y eruditos caldeos y, según la tradición, viajó por Egipto, Mesopotamia, Persia y hasta la India. De la herencia paterna le correspondieron cien talentos, que gastó en viajes y en comprar escritos; al regresar vivió pobremente, mantenido por su hermano Damasco. Se le atribuyen más de setenta obras de ética, física, matemáticas, música y otras materias, pero ninguna se conserva: quedan unos trescientos fragmentos, en su mayoría máximas morales transmitidas por Aristóteles, Teofrasto y otros.\n\nLa enciclopedia hispana lo llama «padre de la física» o «padre de la ciencia moderna» y recuerda que Platón detestaba sus teorías. Según una tradición, murió de forma indolora a los ciento nueve años; se discute si falleció en 420 o en 370 a. C., fecha que hoy se toma por verdadera. Su ética es hedonista —aunque distingue la alegría del placer— y persigue la tranquilidad de ánimo; en política defendió una democracia cosmopolita."
+      }
+     ]
+    },
+    {
+     "titulo": "Los átomos y el vacío",
+     "cuando": "Siglos V – IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para los atomistas, la realidad está compuesta por dos principios: los átomos y el vacío. Los átomos son partículas materiales indivisibles, eternas, homogéneas, indestructibles e invisibles, infinitas en número; no proceden de nada anterior. El nombre viene del griego ἄτομον, «sin división» o «que no se puede cortar». Los átomos no tienen cualidades sensibles y se distinguen solo por forma y tamaño —algunas fuentes añaden orden, posición y peso—. Su combinación en el vacío forma los cuerpos, y las propiedades de la materia cambian según cómo se agrupen. La enciclopedia hispana explica que el atomismo reduce incluso las propiedades sensoriales a diferencias cuantitativas de los átomos: la sensación de dulce se atribuía a átomos esféricos y lo amargo a formas lisas y redondeadas.\n\nEl vacío es el no-ser que existe como espacio donde los átomos se mueven y se separan; Aristóteles lo describía como una extensión sin cuerpo sensible. Los átomos están en movimiento eterno e inherente a ellos; sus colisiones, uniones y separaciones forman los elementos y los mundos. No hay causa inicial ni finalidad: el movimiento es espontáneo y sin sentido, y se atribuye a la necesidad. Según la versión oficial, los átomos son además infinitos y se mueven en un vacío infinito."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume a Leucipo y Demócrito diciendo que sostuvieron que solo hay átomos y vacío y que fueron los primeros en decir que el vacío está vacío. La versión oficial y las fuentes leídas coinciden en que ambos afirmaron que la realidad se compone de átomos y vacío, pero no afirman con esa formulación que fueran los primeros en decirlo; la enciclopedia hispana sí atribuye a Leucipo la invención del atomismo según Aristóteles y Teofrasto."
+      }
+     ]
+    },
+    {
+     "titulo": "El movimiento, la necesidad y las críticas",
+     "cuando": "Siglos V – IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los atomistas aceptaron el movimiento como un hecho real, frente a los eleatas, y Demócrito sostuvo que los átomos se mueven eternamente; el conjunto forma por necesidad un vórtice (dine) cuyas colisiones engendran los distintos cuerpos. La naturaleza se explica de modo mecanicista y sin finalidad, y no hay un poder superior que determine el cosmos; Demócrito sostuvo que los dioses eran seres superiores, pero mortales y sometidos al destino, aunque la enciclopedia advierte de que no está claro si negó por completo su existencia. Se le atribuye un determinismo fatalista: la casualidad sería producto de la ignorancia humana, aunque lo más probable es que entendiera el «azar» como ausencia de propósito. La versión oficial recuerda que Aristóteles criticó a Leucipo por no dar razón de por qué hay movimiento.\n\nDemócrito extendió el mecanicismo a la vida: el alma humana está compuesta por átomos esféricos y ligeros, como los del fuego; las sensaciones se explican por átomos que llegan de los objetos a los órganos de los sentidos, y el conocimiento de los átomos y el vacío corresponde a la razón, no a los sentidos, que solo dan un conocimiento «oscuro». Sostuvo que cualidades como el color o el sabor no son reales en los átomos. Sobre el peso de los átomos, añade la enciclopedia, todavía se discute si lo tenían originariamente; Epicuro se lo atribuyó. Demócrito escribió que «nada sabemos de cierto, pues la verdad está en lo profundo»."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: Epicuro, la transmisión y la posteridad",
+     "cuando": "Siglos IV a. C. – XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las obras de Leucipo y Demócrito se perdieron y la teoría se conoce por citas y doxografías. Epicuro, siglos después, retomó el atomismo, pero introdujo una desviación o «clinamen» en la caída de los átomos para romper la cadena causal y dejar espacio a la libertad; su continuador Lucrecio difundió esas ideas. La enciclopedia hispana recuerda que Demócrito fue criticado por Platón y Aristóteles y admirado por otros autores antiguos, y que el atomismo resurgió en la Edad Moderna con Nicolás de Cusa, Giordano Bruno y Gassendi, entre otros, e influyó en los orígenes de la teoría atómica científica. Bertrand Russell vio en Leucipo y Demócrito una anticipación notable de la ciencia moderna."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los datos biográficos de Leucipo son tan escasos que Epicuro y Hermarco dudaron de su existencia; aunque hoy se acepta que existió, no se pueden separar con seguridad sus doctrinas de las de Demócrito, ni se sabe con certeza dónde nació, quién fue su maestro ni cuándo fundó su escuela. Tampoco se conserva ninguna obra suya ni de Demócrito, de modo que todo depende de testimonios y fragmentos posteriores. Está sin resolver si los átomos tenían peso en el sistema original y hasta qué punto Demócrito negaba la existencia de los dioses; la enciclopedia hispana advierte de que la ética democrítea es difícil de reconstruir y de que no todos los fragmentos son auténticamente suyos. Tampoco se ha leído una fuente que formule que fueron los primeros en decir que el vacío está vacío; sí se les atribuye haber afirmado el vacío como no-ser. Sobre la India, la versión oficial dice que el atomismo también apareció allí quizá mucho antes, pero las fuentes leídas no establecen una relación directa con el griego."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -13658,12 +13977,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Basilea",
       "url": "https://es.wikipedia.org/wiki/Basilea",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Ginebra",
       "url": "https://es.wikipedia.org/wiki/Ginebra",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Historisches Lexikon der Schweiz: Basilea",
@@ -13678,7 +13997,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Basel",
       "url": "https://en.wikipedia.org/wiki/Basel",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -13700,29 +14019,83 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los celtas se asentaron a orillas del Rin y en el 44 a. C. los romanos fundaron Augusta Raurica, a unos kilómetros de la actual Basilea, según la Wikipedia en español, que sitúa por entonces una fortificación en la colina de la catedral."
+     "titulo": "Orígenes: celtas, Roma y obispados",
+     "cuando": "siglo VI a. C. – 1032",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los celtas se asentaron a orillas del Rin en el siglo VI a. C. El año 44 a. C. los romanos fundaron Augusta Raurica —hoy Kaiseraugst— a unos 10 km río arriba de la actual Basilea y por la misma época levantaron una fortificación sobre la colina donde se alza la catedral. El nombre de Basilia aparece por primera vez en un documento del 374; la Wikipedia en inglés precisa que lo cita Amiano Marcelino en sus «Res Gestae» como parte de las fortificaciones romanas del Rin de finales del siglo IV.\n\nDel lado de Ginebra, el primer pueblo establecido en la región fueron los alóbroges; César tomó y fortificó su poblado en el 58 a. C. Bajo Roma perteneció a la Galia Narbonense, la ocuparon los burgundios en el siglo V y los francos en el 534, fue capital del reino de Borgoña en el siglo IX y se integró en el Sacro Imperio Romano Germánico en el 1032 con cierta autonomía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Basilea, tras la caída del Imperio romano de Occidente llegaron los alamanes en el 450 y en el siglo VI la ciudad pasó a dominio de los francos. En 740 se convierte en sede episcopal; la fuente inglesa sitúa en el siglo VIII la creación del obispado propio de Basilea, que sustituyó al de Augusta Raurica. La Wikipedia en español añade que el año 1000 fue reconocida como ciudad libre del Sacro Imperio Romano Germánico, mientras la inglesa coloca su incorporación a ese Imperio en el 1032, al pasar a formar parte de la Alta Borgoña."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El nombre de Basilea aparece escrito en 374, con motivo de una estancia del emperador Valentiniano I. La ciudad fue sede episcopal, acogió el concilio de 1431-1449, ingresó en la Confederación Suiza en 1501, adoptó la Reforma en 1529 con Ecolampadio y celebró en 1897 el primer Congreso Sionista, convocado por Herzl. Un grupo reducido de familias ricas, el «Daig», formó una aristocracia urbana de hecho. Ginebra expulsó a su obispo en 1536, fue con Calvino el principal foco del calvinismo, quedó anexionada a Francia de 1798 a 1813 y se sumó a la Confederación en 1815."
+     "titulo": "Obispos, gremios y el Concilio de Basilea",
+     "cuando": "siglos XI – 1501",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1019 comenzó la construcción de la catedral de Basilea, el Münster, bajo el emperador Enrique II. La ciudad se articuló como centro comercial: en 1225 se construyó el primer puente sobre el Rin, que fue durante siglos el único paso permanente entre el lago de Constanza y el mar, y en el siglo XIII se multiplicaron los gremios. Desde mediados del siglo XIII hubo conflictos entre los obispos y los vecinos; a finales del siglo XIV la ciudad era independiente de hecho, aunque seguía rindiendo pleitesía nominal al obispo.\n\nEl escudo de Basilea es un cayado episcopal, el Baselstab: aparece como bastón de madera dorado en el siglo XII, de origen y significado desconocidos; la fuente inglesa supone que era una reliquia, posiblemente de San Germán de Granfelden. El cayado negro se adoptó como escudo de la ciudad en 1385, y el rojo representaba al obispo.\n\nBasilea fue el centro de la cristiandad occidental durante el Concilio de Basilea (1431–1449), que incluyó en 1439 la elección del antipapa Félix V. En 1459 el papa Pío II dotó la Universidad de Basilea. El 9 de junio de 1501 la ciudad se unió a la Confederación Suiza como su undécimo cantón: fue el único cantón al que se pidió que entrara, y su posición estratégica, las buenas relaciones con Estrasburgo y Mulhouse y el control de las importaciones de grano de Alsacia pesaron en la decisión."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Basilea nunca dejó de estar vinculada económicamente a los Estados Pontificios y que sus escudos mezclan símbolos del Sacro Imperio con otros del Vaticano. Una lectura minoritaria ve además en la bandera suiza un reflejo de la cruz templaria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha no incluye esa vinculación con los Estados Papales como centro de poder oculto. La Wikipedia en inglés describe el escudo de Basilea como un cayado episcopal de origen desconocido, sin símbolos vaticanos, no relaciona la bandera suiza con los templarios y no documenta vínculos económicos de la ciudad con los Estados Pontificios."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Basilea alberga la sede del Banco de Pagos Internacionales y es un centro mundial de la industria farmacéutica."
+     "titulo": "Reforma en Basilea y la Roma protestante de Ginebra",
+     "cuando": "1529 – 1602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1529 Basilea se hizo protestante bajo Ecolampadio; la sede del obispo se trasladó a Porrentruy, pero la ciudad conservó el cayado episcopal como escudo. La imprenta convirtió a Basilea en un centro editorial sin censura: allí se publicó en marzo de 1536 la primera edición de la «Institutio Christianae Religionis» de Calvino y en 1569 se imprimió la «Biblia del Oso», la traducción castellana de Casiodoro de Reina. Durante siglos, un puñado de familias adineradas, los «Daig», tuvo un papel decisivo y se convirtió de hecho en una aristocracia urbana."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Ginebra, la unión con Friburgo y Berna permitió a la ciudad expulsar definitivamente al obispo en 1536 y adoptar la Reforma. Acogió a Juan Calvino en 1541; Calvino y Farel organizaron una rígida república teocrática que resistió los ataques de los duques de Saboya y convirtió la ciudad en tierra de asilo para los protestantes perseguidos por los católicos y para intelectuales en desacuerdo con la Iglesia católica, de ahí su apodo de «Roma protestante». En la noche del 11 al 12 de diciembre de 1602, el duque de Saboya Carlos Manuel I atacó la ciudad con escalas de madera; los ginebrinos ganaron el combate, conocido como «l'Escalade»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, Basilea nunca dejó de estar vinculada económicamente a los Estados Pontificios, sus escudos mezclan símbolos del Sacro Imperio y del Vaticano, la bandera suiza refleja la cruz templaria y Ginebra volvió al dominio del Papado en 1814."
+     "titulo": "Revolución francesa y regreso a la Confederación",
+     "cuando": "1798 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ginebra fue anexionada por la Francia revolucionaria el 15 de abril de 1798. La unión duró hasta la toma de la ciudad por las tropas austriacas el 30 de diciembre de 1813. En 1815 se sumó a la Confederación Helvética. La Wikipedia en español no menciona ninguna vuelta al Papado y la versión oficial de la ficha tampoco la recoge."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Ginebra volvió al dominio del Papado en 1814."
+      }
+     ]
+    },
+    {
+     "titulo": "Sionismo, banca y farmacia",
+     "cuando": "1897 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1897 se celebró en Basilea el primer Congreso Sionista Mundial, del 29 al 31 de agosto, bajo la dirección de Theodor Herzl; la ciudad acogió en total diez congresos sionistas mundiales en cincuenta años, más que ninguna otra.\n\nBasilea es uno de los centros mundiales de la industria farmacéutica: más del 94 % de los bienes exportados desde Basilea procede de los sectores químico y farmacéutico, la ciudad efectúa el 20 % de las exportaciones suizas y genera un tercio del producto nacional bruto del país, y en ella tienen sede Novartis, Roche, Syngenta y Clariant, entre otras compañías. El Banco de Pagos Internacionales (BIS) tiene su sede en Basilea desde su creación en mayo de 1930; es propiedad de los bancos centrales miembros, goza de inmunidad de jurisdicción penal y administrativa, ningún agente de las autoridades suizas puede entrar en sus locales sin su consentimiento expreso y el propio banco ejerce poder de supervisión y policía en ellos. En el BIS se reúne el Comité de Basilea de Supervisión Bancaria, que elabora los acuerdos de Basilea I, II y III. La fuente inglesa señala que la sede suiza fue un compromiso entre los países fundadores y que dentro del país se eligió Basilea por su ubicación y sus conexiones ferroviarias. El artículo en español sitúa también en Basilea la sede central de UBS AG."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fechas de la historia de las dos ciudades constan. En los pasajes buscados no aparece un vínculo económico con los Estados Pontificios. Lo leído dice que Ginebra se sumó a la Confederación en 1815 y no recoge una vuelta al Papado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de la historia de las dos ciudades están comprobadas en las fuentes leídas. En cambio, ninguna de las enciclopedias consultadas documenta un vínculo económico continuado de Basilea con los Estados Pontificios, la mezcla de símbolos imperiales y vaticanos en sus escudos ni un origen templario de la bandera suiza. El origen y el significado del Baselstab son desconocidos según la fuente inglesa, que apunta como suposición que fuera una reliquia. Tampoco aparece una vuelta de Ginebra al dominio papal en 1814. Queda abierto de dónde salen esas lecturas."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -24958,6 +25331,21 @@ window.CRONO = {
       "titulo": "LacusCurtius: Res Gestae Divi Augusti",
       "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/2*.html",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Census of Quirinius",
+      "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Res Gestae Divi Augusti",
+      "url": "https://en.wikipedia.org/wiki/Res_Gestae_Divi_Augusti",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Res gestae Divi Augusti",
+      "url": "https://es.wikipedia.org/wiki/Res_gestae_Divi_Augusti",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -24971,24 +25359,77 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En las «Res Gestae», la relación de sus hechos que mandó inscribir y de la que se conserva copia en un templo de Ankara, Augusto cuenta que hizo el censo de los ciudadanos romanos."
+     "titulo": "Las cuentas de Augusto en las «Res Gestae»",
+     "cuando": "28 a. C. – 8 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Augusto mandó inscribir sus hazañas en las «Res Gestae Divi Augusti», un texto autobiográfico en primera persona. Según la Wikipedia en español lo escribió en el 13 d. C., a los setenta y seis años; según la inglesa, quedó terminado un mes antes de su muerte, el 19 de agosto del 14 d. C. El original se grabó en dos pilares de bronce ante su mausoleo, y la mejor copia, en latín y griego, se conserva en el templo de Augusto de Ancira (Ankara), el Monumentum Ancyranum. La Wikipedia española señala que la inscripción no es del todo objetiva, sino un escrito propagandístico.\n\nEn esa relación Augusto cuenta que hizo el censo de los ciudadanos romanos. Según la traducción recogida en la ficha, en su sexto consulado, con Agripa como colega, contó 4.063.000 ciudadanos; en el 8 a. C., 4.233.000, él solo. Las dos cifras las da el propio Augusto y no se sabe con certeza a quién cuentan."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Según la traducción leída, en su sexto consulado, con Agripa de colega, contó 4.063.000 ciudadanos; en el 8 a. C., 4.233.000; y en el 14 d. C., con Tiberio, 4.937.000. Otro censo es el de Quirinio: nombrado legado de Siria tras la destitución de Arquelao, hizo en Judea, el año 6 d. C., el recuento de los bienes para fijar el impuesto. Según Flavio Josefo, provocó una revuelta encabezada por Judas el Galileo."
+     "titulo": "El censo hacia el 4 a. C.: la lectura del control",
+     "cuando": "hacia el 4 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha mantiene que Augusto realizó varios censos del Imperio —28 a. C., 8 a. C. y 14 d. C.— y que el de Quirinio en Judea es del año 6 d. C. Añade que la fecha de «4 a. C.» procede de la tradición evangélica y está discutida, y que Herodes el Grande murió en el 4 a. C., de modo que el censo de Quirinio del año 6 no cuadra con su reinado. La Wikipedia inglesa da para la muerte de Herodes un margen más amplio, entre el 5 a. C. y el 1 d. C.\n\nLos estudiosos críticos citados por la Wikipedia inglesa coinciden en que no hubo un solo censo de todo el Imperio bajo Augusto, en que Roma no cobraba impuestos directamente a los reinos clientes y en que ningún censo romano obligaba a la gente a trasladarse desde su casa a la de sus antepasados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que hacia el 4 a. C. Augusto ordenó un censo en todos los territorios, y que no se limitaba a contar personas y casas, sino también el patrimonio. Esa lectura lo presenta como una muestra de la «manía de control» del Imperio, que quería tener contados a la vez a sus súbditos y sus bienes. Es una cronología distinta de la que da la versión oficial, que solo documenta censos imperiales en el 28 a. C., el 8 a. C. y el 14 d. C."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, Augusto ordenó hacia el 4 a. C. un censo en todos los territorios que contaba personas, casas y patrimonio, muestra de la «manía de control» del Imperio."
+     "titulo": "Quirinio y el censo de Judea",
+     "cuando": "6 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial fecha en el año 6 d. C. el censo de Publio Sulpicio Quirinio en Judea. La Wikipedia inglesa explica que, tras deponer Augusto a Herodes Arquelao, su territorio se convirtió en provincia romana y Quirinio, legado de la provincia de Siria desde el 6 d. C., recibió el encargo de levantar el censo para establecer un impuesto sobre el patrimonio. El recuento anotaba los nombres de los propietarios de bienes gravables y su valor. Flavio Josefo sitúa la operación treinta y siete años después de la batalla de Actio (31 a. C.), y Casio Dio también fecha en el 6 d. C. el destierro de Arquelao.\n\nEl censo desencadenó una revuelta de judíos radicales, los zelotas, encabezada por Judas el Galileo. La Wikipedia inglesa señala que Judas lo rechazaba por contrariar la lectura tradicional de Éxodo 30:12 y porque llevaría a pagar impuestos en monedas paganas con la imagen del emperador. Judea quedó bajo administración y tasación directas de Roma; Galilea, de donde procedía José, seguía bajo Herodes Antipas."
+      }
+     ]
+    },
+    {
+     "titulo": "El censo del año 14 d. C.",
+     "cuando": "14 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el año 14 d. C., con Tiberio como colega, Augusto contó 4.937.000 ciudadanos, cifra que figura en la mayoría de las ediciones de las «Res Gestae». El texto quedó cerrado poco antes de su muerte, el 19 de agosto de ese año."
+      }
+     ]
+    },
+    {
+     "titulo": "El Evangelio de Lucas y el nacimiento de Jesús",
+     "cuando": "hacia 80 – 90 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Evangelio de Mateo sitúa el nacimiento de Jesús en tiempos de Herodes el Grande, y el de Lucas también lo afirma al presentar a Zacarías y a María en ese reinado; la Wikipedia inglesa fecha Lucas hacia el 80–90 d. C. Sin embargo, Lucas usa el censo de Quirinio para datar el nacimiento: un decreto de Augusto ordenaba empadronar a todo el mundo y José, vecino de Nazaret en Galilea, viajó con María a Belén para inscribirse.\n\nLa mayoría de los estudiosos críticos de la Biblia considera erróneo ese relato. La Wikipedia inglesa recoge varias explicaciones: el censo serviría para dar un motivo al viaje de Nazaret a Belén; para contraponer la obediencia de la pareja a la rebeldía de los zelotas; y para cumplir el salmo 87:6. El sacerdote y biblista Joseph Fitzmyer lo llama un recurso puramente literario; Raymond E. Brown propone que el origen galileo de Judas pudo llevar al evangelista a pensar que Galilea estaba sujeta al censo; y E. P. Sanders concede que Lucas pudo ampliar el episodio para dar un motivo al viaje, un error histórico relativamente leve para su época. Además, Hechos sitúa la revuelta de Judas después de la de Teudas, cuatro décadas posterior."
+      }
+     ]
+    },
+    {
+     "titulo": "Los intentos de defender el relato",
+     "cuando": "siglos II – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ya en el siglo II, Justino Mártir afirmó que los registros del censo seguían disponibles y probaban el nacimiento en Belén; el filólogo Félix Scheidweiler lo considera una suposición falsa. Tertuliano lo atribuyó a un censo de Judea hecho por Sentio Saturnino, gobernador de Siria entre el 9 y el 7 a. C. Eusebio de Cesarea lo fechó en el 3/2 a. C., en línea con Lucas 3:1 y 3:23; y Orosio, en el siglo V, habló de un censo de juramento de fidelidad al emperador que habría incluido al recién nacido. Josefo menciona un censo semejante de los judíos, quizá el año anterior a la muerte de Herodes, del que se apartaron 6000 fariseos.\n\nEntre los siglos XX y XXI varios estudiosos han intentado defender la historicidad del relato. Paul Barnett supone un censo no fiscal anterior a Quirinio; Wayne Brindle (1984) ve una traducción ambigua y un censo anterior durante Herodes, con Quirinio compartiendo el gobierno de Siria con Saturnino; James Nollet (2012) afirma que Quirinio gobernó dos veces y que hubo un censo universal en el 2 a. C.; Anthony Giambrone (2021) pide una lectura más generosa; I. Howard Marshall (1978) y Brook Pearson (1999) proponen traducir que el censo ocurrió «antes» de Quirinio; Colin Humphreys (1995) piensa en un censo no fiscal de los últimos años de Herodes; John Rhoads (2011) cree que Josefo duplicó por error una revuelta anterior de Judas; y David J. Armitage sostiene que la cronología podía subordinarse a la narración y que Lucas hace una digresión anacrónica. El seminario bautista Southeastern (2024) sugiere que Lucas solo toma el censo de Quirinio como referencia.\n\nOtros historiadores, como Ralph Martin Novak, responden que la carrera de Quirinio y los nombres y fechas de los gobernadores están bien documentados y que no hubo tiempo antes del 6 d. C. en que pudiera haber gobernado Siria; Géza Vermes califica los intentos de «acrobacias exegéticas». La conferencia de obispos católicos de Estados Unidos considera que ninguno de los intentos ha prosperado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El censo de bienes con fines fiscales consta para Judea en el año 6 d. C. En lo leído no aparece un censo de todo el Imperio hacia el 4 a. C.; las cifras de Augusto son de ciudadanos. El Evangelio de Lucas liga el censo de Quirinio al nacimiento de Jesús y el de Mateo sitúa el nacimiento bajo Herodes, muerto antes: la contradicción sigue discutida. Para el 8 a. C., las traducciones de LacusCurtius y Livius dan 4.233.000; la de Fordham, 4.230.000."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído no aparece un censo de todo el Imperio hacia el 4 a. C.; las cifras de Augusto en las «Res Gestae» son de ciudadanos y no se sabe exactamente a quién cuentan. La ficha oficial insiste en que el censo de bienes con fines fiscales consta para Judea en el 6 d. C. y que la fecha de «4 a. C.» es discutida.\n\nLa contradicción entre Lucas, que ata el censo de Quirinio al nacimiento de Jesús, y Mateo, que lo sitúa bajo Herodes, muerto antes, sigue discutida: unos la tienen por error del evangelista y otros intentan defenderla. Tampoco coinciden las traducciones para el censo del 8 a. C.: las de LacusCurtius y Livius dan 4.233.000 y la de Fordham, 4.230.000."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -25331,17 +25772,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Cibeles",
       "url": "https://es.wikipedia.org/wiki/Cibeles",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Cybele",
       "url": "https://en.wikipedia.org/wiki/Cybele",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Taurobolium",
       "url": "https://en.wikipedia.org/wiki/Taurobolium",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Journal of Roman Studies: Symmachus y los cultos orientales",
@@ -25369,24 +25810,95 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Cibeles, la Gran Madre de Frigia, tenía su centro en Pesinunte; la precede la diosa Kubaba, de la Edad del Bronce."
+     "titulo": "La Gran Madre de Frigia",
+     "cuando": "Edad del Bronce – siglo III a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cibeles es una diosa madre de Anatolia. Los colonos griegos de Asia Menor adoptaron y adaptaron su culto frigio y lo difundieron por la Grecia continental y las colonias occidentales hacia el siglo VI a. C. En Frigia era probablemente la deidad suprema del Estado y la compañera o consorte divina de sus gobernantes mortales; una inscripción de un santuario rupestre de la primera mitad del siglo VI a. C. transmite el nombre Matar Kubileya, «Madre de la montaña». Se ha sugerido que su nombre y sus prácticas recibieron la influencia del culto de Kubaba, reina sumeria deificada de la Edad del Bronce, que la precede. En Grecia se asimiló en parte a Rea, Gea y Deméter; se la representaba con leones y, a partir del siglo V a. C., con un tambor de mano, y tenía un sacerdocio mendicante de eunucos, los galos, con ritos dedicados a su joven consorte Atis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El centro de su culto frigio era Pesinunte. Allí la diosa que los griegos identificaban con Cibeles tenía la forma de una piedra sin labrar de hierro meteórico negro; esa piedra anicónica fue la que se trasladó a Roma en el 204 a. C. En Grecia, el templo de Cibeles solía llamarse metroón. Algunos cultos se financiaban de forma privada y otros tenían templos de fundación pública, como Atenas y Olimpia."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 204 a. C., en plena segunda guerra púnica y siguiendo los libros sibilinos y el oráculo de Delfos, Roma trajo de Pesinunte la piedra negra de la diosa, con templo en el Palatino. En la colina Vaticana hubo un santuario, el Phrygianum; las obras de la basílica de San Pedro descubrieron unas 24 dedicatorias a la Magna Mater y Atis, la mayoría de romanos de alto rango tras el sacrificio de un toro."
+     "titulo": "La llegada oficial a Roma",
+     "cuando": "204 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Roma adoptó oficialmente el culto de Cibeles, la Magna Mater, en el año 14 de la segunda guerra púnica contra Cartago (204 a. C.). Un oráculo sibilino anunciaba que si Italia era invadida por un enemigo extranjero podría ser derrotado si Roma importaba la Magna Mater de Pesinunte, una piedra meteórica negra. Como el objeto de culto pertenecía a un aliado romano, el reino de Pérgamo, el Senado envió embajadores a pedir el consentimiento de su rey; de camino, el oráculo de Delfos confirmó que había que llevar a la diosa a Roma y que debía recibirla el mejor hombre de la ciudad. Publio Cornelio Escipión Nasica la recibió en Ostia, y las matronas más virtuosas, entre ellas Claudia Quinta, la condujeron al templo de la Victoria mientras se terminaba su templo en el monte Palatino. La piedra de Pesinunte se usó después como rostro de la estatua de la diosa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los romanos consideraban a Cibeles la madre de la antigua Troya y algunas de sus principales familias patricias decían descender de los troyanos. Su fiesta, las Megalesias, empezaba el 4 de abril, aniversario de la llegada; el 10 de abril la imagen de la diosa iba en procesión pública al Circo Máximo. En el Palatino, su templo se alzaba sobre una larga escalinata, sufrió un incendio en el 111 a. C. y Augusto lo restauró. Las clases altas patrocinaban las fiestas, aunque las delegaban en los ediles plebeyos. La ley religiosa romana prohibía a los ciudadanos participar en la procesión y en los misterios de la diosa, y a los esclavos presenciarlos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien describe la incorporación de la diosa a las deidades de Roma en el 204 a. C. con una piedra traída de Pesinunte; en ese punto coincide con la versión oficial."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, la diosa llegó en 204 a. C., su templo y el circo de Calígula y Nerón ocupaban la colina Vaticana y Claudio reformó el culto."
+     "titulo": "Claudio y el culto romano",
+     "cuando": "siglo I – II d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Roma, los galos y su culto quedaron bajo la autoridad suprema de los pontífices. Augusto eligió sacerdotes entre sus propios libertos para supervisar el culto de la Magna Mater y lo puso bajo control imperial. Los galos, sacerdotes eunucos de la diosa, estaban excluidos de la ciudadanía romana y de los derechos de herencia y vivían de la generosidad ajena; solo durante unos días al año, en las Megalesias, podían salir a pedir limosna. El emperador Claudio elevó a Atis al panteón romano y puso su culto bajo la supervisión de los quindecenviros; introdujo además el cargo superior de archigalo, reservado a un ciudadano romano que no era eunuco."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La fiesta de marzo en honor de Cibeles y Atis incluía el Canna intrat (15 de marzo), el Arbor intrat (22 de marzo, formalizado como parte del calendario oficial bajo Claudio), tres días de luto, el Dies Sanguinis o Día de la Sangre (24 de marzo), las Hilaria (25 de marzo), la Lavatio (27 de marzo) y el Initium Caiani (28 de marzo). Los estudiosos discuten si todo el ciclo se estableció bajo Claudio o fue creciendo con el tiempo; se cree que la secuencia completa era oficial en tiempos de Antonino Pío (138–161), aunque en los fastos conservados solo aparece en el Calendario de Filócalo (354 d. C.)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Claudio reformó el culto a partir del año 43 d. C. Lo leído confirma la intervención de Claudio en el culto de Atis, la creación del archigalo y la formalización del Arbor intrat, pero no fecha esa reforma en el año 43."
+      }
+     ]
+    },
+    {
+     "titulo": "El taurobolio y la élite romana",
+     "cuando": "134 – siglo IV d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El taurobolio era el sacrificio de un toro; el criobolio, el de un carnero. Entre los siglos II y IV se vinculó especialmente a la Magna Mater: a partir del año 159 todas las inscripciones privadas de taurobolio mencionan a la diosa. Antonino Pío añadió el taurobolio e instituyó el archigalo con motivo de sus vicenalias, en 158–159. La primera referencia fechada a la Magna Mater en una inscripción de taurobolio es del año 160. El primer taurobolio atestiguado en Italia se celebró en el 134 en Puteoli, en honor de Venus Caelestis.\n\nEl relato más vivido del taurobolio —el sacerdote en una fosa cubierta de tablas perforadas, empapado por la sangre del toro— procede del poema antipagano del cristiano Prudencio, de finales del siglo IV, y su fiabilidad está cuestionada: las inscripciones anteriores sugieren un rito menos cruento y menos elaborado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El elevado coste del taurobolio reservaba la iniciación a la clase más alta de Roma; incluso el criobolio quedaba fuera del alcance de los pobres. En los siglos II y III se ofrecía por el bienestar del emperador, del Imperio o de la comunidad; en los siglos III y IV, por la purificación o el renacimiento del individuo, que decía haber renacido «para la eternidad», con un efecto que se renovaba a los veinte años. Podían participar hombres y mujeres. El último taurobolio público que consta por inscripción se celebró por Diocleciano y Maximiano en Mactar (Numidia) a finales del siglo III."
+      }
+     ]
+    },
+    {
+     "titulo": "El santuario vaticano y sus inscripciones",
+     "cuando": "295 – 390 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los trabajos de preparación del terreno para la basílica de San Pedro, en la colina vaticana, sacaron a la luz un santuario conocido como el Phrygianum, con unas 24 dedicatorias a la Magna Mater y Atis. Muchas se perdieron; la mayoría de las conservadas fueron dedicadas por romanos de alto rango después de un taurobolio, y ninguno de los dedicantes era sacerdote de la Magna Mater ni de Atis: varios tenían sacerdocios de otros cultos. La ficha precisa que las dedicatorias del santuario vaticano se datan entre 305 y 390 y que casi todas se hallaron en 1609 bajo la fachada de San Pedro; el emplazamiento exacto del Phrygianum se discute."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La inscripción taurobólica más antigua conocida de Roma es del año 295 (CIL VI 505). También consta un altar del 374 (CIL VI 499): un ara hallada a comienzos del siglo XVII en los cimientos de San Pedro, con la dedicatoria de Clodio Hermogeniano tras un taurobolio, fechada en el 374 por el consulado de Graciano y Equicio. En Roma, el lugar de celebración del taurobolio se sitúa cerca del solar de San Pedro, donde aparecieron varios altares e inscripciones conmemorativas. El Initium Caiani del 28 de marzo se interpreta a veces como iniciaciones en el Gaianum, cerca del santuario del Phrygianum en la colina vaticana."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que había altares de Cibeles aún después de Constantino, como el del 295 y el del 374, y que el circo de Calígula y Nerón compartía la colina con el templo. Que existieran los altares de esas fechas consta en la ficha; que el circo ocupara la colina no aparece en los artículos leídos. Hay además quien lee en la basílica de San Pedro una continuidad del culto: la versión oficial califica expresamente esa continuidad como una tesis, no como un hecho comprobado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La llegada de la diosa y el santuario vaticano constan. Que en el mismo lugar haya luego una basílica cristiana no demuestra continuidad de culto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La llegada de la diosa y el santuario vaticano constan: bajo San Pedro apareció el Phrygianum con unas 24 dedicatorias a la Magna Mater y Atis. Lo que no consta es que la basílica de San Pedro continúe el culto de Cibeles. Que en el mismo lugar se levante luego un templo cristiano no demuestra por sí solo continuidad de culto, y la versión oficial califica esa lectura como tesis.\n\nTampoco está fijado el emplazamiento exacto del Phrygianum, y ni la ficha ni los artículos leídos sitúan en la colina vaticana el circo de Calígula y Nerón. Sigue discutiéndose si el ciclo completo de fiestas de marzo se organizó bajo Claudio o fue creciendo con el tiempo, y la fiabilidad del relato de Prudencio sobre el taurobolio."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -28874,7 +29386,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): First Council of Nicaea",
       "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Chronography of 354",
@@ -28884,12 +29396,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Concilio de Nicea I",
       "url": "https://es.wikipedia.org/wiki/Concilio_de_Nicea_I",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Chronograph of 354",
       "url": "https://en.wikipedia.org/wiki/Chronograph_of_354",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -28911,24 +29423,89 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La disputa que lo motivó surgió en Alejandría entre 318 y 322, sobre la naturaleza de Jesús y su relación con Dios Padre."
+     "titulo": "De Alejandría a Nicea: el origen de la disputa",
+     "cuando": "313 – 324",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 313, los emperadores Constantino y Licinio acordaron el Edicto de Milán, que completaba el de tolerancia de Galerio y aseguraba a los cristianos la libertad de culto. Constantino derrotó definitivamente a Licinio en 323 en la batalla de Crisópolis y quedó como dueño único del Imperio. Para entonces la Iglesia estaba dividida por una disputa surgida en Alejandría entre 318 y 322 sobre la naturaleza de Jesús y su relación con Dios Padre: Alejandro de Alejandría y su discípulo Atanasio sostenían que el Hijo había sido engendrado por el Padre desde su propio ser y no tenía principio; el presbítero Arrio y sus partidarios, como Eusebio de Nicomedia, afirmaban que el Hijo era la primera creación de Dios y que, creado, no era Dios mismo. Un sínodo local condenó a Arrio y lo excomulgó; él buscó apoyo por las iglesias de Oriente y sus adversarios circularon cartas.\n\nConstantino envió al obispo Osio de Córdoba con una carta para reconciliar a las partes, pero la gestión fracasó. Un concilio de obispos orientales en Antioquía respaldó a Alejandro y condenó a Arrio, y Hosio impulsó la convocatoria de una asamblea general. El lugar previsto fue primero Ancira y después Nicea de Bitinia, cerca de la capital imperial de Nicomedia, lo que facilitaba la asistencia del emperador; este también quería celebrar allí sus veinte años de reinado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que el debate arriano era secundario para Roma. Las fuentes leídas no lo corroboran: presentan la disputa sobre la divinidad del Hijo como el motivo principal de la convocatoria, aunque el concilio trató también otros asuntos; de la Iglesia de Roma solo asistieron dos presbíteros como representantes del papa Silvestre I."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Constantino convocó a los obispos en Nicea de Bitinia, en el palacio imperial, en 325, y asistió a las sesiones; pudo presidir Osio de Córdoba. Las fuentes discrepan en las fechas: de mayo a julio o del 20 de mayo al 19 de junio. Resolvió la cuestión arriana, redactó la primera parte del credo, fijó la observancia uniforme de la Pascua y dictó cánones."
+     "titulo": "La asamblea de Nicea y el papel de Constantino",
+     "cuando": "325 (mayo – julio; otras fuentes: 20 de mayo – 19 de junio)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El concilio se celebró en el palacio imperial de Nicea de Bitinia, actual İznik, Turquía, y está considerado el primer concilio ecuménico de la cristiandad. Las fuentes discrepan sobre las fechas: según la enciclopedia inglesa, de mayo a finales de julio de 325; según la hispana, del 20 de mayo al 19 de junio. Constantino invitó a unos 1800 obispos con sede en el Imperio, pero solo acudió un número incierto: los informes contemporáneos van de 250 a 300 y la tradición fijó 318; las listas de firmantes suman 200–220 nombres. Casi todos eran obispos orientales; dos presbíteros representaron al papa Silvestre I y también estaba Arrio con algunos defensores. El concilio fue convocado por Constantino y pudo ser presidido por Osio de Córdoba. El emperador asistió, intervino en los debates en griego y no votaba: le tocaba ratificar las decisiones del clero. Pronunció un discurso de bienvenida en latín y costeó con el erario imperial los viajes y el alojamiento de los obispos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Constantino como Pontífice Máximo que reunió a todos los obispos en Nicea para obtener un solo credo y que, aunque no votaba, marcaba el rumbo. La versión oficial y la enciclopedia reconocen la convocatoria imperial y su influencia, pero matizan: no era obispo ni miembro con voto y su papel fue ratificar lo decidido por los obispos; algunos autores dudan de que pudiera mandar en teología y otros sostienen que influyó activamente. Unos y otros coinciden en que buscaba la paz religiosa y la unidad de la Iglesia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros autores llevan más lejos la lectura política y sostienen que Constantino nunca fue cristiano y que actuó por estrategia, apoyándose en la tesis de Rodney Stark. La versión oficial rechaza que el concilio fuera una maniobra puramente política y recuerda que Constantino se bautizó poco antes de morir; la enciclopedia añade que lo bautizó el obispo arriano Eusebio de Nicomedia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, Constantino, como Pontífice Máximo, reunió a los obispos para tener un solo credo, no votaba pero marcaba el rumbo; el debate arriano era secundario para Roma."
+     "titulo": "El credo niceno y la condena de Arrio",
+     "cuando": "325",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El concilio redactó un símbolo de fe —la primera parte del Credo niceno, primera doctrina cristiana uniforme— y lo hizo incompatible con el arrianismo. El texto afirmaba que el Hijo es «de la misma sustancia» que el Padre (homoousios, consustancial). La enciclopedia inglesa recoge que Eusebio de Cesarea atribuyó a Constantino la propuesta de esa palabra, aunque su significado preciso quedó abierto a disputa. Al final del credo se añadieron anatemas contra las tesis arrianas. Todos los obispos salvo dos lo suscribieron; Teónas de Marmárica y Segundo de Ptolemaida se negaron a firmar y fueron, junto con Arrio, excomulgados y desterrados a Iliria. Constantino ordenó confiscar y quemar las obras de Arrio y declaró enemigos del cristianismo a sus partidarios. El concilio también resolvió el cisma meleciano: Melecio conservó el título episcopal, pero no pudo ordenar clero y sus ordenaciones se consideraron inválidas.\n\nLa enciclopedia añade que el emperador suavizó sus órdenes a los tres meses y acabó simpatizando con los arrianos; Arrio fue readmitido más tarde y murió antes de reincorporarse a la Iglesia. No hay constancia de que el concilio discutiera el canon bíblico."
+      }
+     ]
+    },
+    {
+     "titulo": "La Pascua uniforme y los cánones",
+     "cuando": "325 – siglo IV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Otro acuerdo del concilio fue fijar la observancia uniforme de la Pascua. Se adoptó el método de Roma y Alejandría frente a la oposición de varios obispos orientales: la fecha debía caer en domingo de un mes lunar calculado según criterios cristianos, con independencia del calendario judío. La enciclopedia precisa que el concilio solo fijó esos dos principios —independencia de la Pascua judía y uniformidad— y no detalló el cálculo, que se elaboró en la práctica durante siglos y siguió generando disputas.\n\nEl concilio promulgó veinte cánones o reglas de disciplina, aunque el número exacto se discute. Entre otras disposiciones organizó la Iglesia por regiones y diócesis, reconoció la superioridad de las sedes de Roma, Alejandría y Antioquía y un honor especial para Jerusalén, y reguló las ordenaciones y los traslados de clero."
+      }
+     ]
+    },
+    {
+     "titulo": "La Navidad: lo que el concilio no fijó",
+     "cuando": "354",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La referencia más antigua a la Navidad como fiesta anual el 25 de diciembre es el Cronógrafo de 354, una compilación cronológica y calendárica hecha en Roma por el calígrafo Furio Dionisio Filócalo para el cristiano Valentino. En su lista de mártires figura «VIII kal. Ian. natus Christus in Betleem Iudeae» («el octavo día antes de las calendas de enero, nacimiento de Cristo en Belén de Judea»). El concilio de Nicea no fijó esa fecha ni la trató."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que la fecha del 25 de diciembre salió del concilio de Nicea. La versión oficial y el Cronógrafo de 354 lo contradicen: la primera mención cristiana de esa fecha es del año 354, casi treinta años posterior al concilio."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Nicea: décadas de disputa",
+     "cuando": "325 – 381",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El concilio no resolvió pacíficamente la cuestión. Durante décadas Constantino y sus sucesores alternaron el apoyo entre arrianos y nicenos: su hijo Constancio II y Valente fueron emperadores arrianos en Oriente, y obispos nicenos como Eustacio de Antioquía (330), Atanasio (335) y Marcelo de Ancira (336) fueron depuestos y desterrados. Los arrianos y melecianos recuperaron casi todos los derechos que habían perdido y el arrianismo se extendió, entre otros, entre los pueblos germánicos, donde lo había propagado el obispo godo Ulfilas. El rey visigodo Recaredo se convirtió al catolicismo en el siglo VI, y se considera a Grimoaldo de Lombardía el último rey arriano de Europa, en el siglo VII.\n\nEn 381 el emperador Teodosio estableció el credo de Nicea como norma de su dominio y convocó el Concilio de Constantinopla, que declaró al Espíritu Santo consustancial con el Padre y el Hijo y empezó a perfilar la doctrina trinitaria. Arrio fue anatematizado de nuevo como hereje en ese concilio."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La convocatoria imperial y la búsqueda de consenso en la Iglesia dentro del imperio constan. Cuánto pesó el interés político frente al doctrinal es discusión abierta; la fecha de Navidad no sale de este concilio según lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La convocatoria imperial, la búsqueda de consenso en la Iglesia dentro del Imperio y los principales acuerdos del concilio constan. Cuánto pesó el interés político frente al doctrinal sigue siendo discusión abierta. Las fuentes tampoco coinciden en el número de asistentes, en la fecha exacta de apertura y cierre ni en quién presidió con certeza: Osio de Córdoba pudo hacerlo. No se conservan actas detalladas, de modo que la secuencia exacta de los debates es incierta, y tampoco es seguro que Constantino propusiera personalmente el término homoousios. Según lo leído, la fecha de Navidad no sale de este concilio."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -29288,7 +29865,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Edicto de Tesalónica",
       "url": "https://es.wikipedia.org/wiki/Edicto_de_Tesal%C3%B3nica",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Concilio ecuménico",
@@ -29298,7 +29875,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Ecumenical council",
       "url": "https://en.wikipedia.org/wiki/Ecumenical_council",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Edicto de Tesalónica",
@@ -29313,12 +29890,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Concilio ecuménico",
       "url": "https://es.wikipedia.org/wiki/Concilio_ecum%C3%A9nico",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Concilio ecuménico (tabla de los siete primeros y su convocante)",
       "url": "https://es.wikipedia.org/wiki/Concilio_ecum%C3%A9nico",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -29332,24 +29909,85 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Un concilio ecuménico reúne a los obispos para definir doctrina y disciplina. El edicto de Tesalónica, del 27 de febrero de 380, de Teodosio, hizo del cristianismo niceno la religión oficial del imperio."
+     "titulo": "Nicea I y el precedente imperial",
+     "cuando": "313 – 325",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un concilio ecuménico o general es un sínodo solemne al que se convoca a todos los obispos cristianos para definir cuestiones de doctrina, moral y disciplina. «Ecuménico» viene del griego y significa «del mundo habitado»; en la Antigüedad tardía designaba ante todo el Imperio romano. En 313, Constantino I y Licinio pactaron el Edicto de Milán, que daba tolerancia y libertad de culto a los cristianos. En 325, Constantino convocó en Nicea de Bitinia el primer concilio ecuménico: la enciclopedia hispana lo presenta como convocado por Constantino I con el papa Silvestre I y presidido por el emperador y por el obispo Osio de Córdoba. El concilio formuló la primera versión del Credo niceno, definió la divinidad de Cristo, condenó el arrianismo y ordenó la celebración uniforme de la Pascua."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Al año siguiente Teodosio convocó el primer concilio de Constantinopla. El de 869-870, convocado por Basilio I, depuso a Focio; la Iglesia católica lo cuenta como octavo y la ortodoxa no lo acepta. Después, los concilios que Roma reconoce se celebraron en Occidente."
+     "titulo": "El edicto de Tesalónica y Constantinopla I",
+     "cuando": "380 – 381",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 27 de febrero de 380, Teodosio I, con Graciano y Valentiniano II, promulgó el edicto de Tesalónica (Cunctos populos), que hizo del cristianismo niceno la religión oficial del Imperio romano. La enciclopedia precisa que no prohibía las religiones no cristianas, sino las versiones del cristianismo consideradas heréticas, como el arrianismo. Al año siguiente, en 381, Teodosio convocó el primer concilio de Constantinopla. Fue presidido sucesivamente por los patriarcas Timoteo de Alejandría, Melecio de Antioquía, Gregorio Nacianceno y Nectario de Constantinopla, y no participó ningún representante de la Iglesia occidental. El concilio formuló la versión definitiva del símbolo niceno-constantinopolitano, definió la divinidad del Espíritu Santo y condenó a los seguidores de Macedonio I, que la negaban. Un nuevo edicto imperial dio carácter legal a sus conclusiones. La enciclopedia señala que Teodosio incluyó al clero en el funcionariado y que la injerencia del poder imperial en la Iglesia, el «cesaropapismo», empezó a preocupar a los obispos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Imperio buscaba imponer un único credo y que el edicto de Tesalónica y la serie de concilios ecuménicos fueron sus instrumentos. La versión oficial reconoce que el edicto hizo oficial el cristianismo niceno, pero no da por probado un control deliberado: el grado de control tendría que verse concilio por concilio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, los ocho primeros concilios en Oriente y siete en Occidente tuvieron patrocinio imperial, y concluye que el Imperio controlaba así la Iglesia."
+     "titulo": "Los concilios orientales de 431 a 787",
+     "cuando": "431 – 787",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los siete primeros concilios ecuménicos, reconocidos en todo o en parte por católicos y ortodoxos, fueron convocados por emperadores romanos y celebrados en Oriente; el obispo de Roma no asistió a ellos, aunque envió legados a algunos. Tras Nicea I y Constantinopla I siguieron cinco concilios orientales más. Éfeso (22 de junio – 17 de julio de 431), convocado por Teodosio II y presidido por Cirilo de Alejandría, condenó como erróneas las enseñanzas de Nestorio, afirmó que Jesús es una sola persona y proclamó a María Madre de Dios; de él resultó el cisma nestoriano. Calcedonia (8 de octubre – 1 de noviembre de 451), convocado por Marciano y presidido por el patriarca Anatolio de Constantinopla, proclamó que Cristo es totalmente divino y totalmente humano, dos naturalezas en una persona, y rechazó el monofisismo; las Iglesias ortodoxas orientales no lo aceptan. Constantinopla II (5 de mayo – 2 de junio de 553), convocado por Justiniano I y presidido por el patriarca Eutiquio, confirmó las doctrinas trinitaria y cristológica y condenó los Tres Capítulos. Constantinopla III (7 de noviembre de 680 – 16 de septiembre de 681), convocado y presidido en persona por Constantino IV, definió en Cristo dos voluntades, divina y humana, y condenó el monotelismo. Nicea II (24 de septiembre – 23 de octubre de 787), convocado por Irene, regente de su hijo Constantino VI, y presidido por el patriarca Tarasio, restauró la veneración de las imágenes sagradas y fue ratificado por el papa Adriano I."
+      }
+     ]
+    },
+    {
+     "titulo": "Constantinopla IV, Focio y el concilio rival de 879–880",
+     "cuando": "869 – 880",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El octavo de los concilios orientales, Constantinopla IV (869–870), fue convocado por el emperador bizantino Basilio I. Depuso y excomulgó al patriarca Focio de Constantinopla y rehabilitó a Ignacio de Constantinopla. La Iglesia católica lo cuenta como octavo concilio ecuménico; la Iglesia ortodoxa no lo acepta y lo revocó en otro concilio de Constantinopla, celebrado en 879–880 y convocado por el mismo Basilio I, que rehabilitó a Focio y condenó la adición al Credo niceno de la cláusula Filioque. Ese concilio de 879–880 no es aceptado por la Iglesia católica, aunque algunos teólogos ortodoxos lo llaman cuarto concilio de Constantinopla. Con Constantinopla IV se cierra la serie de ocho concilios orientales de la ficha; los siguientes que Roma reconoce en el periodo estudiado se celebraron en Occidente."
+      }
+     ]
+    },
+    {
+     "titulo": "Los siete concilios occidentales convocados por papas",
+     "cuando": "1123 – 1312",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Occidente, la Iglesia católica reconoce siete concilios celebrados entre 1123 y 1312, todos convocados por papas, que los presidían o enviaban un legado; para su validez era necesaria la sanción del papa. Letrán I, convocado por Calixto II en diciembre de 1122 tras el Concordato de Worms, terminó en 1123 y abolió el derecho que reclamaban los príncipes a investir dignidades y recibir beneficios eclesiásticos. Letrán II (1139), convocado por Inocencio II, dictó decretos disciplinarios sobre el clero y declaró inválidos los matrimonios contraídos por clérigos después de su ordenación. Letrán III (1179), bajo Alejandro III, condenó a albigenses y valdenses y la simonía. Letrán IV (1215), bajo Inocencio III, condenó varias herejías, entre ellas la albigense y la valdense, y elaboró un credo más extenso. Lyon I (1245), presidido por Inocencio IV, excomulgó y depuso al emperador Federico II y convocó una cruzada encabezada por Luis IX de Francia. Lyon II (1274), convocado por Gregorio X, logró una breve unión con la Iglesia ortodoxa y promulgó normas para la elección del papa. Vienne (1311–1312), convocado por Clemente V, el primer papa residente en Aviñón, trató los errores de los templarios y otros grupos, abolió la orden del Temple y dictó normas para reformar al clero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que los ocho primeros concilios orientales y los siete occidentales, de Letrán I (1123) a Vienne (1311–1313), tuvieron patrocinio imperial, que el Imperio controlaba así a la Iglesia y que todos los papas eran ciudadanos romanos. Esta lectura choca con la versión oficial y con la enciclopedia en dos puntos: Vienne se celebró en 1311–1312, y los concilios latinos fueron convocados y presididos por papas, no por emperadores. El patrocinio imperial consta, en cambio, en los ocho concilios orientales, convocados por emperadores romanos o bizantinos."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué concilios son ecuménicos y desde cuándo",
+     "cuando": "Siglos V – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No todas las Iglesias aceptan la misma lista. La Iglesia católica reconoce veintiún concilios ecuménicos; la ortodoxa, siete; la Iglesia del Oriente acepta los dos primeros; las Iglesias ortodoxas orientales aceptan tres, y algunas también el segundo de Éfeso. Luteranos y anglicanos reconocen con matices los primeros concilios, y los protestantes suelen verlos como instituciones humanas falibles. En la propia Iglesia católica hubo cambios: hasta el siglo XI se reconocían siete concilios; en tiempos de Gregorio VII los canonistas elevaron a ecuménico el de Constantinopla de 869–870, y en el siglo XVI se reconoció como ecuménicos a los de Letrán y Lyon y a los posteriores. En Oriente, algunos teólogos consideran ecuménicos otros concilios, como el de 879–880 o el de Constantinopla de 1341–1351, sin reconocimiento general."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores añaden que el Imperio quería un único credo y que la totalidad de los papas eran ciudadanos romanos. La versión oficial no califica de hecho ese control deliberado; la enciclopedia muestra que la lista de concilios reconocidos varió con el tiempo y que la aceptación de un concilio como ecuménico depende de cada Iglesia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El patrocinio imperial de concilios consta. Qué concilios son ecuménicos depende de cada Iglesia, y el grado de control tendría que verse concilio por concilio."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El patrocinio imperial de los concilios orientales consta. Qué concilios son ecuménicos depende de cada Iglesia, y el grado de control imperial sobre cada uno tendría que verse concilio por concilio. En las fuentes leídas no se ha comprobado que todos los papas fueran ciudadanos romanos ni que los concilios occidentales tuvieran patrocinio imperial; la cronología de Vienne que da la lectura minoritaria (1311–1313) no coincide con la oficial (1311–1312). Tampoco hay una lista única de concilios aceptada por todas las confesiones."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -31898,7 +32536,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Solidus",
       "url": "https://en.wikipedia.org/wiki/Solidus",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Constantino I",
+      "url": "https://es.wikipedia.org/wiki/Constantino_I",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Constantinopla",
+      "url": "https://es.wikipedia.org/wiki/Constantinopla",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -31916,29 +32564,75 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En el siglo III la emisión de moneda sin valor propio para pagar el gasto público trajo una inflación desbocada, y Diocleciano intentó sin éxito restablecer una acuñación fiable de plata y vellón. Él mismo introdujo el sólido de oro en emisiones pequeñas."
+     "titulo": "La crisis monetaria que heredó Constantino",
+     "cuando": "Siglo III – 305",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo III, emitir moneda sin valor propio para pagar el gasto público trajo una inflación desbocada. Diocleciano intentó sin éxito restablecer una acuñación fiable de plata y vellón. Él mismo introdujo el sólido de oro, pero solo en emisiones pequeñas."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Constantino lo relanzó para circulación general hacia 312, a razón de 72 piezas por libra de oro, unos 4,5 gramos; fue patrón de las monedas bizantina y europeas durante más de mil años. Renunció a restaurar la plata, y las piezas de bronce siguieron devaluándose junto al patrón oro. Fundó Constantinopla sobre Bizancio en 324 y la inauguró el 11 de mayo de 330. Apoyó con dinero a la Iglesia, levantó basílicas, entre ellas la antigua de San Pedro, y eximió al clero de ciertos impuestos."
+     "titulo": "El sólido de oro",
+     "cuando": "306 – c. 324",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Flavio Valerio Constantino nació en Naissus hacia 272–288 y fue emperador romano desde el 25 de julio de 306 hasta su muerte, el 22 de mayo de 337. Hacia 312 relanzó el sólido para circulación general, a razón de 72 piezas por libra de oro de unos 326,6 gramos; cada una pesaba 24 carates, unos 4,5 gramos, y era de oro muy puro (en la práctica, por los límites del refinado, solía rondar los 23 quilates, el 95,8 %). Cada sólido equivalía a 275 000 denarios cada vez más devaluados, cuando el denario conservaba apenas un 5 % de la plata de tres siglos y medio antes.\n\nRenunció a restaurar la plata, y las piezas de bronce siguieron perdiéndose de valor junto al patrón de oro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Constantino, para costear la expansión, emitió dinero por decreto sin valor intrínseco. Esa lectura choca con la versión académica recogida en la ficha: su gran reforma fue el sólido de oro, una moneda con respaldo metálico que Diocleciano solo había emitido en pequeñas cantidades; la moneda de valor fiduciario fue el bronce."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La acuñación creciente fue unida a su política religiosa, con la confiscación de estatuas de oro, plata y bronce. El autor antiguo de «De rebus bellicis» sostenía que la política monetaria ensanchó la distancia entre clases: el oro estable favorecía a los ricos y los pobres cargaban con un bronce cada vez peor."
+     "titulo": "Constantinopla, la nueva capital",
+     "cuando": "324 – 11 de mayo de 330",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras vencer a Licinio en 324, Constantino quedó como emperador único. En conmemoración de la victoria decidió fundar una gran ciudad sobre la vieja Bizancio, que fue casi completamente demolida. Llevaría su nombre, Constantinopla («ciudad de Constantino»), y sería una «Nueva Roma» con su propio Senado, en el que a diferencia del de Roma la mayoría de los miembros eran cristianos.\n\nEl domingo 8 de noviembre de 324 se delimitó el perímetro con ceremonias solemnes; el historiador Filostorgio cuenta que Constantino trazó los límites con su lanza, al modo de un fundador griego. Las murallas se terminaron en 328 y las obras duraron seis años. El 11 de mayo de 330 Constantino inauguró la ciudad con ritos tradicionales que duraron cuarenta días, celebrados en el Hipódromo y culminados con el desfile de la imagen dorada de Tyche, personificación de la ciudad, que tenía unos 30 000 habitantes; un par de siglos después había alcanzado el medio millón. El nombre aparece como Constantinopolis en monedas conmemorativas de la década de 330.\n\nLa ciudad fue embellecida a costa de otras ciudades del Imperio: se trasladaron mosaicos, esculturas, columnas y obeliscos desde Alejandría, Éfeso y, sobre todo, Atenas. En el foro se emplazó una columna con una estatua de Apolo a la que Constantino hizo quitar la cabeza para colocar una réplica de la suya. El emperador prometió a los dueños de casas donaciones de tierras de propiedades imperiales en Asiana y Póntica para estimular la construcción privada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria enlaza la supuesta emisión de dinero sin respaldo con el coste de esta expansión: el dinero por decreto habría servido para sufragar la nueva capital y el engrandecimiento del Imperio. Coincide con la versión académica en que Constantino tomó Bizancio y le dio su nombre, pero difiere en cómo lo financió."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, Constantino, para costear la expansión, emitió dinero por decreto sin valor intrínseco, usó el credo y el clero para detectar focos de rebelión y mandó construir la basílica de San Pedro."
+     "titulo": "La Iglesia, el clero y el oro",
+     "cuando": "312 – 337",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Constantino sostuvo a la Iglesia con dinero y privilegios. Contribuyó con su fortuna personal a iglesias como el Santo Sepulcro de Jerusalén, la Natividad de Belén y San Pablo Extramuros en Roma; mandó construir la basílica de San Pedro en el Vaticano, la mayor de sus iglesias, y edificó basílicas en Roma entre 312 y 325. Eximió a los clérigos de todo cargo y obligación pública y de ciertos impuestos para que pudieran dedicarse al servicio divino, decretó la exención de impuestos para los cultos cristianos y les devolvió los bienes confiscados durante las persecuciones. También reconoció a los obispos la facultad de arbitrar con el mismo rango que los tribunales civiles.\n\nLa acuñación creciente fue unida a esa política religiosa por la vía de la confiscación de estatuas de oro, plata y bronce. Un escrito antiguo, «De rebus bellicis», sostenía que la política monetaria ensanchó la distancia entre las clases: el oro estable favorecía a los ricos y los pobres cargaban con un bronce cada vez peor.\n\nLa propaganda de la moneda fue cambiando con la religión del emperador: hasta 322 los reversos mezclaban divinidades paganas con figuras alegóricas o militares; a partir de ese año desaparecieron los dioses y la leyenda Sol Invictus, aunque no fueron sustituidos por símbolos cristianos en la propia moneda. Desde finales de 324 desapareció el título Invictus, reemplazado por Victor."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que Constantino usó el credo y el clero para detectar brotes de insurrección, además de mandar construir la antigua basílica de San Pedro. La versión académica sí le atribuye la orden de levantar San Pedro y su apoyo a la Iglesia, pero no describe al clero como una red de vigilancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué quedó del sólido",
+     "cuando": "337 – 1092",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El sólido fue la moneda de oro principal del comercio en Europa occidental desde la Antigüedad tardía hasta la Alta Edad Media. En Bizancio se mantuvo casi sin cambios de peso, tamaño y pureza hasta el siglo X, y desde mediados del siglo XI se acuñó en flanes cóncavos. Entre los siglos IV y XI las acuñaciones se hicieron sobre todo en la ceca de Constantinopla. La ficha lo tenía por patrón de las monedas bizantinas y europeas durante más de mil años; el artículo consultado precisa que su peso se mantuvo relativamente constante durante siete siglos y que su deterioro final llegó en el siglo XI.\n\nLa pérdida de oro se aceleró bajo Miguel IV (1034–1041): unos 21 quilates con Constantino IX, 18 con Constantino X, 16 con Romano IV, 14 con Miguel VII, 8 con Nicéforo III y entre 0 y 8 en los primeros once años de Alejo I. En 1092 Alejo I Komnenos lo suprimió y lo sustituyó por el hiperpiron, de unos 20,5 quilates.\n\nEl sólido funcionó también como unidad de peso (1/72 de libra romana) y, en la Europa medieval, como unidad de cuenta de 12 denarios. Su nombre derivó en el sou francés, el soldo italiano y el sueldo español, y está en el origen de la palabra «soldado»; inspiró el zolotnik ruso y el dinar omeya."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La basílica consta, y también que hubo moneda de bronce de valor fiduciario; pero la gran reforma de Constantino fue una moneda de oro, lo contrario de una moneda sin respaldo. En lo buscado no aparece el uso del clero para detectar rebeliones."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La basílica de San Pedro está documentada, y también que hubo moneda de bronce de valor fiduciario; pero la gran reforma de Constantino fue una moneda de oro, lo contrario de una moneda sin respaldo. En lo consultado no aparece el uso del clero para detectar rebeliones. Tampoco consta que el sólido se emitiera sin valor intrínseco ni que la expansión de Constantinopla se pagara con dinero fiduciario."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -33337,7 +34031,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Carlomagno",
       "url": "https://es.wikipedia.org/wiki/Carlomagno",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Charlemagne",
@@ -33368,6 +34062,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Descent from antiquity (artículo con avisos de fuentes)",
       "url": "https://en.wikipedia.org/wiki/Descent_from_antiquity",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (es): Arnulfo de Metz",
+      "url": "https://es.wikipedia.org/wiki/Arnulfo_de_Metz",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -33389,29 +34088,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Carlomagno, hijo de Pipino el Breve, era rey de los francos desde 768 y de los lombardos desde 774. Ya en 754 él y su hermano habían sido ungidos por el papa Esteban junto a su padre. Su linaje se remonta a Arnulfo de Metz y Pipino de Landen."
+     "titulo": "Los antepasados francos de Carlomagno",
+     "cuando": "Hacia 582 – 774",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Arnulfo de Metz (hacia 582–640/641) fue obispo de Metz y consejero y mayordomo de palacio de los reyes merovingios de Austrasia; dejó el cargo para retirarse a Remiremont. Tuvo dos hijos con la aristócrata Doda: Ansegisel, mayordomo real y padre de Pipino de Heristal, y Clodulfo, que le sucedió como obispo. Su genealogía es debatida: la enciclopedia recoge que pudo ser hijo de Bodogisel o de Arnoaldo, su predecesor en la sede episcopal.\n\nPipino de Heristal, nieto de Arnulfo de Metz y de Pipino de Landen, venció en la batalla de Tertry (687) y quedó como único gobernante del reino franco. Le sucedió su hijo ilegítimo Carlos Martel, mayordomo de palacio, y a este sus hijos Carlomán y Pipino el Breve. Con la aprobación del papa Zacarías, Pipino depuso a Childerico III y fue ungido rey de los francos en 751; en 754 el papa Esteban II lo ungió de nuevo junto a sus hijos. Carlomagno, primogénito de Pipino el Breve y Bertrada de Laon, reinó desde 768 con su hermano Carlomán I, que murió en 771; en 774 fue también rey de los lombardos."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 25 de diciembre de 800 León III lo coronó emperador en Roma, aprovechando la deposición de Constantino VI y que el trono imperial se consideraba vacante por ocuparlo una mujer, Irene. La corte de Constantinopla se indignó y no reconoció el título; tras un proyecto de boda frustrado hubo guerra. El imperio carolingio se considera la primera fase del Sacro Imperio."
+     "titulo": "La crisis del papado romano",
+     "cuando": "799 – 23 de diciembre de 800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 799, el papa León III fue atacado por romanos que intentaron arrancarle los ojos y la lengua. Escapó y se refugió con Carlomagno en Paderborn, pidiéndole que interviniera en Roma y restaurara su gobierno. El rey franco, aconsejado por Alcuino de York, viajó a Roma en noviembre de 800. El 1 de diciembre celebró una asamblea y el 23 del mismo mes León III prestó juramento de inocencia ante los cargos de adulterio y perjurio que le imputaban sus detractores; un sínodo dio por bueno el juramento y lo absolvió, devolviéndole la tiara pontificia. Al actuar Carlomagno como juez del papa, quedó establecida la supremacía del emperador."
+      }
+     ]
     },
     {
-     "titulo": "La genealogía romana",
-     "nivel": "hecho",
-     "texto": "La Commemoratio genealogiae da a Arnulfo de Metz por hijo de Arnoaldo y apunta a que Arnoaldo era de los Ferreolo, aunque hay quien sostiene que esa relación se inventó. Joseph Depoin rechazó esa paternidad, y David H. Kelley y Christian Settipani propusieron otros enlaces entre Arnoaldo y los carolingios. Patrick Geary y Richard Gerberding señalan que faltan textos de la época.\n\nSegún Sidonio Apolinar, la madre del prefecto Tonancio Ferreolo era hija de Afranio Siagrio, cónsul en 382. A partir del siglo IV el nombre «Flavio» se extendió como marca de dignidad, y la gran mayoría de quienes lo llevaban no podían descender de la gens Flavia. La idea de una cadena familiar sin cortes desde la Antigüedad hasta una dinastía europea no está aceptada en ningún caso."
+     "titulo": "La coronación de Navidad",
+     "cuando": "25 de diciembre de 800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la misa del 25 de diciembre de 800, en la basílica de San Pedro, cuando Carlomagno se arrodilló para orar, el papa León III lo coronó Imperator Romanorum («emperador de los romanos»). El papa se apoyaba en que Constantino VI había sido depuesto y el trono imperial se consideraba vacante por ocuparlo una mujer, Irene. Carlomagno era ya rey de los francos y de los lombardos.\n\nEginardo afirma que Carlomagno no conocía las intenciones de León III y no deseaba el nombramiento; muchos académicos modernos creen, en cambio, que estaba al tanto, entre otras razones porque la corona engarzada con joyas aguardaba sobre el altar ante el que se arrodilló. El Imperio carolingio se considera la primera fase del Sacro Imperio Romano Germánico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Sacro Imperio que comenzó entonces, formado por el Reino de los Francos, los lombardos y otros pueblos, era en realidad la continuación del Imperio romano. Esta lectura choca con la enciclopedia, que califica de ficción la continuidad con el Imperio romano de Occidente y la explica como una restauración de la idea imperial; la versión oficial se limita a constatar la coronación de Carlomagno como emperador."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, ese Sacro Imperio continúa en realidad el Imperio romano; Carlomagno descendería, por Arnulfo de Metz, Arnoaldo y los Ferreolo, de un prefecto romano de la Galia cuya madre era de la dinastía Flavia, y desde entonces todo monarca necesitó la legitimidad del papa."
+     "titulo": "La reacción de Bizancio y el reconocimiento",
+     "cuando": "800 – 812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La corte de Constantinopla se indignó y se negó a reconocer el título. Según el cronista Teófanes, Carlomagno envió una embajada a Irene proponiéndole matrimonio; ella se mostró favorable, pero el rechazo de los bizantinos y la conspiración que llevó al trono a Nicéforo hicieron abandonar el plan. Tras los frustrados planes de boda estalló la guerra, unida a las disputas por Venecia e Istria; los combates se prolongaron hasta 810. En 812 el emperador Miguel I Rangabé reconoció a Carlomagno como emperador, aunque no como «emperador de los romanos». Desde 806 Carlomagno se designó a sí mismo Imperator Romanum gubernans Imperium («emperador gobernante del Imperio romano»).\n\nLa enciclopedia señala que, al conceder la corona, el papa se arrogaba el derecho de nombrar al emperador de los romanos y se situaba implícitamente por encima del emperador que él mismo había creado. El historiador Henri Pirenne, en cambio, pone en duda que la coronación se viera alterada por el hecho de que en ese momento reinara una mujer en Constantinopla."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que desde el año 800 todo monarca necesitó la legitimidad del papa. La versión oficial lo atribuye a una tesis particular y no lo presenta como un hecho establecido."
+      }
+     ]
+    },
+    {
+     "titulo": "La ascendencia romana disputada",
+     "cuando": "Siglos IV – XI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Commemoratio genealogiae hace a Arnulfo de Metz hijo de Arnoaldo y apunta a que Arnoaldo era de los Ferreolo, pero la versión oficial considera que los textos de los siglos X y XI que hacen a Arnoaldo padre de Arnulfo son una fabricación. Joseph Depoin rechazó esa paternidad; David H. Kelley y Christian Settipani propusieron otros enlaces entre Arnoaldo y los carolingios. Patrick Geary y Richard Gerberding señalan que, sin textos de la época, no se puede rastrear la ascendencia de Arnulfo.\n\nSegún Sidonio Apolinar, la madre del prefecto Tonancio Ferreolo era hija de Afranio Siagrio, cónsul en 382. La versión oficial precisa que la fuente no la vincula con la dinastía Flavia. A partir del siglo IV el nombre «Flavio» se extendió como marca de dignidad, y la gran mayoría de quienes lo llevaban no podían descender de la gens Flavia. La idea de una cadena familiar sin cortes desde la Antigüedad hasta una dinastía europea no está aceptada en ningún caso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Carlomagno descendía, por Arnulfo de Metz, Arnoaldo y los Ferreolo, de un prefecto romano de la Galia de hacia el año 390 cuya madre era de la dinastía Flavia. Esta reconstrucción choca con la versión oficial: la paternidad de Arnoaldo sobre Arnulfo se considera fabricada, faltan textos de la época y ninguna fuente leída enlaza a los Ferreolo con la gens Flavia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La coronación consta. La cadena entre los Ferreolo y los carolingios es una propuesta discutida, no un hecho; no se ha leído directamente a Settipani. En las fuentes abiertas no aparece la ascendencia Flavia, y que desde entonces todo monarca dependiera del papa es lectura del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La coronación del 25 de diciembre de 800 es un hecho documentado, pero no se sabe con certeza si Carlomagno conocía de antemano la intención del papa: Eginardo dice que no y muchos académicos modernos que sí.\n\nLa cadena entre los Ferreolo y los carolingios es una propuesta discutida, no un hecho; no se ha leído directamente a Settipani. En las fuentes abiertas no aparece la ascendencia Flavia de Carlomagno, y que desde entonces todo monarca dependiera de la legitimidad del papa es una lectura, no un dato comprobado."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -33873,12 +34618,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Corpus iuris civilis",
-      "url": "https://es.wikipedia.org/wiki/Corpus_iuris_civilis"
+      "url": "https://es.wikipedia.org/wiki/Corpus_iuris_civilis",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Corpus Juris Civilis",
       "url": "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -33886,24 +34632,81 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Justiniano I (527-565) quiso reunir en una obra las constituciones imperiales desde Adriano, con sus muchas variantes, y la jurisprudencia romana."
+     "titulo": "El proyecto de Justiniano",
+     "cuando": "527 – 529",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Justiniano I accedió al trono imperial en Constantinopla en 527 y reinó hasta 565. Seis meses después ordenó preparar una nueva colección de constituciones imperiales para reducir su enorme número y los pleitos. La comisión encargada pudo omitir o cambiar textos y suprimir lo obsoleto o contradictorio. El Código de Justiniano (Codex) se completó el 7 de abril de 529; recibió fuerza de ley en todo el imperio y sustituyó a las constituciones anteriores y al Código Teodosiano.\n\nLa entrada española precisa que la tarea comenzó en 528 con la constitución Haec quae necessario (13 de febrero) y que se encargó a Juan de Capadocia, cuestor del sacro palacio; se reunieron colecciones anteriores —gregoriana, hermogeniana y teodosiana— y constituciones posteriores, ordenadas por materias. Se permitió abreviar, suprimir lo derogado y alterar el texto si hacía falta. La primera edición constaba de doce libros y no se conserva."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El Código apareció en 529. Después encargó a Triboniano y otros dieciséis juristas el Digesto, extractos ordenados por materias de los jurisconsultos más célebres; se sumaron las Instituciones y las Novelas. Redescubierto y adoptado por los glosadores de Bolonia, fue la base del derecho de los países de tradición civil e influyó en el derecho canónico: se decía que la Iglesia vivía según la ley romana. Se imprimió en Ginebra en 1583 al cuidado de Dionisio Godofredo."
+     "titulo": "El Digesto y las Instituciones",
+     "cuando": "530 – 533",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por la constitución Deo Auctore, del 15 de diciembre de 530, Justiniano creó una comisión dirigida por Triboniano, cuestor del sacro palacio, a la que asoció otros dieciséis abogados. Debía reunir en un Digesto o Pandectas las doctrinas de los juristas clásicos que todavía tuvieran uso práctico, seleccionadas y ordenadas por materias, sin obligación de respetar el orden de la ley de citas ni la letra original. Trabajó tres años; las entradas consultadas difieren en una cifra y hablan de treinta y ocho o treinta y nueve jurisconsultos, con predominio de Paulo y Ulpiano. Se publicó el 16 de diciembre de 533, con fuerza de ley, y entró en vigor quince días después; tiene cincuenta libros en siete partes.\n\nMientras se preparaba el Digesto, Triboniano, Teófilo y Doroteo redactaron las Instituciones o Institutas, un manual para estudiantes de derecho basado sobre todo en las Instituciones de Gayo y en las nuevas constituciones. Se publicaron el 21 de noviembre de 533 y recibieron fuerza de ley el 30 de diciembre de 533, junto al Digesto. Constan de cuatro libros dedicados a las personas, las cosas, las obligaciones y las acciones. El Corpus se escribió casi por completo en latín, aunque la lengua común en el imperio era el griego.\n\nLas tres obras —Código, Digesto e Instituciones— recibieron fuerza de ley, incluso el manual de enseñanza, y debían ser en conjunto la única fuente del derecho: no se podía invocar ninguna otra, ni los textos originales de donde se había extractado el Digesto o el Código."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Roma y el Vaticano heredan el Imperio romano por el «testamento de Justiniano», fuente del poder que cedieron a muchos reyes, y el derecho canónico da al Papa poder sobre quien use el derecho civil."
+     "titulo": "El Código revisado y las Novelas",
+     "cuando": "534 – 565",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer Código se quedó como Codex Vetus y fue revisado por una comisión de Doroteo, Constantino, Menas y Juan, encabezada por Triboniano, para incorporar las constituciones nuevas, entre ellas las Quinquaginta Decisiones, y armonizarlo con el Digesto y las Instituciones. La nueva edición, Codex repetitae praelectionis, se promulgó en 534 y entró en vigor el 29 de diciembre de ese año; consta de doce libros y es la que se conserva. La constitución Cordi novis prohibió invocar en lo sucesivo las Cincuenta Decisiones o las leyes posteriores si no era a través de la nueva obra.\n\nLa actividad legislativa de Justiniano continuó después de 534 con nuevas constituciones, las Novelas o Novellae Constitutiones, que circularon durante mucho tiempo como colecciones separadas y acabaron contándose como cuarta parte del Corpus. Las entradas mencionan una colección latina de 124 novelas de Juliano de Constantinopla (hacia 555), la llamada auténtica con 134 novelas de 535–556 y una colección griega anónima de 168; del total de 168, 160 son de Justiniano y otras se atribuyen a Justino el Joven o a Tiberio II, o son edictos de prefectos. En el Imperio oriental se rehicieron más tarde, por ejemplo en la Syntagma de Atanasio de Emesa entre 572 y 577."
+      }
+     ]
+    },
+    {
+     "titulo": "La religión y el poder imperial en el Código",
+     "cuando": "529 – 565",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Código dedica su primer libro, entre otras materias, a las fuentes del derecho, los oficios de los magistrados y las relaciones entre la Iglesia y el Estado. La entrada inglesa señala que numerosas disposiciones aseguraban la condición del cristianismo como religión de Estado, unían Iglesia y Estado y hacían no ciudadano a quien no estuviera vinculado a la Iglesia cristiana. Se tomaba por cristianismo el definido por la iglesia estatal, el calcedoniano, que excluía a la Iglesia de Oriente y a la ortodoxia oriental.\n\nLa primera ley del Código manda a todos los súbditos del imperio profesar la fe cristiana transmitida por el apóstol Pedro a los romanos; la entrada inglesa indica que iba dirigida sobre todo contra herejías como el nestorianismo. Otras leyes no prohíben tanto las creencias paganas como determinadas prácticas: por ejemplo, quien asistiera a un sacrificio pagano podía ser acusado como si hubiera cometido un asesinato. La entrada española añade que el Código trata del dogma católico y de la disciplina eclesiástica, del derecho civil, del derecho penal y del derecho público."
+      }
+     ]
+    },
+    {
+     "titulo": "Bolonia y el renacimiento del derecho romano",
+     "cuando": "siglos XI – XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Corpus no se implantó bien en Europa occidental tras la pérdida de los territorios bizantinos de Italia; se conservaron algunos manuscritos, como la Littera Florentina, copia completa del Digesto del siglo VI guardada en Amalfi y luego en Pisa, y el Epitome Codicis, incompleto, de hacia 1050. Los historiadores discrepan sobre cómo se recuperó en el norte de Italia hacia 1070; entre los factores que pudieron influir están las disputas entre el Sacro Imperio Romano Germánico y el papado.\n\nEl texto comenzó a enseñarse en la Universidad de Bolonia con Pepo y después con Irnerio. Irnerio leía un pasaje en voz alta para que los alumnos lo copiaran y añadía una explicación o glosa. Sus alumnos, los llamados Cuatro Doctores de Bolonia, estuvieron entre los primeros glosadores; el último y más importante fue Acursio, autor de la Glosa ordinaria. La escuela continuó con los juristas franceses llamados ultramontanos en el siglo XIII. Las comunas italianas necesitaban un derecho con concepto de equidad y adecuado a la vida urbana, mejor que las tradiciones germánicas orales; los eruditos vieron en el Sacro Imperio una renovación del legado clásico, y los príncipes europeos requirieron letrados para sus burocracias. Bolonia siguió siendo el centro dominante del estudio del derecho durante la Edad Media.\n\nLa entrada inglesa recuerda que se decía que la Iglesia vive según la ley romana: el Corpus influyó en el derecho canónico de la Iglesia católica. Su influencia en el derecho común inglés (common law) fue menor, aunque dejó terminología y conceptos jurídicos latinos a través del derecho normando y del canónico. También siguió influyendo en el derecho internacional público."
+      }
+     ]
+    },
+    {
+     "titulo": "Del Imperio bizantino al derecho civil moderno",
+     "cuando": "siglos IX – XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Imperio romano de Oriente, cuando el griego sustituyó al latín como lengua dominante, el Corpus se adaptó en códigos como la Eklogé (740), el Procheiron y la Epanagoge (hacia 879) o las Basílicas (finales del siglo IX), empezadas por Basilio el Macedonio y terminadas por León el Sabio. Las Basílicas, en sesenta volúmenes, fueron la adaptación completa de la compilación justinianea y sirvieron de base a códigos locales de los Balcanes en la época otomana y luego al código griego moderno. En 1345 el juez Constantino Harmenópulo hizo el Hexabiblos, resumen en seis libros que se usó ampliamente en los Balcanes.\n\nLa entrada inglesa indica que el Corpus pudo estimular varias codificaciones romano-germánicas de los reinos germánicos sucesores, aunque éstas se basaban sobre todo en el Código Teodosiano, no en el Corpus. Ya recuperado, fue base del derecho de los países de tradición civil y de una reforma de las leyes europeas. En 1583 se imprimió en Ginebra con el título de Corpus Juris Civilis al cuidado de Dionisio Godofredo; el nombre se adoptó en el siglo XVI. El pensamiento jurídico del Corpus sirvió de espina dorsal al Código Napoleónico. En 1549–1550 se publicó en París una edición en dos volúmenes del Digesto traducida por Antonio Agustín, obispo de Tarragona. No hubo una versión inglesa de todo el Corpus hasta la de Samuel Parsons Scott en 1932, muy criticada; siguieron nuevas traducciones del Código y de las Novelas en 2016 y 2018."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Roma y el Vaticano son herederos del Imperio romano por el «testamento de Justiniano», y que esa herencia es la fuente del poder que después cedieron a muchos reyes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que el derecho canónico da al Papa poder sobre quien use el derecho civil."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta la influencia del derecho romano en el canónico. En los pasajes buscados no aparece un «testamento de Justiniano» ni que usar el derecho civil someta al Papa."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las entradas consultadas recogen la influencia del Corpus en el derecho canónico —se decía que la Iglesia vive según la ley romana— y que su contenido de derecho público fue usado tanto por autoridades seculares como eclesiásticas, pero no mencionan ningún «testamento de Justiniano» ni que usar el derecho civil someta a nadie al Papa. Tampoco explican en qué consistiría esa herencia de Roma y el Vaticano ni quién habría cedido el poder a los reyes.\n\nNo se sabe hasta qué punto la comisión de Triboniano modificó los textos que incluyó, porque la mayoría de los originales no se conserva, ni en qué términos exactos se recuperó el Corpus en el norte de Italia hacia 1070, donde los historiadores discrepan. Las entradas tampoco permiten saber si el «testamento» del que habla esa lectura existió o qué alcance tendría."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -36870,6 +37673,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Childeric III",
       "url": "https://en.wikipedia.org/wiki/Childeric_III",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Pepin the Short",
+      "url": "https://en.wikipedia.org/wiki/Pepin_the_Short",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Pope Zachary",
+      "url": "https://en.wikipedia.org/wiki/Pope_Zachary",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -36881,6 +37694,79 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "De Dagoberto a Carlos Martel: el poder de los mayordomos",
+     "cuando": "629 – 741",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el reinado de Dagoberto I (629–634), el poder de los reyes merovingios fue declinando hasta convertirse en un papel ceremonial, mientras el verdadero mando del reino franco pasaba cada vez más a los mayordomos de palacio. En 718 Carlos Martel reunió los cargos de mayordomo de palacio de Neustria y de Austrasia, con lo que se consolidó como el hombre más poderoso de Francia. Muerto el rey Teoderico IV en 737, gobernó sin rey en el trono.\n\nCarlos Martel murió en 741. Sus hijos Carlomán y Pipino el Breve, habidos de su primera esposa Rotruda, se convirtieron en cogobernantes como mayordomos de palacio. Pronto tuvieron que enfrentar revueltas de su medio hermano Grifón y de su cuñado Odilón, duque de Baviera."
+      }
+     ]
+    },
+    {
+     "titulo": "Childerico III, un rey elevado por los mayordomos",
+     "cuando": "743 – 747",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Childerico III nació hacia 718–728 y murió hacia 755. Era ciertamente descendiente de Clodoveo II, pero se discute la identidad de su padre: pudo ser hijo de Chilperico II o de Teoderico IV. La erudición reciente se inclina por Chilperico II a partir de los argumentos de Eugen Ewig, aunque otras fuentes y documentos disputados dejan la cuestión abierta.\n\nTras seis años sin rey, Carlomán y Pipino lo elevaron al trono entre el 16 de febrero y el 2 de marzo de 743; probablemente tenía entre 15 y 25 años. Las revueltas de Grifón y Odilón pudieron influir en la decisión de llenar el trono con un rey merovingio para dar legitimidad a su gobierno. Sus cartas nombran a Carlomán y a Pipino casi como corregentes; en una de julio de 744 Childerico llama a Carlomán «dueño de nuestro palacio, que nos colocó en el trono del reino»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según Eginardo, que escribía para justificar la deposición, el rey tomaba poca parte en los asuntos públicos: una vez al año lo llevaban en un carro de bueyes, guiado por un campesino, para presidir la corte, y respondía a los embajadores con respuestas preparadas por los mayordomos. En ese relato no tenía poder político ni económico: vivía de un pequeño patrimonio y de la asignación que le daba el prefecto de palacio. Su pelo largo era el símbolo de la dinastía y de las prerrogativas reales."
+      }
+     ]
+    },
+    {
+     "titulo": "La pregunta a Zacarías",
+     "cuando": "747 – 751",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 747 Carlomán se retiró a un monasterio y dejó a Pipino como único mayordomo de palacio y dux et princeps Francorum. Al retirarse Carlomán, Grifón escapó de su encierro y se refugió con el duque Odilón de Baviera; Pipino sofocó la nueva revuelta y restableció las fronteras del reino. Pipino era formalmente súbdito de las decisiones de Childerico III, que solo tenía el título de rey y ningún poder, pero controlaba a los grandes y ejercía el poder efectivo de un rey.\n\nPipino envió cartas al papa Zacarías y le preguntó si el título de rey correspondía a quien ejercía el poder o a quien tenía el linaje real. El pontífice respondió que el poder real debía llevar también el título de rey. Zacarías era obispo de Roma desde el 3 o el 5 de diciembre de 741 y murió el 15 de marzo de 752; era de origen griego, nacido en Santa Severina (Calabria), y probablemente había sido diácono. Su pontificado fue el último del llamado papado bizantino. Acosado por los lombardos, el papa vio con buenos ojos la maniobra franca, que ponía fin a una situación intolerable y sentaba las bases constitucionales del poder real. La consulta y la respuesta fueron anteriores a la deposición."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores leen el episodio como un golpe de los mayordomos que ya controlaban a los últimos reyes de la dinastía merovingia; añaden que el papa que habría ordenado la deposición todavía no había sido coronado. Esta segunda parte contradice la cronología oficial, según la cual Zacarías ya ocupaba el pontificado desde 741, una década antes de los hechos."
+      }
+     ]
+    },
+    {
+     "titulo": "La tonsura y el rey nuevo",
+     "cuando": "751",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 751 Childerico III fue destronado y tonsurado, entre el 23 de septiembre y el 22 de octubre. Al cortarle el pelo largo —símbolo de su dinastía y de sus poderes reales— perdió todas las prerrogativas reales y fue recluido en el monasterio benedictino de Saint-Bertin. Según los Hechos de los abades de Fontenelle, tenía un hijo, Teoderico, enviado al monasterio de Fontenelle. Las fuentes discrepan sobre la muerte de Childerico: unas la sitúan ya en 753 y otras en 758.\n\nPipino fue proclamado rey por una asamblea de nobles francos con buena parte de su ejército presente; el primer relato de su elección y unción es la Clausula de Pippino, escrita hacia 767. Fue ungido por primera vez en 751 en Soissons. Su amigo Virgilio de Salzburgo, monje irlandés, le habría aconsejado la unción real, probablemente con apoyo de la Collectio canonum Hibernensis, para afianzar su reconocimiento. La decisión no contó con toda la familia carolingia: Pipino tuvo que sofocar revueltas encabezadas por el hijo de Carlomán, Drogo, y de nuevo por Grifón."
+      }
+     ]
+    },
+    {
+     "titulo": "La unción papal, la donación y el reino carolingio",
+     "cuando": "754 – 768",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 754 el papa Esteban II viajó a la Galia y ungió de nuevo a Pipino, junto con sus hijos Carlos y Carlomán, en la basílica de San Denis; fue la primera coronación registrada de un gobernante civil por un papa. Le concedió el título de Patricio de los Romanos y prohibió formalmente a los francos elegir como rey a alguien ajeno a la estirpe sagrada de Pipino. Esteban II era papa desde 752, y es a él a quien Eginardo atribuye, en su Vida de Carlomagno, haber ordenado la deposición de Childerico, aunque esta ocurrió en 751, antes de su pontificado.\n\nComo rey, Pipino intervino en Italia a favor de Esteban II contra los lombardos. Tras entrevistarse con él en Ponthion, obligó al rey lombardo Aistulfo a devolver a la Iglesia los territorios que había ocupado y confirmó al papado la posesión de Rávena y el Pentápolis: era la Donación de Pipino, base legal de los Estados Pontificios y del poder temporal de los papas. También combatió a los omeyas en Septimania, donde conquistó Narbona en 759, y sometió Aquitania tras largas campañas. Murió el 24 de septiembre de 768 y lo sucedieron sus hijos Carlomagno y Carlomán."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza quién fue el padre de Childerico III: pudo ser Chilperico II o Teoderico IV, y los documentos disponibles, algunos interpolados o falsificados, no permiten zanjarlo. Tampoco hay acuerdo sobre la fecha exacta de su muerte, que las fuentes llevan de 753 a 758."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La atribución de la deposición a Esteban II por Eginardo plantea un problema cronológico, porque Esteban II era papa desde 752 y la deposición data de 751. La versión oficial propone que la idea de que la deposición precedió al papa que la avaló puede proceder de esa atribución; las fuentes leídas no aclaran por qué Eginardo escribió así ni quién administró exactamente la unción de 751. El alcance real de la autoridad de Childerico se conoce sobre todo por relatos como el suyo, escritos para justificar la deposición."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -37499,6 +38385,21 @@ window.CRONO = {
       "titulo": "Biblehub: speira (Strong 4686)",
       "url": "https://biblehub.com/greek/4686.htm",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Wikipedia (en): Arrest of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Arrest_of_Jesus",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): John 18",
+      "url": "https://en.wikipedia.org/wiki/John_18",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Cohort (military unit)",
+      "url": "https://en.wikipedia.org/wiki/Cohort_(military_unit)",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -37512,24 +38413,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "La palabra",
-     "nivel": "hecho",
-     "texto": "El Evangelio de Juan usa «speira» para la tropa que detiene a Jesús."
+     "titulo": "La noche de la detención",
+     "cuando": "c. 30",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los cuatro evangelios canónicos narran la detención de Jesús después de la última cena, en un huerto al otro lado del torrente Cedrón, identificado con Getsemaní en los sinópticos. En el Evangelio de Juan, Judas llega con la tropa, un capitán y oficiales y servidores de los sumos sacerdotes y fariseos, provistos de antorchas, linternas y armas (Juan 18:2-3). Los sinópticos cuentan que Judas dio a Jesús un beso como señal previamente acordada; Juan no relata ese beso. Cuando lo detienen, Pedro hiere con una espada la oreja de Malco, siervo del sumo sacerdote Caifás; Jesús reprende la violencia.\n\nSolo el Evangelio de Juan menciona que soldados romanos participan en la detención. Según los evangelios, el arresto llevó de inmediato a un juicio ante el Sanedrín, que condenó a muerte a Jesús y lo entregó a Poncio Pilato a la mañana siguiente. El capítulo 18 de Juan sitúa estos hechos antes de la Pascua."
+      }
+     ]
     },
     {
-     "titulo": "Qué significa",
-     "nivel": "hecho",
-     "texto": "La palabra, de origen latino, designa algo enrollado y por extensión un cuerpo de soldados; suele traducirse por cohorte, la décima parte de una legión, unos 600 hombres, o 500 a 1.000 en tropas auxiliares. El léxico leído recoge también usos para unidades menores, como un manípulo, o para grupos de guardianes levitas."
+     "titulo": "La palabra griega: speira",
+     "cuando": "Siglo I",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Evangelio de Juan usa la palabra griega σπεῖρα (speira) para la tropa que detiene a Jesús (Juan 18:3). El término, de origen latino, alude a algo enrollado y, por extensión, a un cuerpo de soldados. Suele traducirse por «cohorte», la décima parte de una legión, con unos 600 hombres según la ficha oficial, o entre 500 y 1000 en las tropas auxiliares. El léxico consultado recoge también usos para unidades menores, como un manípulo, o para grupos de guardianes levitas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, apoyado en Mauro Biglino, eran unos 600 soldados romanos, señal de que Roma veía en Jesús una amenaza política seria."
+     "titulo": "La cohorte romana: tamaño y mando",
+     "cuando": "Siglo I – III",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el ejército romano del Alto Imperio, una cohorte legionaria solía tener 480 legionarios: seis centurias de 80 hombres, cada una mandada por un centurión. Diez cohortes formaban una legión de unos 5000 hombres. La primera cohorte era la más prestigiosa y tenía una fuerza doble, unos 800 hombres. Las cohortes auxiliares podían ser nominalmente de 500 (cohors quinquagenaria) o de 1000 hombres (cohors milliaria). Además de las legionarias y auxiliares existían las cohortes pretorianas, las urbanas y las de vigilancia. La palabra latina cohors también se usaba de forma más laxa para una «compañía» grande de personas.\n\nEn Juan 18:12 se menciona al mando de la tropa a un quiliarca o tribuno. La ficha oficial resume que los comentarios consultados leen speira como una cohorte romana al mando de un tribuno, de unos 400–600 hombres en teoría; otros autores piensan que aquí designa un destacamento menor, y otros, como el comentarista Weymouth, que eran guardias del Templo. El tamaño real no se sabe."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura política",
+     "cuando": "Siglos XX–XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, apoyándose en una lectura divulgativa anterior, que la palabra griega del relato evangélico designa una cohorte romana de unos 600 soldados. De ahí deduce que Roma vio en Jesús una amenaza política seria, después de la ejecución de Juan y de Jesús. Es una interpretación particular, no la versión académica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión académica recogida en la ficha no incluye esa interpretación política. Los artículos consultados señalan que solo el Evangelio de Juan menciona soldados romanos en la detención; que el término speira también podía aplicarse a destacamentos menores y a grupos de guardianes del Templo; y que el tamaño real de la tropa no se sabe. El texto de Juan presenta a Judas con la tropa, un capitán y servidores de los sumos sacerdotes y fariseos, y no afirma que la partida se hubiera organizado por una amenaza política de Jesús a Roma."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El sentido de cohorte es posible y frecuente, pero la palabra admite destacamentos menores, así que la cifra no se deduce del término solo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El sentido de cohorte es posible y frecuente, pero la palabra admite destacamentos menores, así que la cifra no se deduce del término solo. El tamaño real de la tropa que detuvo a Jesús sigue sin saberse. Ninguna de las fuentes consultadas confirma que Roma viera en Jesús una amenaza política seria ni que enviara 600 soldados por ese motivo."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -37703,7 +38637,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Denario",
       "url": "https://es.wikipedia.org/wiki/Denario",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Edicto máximo de Diocleciano",
@@ -37713,12 +38647,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Denarius",
       "url": "https://en.wikipedia.org/wiki/Denarius",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Mises Daily: Joseph R. Peden, «Inflation and the Fall of the Roman Empire»",
       "url": "https://mises.org/mises-daily/inflation-and-fall-roman-empire",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (es): Edicto sobre Precios Máximos",
+      "url": "https://es.wikipedia.org/wiki/Edicto_sobre_Precios_M%C3%A1ximos",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -37732,24 +38671,65 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El denario fue la moneda de plata habitual de Roma desde su introducción hacia el 211 a. C., durante la segunda guerra púnica. Augusto mantuvo el patrón de 84 piezas por libra."
+     "titulo": "Origen y auge del denario",
+     "cuando": "211 a. C. – siglo I d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El denario fue la moneda de plata habitual de Roma desde su introducción durante la segunda guerra púnica, hacia el 211 a. C., hasta el reinado de Gordiano III (238–244), cuando lo sustituyó el antoniniano. Al nacer pesaba unos 4,5 gramos de plata, una setenta y dosava parte de la libra romana, y valía diez ases, de donde procede su nombre. Hacia el 200 a. C. pasó a acuñarse a 84 piezas por libra, unos 3,9 gramos, patrón que se mantuvo durante dos siglos. Hacia el 141 a. C. se le asignó un valor de dieciséis ases porque el as había perdido peso.\n\nEl denario republicano solía tener más de un 95 % de plata, sin que el artículo fije una cifra exacta para su nacimiento. Augusto mantuvo el patrón de 84 piezas por libra. En su sistema, un áureo de oro equivalía a 25 denarios de plata."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cifra en un 95 % la proporción de plata del denario en sus orígenes."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En el año 64, tras el incendio de Roma, Nerón lo rebajó a 96 piezas por libra, y sus sucesores siguieron bajando la ley: de más del 90 % de plata en el siglo I se pasó al 56,5 % con Septimio Severo. En 215 Caracalla introdujo el antoniniano, que acabó desplazando al denario con Gordiano III; con ese nombre aún se acuñaron pequeñas piezas de vellón tras la reforma de Aureliano de 274. En 301 el edicto de precios máximos de Diocleciano fijó topes, por ejemplo 8 denarios por un sextario de vino corriente."
+     "titulo": "La rebaja desde Nerón",
+     "cuando": "64 – 313",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el año 64, tras el gran incendio de Roma, Nerón (54–68) redujo el denario de 84 a 96 piezas por libra, unos 3,4 gramos, y sus sucesores siguieron rebajando la ley. Después de Nerón pesaba unos 3,2 gramos. La pureza cayó de más del 90 % de plata en el siglo I al 56,5 % bajo Septimio Severo; el artículo en inglés la sitúa por debajo del 60 % hacia el año 200 y en el 5 % hacia el 300.\n\nEn 215 Caracalla introdujo el antoniniano, un doble denario que acabó sustituyendo al denario como moneda principal de plata bajo Gordiano III. Bajo Galieno, la ley del antoniniano cayó al 5 % hacia 266 y después a cerca del 2,5 %. Aureliano emitió los últimos denarios, en bronce, entre 270 y 275, y tras su reforma de 274 el nombre de denario se aplicó a pequeñas monedas de vellón; las monedas radiadas de esa reforma solo tenían entre un 4,5 y un 5 % de plata. El denario siguió usándose como unidad de cuenta. Además, se acuñó en cantidades muy pequeñas, probablemente con fines ceremoniales, durante la Tetrarquía (293–313). Los artículos leídos confirman la reducción del peso y la bajada de la ley, pero no atribuyen a Nerón una mezcla de bronce ni usan el término «señoreaje»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sostiene que Nerón mandó mezclar bronce en la aleación para acuñar más monedas con la misma cantidad de plata, práctica que llama «señoreaje»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, el denario nació con un 95 % de plata, Nerón mezcló bronce para acuñar más piezas, los precios subieron y Diocleciano respondió con precios máximos; cita a Joseph Peden: una libra de oro pasó de 50.000 denarios a 20 millones en 37 años."
+     "titulo": "Diocleciano y el edicto de precios máximos",
+     "cuando": "293 – 301",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la crisis del siglo III, numerosos emperadores y usurpadores acuñaron moneda propia rebajando su valor metálico para obtener más efectivo con el que pagar a soldados y funcionarios. Diocleciano ensayó reformas fiscales y monetarias para estabilizar la moneda: dio más importancia al argenteus y al follis, porque la devaluación del denario había generado gran desconfianza. En sus decretos las monedas se valoraban en fracciones de denario; el argenteus valía 100 denarios y el nummus bañado en plata, 25. El áureo, que ya valía unos 833 denarios, se sustituía por un solidus de 1000. Fuera de las monedas de bronce y cobre, la acuñación fue escasa y tuvo poco efecto en la economía.\n\nEn el año 301 promulgó el Edicto sobre Precios Máximos, que fijaba precios máximos para más de 1300 productos y el coste de la mano de obra. El tercio final, dividido en 32 secciones, detallaba los topes de alimentos, ropa, transporte marítimo y jornales; el precio más alto de la lista era el de cierta seda púrpura, a 150 000 denarios la libra. El edicto fijó, por ejemplo, en 8 denarios el precio máximo de un sextario de vino corriente. Contra los especuladores, a los que culpaba de la inflación, estableció la pena capital; prohibió llevar productos a otros mercados más caros y usar el coste del transporte como excusa para subir los precios. Se dictó probablemente desde Antioquía o Alejandría y se conserva en inscripciones griegas y latinas, sobre todo fragmentos hallados en la parte oriental del imperio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores explican la subida de precios del periodo como resultado de esa degradación monetaria y recuerdan que Diocleciano respondió con su edicto de precios máximos. Citan al historiador Joseph Peden: el precio de una libra de oro habría pasado de 50 000 a 20 millones de denarios en 37 años, un 40 000 % de aumento."
+      }
+     ]
+    },
+    {
+     "titulo": "El fracaso del control de precios",
+     "cuando": "301 – 313",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo sobre el edicto señala que las acuñaciones masivas de moneda de baja ley siguieron devaluando la moneda y empujando los precios, de modo que los topes resultaron demasiado bajos. Los mercaderes dejaron de vender ciertos bienes, los vendieron ilegalmente o recurrieron al trueque, y el comercio se alteró; a veces ciudades enteras dejaron de poder comerciar. Como el edicto también fijaba los salarios, los soldados y otros asalariados perdieron poder adquisitivo. El escritor cristiano Lactancio lo criticó duramente y relató la sangre derramada por la interferencia en los precios. Hacia 305 el edicto estaba prácticamente ignorado y la economía no se estabilizó hasta la reforma monetaria de Constantino. Algunos autores, como Edward Gibbon, lo ven como una de las causas económicas de la caída del Imperio romano de Occidente.\n\nEl artículo en inglés sobre el denario compara el precio del vino: en la cima del Imperio un sextario costaba unos 1/8 de denario, y en 301, 8 denarios comunes ya devaluados, lo que presenta como un 6300 % de inflación."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La rebaja progresiva y el edicto constan. En lo buscado no aparecen Peden ni sus cifras, que siguen sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La rebaja progresiva del denario y el edicto de precios constan en las fuentes. En cambio, en los artículos de Wikipedia leídos hoy no aparecen Joseph Peden ni sus cifras, que siguen sin comprobar. La ficha oficial atribuye esas cifras a Peden y advierte de que el original de Mises Daily no se pudo abrir: se citan en obras posteriores."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -39529,12 +40509,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Donación de Constantino",
       "url": "https://es.wikipedia.org/wiki/Donaci%C3%B3n_de_Constantino",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Donation of Constantine",
       "url": "https://en.wikipedia.org/wiki/Donation_of_Constantine",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Donation of Pepin",
+      "url": "https://en.wikipedia.org/wiki/Donation_of_Pepin",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -39552,24 +40537,97 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El documento",
-     "nivel": "hecho",
-     "texto": "Es un decreto apócrifo atribuido a Constantino que reconocía soberano al papa Silvestre I y le entregaba Roma, Italia y el resto del Imperio de Occidente."
+     "titulo": "Lo que el documento afirmaba",
+     "cuando": "315 – 330",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Donación de Constantino (en latín, Donatio Constantini) es un decreto imperial romano falsificado por el que supuestamente el emperador Constantino el Grande, del siglo IV, transfería a los papas la autoridad sobre Roma y la parte occidental del Imperio romano. En muchos manuscritos, incluido el más antiguo, lleva el título Constitutum domini Constantini imperatoris. Se presenta como un decreto fechado el 30 de marzo, sin año explícito.\n\nEl texto reconocía soberano al papa Silvestre I y le donaba la ciudad de Roma, las provincias de Italia y el resto del Imperio romano de Occidente, con lo que se creaba el llamado Patrimonio de San Pedro o los Estados Pontificios. Le concedía además insignias imperiales, la tiara y el palacio de Letrán, la supremacía sobre las cuatro sedes principales —Alejandría, Antioquía, Jerusalén y Constantinopla— y sobre todas las iglesias de la tierra, y tierras en Judea, Grecia, Asia, Tracia, África, Italia y varias islas para el mantenimiento de las iglesias de San Pedro y San Pablo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El relato se basa en los Hechos de Silvestre, del siglo V: el santo papa habría salvado a los romanos de un dragón y curado milagrosamente la lepra de Constantino con el bautismo. En agradecimiento, el «emperador» le habría otorgado el poder y la dignidad imperiales. El documento pretendía rebajar la autoridad de Constantinopla: si Constantino había elevado a Silvestre antes de fundar Constantinopla en 330, el patriarca romano habría tenido quince años de ventaja en la disputa por la primacía entre las sedes patriarcales."
+      }
+     ]
     },
     {
-     "titulo": "Uso y descubrimiento",
-     "nivel": "hecho",
-     "texto": "En el siglo VIII, cuando Pipino entregó tierras tomadas a los lombardos y el papa pasó a ser monarca temporal, sirvió para justificar ese poder. Se dudaba de él ya en la Edad Media, como hizo Otón III hacia el año 1000, y en 1440 Lorenzo Valla demostró por el análisis del lenguaje que no podía ser de hacia el año 300."
+     "titulo": "Pipino, los francos y los Estados Pontificios",
+     "cuando": "751 – 756",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 751 Aistulf, rey de los lombardos, conquistó lo que quedaba del exarcado de Rávena, último resto del Imperio en el norte de Italia, y en 752 exigió la sumisión de Roma y un tributo de un sólido de oro por habitante. El papa Esteban II acudió primero sin éxito al emperador bizantino Constantino V y luego pidió ayuda a Pipino el Breve. El largo acercamiento entre el pontificado y el reino franco, iniciado bajo Gregorio Magno (590–604), desembocó en la unción real: el papa ungió a Pipino y a sus hijos como reyes de los francos y patricios de los romanos. La Wikipedia española fecha ese acto en 752; las inglesas lo sitúan en 754 y una de ellas precisa el 28 de julio, en la basílica de Saint-Denis. Con ello se daba por extinguida la dinastía merovingia y la familia carolingia sustituía a la antigua línea real. El papa se atribuía la facultad de traspasar la dignidad real de una dinastía a otra y, a cambio, concedía al rey franco capacidad para intervenir en los asuntos italianos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 754, en Quierzy, Pipino prometió a Esteban II tierras italianas; la promesa pudo ser solo verbal y no se conserva por escrito. En 755 cruzó los Alpes, derrotó a Aistulf y le impuso la paz, pero el rey lombardo no la respetó y volvió a atacar Roma. Pipino invadió Italia de nuevo en 756 y lo derrotó; la Donación de Pipino se materializó entonces: el exarcado de Rávena, la Pentápolis y otros territorios de la Italia central pasaron a poder del papa. Los enviados del Imperio ofrecieron a Pipino una gran suma por devolvérselos, y él se negó: decía que pertenecían a San Pedro y a la Iglesia romana. El texto del tratado no ha sobrevivido y sus límites solo pueden aproximarse. La donación amplió el gobierno temporal de los papas más allá del ducado de Roma y fue la base legal de la creación de los Estados Pontificios; la confirmaron Carlomagno y Luis el Piadoso en 778 y 817.\n\nCuando se hizo necesario justificar esa innovación jurídica —los pontífices ejercían ya de hecho una jurisdicción de gobierno mal definida desde las invasiones bárbaras—, se recurrió a inventar un documento que trasladara al pasado la situación del presente. La versión oficial recoge que la Donación sirvió para fundamentar el poder temporal del papado, y que los Estados Pontificios tuvieron además otra base, la donación de Pipino."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, los Estados Pontificios son herencia del «fraude constantiniano»."
+     "titulo": "Quién lo redactó y cuándo",
+     "cuando": "Siglos VIII – IX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Donación se compuso probablemente en el siglo VIII. Se ha sugerido que un primer borrador se hizo poco después de mediados del siglo VIII para ayudar al papa Esteban II en sus negociaciones con Pipino el Breve, y que pudo nacer en la cancillería de su sucesor inmediato, el papa Paulo I.\n\nNo hay acuerdo sobre quién la redactó, dónde ni en qué fecha exacta. Una interpretación sostiene que la Donación no fue un fraude oficial dirigido contra Constantinopla, sino una maniobra de la política eclesiástica romana para reforzar la posición de Letrán, con vínculos constantinianos históricos, frente al ascenso del Vaticano; pudo componerla un monje griego en un monasterio romano. Un estudio propone fecharla en el siglo IX y situar su redacción en la abadía de Corbie, al norte de Francia.\n\nEl medievalista alemán Johannes Fried distingue la Donación de Constantino de una versión anterior también falsificada, el Constitutum Constantini, incluido en la colección de documentos falsos conocidas como Falsas Decretales, compilada en la segunda mitad del siglo IX. Fried sostiene que la Donación es una ampliación posterior del Constitutum, mucho más breve; Christopher B. Coleman entiende que la mención en el Constitutum de una donación de las «regiones occidentales» se refiere a las tierras de Lombardía, Véneto e Istria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El texto se difundió porque la Donatio fue incluida en las Decretales pseudoisidorianas, del siglo IX, base del derecho canónico medieval; sin embargo, Graciano no la incluyó en su Código de mediados del siglo XII. La Wikipedia inglesa afirma que la Donación se usó sobre todo en el siglo XIII para apoyar las pretensiones de autoridad política del papado."
+      }
+     ]
+    },
+    {
+     "titulo": "Uso medieval, dudas y contestación",
+     "cuando": "778 – siglo XIV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La alusión más antigua conocida podría estar en una carta de 778 del papa Adriano I a Carlomagno, en la que lo exhortaba a seguir el ejemplo de Constantino y dotar a la Iglesia romana, según la Wikipedia inglesa; la española sitúa la primera mención a inicios del siglo IX. El primer papa que invocó directamente el decreto fue León IX, en una carta de 1054 al patriarca de Constantinopla Miguel I Cerulario; lo creía genuino y citó una gran parte, lo que alimentó el debate que llevaría al cisma entre Oriente y Occidente. En los siglos XI y XII la Donación se citó a menudo en las querellas por las investiduras entre el papado y los poderes seculares de Occidente. El cardenal Humberto de Silva Candida difundió también una versión del documento para respaldar las pretensiones papales frente a los emperadores y patriarcas de Oriente.\n\nEl contenido contradecía la idea bizantina de que la translatio imperii de Constantino trasladaba la sede imperial de Roma a Constantinopla, la «Nueva Roma». En el siglo XII ya existía una traducción griega, de la que se conserva un manuscrito del siglo XIV, y escritores bizantinos emplearon la Donación en sus polémicas: Juan Cínamo, bajo el emperador Manuel I Comneno, criticó a los emperadores Staufer de Occidente como usurpadores y negó que los papas pudieran conceder el cargo imperial; Teodoro Balsamón justificó con la Donación el comportamiento de Miguel Cerulario en 1054. En 1248 la capilla de San Silvestre de la basílica de los Santos Cuatro Coronados se decoró con un fresco sobre el bautismo de Constantino y la Donación, y a comienzos del siglo XIV Dante Alighieri la mencionó en la Divina Comedia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante la Edad Media la Donación se aceptó en general como auténtica. El emperador Otón III, hacia el año 1000, dudó de ella; la Wikipedia inglesa dice que su cancillería negó su autenticidad y que esta fue contestada repetidamente desde 1001."
+      }
+     ]
+    },
+    {
+     "titulo": "El análisis de los humanistas",
+     "cuando": "1439 – 1453",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A mediados del siglo XV, con el renacimiento de los estudios clásicos y la crítica textual, los humanistas y pronto la burocracia papal comenzaron a ver que el documento no podía ser genuino. El cardenal Nicolás de Cusa ya lo había declarado una falsificación y obra apócrifa. El sacerdote y humanista italiano Lorenzo Valla argumentó en su estudio filológico que el lenguaje del manuscrito no podía datarse en el siglo IV; por su lengua, el texto se sitúa más bien en el siglo VIII. La versión oficial fecha en 1440 su demostración; la Wikipedia inglesa, en 1439–1440. Valla sospechaba que la Iglesia sabía que el documento era inauténtico y sostuvo que la usurpación papal del poder temporal había corrompido a la Iglesia, causado las guerras de Italia y reforzado un dominio sacerdotal despótico, bárbaro y tiránico."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre los indicios de falsificación están el lenguaje y el empleo de términos anacrónicos como «feudo», desconocidos en la Europa de comienzos del siglo IV. También la fecha pretendida es incoherente con el contenido: el texto menciona a la vez el cuarto consulado de Constantino (315) y el consulado de Gallicanus (317), dos personas que nunca fueron cónsules juntas. Con independencia de Nicolás de Cusa y de Valla, Reginald Pecocke, obispo de Chichester entre 1450 y 1457, llegó a una conclusión parecida tras su análisis idiomático. En 1453, cinco años antes de ser papa, Pío II escribió un tratado para mostrar que, aunque la Donación era una falsificación, el papado debía sus tierras a Carlomagno y su poder de las llaves a Pedro; no lo publicó.\n\nEl mismo año del tratado de Valla, el duque de Milán Filippo Maria Visconti escribió a Cosimo de Médici proponiéndole una alianza contra el papa: aunque Constantino hubiera hecho a Silvestre tan ricas donaciones —cosa dudosa, pues el privilegio no se hallaba en ninguna parte—, solo habría podido concederlas para toda su vida, porque el Imperio prevalece sobre cualquier señorío."
+      }
+     ]
+    },
+    {
+     "titulo": "La fortuna del fraude después",
+     "cuando": "Siglos XVI – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tratado de Valla fue recogido con vehemencia por escritores de la Reforma protestante, como Ulrich von Hutten y Martín Lutero, y acabó en el Índice de Libros Prohibidos a mediados del siglo XVI. La Wikipedia española añade que Lutero hizo público el descubrimiento en 1517. La Santa Sede nunca declaró oficialmente la falsedad de la Donación, pero dejó paulatinamente de invocarla como sustento legal de los Estados Pontificios desde mediados del siglo XV; la bula Inter caetera de 1493 no la citó. La Donación siguió admitiéndose tácitamente como auténtica hasta que César Baronio, en sus Annales Ecclesiastici (1588–1607), reconoció que era una falsificación; desde entonces se aceptó casi universalmente como tal, aunque casi un siglo después Christian Lupus seguía aludiéndola como hecho indiscutido. Wolfram Setz, editor reciente de Valla, afirma que en tiempos de su refutación la supuesta donación ya no era relevante en la teoría política contemporánea y solo dio ocasión a un ejercicio de retórica jurídica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien se refiere a los Estados Pontificios como herencia del «fraude constantiniano» bajo el papa de Roma."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La falsedad está demostrada. Los Estados Pontificios tuvieron además otra base, la donación de Pipino."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La falsedad del documento está demostrada. Los Estados Pontificios tuvieron además otra base, la donación de Pipino. No hay acuerdo sobre quién redactó la Donación, dónde ni en qué año exacto: las propuestas van de poco después de mediados del siglo VIII a la segunda mitad del siglo IX, y de la cancillería papal a la abadía de Corbie. Tampoco consta que fueran históricas la curación milagrosa de Constantino ni las demás leyendas asociadas a Silvestre, que se consideran posteriores."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -39608,12 +40666,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Donation of Pepin",
       "url": "https://en.wikipedia.org/wiki/Donation_of_Pepin",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Donación de Pipino",
       "url": "https://es.wikipedia.org/wiki/Donaci%C3%B3n_de_Pipino",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Pepin the Short",
+      "url": "https://en.wikipedia.org/wiki/Pepin_the_Short",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -39635,29 +40698,75 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Con la caída de Rávena ante el rey lombardo Astolfo en 751 desapareció la protección imperial sobre Roma. Esteban II negoció una tregua que Astolfo rompió y acudió a Pipino; en abril de 754, en Quierzy, este le prometió tierras, quizá solo de palabra."
+     "titulo": "Antecedentes: Sutri, Rávena y el avance lombardo",
+     "cuando": "728 – 753",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 728 el rey lombardo Liutprando llegó a un acuerdo en Sutri con el papa Gregorio II, que le otorgó el pueblo fortificado de Sutri y otros lugares fortificados del Lacio. La Wikipedia en español llama a este episodio la «Donación de Sutri» y dice que marcó la fundación histórica de los Estados Pontificios.\n\nEn 751 los lombardos, bajo su rey Astolfo, conquistaron el Exarcado de Rávena, la principal sede del gobierno bizantino en Italia, cuyo exarca mantenía el poder territorial como representante del emperador romano de Oriente. Desapareció así la protección imperial sobre Roma. El papa asumió entonces el pleno poder de gobierno del Ducado de Roma —después llamado patrimonio de san Pedro—, reconociendo al emperador bizantino como soberano, pero Astolfo reclamó el ducado por haber formado parte del exarcado. En 752 Astolfo exigió la sumisión de Roma y un tributo de un sólido de oro por habitante; la tregua de cuarenta años que Esteban II había negociado con él se rompió a los cuatro meses, y el lombardo reclamó jurisdicción e impuestos y marchó sobre Roma.\n\nEl emperador Constantino V no podía ayudar: era tenido por hereje en Occidente a causa de su iconoclasia, y se limitó a pedir a Astolfo que devolviera los territorios imperiales. El papa respondió con una procesión por Roma en la que clavó en un crucifijo el tratado violado y envió mensajeros a Pipino el Breve, rey de los francos. En 753 el silenciario Juan regresó de Constantinopla con la orden imperial de que el papa acompañara a la delegación a Pavía; Esteban II salió el 14 de octubre de 753, Astolfo le negó la devolución del exarcado, y el papa prosiguió con los enviados francos hacia la corte de Pipino. Fue la primera vez que un papa cruzó los Alpes."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Pipino invadió Italia, venció a Astolfo y en 756 entregó al papa el exarcado de Rávena y el ducado de Roma. Se considera la base de la autoridad temporal del papado y un hito de la alianza con los carolingios."
+     "titulo": "La promesa de Quierzy y la unción de Saint-Denis",
+     "cuando": "754",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 6 de enero de 754, en la finca real de Ponthion, el papa Esteban II se presentó en saco y ceniza y pidió a Pipino que defendiera a Roma y a san Pedro. El rey le llevó del cabestro y le prometió restaurar el exarcado de Rávena y los derechos y territorios de la república romana. En abril de 754 Pipino celebró una asamblea general en Quierzy-sur-Oise; algunos nobles se marcharon en desacuerdo, pero el rey reiteró en público su promesa y enumeró los territorios que restauraría. Después, según la fuente inglesa, la promesa se puso por escrito; la española precisa que la tradición católica sostiene que hubo un documento escrito, que no se conserva el original —pudo ser solo oral— y que fuentes del siglo VIII lo citan.\n\nEl 28 de julio de 754, en la basílica de Saint-Denis, el papa ungió a Pipino y a sus hijos Carlos y Carlomán como reyes de los francos y patricios de los romanos, y bendijo a la reina Bertrada y a la nobleza reunida. La fuente inglesa sobre Pipino data la ceremonia a mediados del verano de 754, recuerda que el papa también prohibió a los francos elegir rey fuera de la estirpe de Pipino y la presenta como la primera coronación de un gobernante civil por un papa. Pipino había sido ungido ya en 751 en Soissons. En 768 fue sepultado en la basílica de Saint-Denis, donde también se enterró su esposa Bertrada en 783; Carlomagno la reconstruyó en honor de sus padres. Los artículos leídos no mencionan una necrópolis galorromana bajo la basílica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores presentan la alianza entre el papado y los carolingios como sellada en Saint-Denis hacia el año 760, en una basílica levantada sobre una necrópolis galorromana, y sostienen que hasta mediados del siglo VIII el papa dependía de Bizancio y que desde entonces los monarcas necesitan su legitimidad."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Los papas medievales no lograron ejercer una soberanía efectiva sobre un territorio tan montañoso y fragmentado."
+     "titulo": "La guerra contra Astolfo",
+     "cuando": "755 – 756",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la primavera de 755 Pipino reunió el ejército en Braisne-sur-Vesle y envió mensajeros a Astolfo con la oferta de una indemnización si devolvía los territorios romanos que había ocupado. El ejército franco cruzó el Mont Cenis y derrotó a los lombardos cerca de Susa. Astolfo se sometió a una especie de supremacía franca y juró devolver Rávena y las demás ciudades ocupadas al papa; la paz, la primera de Pavía, la firmaron romanos, francos y lombardos sin referencia directa al Imperio.\n\nApenas se marchó el ejército franco de Italia, Astolfo desconoció el tratado y el 1 de enero de 756 puso sitio a Roma. El papa escribió a Pipino una serie de cartas recogidas en el Codex Carolinus en las que denunciaba la amenaza lombarda y le recordaba la donación prometida en 754. A los tres meses Astolfo levantó el cerco. En abril de 756 un ejército franco invadió de nuevo Italia y derrotó a los lombardos; Astolfo tuvo que entregar rehenes, pagar un tributo anual a los francos y prometer por escrito devolver los territorios ocupados al papa."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, es el nacimiento del Estado Papal y de la alianza sellada en Saint-Denis hacia 760."
+     "titulo": "Qué recibió el papa y cómo se legitimó",
+     "cuando": "756 – 817",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 756 la «Confesión de san Pedro», un documento que enumeraba las ciudades comprendidas en la donación, se depositó en el altar de la antigua basílica de San Pedro de Roma junto con las llaves de las ciudades y territorios del centro de Italia. El abad Fulrado recibió el encargo de recoger las llaves y depositar el acuerdo escrito sobre la tumba de san Pedro. La donación comprendía los territorios pertenecientes a Rávena —con ciudades como Forlì y sus alrededores—, las conquistas lombardas de la Romaña y de los ducados de Spoleto y Benevento, y la Pentápolis, las «cinco ciudades» de Rímini, Pésaro, Fano, Senigallia y Ancona; Narni y Ceccano eran antiguos territorios papales.\n\nLos límites solo pueden aproximarse, porque el texto del tratado no se conserva. Los enviados del Imperio se entrevistaron con Pipino en Pavía y le ofrecieron una gran suma de dinero para que devolviera las tierras al Imperio; él se negó y dijo que pertenecían a san Pedro y a la Iglesia romana. Pipino confirmó su donación en Roma en 756. La fuente española añade que Carlomagno confirmó la donación de su padre en 774, mientras la inglesa da 778 para Carlomagno y 817 para Luis el Piadoso.\n\nSegún la fuente inglesa, la donación convirtió al papa por primera vez en soberano temporal de una franja que atravesaba Italia en diagonal del Tirreno al Adriático, y dio base legal a los Estados Pontificios y al «papado franco»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores presentan la donación de Pipino III al papa Esteban II como el nacimiento del Estado Papal, sin precisar el año."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial y las enciclopedias leídas fechan la donación en 756 y la consideran el origen o la base legal de los Estados Pontificios; la Wikipedia en español señala además que ya la Donación de Sutri de 728 había sido presentada como fundación histórica."
+      }
+     ]
+    },
+    {
+     "titulo": "Soberanía limitada, Carlomagno y la Donación de Constantino",
+     "cuando": "774 – 1440",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sobre aquellos extensos territorios montañosos los papas medievales no pudieron ejercer una soberanía efectiva: los Estados Pontificios conservaron la herencia lombarda de numerosos condados y marquesados pequeños, cada uno centrado en una rocca fortificada.\n\nLa fuente inglesa cuenta que Carlomagno acudió en auxilio del papa Adriano I contra los lombardos y en 774 sitió su capital, Pavía; tras la rendición de Desiderio recibió el título de rey de los lombardos y añadió al reino carolingio Italia desde los Alpes hasta Roma. En 1440 se descubrió que la «Donación de Constantino», el decreto imperial por el que se suponía que el emperador Constantino había transferido al papa el dominio de Roma y del Imperio romano de Occidente, era una falsificación. El documento había servido durante gran parte de la Edad Media para justificar la posesión de extensos territorios del centro de Italia; una de las teorías es que se fabricó precisamente cuando Pipino intervino en Italia, para obtener su donación."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La donación y su peso constan. En lo buscado no aparece el sello de la alianza en Saint-Denis en torno a 760."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La donación y su peso en la formación de los Estados Pontificios constan en las fuentes leídas. No aparece, en cambio, la fecha del sello de la alianza en Saint-Denis en torno a 760: los artículos dan la unción del 28 de julio de 754 y no describen ningún sello ni una necrópolis galorromana bajo la basílica. Sobre la promesa de Quierzy no se conserva el documento original y se discute si fue escrita o solo verbal. Los límites de la donación son aproximados porque el tratado no ha sobrevivido, y el uso del término «donación» es discutido por algunos estudiosos. Que la Donación de Constantino se fabricara en esa época es solo una teoría."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -44777,35 +45886,137 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Historia del Imperio bizantino",
       "url": "https://es.wikipedia.org/wiki/Historia_del_Imperio_bizantino",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Economía del Imperio bizantino",
+      "url": "https://es.wikipedia.org/wiki/Economía_del_Imperio_bizantino",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Ruta comercial de los varegos a los griegos",
+      "url": "https://es.wikipedia.org/wiki/Ruta_comercial_de_los_varegos_a_los_griegos",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Constantino fundó Constantinopla en 330 sobre Bizancio, a caballo de las rutas entre Oriente y Occidente y como base para guardar el Danubio."
+     "titulo": "Constantinopla, encrucijada entre continentes",
+     "cuando": "330 – 867",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Constantino fundó en 330 una nueva capital, Nova Roma, sobre el emplazamiento de Bizancio; la población siguió llamándola Constantinopla. Estaba en la encrucijada de dos continentes y dos mares, en un extremo occidental de la Ruta de la Seda y abierta a la ruta de las especias que llevaba a África y a la India; servía además de base para resguardar la frontera del Danubio y quedaba cerca de las fronteras orientales. Constantino la rodeó de grandes murallas, ampliadas y reconstruidas después, y la dotó de un puerto fortificado y una flota que la hicieron prácticamente inexpugnable.\n\nSu ubicación en el cruce de las rutas entre Oriente y Occidente contribuyó a la inmensa riqueza del Imperio, que junto con su prestigio lo hicieron respetado y codiciado. Constantinopla era el centro principal de una red económica que en varias ocasiones abarcó casi toda Eurasia y el norte de África; el Estado controlaba estrictamente el comercio interior e internacional y conservaba el monopolio de acuñar moneda. La ciudad siguió siendo el centro comercial más importante de Europa durante gran parte de la Edad Media."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los rus atacaron Constantinopla desde 860. En 867 el patriarca Focio anunció que, tras su ataque, aceptaban que se les enviara un obispo cristiano; el «bautismo de Rusia» significó años después su entrada en la órbita del Imperio."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Bajo la dinastía macedónica (siglos IX-XI) el imperio volvió a expandirse y vivió un renacimiento de dos siglos, que acabó con la pérdida de gran parte de Asia Menor tras Manzikert (1071). Los varegos o rusos atacaron Constantinopla desde 860. Con los Comneno creció el contacto con los latinos y los mercaderes venecianos e italianos se instalaron en gran número en la capital. Las murallas no fueron superadas hasta 1204."
+     "titulo": "La dinastía macedonia: recuperación territorial y comercial",
+     "cuando": "867 – 1025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El establecimiento de la dinastía macedónica en 867 abrió una etapa de gloria cultural y territorial. Basilio I, que había sido mozo de cuadra antes de llegar al trono, reforzó el control del Estado sobre la vida económica y recuperó la costa dálmata y buena parte de Italia meridional. En los Balcanes, la diplomacia y la predicación ortodoxa en la lengua de cada pueblo aumentaron el prestigio bizantino más que la propia guerra. Romano I Lecapeno, comandante de la flota llegado al poder en 920, contuvo a Simeón I de Bulgaria; la paz de 927 con su hijo Pedro le permitió concentrar sus fuerzas contra los árabes en Cilicia y Mesopotamia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La riqueza del Estado dependía del campo: los pequeños propietarios pagaban impuestos y prestaban servicio militar. Romano I y Basilio II intentaron frenar a la nobleza terrateniente que compraba sus tierras y quedaba exenta de tributos; Nicéforo II Focas, en cambio, anuló las leyes que protegían a los campesinos y atacó a los monasterios. Basilio II derrotó a los búlgaros y conquistó Bulgaria en 1018; murió en 1025 dejando el territorio más extenso desde la época de Heraclio y un tesoro lleno, aunque con unas fronteras más difíciles de defender. El comercio era otro cimiento de la riqueza: grano, seda, aceite, vino, sal, pescado, carne, verduras, madera, cerámica, lino, perfumes y especias; el Imperio exportaba sobre todo textiles y gravaba las mercancías al diez por ciento."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Por los ríos y los mares llegaban los socios y los rivales. El príncipe Ígor de Kiev atacó Constantinopla en 941 y 944 para obtener condiciones favorables para los mercaderes rus, presentes en todo el Mediterráneo; la tregua les dio ventajas y les prohibió atacar Jersón y las demás ciudades de Crimea. En 971 Juan Tzimisces venció a Sviatoslav de Kiev, que tuvo que repasar el Danubio y el Dniéster, y el Danubio quedó como frontera del Imperio. En 992 Basilio II pactó con el dux veneciano Pietro II Orseolo la reducción de los derechos de aduana venecianos en Constantinopla de 30 a 17 nomismata, a cambio de que Venecia transportara tropas bizantinas al sur de Italia en tiempo de guerra. En 1001 los venecianos defendieron por la fuerza en Dalmacia los privilegios comerciales recibidos y pusieron su flota al servicio de Bizancio para proteger Bari de los sarracenos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde finales del siglo VIII o principios del IX funcionaba la ruta de los varegos a los griegos: partía de centros escandinavos, cruzaba el Báltico, remontaba el Neva, el lago Ládoga, el Vóljov y el Lovat y, tras un portaje, bajaba por el Dniéper hasta el mar Negro y seguía la costa occidental hasta Constantinopla. Alcanzó gran importancia entre el siglo X y el primer tercio del XI, enlazaba con la ruta del Volga hacia el Caspio y decayó en la segunda mitad del siglo XI, cuando las Cruzadas abrieron otras vías. Por ella recibió el Imperio vino, especias, joyas, vidrio, telas, iconos y libros; hacia el norte iban madera, pieles, miel y cera, y del Báltico llegaba el ámbar."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La posición de Constantinopla en el cruce de rutas dio al imperio una riqueza que lo hizo respetado y codiciado. A los latinos se les calcula unas 60.000 personas en la capital en época comnena."
+     "titulo": "Manzikert y el desplome del siglo XI",
+     "cuando": "1025 – 1081",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte de Basilio II, los conflictos entre la nobleza civil y la militar y la aparición de nuevas amenazas llevaron al Imperio al borde de la ruina. Constantino IX renunció a la expansión y descuidó el ejército de los themas: los soldados campesinos se convirtieron en contribuyentes y hubo que recurrir a mercenarios. En 1054 se produjo la separación entre las Iglesias cristianas de Oriente y Occidente. En 1071 los selyúcidas derrotaron y capturaron en Manzikert a Romano IV; el emperador fue liberado y firmó una paz indulgente, pero a su vuelta fue depuesto por los Ducas, cegado y obligado a retirarse a un monasterio. Ese mismo año los normandos de Roberto Guiscardo tomaron Bari, con lo que terminó la presencia bizantina en Italia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los selyúcidas ocuparon Armenia, Mesopotamia y casi toda Asia Menor; el nomisma se devaluó y desde 1071 golpeó al Imperio una crisis financiera. En 1074, el papa Gregorio VII proyectaba una gran movilización de cristianos contra los musulmanes. En 1081 Alejo I Comneno se apoderó de Constantinopla y obligó a Nicéforo III a retirarse a un monasterio: durante cerca de un siglo su familia trataría de restaurar el esplendor pasado."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el imperio de los siglos X-XII, sin transporte terrestre, se expandió por mares y ríos (Mediterráneo, mar Negro, Danubio, Dniéper, Don, Volga), no controló el interior de Eurasia, que solo se pobló con la Horda rusa, y colapsó en 1204."
+     "titulo": "Los Comneno: recuperación, diplomacia y presión latina",
+     "cuando": "1081 – 1185",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alejo I recibió un Imperio exangüe: moneda devaluada, economía arruinada, un ejército de mercenarios occidentales y una Iglesia con dificultades. Para frenar a los senadores y a los eunucos de palacio se apoyó en su propia familia y en la nobleza militar, y creó una nueva jerarquía de títulos. Contra los normandos de Roberto Guiscardo se alió con Venecia, que obtuvo poderes extraordinarios y exenciones de impuestos para sus comerciantes, ventajas sobre los propios mercaderes bizantinos. Alejo pidió al papa caballeros occidentales para luchar contra turcos y pechenegos; la Primera Cruzada (1095–1099) le sorprendió y, aunque recuperó la costa de Asia Menor y Nicea, no pudo impedir la creación de principados latinos en Siria y Palestina ni el de Antioquía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Juan II (1118–1143) continuó la reorganización del ejército y buscó en vano liberarse de los lazos con Venecia; tras los ataques de la flota veneciana a islas del Egeo, Constantinopla hubo de confirmar de nuevo los privilegios venecianos. Manuel I (1143–1180) llevó el prestigio bizantino a su apogeo e inició el declive que condujo a 1204: nombró a occidentales en su gobierno y los comerciantes de Venecia, Génova y Pisa gozaban de privilegios confirmados por tratados. La economía se recuperó y Manuel pudo pagar rescates de 100.000 a 150.000 dinares por príncipes latinos. Se calcula que en época comnena vivían unos 60.000 latinos en la capital; en los últimos años de la dinastía, el descontento popular por esos privilegios estalló en disturbios en los que fueron masacrados los latinos que no pudieron huir. Su derrota en Miriocéfalo ante los selyúcidas dejó a estos como una potencia amenazante."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el Imperio de los siglos X–XII, sin transporte terrestre, se expandió por los mares y los ríos —el Mediterráneo, el mar Negro, el Danubio, el Dniéper, el Don y el Volga— y que no controló el interior de Eurasia. La versión oficial de la ficha coincide en el peso del comercio marítimo y fluvial y en un control limitado del interior, pero no afirma que faltara el transporte terrestre ni que el control fuera nulo."
+      }
+     ]
+    },
+    {
+     "titulo": "La cuarta cruzada y el saqueo de Constantinopla",
+     "cuando": "1185 – 1204",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la dinastía de los Ángeles, desde 1185, se agravó la descomposición: los cargos se vendían, la moneda se devaluaba, subían los impuestos y la aristocracia terrateniente ganaba poder. En 1186 valacos y búlgaros se alzaron contra un impuesto especial sobre los rebaños y nació el Segundo Imperio búlgaro. En 1195 Alejo III Ángel destronó y cegó a su hermano Isaac II. El Imperio, sin poderío marítimo, ya no podía mantener el orden en el Mediterráneo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1199 los condes franceses tomaron la cruz para una nueva cruzada convocada por Inocencio III. Venecia acordó transportar a 4.500 caballeros con sus caballos, 9.000 sirvientes y 20.000 infantes por 94.000 marcos, dar 50 galeones y repartir el botín por partes iguales. Los cruzados no pudieron pagar; para saldar la deuda, Venecia les propuso tomar Zara. Después, el joven Alejo, hijo del emperador destronado, les ofreció restablecer la Iglesia ortodoxa bajo Roma, pagar sus gastos, ayudar a conquistar Jerusalén y mantener 500 caballeros en Palestina a su costa. Los cruzados atacaron Constantinopla el 23 de junio de 1203, pese a la prohibición del papa. Alejo III huyó el 17 de julio con el tesoro y las joyas de la corona; Isaac II y su hijo Alejo IV volvieron al trono, pero no pudieron cumplir lo prometido. A finales de enero de 1204, una revuelta antilatina acaudillada por Alejo V Ducas derrocó a Alejo IV, que fue asesinado; su padre murió poco después en prisión."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Venecianos y cruzados acordaron una nueva ofensiva para tomar el Imperio y repartir el botín. El 13 de abril de 1204 Constantinopla cayó en sus manos y durante tres días fue saqueada e incendiada. El cronista cruzado Geoffroy de Villehardouin escribió que «desde la creación del mundo nunca se había realizado tal botín de una ciudad»; el cronista bizantino Nicetas Choniates escribió que los sarracenos eran buenos y compasivos comparados con aquellos saqueadores que llevaban la cruz de Cristo. El saqueo selló el cisma entre católicos y ortodoxos y dejó un resentimiento duradero."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que vino después: reparto latino y continuidad bizantina",
+     "cuando": "1204 – 1261",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por el tratado de reparto de marzo, Venecia se quedó con tres octavos de Constantinopla, incluida Santa Sofía, con el derecho a nombrar al patriarca, con las islas que enlazaban el Adriático con la capital y con Dalmacia; expulsó a los genoveses y compró Creta a Bonifacio de Montferrato. Los cruzados fundaron el Imperio latino de Constantinopla, cuyo primer emperador fue Balduino de Flandes, con los cinco octavos restantes de la ciudad, las zonas costeras de Tracia y Anatolia y las islas de Quíos, Lesbos y Samos. El emperador latino recibía un cuarto del Imperio; Venecia, la mitad de los otros tres cuartos, y los caballeros se repartían el resto. Nacieron además el reino de Tesalónica, el principado de Acaya y el ducado de Atenas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los bizantinos se reorganizaron en tres focos: el despotado de Epiro, el Imperio de Trebisonda y el Imperio de Nicea. Fue este último el que recuperó Constantinopla en 1261 y permitió el renacimiento bizantino bajo los Paleólogos. El comercio marítimo quedó en manos italianas: en 1261 Génova recibió privilegios aduaneros y, seis años después, Venecia recuperó su barrio en Constantinopla. La economía bizantina entró en un largo declive: en 1348 Constantinopla tenía una renta anual de 30.000 hyperpyra, frente a los 200.000 de la colonia genovesa de Gálata."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura minoritaria sostiene que el interior de Eurasia solo se pobló con la llamada «Horda rusa» en los siglos XIII y XIV y que en 1204 el Imperio colapsó."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La importancia de las rutas y la quiebra de 1204 constan. En los pasajes buscados no aparece que careciera de transporte terrestre; la tesis del poblamiento por la «Horda» no está en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La importancia de las rutas marítimas y fluviales y la quiebra de 1204 están documentadas: el Dniéper y el mar Negro formaban la ruta varega, el Danubio fue frontera del Imperio y Constantinopla cayó en abril de 1204. En lo leído hoy no aparece que el Imperio careciera por completo de transporte terrestre, y la versión oficial de la ficha tampoco lo afirma. El control del interior de Eurasia se describe como limitado, no como inexistente."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se ha podido comprobar que el interior de Eurasia solo se poblara con la llamada «Horda rusa» en los siglos XIII y XIV: ninguno de los tres artículos leídos menciona esa Horda. La ruta varega enlazaba con la ruta del Volga hacia el Caspio; el Don solo aparece en el artículo de historia a propósito de los utiguros en tiempos de Justiniano. Queda abierto qué respaldo documental tienen esas afirmaciones. La ficha enlaza con el gran imperio mongol y la Horda rusa."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -48887,17 +50098,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Nápoles",
-      "url": "https://es.wikipedia.org/wiki/N%C3%A1poles"
+      "url": "https://es.wikipedia.org/wiki/N%C3%A1poles",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Naples",
       "url": "https://en.wikipedia.org/wiki/Naples",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Historia de Nápoles",
       "url": "https://es.wikipedia.org/wiki/Historia_de_N%C3%A1poles",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): History of Naples",
@@ -48916,24 +50128,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La costa de Campania fue zona de colonización griega. Según la Wikipedia en español, los colonos dejaron la isla donde estaban, huyendo de fenómenos geológicos, y fundaron Cumas."
+     "titulo": "Antecedentes: los griegos de Eubea en Campania",
+     "cuando": "comienzos del siglo VIII a. C. – siglo VII a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La historia de Nápoles empieza con los griegos de Eubea, que a comienzos del siglo VIII a. C. fundaron en la isla de Isquia Pitecusas, probablemente la primera colonia griega de Occidente. En ese mismo siglo los colonos abandonaron la isla a causa de violentos fenómenos geológicos y se establecieron en el continente, donde fundaron Cumas. Gentes de Cumas fundaron después Parténope en la colina de Pizzofalcone."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En el siglo VIII a. C. existía el asentamiento de Parténope en la colina de Pizzofalcone y en el VI a. C. se refundó como Neápolis, «ciudad nueva», según la Wikipedia en inglés. La española da otras fechas: Parténope fundada por los cumanos en el siglo VII a. C. (aunque en su introducción habla del VIII) y el nombre de Neápolis al menos desde el V a. C. Fue una polis importante de la Magna Grecia y luego ciudad romana. En el mito, Parténope es una de las sirenas que quisieron seducir a Odiseo y cuyo cuerpo llegó a esa costa."
+     "titulo": "Parténope y Neápolis: fundación, mito y fechas en disputa",
+     "cuando": "siglos IX – V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés explica que en el siglo VIII a. C. una colonia llamada Parténope se estableció en la colina de Pizzofalcone y que en el siglo VI a. C. fue refundada como Neápolis (Νεάπολις), «ciudad nueva», hasta llegar a ser una de las principales ciudades de la Magna Grecia. Su propia sección de historia adelanta otro relato del primer asentamiento: unos navegantes de la isla griega de Rodas habrían fundado probablemente en el siglo IX a. C. un pequeño puerto comercial llamado Parténope en la isla de Megáride; en el siglo VIII a. C. los cumanos lo ampliaron hasta el Monte Echia, según los hallazgos arqueológicos.\n\nLa Wikipedia en español no es uniforme. Su introducción dice que la ciudad fue fundada por los habitantes de Cumas en el siglo VIII a. C., pero su sección de historia sostiene que los eubeos llegaron a Isquia a comienzos del siglo VIII a. C., fundaron Cumas y que gentes de esta ciudad fundaron Parténope un siglo más tarde, en el siglo VII a. C., en la colina de Pizzofalcone; el nombre de Neápolis consta al menos desde el siglo V a. C. El artículo Historia de Nápoles, también en español, da otras fechas: sitúa la fundación de Parténope a finales del siglo VIII a. C. y afirma que la ciudad se extendió tras su victoria sobre los etruscos en el 474 a. C. y tomó entonces el nombre de Neápolis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el plano del mito, la Wikipedia en español cuenta que Parténope era la menor de las tres sirenas que desde las rocas de Capri intentaron seducir con su canto a Odiseo, quien se ató al mástil de su barco; la sirena murió de pena y su cuerpo llegó a la costa de la ciudad vieja. Los colonos griegos prefirieron un área cercana, que llamaron Neápolis. El artículo Historia de Nápoles añade que el culto a Deméter y a la sirena Parténope eran probablemente los más destacados en la antigua ciudad. La Wikipedia en inglés traduce Parthenope como «Ojos puros» y la identifica como una sirena de la mitología griega."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fueron los griegos quienes fundaron Nápoles, que la ciudad quedó ligada a la sirena Parténope de la Odisea y que su puerto pudo crearse hacia el siglo VI a. C. La fundación griega y el mito de la sirena encajan con los artículos leídos; la fecha del puerto no aparece en ellos, y la versión inglesa habla de un pequeño puerto comercial ya en el siglo IX a. C."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, el puerto de Nápoles pudo crearse hacia el siglo VI a. C. y fueron los griegos quienes fundaron la ciudad, ligada a la sirena Parténope de la Odisea."
+     "titulo": "De polis de la Magna Grecia a aliada de Roma",
+     "cuando": "474 – 328 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Neápolis llegó a ser una de las primeras ciudades de la Magna Grecia y creció rápidamente por la influencia de Siracusa; fue aliada de la República romana contra Cartago. A finales del siglo V a. C., los samnitas bajaron de los Abruzos hacia la llanura costera y las ciudades griegas de Campania pidieron ayuda a Roma. Durante las guerras samnitas los samnitas tomaron Nápoles, pero los romanos se la arrebataron pronto y la convirtieron en colonia. El artículo Historia de Nápoles precisa que fue ocupada en el 328 a. C. y que recibió el estatuto de ciudad aliada. Durante las guerras púnicas, las sólidas murallas de Neápolis rechazaron al ejército cartaginés de Aníbal."
+      }
+     ]
+    },
+    {
+     "titulo": "En la órbita romana",
+     "cuando": "328 a. C. – siglo V d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los romanos respetaron Nápoles como modelo de cultura helenística. En la época romana sus habitantes mantuvieron la lengua y las costumbres griegas, y la ciudad se amplió con villas, acueductos y termas públicas; se construyeron edificios como el templo de los Dioscuros y muchos emperadores, entre ellos Claudio y Tiberio, pasaron temporadas en ella. Virgilio recibió parte de su educación en la ciudad y vivió después en sus alrededores. El artículo Historia de Nápoles añade que conservó su carácter de antigua ciudad griega, que sus gimnasios y escuelas alimentaron su reputación y que por ella pasaron personajes como Lúculo y Virgilio, que compuso las Geórgicas y probablemente fue enterrado en Nápoles.\n\nSegún la tradición, el cristianismo llegó a Nápoles con la predicación de san Pedro, y san Jenaro fue martirizado allí en el siglo IV. El último emperador de Occidente, Rómulo Augústulo, fue desterrado a Nápoles por Odoacro en el siglo V."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fundación griega consta en lo leído y el siglo VI coincide con la refundación como Neápolis en la versión en inglés. Las fuentes no concuerdan entre sí en el siglo de Parténope. No se ha encontrado nada sobre la creación del puerto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación griega consta en todos los artículos leídos y el siglo VI a. C. coincide con la refundación como Neápolis en la versión inglesa. Las fuentes no concuerdan entre sí sobre el siglo de Parténope: la introducción de la Wikipedia en español da el VIII a. C., su sección de historia el VII, el artículo Historia de Nápoles finales del VIII y la versión inglesa el IX para un primer puerto y el VIII para la colonia. Tampoco coinciden sobre cuándo la ciudad pasó a llamarse Neápolis: al menos desde el siglo V a. C. según un artículo, en el siglo VI a. C. según la introducción inglesa o tras la victoria de 474 a. C. según otro."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre el puerto, ninguna fuente leída lo data en el siglo VI a. C. La Wikipedia en inglés atribuye con probabilidad a navegantes rodios un pequeño puerto comercial llamado Parténope en el siglo IX a. C.; los datos de puerto que trae el artículo español son modernos. Queda abierto si la propuesta del siglo VI a. C. tiene respaldo documental y quiénes fueron los primeros fundadores, pues la versión inglesa vacila entre rodios y cumanos según el pasaje."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -51123,40 +52376,149 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Imperio mongol",
       "url": "https://es.wikipedia.org/wiki/Imperio_mongol",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Horda de Oro",
       "url": "https://es.wikipedia.org/wiki/Horda_de_Oro",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Invasión mongola de la Rus de Kiev",
+      "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_mongola_de_la_Rus_de_Kiev",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Temuyín unió bajo su mando a las tribus mongolas y en 1206 fue proclamado gran kan con el nombre de Gengis Kan."
+     "titulo": "De las estepas al imperio: el gran kan",
+     "cuando": "1206 – 1227",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Temuyín unió bajo su mando a las tribus mongolas y en 1206 una asamblea lo proclamó gran kan con el nombre de Gengis Kan. El Imperio mongol llegó a ser el mayor imperio de territorios continuos de la historia: en su apogeo reunió unos 23 millones de kilómetros cuadrados, desde la Manchuria rusa hasta el Danubio, con más de cien millones de habitantes y regiones como China, Mesopotamia, Persia, Europa oriental, parte de la India y Rusia.\n\nEl ejército de Gengis Kan, relativamente reducido, se apoyaba en una caballería bien preparada, arqueros expertos y disciplina entre sus jefes. Se enfrentó al Imperio jin de los Jurchen y a los Xi Xia en el norte de China; ante la resistencia del Imperio corasmio marchó a Asia Central, devastó la Transoxiana y el oriente de Persia y penetró en el sur de Rusia y el Cáucaso. Murió en 1227 durante la guerra contra Xia Occidental."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Antes de morir, Gengis Kan repartió el Imperio mongol entre sus cuatro hijos. A Jochi, el mayor, ya fallecido, le correspondía la parte del sur de la actual Rusia, que pasó a sus hijos Batú, al frente de la Horda Azul —el este—, y Orda, al frente de la Horda Blanca —el oeste—."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El imperio mongol llegó a ser el mayor de territorios continuos de la historia, desde Manchuria hasta el Danubio. A finales de la década de 1230 los mongoles de Batu invadieron la Rus, con una enorme mortandad, y redujeron a vasallaje la mayoría de sus principados; en 1241 vencieron en Legnica. El imperio decayó en el siglo XIV, entre otras causas por la peste negra."
+     "titulo": "La invasión de la Rus y el avance mongol hasta Europa",
+     "cuando": "1223 – 1242",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 31 de mayo de 1223, el ejército de Subotai derrotó a varios príncipes de la Rus de Kiev y a sus aliados cumanos en la batalla del río Kalka. La historiografía considera tradicionalmente aquella campaña una incursión de reconocimiento, aunque algunos estudiosos le atribuyen objetivos de conquista; los mongoles regresaron y a comienzos de 1224 fueron derrotados en Kernek. Quince años después, Batú Kan dirigió una invasión a gran escala entre 1237 y 1240, preparada desde el kurultai de 1235 con tropas de varios ulus. No hay acuerdo sobre el número de soldados: las crónicas antiguas dan cifras enormes y las estimaciones modernas oscilan entre unos 50.000 efectivos en un mismo lugar y momento y entre 120.000 y 140.000 hombres a lo largo de la campaña."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el invierno de 1237, Batú abrió la campaña contra el noreste de la Rus. Riazán cayó entre el 16 y el 21 de diciembre de 1237; alrededor del 15 de enero de 1238 los mongoles se acercaron a Moscú, que tomaron tras cinco días de asedio, y Vladímir fue saqueada el 8 de febrero. El 4 de marzo de 1238 el ejército de Yuri II fue derrotado en el río Sit y Torzhok cayó el 5 de marzo. Los mongoles no llegaron a Nóvgorod, por causas que la historiografía discute, y regresaron a las estepas. En 1239 tomaron Pereyáslav y Chernígov, y en 1240 Kiev. Al año siguiente vencieron a polacos y alemanes en Liegnitz, el 9 de abril de 1241, y a los húngaros en Mohi.\n\nLa muerte de Ogodei en diciembre de 1241 hizo que Batú levantara el cerco de Viena en la primavera de 1242 y volviera al este para el kurultai. Ese año estableció su capital en Sarai, a orillas del bajo Volga. La invasión redujo a la mayoría de los principados rusos al vasallaje. Las fuentes consultadas difieren en la mortandad: una habla de alrededor de la mitad de la población local; otra, de una caída de 7,5 a 7 millones de habitantes."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La llamada «paz mongola» favoreció durante algo menos de un siglo, desde mediados del XIII, el comercio y el intercambio de ideas con Occidente, como muestran los viajes de Marco Polo y de otros mercaderes y misioneros."
+     "titulo": "La Horda de Oro y el yugo tártaro",
+     "cuando": "1242 – 1380",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Horda de Oro —también llamada Ulus de Jochi, Kanato Kipchak o Ulug Ulus— fue un Estado mongol que abarcaba parte de las actuales Rusia, Ucrania y Kazajistán. Surgió del reparto del imperio entre los hijos de Gengis Kan y, tras la división del Imperio mongol en 1259, quedó como kanato funcionalmente independiente. La ficha oficial la describe como el ulus de Yochi bajo la casa de Batu. Su nombre recordaba en la estepa un gran campamento; la explicación por una tienda dorada de Batú está hoy desacreditada, y hasta el siglo XVIII no hay textos que la llamen «Horda de Oro».\n\nEl jefe del Estado era un kan elegido por el kurultai entre los descendientes de Batú. Un «príncipe de príncipes» encabezaba la administración, con visires y baskaks que recaudaban tributos y mantenían el orden. La mayoría de la población era túrquica —cumanos, tártaros, búlgaros, kirguises y otros—, mientras los descendientes de los guerreros de Batú formaban la clase dirigente. La Horda exigía tributo a rus, armenios, georgianos y romanos orientales de Crimea; los principados vasallos no se incorporaron al Estado y pronto pudieron recaudar el tributo por su cuenta. Los kanes solían ser tolerantes con la Iglesia ortodoxa rusa, a la que incluso eximieron de impuestos. La capital, Sarai, creció como gran ciudad; a principios del siglo XIV se trasladó río arriba a la Nueva Sarai, que llegó a ser una de las mayores ciudades medievales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Para mantener sujetos a los vasallos, los mongoles lanzaron campañas de castigo periódicas contra los principados sucesores de la Rus de Kiev; las más graves fueron las de 1252, 1293 y 1382. En 1312–1341 Uzbeg Kan adoptó el islam como religión oficial. La Horda mantuvo un comercio activo con los enclaves genoveses del mar Negro y con los mamelucos egipcios.\n\nEl Imperio mongol se fue fragmentando en varios kanatos por las rivalidades tribales, las crisis sucesorias, la asimilación de las culturas conquistadas, los límites de su modelo militar, la falta de efectivos y la mortandad de la peste negra. En la segunda mitad del siglo XIV la Horda perdió sus dominios occidentales, incluidas las actuales Bielorrusia y Ucrania, ante Polonia y Lituania entre 1342 y 1369. Desde 1359 se encadenaron golpes y guerras entre pretendientes; Lituania tomó Kiev y Podolia tras la batalla de las Aguas Azules en 1363. Mamái, general que apoyaba a kanes títere, contrató mercenarios genoveses, circasianos y alanos y fue derrotado por Dmitri Donskói en el río Vozha en 1378 y en Kulikovo en 1380. Esta victoria marcó, según la fuente, el fin del poder de la Horda, aunque la balanza volvió a inclinarse temporalmente a su favor."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta la Horda no como un ejército llegado de fuera, sino como una fuerza forjada en la propia Rusia de Rostov durante los siglos XIII y XIV, con hierro y caballos. La llama también «columna cosaca» y sostiene que sus reyes, los khanes, se atribuían la herencia legítima de Roma y el señorío sobre el orbe entero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura ubica la sede del imperio en la Corte de Yaroslav, esto es, en Nóvgorod el Grande, a orillas del Volga."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Añade que nunca existieron conquistadores mongoles en tierras rusas y que el llamado «yugo» sería una fabricación de historiadores alemanes al servicio de los Románov."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El relato alternativo explica también la economía: el cultivo por tala y quema habría multiplicado las cosechas y hecho crecer la población, y el caballo, antes artículo de lujo, habría pasado a ser común en las estepas del Volga y del Don."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En 1318, el Gran Príncipe de Moscú Gueorgui Danílovich —identificado por esta corriente con Gengis Kan— habría continuado la obra comenzada por Eneas-Rurik y puesto en marcha la unificación de Rusia. En consecuencia, se afirma que Gengis Kan era un príncipe moscovita."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según algunos autores, con Iván Kalitá —tenido en esta versión por hermano de Gengis— la Horda inició la colonización de Europa occidental. En esa Europa, la Rusia-Horda adoptaría la apariencia del Imperio de los Habsburgo; la lengua oficial habría sido el eslavo eclesiástico; «mongol» significaría únicamente «grande» y Mongolia no habría alcanzado la condición de Estado hasta el siglo XX."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la Horda fue un ejército creado por la Rusia de Rostov cuyos khanes se consideraban herederos de Roma; los conquistadores mongoles de Rusia no habrían existido, el «yugo» lo inventaron historiadores alemanes de los Romanov, Gengis Kan sería un príncipe de Moscú y el proyecto mongol, el del pueblo de Israel."
+     "titulo": "La paz mongola: comercio, fe y saber",
+     "cuando": "Mediados del siglo XIII – 1368",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La supremacía mongola favoreció una mezcla de culturas a gran escala, la llamada «paz mongola», extendida desde mediados del siglo XIII durante algo menos de un siglo. Los mercaderes y embajadores con documentación y autorización circularon protegidos por rutas del Mediterráneo a China, sin miedo a los bandidos, y se intensificó el comercio terrestre; la fuente cita los viajes de Marco Polo y de otros mercaderes y misioneros, aunque los mongoles tuvieron poca influencia en el comercio marítimo.\n\nGengis Kan era chamanista y su administración garantizó libertad religiosa, con exención de impuestos y del servicio público para los dirigentes de los cultos. Bajo Ogodei se levantaron templos para budistas, musulmanes, cristianos y taoístas, y la religiosidad dominante mezclaba chamanismo, tengrismo y budismo. Con el tiempo, la dinastía Yuan en China abrazó el budismo y el chamanismo, y los tres kanatos occidentales adoptaron el islam."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los kanes también patrocinaron la astronomía: Ogodei ordenó reparar la esfera armilar de Zhongdu en 1233 y 1236 y revisar el calendario en 1234; Kublai levantó observatorios en China y Ghazan construyó el de Tabriz en 1295. La caída del Imperio mongol en el siglo XIV llevó al colapso de la unidad política, cultural y económica de la Ruta de la Seda. Los turcos tomaron su extremo occidental del Imperio bizantino, y en el este los chinos nativos derrocaron a los Yuan en 1368, fundaron los Ming y siguieron una política de aislacionismo económico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura de más alcance mira el Imperio mongol y la Horda de Oro como dos ramas de una empresa compartida, que habría alcanzado su esplendor en los siglos XIV y XV mediante la difusión franciscana del cristianismo de París a Pekín. Esta empresa sería la del pueblo de Israel: Canaán vendría a representar el mundo y Gengis Kan, al rey David."
+      }
+     ]
+    },
+    {
+     "titulo": "De Kulikovo a la caída de la Horda",
+     "cuando": "1380 – 1502",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras Kulikovo, Toqtamish derrotó a Mamái en el río Kalka en 1381 y restauró brevemente el poder de la Horda. En 1382 tomó Moscú al cabo de tres días mediante una tregua falsa, y al año siguiente la mayoría de los príncipes de la Rus volvieron a rendirle pleitesía. Toqtamish llegó a invadir Azerbaiyán y a apoderarse de Tabriz en 1386. Tamerlán lo derrotó en el río Kondurcha en 1391 y de nuevo en el Térek en 1395; destruyó la capital de la Horda, saqueó los centros comerciales de Crimea y deportó a los artesanos más hábiles a Samarcanda."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A la muerte de Tamerlán, la Horda quedó dividida en cuatro kanatos independientes: Astracán, Kazán, Crimea y Siberia. En 1480, Iván III el Grande se negó a seguir pagando tributo y venció a la Horda en el Gran encuentro del río Ugrá, lo que puso fin a la dominación mongola sobre el sur del Principado de Moscú. La Horda de Oro se desintegró definitivamente a principios del siglo siguiente. La ficha oficial fecha el sometimiento de las tierras de la Rus entre 1236 y 1502 y recuerda que esa dominación se conoce tradicionalmente como «yugo tártaro»."
+      }
+     ]
+    },
+    {
+     "titulo": "La historia reescrita: qué sostiene la lectura alternativa",
+     "cuando": "Siglos XII – XX",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que unos poderes nuevos hicieron desaparecer de la historia al Imperio mongol, que según ellos dominó el mundo desde el siglo XII hasta comienzos del XVII. Esos poderes habrían desplazado los acontecimientos siglos o milenios, creado los Estados soberanos y las lenguas oficiales y puesto el calendario al servicio de un nuevo mesías."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Esa recreación del pasado tendría, según la misma lectura, una finalidad religiosa y política: preservar la autoridad de Dios ante un soberano de la tierra, el Gran Khan. La autoría intelectual sería de sacerdotes egipcios, y el resultado habría permitido a las familias que hoy gobiernan entre bastidores repartirse el mundo y justificar su dominio."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La invasión y el vasallaje de los principados rusos constan en las fuentes leídas, lo contrario de la tesis del autor, que es de la Nueva Cronología. En lo buscado no aparecen las identificaciones que propone."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La invasión y el vasallaje de los principados rusos constan en las fuentes leídas; la versión que los niega pertenece a la Nueva Cronología. En lo consultado no aparecen las identificaciones que esa lectura propone: ni Gueorgui Danílovich con Gengis Kan, ni la Rusia de Rostov como creadora de la Horda."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay cifra segura de los ejércitos mongoles que invadieron la Rus: las estimaciones modernas varían entre unos 50.000 combatientes en un mismo lugar y momento y entre 120.000 y 140.000 en toda la campaña. Tampoco hay consenso sobre por qué no marcharon sobre Nóvgorod en 1238: se han propuesto el deshielo, el cansancio y las pérdidas, el botín y la amenaza de hambruna."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas del final no coinciden del todo: la ficha oficial lleva el sometimiento hasta 1502, mientras el artículo sobre la Horda de Oro sitúa en 1480 el fin de la dominación mongola sobre Moscú con el Gran encuentro del río Ugrá y en los primeros años del siglo XVI la desintegración definitiva."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -64077,29 +65439,87 @@ window.CRONO = {
       "titulo": "Jerusalem: Its Sanctity and Centrality to Judaism, Christianity, and Islam",
       "url": "https://archive.org/details/jerusalemitssanc0000unse",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Jerusalén",
+      "url": "https://es.wikipedia.org/wiki/Jerusal%C3%A9n",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Cruzadas",
+      "url": "https://es.wikipedia.org/wiki/Cruzadas",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Nueva cronología",
+      "url": "https://es.wikipedia.org/wiki/Nueva_cronolog%C3%ADa",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "La ciudad",
-     "nivel": "hecho",
-     "texto": "Jerusalén está en los montes de Judea y es ciudad santa del judaísmo, el cristianismo y el islam."
+     "titulo": "La ciudad y su nombre",
+     "cuando": "V milenio a. C. – siglo VIII a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jerusalén es una ciudad de Oriente Próximo situada en los montes de Judea, entre el mar Mediterráneo y la ribera norte del mar Muerto. Los asentamientos más antiguos datan del V milenio a. C. y está entre las ciudades más antiguas del mundo; la Unesco declaró Patrimonio de la Humanidad su Ciudad Vieja en 1981. Tiene profundo significado para el judaísmo, el cristianismo y el islam.\n\nEl origen del nombre hebreo (Yerushalayim) es incierto: en las Cartas de Amarna (siglo XIV a. C.) aparece como Urusalem, y una etimología frecuente lo hace significar «casa de la paz» o «fundada por Shalim». Antes de la conquista de David se llamaba Jebús; también se la llamó Sion. En la Septuaginta griega aparece como Hierousalem y en la Vulgata latina como Hierusalem.\n\nSegún el relato bíblico, David conquistó Jebús hacia el siglo XI a. C. y la convirtió en su capital; su hijo Salomón amplió las murallas y construyó el Templo. La investigación arqueológica discute la extensión de la ciudad en el siglo X a. C.; sí detecta un crecimiento notable en la primera mitad del siglo VIII a. C. Tras la caída del reino de Israel ante Asiria, muchos de sus habitantes se refugiaron en el reino de Judá. Los babilonios tomaron y arrasaron la ciudad, destruyeron el Templo en julio de 587 a. C. y desterraron a su clase dirigente."
+      }
+     ]
     },
     {
-     "titulo": "Lo que consta",
-     "nivel": "hecho",
-     "texto": "Su historia documentada recorre milenios, con los reinos bíblicos, Babilonia, Roma, las cruzadas, Saladino, los otomanos y la época contemporánea."
+     "titulo": "De Babilonia a Roma y al islam",
+     "cuando": "539 a. C. – siglo XI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 539 a. C. Ciro II conquistó el Imperio babilónico y permitió a los judíos deportados volver a Jerusalén; el Segundo Templo se terminó en 516 a. C. La ciudad pasó después por el dominio persa, el de Alejandro Magno (332 a. C.), los ptolomeos y los seléucidas; la rebelión de los macabeos acabó con la helenización y los asmoneos la hicieron capital de su reino. Pompeyo la conquistó para Roma en el 63 a. C. Herodes I el Grande la embelleció y amplió el Templo; de él queda el Muro de las Lamentaciones. En el año 6 d. C. Roma asumió el control directo de Judea. En el año 70 Tito tomó y devastó la ciudad y destruyó el Templo. Adriano la reconstruyó como ciudad romana con el nombre de Aelia Capitolina; la rebelión de Bar Kojba (132–135) fue aplastada y se prohibió a los judíos entrar en ella.\n\nCon Constantino se construyó la iglesia del Santo Sepulcro (326). Jerusalén fue una de las cinco sedes patriarcales del cristianismo, elevada a patriarcado en el Concilio de Calcedonia (451), aunque bajo influencia de Constantinopla. En 614 la conquistó el Imperio sasánida y en 629 la recuperó Heraclio. En 638 la tomaron los ejércitos árabes de Umar ibn al-Jattab. Según la tradición musulmana, el profeta Mahoma viajó de noche a Jerusalén y ascendió al cielo; los primeros musulmanes oraban mirando hacia la ciudad antes de que la quibla cambiara a La Meca. Umar garantizó al patriarca cristiano Sofronio la protección de la población y de los lugares santos cristianos. A finales del siglo VII Abd al-Malik mandó levantar la Cúpula de la Roca en el Monte del Templo y en 710 se terminó la mezquita de Al-Aqsa. En 1073 la conquistó el comandante selyúcida Atsız y en 1098 la recuperaron los fatimíes."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en el siglo XI la capital pasó al Bósforo, donde surgió «Jeros», a la vez Jerusalén, Zar Grad y Troya; en los siglos XIII-XIV se movió a Constantinopla, y a esa Jerusalén fueron los cruzados."
+     "titulo": "Las cruzadas: la Jerusalén de los cruzados",
+     "cuando": "1095 – 1291",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1095 el papa Urbano II predicó en el Concilio de Clermont la primera cruzada, llamada a recuperar Jerusalén. En 1099 la ciudad fue conquistada por los cruzados de Godofredo de Bouillón, que masacraron a la mayoría de sus habitantes musulmanes y judíos; los cruzados crearon el Reino de Jerusalén, gobernado por su hermano Balduino I. La conquista se produjo en el Levante, no en el Bósforo, y la ciudad quedó casi despoblada y se repobló con cristianos de varios orígenes.\n\nEn 1187, tras la derrota cristiana en los Cuernos de Hattin, Saladino tomó Jerusalén, permitió a judíos y musulmanes volver a asentarse y permitió quedarse a los cristianos ortodoxos. El papa Gregorio VIII convocó una nueva cruzada en 1189. En ella participaron Ricardo Corazón de León, Felipe II Augusto y Federico I Barbarroja; Ricardo tomó Acre en 1191 y llegó hasta las proximidades de Jerusalén, pero prefirió pactar con Saladino una tregua que permitía el acceso de peregrinos desarmados. En 1199 el papa Inocencio III convocó la Cuarta Cruzada, dirigida contra Egipto. Los cruzados se desviaron hacia Constantinopla, instalaron como emperador a Alejo IV en 1203 y el 12 de abril de 1204 conquistaron y saquearon la ciudad; fundaron el Imperio latino. Esa expedición no fue a Jerusalén.\n\nJerusalén volvió temporalmente a manos cristianas por el tratado de 1229 entre Federico II y el sultán ayubí al-Kamil durante la Sexta Cruzada. En 1244 la saquearon los tártaros jorezmitas. Las cruzadas en Tierra Santa se prolongaron hasta 1291: en mayo de ese año, tras la caída de Acre, los cruzados evacuaron sus últimas posesiones en Tiro, Sidón y Beirut."
+      }
+     ]
+    },
+    {
+     "titulo": "Mamelucos, otomanos y época contemporánea",
+     "cuando": "1260 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1260 y 1517 Jerusalén estuvo dominada por los mamelucos. En 1517 pasó al Imperio otomano. En 1874 Jerusalén y su área de influencia formaron un distrito administrativo especial, el Mutasarrifato de Jerusalén, bajo control directo del sultán. En 1917, con la derrota otomana en la Primera Guerra Mundial, la ciudad pasó a depender del Mandato británico de Palestina. Tras la partición de Palestina, la ONU previó un estatuto internacional para Jerusalén que nunca se aplicó. Durante la guerra de 1948 su sector occidental quedó en manos de Israel y el oriental, incluida la Ciudad Vieja, en poder de Jordania. En 1967 Israel conquistó la zona oriental y proclamó la ciudad reunificada como su capital, decisión que no ha obtenido reconocimiento internacional; en 1980 la Ley de Jerusalén la declaró «eterna e indivisible». El gobierno palestino reivindica Jerusalén Este como capital del Estado de Palestina."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la Jerusalén del Bósforo",
+     "cuando": "siglos XI – XIV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de que Jerusalén estaba en el Bósforo enlaza con la llamada Nueva Cronología, teoría pseudohistórica asociada al matemático ruso Anatoli Fomenko y a Gleb Nosovski. Según el artículo consultado, Fomenko sostiene que Jerusalén, Roma y Troya corresponden a una sola ciudad, la «Nueva Roma», que identifica con Estambul y, más precisamente, con el castillo de Yoros, frente al Bósforo. Los historiadores, arqueólogos y especialistas en cronología rechazan esa teoría y la consideran pseudociencia; el artículo recuerda que no es compatible con la datación absoluta ni con la relativa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que en el siglo XI la capital pasó al estrecho del Bósforo, donde surgió Jeros, identificada a la vez con Jerusalén, Zar Grad y Troya. Añade que en los siglos XIII y XIV se trasladó al sur, a Constantinopla, y que esa es la Jerusalén de la Biblia y a la que fueron los cruzados, en dos cruzadas, las de 1189–1192 y 1199–1204.\n\nEsa versión choca con la versión oficial y con los artículos consultados: Jerusalén está en los montes de Judea, su nombre aparece en fuentes del segundo milenio antes de Cristo y las cruzadas se dirigieron a la ciudad del Levante. La Tercera Cruzada, convocada en 1189, no tomó Jerusalén, y la Cuarta, convocada en 1199, se desvió y acabó saqueando Constantinopla en 1204, no Jerusalén."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído nada apoya una Jerusalén en el Bósforo; la propuesta pertenece a la Nueva Cronología. Las fuentes de esta ficha son limitadas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído nada apoya que Jerusalén estuviera en el Bósforo ni que se hubiera trasladado a Constantinopla en el siglo XIV; la propuesta pertenece a la Nueva Cronología, rechazada por la historiografía. Las fuentes de esta ficha son limitadas y no permiten zanjar por sí solas todos los detalles de la historia antigua de la ciudad. También queda abierto el alcance exacto de la Jerusalén del siglo X a. C., cuya entidad discuten los arqueólogos. La identificación de Jerusalén con Troya o con Zar Grad no tiene apoyo en las fuentes antiguas ni en la arqueología."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -64999,7 +66419,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Juramento hipocrático",
       "url": "https://es.wikipedia.org/wiki/Juramento_hipocr%C3%A1tico",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Hippocratic Oath",
+      "url": "https://en.wikipedia.org/wiki/Hippocratic_Oath",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Hipócrates",
+      "url": "https://es.wikipedia.org/wiki/Hip%C3%B3crates",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -65015,6 +66445,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Hipócrates y el Corpus hipocrático",
+     "cuando": "c. 460 – 370 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hipócrates de Cos (c. 460 – c. 370 a. C.) fue un médico de la Antigua Grecia, considerado tradicionalmente «padre de la medicina». Se le atribuyen el juramento hipocrático y otras obras, aunque se sabe poco de lo que el propio Hipócrates pensó, escribió o hizo.\n\nEl Corpus hippocraticum es una colección de unas setenta obras médicas escritas en griego jónico. Los estudiosos creen que no pudo escribirlas una sola persona, sino hasta diecinueve autores diferentes, y que podría proceder de una biblioteca de Cos o de una compilación hecha en Alejandría en el siglo III a. C. El juramento es probablemente su documento más célebre. La tradición lo atribuye a Hipócrates o a un discípulo suyo; los estudiosos modernos no lo consideran escrito por Hipócrates y lo datan entre los siglos V y III a. C., probablemente en el IV o V. La ficha oficial lo sitúa hacia el año 400 a. C. y señala que se discute si lo escribió Hipócrates o una escuela posterior; algunos investigadores lo hacen proceder de una supuesta escuela pitagórica de medicina."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué manda el juramento original",
+     "cuando": "Siglos V–III a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El juramento hipocrático es un compromiso ético del ámbito de la medicina que orienta al médico en su profesión. En su forma original, escrita en griego antiguo, exige al nuevo médico jurar por varios dioses sanadores, entre ellos Apolo y Asclepio, que mantendrá unas normas éticas concretas. Es la expresión más antigua conocida de ética médica en Occidente y establece principios como la confidencialidad y la no maleficencia.\n\nRegula las obligaciones hacia el maestro y su familia, hacia los discípulos, los colegas y los pacientes. Tiene un tono marcadamente religioso: quien lo cumple recibe la promesa de reputación entre todos los hombres por su vida y por su arte. El texto parece prohibir administrar fármacos letales, incluso a petición del paciente, y practicar abortos; rechaza el uso del cuchillo incluso en operaciones menores como la litotomía, aunque otras obras del Corpus describen intervenciones quirúrgicas. La frase «primero no hacer daño» no aparece literalmente en el juramento original; sí la promesa de abstenerse de todo daño intencional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los estudiosos discrepan sobre qué querían impedir exactamente algunas de esas prohibiciones. La condena de los fármacos letales se ha leído como prohibición del suicidio asistido, de la participación en ejecuciones judiciales, del asesinato —incluido el político— o de cualquier uso del saber médico para causar la muerte. En cuanto al aborto, algunos sostienen que quien escribió el texto quería prohibirlo en todos los casos; otros creen que solo vetaba ciertos medios y que podía aceptarse por la salud de la madre. El alcance de esas reglas sigue siendo objeto de interpretación."
+      }
+     ]
+    },
+    {
+     "titulo": "Transmisión y adaptaciones",
+     "cuando": "Siglos I–XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La referencia más antigua que se conserva al juramento data del año 43 d. C., en la obra de Scribonius Largus, que sostenía que prohibía el aborto. En el siglo IV d. C. el juramento ya representaba a la profesión médica, y su importancia se atestigua en lápidas de médicos.\n\nEl manuscrito más antiguo que contiene el juramento es de los siglos X–XI y se conserva en la Biblioteca Vaticana, aunque hay fragmentos de papiro del siglo III d. C. En el mundo cristiano bizantino se siguió usando con las referencias a las divinidades paganas sustituidas por un preámbulo cristiano. La traducción árabe del siglo IX reemplazó parte del preámbulo por uno islámico. A partir del Renacimiento empezó a usarse en algunas escuelas médicas."
+      }
+     ]
+    },
+    {
+     "titulo": "Los juramentos modernos",
+     "cuando": "1803 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El juramento original se usa hoy raramente; desde el siglo XIX se generalizó jurar un texto modernizado, distinto según el tiempo y el lugar, y la costumbre se extendió desde la Segunda Guerra Mundial en más países, aunque muchos la ignoran. En 1803 Thomas Percival publicó un código de ética médica; lo adoptaron después asociaciones como la American Medical Association (1847).\n\nEn 1948 la Asociación Médica Mundial redactó la Declaración de Ginebra, revisada varias veces (1968, 1983, 1994, 2005, 2006 y 2017). En 1964 Louis Lasagna escribió una versión moderna muy usada en facultades anglosajonas, que omite la oración, subraya el respeto a la vida humana desde su comienzo y se dirige a las personas más que a los dioses. En 2018 todos los graduados de las facultades de Medicina de EE. UU. hacían algún juramento público, pero ninguno usaba el original; en una encuesta de 1989 solo tres de 126 facultades informaron de que usaban el texto original. No hay castigo directo por romperlo, aunque las conductas contrarias pueden perseguirse como mala praxis o por leyes civiles y penales."
+      }
+     ]
+    },
+    {
+     "titulo": "La crítica por los dioses paganos",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien critica el juramento hipocrático porque invoca dioses paganos; la misma lectura subraya que solo «se supone» que Hipócrates vivió hace unos 2500 años. Esa censura se centra en el carácter religioso de la fórmula y en la incertidumbre sobre su origen."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las fuentes confirman la invocación a dioses sanadores, entre ellos Apolo y Asclepio, y la incertidumbre sobre quién lo escribió: los estudiosos modernos no atribuyen el texto a Hipócrates. La cronología habitual sitúa a Hipócrates entre c. 460 y c. 370 a. C., y el juramento entre los siglos V y III a. C., lo que concuerda con la antigüedad de unos 2500 años. La ficha oficial reconoce la atribución a Hipócrates hacia el año 400 a. C., recoge la invocación a Apolo y Asclepio y señala que se discute si lo escribió él o una escuela posterior."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza quién escribió el juramento ni en qué fecha exacta; se discute si fue Hipócrates, un discípulo o una escuela posterior, quizá pitagórica. Tampoco está zanjado el alcance exacto de las prohibiciones sobre el aborto y los fármacos letales, ni si los médicos de la Antigüedad las cumplían universalmente. Que la fórmula original invoque dioses paganos está fuera de duda; lo que no hay es un acuerdo moderno sobre cómo valorar hoy ese rasgo. La versión de Lasagna es secular y omite la oración."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -65796,7 +67295,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Conquista normanda de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Conquista_normanda_de_Inglaterra",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Norman conquest of England",
@@ -65806,7 +67305,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Norman Conquest",
       "url": "https://en.wikipedia.org/wiki/Norman_Conquest",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Lanfranc",
+      "url": "https://en.wikipedia.org/wiki/Lanfranc",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -65824,29 +67328,101 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Eduardo el Confesor murió sin hijos en enero de 1066 y le sucedió Haroldo Godwinson. Guillermo de Normandía reclamó el trono por parentesco."
+     "titulo": "La corona sin heredero",
+     "cuando": "1042 – septiembre de 1066",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eduardo el Confesor, hijo de Etelredo II, había pasado años exiliado en Normandía y reinó en Inglaterra desde 1042. Trajo consigo cortesanos, soldados y clérigos normandos, a los que dio puestos importantes, sobre todo en la Iglesia. En enero de 1066 murió sin descendencia. Le sucedió su cuñado Haroldo Godwinson, conde de Wessex y el aristócrata más rico y poderoso del reino, elegido por el Witenagemot y coronado por Ealdred, arzobispo de York. La propaganda normanda afirmó que la ceremonia la había oficiado Stigand, arzobispo de Canterbury elegido de forma no canónica.\n\nGuillermo, duque de Normandía, pretendía el trono por su parentesco con Eduardo, que no tenía hijos, y sostuvo que el rey se lo había prometido y que Haroldo había jurado aceptar la sucesión. El noruego Harald III Hardrada también lo reclamó, en virtud de un pacto entre Magnus I y el anterior rey Canuto Hardeknut. Ambos prepararon tropas y barcos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Mientras tanto, el hermano exiliado de Haroldo, Tostig, atacó el sureste con barcos reclutados en Flandes y luego se retiró a Escocia. A comienzos de septiembre Harald III invadió el norte con una flota de unos trescientos barcos y unos quince mil hombres, a los que se unió Tostig. El 20 de septiembre derrotó a Edwin de Mercia y a Morcar de Northumbria en Fulford y tomó York. Haroldo había despedido el 8 de septiembre a buena parte de sus milicias, que necesitaban recoger la cosecha; marchó al norte y sorprendió a los noruegos en Stamford Bridge el 25 de septiembre. Harald y Tostig murieron y sólo hicieron falta veinticuatro de los trescientos barcos para llevarse a los supervivientes, pero el ejército inglés quedó muy debilitado y lejos del canal."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Guillermo desembarcó en el sur y venció en Hastings el 14 de octubre de 1066; no se asentó del todo hasta 1072. Según el cronista Guillermo de Poitiers contó con el consentimiento de Alejandro II, simbolizado en un estandarte papal, pero se toma con cautela: el papa aprobó la conquista cuando ya había triunfado y ninguna otra fuente habla de apoyo previo. Los legados papales impusieron penitencias al rey y a sus hombres por Hastings y las campañas posteriores. Hubo una purga de prelados: Stigand fue depuesto y Lanfranco recibió Canterbury."
+     "titulo": "La invasión y Hastings",
+     "cuando": "agosto – 14 de octubre de 1066",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo reunió una gran flota y un ejército de normandos, franceses, bretones y flamencos; las cifras exactas no se conocen y las estimaciones modernas varían entre unos siete mil quinientos y doce mil hombres. Tenía las fuerzas listas en Saint-Valery-sur-Somme hacia el 12 de agosto, pero los vientos adversos y la presencia de la flota inglesa retrasaron la travesía. Desembarcó en Pevensey, en Sussex, el 28 de septiembre, tres días después de Stamford Bridge, y levantó una fortaleza de madera en Hastings desde la que saqueó los alrededores.\n\nHaroldo marchó al sur dejando gran parte de sus fuerzas en el norte. Se detuvo alrededor de una semana en Londres y tomó posiciones defensivas en la colina de Senlac, cerca de la actual Battle, a unos diez kilómetros del castillo de Guillermo. La batalla comenzó hacia las nueve de la mañana del 14 de octubre y duró todo el día. El muro de escudos inglés resistió las primeras embestidas; la caballería y los arqueros normandos acabaron imponiéndose mediante retiradas fingidas y contraataques. Haroldo murió en combate, aunque las fuentes discrepan sobre cómo: el Tapiz de Bayeux ha sido interpretado como una flecha en el ojo, posiblemente añadida después, y otros relatos no concretan quién le dio el golpe mortal. Al día siguiente se identificó su cuerpo; su madre Gytha ofreció a Guillermo el peso de su hijo en oro por custodiarlo y él se negó. La orden de arrojarlo al mar consta, pero no si se cumplió; la abadía de Waltham afirmó más tarde que fue enterrado allí en secreto."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El cronista Guillermo de Poitiers afirma que Guillermo obtuvo el consentimiento del papa Alejandro II para la invasión, simbolizado en un estandarte papal, junto a apoyo diplomático de otros gobernantes europeos. La entrada sobre la conquista pide cautela con ese relato: probablemente se hizo para reforzar la legitimidad del duque, Alejandro II aprobó la conquista después de que triunfara y ninguna otra fuente habla de apoyo papal previo. La entrada sobre Lanfranco afirma que Alejandro II concedió su bendición a la conquista, sin precisar la fecha."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Alejandro II «reconquistó» Inglaterra al permitir que Guillermo la invadiera en 1066, con autorización y préstamo de recursos. Es una lectura que va más allá de las entradas consultadas: el respaldo previo sólo lo relata Guillermo de Poitiers y el préstamo de recursos no aparece en ellas. Otra lectura, presentada como visión de la historiografía, interpreta el respaldo papal como apoyo diplomático en el marco de la reforma gregoriana."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Guillermo confiscó las tierras de aristócratas ingleses que se resistieron y parte de las riquezas de los monasterios."
+     "titulo": "La sumisión del reino",
+     "cuando": "octubre de 1066 – 1072",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras Hastings, el Witenagemot proclamó rey a Edgar Ætheling con el apoyo de los condes Edwin y Morcar, de Stigand y de Ealdred. Guillermo avanzó por Kent, derrotó a una fuerza inglesa en Southwark y, al no poder tomar el puente de Londres, cruzó el Támesis por Wallingford, donde recibió la sumisión de Stigand. Los principales apoyos de Edgar se rindieron en Berkhamsted. Guillermo fue aclamado rey y coronado por Ealdred el 25 de diciembre de 1066 en la abadía de Westminster.\n\nIntentó conciliarse con la nobleza inglesa confirmando a Morcar, Edwin y Waltheof en sus tierras y dando algunas a Edgar, pero en marzo de 1067 volvió a Normandía con prisioneros como Stigand, Morcar, Edwin, Edgar y Waltheof. La resistencia siguió: en 1067 fracasó el ataque de rebeldes de Kent y Eustaquio II de Boulogne a Dover, y Eadric el Salvaje se alzó en el oeste de Mercia con apoyo galés; en 1068 Guillermo sitió Exeter, donde estaba Gytha, y hubo nuevas revueltas en Mercia y Northumbria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A principios de 1069 fue asesinado en Durham el conde normando Robert de Comines; Edgar, Gospatric y otros rebeldes se unieron al alzamiento y sitiaron York. Guillermo reprimió la revuelta con una matanza en la ciudad. En agosto o septiembre llegó una gran flota de Svend II de Dinamarca que se unió a los rebeldes y tomó York. Guillermo sobornó a los daneses para que se marcharan en primavera y devastó sistemáticamente Northumbria durante el invierno de 1069-1070, la llamada masacre del Norte. En 1071 cayó el último foco de resistencia en Ely, con Hereward y Morcar; Morcar fue encarcelado y Hereward perdonado. En 1072 Guillermo marchó contra Malcolm III de Escocia y el Tratado de Abernethy lo obligó a expulsar a Edgar y a reconocerse de algún modo subordinado. Sólo entonces quedó asegurado el trono."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, Alejandro II permitió la invasión con autorización y préstamo de recursos y en 1070 envió tres legados que coronaron a Guillermo; Lanfranco y el arzobispado habrían acabado controlando casi todo a través del rey."
+     "titulo": "Los legados papales y la penitencia",
+     "cuando": "Pascua de 1070 – 1072",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A comienzos de 1070, ya sometidos Waltheof y Gospatric y expulsado Edgar, llegaron legados papales. En Pascua volvieron a coronar a Guillermo, gesto que reafirmaba simbólicamente su derecho al reino, e impusieron penitencias al rey y a cuantos le habían apoyado en Hastings y en las campañas posteriores. Guillermo dirigió al mismo tiempo una purga de prelados: Stigand fue depuesto de Canterbury y la sede de York quedó vacante por la muerte de Ealdred en septiembre de 1069. Ambas se dieron a hombres leales al rey: Lanfranco, abad de la fundación de Guillermo en Caen, recibió Canterbury, y Thomas de Bayeux, uno de sus capellanes, York. Hubo más cambios de obispos y abades, y el rey confiscó parte de las riquezas de los monasterios ingleses, donde se guardaban bienes de la nobleza nativa.\n\nLanfranco había nacido en Pavía a comienzos del siglo XI, fue monje y prior en Bec y en 1066 se convirtió en el primer abad de Saint-Étienne de Caen. Quedó como arzobispo de Canterbury cuando Stigand fue depuesto canónicamente el 15 de agosto de 1070 y fue consagrado el 29 de agosto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Alejandro II envió tres legados al completarse la conquista, en 1070, y que fueron Pietro, Giovanni Minutus y Ermenfrido de Sion. La misma lectura añade que los legados coronaron a Guillermo en Pascua y presidieron concilios para reformar la Iglesia inglesa; vinculan el término «legado» con el Imperio romano, ven en la misión una sumisión a Roma y apoyan sus nombres y funciones en la Wikipedia, en una biografía de Lanfranco de Margaret Gibson —«Lanfranco da Pavia al Bec a Canterbury», p. 110— y en el canon 362 del Derecho Canónico sobre los legados. Avisan además de un error en el apellido Minutus."
+      }
+     ]
+    },
+    {
+     "titulo": "Lanfranco, entre la reforma y el rey",
+     "cuando": "1070 – 1089",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La entrada sobre Lanfranco lo presenta como monje y estudioso formado en Pavía, maestro en Avranches y de gran reputación en Bec, donde tuvo como posible alumno a Anselmo de Badagio, el futuro Alejandro II. Intervino en los concilios de Vercelli (1050), Tours (1054) y Roma (1059) contra Berengario de Tours. Ya como arzobispo organizó y reformó la Iglesia inglesa: impulsó la sustitución de ingleses por normandos en los cargos eclesiásticos, exigió el celibato al clero secular y obtuvo del rey permiso para tratar los asuntos eclesiásticos en sínodos.\n\nSe enfrentó a Thomas de Bayeux, arzobispo electo de York, que reclamaba la independencia de su sede. Viajó a Roma por el palio y obtuvo de Alejandro II que la disputa se resolviera en un concilio de la Iglesia inglesa, reunido en Winchester en 1072, donde se confirmó su primacía, aunque nunca consiguió confirmación formal del papado. En 1075 descubrió y frustró la conspiración de los condes de Norfolk y Hereford; en 1087 aseguró la sucesión de Guillermo II el Rojo y en 1088 animó a la milicia inglesa a combatir por el nuevo rey frente a Odo de Bayeux. Murió el 24 de mayo de 1089."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura destaca a Lanfranco, arzobispo de Canterbury, y sostiene que hacia 1080 el arzobispo controlaba casi todo a través del rey."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero y el poder",
+     "cuando": "1066 – 1087",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los seguidores de Guillermo esperaban tierras en pago por su servicio. El rey reclamó la posesión de todas las tierras que sus ejércitos controlaban de hecho y las concedió en feudo a cambio de servicio militar. Primero confiscó las propiedades de los señores que murieron junto a Haroldo y repartió parte; cada revuelta trajo nuevas confiscaciones, en un círculo que duró cinco años. Los normandos, unos ocho mil terratenientes según las estimaciones, levantaron castillos y fortificaciones en número sin precedentes, al principio con el patrón de mota castral, y estrecharon el control sobre las herencias de viudas e hijas, a menudo forzando matrimonios con normandos. También se incautaron de parte de las riquezas de los monasterios ingleses."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Libro Domesday, terminado en 1086, registra el alcance de la expropiación: sólo cerca del 5 % de la tierra al sur del río Tees seguía en manos inglesas. Después de 1075 todos los condados nobiliarios estaban en manos normandas y a finales del siglo XI ningún obispo era inglés. La aristocracia nativa fue sustituida y muchos ingleses emigraron a Escocia, Irlanda, Escandinavia o el Imperio bizantino, donde algunos formaron parte de la guardia varega. Desde 1072 y hasta 1204, Guillermo y sus sucesores pasaron gran parte del tiempo en Francia: después de 1072, más del 75 % del tiempo de Guillermo. La estructura administrativa anglosajona se conservó, pero en manos normandas, y el latín sustituyó al inglés antiguo en los documentos oficiales. La esclavitud desapareció a mediados del siglo XII, sin que llegara a ser declarada ilegal, y el impacto de la conquista sobre los campesinos es difícil de medir."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los legados y Lanfranco constan. El apoyo previo del papa es discutido, y en lo leído no aparecen el préstamo de recursos ni el control del país por el arzobispo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las entradas leídas coinciden en que llegaron legados papales y en que volvieron a coronar a Guillermo en Pascua, pero no nombran a los tres legados ni detallan los concilios que se les atribuyen. Tampoco mencionan un préstamo de recursos del papa ni que Lanfranco llegara a controlar casi todo el país a través del rey. La entrada sobre Lanfranco afirma que Alejandro II bendijo la conquista, mientras la entrada sobre la conquista advierte de que el apoyo previo sólo lo relata Guillermo de Poitiers, probablemente para legitimar a Guillermo, y que la aprobación papal consta después del triunfo: el alcance y la fecha del respaldo papal siguen siendo discutidos.\n\nTampoco se sabe cómo murió Haroldo ni si el cuerpo fue arrojado al mar; la lectura del Tapiz de Bayeux como una flecha en el ojo podría ser un añadido posterior. Las entradas consultadas no permiten comprobar los nombres de los legados ni el alcance del control de Lanfranco."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -67686,7 +69262,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Pope Gregory I",
       "url": "https://en.wikipedia.org/wiki/Pope_Gregory_I",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Felix III",
@@ -67706,7 +69282,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Gregorio Magno",
       "url": "https://es.wikipedia.org/wiki/Gregorio_Magno",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Pope Felix III",
@@ -67740,29 +69316,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Gregorio nació en Roma hacia 540 en una rica familia patricia, cristiana de antiguo, hijo de Gordiano y Silvia, ambos venerados como santos."
+     "titulo": "Una familia patricia de Roma",
+     "cuando": "hacia 540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gregorio nació en Roma hacia el año 540, en una rica familia patricia cristiana de antiguo. Su padre, Gordiano, fue senador y prefecto de la ciudad; su madre, Silvia, era de buena cuna. Ambos son venerados como santos. La familia poseía una villa suburbana en el Clivus Scauri, en el monte Celio, y fincas en Sicilia y en los alrededores de Roma. Los textos mencionan también otro hijo de Gordiano y Silvia cuyo nombre y destino no constan.\n\nLa Wikipedia en español adscribe a la familia a la gens Anicia y cuenta entre los parientes al papa Agapito I; la inglesa dice que Agapito I es considerado a veces pariente o antepasado suyo. Dos tías paternas de Gregorio, Trasilla y Emiliana, fueron monjas y se veneran como santas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Gregorio I descendía de la dinastía de los Anicios, presente en Roma ya desde las guerras de Macedonia, y que san Félix III y san Félix IV compartían su línea de sangre."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura deduce de ese parentesco que los papas pertenecían a un mismo linaje y a un mismo círculo de poder romano, y lo presenta como prueba de una continuidad de poder a través de la sangre."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Frente a esa lectura, la versión oficial recoge que la adscripción a los Anicios es tradicional y no se ha comprobado en el estudio especializado."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Fue papa del 3 de septiembre de 590 al 12 de marzo de 604, el primer monje en serlo. La Wikipedia en español lo sitúa en la gens Anicia, hace de Félix III su bisabuelo y cuenta entre sus parientes al papa Agapito I."
+     "titulo": "De prefecto de Roma a monje y papa",
+     "cuando": "573 – 590",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gregorio recibió una educación sólida en gramática, retórica, ciencias, literatura y derecho. Fue funcionario del gobierno y ascendió hasta prefecto de Roma, el cargo civil más alto de la ciudad, con unos treinta y tres años. Pronto renunció a él y se hizo monje. Tras la muerte de su padre, en 575, convirtió la casa familiar del monte Celio en un monasterio dedicado a san Andrés; con las posesiones de la familia en Roma y en Sicilia llegó a fundar seis monasterios.\n\nEn 579 el papa Pelagio II lo ordenó diácono y lo envió como apocrisiario a Constantinopla, donde permaneció unos seis años. El 3 de septiembre de 590 fue elegido papa, el primero que alcanzaba el pontificado desde la vida monástica."
+      }
+     ]
     },
     {
-     "titulo": "Lo que dice el propio Gregorio",
-     "nivel": "hecho",
-     "texto": "En el libro IV de los Diálogos, capítulo 16, Gregorio narra la muerte de su tía Tarsila y cuenta que antes se le apareció en visión Félix, antiguo obispo de Roma y antepasado suyo («my great-grandfather» en la traducción inglesa de 1911). El texto no da el número del papa.\n\nEl libro de Nocera remite para los Anicios a un estudio de Lellia Cracco Ruggini (pp. 70 y 84), que fecha en 1984; el catálogo de la revista lo fecha en 1988 (tomo 100, pp. 69–85)."
+     "titulo": "Los Diálogos y el antepasado Félix",
+     "cuando": "590 – 604",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gregorio fue papa del 3 de septiembre de 590 al 12 de marzo de 604. En el libro IV, capítulo 16, de sus Diálogos narra la muerte de su tía Tarsila, llamada Trasilla en la Wikipedia, y cuenta que antes se le apareció su antepasado Félix, obispo de Roma; el texto no da el número del papa. La traducción inglesa de 1911 lo vierte como «mi bisabuelo».\n\nLa Wikipedia en español identifica a ese antepasado con Félix III y presenta a dos tías paternas, Trasilla y Emiliana, como monjas que murieron tras una visión de su antepasado el papa Félix III. Esa misma Wikipedia llama a Félix III bisabuelo de Gregorio en un pasaje y tatarabuelo en otro; la inglesa emplea great-great-grandfather, es decir, tatarabuelo. La ficha lo tiene por su tatarabuelo a través de Gordiano."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, descendía de los Anicios, presentes desde las guerras de Macedonia, y Félix III y Félix IV compartían su sangre, prueba de que los papas pertenecen a un linaje."
+     "titulo": "Félix III, Félix IV y los Anicios",
+     "cuando": "483 – 492",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Félix III fue obispo de Roma entre 483 y 492. La identificación del antepasado de los Diálogos con él es la habitual, pero las fuentes no coinciden en cuántas generaciones lo separan de Gregorio. Para Félix IV solo se halló la mención de que Juan el Diácono lo señaló como el antepasado; la versión oficial lo considera menos probable porque era samnita y Gregorio de origen romano.\n\nLa atribución de Gregorio a los Anicios se apoya en un estudio de Lellia Cracco Ruggini; la referencia remite a las páginas 70 y 84 de un trabajo que el libro fecha en 1984 y el catálogo de la revista data en 1988, en el tomo 100, pp. 69–85."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El parentesco con un papa Félix consta por el propio Gregorio; que sea Félix III es la identificación habitual. Félix IV no tiene más apoyo hallado que la mención atribuida a Juan el Diácono, vista solo en un resultado de búsqueda. No se ha leído si Cracco Ruggini hace a Gregorio un Anicio, y un parentesco entre algunos papas no demuestra un linaje continuo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El parentesco de Gregorio con un papa Félix consta por sus propios Diálogos; que ese Félix sea Félix III es la identificación habitual, no una afirmación del texto. Félix IV no tiene más apoyo hallado que la mención atribuida a Juan el Diácono, vista solo en un resultado de búsqueda. No se ha podido comprobar si el estudio de Lellia Cracco Ruggini hace a Gregorio un Anicio, y un parentesco entre algunos papas no demuestra por sí solo un linaje continuo ni un poder heredado."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -71654,12 +73266,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Dinastía carolingia",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_carolingia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Carolingian dynasty",
       "url": "https://en.wikipedia.org/wiki/Carolingian_dynasty",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -71667,24 +73279,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La familia carolingia hizo hereditario desde el siglo VII el cargo de mayordomo de palacio, y sus miembros fueron los gobernantes reales de los francos mientras los reyes merovingios quedaban en un papel nominal."
+     "titulo": "Los antecedentes: los mayordomos de palacio",
+     "cuando": "Siglo VII – 714",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La dinastía carolingia procede de dos familias nobles francas, los pippínidas y los arnulfinos, cuyos intereses se unieron a principios del siglo VII con el matrimonio de Begga, hija de Pipino I de Landen, y Ansegisel, hijo de Arnulfo de Metz. Desde el segundo tercio del siglo VII la familia consolidó su poder al conseguir que el oficio de mayordomo de palacio fuese hereditario. Así, sus miembros se convirtieron en los verdaderos gobernantes de los francos, mientras los reyes merovingios quedaban reducidos a un papel nominal. El nombre de la dinastía deriva de Carlos Martel y de su nieto Carlomagno (Carolus Magnus)."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Pipino el Breve destronó a Childerico III y fue reconocido rey con apoyo del papa (751); su hijo Carlomagno fue coronado emperador en Roma en la Navidad del 800. El imperio descansaba en la lealtad de los condes que gobernaban las regiones y en las riquezas de la conquista; en 843 se repartió por el tratado de Verdún. La rama oriental se extinguió en 911 y la occidental en 987, cuando se asentaron los Capetos."
+     "titulo": "Del mayordomo al rey",
+     "cuando": "714 – 768",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos Martel, hijo de Pipino II, se impuso como mayordomo de palacio tras la guerra civil que siguió a la muerte de su padre y derrotó a una fuerza musulmana en la batalla de Poitiers en 732. Desde 737 gobernó como princeps sin instalar un rey merovingio y murió en 741; el reino se repartió entre sus hijos Carlomán y Pipino. Con él terminó la preponderancia arnulfina y comenzó propiamente la carolingia.\n\nEn 751 Pipino el Breve destronó al rey merovingio Childerico III y fue reconocido y coronado rey de los francos con el apoyo del papado y el consentimiento de la aristocracia. Pipino fue sucedido por sus hijos Carlomagno y Carlomán I."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, tras Carlomagno, con Europa sin dueño, el Vaticano fue nombrando a las familias que siguen ahí y les cedió poder mediante «fideicomisos»; miles de nobles vigilan hoy el sistema."
+     "titulo": "Carlomagno, emperador de los romanos",
+     "cuando": "768 – 814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlomagno, hijo de Pipino el Breve, heredó el trono franco en 768 junto a su hermano Carlomán I, que murió en 771. Años más tarde expandió su poder por gran parte de Europa Occidental. En la Navidad del año 800 fue coronado emperador por el papa León III en Roma, como primer emperador romano de Occidente en más de tres siglos. El vasto territorio que unió bajo su reinado es el llamado Imperio carolingio.\n\nSu gobierno se apoyaba en la lealtad de los condes que administraban las distintas regiones hacia su persona y en las riquezas que procedían de las conquistas. La coronación papal reforzó la legitimidad de la monarquía."
+      }
+     ]
+    },
+    {
+     "titulo": "Verdún y la fragmentación del Imperio",
+     "cuando": "814 – 888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlomagno murió en 814 y lo sucedió su hijo Luis I el Piadoso (814–840). Los sucesores no pudieron combinar los elementos políticos del Imperio con la costumbre germánica de dividir el territorio entre todos los hijos del soberano. Tras la muerte de Luis, sus hijos Lotario I, Luis el Germánico y Carlos el Calvo sostuvieron una guerra civil de tres años que acabó con el tratado de Verdún de 843: el Imperio se dividió en tres reinos y se concedió el estatus imperial y un señorío nominal al primogénito, Lotario I. La parte media, una vez disgregada, se incorporó a la zona oriental.\n\nEl Imperio se disgregó en menos de cinco décadas entre guerras intestinas y ataques de los nórdicos, lo que dio paso al pleno auge del feudalismo. El poder de la dinastía fue disminuyendo y hacia 888 los carolingios habían sido desplazados de la mayoría de los reinos del Imperio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, tras el imperio de Carlomagno y con Europa sin dueño, el Vaticano fue nombrando a las familias que hoy siguen ahí y les cedió poder mediante «fideicomisos». Según esa lectura, miles de condes, duques y príncipes vigilan hoy el sistema, y hay aristocracia hasta en Bulgaria, que reclama su trono.\n\nFrente a esto, la versión oficial recogida en la ficha afirma que las monarquías europeas tienen orígenes diversos y que la coronación papal reforzó la legitimidad real, pero no hay base documental para hablar de un sistema de «fideicomisos» papales que siga vigente."
+      }
+     ]
+    },
+    {
+     "titulo": "La extinción de las ramas y los Capetos",
+     "cuando": "888 – 987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La rama oriental de los carolingios se extinguió con la muerte de Luis IV el Niño en 911; en su lugar se estableció la dinastía sajona desde 919. Solo sobrevivieron los reinos oriental y occidental, precedentes de la Alemania y la Francia modernas. La rama occidental se extinguió entre 888 y 987: se sucedieron varios reyes, con interrupciones de la dinastía robertina, hasta Luis V el Holgazán (986–987). A partir de 987 se establecieron los Capetos en el trono de los francos. Algunas ramas menores carolingias siguieron gobernando en Vermandois y la Baja Lorena después de 987, pero nunca buscaron los tronos real ni imperial.\n\nLa dinastía desarrolló un arte propio, el arte carolingio, y un auge cultural conocido como «renacimiento carolingio», basado en la difusión cultural y en la enseñanza en las escuelas de la época; su estilo arquitectónico, prerrománico, recibe también el nombre de carolingio."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta el apoyo papal a la nueva dinastía. En los pasajes buscados no aparecen fideicomisos ni un nombramiento papal de las familias nobles."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta el apoyo papal a la nueva dinastía. En los pasajes buscados no aparecen fideicomisos ni un nombramiento papal de las familias nobles. Las fuentes consultadas describen la coronación imperial de 800, el apoyo del papado a Pipino en 751 y el gobierno mediante condes leales, pero no un sistema de fideicomisos papales que siga vigente ni una delegación de poder del Vaticano en las familias aristocráticas actuales."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -73921,12 +75576,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Sol Invictus",
       "url": "https://es.wikipedia.org/wiki/Sol_Invictus",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Sol Invictus",
       "url": "https://en.wikipedia.org/wiki/Sol_Invictus",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Chronography of 354",
@@ -73936,7 +75591,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Chronograph of 354",
       "url": "https://en.wikipedia.org/wiki/Chronograph_of_354",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -73954,24 +75609,71 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "El dios Sol",
-     "nivel": "hecho",
-     "texto": "Sol Invictus fue el dios solar oficial del Imperio tardío. Aureliano reactivó su culto en 274, lo promovió como divinidad suprema y consagró su templo el 25 de diciembre de ese año; Constantino puso fin a su preeminencia."
+     "titulo": "El Sol Invicto, dios oficial del Imperio",
+     "cuando": "274 – 325",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sol Invictus fue el dios solar oficial del Imperio romano tardío. El emperador Aureliano reactivó su culto en 274, lo promovió como divinidad suprema y le construyó un templo nuevo en Roma, consagrado el 25 de diciembre de ese año. Los sacerdotes de Sol pasaron a ser pontífices de un colegio instituido por Aureliano y procedían de la élite senatorial; el emperador instituyó además unos juegos en honor del dios, que se celebrarían cada cuatro años.\n\nConstantino mantuvo imágenes de Sol en su moneda oficial hasta 325–326 y su arco triunfal se alineó con la estatua colosal de Sol junto al Coliseo. El 7 de marzo de 321 decretó el dies Solis, el día del Sol, como jornada oficial de descanso. La preeminencia de Sol Invictus se mantuvo hasta que Constantino legalizó el cristianismo y restringió las prácticas paganas."
+      }
+     ]
     },
     {
-     "titulo": "La fecha",
-     "nivel": "hecho",
-     "texto": "La fiesta del «Natalis Invicti» del 25 de diciembre figura en el Cronógrafo de 354, en una parte redactada en 336 según la mayoría de historiadores, que registra también el nacimiento de Cristo ese día. Hijmans discute que se refiera al Sol, y se ha sugerido que la fiesta pagana pudo reaccionar a la cristiana y no al revés. La Iglesia antigua llamó a Jesús «verdadero Sol»."
+     "titulo": "El 25 de diciembre y el solsticio",
+     "cuando": "Siglos II – IV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 25 de diciembre coincidía con el solsticio de invierno en el calendario romano. El Calendario de Antíoco de Atenas, del siglo II, ya marcaba esa fecha como el «nacimiento del Sol», sin mencionar ninguna fiesta religiosa; hacia 238, Censorino escribió en De Die Natali que el solsticio de invierno era el «nacimiento del Sol». Las Saturnales romanas se celebraban del 17 al 23 de diciembre.\n\nAlgunos investigadores sostienen que Aureliano instituyó en 274 el Dies Natalis Solis Invicti, el «nacimiento del Sol Invicto», que se celebraría el 25 de diciembre con treinta carreras de carros. La versión oficial da por establecida la fiesta del Sol Invicto en Roma bajo Aureliano en 274. En cambio, Steven Hijmans duda de que Aureliano la instituyera y afirma que no hay pruebas claras de una fiesta dedicada a Sol Invictus en el solsticio de invierno romano antes del reinado de Juliano; Martin Wallraff considera que la evidencia de esa celebración antes de mediados del siglo IV es limitada.\n\nEn 362 el emperador Juliano escribió en su Himno al rey Helios que el Agon Solis se celebraba a finales de diciembre, entre el final de las Saturnales y el Año Nuevo, dedicado a Helios y al «Sol Invicto». La mayoría de los estudiosos lo sitúa el 25 de diciembre y lo asocia al Natalis Solis Invicti; Hijmans responde que Juliano nunca afirma que se celebrara ese día concreto."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, el 25 de diciembre coincidía con el solsticio y con las fiestas de muchos dioses, e incluye una lista de «hijos de dioses» celebrados esos días, de Atis y Horus a Krishna y Jesús."
+     "titulo": "El Cronógrafo de 354",
+     "cuando": "336 – 354",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Cronógrafo de 354 es una recopilación de textos cronológicos y calendáricos producida en 354 para un cristiano romano adinerado, Valentino, por el calígrafo Furio Dionisio Filócalo. Contiene la referencia más antigua a la celebración de la Navidad como fiesta anual, el 25 de diciembre, y al nacimiento de Cristo como día de fiesta anual.\n\nEn su calendario, el 25 de diciembre figura como «N·INVICTI·CM·XXX»: el cumpleaños del Invicto, con juegos ordenados y treinta carreras. Es la referencia literaria más antigua a la fiesta pagana de Sol Invictus. La mayoría de los historiadores data esa parte del texto en Roma, en 336. La primera mención cristiana del 25 de diciembre es del Cronógrafo de 354; la fecha no procede del concilio de Nicea."
+      }
+     ]
+    },
+    {
+     "titulo": "Por qué se eligió el 25 de diciembre",
+     "cuando": "Siglo IV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los historiadores discuten por qué la Iglesia eligió el 25 de diciembre. Una hipótesis ampliamente extendida sostiene que escogió esa fecha para apropiarse de la fiesta del nacimiento del Sol Invicto, celebrado el mismo día. Steven Hijmans señala que la evidencia más temprana e inequívoca de un festival de Sol Invictus en esa fecha data del emperador Juliano, treinta años después del Cronógrafo, y sugiere que la fiesta pagana pudo haber sido una reacción a la cristiana y no al revés. Otra hipótesis, propuesta por el historiador Louis Duchesne en 1889, calcula la Navidad como nueve meses después de la fecha elegida para la Anunciación, el 25 de marzo, equinoccio romano de primavera.\n\nLa Iglesia antigua vinculó a Jesús con el Sol, lo llamó «verdadero Sol» o «Sol de Justicia», y el tratado De solstitiis et aequinoctiis, de finales del siglo IV, asocia su nacimiento con el «cumpleaños del sol» y con el Sol Invicto. Un sermón navideño de Agustín de Hipona, también de finales del siglo IV, pide celebrar el día no por el Sol sino por quien lo hizo. Una anotación de fecha incierta añadida a un manuscrito del obispo sirio del siglo XII Jacobo Bar-Salibi recoge que los paganos celebraban el 25 de diciembre el cumpleaños del Sol y que los cristianos participaban, por lo que los doctores de la Iglesia habrían resuelto solemnizar en esa fecha la verdadera Natividad."
+      }
+     ]
+    },
+    {
+     "titulo": "Los «hijos de dioses» y la decisión de Nicea",
+     "cuando": "Hasta el siglo IV",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el 25 de diciembre coincidía con el solsticio y con las fiestas de muchos dioses. En sus tablas 1 y 2 ofrece una lista de «hijos de dioses» celebrados en esas fechas: Atis, Tammuz, Horus, Dionisio, Krishna y Jesús, entre otros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que la decisión de celebrar el nacimiento de Jesús el 25 de diciembre vino del concilio de Nicea."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Frente a ello, la versión oficial señala que muchos de los paralelismos de dioses de esas tablas son discutidos por los historiadores, y que la primera mención cristiana del 25 de diciembre es del Cronógrafo de 354, no del concilio de Nicea."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La coincidencia solar y cristiana consta, pero quién influyó en quién se discute. En los pasajes buscados no aparecen las fechas de la lista de dioses."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La coincidencia solar y cristiana consta, pero quién influyó en quién se discute. En los pasajes buscados no aparecen las fechas de la lista de dioses. Tampoco hay acuerdo sobre si Aureliano instituyó una fiesta del Sol Invicto el 25 de diciembre ni sobre cuándo empezó a celebrarse; las pruebas más claras que aduce Hijmans son posteriores al Cronógrafo. No se ha comprobado que la fecha de la Navidad proceda del concilio de Nicea."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -78113,12 +79815,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Orden de San Benito",
       "url": "https://es.wikipedia.org/wiki/Orden_de_San_Benito",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Monte Cassino",
       "url": "https://en.wikipedia.org/wiki/Monte_Cassino",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Britannica: Monte Cassino",
@@ -78128,7 +79830,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Monte Cassino",
       "url": "https://en.wikipedia.org/wiki/Monte_Cassino",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Benedictines",
@@ -78144,6 +79846,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Atalarico",
       "url": "https://es.wikipedia.org/wiki/Atalarico",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): Benedict of Nursia",
+      "url": "https://en.wikipedia.org/wiki/Benedict_of_Nursia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -78157,24 +79864,79 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Benito de Nursia, monje italiano del siglo VI, dejó Subiaco, donde según la tradición conspiraron contra él, y se trasladó a Montecassino."
+     "titulo": "Benito de Nursia, entre Roma y Subiaco",
+     "cuando": "hacia 480 – 529",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Benito de Nursia nació, según la tradición recogida por el papa Gregorio I, hacia el año 480, y era hijo de un noble romano de Nursia, la actual Norcia, en Umbría. Fue enviado a estudiar a Roma, pero, decepcionado de los estudios, marchó con su ama a Enfide; en las montañas cercanas conoció al monje Romano de Subiaco, que le dio el hábito, y vivió tres años como ermitaño en una cueva sobre un lago. La comunidad de un monasterio vecino lo invitó a ser su abad, pero los monjes intentaron envenenarlo y volvió a Subiaco.\n\nAllí fundó doce comunidades de monjes, unos 65 kilómetros al este de Roma. El artículo sobre Benito añade que el sacerdote Florentio intentó matarlo con pan envenenado y que hacia 530 dejó Subiaco. La tradición recogida en el artículo de la orden dice que los cenobios de Subiaco no aceptaron sus reglas y conspiraron contra él, por lo que se trasladó a Montecassino."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Allí, hacia 529, empezó un monasterio regido por su Regla, de 73 capítulos, con el «ora et labor». Es la orden más antigua de la Iglesia latina, contemplativa; su expansión y reformas, como Cluny y el Císter, pesaron en la evangelización de Europa, y varios papas fueron benedictinos."
+     "titulo": "La fundación de Montecassino",
+     "cuando": "529 – 530",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Montecassino, a unos 130 kilómetros al sureste de Roma y 105 al norte de Nápoles, se levanta sobre una colina rocosa, en el emplazamiento de la antigua ciudad romana de Casinum. Allí estableció Benito hacia el 529 el primer monasterio de la orden benedictina y compuso para esa comunidad la Regla de San Benito. El artículo sobre Benito fecha el traslado en 530; el de Montecassino habla de «hacia 529» y titula «Era de Benito» la etapa de 530 a 547. En 529 reinaba en Italia el ostrogodo Atalarico (526-534), nieto de Teodorico el Grande, con la regencia de su madre Amalasunta; Odoacro había muerto en 493."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según la biografía de Gregorio I, el lugar era un antiguo santuario pagano coronado por un templo de Apolo: Benito destruyó su estatua y su altar, dedicó el templo a San Martín y edificó otra capilla a San Juan Bautista en el lugar del altar; después predicó y atrajo a la población de la comarca. Los estudiosos señalan que el relato sigue modelos de hagiografías anteriores, como la Vida de san Martín. El artículo de Montecassino añade que la Regla obligaba a cuidar a los enfermos y que Benito fundó en el monasterio un hospital considerado hoy de los primeros de Europa en la nueva era. Los arqueólogos han hallado restos de los oratorios de San Martín y de San Juan Bautista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la orden benedictina se fundó entre el 529 y el 530 por Benito de Nursia, miembro de una familia noble del Imperio, bajo el reino de Odoacro, y que los Anicios y los Máximos fueron sus predecesores. La atribución de la fundación a Benito coincide con la versión oficial; en cambio, situar el hecho bajo Odoacro choca con ella: Odoacro murió en 493 y en 529 reinaba Atalarico."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, se fundó entre 529 y 530 por un noble del imperio, bajo Odoacro, con los Anicios y Máximos como predecesores."
+     "titulo": "La Regla y la vida en el monasterio",
+     "cuando": "hacia 529 – 547",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Regla de San Benito consta de 73 capítulos breves. Su lema principal es el ora et labora: de las 24 horas del día, ocho se dedicaban al trabajo manual, ocho a la oración, especialmente al oficio divino, y ocho al descanso. Más de la mitad de los capítulos tratan de la obediencia y la humildad; una cuarta parte regula la oración comunitaria y el resto, la organización del monasterio. Benito tomó elementos de los escritos de Juan Casiano y de la Regla del Maestro, pero le dio un sello de equilibrio y moderación que hizo que se impusiera a otras reglas; con la reforma de Benito de Aniane, en el imperio carolingio, llegó a ser la única admitida. El artículo sobre Benito añade que la Regla hacía del trabajo manual y del cuidado de los enfermos una obligación moral y que el propio Benito recibió la visita de Totila, rey de los ostrogodos, acaso en 543, la única fecha relativamente segura de su vida.\n\nSegún la tradición, murió en Montecassino de fiebre el 21 de marzo de 547, poco después de su hermana Escolástica, y fue enterrado en la misma tumba. Al morir dejó catorce monasterios masculinos y uno femenino en Piumarola, donde se supone que residía su hermana."
+      }
+     ]
+    },
+    {
+     "titulo": "Expansión y reformas: de Cluny al Císter",
+     "cuando": "547 – siglo XII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte de Benito, el primer monasterio de Montecassino fue saqueado por los lombardos y quedó abandonado; casi nada se sabe de él. El segundo se restableció hacia el 718 con Petronax de Brescia, por indicación del papa Gregorio II y con el apoyo del duque lombardo Romualdo II de Benevento. En los siglos XI y XII Montecassino vivió su edad dorada: acumuló un gran territorio secular, la Tierra de San Benito, fortificado con castillos, y dio tres papas: Esteban IX, Víctor III y Gelasio II."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de San Benito sufrió numerosas reformas por la decadencia de la disciplina. La primera importante fue la de Odón de Cluny, en el siglo X; los cluniacenses adquirieron gran poder económico y político, y sus abades entraron en las cortes imperiales y papales. De sus monasterios salieron varios papas, entre ellos Alejandro II, Gregorio VII, Víctor III, Urbano II, Pascual II y Gelasio II. El poder acumulado llevó a la decadencia de Cluny, frente a la que surgió en 1098 la reforma cisterciense: Roberto de Molesmes, Alberico y Esteban Harding fundaron la abadía de Císter para practicar estrictamente la Regla de San Benito y volver a la vida contemplativa. Su principal impulsor fue Bernardo de Claraval, abad de Claraval durante unos 38 años, consejero de los papas y predicador de la Segunda Cruzada, que al morir había fundado 68 monasterios. Gracias a la expansión del monacato y a sus reformas, Benito contribuyó a la evangelización cristiana de Europa, y la Iglesia católica lo declaró patrón de Europa."
+      }
+     ]
+    },
+    {
+     "titulo": "La orden benedictina en los siglos XIX y XXI",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de San Benito es una orden religiosa de la Iglesia católica dedicada a la contemplación. Sus monasterios son autónomos, cada uno con su propio abad, y se reagrupan en diversas ramas o congregaciones. Desde el 12 de julio de 1893, con el breve Summum semper del papa León XIII, existe la Confederación Benedictina, cuya cabeza es conocida como abad primado, para mantener la comunión entre monasterios, federaciones e institutos que siguen la Regla de San Benito; actualmente son veinte congregaciones, entre ellas olivetanos, camaldulenses, vallumbrosinos y silvestrinos. En 2016, según el Anuario Pontificio, había 6.865 benedictinos, de los cuales 3.587 eran presbíteros, y atendían 350 parroquias. Tras la Reforma protestante el monacato fue abolido en las iglesias surgidas de ella; desde el siglo XIX se restableció la Orden benedictina en la Iglesia anglicana y más tarde en otras iglesias tradicionales de la Reforma."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El mismo relato afirma que la orden tiene su sede en Montecassino y que en 2008 reunía casi 8.000 monjes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha tradicional consta. En los pasajes buscados no aparecen los Anicios ni los Máximos como antecesores de la orden.\n\nEl «bajo el reino de Odoacro» de Nocera no encaja con las fechas: Odoacro murió en 493 y en 529 reinaba Atalarico (526-534), con la regencia de su madre Amalasunta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha tradicional de 529 no es firme: el artículo de Montecassino dice «hacia 529» y abre la era de Benito en 530; el de Benito data la fundación en 530, y la versión oficial de la ficha advierte de que 529 es la memoria benedictina del hecho, no un dato documentado con firmeza. Tampoco aparecen en los artículos leídos los Anicios ni los Máximos como predecesores de la orden, ni la cifra de casi 8.000 monjes en 2008: el artículo español de la Orden da 6.865 benedictinos en 2016. Montecassino es la primera casa y el lugar donde se compuso la Regla, pero la organización actual es una confederación de monasterios autónomos desde 1893, no una orden centralizada; no se ha comprobado que tenga allí una sede única. Los artículos tampoco afirman que sea la orden más antigua de la Iglesia latina, aunque sí la describen como orden contemplativa dedicada a la evangelización de Europa."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -85569,12 +87331,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Antiguo Egipto",
       "url": "https://es.wikipedia.org/wiki/Antiguo_Egipto",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Early Dynastic Period of Egypt",
       "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_of_Egypt",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Ancient Egypt",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Egyptology",
+      "url": "https://en.wikipedia.org/wiki/Egyptology",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -85588,24 +87360,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Antes de la primera dinastía, hacia 3300 a. C., Egipto estaba dividido en dos reinos, Alto y Bajo Egipto, tras un largo periodo predinástico de asentamientos a lo largo del Nilo."
+     "titulo": "Antes del Estado: el Egipto predinástico",
+     "cuando": "c. VI milenio – 3300 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las evidencias arqueológicas sitúan el comienzo de la civilización egipcia en torno al VI milenio a. C., durante el Neolítico, cuando se asentaron los primeros pobladores a lo largo del Nilo. Hacia el 6000 a. C. ya había agricultura organizada y grandes poblados; entre el 5500 y el 3100 a. C. prosperaron los asentamientos del periodo predinástico, que la fuente española hace empezar con la cultura de Naqada.\n\nHacia el 3300 a. C., momentos antes de la primera dinastía, Egipto estaba dividido en dos reinos, el Alto y el Bajo Egipto, con la frontera en la actual zona de El Cairo, al sur del delta. La Wikipedia en inglés describe cómo la cultura Naqada pasó en unos mil años de pequeñas comunidades agrícolas a una civilización poderosa con centros de poder en Nekhen y Abidos, cuyos gobernantes extendieron su control hacia el norte por el Nilo."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La historia de Egipto como Estado unificado empieza hacia 3050 a. C. con Menes (Narmer). En el Imperio Antiguo (c. 2686-2181 a. C.) la capital quedó fijada en Menfis. El periodo helenístico (332-30 a. C.), con la dinastía ptolemaica, terminó cuando Egipto pasó a ser provincia romana."
+     "titulo": "La unificación: Menes, Narmer y Menfis",
+     "cuando": "c. 3150 – 2686 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La cronología convencional fija hacia el 3150 a. C. la unificación del Alto y el Bajo Egipto por Menes, a quien la mayoría de los egiptólogos identifica con Narmer. La Wikipedia en español da otras fechas: hacia el 3200 a. C. en la introducción y hacia el 3050 a. C. en el cuerpo del artículo, donde atribuye la unificación a Menes (Narmer). La ficha oficial de Wexipedia resume esa horquilla como «hacia 3100 a. C.».\n\nLa fuente inglesa advierte de que la transición a un Estado unificado fue más gradual de lo que presentaron los antiguos escritores y de que no hay registro contemporáneo de Menes; algunos estudiosos creen que el mítico Menes pudo ser el rey Narmer, representado en la paleta de Narmer en un acto simbólico de unificación. La Wikipedia en español recuerda que la tradición atribuyó la unificación a Menes y que el egiptólogo Alan Gardiner identifica a este con Narmer, el primer faraón del que consta que reinó todo Egipto.\n\nEl periodo dinástico temprano (c. 3150–2686 a. C.) comprende las dinastías I y II. Los primeros reyes dinásticos consolidaron su control sobre el Bajo Egipto estableciendo una capital en Menfis, desde donde dominaban la fuerza de trabajo y la agricultura del fértil delta y las rutas comerciales hacia el Levante."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el primer gran Estado nació en el delta del Nilo y que casi toda la historia del Egipto «antiguo» ocurrió, con mucha probabilidad, en la Edad Media, nunca antes del siglo XI; su capital habría estado cerca de la actual Alejandría."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial y los artículos leídos sitúan el Estado unificado hacia el 3100–3150 a. C., con capital en Menfis, y la capital ptolemaica en Alejandría entre el 332 y el 30 a. C."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el primer gran estado nació en el delta del Nilo y casi toda la historia del Egipto «antiguo» sucedió en la Edad Media, nunca antes del siglo XI, con la capital cerca de Alejandría; los jesuitas empezaron a construir su historia «antigua» a finales del XVIII."
+     "titulo": "El Imperio Antiguo y la cronología convencional",
+     "cuando": "c. 2686 – 2181 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Imperio Antiguo (c. 2686–2181 a. C.) comprende las dinastías III a VI. Bajo la dinastía III la capital se estableció definitivamente en Menfis; en esa época se levantaron las grandes pirámides de Guiza, atribuidas a Keops, Kefrén y Micerino, y el Estado centralizó la Administración, los impuestos y la irrigación.\n\nEl artículo en español advierte de que la cronología convencional es la aceptada durante el siglo XX, sin incluir las revisiones posteriores, y de que los propios arqueólogos suelen ofrecer varias fechas posibles. La Wikipedia en inglés menciona un estudio de genomas publicado en 2025 sobre un individuo del Imperio Antiguo, datado por radiocarbono entre el 2855 y el 2570 a. C. y atribuido arqueológicamente a la tercera o cuarta dinastía."
+      }
+     ]
+    },
+    {
+     "titulo": "Alejandría, los Ptolomeos y la conquista romana",
+     "cuando": "332 a. C. – 642 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el 332 a. C. Alejandro Magno conquistó Egipto. La dinastía ptolemaica, de origen macedonio, llegó al poder en el 305 a. C. y estableció su capital en la nueva ciudad de Alejandría, centro de comercio y de cultura con su biblioteca y su faro. El periodo helenístico (332–30 a. C.) terminó cuando Egipto pasó a ser provincia romana: en el 30 a. C. murió Cleopatra y Octavio entró en Alejandría el 30 de julio de ese año, tras vencer a Marco Antonio y Cleopatra en Accio.\n\nEgipto fue provincia del Imperio romano del 30 a. C. al 642 d. C.; la conquista árabe en el 642 puso fin a ese periodo grecorromano de un milenio. La ficha oficial destaca que el último reino independiente de Egipto, el de los Ptolomeos, tuvo su capital en Alejandría hasta la conquista romana del 30 a. C."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se escribió la historia antigua: de Kircher a la egiptología moderna",
+     "cuando": "siglos XIII – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eruditos islámicos medievales estudiaron el Antiguo Egipto y trataron de traducir sus textos; Abdul Latif al-Baghdadi, profesor en la Universidad de al-Azhar en el siglo XIII, escribió descripciones detalladas de sus monumentos. La exploración europea y los relatos de viaje sobre Egipto comenzaron también en el siglo XIII, con incursiones ocasionales en el terreno científico. La Wikipedia en inglés sobre egiptología menciona al jesuita Athanasius Kircher, ya en el siglo XVII, como posible primero en apuntar la importancia fonética de los jeroglíficos y como fundador de la disciplina. La egiptología moderna, añade, arranca con la invasión de Egipto por Napoleón Bonaparte a finales del siglo XVIII: en 1799 se descubrió la Piedra Rosetta, en 1800 se publicaron los «Mémoires sur l'Égypte» y entre 1809 y 1829 la «Description de l'Égypte»; el texto griego de la Piedra Rosetta se tradujo hacia 1803 y en 1822 Jean-François Champollion descifró los jeroglíficos correspondientes.\n\nLa Wikipedia en español señala que los intentos de descifrar los jeroglíficos se remontan a las épocas bizantina e islámica, pero que solo en la década de 1820, tras el hallazgo de la Piedra Rosetta y los trabajos de Thomas Young y Jean-François Champollion, se descifraron de forma sustancial. El artículo en inglés sobre el Antiguo Egipto añade que Napoleón llevó unos 150 científicos y artistas para estudiar y documentar Egipto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fueron los jesuitas, llegados a Egipto a finales del siglo XVIII, quienes empezaron a construir la historia «antigua» del país."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos leídos no mencionan una llegada de jesuitas a Egipto a finales del siglo XVIII ni que construyeran su historia antigua. El único jesuita que aparece en ellos es Athanasius Kircher, en el siglo XVII y como precursor del estudio de los jeroglíficos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La cronología convencional sitúa el Estado egipcio unos cuatro mil años antes de lo que propone el autor. La propia fuente advierte que es una cronología convencional, aceptada durante el siglo XX. En lo buscado no aparece nada que apoye la datación medieval ni el papel de los jesuitas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cronología convencional sitúa el Estado egipcio unos cuatro mil años antes de lo que propone la lectura alternativa. La propia fuente advierte de que esa cronología es la convencional, aceptada durante el siglo XX. Nada de lo leído apoya una datación medieval del Antiguo Egipto ni un papel constructor de los jesuitas: la escritura jeroglífica se data desde c. 3200 a. C., hay un individuo del Imperio Antiguo datado por radiocarbono entre el 2855 y el 2570 a. C. y la egiptología moderna se hace arrancar del siglo XIX. Queda abierto de dónde proceden esas afirmaciones."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -95057,12 +96884,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pornocracia",
       "url": "https://es.wikipedia.org/wiki/Pornocracia",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Saeculum obscurum",
       "url": "https://en.wikipedia.org/wiki/Saeculum_obscurum",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Marozia",
+      "url": "https://en.wikipedia.org/wiki/Marozia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -95076,24 +96908,77 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tras la muerte del papa Formoso en 896 hubo desorden en Roma, y la familia de los Teofilactos fue acumulando cargos."
+     "titulo": "Antecedentes: el caos tras la muerte de Formoso",
+     "cuando": "896 – 904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte del papa Formoso en 896 se abrió en Roma un periodo de desorden. La Wikipedia inglesa cuenta que entre 896 y 964 se eligieron siete papas legítimos y un antipapa ilegítimo. La familia de los Teofilactos fue ganando peso entre la nobleza romana: descendían de Teofilacto y ocuparon cargos como iudex («juez»), vestararius, gloriosissimus dux («duque gloriosísimo»), cónsul, senador y magister militum. La esposa de Teofilacto, Teodora, y su hija Marozia llegaron a tener gran influencia sobre la elección de los papas y los asuntos religiosos de Roma mediante conspiraciones, relaciones y matrimonios."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El periodo empieza con Sergio III en 904 y, en su versión larga, acaba con la muerte de Juan XII en 964; los papas estuvieron muy influidos por los Teofilactos, con Teodora y Marozia y luego Alberico II. Baronio le dio nombre de época oscura en el siglo XVI apoyándose en el cronista Liutprando."
+     "titulo": "Sergio III y el inicio del Saeculum obscurum",
+     "cuando": "904 – 911",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Saeculum obscurum («siglo oscuro») comienza en 904 con la instalación como papa de Sergio III y se extiende sesenta años, hasta la muerte de Juan XII en 964. La Wikipedia inglesa lo describe como un periodo de la historia del papado, los dos primeros tercios del siglo X, en el que los papas estuvieron fuertemente influidos por la poderosa y presuntamente corrupta familia de los Teofilactos, sus parientes y aliados, y lo considera uno de los puntos más bajos del papado. El periodo también se conoce como «reinado de las prostitutas» o «pornocracia».\n\nSegún Liutprando de Cremona en su Antapodosis, Marozia, hija de Teofilacto I y de Teodora, fue concubina del papa Sergio III hacia 907, cuando tenía quince años; de esa relación habría nacido un hijo, Juan, que llegó a ser el papa Juan XI. Dos fuentes ajenas a la Antapodosis parecen corroborar el parentesco: el Liber Pontificalis llama a Juan XI «hijo del papa Sergio» y Flodoard de Reims «hijo de María, llamada también Marozia». Otras fuentes tardías lo tienen por hijo de Alberico I de Spoleto, primer marido de Marozia. Varios historiadores aceptan el relato de Liutprando y Ambrogio Piazzoni lo considera verosímil."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, empezó con Sergio III bajo el control de Teofilacto y de Teodora, que usaba el sexo para ejercer el poder, e influían grandes familias."
+     "titulo": "Teodora, Marozia y el control de los papas",
+     "cuando": "904 – 935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los papas del periodo fueron Sergio III (904–911), Anastasio III (911–913), Landón (913–914), Juan X (914–928), León VI (928), Esteban VII (928–931), Juan XI (931–935), León VII (936–939), Esteban VIII (939–942), Marino II (942–946), Agapito II (946–955) y Juan XII (955–964). Sergio III fue presunto amante de Marozia; Juan X, supuesto amante de Teodora, según la Wikipedia inglesa, y Juan XI, hijo de Marozia y presunto hijo de Sergio III.\n\nSegún la Wikipedia inglesa, Teodora y Marozia gozaron de enorme influencia sobre los papas de la época y, como gobernantes políticas de Roma, controlaban de hecho la elección de nuevos pontífices. Marozia se casó con Alberico I en 909 y tuvo con él a Alberico II en 911 o 912. Hacia 924, cuando Alberico I fue asesinado en Orte, los terratenientes romanos habían derrotado a la burocracia tradicional de la curia papal y Roma estaba prácticamente bajo control secular.\n\nPara oponerse a Juan X, a quien el hostil cronista Liutprando presenta como otro amante suyo, Marozia se casó con su enemigo Guy de Toscana; juntos atacaron Roma, arrestaron a Juan X en Letrán y lo encerraron en el Castillo de Sant'Angelo. Juan murió en junio de 928, según el relato ahogado con una almohada por orden de Guy o, quizá, por abandono o malos tratos. Marozia tomó el poder en Roma con un golpe de Estado; los papas siguientes, León VI y Esteban VII, fueron sus títeres, y en 931 impuso como pontífice a su hijo de veintiún años, Juan XI. La Wikipedia española indica que, para algunos autores, el periodo acaba en 935, cuando Marozia y Juan XI fueron encarcelados por Alberico II."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Saeculum obscurum comenzó en 904 con Sergio III bajo el control del cónsul romano Teofilacto y de su esposa Teodora, la cual se servía de su sexualidad como instrumento de poder, y que en la época influían grandes familias aristocráticas sobre el papado. Esta lectura presenta la relación entre los papas y las mujeres de los Teofilactos como el resorte del poder; la versión oficial se limita a constatar la influencia de esas familias y recuerda que la historicidad de las acusaciones está discutida."
+      }
+     ]
+    },
+    {
+     "titulo": "Alberico II, Juan XII y el final del periodo",
+     "cuando": "932 – 1059",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 932, durante las bodas de Marozia con Hugo de Arlés, hermanastro de Guy y rey de Italia, el hijo de Marozia, Alberico II, se levantó contra ellos; Hugo huyó, pero Marozia fue capturada y pasó sus últimos años en prisión. Desde entonces, según la Wikipedia española, el papado quedó marcado por la influencia de Alberico II. Los papas de esta segunda parte del periodo fueron León VII (936–939), Esteban VIII (939–942), Marino II (942–946), Agapito II (946–955) y Juan XII (955–964), hijo de Alberico II y nieto de Marozia. Con la muerte de Juan XII en 964 termina, para la Wikipedia inglesa, el Saeculum obscurum, que duró sesenta años.\n\nLa Wikipedia inglesa añade que, después de varios papas de la familia Crescencio hasta 1012, los Teofilactos siguieron nombrando ocasionalmente a hijos suyos como papas: Benedicto VIII (1012–1024), Juan XIX (1024–1032), Benedicto IX (1032–1044, 1045 y 1047–1048) y el antipapa Benedicto X (1058–1059). El papado tusculano terminó con la elección de Nicolás II, cinco años después del Gran Cisma de 1054."
+      }
+     ]
+    },
+    {
+     "titulo": "El nombre: Baronio y la «pornocracia»",
+     "cuando": "siglos XVI – XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nombre de Saeculum obscurum y la idea del periodo como una etapa de inmoralidad papal se atribuyen al cardenal e historiador italiano Cesare Baronio, que los fijó en sus Annales Ecclesiastici en el siglo XVI. Su fuente principal fue el obispo Liutprando de Cremona, cronista contemporáneo, y Baronio escribía en plena Contrarreforma, un momento de especial sensibilidad a la corrupción del clero; los autores protestantes perpetuaron después esa caracterización.\n\nLa Wikipedia inglesa sostiene que los calificativos «pornocracia» (en alemán Pornokratie, del griego pornokratiā, «gobierno de prostitutas»), «heterocracia» («gobierno de las amantes») y «reinado de las prostitutas» (Hurenregiment) fueron acuñados por teólogos protestantes alemanes en el siglo XIX. La Wikipedia española, en cambio, atribuye el término «pornocracia» al cardenal Baronio en el siglo XVI. Para la Wikipedia española, el término, que literalmente significa «gobierno de las cortesanas o de prostitutas», nombra la influencia de Teodora y Marozia durante el papado de Sergio III, y por extensión se aplica a un gobierno corrupto y dado al favoritismo. La misma enciclopedia recuerda que Pierre Bourdieu empleó el concepto en «La distinción» como un fantasma que moviliza la indignación moral de un sector de la pequeña burguesía. El historiador Will Durant llama al periodo de 867 a 1049 «nadir del papado»."
+      }
+     ]
+    },
+    {
+     "titulo": "Las acusaciones y su fiabilidad",
+     "cuando": "siglos X – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gran parte de lo que se cuenta del Saeculum obscurum procede de la historia de Liutprando de Cremona, que participó en la asamblea de obispos que depuso a Juan XII y era un oponente político de la aristocracia romana y de su control de las elecciones papales. La Wikipedia inglesa cita a Lindsay Brook, que pide especial cautela con Liutprando, «quizá el más polémico de los cronistas del siglo X», porque defendía sus propios intereses y el resurgimiento del Imperio romano de Occidente. Brook añade que sería engañoso presentar a todos o a la mayoría de los papas de la época como mundanos y corruptos, pues los documentos que sobreviven muestran que muchos fueron administradores competentes, diplomáticos hábiles y hasta reformadores que combatían la simonía o mandaban restaurar iglesias y palacios; lo que granjeó a su régimen el nombre de pornocracia fue la forma de elegir a muchos papas y su relación simbiótica con la aristocracia romana.\n\nLa Wikipedia española recuerda que la Enciclopedia Católica describe a Liutprando como «a menudo fuertemente partidista y con frecuencia injusto hacia sus oponentes», y que Pietro Fedele desmontó la mayoría de las acusaciones: entre sus contemporáneos, incluida la corte bizantina, no circulaba crítica alguna de ese tipo y las mujeres de la familia eran tenidas incluso por morigeradas. Las acusaciones proceden de fuentes próimperiales, como Liutprando y el Chronicon de la abadía de Farfa, de donde las tomó sin crítica Cesare Baronio; podrían ser un «chisme eclesiástico» o sátira medieval, como la leyenda de la papisa Juana. La Wikipedia inglesa añade que Ferdinand Gregorovius consideró a Juan X víctima de calumnias póstumas y que no hay registro de que hubiera muerto antes de la elección de León VI."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La influencia familiar consta. La fiabilidad de las acusaciones contra Teodora y Marozia está abierta, porque Liutprando era parte interesada. Sobre el nombre «pornocracia», la Wikipedia en inglés lo atribuye a teólogos protestantes del XIX y la española a Baronio."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que las familias aristocráticas romanas, en particular los Teofilactos, influyeron en el papado del siglo X es un dato firme. En cambio, la fiabilidad de las acusaciones contra Teodora y Marozia sigue abierta: dependen en gran medida de Liutprando, un cronista parte interesada, y algunos historiadores las aceptan mientras otros las tienen por calumnia o sátira. Tampoco está clara la paternidad de Juan XI ni si Marozia fue amante de Sergio III: las fuentes antiguas se contradicen y la cronología solo permite considerarlo plausible.\n\nTan discutido como los hechos es el nombre: la Wikipedia inglesa atribuye «pornocracia» a teólogos protestantes alemanes del siglo XIX, mientras que la española lo atribuye a Baronio en el siglo XVI. Y el final del periodo depende de la versión: unos lo cierran en 935 y otros en 964."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -99712,7 +101597,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Old Swiss Confederacy",
-      "url": "https://en.wikipedia.org/wiki/Old_Swiss_Confederacy"
+      "url": "https://en.wikipedia.org/wiki/Old_Swiss_Confederacy",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Knights Templar",
@@ -99720,12 +101606,18 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: Operation Tannenbaum",
-      "url": "https://en.wikipedia.org/wiki/Operation_Tannenbaum"
+      "url": "https://en.wikipedia.org/wiki/Operation_Tannenbaum",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Antigua Confederación Suiza",
       "url": "https://es.wikipedia.org/wiki/Antigua_Confederaci%C3%B3n_Suiza",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Caballeros templarios",
+      "url": "https://es.wikipedia.org/wiki/Caballeros_templarios",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -99746,24 +101638,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Las comunidades de los valles alpinos centrales se aliaron para comerciar libremente y asegurar las rutas de paso por las montañas, bajo la presión de los Habsburgo."
+     "titulo": "El origen en los valles alpinos",
+     "cuando": "siglo XIII – 1315",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El núcleo de la Antigua Confederación Suiza fue una alianza entre comunidades de los valles de los Alpes centrales para gestionar intereses comunes, como el comercio, y asegurar la paz en las rutas comerciales que cruzaban las montañas. La región había recibido de los Hohenstaufen la dependencia directa del emperador y la autonomía, en parte por el paso del Gotardo. La presión de los Habsburgo, que ya dominaban buena parte de esas tierras, fue un factor principal de la alianza.\n\nLa Carta Federal de 1291, firmada por las comunidades rurales de Uri, Schwyz y Unterwalden, se considera desde 1889 el documento fundacional de la Confederación. La tradición situaba el origen antes en el juramento del Rütli, que Aegidius Tschudi fechó en 1307, o en el pacto de Brunnen de 1315. Tras la victoria contra los Habsburgo en 1315, los confederados acordaron no aliarse con potencias externas sin el consentimiento de los demás, resolver pacíficamente sus disputas y apoyarse mutuamente; seguían reconociendo la autoridad del Sacro Imperio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien adelanta la formación de Suiza como unión de cantones al siglo XI, mucho antes del origen que fechan los documentos. La misma lectura sostiene que, cuando se formaron los primeros cantones, ya estaban allí los mercaderes venecianos."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Desde 1889 se tiene por documento fundacional la Carta Federal de 1291 entre Uri, Schwyz y Unterwalden; la tradición situaba antes el origen en el juramento del Rütli (fechado en 1307) o en el pacto de Brunnen de 1315. La Confederación creció hasta trece cantones en 1513, se declaró neutral en 1647 y quedó fuera del Sacro Imperio en 1648. La Orden del Temple, fundada hacia 1118, fue disuelta por el papa Clemente V en 1312. En la Segunda Guerra Mundial el Eje preparó la Operación Tannenbaum para invadir Suiza, tras repetidas promesas de Hitler de respetar su neutralidad."
+     "titulo": "La cruz, los escudos y la orden del Temple",
+     "cuando": "1118 – 1314",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden del Temple nació hacia 1118 o 1119, fundada por nueve caballeros franceses dirigidos por Hugo de Payns tras la Primera Cruzada, para proteger a los peregrinos que iban a Jerusalén. Fue aprobada por la Iglesia en 1129, en el Concilio de Troyes, y adoptó un manto blanco con una cruz roja. Sus miembros no combatientes gestionaron una compleja estructura económica y financiera, y su red de encomiendas y su flota mediterránea compitieron con los mercaderes italianos, sobre todo de Génova y Venecia.\n\nEl rey Felipe IV de Francia, endeudado con la orden y decidido a someterla, presionó al papa Clemente V. En 1307 se detuvo a muchos templarios en Francia; el papa acabó disolviendo la orden en 1312 con la bula Vox in excelso (22 de marzo), sin condenarla por herejía. Sus bienes pasaron a los caballeros hospitalarios. El último gran maestre, Jacques de Molay, fue quemado en París en 1314."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La cruz de la bandera suiza procede del cantón de Schwyz."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria ve en los escudos cantonales una relación con el Vaticano y en la bandera suiza una huella de los templarios, que, según esa versión, recorrían esos caminos con la plata traída de América. Choca con la cronología oficial: la orden fue disuelta en 1312 y la llegada europea a América se data en 1492, casi dos siglos después."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Suiza se formó por cantones hacia el siglo XI, sus escudos muestran relación con el Vaticano y su bandera con los templarios, que recorrían esos caminos con plata de América; los mercaderes venecianos ya estaban allí y ni Hitler se atrevió a cruzar la frontera."
+     "titulo": "De los tres cantones a los trece",
+     "cuando": "1332 – 1536",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al pacto inicial se sumaron acuerdos con Lucerna, Zúrich y Berna. A lo largo del siglo XV la Confederación de los Ocho Cantones consolidó su posición: las ciudades ampliaron su territorio comprando derechos judiciales o por la fuerza, y el conjunto creció con conquistas militares (Argovia en 1415, Turgovia en 1460, el Tesino hacia 1515). Las Guerras de Borgoña de la década de 1470 la convirtieron en una potencia frente a Francia y los Habsburgo, y en 1481 ingresaron Friburgo y Soleura. Tras la guerra de Suabia de 1499 fue de hecho un Estado independiente, aunque nominalmente siguió en el Sacro Imperio; Basilea y Schaffhausen se incorporaron en 1501 y Appenzell en 1513, hasta trece cantones. La derrota de Marignano en 1515 detuvo la expansión; en 1536 Berna y Friburgo conquistaron Vaud al duque de Saboya.\n\nSu infantería, formada en escuadrones de picas, fue muy buscada como mercenaria en toda Europa."
+      }
+     ]
+    },
+    {
+     "titulo": "Neutralidad, reforma y fin de la Antigua Confederación",
+     "cuando": "1520 – 1798",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Reforma dividió a los cantones entre católicos y protestantes. De esa fractura nacieron las guerras de Kappel y, en 1656 y 1712, las de Villmergen; la Confederación siguió existiendo, pero su política exterior quedó fragmentada. Durante la guerra de los Treinta Años, las discrepancias religiosas la mantuvieron neutral y en 1647 se comprometió formalmente con la neutralidad. La Paz de Westfalia de 1648 la reconoció como Estado independiente del Sacro Imperio.\n\nDespués hubo revueltas, como la guerra campesina suiza de 1653, y los gobiernos cantonales resistieron todo intento de centralización. En 1798 las tropas de Napoleón invadieron la Confederación, que apenas opuso resistencia, y la sustituyeron por la República Helvética."
+      }
+     ]
+    },
+    {
+     "titulo": "La Operación Tannenbaum y la Suiza de la Segunda Guerra Mundial",
+     "cuando": "1937 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de la Segunda Guerra Mundial, Adolf Hitler prometió repetidamente respetar la neutralidad suiza: en febrero de 1937 aseguró al consejero federal Edmund Schulthess que la respetaría «pase lo que pase», y repitió la promesa poco antes de invadir Polonia. Las promesas eran maniobras políticas para garantizar la pasividad suiza, porque Alemania planeaba acabar con su independencia tras derrotar a sus enemigos en el continente.\n\nAlemania empezó a planear la invasión el 25 de junio de 1940, el día en que Francia se rindió. El capitán Otto-Wilhelm Kurt von Menges redactó el borrador; en octubre el 12.º Ejército presentó un cuarto plan llamado Operación Tannenbaum (antes Grün), que preveía unas 11 divisiones alemanas y unas 15 italianas, entre 300 000 y 500 000 hombres. Suiza movilizó a su ejército: el 30 de agosto de 1939 había elegido general a Henri Guisan, que preparó la retirada a un reducto alpino. Hitler nunca ordenó la invasión y el plan quedó en suspenso tras el Día D."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que ni Hitler se atrevió a cruzar la frontera suiza."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La alianza documentada es de finales del siglo XIII, no del XI, y el Temple desapareció en 1312, antes de la llegada europea a América en 1492. En lo buscado no aparecen los venecianos. Que hubo un plan alemán de invasión consta; por qué no se ejecutó no se resuelve aquí."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La alianza documentada es de finales del siglo XIII, no del XI. El Temple fue disuelto en 1312, antes de la llegada europea a América en 1492, y ninguna de las fuentes leídas hoy sitúa a los venecianos en la formación de los cantones, ni plata americana en esos caminos, ni una relación entre los escudos suizos y el Vaticano.\n\nQue hubo un plan alemán de invasión consta. Por qué no se ejecutó no se resuelve aquí: las razones siguen siendo inciertas. Se ha apuntado que una Suiza neutral servía para ocultar oro nazi y como refugio de criminales de guerra, o que Alemania habría ganado poco con una guerra alpina larga y costosa y estaba ocupada en otros frentes."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -100285,12 +102232,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Caballeros templarios",
       "url": "https://es.wikipedia.org/wiki/Caballeros_templarios",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Knights Templar",
       "url": "https://en.wikipedia.org/wiki/Knights_Templar",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -100304,29 +102251,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La orden fue fundada en 1118 o 1119 por nueve caballeros franceses encabezados por Hugo de Payns, tras la primera cruzada, para proteger a los peregrinos a Jerusalén."
+     "titulo": "Origen: escoltar a los peregrinos",
+     "cuando": "1118 – 1147",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de los Pobres Compañeros de Cristo del Templo de Salomón, conocida como Orden del Temple o caballeros templarios, se fundó en 1118 o 1119, tras la primera cruzada, por nueve caballeros franceses encabezados por Hugo de Payns. Nació para proteger a los cristianos que peregrinaban a Jerusalén, sobre todo a los que llegaban por el puerto de Jaffa. El patriarca latino de Jerusalén, Garmond de Picquigny, la reconoció y le impuso la regla de los canónigos agustinos del Santo Sepulcro, la llamada Regla latina.\n\nLa Iglesia católica aprobó oficialmente la orden en 1129, durante el Concilio de Troyes. Sus miembros llevaban un manto blanco con una cruz ancorada roja; desde 1147, por concesión del papa Eugenio III, la llevaban de forma permanente. Aunque era una orden militar, la mayoría de sus miembros no combatían: se ocupaban de la administración y de una compleja estructura económica."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Ante la escasez de moneda y el riesgo de viajar con metálico, entregaban documentos para recobrar en otra encomienda lo depositado; hacia 1150 emitían cartas de crédito a los peregrinos. La Wikipedia les atribuye libros de cuentas, pagarés e incluso la primera letra de cambio, y habla de una forma primitiva del banco moderno. La pérdida de Tierra Santa les quitó apoyos; en 1307 Felipe IV de Francia, muy endeudado con la orden, apresó a muchos de ellos, y Clemente V la disolvió en 1312."
+     "titulo": "La red económica: encomiendas y crédito",
+     "cuando": "Hacia 1150 – 1220",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ante la escasez de moneda y el riesgo de viajar con metálico, la orden desarrolló técnicas financieras que constituyen una forma primitiva del banco moderno. Hacia 1150 empezó a emitir cartas de crédito para los peregrinos: estos depositaban sus objetos de valor en una encomienda, recibían un documento por su importe y, al llegar a Tierra Santa, cobraban el equivalente en otra encomienda. Bastaba la firma o el sello. La Wikipedia en español le atribuye libros de cuentas, la contabilidad moderna, pagarés e incluso la primera letra de cambio.\n\nLa encomienda era la unidad territorial de esa red: un bien inmueble formado por donaciones y compras —tierras, edificios, títulos, derechos, rentas e incluso pueblos enteros—, a cuyo frente había un preceptor. Hacia 1220 la orden tenía más de 9000 encomiendas en Europa y Tierra Santa, unos 30 000 caballeros y sargentos, más de cincuenta castillos y fortalezas y una flota propia con puertos en Marsella y La Rochela. En Francia las encomiendas estaban a menos de un día de viaje unas de otras, para que los comerciantes durmieran a cubierto. Su red de comercio iba de Inglaterra a Jerusalén y competía con los mercaderes de Génova y Venecia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las donaciones particulares eran abundantes: unas se hacían por ganarse el cielo y otras por quedar bien con la orden. Muchos nobles europeos les confiaron sus riquezas y muchos templarios ejercieron de tesoreros reales; en Francia, los tesoreros de la orden debían asistir a las reuniones de palacio en las que se debatía el uso del tesoro. La orden prestó a los propios reyes de Francia e Inglaterra. La Wikipedia en español afirma que ofrecía intereses mucho menos usurarios que los de los mercaderes judíos. Hacia 1170 ya se había extendido por tierras de los actuales Francia, Alemania, Reino Unido, España y Portugal, y su riqueza era la mayor de todos los reinos de Europa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha da por comprobados los servicios financieros de la orden, pero considera que la idea de que fueran los «arquitectos del dinero ligado a la deuda» es una interpretación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a los templarios el diseño, en el siglo XII, de un dinero basado en la deuda y de unas finanzas de alcance internacional; añade que, andando el tiempo, sus familias habrían acogido a los Rothschild y los habrían tenido bajo su dominio."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Ofrecían intereses menos usurarios que los de otros prestamistas, según la fuente. El rey que los persiguió era uno de sus grandes deudores, y el cese de su actividad bancaria dio paso, según la Wikipedia en español, a un monopolio tribal."
+     "titulo": "La caída de Tierra Santa y la presión de Felipe IV",
+     "cuando": "1291 – 1306",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1291 cayó Acre, último bastión de la presencia cruzada en Tierra Santa. La orden trasladó su cuartel general a Chipre e intentó sin éxito volver al Levante; la pérdida de Tierra Santa la dejó sin apoyos. Los rumores sobre su ceremonia secreta de iniciación crearon desconfianza. El papa Clemente V propugnaba fusionar los templarios con los hospitalarios, y el 6 de junio de 1306 llamó a Poitiers a Jacques de Molay, último gran maestre, para un último intento; tras el fracaso, el destino de la orden quedó sellado.\n\nFelipe IV de Francia estaba muy endeudado con la orden, entre otras cosas por el préstamo que su abuelo Luis IX había pedido para pagar su rescate tras ser capturado en la Séptima Cruzada, y le temía por su creciente poder. Buscaba además un Estado fuerte, con el rey concentrando todo el poder frente a la Iglesia y las órdenes religiosas. El artículo en inglés recoge que, según algunos historiadores, el rey, ya muy endeudado por su guerra contra Inglaterra, aprovechó los rumores para librarse de sus deudas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, los templarios idearon en el siglo XII el dinero asociado a la deuda y la banca internacional, y sus familias acogieron después a los Rothschild bajo control."
+     "titulo": "El proceso y la disolución",
+     "cuando": "1307 – 1314",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En octubre de 1307 Felipe IV ordenó arrestar simultáneamente en toda Francia a Jacques de Molay y a ciento cuarenta templarios, y requisar sus bienes. La operación se hizo sin autorización del papa, que tenía jurisdicción directa sobre la orden; Clemente V protestó y anuló el juicio, pero la acusación —herejía, sodomía, sacrilegio y culto a Baphomet— se mantuvo. Los presos fueron torturados: solo en París murieron 36 por los suplicios y el 10 de mayo de 1310 fueron quemados otros 54. Molay admitió después haber confesado en falso para salvar la vida.\n\nEn el Concilio de Vienne, el 16 de octubre de 1311, la mayoría se pronunció por mantener la orden, pero Clemente V, hostigado por la corona francesa, decretó su disolución mediante una bula del 22 de marzo de 1312. No fue una condena por herejía, sino un decreto apostólico. La bula Ad Providam, del 2 de mayo de 1312, entregó los bienes de la orden a los Caballeros Hospitalarios. En 1314, Molay se retractó de su confesión y fue quemado en París. El cese de las actividades bancarias abrió paso, según la Wikipedia en español, a un «monopolio tribal»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Sus servicios financieros constan. En los pasajes buscados no aparece que inventaran el dinero ligado a la deuda ni la relación con los Rothschild."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los servicios financieros de los templarios constan en las fuentes. En cambio, en los pasajes consultados hoy no aparece que inventaran el dinero ligado a la deuda ni que sus familias acogieran después a los Rothschild; esa relación no está documentada en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -100442,7 +102425,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Melkart",
       "url": "https://es.wikipedia.org/wiki/Melkart",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Melqart",
+      "url": "https://en.wikipedia.org/wiki/Melqart",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Solomon's Temple",
+      "url": "https://en.wikipedia.org/wiki/Solomon%27s_Temple",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -100455,24 +102448,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El dios",
-     "nivel": "hecho",
-     "texto": "Melkart era la divinidad fenicia protectora de Tiro, una forma de Baal; su nombre significa «rey de la ciudad»."
+     "titulo": "Melkart, el dios de Tiro",
+     "cuando": "siglos IX – VI a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Melkart era la divinidad fenicia tutelar de Tiro, una de las principales del panteón fenicio-púnico y forma fenicia del dios Baal. Su nombre se interpreta como «rey de la ciudad». La entrada española lo describe como dios originariamente agrícola, del campo, la vegetación, la fecundidad y la primavera, con ritos cíclicos anuales de muerte y resurrección; era además una deidad marina de carácter sincrético y pasó a ser patrón de la colonización y de la protección de la navegación.\n\nLa entrada inglesa lo presenta como dios que muere y renace cada año, semejante a Dumuzid y Adonis, y centro de una fiesta de primavera. Su doble papel de protector del mundo y señor del inframundo explica que suela representársele con un ankh o flor de loto, símbolo de vida, y un hacha fenestrada, símbolo de muerte. El nombre de Melkart aparece por primera vez en la inscripción de Ben-Hadad, del siglo IX a. C., hallada al norte de Alepo. Desde al menos el siglo VI a. C. se le identificó con el Heracles griego y con el Hércules romano, hasta hacerse intercambiable con su homólogo griego."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Tiro, su templo, descrito por Heródoto, se alzaba según los sacerdotes desde la fundación de la ciudad; el sumo sacerdote de Melkart sólo iba por detrás del rey en jerarquía. El culto se centraba en el fuego sagrado, con un fuego perenne en su altar. Josefo, siguiendo a Menandro de Éfeso, cuenta que Hiram I de Tiro (hacia 965–935 a. C.) taló maderas del Líbano, reconstruyó los templos antiguos, edificó el de Heracles y el de Astarté y celebró por primera vez el despertar de Heracles en el mes pericio."
+      }
+     ]
     },
     {
-     "titulo": "Su culto",
-     "nivel": "hecho",
-     "texto": "Nació como dios agrícola, de muerte y resurrección anual, con rasgos marinos, y pasó a patrón de la colonización y la navegación. Su culto, centrado en el fuego sagrado, se extendió por las colonias de Tiro; el santuario de Cádiz, junto al estrecho, alimentó la leyenda de las columnas de Melkart, luego de Heracles y de Hércules."
+     "titulo": "El culto en las colonias y el santuario de Gadir",
+     "cuando": "c. 1100 a. C. – siglo III a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El culto de Melkart se difundió con la expansión comercial y colonial fenicia por el Mediterráneo; se le atribuían la civilización de tribus lejanas, la fundación de las colonias y la introducción de la ley y el orden. Era costumbre edificar un templo a Melkart, protector de los comerciantes tirios, en cada nueva colonia fenicia. Cartago enviaba cada año a Tiro un diezmo del 10 % de su tesoro público hasta la época helenística. En las monedas de Cefalú, en Sicilia, del siglo IV a. C., aparece su cabeza, indistinguible de la de Heracles.\n\nEn la península ibérica se han hallado o identificado templos de Melkart en Cádiz, Ibiza y Cartagena, además de otro en Lixus, en la costa atlántica de Marruecos. El de Gadir se alzó, según la tradición, al fundarse la ciudad, en la isla mayor, donde hoy está el islote de Sancti Petri; fue conocido como Herakleion o santuario de Heracles. La ficha fecha la fundación de Gadir hacia el 1100 a. C. según la tradición. El santuario de Cádiz, junto al estrecho de Gibraltar, alimentó la leyenda de las Columnas de Melkart, llamadas después de Heracles y de Hércules. El culto se extendió también a otros puntos, como el cabo de San Vicente, extremo occidental del mundo conocido, considerado tan sagrado que estaba prohibido pasar allí la noche."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, hay indicios, que no puede probar, de que el templo de Salomón se inspiró en el de Melkart situado en España."
+     "titulo": "El templo de Salomón y sus semejanzas fenicias",
+     "cuando": "siglo X a. C. (relato bíblico)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Biblia describe el templo de Salomón en Jerusalén. Según el relato, los tirios tuvieron un papel destacado en su construcción: el rey Hiram de Tiro aportó cedros y cipreses enviados por mar en balsas, y un artesano de Tiro llamado también Hiram (o Huram-abi) dirigió la obra; los canteros de Gebal (Biblos) cortaron las piedras. A cambio de la madera, Salomón envió a Hiram trigo y aceite (y vino, según el libro de Crónicas). La construcción duró unos siete años; después, al terminar su palacio, Salomón entregó a Hiram veinte ciudades del norte de Galilea, cerca de Tiro, que a Hiram no le parecieron buen pago. La Biblia sitúa el templo en el monte Moriah de Jerusalén y dice que albergó el Arca de la Alianza.\n\nLa entrada inglesa advierte de que no se ha encontrado prueba arqueológica directa del templo de Salomón ni restos positivamente identificados, y de que los especialistas debaten su fecha y su constructor. El arqueólogo Israel Finkelstein considera que se construyó según diseño fenicio; otros autores ven grandes semejanzas con templos fenicios, asirios y filisteos de la época. Fabio Porzia y Corinne Bonnet creen, en cambio, que la descripción bíblica encaja más con modelos arquitectónicos de los siglos VIII y VII a. C., de Aram o Asiria, que con los del siglo X a. C. También se han señalado parecidos con los templos sirio-hititas de Ain Dara y Tell Tayinat."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura que no aparece en las entradas consultadas sostiene, como teoría que no puede probar aunque dice tener indicios fuertes, que el templo de Salomón se inspiró en el templo de Melkart, el dios de Tiro identificado con Hércules. Esa lectura sitúa el templo de Melkart en España y añade que algunos dicen que estaba en Sevilla."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "De ahí deduce esa misma lectura que España tiene tanta importancia en lo esotérico."
+      }
+     ]
+    },
+    {
+     "titulo": "Columnas, Hércules y Aníbal",
+     "cuando": "siglos VI a. C. – I d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde el siglo VI a. C. Melkart se identificó con Heracles; a Occidente llegó la fama del Heracles tirio. Cerca de Gades se hallaba el templo más occidental de este dios, en la orilla oriental de la isla, según Estrabón. Dentro había dos columnas de bronce de ocho codos de altura que muchos visitantes proclamaban las auténticas Columnas de Heracles y ante las que sacrificaban; Estrabón, sin embargo, duda del relato y observa que las inscripciones de las columnas no hablan de Heracles, sino de los gastos que los fenicios tuvieron al hacerlas. La leyenda de la separación de las Columnas de Melkart, después de Heracles y de Hércules, se alimentó del lugar del santuario junto al estrecho.\n\nAníbal era fiel devoto de Melkart: según Tito Livio, poco antes de partir hacia Italia peregrinó a Gades, la sede más antigua del culto fenicio en Occidente, y se fortaleció con oración y sacrificio en el Altar de Melkart. La entrada española recoge la leyenda de que allí juró odio eterno a los romanos antes de marchar hacia Sagunto; también se decía que lo había hecho de niño en Cartago. La entrada inglesa cita además la visión que Aníbal tuvo la víspera de su partida y que atribuyó a Melkart. En el santuario de Tiro, Heródoto decía que había una tumba, lo que llevó a algunos a suponer que Melkart procedía de un personaje histórico; otros autores clásicos dicen que esa supuesta tumba se trasladó al sur de España, posiblemente a Cádiz."
+      }
+     ]
+    },
+    {
+     "titulo": "Del fin del culto a la arqueología reciente",
+     "cuando": "siglos IV – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La decadencia del santuario de Cádiz comenzó con la prohibición del culto en los templos politeístas por el emperador Teodosio; más tarde se construyó en su lugar el castillo de Sancti Petri. En 2021 arqueólogos de la Universidad de Sevilla afirmaron haber localizado el histórico Templo de Melkart de España en el actual Sancti Petri, Cádiz, donde los autores clásicos creían que estaba la supuesta tumba de Melkart. La arqueología sitúa el culto primero en Tiro y luego extendido hacia Occidente con las colonias fenicias; en Cádiz el templo de Melkart es tan antiguo como los primeros vestigios de ocupación fenicia. En 2004, unas obras en una avenida de Ibiza descubrieron otro templo púnico, con textos que mencionan a Melkart junto a Eshmún, Astarté y Baal."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El culto en la península consta. En lo leído no aparece que el templo de Jerusalén copiara al de Cádiz; la Biblia solo cuenta, según la ficha, la ayuda de Tiro a Salomón."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El culto en la península consta: las entradas consultadas mencionan santuarios en Cádiz, Ibiza y Cartagena y sitúan el de Gadir en Sancti Petri. En cambio, no presentan el templo de Jerusalén como copia del de Melkart ni citan Sevilla como lugar de ese templo. La Biblia sólo cuenta la ayuda tiria a Salomón, y los parecidos que recogen los estudiosos son con templos fenicios, sirios y de otros pueblos, sin nombrar a Melkart. La Universidad de Sevilla aparece en 2021 por los arqueólogos que afirmaron haber localizado el santuario en Sancti Petri (Cádiz), no en la ciudad de Sevilla.\n\nTampoco hay prueba arqueológica directa del templo de Salomón ni acuerdo sobre su fecha y constructor; algunos especialistas lo creen del siglo X a. C. y otros lo llevan a los siglos VIII–VII a. C. La propuesta de que el templo de Salomón se inspirara en el de Melkart en España no aparece en lo leído y queda sin comprobar, como reconoce la propia lectura. La identificación de Melkart con el Baal bíblico es sólo una posibilidad, y se discute si su culto nació como dios marino o solar."
+      }
+     ]
     }
    ],
    "naturaleza": "arquitecturas",
@@ -100530,12 +102574,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Templo de Salomón",
       "url": "https://es.wikipedia.org/wiki/Templo_de_Salom%C3%B3n",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Solomon's Temple",
       "url": "https://en.wikipedia.org/wiki/Solomon's_Temple",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Third Temple",
+      "url": "https://en.wikipedia.org/wiki/Third_Temple",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -100556,24 +102605,125 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Según el relato bíblico, David tomó Jerusalén, llevó allí el Arca y eligió el monte Moriah para un templo que Dios reservó a su hijo Salomón."
+     "titulo": "Raíces: David, el Arca y el monte Moriah",
+     "cuando": "siglo X a. C. (relato bíblico)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Biblia hebrea presenta a David, padre de Salomón, como el rey guerrero que unió las tribus israelitas, capturó Jerusalén e introdujo en ella el Arca de la Alianza. Según ese relato, David eligió el monte Moriah para levantar un templo que albergara el Arca, pero Dios no se lo permitió porque había «derramado mucha sangre»; la obra correspondió a su hijo Salomón. El lugar era una era que David había comprado a Arauna, el jebuseo. El monte Moriah se identifica con el actual Monte del Templo o Haram al-Sharif.\n\nLa ubicación exacta del templo no se conoce. El arqueólogo Israel Finkelstein escribe que se cree que estaba en la colina que ocupó después el Segundo Templo y en la que hoy se alza la Cúpula de la Roca. Según el texto bíblico, el Arca quedó en el Sanctasanctórum, la sala más interior, sin ventanas y la más sagrada, donde descansaba la presencia de Dios; solo el sumo sacerdote entraba allí una vez al año, el Día de la Expiación, con la sangre de un cordero sacrificado y quemando incienso."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El relato lo da por terminado en 957 a. C., con madera y un artesano enviados desde Tiro, y por saqueado y destruido en 586/587 a. C. por Nabucodonosor II, con la deportación a Babilonia. No se han hallado pruebas directas del edificio, y desde los años ochenta algunos estudiosos dudan de que existiera ya en el siglo X o creen que era modesto. Sus descripciones inspiraron edificios posteriores; la Wikipedia en inglés afirma que El Escorial se trazó a partir de ellas."
+     "titulo": "La construcción y la dedicación",
+     "cuando": "h. 957 a. C. (tradición bíblica)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El relato bíblico, recogido por la tradición, sitúa la construcción bajo el reinado de Salomón y su término en el año 957 a. C. Según 1 Reyes, los cimientos se colocaron en Ziv, el segundo mes del cuarto año del reinado, y la construcción se completó en Bul, el octavo mes del undécimo año: duró unos siete años. La Wikipedia en inglés fecha convencionalmente el reinado de Salomón entre 970 y 931 a. C."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los tirios desempeñaron un papel destacado, según la Biblia hebrea. Hiram, rey de Tiro, aceptó suministrar a Salomón cedros y cipreses, que enviaría por mar; a cambio Salomón le mandaba trigo y aceite, y según el libro de las Crónicas también vino. Un hábil artesano de Tiro, llamado también Hiram o Huram-abi, supervisó la obra, y los canteros de Gebal (Biblos) cortaron las piedras. Terminado el templo y después el palacio, que tardó trece años más, Salomón entregó a Hiram veinte ciudades del noroeste de Galilea como pago parcial; a Hiram no le agradaron y las llamó Cabul, aunque siguió en buenos términos con Salomón."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "De la descripción bíblica, muy detallada, los arqueólogos deducen un edificio rectangular alargado (langbau), tripartito y de eje recto. El ulam o pórtico tenía dos columnas de bronce, Boaz y Jachin, y se discute si eran exentas o sostenían un techo. El heikal o santuario medía 40 codos de largo, 20 de ancho y 30 de alto, y albergaba el candelabro de siete brazos, la mesa de los panes de la proposición y el altar de oro del incienso. Al fondo estaba el debir o Sanctasanctórum, un cubo de 20 codos de lado, recubierto de oro —unos 600 talentos, cerca de 20 toneladas—, con dos querubines de madera de olivo de diez codos de altura. El cedro de las paredes estaba tallado con querubines, palmeras y flores, y recubierto de oro. Israel Finkelstein consideraba que el diseño era fenicio; la descripción comparte semejanzas con templos sirio-hititas de Ain Dara y Tell Tayinat."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el séptimo mes, durante la fiesta de los Tabernáculos, los sacerdotes y levitas llevaron el Arca de la Alianza desde la Ciudad de David y la depositaron en el Sanctasanctórum. En la dedicación, según 1 Reyes y 2 Crónicas, una nube llenó el templo; Salomón oró ante la asamblea y ofreció, dice el relato, 22.000 toros y 120.000 ovejas. La fiesta duró ocho días, que con los Tabernáculos llegaron a catorce."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Frente a la relación bíblica con Tiro, algunos autores sostienen que el templo de Salomón se inspiró en el templo de Melkart —dios de Tiro identificado con Hércules—, que estaría en España, según algunos en Sevilla. Quienes defienden esta lectura admiten que no pueden probarla, pero afirman tener indicios fuertes, y de ahí deducen la importancia esotérica de España. La versión oficial no menciona a Melkart ni alberga ese templo en España; los parecidos que registra son con templos fenicios y sirio-hititas de Siria y Turquía."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, el sionismo planea reconstruirlo por tercera vez a la espera de un mesías; El Escorial es lo más parecido, levantado por Felipe II con el consejo de Arias Montano; y el modelo del templo pudo ser el de Melkart."
+     "titulo": "Saqueos, reformas y destrucción",
+     "cuando": "c. 926 – 515 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El relato bíblico cuenta varios saqueos. En el quinto año de Roboam, hacia 926 a. C., el faraón Shishak, identificado con Sheshonq I, se llevó los tesoros del templo y de la casa del rey, entre ellos los escudos de oro de Salomón, que Roboam sustituyó por escudos de bronce. Un siglo más tarde Joás, rey de Israel, se llevó los tesoros del templo y del palacio. Cuando Acaz de Judá se vio amenazado, entregó al rey asirio Tiglatpileser III la plata y el oro del templo para comprar su ayuda. Ezequías quitó el oro de las puertas y los umbrales que había mandado recubrir y lo entregó a Senaquerib. El rey Joás de Judá y los sacerdotes organizaron una restauración financiada con donaciones populares."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según el texto bíblico, en el templo se adoraba a Yahvé, y desde el reinado de Manasés hasta el de Josías se adoraba también a Baal y a las huestes del cielo; había una estatua de Asera, carros del sol y mujeres que tejían para ella, y junto al templo una casa de prostitutas sagradas. La mayoría de los estudiosos sostiene que Asera era consorte de Yahvé, aunque una minoría significativa cree que era un poste de madera. Algunos estudiosos, como Margaret Barker, ven en los elementos solares un culto solar. Las reformas del rey Josías retiraron esos objetos. Los sacrificios, que podían ser de animales o de cereales, vino o incienso, se centralizaron entonces en el templo y se abolieron otros lugares de sacrificio: el santuario se convirtió en un importante centro de sacrificios y en parte de la economía de Jerusalén."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 598 a. C., bajo el breve reinado de Joaquín, Nabucodonosor II saqueó el templo. Una década después volvió a asediar Jerusalén y, tras treinta meses, abrió sus murallas en 587/586 a. C.; la ciudad cayó en julio de 586/585. Un mes más tarde, Nebuzaradán, comandante de la guardia real, quemó y demolió la ciudad, incluido el templo, y los objetos valiosos se llevaron a Babilonia. La tradición judía sitúa la destrucción en Tisha B'Av, el nueve de Av, la misma fecha que atribuye al Segundo Templo. Tras el exilio, el Segundo Templo sustituyó al primero en el año 515 a. C.; el Arca ya no estaba en él: el relato dice que había desaparecido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las fechas y la duración del templo no son unánimes. Las fuentes rabínicas dicen que estuvo en pie 410 años y, apoyándose en el Seder Olam Rabbah, obra del siglo II, sitúan su construcción en el 832 a. C. y la destrucción en el 422 a. C., 165 años más tarde que las estimaciones seculares. El historiador judío Flavio Josefo escribe que el templo fue quemado 470 años, seis meses y diez días después de construirse; en Contra Apión, citando los anales de Tiro, lo data en el año doce de Hiram I, hacia 958/959 a. C."
+      }
+     ]
+    },
+    {
+     "titulo": "El anhelo de un tercer templo",
+     "cuando": "70 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Segundo Templo fue destruido por los romanos en el año 70. Desde entonces algunos judíos han expresado el deseo de construir un tercero en el Monte del Templo, y la petición de su restauración forma parte de la Amidá de las corrientes conservadora y ortodoxa. La tradición judía la vincula a la llegada del Mesías: las autoridades rabínicas discrepan sobre si él dirigirá la construcción o si el santuario descenderá ya hecho del cielo. En el judaísmo ortodoxo mayoritario, reconstruirlo antes de la era mesiánica está prohibido; numerosas autoridades rabínicas prohíben además a los judíos entrar en el recinto por motivos de pureza ritual. El gran rabinato y el consenso rabino del sionismo religioso ortodoxo mantienen esa prohibición, aunque desde los años 2000 crece el número de rabinos y escuelas de esa corriente que apoyan las visitas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Unos pocos grupos, minoritarios dentro del judaísmo ortodoxo, se proponen hoy levantar el Tercer Templo: el Instituto del Templo, la autodenominada Administración del Monte del Templo y el Movimiento de los Fieles del Monte del Templo y la Tierra de Israel. Hubo intentos anteriores: el emperador romano Juliano (361–363) permitió reanudar las obras, pero el proyecto se abandonó; se atribuyó el fracaso a un terremoto, al fuego, al sabotaje o a la intervención divina. En las últimas décadas las visitas y la oración de judíos en el recinto se han multiplicado, con cambios en la actuación de la policía israelí y protestas de Jordania, los líderes palestinos y el Waqf. La postura mayoritaria se reafirmó en enero de 2005 con una declaración que confirmaba la decisión de 1967."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el sionismo planea reconstruir el templo de Salomón por tercera y última vez, a la espera de un mesías —o de dos, uno por casa— y de una aceleración de los tiempos; una novela titulada «El testamento del rey Salomón» trata ese plan. Esa lectura choca con la versión oficial: quienes quieren levantar el tercer templo son grupos pequeños y minoritarios dentro del judaísmo ortodoxo, no el sionismo en conjunto, y la espera del Mesías es precisamente el argumento con que el consenso rabino mayoritario frena la reconstrucción."
+      }
+     ]
+    },
+    {
+     "titulo": "El Escorial, la cábala y la masonería",
+     "cuando": "siglos XVI – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La cábala considera que el diseño del templo representa el mundo metafísico y la luz del creador que desciende por las sefirot del Árbol de la Vida: los atrios exterior, interior y sacerdotal corresponden a tres mundos inferiores; los pilares Boaz y Jachin, a los elementos activo y pasivo del mundo de Atzilut; la menorá de siete brazos, a las siete sefirot inferiores; y el velo del Sanctasanctórum, al velo del abismo, tras el cual está la Shejiná o presencia divina.\n\nLos rituales de la masonería remiten al rey Salomón y a la construcción de su templo, y sus edificios se llaman a veces «templos» como alusión alegórica a él. Según la Wikipedia en inglés, El Escorial, residencia histórica de los reyes de España construida en el siglo XVI, se trazó a partir de un plan basado en las descripciones del templo de Salomón."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que El Escorial es la construcción que más se parece al templo de Salomón. Atribuyen a Felipe II haberlo levantado con el asesoramiento de Arias Montano, formado en Holanda en la Familia Caritatis, sociedad secreta que habría llevado la cábala a la geometría sagrada del monasterio; recuerdan que Montano fue bibliotecario en él. La Wikipedia en inglés solo recoge que el trazado se basó en las descripciones bíblicas: en lo leído no aparecen Arias Montano, la Familia Caritatis ni la cábala relacionada con el monasterio."
+      }
+     ]
+    },
+    {
+     "titulo": "La arqueología y la duda sobre el templo",
+     "cuando": "1980 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante años muchos estudiosos aceptaron como auténtico el relato bíblico; en la década de 1980, el escepticismo ante el texto y los datos arqueológicos llevó a algunos a dudar de que hubiera un templo en Jerusalén ya en el siglo X a. C. Algunos han sugerido que la estructura original era modesta y que después se reconstruyó a mayor escala. No se han hallado pruebas directas ni el templo aparece en relatos extrabíblicos. Por la sensibilidad religiosa y política no se han hecho excavaciones recientes en el Monte del Templo; las del siglo XIX y principios del XX alrededor del Monte no encontraron «ni siquiera un rastro» del complejo. Hay acuerdo general en que existía una estructura ritual en el Monte cuando el asedio babilónico, pero se discute si la construyó Salomón u otro rey próximo a su tiempo. Israel Finkelstein y Neil Asher Silberman sitúan el primer templo a finales del siglo VII a. C., unos trescientos años después de Salomón, y lo atribuyen probablemente a Josías (639–609 a. C.)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las pruebas materiales son escasas y discutidas. Se cree que el Ostracón 18, escrito hacia el año 600 a. C., menciona el templo de Jerusalén; si es así, sería la única corroboración extrabíblica encontrada. La granada de marfil con inscripción aparecida en 1979 fue considerada durante años pieza clave, pero en 2004 la Autoridad de Antigüedades de Israel declaró falsificada su inscripción; la pieza data de los siglos XIV–XIII a. C. y la autenticidad de los signos sigue en discusión. La inscripción de Joás, presentada en 2003, también está en disputa. En 2011 se hallaron en Khirbet Qeiyafa, a treinta kilómetros de Jerusalén, pequeños santuarios portátiles datados entre 1025 y 975 a. C. cuyo estilo se parece a la descripción bíblica; el templo de Tel Motza se ha datado en el siglo IX a. C. y está cerca de la Jerusalén actual. En 2018 y años anteriores se encontraron bajo el Arco de Robinson dos pesas de piedra del periodo del Primer Templo con la palabra beka, para pesar donaciones de medio siclo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Arca de la Alianza es otro punto discutido. El texto bíblico dice que contenía los Diez Mandamientos y que David la trasladó de Quiriat-Jearim a Jerusalén antes de llevarla al templo. Muchos estudiosos creen que su relato se escribió de forma independiente y se incorporó a la historia principal poco antes del exilio babilónico. El arqueólogo Israel Finkelstein cree que el Arca nunca existió; el biblista Thomas Römer especula que pudo contener estatuas de Yahvé y Asera y permanecer en Quiriat-Jearim hasta poco antes de la conquista babilónica."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La inspiración de El Escorial tiene un apoyo en lo leído, sin que ahí aparezca Arias Montano. La existencia del primer templo no tiene prueba arqueológica directa. Nada de lo buscado atribuye un plan de reconstrucción al sionismo en conjunto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La existencia del primer templo no tiene prueba arqueológica directa. No se han encontrado restos identificados con seguridad ni pruebas directas del edificio, y las excavaciones alrededor del Monte del Templo no hallaron rastro de él. El relato bíblico tampoco está corroborado desde fuera de la Biblia, salvo, quizá, por el Ostracón 18, si se acepta que se refiere al templo.\n\nTampoco se sabe con certeza cuándo se construyó ni quién lo hizo: se discute si ya existía en el siglo X a. C. o si surgió a finales del siglo VII; siguen abiertas la autenticidad de la inscripción de la granada de marfil y de la inscripción de Joás, y la propia historicidad del Arca."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "En cuanto a las lecturas expuestas, que El Escorial se trazara a partir de las descripciones del templo tiene apoyo en la Wikipedia en inglés, pero en lo leído no aparece Arias Montano ni la Familia Caritatis, ni consta que la cábala se llevara a la geometría del monasterio. La idea de que el modelo estuvo en un templo de Melkart en España queda sin probar, como admiten quienes la sostienen. Y nada de lo buscado atribuye un plan de reconstrucción al sionismo en conjunto."
+      }
+     ]
     }
    ],
    "naturaleza": "arquitecturas",
@@ -104492,10 +106642,85 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Solar eclipses in antiquity",
       "url": "https://en.wikipedia.org/wiki/List_of_solar_eclipses_in_antiquity",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Thucydides",
+      "url": "https://en.wikipedia.org/wiki/Thucydides",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Historically significant lunar eclipses",
+      "url": "https://en.wikipedia.org/wiki/Historically_significant_lunar_eclipses",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Tucídides, historiador y general",
+     "cuando": "c. 460 – c. 400 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tucídides fue un historiador y general ateniense que vivió aproximadamente entre el 460 y el 400 a. C. Su Historia de la guerra del Peloponeso narra el conflicto del siglo V entre Esparta y Atenas hasta el año 411 a. C. Según cuenta él mismo, combatió en la guerra, contrajo la peste y fue desterrado por la democracia; poseía minas de oro en Escapte Hile, en Tracia. En 424 a. C. fue enviado como estratega a Tasos. El general espartano Brásidas atacó Anfípolis y la tomó antes de que Tucídides llegara; el ateniense fue culpado de la pérdida y exiliado. Pasó unos veinte años fuera de Atenas, lo que le permitió observar la guerra desde ambos bandos."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra y una historia inacabada",
+     "cuando": "431 – 404 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra del Peloponeso enfrentó en el siglo V a. C. a Atenas y Esparta. Tucídides empezó a escribir su Historia al estallar en 431 a. C., convencido de que sería una guerra mayor que las anteriores. Considerado uno de los primeros historiadores, valoraba los testimonios presenciales, consultaba documentos y entrevistaba a los participantes, y no atribuía a los dioses la intervención en los asuntos humanos; los discursos que incluye son reconstrucciones literarias, no transcripciones literales.\n\nSu relato se interrumpe abruptamente a mitad del año 411 a. C., cerca del final del año 21 de la guerra y tras la derrota ateniense en Siracusa, por lo que no cubre los siete años finales. La guerra terminó en 404 a. C.; la obra se siguió modificando después y se dividió póstumamente en ocho libros, probablemente en la Biblioteca de Alejandría. La fecha y las circunstancias de la muerte del historiador no son seguras."
+      }
+     ]
+    },
+    {
+     "titulo": "El eclipse solar del verano de 431 a. C.",
+     "cuando": "verano de 431 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha recoge que Tucídides (II.28) registra un eclipse solar en el verano del primer año de la guerra del Peloponeso, identificado con el eclipse anular del 3 de agosto de 431 a. C., y que los astrónomos lo toman como fiable. La Lista de eclipses solares de la Antigüedad, en inglés, incluye esa fecha entre los eclipses históricamente significativos: lo clasifica como anular, del saros 48, con una duración central de 1 minuto y 4,5 segundos, visible en Grecia y el Mediterráneo, y anota que lo registró Tucídides. La misma lista recoge que Pericles mostró a su ejército griego que el eclipse no era más que la ocultación del sol por algo mayor que su capa."
+      }
+     ]
+    },
+    {
+     "titulo": "El eclipse lunar de Siracusa",
+     "cuando": "28 de agosto de 413 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La entrada sobre los eclipses lunares históricamente significativos data el eclipse lunar del 28 de agosto de 413 a. C. durante la Segunda Batalla de Siracusa. Los atenienses se preparaban para zarpar de vuelta a casa cuando ocurrió el eclipse; Nicias, a quien Tucídides presenta como un hombre especialmente supersticioso, preguntó a los sacerdotes qué debía hacer, y éstos le sugirieron esperar otros 27 días; Nicias aceptó. Los siracusanos aprovecharon la demora: 76 de sus naves atacaron a 86 naves atenienses en el puerto. Los atenienses fueron derrotados y Eurimedonte murió; muchas naves quedaron empujadas a la orilla, donde esperaba Gilipo, que mató a algunos tripulantes y capturó 18 naves varadas, aunque una fuerza de atenienses y etruscos lo hizo retroceder. La entrada cita a Plutarco sobre el espanto que el eclipse causó a Nicias y a otros."
+      }
+     ]
+    },
+    {
+     "titulo": "Los eclipses como medio de datación",
+     "cuando": "431 – 404 a. C. (cronología)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha señala que los eclipses que cita Tucídides sirven para fechar la guerra del Peloponeso mediante cálculo astronómico. El eclipse solar del primer año queda fijado por la lista de eclipses en el 3 de agosto de 431 a. C. y el lunar de la expedición a Sicilia en el 28 de agosto de 413 a. C.; la guerra se data entre el 431 y el 404 a. C. Según la entrada sobre Tucídides, su Historia se interrumpe en 411 a. C., aunque la guerra siguió hasta el 404 a. C."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la datación de la aceleración lunar se basa en los eclipses registrados por Tucídides —uno solar total, otro solar parcial y uno lunar— y que esos eclipses fechan la guerra del Peloponeso entre el 431 y el 404 a. C."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las entradas consultadas permiten comprobar el eclipse solar del 3 de agosto de 431 a. C., anular, y el lunar del 28 de agosto de 413 a. C.; no mencionan un segundo eclipse solar registrado por Tucídides ni lo describen como parcial. La versión oficial también llama anular al de 431, no total, de modo que la afirmación de que Tucídides registró un eclipse solar total no concuerda con lo leído. Tampoco aparece en las entradas consultadas la datación de la aceleración lunar ni el cálculo que relacionaría esos tres eclipses con la cronología de la guerra.\n\nNo se sabe con certeza la fecha ni el lugar de la muerte de Tucídides; su Historia se corta en 411 a. C. y no cubre los últimos años de la guerra. La lista de eclipses solares de la Antigüedad es una selección de eclipses históricamente significativos, no un catálogo completo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -115337,7 +117562,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Aristóteles",
       "url": "https://es.wikipedia.org/wiki/Arist%C3%B3teles",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Aristotle",
+      "url": "https://en.wikipedia.org/wiki/Aristotle",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Física (Aristóteles)",
+      "url": "https://es.wikipedia.org/wiki/F%C3%ADsica_(Arist%C3%B3teles)",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -115413,6 +117648,85 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Estagira y la Academia",
+     "cuando": "384 – 347 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aristóteles nació en Estagira (Calcídica, norte de Grecia): la Wikipedia española da 384 a. C. o 383 a. C. y la inglesa 384 a. C. Su padre, Nicómaco, era médico de Amintas III de Macedonia y pertenecía a la corporación de los asclepiadeos; su madre, Festis, procedía de Calcis. La tradición hacía descender a la familia del médico Asclepio. Al morir sus padres siendo niño quedó al cuidado de Proxeno de Atarneo y a los diecisiete o dieciocho años marchó a Atenas: en 367 a. C. ingresó en la Academia de Platón, donde permaneció unos veinte años, hasta la muerte de Platón hacia el 347 a. C. Allí fue discípulo de Platón y de otros pensadores, como Eudoxo de Cnido, y escribió diálogos juveniles, como el Protréptico, conservados solo en fragmentos.\n\nLa Wikipedia inglesa advierte de que los datos de su vida no están bien establecidos: las biografías antiguas son a menudo especulativas y los historiadores solo coinciden en unos pocos puntos. La española añade que tras la muerte de Platón dejó Atenas; la tradición lo atribuye a que la dirección de la Academia pasó a su sobrino Espeusipo, aunque es posible que pesara el sentimiento antimacedonio."
+      }
+     ]
+    },
+    {
+     "titulo": "Aso, Lesbos y la corte de Macedonia",
+     "cuando": "347 – 335 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras dejar Atenas, Aristóteles vivió unos tres años en Aso y Atarneo, en Asia Menor, bajo la protección de Hermias, y luego dos años en Mitilene, en la isla de Lesbos, donde investigó zoología y biología marina con Teofrasto. Se casó con Pitias, sobrina de Hermias, y tuvieron una hija del mismo nombre.\n\nEn 343 a. C. el rey Filipo II de Macedonia lo llamó para que educara en Mieza a su hijo Alejandro, de trece años. Le enseñó al menos dos años, quizá también a Ptolomeo y a Casandro, y materias como ética, política, Eurípides y Homero; le regaló un ejemplar anotado de la Ilíada. La Wikipedia española señala que alentó a Alejandro a emprender la conquista de Oriente y que su actitud hacia Persia era marcadamente etnocéntrica; le aconsejó ser «líder para los griegos y déspota para los bárbaros». Hacia 335 a. C., un año después del asesinato de Filipo II, Aristóteles regresó a Atenas."
+      }
+     ]
+    },
+    {
+     "titulo": "El Liceo y los últimos años",
+     "cuando": "335 – 322 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 335 a. C., a los cuarenta y nueve años, Aristóteles fundó en Atenas el Liceo, llamado así por el recinto de Apolo Licio. La Wikipedia española señala que no era una escuela privada y que muchas clases eran públicas y gratuitas; sus seguidores se llamaron peripatéticos, por la costumbre de discutir caminando. Allí se investigó sobre botánica, biología, lógica, música, matemáticas, astronomía, medicina, cosmología, física, metafísica, psicología, ética, teología, retórica, historia y teoría política, y se reunió una gran biblioteca. La inglesa precisa que, como meteco, Aristóteles no podía poseer inmuebles en Atenas y alquiló el edificio; enseñó y dirigió investigaciones unos doce años. Murió su esposa Pitias y tuvo después una relación con Herpilis, con quien tuvo un hijo, Nicómaco.\n\nAristóteles escribió cerca de doscientas obras; se conservan treinta y una, ninguna destinada a la publicación, en el Corpus Aristotelicum. La Wikipedia inglesa dice que se conserva alrededor de un tercio de su producción original y que muchas de las que quedan son tratados o apuntes de clase. En 323 a. C. murió Alejandro Magno y renació en Atenas el sentimiento antimacedonio: acusado de impiedad, huyó a Calcis, en Eubea, y allí murió en 322 a. C., a los sesenta y un o sesenta y dos años, de una enfermedad digestiva. Según la tradición, dijo que no permitiría que Atenas pecara dos veces contra la filosofía, en alusión a Sócrates."
+      }
+     ]
+    },
+    {
+     "titulo": "El sistema: lógica, metafísica, acto y potencia",
+     "cuando": "h. 335 – 322 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La obra de Aristóteles abarca la lógica, la física, la metafísica, la ética, la política, la retórica y la poética. En la Metafísica llama «filosofía primera» a la ciencia del ser en cuanto ser y formula el principio de no contradicción, que considera el más seguro de los principios pero indemostrable. En las Categorías distingue la sustancia primera y la segunda; frente a Platón, sitúa las formas universales en las cosas particulares y no separadas de ellas. El hilemorfismo explica cada sustancia sensible como un compuesto de materia y forma, y la naturaleza se entiende de modo teleológico, dirigida a un fin. Distingue cuatro causas —material, formal, eficiente y final— y un primer motor inmóvil, acto puro, que mueve como causa final sin ser movido.\n\nPara explicar el cambio, Aristóteles distingue la potencia (dynamis) y el acto (entelecheia, enérgeia): la potencia es la capacidad de algo de ser o de actuar si se dan las condiciones, y el acto es el cumplimiento de su fin. El movimiento es la actualización de lo que está en potencia; como dice el ejemplo de la Wikipedia inglesa, la semilla es potencialmente una planta, y la actualidad es el fin hacia el cual existe la potencia. El acto tiene prioridad sobre la potencia en fórmula, tiempo y sustancia.\n\nEn el libro IV de la Física, Aristóteles define el tiempo como «el número del movimiento según el antes y el después» (219b); el movimiento está en el tiempo y el tiempo no puede existir sin movimiento. Entiende por «número» la función de contar, que requiere conciencia de la sucesión, y pregunta si habría tiempo sin el alma. La Wikipedia española subraya que ese análisis fue retomado por filósofos desde Agustín de Hipona hasta Kant, Bergson y Heidegger."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la idea actual del tiempo como mera medida pasiva del cambio procede de Aristóteles, frente a la de Kozyrev, que ve en el tiempo una fuerza. La versión oficial de la ficha se limita a presentarlo como filósofo griego y no entra en esa comparación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, además, que el acto y la potencia de Aristóteles —el huevo es la gallina en potencia— anticipan la idea psicológica de autorrealización. Esa lectura traslada a la psicología moderna un par de conceptos que los textos aristotélicos emplean para explicar el cambio natural."
+      }
+     ]
+    },
+    {
+     "titulo": "Las ciencias naturales, la ética y la política",
+     "cuando": "h. 335 – 322 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En biología, Aristóteles observó y describió detalladamente más de quinientos seres vivos y estudió su generación, anatomía y desarrollo; la Wikipedia española lo considera padre de la biología y de la zoología, y recuerda que clasificó los animales en «enaima» (con sangre) y «anaima» (sin sangre). En psicología consideró el alma principio de la vida y distinguió las almas vegetativa, sensitiva y racional. También escribió sobre geología, meteorología, óptica, matemáticas y mecánica.\n\nEn ética sostuvo una ética de las virtudes: el bien supremo es la felicidad (eudaimonía), la virtud es una excelencia del alma que se adquiere con el hábito y las virtudes éticas son el término medio entre dos extremos. En política definió al ser humano como animal social y estudió las formas de gobierno (monarquía, aristocracia, república y sus desviaciones). Su visión era jerárquica, con el varón adulto griego en la cima; reconocía la necesidad económica de la esclavitud y excluía de la ciudadanía a artesanos, labradores y mercaderes. En la Poética analizó la tragedia y su catarsis, y en la Retórica los medios de persuasión (ethos, pathos, logos)."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: siglos de influencia",
+     "cuando": "322 a. C. – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El discípulo y sucesor de Aristóteles, Teofrasto, dirigió el Liceo; en el siglo I a. C. Andrónico de Rodas ordenó y editó sus escritos, transmitidos como Corpus Aristotelicum. Su influencia se extendió a la Antigüedad, al mundo islámico medieval, donde fue llamado «el Primer Maestro» y comentado por Averroes, Avicena y Al-Farabi, y a la escolástica cristiana: Tomás de Aquino lo llamó «el Filósofo» y la filosofía aristotélica revisada por él se convirtió en doctrina oficial de la Iglesia católica, aunque en 1277 se condenaron algunas tesis en París. La Wikipedia española resume que su obra dominó la filosofía y la ciencia europeas hasta la Edad Moderna y que ideas como la generación espontánea o la mecánica aristotélica fueron después corregidas por la ciencia moderna (Galileo, Harvey, Bacon).\n\nEn los siglos XIX y XX su influencia siguió viva: Hegel, Marx, Heidegger, Hannah Arendt o Ayn Rand retomaron aspectos de su pensamiento; la ética de las virtudes tuvo un nuevo auge con autores como Philippa Foot y Alasdair MacIntyre, y el físico Werner Heisenberg comparó la noción aristotélica de potencia con el carácter probabilístico de los estados cuánticos. La Wikipedia española recoge también críticas duras, como las de Karl Popper o Bertrand Russell a su lógica y su método, y añade que su influencia continúa."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los datos de la vida de Aristóteles son pocos y no están bien establecidos; las biografías antiguas son a menudo especulativas. En mayo de 2016 un arqueólogo griego propuso que un edificio descubierto en Estagira era su mausoleo, con fuertes indicios pero sin pruebas definitivas. Tampoco hay acuerdo sobre si las lecturas que lo convierten en precursor lejano de la noción moderna de tiempo como medida pasiva o de la autorrealización psicológica hacen justicia a sus textos: son interpretaciones sostenidas por algunos, no hechos comprobados. Según la Wikipedia española, muchos de los escritos conservados son tratados o cuadernos de trabajo no destinados a la publicación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -117695,12 +120009,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Carlomagno",
       "url": "https://es.wikipedia.org/wiki/Carlomagno",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Charlemagne",
       "url": "https://en.wikipedia.org/wiki/Charlemagne",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio carolingio",
+      "url": "https://es.wikipedia.org/wiki/Imperio_carolingio",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía carolingia",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_carolingia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -117714,24 +120038,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Hijo de Pipino el Breve y Bertrada de Laon, nacido en abril de 742 según la Wikipedia en español (la fecha se discute) y muerto en Aquisgrán el 28 de enero de 814."
+     "titulo": "Quién fue y cómo llegó al trono",
+     "cuando": "742/748 – 771",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlomagno, Carlos I el Grande (en latín Carolus Magnus), fue hijo del rey Pipino el Breve y de Bertrada de Laon. El artículo de Wikipedia en español abre con la fecha del 2 de abril de 742 y la de su muerte en Aquisgrán el 28 de enero de 814, pero su propia sección sobre el nacimiento advierte de que la fecha no se conoce con certeza: se barajan el 1 de abril de 747, el 15 de abril de 747 y el 1 de abril de 748, y la mayoría de las hipótesis sitúan el nacimiento en Herstal, cerca de la actual Lieja. La ficha oficial da como marco c. 742/748–814.\n\nSu padre fue mayordomo de palacio y destronó en 751 al último rey merovingio, Childerico III, con el apoyo del papa Zacarías, que le eligió y ungió rey de los francos; en 754 el papa Esteban II volvió a ungirlo junto a sus hijos. La dinastía carolingia sustituyó así a la merovingia. A la muerte de Pipino en 768 el reino se dividió entre Carlomagno y su hermano Carlomán I: Carlos recibió las regiones exteriores (Neustria, el oeste de Aquitania y el norte de Austrasia) y Carlomán las interiores. Los hermanos se disputaron el poder, pero la muerte repentina de Carlomán el 5 de diciembre de 771 dejó a Carlos como único rey de los francos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Rey de los francos desde 768 y de los lombardos desde 774, unió la mayor parte de Europa occidental y central, protegió al papado y fue coronado emperador por León III en la Navidad del 800. La Iglesia ortodoxa miró con recelo su apoyo a la cláusula Filioque y la preferencia del papa frente a la emperatriz Irene."
+     "titulo": "Las conquistas: Lombardía, Sajonia y la Marca Hispánica",
+     "cuando": "772 – 804",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Italia, el papa Adriano I reclamó ayuda frente al rey lombardo Desiderio. Carlomagno cruzó los Alpes en 773, sitió Pavía y en 774 se hizo con el reino lombardo: Desiderio fue enviado a la abadía de Corbie y Carlos ciñó la Corona Férrea. También sometió Baviera: en 788 depuso al duque Tasilón III, y en 794 este renunció a sus derechos. Guerreó contra ávaros y eslavos, creó la Marca Hispánica al sur de los Pirineos y en 778 sufrió en Roncesvalles el ataque de los vascones, que destruyó su retaguardia y mató a Roldán.\n\nLa conquista de Sajonia fue la más larga: el artículo introductorio cuenta dieciocho campañas entre 772 y 804. Carlomagno impuso la conversión al cristianismo, llegó a decretar en 780 la pena de muerte para los sajones que no se bautizaran y, según el artículo, se cree que en 782 ordenó la ejecución de unos 4500 prisioneros en la matanza de Verden. La resistencia no cesó hasta 804, con deportaciones masivas y reparto de tierras entre aliados eslavos. El reino llegó a comprender la totalidad de las actuales Francia, Suiza, Austria, Bélgica, Países Bajos y Luxemburgo y buena parte de Alemania, Italia, Hungría, Chequia, Eslovaquia y Croacia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, las monarquías nacen en época carolingia: caído su imperio, el Vaticano fue nombrando a las familias y cediéndoles poder."
+     "titulo": "La coronación imperial de la Navidad de 800",
+     "cuando": "799 – 812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La alianza con el papado fue una constante: Carlomagno continuó la política de su padre, defendió al papa frente a los lombardos y renovó la donación de territorios al Vaticano. Su padre había entregado al papado el exarcado de Rávena, recuperado a los lombardos, en lugar de devolverlo al emperador bizantino; con ello y con las tierras cercanas a Roma dio origen a los Estados Pontificios y a la Donación de Pipino.\n\nEn 799 el papa León III fue atacado por la nobleza romana, que intentó arrancarle los ojos y la lengua; escapó y se refugió en Paderborn junto a Carlomagno, pidiéndole que restaurara su gobierno. El rey franco fue a Roma en noviembre de 800, presidió una asamblea el 1 de diciembre y el 23 León juró su inocencia. En la misa de Navidad del 25 de diciembre, cuando Carlomagno oraba ante el altar de la basílica de San Pedro, el papa le coronó Imperator Romanorum («emperador de los romanos»). Eginardo dice que no estaba enterado de las intenciones del papa, mientras que muchos historiadores actuales lo dudan porque la corona estaba expuesta en el altar. El propio Carlomagno prefirió después el título de Imperator Romanum gubernans Imperium.\n\nConstantinopla no aceptó de buen grado el gesto: Irene ocupaba el trono bizantino y el papado pretendía transferir a Carlos el cargo imperial. La Iglesia ortodoxa miró con recelo su apoyo a la cláusula Filioque y la preferencia del papa por él frente a la emperatriz Irene. Tras fracasar un proyecto de boda entre ambos, en 812 el emperador bizantino Miguel I Rangabé reconoció a Carlomagno como emperador, pero no como emperador de los romanos."
+      }
+     ]
+    },
+    {
+     "titulo": "Gobierno, riqueza y renacimiento carolingio",
+     "cuando": "768 – 814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlomagno impulsó un amplio programa de reformas que la historiografía llama renacimiento carolingio. Sustituyó el sistema monetario del sou de oro por la libra de plata carolingia, de 20 sueldos o 240 dineros; dictó el Capitulare de villis (802) para registrar ingresos y gastos, limitó el poder de los condes, impidió que sus hijos heredaran automáticamente el cargo y creó los missi dominici, enviados del rey para vigilar las provincias. Prohibió la usura y en 814 prohibió a los judíos prestar dinero.\n\nEn cultura, multiplicó las escuelas monásticas y los scriptoria, mandó copiar y conservar las obras clásicas latinas, atrajo a la corte a sabios de toda Europa —Alcuino de York, Teodulfo, Eginardo— y fomentó la minúscula carolingia. Él mismo aprendió gramática, retórica, astronomía y aritmética, aunque según Eginardo nunca llegó a saber escribir.\n\nLa contrapartida institucional fue estrecha: el rey tenía el bannum (derecho a mandar), legislaba, juzgaba y dirigía el ejército, pero el imperio dependía de la lealtad de la nobleza y de la Iglesia, y el control efectivo sobre las provincias era limitado por las distancias. En las relaciones con Roma, Carlomagno actuó como juez del papa en el sínodo que absolvió a León III: estableció su supremacía sobre el pontífice, mientras la alianza reforzaba enormemente el prestigio del papado y lo consolidaba como cabeza de la cristiandad."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, reparto del imperio y la disputa sobre las monarquías",
+     "cuando": "806 – 987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 806 Carlomagno previó repartir el imperio entre sus hijos Carlos, Pipino y Luis, pero la muerte de Pipino en 810 y de Carlos en 811 le dejó como único sucesor a Luis el Piadoso, a quien coronó coemperador en 813. Murió en Aquisgrán el 28 de enero de 814, tras enfermar de pleuritis, y fue enterrado ese mismo día en la catedral.\n\nEl imperio no le sobrevivió mucho. Tras las guerras civiles del reinado de Luis el Piadoso, sus tres hijos se repartieron el territorio en el Tratado de Verdún (843): Lotario recibió la parte central, Luis el Germánico la oriental y Carlos el Calvo la occidental. El artículo principal señala que la división entre los hijos de Ludovico dio pie a la formación de los modernos Estados de Francia y Alemania. En 884 Carlos el Gordo reunió por última vez los reinos carolingios, pero fue depuesto en 887 y murió en 888. La nobleza eligió entonces reyes regionales; la rama oriental se extinguió en 911, y en el reino occidental los carolingios aún gobernaron con interrupciones hasta 987, cuando los Capetos se instalaron en el trono. En Alemania el trono pasó a la casa de Sajonia.\n\nEn cuanto al título imperial, el artículo afirma que cuando la dinastía dejó de producir herederos considerados dignos, el papa coronó a cualquier caudillo italiano capaz de protegerle, y que esa arbitrariedad abrió la puerta a su desaparición durante casi cuarenta años (924–962). En 962 el papa volvió a coronar emperador a Otón el Grande, que vinculó el título a los monarcas alemanes durante casi un milenio. La dinastía había comenzado antes de Carlomagno: su padre Pipino fue reconocido rey en 751 con apoyo papal y ungido en 754."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las monarquías nacen en época carolingia: caído el imperio de Carlomagno, el Vaticano habría ido nombrando a las familias y cediéndoles el poder. Los artículos consultados sí documentan que el papado intervino en la legitimación real desde antes de Carlomagno —apoyó la destitución de Childerico III y ungió a Pipino—, que coronó emperador a Carlomagno y a Otón el Grande, y que la nobleza eligió reyes regionales tras 888. No aparece, en cambio, que el Vaticano designara por su cuenta a las familias reinantes ni que les cediera el poder tras la caída del imperio: los reyes que siguieron a los carolingios fueron escogidos por la nobleza o se impusieron por la fuerza."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La alianza entre Carlomagno y el papado consta. En los pasajes buscados no aparece un reparto papal de familias reales tras su imperio."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La alianza entre Carlomagno y el papado consta documentalmente. En cambio, en los pasajes consultados no aparece que el Vaticano fuera nombrando familias reinantes ni repartiéndoles poder tras la caída del imperio carolingio. Tampoco se sabe con certeza cuándo nació Carlomagno ni si sabía que iba a ser coronado en la Navidad de 800; los historiadores siguen discutiendo ambas cuestiones. Y no hay respuesta cerrada a si su proyecto imperial habría podido durar sin su autoridad personal."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -118295,12 +120662,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Carlos Martel",
       "url": "https://es.wikipedia.org/wiki/Carlos_Martel",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Charles Martel",
       "url": "https://en.wikipedia.org/wiki/Charles_Martel",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -118318,24 +120685,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jefe militar franco nacido en Herstal hacia 686, hijo de Pipino de Heristal y bastardo para la sucesión; murió en Quierzy en octubre de 741."
+     "titulo": "Quién era Carlos Martel",
+     "cuando": "c. 686 – 714",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos Martel nació en Herstal (actual Bélgica) hacia 686. Era hijo de Pipino de Heristal, mayordomo de palacio y duque y príncipe de los francos, y de Alpaida, su amante o posible segunda esposa. Tenía un hermano, Childebrando, y era bisnieto de Arnulfo de Metz.\n\nLa historiografía antigua lo llamó «bastardo», aunque la frontera entre esposas y concubinas no era nítida en la Francia del siglo VIII; es probable que la acusación procediera del deseo de Plectruda, primera esposa de Pipino, de que sus hijos fueran los herederos. En diciembre de 714 Pipino murió tras designar como único heredero a Teudoaldo, hijo de su hijo Grimoaldo; Plectruda hizo encarcelar a Carlos en Colonia para evitar que aprovechara el descontento. El sobrenombre «Martel» («martillo» en francés antiguo) aparece en crónicas posteriores: la Crónica de Saint Denis dice que, como el martillo machaca los metales, así quebró él a sus enemigos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Al morir su padre en 714, Plectruda quiso apartarlo y lo encarceló, pero las revueltas le abrieron paso. Fue mayordomo de palacio de Austrasia desde 715 y gobernante efectivo de los francos; restauró el gobierno central y devolvió a los francos el dominio de la Galia. Su hijo Pipino el Breve llegó a rey."
+     "titulo": "De la cárcel al gobierno de los francos",
+     "cuando": "714 – 721",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras morir Pipino, los nobles neustrios buscaron independizarse de Austrasia. En 715 el rey Dagoberto III nombró mayordomo de palacio de Neustria y Borgoña a Raganfrido, que derrotó a Teudoaldo en Compiègne el 26 de septiembre de 715. Antes de acabar el año Carlos escapó de la prisión y fue aclamado mayordomo de palacio de Austrasia.\n\nEn 716 sufrió su única derrota militar conocida, cerca de Colonia, frente a los neustrios de Chilperico II y Raganfrido aliados con Radbod, rey de los frisones; Plectruda pagó una parte importante del tesoro de Pipino para que se retiraran. En abril de 716 Carlos sorprendió al ejército enemigo en Amblève y lo venció; el 21 de marzo de 717 volvió a derrotarlo en Vinchy, cerca de Cambrai, tomó Colonia y Plectruda se retiró a un convento.\n\nEn 718, Chilperico II y el duque de Aquitania Eudes fueron derrotados en Soissons. Eudes entregó a Chilperico a cambio de que Carlos reconociera su ducado; Carlos reconoció a Chilperico como rey a cambio de que este legitimara su mayordomía sobre todos los reinos. Cuando Chilperico murió en 721, Carlos puso en el trono a Teodorico IV, hijo de Dagoberto III."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, las monarquías descienden en buena parte de Carlos Martel, pero los judíos no."
+     "titulo": "La guerra y Poitiers",
+     "cuando": "718 – 739",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 718 y 730 Carlos afianzó su dominio con campañas contra sajones, frisones, bávaros y alemanes; en 724 derrotó la rebelión de Raganfrido en Neustria. En 732 el gobernador de al-Ándalus, Abderramán, encabezó una expedición al norte de los Pirineos. El duque de Aquitania, Eudes, pidió ayuda a Carlos. El 19 de octubre de 732 los ejércitos se encontraron en Moussais, entre Tours y Poitiers. La infantería franca resistió el ataque, el emir murió y los musulmanes abandonaron al día siguiente el campo de batalla. Carlos no obtuvo por ello el control pleno de Aquitania: Eudes siguió siendo duque hasta su muerte en 735.\n\nLa guerra no terminó en Poitiers. Las tropas musulmanas tomaron Aviñón y Arlés y atacaron Borgoña en 735; algunos señores borgoñones pactaron con ellas. Carlos y su hermano Childebrando conquistaron Aviñón en 737, pero no Narbona. Carlos se alió con los lombardos para reconquistar Provenza y repartió entre sus guerreros los bienes de los señores que habían colaborado con los árabes. En 739 combatió una sublevación en Provenza acaudillada por Mauronto. Al final de su reinado solo Narbona quedaba a los árabes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sobre el alcance de Poitiers hay discrepancias. Algunos autores han visto a Carlos como salvador de la Europa cristiana frente a una invasión islámica y le atribuyen haber frenado la expansión del islam en Europa occidental. Otros historiadores consideran exagerada esa importancia: la expedición pudo ser una incursión para saquear el monasterio de San Martín de Tours más que el comienzo de una guerra de conquista, y las fuentes árabes contemporáneas no le dieron relieve."
+      }
+     ]
+    },
+    {
+     "titulo": "Tierra, ejército e Iglesia: una reforma discutida",
+     "cuando": "732 – 741",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos recompensó a la aristocracia franca que lo apoyaba con dinero y tierras, e intervino en el nombramiento de obispos y abades. La Iglesia era la mayor terrateniente del reino franco. Parte de ella difundió una imagen de Carlos como expoliador del patrimonio eclesiástico y vulnerador de sus libertades; un texto del siglo IX, la Visio Eucherii, lo presentó incluso castigado en el infierno por apropiarse de bienes de la Iglesia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación tradicional, desarrollada sobre todo desde el siglo XIX, sostiene que tras Poitiers Carlos creó una caballería pesada para sustituir la ventaja numérica por la movilidad. Para equiparla habría repartido tierras en «beneficios» a vasallos obligados a criar un caballo de guerra y prestar servicio militar; la secularización de una buena parte del patrimonio de la Iglesia habría servido para financiar esa reforma. De ahí se le acredita un papel decisivo en el nacimiento de la organización feudal.\n\nOtros historiadores rechazan que hubiera un cambio decisivo en la forma de combatir o en la organización de los recursos. Las relaciones de vasallaje existían, pero no eran tan uniformes como sugiere esa imagen; el incentivo principal de los guerreros habría sido el botín y no una obligación feudal. También se discute la escala de la secularización: parte de los bienes eclesiásticos pudo simplemente arrendarse, y las fuentes que acusan a Carlos de expoliador son en buena medida del siglo IX, posteriores a los hechos."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, herencia y dinastía",
+     "cuando": "737 – 800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando murió el rey Teodorico IV en 737, Carlos no nombró sucesor y gobernó solo hasta su muerte; su título era el de mayordomo de palacio y príncipe y duque de los francos, nunca fue rey. Murió el 22 de octubre de 741 en Quierzy-sur-Oise y fue enterrado en la basílica de Saint-Denis. Sus territorios se habían repartido entre sus hijos: a Carlomán le correspondieron Austrasia, Alemania y Turingia; a Pipino el Breve, Neustria, Borgoña y Provenza. Pipino quedó como mayordomo único en 747, fue coronado rey de los francos en 751, primer rey de la dinastía carolingia. Su hijo Carlomagno, nieto de Carlos, extendió los territorios francos y fue coronado emperador en Occidente en el año 800."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las monarquías descienden en buena parte de Carlos Martel, pero los judíos no. Para muchos historiadores, Carlos puso las bases de la ascensión de su hijo Pipino al trono en 751 y de la coronación imperial de su nieto Carlomagno en 800; otros subrayan que su obra quedó como un asunto inacabado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que de él arranca la línea carolingia. En lo buscado no se trata la descendencia de las monarquías posteriores en conjunto, y lo que el autor dice de los judíos remite a una discusión genealógica que no se ha contrastado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que de Carlos Martel arranca la línea carolingia y que su hijo Pipino llegó a rey. En lo buscado no se trata la descendencia de las monarquías posteriores en conjunto, y la afirmación de que los judíos no descienden de él remite a una discusión genealógica que no se ha contrastado. Tampoco está zanjado el alcance de su reforma militar, del peso del botín frente al vasallaje ni de la secularización de bienes de la Iglesia."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -120538,7 +122956,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Demócrito",
       "url": "https://es.wikipedia.org/wiki/Dem%C3%B3crito",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Democritus",
+      "url": "https://en.wikipedia.org/wiki/Democritus",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Atomism",
+      "url": "https://en.wikipedia.org/wiki/Atomism",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -120554,6 +122982,117 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: Abdera, viajes y formación",
+     "cuando": "c. 460 – c. 370 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Demócrito de Abdera (en griego Δημόκριτος; c. 460 – c. 370 a. C.) fue un filósofo y polímata griego, discípulo de Leucipo, fundador del atomismo con él y maestro de Protágoras. Pertenecía a la Escuela de Abdera y vivió entre los siglos V y IV a. C. Su nombre significa «escogido del pueblo». Se le recuerda sobre todo por su concepción atomista de un universo compuesto únicamente por átomos y vacío, y se le ha llamado «padre de la física» o «padre de la ciencia moderna»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La fecha de nacimiento no es segura: Apolodoro la fija en la Olimpiada LXXX (460–457 a. C.) y Trasilo en la LXXVII (470 a. C.). Nació en Abdera (Tracia), en la costa norte del Egeo, y por ello se le llamó también Milesio o Abderita. Su padre, Hegesístrato o Atenócrito, pertenecía a una familia noble. De joven estudió con magos y eruditos caldeos que el rey persa Jerjes I había dejado en casa de su padre como preceptores, y aprendió de ellos sobre todo astrología y teología. A la muerte de su padre recibió en herencia cien talentos, que gastó en viajar por Egipto —donde habría vivido cinco años y aprendido geometría—, Etiopía, Mesopotamia, Babilonia, Caldea y Persia, y según algunos hasta la India. Al regresar a Grecia vivió pobremente, mantenido por su hermano; fue amigo de Hipócrates y en Atenas fue ampliamente ignorado pese a haber ganado cinco certámenes filosóficos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se dice que murió cerca del 370 a. C., aunque también se da el 420 a. C.; las fuentes antiguas coinciden en que vivió unos cien años y alguna afirma que murió a los ciento nueve, sin dolor. Muchas anécdotas sobre su vida no pueden verificarse y los estudiosos modernos dudan de su exactitud, entre ellas la de que se arrancó los ojos para no distraerse en sus meditaciones. Se le apodó «el filósofo que ríe» o «el abderita risueño», frente a Heráclito, «el filósofo que llora», porque se reía de la ignorancia del mundo y consideraba la alegría el objetivo de la vida; el artículo inglés advierte de que solo un fragmento conservado le atribuye la risa y de que la asociación con ella ya existía en la Antigüedad."
+      }
+     ]
+    },
+    {
+     "titulo": "Maestro, discípulos y lugar en la filosofía",
+     "cuando": "siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Demócrito fue discípulo de Leucipo, el fundador del atomismo; ambos son considerados fundadores de la escuela atomista. Las contribuciones exactas de cada uno son difíciles de separar porque los doxógrafos los mencionan a menudo juntos: fuentes antiguas como Aristóteles y Teofrasto atribuyen a Leucipo la creación del atomismo y su transmisión a Demócrito, y fuentes posteriores se lo atribuyen solo a Demócrito. De Leucipo apenas se sabe que fue maestro de Demócrito; Demócrito, en cambio, escribió prolíficamente. Entre sus discípulos directos estuvieron Protágoras y Nausífanes, maestro a su vez de Epicuro. También influyeron en él los geómetras egipcios y Anaxágoras, cuyas homeomerías se consideran el antecedente más inmediato de la teoría de los átomos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se le considera tradicionalmente filósofo presocrático, aunque fue contemporáneo de Sócrates; Aristóteles lo incluyó entre los filósofos naturales (físicos), porque su tema era la physis, mientras que Sócrates y sus sucesores abordaron la ética y la política. En Atenas fue ignorado, pero Aristóteles lo citó y valoró como un pensador que había reflexionado sobre todos los problemas y destacado por su método; Platón conocía su atomismo, le disgustaba y criticó sus teorías cosmológicas en el Timeo sin nombrarlo. Se cuenta que quiso quemar todos sus libros, pero los pitagóricos Amiclas y Clitias se lo impidieron alegando que sus escritos circulaban por muchas partes. También asistió a escuchar a los pitagóricos."
+      }
+     ]
+    },
+    {
+     "titulo": "El atomismo: átomos, vacío y necesidad",
+     "cuando": "siglos V – IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Junto con Leucipo, Demócrito sostuvo que los principios de todas las cosas son los átomos y el vacío; lo demás es dudoso y opinable. Los átomos (del griego ἄτομον, «indivisible», «sin división») son entidades infinitamente pequeñas e imperceptibles, eternas, indivisibles, homogéneas e indestructibles, infinitas en número. Se distinguen por forma, tamaño, orden y posición —y, según algunos, por peso—, y las propiedades de la materia varían según su agrupamiento. Su argumento partía de que la materia no puede dividirse indefinidamente y debe estar hecha de partículas extremadamente pequeñas. El vacío es el no-ser que permite la pluralidad de las partículas y el espacio en el que se mueven. La hipótesis respondía a las paradojas de Parménides y Zenón contra el movimiento: los atomistas admitieron que el movimiento exige un vacío, pero rechazaron el argumento de Parménides porque el movimiento era un hecho observable."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El movimiento de los átomos es eterno e inherente a ellos. Los átomos forman por necesidad un vórtice o remolino (dine) y sus colisiones, uniones y separaciones producen los elementos —fuego, agua, aire y tierra—, los seres y toda la realidad. Los astros, como el Sol y la Luna, son moles de átomos que giran, y hay infinitos mundos sujetos a generación y corrupción; en el vacío infinito no hay arriba ni abajo. Según Aristóteles, Demócrito atribuía a la necesidad todo lo que hace la naturaleza y no se ocupaba de la causa final; lo más probable es que entendiera el «azar» como ausencia de propósito. La naturaleza se explica, así, de manera mecanicista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Demócrito y Leucipo defendieron que solo existen átomos y vacío y que dejaron sin explicar de dónde salen los átomos. La ficha oficial coincide en que el universo está hecho solo de átomos y vacío, pero añade que los átomos son eternos e indestructibles; los artículos leídos dicen que han existido siempre y que, para los atomistas, «es imposible derivar esta suposición de cualquier principio superior, pues un comienzo de lo infinito es inconcebible». La afirmación sobre el origen de los átomos es, por tanto, una lectura que contrasta con esa eternidad afirmada, no un dato de la ficha."
+      }
+     ]
+    },
+    {
+     "titulo": "Alma, sensaciones y conocimiento",
+     "cuando": "siglos V – IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para Demócrito, el alma (psique) también está compuesta de átomos: esféricos, como los del fuego, muy pequeños y móviles. Hay fuego en todo ser vivo, principalmente en el cerebro o en el pecho; la mente humana estaría formada por átomos esféricos, ligeros, suaves y refinados, y el cuerpo por átomos más pesados. El pensamiento, la conciencia y la sensación son resultado de la combinación de los átomos que constituyen el alma. La pérdida de pequeñas partículas explica el sueño, y su abandono excesivo, la muerte. Las percepciones sensibles, como la audición o la visión, se explican por la interacción entre los átomos de los efluvios que salen del objeto percibido y los del receptor: sustancias muy finas, los «ídolos» o eidola, actúan sobre los órganos de los sentidos. La visión, según él, se produce por la recepción de rayos de luz que llegan a los ojos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el conocimiento distingue el legítimo o genuino (gnēsiē) del bastardo u oscuro (skotiē): el de la razón conduce al descubrimiento de la esencia del mundo, los átomos y el vacío, mientras que los sentidos solo proporcionan un conocimiento oscuro. Demócrito decía: «Nada sabemos de cierto, pues la verdad está en lo profundo». Las cualidades sensibles —el color, el sabor, el calor o el frío— son convencionales, no reales según su exposición; lo real son los átomos y el vacío. Explicaba los sabores por la forma geométrica de los átomos: lo dulce por formas esféricas, lo amargo por formas lisas y redondeadas, y lo agrio o ácido por formas angulosas y agudas. El artículo señala que esta doctrina se interpreta como eliminativista (el color no es real) o como relativista (se percibe de hecho), y que anticipa la distinción de John Locke entre cualidades primarias y secundarias."
+      }
+     ]
+    },
+    {
+     "titulo": "Ética, política y otros saberes",
+     "cuando": "siglos V – IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Demócrito escribió más de setenta obras —el artículo inglés habla de casi ochenta— sobre ética, física, matemáticas, música, poesía, medicina y artes técnicas. Ninguna se conserva completa; de toda esa producción sobreviven unos trescientos fragmentos menores, en su mayoría máximas morales transmitidas por Aristóteles, Teofrasto, Diógenes Laercio y Estobeo. Trasilo organizó sus escritos en tetralogías, con el nombre de El Pentatleta, y Diógenes Laercio recogió sus doctrinas y las de su maestro. Se le atribuye el Gran Diacosmos, por el que habría recibido un premio popular de quinientos talentos, y el Pequeño Diacosmos. Según otra fuente, sin embargo, el tratado que se conserva bajo su nombre es espurio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su ética y su política llegan principalmente en forma de máximas. Buscaba la tranquilidad de ánimo (ataraxia) y la euthymía o alegría producida por el pensamiento, más que el placer inmediato: distinguía la terpsis (alegría) de la hêdonê (placer). Consideraba que el bien y la verdad son idénticos; que es peor cometer una injusticia que padecerla; que la amistad pesa más que la familia, y tuvo opiniones favorables a la superioridad del hombre frente a la mujer. En política defendió la democracia: prefería la pobreza en una democracia a la prosperidad de los tiranos, porque la libertad vale más que la esclavitud; sostenía que la igualdad es noble y que los ricos deben mostrar altruismo hacia los pobres, aunque el mando corresponde al más sabio por naturaleza. Escribió que para el hombre sabio toda tierra es accesible, pues la patria de un alma buena es el mundo entero. Estaba a favor de la pena capital para los injustos y delincuentes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En matemáticas se le atribuye haber establecido, antes que Eudoxo, que el volumen de una pirámide es un tercio del prisma de igual base y altura, y el del cono un tercio del cilindro. Plutarco le atribuye la pregunta de si las secciones de un cono paralelas a la base son iguales o desiguales, asunto que Thomas Heath relaciona con el cálculo infinitesimal; también se le atribuye una idea precursora del principio de Cavalieri. Escribió numerosos tratados de geometría y astronomía, hoy perdidos. Pensaba que los primeros humanos vivían salvajes y sin lenguaje, que se agruparon por miedo a los animales salvajes y que aprendieron por ensayo y error; las artes nacieron de la imitación de la naturaleza y tienen el placer por fin. Se le considera pionero de la estética por haber escrito de poesía y bellas artes antes que Aristóteles, aunque solo quedan fragmentos."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: influencia y lecturas posteriores",
+     "cuando": "siglos IV a. C. – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Debido a su mecanicismo, Demócrito fue uno de los eruditos más vilipendiados de la Antigüedad: su atomismo se enfrentó a la teleología de Anaxágoras, Platón y Aristóteles y a sus sucesores; en Roma topó con los estoicos y en el siglo VI con los cristianos, que lo condenaron. A la vez fue admirado por grandes filósofos: Aristóteles, Teofrasto, Tertuliano, Epicuro y Metrodoro discutieron su sistema; Cicerón dijo que no había nada de lo que no se ocupara y Séneca lo llamó «el más sutil de todos los antiguos». Epicuro retomó la teoría atómica modificando su determinismo: introdujo un elemento de azar en el movimiento de los átomos, la desviación o clinamen, para dejar lugar a la libertad. Su continuador Lucrecio difundió ese materialismo, muy influyente en los siglos XVII y XVIII. La idea del vacío atómico sobrevivió en la teoría del espacio absoluto de Newton, que después se consideró superflua con la relatividad de Einstein. Karl Marx dedicó su tesis doctoral a la diferencia entre la filosofía de la naturaleza de Demócrito y la de Epicuro."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El atomismo resucitó en la Edad Moderna y, según Bertrand Russell, la postura de Leucipo y Demócrito «se parece notablemente a la de la ciencia moderna»; Karl Popper admiró su racionalismo, su humanismo y su amor a la libertad. El artículo sobre atomismo advierte, no obstante, de que la semejanza con la ciencia actual puede confundir: los atomistas clásicos no podían tener una base empírica para los conceptos modernos de átomos y moléculas; el átomo de Demócrito es un sólido inerte que excluye otros cuerpos de su volumen y actúa mecánicamente, mientras que los átomos cuánticos se dividen en protones, neutrones y electrones. La teoría atomista se alinea más que ninguna otra de la Antigüedad con la ciencia moderna, pero la conexión con el atomismo histórico es «a lo sumo tenue»; las partículas elementales son su análogo actual."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el Renacimiento se le conoció como «el filósofo que ríe» o «el abderita risueño», por oposición a Heráclito, y se le representó con frecuencia sonriente. Su figura fue usada por Jorge Luis Borges y ensalzada por Bertrand Russell; hoy un cráter lunar y el asteroide (6129) Demokritos llevan su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se conserva ninguna obra completa de Demócrito; lo que se sabe de su doctrina depende de citas, fragmentos y doxógrafos, muchos de ellos contradictorios. Por eso no se pueden separar con seguridad sus aportaciones de las de Leucipo ni decidir qué fragmentos son auténticamente suyos. Las fechas de nacimiento y muerte son inseguras, y muchas anécdotas de su vida —incluida la de que se cegó voluntariamente— no pueden verificarse.\n\nQueda sin explicar de dónde salen los átomos: los atomistas afirmaban que han existido siempre y que un comienzo de lo infinito es inconcebible, de modo que la pregunta por su origen no recibe respuesta en lo leído. Tampoco hay acuerdo entre los estudiosos sobre si Demócrito atribuía peso a los átomos (Aecio dice que no; habría sido Epicuro quien lo añadió), sobre el alcance de su determinismo y el lugar de la responsabilidad moral, ni sobre si la conexión del atomismo antiguo con la física moderna es más que un parecido lejano."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -129544,12 +132083,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/William_of_Gellone",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Guillermo I de Tolosa",
       "url": "https://es.wikipedia.org/wiki/Guillermo_I_de_Tolosa",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -129563,24 +132102,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Conde de Tolosa en tiempos carolingios, nacido hacia 755 y muerto el 28 de mayo de 812."
+     "titulo": "Nacimiento, familia y parentesco con Carlomagno",
+     "cuando": "Hacia 755 – 781",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo de Gellone o de Tolosa nació, según la enciclopedia inglesa, en el norte de Francia a mediados del siglo VIII, hacia 755; la hispana retrasa su nacimiento hasta hacia 768. Para la fuente inglesa era hijo de Thierry IV, conde de Autún, y de su esposa Aldana. Para la hispana, su padre fue Teodorico, conde de Autún y duque de Borgoña, y su madre Aula, Alda o Aldana, hija de Carlos Martel y Rotrude; de ahí que lo haga nieto de Carlos Martel y primo de Carlomagno. La fuente inglesa solo dice que era pariente de Carlomagno y que el parentesco se conjetura: pudo venir por su madre, acaso una hija de Carlos Martel, o por Thierry, al parecer allegado de la bisabuela materna de Carlomagno, Bertrada de Prüm, sin que ambas vías sean incompatibles. La fuente hispana menciona además a su hermano Thierry II de Autún y dice que desde 781 Guillermo fue tutor de Luis el Piadoso; la inglesa sitúa su juventud en la corte de Carlomagno."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Gobernó Tolosa hasta 804, cuando se retiró a un monasterio, en Gellone. La Iglesia lo canonizó en 1066."
+     "titulo": "Conde y duque de Tolosa: gobierno y campañas",
+     "cuando": "788 – 811",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 788 el conde Corso de Tolosa fue capturado por el vasco Adalrico (Odalrico) y obligado a jurar fidelidad a Lupo II, duque de Gasconia. Al ser liberado, Carlomagno lo sustituyó al frente de Tolosa por su pariente franco Guillermo: la fuente inglesa fecha el reemplazo en 790 y la oficial sitúa su título de segundo duque de Tolosa entre 790 y 811, mientras la hispana asigna ya a Guillermo el gobierno en 788 y añade que cedió la administración de Rasés y Conflent a su hijo Bera y la del Rosellón a Gaucelmo. Guillermo sometió a los gascones. En 785 había ayudado a conquistar Gerona y otros puntos de Gotia, y en 791 combatió y sometió a los vascones.\n\nEn 793 el emir Hisham I proclamó la guerra santa contra los cristianos del norte y reunió, según la fuente inglesa, un ejército de 100 000 hombres, la mitad para atacar Asturias y la otra mitad para invadir el Languedoc hasta Narbona. Guillermo los derrotó primero; después fue vencido junto al río Orbieu, en Villedaigne, aunque su obstinada resistencia agotó a los musulmanes, que se retiraron a Hispania. La fuente hispana dice que fue derrotado por los árabes en Orbièu en 793, pero que estos tuvieron que retirarse hacia la Cerdaña.\n\nEn 801 mandó una gran expedición junto a Luis, rey de Aquitania, formada por francos, borgoñones, provenzales, aquitanos, gascones y godos, que arrebató Barcelona a los omeyas. La fuente hispana añade que en la empresa intervinieron Ademar de Narbona, Bera y vascones."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, los judíos no descienden de Guillermo de Tolosa, y el libro que lo sostiene parte de una premisa errónea."
+     "titulo": "Retiro, fundación de Gellone y muerte",
+     "cuando": "804 – 812/814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 804 Guillermo fundó la abadía de Gellone, cerca de Lodève, en la diócesis de Maguelonne, y le concedió bienes. La puso bajo el control general de Benito de Aniane, cuyo monasterio estaba cerca. Entre los regalos que le hizo había un fragmento de la Vera Cruz que le había dado su primo Carlomagno, quien según la Vita de Guillermo lo había recibido del patriarca de Jerusalén. El 28 de enero de 804 otorgó testamento: nombró a sus esposas Cunegunda y Witburgis, a sus padres Teodorico y Aldana, dos hermanos, Teodino y Adalelmo, dos hermanas, Abbana y Bertana, cuatro hijos, Barnard, Witcher, Gotzelm y Helimburgis, y un sobrino, Bertrano; tuvo además un hijo llamado Heriberto, una hija llamada Gerberge y quizá otra, Rotlinde.\n\nLa fuente hispana dice que en 804 se retiró al monasterio de Aniane y que en 806 salió con otros monjes para fundar Gellone; la inglesa dice que fundó la abadía en 804 y que se retiró a ella como monje en 806. La versión oficial resume que fundó Gellone en 804 y que allí se retiró como monje. Murió el 28 de mayo de 812, aunque la fuente inglesa admite también el año 814. Se decía que al morir sonaron solas las campanas de Orange."
+      }
+     ]
+    },
+    {
+     "titulo": "El legado de Gellone y la canonización",
+     "cuando": "812 – 1066",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gellone quedó bajo el control de los abades de Aniane, pero la fama de Guillermo creció: atrajo a tantos peregrinos que su cuerpo fue exhumado del nártex y trasladado a un lugar más destacado bajo el coro, con gran disgusto de la abadía de Aniane. Ambas partes produjeron documentos y afirmaciones falsas, de modo que los detalles de la historia real quedan dudosos. La abadía fue una etapa importante del camino de Santiago de Compostela. Su claustro románico de finales del siglo XII fue desmontado durante la Revolución francesa y acabó en The Cloisters, en Nueva York. El Sacramentario de Gellone, de finales del siglo VIII, es un manuscrito famoso. En 1066 el papa Alejandro II canonizó a Guillermo."
+      }
+     ]
+    },
+    {
+     "titulo": "La leyenda y el supuesto linaje judío",
+     "cuando": "Siglos X – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo X o en el XI se compuso una hagiografía latina, la Vita sancti Willelmi. En el siglo XII la leyenda de Guillermo había crecido: es el héroe de todo un ciclo de chansons de geste, la más antigua de las cuales es la Chanson de Guillaume, de hacia 1140. En esos poemas recibe el apodo Fièrebrace (brazo fiero o fuerte) por su fuerza, y el de marquis au court nez (marqués de la nariz corta) por una herida que recibió al luchar contra un gigante."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los judíos no descienden de Guillermo de Tolosa y que el libro que defiende esa ascendencia parte de una premisa errónea. Esta advertencia choca con la ausencia de datos: ni la enciclopedia inglesa ni la hispana mencionan tal libro, un origen judío del linaje de Guillermo ni debate alguno sobre los judíos a propósito de él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no se ha buscado con éxito el libro al que se refiere el autor ni el debate sobre un origen judío de su linaje, que queda sin contrastar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La vida, el gobierno y la canonización de Guillermo constan en las fuentes leídas, pero quedan varios puntos abiertos. No se ha localizado en ellas el libro ni el debate sobre un origen judío de su linaje, de modo que esa polémica queda sin contrastar. Las fuentes discrepan sobre la fecha de nacimiento (hacia 755 o hacia 768), sobre quién fue su madre y sobre el grado exacto de parentesco con Carlomagno. También difieren en si se retiró a Gellone en 804 o en 806 y en el año de su muerte, 812 o 814. La maternidad de su hijo Bera no está establecida sin duda, y el pleito entre Gellone y Aniane produjo documentos falsos que dificultan reconstruir la historia de la abadía."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -132308,7 +134890,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Hipócrates",
       "url": "https://es.wikipedia.org/wiki/Hip%C3%B3crates",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Hippocrates",
+      "url": "https://en.wikipedia.org/wiki/Hippocrates",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Juramento hipocrático",
+      "url": "https://es.wikipedia.org/wiki/Juramento_hipocr%C3%A1tico",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -132320,6 +134912,87 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: Cos, c. 460 – c. 370 a. C.",
+     "cuando": "c. 460 – c. 370 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hipócrates de Cos (Cos, c. 460 a. C. – Tesalia, c. 370–375 a. C.) fue un médico de la Antigua Grecia que ejerció en el siglo de Pericles. Se le considera uno de los grandes exponentes de la historia de la medicina, se le llama tradicionalmente «padre de la medicina» y se le atribuye la fundación de la escuela que lleva su nombre y el Corpus hipocrático. Las fechas son tradicionales y aproximadas: la Wikipedia en español da c. 460 – c. 370 a. C. y la Britannica c. 460 – c. 375; la inglesa escribe c. 460 – c. 370.\n\nLos historiadores coinciden en que nació hacia el 460 a. C. en la isla griega de Cos, pero el resto de los datos biográficos probablemente no sea cierto. La fuente principal de su vida es el médico Sorano de Éfeso, del siglo II, y también lo mencionan de pasada Platón, en sus diálogos «Protágoras» y «Fedro», y Aristóteles en la «Política». Sorano dice que su padre se llamaba Heráclides y era médico, y su madre Praxítela, hija de Tizane; que aprendió medicina de su padre y de su abuelo, Hipócrates I, y estudió filosofía y otras materias con Demócrito y Gorgias. Probablemente se formó en el Asclepeion de Cos y tuvo como maestro al médico tracio Heródico de Selimbria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tuvo dos hijos, Tesalo y Draco, y al menos una hija; tanto sus hijos varones como su yerno Polibio fueron discípulos suyos. Según Galeno, Polibio fue el auténtico sucesor, mientras Tesalo y Draco tuvieron sendos hijos llamados Hipócrates. Hipócrates enseñó y practicó la medicina toda su vida y viajó al menos a Tesalia, Tracia y el mar de Mármara. Se cree que murió en Larisa con entre 83 y 90 años, aunque algunas fuentes le hacen superar los 100; se conservan varios relatos de su muerte. La fuente inglesa advierte de que se sabe muy poco sobre lo que el propio Hipócrates pensó, escribió e hizo, porque sus logros se entremezclan con los de los practicantes de la medicina hipocrática y los escritores del Corpus hipocrático."
+      }
+     ]
+    },
+    {
+     "titulo": "La medicina hipocrática: observar, pronosticar y tratar",
+     "cuando": "siglos V – IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La escuela hipocrática revolucionó la medicina griega antigua al separarla de la teúrgia y de la filosofía y convertir su ejercicio en una auténtica profesión. La fuente inglesa atribuye a Hipócrates ser de los primeros en sostener que las enfermedades tenían causas naturales y no procedían de la superstición ni de los dioses: el mal no era un castigo divino, sino producto de factores ambientales, la dieta y los hábitos de vida; en el Corpus no hay una sola mención a una enfermedad de origen místico. Sin embargo, muchas de sus convicciones se basaban en una anatomía y fisiología incorrectas, como la teoría de los humores.\n\nLas escuelas médicas griegas se dividían entre la de Cnido, centrada en el diagnóstico, y la de Cos, centrada en el cuidado del paciente y el pronóstico. La medicina de la época conocía muy poco de anatomía y fisiología porque la disección de cadáveres estaba prohibida por un tabú griego. La escuela de Cos aplicó diagnósticos generales y tratamientos pasivos y logró más éxito en la práctica clínica. La medicina hipocrática era humilde y pasiva: confiaba en el poder curativo de la naturaleza (vis medicatrix naturae) y se limitaba a favorecer el proceso natural con reposo, higiene y tratamientos suaves; usaba agua limpia o vino en las heridas. Hipócrates era reacio a administrar drogas o tratamientos especializados, aunque a veces usaba drogas potentes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su punto fuerte era el pronóstico: evaluar la enfermedad y prever su curso probable a partir de historiales de casos similares. La escuela sostenía que la enfermedad era un desequilibrio de los cuatro humores —sangre, bilis negra, bilis amarilla y flema— y que la terapia debía restaurar el equilibrio. Otro concepto central era la «crisis», el momento en que el paciente moría o se recuperaba, que tendía a llegar en días críticos; Galeno creía que la idea procedía de Hipócrates, aunque podía ser anterior. La medicina hipocrática daba mucha importancia a la observación y la documentación: los médicos debían registrar de forma clara y objetiva sus hallazgos y métodos; Hipócrates anotaba la complexión, el pulso, la fiebre, los dolores, los movimientos y las excreciones, y extendió las observaciones clínicas a la historia familiar y al ambiente. La práctica era estricta y profesional: el tratado «Sobre el médico» recomienda aseo, honestidad, serenidad y atención incluso a las uñas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se le atribuyen la primera descripción de la acropaquia o dedos hipocráticos y de la «cara hipocrática» en el «Pronóstico»; la clasificación de las enfermedades en agudas, crónicas, endémicas y epidémicas; y términos como exacerbación, recaída, resolución, crisis, paroxismo, pico y convalecencia. Se le atribuyen también descripciones del empiema torácico, tratamientos de hemorroides y enfermedades del recto, y aportaciones a la cirugía, la urología, la neurología, la medicina aguda y la ortopedia; contribuyó a retirar a la epilepsia su origen divino para considerarla un trastorno cerebral."
+      }
+     ]
+    },
+    {
+     "titulo": "El Corpus hipocrático y el juramento",
+     "cuando": "siglos V – III a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Corpus hipocrático es una colección de unas setenta obras médicas de la antigua Grecia escritas en griego jónico. No está claro que su autor fuera Hipócrates; por la variedad de temas, estilos y fechas probablemente no lo escribió una sola persona, sino sus estudiantes y seguidores, y algunos estudiosos cuentan hasta diecinueve autores. Podrían ser los restos de una biblioteca de Cos o una colección compilada en el siglo III a. C. en Alejandría. Reúne libros de texto, lecciones, investigaciones, notas y ensayos filosóficos, a veces con puntos de vista opuestos y contradicciones; entre los tratados figuran el «Juramento», el «Libro de los pronósticos», «Sobre el régimen en las enfermedades agudas», los «Aforismos», «Sobre los aires, las aguas y los lugares», «Instrumentos de reducción» y «Sobre la enfermedad sagrada».\n\nEl juramento hipocrático, atribuido a Hipócrates en la antigüedad, es probablemente el documento más célebre del Corpus y base de la ética y la deontología médica. Investigaciones modernas indican que pudo escribirse después de su muerte, y se discute su autoría; para algunos investigadores procede de una presunta escuela pitagórica de medicina. En su forma original regula las obligaciones hacia el maestro y su familia, los discípulos, los colegas y los pacientes. Según Galeno, Hipócrates lo creó cuando empezó a instruir a aprendices que no eran de su propia familia. Aunque hoy apenas se usa en su forma original, sirve de base a juramentos y leyes modernas; desde el siglo XIX se extendió su uso en versión modernizada, y la Declaración de Ginebra de 1948 lo actualizó."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura crítica subraya que de Hipócrates solo «se supone» que vivió hace unos 2500 años y critica el juramento que se le atribuye, al que llama «hipócrita» porque invoca dioses paganos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las fechas de Hipócrates son tradicionales y aproximadas. La propia Wikipedia advierte de que es muy poco lo que se sabe con certeza de lo que pensó, escribió o hizo, y de que el juramento pudo ser posterior a su muerte y de autoría dudosa. El artículo en español sobre el juramento describe su contenido ético, pero el extracto obtenido no reproduce el texto ni sus invocaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: de Galeno al Renacimiento",
+     "cuando": "siglos I – XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte de Hipócrates el avance se estancó: tan reverenciado era que sus enseñanzas se consideraron demasiado grandes para mejorarlas y durante mucho tiempo no hubo progreso significativo en sus métodos. Los siglos siguientes alternaron avances y retrocesos; según Fielding Garrison, después del periodo hipocrático desapareció la práctica de tomar historias clínicas. El siguiente médico relevante fue Galeno, griego romanizado que vivió entre los años 129 y 200 d. C., que perpetuó la medicina hipocrática y la desarrolló en varias direcciones, con avances y retrocesos. En la Edad Media el mundo islámico adoptó los métodos hipocráticos y desarrolló nuevas técnicas; tras el Renacimiento europeo los métodos hipocráticos se recuperaron y se ampliaron hasta el siglo XIX. Entre quienes emplearon sus rigurosas técnicas clínicas figuran Thomas Sydenham, William Heberden, Jean-Martin Charcot y William Osler; Henri Huchard dijo que esas recuperaciones conforman «toda la historia de la medicina interna».\n\nLa Wikipedia en inglés matiza que Hipócrates no fundó la escuela de medicina que lleva su nombre ni escribió la mayoría de los tratados que se le atribuyen, aunque tradicionalmente se le tenga por «padre de la medicina»; la versión oficial de la ficha afirma en cambio que fundó la escuela que lleva su nombre y que se le atribuye el Corpus hipocrático."
+      }
+     ]
+    },
+    {
+     "titulo": "Leyendas, retrato y memoria",
+     "cuando": "siglos II – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mayoría de los relatos conocidos sobre su vida no se ajustan a los datos históricos y probablemente fueron inventados, o se parecen mucho a las leyendas sobre Avicena y Sócrates. Ya en vida tuvo gran renombre y surgieron relatos de curaciones milagrosas: se dice que ayudó a curar a los atenienses durante la plaga de Atenas encendiendo grandes fuegos a modo de desinfectantes, y que curó al rey Pérdicas II de Macedonia de «mal de amores»; ninguna de esas historias está corroborada por los historiadores. Otra leyenda dice que huyó tras prender fuego a un templo de curación: Sorano de Éfeso señala el templo de Cnido y siglos después Juan Tzetzes escribió que era el de Cos, especulando que buscaba mantener el monopolio del conocimiento médico. Otras leyendas hablan de la resurrección del sobrino de Augusto gracias a una estatua de Hipócrates, y de la miel curativa de una colmena en su tumba.\n\nLas leyendas incluyen su genealogía: descendiente por vía paterna del dios Asclepio y por vía materna de Heracles. Según Aristóteles era conocido como «el gran Hipócrates»; se le representó primero como un médico rural viejo, amable y digno, y más tarde como severo y adusto. Sus bustos de barba espesa y cara arrugada reforzaron esa imagen de doctor anciano y sabio, aunque muchos médicos de la época llevaban el pelo al estilo de Zeus o Asclepio y algunos bustos podrían ser en realidad versiones alteradas de retratos de esas deidades. En la isla de Cos se le dedica el Museo Hipocrático, donde se conserva el llamado árbol de Hipócrates, un plátano bajo el cual se cree que enseñaba. La imagen de Hipócrates y las creencias que encarnaba se tienen por ideales médicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de Hipócrates son aproximadas y tradicionales, y los propios artículos advierten de que muy poco se sabe con certeza sobre lo que pensó, escribió e hizo. No está claro qué tratados del Corpus escribió ni si el juramento procede de él, de un discípulo o de los pitagóricos. La versión oficial dice que fundó la escuela que lleva su nombre, mientras la Wikipedia en inglés afirma que no la fundó ni escribió la mayor parte de los tratados; el artículo en español dice que la escuela intelectual que lleva su nombre revolucionó la medicina. Ninguna fuente leída reproduce el texto del juramento ni confirma la crítica de que invoque dioses paganos, y las historias sobre curaciones milagrosas no están corroboradas. Las fechas tradicionales sitúan su vida hace unos 2500 años, pero fuera de las menciones de Platón y Aristóteles no hay constancia contemporánea de su vida."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -134033,12 +136706,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Isidoro de Sevilla",
       "url": "https://es.wikipedia.org/wiki/Isidoro_de_Sevilla",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Classical element",
       "url": "https://en.wikipedia.org/wiki/Classical_element",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Isidore of Seville",
+      "url": "https://en.wikipedia.org/wiki/Isidore_of_Seville",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -134055,24 +136733,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Hispanorromano nacido hacia 560, de una familia que dejó Cartagena; sus hermanos Leandro, Fulgencio y Florentina también fueron eclesiásticos. Obispo de Sevilla de 602 a 636, es considerado el último padre de la Iglesia de Occidente."
+     "titulo": "Quién fue: origen, familia y formación",
+     "cuando": "c. 560 – 602",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isidoro de Sevilla nació hacia el 560 en una familia hispanorromana y católica de alto rango. Su padre se llamaba Severiano. Tuvo por hermanos a Leandro, obispo de Sevilla; Fulgencio, obispo de Écija; y Florentina, monja; los cuatro fueron llamados los Cuatro Santos de Cartagena. La familia tuvo que abandonar Cartagena por la llegada de unos extranjeros, godos o bizantinos. El artículo en español señala que, como el traslado ocurrió cuando Florentina era muy pequeña e Isidoro nació mucho después, es muy posible que naciera ya en Sevilla; el artículo en inglés lo da por nacido en Cartagena. Muerto el padre, Leandro se ocupó de los hermanos menores.\n\nIsidoro se formó en la escuela catedralicia de Sevilla, donde se enseñaban las artes liberales del trivium y el quadrivium, y llegó a dominar el latín clásico, con algunos conocimientos de griego y hebreo. No consta que fuera monje, aunque conocía la vida monástica y escribió una Regla de monjes. A la muerte de Leandro, en 602, le sucedió como obispo de Sevilla; lo sería hasta su muerte el 4 de abril de 636. Está considerado el último Padre de la Iglesia de Occidente."
+      }
+     ]
     },
     {
-     "titulo": "Poder e ideas",
-     "nivel": "hecho",
-     "texto": "Presidió concilios que unificaron la liturgia visigoda y regularon el patrimonio eclesiástico y la disciplina del clero; escribió una historia que elogia a los godos y la unidad católica, y un tratado antijudío muy influyente, aunque defendía persuadir y no forzar conversiones."
+     "titulo": "Obispo, doctrina y concilios",
+     "cuando": "602 – 633",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como obispo, Isidoro trabajó por unir a la población hispanorromana y visigoda mediante la religión y el saber. Participó en la conversión de los reyes arrianos al catolicismo, primero junto a su hermano Leandro y después de su muerte. Fue influyente en el círculo del rey Sisebuto, que le animó a escribir varias obras, y mantuvo amistad con Braulio de Zaragoza.\n\nConvocó y presidió tres concilios en Sevilla: el II en 619, sobre asuntos jurisdiccionales y disciplina del clero, y otro hacia 628-629 en el que fue depuesto el obispo Marciano de Écija. El 5 de diciembre de 633 dirigió el IV Concilio de Toledo, presidido por el rey Sisenando, que había subido al trono en 631 y buscaba el respaldo de la aristocracia y del clero. Asistieron 62 obispos y siete presbíteros, y se promulgaron 75 cánones: trataban del símbolo de la fe, de unificar las prácticas litúrgicas de la Iglesia visigoda, del patrimonio eclesiástico, de esclavos y libertos de la Iglesia, de reforzar la disciplina y las costumbres del clero, del nombramiento de obispos y del trato a los judíos. Los cánones 24 y 25 obligaban a crear escuelas junto a las catedrales para formar al futuro clero; el canon 75 reforzaba la autoridad del rey, regulaba la sucesión al trono y daba garantías procesales a los reos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Artur Sala muestra una lámina que le atribuye con los cuatro elementos, como prueba de que ese saber era ciencia."
+     "titulo": "Las Etimologías y otras obras",
+     "cuando": "c. 615 – 636",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isidoro escribió más de una docena de obras mayores en latín. Su obra más famosa son las Etimologías, también llamadas Orígenes: una enciclopedia de 448 capítulos en veinte libros que reúne extractos de muchos libros de la Antigüedad clásica. Fue el primer intento cristiano de compilar una suma del saber universal y el compendio más popular de las bibliotecas medievales; se imprimió al menos diez veces entre 1470 y 1530. Isidoro envió en 632 el material a su amigo Braulio de Zaragoza para que lo revisara antes de difundirlo. Los estudiosos actuales discuten cuánto tenía de pensador original y cuánto de compilador: se ha dicho que sobre todo unía fragmentos de otros autores.\n\nEscribió además De natura rerum, libro de astronomía e historia natural dedicado al rey Sisebuto; la Historia de los reyes godos, vándalos y suevos (versión breve entre 619 y 620, larga en 624); la Crónica, las Sentencias, De fide catholica contra Iudaeos y otras obras de teología, escritura, números, música y vida monástica."
+      }
+     ]
+    },
+    {
+     "titulo": "Los godos, la unidad católica y los judíos",
+     "cuando": "619 – 636",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Historia de los godos, vándalos y suevos elogia a los reyes católicos Recaredo, Sisebuto y Suintila, subraya el triunfo del catolicismo sobre el arrianismo y la unidad católica de Hispania, y critica a Sisebuto por haber ordenado la conversión forzosa de los judíos; tampoco respalda la rebelión de Hermenegildo contra su padre Leovigildo.\n\nSu tratado De fide catholica contra Iudaeos amplió las ideas de Agustín sobre la presencia judía en la sociedad cristiana. Isidoro prefería convencer a obligar y estaba en contra de la conversión forzada que propugnaba Sisebuto, aunque no rechazó con energía la violencia que se ejercía sobre los judíos. El texto fue uno de los más influyentes de la apologética antijudía medieval y pesó en la reactivación del antijudaísmo europeo entre finales del siglo XI y el siglo XIII. La fuente inglesa le atribuye además dos decisiones del IV Concilio de Toledo: el canon 60, que ordenaba retirar a los hijos de padres acusados de practicar en secreto el judaísmo para educarlos como cristianos, y el canon 65, que se cree prohibía a los judíos y a los cristianos de origen judío ocupar cargos públicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Los cuatro elementos y la lámina atribuida",
+     "cuando": "c. 450 a. C. – siglo VII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La doctrina de los cuatro elementos —fuego, aire, tierra y agua— es griega y anterior a Isidoro. El filósofo Empédocles, hacia el 450 a. C., fue el primero en proponerlos como conjunto, y Aristóteles e Hipócrates la sistematizaron. La química actual no la acepta: la ciencia moderna no usa los elementos clásicos para clasificar sustancias; la teoría atómica distingue más de cien elementos químicos, y los estados de la materia no equivalen a los cuatro elementos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien muestra una lámina que atribuye a san Isidoro los cuatro elementos y la pone como ejemplo de que ese saber no era poesía sino ciencia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La doctrina de los cuatro elementos es griega y anterior; la ciencia actual no la usa para clasificar sustancias. No se ha identificado la lámina."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El lugar de nacimiento de Isidoro no es seguro: el artículo en español lo hace probablemente sevillano y el inglés lo da por nacido en Cartagena. La doctrina de los cuatro elementos es griega y anterior a él, y la ciencia actual no la usa para clasificar sustancias. No se ha identificado la lámina que se le atribuye con los cuatro elementos; los artículos leídos no mencionan a Isidoro en relación con esa doctrina. Queda abierto si lo que muestra la lámina era ciencia o una recopilación de saberes anteriores."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -140546,12 +143267,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Justiniano I",
       "url": "https://es.wikipedia.org/wiki/Justiniano_I",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Justinian I",
       "url": "https://en.wikipedia.org/wiki/Justinian_I",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -140569,24 +143290,77 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Tauresio hacia 482, fue emperador romano de Oriente desde el 1 de agosto de 527 hasta su muerte en Constantinopla en noviembre de 565. Se le considera el último emperador que tenía el latín por lengua materna."
+     "titulo": "De Tauresio al trono imperial",
+     "cuando": "482 – 527",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Flavio Pedro Sabacio Justiniano, llamado Justiniano I el Grande, nació hacia el año 482 en Tauresio, una pequeña aldea dacia junto a las ruinas de Sárdica, la moderna Sofía. Su familia era humilde y de lengua latina, quizá de origen tracio o ilírico. Su madre, Vigilantia, era hermana del futuro emperador Justino, que lo adoptó y lo llevó a Constantinopla; de ahí tomó el nombre Justiniano. Recibió una buena educación centrada en jurisprudencia, teología e historia y sirvió un tiempo en la guardia imperial de los Excubitores.\n\nCuando el emperador Anastasio I murió en 518, Justino fue proclamado emperador con una ayuda significativa de Justiniano, que se convirtió en su confidente más cercano, fue cónsul en 521 y comandante en jefe del ejército de Oriente. Se cree que gobernó como regente virtual mucho antes de ser nombrado coemperador el 1 de abril de 527, aunque no hay pruebas concluyentes. Cuando Justino mostró signos de senilidad, Justiniano ejerció de hecho el poder; a su muerte, el 1 de agosto de 527, quedó como único soberano. Fue emperador romano de Oriente hasta su muerte y el último que tenía el latín por lengua materna.\n\nHacia 525 se casó con Teodora, exactriz y cortesana veinte años más joven que él. La diferencia de clases lo habría impedido, pero su tío Justino había promulgado una ley que permitía el matrimonio entre estamentos. El enlace causó escándalo, aunque Teodora se convirtió en su principal apoyo y llegó a ser corregente. Trabajador incansable —se le llamó «el emperador que nunca duerme»—, su origen provincial lo llevó a rodearse de hombres de talento más que de la aristocracia tradicional. Su gobierno fue autocrático: suprimió antiguas ceremonias romanas y abolió el consulado en 541."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Quiso restaurar el Imperio romano clásico: sus generales Belisario y Narsés conquistaron el reino vándalo del norte de África y el ostrogodo de Italia, y recuperó el sur de Hispania. Mandó compilar el derecho romano en el Corpus iuris civilis, de larga influencia posterior."
+     "titulo": "Poder, dinero y la revuelta de Niká",
+     "cuando": "527 – 548",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Junto a Teodora, Justiniano se apoyó en el jurista Triboniano, el diplomático Pedro el Patricio, los ministros de finanzas Juan de Capadocia y Pedro Barsime y los generales Belisario y Narsés. Los dos ministros recaudaron impuestos con gran eficiencia y financiaron los proyectos y las guerras. Al empezar el reinado, el tesoro tenía un superávit de 28.800.000 sólidos —400.000 libras de oro— heredado de Anastasio I y Justino I. Justiniano tomó medidas contra la corrupción y para cobrar mejor los impuestos; según una estimación, los ingresos anuales pasaron de cinco millones de sólidos antes de las conquistas a seis millones hacia 550, de modo que las conquistas los aumentaron en más de un millón de sólidos al año. El historiador Peter Brown sostuvo que la profesionalización de la recaudación debilitó la autonomía de los consejos de las ciudades griegas.\n\nEn enero de 532 las facciones de las carreras de carros, habitualmente enfrentadas, se unieron contra el emperador en la revuelta de Niká. Obligaron a despedir a Triboniano y a otros dos ministros e intentaron sustituir a Justiniano por el senador Hipacio, sobrino de Anastasio I. El emperador llegó a pensar en huir, pero Teodora lo convenció de quedarse, según Procopio, porque prefería la muerte a perder la dignidad imperial. Belisario y Mundus aplastaron la revuelta: Procopio habla de 30 000 ciudadanos desarmados muertos en el hipódromo. Teodora insistió además en ejecutar a los sobrinos de Anastasio. Los incendios de la revuelta permitieron después reconstruir Santa Sofía."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el Vaticano se considera heredero del Imperio romano por el «testamento de Justiniano»."
+     "titulo": "La recuperación del Imperio",
+     "cuando": "527 – 554",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Justiniano quiso restaurar el Imperio romano clásico. Como emperador cristiano consideraba un deber divino devolverlo a sus antiguas fronteras; nunca mandó personalmente las campañas, pero hizo celebrar sus victorias en sus leyes y en las obras de arte. En Oriente heredó la guerra con el Imperio sasánida: venció en Dara en 530, fue derrotado en Calinico en 531 y firmó con Cosroes I la «Paz Eterna» en 532, que le costó 11 000 libras de oro y el persa rompió en 540.\n\nEn el norte de África, una campaña cuidadosamente preparada para combinar eficacia y ahorro conquistó el reino vándalo entre 533 y 534. Juan de Capadocia, contrario a la guerra, accedió a financiarla con rigor. Una flota de 92 dromones escoltaba 500 transportes con unos 15 000 hombres al mando de Belisario; desembarcaron en Caput Vada, vencieron en Ad Decimum y Tricamerón y tomaron Cartago. Gelimer se rindió en marzo de 534 y Belisario celebró en Constantinopla un triunfo reservado hasta entonces a los emperadores. La provincia se anexionó con Cerdeña, Córcega, las Baleares y Ceuta, y la conquista costó unas 100 000 libras de oro. La guerra contra los ostrogodos de Italia duró dos fases: Belisario tomó Sicilia y Roma —el 9 de diciembre de 536— y entró en Rávena en mayo de 540; después los godos reaccionaron al mando de Totila y Roma cambió de manos varias veces. Narsés, al frente de unos 35 000 hombres, venció en Mons Lactarius en octubre de 552 y en Casilino en 554. La conquista italiana costó unas 300 000 libras de oro y dejó una población devastada; la Pragmática Sanción de 554 reintegró Italia al Imperio y dio a los obispos el control de la vida civil y la administración de las ciudades.\n\nEn 552, a petición del usurpador Atanagildo, dos mil hombres al mando de Liberio tomaron Cartagena y otras ciudades del sureste de Hispania y crearon la provincia de Spania. El territorio se fue perdiendo en las décadas siguientes hasta que Suintila expulsó a los bizantinos en 624. También se conquistó a los tzani de la costa oriental del mar Negro."
+      }
+     ]
+    },
+    {
+     "titulo": "El Corpus iuris civilis",
+     "cuando": "528 – 534",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Justiniano pasó a la posteridad sobre todo por la compilación del derecho romano, el Corpus iuris civilis, realizada al comienzo de su reinado, entre 528 y 534, en lengua predominantemente latina. Quería armonizar las leyes romanas con la doctrina cristiana para un imperio homogéneo. La tarea principal correspondió al cuestor Triboniano y a comisiones de juristas.\n\nEl Codex Iustinianus se encargó por la constitución Haec Quae Necessario, del 13 de febrero de 528, y se publicó el 9 de abril de 529; quedó anticuado y fue sustituido por una segunda edición revisada, en doce libros. El Digesto o Pandectas se autorizó el 15 de diciembre de 530 y se concluyó el 30 de diciembre de 533: cincuenta libros que recogen la doctrina de los juristas romanos. Las Institutas, un manual para estudiantes en cuatro libros —personas, cosas y acciones—, se publicaron el 21 de noviembre de 533 y entraron en vigor el 30 de diciembre. Las Novellae reunieron las constituciones posteriores a 534, en su mayoría en griego; no hubo de ellas una recopilación oficial en vida del emperador.\n\nLa obra concluyó la evolución del derecho romano, fue base del derecho civil de muchos Estados modernos y su estudio renació a partir del siglo XI. Bajo su gobierno florecieron historiadores como Procopio y Agatías."
+      }
+     ]
+    },
+    {
+     "titulo": "Iglesia, herejía y Santa Sofía",
+     "cuando": "529 – 565",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La política religiosa de Justiniano partía de que la unidad del Imperio exigía la unidad de fe ortodoxa. Alternó la persecución de los monofisitas, muy numerosos en Siria y Egipto, con intentos de compromiso doctrinal que no satisfacían a ninguna de las partes; al final de su vida se inclinó por el aftartodocetismo, aunque murió antes de elevarlo a dogma. Teodora simpatizaba con los monofisitas. El Codex ordenó destruir el paganismo incluso en la vida privada; en 529 la Academia de Atenas, fundada por Platón, pasó a control estatal; se prohibieron cultos como el de Amón o el de Isis, se restringieron los derechos de judíos y samaritanos y se persiguió a los maniqueos. En materia de Roma, Justiniano reconoció la autoridad suprema del papa como piedra de su política occidental, aunque intervino despóticamente en la elección papal: favoreció a Vigilio y desterró a su rival Silverio.\n\nEn arquitectura reconstruyó Santa Sofía tras los incendios de Niká, bajo la dirección de Isidoro de Mileto y Antemio de Tralles, con más de diez mil trabajadores y materiales traídos de todo el Imperio; según el artículo en inglés, costó 20 000 libras de oro. También se terminó San Vital de Rávena, con mosaicos del emperador y de Teodora, y se levantaron fortificaciones, cisternas y el puente del Sangario."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Vaticano se presenta como sucesor del Imperio romano en virtud del llamado «testamento de Justiniano»."
+      }
+     ]
+    },
+    {
+     "titulo": "Plaga, crisis y final",
+     "cuando": "541 – 565",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La segunda mitad del reinado quedó marcada por la plaga de Justiniano, que desde 541 o 542 diezmó la población del Imperio; el propio emperador enfermó y se recuperó. El artículo en español dice que se cree que fue un brote de peste negra, aunque no se sabe a ciencia cierta. La falta de mano de obra encareció los costes y aumentó la proporción de reclutas «bárbaros» en el ejército. También desde 540 la guerra con Persia volvió a pesar sobre las finanzas: Cosroes I saqueó Alepo y Antioquía y Justiniano tuvo que pagar tributos; la paz de 562 le obligó a pagar 400 o 500 libras de oro anuales. En 559 los cutriguros cruzaron el Danubio helado, saquearon Tracia y amenazaron Constantinopla; el anciano Belisario salió de su retiro y los rechazó. En 562 se descubrió una conspiración contra el emperador urdida por hombres de negocio descontentos.\n\nTeodora murió en 548, tal vez de cáncer, y Justiniano la sobrevivió casi veinte años. Cada vez más interesado en la teología, murió el 14 de noviembre de 565 en Constantinopla sin descendencia. Lo sucedió Justino II, hijo de su hermana Vigilantia y casado con Sofía, sobrina de Teodora. Fue enterrado en un mausoleo de la iglesia de los Santos Apóstoles. La Iglesia ortodoxa lo venera como santo el 14 de noviembre."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La compilación jurídica consta. En los pasajes buscados no aparece ningún testamento que dejara el imperio o su autoridad al papado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La compilación jurídica y las conquistas constan. En los pasajes de Wikipedia leídos hoy no aparece ningún testamento de Justiniano que dejara el Imperio o su autoridad al papado; la afirmación sobre ese «testamento» sigue sin comprobarse. Tampoco hay pruebas concluyentes de que Justiniano gobernara como regente virtual antes de ser coemperador, ni se sabe con certeza si la plaga fue un brote de peste negra."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -141943,6 +144717,21 @@ window.CRONO = {
       "titulo": "Wikipedia: Leucipo",
       "url": "https://es.wikipedia.org/wiki/Leucipo",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Leucipo de Mileto",
+      "url": "https://es.wikipedia.org/wiki/Leucipo_de_Mileto",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Leucippus",
+      "url": "https://en.wikipedia.org/wiki/Leucippus",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Atomismo",
+      "url": "https://es.wikipedia.org/wiki/Atomismo",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -141958,6 +144747,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: Mileto, Elea y Abdera",
+     "cuando": "siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leucipo de Mileto fue un filósofo griego presocrático del siglo V a. C., tradicionalmente considerado el iniciador del atomismo. La Wikipedia española dice que nació en Mileto, en Jonia, aunque también se han propuesto Abdera, Melos, Elea o Clazómenas. Se trasladó a Elea, donde habría sido discípulo de Zenón de Elea; otras fuentes antiguas mencionan como posibles maestros a Parménides, Meliso de Samos o Pitágoras. Se le asocia con la escuela jónica de filosofía naturalista, la de Tales, Anaximandro y Anaxímenes.\n\nAlrededor del 440 o el 430 a. C. habría fundado una escuela en Abdera, estrechamente ligada a su discípulo Demócrito. Apolodoro el Epicúreo lo presenta como maestro de Demócrito. La Wikipedia inglesa añade que nació en la primera mitad del siglo V a. C. y que desarrolló su filosofía atómica probablemente en la década de 430 a. C. Se sabe muy poco de su vida porque las fuentes se interesan mucho más por Demócrito."
+      }
+     ]
+    },
+    {
+     "titulo": "La respuesta a los eleáticos: átomos y vacío",
+     "cuando": "siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los eleáticos sostenían que el vacío no existe y que, sin vacío, no hay movimiento y todo es uno. Leucipo aceptó su lógica, pero afirmó que el vacío existe, y con ello pudo admitir el movimiento y la pluralidad. Concibió el mundo dividido en dos realidades: los átomos, partículas indivisibles que forman todas las cosas, y el vacío, la nada que hay entre ellas. Como los eleáticos, pensaba que nada nace ni perece; los átomos y el vacío existen eternamente, y lo que llamamos generación y corrupción es combinación y separación.\n\nSegún Aristóteles, Leucipo defendía puntos indivisibles en todo: si un objeto estuviera hecho enteramente de puntos divisibles, no tendría estructura y sería intangible. Los átomos son de infinitas formas y tamaños, y se mueven constantemente cambiando de posición. Según Lactancio, comparaba los átomos con las partículas de polvo que se ven flotar en un rayo de sol. Aristóteles y Teofrasto atribuyen explícitamente a Leucipo la invención del atomismo; en cambio, según Sexto Empírico, este se la atribuía a Mosco de Sidón, un fisiólogo fenicio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Leucipo y Demócrito fueron los primeros en afirmar que el universo es solo átomos y vacío, y que el vacío está vacío. La lectura reduce toda la realidad a esas dos entidades y subraya que el vacío no es un cuerpo ni un fluido, sino la nada que hace posible el movimiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Cosmología: vórtices y mundos infinitos",
+     "cuando": "siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para Leucipo el universo es infinito y está hecho de átomos y vacío. Los astros y los mundos se originan cuando los átomos caen en el vacío, chocan y se juntan o se separan. La Wikipedia inglesa describe el proceso como un gran remolino: los átomos se ordenan separando lo semejante de lo semejante; los mayores se reúnen en el centro y forman una membrana de la que nace la Tierra, mientras los menores van al borde y se convierten en los astros. Como el vacío y los átomos son infinitos, suponía que existen otros mundos en otras partes del vacío; es el primer filósofo conocido que lo propone.\n\nLa Tierra estaría en el centro del cosmos y los demás astros girarían a su alrededor, con la Luna la más cercana y el Sol la más lejana; las estrellas girarían más deprisa. La Tierra sería plana, con forma de tambor, inclinada de modo que el sur queda más bajo que el norte, lo que explicaría el frío del norte. Leucipo no dio explicación de cómo empezó el movimiento, lo que Aristóteles le criticó, y no está claro si consideraba los remolinos fruto del azar o de una necesidad determinista."
+      }
+     ]
+    },
+    {
+     "titulo": "Alma, percepción y necesidad",
+     "cuando": "siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leucipo y Demócrito explicaron el alma de forma material: el calor, el fuego y el alma estarían hechos de átomos esféricos, capaces de moverse entre los demás. La respiración expulsaría átomos del alma y absorbería otros nuevos; la muerte coincide con el último aliento y el sueño con una reducción de esos átomos. Leucipo fue el primero en describir una teoría del pensamiento y la percepción: la vista se produciría por una película de átomos que se desprende de los objetos y llega al ojo conservando su forma; los colores y texturas dependerían de la disposición de los átomos, y los conceptos abstractos como la justicia o la sabiduría, de la disposición de los átomos del alma.\n\nDe su obra «Sobre la mente» procede la única frase conservada: «Nada ocurre al azar, sino todo por una razón y por necesidad». Para Leucipo todo sucede de modo determinista, porque la posición y el movimiento de los átomos garantizan cómo chocarán; rechazaba que una fuerza inteligente gobernara el universo. Demócrito y sobre todo Epicuro añadieron después el azar. La Wikipedia española señala que esa física materialista conduce a una ética en la que los dioses solo pueden existir de forma material y no ejercen la providencia; si Leucipo tuvo una ética propia, esta se habría derivado de su física."
+      }
+     ]
+    },
+    {
+     "titulo": "Obras, testimonios y dudas sobre su existencia",
+     "cuando": "siglos V a. C. – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se atribuyen a Leucipo dos obras: Megas Diakosmos («Gran ordenación del cosmos») y Peri Nou («Sobre la mente»), que quizá fuera un capítulo de la primera; el Megas Diakosmos se atribuyó también a Demócrito. No se conserva ninguna de sus obras salvo una frase de «Sobre la mente», y su pensamiento llegó por testimonios de Aristóteles, Teofrasto, Simplicio, Sexto Empírico, Diógenes Laercio y Aecio. La ficha oficial lo resume diciendo que de su obra solo quedan fragmentos y testimonios indirectos.\n\nYa en la Antigüedad Epicuro y su discípulo Hermarco pusieron en duda que Leucipo existiera, lo que abrió un largo debate. La Wikipedia inglesa cuenta que la mayoría de los estudiosos modernos cree que existió, pero discute si cabe distinguir su obra de la de Demócrito; algunos propusieron que fue un seudónimo o un personaje de diálogo. Hermann Alexander Diels, principal defensor de su historicidad, recopiló los fragmentos doxográficos en 1879 y 1903; Michel Onfray también cree que existió, y Jean-Paul Dumont imaginó que era una mujer. Como las fuentes tardías y los doxógrafos discrepan, y las historias posteriores lo omitieron a menudo, sigue siendo un filósofo mucho menos conocido que su discípulo."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: del atomismo antiguo a la ciencia moderna",
+     "cuando": "siglo IV a. C. – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El atomismo de Leucipo y Demócrito influyó durante siglos en la filosofía griega, en particular en Aristóteles, que lo criticó, y en Epicuro. La Wikipedia inglesa señala que el atomismo antiguo se recuperó en los siglos XVI y XVII con defensores de la filosofía mecánica como Pierre Gassendi y Robert Boyle, aunque los químicos experimentales seguían otra tradición corpuscular; John Dalton propuso en el siglo XIX una forma de atomismo basada en la experimentación química. Las ideas de Leucipo solo se parecen superficialmente a la teoría atómica moderna: eran conjeturas a priori y la ciencia actual describe fuerzas y partículas subatómicas. Werner Heisenberg sostuvo que la teoría de las formas de Platón se acercaba más a la física del siglo XX que la concepción de los átomos de Leucipo.\n\nLa Wikipedia española añade que Platón y Aristóteles prefirieron un universo lleno y continuo, y que la cosmología de Descartes se apoyó en la doctrina de Leucipo según Pierre Bayle y Pierre Daniel Huet. Varios autores reconocen su mérito histórico como primero en formular el concepto de átomo, sin confundirlo con la física actual. Un cráter lunar y el asteroide (5950) Leukippos llevan su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe casi nada de su vida, ni con certeza su lugar de nacimiento o si tuvo relación con Zenón y Parménides. Sigue abierta la cuestión de su existencia: la mayoría de los historiadores lo considera un personaje histórico, pero algunos antiguos lo negaban y autores modernos lo tuvieron por seudónimo. Tampoco puede separarse con seguridad qué ideas del atomismo son suyas y cuáles de Demócrito, porque las fuentes los tratan juntos y no se conserva su obra. No está claro si consideraba los remolinos cósmicos producto del azar o de una necesidad determinista, ni si tenía una ética propia; también es controvertido si el peso de los átomos era para él una propiedad intrínseca o resultaba del torbellino."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -143089,7 +145953,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Luciano de Samosata",
       "url": "https://es.wikipedia.org/wiki/Luciano_de_Samosata",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Lucian",
+      "url": "https://en.wikipedia.org/wiki/Lucian",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Saturnalia",
+      "url": "https://en.wikipedia.org/wiki/Saturnalia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -143103,24 +145977,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido hacia 125 en Samosata, a orillas del Éufrates, en la provincia romana de Siria, de lengua materna probablemente siríaca, escribió toda su obra conservada en griego ático. Dejó el aprendizaje de escultor con un tío y se formó en retórica; buena parte de lo que se sabe de su vida sale de sus propios textos y es inseguro."
+     "titulo": "Infancia, oficio y formación",
+     "cuando": "c. 125 – c. 160",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luciano nació hacia el año 125 en Samosata, a orillas del Éufrates, en la provincia romana de Siria. La ciudad había sido capital del reino de Comagene hasta que Vespasiano la anexionó en el año 72 y la incorporó al Imperio; su población era en gran parte siria y la lengua materna de Luciano fue probablemente el siríaco, una forma de arameo medio. Escribió toda su obra conservada en griego antiguo, sobre todo en el ático propio de la segunda sofística.\n\nSegún su discurso «El sueño», era hijo de una familia de clase media baja y de niño fue aprendiz de escultor en el taller de un tío suyo. Era torpe, estropeó una estatua y dejó el oficio. En su sueño, la Estatuaria y la Cultura se disputaban su alma y eligió la Cultura; marchó a Jonia a formarse en retórica. El artículo en inglés recoge que los estudiosos discuten cuánto hay de autobiográfico en ese relato: unos lo ven apócrifo o irónico y otros, una pieza literaria sin valor de confesión. El mismo artículo advierte de que ningún texto contemporáneo menciona a Luciano y de que todo lo que se sabe de su vida sale de sus propios escritos, a menudo sarcásticos. El artículo en español dice que ejerció de abogado en Antioquía antes de dedicarse a la sofística; según su obra «El pescador», había intentado ser abogado, se desengañó y resolvió hacerse filósofo."
+      }
+     ]
     },
     {
-     "titulo": "Oficio y dinero",
-     "nivel": "hecho",
-     "texto": "Fue conferenciante itinerante bien pagado por Grecia, Italia y la Galia, vivió una década en Atenas, donde escribió la mayor parte de su obra, y quizá tuvo de mayor un cargo bien remunerado en Egipto. Se burló de filósofos, sacerdotes y supersticiones y atacó al falso profeta Alejandro de Abonutico."
+     "titulo": "Conferenciante itinerante",
+     "cuando": "c. 160 – 165",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Convertido en orador famoso y rico, recorrió el Imperio como conferenciante muy bien pagado por Grecia, Italia y la Galia; es posible que enseñara retórica y que en la Galia ocupara un puesto docente oficial bien remunerado. En Roma trabó amistad con el filósofo platónico Nigrino hacia 159. Hacia el año 160 regresó a Jonia como celebridad, visitó Samosata y pasó varios años en Oriente; consta en Antioquía hacia 162 o 163. Debió casarse en algún momento, pues menciona a un hijo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo cita como otra fuente antigua sobre la fiesta de Saturno."
+     "titulo": "Atenas: la sátira y las Saturnales",
+     "cuando": "c. 165 – 175",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 165 se instaló en Atenas: compró una casa e invitó a sus padres a vivir con él. Permaneció allí unos diez años, abandonó las conferencias y escribió casi toda su obra más famosa, en un griego ático muy puro. Se le considera uno de los mayores autores satíricos y, según el artículo en inglés, inventó el diálogo cómico o satírico, una parodia del diálogo socrático. En «Diálogos de los dioses», «Diálogos de los muertos», «Diálogos de las cortesanas», «Caronte», «Prometeo», «La asamblea de los dioses», «El parásito» y «Anacarsis» ridiculizó las creencias filosóficas y religiosas, paganas y también cristianas. Su postura fue la de un escéptico antidogmático, con simpatías por el epicureísmo y el cinismo; la Suda lo llamó «blasfemo» y «ateo»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Atacó la credulidad y a los embaucadores en obras como «Alejandro o el falso profeta», «Altercado con Hesíodo», «Sobre el luto», «El asno», «Historia verdadera» y «Sobre la muerte de Peregrino». «Alejandro o el falso profeta», dedicado a Celso, relata cómo Alejandro de Abonutico se hacía pasar por profeta con una serpiente sagrada; el artículo en inglés señala que el relato parece en buena parte exacto y que datos de ese culto se han confirmado con monedas, estatuas e inscripciones. «Historia verdadera» parodia a historiadores como Heródoto con un viaje fantástico a la Luna y está considerada por algunos como una de las primeras obras de ciencia ficción. En «Cómo debe escribirse la historia» sostuvo que el historiador no debe embellecer los hechos. En «Sobre la muerte de Peregrino» describió con desdén la autoinmolación en la hoguera del filósofo cínico Peregrino Proteo en los Juegos Olímpicos; el artículo en español la fecha en 167 y el inglés en 165."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo en inglés sobre las Saturnales cita «Saturnalia» de Luciano: es Chronos quien proclama una temporada festiva en la que es lícito emborracharse y los esclavos tienen permiso para injuriar a sus amos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta a Luciano entre los testimonios antiguos sobre las Saturnales, la fiesta en honor de Saturno."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero, cargos y últimos años",
+     "cuando": "c. 175 – después de 180",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 175, por razones que se desconocen, dejó de escribir y volvió a viajar y a dar conferencias. Su sátira le granjeó muchos enemigos y, deseoso de asentarse y no depender tanto de las conferencias, solicitó y obtuvo un empleo estable y bien remunerado en la administración romana de Egipto: asistente del gobernador para asuntos judiciales. El artículo en inglés sitúa esa posible designación, ya anciano, bajo el gobierno de Cómodo (180–192) y la describe como un alto cargo lucrativo; el español conjetura que quizá murió en Alejandría poco después de la muerte de Cómodo, en el año 192. Después desaparece de la historia y nada más se sabe de su muerte."
+      }
+     ]
+    },
+    {
+     "titulo": "La obra conservada y su huella",
+     "cuando": "Después de 180 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se conservan más de ochenta escritos atribuidos a Luciano, unos 82 opúsculos, de los que alrededor de una decena son apócrifos o espurios. Entre las obras dudosas figuran «Lucio o El asno», «Elogio de Demóstenes», «Tragopodagra», «Epigramas», «Sobre la diosa siria», «Caridemo», «Amores», «Los longevos», «El patriota», «Cartas» y «Timarión»; algunos añaden «Sobre la astrología», «Hipias o El baño» y «Nerón». El artículo en inglés señala que «Amores» y «El asno» suelen atribuirse a un Pseudo-Luciano.\n\nSu influencia literaria fue muy amplia. Ya en su época lo imitó el platonizante Celso; en Bizancio lo imitó Teodoro Pródromo y en el siglo XII el anónimo «Timarión». En el Renacimiento y la Edad Moderna lo leyeron e imitaron Alberti, Erasmo, Rabelais, Bonaventure des Périers, Maquiavelo, los hermanos Valdés, Villalón, Mateo Alemán, Cervantes —que lo toma como modelo del «Coloquio de los perros»—, Quevedo, Saavedra Fajardo, Swift, Bergerac, Fontenelle, Leopardi y Voltaire. Friedrich Engels lo llamó «el Voltaire de la antigüedad clásica». Un cráter lunar lleva su nombre."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes leídos no se ha localizado el texto concreto sobre las Saturnales. Se conservan unas ochenta obras, algunas apócrifas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Gran parte de la vida de Luciano es insegura: lo que se sabe sale de sus propios textos, a menudo sarcásticos, y ningún contemporáneo lo menciona. No se sabe cómo obtuvo su educación ni cómo murió. El texto íntegro de su «Saturnalia» no se ha localizado en lo leído hoy: el artículo inglés sobre la fiesta cita una frase y se la atribuye, pero no da su fecha ni el pasaje completo."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -143630,7 +146555,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Macrobio",
       "url": "https://es.wikipedia.org/wiki/Macrobio",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Macrobius",
+      "url": "https://en.wikipedia.org/wiki/Macrobius",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Saturnalia",
+      "url": "https://en.wikipedia.org/wiki/Saturnalia",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -143642,6 +146577,91 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Nombre, origen y rango",
+     "cuando": "Hacia 350 – 440",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Macrobio fue un escritor y gramático neoplatónico romano activo hacia el año 400, del último cuarto del siglo IV; de su biografía se sabe poco con certeza. El nombre que consta en los manuscritos más antiguos del Comentario al Sueño de Escipión es Macrobius Ambrosius Theodosius, con variaciones en el orden y a veces con la omisión de uno o de los dos últimos nombres. En la Antigüedad tardía se solía citar el último nombre, por lo que es probable que se le llamara Teodosio; Casiodoro y Boecio lo llaman Macrobio Teodosio, y la dedicatoria de su tratado gramatical dice «Teodosio a su Símaco». En manuscritos posteriores el orden se invirtió a Ambrosio Teodosio Macrobio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Macrobio escribe al comienzo de las Saturnales que nació bajo un cielo extranjero (sub alio ortus caelo), y dedica sus dos obras principales a su hijo Eustaquio. No se conoce con certeza su lugar de nacimiento: Italia parece descartada por su propio testimonio, y se ha propuesto Egipto o alguna provincia griega por su conocimiento de la literatura griega, o el norte de África por su mayor familiaridad con la latina. Se le atribuye el título de vir clarissimus et illustris, propio del rango senatorial. Se ha intentado identificarlo con funcionarios homónimos del Código Teodosiano, como un prefecto del pretorio de Hispania (399–400) o un procónsul de África (410), aunque hay objeciones a esas identificaciones; Alan Cameron propuso identificarlo con un Teodosio que fue prefecto del pretorio de Italia en 430."
+      }
+     ]
+    },
+    {
+     "titulo": "Fechas y obras",
+     "cuando": "384 – 440",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sobre sus fechas hay dos hipótesis. Una lo hace nacer entre 350 y 360, con el Comentario y las Saturnales compuestos hacia 384–395 y el tratado gramatical hacia 395–400. La otra, considerada más probable por la Wikipedia española, lo hace nacer entre 385 y 390, sitúa el tratado gramatical hacia 420–425 y el Comentario y las Saturnales hacia 430–440. La Wikipedia inglesa lo sitúa a comienzos del siglo V."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Macrobio es autor de tres obras. Las Saturnales o Saturnalia son un simposio literario incompleto en siete libros: varios senadores dialogan con el gramático Servio, teniendo como marco las fiestas saturnales, sobre temas antiguos, con especial atención a Virgilio. En la Wikipedia inglesa, las Saturnales recogen las conversaciones celebradas en casa de Vettio Agorio Pretextato durante la fiesta y abarcan discusiones históricas, mitológicas, críticas, anticuarias y gramaticales. Los Commentarii in Somnium Scipionis, Comentario al Sueño de Escipión de Cicerón, nos han llegado intactos y permitieron recuperar un fragmento de la República de Cicerón; la Wikipedia inglesa dice que fue su libro más influyente y uno de los más citados de la Edad Media, y que en astronomía da al Sol un diámetro doble del de la Tierra. El tercer título, De differentiis et societatibus Graeci Latinique verbi, sobre las diferencias y semejanzas del verbo griego y del latino, está perdido; solo se conserva un resumen de cierto Juan, dudosamente identificado con Juan Escoto Erígena."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El comentario de Macrobio al Sueño de Escipión, relato que cierra la República de Cicerón, explica la vida del bueno tras la muerte y la constitución del universo desde puntos de vista estoico y neoplatónico, y transmitió mucha filosofía clásica a la Edad Media. Fue uno de los libros más citados de la Edad Media y una de las fuentes más importantes del neoplatonismo en el Occidente latino medieval."
+      }
+     ]
+    },
+    {
+     "titulo": "La Saturnalia que describe Macrobio",
+     "cuando": "Siglos I a.C. – IV d.C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Saturnalia era una antigua fiesta romana en honor del dios Saturno, que se celebraba el 17 de diciembre y que ya en el siglo I a.C. se había ampliado hasta el 23, en total siete días. Tenía un sacrificio en el templo de Saturno y un banquete público, seguidos de intercambio privado de regalos, fiestas continuas y un ambiente de carnaval que trastocaba las normas sociales: se permitía apostar y los amos servían a sus esclavos, en un tiempo de libertad para esclavos y libertos. Era común elegir un «rey de la Saturnalia», que daba órdenes a todos, y los regalos solían ser figurillas de cera o cerámica llamadas sigillaria. La fiesta se mantuvo popular en los siglos III y IV."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Aunque es la más conocida de las fiestas romanas, ninguna fuente antigua la describe entera de principio a fin; el conocimiento actual se arma con varios relatos. Macrobio, cuya obra del mismo nombre tiene la fiesta como escenario, es la fuente principal de información sobre ella. En sus Saturnales se describe el reinado del «rey Saturno» como un tiempo de gran felicidad por la abundancia universal y porque aún no había división entre libres y esclavos. En una de las interpretaciones que recoge la obra, la Saturnalia es una fiesta de la luz que conduce al solsticio de invierno: las velas simbolizan la búsqueda del conocimiento y de la verdad. La proximidad de la fiesta al solsticio lleva a Macrobio a exponer un monoteísmo solar, la idea de que el Sol, o Sol Invicto, abarca finalmente a todas las divinidades como una sola."
+      }
+     ]
+    },
+    {
+     "titulo": "Saturnalia, Navidad y la lectura oculta",
+     "cuando": "Siglo II – Edad Media",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al pasar el Imperio al dominio cristiano, muchas costumbres de la Saturnalia se reformularon en las celebraciones de Navidad y Año Nuevo o al menos influyeron en ellas. La fecha del nacimiento de Jesús es desconocida. Se ha especulado con que el 25 de diciembre se eligiera como alternativa cristiana a la Saturnalia y a la fiesta del Sol Invicto; también con que la Navidad se calculara como nueve meses después del 25 de marzo, fecha en que se situaba la concepción o la muerte de Jesús. Hacia el año 200 Tertuliano reprochaba a los cristianos que siguieran celebrando la Saturnalia pagana, y se ha sugerido que la Iglesia permitió conservar costumbres en la misma fecha para atraer conversos. La correspondencia entre Cirilo de Jerusalén y el papa Julio I (337–352), que a veces se cita como fuente de un decreto sobre el 25 de diciembre, es espuria.\n\nEn la Edad Media occidental muchos cristianos siguieron celebrando costumbres tradicionales de la Saturnalia junto con la Navidad y las fiestas cercanas. La Navidad medieval era tiempo de alboroto, bebida, juegos y comilonas. El modelo del «rey de la Saturnalia» influyó en el niño obispo que en Francia y Suiza se elegía el 28 de diciembre, fiesta de los Santos Inocentes, y en el «señor del desorden» (Lord of Misrule) que se nombraba en Inglaterra por Navidad durante la baja Edad Media y el Renacimiento. La Reforma protestante y los puritanos suprimieron muchas de esas prácticas; en el siglo XIX se recuperaron algunas, como el intercambio de regalos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Macrobio, en las Saturnales y en el Comentario al Sueño de Escipión, documenta la Saturnalia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Esa lectura añade que las élites esconden la Saturnalia bajo el calendario cristiano."
+      }
+     ]
+    },
+    {
+     "titulo": "La huella de Macrobio",
+     "cuando": "Edad Media – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Comentario al Sueño de Escipión fue su libro más influyente y uno de los más citados de la Edad Media; transmitió mucha filosofía clásica y fue una de las fuentes principales del neoplatonismo en el Occidente latino medieval. Muchos manuscritos altomedievales de Macrobio incluyen mapas de la Tierra, con los antípodas, mapas zonales y un diagrama que sitúa el globo terrestre en el centro de esferas planetarias jerarquizadas. Las Saturnales son la principal fuente para conocer la fiesta romana, y su tratado sobre el verbo griego y latino solo se conserva en un resumen. Un cráter lunar y una ensenada de la Antártida llevan su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza su lugar de nacimiento, el orden original de sus nombres ni las fechas exactas de su vida y de sus obras; tampoco si el Teodosio funcionario del Código Teodosiano es él. Que su nacimiento bajo un «cielo extranjero» fuera en Egipto, Grecia, África u otra provincia es conjetural. La afirmación de que las élites esconden la Saturnalia bajo el calendario cristiano no aparece en los artículos leídos; lo que sí consta es que muchas costumbres saturnales influyeron en la Navidad y en las fiestas de Año Nuevo y que su influencia se discute."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -150475,7 +153495,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Parménides de Elea",
       "url": "https://es.wikipedia.org/wiki/Parm%C3%A9nides_de_Elea",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Parmenides",
+      "url": "https://en.wikipedia.org/wiki/Parmenides",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -150487,6 +153512,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Elea: familia, fechas y oficios",
+     "cuando": "c. 530 – c. 450 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Parménides de Elea fue un filósofo griego presocrático nacido entre el 530 y el 515 a. C. en Elea (Velia en época romana), colonia griega de Magna Grecia, en el sur de Italia; murió hacia el 450 a. C. Perteneció a una familia rica y noble: Diógenes Laercio dice que su padre se llamó Pires. Sobre su maestro las fuentes antiguas discrepan: una tradición, procedente de Soción, lo hace primero discípulo de Jenófanes, al que no siguió, y luego del pitagórico Aminias; otra, de Teofrasto, lo hace discípulo de Anaximandro. Se le considera fundador de la escuela eleática, continuada por Zenón de Elea y Meliso de Samos.\n\nLas fechas de su vida son muy inseguras. Apolodoro, transmitido por Diógenes Laercio, situaba su madurez en la Olimpíada 69.ª (504–500 a. C.) y su nacimiento cuarenta años antes, hacia 544–540. Platón, en su diálogo Parménides, lo presenta a los 65 años visitando Atenas con Zenón y dialogando con un joven Sócrates; de ahí algunos deducen un nacimiento hacia el 515. Otros estudiosos rechazan esos cómputos y lo sitúan entre el 530 y el 520, o incluso antes. La mayoría actual considera ficticia la visita a Atenas y la conversación con Sócrates.\n\nPlutarco, Estrabón y Diógenes, siguiendo a Espeusipo, afirman que participó en el gobierno de su ciudad y le dio un código de leyes admirable. En 1969 se encontró en Velia el pedestal de una estatua del siglo I d. C. con la inscripción «Parménides, hijo de Pires... físico»; una palabra dudosa permite pensar que perteneció a una escuela de médicos, y el fragmento 18 del poema contiene observaciones anatómicas y fisiológicas. Otros especialistas ven en el hallazgo solo la confirmación de su importancia social en la ciudad."
+      }
+     ]
+    },
+    {
+     "titulo": "El poema: una revelación de la diosa",
+     "cuando": "Siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde la antigüedad se considera que escribió una sola obra, un poema filosófico en hexámetros dáctilos titulado tradicionalmente Sobre la naturaleza (el título original no se conoce), escrito en un griego épico artificial, el dialecto homérico. Solo se conservan fragmentos citados por otros autores: unos 160 versos, quizá de los casi 800 que tuvo. Según la estimación de Diels, representan alrededor de nueve décimos de la primera parte, la vía de la verdad, y un décimo de la segunda. Transmitieron versos suyos Platón, Aristóteles, Plutarco, Sexto Empírico y Simplicio de Cilicia; este último, en el siglo VI, aún menciona la obra completa, ya rara. La edición de Diels (1903), revisada por Kranz en 1934, fijó 19 fragmentos —18 en griego y uno en una traducción rítmica latina—, y desde entonces se cita a Parménides como DK 28.\n\nEl poema comienza con un proemio de 32 versos. Un viajero, «el hombre que sabe», es llevado en un carro tirado por dos yeguas y guiado por las Helíades, hijas del Sol. El camino, apartado de la ruta de los mortales, es el de la Noche y el Día y está cerrado por un inmenso portal de piedra cuya guardiana es Dice (la Justicia). Las Helíades la persuaden y Dice abre la puerta. Una diosa innominada recibe al viajero y le dice que no lo ha enviado un destino funesto, sino el derecho y la justicia; le anuncia que debe conocer tanto «el corazón inconmovible de la verdad persuasiva» como las «opiniones de los mortales», donde no hay convicción verdadera pero que han tenido prestigio. Ese discurso de la diosa es el resto del poema.\n\nLa crítica coincide en ver el proemio como una alegoría, pero discute qué experiencia religiosa representa: unos lo relacionan con viajes chamánicos, otros con los misterios y la iniciación, y algunos dudan de que semejante experiencia existiera. Varios leen el tránsito de la Noche a la Luz como el paso de la ignorancia al conocimiento; otros objetan que el sabio comienza en la luz. El acceso a la verdad no es mérito suyo: lo arrastran fuerzas superiores y lo permiten Dice y Temis."
+      }
+     ]
+    },
+    {
+     "titulo": "La vía de la verdad: lo que es",
+     "cuando": "Siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha resume la doctrina así: «el ser es y el no-ser no es, y el cambio es apariencia». En los fragmentos conservados la diosa habla de dos «vías de indagación que se pueden pensar». La primera: «que es, y también, no puede ser que no sea»; es la de la persuasión y acompaña a la verdad. La segunda: «que no es, y también, es preciso que no sea»; es inescrutable e impracticable, porque lo que no es no se puede conocer ni expresar. A estos dos caminos se añade en el fragmento 6 el que siguen los mortales que confunden ser y no ser; la diosa manda apartarse de él y guiarse por el raciocinio, no por los sentidos.\n\nEl fragmento 8 describe los atributos de «lo que es»: inengendrado, indestructible, íntegro, único, inmóvil o inestremecible y perfecto. No pudo nacer de lo que no es ni perecer; es todo entero ahora, sin pasado ni futuro; es continuo y homogéneo, sin partes ni más ni menos, lleno de sí mismo; permanece en su sitio, atado por la Necesidad; no le falta nada y se asemeja a la masa de una esfera bien redondeada. Lo que los mortales toman por verdadero —nacer y morir, ser y no ser, cambiar de lugar o de color— es un entramado de nombres. El artículo en inglés afirma que Parménides rechazó la existencia del vacío, porque sería hecho de no-ser, que no existe; el español recoge que parece rechazar esa idea pitagórica, aunque señala que algunos estudiosos atribuyen a Meliso la primera formulación de la ausencia de vacío.\n\nLos artículos leídos no citan literalmente la frase «lo que es, es; lo que no es, no es». Transcriben las dos vías como «que es, y también, no puede ser que no sea» y «que no es, y también, es preciso que no sea». El artículo español recoge además que una lectura entiende la fórmula «lo que es, es» como una tautología."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee a Parménides así: la diosa que se le aparece le habría dicho que lo que existe, existe, y que lo inexistente no existe; de esa revelación habría sacado que el vacío es imposible y que hay dos planos de realidad, uno sometido al cambio y al engaño de los sentidos y otro duradero e inconmovible."
+      }
+     ]
+    },
+    {
+     "titulo": "La vía de las opiniones: el mundo de los mortales",
+     "cuando": "Siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Terminada la parte fidedigna, la diosa expone «las opiniones de los mortales», un «orden engañoso de palabras». Los mortales nombraron dos formas opuestas, luz o fuego —suave, ligero, homogéneo— y noche —compacta y pesada—, cuando solo era lícito nombrar una. La diosa presenta ese discurso no como verdadero, sino como apariencia verosímil, y lo comunica para que el sabio no quede vencido tampoco en el orden de las opiniones.\n\nSigue una cosmología que rivaliza con los sistemas de los primeros físicos. Todo está lleno de luz y noche; el cosmos se compone de anillos concéntricos, unos de fuego y otros mezclados con oscuridad, unos raros y otros densos. En el centro gobierna una diosa, a la que algunos identifican con Dice y Ananké (la Necesidad), que preside la mezcla de los sexos y el nacimiento. Los fragmentos tratan de los astros, el Sol, la Luna y el cielo, de la Tierra, la Vía Láctea y el Olimpo, y de la generación de los seres vivos. Sobre el conocimiento sensible, el poema dice que lo caliente y lo frío, mezclados en el cuerpo, determinan la inteligencia; cada órgano percibe lo que en él predomina, y hasta lo que existe parece tener algún conocimiento. La parte de la opinión se conserva mucho peor que la de la verdad."
+      }
+     ]
+    },
+    {
+     "titulo": "La huella: escuela eleática y posteridad",
+     "cuando": "Siglos V a. C. – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Zenón de Elea y Meliso de Samos continuaron su pensamiento; Zenón ideó paradojas para defenderlo. Los físicos posteriores —Empédocles, Anaxágoras, los atomistas— buscaron alternativas a la crisis que su doctrina planteó al conocimiento sensible, y la sofística de Gorgias acusa una enorme influencia de Parménides en su forma argumentativa. Platón lo llamó «padre» y «venerable y temible»; su teoría de las Formas y la metafísica aristotélica deben mucho a la vía de la verdad. Aristóteles lo distinguió de los fisiólogos y respondió a su negación del cambio con el pluralismo ontológico y la distinción entre acto y potencia.\n\nSe le considera fundador de la metafísica occidental y se le ha llamado también padre de la lógica por sus argumentos deductivos y los principios de identidad y no contradicción. En la Edad Moderna y contemporánea su influencia sigue: Hegel lo tuvo por el inicio de la filosofía auténtica; Heidegger, por el comienzo de la historia de la metafísica; Popper vio en él la primera formulación del razonamiento deductivo y del universo estático; Gödel lo mencionó a propósito de la relatividad y de la negación del cambio; Russell subrayó que la filosofía posterior aceptó sobre todo la idea de una sustancia indestructible. El artículo concluye que, por razones diversas, su importancia en la filosofía griega y occidental es unánime."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de Parménides y casi todos los datos de su vida son conjeturas de fuentes tardías y de dudosa veracidad; no hay acuerdo sobre su nacimiento ni sobre si visitó Atenas. No se sabe a qué edad compuso el poema ni cuál era su título original. Los estudiosos discuten cuántas vías hay, quién es el sujeto del «es», el sentido de la diosa y de la cosmología de la opinión; tampoco es unánime que la ausencia de vacío sea anterior a Meliso. Los artículos leídos no permiten confirmar con certeza todo lo que sostiene la tesis sobre el vacío y los dos mundos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -152537,7 +155627,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Platón",
       "url": "https://es.wikipedia.org/wiki/Plat%C3%B3n",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Sólidos platónicos",
+      "url": "https://es.wikipedia.org/wiki/S%C3%B3lidos_plat%C3%B3nicos",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Timeo (diálogo)",
+      "url": "https://es.wikipedia.org/wiki/Timeo_(di%C3%A1logo)",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -152601,6 +155701,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: linaje, nombre y formación",
+     "cuando": "c. 427 – 399 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Platón nació hacia el 427 a. C. en Atenas o en la isla de Egina, en una familia aristocrática ateniense. Era hijo de Aristón, que se decía descendiente de Codro, último rey de Atenas, y de Perictione, emparentada con Solón. Tuvo por hermanos a Glaucón, Adimanto y Potone, y fue medio hermano de Antifonte; Critias y Cármides, de los Treinta Tiranos, eran tío y primo suyos por parte de madre. De origen aristocrático, fue un antidemócrata convencido, pero rechazó las acciones violentas de sus parientes oligárquicos y se negó a participar en su gobierno.\n\nSegún algunos, su nombre verdadero fue Aristocles; «Platón» pudo ser un apodo por sus anchas espaldas, por su forma de hablar o por la anchura de su frente, aunque Diógenes Laercio lo escribió seis siglos después y hay historiadores que creen que Platón era su nombre de pila. Joven, se interesó por la pintura, la poesía y el drama, y frecuentó a Crátilo, partidario de que todo lo sensible está en devenir. Entre el 412 y el 407 a. C. conoció a Sócrates y fue uno de sus discípulos más cercanos hasta su condena y muerte en 399 a. C.; la insistencia socrática en definir qué es cada cosa lo llevó a buscar realidades permanentes de naturaleza inteligible."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Sócrates: viajes, Siracusa y la Academia",
+     "cuando": "399 – 347 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte de Sócrates, Platón, que tenía 28 años, se retiró a Megara con otros discípulos. Los viajes a Cirene y Egipto son dudosos; se tienen por más seguros los de Italia y Sicilia, donde entró en contacto con pitagóricos como Arquitas de Tarento. Hacia 387 a. C. viajó a Siracusa, gobernada por el tirano Dionisio, y allí conoció a su cuñado Dión. Intentó plasmar su proyecto político en un Estado real, viajó dos veces a Sicilia y fracasó en ambas; llegó a escapar de las persecuciones con peligro de su vida.\n\nDe vuelta a Atenas compró una finca en las afueras, junto al lugar dedicado al héroe Academo, y fundó la Academia en 387 a. C. La institución funcionó como tal hasta el 86 a. C., cuando la destruyeron los romanos; fue restituida y continuada por los platónicos hasta que Justiniano I la cerró en el 529 d. C. Aristóteles acudió desde Estagira hacia el 367 a. C. y trabajó alrededor de veinte años junto a Platón, que permaneció en la Academia hasta su muerte en 347 a. C., a los 80 o 81 años. Le sucedió su sobrino Espeusipo."
+      }
+     ]
+    },
+    {
+     "titulo": "Los diálogos y la teoría de las Ideas",
+     "cuando": "393 – 370 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Platón escribió casi toda su obra en forma de diálogo, con Sócrates como figura principal en la mayoría y sobre todo en los primeros, y se le considera el iniciador de este género en filosofía. Se conserva la práctica totalidad de las obras que se le atribuyen, clasificadas en diálogos de juventud (393-389), de transición (388-385), de madurez (385-370) y de vejez (369-347). Entre los más influyentes están Crátilo, Menón, Fedón, El banquete, La república, Fedro, Teeteto, Parménides, Sofista, Político, Timeo, Filebo y Las leyes.\n\nSu doctrina más conocida es la teoría de las Formas o Ideas. Sostiene que las cosas del mundo sensible son múltiples, cambiantes e imperfectas, meras sombras o copias de unas Formas únicas, inmutables y eternas, fuera del tiempo, que solo se comprenden por la razón y no por los sentidos. La Forma suprema es la Idea del Bien. El alma es inmortal pero está encarcelada en el cuerpo, y según la teoría de la reminiscencia las ideas son innatas y se recuerdan por la razón (anamnesis). La alegoría de la caverna, en La república, ilustra la contraposición entre el mundo sensible y el inteligible. En esa obra expone su filosofía política: la ciudad justa estaría gobernada por «reyes filósofos» y organizada en tres clases —trabajadores, guardianes y filósofos—. Platón rechaza la democracia ateniense y culpa a las masas de la derrota en la guerra del Peloponeso; en Las leyes contrapone a la República un modelo más realista."
+      }
+     ]
+    },
+    {
+     "titulo": "El Timeo: demiurgo, tiempo y materia",
+     "cuando": "c. 360 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Timeo, escrito hacia el 360 a. C., Platón expone una cosmogonía y una física influidas por el pitagorismo. El cosmos visible es una imagen ordenada del mundo ideal. Un artífice divino, el demiurgo, ordena el movimiento caótico de la materia y le da forma tomando las Ideas como modelo; no crea de la nada. Según la interpretación tradicional, la materia existe eternamente y de manera independiente; el mundo resulta de la combinación de lo divino, las Ideas y la materia. El demiurgo puso la inteligencia en el alma y el alma en el cuerpo, e hizo del cosmos un ser vivo con alma e inteligencia. El propio diálogo presenta su relato como probable, no como conocimiento seguro.\n\nEl Timeo presenta también el tiempo: el Hacedor lo inicia para que el universo se parezca a su modelo eterno y crea con él una imagen móvil de la eternidad, con pasado, presente y futuro; los astros sirven para medir su paso. El universo es obra de la Inteligencia y de la Necesidad: la Inteligencia persuade a la Necesidad de ordenar el devenir. Los cuatro elementos —fuego, aire, agua y tierra— son asociados a figuras geométricas, de modo que la materia tiene una estructura matemática."
+      }
+     ]
+    },
+    {
+     "titulo": "Los sólidos platónicos y los cuatro elementos",
+     "cuando": "c. 360 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los sólidos platónicos son los cinco poliedros convexos regulares: tetraedro, cubo, octaedro, dodecaedro e icosaedro. No existe ningún otro que cumpla esas propiedades, y cumplen la fórmula de Euler V + C = A + 2. Reciben el nombre por Platón, a quien se atribuye haberlos estudiado primero, aunque la formulación de la teoría general se atribuye a Teeteto, matemático contemporáneo suyo, y fuentes antiguas atribuyen a Pitágoras su descubrimiento. En el Timeo se asocian a los cuatro elementos: tetraedro al fuego, octaedro al aire, icosaedro al agua y cubo a la tierra; el dodecaedro queda para el universo, porque es el que más se parece a la esfera. En el mismo diálogo las partículas elementales están formadas por triángulos. Aristóteles llamó éter al quinto elemento."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que los sólidos platónicos son las geometrías básicas con las que el tiempo genera la materia y las formas por las que el mundo de las ideas cristaliza. Esta lectura se aparta de la versión oficial: en el Timeo es el demiurgo quien ordena la materia conforme a las Ideas, y el tiempo es una imagen móvil de la eternidad, no un agente que engendre la materia."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado: la Academia y la influencia posterior",
+     "cuando": "siglos IV a. C. – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Academia de Platón fue una de las instituciones de enseñanza filosófica más importantes de la Antigüedad, considerada por algunos autores un antecedente de la universidad; se mantuvo más de novecientos años, hasta su cierre por Justiniano I en el 529. Platón es considerado el más famoso y más ampliamente estudiado de los filósofos de la Antigua Grecia, y sus obras tuvieron una influencia sin igual: se le tiene por referencia del racionalismo y del idealismo, y sus textos son documento fundacional de la filosofía idealista europea. Su huella alcanza a la filosofía política, la ética, la psicología, la estética y la epistemología.\n\nEl neoplatonismo (Plotino, Porfirio), Agustín de Hipona, la filosofía islámica y judía medieval, el Renacimiento (Marsilio Ficino tradujo sus obras al latín), Descartes y la fenomenología recibieron su influencia. No faltaron las críticas: Diógenes de Sínope objetó que veía mesas y tazas pero no las esencias de «mesidad» y «tazonez», y la objeción más famosa al platonismo, el argumento del tercer hombre, ya fue considerada por Platón en el Parménides."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los datos de la vida de Platón mezclan tradiciones de siglos posteriores: el lugar de nacimiento oscila entre Atenas y Egina, y el nombre verdadero y el origen del apodo «Platón» no son seguros. Se duda de sus viajes a Cirene y Egipto y de si participó en batallas. Sus obras se transmitieron casi completas, pero la autenticidad de algunas —Alcibíades I, Epínomis y varias cartas— sigue en discusión, y las doctrinas no escritas que cita Aristóteles son objeto de debate.\n\nSobre los sólidos platónicos, las fuentes leídas no dicen que el tiempo genere la materia ni que las Ideas cristalicen en geometrías: presentan al demiurgo ordenando una materia preexistente con las Ideas como modelo. El propio Timeo califica su relato de probable, no de certeza. Tampoco explican si Platón sostuvo personalmente la asociación de los sólidos con los elementos o si es una exposición puesta en boca del personaje Timeo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -152633,12 +155808,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Plotino",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Plotinus», Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/plotinus/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Plotinus",
+      "url": "https://en.wikipedia.org/wiki/Plotinus",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Eternity",
+      "url": "https://en.wikipedia.org/wiki/Eternity",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -152650,6 +155835,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen, formación y viaje a Roma",
+     "cuando": "c. 204/205 – c. 244 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Plotino nació hacia el 204/205 d. C. en Egipto romano. Su discípulo y biógrafo Porfirio cuenta que murió a los sesenta y seis años, al final del segundo año del emperador Claudio II (269/270), y de ahí calcula su nacimiento. Eunapio dijo que nació en Licópolis (Lyco), que podía ser Asyut o Licópolis del Delta; se ha especulado con una familia egipcia helenizada, griega o romana. La entrada inglesa lo llama filósofo griego antiguo, dice que el griego era su lengua y que recibió educación griega, y que él mismo apenas se interesaba por su origen. La ficha oficial y la entrada española lo describen como filósofo helenístico nacido en Egipto.\n\nA los veintiocho años, hacia 232, fue a Alejandría a estudiar filosofía. Insatisfecho con los maestros que encontró, siguió a Amonio Saccas, filósofo platónico autodidacta, y permaneció once años con él. La entrada española dice que, según el deseo de Amonio, sus discípulos se comprometieron a no poner por escrito sus enseñanzas. Hacia los treinta y ocho años se unió al ejército de Gordiano III en su campaña a Persia (242–243); la campaña fracasó y Plotino quedó abandonado en tierra hostil, de la que llegó con dificultad a Antioquía. A los cuarenta años, bajo Filipo el Árabe, se estableció en Roma, donde pasó la mayor parte del resto de su vida."
+      }
+     ]
+    },
+    {
+     "titulo": "En Roma: discípulos, favores imperiales y una ciudad de filósofos",
+     "cuando": "c. 244 – 270 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Roma Plotino atrajo numerosos discípulos. A su círculo íntimo pertenecieron Porfirio, Amelio Gentiliano de Toscana, el senador Castricio Firmo y el médico Eustaquio de Alejandría, que lo atendió hasta su muerte; también tuvo alumnos senadores —Marcelo Orontio, Sabinilo y Roganciano—, mujeres como Gemina y su hija, y se carteó con el filósofo Casio Longino. Vivió en casa de Gemina durante su estancia en Roma. La entrada española añade que seguía costumbres pitagóricas —abstinencia de carne, ayunos frecuentes y vestido a la antigua usanza pitagórica— y que atrajo estudiantes de diversas clases sociales. Gozó del respeto del emperador Galieno y de su esposa Salonina.\n\nSegún Porfirio, Plotino intentó convencer a Galieno de reconstruir un asentamiento abandonado en Campania como «Ciudad de los Filósofos», donde los habitantes vivirían conforme a las leyes que Platón expone en su obra Leyes. No se concedió subvención imperial por razones que Porfirio desconocía; la entrada española dice que los ministros imperiales se opusieron."
+      }
+     ]
+    },
+    {
+     "titulo": "Las Enéadas",
+     "cuando": "c. 253 – 270 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Plotino escribió los ensayos que forman las Enéadas desde hacia 253 hasta pocos meses antes de morir, diecisiete años después. El nombre viene de ennea, «nueve», porque Porfirio los reunió y ordenó en seis grupos de nueve, cincuenta y cuatro tratados en total, según la entrada española. Antes de esa compilación eran apuntes y ensayos usados en sus clases y debates, no un libro formal. Plotino no podía revisar su obra por su mala vista; Porfirio dice que su letra era atroz, que no separaba bien las palabras y que se preocupaba poco por la ortografía. Plotino detestaba la tarea editorial y se la encargó a Porfirio, que los pulió y editó hasta su forma actual. La entrada española señala que las Enéadas recogen las lecciones que impartía en su escuela de Roma."
+      }
+     ]
+    },
+    {
+     "titulo": "El Uno, el Intelecto y el Alma",
+     "cuando": "siglo III d. C. (doctrina)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial lo presenta como fundador del neoplatonismo, corriente que integran también Numenio de Apamea, Porfirio, Jámblico y Proclo; la entrada inglesa dice que los especialistas modernos lo consideran también su fundador y que el nombre de la corriente fue acuñado por historiadores del siglo XIX. Plotino enseñó que hay un principio supremo, el Uno, totalmente trascendente, sin división ni multiplicidad y más allá del ser y del no ser. El Uno no crea por un acto de voluntad: de él emana todo en etapas de perfección decreciente. La primera emanación es el Nous o Intelecto divino; de él procede el Alma del mundo, después las almas humanas y la materia en el último escalón. Plotino identifica el Uno con el Bien y la Belleza y lo describe como pura potencialidad (dynamis), sin conciencia ni acción; recurre a la analogía del sol y la luz. La entrada inglesa subraya que para Plotino el mundo es una imagen pobre de una realidad inteligible superior y que el cuerpo y la materia ocupan el lugar inferior; el fin es la unión extática con el Uno (henosis), que Porfirio dice que alcanzó cuatro veces en los años que lo conoció.\n\nLa entrada española añade que el Uno es indescriptible y se aproxima por vía negativa; que el Nous es la inteligencia pura y el Alma tiene naturaleza doble, ligada al Nous y creadora del mundo sensible; que el alma humana es inmortal y tiende a fundirse con el Nous; y que el término «hipóstasis» procede de Porfirio, pues no aparece en las Enéadas. También señala que Plotino consideraba el cuerpo «prisión» del alma y que su propósito es volver al Uno mediante una vida de sabiduría y virtud."
+      }
+     ]
+    },
+    {
+     "titulo": "El tiempo y la eternidad",
+     "cuando": "Enéada III.7 (siglo III d. C.)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La entrada inglesa sobre Plotino menciona su teoría del tiempo como movimiento inteligible transitorio del alma y afirma que, para él, el alma y el hombre verdadero ni duermen ni existen en el tiempo. La entrada sobre la eternidad recuerda que Platón describió el tiempo como imagen móvil de la eternidad (Timeo 37 D) y que Plotino usó el término aion («eternidad») en la Enéada III.7; el artículo menciona también el vocablo aidios para «sempiterno» a propósito de Plotino."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, como conjetura expresa, que Plotino veía también el tiempo como una fuerza, frente a la idea de Aristóteles del tiempo como medida."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y huella posterior",
+     "cuando": "270 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Plotino murió en el año 270, a los sesenta y seis años según Porfirio, tras retirarse a un fundo en Campania que le había legado su amigo Zetos; lo atendió Eustaquio. La entrada inglesa recoge que pasó sus últimos días en ese retiro, después de haber ido a vivir a Sicilia; sus últimas palabras, según Eustaquio, fueron: «Esforzaos por elevar lo divino que hay en vosotros a lo divino del todo». La entrada española dice que murió en Campania.\n\nSu pensamiento influyó durante la Antigüedad tardía, la Edad Media y el Renacimiento. Entre los antiguos, recibieron su influencia el emperador Juliano el Apóstata e Hipatia de Alejandría, y cristianos como pseudo-Dionisio Areopagita y Agustín de Hipona. La entrada inglesa añade su huella en la teología cristiana, el islam medieval, el judaísmo (Salomón ibn Gabirol, Maimónides), el Renacimiento (Marsilio Ficino, Pico della Mirandola), los platónicos de Cambridge y autores como Coleridge, Yeats y Kathleen Raine; la entrada española cita también a Boecio. La ficha oficial lo describe como fundador del neoplatonismo, corriente que integró también a Numenio de Apamea, Porfirio, Jámblico y Proclo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni la entrada inglesa ni la española describen el tiempo plotiniano como una «fuerza» ni contraponen expresamente a Aristóteles como defensor del tiempo-medida. Las entradas leídas sólo dicen que la teoría de Plotino es un movimiento inteligible transitorio del alma, que el alma y el hombre verdadero no existen en el tiempo, y que usó aion en la Enéada III.7; el artículo sobre la eternidad menciona además aidios a propósito de Plotino. La ocurrencia de que veía el tiempo como fuerza queda, pues, como conjetura de una lectura.\n\nTampoco se sabe con certeza el lugar de nacimiento ni la familia de Plotino; Eunapio duda entre dos Licópolis y se ha especulado con origen egipcio helenizado, griego o romano. La etiqueta «filósofo helenístico» y la afirmación de que su obra es un comentario original de Platón más estructurado que el de Filón de Alejandría proceden de la ficha oficial y de la entrada española; la entrada inglesa no las recoge y el historial de la ficha anota que la Stanford Encyclopedia of Philosophy no respaldaba esa etiqueta ni esos añadidos. La entrada española marca con «cita requerida» la valoración sobre Filón."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -156323,6 +159583,16 @@ window.CRONO = {
       "titulo": "«Socrates», Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/socrates/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Sócrates",
+      "url": "https://es.wikipedia.org/wiki/S%C3%B3crates",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Socrates",
+      "url": "https://en.wikipedia.org/wiki/Socrates",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -156358,6 +159628,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia, familia y formación",
+     "cuando": "c. 470 – c. 430 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sócrates nació en 470 o 469 a. C. en el demo ateniense de Alopece, hijo de Sofronisco, cantero o escultor, y de Fenáreta, comadrona. Era ciudadano ateniense y su familia tenía una posición desahogada. Recibió la educación tradicional —literatura, música y gimnasia— y después se familiarizó con la dialéctica y la retórica de los sofistas; tuvo por maestro al filósofo Arquelao, que lo introdujo en la física y la moral. Según una tradición, siguió al principio el oficio de su padre y esculpió las Tres Gracias.\n\nSe casó con Jantipa, de familia noble, y tuvo tres hijos; la fuente inglesa añade un segundo matrimonio con Mirto, cuya cronología no está clara. Era de baja estatura, vientre prominente, ojos saltones y nariz respingona; vestía siempre la misma capa y era austero en comida y bebida. No escribió ninguna obra."
+      }
+     ]
+    },
+    {
+     "titulo": "Soldado, ciudadano y hombre de ley",
+     "cuando": "432 – 399 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la guerra del Peloponeso sirvió como hoplita y destacó en tres campañas. En Potidea, con unos cuarenta años, y en Delio, en 424 a. C., salvó la vida a su discípulo Alcibíades; en Anfípolis, en 422, fue Alcibíades quien salvó la vida de Sócrates, que tenía unos cincuenta años. Prefería servir a su ciudad dedicándose a la filosofía y evitaba la política.\n\nComo prítanis de la asamblea, se opuso a que se votara una propuesta inconstitucional y a la condena en bloque de los generales vencedores de las Arginusas por no haber rescatado a los náufragos. En 404 a. C., bajo los Treinta Tiranos, se negó a participar en el arresto de León de Salamina, el único de los cinco comisionados que se abstuvo. También fue obediente con las leyes de Atenas."
+      }
+     ]
+    },
+    {
+     "titulo": "El método socrático y la búsqueda de la verdad",
+     "cuando": "siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De Sócrates no se conserva ningún escrito; su figura se conoce por los diálogos de Platón, las obras de Aristófanes y los diálogos de Jenofonte, entre otros. Fue maestro de Platón, que a su vez lo fue de Aristóteles, y maestro también de Antístenes, Aristipo, Fedón y Esquines. Su aportación principal fue un modo dialéctico de indagar, el método socrático o elenchus: preguntar a supuestos expertos por la definición de un concepto moral —el bien, la justicia, la virtud— y mostrar por medio de preguntas y respuestas las contradicciones de sus creencias. La ironía socrática y su profesión de ignorancia («solo sé que no sé nada») forman parte de ese proceder.\n\nLa mayéutica, nombre que evoca el oficio de su madre, consistía en ayudar al interlocutor a descubrir por sí mismo la verdad. Sócrates sostenía que el conocimiento es virtud y la ignorancia vicio, y que nadie desea el mal. Según Platón, su amigo Querefonte preguntó al oráculo de Delfos si había alguien más sabio, y la pitonisa respondió que nadie; Sócrates, dudando del oráculo, buscó entre los más reputados y halló que creían saber más de lo que sabían. Sus preguntas incómodas le valieron el apodo de tábano."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien tiene a Sócrates por el padre de la filosofía occidental y de la era de la razón, y por un adelantado a su tiempo."
+      }
+     ]
+    },
+    {
+     "titulo": "El daimonion: la voz interior",
+     "cuando": "siglo V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En varios textos Sócrates afirma percibir una señal divina y daimónica: una voz particular que, según cuenta, le acompaña desde la infancia. Cuando se manifiesta, siempre le disuade de lo que iba a hacer, pero nunca le da consejos positivos; por eso, dice, no se dedicó a la política. La fuente inglesa recuerda que la erudición moderna la ha interpretado de maneras muy diversas: como una fuente racional de conocimiento, un impulso, un sueño o una experiencia paranormal.\n\nSócrates manifestó creer en los dioses y en los oráculos. Rechazaba que los dioses hicieran males como los humanos y consideraba que los sacrificios hechos para obtener recompensas eran inútiles; para él, la filosofía y la búsqueda del conocimiento eran la principal forma de honrar a los dioses. Su condición de hombre religioso y a la vez racionalista ha sido muy discutida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que Sócrates lo debía todo a su «maestro interior», el daimon, y que vivía de la intuición; de ahí que subraye que así terminó el pobre."
+      }
+     ]
+    },
+    {
+     "titulo": "El juicio, la condena y la herencia",
+     "cuando": "399 a. C. – siglos IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 399 a. C., en un clima político tenso tras la derrota de Atenas en la guerra del Peloponeso y bajo la restaurada democracia, Sócrates fue acusado de impiedad —introducir nuevos dioses y no honrar a los de la ciudad— y de corromper a la juventud. Los acusadores fueron el poeta Meleto, Ánito y Licón. Se ha señalado como trasfondo que entre sus discípulos estuvo Critias, miembro de los Treinta Tiranos. El juicio duró aproximadamente un día ante un jurado de cientos de ciudadanos varones; fue declarado culpable. Cuando pudo proponer otra pena, sugirió ser mantenido a costa del Estado o pagar una multa de una mina; el jurado votó la muerte con cicuta. Sus amigos le ofrecieron ayudarle a escapar, pero él prefirió acatar la ley. Murió a los 71 años; según el Fedón, sus últimas palabras fueron para pedir que se pagara un gallo a Asclepio.\n\nTras su muerte surgieron varias escuelas socráticas: la Academia de Platón y las llamadas escuelas socráticas menores —cirenaica, cínica, de Elis y Eretria, y megárica—. Se le considera el padre de la filosofía política y de la ética, y una de las principales fuentes de temáticas de la filosofía occidental. No fundó una escuela regular; todo lo que se sabe con certeza de su enseñanza se extrae de la obra de Platón y de otros discípulos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay escritos de Sócrates y los retratos que dejaron Platón, Aristófanes y Jenofonte difieren, a veces de modo llamativo; por eso sigue abierto hasta dónde llega el Sócrates histórico y cuánto es elaboración de sus discípulos. Tampoco hay acuerdo sobre la naturaleza del daimonion —fuente racional, impulso, sueño o experiencia paranormal— ni sobre si la condena respondió más a motivos religiosos o políticos. Los estudiosos discuten además si existió un método socrático unitario y si la mayéutica era un método para descubrir la verdad o solo para mostrar contradicciones. El año de nacimiento oscila entre 470 y 469 a. C."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -163831,12 +167170,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Classical element",
       "url": "https://en.wikipedia.org/wiki/Classical_element",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Wuxing (Chinese philosophy)",
       "url": "https://en.wikipedia.org/wiki/Wuxing_%28Chinese_philosophy%29",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Wuxing (Chinese philosophy)",
+      "url": "https://en.wikipedia.org/wiki/Wuxing_(Chinese_philosophy)",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -163851,6 +167195,83 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Los primeros elementos griegos",
+     "cuando": "siglos VI – V a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los filósofos griegos presocráticos discutieron cuál era el principio primero (arché) del que procede todo. Tales (hacia 626–545 a. C.) creyó que era el agua; Anaximandro (hacia 610–546 a. C.) sostuvo que era una sustancia desconocida, distinta de las conocidas y transformable en ellas; Anaximenes (hacia 586–526 a. C.) se inclinó por el aire, y Heráclito (hacia 500 a. C.) por el fuego.\n\nEmpédocles (hacia 450 a. C.) fue el primero en proponer los cuatro elementos clásicos como un conjunto: fuego, tierra, aire y agua. Los llamó las cuatro «raíces» (rhizōmata). Para mostrar que el aire era una sustancia aparte observó que un cubo invertido dentro del agua no se llenaba de agua: quedaba atrapada una bolsa de aire."
+      }
+     ]
+    },
+    {
+     "titulo": "Aristóteles, los humores y el éter",
+     "cuando": "siglo IV a. C. – siglo II d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Platón parece haber sido el primero en usar la palabra «elemento» (stoicheion) para el aire, el fuego, la tierra y el agua. En «Sobre el cielo» (hacia 350 a. C.), Aristóteles define el elemento como un cuerpo en el que pueden descomponerse otros y que no se divide en cuerpos de forma distinta. En «Sobre la generación y la corrupción» relaciona cada elemento con dos cualidades sensibles: el fuego es caliente y seco; el aire, caliente y húmedo; el agua, fría y húmeda, y la tierra, fría y seca.\n\nAristóteles añadió un quinto elemento, el aither (éter), como quintaesencia: los cuatro anteriores eran terrenales y corruptibles, y como no se percibían cambios en los cielos, los astros debían estar hechos de una sustancia inmutable. El artículo precisa que él no llamó «éter» al quinto elemento y criticó a los presocráticos, como Empédocles y Anaxágoras, por identificar el éter con el fuego. Desde el «Timeo» de Platón, los elementos se asocian a los sólidos platónicos: tierra con el cubo, aire con el octaedro, agua con el icosaedro, fuego con el tetraedro y el dodecaedro con las constelaciones.\n\nSegún Galeno, Hipócrates (hacia 460–370 a. C.) relacionó los cuatro elementos con los cuatro humores del cuerpo: bilis amarilla (fuego), bilis negra (tierra), sangre (aire) y flema (agua). La medicina antigua buscaba mantener o devolver al paciente su equilibrio natural. Textos herméticos como el «Kore Kosmou» nombran también los cuatro elementos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura esotérica sostiene que un quinto elemento, el éter, gobernaba el mundo situado por encima de la Luna y que en la región inferior se desdoblaba en cuatro éteres vinculados a la tierra, el agua, el aire y el fuego. Añade que ese conocimiento pasó a sociedades secretas después de la Revolución Francesa. Frente a ello, el artículo consultado presenta el éter aristotélico como sustancia propia de los cielos, no como un elemento que se disocie en cuatro por debajo de la Luna, y no menciona transmisión alguna a sociedades secretas."
+      }
+     ]
+    },
+    {
+     "titulo": "Las cinco fases de China y otros sistemas de Asia",
+     "cuando": "siglo II a. C. – siglo VII d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En China se desarrolló el wuxing, un esquema de cinco fases —madera, fuego, tierra, metal y agua— formulado en el siglo II o I a. C., durante la dinastía Han, aunque con antecedentes anteriores. El artículo señala que los cinco se asocian tradicionalmente a los planetas clásicos (Marte, Mercurio, Júpiter, Venus y Saturno) y se ordenan en ciclos generador y destructivo. Traducirlo como «cinco elementos» puede inducir a error: a diferencia de los cuatro elementos griegos, que se ocupan de la forma, la sustancia y la cantidad, el wuxing se ocupa sobre todo del proceso, el cambio y la cualidad. Por eso el sinólogo Nathan Sivin propuso en 1987 llamarlo «cinco fases». Se aplica a la medicina tradicional china, el feng shui, la astrología, la música, las artes marciales y la estrategia militar.\n\nEl artículo recoge otras listas de cinco: en el hinduismo son tierra, agua, fuego, aire y akasha (espacio o éter), presentes en los Vedas y sobre todo en el ayurveda; el budismo temprano se queda en cuatro grandes elementos (tierra, agua, fuego y aire), y el budismo tibetano añade el espacio. El maniqueísmo hablaba de cinco elementos —éter, viento, luz, agua y fuego— como hijos del Primer Hombre. En Japón, el godai —tierra, agua, fuego, viento y vacío— procede de la tradición india y del budismo, y se difundió entre los siglos V y VI."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que todas las tradiciones parten de cuatro elementos y tres principios, y que de ahí saldrían los tres doshas del ayurveda y los cinco elementos chinos, que esa lectura enumera como fuego, agua, metal, tierra y aire. La versión oficial rebate esa coincidencia: el wuxing documentado es madera, fuego, tierra, metal y agua; no incluye el aire, y se entiende más como fases de un proceso que como sustancias."
+      }
+     ]
+    },
+    {
+     "titulo": "Los tres principios de la alquimia",
+     "cuando": "Edad Media – siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La alquimia medieval recibió su sistema elemental sobre todo de obras árabes atribuidas a un Pseudo-Apolonio de Tiana. A los cuatro elementos clásicos añadió la teoría azufre-mercurio de los metales: el azufre representaba el principio de la combustibilidad y el mercurio, el de las propiedades metálicas.\n\nEl alquimista suizo Paracelso formuló los tres principios o tria prima: el azufre, la inflamabilidad; el mercurio, la volatilidad y la cohesión, y la sal, la solidez. Sostenía que la teoría aristotélica de los cuatro elementos se manifestaba en los cuerpos como tres principios y lo explicaba con la madera que arde: la llama corresponde al azufre, el humo al mercurio, que se lleva la cohesión y hace que la madera se deshaga, y la ceniza que queda corresponde a la sal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que todas las tradiciones coinciden en que la materia está hecha de cuatro elementos y tres principios. Dos de los elementos serían masculinos —el fuego y el aire— y dos femeninos —el agua y la tierra—, y de ellos procederían los siete astros. Según esa misma lectura, de este esquema saldrían también los tres doshas del ayurveda y los cinco elementos chinos, que enumera como fuego, agua, metal, tierra y aire. Frente a ella, la versión oficial atribuye los tres principios a la alquimia occidental y el wuxing a la tradición china, con otra lista y sin aire."
+      }
+     ]
+    },
+    {
+     "titulo": "La astrología, los signos y la ciencia moderna",
+     "cuando": "Edad Media – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La astrología occidental usa los cuatro elementos clásicos para interpretar las cartas astrales y los horóscopos. Los doce signos del zodiaco se reparten en tres por elemento: fuego (Aries, Leo y Sagitario), tierra (Tauro, Virgo y Capricornio), aire (Géminis, Libra y Acuario) y agua (Cáncer, Escorpio y Piscis).\n\nEn el siglo XVII el modelo aún se defendía: Robert Boyle, en «El químico escéptico» (1661), pone en boca de un personaje aristotélico la explicación de que en la madera que arde se distinguen los cuatro elementos. Después, la química de Antoine Lavoisier dejó de llamar elementos a los clásicos. La ciencia moderna no los acepta para clasificar sustancias: la teoría atómica distingue más de cien elementos químicos, como el oxígeno, el hierro o el mercurio, que forman compuestos y mezclas. Las categorías actuales que más se le parecen son los estados de la materia —sólido, líquido, gas y plasma—, pero describen el comportamiento de átomos distintos a energías similares, no sustancias concretas.\n\nEl artículo recoge las críticas de historiadores y filósofos. El historiador de la ciencia Eduard Jan Dijksterhuis escribió que la teoría de los elementos ejerció una influencia muy dañina, porque Aristóteles la tomó como base de su explicación de la naturaleza. Bertrand Russell señaló que el pensamiento aristotélico adquirió con los siglos una autoridad casi bíblica y que desde comienzos del siglo XVII casi todo avance intelectual serio empezó atacando alguna doctrina aristotélica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las doce constelaciones zodiacales son doce precisamente porque resultan de multiplicar cuatro elementos por tres: cada elemento tendría tres signos. La astrología occidental reparte en efecto los doce signos en cuatro grupos de tres, uno por elemento; de ahí a afirmar que ese reparto sea la causa de que sean doce hay un paso que el artículo no da."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy documentan varias listas de elementos y principios, pero no confirman que todas las tradiciones compartan un mismo esquema de cuatro elementos y tres principios, ni que de él deriven los tres doshas del ayurveda o los siete astros. Tampoco hay en los artículos consultados rastro de que el éter se dividiera en cuatro éteres ni de que ese saber pasara a sociedades secretas tras la Revolución Francesa: es una afirmación sin comprobar. El vínculo entre los humores, los elementos y las cualidades sensibles es antiguo, pero su correspondencia con los doshas y con los signos del zodiaco no queda establecida como relación causal."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -163939,12 +167360,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Asclepieion",
       "url": "https://en.wikipedia.org/wiki/Asclepieion",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Asclepeion",
       "url": "https://es.wikipedia.org/wiki/Asclepeion",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Temple of Asclepius, Rome",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Asclepius,_Rome",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -163962,24 +167388,91 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El culto",
-     "nivel": "hecho",
-     "texto": "Asclepio era en el mito griego un médico semidiós capaz de resucitar muertos; sus templos curativos, los asclepeia, atraían peregrinos."
+     "titulo": "Asclepio, el dios médico",
+     "cuando": "Hasta el siglo V a.C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la mitología griega, Asclepio era el dios de la medicina, hijo de Apolo y de la mortal Corónide. En la Ilíada de Homero era todavía un hombre, médico de los soldados heridos ante Troya; en tiempos de Hipócrates ya había sido elevado a dios. Apolo era también dios de la medicina: educó en el arte de curar al centauro Quirón, que a su vez formó a Asclepio. Este llegó a dominar tanto la medicina, sobre todo la cirugía, que podía devolver la vida a los muertos; Zeus lo mató a petición de Hades, temeroso de que le arrebatara las almas. Tuvo varios hijos, entre ellos Macaón, Podalirio, Higía y Panacea, tenidos por grandes sanadores."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se cree que Asclepio fue adorado primero como héroe en Trica (la actual Tríkala, en Tesalia); los mitógrafos solían considerarla su lugar de nacimiento, pero las excavaciones aún no han hallado allí su santuario. Epidauro fue el primer lugar donde se le veneró como dios, en algún momento del siglo V a.C. A partir de alrededor del 350 a.C. su culto se hizo cada vez más popular. Los médicos que decían ser descendientes directos suyos se llamaban asclepíadas. La versión oficial señala que el culto coexistió con la medicina hipocrática."
+      }
+     ]
     },
     {
-     "titulo": "Los santuarios",
-     "nivel": "hecho",
-     "texto": "Se han hallado más de 300, como los de Epidauro, Cos, Atenas, Corinto y Pérgamo. Tras baños, purgas y dieta venía la incubación: el enfermo dormía en el recinto esperando que Asclepio o sus hijas Higía y Panacea se le aparecieran en sueños. En Epidauro, tablas de hacia 350 a. C. recogen unos 70 casos. La vara con la serpiente de Asclepio sigue usándose como símbolo médico."
+     "titulo": "Los templos curativos",
+     "cuando": "Siglos V – III a.C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un asclepeion era un templo curativo consagrado a Asclepio y gestionado por sacerdotes llamados iatromantes. Se han hallado más de 300 por la antigua Grecia; entre los más célebres están los de Trica, Epidauro, la isla de Cos, Atenas, Corinto y Pérgamo. Muchos se levantaron en lugares apartados, alrededor de los actuales balnearios o sanatorios de montaña, y podían atraer a públicos diversos por motivos distintos de la curación. En estos recintos eran características la presencia de perros y de serpientes no venenosas, que recorrían las salas y los dormitorios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El asclepeion de Atenas se alzaba en la ladera sur de la Acrópolis y se erigió en 420/419 a.C. a propuesta del ciudadano Telémaco; una de sus stoas se usó probablemente como abaton o lugar de incubación. El de Pérgamo se estableció a principios del siglo III a.C. y en él estudió Galeno antes de ser médico del emperador Marco Aurelio. En Cos el santuario se organizaba en tres terrazas: en la inferior había un gran conjunto hospitalario con pórticos y habitaciones rectangulares para hospedar a los peregrinos enfermos; allí tenía también su sede la escuela de medicina que la tradición atribuye a Hipócrates, aunque el santuario se levantó después de la muerte del médico."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El de Epidauro es el mayor y el mejor conservado. Estaba a unos 8 km al oeste de la ciudad de Epidauro, en la Argólida, y la tradición lo consideraba el lugar de nacimiento de Asclepio. Su templo contenía una estatua criselefantina del dios con un perro a sus pies, y a su lado estaban los dormitorios de quienes iban a consultarlo. El conjunto incluía un tholos, estadio, baños, un templo de Higía y un edificio para recibir a moribundos y mujeres embarazadas, porque en el templo no se podía morir ni nacer. Cada cuatro años se celebraba un festival en honor de Asclepio. En 167 a.C., tras la conquista de Macedonia, Emilio Paulo lo encontró aún muy rico y lleno de ofrendas; después sufrió numerosos robos, sobre todo en tiempos de Sila. En el Imperio romano se amplió hasta una institución de 180 habitaciones para acoger a moribundos y parturientas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, de este culto vienen los hospitales y el caduceo como símbolo de la medicina."
+     "titulo": "La incubación",
+     "cuando": "Siglos V – IV a.C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tratamiento empezaba con una purificación o katharsis: baños y purgas, acompañados de una dieta limpia durante varios días. El paciente hacía una ofrenda, dinero o una plegaria, y el sacerdote le daba una plegaria para tranquilizarle. Después venía la incubación o terapia del sueño: el enfermo dormía en el abaton o enkoimeterion, un dormitorio del santuario, y esperaba que Asclepio o sus hijas Higía y Panacea se le aparecieran en sueños y le dijeran qué debía hacer para curarse. Al despertar contaba el sueño a un sacerdote, que lo interpretaba y prescribía una cura, muchas veces una visita a los baños o al gimnasio. Las serpientes no venenosas, consagradas al dios, recorrían a veces el suelo de los dormitorios; el perro, el gallo y la serpiente eran sus animales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el asclepeion de Epidauro, tres tablas de mármol de hacia 350 a.C. conservan los nombres, historias clínicas, dolencias y curas de unos setenta pacientes. Algunas de las curas quirúrgicas que recogen, como la apertura de un absceso abdominal o la extracción de material extraño, son bastante realistas, con el paciente en un estado de sueño inducido, la enkoimesis, parecido a la anestesia y logrado con ayuda de somníferos como el opio."
+      }
+     ]
+    },
+    {
+     "titulo": "El culto en Roma",
+     "cuando": "293 – 289 a.C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial fecha la llegada del culto a Roma en 293 a.C. Según la Wikipedia inglesa, el templo de Asclepio en la isla Tiberina se construyó entre 293 y 290 a.C. y se dedicó en 289 a.C. La leyenda cuenta que en 293 a.C. una peste asolaba Roma; el Senado consultó los Libros Sibilinos y, tras una respuesta favorable, envió a unos ancianos a Epidauro a buscar una estatua del dios. Durante los ritos una gran serpiente, uno de sus atributos, salió del santuario y se escondió en la nave romana; la delegación regresó con ella y, al acercarse a Roma por el Tíber, la serpiente salió de la nave y desapareció en la isla, señal del lugar donde debía construirse el templo. Las obras empezaron de inmediato y, poco después de la dedicación, la peste cesó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En recuerdo del episodio se remodeló el frente de la isla para que pareciera un trirreme, con un obelisco en el centro a modo de mástil. En la isla se levantaron otros edificios para acoger a los enfermos, de lo que dan testimonio exvotos e inscripciones. El templo fue destruido en la Edad Media y ya hacia el año 1000 se construyó sobre sus restos la basílica de San Bartolomé all'Isola, por orden de Otón III; cerca permanece el hospital Fatebenefratelli y se conservan fragmentos del obelisco y bloques de travertino, uno con un relieve de la vara de Asclepio."
+      }
+     ]
+    },
+    {
+     "titulo": "El símbolo y el legado",
+     "cuando": "Época contemporánea",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que del culto a Asclepio, con su incubación, su serpiente y las diosas Higía y Panacea, vienen los hospitales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que el caduceo es el símbolo de la medicina. Una lectura minoritaria va más lejos y presenta el culto a Asclepio como el origen ocultista de la medicina oficial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa afirma que el símbolo de la serpiente enrollada alrededor de un bastón, ampliamente usado por instituciones médicas modernas como la Asociación Médica Estadounidense, reproduce la vara que llevaba Asclepio. La versión oficial recoge que la vara con la serpiente de Asclepio sigue usándose como símbolo médico. En Cos había un conjunto hospitalario para peregrinos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El símbolo médico leído es la vara de Asclepio, con una serpiente; en lo buscado no aparece el caduceo. En Cos había un conjunto hospitalario para peregrinos, pero que de ahí vengan los hospitales no queda establecido."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El símbolo médico que aparece en lo leído es la vara de Asclepio con una serpiente; en lo buscado no aparece el caduceo. En Cos había un conjunto hospitalario para peregrinos, pero no queda establecido que de ahí vengan los hospitales. La versión oficial fecha la llegada del culto a Roma en 293 a.C.; la Wikipedia inglesa sitúa entre 293 y 290 a.C. el comienzo de las obras del templo de la isla Tiberina y en 289 a.C. su dedicación."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -165389,17 +168882,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Teoría geocéntrica",
       "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_geoc%C3%A9ntrica",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Incunable",
       "url": "https://en.wikipedia.org/wiki/Incunable",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Biblioteca del Arsenal",
       "url": "https://es.wikipedia.org/wiki/Biblioteca_del_Arsenal",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -165414,6 +168907,83 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La Tierra en el centro: el cosmos antiguo",
+     "cuando": "siglos VI a. C. – I a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha llama esferas de influencia de la astrología a la lectura que entiende los esquemas antiguos de esferas alrededor de la Tierra como el mapa de la influencia de cada astro sobre la vida. El geocentrismo, que sitúa la Tierra en el centro con los astros girando a su alrededor, fue la visión predominante del universo en muchas civilizaciones antiguas, entre ellas la babilónica, y se tomó como descripción del cosmos.\n\nEn la astronomía y la filosofía griegas el paradigma geocéntrico estuvo vigente desde sus inicios: en el siglo VI a. C. Anaximandro imaginó una Tierra cilíndrica flotando en el centro, y en el siglo IV a. C. Platón y Aristóteles escribieron obras basadas en el modelo geocéntrico. Platón situó una Tierra esférica en el centro, con las estrellas y los planetas girando en círculos celestiales ordenados así: Luna, Sol, Venus, Mercurio, Marte, Júpiter, Saturno y las estrellas fijas. Eudoxo de Cnido, que trabajó con él, desarrolló una explicación matemática del movimiento planetario mediante el movimiento circular uniforme. Aristóteles adoptó y desarrolló ese sistema: la Tierra esférica permanecía en el centro, rodeada por 47 a 55 esferas transparentes y giratorias, concéntricas con ella, que se movían a distintas velocidades uniformes para producir la revolución de los astros.\n\nLa adhesión al modelo se debió en gran medida a observaciones: si la Tierra se moviera debería apreciarse un paralaje de las estrellas fijas que no se veía, y parecía constante el brillo de Venus. No todos los griegos lo aceptaban: algún pitagórico creyó que la Tierra era uno de varios planetas que circundaban un fuego central, y Aristarco de Samos propuso en el siglo II a. C. que el Sol era el centro y que la Tierra y otros planetas giraban alrededor de él; su teoría no fue popular y tuvo un seguidor conocido, Seleuco de Seleucia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los antiguos sabían que la Tierra gira alrededor del Sol y que los esquemas con la Tierra en el centro no son una descripción del cosmos, sino un mapa de esferas de influencia. Dentro de esa lectura, Saturno aceleraría el crecimiento de las plantas sembradas en sus días y horas, la astrología sería la gran ciencia y la astronomía quedaría reducida al cálculo. La versión oficial de la ficha y el artículo leído chocan con esa afirmación: presentan el geocentrismo como la visión predominante de la Antigüedad, con el heliocentrismo de Aristarco como teoría minoritaria, y la propia ficha advierte de que la influencia astrológica sobre plantas o personas no está demostrada."
+      }
+     ]
+    },
+    {
+     "titulo": "Ptolomeo y el Almagesto",
+     "cuando": "siglo II – siglo XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo II d. C., Claudio Ptolomeo, en su obra el Almagesto, introdujo un sistema geocéntrico que utilizaba epiciclos, deferentes y ecuantes y que tendría una amplia aceptación. Era la culminación de siglos de trabajo de astrónomos griegos y fue aceptado durante más de un milenio. En su modelo, cada planeta se movía por dos o más esferas: un deferente centrado en la Tierra y un epiciclo encajado en él; el deferente giraba alrededor de la Tierra y el epiciclo dentro del deferente, haciendo que el planeta se acercara y se alejara y que a veces se detuviera o retrocediera. Como las mediciones no concordaban del todo, Ptolomeo introdujo el ecuante, un punto a partir del cual el centro del epiciclo parecía moverse a velocidad constante. El sistema geocéntrico estuvo en vigor hasta el siglo XVI, cuando fue reemplazado por la teoría heliocéntrica de Copérnico.\n\nNo faltaron críticas. En el siglo X aparecieron textos islámicos que ponían en duda a Ptolomeo; Alhacén escribió hacia 1028 Dudas sobre Ptolomeo, aunque la mayoría de los especialistas considera que criticaba los detalles del modelo y no el geocentrismo. Azarquiel y Alpetragio propusieron alternativas sin ecuantes ni epiciclos, e Ibn al-Shatir desarrolló en el siglo XIV una teoría basada en gran parte en el sistema ptolemaico. La escuela de Maraghe no provocó el cambio al heliocentrismo, y la posible influencia de sus trabajos en Copérnico sigue siendo especulativa."
+      }
+     ]
+    },
+    {
+     "titulo": "La imprenta y los incunables",
+     "cuando": "hasta 1500",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un incunable es un libro, folleto u hoja impresa en los comienzos de la imprenta europea, hasta el año 1500. La fecha final es en gran medida arbitraria, pero las ediciones impresas aumentaron extraordinariamente en el siglo siguiente; los incunables, producidos antes de que la imprenta se generalizara en Europa, son raros. Se distinguen de los manuscritos, que están escritos a mano. Hay dos tipos: los libros xilográficos, impresos desde un único bloque de madera por página, y los tipográficos, hechos con piezas de tipo metálico móvil en una prensa; algunos autores reservan el término para estos últimos.\n\nEl vocablo procede del latín incunabula, «pañales» o «cuna», imagen de la infancia de la imprenta. Lo usó por primera vez en este sentido el humanista Hadrianus Junius en su Batavia, escrita en 1569 y publicada en 1588, y solo en el siglo XVII pasó a designar los propios libros impresos. Junius fijó el año 1500 como final, convención que sigue la bibliografía moderna. Entre los incunables famosos están la Biblia de Gutenberg (1455) y la Crónica de Núremberg (1493). Hacia 2021 se conocían unas 30.000 ediciones incunables distintas, se estimaba que se habían perdido al menos otras 20.000 y se conservaban alrededor de 550.000 ejemplares de unas 27.500 obras. La mayoría de los primeros impresos eran obras latinas heredadas de la tradición medieval; cuando los libros se abarataron empezaron a aparecer obras en lenguas vernáculas."
+      }
+     ]
+    },
+    {
+     "titulo": "Copérnico y el giro heliocéntrico",
+     "cuando": "1543 – 1687",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1543 la teoría geocéntrica afrontó su primer cuestionamiento serio con la publicación de De revolutionibus orbium coelestium, de Copérnico, que sostenía que la Tierra y los demás planetas giraban alrededor del Sol. Su modelo afirmaba que la Tierra gira sobre sí misma una vez al día, que da una vuelta completa alrededor del Sol una vez al año y que su eje está inclinado. Aun así, el sistema geocéntrico se mantuvo varios años, porque el copernicano no ofrecía predicciones mejores de las efemérides cósmicas y planteaba problemas a la filosofía natural y a la educación religiosa. Copérnico conservó además la idea de las esferas dentro de las cuales se encontraban los planetas y la esfera exterior de las estrellas fijas.\n\nDespués, Johannes Kepler, tras analizar las observaciones de Tycho Brahe, construyó entre 1609 y 1619 sus tres leyes sobre una visión heliocéntrica en la que los planetas se mueven en trayectorias elípticas; en 1687 Isaac Newton expuso su ley de gravitación universal como la fuerza que mantiene a los planetas en órbita. En 1992, el papa Juan Pablo II rehabilitó a Galileo, 359 años después de que fuera condenado por la Iglesia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que ese saber de la Antigüedad se conservó en obras como una del siglo XVI. La versión oficial de la ficha, en cambio, sitúa la sustitución del geocentrismo por el heliocentrismo copernicano en el siglo XVI y no menciona una cadena de transmisión anterior."
+      }
+     ]
+    },
+    {
+     "titulo": "La Biblioteca del Arsenal de París",
+     "cuando": "mediados del siglo XVIII – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Biblioteca del Arsenal (bibliothèque de l’Arsenal) es una biblioteca francesa situada en el barrio de la Bastilla. Antiguamente era la residencia del gran maestro de la artillería. Antoine-René d’Argenson, marqués de Paulmy, que ocupó el cargo a mediados del siglo XVIII, formó allí una gran colección enciclopédica de libros, manuscritos y estampas, que puso a disposición de los eruditos. Durante la Revolución francesa la residencia y su colección fueron confiscadas y convertidas en biblioteca pública en 1797. En 1934 quedó unida a la Biblioteca Nacional de Francia. Conserva principalmente textos literarios franceses de los siglos XVI al XIX."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que la Biblioteca del Arsenal de París guarda más de cien mil «incunables», libros que, según ella, no se pueden imprimir y son anteriores a la imprenta. Eso choca con la versión oficial y con el artículo leído: un incunable es, al contrario, un libro impreso en los comienzos de la imprenta europea, hasta el año 1500. El artículo de la biblioteca no da ninguna cifra de incunables ni menciona esa colección."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La influencia astrológica sobre plantas o personas no está demostrada, según la versión oficial de la ficha. Ningún artículo leído aporta pruebas de que Saturno acelere el crecimiento de las plantas sembradas en sus días y horas ni de que la astrología sea la gran ciencia. El artículo de la teoría geocéntrica dice que los astrólogos siguen empleando el modelo geocéntrico en sus cálculos para predecir horóscopos, pero lo marca con un aviso de «cita requerida», de modo que tampoco es un dato asentado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha comprobado la cifra de la Biblioteca del Arsenal: el artículo leído sobre ella no menciona incunables ni da un recuento de sus fondos, y el artículo sobre el incunable no menciona el Arsenal. Los artículos leídos tampoco identifican ninguna obra del siglo XVI que preservara un presunto saber antiguo sobre el movimiento de la Tierra; el de la teoría geocéntrica solo cita el De revolutionibus de Copérnico (1543) y los trabajos posteriores de Kepler y Newton. Queda abierto de dónde proceden esas afirmaciones."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -166979,17 +170549,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Hermetismo",
       "url": "https://es.wikipedia.org/wiki/Hermetismo",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Alquimia (etimología)",
       "url": "https://es.wikipedia.org/wiki/Alquimia",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Hermeticism",
       "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -167007,24 +170577,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Tradición filosófica y religiosa basada en los «Hermética», textos atribuidos a Hermes Trismegisto, combinación helenística del dios griego Hermes y el egipcio Thot."
+     "titulo": "Hermes Trismegisto: el dios triple",
+     "cuando": "siglo V a. C. – 30 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hermes Trismegisto es una figura legendaria, una combinación helenística del dios griego Hermes y el dios egipcio Thot. El sincretismo entre deidades egipcias y griegas es anterior a la conquista de Egipto por Alejandro Magno, en el siglo IV a. C.; Heródoto ya identificó a Hermes con Thot en el siglo V a. C. Hermes era psicopompo y ctónico, y en época helenística se le consideró también el logos demiúrgico, la razón creadora del universo; Thot era dios de la magia y del conocimiento, con dominio sobre la palabra escrita y hablada, y se le asociaba igualmente al logos creador.\n\nEl apelativo «Trismegisto» significa «tres veces grande». La Wikipedia española lo documenta en epítetos aplicados a Thot desde el siglo III a. C. y en la piedra Rosetta (197 a. C.). Tras la conquista romana de Egipto, en el 30 a. C., las clases sacerdotales perdieron prestigio bajo el control imperial; la religiosidad se trasladó al ámbito doméstico y los sacerdotes empezaron a presentarse como guardianes de un saber ancestral."
+      }
+     ]
     },
     {
-     "titulo": "Los textos y su recorrido",
-     "nivel": "hecho",
-     "texto": "Se escribieron entre hacia 300 a. C. y 1200 d. C.; el Corpus Hermeticum reúne diecisiete tratados griegos de los siglos I al III, con influencias platónicas, pitagóricas y estoicas. Casaubon sostuvo que no eran tan antiguos como pretendían; su origen egipcio o griego se ha defendido en ambos sentidos. La «Tabla de Esmeralda» aparece primero en una fuente árabe de fines del VIII o principios del IX. En el Renacimiento, las traducciones de Ficino y Lazzarelli y la medicina de Paracelso le dieron nueva vida; la alquimia se llamó a menudo «arte hermético»."
+     "titulo": "Los Hermética y el Corpus Hermeticum",
+     "cuando": "c. 300 a. C. – siglo III d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El hermetismo es una tradición filosófica y religiosa basada en los Hermética, textos pseudoepigráficos atribuidos a Hermes Trismegisto. Se escribieron a lo largo de muchos siglos, entre c. 300 a. C. y 1200 d. C., y pueden diferir mucho en contenido y alcance. Los Hermética filosóficos se escribieron en Egipto hacia 100–300 d. C.; su obra más famosa es el Corpus Hermeticum, colección de diecisiete tratados herméticos en griego, a la que se asocia el Asclepio, conservado sobre todo en traducción latina. La Wikipedia española cita influencias platónicas, pitagóricas y estoicas y la posibilidad de que sus redactores fueran sacerdotes egipcios helenizados.\n\nLa mayoría de los tratados son diálogos en los que Hermes u otras figuras, como Asclepio o Isis, instruyen a un discípulo. Su doctrina no es uniforme, pero suele girar en torno a Dios, el cosmos y el hombre, con la búsqueda de la unión con Dios mediante la gnosis. El ser humano es presentado como microcosmos; el nous o inteligencia divina ocupa un lugar central, y el tratado XIII describe la regeneración o segundo nacimiento. La clasificación moderna distingue entre hermetismo filosófico y técnico (astrología, magia y alquimia), aunque algunos textos mezclan ambos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Sergio Trallero, la astrología occidental viene del hermetismo, de Grecia y Egipto, y llegó a la cristiandad medieval por los árabes; hermetismo y alquimia serían casi sinónimos."
+     "titulo": "Astrología, alquimia y magia: el hermetismo técnico",
+     "cuando": "siglos I – V d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre los Hermética técnicos ocupa un lugar la astrología: según la idea de simpatía, lo celestial influye en lo terrenal y el ser humano es un microcosmos; el astrólogo podía adivinar y ofrecer remedios de medicina astral. La Wikipedia española recoge manuales herméticos de astrología ya entre los siglos II y I a. C., y cita a Galeno, en el siglo I d. C., que alude a un tratado hermético de astrología botánica, y a Clemente de Alejandría, hacia el 200, que menciona cuatro libros de Hermes sobre astrología.\n\nLa alquimia se centró en transmutar metales, fabricar piedras preciosas y buscar la panacea o la piedra filosofal, y también fue leída como transformación espiritual. Los egipcios practicaban la tintura de metales desde el Imperio Nuevo; la alquimia occidental se relaciona con el hermetismo desde sus raíces en Hermes Trismegisto, y de ahí le viene el nombre de «arte hermético». Los Papiros Mágicos Griegos, de los siglos II a V d. C., contienen conjuros con Hermes, Thot, Tat o Isis."
+      }
+     ]
+    },
+    {
+     "titulo": "La Tabla de Esmeralda y el paso por el mundo árabe",
+     "cuando": "fines del siglo VIII – siglo XII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Tabla de Esmeralda, texto breve atribuido a Hermes Trismegisto, aparece por primera vez en fuentes árabes altomedievales; la más antigua data de finales del siglo VIII o principios del IX. Se tradujo al latín varias veces en los siglos XII y XIII y llegó a ser base de la alquimia occidental. Su sentencia «lo que está arriba es como lo que está abajo» resume la relación macrocosmos-microcosmos. La Wikipedia inglesa explica que el texto alquímico se valoró entre alquimistas islámicos y europeos, y la española añade que buena parte de los primeros escritos alquímicos que sobreviven lo hacen como traducciones islámicas y que en el mundo islámico se desarrolló la alquimia con figuras como al-Razi y Jabir ibn Hayyan.\n\nDesde el siglo XII el hermetismo europeo cobró popularidad con el redescubrimiento del Asclepio, la Tabla de Esmeralda y el Libro de Picatrix. La alquimia pasó a la Europa medieval a través del conocimiento islámico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la astrología occidental procede del hermetismo, de Grecia y Egipto, y que llegó a la cristiandad medieval por transmisión árabe. La misma lectura presenta hermetismo y alquimia como términos casi equivalentes y entiende a Thoth-Hermes como una función del logos divino. Esa equiparación choca con la versión oficial de la ficha, que recuerda que la práctica alquímica es anterior y más amplia que el hermetismo y que el origen de la astrología occidental es más complejo que una sola vía."
+      }
+     ]
+    },
+    {
+     "titulo": "El Renacimiento hermético",
+     "cuando": "1460 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1460 un agente de Cosimo de' Medici llevó el Corpus Hermeticum a Pistoia. Su traducción por Marsilio Ficino (1433–1499) y Ludovico Lazzarelli (1447–1500) y la medicina de Paracelso (1494–1541), basada en los Hermética técnicos, dieron nueva vida al hermetismo. En esa época se le atribuía una sabiduría divina primitiva; de ahí la idea de una «teología antigua» o prisca theologia, sostenida por pensadores como Giovanni Pico della Mirandola (1463–1494) y Agostino Steuco (1497–1548). Hermes Trismegisto fue tenido por muchos cristianos —entre ellos Lactancio, Tomás de Aquino, Giordano Bruno, Marsilio Ficino, Campanella y Pico della Mirandola— por un sabio profeta pagano que habría previsto el cristianismo; antes, Agustín de Hipona y otros teólogos lo habían condenado por su secretismo y su sincretismo.\n\nEn la Inglaterra del siglo XVII se usó el término «hermético» y el hermetismo inspiró a rosacruces, masones y teósofos. La alquimia, llamada a menudo «arte hermético», se entendió también como regeneración espiritual."
+      }
+     ]
+    },
+    {
+     "titulo": "La antigüedad en disputa",
+     "cuando": "siglos III – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ya Porfirio, en los siglos III–IV, dijo que los escritos herméticos no eran egipcios sino griegos. En 1614 Isaac Casaubon analizó su estilo griego y concluyó que los textos atribuidos a Hermes no eran de un antiguo sacerdote egipcio, sino de los siglos II–III d. C.; en 1678 Ralph Cudworth objetó que su acusación de falsedad solo valía para tres de los diecisiete tratados del Corpus y que la compilación podía recoger una tradición oral anterior.\n\nLa historiografía moderna ha vuelto una y otra vez sobre el origen. Richard Reitzenstein defendió en 1904 el origen egipcio; André-Jean Festugière, entre 1949 y 1954, el griego; Jean-Pierre Mahé, en 1982, otra vez el egipcio; y Garth Fowden, en 1986, un contacto cultural entre egipcios y griegos sin predominio claro. Por su parte, Flinders Petrie situó los textos en el siglo VI a. C. según la Wikipedia española, o entre el 200 y el 500 a. C. según la inglesa, y Erik Hornung sugirió en 2001 orígenes en el segundo milenio a. C.\n\nEn 1945 se hallaron textos herméticos cerca de Nag Hammadi, uno de ellos en copto. Gilles Quispel defendió que existió una suerte de sociedad secreta alejandrina anterior y posterior al cristianismo; Christian Bull responde que no hay pruebas internas ni externas de una logia hermética en Alejandría. Frances Yates publicó en 1964 la tesis de que el hermetismo renacentista fue decisivo en el nacimiento de la ciencia moderna; la Wikipedia inglesa señala que esa tesis ha sido hoy mayoritariamente rechazada, aunque se reconoce el papel de la alquimia en autores como van Helmont, Boyle o Newton."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El paso árabe de textos herméticos y el vínculo con la alquimia constan. La práctica alquímica es anterior y más amplia que el hermetismo, así que no son lo mismo; el origen de la astrología occidental es más complejo que una sola vía."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "De dónde vienen exactamente los Hermética sigue sin resolverse: las hipótesis van del Egipto faraónico o persa al origen griego, egipcio o mixto, y los márgenes de datación son amplios. La visión de un hermetismo unitario oculta mucho de la variedad interna de los textos.\n\nEl paso árabe de textos herméticos y el vínculo con la alquimia constan, pero la práctica alquímica es anterior y más amplia que el hermetismo, así que no son lo mismo, y el origen de la astrología occidental es más complejo que una sola vía. Tampoco hay acuerdo sobre si hubo una comunidad o logia hermética en Alejandría: las fuentes no lo confirman."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -168317,7 +171940,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Rasashastra",
       "url": "https://en.wikipedia.org/wiki/Rasashastra",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "ScienceDaily (Boston University), 2008: metales en medicamentos ayurvédicos vendidos en internet",
@@ -168328,6 +171951,11 @@ window.CRONO = {
       "titulo": "Pandora Film: Ayurveda, Art of Being",
       "url": "https://www.pandorafilm.com/filmography/ayurveda-art-of-being.html",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Ayurveda",
+      "url": "https://en.wikipedia.org/wiki/Ayurveda",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -168338,6 +171966,83 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: el ayurveda clásico",
+     "cuando": "Antigüedad – siglo VIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ayurveda es un sistema de medicina alternativa con raíces históricas en el subcontinente indio, muy practicado en la India y Nepal. Sus terapias han variado y evolucionado a lo largo de más de dos milenios e incluyen medicamentos herbales, dietas especiales, meditación, yoga, masaje, laxantes, enemas y aceites medicinales; los textos antiguos también enseñaban técnicas quirúrgicas como la rinoplastia, la litotomía, las suturas, la cirugía de cataratas y la extracción de cuerpos extraños. Los tratados describen tres doshas —vāta, pitta y kapha—, cuyo equilibrio sería la salud, y dividen las sustancias del cuerpo en cinco elementos clásicos: tierra, agua, fuego, aire y éter.\n\nLas primeras preparaciones ayurvédicas eran casi enteramente compuestos herbales. Los metales y otras sustancias minerales comenzaron a entrar en la farmacopea tradicional de forma más generalizada después del siglo XI, bajo la influencia de la alquimia india temprana o rasashastra.\n\nLas pruebas históricas de la terminología y los conceptos ayurvédicos aparecen en el canon budista desde mediados del primer milenio a. C.; los principales textos clásicos datan, en su forma actual, de los primeros siglos de la era común. Son el Charaka Samhita, el Sushruta Samhita y el Bhela Samhita. El Sushruta Samhita se compiló a partir de un núcleo de ideas médicas de uno o dos siglos antes de Cristo y fue revisado por varias manos hasta su forma actual hacia el año 500; el Charaka Samhita se data, en su forma actual, entre los siglos II y V."
+      }
+     ]
+    },
+    {
+     "titulo": "Nace el rasashastra: los primeros textos",
+     "cuando": "siglos IX – XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El rasashastra (rasaśāstra) es la rama farmacéutica de la medicina india y un género literario que trata de los metales, los minerales, los productos de origen animal, las hierbas tóxicas y su uso terapéutico; designa los procesos por los que diversas sustancias, sobre todo el mercurio, se purifican y combinan con hierbas para intentar tratar enfermedades. El artículo advierte de que a menudo se dice que los primeros textos médicos, el Carakasaṃhitā y el Suśrutasaṃhitā, contienen referencias tempranas al rasashastra; en realidad, donde esos textos usan la palabra rasa, los comentaristas posteriores la interpretaron como mercurio, aunque el término tiene otros significados. Las primeras menciones se refieren al mercurio sin procesar.\n\nLa primera obra médica con contenido alquímico es el Kalyāṇakāraka, compuesto en el sur de la India por Ugrāditya a comienzos del siglo IX: describe la elaboración del mercurio y es el primer texto que explica cómo purificarlo (śodhana) y calcinarlo (māraṇa) para uso medicinal. La primera obra del género sánscrito del rasashastra es el Rasahṛdayatantra, del siglo X: sus 19 capítulos se centran en el procesamiento del mercurio, exponen 18 maneras de procesarlo y tratan de la transmutación de los metales y del cuerpo. En el siglo XIII, el Śārṅgadharasaṃhitā contiene descripciones detalladas del proceso y los usos del mercurio."
+      }
+     ]
+    },
+    {
+     "titulo": "La farmacia de los metales: bhasmas y purificación",
+     "cuando": "siglos XI – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La práctica del rasashastra añade metales, minerales o gemas a las preparaciones herbales. Además del mercurio emplea oro, plata, hierro, cobre, estaño, plomo, zinc y metal de campana, y también sales y otras sustancias como coral, conchas de mar o plumas. La forma habitual de administrar esos materiales son los bhasma, palabra sánscrita que significa «ceniza», obtenidos por calcinación; también se emplean la sublimación y la preparación de sulfuro de mercurio. Un método consiste en calentar láminas finas de metal y sumergirlas en aceite, extracto, orina de vaca y otras sustancias; otros preparados se calcinan en crisoles calentados con fuego de estiércol de vaca. Los practicantes ayurvédicos creen que la purificación elimina cualidades indeseables y aumenta el poder terapéutico de los preparados.\n\nEl ayurveda floreció a lo largo de la Edad Media india. Las obras médicas de Sushruta y Charaka se tradujeron al chino en el siglo V y al árabe y al persa en el siglo VIII; los trabajos árabes derivados de esos textos llegaron a Europa en el siglo XII. Según el artículo sobre el ayurveda, sus defensores consideran los metales pesados ingredientes activos y creen que ciertos procesos fisicoquímicos de purificación, llamados samskaras o shodhanas, los «desintoxican»; el artículo sobre rasashastra califica de tóxicos varios de los metales que se emplean."
+      }
+     ]
+    },
+    {
+     "titulo": "El mercurio bajo la mirada de la medicina moderna",
+     "cuando": "siglos XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha incluye un aviso de salud: no ingerir preparados con mercurio. La medicina moderna considera que el mercurio es tóxico por sí mismo y que su toxicidad no se debe a la presencia de impurezas. Aunque tiene propiedades antimicrobianas y se usó ampliamente en la medicina occidental, su toxicidad no justifica el riesgo de emplearlo como producto de salud en la mayoría de las circunstancias. Se han atribuido casos de intoxicación por metales pesados a compuestos de rasashastra en Estados Unidos y se ha hallado arsénico en algunas preparaciones; los Centros para el Control y Prevención de Enfermedades han informado de casos de intoxicación por plomo asociados a la medicina ayurvédica. El artículo sobre el ayurveda califica su teoría y práctica de pseudocientíficas y afirma que muchas preparaciones, particularmente en la tradición rasashastra, contienen niveles tóxicos de plomo, mercurio y arsénico; añade que no hay pruebas de que el cáncer pueda tratarse o curarse con ayurveda."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los estudios toxicológicos son numerosos. En 1990, un análisis de medicamentos ayurvédicos en la India encontró arsénico en el 41% de los productos analizados y plomo y mercurio en el 64%; en 2004 se hallaron niveles tóxicos de metales pesados en el 20% de preparaciones hechas en el sur de Asia y vendidas en la zona de Boston. Un estudio de 2008 con más de 230 productos calculó que aproximadamente el 20% de los remedios comprados por internet a proveedores de Estados Unidos y la India contenían plomo, mercurio o arsénico, y que entre los específicamente de rasashastra la proporción llegaba al 40%. La versión oficial de la ficha resume ese tipo de hallazgo: uno de cada cinco medicamentos ayurvédicos comprados por internet, con más frecuencia los de rasashastra. En 2015, un estudio con usuarios en Estados Unidos halló niveles elevados de plomo en la sangre en el 40% de los examinados. Un análisis de 2022 de preparados comprados sin receta en Chandigarh encontró que el 69% superaba el límite de mercurio, el 83% el de zinc y el 14% el de arsénico. En 2023, el Departamento de Salud de Victoria advirtió de que productos ayurvédicos no regulados vendidos en ese estado podían contener niveles inseguros de plomo, mercurio y arsénico."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los practicantes ayurvédicos sostienen que esos casos de toxicidad se deben a fallos en el seguimiento de las prácticas tradicionales durante la producción masiva para la venta; atribuyen la toxicidad de los bhasmas a procesos de fabricación incorrectos, contaminantes, mal uso, mala calidad de las materias primas o charlatanes. La versión oficial de la ficha añade que sostienen que, bien preparados, son seguros, y que no está demostrado que actúen como quelantes. El gobierno de la India ordenó que los productos ayurvédicos especificaran su contenido metálico en las etiquetas. M. S. Valiathan señaló que la ausencia de vigilancia posterior a la comercialización y la escasez de laboratorios de análisis hacían extraordinariamente difícil el control de calidad. En Estados Unidos la mayoría de esos productos se comercializa sin revisión ni aprobación de la FDA, que desde 2007 ha puesto alertas de importación a algunos. Una revisión toxicológica de 2012 de las preparaciones tradicionales herbometálicas a base de mercurio concluyó que faltaban estudios farmacoterapéuticos y de toxicidad a largo plazo.\n\nEl ayurveda está muy practicado en la India y Nepal, donde hasta el 80% de la población declara usarlo. En Estados Unidos no está regulado como especialidad médica y los centros de salud complementaria advirtieron del riesgo de intoxicación por metales pesados."
+      }
+     ]
+    },
+    {
+     "titulo": "El documental y la alquimia que ennoblece la materia",
+     "cuando": "2001 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La película Ayurveda: Art of Being (2001) es un documental de Pan Nalin. El interés occidental por estas prácticas creció desde los años setenta: Baba Hari Dass las llevó a Estados Unidos a principios de esa década y Maharishi Ayurveda las adaptó en los ochenta; en 2017 se calculaba que el mercado mundial del ayurveda valía 4.500 millones de dólares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recomienda la película «Ayurveda, el arte de vivir» y describe cómo un sanador de linaje antiguo transforma el mercurio, pese a ser tóxico, mediante un proceso alquímico, hasta obtener un remedio que, según esa lectura, limpia de metales pesados el organismo; lo propone como muestra de que la alquimia ennoblece la materia. La versión oficial de la ficha advierte de que no hay que ingerir preparados con mercurio y de que no está demostrado que actúen como quelantes; el artículo sobre ayurveda añade que no hay pruebas de que sus terapias curen el cáncer."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha de origen no es completamente firme: el artículo sobre rasashastra sitúa el primer texto con contenido alquímico a comienzos del siglo IX, y la ficha fecha ahí los primeros textos. Tampoco está claro cuánto de las menciones tempranas al mercurio en el ayurveda es anterior: las referencias en el Carakasaṃhitā y el Suśrutasaṃhitā a la palabra rasa son interpretaciones posteriores, y las recetas de purificación y calcinación no aparecen hasta el Kalyāṇakāraka."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La seguridad y la eficacia siguen en discusión: los defensores atribuyen las intoxicaciones a fallos de producción y la medicina moderna considera el mercurio tóxico por sí mismo; la revisión de 2012 señaló que faltaban estudios toxicológicos a largo plazo. No hay pruebas de que las terapias ayurvédicas por sí solas sean eficaces, y la ficha afirma que no está demostrado que los preparados con mercurio actúen como quelantes o desintoxiquen metales pesados. Queda abierto si estudios posteriores podrán demostrar la seguridad y la acción que la tradición les atribuye."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -170012,7 +173717,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Picatrix",
       "url": "https://es.wikipedia.org/wiki/Picatrix",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Picatrix",
+      "url": "https://en.wikipedia.org/wiki/Picatrix",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Alfonso X de Castilla",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_X_de_Castilla",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -170024,6 +173739,71 @@ window.CRONO = {
    ],
    "citas": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El tratado árabe: título, fecha y fuentes",
+     "cuando": "hacia 950 – mediados del siglo XI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Libro de Picatrix es, en su origen, una obra de unas cuatrocientas páginas sobre magia y astrología escrita en árabe con el título Ghāyat al-Ḥakīm, que se traduce como «El propósito del sabio» o «El objetivo del sabio». La mayor parte de los estudiosos sitúa su redacción a mediados del siglo XI, aunque hay quien propone la primera mitad del siglo X. El prólogo árabe dice que se terminó en el año 348 de la Hégira (hacia 959) y que se empezó después de otro libro, Rutbat al-Ḥakīm, acabado en 343 (hacia 954).\n\nEs una obra compuesta que sintetiza escritos anteriores de magia y astrología; el prólogo menciona más de doscientas obras consultadas. Entre sus influencias destacan tres de Oriente Próximo: el sabio Jabir ibn Hayyan, los Hermanos de la Pureza y la Agricultura nabatea de Ibn Wahshiyya. Incorpora materiales herméticos, sabianos, ismailíes, astrológicos, alquímicos y mágicos de los siglos IX y X. Se la ha calificado como manual de magia talismánica y como la exposición más completa de magia celestial escrita en árabe."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué contiene: talismanes, astros y las mansiones de la Luna",
+     "cuando": "siglo XI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tratado se divide en cuatro libros y carece de una exposición sistemática. Su punto de partida, según la lectura de Eugenio Garin que recoge el artículo, es la unidad de lo real dividida en grados, planos o mundos simétricos y correspondientes, tendidos entre Dios, origen de todo, y el hombre, microcosmos que con su ciencia devuelve lo disperso a su origen. Como manual de magia, prescribe tiempos, lugares, gestos y plegarias para pedir a los astros; recoge, por ejemplo, una invocación a Saturno con el acento de las antiguas plegarias astrológicas griegas a Cronos.\n\nLas veintiocho mansiones de la Luna son uno de sus principios organizadores: el paso de la Luna por cada mansión determina el momento, la construcción y los efectos buscados de imágenes, sahumerios y rituales planetarios. El texto latino dedica un capítulo entero a las propiedades del cielo para hacer imágenes en las veintiocho mansiones. La obra presenta a los indios como autoridades en varias ramas de la magia y atribuye a sus tradiciones el conocimiento de las mansiones lunares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Picatrix es una herramienta para unir lo humano con lo astrológico y desarrollarse mejor. Es una lectura en clave de crecimiento personal de un libro que los estudios describen ante todo como un tratado de magia talismánica y astral."
+      }
+     ]
+    },
+    {
+     "titulo": "A quién se atribuye y de dónde viene el nombre",
+     "cuando": "siglos X – XIV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tradición atribuye la obra a Maslama al-Mayriti, astrónomo y matemático andalusí. El historiador Ibn Khaldun, en su «Muqaddima», se la atribuyó a Maslama al-Majriti, muerto entre 1005 y 1008. Esa atribución tiene problemas: quien escribió el original árabe dice en la introducción que terminó el libro en 348 de la Hégira (hacia 959) y que lo empezó tras acabar en 343 (hacia 954) su libro anterior, de modo que la redacción sería más de cincuenta años anterior a la muerte de al-Majriti; si se acepta la fecha estimada de nacimiento de este, apenas tendría unos cinco años cuando empezó. La atribución más antigua conservada es del alquimista al-Jildaki, muerto poco después de 1360, y ninguna biografía de al-Majriti le hace autor de la obra. Por eso se habla de un «Pseudo-Majriti» o incluso de una obra anónima.\n\nSe ha propuesto como autor a Maslama b. Qasim al-Qurtubi, muerto en 964 y descrito por Ibn al-Faradi como «hombre de encantamientos y talismanes», aunque la cuestión sigue abierta. También se discute el título: «Picatrix» se usa a veces para designar al autor. Se ha explicado como una transliteración defectuosa de Buqratis, nombre citado en el libro segundo, o como una manera de atribuir la obra a Hipócrates; esta última idea ha caído en desgracia porque el texto cita a Hipócrates como Ypocras. Otra propuesta lo deriva del nombre Maslama."
+      }
+     ]
+    },
+    {
+     "titulo": "Alfonso X y la traducción al castellano y al latín",
+     "cuando": "1252 – 1284",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alfonso X el Sabio fue rey de Castilla y de los demás reinos intitulados entre 1252 y 1284. En su corte reunió a sabios cristianos, judíos y musulmanes en un scriptorium real, también conocido como Escuela de Traductores de Toledo, que trasladó textos árabes y hebreos al latín y al castellano y contribuyó a afianzar el castellano como lengua culta.\n\nEn torno a 1256, Alfonso X ordenó traducir al castellano y al latín el tratado árabe de magia talismánica, escrito unos doscientos cincuenta años antes. Según el prólogo de la versión latina, la traducción al castellano se hizo entre 1256 y 1258; de ahí pasó al latín, donde la obra recibió el nombre de Picatrix. La versión castellana se considera perdida; la latina, el Liber Picatrix, se difundió por todo Occidente y gozó de notable éxito entre los siglos XV y XVIII."
+      }
+     ]
+    },
+    {
+     "titulo": "Difusión, influencia y recuperación del original",
+     "cuando": "siglos XV – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión latina influyó en el esoterismo de Europa occidental desde Marsilio Ficino, en el siglo XV, hasta Tommaso Campanella, en el XVII. Eugenio Garin afirmó que el Picatrix latino es tan indispensable como el Corpus Hermeticum o los escritos de Albumasar para entender una parte destacada de la producción renacentista, incluidas las artes figurativas. El manuscrito conservado en la Biblioteca Británica pasó por varias manos, entre ellas las de Simon Forman, Richard Napier, Elias Ashmole y William Lilly.\n\nEl artículo inglés recoge además las tesis de dos estudiosos sobre su alcance: Martin Plessner sostuvo que un traductor hebreo añadió al texto una definición medieval del experimento científico, con hipótesis, condiciones y comprobación; Avner Ben-Zaken defendió que el Picatrix desempeñó un papel latente pero central en la filosofía de la magia natural renacentista. Hasta alrededor de 1920, los eruditos occidentales solo conocían las versiones castellana, hoy perdida, y latina; fue entonces cuando Wilhelm Printz descubrió la versión árabe."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La autoría del original árabe sigue sin resolverse: la atribución tradicional a Maslama al-Mayriti choca con las fechas del prólogo, y la propuesta alternativa de al-Qurtubi es solo una hipótesis. Tampoco hay acuerdo sobre el título ni sobre la fecha exacta de composición, entre la primera mitad del siglo X y mediados del XI. No se conserva la versión castellana y aquí no se ha abierto ninguna edición del tratado: lo que se dice de su contenido procede de los artículos de Wikipedia. Queda por comprobar hasta qué punto el libro influyó en la magia natural renacentista y si la definición temprana del experimento que Plessner leyó en la versión hebrea permite hablar de una influencia real en el método científico."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -170552,7 +174332,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Prana",
       "url": "https://es.wikipedia.org/wiki/Prana",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Prana",
+      "url": "https://en.wikipedia.org/wiki/Prana",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Luminiferous aether",
+      "url": "https://en.wikipedia.org/wiki/Luminiferous_aether",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -170568,6 +174358,85 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Raíces védicas: el aliento como vida",
+     "cuando": "c. 1500 – 200 a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El prana (prāṇa) es una palabra sánscrita que significa «aliento» o «aire inspirado» y representa la fuerza o energía vital que impregna la realidad en todos los niveles, incluidos los objetos inanimados. La palabra se forma con el prefijo pra- («adelante») y la raíz verbal an («respirar»). El sánscrito tiene palabras para el aire en movimiento, vata o vayu («viento»), y para el aliento, prana, pero no una para el «aire» en sí. En la literatura hindú, el prana se describe a veces como originado en el Sol y como lo que conecta los elementos. Su concepto sería similar al pneuma griego."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La primera mención de la palabra aparece en el Rigveda, el texto más antiguo de la India (mediados del II milenio a. C.), donde significa «respiración» en el sentido de «vida». El himno Purusha, añadido al Rigveda (c. 1500–1000 a. C.), y el Atharvaveda (mismo periodo) vinculan el prana con el aliento, la vida y el viento. El Atharvaveda dice que el prana da y prolonga la vida de las plantas y que, junto con apana, sostiene y fortalece el cuerpo humano. En los primeros textos védicos el corazón era la sede principal del prana. Ya en época védica, antes de las Upanishads, se practicaba un control sencillo de la respiración, aunque no existía aún la palabra pranayama; el Atharvaveda menciona «unir dos respiraciones»."
+      }
+     ]
+    },
+    {
+     "titulo": "Upanishads, cinco aires y canales del cuerpo",
+     "cuando": "c. 800 a. C. – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El prana aparece en las Upanishads y en los textos védicos, que distinguen cinco «aires» vitales. La Chandogya Upanishad (c. 700–500 a. C.) es el primer texto que describe una conexión inseparable entre mente y aliento; la Maitri Upanishad (c. 400–200 a. C.) presenta el pranayama como una parte de un sistema de yoga de seis miembros que probablemente influyó en el de Patanjali. El Bhagavad Gita (c. 200 a. C. – 0 d. C.) describe el yoga de dominio de sí como el sacrificio de las acciones de los sentidos y del prana en el fuego que enciende el conocimiento; en general, la conquista de los sentidos, la mente y el prana se ve como paso esencial hacia el samadhi o como meta del yoga."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los Yoga Sutras de Patanjali (325–425 d. C.) exponen las ocho ramas del yoga, y la cuarta es el pranayama, que implica retener la respiración. En el yoga clásico se busca la cesación de la respiración y se cree que el yogui puede dirigir el aliento a cualquier parte del cuerpo para lograr la retirada de los sentidos, la absorción meditativa o la transferencia de la conciencia. La Nisvasattvasamhita Nayasutra (c. 600–700 d. C.) nombra cinco tipos de prana, los cinco vayus o «vientos»: prana (hacia dentro), apana (hacia fuera), vyana (circulación), udana (cabeza y garganta) y samana (digestión y asimilación). La Wikipedia en español los describe así: prana propiamente dicho, el aire inspirado; udana, en la garganta y que sube; viana, que circula por todo el cuerpo; samana, al nivel del ombligo, esencial para la digestión; y apana, hacia abajo, asociado al flato. El hatha yoga medieval, a menudo basado en el tantra más que en Patanjali, practicaba el pranayama sentado, y las Yoga Upanishads (1700–1750) lo tratan repetidamente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según el Ayurveda y el yoga, el prana circula por una red de canales llamados nadis. El Brhadaranyaka Upanishad menciona 72.000 nadis que salen del corazón; el Katha Upanishad, 101. El modelo más común señala tres principales: Ida, a la izquierda; Pingala, a la derecha; y Sushumna, en el centro, que conecta los chakras desde la base hasta la corona. La Chandogya Upanishad ya describe el aire inspirado circulando por tres nadis. El pranayama Nadi Shodhana, que consiste en tapar alternativamente una y otra fosa nasal al inspirar y espirar, pretende limpiar los nadis y mejorar el flujo del prana. En el sistema de los cinco koshas o envolturas del ser, el prana-maya-kosha es la envoltura energética. La Wikipedia en español advierte de que la asociación de los nadis con la red de arterias y venas no ha sido comprobada.\n\nEl Ayurveda, el tantra y la medicina tibetana describen el prana vayu como el vayu básico del que surgen los demás. El prana se divide en diez funciones: cinco pranas principales y cinco menores (naga, kurma, devadatta, krtala y dhananjaya). El pranayama se usa también en el budismo tibetano para generar calor interior en la práctica del tummo."
+      }
+     ]
+    },
+    {
+     "titulo": "Ocultismo europeo y yoga moderno",
+     "cuando": "siglos XIX – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el ocultismo europeo del siglo XIX, el prana dejó de ser solo el aliento para pasar a designarse como una energía universal invisible e inmedible presente en todo el cosmos, animado o inanimado, que entra en el cuerpo por la respiración; los nadis se reinterpretaron como canales akásicos o etéricos (akasha, «éter» en sánscrito) que recorrían todo el cuerpo y lo renovaban y rejuvenecían. Helena Blavatsky (1831–1891) relacionó los nadis sushumna, ida y pingala con el caduceo de Mercurio y postuló una constitución septenaria del ser humano en la que el prana era uno de los principios. C. W. Leadbeater (1854–1934) describió el prana como una energía que llega en el aire inspirado, corre por los nadis y es usada por el aparato circulatorio y el nervioso; la distinguía del mesmerismo o «magnetismo humano», un fluido propio de los nervios especializado en la médula espinal y formado por energía vital mezclada con kundalini."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el yoga moderno, Genevieve Stebbins incluyó en 1892 una práctica que llamó «respiración yóguica» dentro de su gimnasia respiratoria. Swami Vivekananda, en Raja Yoga (1896), presentó el prana como fuerza vital junto al akasha como materia; escribió que el prana vibra y produce fuerzas físicas como el magnetismo y la gravedad, y que en el cuerpo sus vibraciones generan pensamiento, impulsos nerviosos y aliento. La estudiosa Magdalena Kraler relaciona esa cosmología con la samkhya y señala la influencia del mesmerismo en su idea del prana. Entre 1903 y 1910, William Walker Atkinson escribió sobre respiración yóguica con el seudónimo de Yogi Ramacharaka. En los años veinte y treinta, Yogendra y Krishnamacharya enseñaron pranayama y desarrollaron técnicas de respiración contada con proporciones entre inspiración, retención y espiración."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que todas las culturas antiguas coincidían en una sustancia primordial de la que nace todo —la energía vital, el chi, el prana, el maná—. La versión oficial matiza: hay conceptos parecidos en otras tradiciones, pero no son idénticos entre sí, y los artículos leídos los presentan como comparables, no como prueba de una única sustancia ni de un origen común. Esos mismos artículos sitúan la lectura del prana como energía universal sobre todo en el ocultismo occidental y en el yoga moderno, mientras que en los textos védicos el término significa ante todo aliento y vida."
+      }
+     ]
+    },
+    {
+     "titulo": "El éter y la física moderna",
+     "cuando": "1887 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El éter luminífero fue el medio postulado antiguamente para la propagación de la luz, concebido para explicar cómo una onda podía atravesar el vacío. A lo largo del siglo XIX las cualidades que se le exigían fueron cada vez más contradictorias, y a finales de siglo su existencia estaba en duda. El resultado negativo del experimento de Michelson–Morley (1887) sugirió que no existía, hallazgo confirmado por experimentos posteriores hasta los años veinte. La teoría de la relatividad especial (1905) explicó la propagación de la luz sin necesidad de éter. La ficha resume que la física actual no postula un éter como medio de la luz ni reconoce una energía vital medible."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos sobre el prana lo comparan con conceptos de otras culturas: el pneuma griego, el chi o qi de la medicina china, el maná, el ruh islámico y sufí, el anima latina, el ruach hebreo, el od alemán y el orenda de los pueblos indígenas americanos, entre otros. La ficha advierte de que son conceptos parecidos, no idénticos entre sí; la Wikipedia en español presenta el qui de la medicina tradicional china como el equivalente al prana en esa tradición y como un concepto «semejante»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que todas las culturas antiguas coincidían en una sustancia primordial de la que nace todo —la energía vital, el chi, el prana, el maná— y la identifica con el éter. La versión oficial responde que identificar el prana con el éter es una propuesta, no un hecho comprobado: la física actual no usa el éter como medio de la luz y no reconoce una energía vital medible. Además, que varias tradiciones tengan conceptos parecidos —pneuma, chi, maná— no significa que sean idénticos ni que todas las culturas antiguas coincidieran en una sola sustancia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído ninguna prueba de una energía vital medible ni de que el prana sea el éter: la ficha califica de propuesta la identificación entre ambos, y la Wikipedia en español advierte de que la asociación de los nadis con las arterias y venas no está comprobada. Tampoco consta que todas las culturas antiguas coincidieran en una única sustancia primordial: los artículos solo registran conceptos parecidos, en muchos casos ajenos al hinduismo.\n\nLos estudiosos discuten el sentido original de prana y apana: unos sostienen que prana era la inspiración y apana la espiración; otros, lo contrario. Coinciden en que más tarde pasaron a designar aires o vientos localizados en partes distintas del cuerpo, prana en las superiores y apana en las inferiores. La explicación última de la conexión entre mente y respiración que afirman textos como la Chandogya Upanishad queda fuera de lo comprobado en lo leído."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -170830,30 +174699,105 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Preste Juan",
       "url": "https://es.wikipedia.org/wiki/Preste_Juan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Prester John",
+      "url": "https://en.wikipedia.org/wiki/Prester_John",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Carta del Preste Juan",
+      "url": "https://es.wikipedia.org/wiki/Carta_del_Preste_Juan",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "La leyenda",
-     "nivel": "hecho",
-     "texto": "Los relatos europeos medievales hablaban de un rey y sacerdote cristiano en Oriente, nestoriano, que gobernaba una nación perdida entre paganos y musulmanes, a veces descendiente de los Reyes Magos."
+     "titulo": "Los primeros rumores y la crónica de Otón de Frisinga",
+     "cuando": "1071 – 1145",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La leyenda nació en tiempos de las cruzadas, cuando los cristianos europeos esperaban recuperar Tierra Santa de manos de los musulmanes; en 1071 Jerusalén había sido conquistada por los turcos selyúcidas. Los relatos populares en Europa entre los siglos XII y XVII hablaban de un rey y sacerdote cristiano nestoriano, a veces descendiente de los Reyes Magos, que gobernaba una nación cristiana perdida entre paganos y musulmanes en Oriente.\n\nLa fuente inglesa añade que el relato comenzó a principios del siglo XII con noticias de visitas de un arzobispo de la India a Constantinopla y de un patriarca de la India a Roma en tiempos del papa Calixto II, de veracidad dudosa y transmitidas de segunda mano. Lo cierto es que el cronista alemán Otón de Frisinga recogió en su «Chronicon» de 1145 que el año anterior había conocido en Viterbo, en la corte del papa Eugenio III, a Hugo, obispo de Jabala (Siria). Hugo era enviado del príncipe Raimundo de Antioquía para pedir ayuda occidental contra los sarracenos tras el sitio de Edesa, y su consejo impulsó al papa a convocar la Segunda Cruzada. Hugo contó que un cristiano nestoriano, sacerdote y rey a la vez, llamado Preste Juan, había recuperado la ciudad de Ecbatana en una gran batalla contra los reyes hermanos de Media y Persia, los Samiardos; después habría partido hacia Jerusalén, pero las aguas crecidas del Tigris le obligaron a volver. Su riqueza se mostraba en un cetro de esmeralda y su santidad en su descendencia de los Tres Reyes Magos."
+      }
+     ]
     },
     {
-     "titulo": "Su recorrido",
-     "nivel": "hecho",
-     "texto": "La leyenda nació en tiempos de las cruzadas, cuando se esperaba ayuda para recuperar Tierra Santa, tomada por los selyúcidas, y circuló entre los siglos XII y XVII; el reino se buscó en Asia y después en Etiopía."
+     "titulo": "La Carta del Preste Juan",
+     "cuando": "h. 1165",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha hace partir la leyenda de una carta, probablemente falsa, que circuló por Europa hacia 1165 dirigida al emperador bizantino Manuel I Comneno; en ella el Preste Juan es un rey cristiano de Oriente, guardián del sepulcro del apóstol Tomás. Los historiadores la consideran una leyenda, ligada quizá a la Iglesia de Oriente.\n\nSegún la fuente inglesa, hacia 1165 empezaron a circular copias de lo que era probablemente una carta falsificada del Preste Juan, supuestamente dirigida al emperador bizantino Manuel I Comneno por un descendiente de uno de los Reyes Magos y rey de la India. La Wikipedia en español sobre la carta la llama texto apócrifo y señala que la historiografía moderna la considera un fraude medieval de origen occidental, probablemente obra de un autor culto que mezcló fuentes bíblicas, textos apócrifos como los Hechos de Tomás y literatura de maravillas como el Romance de Alejandro. Se especula que pudiera nacer en círculos próximos a la corte imperial o en ambientes monásticos europeos con fines propagandísticos.\n\nEn la carta el Preste Juan se presenta como «rey de reyes» y «señor de las tres Indias», descendiente de uno de los Reyes Magos, y describe un vasto imperio cristiano abundante en metales preciosos, maravillas naturales y criaturas prodigiosas, donde reinaban la armonía entre poder espiritual y temporal y una sociedad ideal sin pobreza, delito ni vicios morales. Dice tener bajo su mando setenta y dos reyes tributarios y setenta y dos provincias, y extiende su imperio desde el lugar de sepultura del apóstol santo Tomás hasta el desierto babilónico cercano a la Torre de Babel. Figuran en la misiva elefantes y dromedarios junto a grifos, pigmeos, cíclopes y cinocéfalos, un mar de arena y un río de piedras, y una fuente al pie del monte Olimpo que devuelve la juventud. En el palacio de ébano y piedras preciosas había un espejo mágico custodiado por miles de soldados que permitía vigilar todas las provincias; el soberano, que se dice protector de los cristianos desfavorecidos, anuncia su intención de marchar al Santo Sepulcro para combatir a los enemigos de la fe y adopta el humilde título de «preste», sacerdote, por respeto a la jerarquía eclesiástica.\n\nEl texto se consideró auténtico durante gran parte de la Edad Media, se tradujo a numerosas lenguas vernáculas y al hebreo y circuló con múltiples variantes y añadidos durante siglos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que distintos soberanos de los siglos XII a XVII —Manuel Comneno, Federico Barbarroja, Alejandro III, Alfonso Enríquez y Luis VII— tuvieron contacto con un líder espiritual real llamado Preste Juan, descendiente de Salomón y de la reina de Saba, que tenía un reino riquísimo, y que las cartas llevaban símbolos alquímicos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial advierte de que la ascendencia de Salomón y Saba no figura en las fuentes. Los artículos leídos lo hacen descender de los Reyes Magos y no mencionan símbolos alquímicos en la carta; tampoco recogen contactos con Federico Barbarroja, Alfonso Enríquez o Luis VII, y documentan solo la carta recibida por Manuel I en 1165 y el envío de una respuesta por Alejandro III en 1177."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, varios soberanos entre los siglos XII y XVII, como Manuel Comneno o Federico Barbarroja, tuvieron contacto con un líder espiritual real, identificado con el Gran Kan."
+     "titulo": "La respuesta de Alejandro III y el espejismo mongol",
+     "cuando": "1177 – siglo XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 27 de septiembre de 1177 el papa Alejandro III envió una carta a Preste Juan por medio de su médico personal, Felipe; nada más se sabe de él, y lo más probable es que no regresara con noticias del Preste Juan. La carta siguió circulando y acumulando añadidos con cada copia.\n\nEn 1221 el obispo de Acre, Jacques de Vitry, volvió de la fracasada Quinta Cruzada con la noticia de que el rey David de la India, hijo o nieto del Preste Juan, había movilizado sus ejércitos contra los sarracenos, había conquistado Persia —entonces bajo dominio jorezmita— y avanzaba hacia Bagdad, con la intención de reconquistar Jerusalén. El gran rey que había conquistado Persia resultó ser el gobernante mongol tengrista Gengis Kan. La fuente inglesa explica que el vínculo entre el Preste Juan y Gengis Kan se elaboró entonces: el Preste se identificó con Toghrul, padre adoptivo de Gengis y rey de los keraitas, conocido por el título chino de Ong Kan. Toghrul fue un monarca cristiano nestoriano derrotado por Gengis Kan: lo había acogido tras la muerte de Yesugei y fue uno de sus primeros aliados, pero se enemistaron cuando rechazó casar a su hijo y a su hija con los hijos del kan, y la guerra estalló en 1203.\n\nLa leyenda impulsó las embajadas y misiones cristianas a los mongoles, entre ellas las de los franciscanos Giovanni da Pian del Carpine en 1245 y Guillermo de Rubruk en 1253. La fuente española recuerda que en 1218 Gengis Kan derrotó a Kuchlug, un kan nestoriano de la tribu naiman que gobernaba el kanato de Jara-Jitai, y que ya en el siglo XIII apenas había tolerancia para los cristianos y los nestorianos estaban en decadencia por el ascenso de Gengis Kan. Marco Polo, Jean de Joinville y Odorico de Pordenone presentaron un Preste Juan más terrenal; Marco Polo cuenta que la guerra con Gengis Kan empezó cuando este pidió la mano de la hija del Preste, y que en ella el Preste pereció."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que aquel soberano era un personaje real, identificado con el Gran Kan."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial advierte de que la identidad con el Gran Kan no figura en las fuentes; los artículos leídos explican el vínculo con Toghrul, el Ong Kan, no con el Gran Kan."
+      }
+     ]
+    },
+    {
+     "titulo": "De la India a Etiopía",
+     "cuando": "h. 1250 – 1487",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde el principio se creyó que el Preste Juan vivía en la India; los relatos sobre el éxito evangelizador de los cristianos nestorianos en ese país y los viajes del apóstol Tomás, documentados en los Hechos de Tomás, fueron probablemente las primeras semillas de la leyenda. Los escritores medievales hablaban de «tres Indias», y sin conocimientos reales del océano Índico a veces incluían Etiopía entre ellas. Según la fuente inglesa, la idea de situar al Preste Juan en Etiopía entró en la conciencia colectiva hacia 1250.\n\nEn 1306 treinta embajadores etíopes del emperador Wedem Arad llegaron a Europa, y en el relato de su visita se mencionó al Preste Juan como patriarca de su Iglesia. Hacia 1329 el dominico Jordanus, en su «Mirabilia Descripta», recogía historias sobre el rey de la «Tercera India» al que los europeos llamaban Preste Juan. En 1428 los reyes de Aragón y Etiopía negociaban un posible matrimonio estratégico. En 1441, cuando los embajadores del emperador Zara Yaqob asistieron al Concilio de Florencia, se sorprendieron de que los prelados les pidieran presentarse como representantes de su monarca Preste Juan: en la lista de nombres de Zara Yaqob no figuraba ese título. El 7 de mayo de 1487 dos enviados portugueses, Pêro da Covilhã y Afonso de Paiva, salieron por tierra para buscar la ruta marítima a la India e informarse sobre el Preste Juan; Covilhã llegó a Etiopía, donde fue bien recibido pero le prohibieron marcharse.\n\nEl reino fue objetivo de una búsqueda que disparó la imaginación de generaciones de aventureros y, según la fuente española, representaba para los cristianos europeos un símbolo de la universalidad de la Iglesia."
+      }
+     ]
+    },
+    {
+     "titulo": "Los portugueses y el Preste Juan etíope",
+     "cuando": "1507 – 1520",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1507 se enviaron más embajadas después de que los portugueses tomaran la isla de Socotra. La reina regente de Etiopía Eleni envió al embajador Mateus al rey Manuel I de Portugal y al papa en busca de una coalición frente a la expansión musulmana; Mateus llegó a Portugal vía Goa y regresó con una embajada portuguesa junto con el sacerdote Francisco Álvares en 1520. El libro de Álvares, que incluía el testimonio de Covilhã, la «Verdadeira Informação das Terras do Preste João das Indias», fue el primer relato directo de Etiopía y aumentó grandemente el conocimiento europeo del país. Cuando el emperador Lebna Dengel y los portugueses establecieron contacto diplomático en 1520, Preste Juan era el nombre con el que los europeos conocían al emperador de Etiopía; los etíopes, en cambio, nunca llamaron así a su emperador."
+      }
+     ]
+    },
+    {
+     "titulo": "El desengaño y el final de la búsqueda",
+     "cuando": "siglos XVII – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XVII académicos como el orientalista alemán Hiob Ludolf demostraron que no existía una conexión auténtica entre el Preste Juan y los monarcas etíopes, y la búsqueda del rey fabuloso cesó poco a poco. La fuente inglesa añade que la mayoría de los expertos modernos sostiene que la leyenda se adaptó a Etiopía como antes se había proyectado sobre Ong Kan y Asia central, y que los especialistas en historia etíope han mostrado que allí no era ampliamente conocida hasta que los portugueses rodearon África. En 1751 el franciscano checo Remedius Prutky preguntó al emperador Iyasu II sobre esa identificación; el emperador se mostró asombrado y le dijo que los reyes de Abisinia nunca habían tenido costumbre de llamarse con ese nombre. Según la nota de Richard Pankhurst, es la primera declaración registrada de un monarca etíope sobre la leyenda, y es probable que desconocieran el título hasta entonces."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Se considera una leyenda; en lo leído no consta ningún contacto con un personaje real ni su identidad con un kan."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se considera una leyenda: en lo leído no consta ningún contacto con un personaje real ni su identidad con el Gran Kan. La versión oficial advierte de que ni la ascendencia de Salomón y la reina de Saba ni la identidad con el Gran Kan figuran en las fuentes. Los artículos leídos lo hacen descender de los Reyes Magos, no de Salomón y Saba, y no mencionan símbolos alquímicos en las cartas; tampoco recogen contactos con Federico Barbarroja, Alfonso Enríquez o Luis VII. Se discute quién escribió la carta, aunque se tiene por falsa y de origen occidental. La fuente española recuerda leyendas que lo identifican con Juan el Apóstol y dice que el Preste Juan podría haber sido alguno de los monarcas de la Etiopía cristiana, sin pruebas en lo leído."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -171306,12 +175250,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Aether (classical element)",
       "url": "https://en.wikipedia.org/wiki/Aether_(classical_element)",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Chemistry World: The old alchemical elements",
       "url": "https://www.chemistryworld.com/opinion/the-last-retort/3005637.article",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Quintaesencia",
+      "url": "https://es.wikipedia.org/wiki/Quintaesencia",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Michelson–Morley experiment",
+      "url": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -171327,6 +175281,97 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antes de Aristóteles: el aire puro y el mito",
+     "cuando": "Antigüedad griega – siglo IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el griego homérico, αἰθήρ (aithḗr) designaba el aire puro y fresco o el cielo despejado; se lo imaginaba como la esencia pura que respiraban los dioses y llenaba el lugar donde habitaban, de modo análogo al aire que respiran los mortales. La palabra se relaciona con «arder, brillar» y también se personificaba en el dios Aether, hijo de Érebo y de la Noche en la mitología griega.\n\nEn el Timeo (58d), Platón menciona al hablar del aire una clase muy transparente llamada aether, pero por lo demás adoptó el sistema clásico de los cuatro elementos. Su discípulo Aristóteles coincidió con él en ese punto y advirtió además que a veces el fuego se había confundido con el éter."
+      }
+     ]
+    },
+    {
+     "titulo": "Aristóteles añade el quinto elemento",
+     "cuando": "Siglo IV a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su tratado Sobre el cielo, Aristóteles introdujo un elemento nuevo, «primero», junto a los cuatro de la filosofía jonia. Los cuatro elementos terrestres estaban sujetos al cambio y se movían de forma natural en línea recta; el primero, situado en las regiones celestes y en los astros, se movía circularmente y no tenía ninguna de sus cualidades: ni era caliente ni frío, ni húmedo ni seco. Solo podía cambiar de lugar, se movía naturalmente en círculo y no tenía movimiento contrario o antinatural. Los comentaristas posteriores empezaron a llamarlo quinto elemento y también éter, palabra que Aristóteles había usado en Sobre el cielo y en la Meteorología.\n\nSegún Aristóteles, esferas celestes hechas de éter sostenían a las estrellas y a los planetas; su movimiento circular natural explicaba las órbitas observadas de unos y otras como círculos perfectos. Esta es la versión oficial del origen del quinto elemento que después se llamó quinta esencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Quintaesencia y alquimia medieval",
+     "cuando": "Siglos III – XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los filósofos escolásticos medievales concedieron al éter cambios de densidad: los cuerpos de los planetas se tenían por más densos que el medio que llenaba el resto del universo. Ya en el siglo III, Plotino lo había descrito como penetrante e inmaterial, y mucho después Robert Fludd dijo que era «más sutil que la luz».\n\nLos alquimistas medievales dieron al quinto elemento el nombre latino de quintaesencia. La consideraban un medio semejante o idéntico al que formaba los cuerpos celestes, con escasa presencia en la esfera terrestre; precisamente por eso la Tierra podía recibir la influencia de los astros. El sistema elemental medieval sumaba a los cuatro elementos clásicos y al éter o quintaesencia dos principios químicos representativos de los metales: el azufre, caracterizado por la combustibilidad, y el mercurio, que contenía el principio ideal de las propiedades metálicas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La doctrina se desarrolló en el siglo XIV en un texto atribuido a Ramon Llull, The testament of Lullius, y se difundió con rapidez por Europa. La alquimia medicinal buscó aislar la quintaesencia e incorporarla a medicinas y elixires: al ser pura y celestial, se pensaba que tomarla libraba de impurezas y enfermedades. El Libro de la quintaesencia, traducción inglesa del siglo XV de un texto continental, la prescribía como remedio para muchas dolencias y describe un procedimiento para obtenerla: destilar alcohol siete veces. Con el tiempo, «quintaesencia» pasó a ser sinónimo de los elixires, de la alquimia medicinal y de la propia piedra filosofal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa el éter, hasta mediados del siglo XIX, en un marco iniciático: sería el quinto elemento capaz de ligar entre sí lo sólido, lo líquido, lo gaseoso y lo ígneo. Alquimistas y espagiristas andarían tras él separando las propiedades esenciales que atribuían a minerales y vegetales."
+      }
+     ]
+    },
+    {
+     "titulo": "El éter de la física moderna",
+     "cuando": "Década de 1670 – 1880",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A partir de la década de 1670, Isaac Newton recurrió a la idea del éter para ajustar las observaciones a las reglas mecánicas de su física; en sus Principia (1687) lo describió como un medio intermedio y luego cambió su explicación de la gravedad. En 1682 Jakob Bernoulli propuso que la dureza de los cuerpos dependía de la presión del éter. Durante los siglos XVII y XVIII, las teorías del éter se usaron también para explicar la propagación de la luz y de las fuerzas electromagnéticas y gravitatorias. El éter de la física moderna tenía poco en común con el elemento clásico del que tomó el nombre.\n\nEn el siglo XIX se pensaba que la luz, al viajar por el vacío, necesitaba un medio que hiciera de soporte a sus ondas, como el aire para el sonido: era el éter luminífero. La teoría ondulatoria de Christiaan Huygens lo imaginaba como un medio omnipresente, perfectamente elástico y de densidad nula que transmitía ondas longitudinales; más tarde se demostró que las ondas de luz eran transversales. Las ecuaciones de Maxwell y la obra posterior de Einstein y de Broglie prescindieron de la existencia y de la necesidad del éter."
+      }
+     ]
+    },
+    {
+     "titulo": "Michelson–Morley: buscar el éter con interferometría",
+     "cuando": "1881 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1881 Albert A. Michelson construyó un prototipo de interferómetro: un espejo semirreflectante dividía la luz en dos haces perpendiculares que, tras reflejarse en espejos, se recombinaban produciendo franjas de interferencia. Como el aparato no tenía todavía precisión suficiente, el resultado no fue concluyente. En 1885 comenzó su colaboración con Edward W. Morley. Entre abril y julio de 1887, ambos realizaron en el sótano de un edificio de Cleveland un experimento mejorado: la luz recorría ida y vuelta brazos de 11 metros y el aparato, montado sobre una piedra que flotaba en una cubeta de mercurio, podía girar para orientarse en todas las direcciones respecto al supuesto «viento de éter». Publicaron los resultados en noviembre de aquel año."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El experimento comparaba la velocidad de la luz en direcciones perpendiculares para detectar el movimiento de la Tierra a través del éter luminífero. El resultado fue negativo: no se halló diferencia significativa entre ambos recorridos. El desplazamiento máximo observado fue de 0,02 franjas, frente a las 0,40 que se esperaban; los autores lo atribuyeron a un error experimental y concluyeron que la velocidad relativa al éter era menor de una sexta parte de la esperada, compatible con cero. Hoy se considera la primera prueba fuerte contra algunas teorías del éter y el inicio de una línea de investigación que llevó a la relatividad especial. Los experimentos del tipo Michelson–Morley se repitieron con precisión creciente."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma corriente subraya que Michelson y Morley emplearon otro método, la interferometría, y que el objeto de su búsqueda no guarda relación alguna con el éter del que hablan los iniciados. La fuente oficial coincide en la distancia, aunque matiza que el éter de la física moderna tomó prestado el nombre del elemento clásico y tenía «poco que ver» con él."
+      }
+     ]
+    },
+    {
+     "titulo": "Del espacio-tiempo a la quintaesencia cósmica",
+     "cuando": "1905 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La relatividad especial mostró que las ecuaciones de Maxwell no necesitaban el éter para transmitir las fuerzas electromagnéticas, y Einstein señaló que su propia teoría general de la relatividad, al atribuir propiedades físicas al espacio vacío, podía concebirse también como una clase de éter; aclaró que no creía que pudiera aplicársele la idea de movimiento. Los manuales actuales describen el espacio-tiempo con esas propiedades y no rehabilitan el éter electromagnético. Algunos físicos han propuesto reintroducir el concepto de éter para corregir supuestas deficiencias de los modelos actuales.\n\nEn cosmología, la palabra «quintaesencia» designa hoy una forma hipotética de energía del vacío que se postula para explicar la expansión acelerada del universo. Si su parámetro w es menor que −1/3, actúa como un campo repulsivo, el mismo efecto que se atribuye a la energía oscura. Algunos modelos de energía oscura se han llamado así en homenaje al elemento clásico."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas hoy presenta el éter clásico como un saber iniciático ni menciona a los espagiristas como buscadores de ese elemento unificador. Los artículos consultados describen la alquimia medieval como una búsqueda de la quintaesencia para medicinas y elixires, no como una doctrina de los cuatro estados de la materia. Esa lectura del éter queda, por tanto, sin comprobación en lo consultado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierta también la relación entre nombres y conceptos: el éter de los cielos de Aristóteles, la quintaesencia de los alquimistas, el éter luminífero de la física moderna y la quintaesencia cosmológica comparten nombre o prestigio, pero las fuentes insisten en que no son la misma cosa. La quintaesencia cosmológica es, además, una hipótesis actual sobre la energía oscura y no el quinto elemento clásico."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -171700,17 +175745,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Saturnales",
       "url": "https://es.wikipedia.org/wiki/Saturnales",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Sol Invictus",
       "url": "https://es.wikipedia.org/wiki/Sol_Invictus",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Saturnalia",
       "url": "https://en.wikipedia.org/wiki/Saturnalia",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Navidad",
+      "url": "https://es.wikipedia.org/wiki/Navidad",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -171735,24 +175785,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La fiesta",
-     "nivel": "hecho",
-     "texto": "Fiesta romana en honor de Saturno, probablemente ligada al fin de la siembra de invierno, cuando descansaba toda la familia campesina, esclavos incluidos."
+     "titulo": "Una fiesta para Saturno",
+     "cuando": "hacia 217 a. C. – siglo I",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las saturnales eran una de las grandes festividades romanas, en honor de Saturno, dios de la agricultura. Se introdujeron alrededor del 217 a. C. para levantar la moral de los ciudadanos tras la derrota ante los cartagineses en el lago Trasimeno. Probablemente celebraban el final de los trabajos del campo, tras la siembra de invierno, cuando la familia campesina, esclavos domésticos incluidos, tenía tiempo de descansar.\n\nSe celebraban oficialmente el 17 de diciembre, día de la consagración del templo de Saturno en el Foro romano, con sacrificios, un banquete público y el grito multitudinario «Io, Saturnalia». El poeta Catulo la llamó «el mejor de los días». Augusto y Calígula intentaron en vano reducir los días de celebración; a finales del siglo I las vacaciones judiciales se prolongaron a cinco días."
+      }
+     ]
     },
     {
-     "titulo": "Historia",
-     "nivel": "hecho",
-     "texto": "Se celebraba oficialmente el 17 de diciembre, con sacrificios, banquete público y el grito «Io, Saturnalia», y de modo popular se alargaba hasta el 23, con regalos y relajación de las normas sociales. Se reforzó tras la derrota del lago Trasimeno. Macrobio dedicó a ella sus «Saturnales», donde expone un monoteísmo solar."
+     "titulo": "Siete días de inversión de papeles",
+     "cuando": "17 – 23 de diciembre",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De forma no oficial, la fiesta se alargaba siete días, del 17 al 23 de diciembre. Las casas se decoraban con plantas y se encendían velas; amigos y familiares se intercambiaban regalos, al principio velas o figurillas de barro. Los esclavos eran a menudo liberados de sus obligaciones y, en algunos casos, cambiaban papeles con sus dueños. El ambiente era de carnaval y relajación de las normas sociales.\n\nEl escritor Macrobio dedicó a la fiesta sus Saturnales, obra en la que expone un monoteísmo solar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en las Saturnales la fiesta principal de las élites, oculta bajo el calendario cristiano. La misma lectura sostiene que su culto era solar y luciferino, de carácter sacrificial, y que el carnaval veneciano repite la Saturnalia. Quienes defienden esta interpretación dicen apoyarse en Macrobio —las Saturnales y el Comentario al sueño de Escipión— y en Luciano."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, es la fiesta principal de las élites, oculta bajo el calendario cristiano; Cristo no nació en diciembre, la fecha viene del Sol Invicto y la mitra papal remite a Mitra."
+     "titulo": "Sol Invicto y la fecha de Navidad",
+     "cuando": "274 – siglo IV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sol Invictus fue el dios solar oficial del Imperio romano tardío. Aureliano reactivó su culto en 274 y lo promovió como divinidad suprema; su templo se consagró el 25 de diciembre de 274. Según algunos investigadores, ese año instituyó la fiesta del Dies Natalis Solis Invicti del 25 de diciembre, coincidente con el solsticio de invierno; la mayoría de historiadores sitúan así el Natalis Invicti que aparece en el Cronógrafo del 354, cuya sección solar se fecha hacia 336. La evidencia anterior a mediados del siglo IV es limitada, y hay estudiosos que retrasan la fiesta solar inequívoca hasta la época de Juliano (362), por lo que discuten si Aureliano la creó.\n\nLa Navidad se celebra el 25 de diciembre. Según la fuente consultada, a principios del siglo IV la Iglesia fijó esa fecha, nueve meses después de la Anunciación del 25 de marzo, y el Nuevo Testamento no registra la fecha del nacimiento de Jesús. Una hipótesis muy extendida afirma que la Iglesia eligió el 25 de diciembre para apropiarse de la fiesta del Sol Invicto; el investigador Steven Hijmans señala en cambio que la evidencia clara de esa fiesta solar es unos treinta años posterior a la Navidad y sugiere que el culto pagano pudo reaccionar al cristiano."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien niega que Cristo naciera en diciembre y sostiene que la fecha del 25 de diciembre procede del culto al Sol Invicto."
+      }
+     ]
+    },
+    {
+     "titulo": "Mitra y la mitra papal",
+     "cuando": "274 – siglo IV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sol Invictus desempeñó un papel destacado en los misterios mitraicos, donde fue identificado con Mitra. La relación entre ese Sol Invictus de carácter mitraico y el culto público del mismo nombre sigue siendo incierta y, quizá, inexistente."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la mitra papal remite a Mitra."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La cercanía de las fechas con la Navidad y el Sol Invicto es tema conocido; los estudiosos discuten desde cuándo consta la fiesta solar del 25. En los pasajes buscados no aparece una celebración de élites ni la relación entre mitra y Mitra."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cercanía de fechas entre las Saturnales, el culto al Sol Invicto y la Navidad es un asunto conocido, pero los estudiosos discuten desde cuándo consta la fiesta solar del 25 de diciembre: parte de la evidencia clara no va más allá de la época de Juliano, treinta años después de la Navidad registrada en el calendario de 336, y hay quien ve en el culto solar una reacción al cristianismo. La fecha exacta del nacimiento de Jesús no está registrada en el Nuevo Testamento.\n\nEn los pasajes leídos no aparece una celebración propia de las élites ni la relación entre la mitra papal y Mitra, ni datos sobre el carnaval veneciano o el supuesto carácter luciferino y sacrificial del culto. Que Mitra fuera identificado con Sol Invicto en los misterios mitraicos consta; la relación de ese culto con el Sol Invicto público sigue siendo incierta."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -174353,12 +178444,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Theurgy",
       "url": "https://en.wikipedia.org/wiki/Theurgy",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Archai (Univ. de Coímbra): Theurgy and transhumanism",
       "url": "https://impactum-journals.uc.pt/archai/article/download/1984-249X_29_5/6200",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (en): Astrology",
+      "url": "https://en.wikipedia.org/wiki/Astrology",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Alchemy",
+      "url": "https://en.wikipedia.org/wiki/Alchemy",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -174378,6 +178479,111 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Raíces: astrología y alquimia antes de Roma",
+     "cuando": "siglo XIX a. C. – siglo I d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La astrología es un conjunto de prácticas adivinatorias que proponen discernir asuntos humanos y terrestres en las posiciones aparentes de los astros; hoy se la considera pseudociencia. Nació de sistemas de calendario usados para prever estaciones e interpretar los ciclos celestes como signos. La astrología occidental remonta sus raíces a Mesopotamia entre los siglos XIX y XVII a. C.; la evidencia más antigua indiscutida de un sistema integrado son los registros de la primera dinastía de Babilonia (1950–1651 a. C.). Los babilonios veían los fenómenos celestes como signos posibles, no como causas. En Egipto helenístico, tras la conquista de Alejandro (332 a. C.), Alejandría mezcló la astrología babilónica con la de los decanos egipcios y produjo la astrología horoscópica; Tolomeo escribió allí el Tetrabiblos, base de la astrología occidental. En Roma se asoció con la «sabiduría caldea»: Augusto la usó para legitimar sus derechos imperiales y Tiberio fue el primer emperador con astrólogo de corte."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La alquimia es una antigua rama de la filosofía natural, tradición filosófica y protocientífica practicada en China, la India, el mundo musulmán y Europa. Tuvo tres grandes ramas, al parecer independientes en sus comienzos: la china, ligada al taoísmo; la india o rasayana, ligada a las religiones dhármicas; y la occidental, mediterránea, cuyo centro pasó de Egipto grecorromano al mundo musulmán y a Europa. Buscaba purificar y perfeccionar materiales: transmutar metales vulgares en nobles, sobre todo oro, elaborar un elixir de inmortalidad o panaceas, y perfeccionar el cuerpo y el alma en la «gran obra»; la piedra filosofal se vinculaba a esos proyectos. La alquimia occidental se atestigua por primera vez en textos pseudepígrafos de Egipto grecorromano de los primeros siglos d. C., con Alejandría como centro. Zosimos de Panópolis, el primer alquimista históricamente atestiguado (hacia 300), sostenía que el arte se remontaba al Egipto faraónico, donde era propio de la clase sacerdotal; el artículo advierte de que hay poca o ninguna prueba de esa afirmación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los alquimistas occidentales partían de la idea griega, de Empédocles y de Aristóteles, de que todo estaba formado por cuatro elementos —tierra, aire, agua y fuego—, cada uno con una esfera a la que tendía a volver. Los textos técnicos del Corpus Hermético, cuyas partes más antiguas pueden remontarse a los siglos II–III a. C., trataban de alquimia, astrología, medicina, farmacología y magia. La alquimia china estaba ligada a la medicina y al taoísmo; la india, al rasayana y al mercurio, con metas de inmortalidad y cuerpo divino."
+      }
+     ]
+    },
+    {
+     "titulo": "La teúrgia neoplatónica",
+     "cuando": "siglo II a. C. – siglo IV d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teúrgia (theourgía, «obra divina») fue la práctica ritual del neoplatonismo tardío, ligada sobre todo a Jámblico (hacia el 300 d. C.). La primera constancia del término está en los Oráculos Caldeos, obra neoplatónica de mediados del siglo II. Se cuenta entre las dos grandes ramas de las artes mágicas, junto a la magia práctica o taumaturgia, y designa la invocación de deidades para lograr la henosis, la unión con lo divino, y el perfeccionamiento de uno mismo. Plotino recomendaba la contemplación a quien quisiera practicarla; Jámblico, discípulo de Anatolio y asociado de Porfirio, desarrolló una forma más ritualista y la describió en Sobre los misterios de los egipcios, caldeos y asirios como una cosmogonía ritual, una recreación del proceso creador divino. Para él lo trascendente está más allá de la razón y no se alcanza solo con el pensamiento: hay que recuperar la esencia divina siguiendo sus «firmas» a través de los niveles del ser, con símbolos materiales primero y prácticas mentales y espirituales después."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ficha destaca que Jámblico distinguía la teúrgia de la hechicería y que los teúrgos practicaban también la astrología. El artículo sobre astrología señala que hacia el siglo I a. C. había dos variedades: una que usaba horóscopos para describir pasado, presente y futuro, y otra «teúrgica», centrada en la ascensión del alma hacia las estrellas. El emperador Juliano (332–363), neoplatónico, favoreció la teúrgia ritual con sacrificios y oraciones, influido por Jámblico, y quiso sustituir el cristianismo por un paganismo neoplatónico; murió antes de lograrlo. Proclo, hacia el 480, definió la teúrgia como una potencia superior a toda sabiduría humana que abarca la adivinación, las iniciaciones purificadoras y todas las operaciones de la posesión divina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta las enseñanzas iniciáticas como un reparto de tres ciencias: la astrología, propia de la esfera supralunar; la alquimia, propia de la esfera sublunar, donde el éter se divide en los cuatro elementos; y la teúrgia o magia, orientada a alterar la realidad. Sostiene además que ese saber lo tenía la casta sacerdotal al servicio de los reyes. La versión oficial advierte de que ese reparto en tres ciencias por esferas no aparece así en las fuentes de referencia consultadas: lo leído confirma por separado la astrología, la alquimia y la teúrgia, y que había una astrología teúrgica orientada a la ascensión del alma hacia las estrellas."
+      }
+     ]
+    },
+    {
+     "titulo": "Transmisión medieval: del mundo islámico a las escuelas latinas",
+     "cuando": "siglos VIII – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la conquista de Alejandría en el siglo VII, la astrología pasó a estudiosos islámicos y los textos helenísticos se tradujeron al árabe y al persa. El califa abasí Al-Mansur fundó Bagdad como centro de saber, con la Casa de la Sabiduría; allí trabajaron traductores como Mashallah y Sahl ibn Bishr, cuyos textos influyeron en astrólogos europeos posteriores. En el siglo XII los textos árabes se importaron a Europa y se tradujeron al latín; el Tetrabiblos de Tolomeo fue vertido al latín por Platón de Tívoli en 1138. El judío Abraham Ibn Ezra (1089–1164), nacido en Tudela, escribió tratados de horoscopia, astrología electoral y médica e hizo de puente entre la tradición árabe y la latina. Tomás de Aquino siguió a Aristóteles al afirmar que los astros rigen el cuerpo «sublunar» imperfecto, mientras reservaba a Dios el gobierno del alma."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el mundo islámico, los trabajos atribuidos a Jabir ibn Hayyan (fines del siglo IX y comienzos del X) dieron a la alquimia un nuevo enfoque experimental: describían procesos y aparatos, clasificaban las sustancias y explicaban las propiedades de los metales por cuatro cualidades —calor, frío, sequedad y humedad—. Desde el siglo IX hasta el XIV, químicos y filósofos musulmanes como Al-Kindi, Al-Biruni, Avicena e Ibn Jaldún criticaron la idea de transmutar los metales. La alquimia entró en la Europa latina el 11 de febrero de 1144, cuando Robert de Chester terminó su traducción del Liber de compositione alchemiae; en el siglo XII florecieron las traducciones en Toledo. En el siglo XIII Alberto Magno y Roger Bacon sistematizaron ese saber; Bacon consideraba la alquimia y la astrología partes importantes de la filosofía natural y de la teología. Hacia finales del siglo XIII la alquimia era ya un sistema estructurado, con la idea del macrocosmos y el microcosmos, los cuatro elementos y un lenguaje cifrado. El papa Juan XXII prohibió en 1317 las falsas promesas de transmutación, y en 1404 Enrique IV de Inglaterra prohibió multiplicar metales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La astrología fue durante la Edad Media una tradición académica y convivió estrechamente con la astronomía, la meteorología, la medicina y la alquimia. No faltaron críticas: Nicole Oresme rechazó en el siglo XIV la astrología electoral y la determinación de la voluntad humana por los astros, y a finales del siglo XV Giovanni Pico della Mirandola atacó la astrología en sus Disputaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Renacimiento y cortes: sabios al servicio del poder",
+     "cuando": "siglos XV – XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Renacimiento se recuperaron los fundamentos herméticos y platónicos de la alquimia. Marsilio Ficino tradujo al latín el Corpus Hermético a finales del siglo XV; Heinrich Cornelius Agrippa (1486–1535) intentó fundir en su De Occulta Philosophia la cábala, el hermetismo y la alquimia, y Paracelso (1493–1541) apartó la alquimia de la búsqueda de oro y la orientó a la medicina y a los remedios químicos. John Dee (1527–1608) siguió la tradición ocultista de Agrippa: fue astrólogo y consejero de Isabel I y escribió en 1564 su Monas Hieroglyphica, que presentaba la alquimia como una astronomía terrestre, conforme al principio «así arriba, así abajo». Los alquimistas eran contratados por la élite para minería, medicina, productos químicos, metales o gemas; el emperador Rodolfo II recibió y patrocinó a varios en su corte de Praga, entre ellos Dee y su asociado Edward Kelley. El propio Tycho Brahe tenía un laboratorio de alquimia en su observatorio de Uraniborg."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La astrología era práctica habitual entre los sabios del Renacimiento. John Dee fue astrólogo personal de Isabel I; Gerolamo Cardano levantó el horóscopo de Eduardo VI; Catalina de Médici pagó a Nostradamus en 1566 para verificar la predicción de la muerte de Enrique II; Tycho Brahe, Kepler y Galileo ejercieron como astrólogos de corte, y Giordano Bruno murió en la hoguera en 1600. La frontera entre astrología y astronomía no estaba clara, y los avances astronómicos se justificaban a menudo por el deseo de mejorar la precisión astrológica. Se publicaban efemérides y almanaques para la medicina y la siembra. Kepler creía en armonías entre lo terrestre y lo celeste, pero despreciaba la mayoría de las prácticas de los astrólogos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que taumaturgos como Athanasius Kircher y John Dee pusieron este saber al servicio del poder. Lo leído confirma que Dee fue astrólogo y consejero de Isabel I, que escribió una obra alquímica influyente y que gobernantes como Rodolfo II contrataron y patrocinaron alquimistas. Sobre Kircher no se ha leído ningún artículo en esta sesión."
+      }
+     ]
+    },
+    {
+     "titulo": "La nueva ciencia, el declive y el resurgir",
+     "cuando": "siglos XVII – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales del siglo XVII, las nuevas concepciones astronómicas y físicas —el heliocentrismo y la mecánica newtoniana— pusieron en cuestión la astrología, que perdió su prestigio académico. En la Ilustración cayó la simpatía intelectual hacia ella y quedó un público popular sostenido por almanaques baratos; desde el siglo XVIII se la considera pseudociencia. Desde finales del siglo XIX, con el método científico, los investigadores la han rebatido teórica y experimentalmente y le niegan validez científica. Aun así, hubo un nuevo auge desde los años 1960, y a comienzos del siglo XX Carl Jung desarrolló conceptos de astrología psicológica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El declive de la alquimia europea lo trajo el auge de la ciencia moderna, con su énfasis en la experimentación cuantitativa rigurosa y su desdén por la «sabiduría antigua». Las semillas estaban ya en el siglo XVII, pero la alquimia floreció aún unos doscientos años, y posiblemente alcanzó su punto álgido en el XVIII: en 1781 James Price afirmó haber producido un polvo capaz de transmutar el mercurio en plata u oro. Robert Boyle (1627–1691) impulsó el método científico en la investigación química, que desembocó en la química moderna con Lavoisier y Dalton. Hacia 1720 se empezó a distinguir con rigidez «alquimia» y «química»; en la década de 1740 la alquimia quedó restringida a la fabricación de oro y se la tachó de fraude. Isaac Newton, en cambio, escribió sobre alquimia mucho más que sobre óptica o física. En el siglo XIX el resurgimiento ocultista releyó la alquimia en clave espiritual."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el saber antiguo se apoyaba en tres pilares —astrología, alquimia y teúrgia gnóstica— que los materialistas fueron destruyendo, y que esa es la tradición que reivindica. La versión oficial no presenta ese relato: los artículos leídos muestran la astrología y la alquimia conviviendo durante siglos con la astronomía, la medicina y la filosofía, y atribuyen su pérdida de prestigio al auge de la ciencia moderna, a la Ilustración y a la crítica empírica, no a una destrucción deliberada por los materialistas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La propuesta de tres ciencias iniciáticas —la de lo grande, la de lo pequeño y la de cómo interactúan— no está documentada como doctrina histórica en lo leído: la versión oficial advierte de que el reparto por esferas (astrología arriba, alquimia abajo, teúrgia para actuar) no aparece así en las fuentes de referencia, y los artículos de hoy presentan la astrología, la alquimia y la teúrgia como tradiciones distintas, relacionadas pero no unificadas en ese esquema. Tampoco se ha leído aquí un artículo sobre Athanasius Kircher ni sobre una casta sacerdotal depositaria de las tres ciencias al servicio de los reyes."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue abierto si las tres grandes ramas de la alquimia —china, india y occidental— comparten un origen común y hasta qué punto se influyeron entre sí. Tampoco queda establecido en lo leído que existiera una «teúrgia gnóstica» como tercer pilar de un saber antiguo único, ni que los materialistas destruyeran deliberadamente ese saber."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
