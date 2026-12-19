@@ -3464,7 +3464,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Hecho relacionado."
     }
    ],
@@ -5365,7 +5365,7 @@ window.CRONO = {
      "nota": "Organismo promotor."
     },
     {
-     "id": "liga-de-naciones-1919",
+     "id": "sociedad-de-naciones",
      "nota": "Línea histórica según Nocera."
     }
    ],
@@ -12831,7 +12831,7 @@ window.CRONO = {
      "nota": "Banco de la serie."
     },
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": "Banco de la serie."
     },
     {
@@ -17451,9 +17451,54 @@ window.CRONO = {
       "titulo": "Linda Hall Library: Pope Gregory XIII",
       "url": "https://www.lindahall.org/pope-gregory-xiii/",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Inter gravissimas",
+      "url": "https://en.wikipedia.org/wiki/Inter_gravissimas",
+      "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (es): Inter Gravissimas",
+      "url": "https://es.wikipedia.org/wiki/Inter_Gravissimas",
+      "consultado": "2026-11-27"
      }
     ]
    },
+   "alias": [
+    "inter-gravissimas-1582"
+   ],
+   "detalle": [
+    {
+     "titulo": "El problema",
+     "nivel": "hecho",
+     "texto": "El calendario juliano, fijado por Julio César, se había ido desfasando respecto al movimiento aparente del Sol, lo que afectaba a la fecha de la Pascua."
+    },
+    {
+     "titulo": "La reforma",
+     "nivel": "hecho",
+     "texto": "Gregorio XIII firmó la bula el 24 de febrero de 1582. Se suprimieron diez días (al 4 de octubre de 1582 siguió el 15), se devolvió el equinoccio hacia el 21 de marzo y se fijaron nuevas tablas pascuales."
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "nivel": "hecho",
+     "texto": "La bula previó que los diez días suprimidos no contaran al calcular vencimientos de préstamos, impuestos y similares."
+    },
+    {
+     "titulo": "Alcance",
+     "nivel": "hecho",
+     "texto": "Se adoptó poco a poco y hoy rige en casi todo el mundo; las iglesias ortodoxas que no la aplicaron a su liturgia hablan del «nuevo estilo»."
+    },
+    {
+     "titulo": "Qué dicen los autores",
+     "nivel": "tesis",
+     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La fecha de adopción varió de un país a otro; aquí no se detalla."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -18880,7 +18925,7 @@ window.CRONO = {
      "nota": "Reconoció a Felipe V en el trono español."
     },
     {
-     "id": "guerra-sucesion-espanola-linajes-bizantinos",
+     "id": "guerra-de-sucesion-espanola-1701",
      "nota": "Conflicto que llevó a los Borbones a España."
     },
     {
@@ -19885,7 +19930,7 @@ window.CRONO = {
      "nota": "Financió a la compañía neerlandesa."
     },
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Financió a la compañía inglesa."
     }
    ],
@@ -25899,7 +25944,7 @@ window.CRONO = {
      "nota": "Otra compañía inglesa con monopolio por carta real."
     },
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Mismo modelo de compañía privilegiada."
     }
    ],
@@ -25960,6 +26005,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=4960s",
      "resumen": "Según el autor (voz probable), para entrar en la compañía y hacer carrera había que ingresar en una logia masónica, lo que servía para extender la «nueva religión».",
      "contradice": []
+    },
+    {
+     "autor": "giuseppe-nocera",
+     "obra": "mientras-dormiamos",
+     "ubicacion": "cap. 3, pp. 146–147",
+     "url": null,
+     "resumen": "Según Nocera, la inglesa (1600) y la holandesa (1602) fueron las primeras corporaciones anónimas, formalmente públicas pero con accionistas ocultos tras testaferros, y ambas pertenecían a su corona. Afirma que dependían de los Estados Papales, que el escudo de la inglesa lleva cruces templarias y que usaron el comercio del opio; la holandesa cerró en 1799.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -25969,6 +26022,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía Británica de las Indias Orientales",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Brit%C3%A1nica_de_las_Indias_Orientales",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Britannica: East India Company",
+      "url": "https://www.britannica.com/topic/East-India-Company",
+      "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Britannica: Dutch East India Company",
+      "url": "https://www.britannica.com/topic/Dutch-East-India-Company",
+      "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (en): East India Company",
+      "url": "https://en.wikipedia.org/wiki/East_India_Company",
+      "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (en): Dutch East India Company",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+      "consultado": "2026-11-23"
      }
     ]
    },
@@ -25981,9 +26054,47 @@ window.CRONO = {
     {
      "id": "masoneria-especulativa",
      "nota": "Guerra las liga."
+    },
+    {
+     "id": "corporaciones-mas-grandes-que-estados",
+     "nota": "Mismo argumento de Nocera: el poder de las corporaciones."
+    },
+    {
+     "id": "guerras-del-opio",
+     "nota": "Comercio de opio ligado a la compañía."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
+   "alias": [
+    "east-india-company-1600"
+   ],
+   "detalle": [
+    {
+     "titulo": "Antecedentes: de la Armada a las primeras expediciones",
+     "nivel": "hecho",
+     "texto": "Según la fuente, la derrota de la Armada Invencible en 1588 impulsó la empresa marítima inglesa. Varios comerciantes pidieron a Isabel I permiso para enviar una escuadra directamente a Oriente; en 1591 tres naves hicieron el primer viaje por el cabo de Buena Esperanza hacia el Índico, y el capitán James Lancaster, con el Bonaventure, llegó al cabo Comorín y a la península malaya y volvió en 1594. Otra expedición, financiada por sir Robert Dudley, perdió sus tres naves. El primer inglés en llegar al norte de la India fue el comerciante John Mildenhall, que viajó por tierra entre 1599 y 1606 y visitó al emperador Akbar."
+    },
+    {
+     "titulo": "La fundación y la carta real de 1600",
+     "nivel": "hecho",
+     "texto": "El 24 de septiembre de 1599 un grupo de comerciantes londinenses formó una sociedad para comerciar directamente con las Indias Orientales y no depender del monopolio holandés de las especias; suscribieron un capital de 30.133 libras y pidieron el apoyo de la Corona. El 31 de diciembre de 1600 Isabel I les concedió por carta real, como «gobernador y compañía de mercaderes londinenses que comercian con las Indias Orientales», un monopolio de quince años para comerciar con la India y los países más allá del cabo de Buena Esperanza hasta el estrecho de Magallanes (salvo lo poseído por príncipes cristianos amigos de la Corona), con la facultad de comprar tierras, hacer estatutos y castigar con multas o prisión. Se prohibía a todos los súbditos ingleses comerciar en esa zona sin permiso, bajo pena de perder naves y carga. Se la dirigía con un gobernador y un comité de 24 miembros elegidos cada julio; se la eximía de derechos de exportación en los cuatro primeros viajes y se le permitía llevar hasta 30.000 libras en plata española u otras monedas extranjeras en el primer viaje. La carta podía revocarse con dos años de aviso si el negocio no beneficiaba al reino, y renovarse si lo hacía. La fuente la describe como una «empresa regulada», y no aún una sociedad anónima, con 217 suscriptores y un capital de 68.373 libras."
+    },
+    {
+     "titulo": "Los «viajes separados» (1601-1612)",
+     "nivel": "hecho",
+     "texto": "La fuente distingue tres épocas: de 1600 a 1612 los «viajes separados», con cada viaje financiado por suscriptores distintos y liquidado al regreso de las naves, un sistema que resultó defectuoso por lo lento de la liquidación y porque los viajes competían entre sí; de 1612 a 1661 las «acciones conjuntas», con suscripción por varios viajes o por años; y desde 1661 la compraventa de acciones, más cercana a las modernas sociedades anónimas. En el primer viaje (1601), Lancaster zarpó con cuatro naves de Torbay, llegó a Aceh el 5 de junio de 1602, y en Bantén, sin cosecha de pimienta, capturó un galeón portugués y cargó especias en otras islas; los beneficios fueron enormes, pero los suscriptores no cobraron hasta 1609 (un 95 %). El segundo (1604) reunió solo 11.000 libras frente a 28.602 del primero. El tercero (1607) llevó la nave Hector a Surat, la primera en recalar en el oeste de la India; su capitán William Hawkins viajó a Agra con una carta de Jacobo I, y se retiró tras dos años y medio sin conseguir una factoría estable por la oposición portuguesa. El rendimiento fue del 234 %. En el cuarto viaje (1608) solo se equiparon dos naves, y en el quinto (1609) una, con ganancia conjunta con el tercero del 254 %. El sexto (1610), con 82.000 libras, tuvo tres naves a las órdenes de Henry Middleton; este fue capturado en Moka y en represalia capturó naves en Dabul y en el mar Rojo."
+    },
+    {
+     "titulo": "Competencia con los holandeses y la carta de 1609",
+     "nivel": "hecho",
+     "texto": "Según la fuente, los resultados de los dos primeros viajes eran pobres frente a la Compañía Neerlandesa, que tenía 540.000 libras de capital y grandes flotas anuales, y los economistas ingleses condenaban un comercio que cambiaba el tesoro del reino por mercaderías: en los dos primeros viajes se enviaron mercancías por 8.002 libras y plata y monedas por 32.902. La Corona estaba descontenta porque zarpaban menos naves de las previstas. En 1604 Jacobo I autorizó a Edward Michelborne a comerciar donde la compañía no estuviera, y sus actos de piratería en Bantén comprometieron a la empresa; la fuente lo cita entre las causas de la represalia holandesa que acabó en la tragedia de Ambon. En 1609 el rey emitió una nueva carta real con monopolio a perpetuidad, con revocación mediante tres años de aviso, y la compañía empezó a construir sus propias naves en Deptford: ese año se botó el Trades Increase, de 1.100 toneladas."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente trata la Compañía Británica de las Indias Orientales y llega, en el texto que leí, hasta 1612; no cubre la conquista de la India, el comercio del opio ni la disolución de 1858-1874, y no he leído su sección sobre la Compañía Neerlandesa, que es la otra mitad de la ficha. Siguiendo la regla de seguir el dinero y el poder, queda abierto quiénes eran los 217 suscriptores iniciales, cómo se repartían las ganancias entre ellos y la Corona, y qué papel tuvo la plata española en el comercio. No consta aquí y queda como tema abierto, no como dato."
+    }
+   ],
    "vista": "economia"
   },
   {
@@ -26505,7 +26616,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Mismo modelo de compañía por acciones con monopolio."
     }
    ],
@@ -26572,7 +26683,7 @@ window.CRONO = {
      "nota": "Compañía a la que quiso hacer competencia."
     },
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Compañía a la que quiso hacer competencia."
     },
     {
@@ -26717,7 +26828,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Competidora inglesa."
     },
     {
@@ -31948,201 +32059,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "creacion-reserva-federal-1913",
-   "tipo": "hecho",
-   "titulo": "Creación de la Reserva Federal (1913)",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1913,
-    "fuente": "oficial",
-    "texto": "23-12-1913"
-   },
-   "resumen": "La Reserva Federal se creó con la Ley de la Reserva Federal firmada por Woodrow Wilson el 23-12-1913; Edward Mandell House fue asesor clave de Wilson.",
-   "segun": [
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "historia-secreta-cuarto-reich",
-     "ubicacion": "min. 1:07:52",
-     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4072s",
-     "resumen": "Presenta a «Mandelhaus» (Edward Mandell House) como arquitecto de la Sociedad de Naciones y de la Reserva Federal, y estos hitos como rituales que, igual que el 11S, vendrían de un rito.",
-     "contradice": []
-    },
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "historia-secreta-cuarto-reich",
-     "ubicacion": "min. 1:08:02",
-     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4082s",
-     "resumen": "Dice que Wilson y House provienen del hundimiento del Titanic como rito.",
-     "contradice": []
-    },
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "historia-secreta-cuarto-reich",
-     "ubicacion": "min. 2:07:22",
-     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=7642s",
-     "resumen": "Comentando un mensaje del chat, dice que en el Titanic murieron algunas personas que podrían haberse opuesto a la creación de la Reserva Federal y que no es casualidad que esta llegara después. Un oyente le corrige: se creó un año más tarde, no tres.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "primera-guerra-mundial-gavrilo-foch",
-     "ubicacion": "P1 (transcripción .txt, sin tiempos)",
-     "url": null,
-     "resumen": "Sostiene que la Reserva Federal financió primero a Inglaterra y Francia y luego a su propio país al entrar en guerra.",
-     "contradice": []
-    },
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "iran-guerra-medios",
-     "ubicacion": "min. 1:43:40",
-     "url": "https://www.youtube.com/watch?v=gyELvwNH3p0&t=6220s",
-     "resumen": "Repite la tesis de las ocho familias de Nueva York, Warburg como primer presidente y el oro del zar enviado a Nueva York en 1922 como pago de la revolución bolchevique.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 618-626",
-     "url": null,
-     "resumen": "Según el autor: 1913 Reserva Federal; 1914-1945 dos guerras mundiales; 1944 Bretton Woods (FMI, Banco Mundial, paraísos fiscales); 1945 ONU; 1948 Israel; 1958 IESE (Opus Dei) y ESADE (Compañía de Jesús); 1959 Concilio Vaticano II («el catolicismo abraza el capitalismo global»); 1991 globalización.",
-     "contradice": []
-    },
-    {
-     "autor": "giuseppe-nocera",
-     "obra": "mientras-dormiamos",
-     "ubicacion": "cap. 3, pp. 154–157",
-     "url": null,
-     "resumen": "Nocera dice que la Reserva Federal es una institución de propiedad privada creada el 23-12-1913 por cinco hombres, entre ellos Paul Warburg; Warburg planeaba desde 1910 controlar la emisión de dinero y los tres opositores (Guggenheim, Straus y Astor) murieron en el Titanic en 1912; la Fed nunca ha sido auditada seriamente.",
-     "contradice": []
-    },
-    {
-     "autor": "jose-ignacio-del-castillo",
-     "obra": "del-castillo-banca-central-saliendo-caverna",
-     "ubicacion": "27:50",
-     "url": null,
-     "resumen": "Cuenta que, rechazado el plan de Aldrich, los promotores se reunieron en secreto en Jekyll Island y volvieron a presentarlo con otro nombre tras las elecciones.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "La Reserva Federal se creó con la Ley de la Reserva Federal firmada por Woodrow Wilson el 23-12-1913; Edward Mandell House fue asesor clave de Wilson. El Titanic se hundió el 15-4-1912 y murieron magnates como Astor, Guggenheim y Straus; no hay prueba de que su muerte tuviera relación con la ley. Tampoco se ha hallado que se opusieran a ella en público Astor ni Guggenheim, y Straus escribió en 1911 a favor de la reforma, con objeciones.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: Federal Reserve System",
-      "url": "https://www.britannica.com/money/Federal-Reserve-System",
-      "consultado": "2026-11-13"
-     },
-     {
-      "titulo": "Britannica: Federal Reserve Act",
-      "url": "https://www.britannica.com/topic/Federal-Reserve-Act",
-      "consultado": "2026-11-13"
-     },
-     {
-      "titulo": "Wikipedia (en): Federal Reserve Act",
-      "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia (en): Edward M. House",
-      "url": "https://en.wikipedia.org/wiki/Edward_M._House",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia: Reserva Federal",
-      "url": "https://es.wikipedia.org/wiki/Reserva_Federal",
-      "consultado": "2026-11-25"
-     },
-     {
-      "titulo": "Wikipedia: Federal Reserve Act",
-      "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act",
-      "consultado": "2026-11-25"
-     },
-     {
-      "titulo": "Wikipedia (en): Titanic conspiracy theories",
-      "url": "https://en.wikipedia.org/wiki/Titanic_conspiracy_theories",
-      "consultado": "2026-11-28"
-     },
-     {
-      "titulo": "PolitiFact: el hundimiento fue un accidente (26-1-2023)",
-      "url": "https://www.politifact.com/factchecks/2023/jan/26/instagram-posts/titanic-sinking-was-accident-caused-over-1500-deat/",
-      "consultado": "2026-11-28"
-     },
-     {
-      "titulo": "Lead Stories: el Titanic y la Reserva Federal (2022)",
-      "url": "https://leadstories.com/hoax-alert/2022/05/fact-check-no-evidence-titanic-was-intentionally-sunk-to-create-federal-reserve.html",
-      "consultado": "2026-11-28"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La Reserva Federal se creó el 23 de diciembre de 1913, cuando el presidente Woodrow Wilson firmó la Ley de la Reserva Federal aprobada por el 63.º Congreso. La ley creó el banco central de Estados Unidos y un nuevo billete, el Federal Reserve Note, para tener una oferta monetaria «flexible».\n\nEl sistema es mixto: una agencia pública, la Junta de Gobernadores, con sede en Washington, y doce bancos regionales de la Reserva, que son la parte privada. Su mandato es mantener los precios estables y maximizar el empleo, dos objetivos con relación inversa."
-    },
-    {
-     "titulo": "Los antecedentes: dos bancos centrales y el pánico de 1907",
-     "nivel": "hecho",
-     "texto": "Estados Unidos ya había tenido banco central dos veces. El Primer Banco de los Estados Unidos se creó en 1791 con carta por veinte años, con Hamilton a favor y Jefferson en contra, que lo veía como una amenaza para la democracia y un instrumento del comercio del norte; no se renovó en 1811 por un voto de diferencia. El Segundo Banco se creó en 1816, tras la guerra de 1812, y Jackson dejó que su carta expirara en 1836; se liquidó en 1841.\n\nDurante casi ochenta años el país no tuvo banco central. Tras varios pánicos, sobre todo el de 1907, se extendió la idea de que hacía falta una reforma bancaria y monetaria que diera reservas líquidas en las crisis y permitiera expandir y contraer el crédito según la estación."
-    },
-    {
-     "titulo": "La Comisión Monetaria Nacional y el plan Aldrich",
-     "nivel": "hecho",
-     "texto": "La Ley Aldrich-Vreeland de 1908 creó la Comisión Monetaria Nacional (1909-1912), que en enero de 1912 presentó al Congreso un informe con recomendaciones y un borrador de 59 secciones. Era el plan Aldrich, llamado así por el senador republicano Nelson W. Aldrich: una Asociación Nacional de Reserva con 15 sucursales regionales y 46 directores, en su mayoría banqueros, que haría préstamos de emergencia, imprimiría dinero y actuaría como agente fiscal del Gobierno.\n\nSe cree que el esquema se diseñó en una reunión secreta en la isla de Jekyll en noviembre de 1910, a la que asistieron Aldrich y otros financieros muy conectados. El plan daba poco poder al Gobierno y por eso lo rechazaban los estados rurales y del oeste, que temían que se convirtiera en un instrumento de los banqueros de Nueva York."
-    },
-    {
-     "titulo": "La oposición y la campaña de 1912",
-     "nivel": "hecho",
-     "texto": "Entre mayo de 1912 y enero de 1913 el Comité Pujo, una subcomisión del Congreso, investigó el presunto «Money Trust» y sus consejos entrelazados. En las elecciones de 1912 los demócratas ganaron la Casa Blanca y las dos cámaras, con un programa contrario al plan Aldrich y favorable a proteger al público de la «dominación del Money Trust».\n\nEl plan final, sin embargo, se parecía bastante al de Aldrich. Wilson lo convirtió en prioridad de su agenda de «Nueva Libertad», y el Congreso lo aprobó en lo esencial como se presentó. La ley la impulsaron el propio Wilson, el congresista Carter Glass y el senador Robert Latham Owen."
-    },
-    {
-     "titulo": "La ley: doce bancos y una junta",
-     "nivel": "hecho",
-     "texto": "La ley preveía entre ocho y doce bancos regionales privados; se crearon doce, cada uno con sucursales, consejo de administración y distrito. La Junta de la Reserva Federal, de siete miembros nombrados por el presidente y confirmados por el Senado, sería el órgano de gobierno. También se crearon un Comité Asesor Federal de doce miembros y el billete de la Reserva Federal.\n\nLos bancos nacionales estaban obligados a ser miembros y a comprar acciones no transferibles de su banco regional y a mantener reservas no remuneradas. Los bancos estatales podían entrar voluntariamente. Los socios tenían derecho a préstamos en la ventanilla de descuento y a un dividendo anual del 6 % sobre sus acciones."
-    },
-    {
-     "titulo": "La Junta y la política monetaria",
-     "nivel": "hecho",
-     "texto": "La Junta de Gobernadores es una agencia gubernamental independiente, sujeta a la Ley de Libertad de Información, pero sus decisiones no tienen que aprobarlas el presidente ni el Congreso; no recibe dinero del Congreso y sus mandatos duran varias legislaturas. El presidente puede destituir a un miembro según el título 12 del Código de Estados Unidos.\n\nLa política monetaria tiene tres herramientas: operaciones de mercado abierto (comprar o vender instrumentos para inyectar o retirar dinero), la regulación de las reservas y la tasa de descuento. La más importante es el mercado abierto, que se gestiona en el Open Market Desk del Banco de la Reserva de Nueva York. En 1933 una enmienda creó el Comité Federal de Mercado Abierto, y otra posterior fijó el mandato de máximo empleo, precios estables y tipos moderados a largo plazo."
-    },
-    {
-     "titulo": "Las críticas",
-     "nivel": "hecho",
-     "texto": "La Reserva Federal ha recibido críticas desde su creación. Unas se centran en su política monetaria, la falta de transparencia y su posible papel en la inestabilidad financiera: se dice que las políticas expansivas pueden provocar inflación, burbujas de activos y distorsiones. Milton Friedman la criticó por contribuir a las recesiones y por su papel en la Gran Depresión.\n\nLas figuras libertarias, como Ron Paul, piden auditorías y transparencia, y algunos sostienen que la Fed sirve a la élite bancaria por la trayectoria financiera de muchos de sus cargos. Otros critican la salida del patrón oro en 1971, que habría contribuido a la inflación y a la devaluación del dólar, y la gestión de la crisis de 2008, por el riesgo moral de los rescates. La escuela austriaca (Mises, Rothbard) considera que el dinero fiduciario desestabilizó el sistema."
-    },
-    {
-     "titulo": "El dinero: quién manda en la Fed",
-     "nivel": "hecho",
-     "texto": "El diseño de 1913 reparte el poder entre lo público y lo privado: los doce bancos regionales son propiedad de los bancos miembros, que compran acciones no transferibles y cobran un dividendo fijo, mientras la Junta de Gobernadores, nombrada por el presidente, fija la política. Los bancos nacionales están obligados a pertenecer al sistema y a mantener reservas no remuneradas.\n\nEse equilibrio fue el resultado de la disputa de 1912 entre quienes querían un banco central privado, como el plan Aldrich, y quienes querían control público, como los progresistas. La solución final se pareció más al plan Aldrich de lo que su programa electoral prometía, con la diferencia de la Junta pública y los doce distritos."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto cuánto pesó realmente cada grupo en el texto final y hasta qué punto la reunión de Jekyll Island determinó el diseño, que la fuente presenta como «generalmente creído» y no como hecho documentado. También sigue el debate sobre los efectos de la Fed en la inflación y en las crisis, donde las posiciones económicas se mezclan con las políticas.\n\nPara seguir el dinero harían falta los papeles de la Comisión Monetaria Nacional, las actas del Comité Pujo y los registros de suscripción de acciones de los doce bancos, que esta ficha no ha consultado. Tampoco se ha leído la historia completa de la Reserva Federal ni las actas del Congreso de 1913."
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "sociedad-de-los-peregrinos",
-     "nota": "Mismo entorno según el autor"
-    },
-    {
-     "id": "wall-street-financia-bolchevismo-y-nazismo",
-     "nota": "Tesis general"
-    },
-    {
-     "id": "hundimiento-titanic-1912",
-     "nota": "La tesis sobre sus víctimas."
-    }
-   ],
-   "estado": "borrador",
-   "fecha_autor": "tras el hundimiento del Titanic (1912)",
-   "naturaleza": "banca",
-   "vista": "economia"
-  },
-  {
    "id": "crisis-de-1917",
    "tipo": "hecho",
    "titulo": "La crisis de 1917 en España",
@@ -37112,82 +37028,6 @@ window.CRONO = {
    "vista": "religion"
   },
   {
-   "id": "dominus-ac-redemptor-1773",
-   "tipo": "hecho",
-   "titulo": "Breve Dominus ac Redemptor (1773)",
-   "carril": "religion",
-   "naturaleza": "tratados-y-escritos",
-   "temas": [],
-   "fecha": {
-    "desde": 1773,
-    "texto": "21-7-1773",
-    "fuente": "oficial"
-   },
-   "resumen": "Breve de Clemente XIV que suprime la Compañía de Jesús.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Dominus ac Redemptor («Señor y Redentor») es un breve apostólico (no una bula) promulgado por Clemente XIV el 21 de julio de 1773, por el que se suprimió la Compañía de Jesús.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Dominus ac Redemptor",
-      "url": "https://es.wikipedia.org/wiki/Dominus_ac_Redemptor",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia (en): Dominus ac Redemptor",
-      "url": "https://en.wikipedia.org/wiki/Dominus_ac_Redemptor",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "supresion-jesuitas-1773",
-     "nota": "Ficha del hecho que decreta."
-    },
-    {
-     "id": "restauracion-jesuitas-1814",
-     "nota": "Revocada en 1814."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los jesuitas habían salido de Portugal, Francia, España y Parma. Clemente XIII se negó a suprimirlos pese a la presión de las cortes borbónicas; la cuestión pesó en el cónclave de 1769, que eligió a Clemente XIV, franciscano."
-    },
-    {
-     "titulo": "El proceso",
-     "nivel": "hecho",
-     "texto": "El nuevo papa intentó apaciguar a los enemigos tratando con dureza a la orden: no recibió al general Lorenzo Ricci y le prohibió admitir novicios. No bastó, y países católicos llegaron a amenazar con romper con Roma."
-    },
-    {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "El breve del 21 de julio de 1773 suprimió la Compañía para preservar la paz de la Iglesia. Centenares de escuelas se cerraron o pasaron a otras órdenes o al Estado."
-    },
-    {
-     "titulo": "Dónde no se aplicó",
-     "nivel": "hecho",
-     "texto": "Prusia y Rusia, no católicas, prohibieron publicar el breve y mandaron a los jesuitas seguir con sus clases."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Es una decisión tomada bajo presión de las coronas; cuánto había además de convicción propia del papa se discute."
-    }
-   ],
-   "vista": "religion"
-  },
-  {
    "id": "don-quijote-gobierno-de-barataria",
    "tipo": "hecho",
    "titulo": "El Quijote y el gobierno de la ínsula Barataria (1615)",
@@ -37761,95 +37601,6 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
-  },
-  {
-   "id": "east-india-company-1600",
-   "tipo": "hecho",
-   "titulo": "East India Company y Compañía Holandesa de las Indias Orientales",
-   "carril": "politica-economia",
-   "naturaleza": "banca",
-   "temas": [],
-   "fecha": {
-    "desde": 1600,
-    "hasta": 1602,
-    "texto": "1600–1602"
-   },
-   "resumen": "Dos grandes compañías del comercio con Asia: la inglesa de las Indias Orientales, con carta real del 31 de diciembre de 1600 y disuelta en 1874, y la holandesa (VOC), fundada en 1602, pionera en emitir acciones negociables en bolsa y disuelta en 1799.",
-   "segun": [
-    {
-     "autor": "giuseppe-nocera",
-     "obra": "mientras-dormiamos",
-     "ubicacion": "cap. 3, pp. 146–147",
-     "url": null,
-     "resumen": "Según Nocera, la inglesa (1600) y la holandesa (1602) fueron las primeras corporaciones anónimas, formalmente públicas pero con accionistas ocultos tras testaferros, y ambas pertenecían a su corona. Afirma que dependían de los Estados Papales, que el escudo de la inglesa lleva cruces templarias y que usaron el comercio del opio; la holandesa cerró en 1799.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "La East India Company inglesa recibió su carta real de Isabel I el 31 de diciembre de 1600 y la Compañía Holandesa de las Indias Orientales (VOC) se fundó en 1602; la VOC fue pionera en emitir acciones negociables en bolsa y se disolvió en 1799. La inglesa dominó el comercio con la India hasta su disolución en 1874. Las acciones de la VOC eran públicas y sus accionistas figuraban en registros; la dependencia de los Estados Papales no forma parte de la versión académica.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: East India Company",
-      "url": "https://www.britannica.com/topic/East-India-Company",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Britannica: Dutch East India Company",
-      "url": "https://www.britannica.com/topic/Dutch-East-India-Company",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia (en): East India Company",
-      "url": "https://en.wikipedia.org/wiki/East_India_Company",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia (en): Dutch East India Company",
-      "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
-      "consultado": "2026-11-23"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "corporaciones-mas-grandes-que-estados",
-     "nota": "Mismo argumento de Nocera: el poder de las corporaciones."
-    },
-    {
-     "id": "guerras-del-opio",
-     "nota": "Comercio de opio ligado a la compañía."
-    }
-   ],
-   "estado": "borrador",
-   "detalle": [
-    {
-     "titulo": "Antecedentes: de la Armada a las primeras expediciones",
-     "nivel": "hecho",
-     "texto": "Según la fuente, la derrota de la Armada Invencible en 1588 impulsó la empresa marítima inglesa. Varios comerciantes pidieron a Isabel I permiso para enviar una escuadra directamente a Oriente; en 1591 tres naves hicieron el primer viaje por el cabo de Buena Esperanza hacia el Índico, y el capitán James Lancaster, con el Bonaventure, llegó al cabo Comorín y a la península malaya y volvió en 1594. Otra expedición, financiada por sir Robert Dudley, perdió sus tres naves. El primer inglés en llegar al norte de la India fue el comerciante John Mildenhall, que viajó por tierra entre 1599 y 1606 y visitó al emperador Akbar."
-    },
-    {
-     "titulo": "La fundación y la carta real de 1600",
-     "nivel": "hecho",
-     "texto": "El 24 de septiembre de 1599 un grupo de comerciantes londinenses formó una sociedad para comerciar directamente con las Indias Orientales y no depender del monopolio holandés de las especias; suscribieron un capital de 30.133 libras y pidieron el apoyo de la Corona. El 31 de diciembre de 1600 Isabel I les concedió por carta real, como «gobernador y compañía de mercaderes londinenses que comercian con las Indias Orientales», un monopolio de quince años para comerciar con la India y los países más allá del cabo de Buena Esperanza hasta el estrecho de Magallanes (salvo lo poseído por príncipes cristianos amigos de la Corona), con la facultad de comprar tierras, hacer estatutos y castigar con multas o prisión. Se prohibía a todos los súbditos ingleses comerciar en esa zona sin permiso, bajo pena de perder naves y carga. Se la dirigía con un gobernador y un comité de 24 miembros elegidos cada julio; se la eximía de derechos de exportación en los cuatro primeros viajes y se le permitía llevar hasta 30.000 libras en plata española u otras monedas extranjeras en el primer viaje. La carta podía revocarse con dos años de aviso si el negocio no beneficiaba al reino, y renovarse si lo hacía. La fuente la describe como una «empresa regulada», y no aún una sociedad anónima, con 217 suscriptores y un capital de 68.373 libras."
-    },
-    {
-     "titulo": "Los «viajes separados» (1601-1612)",
-     "nivel": "hecho",
-     "texto": "La fuente distingue tres épocas: de 1600 a 1612 los «viajes separados», con cada viaje financiado por suscriptores distintos y liquidado al regreso de las naves, un sistema que resultó defectuoso por lo lento de la liquidación y porque los viajes competían entre sí; de 1612 a 1661 las «acciones conjuntas», con suscripción por varios viajes o por años; y desde 1661 la compraventa de acciones, más cercana a las modernas sociedades anónimas. En el primer viaje (1601), Lancaster zarpó con cuatro naves de Torbay, llegó a Aceh el 5 de junio de 1602, y en Bantén, sin cosecha de pimienta, capturó un galeón portugués y cargó especias en otras islas; los beneficios fueron enormes, pero los suscriptores no cobraron hasta 1609 (un 95 %). El segundo (1604) reunió solo 11.000 libras frente a 28.602 del primero. El tercero (1607) llevó la nave Hector a Surat, la primera en recalar en el oeste de la India; su capitán William Hawkins viajó a Agra con una carta de Jacobo I, y se retiró tras dos años y medio sin conseguir una factoría estable por la oposición portuguesa. El rendimiento fue del 234 %. En el cuarto viaje (1608) solo se equiparon dos naves, y en el quinto (1609) una, con ganancia conjunta con el tercero del 254 %. El sexto (1610), con 82.000 libras, tuvo tres naves a las órdenes de Henry Middleton; este fue capturado en Moka y en represalia capturó naves en Dabul y en el mar Rojo."
-    },
-    {
-     "titulo": "Competencia con los holandeses y la carta de 1609",
-     "nivel": "hecho",
-     "texto": "Según la fuente, los resultados de los dos primeros viajes eran pobres frente a la Compañía Neerlandesa, que tenía 540.000 libras de capital y grandes flotas anuales, y los economistas ingleses condenaban un comercio que cambiaba el tesoro del reino por mercaderías: en los dos primeros viajes se enviaron mercancías por 8.002 libras y plata y monedas por 32.902. La Corona estaba descontenta porque zarpaban menos naves de las previstas. En 1604 Jacobo I autorizó a Edward Michelborne a comerciar donde la compañía no estuviera, y sus actos de piratería en Bantén comprometieron a la empresa; la fuente lo cita entre las causas de la represalia holandesa que acabó en la tragedia de Ambon. En 1609 el rey emitió una nueva carta real con monopolio a perpetuidad, con revocación mediante tres años de aviso, y la compañía empezó a construir sus propias naves en Deptford: ese año se botó el Trades Increase, de 1.100 toneladas."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente trata la Compañía Británica de las Indias Orientales y llega, en el texto que leí, hasta 1612; no cubre la conquista de la India, el comercio del opio ni la disolución de 1858-1874, y no he leído su sección sobre la Compañía Neerlandesa, que es la otra mitad de la ficha. Siguiendo la regla de seguir el dinero y el poder, queda abierto quiénes eran los 217 suscriptores iniciales, cómo se repartían las ganancias entre ellos y la Corona, y qué papel tuvo la plata española en el comercio. No consta aquí y queda como tema abierto, no como dato."
-    }
-   ],
-   "vista": "economia"
   },
   {
    "id": "ecat-rossi",
@@ -48342,75 +48093,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "guerra-asimetrica-iran-2026",
-   "tipo": "hecho",
-   "titulo": "Guerra asimétrica de Irán (2026)",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 2026,
-    "fuente": "oficial"
-   },
-   "resumen": "Estrategia iraní de drones baratos, misiles y minas frente a la superioridad convencional de EE. UU. e Israel.",
-   "segun": [
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "iran-guerra-medios",
-     "ubicacion": "min. 52:00",
-     "url": "https://www.youtube.com/watch?v=gyELvwNH3p0&t=3120s",
-     "resumen": "Irán usa drones de 3 000 a 20 000 dólares frente a misiles interceptores de millones, con producción limitada de estos últimos; unas minas en los dos canales de dos millas bastan para cerrar Ormuz.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Irán compensa su inferioridad aérea y naval con drones de bajo coste, misiles balísticos y minas; EE. UU. y sus aliados gastan misiles interceptores mucho más caros, lo que plantea un problema de desgaste.",
-    "fuentes": [
-     {
-      "titulo": "El Universal: cronología de la guerra (28-5-2026)",
-      "url": "https://www.eluniversal.com.co/mundo/2026/05/28/cronologia-de-la-guerra-en-iran-asi-transcurrieron-los-primeros-tres-meses-del-conflicto/",
-      "consultado": "2026-11-15"
-     },
-     {
-      "titulo": "Cronología de la guerra en Irán: así transcurrieron los primeros tres meses del conflicto",
-      "url": "https://www.eluniversal.com.co/mundo/2026/05/28/cronologia-de-la-guerra-en-iran-asi-transcurrieron-los-primeros-tres-meses-del-conflicto/",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "guerra-iran-2026",
-     "nota": "Forma de combate de esa guerra."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Irán es muy inferior en aviación y marina a EE. UU. e Israel y domina la orilla norte del estrecho de Ormuz."
-    },
-    {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En la guerra abierta el 28 de febrero de 2026 respondió con misiles y drones contra Israel, los países del Golfo y bases estadounidenses, atacó barcos y bloqueó Ormuz; EE. UU. hundió buques iraníes y lanzó en mayo una operación con aviones, barcos y drones para liberar el paso. Según la versión oficial, Irán compensa su desventaja con drones baratos, misiles y minas, y sus adversarios gastan interceptores mucho más caros."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Irán usa drones de 3.000 a 20.000 dólares frente a interceptores de millones y producción limitada, y unas minas en dos canales de dos millas bastan para cerrar Ormuz."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La estrategia de desgaste es coherente con lo leído. Las cifras de coste y el detalle de las minas no aparecen en la cronología consultada; la guerra seguía abierta, así que el balance puede cambiar."
-    }
-   ],
-   "naturaleza": "conflictos-belicos",
-   "vista": "politica"
-  },
-  {
    "id": "guerra-austro-prusiana-1866",
    "tipo": "hecho",
    "titulo": "La guerra austro-prusiana (1866)",
@@ -48747,76 +48429,6 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La ficha no tiene autores registrados. Los hechos que constan son el golpe del 17 de julio de 1936, la ayuda de la Alemania nazi y la Italia fascista con el puente aéreo, las dos coaliciones sociales y políticas, y la resistencia de terratenientes, grandes empresarios, financieros, Iglesia y militares a las reformas de la República. Siguiendo la regla de seguir el dinero y el poder, esa lista de resistencias es el punto de partida, pero esta fuente no cuenta cuánto dinero y qué apoyos exteriores recibió cada bando, ni qué hizo cada grupo social concreto. Queda como tema abierto, a documentar con fuentes específicas sobre la financiación de la guerra y el papel de la ayuda exterior, no como dato."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
-   "id": "guerra-civil-inglesa",
-   "tipo": "hecho",
-   "titulo": "La guerra civil inglesa (1642-1651)",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [],
-   "fecha": {
-    "desde": 1642,
-    "hasta": 1651,
-    "texto": "1642 – 1651",
-    "fuente": "oficial"
-   },
-   "resumen": "Serie de conflictos armados entre realistas y parlamentarios en Inglaterra entre 1642 y 1651, con la victoria de Cromwell y la derrota y ejecución de Carlos I.",
-   "segun": [],
-   "oficial": {
-    "resumen": "La Revolución inglesa incluye la guerra civil inglesa (1642-1651) y otros acontecimientos, y abarca desde 1640 hasta 1660 según algunos historiadores. Se extiende durante el reinado de Carlos I, pasa por el periodo republicano y el Protectorado de Oliver Cromwell y termina con la restauración de los Estuardo con Carlos II. Incluye una serie de conflictos armados entre realistas y parlamentarios entre 1642 y 1651, con una gran victoria de Cromwell y la derrota de Carlos I de Inglaterra.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Revolución inglesa",
-      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_inglesa",
-      "consultado": "2026-12-01"
-     },
-     {
-      "titulo": "EBSCO Research Starters, G. L. Swygart, «English Civil Wars» (2022)",
-      "url": "https://www.ebsco.com/research-starters/history/english-civil-wars",
-      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "oliver-cromwell",
-     "nota": "Jefe parlamentario y luego lord protector."
-    },
-    {
-     "id": "casa-de-estuardo",
-     "nota": "Dinastía derrotada."
-    },
-    {
-     "id": "restauracion-inglesa-1660",
-     "nota": "Final del proceso."
-    },
-    {
-     "id": "puritanismo",
-     "nota": "Fuerza religiosa del bando parlamentario."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "La guerra entre el rey y el Parlamento que acabó con la ejecución de Carlos I en 1649 y con la república de Cromwell. Es el primer gran conflicto constitucional europeo."
-    },
-    {
-     "titulo": "El dinero del conflicto",
-     "nivel": "hecho",
-     "texto": "El rey no podía imponer nuevos impuestos sin el Parlamento y recurría a préstamos forzosos. Gobernó sin él de 1629 a 1640 y lo convocó al necesitar fondos contra Escocia. El Parlamento controlaba la marina; creó el Ejército Nuevo en 1645. Carlos I fue ejecutado el 30 de enero de 1649."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quién financió a cada bando."
     }
    ],
    "vista": "politica"
@@ -51214,7 +50826,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Guerra internacional por el control del Imperio español tras la muerte sin descendencia de Carlos II, que acabó con la casa de Borbón en el trono español.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "ruben-ndm",
+     "obra": "historia-ndm",
+     "ubicacion": "párr. 484-486, 633",
+     "url": null,
+     "resumen": "Según el autor, la Guerra de Sucesión Española (1705-1715) no fue un conflicto sucesorio sino un pulso entre dos linajes del imperio romano-griego, los Ángelus (Anjou) y los Láscaris-Comneno (Habsburgo), por el control de Europa occidental; la Inquisición y los jesuitas fueron los brazos del proyecto de reconstrucción simbólica e histórica.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "La guerra de sucesión española fue una guerra internacional entre grandes potencias europeas que duró desde 1701 hasta la firma del Tratado de Utrecht en 1714. Tuvo como causa fundamental la muerte sin descendencia de Carlos II de España, último representante de la Casa de Habsburgo, en noviembre de 1700, lo que dio lugar a una lucha por el control del Imperio español entre los partidarios de los Borbones y los Habsburgo. El heredero oficial era Felipe de Anjou, nieto de Luis XIV, cuyos principales partidarios eran Francia y la mayor parte de España; su rival, el archiduque Carlos de Austria, contaba con el apoyo de la Gran Alianza, con Austria, las Provincias Unidas y Gran Bretaña. La guerra dejó como principal consecuencia la instauración de la casa de Borbón en el trono de España. En el interior evolucionó a una guerra civil entre borbónicos, con apoyo en Castilla, y austracistas, mayoritarios en Aragón.",
     "fuentes": [
@@ -51227,6 +50848,16 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters, Mark C. Herman, «War of the Spanish Succession» (2023)",
       "url": "https://www.ebsco.com/research-starters/history/war-spanish-succession",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "War of the Spanish Succession, Britannica",
+      "url": "https://www.britannica.com/summary/War-of-the-Spanish-Succession",
+      "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "War of the Spanish Succession, New World Encyclopedia",
+      "url": "https://www.newworldencyclopedia.org/entry/War_of_the_Spanish_Succession",
+      "consultado": "2026-11-16"
      }
     ]
    },
@@ -51251,6 +50882,10 @@ window.CRONO = {
     {
      "id": "carlos-ii",
      "nota": "Muere sin hijos."
+    },
+    {
+     "id": "lascaris-comneno-habsburgo",
+     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -51270,7 +50905,45 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Financiación de cada bando."
+    },
+    {
+     "titulo": "Cómo surgió",
+     "nivel": "hecho",
+     "texto": "Carlos II, último rey de España de la Casa de Austria, no tenía descendencia. Las potencias negociaron a sus espaldas dos tratados de partición de la monarquía. El heredero que Carlos II había escogido en 1696, José Fernando de Baviera, murió en febrero de 1699 con seis años.\n\nEn la corte de Madrid se enfrentaron un partido favorable al archiduque Carlos de Austria, con la reina Mariana de Neoburgo y el embajador del Imperio, y otro que acabó apoyando a Felipe de Anjou, nieto de Luis XIV, encabezado por el cardenal Portocarrero. El segundo se impuso: el testamento nombró heredero a Felipe, en parte porque la corte española rechazaba el reparto de los territorios.\n\nCarlos II murió el 1 de noviembre de 1700. Luis XIV, que había firmado meses antes el segundo tratado de partición, optó por aceptar el testamento."
+    },
+    {
+     "titulo": "Quién intervino y qué se jugaba",
+     "nivel": "hecho",
+     "texto": "De un lado, Felipe V, con Francia y la mayor parte de Castilla. Del otro, el archiduque Carlos con la Gran Alianza: Austria, Inglaterra, las Provincias Unidas, Prusia y la mayoría de los estados alemanes (tratado de La Haya, 7 de septiembre de 1701), a la que se sumaron en 1703 Portugal y Saboya. La Alianza declaró la guerra en mayo de 1702.\n\nEstaba en juego el imperio español, con los Países Bajos españoles, buena parte de Italia y América, y con él el equilibrio entre potencias. Inglaterra y las Provincias Unidas temían que Francia se quedara con el comercio americano; las concesiones de Felipe V a una compañía francesa en la trata de esclavos pesaron en la formación de la coalición."
+    },
+    {
+     "titulo": "La guerra dentro de España",
+     "nivel": "hecho",
+     "texto": "En 1705 el grupo catalán de los vigatans firmó con Inglaterra el pacto de Génova (20 de junio) y el archiduque entró en Barcelona. La guerra europea se convirtió también en guerra civil: borbónicos sobre todo en Castilla, austracistas sobre todo en la Corona de Aragón.\n\nEl 25 de abril de 1707 los borbónicos vencieron en Almansa. Se abolieron los fueros de Valencia y de Aragón con los decretos de Nueva Planta. Barcelona capituló tras el asalto del 11 de septiembre de 1714 y Mallorca se rindió en 1715."
+    },
+    {
+     "titulo": "Cómo acabó",
+     "nivel": "hecho",
+     "texto": "En 1711 murió el emperador José I y el archiduque heredó el Imperio. El gobierno británico dejó de ver sentido a la guerra: unir España y Austria era tan mal recibido como unir España y Francia. Siguieron los tratados de Utrecht (1713), Rastatt y Baden (1714).\n\nFelipe V conservó España y América y renunció al trono francés. Los Países Bajos católicos, Nápoles, Cerdeña y Milán pasaron a Carlos VI; Sicilia, a Saboya. Gran Bretaña obtuvo Gibraltar, Menorca, el asiento de esclavos y el navío de permiso en las Indias. La paz entre Felipe V y Carlos VI no se firmó hasta el tratado de Viena de 1725."
+    },
+    {
+     "titulo": "Represión y exilio",
+     "nivel": "hecho",
+     "texto": "Felipe V confiscó bienes a los austracistas, sobre todo en la Corona de Aragón. El historiador Joaquim Albareda cifra el exilio austracista entre 25.000 y 30.000 personas y lo considera el primer exilio político de la historia de España. También hubo partidarios de Felipe V expulsados de esos territorios entre 1705 y 1707."
+    },
+    {
+     "titulo": "Qué dice el autor",
+     "nivel": "tesis",
+     "texto": "Según Rubén Avilés, la guerra, que fecha en 1705-1715, no fue un conflicto sucesorio sino un pulso entre dos linajes del imperio romano-griego, los Ángelus (Anjou) y los Láscaris-Comneno (Habsburgo), por el control de Europa occidental; la Inquisición y los jesuitas habrían sido los brazos de un proyecto de reconstrucción simbólica e histórica."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "nivel": "hipotesis",
+     "texto": "En lo leído no consta que Anjou ni Habsburgo se identifiquen con esos linajes bizantinos, y la ficha no tiene fuente para ello.\n\nLectura de trabajo de Nexus: lo que sí está documentado es una disputa por territorios y comercio, con el asiento de esclavos entre las ganancias del acuerdo final. Queda por seguir quién financió cada bando; en lo leído solo aparece que los subsidios británicos mantenían a los aliados en la guerra al final."
     }
+   ],
+   "alias": [
+    "guerra-sucesion-espanola-linajes-bizantinos"
    ],
    "vista": "politica"
   },
@@ -52302,6 +51975,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=gyELvwNH3p0&t=6570s",
      "resumen": "Advierte de que un ataque a las desalinizadoras del Golfo dejaría sin agua en días a Arabia Saudí y Emiratos y provocaría hasta 15 millones de desplazados.",
      "contradice": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "iran-guerra-medios",
+     "ubicacion": "min. 52:00",
+     "url": "https://www.youtube.com/watch?v=gyELvwNH3p0&t=3120s",
+     "resumen": "Irán usa drones de 3 000 a 20 000 dólares frente a misiles interceptores de millones, con producción limitada de estos últimos; unas minas en los dos canales de dos millas bastan para cerrar Ormuz.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -52413,8 +52094,32 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "El inicio, la muerte de Jameneí y la batalla por Ormuz constan. Los Pallavicini no aparecen en nada leído; que el peaje se cobre en yuanes digitales no está confirmado. Las citas y cifras del programa no se han comprobado. Es un conflicto en curso."
+    },
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Irán es muy inferior en aviación y marina a EE. UU. e Israel y domina la orilla norte del estrecho de Ormuz."
+    },
+    {
+     "titulo": "Qué pasó",
+     "nivel": "hecho",
+     "texto": "En la guerra abierta el 28 de febrero de 2026 respondió con misiles y drones contra Israel, los países del Golfo y bases estadounidenses, atacó barcos y bloqueó Ormuz; EE. UU. hundió buques iraníes y lanzó en mayo una operación con aviones, barcos y drones para liberar el paso. Según la versión oficial, Irán compensa su desventaja con drones baratos, misiles y minas, y sus adversarios gastan interceptores mucho más caros."
+    },
+    {
+     "titulo": "Qué dicen los autores",
+     "nivel": "tesis",
+     "texto": "Según Guillermo Mas Arellano, Irán usa drones de 3.000 a 20.000 dólares frente a interceptores de millones y producción limitada, y unas minas en dos canales de dos millas bastan para cerrar Ormuz."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La estrategia de desgaste es coherente con lo leído. Las cifras de coste y el detalle de las minas no aparecen en la cronología consultada; la guerra seguía abierta, así que el balance puede cambiar."
     }
    ],
+   "alias": [
+    "guerra-asimetrica-iran-2026"
+   ],
+   "citas": [],
    "naturaleza": "conflictos-belicos",
    "vista": "politica"
   },
@@ -53057,98 +52762,6 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "La introducción es breve: el papel de los pueblos hispanos y la muerte de Sertorio no se leyeron. Revisado el 12-12-2026. Depende de dónde se empiece a contar. Según la RAH, Sertorio recibe el mando en Hispania en el 83 a. C., es expulsado en el 81 y vuelve en el 80. El 82 a. C. como inicio queda solo con la primera fuente."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
-   "id": "guerra-sucesion-espanola-linajes-bizantinos",
-   "tipo": "hecho",
-   "titulo": "Guerra de Sucesión Española como lucha entre linajes bizantinos (1705-1715)",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [],
-   "pais": [
-    "espana"
-   ],
-   "fecha": {
-    "desde": 1705,
-    "hasta": 1715
-   },
-   "resumen": "La Guerra de Sucesión Española (1701-1714) surgió al morir sin hijos Carlos II (1-11-1700), que había nombrado heredero a Felipe de Anjou, nieto de Luis XIV; acabó con los tratados de Utrecht (1713) y Rastatt/Baden (1714): Felipe V siguió como rey de España renunciando al trono francés.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "historia-ndm",
-     "ubicacion": "párr. 484-486, 633",
-     "url": null,
-     "resumen": "Según el autor, la Guerra de Sucesión Española (1705-1715) no fue un conflicto sucesorio sino un pulso entre dos linajes del imperio romano-griego, los Ángelus (Anjou) y los Láscaris-Comneno (Habsburgo), por el control de Europa occidental; la Inquisición y los jesuitas fueron los brazos del proyecto de reconstrucción simbólica e histórica.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "lascaris-comneno-habsburgo",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "La Guerra de Sucesión Española (1701-1714) surgió al morir sin hijos Carlos II (1-11-1700), que había nombrado heredero a Felipe de Anjou, nieto de Luis XIV; acabó con los tratados de Utrecht (1713) y Rastatt/Baden (1714): Felipe V siguió como rey de España renunciando al trono francés. Las fechas del autor (1705-1715) difieren y los linajes bizantinos no constan.",
-    "fuentes": [
-     {
-      "titulo": "War of the Spanish Succession, Britannica",
-      "url": "https://www.britannica.com/summary/War-of-the-Spanish-Succession",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "War of the Spanish Succession, New World Encyclopedia",
-      "url": "https://www.newworldencyclopedia.org/entry/War_of_the_Spanish_Succession",
-      "consultado": "2026-11-16"
-     },
-     {
-      "titulo": "Wikipedia (es): Guerra de sucesión española",
-      "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_espa%C3%B1ola",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "Carlos II, último rey de España de la Casa de Austria, no tenía descendencia. Las potencias negociaron a sus espaldas dos tratados de partición de la monarquía. El heredero que Carlos II había escogido en 1696, José Fernando de Baviera, murió en febrero de 1699 con seis años.\n\nEn la corte de Madrid se enfrentaron un partido favorable al archiduque Carlos de Austria, con la reina Mariana de Neoburgo y el embajador del Imperio, y otro que acabó apoyando a Felipe de Anjou, nieto de Luis XIV, encabezado por el cardenal Portocarrero. El segundo se impuso: el testamento nombró heredero a Felipe, en parte porque la corte española rechazaba el reparto de los territorios.\n\nCarlos II murió el 1 de noviembre de 1700. Luis XIV, que había firmado meses antes el segundo tratado de partición, optó por aceptar el testamento."
-    },
-    {
-     "titulo": "Quién intervino y qué se jugaba",
-     "nivel": "hecho",
-     "texto": "De un lado, Felipe V, con Francia y la mayor parte de Castilla. Del otro, el archiduque Carlos con la Gran Alianza: Austria, Inglaterra, las Provincias Unidas, Prusia y la mayoría de los estados alemanes (tratado de La Haya, 7 de septiembre de 1701), a la que se sumaron en 1703 Portugal y Saboya. La Alianza declaró la guerra en mayo de 1702.\n\nEstaba en juego el imperio español, con los Países Bajos españoles, buena parte de Italia y América, y con él el equilibrio entre potencias. Inglaterra y las Provincias Unidas temían que Francia se quedara con el comercio americano; las concesiones de Felipe V a una compañía francesa en la trata de esclavos pesaron en la formación de la coalición."
-    },
-    {
-     "titulo": "La guerra dentro de España",
-     "nivel": "hecho",
-     "texto": "En 1705 el grupo catalán de los vigatans firmó con Inglaterra el pacto de Génova (20 de junio) y el archiduque entró en Barcelona. La guerra europea se convirtió también en guerra civil: borbónicos sobre todo en Castilla, austracistas sobre todo en la Corona de Aragón.\n\nEl 25 de abril de 1707 los borbónicos vencieron en Almansa. Se abolieron los fueros de Valencia y de Aragón con los decretos de Nueva Planta. Barcelona capituló tras el asalto del 11 de septiembre de 1714 y Mallorca se rindió en 1715."
-    },
-    {
-     "titulo": "Cómo acabó",
-     "nivel": "hecho",
-     "texto": "En 1711 murió el emperador José I y el archiduque heredó el Imperio. El gobierno británico dejó de ver sentido a la guerra: unir España y Austria era tan mal recibido como unir España y Francia. Siguieron los tratados de Utrecht (1713), Rastatt y Baden (1714).\n\nFelipe V conservó España y América y renunció al trono francés. Los Países Bajos católicos, Nápoles, Cerdeña y Milán pasaron a Carlos VI; Sicilia, a Saboya. Gran Bretaña obtuvo Gibraltar, Menorca, el asiento de esclavos y el navío de permiso en las Indias. La paz entre Felipe V y Carlos VI no se firmó hasta el tratado de Viena de 1725."
-    },
-    {
-     "titulo": "Represión y exilio",
-     "nivel": "hecho",
-     "texto": "Felipe V confiscó bienes a los austracistas, sobre todo en la Corona de Aragón. El historiador Joaquim Albareda cifra el exilio austracista entre 25.000 y 30.000 personas y lo considera el primer exilio político de la historia de España. También hubo partidarios de Felipe V expulsados de esos territorios entre 1705 y 1707."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la guerra, que fecha en 1705-1715, no fue un conflicto sucesorio sino un pulso entre dos linajes del imperio romano-griego, los Ángelus (Anjou) y los Láscaris-Comneno (Habsburgo), por el control de Europa occidental; la Inquisición y los jesuitas habrían sido los brazos de un proyecto de reconstrucción simbólica e histórica."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no consta que Anjou ni Habsburgo se identifiquen con esos linajes bizantinos, y la ficha no tiene fuente para ello.\n\nLectura de trabajo de Nexus: lo que sí está documentado es una disputa por territorios y comercio, con el asiento de esclavos entre las ganancias del acuerdo final. Queda por seguir quién financió cada bando; en lo leído solo aparece que los subsidios británicos mantenían a los aliados en la guerra al final."
     }
    ],
    "vista": "politica"
@@ -55323,12 +54936,8 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "creacion-reserva-federal-1913",
-     "nota": "La tesis los une."
-    },
-    {
      "id": "sistema-reserva-federal",
-     "nota": "El organismo en discusión."
+     "nota": "La tesis los une."
     },
     {
      "id": "benjamin-guggenheim",
@@ -58636,78 +58245,6 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "El texto consta. La línea de la bula no llegó a tener efectos prácticos."
-    }
-   ],
-   "vista": "religion"
-  },
-  {
-   "id": "inter-gravissimas-1582",
-   "tipo": "hecho",
-   "titulo": "Bula Inter gravissimas (1582)",
-   "carril": "religion",
-   "naturaleza": "tratados-y-escritos",
-   "temas": [],
-   "fecha": {
-    "desde": 1582,
-    "texto": "24-2-1582",
-    "fuente": "oficial"
-   },
-   "resumen": "Bula de Gregorio XIII que reforma el calendario juliano y da origen al gregoriano.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Inter gravissimas fue emitida por Gregorio XIII el 24 de febrero de 1582. Escrita en latín, reformó el calendario juliano; la reforma se considera un calendario nuevo, el gregoriano, hoy usado en casi todos los países. Entre los cristianos ortodoxos, cuyos ciclos litúrgicos no la aplicaron, se conoce como «estilo nuevo».",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (en): Inter gravissimas",
-      "url": "https://en.wikipedia.org/wiki/Inter_gravissimas",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia (es): Inter Gravissimas",
-      "url": "https://es.wikipedia.org/wiki/Inter_Gravissimas",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "calendario-gregoriano-gregorio-xiii",
-     "nota": "Ficha del calendario que instituye."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "El problema",
-     "nivel": "hecho",
-     "texto": "El calendario juliano, fijado por Julio César, se había ido desfasando respecto al movimiento aparente del Sol, lo que afectaba a la fecha de la Pascua."
-    },
-    {
-     "titulo": "La reforma",
-     "nivel": "hecho",
-     "texto": "Gregorio XIII firmó la bula el 24 de febrero de 1582. Se suprimieron diez días (al 4 de octubre de 1582 siguió el 15), se devolvió el equinoccio hacia el 21 de marzo y se fijaron nuevas tablas pascuales."
-    },
-    {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La bula previó que los diez días suprimidos no contaran al calcular vencimientos de préstamos, impuestos y similares."
-    },
-    {
-     "titulo": "Alcance",
-     "nivel": "hecho",
-     "texto": "Se adoptó poco a poco y hoy rige en casi todo el mundo; las iglesias ortodoxas que no la aplicaron a su liturgia hablan del «nuevo estilo»."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha de adopción varió de un país a otro; aquí no se detalla."
     }
    ],
    "vista": "religion"
@@ -63747,85 +63284,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "liga-de-naciones-1919",
-   "tipo": "hecho",
-   "titulo": "Liga o Sociedad de Naciones (1919)",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [],
-   "fecha": {
-    "desde": 1919,
-    "hasta": 1946,
-    "texto": "1919–1946"
-   },
-   "resumen": "Organización internacional creada por el Pacto firmado el 28 de junio de 1919 como parte del Tratado de Versalles, en vigor desde el 10 de enero de 1920; cesó en 1946, cuando parte de sus órganos pasaron a la ONU.",
-   "segun": [
-    {
-     "autor": "giuseppe-nocera",
-     "obra": "mientras-dormiamos",
-     "ubicacion": "cap. 3, pp. 164–166",
-     "url": null,
-     "resumen": "Nocera afirma que se creó en 1919 con excusas de paz y que durante casi 30 años «se alimentó de los recursos de los países» sin lograr la paz, y que al final de la II Guerra Mundial se le cambió el nombre a Naciones Unidas.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "El Pacto de la Sociedad de Naciones se firmó el 28-6-1919 como parte del Tratado de Versalles y entró en vigor el 10-1-1920; cesó su actividad el 18-4-1946, cuando parte de sus órganos pasaron a la ONU. Que fuera un instrumento de control y que la ONU sea la misma institución con otro nombre no forma parte de la versión académica.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: League of Nations",
-      "url": "https://www.britannica.com/topic/League-of-Nations",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia (en): League of Nations",
-      "url": "https://en.wikipedia.org/wiki/League_of_Nations",
-      "consultado": "2026-11-23"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "onu",
-     "nota": "Sucesora."
-    },
-    {
-     "id": "union-asociaciones-internacionales-1895",
-     "nota": "La Fontaine, relator en 1920."
-    }
-   ],
-   "estado": "borrador",
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Kant propuso en 1795 una liga de naciones para controlar los conflictos, y el Concierto de Europa posterior a Napoleón ensayó la cooperación para evitar la guerra."
-    },
-    {
-     "titulo": "Creación y fines",
-     "nivel": "hecho",
-     "texto": "Fue la primera organización intergubernamental mundial dedicada a la paz. Su Pacto se firmó el 28 de junio de 1919 como parte del Tratado de Versalles y entró en vigor el 10 de enero de 1920. Buscaba la seguridad colectiva, el desarme y el arbitraje, y se ocupaba de trabajo, salud, tráfico de personas y drogas, armas y minorías. Wilson recibió el Nobel como su arquitecto, pero no logró que su país entrara."
-    },
-    {
-     "titulo": "Debilidades y final",
-     "nivel": "hecho",
-     "texto": "No tenía fuerza armada propia y dependía de las potencias vencedoras, reacias a usarla o a sancionar; Mussolini se burló de ella durante la guerra de Etiopía. Expulsó a la URSS en diciembre de 1939 por invadir Finlandia. Cesó el 18 de abril de 1946, cuando muchos de sus órganos pasaron a la ONU. El consenso académico es que fracasó en la paz pero abrió vías en derecho internacional, seguridad colectiva y estabilización financiera."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera afirma que se creó con excusas de paz, que durante casi treinta años se alimentó de los recursos de los países sin lograrla y que después se le cambió el nombre."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El fracaso en la paz y el traspaso de órganos a la ONU constan. Que la ONU sea la misma institución es una simplificación: es otra organización, heredera en parte.\n\nPendiente: cómo se financiaba."
-    }
-   ],
-   "vista": "politica"
-  },
-  {
    "id": "liga-del-norte-1959",
    "tipo": "hecho",
    "titulo": "La Northern League de Roger Pearson",
@@ -65266,66 +64724,6 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
-   "vista": "politica"
-  },
-  {
-   "id": "manifiesto-palantir-2026",
-   "tipo": "hecho",
-   "titulo": "El manifiesto de Palantir (abril de 2026)",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 2026,
-    "fuente": "oficial"
-   },
-   "resumen": "Palantir publicó en X un resumen en 22 puntos del libro de su consejero delegado.",
-   "segun": [
-    {
-     "autor": "javier-torrox",
-     "obra": "tiranicidio-pura-virtud",
-     "ubicacion": "7:26",
-     "url": null,
-     "resumen": "Según el autor: el manifiesto de Palantir sería un argumento de venta al Gobierno de EE. UU. de herramientas para hacer la guerra fuera y someter a sus gobernados.",
-     "contradice": [],
-     "coincide": []
-    },
-    {
-     "autor": "javier-torrox",
-     "obra": "tiranicidio-pura-virtud",
-     "ubicacion": "8:35",
-     "url": null,
-     "resumen": "Según el autor: bartolo de Sassoferrato llamó tiranía encubierta a la de quien manda oculto tras un gobernante aparente; la tecnología permitiría hoy esa tiranía.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "En abril de 2026 Palantir difundió en X 22 puntos que resumen «The Technological Republic», de Alex Karp y Nicholas Zamiska: defensa, deber nacional, cultura y tecnología. Recibió fuertes críticas. El libro se titula «La república tecnológica», no «digital» como se dice en el vídeo. La intención de venta que le da el autor es su lectura.",
-    "fuentes": [
-     {
-      "titulo": "TechCrunch: Palantir publica un resumen de 22 puntos",
-      "url": "https://techcrunch.com/2026/04/19/palantir-posts-mini-manifesto-denouncing-regressive-and-harmful-cultures/",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Fortune: el manifiesto de Palantir",
-      "url": "https://fortune.com/2026/04/22/palantir-alex-karp-mini-manifesto-national-security-defense-tech-ai/",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "palantir",
-     "nota": "La empresa que lo publica."
-    },
-    {
-     "id": "alex-karp",
-     "nota": "Autor del libro resumido."
-    }
-   ],
-   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -75652,6 +75050,32 @@ window.CRONO = {
      "resumen": "Según el autor: el manifiesto de Palantir sería un argumento de venta al Gobierno de EE. UU. de herramientas para hacer la guerra fuera y someter a sus gobernados.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "8:35",
+     "url": null,
+     "resumen": "Según el autor: bartolo de Sassoferrato llamó tiranía encubierta a la de quien manda oculto tras un gobernante aparente; la tecnología permitiría hoy esa tiranía.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "entrevista-jorge-guerra",
+     "ubicacion": "min. 1:04:30",
+     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=3870s",
+     "resumen": "Según el autor, Karp se formó en la Universidad Goethe de Fráncfort, en Hesse.",
+     "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "ilustracion-oscura-saliendo-caverna",
+     "ubicacion": "min. 50:35",
+     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=3035s",
+     "resumen": "El presentador resume su libro La república tecnológica: las tecnológicas deben aliarse con el Estado.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -75670,6 +75094,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Palantir Technologies",
       "url": "https://es.wikipedia.org/wiki/Palantir_Technologies",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "TechCrunch: Palantir publica un resumen de 22 puntos",
+      "url": "https://techcrunch.com/2026/04/19/palantir-posts-mini-manifesto-denouncing-regressive-and-harmful-cultures/",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Fortune: el manifiesto de Palantir",
+      "url": "https://fortune.com/2026/04/22/palantir-alex-karp-mini-manifesto-national-security-defense-tech-ai/",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alex_Karp",
+      "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "Wikipedia (es): Alex Karp",
+      "url": "https://es.wikipedia.org/wiki/Alex_Karp",
+      "consultado": "2026-11-27"
      }
     ]
    },
@@ -75680,6 +75124,10 @@ window.CRONO = {
     },
     {
      "id": "jeffrey-epstein",
+     "nota": ""
+    },
+    {
+     "id": "peter-thiel",
      "nota": ""
     }
    ],
@@ -75709,9 +75157,33 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Los dos datos biográficos constan; ninguna relación con la casa de Hesse aparece en lo leído, y un lugar de nacimiento o de estudios no la prueba. El vínculo con la inteligencia sí es comprobable."
+    },
+    {
+     "titulo": "Quién fue",
+     "nivel": "hecho",
+     "texto": "Empresario estadounidense (Nueva York, 2-10-1967), hijo de un pediatra judío y de una artista afroamericana, criado en Filadelfia y con dislexia desde niño; estudió en Haverford, Derecho en Stanford (1992) y se doctoró en teoría social en la Universidad Goethe de Fráncfort (2002)."
+    },
+    {
+     "titulo": "Qué hizo",
+     "nivel": "hecho",
+     "texto": "Fue investigador en el Instituto Sigmund Freud de Fráncfort, invirtió una herencia y creó en Londres la gestora Caedmon. En 2004 cofundó Palantir con Peter Thiel, compañero de Stanford, y es su consejero delegado; fue el ejecutivo de cotizada mejor pagado en 2020. Estuvo en los consejos de Axel Springer y BASF. Sostiene que las tecnológicas deben apoyar al ejército de EE. UU., respalda con firmeza a Israel y se ha descrito como socialista y progresista; sus declaraciones suelen ser polémicas."
+    },
+    {
+     "titulo": "Qué dicen los autores",
+     "nivel": "tesis",
+     "texto": "Según Rubén Avilés, Karp se formó en la Universidad Goethe de Fráncfort, en Hesse."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El dato consta."
     }
    ],
    "citas": [],
+   "alias": [
+    "manifiesto-palantir-2026",
+    "alex-karp"
+   ],
    "naturaleza": "banca",
    "vista": "economia"
   },
@@ -76365,7 +75837,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": "Hecho relacionado."
     },
     {
@@ -77940,7 +77412,7 @@ window.CRONO = {
      "nota": "Tratado que completó."
     },
     {
-     "id": "guerra-sucesion-espanola-linajes-bizantinos",
+     "id": "guerra-de-sucesion-espanola-1701",
      "nota": "Conflicto que terminó."
     },
     {
@@ -81528,7 +81000,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "guerra-civil-inglesa",
+     "id": "revolucion-inglesa-1642",
      "nota": "Fuerza del bando parlamentario."
     },
     {
@@ -82260,7 +81732,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Hecho relacionado."
     },
     {
@@ -84759,12 +84231,8 @@ window.CRONO = {
      "nota": "Dinastía restaurada."
     },
     {
-     "id": "guerra-civil-inglesa",
-     "nota": "Conflicto previo."
-    },
-    {
      "id": "revolucion-inglesa-1642",
-     "nota": "Proceso que la precedió."
+     "nota": "Conflicto previo."
     }
    ],
    "estado": "aprobado",
@@ -84846,6 +84314,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Supresión de la Compañía de Jesús",
       "url": "https://es.wikipedia.org/wiki/Supresi%C3%B3n_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Sollicitudo omnium ecclesiarum",
+      "url": "https://es.wikipedia.org/wiki/Sollicitudo_omnium_ecclesiarum",
+      "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (en): Sollicitudo omnium ecclesiarum",
+      "url": "https://en.wikipedia.org/wiki/Sollicitudo_omnium_ecclesiarum",
+      "consultado": "2026-11-27"
      }
     ]
    },
@@ -84857,6 +84335,10 @@ window.CRONO = {
     {
      "id": "concilio-vaticano-ii",
      "nota": ""
+    },
+    {
+     "id": "supresion-jesuitas-1773",
+     "nota": "Revoca esta supresión."
     }
    ],
    "estado": "aprobado",
@@ -84885,8 +84367,37 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "El pacto y la absorción son tesis del autor sin apoyo en lo leído. La CIA se creó en 1947, y los papas del siglo XIX condenaron la masonería, como León XIII en 1884."
+    },
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Suprimida en 1773, la Compañía siguió en el Imperio ruso, que no reconoció el breve. Pío VII aprobó esa existencia el 7 de marzo de 1801 con Catholicae Fidei y en 1804 la restableció en Nápoles y Sicilia a petición del rey."
+    },
+    {
+     "titulo": "El regreso del papa",
+     "nivel": "hecho",
+     "texto": "Llevado a Francia, Pío VII no volvió a Roma hasta el 24 de mayo de 1814."
+    },
+    {
+     "titulo": "Qué hizo",
+     "nivel": "hecho",
+     "texto": "El 7 de agosto de 1814 promulgó la bula en la casa profesa de la Compañía en Roma y la restableció en toda la Iglesia."
+    },
+    {
+     "titulo": "Qué dicen los autores",
+     "nivel": "tesis",
+     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Las fuentes difieren en el número del rey de Nápoles que la pidió en 1804 (Fernando I o IV), según se cuente como rey de las Dos Sicilias o de Nápoles."
     }
    ],
+   "alias": [
+    "sollicitudo-omnium-ecclesiarum-1814"
+   ],
+   "citas": [],
    "naturaleza": "logias",
    "vista": "religion"
   },
@@ -85276,7 +84787,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": ""
     }
    ],
@@ -86746,6 +86257,11 @@ window.CRONO = {
       "titulo": "National Army Museum (Reino Unido): British Civil Wars",
       "url": "https://www.nam.ac.uk/explore/british-civil-wars",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "EBSCO Research Starters, G. L. Swygart, «English Civil Wars» (2022)",
+      "url": "https://www.ebsco.com/research-starters/history/english-civil-wars",
+      "consultado": "R. D. Haak, «Israel in the Ancient World» (2022)"
      }
     ]
    },
@@ -86754,6 +86270,22 @@ window.CRONO = {
     {
      "id": "revolucion-gloriosa-1688",
      "nota": "Hecho relacionado."
+    },
+    {
+     "id": "oliver-cromwell",
+     "nota": "Jefe parlamentario y luego lord protector."
+    },
+    {
+     "id": "casa-de-estuardo",
+     "nota": "Dinastía derrotada."
+    },
+    {
+     "id": "restauracion-inglesa-1660",
+     "nota": "Final del proceso."
+    },
+    {
+     "id": "puritanismo",
+     "nota": "Fuerza religiosa del bando parlamentario."
     }
    ],
    "estado": "aprobado",
@@ -86773,7 +86305,25 @@ window.CRONO = {
      "titulo": "El gobierno sin Parlamento",
      "nivel": "hecho",
      "texto": "Entre 1629 y 1640 Carlos I gobernó sin Parlamento y recaudó con medidas impopulares como el impuesto naval. La derrota ante los escoceses le obligó a convocarlo. Fue ejecutado el 30 de enero de 1649."
+    },
+    {
+     "titulo": "Qué fue",
+     "nivel": "hecho",
+     "texto": "La guerra entre el rey y el Parlamento que acabó con la ejecución de Carlos I en 1649 y con la república de Cromwell. Es el primer gran conflicto constitucional europeo."
+    },
+    {
+     "titulo": "El dinero del conflicto",
+     "nivel": "hecho",
+     "texto": "El rey no podía imponer nuevos impuestos sin el Parlamento y recurría a préstamos forzosos. Gobernó sin él de 1629 a 1640 y lo convocó al necesitar fondos contra Escocia. El Parlamento controlaba la marina; creó el Ejército Nuevo en 1645. Carlos I fue ejecutado el 30 de enero de 1649."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Quién financió a cada bando."
     }
+   ],
+   "alias": [
+    "guerra-civil-inglesa"
    ],
    "vista": "politica"
   },
@@ -91203,7 +90753,73 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Banco central de Estados Unidos, creado el 23 de diciembre de 1913 con la Ley de la Reserva Federal tras una serie de pánicos financieros.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "historia-secreta-cuarto-reich",
+     "ubicacion": "min. 1:07:52",
+     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4072s",
+     "resumen": "Presenta a «Mandelhaus» (Edward Mandell House) como arquitecto de la Sociedad de Naciones y de la Reserva Federal, y estos hitos como rituales que, igual que el 11S, vendrían de un rito.",
+     "contradice": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "historia-secreta-cuarto-reich",
+     "ubicacion": "min. 1:08:02",
+     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4082s",
+     "resumen": "Dice que Wilson y House provienen del hundimiento del Titanic como rito.",
+     "contradice": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "historia-secreta-cuarto-reich",
+     "ubicacion": "min. 2:07:22",
+     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=7642s",
+     "resumen": "Comentando un mensaje del chat, dice que en el Titanic murieron algunas personas que podrían haberse opuesto a la creación de la Reserva Federal y que no es casualidad que esta llegara después. Un oyente le corrige: se creó un año más tarde, no tres.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "primera-guerra-mundial-gavrilo-foch",
+     "ubicacion": "P1 (transcripción .txt, sin tiempos)",
+     "url": null,
+     "resumen": "Sostiene que la Reserva Federal financió primero a Inglaterra y Francia y luego a su propio país al entrar en guerra.",
+     "contradice": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "iran-guerra-medios",
+     "ubicacion": "min. 1:43:40",
+     "url": "https://www.youtube.com/watch?v=gyELvwNH3p0&t=6220s",
+     "resumen": "Repite la tesis de las ocho familias de Nueva York, Warburg como primer presidente y el oro del zar enviado a Nueva York en 1922 como pago de la revolución bolchevique.",
+     "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "historia-ndm",
+     "ubicacion": "párr. 618-626",
+     "url": null,
+     "resumen": "Según el autor: 1913 Reserva Federal; 1914-1945 dos guerras mundiales; 1944 Bretton Woods (FMI, Banco Mundial, paraísos fiscales); 1945 ONU; 1948 Israel; 1958 IESE (Opus Dei) y ESADE (Compañía de Jesús); 1959 Concilio Vaticano II («el catolicismo abraza el capitalismo global»); 1991 globalización.",
+     "contradice": []
+    },
+    {
+     "autor": "giuseppe-nocera",
+     "obra": "mientras-dormiamos",
+     "ubicacion": "cap. 3, pp. 154–157",
+     "url": null,
+     "resumen": "Nocera dice que la Reserva Federal es una institución de propiedad privada creada el 23-12-1913 por cinco hombres, entre ellos Paul Warburg; Warburg planeaba desde 1910 controlar la emisión de dinero y los tres opositores (Guggenheim, Straus y Astor) murieron en el Titanic en 1912; la Fed nunca ha sido auditada seriamente.",
+     "contradice": []
+    },
+    {
+     "autor": "jose-ignacio-del-castillo",
+     "obra": "del-castillo-banca-central-saliendo-caverna",
+     "ubicacion": "27:50",
+     "url": null,
+     "resumen": "Cuenta que, rechazado el plan de Aldrich, los promotores se reunieron en secreto en Jekyll Island y volvieron a presentarlo con otro nombre tras las elecciones.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "El Sistema de la Reserva Federal es el banco central de Estados Unidos. Se creó el 23 de diciembre de 1913 con la Ley de la Reserva Federal, después de una serie de pánicos financieros que hicieron desear un control central del sistema monetario. Es un consorcio público-privado: una agencia del Gobierno, la Junta de Gobernadores, con sede en Washington, y 12 Bancos de la Reserva en el país. Su mandato es mantener los precios estables y maximizar el empleo. Aunque es un instrumento del Gobierno, se la considera banco central independiente por su aislamiento de la injerencia política.",
     "fuentes": [
@@ -91221,21 +90837,64 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Federal Reserve Act",
       "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Act",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Britannica: Federal Reserve System",
+      "url": "https://www.britannica.com/money/Federal-Reserve-System",
+      "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Britannica: Federal Reserve Act",
+      "url": "https://www.britannica.com/topic/Federal-Reserve-Act",
+      "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Wikipedia (en): Edward M. House",
+      "url": "https://en.wikipedia.org/wiki/Edward_M._House",
+      "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia: Reserva Federal",
+      "url": "https://es.wikipedia.org/wiki/Reserva_Federal",
+      "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Wikipedia (en): Titanic conspiracy theories",
+      "url": "https://en.wikipedia.org/wiki/Titanic_conspiracy_theories",
+      "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "PolitiFact: el hundimiento fue un accidente (26-1-2023)",
+      "url": "https://www.politifact.com/factchecks/2023/jan/26/instagram-posts/titanic-sinking-was-accident-caused-over-1500-deat/",
+      "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Lead Stories: el Titanic y la Reserva Federal (2022)",
+      "url": "https://leadstories.com/hoax-alert/2022/05/fact-check-no-evidence-titanic-was-intentionally-sunk-to-create-federal-reserve.html",
+      "consultado": "2026-11-28"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "creacion-reserva-federal-1913",
-     "nota": "Ficha de su creación y de lo que sostienen los autores."
-    },
-    {
      "id": "banco-de-inglaterra",
      "nota": "Otro banco central de referencia."
+    },
+    {
+     "id": "sociedad-de-los-peregrinos",
+     "nota": "Mismo entorno según el autor"
+    },
+    {
+     "id": "wall-street-financia-bolchevismo-y-nazismo",
+     "nota": "Tesis general"
+    },
+    {
+     "id": "hundimiento-titanic-1912",
+     "nota": "La tesis sobre sus víctimas."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "solo_oficial": true,
    "detalle": [
     {
@@ -91267,7 +90926,55 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "Quién manda de verdad en la Fed depende de cómo se defina «mandar». Los hechos que constan son que la Junta es pública, que los doce bancos regionales son entidades privadas cuyos accionistas son los bancos miembros, y que los gobernadores los nombra el presidente y los confirma el Senado. Lo que no consta en estas fuentes es cuánta influencia efectiva tienen los bancos miembros sobre las decisiones de tipos, y por eso las tesis de sus críticos (élite bancaria, Wall Street) se pueden formular pero no comprobar con lo que hay aquí.\n\nSiguiendo la regla de seguir el dinero y el poder, lo comprobable sería mirar quién ha sido nombrado, de qué instituciones venía y qué decisiones tomó. Eso queda para fichas de personas y episodios concretos. Esta ficha deja la pregunta abierta, como hipótesis de Nexus y no como dato."
+    },
+    {
+     "titulo": "Qué fue y cuándo",
+     "nivel": "hecho",
+     "texto": "La Reserva Federal se creó el 23 de diciembre de 1913, cuando el presidente Woodrow Wilson firmó la Ley de la Reserva Federal aprobada por el 63.º Congreso. La ley creó el banco central de Estados Unidos y un nuevo billete, el Federal Reserve Note, para tener una oferta monetaria «flexible».\n\nEl sistema es mixto: una agencia pública, la Junta de Gobernadores, con sede en Washington, y doce bancos regionales de la Reserva, que son la parte privada. Su mandato es mantener los precios estables y maximizar el empleo, dos objetivos con relación inversa."
+    },
+    {
+     "titulo": "Los antecedentes: dos bancos centrales y el pánico de 1907",
+     "nivel": "hecho",
+     "texto": "Estados Unidos ya había tenido banco central dos veces. El Primer Banco de los Estados Unidos se creó en 1791 con carta por veinte años, con Hamilton a favor y Jefferson en contra, que lo veía como una amenaza para la democracia y un instrumento del comercio del norte; no se renovó en 1811 por un voto de diferencia. El Segundo Banco se creó en 1816, tras la guerra de 1812, y Jackson dejó que su carta expirara en 1836; se liquidó en 1841.\n\nDurante casi ochenta años el país no tuvo banco central. Tras varios pánicos, sobre todo el de 1907, se extendió la idea de que hacía falta una reforma bancaria y monetaria que diera reservas líquidas en las crisis y permitiera expandir y contraer el crédito según la estación."
+    },
+    {
+     "titulo": "La Comisión Monetaria Nacional y el plan Aldrich",
+     "nivel": "hecho",
+     "texto": "La Ley Aldrich-Vreeland de 1908 creó la Comisión Monetaria Nacional (1909-1912), que en enero de 1912 presentó al Congreso un informe con recomendaciones y un borrador de 59 secciones. Era el plan Aldrich, llamado así por el senador republicano Nelson W. Aldrich: una Asociación Nacional de Reserva con 15 sucursales regionales y 46 directores, en su mayoría banqueros, que haría préstamos de emergencia, imprimiría dinero y actuaría como agente fiscal del Gobierno.\n\nSe cree que el esquema se diseñó en una reunión secreta en la isla de Jekyll en noviembre de 1910, a la que asistieron Aldrich y otros financieros muy conectados. El plan daba poco poder al Gobierno y por eso lo rechazaban los estados rurales y del oeste, que temían que se convirtiera en un instrumento de los banqueros de Nueva York."
+    },
+    {
+     "titulo": "La oposición y la campaña de 1912",
+     "nivel": "hecho",
+     "texto": "Entre mayo de 1912 y enero de 1913 el Comité Pujo, una subcomisión del Congreso, investigó el presunto «Money Trust» y sus consejos entrelazados. En las elecciones de 1912 los demócratas ganaron la Casa Blanca y las dos cámaras, con un programa contrario al plan Aldrich y favorable a proteger al público de la «dominación del Money Trust».\n\nEl plan final, sin embargo, se parecía bastante al de Aldrich. Wilson lo convirtió en prioridad de su agenda de «Nueva Libertad», y el Congreso lo aprobó en lo esencial como se presentó. La ley la impulsaron el propio Wilson, el congresista Carter Glass y el senador Robert Latham Owen."
+    },
+    {
+     "titulo": "La ley: doce bancos y una junta",
+     "nivel": "hecho",
+     "texto": "La ley preveía entre ocho y doce bancos regionales privados; se crearon doce, cada uno con sucursales, consejo de administración y distrito. La Junta de la Reserva Federal, de siete miembros nombrados por el presidente y confirmados por el Senado, sería el órgano de gobierno. También se crearon un Comité Asesor Federal de doce miembros y el billete de la Reserva Federal.\n\nLos bancos nacionales estaban obligados a ser miembros y a comprar acciones no transferibles de su banco regional y a mantener reservas no remuneradas. Los bancos estatales podían entrar voluntariamente. Los socios tenían derecho a préstamos en la ventanilla de descuento y a un dividendo anual del 6 % sobre sus acciones."
+    },
+    {
+     "titulo": "La Junta y la política monetaria",
+     "nivel": "hecho",
+     "texto": "La Junta de Gobernadores es una agencia gubernamental independiente, sujeta a la Ley de Libertad de Información, pero sus decisiones no tienen que aprobarlas el presidente ni el Congreso; no recibe dinero del Congreso y sus mandatos duran varias legislaturas. El presidente puede destituir a un miembro según el título 12 del Código de Estados Unidos.\n\nLa política monetaria tiene tres herramientas: operaciones de mercado abierto (comprar o vender instrumentos para inyectar o retirar dinero), la regulación de las reservas y la tasa de descuento. La más importante es el mercado abierto, que se gestiona en el Open Market Desk del Banco de la Reserva de Nueva York. En 1933 una enmienda creó el Comité Federal de Mercado Abierto, y otra posterior fijó el mandato de máximo empleo, precios estables y tipos moderados a largo plazo."
+    },
+    {
+     "titulo": "Las críticas",
+     "nivel": "hecho",
+     "texto": "La Reserva Federal ha recibido críticas desde su creación. Unas se centran en su política monetaria, la falta de transparencia y su posible papel en la inestabilidad financiera: se dice que las políticas expansivas pueden provocar inflación, burbujas de activos y distorsiones. Milton Friedman la criticó por contribuir a las recesiones y por su papel en la Gran Depresión.\n\nLas figuras libertarias, como Ron Paul, piden auditorías y transparencia, y algunos sostienen que la Fed sirve a la élite bancaria por la trayectoria financiera de muchos de sus cargos. Otros critican la salida del patrón oro en 1971, que habría contribuido a la inflación y a la devaluación del dólar, y la gestión de la crisis de 2008, por el riesgo moral de los rescates. La escuela austriaca (Mises, Rothbard) considera que el dinero fiduciario desestabilizó el sistema."
+    },
+    {
+     "titulo": "El dinero: quién manda en la Fed",
+     "nivel": "hecho",
+     "texto": "El diseño de 1913 reparte el poder entre lo público y lo privado: los doce bancos regionales son propiedad de los bancos miembros, que compran acciones no transferibles y cobran un dividendo fijo, mientras la Junta de Gobernadores, nombrada por el presidente, fija la política. Los bancos nacionales están obligados a pertenecer al sistema y a mantener reservas no remuneradas.\n\nEse equilibrio fue el resultado de la disputa de 1912 entre quienes querían un banco central privado, como el plan Aldrich, y quienes querían control público, como los progresistas. La solución final se pareció más al plan Aldrich de lo que su programa electoral prometía, con la diferencia de la Junta pública y los doce distritos."
+    },
+    {
+     "titulo": "Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Queda abierto cuánto pesó realmente cada grupo en el texto final y hasta qué punto la reunión de Jekyll Island determinó el diseño, que la fuente presenta como «generalmente creído» y no como hecho documentado. También sigue el debate sobre los efectos de la Fed en la inflación y en las crisis, donde las posiciones económicas se mezclan con las políticas.\n\nPara seguir el dinero harían falta los papeles de la Comisión Monetaria Nacional, las actas del Comité Pujo y los registros de suscripción de acciones de los doce bancos, que esta ficha no ha consultado. Tampoco se ha leído la historia completa de la Reserva Federal ni las actas del Congreso de 1913."
     }
+   ],
+   "alias": [
+    "creacion-reserva-federal-1913"
    ],
    "vista": "economia"
   },
@@ -91907,6 +91614,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Afirma que se creó en 1919 con el objetivo principal de evitar otra guerra mundial.",
      "contradice": []
+    },
+    {
+     "autor": "giuseppe-nocera",
+     "obra": "mientras-dormiamos",
+     "ubicacion": "cap. 3, pp. 164–166",
+     "url": null,
+     "resumen": "Nocera afirma que se creó en 1919 con excusas de paz y que durante casi 30 años «se alimentó de los recursos de los países» sin lograr la paz, y que al final de la II Guerra Mundial se le cambió el nombre a Naciones Unidas.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -91921,6 +91636,16 @@ window.CRONO = {
       "titulo": "«League of Nations», Encyclopaedia Britannica (resumen)",
       "url": "https://www.britannica.com/summary/League-of-Nations",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Britannica: League of Nations",
+      "url": "https://www.britannica.com/topic/League-of-Nations",
+      "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (en): League of Nations",
+      "url": "https://en.wikipedia.org/wiki/League_of_Nations",
+      "consultado": "2026-11-23"
      }
     ]
    },
@@ -91937,9 +91662,17 @@ window.CRONO = {
     {
      "id": "segunda-guerra-mundial",
      "nota": "No la evitó."
+    },
+    {
+     "id": "onu",
+     "nota": "Sucesora."
+    },
+    {
+     "id": "union-asociaciones-internacionales-1895",
+     "nota": "La Fontaine, relator en 1920."
     }
    ],
-   "estado": "aprobado",
+   "estado": "borrador",
    "detalle": [
     {
      "titulo": "Qué fue y por qué se creó",
@@ -91970,7 +91703,35 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo de una enciclopedia abierta; no he leído sus apartados sobre estructura, lenguas oficiales y lista de miembros. Siguiendo la regla de seguir el dinero y el poder, queda abierto quién financió la Sociedad, qué papel tuvieron los intereses bancarios y petroleros en la forma de las sanciones y los mandatos (por ejemplo el petróleo de Mosul) y cómo se repartió el poder entre Francia y el Reino Unido en sus decisiones. No consta aquí y queda como tema abierto, no como dato."
+    },
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Kant propuso en 1795 una liga de naciones para controlar los conflictos, y el Concierto de Europa posterior a Napoleón ensayó la cooperación para evitar la guerra."
+    },
+    {
+     "titulo": "Creación y fines",
+     "nivel": "hecho",
+     "texto": "Fue la primera organización intergubernamental mundial dedicada a la paz. Su Pacto se firmó el 28 de junio de 1919 como parte del Tratado de Versalles y entró en vigor el 10 de enero de 1920. Buscaba la seguridad colectiva, el desarme y el arbitraje, y se ocupaba de trabajo, salud, tráfico de personas y drogas, armas y minorías. Wilson recibió el Nobel como su arquitecto, pero no logró que su país entrara."
+    },
+    {
+     "titulo": "Debilidades y final",
+     "nivel": "hecho",
+     "texto": "No tenía fuerza armada propia y dependía de las potencias vencedoras, reacias a usarla o a sancionar; Mussolini se burló de ella durante la guerra de Etiopía. Expulsó a la URSS en diciembre de 1939 por invadir Finlandia. Cesó el 18 de abril de 1946, cuando muchos de sus órganos pasaron a la ONU. El consenso académico es que fracasó en la paz pero abrió vías en derecho internacional, seguridad colectiva y estabilización financiera."
+    },
+    {
+     "titulo": "Qué dicen los autores",
+     "nivel": "tesis",
+     "texto": "Giuseppe Nocera afirma que se creó con excusas de paz, que durante casi treinta años se alimentó de los recursos de los países sin lograrla y que después se le cambió el nombre."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "nivel": "hipotesis",
+     "texto": "El fracaso en la paz y el traspaso de órganos a la ONU constan. Que la ONU sea la misma institución es una simplificación: es otra organización, heredera en parte.\n\nPendiente: cómo se financiaba."
     }
+   ],
+   "alias": [
+    "liga-de-naciones-1919"
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
@@ -92183,77 +91944,6 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
-  },
-  {
-   "id": "sollicitudo-omnium-ecclesiarum-1814",
-   "tipo": "hecho",
-   "titulo": "Bula Sollicitudo omnium ecclesiarum (1814)",
-   "carril": "religion",
-   "naturaleza": "tratados-y-escritos",
-   "temas": [],
-   "fecha": {
-    "desde": 1814,
-    "texto": "7-8-1814",
-    "fuente": "oficial"
-   },
-   "resumen": "Bula de Pío VII que restablece la Compañía de Jesús.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Sollicitudo omnium ecclesiarum («El cuidado de todas las Iglesias») fue emitida el 7 de agosto de 1814 por Pío VII y restablecía la Compañía de Jesús tras su supresión por Dominus ac Redemptor (1773). La orden había seguido existiendo en algunos lugares: Pío VII había aprobado antes, con el breve Catholicae Fidei (7-3-1801), su existencia en Rusia, y en 1804 se restableció en Nápoles y Sicilia a petición de Fernando I.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Sollicitudo omnium ecclesiarum",
-      "url": "https://es.wikipedia.org/wiki/Sollicitudo_omnium_ecclesiarum",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Wikipedia (en): Sollicitudo omnium ecclesiarum",
-      "url": "https://en.wikipedia.org/wiki/Sollicitudo_omnium_ecclesiarum",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "restauracion-jesuitas-1814",
-     "nota": "Ficha del hecho que decreta."
-    },
-    {
-     "id": "dominus-ac-redemptor-1773",
-     "nota": "Revoca esta supresión."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Suprimida en 1773, la Compañía siguió en el Imperio ruso, que no reconoció el breve. Pío VII aprobó esa existencia el 7 de marzo de 1801 con Catholicae Fidei y en 1804 la restableció en Nápoles y Sicilia a petición del rey."
-    },
-    {
-     "titulo": "El regreso del papa",
-     "nivel": "hecho",
-     "texto": "Llevado a Francia, Pío VII no volvió a Roma hasta el 24 de mayo de 1814."
-    },
-    {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "El 7 de agosto de 1814 promulgó la bula en la casa profesa de la Compañía en Roma y la restableció en toda la Iglesia."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes difieren en el número del rey de Nápoles que la pidió en 1804 (Fernando I o IV), según se cuente como rey de las Dos Sicilias o de Nápoles."
-    }
-   ],
-   "vista": "religion"
   },
   {
    "id": "sometimiento-baviera-788-794",
@@ -93342,6 +93032,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Supresión de la Compañía de Jesús",
       "url": "https://es.wikipedia.org/wiki/Supresi%C3%B3n_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Dominus ac Redemptor",
+      "url": "https://es.wikipedia.org/wiki/Dominus_ac_Redemptor",
+      "consultado": "2026-11-23"
      }
     ]
    },
@@ -93391,7 +93086,40 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "El refugio en Prusia y Rusia consta. El proceso empezó en 1759, antes de lo que indica el autor. El papel de la Orden de Malta no aparece en los pasajes leídos."
+    },
+    {
+     "titulo": "Antecedentes",
+     "nivel": "hecho",
+     "texto": "Los jesuitas habían salido de Portugal, Francia, España y Parma. Clemente XIII se negó a suprimirlos pese a la presión de las cortes borbónicas; la cuestión pesó en el cónclave de 1769, que eligió a Clemente XIV, franciscano."
+    },
+    {
+     "titulo": "El proceso",
+     "nivel": "hecho",
+     "texto": "El nuevo papa intentó apaciguar a los enemigos tratando con dureza a la orden: no recibió al general Lorenzo Ricci y le prohibió admitir novicios. No bastó, y países católicos llegaron a amenazar con romper con Roma."
+    },
+    {
+     "titulo": "Qué hizo",
+     "nivel": "hecho",
+     "texto": "El breve del 21 de julio de 1773 suprimió la Compañía para preservar la paz de la Iglesia. Centenares de escuelas se cerraron o pasaron a otras órdenes o al Estado."
+    },
+    {
+     "titulo": "Dónde no se aplicó",
+     "nivel": "hecho",
+     "texto": "Prusia y Rusia, no católicas, prohibieron publicar el breve y mandaron a los jesuitas seguir con sus clases."
+    },
+    {
+     "titulo": "Qué dicen los autores",
+     "nivel": "tesis",
+     "texto": "La ficha no recoge afirmaciones de los autores de cabecera sobre esto."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "nivel": "hipotesis",
+     "texto": "Es una decisión tomada bajo presión de las coronas; cuánto había además de convicción propia del papa se discute."
     }
+   ],
+   "alias": [
+    "dominus-ac-redemptor-1773"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -99103,7 +98831,7 @@ window.CRONO = {
      "nota": "Segundo hito de la génesis del globalismo."
     },
     {
-     "id": "liga-de-naciones-1919",
+     "id": "sociedad-de-naciones",
      "nota": "Continuación."
     }
    ],
@@ -102704,7 +102432,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Su competidora inglesa."
     },
     {
@@ -105563,108 +105291,6 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
-  },
-  {
-   "id": "alex-karp",
-   "tipo": "persona",
-   "titulo": "Alex Karp",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1967,
-    "hasta": null,
-    "fuente": "oficial"
-   },
-   "vivo": true,
-   "resumen": "Empresario estadounidense, consejero delegado de Palantir.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 1:04:30",
-     "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=3870s",
-     "resumen": "Según el autor, Karp se formó en la Universidad Goethe de Fráncfort, en Hesse.",
-     "contradice": []
-    },
-    {
-     "autor": "pit-saliendo-de-la-caverna",
-     "obra": "ilustracion-oscura-saliendo-caverna",
-     "ubicacion": "min. 50:35",
-     "url": "https://www.youtube.com/watch?v=nRI_xI63hRE&t=3035s",
-     "resumen": "El presentador resume su libro La república tecnológica: las tecnológicas deben aliarse con el Estado.",
-     "contradice": [],
-     "coincide": []
-    },
-    {
-     "autor": "javier-torrox",
-     "obra": "tiranicidio-pura-virtud",
-     "ubicacion": "7:26",
-     "url": null,
-     "resumen": "Según el autor: el manifiesto de Palantir sería un argumento de venta al Gobierno de EE. UU. de herramientas para hacer la guerra fuera y someter a sus gobernados.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Alexander Karp (Nueva York, 2-10-1967), empresario estadounidense, cofundador y consejero delegado de Palantir Technologies. Estudió derecho en Stanford y se doctoró en teoría social en la Universidad Goethe de Fráncfort; antes fundó la gestora Caedmon Group.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Alex_Karp",
-      "consultado": "2026-11-04"
-     },
-     {
-      "titulo": "Wikipedia (es): Alex Karp",
-      "url": "https://es.wikipedia.org/wiki/Alex_Karp",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (en): Alex Karp",
-      "url": "https://en.wikipedia.org/wiki/Alex_Karp",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "palantir",
-     "nota": ""
-    },
-    {
-     "id": "casa-de-hesse",
-     "nota": ""
-    },
-    {
-     "id": "peter-thiel",
-     "nota": ""
-    }
-   ],
-   "estado": "borrador",
-   "detalle": [
-    {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario estadounidense (Nueva York, 2-10-1967), hijo de un pediatra judío y de una artista afroamericana, criado en Filadelfia y con dislexia desde niño; estudió en Haverford, Derecho en Stanford (1992) y se doctoró en teoría social en la Universidad Goethe de Fráncfort (2002)."
-    },
-    {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue investigador en el Instituto Sigmund Freud de Fráncfort, invirtió una herencia y creó en Londres la gestora Caedmon. En 2004 cofundó Palantir con Peter Thiel, compañero de Stanford, y es su consejero delegado; fue el ejecutivo de cotizada mejor pagado en 2020. Estuvo en los consejos de Axel Springer y BASF. Sostiene que las tecnológicas deben apoyar al ejército de EE. UU., respalda con firmeza a Israel y se ha descrito como socialista y progresista; sus declaraciones suelen ser polémicas."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Karp se formó en la Universidad Goethe de Fráncfort, en Hesse."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El dato consta."
-    }
-   ],
-   "naturaleza": "banca",
-   "vista": "economia"
   },
   {
    "id": "alfonso-de-madrigal",
@@ -109378,7 +109004,7 @@ window.CRONO = {
      "nota": "Murió en él."
     },
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": "Se le cita como opositor."
     }
    ],
@@ -114950,7 +114576,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": ""
     }
    ],
@@ -124031,7 +123657,7 @@ window.CRONO = {
      "nota": "Murió en él."
     },
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": "Se le cita como opositor; escribió sobre la reforma."
     }
    ],
@@ -126969,7 +126595,7 @@ window.CRONO = {
      "nota": "Murió en él."
     },
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": "Se le cita como opositor."
     }
    ],
@@ -127841,7 +127467,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "east-india-company-1600",
+     "id": "compania-britanica-indias-orientales-1600",
      "nota": "Las acciones de la Compañía de las Indias Orientales holandesa eran el centro de la Bolsa que describe; la ficha es de la compañía inglesa, de la misma época."
     },
     {
@@ -131791,7 +131417,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "creacion-reserva-federal-1913",
+     "id": "sistema-reserva-federal",
      "nota": ""
     },
     {
@@ -132213,7 +131839,7 @@ window.CRONO = {
      "nota": "Revocó el edicto de Nantes."
     },
     {
-     "id": "guerra-sucesion-espanola-linajes-bizantinos",
+     "id": "guerra-de-sucesion-espanola-1701",
      "nota": "Guerra por la sucesión española, en su reinado."
     }
    ],
@@ -138645,10 +138271,6 @@ window.CRONO = {
     },
     {
      "id": "casa-de-hesse",
-     "nota": ""
-    },
-    {
-     "id": "alex-karp",
      "nota": ""
     }
    ],
@@ -165069,26 +164691,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "creacion-reserva-federal-1913": {
-    "fecha": "1913-12-23",
-    "pos": {
-     "Sol": "1°Cap",
-     "Mercurio": "13°Sag",
-     "Venus": "19°Sag",
-     "Marte": "19°Can",
-     "Júpiter": "23°Cap",
-     "Saturno": "13°Gem",
-     "Urano": "5°Acu",
-     "Neptuno": "27°Can",
-     "Plutón": "0°Can"
-    },
-    "aspectos": [],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "8°Esc",
-     "oposiciones": []
-    }
-   },
    "crisis-de-los-misiles-1962": {
     "fecha": "1962-10-16",
     "pos": {
@@ -165974,33 +165576,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "dominus-ac-redemptor-1773": {
-    "fecha": "1773-07-21",
-    "pos": {
-     "Sol": "28°Can",
-     "Mercurio": "20°Leo",
-     "Venus": "11°Leo",
-     "Marte": "21°Vir",
-     "Júpiter": "9°Ari",
-     "Saturno": "10°Vir",
-     "Urano": "27°Tau",
-     "Neptuno": "16°Vir",
-     "Plutón": "21°Cap"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Plutón",
-      "aspecto": "trígono",
-      "orbe": 0.0
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "20°Leo",
-     "oposiciones": []
-    }
-   },
    "dos-de-mayo-1808": {
     "fecha": "1808-05-02",
     "pos": {
@@ -166057,45 +165632,6 @@ window.CRONO = {
     "sin_pluton": true,
     "luna": {
      "pos": "17°Can",
-     "oposiciones": []
-    }
-   },
-   "east-india-company-1600": {
-    "fecha": "1600-12-31",
-    "pos": {
-     "Sol": "10°Cap",
-     "Mercurio": "28°Cap",
-     "Venus": "2°Acu",
-     "Marte": "19°Cap",
-     "Júpiter": "22°Vir",
-     "Saturno": "8°Esc",
-     "Urano": "1°Tau",
-     "Neptuno": "29°Leo",
-     "Plutón": "22°Ari"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Júpiter",
-      "aspecto": "trígono",
-      "orbe": 2.6
-     },
-     {
-      "a": "Marte",
-      "b": "Plutón",
-      "aspecto": "cuadratura",
-      "orbe": 2.7
-     },
-     {
-      "a": "Urano",
-      "b": "Neptuno",
-      "aspecto": "trígono",
-      "orbe": 1.4
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "25°Esc",
      "oposiciones": []
     }
    },
@@ -168362,25 +167898,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "inter-gravissimas-1582": {
-    "fecha": "1582-02-24",
-    "pos": {
-     "Sol": "15°Pis",
-     "Mercurio": "4°Pis",
-     "Venus": "1°Tau",
-     "Marte": "14°Acu",
-     "Júpiter": "9°Acu",
-     "Saturno": "3°Pis",
-     "Urano": "20°Acu",
-     "Neptuno": "15°Can"
-    },
-    "aspectos": [],
-    "sin_pluton": true,
-    "luna": {
-     "pos": "9°Ari",
-     "oposiciones": []
-    }
-   },
    "intervencion-francesa-en-mexico-1861": {
     "fecha": "1861-12-08",
     "pos": {
@@ -168983,33 +168500,6 @@ window.CRONO = {
        "orbe": 0.7
       }
      ]
-    }
-   },
-   "liga-de-naciones-1919": {
-    "fecha": "1919-06-28",
-    "pos": {
-     "Sol": "5°Can",
-     "Mercurio": "23°Can",
-     "Venus": "21°Leo",
-     "Marte": "23°Gem",
-     "Júpiter": "22°Can",
-     "Saturno": "24°Leo",
-     "Urano": "1°Pis",
-     "Neptuno": "7°Leo",
-     "Plutón": "6°Can"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Saturno",
-      "aspecto": "sextil",
-      "orbe": 1.8
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "14°Can",
-     "oposiciones": []
     }
    },
    "lunes-negro-1987": {
@@ -172727,39 +172217,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "sollicitudo-omnium-ecclesiarum-1814": {
-    "fecha": "1814-08-07",
-    "pos": {
-     "Sol": "14°Leo",
-     "Mercurio": "18°Leo",
-     "Venus": "9°Can",
-     "Marte": "22°Leo",
-     "Júpiter": "12°Vir",
-     "Saturno": "26°Cap",
-     "Urano": "28°Esc",
-     "Neptuno": "15°Sag",
-     "Plutón": "21°Pis"
-    },
-    "aspectos": [
-     {
-      "a": "Júpiter",
-      "b": "Neptuno",
-      "aspecto": "cuadratura",
-      "orbe": 2.4
-     },
-     {
-      "a": "Saturno",
-      "b": "Urano",
-      "aspecto": "sextil",
-      "orbe": 2.2
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "25°Ari",
-     "oposiciones": []
-    }
-   },
    "sublevacion-de-cataluna-1640": {
     "fecha": "1640-06-07",
     "pos": {
@@ -174657,7 +174114,6 @@ window.CRONO = {
      "confederacion-nacional-del-trabajo",
      "atentado-de-sarajevo",
      "tratado-de-brest-litovsk-1918",
-     "liga-de-naciones-1919",
      "partido-comunista-de-china-1921",
      "union-sovietica",
      "incendio-primer-goetheanum-1922",

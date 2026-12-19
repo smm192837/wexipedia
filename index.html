@@ -776,12 +776,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261219191156"></script>
-<script src="cielo.js?v=20261219191156"></script>
-<script src="datos.js?v=20261219191156"></script>
-<script src="transitos-datos.js?v=20261219191156"></script>
-<script src="transitos.js?v=20261219191156"></script>
-<script src="controversias.js?v=20261219191156"></script>
+<script src="cielo-datos.js?v=20261219191659"></script>
+<script src="cielo.js?v=20261219191659"></script>
+<script src="datos.js?v=20261219191659"></script>
+<script src="transitos-datos.js?v=20261219191659"></script>
+<script src="transitos.js?v=20261219191659"></script>
+<script src="controversias.js?v=20261219191659"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -826,6 +826,8 @@ const todas = D.fichas.map(f => f.fecha ? ({ ...f, ini: f.fecha.desde, fin: (f.f
 const fichas = todas.filter(f => f.fecha);
 const sinFecha = todas.filter(f => !f.fecha);
 const porId = Object.fromEntries(todas.map(f => [f.id, f]));
+// Alias (2026-12-19): el id de una ficha fusionada abre la principal; los enlaces viejos siguen funcionando.
+for (const f of todas) for (const x of f.alias || []) if (!porId[x]) porId[x] = f;
 const autores = Object.fromEntries(D.autores.map(a => [a.id, a]));
 const conex = Object.fromEntries(todas.map(f => [f.id, []]));
 for (const f of todas) for (const c of (f.conexiones || [])) {
@@ -1482,6 +1484,7 @@ function enfocar(id) {
 // ir: seleccionar otra tarjeta y llevar la vista hasta ella (desde = tarjeta de la que se viene, para "Volver")
 function ir(id, desde) {
   const f = porId[id]; if (!f) return;
+  id = f.id;
   if (desde && desde !== id) { st.atras.push(desde); if (st.atras.length > 30) st.atras.shift(); }
   seleccionar(id, true);
 }
@@ -1489,6 +1492,7 @@ $("volver").onclick = () => { const id = st.atras.pop(); if (id) seleccionar(id,
 
 function seleccionar(id, centrar) {
   const f = porId[id]; if (!f) return;
+  id = f.id;
   const v = vistaDe(f);
   if (v !== "ciencia") ponerEje(false);
   if (st.ocultos.has(v)) { st.ocultos.delete(v); guardar("crono.ocultos", [...st.ocultos]);
