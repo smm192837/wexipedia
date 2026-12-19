@@ -1183,6 +1183,93 @@ window.CRONO = {
  ],
  "relatos": [
   {
+   "id": "antiguedad",
+   "nombre": "La Antigüedad",
+   "desde": -3199,
+   "hasta": 476,
+   "fuente": {
+    "titulo": "Edad Antigua — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Edad_Antigua"
+   },
+   "relato": {
+    "parrafos": [
+     "La Antigüedad empieza cuando aparece la escritura, hacia finales del cuarto milenio antes de Cristo, y con ella las ciudades, la ley y el Estado. Surgen a la vez, y en lugares distintos, Sumeria, Egipto, el valle del Indo y China, y más tarde las culturas de Mesoamérica y los Andes.",
+     "En el Mediterráneo oriental se forma la tradición judía: {{monarquia-unida-de-israel|la monarquía de Israel}}, {{templo-de-salomon|el templo de Jerusalén}}, {{destruccion-del-primer-templo-587-ac|su destrucción en 587 a. C.}} y el exilio. Grecia aporta la filosofía y la ciencia especulativa, del {{atomismo-griego|atomismo}} a Aristóteles, {{aristoteles-preceptor-de-alejandro-magno|preceptor de Alejandro Magno}}.",
+     "Roma pasa de república a imperio y domina el Mediterráneo, desde {{conquista-romana-de-hispania|Hispania}} hasta Oriente. Bajo su poder nace {{origen-cristianismo|el cristianismo}} y cae {{destruccion-del-segundo-templo-70|el segundo templo}} en el año 70, lo que agranda {{diaspora-judia|la diáspora}}.",
+     "El Imperio sufre {{devaluacion-denario-imperio-romano|la pérdida de valor de su moneda}}, traslada su centro hacia Constantinopla y en {{concilio-nicea-325|Nicea, en 325}}, fija doctrina cristiana con el emperador presente. En 476 cae el Imperio de Occidente; el de Oriente sigue mil años más."
+    ]
+   }
+  },
+  {
+   "id": "edad-media-general",
+   "nombre": "La Edad Media",
+   "desde": 476,
+   "hasta": 1453,
+   "fuente": {
+    "titulo": "Edad Media — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Edad_Media"
+   },
+   "relato": {
+    "parrafos": [
+     "Por convención va de la caída de Roma en 476 a la de Constantinopla en 1453, o a 1492. En Occidente se mezclan la herencia romana, los pueblos germánicos y la Iglesia. La expansión del islam desde el siglo VII rompe la unidad del Mediterráneo.",
+     "En el año 800 el papa corona emperador a Carlomagno ({{coronacion-carlomagno-800|la coronación}}), que ordena el reino, la moneda y la escuela. Después se afirman el feudalismo y el poder del papado.",
+     "Entre los siglos XI y XIII las cruzadas llevan ejércitos cristianos a Oriente y dan origen a órdenes como {{orden-del-temple|la del Temple}}, que acabará haciendo también de banco. Las ciudades italianas levantan las primeras grandes finanzas: {{banco-de-venecia-1157|Venecia}}, {{banco-de-san-giorgio-1407|San Giorgio}} y, más tarde, {{banco-medici|los Médici}}.",
+     "El siglo XIV trae la peste negra, hambres y guerras. {{imprenta-de-gutenberg-1450|La imprenta}}, hacia 1450, y {{caida-constantinopla-1453|la toma de Constantinopla por los otomanos}} cierran la época."
+    ]
+   }
+  },
+  {
+   "id": "edad-moderna",
+   "nombre": "La Edad Moderna",
+   "desde": 1453,
+   "hasta": 1776,
+   "fuente": {
+    "titulo": "Edad Moderna — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Edad_Moderna"
+   },
+   "relato": {
+    "parrafos": [
+     "En 1492 los europeos llegan a América y en pocas décadas las potencias atlánticas reparten rutas y territorios. La plata americana y el aumento de la población traen {{revolucion-de-los-precios|una larga subida de precios}}.",
+     "La Iglesia de Occidente se rompe con {{reforma-protestante-1517|la Reforma de Lutero}} en 1517. Roma responde con {{compania-de-jesus|la Compañía de Jesús}}, la Inquisición y {{concilio-trento|el concilio de Trento}}. Las guerras de religión terminan en {{paz-de-westfalia-1648|la paz de Westfalia}} de 1648, base del sistema de Estados.",
+     "La ciencia cambia de método y culmina en {{principia-newton-1687|los Principia de Newton}}. Inglaterra limita a su rey en {{revolucion-gloriosa-1688|la Revolución Gloriosa}} y crea en 1694 {{banco-de-inglaterra|su banco central}}. El siglo XVIII es el de la Ilustración."
+    ]
+   }
+  },
+  {
+   "id": "revoluciones",
+   "nombre": "Las revoluciones",
+   "desde": 1776,
+   "hasta": 1848,
+   "fuente": {
+    "titulo": "Revoluciones burguesas — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Revoluciones_burguesas"
+   },
+   "relato": {
+    "parrafos": [
+     "En 1776 las colonias inglesas de Norteamérica declaran {{declaracion-de-independencia-eeuu-1776|su independencia}}. En 1789 {{revolucion-francesa-1789|la Revolución francesa}} proclama {{declaracion-de-derechos-1789|derechos}} y derriba el Antiguo Régimen; {{revolucion-haitiana-1791|Haití}} se levanta contra la esclavitud.",
+     "{{guerras-napoleonicas|Las guerras napoleónicas}} extienden y a la vez frenan la revolución. {{congreso-de-viena-1814|El Congreso de Viena}} restaura tronos, pero vuelven los estallidos en {{revoluciones-de-1830|1830}} y {{revoluciones-de-1848|1848}}, y la América española se independiza.",
+     "A la vez, {{revolucion-industrial|la Revolución Industrial}}, nacida en Gran Bretaña, cambia el trabajo, las ciudades y la riqueza. En 1848 aparece {{manifiesto-comunista-1848|el Manifiesto comunista}}."
+    ]
+   }
+  },
+  {
+   "id": "industria-imperios",
+   "nombre": "Industria e imperios",
+   "desde": 1848,
+   "hasta": 1914,
+   "fuente": {
+    "titulo": "Siglo XIX — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Siglo_XIX"
+   },
+   "relato": {
+    "parrafos": [
+     "La segunda mitad del siglo XIX es la del ferrocarril, el acero, la electricidad y las grandes migraciones. Se unifican Italia y Alemania, y Japón se moderniza a marchas forzadas con {{restauracion-meiji-1868|la Restauración Meiji}}.",
+     "Las potencias europeas se lanzan al imperio: {{guerras-del-opio|las guerras del opio}} abren China, {{conferencia-de-berlin-1884|la conferencia de Berlín}} ordena el reparto de África y la India queda bajo la Corona británica.",
+     "Crecen el movimiento obrero y los nacionalismos. Caen o tiemblan viejos imperios: {{revolucion-rusa-1905|Rusia en 1905}}, {{revolucion-mexicana-1910|México en 1910}} y {{revolucion-de-xinhai-1911|China en 1911}}. La rivalidad entre potencias desemboca en 1914 en la Gran Guerra."
+    ]
+   }
+  },
+  {
    "id": "gran-guerra",
    "nombre": "La Gran Guerra",
    "desde": 1914,
@@ -1233,6 +1320,40 @@ window.CRONO = {
      "En la primavera de 1940 Alemania invade los Países Bajos y Francia. En 1941 ataca a la Unión Soviética en {{operacion-barbarroja-1941|la operación Barbarroja}}, que se estanca ante Moscú, Leningrado y Stalingrado. El 7 de diciembre de 1941 {{ataque-a-pearl-harbor-1941|Japón ataca Pearl Harbor}} y Estados Unidos entra en la guerra.",
      "La guerra borra la línea entre militares y civiles: ciudades bombardeadas y {{holocausto|el Holocausto}}. En 1943 los Aliados desembarcan en Sicilia y en junio de 1944 en Normandía, mientras el frente oriental se hunde para Alemania. En {{conferencia-de-yalta-1945|Yalta}}, en 1945, se prepara el mundo de después.",
      "Alemania se rinde en mayo de 1945. En agosto Estados Unidos lanza bombas atómicas sobre Hiroshima y Nagasaki, y Japón firma la rendición el 2 de septiembre. Fue la guerra más mortífera conocida, con entre 50 y 70 millones de muertos. Le siguen {{juicios-de-nuremberg-1945|los juicios de Núremberg}}, {{onu|las Naciones Unidas}} y la Guerra Fría."
+    ]
+   }
+  },
+  {
+   "id": "guerra-fria-relato",
+   "nombre": "La Guerra Fría",
+   "desde": 1945,
+   "hasta": 1991,
+   "fuente": {
+    "titulo": "Guerra Fría — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Guerra_Fría"
+   },
+   "relato": {
+    "parrafos": [
+     "Acabada la guerra, Estados Unidos y la Unión Soviética se reparten la influencia sin combatir directamente entre sí. {{plan-marshall-1948|El Plan Marshall}}, {{bloqueo-de-berlin-1948|el bloqueo de Berlín}} y {{otan-1949|la OTAN}} marcan los primeros años; {{revolucion-china-1949|China}} se hace comunista en 1949.",
+     "Se hunden los imperios coloniales, empezando por {{independencia-y-particion-de-la-india-1947|la India en 1947}}; ese año empieza también el conflicto que sigue a la partición de Palestina, y en 1948 nace {{estado-de-israel|Israel}}. Hay guerra en Corea y en {{guerra-de-vietnam|Vietnam}}, {{revolucion-cubana|revolución en Cuba}} y, en 1962, la crisis de los misiles. En 1961 se alza {{muro-de-berlin-1961|el Muro de Berlín}}.",
+     "En 1973 {{crisis-del-petroleo-1973|el petróleo}} sacude la economía; China abre la suya en {{reforma-economica-china-1978|1978}} e Irán hace {{revolucion-islamica-1979|su revolución}} en 1979. {{caida-del-muro-de-berlin-1989|El Muro cae en 1989}} y en 1991 {{disolucion-de-la-urss-1991|la URSS se disuelve}}."
+    ]
+   }
+  },
+  {
+   "id": "desde-1991",
+   "nombre": "El mundo desde 1991",
+   "desde": 1991,
+   "hasta": 2026,
+   "fuente": {
+    "titulo": "Historia contemporánea — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Historia_contemporánea"
+   },
+   "relato": {
+    "parrafos": [
+     "Sin la URSS, Estados Unidos queda como la mayor potencia y el comercio y las finanzas se globalizan. Internet cambia la comunicación. Europa avanza en su unión y en 1999 nace {{nacimiento-del-euro-1999|el euro}}.",
+     "Los atentados del 11 de septiembre de 2001 abren las guerras de Afganistán e Irak. {{crisis-financiera-2008|La crisis financiera de 2008}} golpea a medio mundo y {{pandemia-covid-19|la pandemia de covid-19}}, desde 2020, detiene la economía.",
+     "China pasa a disputar el primer puesto. Rusia invade Ucrania en 2022 y vuelve la guerra a gran escala a Europa; en Oriente Próximo estalla la guerra de Gaza en 2023. Es historia abierta: lo que aquí se cuenta puede cambiar."
     ]
    }
   }
