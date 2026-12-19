@@ -714,6 +714,11 @@ button, input, select { font: inherit; color: inherit; }
 #transitos, #controversias { top: var(--cima) !important; }
 #m-cab { top: 0 !important; }
 .cv-banda small { display: block; margin-top: 3px; font: 400 11px var(--f-num); color: var(--tenue); }
+/* Banner junto al buscador a dos líneas (20-12-2026, smiguel1): título y fecha arriba, resumen debajo. */
+.barra .busca .feed { min-height: 54px; flex-basis: 420px; }
+.feed .feed-i small { display: block; font: 400 13px/1.3 var(--f-lectura); letter-spacing: normal; text-transform: none; color: #4a3218; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; -webkit-text-stroke: 0; }
+/* Móvil (20-12-2026): el título y el subtítulo caben enteros. */
+@media (max-width: 600px) { body { margin: 0; } #cima { padding: 0 10px; } #cima h1 { font-size: 19px; letter-spacing: .03em; } #cima .marca p { font-size: 10px; letter-spacing: .05em; } }
 </style>
 
 <header id="cima"><div class="marca"><h1>Bienvenido a Wexipedia</h1><p>Cronología basada en autores</p></div><div id="cima-nav"></div></header>
@@ -786,13 +791,13 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "eje" && p !== "anual" && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220001322"></script>
-<script src="cielo.js?v=20261220001322"></script>
-<script src="datos.js?v=20261220001322"></script>
-<script src="transitos-datos.js?v=20261220001322"></script>
-<script src="transitos.js?v=20261220001322"></script>
-<script src="controversias.js?v=20261220001322"></script>
-<script src="paginas.js?v=20261220001322"></script>
+<script src="cielo-datos.js?v=20261220002004"></script>
+<script src="cielo.js?v=20261220002004"></script>
+<script src="datos.js?v=20261220002004"></script>
+<script src="transitos-datos.js?v=20261220002004"></script>
+<script src="transitos.js?v=20261220002004"></script>
+<script src="controversias.js?v=20261220002004"></script>
+<script src="paginas.js?v=20261220002004"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -981,7 +986,7 @@ const nPrueba = todas.filter(f => f.estado === "prueba").length;
     const f = deEje[Math.floor(Math.random() * deEje.length)];
     const nuevo = caps[k ^ 1], viejo = caps[k]; k ^= 1;
     const s0 = (f.segun || [])[0], au = s0 && autores[s0.autor] ? autores[s0.autor].nombre : "";
-    nuevo.innerHTML = `<b>${esc(f.titulo.replace(/[.\s]+$/, ""))}. <span class="m">(${esc(fmtFecha(f))} · ${esc(nombreVista(vistaDe(f)))})</span></b>`;
+    nuevo.innerHTML = `<b>${esc(f.titulo.replace(/[.\s]+$/, ""))}. <span class="m">(${esc(fmtFecha(f))} · ${esc(nombreVista(vistaDe(f)))})</span></b><small>${esc(f.resumen || "")}</small>`;
     nuevo.classList.add("on"); viejo.classList.remove("on"); id = f.id;
   };
   el.onclick = () => { if (id) ir(id); };
