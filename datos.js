@@ -3775,9 +3775,84 @@ window.CRONO = {
       "titulo": "Enciclopedia.com: Academy of Sciences",
       "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/academy-sciences",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (es): Academia de Ciencias de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Academia_de_Ciencias_de_Rusia",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Russian Academy of Sciences",
+      "url": "https://en.wikipedia.org/wiki/Russian_Academy_of_Sciences",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La fundación de la Academia de Ciencias de San Petersburgo",
+     "cuando": "1724 – diciembre de 1725",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha identifica el tema con la Academia de Ciencias de San Petersburgo y data su fundación en 1724, no en 1720. Según la Wikipedia inglesa, Pedro el Grande la fundó en enero de 1724 con el asesoramiento de Gottfried Leibniz, y el Senado la puso en marcha por decreto del 8 de febrero de 1724; la versión oficial de la ficha cita ese mismo decreto del Senado de 8-2-1724. La Wikipedia española fecha el decreto del Senado el 22 de enero de 1724. Las tres fuentes coinciden en el año 1724.\n\nPedro había recorrido Europa Occidental y conocía sus centros de enseñanza; Leibniz le propuso reformar la educación y crear una academia de artes y ciencias con profesores extranjeros destacados. El nuevo organismo se inspiró en la estructura centralizada de la Academia de París y de la Academia de Berlín; Pedro quiso ser su jefe supremo, con un presidente al frente. La emperatriz Catalina I, viuda de Pedro, llevó adelante la creación y la academia abrió en diciembre de 1725. Tenía tres departamentos —matemáticas, ciencias físicas y humanidades— y también una universidad y una escuela secundaria. Los primeros 17 sabios tenían que enseñar y administrar la investigación; en 1726 formaban parte de una plantilla de 84 personas. Ese primer año hubo 112 estudiantes de 5 a 18 años: 76 rusos y 36 extranjeros. Pedro dejó un documento, el «Project», con los objetivos de la institución, pero la academia no tuvo estatuto oficial hasta 1747."
+      }
+     ]
+    },
+    {
+     "titulo": "Primeros años: sabios extranjeros y enseñanza en alemán",
+     "cuando": "1725 – 1747",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde su creación la academia se benefició de profesores extranjeros. Entre los invitados figuran los matemáticos Leonhard Euler, Christian Goldbach y Nicolás y Daniel Bernoulli; el embriólogo Caspar Friedrich Wolff; el astrónomo y geógrafo Joseph-Nicolas Delisle; el físico Georg Wolfgang Krafft; el botánico Johann Georg Gmelin y el historiador Gerhard Friedrich Müller, entre otros. En la década de 1720 Pedro se había dirigido al filósofo alemán Christian Wolff, corresponsal de Leibniz, para ofrecerle la vicepresidencia, que rechazó; Wolff sí animó a otros sabios occidentales a trabajar en la academia. La versión oficial de la ficha dice que sus primeros miembros fueron en gran parte alemanes y suizos (Bernoulli, Goldbach, Müller).\n\nBajo el reinado de la emperatriz Ana la academia atravesó dificultades: en 1744 quedaban solo seis estudiantes y la enseñanza se impartía en alemán, contra la voluntad de Pedro I. En la década de 1740 la institución logró un objetivo importante: sus primeros miembros eruditos rusos, Stepan Krasheninnikov y Mijaíl Lomonósov. En esos años, científicos de la academia dirigieron o participaron en la segunda expedición a Kamchatka, dirigida por Vitus Bering entre 1733 y 1743."
+      }
+     ]
+    },
+    {
+     "titulo": "El estatuto de 1747, Catalina la Grande y las exploraciones",
+     "cuando": "1747 – 1794",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El estatuto de 1747 fijó el ruso y el latín como lenguas oficiales, impulsó la traducción de obras al ruso, puso horarios restrictivos al profesorado y expresó la esperanza de que los graduados rusos sustituyeran con el tiempo a todos los sabios extranjeros. La universidad de la academia se fue deteriorando y desapareció en 1767. Bajo Catalina la Grande, que creó una comisión de profesores para dirigirla en vez de la burocracia, creció el número de eruditos rusos. Para curar el conflicto interno entre alemanes y rusos en el claustro, la emperatriz convenció a Leonhard Euler de volver a San Petersburgo y ponerse al frente de la academia en 1766; permaneció allí hasta su muerte en 1783. La sede estuvo primero en la Kunstkamera y desde 1789 en un edificio propio de la Academia de San Petersburgo.\n\nLas expediciones para explorar las partes lejanas del país tuvieron a científicos de la academia como líderes o participantes destacados. Después de la expedición de Bering hubo las de Peter Simon Pallas a Siberia y la observación del tránsito de Venus de 1769 desde ocho lugares del imperio. Produjeron un atlas de Rusia y estudios de astronomía, geografía, fauna y flora. Entre 1750 y 1777 la academia publicó 20 volúmenes de sus Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae, y la mayor parte de la investigación científica rusa del siglo XVIII la hicieron miembros de la academia. En 1783 se creó además una organización aparte, la Academia Rusa, para estudiar la lengua rusa, presidida por la princesa Yekaterina Dáshkova, que compiló el Diccionario académico de la lengua rusa en seis volúmenes (1789–1794)."
+      }
+     ]
+    },
+    {
+     "titulo": "El siglo XIX y la etiqueta de «institución alemana»",
+     "cuando": "1803 – 1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de 1803, durante el breve reinado de Pablo I, la academia sufrió un declive: recortó la financiación de las instituciones académicas y prohibió a los rusos asistir a instituciones de influencia occidental. En 1803 Alejandro I volvió a las reformas de Catalina la Grande y le concedió la autoadministración mediante un nuevo estatuto, con el nombre de Academia Imperial de Ciencias. En el siglo XIX se la llegó a llamar «institución alemana», según recoge la ficha oficial. Los nombres de la institución fueron cambiando: Academia de Ciencias de San Petersburgo al principio, Academia Imperial de Ciencias y Artes entre 1747 y 1803, Academia Imperial de Ciencias entre 1803 y 1836 y Academia Imperial de Ciencias de San Petersburgo desde 1836 hasta el final del imperio en 1917.\n\nLa versión oficial de la ficha rechaza la cronología de 1720: sitúa la fundación en 1724. Añade que en las fuentes consultadas no consta que la plantilla fuera casi toda alemana hasta 1830. Los artículos leídos indican que la enseñanza fue en alemán bajo la emperatriz Ana, que el estatuto de 1747 hizo oficiales el ruso y el latín y que en la segunda mitad del siglo XVIII creció el número de eruditos rusos; no dan un porcentaje de nacionalidades por años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa en 1720 la fundación de la academia de historia de Rusia y sostiene que hasta 1830 tuvo una plantilla casi toda de origen alemán."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1841 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Academia Rusa de la lengua se fusionó con la academia principal en 1841. En 1925 el Gobierno soviético reconoció a la institución como la máxima organización científica de la Unión y la renombró Academia de Ciencias de la URSS; en 1934 su sede se trasladó de Leningrado a Moscú. En 1991 se restauró como Academia de Ciencias de Rusia, con sede en Moscú, y en 2013 el Gobierno ruso la reestructuró y asignó el control de sus bienes e institutos a un nuevo organismo. A comienzos de 2026 reunía 841 académicos activos, 1119 miembros correspondientes y unos 445 miembros extranjeros."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha identificado en las fuentes leídas una academia de historia rusa fundada en 1720; la institución documentada es la Academia de Ciencias de San Petersburgo, de 1724. Queda por ver si la fecha de 1720 remite a otra institución o a un cómputo distinto.\n\nTampoco hay un recuento completo de la plantilla por nacionalidades y años que permita comprobar si fue casi toda alemana hasta 1830: los datos disponibles son cualitativos. La etiqueta «institución alemana» del siglo XIX aparece recogida en la ficha, pero no se concreta quién la usó ni el periodo exacto al que se refería. Las fuentes discrepan además en el día del decreto del Senado de 1724: el 22 de enero según la Wikipedia española, el 8 de febrero según la inglesa y la ficha oficial."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -6904,6 +6979,21 @@ window.CRONO = {
       "titulo": "Archivo General de Indias (folleto del Ministerio de Cultura)",
       "url": "https://www.cultura.gob.es/dam/jcr:5cc4a704-ac88-4197-bbc7-92e753ae885c/folleto-archivo-gral-indias-web.pdf",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Biblioteca Nacional de España",
+      "url": "https://es.wikipedia.org/wiki/Biblioteca_Nacional_de_Espa%C3%B1a",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Archivo General de Indias",
+      "url": "https://es.wikipedia.org/wiki/Archivo_General_de_Indias",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Archivo General de Simancas",
+      "url": "https://es.wikipedia.org/wiki/Archivo_General_de_Simancas",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -6915,6 +7005,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Simancas: un archivo real anterior al siglo XVIII",
+     "cuando": "1540 – 1588",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Archivo General de Simancas, en la localidad vallisoletana de Simancas, fue fundado por Carlos I en 1540 en el castillo de Simancas, y es el primer y más antiguo archivo oficial de la Corona de Castilla. La cédula de creación se dio en Bruselas ese año; en 1542-1543 ya hay constancia de obras para acondicionar el edificio y de las primeras remesas de documentos. El edificio, en cuya remodelación intervino Juan de Herrera, conserva gran parte de la documentación de los órganos de gobierno de la Corona de Castilla y después de la Monarquía Hispánica hasta Isabel II. El archivo existía como tal desde 1540, aproximadamente dos siglos después de que la Corona de Aragón fundase el suyo. Nació para custodiar documentos y no para la investigación, y durante la Edad Moderna los historiadores no tenían acceso salvo en casos muy concretos. En 1588 Felipe II otorgó la Instrucción para el Gobierno del Archivo de Simancas, texto clave de la archivística hispana. En 1785 sus documentos de Indias se trasladaron al nuevo Archivo General de Indias y en 1844 se abrió el archivo a la investigación."
+      }
+     ]
+    },
+    {
+     "titulo": "La Real Biblioteca Pública de Felipe V",
+     "cuando": "1711 – 1716",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 29 de diciembre de 1711, el rey Felipe V aprobó el plan que le presentaron su confesor Pedro Robinet y Melchor de Macanaz para crear una Real Biblioteca, con la misión de «renovar la erudición histórica y sacar al aire las verdaderas raíces de la nación y de la monarquía españolas». La biblioteca se abrió al público el 1 de marzo de 1712 y el 2 de enero de 1716 Felipe V firmó el real decreto fundacional, que aclaraba su carácter público, abierta a «todos los estudiosos», y fijaba las normas de funcionamiento.\n\nSus fondos iniciales procedían de las colecciones privadas de Felipe IV y Felipe V, que mandó traer más de 6000 volúmenes de Francia. Los primeros ejemplares incorporados fueron confiscados a los austracistas que perdieron la guerra de sucesión, como el arzobispo de Valencia Antoni Folch de Cardona, el marqués de Mondéjar y el duque de Uceda; se añadieron bibliotecas de nobles como el conde de Aguilar y el duque de Medinaceli. En 1715 contaba ya con 28 242 libros impresos, 1282 manuscritos y 20 000 medallas. El precedente del depósito legal, establecido en 1716, le permitió crecer mucho, y en 1750 obtuvo el derecho de tantear las librerías puestas a la venta. En 1836 pasó a llamarse Biblioteca Nacional."
+      }
+     ]
+    },
+    {
+     "titulo": "El Archivo General de Indias: reunir en Sevilla los papeles de América",
+     "cuando": "1773 – 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Archivo General de Indias se creó en Sevilla en 1785 por deseo del rey Carlos III, para centralizar en un solo lugar la documentación sobre la administración de los territorios ultramarinos españoles, hasta entonces dispersa en archivos de Simancas, Cádiz y Sevilla. En 1773, al buscar documentos para la beatificación del obispo Juan de Palafox, se vio que Simancas estaba mal organizado; hacía falta ordenar la documentación de ultramar para pruebas y gestión, y disponer de materiales para una historia de España en el Nuevo Mundo que respondiera a obras como Histoire des deux Indes (1770) y The History of America (1777). Tuvieron un papel destacado el ministro de Indias José de Gálvez y Gallardo y el cronista mayor Juan Bautista Muñoz."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1778 se encargó a tres comisionados revisar los fondos y buscar sede; en 1781 se mencionó por primera vez la lonja de Sevilla, frente a Cádiz o Madrid, y el informe de Muñoz de 1784 la eligió definitivamente. Por real orden de 21 de septiembre de 1784 se desalojó a once familias de la parte alta de la Lonja y entre 1785 y 1788 se hicieron las obras. El 14 de octubre de 1785 llegaron desde Simancas los primeros documentos, en 24 carretas. Se fijó 1760 como año divisor: lo anterior a esa fecha se enviaba al nuevo archivo y lo posterior quedaba en los organismos que lo habían producido. La Casa de la Contratación, en Cádiz, envió sus primeras remesas en 1786 y todos sus fondos en 1790. Hoy conserva unos 43 000 legajos y 8000 mapas y dibujos, y en 1987 la Unesco lo declaró Patrimonio de la Humanidad junto a la catedral y el Real Alcázar de Sevilla."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura minoritaria: los imperios y su lista de fundaciones",
+     "cuando": "1712 – 1817 (lectura minoritaria)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha considera decisivo el siglo XVIII para la apertura de bibliotecas y archivos públicos en Europa: recuerda que la Real Biblioteca Pública española nació en 1711-1712 por iniciativa de Felipe V y que el Archivo General de Indias se creó en 1785 para reunir la documentación americana. Pero advierte de que otras instituciones de la misma lista son anteriores a esa centuria, como el archivo de Simancas, fundado en 1540, por lo que no todos los fondos citados se fundaron en el Setecientos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el siglo XVIII es el momento en que nacen los archivos y las bibliotecas imperiales europeas, presentados como obra de los imperios. Esa lectura da una lista: la Biblioteca Nacional de España (1712), la de Francia (1720), la Colombina (1724-1737), Simancas (1725 = 1540), la Corte de Viena (1726), el Archivo de la Corona de Aragón (1738), la British Library y el Museum (1753), el Archivo de Indias (1785), el Louvre (1793), el Archivo Secreto Vaticano (1795-1817) y la Biblioteca Nacional Rusa (1795-1814)."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy solo permiten comprobar la fundación de la Real Biblioteca de Felipe V (1711-1712), la del Archivo General de Indias (1785) y que Simancas es de 1540, casi dos siglos anterior al Setecientos. De las demás instituciones de la lista minoritaria no se ha consultado artículo hoy: no se ha comprobado si sus fechas coinciden con las de la historiografía académica ni si todas nacieron en el siglo XVIII. El propio relato deja ver que no todas las instituciones de la lista son de esa centuria. Tampoco hay en lo leído nada que presente estos centros como una obra coordinada de los imperios."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -15807,6 +15956,21 @@ window.CRONO = {
       "titulo": "Joseph Scaliger: Historical Chronology (A. Grafton)",
       "url": "https://books.google.com.sg/books/about/Joseph_Scaliger_Historical_chronology.html?id=9UUP6jOQ2oQC",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Biblioteca de Alejandría",
+      "url": "https://es.wikipedia.org/wiki/Biblioteca_de_Alejandr%C3%ADa",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Library of Alexandria",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Joseph Justus Scaliger",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Justus_Scaliger",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -15818,6 +15982,89 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Fundación y esplendor de la Biblioteca de Alejandría",
+     "cuando": "siglo III a. C. – siglo II a. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Biblioteca de Alejandría se formó en el siglo III a. C., en el complejo palaciego de Alejandría, durante el período helenístico del Antiguo Egipto. Formaba parte de una institución de investigación, el Museion, dedicada a las musas. La idea de su creación se atribuye a Demetrio de Falero, estadista ateniense exiliado, que la habría propuesto a Ptolomeo I Sóter; probablemente no se construyó como institución física hasta el reinado de su hijo Ptolomeo II Filadelfo. Los reyes ptolemaicos quisieron reunir todo el conocimiento humano y financiaron una política agresiva de compra de textos, con enviados reales a los mercados de libros de Rodas y Atenas. Según Galeno, un decreto de Ptolomeo II ordenó copiar todo libro hallado en los navíos que atracaran en Alejandría, quedarse con el original y devolver la copia.\n\nNo se sabe con certeza cuántos rollos tenía: las estimaciones modernas van de 40 000 a 700 000. Calímaco compiló los Pinakes, un catálogo de 120 libros que no se ha conservado entero. Por ella pasaron bibliotecarios y eruditos como Zenódoto de Éfeso, Apolonio de Rodas, Eratóstenes de Cirene, Aristófanes de Bizancio y Aristarco de Samotracia, que fijaron y comentaron los textos de Homero y de los clásicos griegos. El fondo se nutrió también del trabajo de copistas y traductores. Durante el reinado de Ptolomeo III Evergetes se abrió en el Serapeum una biblioteca filial, más pequeña."
+      }
+     ]
+    },
+    {
+     "titulo": "Declive, incendios y desaparición en la Antigüedad",
+     "cuando": "145 a. C. – 642 d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El declive comenzó en el 145 a. C., cuando Ptolomeo VIII Fiscón purgó Alejandría de intelectuales y el bibliotecario Aristarco de Samotracia huyó a Chipre; otros sabios se dispersaron por el Mediterráneo. En el 48 a. C., durante la guerra civil, las tropas de César incendiaron naves propias en el puerto y el fuego se propagó a los muelles. Séneca, citando a Livio, dice que se perdieron 40 000 obras; Plutarco afirma que el fuego destruyó la gran biblioteca, mientras otros autores solo hablan de la flota y de casas junto al mar. El artículo español concluye que la biblioteca no fue destruida del todo entonces: Estrabón visitó el Museion hacia el 20 a. C. y Dídimo de Alejandría pudo trabajar allí. Una leyenda, que Plutarco considera poco fiable, cuenta que Marco Antonio regaló a Cleopatra los 200 000 volúmenes de Pérgamo.\n\nEn época romana la institución perdió financiación y prestigio; las últimas referencias a miembros del Museion son de la década de 260. Entre el 270 y el 275, la represión de Aureliano contra Alejandría destruyó el barrio de Brucheion, donde estaba la biblioteca, y en el 297–298 la ciudad volvió a ser asediada por Diocleciano. El Serapeum fue demolido en el 391 por orden del obispo Teófilo, pero las fuentes de entonces no mencionan que aún tuviera una biblioteca. La historia de que el califa Omar mandó quemar la Biblioteca en el 642 procede de fuentes árabes tardías, como al-Qifti (antes de 1248), y los historiadores modernos la consideran muy poco verosímil por el intervalo de al menos quinientos años y por los intereses de sus relatores. Ninguno de los artículos consultados menciona un traslado de los fondos a París."
+      }
+     ]
+    },
+    {
+     "titulo": "Joseph Scaliger: filólogo y cronólogo",
+     "cuando": "1540 – 1593",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Joseph Justus Scaliger nació el 5 de agosto de 1540 en Agen (Francia), hijo del médico y humanista italiano Julius César Scaliger y de Andiette de Roques Lobejac. Aprendió latín y poesía de su padre y estudió tres años en el Colegio de Guyena, en Burdeos; tras morir su padre en 1558 pasó cuatro años en la Universidad de París, donde aprendió griego, hebreo y árabe. Viajó por Italia, Inglaterra y Escocia y se convirtió al protestantismo. En 1570 estudió jurisprudencia en Valence durante tres años y aprovechó la biblioteca de Jacques Cujas; tras la matanza de San Bartolomé (1572) huyó a Ginebra, donde fue profesor de la Academia hasta 1574. De vuelta en Francia vivió veinte años en la casa de Louis de Chastaigner y publicó ediciones críticas de autores latinos (Catulo, Tibulo, Propercio, Manilio) y, en 1583, De emendatione temporum, con la que amplió la historia antigua a persas, babilonios, egipcios y judíos y renovó el estudio de la cronología. En 1590, al retirarse Justo Lipsio de la Universidad de Leiden, le ofrecieron sucederle; lo rechazó primero y en 1591 aceptó, sin obligación de dar clases. A mediados de 1593 se trasladó a los Países Bajos, donde pasó los últimos dieciséis años de su vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Leiden, la cronología y el enfrentamiento con los jesuitas",
+     "cuando": "1593 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Leiden Scaliger recibió un sueldo sustancial y un trato de gran respeto; se rodeó de discípulos como Daniel Heinsius y alentó al joven Hugo Grocio. Su reputación fue altísima durante los primeros siete años, aunque también se ganó enemigos por su sarcasmo. Sus críticas históricas incomodaron a los controversistas católicos, sobre todo a los jesuitas, que veían su autoridad como un obstáculo; Scaliger era un protestante irreconciliable. En 1594 publicó una carta sobre la antigüedad de su linaje; en 1601 Gaspar Scioppius, al servicio de los jesuitas, lo atacó con el panfleto Scaliger Hypobolimaeus, que ponía en duda su pretendido parentesco con la familia de La Scala y le causó un golpe serio. En 1606 publicó su Thesaurus temporum, en el que reconstruyó la Crónica de Eusebio. Murió en Leiden el 21 de enero de 1609, a las cuatro de la mañana, acompañado de Heinsius. En su testamento legó sus manuscritos y libros en hebreo, siríaco, árabe y etíope a la Biblioteca de la Universidad de Leiden."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión que sostiene el envío a París y la reescritura de la historia",
+     "cuando": "1751 – 1820 (= 1566 – 1635, según esa cronología)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que entre 1751 y 1820 —fechas que hace equivaler a 1566–1635— la Biblioteca de Alejandría fue enviada a Scaliger en París y que este, con los jesuitas, reescribió la historia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma explicación afirma que los jesuitas crearon el «Santoral» cristiano en el siglo XVIII y que los benedictinos fabricaron la genealogía de los papas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Esta versión choca con lo comprobado en las fuentes: la Biblioteca de Alejandría desapareció en la Antigüedad y no consta envío alguno de sus fondos a París; Joseph Scaliger vivió entre 1540 y 1609, pasó sus últimos dieciséis años en Leiden, era protestante y sus escritos se enfrentaron a los jesuitas; sus libros y manuscritos fueron legados a la Universidad de Leiden. Los artículos consultados no mencionan ni el «Santoral» ni una genealogía papal obra de los benedictinos."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado y renacimiento de la biblioteca",
+     "cuando": "siglo IV – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El legado de la biblioteca fue enorme. El artículo inglés señala que es posible que la mayor parte de su material sobreviviera a través de la Biblioteca Imperial de Constantinopla, la Academia de Gondishapur y la Casa de la Sabiduría, y que muchos textos llegaran gradualmente a Europa desde el siglo XII; en todo caso, la transmisión dependió de que los textos se copiaran y recopiaran sin descanso. El artículo español destaca que fijó estándares de edición y crítica textual que se aplicarían después a incontables obras y que se convirtió en arquetipo de la biblioteca universal. En 1974 se propuso recuperar la institución de la Antigüedad; en 1986 Egipto pidió a la Unesco un estudio de viabilidad, en 1989 ganó el concurso el estudio noruego Snøhetta y el 16 de octubre de 2002 se inauguró la Bibliotheca Alexandrina, una biblioteca moderna y centro cultural que la conmemora."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay constancia, en los artículos leídos, de que los fondos se enviaran a París ni a poder de Scaliger, ni de que este reescribiera la historia con los jesuitas, ni de que los jesuitas crearan el Santoral o los benedictinos la genealogía de los papas. La tesis alternativa queda sin respaldo documental en estas fuentes."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Siguen abiertos detalles de la desaparición: no se sabe cuántos rollos tenía exactamente ni cuánto sobrevivió al incendio del 48 a. C., y los historiadores discuten si quedaba algo en el Serapeum en el 391 y qué pasó con los fondos en los siglos siguientes. Una hipótesis reciente sostiene que la colección ptolemaica pudo trasladarse al Serapeum antes de finales del siglo II d. C. Es posible que parte del material pasara por Constantinopla, Gondishapur o la Casa de la Sabiduría, pero no consta que llegara a Scaliger ni a París. El artículo en español sobre Joseph Scaliger no devolvió extracto hoy, de modo que su contenido no se ha podido comprobar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -15880,10 +16127,79 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Institución Colombina",
       "url": "https://es.wikipedia.org/wiki/Instituci%C3%B3n_Colombina",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Hernando Colón",
+      "url": "https://es.wikipedia.org/wiki/Hernando_Col%C3%B3n",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Institución Colombina",
+      "url": "https://en.wikipedia.org/wiki/Instituci%C3%B3n_Colombina",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Hernando Colón, hijo, cosmógrafo y bibliógrafo",
+     "cuando": "1488 – 1539",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hernando o Fernando Colón y Enríquez de Arana nació en Córdoba el 15 de agosto de 1488. Fue hijo de Cristóbal Colón y hermano de Diego Colón. Acompañó a su padre en el cuarto viaje a América y más tarde a su hermano Diego, y escribió la «Historia del almirante» en honor de su padre. Bibliógrafo y cosmógrafo, proyectó desde 1517 una «Descripción y Cosmografía de España», el «Itinerario», cuyos códices se conservan hoy en la Biblioteca Colombina. Murió en Sevilla el 12 de julio de 1539, posiblemente de una enfermedad que arrastraba desde hacía un año, y fue enterrado en la nave principal de la catedral, donde siguen sus restos bajo la leyenda «A Castilla y a León Mundo Nuevo dio Colón». La versión inglesa lo presenta como un erudito famoso y señala que su biblioteca fue frecuentada por gente instruida de España y de fuera, entre ella Erasmo."
+      }
+     ]
+    },
+    {
+     "titulo": "La biblioteca que reunió y cómo la organizó",
+     "cuando": "1506 – 1539",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al morir Cristóbal Colón en 1506, Hernando heredó su biblioteca personal, que pasó a formar parte de los primeros fondos de la futura Biblioteca Colombina. Siendo adulto, con las considerables rentas procedentes de la heredad de su padre en el Nuevo Mundo destinó un porcentaje elevado a comprar libros, hasta atesorar unos 15.000 volúmenes. La versión española subraya el carácter excepcional de aquel fondo del siglo XVI por su tamaño y por el sistema con que lo inventariaba: anotaba personalmente la fecha y el lugar de compra y el precio de todas y cada una de las obras que él o sus asociados adquirían.\n\nDio preferencia a los libros impresos frente a los manuscritos y contrató a un bibliotecario a tiempo completo, con un sueldo digno para la época y una habitación en el propio edificio para que residiera allí de forma permanente. En sus viajes compró, por ejemplo, unos 750 libros en Montpellier el 21 de junio de 1535. En Lovaina entró en contacto con Clenardo, Juan Vaseo y Juan Amonio, que lo acompañaron a España y colaborarían con él en la organización de la biblioteca. En 1536 obtuvo del rey Carlos I una subvención vitalicia de 500 pesos de oro anuales para sostenerla; según la versión española, de una cédula de 1538 se deduce que no cobró los dos primeros años, pero en 1539 ya figuraba en la lista de pagos."
+      }
+     ]
+    },
+    {
+     "titulo": "El legado, los litigios y el traslado a San Pablo",
+     "cuando": "1539 – 1552",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su testamento Hernando Colón dispuso que los libros de su biblioteca no se vendieran y que se compraran más obras con las rentas que le legaba. Murió el 12 de julio de 1539 y dejó la biblioteca por testamento al cabildo de la catedral de Sevilla. La titularidad fue objeto de disputas legales durante varias décadas. Según la versión académica recogida en la ficha, los libros estuvieron primero en el convento dominico de San Pablo; en 1544 se llevaron a ese convento y ocho años después, en 1552, el cabildo catedralicio los recogió haciendo valer sus derechos. La ficha subraya que esa versión habla de litigios y no de un expolio planeado. Las dos versiones de Wikipedia consultadas coinciden en que la propiedad estuvo contestada durante décadas hasta que el fondo pasó al cabildo de la catedral; la inglesa añade que, durante el tiempo de propiedad disputada, el tamaño de la biblioteca se redujo a unos 7.000 títulos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que la biblioteca pasó en 1539 a la Cartuja, en 1544 a San Pablo —con Antonio de Toledo, sobrino del duque de Alba— y en 1552 a la catedral de Sevilla, donde fue saqueada: de 15.381 volúmenes habrían quedado 1.194. Esta lectura choca con la versión académica de la ficha, que habla de litigios y de los derechos del cabildo, no de un expolio planeado, y en cuyas fuentes consultadas no aparecen Antonio de Toledo ni el duque de Alba."
+      }
+     ]
+    },
+    {
+     "titulo": "La Biblioteca Colombina en la catedral: pérdidas y fondo actual",
+     "cuando": "1552 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Biblioteca Colombina se ubica en el Patio de los Naranjos de la catedral de Sevilla: en el extremo occidental según la versión española y en el lado este según la inglesa. La Institución Colombina, organismo administrativo moderno con sede en Sevilla, gestiona la Biblioteca Capitular, la Biblioteca Colombina, el Archivo de la Catedral, la Biblioteca del Arzobispado y el Archivo General del Arzobispado. La Biblioteca Capitular y la Colombina son de titularidad privada, no reciben subvenciones del Gobierno de España y su mantenimiento corre a cargo de la Fundación Cristóbal Colón y de la propia Institución Colombina. La Colombina fue constituida en 1539 gracias al cuantioso legado de Hernando y posee incunables, libros raros y manuscritos de puño y letra de Cristóbal Colón.\n\nDe la biblioteca personal de Cristóbal Colón se conservan nueve libros, entre ellos el «Imago Mundi» de Pierre d'Ailly, la «Historia rerum ubique gestarum» del papa Pío II, la «Historia naturalis» de Plinio el Viejo, las «Vidas» de Plutarco, las «Tragedias» de Séneca y el «Almanach perpetuum» de Abraham Zacuto. A fecha de 2017 la Biblioteca Colombina custodiaba 1.194 incunables, impresos entre 1453 y 1500, además de otras obras poco comunes y de gran valor. La Biblioteca Capitular fue fundada en 1284, cuando el rey Alfonso X de Castilla donó parte de su biblioteca personal a la catedral. Aunque la mayoría de los libros de Hernando Colón se han perdido a lo largo de varios siglos, la Colombina seguía en buenas condiciones y abierta a investigadores y visitantes a fecha de 2023."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Un relato alternativo añade que la intervención de 1725 puso fin a la lucha entre Ángelus y Láscaris. Ni las versiones de Wikipedia consultadas ni la versión académica de la ficha mencionan ese episodio ni a sus protagonistas: queda como una afirmación sin respaldo en lo leído."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta en lo consultado que el traslado de 1544 al convento de San Pablo ni la recuperación de 1552 por el cabildo constituyeran un expolio planeado: la versión académica habla de litigios y de derechos de la catedral. Tampoco hay en las fuentes consultadas rastro de Antonio de Toledo, del duque de Alba ni de un paso de la biblioteca por la Cartuja. Queda por aclarar quiénes fueron Ángelus y Láscaris y a qué intervención de 1725 se alude.\n\nLa cifra de 1.194 que el relato alternativo da como volúmenes supervivientes coincide con los incunables que la versión española atribuye a la biblioteca hacia 2017, no con un total de volúmenes; no se ha podido comprobar el alcance exacto de las pérdidas. La versión inglesa habla de unos 7.000 títulos durante las disputas. Tampoco se ha consultado la documentación de archivo ni las monografías citadas en la ficha para fijar cifras y cronología con precisión.\n\nQueda además una discrepancia historiográfica sobre el proyecto de Hernando: según el historiador del siglo XVII Diego Ortiz de Zúñiga, quiso crear en su casa un colegio donde se enseñaran matemáticas para la navegación, y otros historiadores lo repitieron; Juan Guillén sostiene que nunca quiso esa institución."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -18910,40 +19226,84 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Sitio de Rodas (1522)",
       "url": "https://es.wikipedia.org/wiki/Sitio_de_Rodas_(1522)",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Siege of Rhodes (1522)",
       "url": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tras perder San Juan de Acre en 1291, los Caballeros Hospitalarios se establecieron en Chipre y conquistaron Rodas a los bizantinos entre 1307 y 1311. Desde allí participaban en el comercio del Egeo y hostigaban la navegación turca. Resistieron un asedio otomano en 1480 y reforzaron las fortificaciones contra la artillería.\n\nSolimán el Magnífico atacó cuando Francisco I y Carlos I estaban en guerra y tras asegurarse la neutralidad de Venecia. El gran maestre, Philippe Villiers de L’Isle-Adam, pidió ayuda a Europa sin apenas respuesta."
+     "titulo": "Los hospitalarios en Rodas",
+     "cuando": "1291 – 1521",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la pérdida de San Juan de Acre en 1291, los Caballeros Hospitalarios pasaron unos años en Chipre y conquistaron la isla de Rodas al Imperio bizantino entre 1307 y 1311. La Orden creó una poderosa armada y conservó guarniciones en las islas del Dodecaneso. Su presencia frente a las costas de Asia Menor era vista como una amenaza por los sultanes otomanos.\n\nLos intentos otomanos de 1440 y 1444 fracasaron, y también el asedio de 1480. Selim I planeó una nueva expedición contra la isla, pero murió en 1520 antes de emprenderla; la llevó a cabo su hijo y sucesor, Solimán el Magnífico. Este sabía que Occidente estaba dividido por la guerra entre Francisco I de Francia y Carlos I de España, y firmó un tratado con Venecia que le aseguraba su neutralidad: los Hospitalarios no podrían recibir refuerzos como en 1480.\n\nUn terremoto sacudió la isla en 1481 y, tras el asedio y el seísmo, la fortaleza se reforzó contra la artillería: se engrosó la muralla principal, se ensanchó el foso seco, se levantaron grandes obras exteriores en la contraescarpa, baluartes alrededor de las torres y caponeras que batían el foso, se redujeron las puertas y se sustituyeron las almenas por parapetos inclinados para el combate artillero. En 1521 fue elegido gran maestre Philippe Villiers de L’Isle-Adam, que siguió fortificando la ciudad y pidió ayuda a los caballeros de toda Europa. La petición fue ignorada, salvo por sir John Rawson, prior de la casa irlandesa de la Orden, que acudió solo. La ciudad tenía dos y hasta tres anillos de murallas de piedra y grandes baluartes; la defensa estaba repartida por lenguas y la entrada del puerto estaba cerrada por una pesada cadena de hierro.\n\nEl sultán se decidió a atacar Rodas por instigación de Piri Mehmed Pasha, que insistió en el consejo (diván) junto con Çoban y Kurtoğlu."
+      }
+     ]
     },
     {
      "titulo": "El asedio de 1522",
-     "nivel": "hecho",
-     "texto": "La flota otomana llegó a finales de junio y Solimán se incorporó en julio. Hubo bombardeo, minas bajo los bastiones y asaltos repetidos. Las cifras de atacantes de las crónicas (hasta 200.000 hombres) se consideran exageradas; la versión inglesa habla de 100.000.\n\nAgotados ambos bandos y presionado por los habitantes, el gran maestre negoció. Las condiciones, aceptadas en diciembre, permitían a los caballeros marcharse con armas y bienes, respetaban las iglesias y eximían de impuestos otomanos durante cinco años a quienes se quedaran. Los caballeros salieron el 1 de enero de 1523 hacia Creta con varios miles de civiles."
+     "cuando": "10 de junio – septiembre de 1522",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 10 de junio de 1522 Solimán envió una carta al gran maestre de la Orden de San Juan. Una gran flota otomana se reunió en Estambul y llegó a Rodas el 24 de junio (el 26 de junio según la versión inglesa), con 400 naves y al mando de Çoban Mustafa Pasha, cuñado del sultán. Las crónicas de la época hablan de entre 200 y 400 velas. Solimán se incorporó el 18 de julio (el 28 de julio en la versión inglesa) al frente de un ejército de unos 100 000 hombres; las fuentes contemporáneas citan 200 000, cifra que Setton considera exagerada.\n\nLos otomanos bloquearon el puerto, bombardearon la ciudad desde tierra con artillería de campaña, lanzaron casi a diario ataques de infantería y trataron de socavar las fortificaciones con túneles y minas. El fuego artillero tardó en dañar las murallas macizas, pero a las cinco semanas, el 4 de septiembre, dos grandes minas de pólvora estallaron bajo el baluarte de Inglaterra y derribaron un tramo de unos 12 codos (11 metros) hacia el foso. Los atacantes asaltaron la brecha y pronto la dominaron, pero un contraataque de los hermanos ingleses, dirigido por fra Nicholas Hussey y el gran maestre Villiers de L’Isle-Adam, los rechazó. Los turcos lo intentaron otras dos veces ese día y los hermanos ingleses y alemanes mantuvieron la brecha."
+      }
+     ]
     },
     {
-     "titulo": "Consecuencias",
-     "nivel": "hecho",
-     "texto": "Los otomanos aseguraron las comunicaciones entre Constantinopla, El Cairo y el Levante. La orden pasó siete años sin sede fija (Civitavecchia, Viterbo, Niza) hasta que Carlos V le cedió Malta, Gozo y Trípoli en 1530."
+     "titulo": "El desgaste y la negociación",
+     "cuando": "septiembre – diciembre de 1522",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 24 de septiembre Mustafa Pasha ordenó un asalto masivo contra los baluartes de España, Inglaterra, Provenza e Italia. Tras un día de combates furiosos en que el de España cambió de manos dos veces, Solimán suspendió el ataque. Condenó a muerte a Mustafa por no haber tomado la ciudad, aunque le perdonó la vida por las súplicas de otros altos cargos. Su sustituto, Ahmed Pasha, era un ingeniero de asedios experto, y los turcos centraron el esfuerzo en minar las murallas y volarlas, manteniendo el bombardeo constante. La regularidad de las detonaciones bajo muros que en general descansan sobre roca hizo pensar que los zapadores turcos pudieron aprovechar antiguos conductos de la ciudad helenística sepultada bajo la medieval.\n\nOtro gran asalto a finales de noviembre fue rechazado, pero ambos bandos estaban agotados: los caballeros llegaban al límite de sus fuerzas sin esperar refuerzos y las tropas turcas estaban cada vez más desmoralizadas y mermadas por las bajas y las enfermedades en sus campamentos. Solimán ofreció a los defensores la paz, la vida y alimento si se rendían, y muerte o esclavitud si los turcos tenían que tomar la ciudad a la fuerza. Presionado por los habitantes, Villiers de L’Isle-Adam aceptó negociar. Se declaró una tregua del 11 al 13 de diciembre, pero los vecinos pidieron más garantías para su seguridad, el sultán se irritó y ordenó reanudar el bombardeo y los asaltos. El baluarte de España cayó el 17 de diciembre. Con buena parte de las murallas destruidas, la rendición era cuestión de tiempo; el 20 de diciembre, tras varios días de presión de los vecinos, el gran maestre pidió una nueva tregua."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, tras la caída de Rodas (en 1720, o en 1708 en otro pasaje) se fundó la Compañía de Jesús entre 1720 y 1725, que correspondería a 1535-1540: en 1720 en París, con aprobación de Pablo III Farnese en 1725. Su fin sería difundir el «proyecto papal» y crear escuelas de historia con el nuevo calendario."
+     "titulo": "La capitulación y la salida",
+     "cuando": "22 de diciembre de 1522 – 1 de enero de 1523",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 22 de diciembre los representantes de los habitantes latinos y griegos aceptaron las condiciones de Solimán, que fueron generosas. Los caballeros disponían de doce días para abandonar la isla y podían llevarse las armas, los objetos de valor y los iconos religiosos. Los isleños que quisieran marcharse podían hacerlo en cualquier momento dentro de un plazo de tres años. Ninguna iglesia sería profanada ni convertida en mezquita, y quienes se quedaran estarían libres de impuestos otomanos durante cinco años.\n\nEl 1 de enero de 1523 los caballeros y soldados que quedaban salieron de la ciudad con las banderas al viento, los tambores sonando y armadura de combate. Subieron a los 50 barcos que se les facilitaron y navegaron hacia Creta, entonces reino de Candía en poder de Venecia, acompañados por varios miles de civiles."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Rodas: Mediterráneo, Malta y los hombres del sultán",
+     "cuando": "1523 – 1669",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El asedio terminó con victoria otomana. La conquista de Rodas fue un paso importante para el dominio otomano del Mediterráneo oriental y facilitó mucho las comunicaciones marítimas entre Constantinopla, El Cairo y los puertos del Levante; desde allí los turcos tomaron la Creta veneciana en 1669. En 1523 los otomanos instalaron en Rodas a 150 familias judías procedentes de Tesalónica.\n\nLa Orden de San Juan pasó siete años sin sede fija: se instaló primero en Civitavecchia, luego en Viterbo (1528), ciudades de los Estados Pontificios, y en Niza, de los Estados de Saboya. En 1530 el emperador Carlos V le cedió Malta, Gozo y Comino, bajo dependencia del Reino de Sicilia, además de la ciudad de Trípoli, tras un acuerdo con el papa Clemente VII, que era caballero de la Orden; así nacieron los Caballeros Hospitalarios de Malta. La versión inglesa resume que primero se trasladaron a Sicilia y que en 1530 recibieron Malta, Gozo y el puerto norteafricano de Trípoli.\n\nPiri Mehmed Pasha había tenido un papel importante en la expedición, pero a su vuelta a Estambul se enfrentó a acusaciones de soborno por un presunto episodio anterior en Egipto, posiblemente fabricadas por su rival Ahmed Pasha, que aspiraba a quitarle el cargo de gran visir."
+      }
+     ]
+    },
+    {
+     "titulo": "La cronología alternativa: Rodas en 1720 y la Compañía de Jesús",
+     "cuando": "1708 – 1725 (cronología alternativa)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura alternativa de la historia sitúa la caída de Rodas en 1720, o en 1708 en otro pasaje, y no en 1522. Según esa cronología, tras la caída de Rodas se fundó la Compañía de Jesús entre 1720 y 1725, fechas que equivaldrían a 1535-1540 en la datación habitual: la fundación habría tenido lugar en París en 1720 y la aprobación por el Pablo III Farnese en 1725. Su fin sería difundir el «proyecto papal» y crear escuelas de historia con el nuevo calendario.\n\nEsta lectura choca con la versión académica, que fecha el asedio en 1522 y la salida de los caballeros en enero de 1523. Además, la propia cronología alternativa da dos años distintos, 1720 y 1708, para el mismo suceso."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes leídas fechan el asedio en 1522 y la salida de la orden en enero de 1523; no hay ninguna caída de Rodas en 1720 ni en 1708. El autor da dos fechas distintas para el mismo suceso dentro de su propia cronología.\n\nLa fecha de 1720 de esta ficha es la del autor, no la comprobada."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy fechan el asedio de Rodas en 1522 y la salida de la Orden en enero de 1523; ninguna recoge una caída de Rodas en 1720 ni en 1708. Tampoco explican por qué la cronología alternativa da dos fechas distintas para el mismo suceso. La fecha de 1720 de esta ficha procede de esa lectura alternativa, no de la comprobada."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -22092,12 +22452,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Médici",
       "url": "https://es.wikipedia.org/wiki/Casa_de_M%C3%A9dici",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Carol M. Bresnahan, «Medici Family», en Encyclopedia.com (Europe, 1450 to 1789)",
       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/medici-family",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): House of Medici",
+      "url": "https://en.wikipedia.org/wiki/House_of_Medici",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Medici Bank",
+      "url": "https://en.wikipedia.org/wiki/Medici_Bank",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -22118,19 +22488,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La línea de gobernantes de Toscana termina en 1737 con la muerte sin descendencia de Juan Gastón. La familia había dado cuatro papas y reinas a Francia."
+     "titulo": "Raíces: del Mugello al banco de Florencia",
+     "cuando": "1230 – 1397",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Médici procedían de la región agrícola del Mugello, al norte de Florencia, y se les menciona por primera vez en un documento de 1230. El origen del nombre es incierto: «Medici» es el plural de «medico», médico, y el primer miembro conocido de la casa fue Medico di Potrone, señor de una fortaleza, lo que desmiente la teoría de que comenzaran como médicos. Su poderío inicial nació de la banca. Hasta finales del siglo XIII el principal centro bancario de Italia era Siena; la quiebra de los Bonsignori en 1298 dejó a Florencia como referencia. Miembros de los Médici destacaron en el siglo XIV en el comercio de la lana: Salvestro de Médici fue portavoz del gremio de los laneros durante la revuelta de los Ciompi (1378–1382) y llegó a ser confaloniero, jefe de la ciudad, en 1378.\n\nEn 1397 Juan de Bicci de Médici (c. 1360–1429), que había sido responsable de la sucursal romana de un banco familiar, separó su banco del de su sobrino Averardo y lo trasladó de Roma a Florencia; ese año se data la fundación del Banco Médici. Se asoció con Gentile di Baldassarre Buoni y reunieron 10.000 florines de oro. Juan no ocupó ningún cargo político, pero ganó apoyo popular por respaldar la introducción de un impuesto proporcional."
+      }
+     ]
     },
     {
-     "titulo": "Banco, papas y ducado",
-     "nivel": "hecho",
-     "texto": "En 1434 Cosme el Viejo, banquero, pasó a mandar en Florencia desde detrás. El banco familiar quebró en 1494. En 1569 Cosme I obtuvo del papa el título hereditario de gran duque de Toscana, que la familia conservó hasta 1737. Hubo papas Médici en 1513-1521 (León X) y 1523-1534 (Clemente VII). María de Médicis llevó a Enrique IV una dote de 600.000 florines."
+     "titulo": "El banco y el poder de Cosme el Viejo",
+     "cuando": "1397 – 1473",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco Médici llegó a ser el mayor y más respetado de Europa en el siglo XV y fue la base del poder político de la familia. Era un «banco grosso»: trabajaba con depósitos a plazo, a la vista y discrecionales, y canalizaba el capital al comercio y a las letras de cambio, que fueron su principal fuente de beneficios porque la Iglesia prohibía el préstamo con interés. La sede florentina era una sociedad matriz que poseía la mayor parte de cada sucursal, constituida a su vez como sociedad independiente y renovada anualmente; los gestores invertían en ella su dinero y participaban en los beneficios, pero la política se fijaba en Florencia. Tuvo sucursales en Roma, Pisa, Venecia (1402), Milán, Ginebra —trasladada a Lyon en 1466—, Aviñón, Brujas y Londres, además de una sucursal itinerante que seguía al papa. También poseía fábricas de lana y seda. La sucursal de Roma, que gestionaba los depósitos de la Curia papal, fue la más lucrativa: en 1427 tenía unos 100.000 florines de la Curia, frente a una capitalización total del banco de unos 25.000. Al morir Juan de Bicci en 1429, su fortuna se calculaba en unos 180.000 florines de oro, según su hijo Lorenzo. Se ha destacado que el banco contribuyó a mejorar la contabilidad por partida doble y el libro mayor.\n\nLa riqueza vino también del alumbre de Tolfa, imprescindible como mordiente en el teñido de tejidos. La fuente española dice que el papa Pío II concedió a los Médici el monopolio de su minería; la inglesa del banco sitúa su interés en 1466 y su entrada en el negocio en 1473, a cambio de condonar deudas papales. En 1433 las rivalidades con los Albizzi forzaron el exilio de Cosme; al año siguiente una Señoría favorable a los Médici, con Tommaso Soderini, Oddo Altoviti y Lucca Pitti, le permitió regresar. Desde entonces los Médici fueron la familia dirigente de Florencia durante tres siglos. La República siguió existiendo hasta 1537, pero Cosme y Lorenzo rara vez ocuparon cargos oficiales y eran sus líderes indiscutibles. Cosme tomó el título de Pater Patriae y el de «gran maestro» como jefe no oficial en 1434.\n\nEl mecenazgo acompañó al dinero: Juan de Bicci encargó a Filippo Brunelleschi la reconstrucción de San Lorenzo en 1419 y ayudó a Masaccio; Cosme fue mecenas de Donatello y Fra Angelico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Cosme el Viejo gobernó Florencia sin ocupar ningún cargo, gracias a su poder económico, y que fue probablemente el hombre más rico de la historia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La fuente inglesa recoge la sugerencia de que la posición central de los Médici en la red de matrimonios, sociedades y empleos con otras familias de la élite contribuyó a su ascenso."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Funcionamiento y sucursales del banco."
+     "titulo": "La conjura de los Pazzi, los destierros y los papas Médici",
+     "cuando": "1464 – 1537",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cosme murió en 1464. Su hijo Pedro el Gotoso gobernó cinco años (1464–1469) y lo sucedió Lorenzo el Magnífico (1469–1492). Lorenzo descuidó el negocio bancario, que ya daba señales de declive: los gestores prestaban a príncipes que no pagaban y algunas sucursales se arruinaron. En 1478 la conjura de los Pazzi intentó asesinar a Lorenzo y a su hermano Juliano durante la misa de Pascua. Juliano murió y Lorenzo resultó herido. En la conjura participaron las familias rivales Pazzi y Salviati, el arzobispo de Pisa y, en cierta medida, el papa Sixto IV, que no aprobó oficialmente el plan pero lo dejó seguir y dispensó los crímenes cometidos dentro de la iglesia. La represión fue inmediata: unas 80 personas fueron ejecutadas, entre ellas varios eclesiásticos, y Lorenzo fue excomulgado. Adoptó al hijo ilegítimo de su hermano, Julio de Médici, futuro Clemente VII. La guerra declarada por los Estados Pontificios, Fernando I de Nápoles y Siena terminó con el viaje de Lorenzo a Nápoles en 1479.\n\nLorenzo fue también poeta y mecenas de las artes y las letras, y protegió a Miguel Ángel y a Leonardo da Vinci. Los papas Médici continuaron esa tradición: León X encargó obras a Rafael, como La Transfiguración, y Clemente VII a Miguel Ángel el Juicio Final de la Capilla Sixtina. Sus pontificados coincidieron con la reforma protestante de Lutero y con el saco de Roma de 1527.\n\nEn 1492 murió Lorenzo y su hijo Pedro II no supo responder a la invasión francesa; tras aceptar las exigencias de Carlos VIII, los Médici fueron expulsados de Florencia entre 1494 y 1512. Con la expulsión se hundió el banco: la sede florentina fue incendiada por una multitud, la sucursal de Lyon pasó a una firma rival y la de Roma se separó. Aun así, en su caída seguía siendo el mayor banco de Europa, con al menos siete sucursales y más de cincuenta factores. El destierro duró hasta 1512, y hubo otro intervalo republicano entre 1527 y 1530. La rama mayor gobernó hasta el asesinato en 1537 de Alejandro de Médici, primer duque de Florencia, que había sido nombrado duque por su pariente el papa Clemente VII con el respaldo de Carlos V. En 1530 Clemente VII había logrado el compromiso de Margarita de Austria, hija de Carlos V, con Alejandro.\n\nLos Médici tuvieron dos papas en esta etapa: León X (1513–1521) y Clemente VII (1523–1534). A las dos reinas de Francia se llega por alianzas matrimoniales: Catalina de Médici se casó con el futuro Enrique II, y María de Médici, hija de Francisco I y Juana de Austria, con Enrique IV. La ficha precisa que María aportó al rey una dote de 600.000 florines."
+      }
+     ]
+    },
+    {
+     "titulo": "Cosme I y el Gran Ducado de Toscana",
+     "cuando": "1537 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el asesinato de Alejandro, en 1537, el poder pasó a la rama menor de los Médici, los descendientes de Lorenzo el Viejo; el primero fue su tataranieto Cosme I (1519–1574). Con la oposición de Catalina de Médici, el papa Paulo III y sus aliados, venció en varias batallas y conquistó Siena, rival histórica de Florencia. Compró a la República de Génova una parte de la isla de Elba, donde estableció la armada toscana, y fundó el Gran Ducado de Toscana. En 1569, según la ficha, obtuvo del papa el título hereditario de gran duque, que la familia conservó hasta 1737. La familia dio otro papa en esos años, Pío IV (1559–1565). Cosme I murió en 1574 y lo sucedió su hijo mayor superviviente, Francisco I, cuyo fallecimiento sin herederos varones dio paso a su hermano menor Fernando I en 1587.\n\nFernando I impulsó el drenaje de las marismas, construyó una red de caminos en el sur y promovió el comercio del puerto de Livorno. Para la seda mandó plantar moreras en los caminos principales. En política exterior se alejó de los Habsburgo casándose con Cristina de Lorena; España respondió construyendo una ciudadela en su parte de la isla de Elba. Patrocinó una expedición toscana al Nuevo Mundo que no logró colonias permanentes. En 1605 consiguió la elección como papa de su candidato Alejandro de Médici, León XI, que murió ese mismo mes; lo sucedió Paulo V, también favorable a los Médici. Fernando murió en 1609."
+      }
+     ]
+    },
+    {
+     "titulo": "Del esplendor al declive",
+     "cuando": "1609 – 1723",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cosme II reinó menos de doce años, hasta 1621. Fue mecenas de Galileo Galilei, quien le dedicó el Sidereus Nuncius (1610) y dio el nombre de cuatro hijos de los Médici a las lunas de Júpiter que había descubierto. Cosme II murió de tuberculosis y su hijo menor de edad, Fernando II, quedó bajo la regencia de su madre, María Magdalena de Austria, y de su abuela, Cristina de Lorena, las «Turtici», que alinearon Toscana con el papado y permitieron el proceso por herejía contra Galileo. En 1657 Leopoldo de Médici fundó la Accademia del Cimento para atraer científicos a Florencia. Las guerras de Castro, último conflicto de la Toscana medicea, agotaron el tesoro; el interés de la deuda pública se redujo y en el campo volvió el trueque. Fernando II murió el 23 de mayo de 1670.\n\nLo sucedió Cosme III (1670–1723), casado con Margarita Luisa de Orleans. La familia carecía de herederos varones y en 1705 el tesoro del gran ducado estaba prácticamente en bancarrota; la población de Florencia había disminuido a la mitad respecto al siglo anterior y la del gran ducado, cerca de un 40 %. Cosme intentó sin éxito restaurar la república o pactar con las potencias. El 4 de abril de 1718 Gran Bretaña, Francia y los Países Bajos, a los que después se sumó Austria, eligieron heredero a Carlos de España, hijo mayor de Isabel de Farnesio y Felipe V. En 1722 Cosme era ya un espectador en las negociaciones. El 25 de octubre de 1723, seis días antes de morir, proclamó que Toscana siguiera independiente y que a Juan Gastón lo sucediera Ana María Luisa, pero las potencias ignoraron la proclama."
+      }
+     ]
+    },
+    {
+     "titulo": "La extinción de la dinastía y el legado",
+     "cuando": "1723 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cosme III murió en 1723 y lo sucedió su hijo Juan Gastón, que tras un esguince de tobillo en 1731 quedó postrado en cama el resto de su vida. El 25 de octubre de 1731 un destacamento español ocupó Florencia en nombre de Carlos de España, que desembarcó en Toscana en diciembre. En 1736, tras la guerra de sucesión polaca, Carlos fue inhabilitado para Toscana y se nombró heredero a Francisco III de Lorena; en enero de 1737 las tropas españolas se retiraron y las reemplazaron las austriacas.\n\nJuan Gastón murió el 9 de julio de 1737, acompañado de su hermana. La dinastía que había gobernado Florencia más de tres siglos se extinguió con él, porque no tuvo descendencia; la ficha oficial data en 1737 el fin de la dinastía. Su hermana Ana María Luisa rechazó una regencia nominal y heredó todos los bienes alodiales de la casa. El 31 de octubre de 1737 firmó el «Pacto de Familia» con el emperador del Sacro Imperio y el gran duque Francisco de Lorena: legó todos los bienes personales de los Médici al Estado toscano con la condición de que nada saliera de Florencia. Financió y supervisó las obras de la basílica de San Lorenzo, iniciada en 1604 por Fernando I, y dio gran parte de su fortuna a la caridad, 4000 libras al mes. Murió el 19 de febrero de 1743 y con ella se extinguió la línea del gran ducado; los florentinos la lloraron y fue enterrada en la cripta de San Lorenzo. Una rama de los príncipes de Ottajano tenía derecho a heredar el gran ducado en 1737, pero las potencias europeas asignaron la soberanía a los Lorena.\n\nEn 1737 subió al trono Francisco Esteban de Lorena, esposo de María Teresa de Austria, y Toscana quedó temporalmente bajo la corona austriaca. El gran ducado pasó a ser una segundogenitura de los Habsburgo-Lorena; su primer gran duque, Francisco I, descendía de Francisco I de Médici por línea femenina. Los Habsburgo fueron depuestos en 1801 en favor de los Borbón-Parma, restaurados en el Congreso de Viena, y Toscana acabó siendo provincia del reino de Italia en 1861. Sobreviven varias ramas, entre ellas los Médici Tornaquinci, príncipes de Ottajano, y los condes Médici de Caprara y Verona.\n\nEl mecenazgo mediceo dejó encargos como La Transfiguración de Rafael o el Juicio Final de Miguel Ángel, y sus colecciones forman el núcleo de la Galería de los Uffizi; el Pacto de Familia de Ana María Luisa aseguró que ese patrimonio permaneciera en Florencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La afirmación de que Cosme el Viejo fue probablemente el hombre más rico de la historia es una estimación sin fuente y de verificación dudosa; ninguna de las fuentes leídas hoy la cuantifica ni la confirma.\n\nEl funcionamiento general y las sucursales del banco quedaron descritos, pero no se conservan balances y los libros de cuentas y la correspondencia interna son fragmentarios, por lo que no puede reconstruirse con exactitud su contabilidad. Tampoco hay acuerdo pleno sobre el peso de las causas del desplome: se mencionan el descuido de los gestores, los préstamos incobrables a príncipes, la devaluación del oro frente a la plata entre 1475 y 1485 y la caída del suministro de lana inglesa. Una tesis atribuye el inicio de la decadencia al propio Cosme por atender más la política que el banco; otra, a la mala gestión bajo Lorenzo."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -25249,29 +25681,83 @@ window.CRONO = {
       "titulo": "Military Review: cascos rusos con inscripciones árabes",
       "url": "https://military-review.com/12487852-what-do-russian-helmets-with-arabic-inscriptions-prove",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (ru): Шапка ерихонская Михаила Фёдоровича",
+      "url": "https://ru.wikipedia.org/wiki/Шапка_ерихонская_Михаила_Фёдоровича",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (ru): Шапки ерихонские русских царей",
+      "url": "https://ru.wikipedia.org/wiki/Шапки_ерихонские_русских_царей",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (ru): Ерихонка",
+      "url": "https://ru.wikipedia.org/wiki/Ерихонка",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "El objeto",
-     "nivel": "hecho",
-     "texto": "Los Museos del Kremlin lo catalogan como «capacete de Jericó», hecho en 1621 por el maestro Nikita Davydov en los talleres de la Armería, de oro, acero damasquinado, seda, piedras preciosas y perlas, y propiedad del zar Mijaíl Fiódorovich."
+     "titulo": "Qué es una erihonka",
+     "cuando": "Siglos XV – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La erihonka o «gorra erihoniana» era un tipo de casco de acero abierto, con cúpula puntiaguda, orejeras, visera plana, protector nasal deslizante y, a menudo, protector de nuca. Se usaba en Rusia, Asia occidental y Europa entre los siglos XVI y XVIII. El tipo se formó en el Imperio otomano en los siglos XV y XVI y llegó a Rusia en el XVI por influencia turca e iraní; después pasó a Polonia, Hungría, Lituania y otros países. El origen del nombre no se conoce con certeza: se propone derivarlo de Urgench, del verbo «ерихониться» (fanfarronear), de la ciudad de Yarkand o de Jericó.\n\nEn la Armería del Kremlin de Moscú se conservan seis cascos de ceremonia de los zares de este tipo. Se usaban en la corte moscovita durante las revistas militares solemnes como tocado del zar. La mayoría estaban rehechos a partir de armadura oriental y decorados con inscripciones coránicas en árabe. Los cascos de zares, príncipes y voivodas se adornaban con oro, plata y piedras preciosas. En el lenguaje de la Armería estos cascos de gala se llamaban «gorras erihonianas» o «erihonki»."
+      }
+     ]
     },
     {
-     "titulo": "La leyenda",
-     "nivel": "hecho",
-     "texto": "En el siglo XIX, en pleno auge patriótico, se empezó a atribuir a grandes héroes piezas famosas de la Armería. Este casco pasó por ser de Alejandro Nevski solo con apoyo en relatos orales; la atribución llegó a figurar en el gran escudo del Imperio."
+     "titulo": "El casco de Mijaíl Fiódorovich",
+     "cuando": "1621 – 1687",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El casco de Mijaíl Fiódorovich es de acero de bulat, del tipo shishak, y se conserva en la Armería del Kremlin. Según los documentos lo hizo en 1621 el maestro Nikita Davydov, posiblemente sobre un casco árabe, a juzgar por la inscripción que se conserva en la cúpula. Es el principal de los cascos de gala de los zares de su tipo y uno de los objetos más conocidos del museo.\n\nLa cúpula acanalada lleva talladas en oro imágenes de coronas y una ancha franja de ornamento vegetal. Está decorado con 10 esmeraldas, 95 diamantes, 228 rubíes e hilos de perlas. En la parte superior del protector nasal tiene un relieve esmaltado del arcángel Miguel, jefe del ejército celestial y protector militar de los soberanos rusos. Al parecer se pensó como corona de combate de los zares: el inventario del tesoro de campaña menciona en la cima una cruz de oro con piedras preciosas. En 1654 se le llamó «gran erihonka» y en el inventario de la Armería de 1687 se valoró en 1175 rublos, algo menos que el precio conjunto de los cinco cascos de gala siguientes."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el casco lleva el versículo coránico 61:13, porque el árabe era la lengua de codificación militar del imperio, aunque los historiadores digan que los rusos lo llevaban sin entenderlo."
+     "titulo": "La inscripción coránica",
+     "cuando": "1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la cúpula del casco se conserva una inscripción en árabe. El artículo sobre la pieza la identifica como el versículo 13 de la sura 61 del Corán, «as-Saff», que traducido dice: «ayuda de Alá y victoria cercana. ¡Anuncia la buena noticia a los creyentes!». Ese mismo texto deduce que el casco pudo hacerse sobre un casco árabe anterior, a juzgar por la inscripción.\n\nNo era un caso aislado: los cascos ceremoniales rusos de este tipo procedían a menudo de armería oriental y llevaban inscripciones coránicas en árabe."
+      }
+     ]
+    },
+    {
+     "titulo": "La atribución legendaria a Alejandro Nevski",
+     "cuando": "Siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XIX, en pleno auge patriótico, se empezó a atribuir a grandes héroes piezas famosas de la Armería. Este casco pasó por ser de Alejandro Nevski, príncipe y santo ruso, solo con apoyo en relatos orales; antes se le llamaba «casco del santo gran príncipe Alejandro Nevski». La atribución era errónea. Aun así, el casco, junto con otras «gorras rusas», llegó a figurar en el gran escudo de armas del Imperio ruso."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura del árabe como código militar",
+     "cuando": "Siglo XVII",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el casco lleva el versículo coránico 61:13 porque el árabe era la lengua de codificación militar del imperio, y que los rusos lo llevaban sin entenderlo. Los artículos consultados confirman la identificación del versículo y que varios cascos de gala rusos procedían de armadura oriental con inscripciones coránicas, pero no respaldan que el árabe funcionara como código militar ni que quienes lo portaban no lo entendieran."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha y la autoría de 1621 constan en el museo, siglos después de Nevski. No se ha podido leer el artículo de Military Review sobre las inscripciones árabes, ni se ha comprobado el versículo ni la tesis del idioma militar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha y la autoría de 1621 constan en la documentación y en el museo. Que el casco se hiciera sobre uno árabe anterior es una posibilidad que el artículo deduce de la inscripción, no un hecho establecido. No se ha podido consultar el artículo de Military Review sobre las inscripciones árabes ni comprobar la tesis de que el árabe fuera la lengua de codificación militar del imperio o de que los rusos no entendieran lo que llevaban escrito. La lectura del versículo procede del artículo consultado; no se ha comprobado directamente en la pieza."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -26465,6 +26951,21 @@ window.CRONO = {
       "titulo": "PMC: historia del descubrimiento de la circulación",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3721262",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): William Harvey",
+      "url": "https://es.wikipedia.org/wiki/William_Harvey",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): William Harvey",
+      "url": "https://en.wikipedia.org/wiki/William_Harvey",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -26480,6 +26981,113 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La medicina que Harvey recibió",
+     "cuando": "siglos II – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante siglos la autoridad médica dominante fue Galeno. Según su explicación, la sangre pasaba de un ventrículo del corazón al otro por poros invisibles; el sistema venoso, con sangre que se originaba en el hígado, y el arterial, con sangre y «espíritus» que salían del corazón, se tenían por separados. El corazón producía calor y los pulmones lo refrigeraban. La explicación de Harvey chocó de lleno con ese marco."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hubo grietas anteriores. Ibn al-Nafis cuestionó a Galeno y describió en su comentario al Canon de Avicena (1242) un recorrido de la sangre del corazón a los pulmones y de vuelta. Miguel Servet llegó por su cuenta a la circulación pulmonar: la escribió en el manuscrito de París de 1546 y la publicó en 1553 en su obra teológica Christianismi Restitutio, casi destruida y que le costó la ejecución. También describieron la circulación pulmonar Realdo Colombo, Andrea Cesalpino y Vesalio, y el veterinario y herrador español Francisco de la Reyna propuso ideas sobre la circulación en 1546. En 1603 Fabricio de Aquapendente, maestro de Harvey en Padua, publicó De Venarum Ostiolis sobre las válvulas de las venas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Paolo Sarpi (Venecia, 1552 – 1623) fue fraile servita, historiador, jurista y consejero de la República de Venecia; cultivó la anatomía, la matemática y la astronomía, y mantuvo correspondencia con Harvey, Francis Bacon y Galileo. La Wikipedia inglesa dice que sus aficiones anatómicas no fueron significativas y que su pretensión de anticiparse a Harvey se apoya solo en un memorial, probablemente copiado de Cesalpino o del propio Harvey; la única aportación fisiológica que se le atribuye con seguridad es la contractilidad del iris. En los repasos históricos consultados, Sarpi no aparece entre los precursores."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Paolo Sarpi pudo adelantarse a William Harvey en el descubrimiento de la circulación de la sangre. Choca con la versión oficial, que no lo cuenta entre los precursores, y con la Wikipedia inglesa, que reduce su pretensión a un memorial probablemente copiado."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién fue William Harvey",
+     "cuando": "1578 – 1616",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Harvey nació en Folkestone (Kent) el 1 de abril de 1578 y murió en Roehampton el 3 de junio de 1657. Era el mayor de nueve hermanos, siete varones y dos mujeres, hijos de Thomas Harvey y Joan Halke. Estudió latín en Folkestone y cinco años en la King's School de Canterbury; en 1593 ingresó en el Gonville and Caius College de Cambridge, donde se graduó de bachiller en artes en 1597. Recorrió Francia y Alemania y en 1599 entró en la Universidad de Padua, donde fue discípulo del anatomista Fabricio de Aquapendente y leyó su tratado sobre las válvulas venosas. Se doctoró en medicina en Padua el 25 de abril de 1602, a los 24 años, y el mismo año obtuvo el doctorado por Cambridge y una plaza de fellow en Caius."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Inglaterra se estableció en Londres. Ingresó en el Real Colegio de Médicos el 5 de octubre de 1604, se casó poco después con Elizabeth Browne, hija del médico Lancelot Browne, y no tuvo hijos. Fue admitido como fellow del Colegio el 5 de junio de 1607. El 14 de octubre de 1609 asumió como médico del Hospital de San Bartolomé, cargo que conservó casi toda su vida; ganaba unas 33 libras al año y vivía en una casita de Ludgate, con dos casas en West Smithfield como parte del puesto. El 4 de agosto de 1615 fue nombrado lector lumleano, y en abril de 1616 empezó sus clases de anatomía, en las que defendía diseccionar ante el público y enseñar con la estructura de los animales."
+      }
+     ]
+    },
+    {
+     "titulo": "El hallazgo: el corazón como bomba",
+     "cuando": "1616 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Harvey llegó a su conclusión por inferencia y experimentación, no por observación directa. Estudió el corazón activo en animales de sangre fría, como la anguila y otros peces, además del caracol, la quisquilla, el pollo dentro del huevo y la paloma. Vio que los dos ventrículos se contraen casi al mismo tiempo y no de forma independiente; la contracción del izquierdo impulsa la sangre a las arterias y la del derecho la manda a la arteria pulmonar. En venas y arterias ligadas comprobó que al atar las venas el corazón se vaciaba, y al atar las arterias se hinchaba."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el brazo humano colocó una ligadura apretada: la parte inferior quedó fría y pálida y la superior caliente e hinchada. Al aflojar un poco, la sangre arterial entró en el brazo, que se puso caliente y con las venas abultadas; en ellas vio unos relieves que eran las válvulas descritas por su maestro. No logró empujar la sangre hacia abajo, hacia la mano, pero sí hacia arriba, hacia el corazón; el mismo efecto se dio en otras venas, salvo las del cuello, que solo dejaban pasar en sentido descendente. Concluyó que las venas llevaban la sangre al corazón y que las válvulas mantenían el flujo en un solo sentido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El cálculo fue decisivo. Harvey estimó la capacidad del corazón en 1,5 onzas líquidas imperiales (43 ml), calculó que cada latido expulsa 1/8 de ese volumen, unas 4,7 ml, y supuso 1000 latidos cada media hora. Eso daba 10 libras y 6 onzas de sangre en media hora y, multiplicado por los 48 períodos de media hora de un día, 498 libras diarias, más que el peso del cuerpo: el hígado no podía fabricar esa cantidad. Sus cifras fueron deliberadamente bajas. Para cerrar el circuito recurrió a la idea de que la sangre empapa los poros de la carne y es absorbida por las venas; no predijo los capilares."
+      }
+     ]
+    },
+    {
+     "titulo": "«De motu cordis»: el libro y la polémica",
+     "cuando": "1628 – 1630",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1628 publicó en Fráncfort su tratado sobre la circulación, Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus, de 72 páginas, dedicado al rey Carlos I. Lo imprimió en la ciudad de la feria del libro, que conocía, para que la obra circulara pronto. El cuarto tiene 17 capítulos y expone de forma seguida el movimiento del corazón y el circuito de la sangre. En el primero repasa las ideas recibidas; después insiste en que hay que estudiar el corazón cuando está activo, tarea que él mismo encontró muy árdua: ni siquiera distinguía bien al principio cuándo había sístole y cuándo diástole por la rapidez de los latidos. Por esta obra se le tiene por el primer médico que describió completa y detalladamente la circulación pulmonar y sistémica y el bombeo de la sangre al cerebro y al resto del cuerpo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El libro levantó recelos en la profesión. Algunos médicos de entonces prefirieron, según la Wikipedia inglesa, «errar con Galeno antes que proclamar la verdad con Harvey». Él mismo escribió que temía la envidia de unos pocos y que quizá tendría a la humanidad entera por enemiga. Los comentarios negativos le hicieron caer mucho su clientela, pero su carrera siguió: en 1629 fue reelegido censor del Real Colegio de Médicos, cargo que ya había tenido en 1613 y 1625, y con el tiempo llegó a tesorero. Su teoría tardó unos veinte años en ser aceptada de forma general."
+      }
+     ]
+    },
+    {
+     "titulo": "Médico de reyes y de la guerra civil",
+     "cuando": "1629 – 1646",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue médico extraordinario de Jacobo I desde el 3 de febrero de 1618. Hacia 1630, a los 52 años, el rey le ordenó acompañar al duque de Lennox en un viaje de tres años por Francia y España, en plena guerra de Mantua y epidemia de peste; en 1632 regresó a Inglaterra. Como médico ordinario de Carlos I le seguía en sus cacerías, y gracias a los ciervos muertos pudo hacer muchas observaciones. En octubre de 1636 volvió a Italia y es posible que se entrevistara con Galileo en Florencia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La política no le apartó de sus investigaciones. En 1634 fue uno de los examinadores de cuatro mujeres de Lancashire acusadas de brujería y su informe logró que las absolvieran; antes, en 1632, había desmontado el caso de otra mujer diseccionando un sapo que ella presentaba como familiar. Cuando estalló la guerra civil, una turba de soldados entró en su alojamiento, se llevó sus bienes y dispersó sus papeles, con notas de disecciones, de anatomía comparada y sobre insectos. Él siguió junto al rey, atendió a heridos y protegió a los hijos de Carlos I en la batalla de Edgehill. En Oxford fue nombrado doctor en medicina (1642) y, más tarde, director del Merton College (1645)."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, muerte y legado",
+     "cuando": "1646 – 1883",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La rendición de Oxford en 1646 marca su retirada, a los 68 años. Viudo y sin hijos, perdió por entonces a tres hermanos y a su mujer; vivió con sus hermanos Eliab y Daniel y dedicó el tiempo a la lectura. En 1651 publicó Exercitationes de generatione animalium, sobre la generación de los animales, con su idea de que todo procede del huevo; la Wikipedia española la resume en la sentencia «ex ovo omnia»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Murió el 3 de junio de 1657 en Roehampton, en casa de su hermano Eliab. Los relatos de la época apuntan a una hemorragia cerebral, con la gota como padecimiento previo; perdió el habla y murió esa misma tarde. Su testamento repartió sus bienes entre la familia y dejó una suma importante al Real Colegio de Médicos, además de café por valor de 56 libras para que sus miembros se reunieran una vez al mes a conmemorarlo. Fue enterrado en la iglesia de San Andrés de Hempstead (Essex); sus restos se volvieron a inhuman el 18 de octubre de 1883. El Colegio celebra desde 1656 la Harveian Oration, fundada por él."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La posible anticipación de Sarpi sigue sin prueba documental. Las fuentes leídas hoy no ofrecen ningún escrito suyo anterior a 1628 que demuestre que conocía la circulación completa; la Wikipedia inglesa sostiene que su pretensión se basa en un memorial probablemente copiado de Cesalpino o del propio Harvey. Queda también sin comprobar cómo se une el final del circuito: Harvey no predijo los capilares y supuso que la sangre atravesaba los poros de la carne, de modo que el paso exacto de arterias a venas quedaba para quienes vinieron después."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -27350,7 +27958,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Hellfire Club",
       "url": "https://en.wikipedia.org/wiki/Hellfire_Club",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Montpelier Hill",
+      "url": "https://en.wikipedia.org/wiki/Montpelier_Hill",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -27367,34 +27980,93 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué eran",
-     "nivel": "hecho",
-     "texto": "«Hellfire Club» es el nombre que se dio a varios clubes de libertinos de clase alta en Gran Bretaña e Irlanda en el siglo XVIII. Sus miembros a menudo estaban metidos en política. Ni sus actividades ni sus listas de socios son fáciles de establecer."
+     "titulo": "Qué eran los clubes del Fuego Infernal",
+     "cuando": "1718 – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Hellfire Club» fue el nombre que se dio a varios clubes exclusivos para calaveras de la alta sociedad establecidos en Gran Bretaña e Irlanda en el siglo XVIII; el nombre designa más habitualmente la Orden de los Frailes de San Francisco de Wycombe, de Francis Dashwood. Se rumoreaba que servían de punto de encuentro para «personas de calidad» que querían dedicarse a actividades socialmente tabúes, y sus miembros solían estar metidos en política. Ni las actividades ni las listas de socios de esos clubes son fáciles de establecer. La Wikipedia inglesa menciona unos supuestos vínculos lejanos con una sociedad elitista conocida solo como «Orden del Segundo Círculo»."
+      }
+     ]
     },
     {
-     "titulo": "El club de Wharton (1718-1721)",
-     "nivel": "hecho",
-     "texto": "El primero lo fundó en Londres en 1718 Philip Wharton, duque de Wharton. Era un club satírico que ridiculizaba la religión, más para escandalizar que como ataque serio; sus miembros se llamaban «diablos» pero no consta que rindieran culto al demonio, y admitía a mujeres en igualdad.\n\nAcabó en 1721, cuando el rey Jorge I, influido por los rivales de Wharton, en particular Robert Walpole, impulsó una medida contra las «impiedades» dirigida contra el club. Wharton se hizo masón y en 1722 fue gran maestre en Inglaterra."
+     "titulo": "El primero: el duque de Wharton",
+     "cuando": "1718 – 1722",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer club del Fuego Infernal oficial lo fundó en Londres en 1718 Philip Wharton, primer duque de Wharton, con un puñado de amigos de la alta sociedad. Los miembros son en gran parte desconocidos: el historiador Mark Blackett-Ord supone que estaban sus amigos inmediatos, el conde de Hillsborough, primo suyo, el conde de Lichfield y Sir Edward O'Brien. Era un club satírico que ridiculizaba la religión, más una broma para escandalizar que un ataque serio a la religión o a la moral. Su presidente supuesto era el Diablo, aunque los socios no parecían adorar demonios: se llamaban a sí mismos «diablos». A diferencia de otros clubes de la época, admitía a hombres y mujeres en pie de igualdad. Se reunía los domingos en varios lugares de Londres: la taberna Greyhound, casas de socios y el club de equitación de Wharton, porque no se veía bien a mujeres en tabernas. Al menos una fuente les atribuye ceremonias religiosas burlescas, platos como «pastel del Espíritu Santo», «pecho de Venus» o «lomo del Diablo», ponche de fuego infernal y ropas de personajes bíblicos.\n\nEl club acabó en 1721, cuando Jorge I, influido por los rivales políticos de Wharton, en particular Robert Walpole, propuso una ley contra las «horribles impiedades» dirigida contra él. Sus oponentes usaron su pertenencia al club para enfrentarlo a sus aliados y sacarlo del Parlamento. Después Wharton se hizo masón y en 1722 fue gran maestre de Inglaterra."
+      }
+     ]
     },
     {
-     "titulo": "El de Dashwood (hacia 1749-1766)",
-     "nivel": "hecho",
-     "texto": "Francis Dashwood reunió un grupo que usó nombres como Orden de los Frailes de San Francisco de Wycombe o monjes de Medmenham; «Hellfire Club» se le aplicó después. En 1751 arrendó la abadía de Medmenham, con el lema «haz lo que quieras», tomado de Rabelais; más tarde las reuniones pasaron a unas galerías excavadas en West Wycombe.\n\nHabía parodias de ritos religiosos, mucha bebida, banquetes y prostitución. Los registros se quemaron en 1774, así que muchos supuestos miembros lo son por suposición o por cartas. Entre los más probables o citados figuran el conde de Sandwich, Paul Whitehead, John Wilkes y William Hogarth."
+     "titulo": "Los monjes de Medmenham: el club de Dashwood",
+     "cuando": "años 1730 – 1752",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se atribuye a Francis Dashwood y al conde de Sandwich haber pertenecido en los años 1730 a un Hellfire Club que se reunía en la posada George and Vulture. Dashwood fundó en 1746 la Orden de los Caballeros de San Francisco, que al principio se reunía en ese mismo local. Su lema era «Fais ce que tu voudras» («haz lo que quieras»), asociado a la abadía ficticia de Thélème, de Rabelais, y usado después por Aleister Crowley. El número inicial de socios era de doce y pronto creció. De los doce primeros se citan habitualmente Dashwood, Robert Vansittart, Thomas Potter, Francis Duffield, Edward Thompson, Paul Whitehead y John Montagu, cuarto conde de Sandwich. Las listas de supuestos miembros son inmensas: entre los candidatos más probables están Benjamin Bates II, George Bubb Dodington, William Hogarth (asociado al club tras pintar a Dashwood como fraile franciscano) y John Wilkes, mucho más tarde y con el seudónimo John of Aylesbury. Como los registros se quemaron en 1774, muchos nombres se suponen o se deducen de cartas cruzadas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El club no se llamó originariamente Hellfire Club, sino con nombres como Hermandad de San Francisco de Wy, Orden de los Caballeros de West Wycombe, Orden de los Frailes de San Francisco de Wycombe y, tras mudarse a la abadía de Medmenham, Monjes o Frailes de Medmenham. En 1751 Dashwood arrendó Medmenham Abbey, junto al Támesis, a su amigo Francis Duffield. Hizo costosas obras: la reconstruyó el arquitecto Nicholas Revett en estilo gótico del siglo XVIII y el lema se puso en un vitral sobre una puerta. Se cree que Hogarth pudo pintar murales, hoy perdidos. La primera reunión en la casa familiar de los Dashwood, en West Wycombe, se celebró en la noche de Walpurgis de 1752: fue multitudinaria y un fracaso, y no volvieron a hacer allí grandes reuniones. Con el tiempo los encuentros se trasladaron a túneles y cuevas de West Wycombe Hill, decorados con temas mitológicos, símbolos fálicos y motivos sexuales.\n\nLos socios se llamaban «hermanos» y al jefe, que cambiaba a menudo, «abad». Se les atribuyen parodias obscenas de ritos religiosos, mucho alcohol, banquetes y prostitutas a las que llamaban «monjas», además de rezos paganos a Baco y Venus según Horace Walpole. Un relato parroquial de 1925 citaba entre los miembros a Federico, príncipe de Gales, al duque de Queensberry, al conde de Bute, a lord Melcombe y a otros. Las leyendas de misas negras y de adoración a Satán o a los demonios se pegaron al club desde finales del siglo XIX."
+      }
+     ]
     },
     {
-     "titulo": "Política, escándalo y leyenda",
-     "nivel": "hecho",
-     "texto": "Dashwood fue ministro de Hacienda (Chancellor of the Exchequer) en 1762 y dimitió al año siguiente, tras un impuesto sobre la sidra que casi provocó disturbios. El choque entre Wilkes, Sandwich y el gobierno, y la novela Chrysal (1760-1765), airearon el asunto. El club se había apagado hacia 1766.\n\nLas historias de misas negras y culto satánico se le atribuyen desde finales del siglo XIX."
+     "titulo": "Política, escándalo y final del club de Dashwood",
+     "cuando": "1762 – 1774",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1762 el conde de Bute nombró a Dashwood ministro de Hacienda, pese a que se le consideraba incapaz de entender una factura de cinco cifras; dimitió al año siguiente por un impuesto sobre la sidra que estuvo a punto de provocar disturbios. Dashwood se sentó después en la Cámara de los Lores tras heredar el título de barón Le Despencer. En 1763, con la intentona de arrestar a John Wilkes por libelo sedicioso contra el rey en el número 45 de The North Briton, una orden general de registro —posiblemente urdida por Sandwich para quitarse de encima a Wilkes— descubrió en la imprenta de un impresor que Wilkes casi con seguridad usaba una versión de Essay on Woman. La escribió casi con certeza Thomas Potter, y por indicios internos se fecha hacia 1755; era difamatoria, blasfema, calumniosa y obscena, no pornográfica, e ilegal bajo las leyes de la época. El Gobierno la aprovechó para empujar a Wilkes al exilio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1760 y 1765 el irlandés Charles Johnstone publicó Chrysal, or the Adventures of a Guinea, con relatos fácilmente identificables con Medmenham: en uno se ridiculiza a Sandwich por confundir un mono con el Diablo. El libro encendió la asociación entre los Monjes de Medmenham y el Hellfire Club. Para entonces muchos de los frailes habían muerto o estaban lejos y el club ya no podía seguir como antes: Medmenham había terminado hacia 1766. El club de Brooks, fundado en 1764, quedó estrechamente asociado al nombre.\n\nPaul Whitehead, secretario y mayordomo de la orden en Medmenham, murió en 1774 y, según su testamento, su corazón fue puesto en una urna en West Wycombe; a veces se sacaba para mostrarlo a los visitantes hasta que lo robaron en 1829. Las cuevas de West Wycombe son hoy una atracción turística con el nombre de Hellfire Caves. En Escocia existió desde los años 1730 un club parecido de sexo y bebida, The Beggar's Benison, que duró un siglo y tuvo ramas en Glasgow y Edimburgo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los Massimo supervisan el Club del Fuego Infernal: el clan noble irlandés de los Massey, creado por ellos, poseería la mafia irlandesa y administraría el club, cuyos terrenos compró."
+     "titulo": "Los irlandeses de Montpelier Hill",
+     "cuando": "1719 – 1800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la cima de Montpelier Hill, en el condado de Dublín, hay una ruina conocida como Hell Fire Club. La construyó hacia 1725 como pabellón de caza William Conolly, presidente de la Cámara de los Comunes irlandesa, con piedras de dos túmulos prehistóricos. Poco después una gran tormenta arrancó el tejado de pizarra; la superstición local lo atribuyó al Diablo y Conolly lo sustituyó por un tejado arqueado de piedra que sigue en pie. El club irlandés del Fuego Infernal lo fundaron hacia 1737 Richard Parsons, primer conde de Rosse, y James Worsdale; Rosse era probablemente su presidente. Un cuadro de Worsdale, hoy en la Galería Nacional de Irlanda, muestra a cinco socios: Henry, cuarto barón Barry de Santry (juzgado por asesinato y condenado en 1739), Simon Luttrell, lord Irnham, el coronel Henry Ponsonby, el coronel Richard St George y el coronel Clements. La mayoría de las reuniones eran en la taberna Eagle, en el centro de Dublín; se les atribuye beber «scaltheen», una mezcla de whisky y mantequilla caliente, dejar una silla vacía para el Diablo y tener por mascota un gato negro."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En algún momento la familia Conolly arrendó el pabellón al club. William Conolly había comprado Mount Pelier Hill al duque de Wharton en 1719. No está claro en qué medida, si acaso, el club usó el edificio; la lejanía del lugar explicaría la falta de testimonios verificables, y lo que circula son sobre todo leyendas recogidas por escrito en el siglo XIX: un desconocido con pezuña hendida que desaparece entre llamas, un sacerdote que exorciza a un gato negro, el pacto de Luttrell con el Diablo o misas negras con sacrificios. El edificio se dañó por un incendio y el club se trasladó a la Stewards House, en la falda del monte, donde su actividad decayó. Se reactivó en 1771 como «los Santos Padres», con Thomas «Buck» Whaley como socio más célebre, y se disolvió con la muerte de este en 1800. Hoy el edificio lo mantiene la empresa estatal Coillte."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién acabó poseyendo las tierras: los Massy",
+     "cuando": "1800 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Conolly vendieron sus tierras de Montpelier a Luke White en 1800. Pasaron por herencia a los Massy, barones Massy, familia protestante de la Ascendencia que había llegado a Irlanda en 1641 y tenía amplias tierras en los condados de Limerick, Leitrim y Tipperary. La viuda de Samuel White legó en 1880 la finca de Killakee a John Thomas, sexto barón Massy, que usó Killakee House para cazar y para dar fiestas de la temporada social dublinesa. La familia se endeudó: Hugh Hamon Charles, octavo barón Massy, fue declarado en bancarrota en 1924 y desalojado de Killakee House, y llegó a recoger leña en los bosques de la que fuera su finca. Cuando el banco no encontró comprador, un constructor vació la casa y la demolió en 1941; las tierras acabaron en manos del Estado. Las ruinas de Killakee Estate están al pie este de Montpelier Hill, y en 2017 la mayor parte del monte y sus alrededores eran propiedad de Coillte."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha sostiene que no hay constancia de continuidad entre estos clubes del siglo XVIII y organizaciones posteriores, ni de relación con los Massimo o con la mafia irlandesa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los Massimo supervisan el Club del Fuego Infernal. Según esa lectura, habrían creado a los Massey —apellido que las fuentes inglesas escriben Massy—, un clan nobiliario irlandés que poseería la mafia irlandesa y que administraría el club, cuyos terrenos habría comprado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparecen ni los Massimo ni los Massey, ni ninguna continuidad de gobierno entre estos clubes. Los clubes irlandeses solo se mencionan de pasada; no se ha consultado nada sobre Montpelier Hill ni sobre la propiedad de esos terrenos, que sería lo comprobable de la tesis."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo leído no permite saber qué se hacía realmente en estos clubes ni quiénes eran exactamente sus socios: los registros de Dashwood se quemaron y, en el caso irlandés, no hay testimonios verificables de sus reuniones en el pabellón. En las fuentes consultadas no aparece ningún Massimo ni se habla de la mafia irlandesa; el vínculo con la «Orden del Segundo Círculo» es solo un supuesto. Que la familia Massy llegara a poseer tierras junto a Montpelier Hill está documentado, pero no que naciera de los Massimo, que comprara las tierras al club, que lo administrara o que tuviera relación con él."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -27862,12 +28534,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Colonización europea de América",
       "url": "https://es.wikipedia.org/wiki/Colonizaci%C3%B3n_europea_de_Am%C3%A9rica",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Tartaria",
       "url": "https://es.wikipedia.org/wiki/Tartaria",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Leyenda negra española",
+      "url": "https://es.wikipedia.org/wiki/Leyenda_negra_espa%C3%B1ola",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -27881,24 +28558,83 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La colonización europea empezó a finales del siglo XV, tras la llegada de Colón en 1492, con España y Portugal. La «Brevísima relación» de Las Casas, informe dirigido al príncipe Felipe, dio pie a la llamada leyenda negra."
+     "titulo": "Tartaria y los primeros europeos en América",
+     "cuando": "siglos X – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera colonización europea conocida en América fueron las colonias groenlandesas bajo soberanía noruega del siglo X, abandonadas en el siglo XV, y el efímero asentamiento de L'Anse aux Meadows, del siglo XI, en Terranova (Canadá).\n\n«Tartaria» o «Gran Tartaria» fue el nombre con que en Europa se conoció, desde la Edad Media hasta el siglo XIX, una gran extensión del centro y nordeste de Asia que iba del mar Caspio y los montes Urales al océano Pacífico. La habitaban varios pueblos túrquicos y mongoles llamados genéricamente «tártaros». Abarcaba lo que hoy es Siberia, el Extremo Oriente ruso, Turquestán, la Gran Mongolia, Manchuria y, ocasionalmente, el Tíbet. El nombre procedía del de los tártaros, como Occidente llamaba a los pueblos mongoles, y decayó a medida que el Imperio ruso se expandió hacia el este y Siberia se conoció mejor."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En mapas europeos de los siglos XVI a principios del XIX Tartaria era el nombre genérico de Siberia y el Extremo Oriente ruso. El mapa de John Cary (1806) la dividía en Tartaria Moscovita o Rusa, Tartaria China o de Catay, Tartaria Oriental o de Mongolia y Tartaria Independiente. La Pequeña Tartaria era el Kanato de Crimea, entre 1441 y 1783.\n\nLa versión oficial de la ficha subraya que «Tartaria» fue un término cartográfico europeo para el norte y el centro de Asia y nunca un nombre de América."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Desde comienzos del XVII se sumaron Francia (1604), Inglaterra (1607), los Países Bajos (1625) y más tarde Rusia (1741). Los efectos más dañinos sobre los indígenas fueron el desplazamiento, la desestructuración, la esclavitud y en ocasiones el exterminio. «Tartaria» designaba en Europa, hasta el siglo XIX, una extensa zona del centro y noreste de Asia."
+     "titulo": "1492: la conquista de España y Portugal",
+     "cuando": "1492 – siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La colonización europea de América empezó a finales del siglo XV, después de que Cristóbal Colón llegara al continente el 12 de octubre de 1492 bajo las órdenes de la Corona de Castilla. España y Portugal fueron los primeros imperios en conquistarlo y colonizarlo. El Tratado de Tordesillas repartió sus áreas de expansión: los españoles ocuparon el sur de Norteamérica, Centroamérica, gran parte de Sudamérica y el Caribe; Portugal colonizó la franja atlántica de Sudamérica hasta el Río de la Plata, con su primer asentamiento permanente en San Vicente, fundado en 1532 para explotar el palo brasil.\n\nLa conquista española combinó campañas militares y negociaciones con los indígenas para controlar los reinos azteca e inca. El territorio se organizó en los virreinatos de Nueva España, con capital en México, y del Perú, con capital en Lima. La evangelización fue promovida por Isabel la Católica, y los principales intereses económicos fueron la agricultura, la minería y el comercio, regulado desde la Casa de Contratación de Sevilla. Hasta mediados del siglo XVII llegaron a España unas 17 000 toneladas de plata y unas 200 de oro. Se introdujo mano de obra esclava africana y se formó una sociedad de castas con componentes mestizos. En el Brasil portugués la principal actividad fue la explotación azucarera, también con esclavos africanos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en los siglos XVII y XVIII las tropas europeas invadieron la América de la Horda, y el episodio se trasladó doscientos años atrás para llamarlo conquista española."
+     "titulo": "La leyenda negra: Las Casas y su interpretación",
+     "cuando": "1552 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bartolomé de las Casas publicó en Sevilla, en 1552, la Brevísima relación de la destrucción de las Indias, informe dirigido al príncipe Felipe en el que denunciaba las crueldades y violencias de los españoles en América. El debate sobre el trato a los indígenas venía de antes: en 1542 Carlos I había promulgado las Leyes Nuevas, que prohibían nuevas encomiendas. La obra se tradujo al holandés en 1578, al inglés en 1583, al alemán en 1597, al latín en 1598 y al francés en 1617, con numerosas reimpresiones. Traducciones y ediciones convirtieron, según el artículo consultado, una defensa de los indígenas en un ataque general contra España.\n\nEl artículo describe la «leyenda negra española» como la supuesta tendencia historiográfica a atribuir rasgos negativos a España. La sitúa originada en el siglo XVI y difundida por la rivalidad del Imperio español con potencias como Inglaterra y los Países Bajos, y señala que sus críticos la consideran propaganda antiespañola. El término se atribuye a Julián Juderías, que lo divulgó en 1914, aunque ya se usaba antes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La valoración académica está dividida. El artículo recoge autores que niegan la existencia actual de la leyenda negra tal como se describe y otros que la consideran vigente. El papel de Las Casas también se discute: unos ven en su obra el origen de la leyenda; otros exoneran al fraile y culpan a quienes usaron después sus textos con fines ajenos a su intención. La ficha oficial resume el concepto como propaganda antiespañola basada en testimonios como el de Las Casas."
+      }
+     ]
+    },
+    {
+     "titulo": "Siglos XVII y XVIII: las nuevas potencias y la tesis de la conquista trasladada",
+     "cuando": "1604 – 1741",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde comienzos del siglo XVII se sumaron a la colonización Francia (1604), Inglaterra (1607) y los Países Bajos (1625); más tarde, Rusia (1741).\n\nFrancia colonizó el valle del San Lorenzo y alcanzó las praderas del Misisipi; Samuel de Champlain fundó Quebec en 1608 como factoría peletera. En Norteamérica, las Provincias Unidas, Suecia y finalmente la corona británica establecieron colonias de poblamiento en la costa este, con límite occidental en los Apalaches. Rusia se estableció en Alaska y reclamó su soberanía. Los Países Bajos mantuvieron el Brasil holandés entre 1630 y 1654. En las Antillas Menores se sucedieron distintos dominios europeos que llevaron a la desaparición de la población nativa, sustituida por esclavos africanos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los efectos sobre la población indígena variaron según la potencia. Los más dañinos fueron el desplazamiento, la desestructuración, la esclavitud y, en ocasiones, incluso el genocidio o exterminio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en los siglos XVII y XVIII las tropas reformadas de Europa invadieron cruentamente la «América de la Horda» —la «América tártara»— y que después ese episodio se trasladó doscientos años atrás, hasta el siglo XV. A lo que así pasó a llamarse «sangrienta conquista española» se le atribuye, en esta lectura, haber sido una colonización pacífica. De ese desplazamiento habría nacido la leyenda negra del imperio español.\n\nEsta lectura choca con la versión oficial y con las fechas de los artículos consultados, que sitúan la conquista española desde finales del siglo XV y la expansión de Francia, Inglaterra, los Países Bajos y Rusia entre los siglos XVII y XVIII."
+      }
+     ]
+    },
+    {
+     "titulo": "Tartaria: del topónimo al mito moderno",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde mediados del siglo XIX Tartaria quedó como un topónimo más o menos legendario en la literatura y los relatos de viajes, con connotaciones negativas asociadas a paisajes hostiles y pueblos considerados salvajes. El artículo señala que en Rusia se usó para justificar el avance hacia el este, y que en Occidente Tartaria se asoció a menudo con el Imperio ruso y luego con la Unión Soviética."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo dedica un apartado a las teorías conspirativas sobre una supuesta civilización perdida de Tartaria. Surgieron en Rusia al amparo de la llamada Nueva cronología y se popularizaron entre internautas anglófonos desde 2016, con afirmaciones como que sus edificios fueron sepultados por una inundación de lodo. El artículo concluye que no existen pruebas de esa civilización y que todo lo que se presenta como evidencia se basa en malinterpretaciones de mapas, edificios, fotografías y excavaciones urbanas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hubo conquista europea en el XVII, pero la española consta desde finales del XV. La Tartaria de las fuentes está en Asia; en lo buscado no hay una América tártara."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos consultados documentan conquista europea en el siglo XVII y la española desde finales del siglo XV. La Tartaria de las fuentes está en Asia: en lo consultado no hay una «América tártara» ni una «América de la Horda», ni respaldo documental a que la conquista española fuese un episodio de los siglos XVII y XVIII trasladado al XV."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -41332,6 +42068,21 @@ window.CRONO = {
       "titulo": "Don Quijote, segunda parte, cap. XLIII (edición digitalizada, Universidad de Paderborn)",
       "url": "https://digital.ub.uni-paderborn.de/download/pdf/3143871.pdf",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Don Quijote de la Mancha",
+      "url": "https://es.wikipedia.org/wiki/Don_Quijote_de_la_Mancha",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Ínsula Barataria",
+      "url": "https://es.wikipedia.org/wiki/Ínsula_Barataria",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Sancho Panza",
+      "url": "https://es.wikipedia.org/wiki/Sancho_Panza",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -41354,6 +42105,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La promesa de una ínsula y la segunda parte",
+     "cuando": "1605 – 1615",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Don Quijote de la Mancha se publicó en dos partes: la primera, El ingenioso hidalgo don Quijote de la Mancha, apareció con fecha de 1605 —impresa en diciembre de 1604—, y la segunda, Segunda parte del ingenioso caballero don Quijote de la Mancha, en 1615. En la primera parte, al preparar su segunda salida, don Quijote convence a su vecino, el labrador Sancho Panza, para que le sirva de escudero prometiéndole mercedes, en especial hacerlo gobernador de algún reino que conquiste. La palabra «ínsula» es el latinismo que Cervantes usa por isla, frecuente en los libros de caballerías para designar un lugar donde un caballero ejercía su gobierno. En el capítulo 7 de la primera parte don Quijote sugiere que podría ganar alguna ínsula y dejar a Sancho por gobernador de ella. Sancho, hombre práctico seducido por la ambición, acepta y se obsesiona con llegar a ser gobernador de una ínsula.\n\nEn 1614 apareció una continuación apócrifa firmada por Alonso Fernández de Avellaneda; en 1615 se publicó la continuación auténtica de Cervantes, de 74 capítulos, dedicada a Pedro Fernández de Castro y Andrade, VII conde de Lemos. En ella don Quijote y Sancho saben que la primera parte ha tenido éxito editorial y algunos personajes los reconocen."
+      }
+     ]
+    },
+    {
+     "titulo": "Los duques y el gobierno ofrecido",
+     "cuando": "1615 (capítulos XXX–XLIV)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde el capítulo 30 al 57 don Quijote y Sancho son acogidos en el castillo de unos acomodados duques que han leído la primera parte y conocen sus locuras. Los duques y sus sirvientes organizan farsas para reírse de ellos; en el fondo los consideran dos bufones. En el capítulo 32, después de que el eclesiástico de los duques reconozca a Sancho como el escudero a quien su amo tiene prometida una ínsula, el duque se adelanta a ofrecerle el gobierno de una que tiene «de nones, de no pequeña calidad»; el eclesiástico marcha indignado de la casa. La promesa de la ínsula era el «mayor sueño y la suprema ambición» de Sancho, en palabras del académico Martín de Riquer. La ínsula Barataria es un lugar imaginario que aparece en los capítulos 45, 47, 49, 51 y 53 de la segunda parte. La fuente señala que, por el conocimiento del lugar que tenía Cervantes, se la asocia con Alcalá de Ebro, en la provincia de Zaragoza, como inspiración.\n\nAntes de que Sancho tome posesión, don Quijote le da consejos. El capítulo XLIII, titulado «De los consejos segundos que dio don Quijote a Sancho Panza», recoge los segundos consejos; prosiguen a los primeros que ya le había dado."
+      }
+     ]
+    },
+    {
+     "titulo": "Los segundos consejos: la advertencia sobre los refranes",
+     "cuando": "1615 (capítulo XLIII)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El capítulo XLIII se abre con el narrador comentando que don Quijote razonaba con cordura y buen entendimiento salvo cuando le tocaban la caballería, y que en estos segundos documentos a Sancho puso su discreción y su locura en un punto alto. Los consejos tratan del aseo y del vestido, de la moderación en la comida y la bebida, de no entrar a disputar de linajes, de andar despacio y no afectar gravedad. En medio, don Quijote le manda que no mezcle en sus pláticas «la muchedumbre de refranes», porque son sentencias breves, pero a menudo los trae tan por los cabellos que más parecen disparates que sentencias. Sancho responde que sabe más refranes que un libro y que se le vienen juntos a la boca cuando habla; a continuación encadena varios. Don Quijote estalla: «estos refranes te han de llevar un día a la horca; por ellos te han de quitar el gobierno tus vasallos o ha de haber entre ellos comunidades». La ficha oficial glosa «comunidades» como revueltas.\n\nDon Quijote le reprocha que ni calla ni habla bien y que porfía mal. Le dice que, si gobierna mal, la culpa será de Sancho y la vergüenza suya; teme que dé con toda la ínsula patas arriba y confiesa que podría haber evitado el peligro descubriendo al duque que Sancho no es otra cosa que «un costal lleno de refranes y de malicias». Sancho responde que, si le parece que no sirve para el gobierno, le suelta desde allí; que prefiere ser Sancho a secas con pan y cebolla antes que gobernador con perdices y capones, y que no sabe de gobiernos de ínsulas «como un buitre». Don Quijote replica que por esas últimas razones merece ser gobernador de mil ínsulas y que tiene «buen natural, sin el cual no hay ciencia que valga»; le aconseja encomendarse a Dios y no errar en la primera intención. El capítulo termina con la llamada a comer."
+      }
+     ]
+    },
+    {
+     "titulo": "Sancho, gobernador de Barataria",
+     "cuando": "1615 (capítulos XLV–LIV)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el capítulo 45 Sancho toma posesión y se ve obligado a juzgar varios casos, algunos comunes en la literatura universal, en los que demuestra ser un juez salomónico. En el 47 se celebra un banquete con un médico, Pedro Recio de Tirteafuera, que pretende impedirle probar bocado; el capítulo acaba con el caso del labrador que pide dinero para la boda de su hijo, a quien Sancho echa de palacio. En el 49 sale a hacer una ronda por la ínsula para limpiarla de «todo género de inmundicia y de gente vagamunda, holgazanes y mal entretenida»; durante el paseo favorece a los pobres y muestra sentido común. En el 51 resuelve una variante del caso del barquero y la verdad aplicando la máxima de que en caso de duda hay que inclinarse a la misericordia, e intercambia cartas con don Quijote, que le envía consejos y recibe el relato de sus experiencias. En el 53 una inverosímil batalla contra unos supuestos invasores pone fin a su gobierno. La mayoría de las pruebas son bromas organizadas por los duques, que sin embargo salen trasquilados: no consiguen su propósito porque Sancho demuestra ser un gobernador con gran sentido de la justicia y la equidad. Al poco de salir, en el capítulo 54, se encuentra con su antiguo vecino y amigo Ricote y le dice que él no es bueno para gobernar y que las riquezas que se ganan en tales gobiernos cuestan el descanso, el sueño y aun el sustento.\n\nMientras Sancho gobierna, don Quijote sigue siendo objeto de burlas en el castillo: la joven Altisidora finge estar perdidamente enamorada de él; le descuelgan una bolsa de gatos que le arañan el rostro; interviene en un duelo frustrado por el ofensor de la hija de doña Rodríguez. La novela alterna los capítulos del gobierno de Sancho con los de lo que le sucede a don Quijote sin su escudero."
+      }
+     ]
+    },
+    {
+     "titulo": "Lecturas: comicidad, utopía y resistencia",
+     "cuando": "1615 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo de Wikipedia sobre la novela incluye el gobierno de Sancho en la ínsula Barataria entre los fragmentos donde aparece el tema de la utopía y el ideal político. El artículo sobre la ínsula señala que los abundantes consejos de don Quijote son una muestra más de la influencia del humanismo erasmista en Cervantes. El dedicado a Sancho recuerda que la crítica ha visto en él una representación cómica del Poder y la Justicia. La versión oficial de la ficha insiste en que la advertencia del capítulo XLIII es cómica y en que leerla como doctrina de la resistencia es una interpretación añadida, no lo que el texto dice."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee la advertencia de don Quijote como una doctrina de la resistencia: los gobernados podrían armar comunidades contra Sancho y llevarlo a la horca. Quien sostiene esa lectura afirma además que Cervantes conocía a Mariana y a Suárez."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura crítica incluye Barataria entre los fragmentos de la novela donde se plantea el ideal político y utópico, y ve en los consejos de don Quijote huellas del humanismo erasmista."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta en las fuentes leídas que «comunidades» aluda a un episodio histórico concreto; la ficha oficial la glosa como «revueltas». Tampoco se documenta en lo leído que Cervantes conociera a Mariana y a Suárez, ni se identifica qué escrito de ellos sustentaría la lectura de la advertencia como doctrina de la resistencia. La asociación de la ínsula Barataria con Alcalá de Ebro es una hipótesis de inspiración geográfica, no una prueba: el lugar es imaginario.\n\nTampoco hay una lectura única del episodio: la versión oficial subraya su comicidad y los artículos de Wikipedia destacan en él el ideal político y la utopía, de modo que cuánto hay de parodia y cuánto de programa sobre el buen gobierno sigue siendo objeto de interpretación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -45447,7 +46267,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Toledo School of Translators",
       "url": "https://en.wikipedia.org/wiki/Toledo_School_of_Translators",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Hispanopedia: Gerardo de Cremona",
@@ -45458,9 +46278,110 @@ window.CRONO = {
       "titulo": "Gargatagli: La historia de la escuela de traductores de Toledo",
       "url": "https://raco.cat/index.php/QuadernsTraduccio/article/download/25206/25040/25130",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (es): Escuela de Traductores de Toledo",
+      "url": "https://es.wikipedia.org/wiki/Escuela_de_Traductores_de_Toledo",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Gerardo de Cremona",
+      "url": "https://es.wikipedia.org/wiki/Gerardo_de_Cremona",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Toledo, cruce de lenguas tras la conquista de 1085",
+     "cuando": "1085 – 1146",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Toledo fue tomada a los musulmanes en 1085 por Alfonso VI, rey de Castilla y León, que pronto la hizo capital. La ciudad atesoraba en sus bibliotecas gran número de obras conservadas por los árabes. Ya bajo dominio musulmán había sido un centro multilingüe de saber: durante la edad de oro islámica se habían vertido al árabe obras de Aristóteles, Hipócrates, Galeno, Ptolomeo o del neoplatonismo, y autores como al-Kindi, al-Razi e Ibn Sina habían añadido escritos propios. En al-Ándalus convivían el árabe, el hebreo, el latín y el romance local. La conquista cristiana puso a disposición de los nuevos gobernantes amplias bibliotecas en árabe y atrajo a estudiosos europeos. La tolerancia de los reyes castellanos con musulmanes y judíos, y sobre todo la expulsión de los judíos de Andalucía en 1146, que llevó a muchos a Toledo, hicieron de la ciudad un importante centro de intercambio cultural."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El nombre «Escuela de traductores de Toledo» designa los distintos procesos de traducción e interpretación de textos clásicos greco-latinos alejandrinos que se habían vertido del árabe o del hebreo al latín, sirviéndose del romance castellano como lengua intermedia o pasando directamente a las lenguas vulgares. En aquel ambiente se necesitaban intérpretes: mozárabes, judíos y conversos que dominaban varias lenguas."
+      }
+     ]
+    },
+    {
+     "titulo": "El arzobispo Raimundo y la primera etapa",
+     "cuando": "1126 – 1187",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Raimundo de Sauvetat, arzobispo de Toledo entre 1126 y 1151, promovió las traducciones desde la biblioteca de la catedral con un equipo en el que había mozárabes toledanos, sabios judíos, maestros de madrasa y monjes de Cluny. Se traducían obras del árabe, el hebreo y el griego al latín. El segoviano Domingo Gundisalvo interpretaba y escribía en latín los comentarios de Aristóteles que el judío converso Juan Hispalense o Juan de Sevilla le traducía al castellano, la lengua en que se entendían. Entre los traductores citados están también el inglés Miguel Escoto, el alemán Hermann el Alemán, Rodolfo de Brujas y Juan de Sevilla. La actividad decayó bastante tras la muerte del arzobispo, pero continuó y se prolongó en el siglo siguiente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Gerardo de Cremona (c. 1114 – posiblemente Toledo, 1187), italiano y el más prolífico de los traductores de entonces, fue a Toledo en busca de un ejemplar del Almagesto de Ptolomeo; aunque la fecha exacta de su llegada es incierta, es probable que fuera antes de 1144. Como no sabía árabe al llegar, se apoyó en judíos y mozarabes para traducir y aprender. En 1175 realizó su famosa traducción del Almagesto, que introdujo definitivamente la obra de Ptolomeo en la tradición científica europea y fue la más usada hasta el Renacimiento. Tradujo además los Elementos de Euclides, el tratado de álgebra de al-Juarismi, el Canon de Medicina de Avicena, obras de al-Razi, la Meteorología, la Física y la Ética a Nicómaco de Aristóteles, y editó las Tablas toledanas. Se le atribuyen más de ochenta traducciones del árabe."
+      }
+     ]
+    },
+    {
+     "titulo": "Alfonso X el Sabio y el castellano como lengua de cultura",
+     "cuando": "siglo XIII – 1284",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la segunda mitad del siglo XIII, bajo Alfonso X el Sabio, Toledo ganó aún más peso como centro de traducción y de escritura original. El rey alentó el centro traductor que ya existía y mandó abandonar el latín como lengua de destino para traducir al castellano, lo que contribuyó a fijar las bases del español. Insistía en que los textos fueran «llanos de entender», para que llegaran a más público. La Corona pagaba buena parte del trabajo y a veces contrataba a los traductores más capaces de otras partes de España y de Europa. El rey se rodeó de sabios judíos sefardíes, valorados por su dominio del árabe y del castellano, y a algunos los tuvo por médicos personales. Yehuda ben Moshe tradujo el Lapidario, el primer trabajo conocido de esta etapa, y participó en el Libro de las cruces y los Libros del saber de astronomía; Isaac ibn Sid compiló las Tablas alfonsinas a partir de observaciones reunidas en Toledo. También se tradujeron fábulas orientales como Kalila wa-Dimna y Sendebar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El método evolucionó: antes un hablante nativo explicaba de viva voz el texto a un erudito, que dictaba a un escriba su equivalente latino; ahora un traductor con varios idiomas dictaba directamente en castellano al escribano y el texto lo revisaban uno o varios editores, entre ellos el propio rey. Varias personas solían intervenir en una misma traducción y los miembros del equipo enseñaban a los recién llegados las lenguas y los métodos. A la muerte de Alfonso X en 1284, Sancho IV desmanteló buena parte del equipo; muchos buscaron otros patronos y dejaron Toledo."
+      }
+     ]
+    },
+    {
+     "titulo": "La huella científica y lingüística",
+     "cuando": "siglos XIII – XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las traducciones de astronomía, astrología, álgebra y medicina atrajeron a eruditos de toda Europa y llevaron el saber árabe, griego y hebreo a las universidades. Albertus Magnus basó buena parte de su sistematización de Aristóteles y de sus escritos sobre astronomía, astrología, mineralogía, química o fisiología en trabajos hechos en Toledo, y su discípulo Tomás de Aquino los usó para incorporar a Aristóteles a la teología. Roger Bacon se apoyó en esas traducciones para la óptica, la astronomía, las matemáticas y las ciencias naturales. Copérnico estudió la traducción del Almagesto y tuvo un ejemplar de las Tablas alfonsinas impresas en Venecia en 1515. El castellano, por su parte, incorporó un nutrido léxico científico y técnico, agilizó su sintaxis y se hizo apto para la expresión del pensamiento."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura alternativa: los Alba y el siglo XVI",
+     "cuando": "1663 (lectura alternativa)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha sitúa la actividad de la Escuela de Traductores de Toledo en los siglos XII y XIII, con la toma de Toledo por Alfonso VI en 1085 como punto de partida y con la traducción del Almagesto por Gerardo de Cremona (c. 1114-1187) hacia 1175 como hito. Añade que los especialistas niegan que fuera una institución formal y que situarla en el siglo XVI y bajo los Alba contradice esa cronología."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fueron los Alba quienes ocuparon Toledo y fundaron la Escuela de Traductores, y que las traducciones de los textos alejandrinos grecorromanos se hicieron en el siglo XVI y no en la Edad Media. Esa misma lectura fecha la lista en 1663, que hace equivaler a 1293, y sostiene que la labor de traducción servía para reescribir la historia después de expoliar textos sagrados de Tierra Santa, del Nilo al Volga."
+      }
+     ]
+    },
+    {
+     "titulo": "¿Una escuela de verdad? El debate de los especialistas",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nombre es tardío. Según el artículo de Wikipedia en español, aparece en Francia a comienzos del siglo XIX, con Jourdain y Renan, y en España lo introduce Menéndez Pelayo en 1881. En 2009, el catedrático de Traducción e Interpretación de la Universidad de León Julio César Santoyo puso en duda que existiera una escuela de traductores como tal. Sus argumentos eran la aparición muy tardía del nombre y que los traductores no coinciden en el tiempo: Juan Hispalense (activo entre 1136 y 1155), Domingo Gundisalvo (1150-1190), Gerardo de Cremona (1150-1187), Marcos de Toledo (1180-1213), Miguel Escoto (1214-1219), Salio de Padua (1218), Hermann el Alemán (1240-1256) y Pedro de Toledo. Su opinión es que en Toledo hubo una activa producción de traducciones individuales y sucesivas de muy pocos traductores, pero no puede llamarse «escuela», ni siquiera «grupo»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia española afirma que no cabe hablar de una Escuela de traductores propiamente dicha, ni siquiera exclusivamente en Toledo, sino de varias y en distintos lugares; recuerda que Alfonso X fundó estudios en Sevilla y en Murcia (1269). La inglesa dice que la Corona no reconoció oficialmente la Escuela y la describe como un grupo de eruditos que compartían conocimientos y enseñaban a los recién llegados. También señala que Gerardo llegó a Toledo en 1167 buscando el Almagesto, frente a la fecha anterior a 1144 que da el artículo español."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos hoy no mencionan a los Alba ni una escuela de traductores en el Toledo del siglo XVI, ni el expolio de textos sagrados o la reescritura de la historia que sostiene la lectura alternativa. Lo documentado es una actividad de traducción en Toledo entre los siglos XII y XIII. Discuten los especialistas si aquello fue una institución formal, un grupo o una serie de traductores independientes, y también difieren las fechas concretas de llegada de Gerardo de Cremona y el número exacto de sus traducciones. No consta que todos los textos citados se tradujeran en Toledo ni qué parte del legado corresponde a cada estudioso."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -59412,30 +60333,104 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Steñka Razin",
       "url": "https://es.wikipedia.org/wiki/Ste%C3%B1ka_Razin",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Stenka Razin",
+      "url": "https://en.wikipedia.org/wiki/Stenka_Razin",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La rebelión del bajo Volga empezó como un asalto cosaco a una flota del zar rumbo a Astracán, y las guarniciones de la zona a veces se unieron al saqueo del rico comercio del río. Razin hizo además una larga correría contra los persas."
+     "titulo": "Un cosaco del Don en la frontera",
+     "cuando": "hacia 1630 – 1667",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stepán (Stenka) Timoféyevich Razin fue un líder de los cosacos del Don, nacido hacia 1630 y muerto el 16 de junio de 1671 (6 de junio del calendario juliano). La Wikipedia en español lo presenta como héroe popular que condujo una gran sublevación contra la nobleza y la burocracia del zar en el sur de Rusia.\n\nLas dos versiones difieren en la primera mención: la inglesa la sitúa en 1652, cuando pidió permiso para peregrinar al gran monasterio de Solovetsky, en el mar Blanco; la española la fecha en 1661, año en que aparece como enviado de una misión diplomática de los cosacos del Don ante los tártaros kalmukos y en que realizó esa peregrinación. Después se pierde su rastro durante seis años y reaparece como jefe de una comunidad de ladrones y perseguidos en Panshinskoye, en los pantanos entre los ríos Tishiná e Ilovlya, desde donde cobraba peaje a las embarcaciones que subían y bajaban el Volga. En 1665 su hermano mayor, Iván, fue ejecutado por orden de Yuri Dolgorúkov por desertar sin permiso de la guerra con Polonia."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En marzo de 1670 anunció que marchaba contra los boyardos y consejeros traidores del zar y aseguró Tsaritsyn y Astracán. El alzamiento, complejo y descoordinado, fue aplastado en enero de 1671 por cinco ejércitos al mando del príncipe Yuri Dolgorúkov. Cosacos delataron su campamento en el Don; capturado, fue llevado a Moscú en una jaula, condenado, anatematizado y ahorcado el 6 de junio."
+     "titulo": "La Rusia de los primeros Romanov",
+     "cuando": "1598 – 1667",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rusia salía del Período de la Turbulencia (1598-1613). La línea directa de los zares de la dinastía Rúrik se extinguió en 1598 y la dinastía Romanov empezó a gobernar en 1613. Con Miguel Fiódorovich (1613-1645) y su hijo Alejo (1645-1676) se fortaleció el poder del zar: el Zemsky Sobor y el consejo de boyardos perdieron influencia. El Código de 1649 institucionalizó la servidumbre, y la profunda división entre campesinado y nobleza alimentó el descontento.\n\nLos cosacos del Don, en su mayoría de clase baja, vivían independientes cerca del Don y el gobierno del zar los subvencionaba a cambio de defender las fronteras del sur. Las largas guerras con Polonia (1654-1667) y con Suecia (1656-1658) impusieron impuestos crecientes y reclutamientos forzosos: muchos campesinos huyeron al sur y se unieron a las bandas de Razin, junto con desafectos del gobierno, gente de las clases más bajas y representantes de pueblos no rusos oprimidos, como los kalmukos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El historiador Paul Avrich, citado por la Wikipedia en inglés, califica la revuelta de Razin como una «curiosa mezcla de bandolerismo y revuelta». Razin se alzó contra los «boyardos traidores», no contra el zar: los cosacos apoyaban al zar como fuerza militar contratada, pero querían un zar que atendiera las necesidades del pueblo y no solo las de la clase alta."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Razin fue comandante de la Horda de Astracán y la guerra enfrentó a dos estados del antiguo imperio, con los Romanov dependiendo de mercenarios alemanes."
+     "titulo": "Del Don al Caspio: la expedición persa",
+     "cuando": "1667 – 1669",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1667 Razin reunió un pequeño grupo de cosacos y dejó el Don para una expedición por el Caspio. Quería establecer una base en Yaitsk (hoy Oral, en el río Ural) y saquear aldeas desde allí; Moscú conoció sus planes e intentó detenerlo. Cuando bajaba el Volga hacia Tsaritsyn, los voivodas de Astracán advirtieron de su llegada al voivoda de Tsaritsyn, Andrei Unkovsky. Este intentó negociar y Razin amenazó con prender fuego a la ciudad si se le oponía. Al encontrarse con un grupo de presos políticos que transportaban los representantes del zar, se cuenta que dijo que no obligaría a nadie a seguirlo, que quien se le uniera sería un cosaco libre, que venía a luchar solo contra los boyardos y los señores ricos y que trataría como hermanos a los pobres. Unkovsky no lo atacó, quizá por temor o porque la guarnición simpatizaba con los cosacos.\n\nSu primera hazaña notable fue asaltar y destruir la gran caravana del río, formada por lanchones del zar, del patriarca y de los ricos comerciantes de Moscú. Navegando después por el Volga con una flota de treinta y cinco embarcaciones, se apoderó de las fortalezas importantes y devastó la región; las guarniciones de la zona a veces se unían al saqueo del rico comercio del río. En julio de 1667 tomó Yaitsk: él y algunos compañeros se disfrazaron de peregrinos que iban a rezar a la catedral, abrieron las puertas a sus tropas y ocuparon la ciudad. A principios de 1668 derrotó al voivoda Yákov Bezobrazov, enviado contra él desde Astracán. En la primavera de 1668, mientras la mayor parte de sus hombres bajaba el río Yaik, una pequeña fuerza que quedó atrás fue derrotada por el gobierno y Razin perdió la base de Yaitsk."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Perdida Yaitsk, se lanzó a una expedición de saqueo por las costas del Caspio y el norte de Persia que duró dieciocho meses. No logró tomar la fortaleza de Derbent; atacó el pequeño puerto de Badkuba (actual Bakú) y en Rasht los persas mataron a unos cuatrocientos cosacos en un ataque por sorpresa. Razin fue a Isfahán a pedir al sah tierras a cambio de lealtad, pero se marchó por el Caspio a seguir saqueando antes de llegar a un acuerdo. En Farahabad se hizo pasar por comerciante durante unos días y luego saqueó la ciudad durante dos días. Ese invierno sus hombres sobrevivieron a la hambruna y la enfermedad en la península de Miankaleh. En la primavera de 1669 estableció una base en la costa oriental del Caspio y saqueó aldeas turcomanas; se instaló en la isla de Suina, y en julio aniquiló una flota persa enviada contra él. Los príncipes locales ya lo trataban como un jefe poderoso.\n\nEn agosto de 1669 reapareció en Astracán y aceptó una nueva oferta de perdón del zar Alejo Mijáilovich. Sus aventuras fascinaban al pueblo. La región fronteriza de Astracán, con una ley débil, un ambiente general de pillaje y mucha población nómada, era el medio natural para una rebelión como la suya."
+      }
+     ]
+    },
+    {
+     "titulo": "La rebelión abierta: de Tsaritsyn a Simbirsk",
+     "cuando": "1670 – 1671",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1670 anunció que marchaba contra los boyardos y los consejeros traidores del zar. Ese año, mientras en apariencia iba a presentar su informe en el cuartel cosaco del Don, se rebeló abiertamente contra el gobierno y tomó Cherkassk y Tsaritsyn. Tras apoderarse de Tsaritsyn, bajó el Volga con un ejército de casi 7000 hombres hacia Cherny Yar, fortaleza del gobierno entre Tsaritsyn y Astracán: los arcabuceros de Cherny Yar se sublevaron contra sus oficiales y se unieron a los cosacos en junio de 1670. El 24 de junio Razin llegó a Astracán, la rica «ventana al Este» de Rusia, en la desembocadura del Volga, sobre una isla fuertemente fortificada y con murallas de piedra y cañones de bronce; la rebelión local de los arcabuceros fue lo que le permitió entrar.\n\nMató a cuantos se le opusieron, entre ellos dos príncipes Prozorovsky, y entregó los ricos bazares de la ciudad al saqueo. Convirtió Astracán en una república cosaca, dividió a la población en millares, centenas y decenas con sus oficiales, nombrados por una asamblea general (veche), cuyo primer acto fue proclamar a Razin su soberano (gosudar). La Wikipedia en español añade que proclamó la abolición de la esclavitud, el principio de igualdad y el fin de los privilegios, y que envió mensajeros por todo el territorio ruso prometiendo una «igualdad total» entre todas las capas de la población, siguiendo el ejemplo de las comunidades cosacas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tras tres semanas de saqueo, Razin salió de Astracán con doscientos barcos cargados de tropas. Pretendía establecer una república cosaca a lo largo de todo el Volga, como paso previo para marchar sobre Moscú. Tomó Sarátov y Samara, pero Simbirsk resistió: tras dos sangrientos combates en las orillas del río Sviyaga, el 1 y el 4 de octubre, las tropas del voivoda Yuri Baryatinsky derrotaron a Razin, que huyó río abajo y dejó a la mayor parte de sus seguidores a merced de los vencedores. La versión oficial de la ficha añade que fue derrotado en octubre de 1670 por tropas entrenadas con técnicas militares de Europa occidental. Las fuentes describen el alzamiento como complejo y descoordinado; en 1671 la revuelta se había extendido por toda la región meridional de Rusia.\n\nLos emisarios de Razin, con proclamas incendiarias, agitaron a los habitantes de lo que luego fueron las gobernaciones de Nizhni Nóvgorod, Tambov y Penza, y llegaron hasta Moscú y Nóvgorod. Proclamaba que su objetivo era arrancar de raíz a los boyardos y a todos los funcionarios, igualar todos los rangos y dignidades y establecer el cosacismo con su corolario de igualdad absoluta en toda Rusia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Razin como comandante de la Horda de Astracán y su guerra contra los Romanov como una guerra entre dos Estados del antiguo imperio —Moscú y Astracán—, en la que los Romanov habrían dependido de mercenarios alemanes, los regimientos de Reiter, y habrían anexionado Astracán. Esa lectura choca con la versión oficial de la ficha, que subraya que no se presenta como una guerra entre dos Estados, sino como una gran rebelión de cosacos y campesinos; las fuentes consultadas hoy lo describen como una rebelión de cosacos, campesinos, ciudadanos y pueblos del Volga contra la nobleza y el poder central, y en lo consultado no aparecen la Horda de Astracán ni los regimientos de Reiter."
+      }
+     ]
+    },
+    {
+     "titulo": "La derrota, la captura y la muerte",
+     "cuando": "octubre de 1670 – junio de 1671",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La derrota de Simbirsk quebrantó su prestigio. Incluso sus propios asentamientos de Sarátov y Samara se negaron a abrirle las puertas por miedo a las represalias de los boyardos, y los cosacos del Don, al saber que el patriarca de Moscú lo había anatematizado, también se declararon contra él. El zar envió tropas. A principios de 1671 el resultado de la lucha aún era incierto: se libraron ocho batallas antes de que la insurrección diera señales de debilidad, y siguió seis meses después de la muerte de Razin. La brutalidad de la represión superó con mucho a las atrocidades de los sublevados, y las tropas del zar mutilaron los cuerpos de los rebeldes y los exhibieron en público como escarmiento.\n\nEl detalle anterior de la ficha recogía que el alzamiento fue aplastado en enero de 1671 por cinco ejércitos al mando del príncipe Yuri Dolgorúkov y que unos cosacos delataron su campamento en el Don. La versión oficial data su captura en abril de 1671. La Wikipedia en inglés dice que a Stepan y a su hermano Frol los apresaron los ancianos cosacos en la fortaleza de Kagalnik y los entregaron a los funcionarios del zar en Moscú; la española sitúa la captura en Kaganlyk. Según el detalle anterior, fue llevado a Moscú en una jaula, condenado y anatematizado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés precisa que el 16 de junio de 1671 (6 de junio del calendario juliano), tras leerse el veredicto, Stepán Razin fue descuartizado en el cadalso de la Plaza Roja: el verdugo le cortó primero la mano derecha hasta el codo y luego el pie izquierdo hasta la rodilla, y acabó cortándole la cabeza; sus manos, piernas y cabeza se clavaron en cinco estacas. Su hermano Frol, que presenciaba el tormento, gritó que conocía «la palabra y el asunto del soberano»; Stepán le respondió «Cállate, perro» y esas fueron sus últimas palabras. La confesión de Frol le aplazó la ejecución, aunque fue ejecutado en 1676. La Wikipedia en español coincide en que fue torturado y descuartizado vivo en la Plaza Roja, y fecha su muerte el 16 de junio de 1671. El detalle anterior de la ficha, en cambio, citaba a Encyclopedia.com para decir que fue ahorcado el 6 de junio."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: poder, memoria y leyenda",
+     "cuando": "1671 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Razin había empezado saqueando aldeas, pero al convertirse en símbolo del descontento campesino su movimiento se volvió político. Quería proteger la independencia de los cosacos y protestar contra un gobierno cada vez más centralizado. Su rebelión fracasó y llevó a un mayor control del gobierno: los cosacos perdieron parte de su autonomía y el zar se unió más a la clase alta, pues ambos temían nuevas revueltas. El historiador Paul Avrich sostiene que la revuelta, aunque débilmente, despertó la conciencia social de los pobres, les dio un nuevo sentido de poder e hizo temblar a la clase alta por sus vidas y bienes.\n\nLa figura de Razin pasó a la cultura popular. En 1883 el poeta Dmitri Sadovnikov publicó el poema «Stenka Razin», presentado como epopeya popular; el texto, con cambios menores, se musicó y se hizo muy famoso bajo el estribillo «Volga, Volga, madre querida». El episodio más conocido, el de la princesa persa arrojada al agua, procede de relatos de extranjeros y los historiadores actuales dudan de su realidad. La canción fue llevada al cine mudo en 1908, en una de las primeras películas narrativas rusas, y su melodía sirvió en 1965 a Tom Springfield para «The Carnival is Over», número uno en Australia y el Reino Unido con The Seekers. Razin es además asunto de un poema sinfónico de Glazunov, una sinfonía de Miaskovsky, la cantata «La ejecución de Stepán Razin» de Shostakovich (1964), un poema de Yevtushenko y una novela de Shukshin; en 1972 se le erigió un monumento en Rostov del Don."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fuente la describe como rebelión de cosacos, campesinos, ciudadanos y pueblos del Volga contra la nobleza y el poder central, no como guerra entre estados. En lo buscado no aparecen la Horda ni los mercenarios. Sobre su muerte las fuentes no coinciden: Encyclopedia.com dice que fue ahorcado el 6 de junio y la Wikipedia en español que fue descuartizado vivo en la Plaza Roja."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy confirma que Razin mandara la Horda de Astracán ni que hubiera regimientos de Reiter; la propia versión oficial descarta presentar el conflicto como una guerra entre dos Estados.\n\nNo se sabe quién fue su madre: la Wikipedia en inglés dice que su identidad se discute y recoge la hipótesis de que fuera una cautiva «turca» o tártara de Crimea, aunque el término «tuma» también lo usaban los «cosacos superiores» como insulto hacia todos los «cosacos inferiores». Tampoco está demostrado que el episodio de la princesa persa arrojada al agua ocurriera: hay dos testimonios de extranjeros, el de Jan Struis, que habla de una princesa persa ahogada en el Volga, y el de Ludwig Fabricius, que habla de una «doncella tártara» ahogada en el Yaik.\n\nSobre su muerte las fuentes no coinciden del todo en el modo: el detalle anterior citaba la horca, mientras las wikipedias en español e inglés dicen que fue descuartizado; la fecha sí se concilia, porque el 16 de junio gregoriano es el 6 de junio juliano. La captura en abril de 1671 figura en la versión oficial, pero no hay en las wikipedias leídas una fecha completa del apresamiento."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -59868,12 +60863,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Uskok War",
       "url": "https://en.wikipedia.org/wiki/Uskok_War",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Guerra de Gradisca",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Gradisca",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -59887,29 +60882,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los uscocos eran soldados croatas que Austria usaba en guerra irregular; contenidos en tierra y mal pagados, se dieron a la piratería contra barcos turcos y venecianos. Proteger la navegación le costaba a Venecia cada vez más: de 120.000 táleros anuales en los años 1590 a 360.000 en 1615."
+     "titulo": "Los uscocos y el coste de la piratería",
+     "cuando": "1590 – 1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra de los uscocos, también llamada guerra de Gradisca o guerra de Friul, enfrentó entre 1615 y 1617 a la República de Venecia con el Archiducado de Austria y sus respectivos aliados. Los uscocos eran soldados croatas empleados por Austria en la guerra irregular, con base en Senj, localidad croata perteneciente entonces al Archiducado de Austria, parte del Sacro Imperio Romano Germánico. Contenidos en tierra y mal pagados —rara vez cobraban su salario anual—, se dedicaron a la piratería: además de atacar barcos turcos, asaltaban mercantes venecianos.\n\nVenecia intentó proteger su navegación con escoltas, torres de vigilancia y otras medidas, pero el coste resultaba prohibitivo: 120.000 táleros anuales en los años 1590, 200.000 en la década de 1600 y 360.000 hacia 1615. Durante décadas la República protestó ante el archiduque Fernando de Habsburgo, de quien los uscocos eran vasallos, pero él los protegía. La situación llegó al límite en 1613, cuando los piratas capturaron y decapitaron al almirante veneciano Cristoforo Venier. Ante la inacción del archiduque, Venecia organizó una expedición de castigo; Austria protestó por la incursión en su territorio y estalló la guerra, que se desarrolló sobre todo en Istria y Friul. El motivo inmediato fue el coste de la piratería para el comercio veneciano."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En diciembre de 1615 los venecianos asediaron Gradisca y en enero de 1616 empezó la guerra en las colinas de Gorizia. Los uscocos eran vasallos del archiduque Fernando de Austria, apoyado por España; Venecia tuvo holandeses e ingleses. El conde Juan Ernesto de Nassau reclutó 3.000 hombres, llegados en mayo de 1617, y una flotilla holandesa e inglesa cortó la ayuda española por mar."
+     "titulo": "El sitio de Gradisca y la guerra en Gorizia",
+     "cuando": "diciembre de 1615 – 1616",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En diciembre de 1615 las tropas venecianas sitiaron la fortaleza de Gradisca, sobre el Isonzo, con el condotiero Pompeo Giustiniani al frente. El comandante austriaco, Adam von Trauttmansdorff, maniobró para cortar los suministros a los sitiadores; la situación quedó en tablas y las operaciones se trasladaron a Gorizia. Allí, a la muerte de Giustiniani, lo sustituyó Don Juan de Médici, más cauteloso, que se ocupó sobre todo de consolidar las posiciones venecianas. Venecia tenía su centro operacional en Palmanova y los austriacos en Gradisca. El 26 de noviembre de 1615, tropas uscocas mandadas por Vuk Frankopan, conde de Tržac y vicegeneral de Croacia, llegaron a Monfalcone y saquearon la villa.\n\nLa guerra en las colinas de Gorizia comenzó en enero de 1616, con una guarnición de uscocos y segnani que apoyaba a la facción austriaca. Los venecianos se impusieron en Mariano y el 24 de febrero de 1616 avanzaron sobre Gradisca d'Isonzo y acamparon en Farra. El sitio duró veintinueve días. Ese año sitiaron Farra y Gradisca, mientras el archiduque atacaba desde Gorizia y Lucinico; con tres culebrinas grandes, cuatro cañones y tres culebrinas pequeñas, Farra rechazó la artillería enemiga con fuertes pérdidas. Los venecianos lanzaron otro asalto inútil antes de que Giustiniani levantara el sitio y se retirara a Mariano."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El motivo inmediato fue el coste de la piratería para el comercio veneciano."
+     "titulo": "Alianzas y quién pagaba la guerra",
+     "cuando": "1616 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Venecia desplegó una campaña diplomática para conseguir aliados. Los uscocos eran vasallos del archiduque Fernando de Austria Interior, quien probablemente buscaría ayuda de su tío, el emperador Matías, y de su cuñado, el rey Felipe III de España. El archiduque solo tenía unos 4.000 soldados para defender Gradisca, pero recibió apoyo militar, político y financiero de España dentro de un acuerdo mayor: Felipe III se comprometió a combatir a Venecia y a respaldar a Fernando como próximo emperador a cambio de la cesión de Alsacia, Finale Ligure y Piombino.\n\nEn septiembre de 1616 el conde Juan Ernesto de Nassau-Siegen acordó reunir 3.000 hombres en las Provincias Unidas para el servicio veneciano; llegaron en mayo de 1617. Más tarde se les sumaron otros 2.000, con un contingente de voluntarios ingleses. El apoyo español quedó bloqueado por mar por una flotilla de doce buques de guerra holandeses y diez ingleses, y por tierra por la guerra que coincidía en Mantua. Albrecht von Wallenstein puso además su riqueza al servicio del archiduque: costeó y mandó 200 caballos para la guerra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, que cita a Geoffrey Parker, fue un conflicto menor que amenazó con la guerra general; Nassau bloqueó el Adriático y España llegó al frente."
+     "titulo": "La segunda ofensiva y el desgaste",
+     "cuando": "1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 1617 los holandeses de Nassau desplegaron la ofensiva. A la madrugada del 2 de junio ocuparon San Martino del Carso y los austriacos abandonaron sus posiciones entre Gradisca y la meseta. Camillo Trevigliano combatió con mil hombres a los austriacos en Gorizia y seis galeras atacaron el castillo de Duino. El 5 de junio los 400 hombres de Fort Imperial se rindieron a los holandeses a cambio de paso libre. Los venecianos construyeron pequeños reductos, colocaron cuarenta piezas y prepararon el asalto final a Rubbia, cuartel general austriaco; aunque los civiles empezaron a evacuar Gorizia, el 6 de junio Enrique de Nassau se negó a continuar el asalto por el cansancio de sus hombres.\n\nVenecia renunció a nuevas ofensivas y se limitó a estrechar el bloqueo de Gradisca; las enfermedades redujeron a la mitad las fuerzas holandesas. Aunque los venecianos rodearon el fuerte Stella, Wallenstein introdujo refuerzos y suministros. Para cortar el abastecimiento austriaco por el valle, los venecianos consideraron ocupar Sdraussina y Fogliano, al sur de Gradisca; el plan, detallado por Don Giovanni de' Medici el 25 de agosto de 1617, no se llevó a cabo por considerarse demasiado peligroso, y el socorro por la meseta continuó."
+      }
+     ]
+    },
+    {
+     "titulo": "La Paz de Madrid",
+     "cuando": "1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Exhaustos ambos bandos, firmaron la paz en Madrid el 27 de septiembre de 1617, según la Wikipedia en español; la inglesa dice que el 6 de noviembre se firmó una tregua y que las conversaciones de paz se dilataron mientras las Provincias Unidas seguían reclutando soldados. El 28 de noviembre, seis días después de que las armadas española y veneciana chocaran en la batalla de Ragusa, comenzó la desmovilización. Fernando quería librarse del compromiso de la guerra con Venecia ante los problemas que se avecinaban en Alemania, y Venecia tampoco estaba comprometida a fondo, en gran parte por miedo a una intervención española directa.\n\nLa Paz de Madrid de 1617 cerró el conflicto. El tratado supuso la expulsión de los uscocos de su base de Senj y su retirada al interior, con la demolición de sus fortalezas y la destrucción de sus barcos; según la Wikipedia en inglesa, muchos uscocos fueron ejecutados o desterrados y se instaló una guarnición austriaca permanente en Senj. Las Provincias Unidas habían enviado tropas en apoyo de Venecia."
+      }
+     ]
+    },
+    {
+     "titulo": "Las lecturas de los autores",
+     "cuando": "1615 – 1618",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores, apoyándose en Geoffrey Parker y su obra sobre la guerra de los Treinta Años, lo consideran un conflicto de escasa entidad que, sin embargo, puso al borde de una conflagración europea. En su relato, Nassau cerró el Adriático y las tropas españolas acudieron al frente. Los artículos leídos coinciden en el bloqueo naval —doce buques holandeses y diez ingleses— y en la intervención española en apoyo del archiduque, aunque atribuyen el bloqueo a una flotilla combinada de holandeses e ingleses."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo esencial consta, con la salvedad de que la flotilla que bloqueó fue holandesa e inglesa. El libro de Parker no se ha abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo esencial consta. Queda sin abrir el libro de Parker: su valoración se conoce solo por la ficha. Los artículos no coinciden del todo en las fechas del cierre —la paz de Madrid de septiembre frente a la tregua de noviembre— ni en la cifra de mercenarios holandeses llegados con Nassau en 1617, que una parte da como 3.000 y otra como 4.000."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -61038,7 +62077,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Georges-Louis Leclerc de Buffon",
       "url": "https://es.wikipedia.org/wiki/Georges-Louis_Leclerc_de_Buffon",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Georges-Louis Leclerc, Comte de Buffon",
+      "url": "https://en.wikipedia.org/wiki/Georges-Louis_Leclerc,_Comte_de_Buffon",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -61054,6 +62098,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "De Montbard al Jardín del Rey",
+     "cuando": "1707 – 1749",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Georges-Louis Leclerc, conde de Buffon, nació en Montbard, en Borgoña, el 7 de septiembre de 1707 y murió en París el 16 de abril de 1788. Fue naturalista, botánico, biólogo, cosmólogo, matemático y escritor francés. Estudió en el colegio jesuita de Dijon, se licenció en Derecho en 1726 y en 1728 pasó a Angers para estudiar Matemáticas, Medicina y Botánica. Viajó por Francia e Italia con el duque de Kingston, añadió «de Buffon» a su nombre y contaba con una fortuna heredada de unas 80 000 libras francesas, con la que se instaló en París para dedicarse a la ciencia.\n\nEn 1734 fue elegido miembro de la Academia de Ciencias Francesa por sus trabajos de cálculo infinitesimal y probabilidad. En 1739 fue nombrado director del Jardín del Rey, en París. Compró terrenos y nuevas plantas y animales, y lo transformó en museo y centro de investigación, ampliando el parque con especies de todo el mundo. Se le encargó una descripción metódica de las colecciones del gabinete real; de ahí nacería la Historia natural."
+      }
+     ]
+    },
+    {
+     "titulo": "La Historia natural: treinta y seis tomos y ocho añadidos",
+     "cuando": "1749 – 1804",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1749 apareció el primer volumen de la Histoire naturelle, générale et particulière, avec la description du Cabinet du Roi, la «Historia natural, general y particular». Buffon dirigió la obra durante el resto de su vida: publicó 36 volúmenes hasta 1788. Murió ese año y Bernard de Lacépède añadió ocho volúmenes, aparecidos entre 1789 y 1804; en total, 44. El proyecto pretendía compendiar todo el saber humano sobre el mundo natural y abarcar los tres reinos, pero quedó limitado a los reinos animal y mineral, y dentro de los animales solo trató aves y cuadrúpedos; dejó fuera las plantas, los insectos, los peces y los moluscos.\n\nFue una empresa colectiva. Buffon se reservaba las visiones de conjunto y las hipótesis sobre la estructura del mundo y las transformaciones de la materia; las descripciones de animales, que le aburrían, las confiaba a colaboradores como Louis Jean-Marie Daubenton, Philibert Guéneau de Montbeillard y Gabriel-Léopold Bexon, junto a numerosos artistas. La obra, escrita con un estilo muy celebrado, se tradujo a muchas lenguas y se leyó en toda Europa; su enfoque influyó en la Enciclopedia de Denis Diderot. En 1752 se casó con Marie-Françoise de Saint-Belin-Malain, que murió en 1769, y en 1773 recibió el título de conde de Buffon."
+      }
+     ]
+    },
+    {
+     "titulo": "La Tierra, la generación y las especies",
+     "cuando": "1744 – 1788",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Buffon se ocupó de la Tierra desde su teoría geológica: explicó la estratificación por la acción del agua (neptunismo), añadió después la formación por el fuego (plutonismo) y en las Époques de la Nature (1778) consideró el fuego el agente principal de las transformaciones geológicas. En esa obra, escrita a los setenta y un años, dividió la historia de la naturaleza en siete épocas: la formación de la Tierra; las grandes cordilleras; una inundación continental; la retirada de las aguas y la vida terrestre; una fauna tropical en el norte; la separación de los continentes, y la aparición del hombre. Sostuvo que el Génesis no debía interpretarse literalmente y que sus siete días correspondían a esas siete épocas. También sugirió que los planetas podrían proceder de choques de cometas contra el Sol. A partir del enfriamiento del hierro calculó que la Tierra tenía al menos 50 000 años, cifra que después elevó a 75 000 y aun hasta 168 000.\n\nEn embriología defendió una teoría epigenetista frente al preformacionismo dominante. Postuló la existencia de «moléculas orgánicas», primitivas e incorruptibles, que constituirían todos los seres vivos: en la generación, las sobrantes de ambos progenitores se reúnen y organizan según un «molde interior» que impone la forma al nuevo ser, y el crecimiento se produce por intususcepción. Rechazó la sistemática de Linneo por artificial, aunque propuso un concepto de especie basado en la permanencia de los caracteres a lo largo de las generaciones y en la imposibilidad de que dos especies distintas tengan descendencia fértil.\n\nSu transformismo quedó limitado al interior de las especies. Especuló con un tipo original del que podrían haber descendido los demás animales, pero rechazó esa hipótesis por la constancia de las especies y la esterilidad de los híbridos. Las «degeneraciones» podían afectar al tipo original de una especie por influencia sobre todo del clima. Observó que distintas regiones tienen plantas y animales diferentes pese a ambientes similares, y sugirió que las especies pueden mejorar o degenerar tras dispersarse de un centro de creación. En el volumen 14 llegó a sostener que todos los cuadrúpedos del mundo habían desarrollado a partir de un conjunto original de solo treinta y ocho cuadrúpedos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa ya hacia 1750 la redacción de los 44 tomos y sostiene que en ellos Buffon se preguntaba cómo aparecen las especies, al observar rasgos comunes en el desarrollo embrionario. Añade que, según esa lectura, la nueva especie no estaría inscrita en los genes, sino que se manifestaría según el entorno. Esa lectura no encaja con la versión oficial: en 1749 se publicó el primer volumen, Buffon murió en 1788 y los ocho últimos tomos los añadió Lacépède entre 1789 y 1804. Los artículos leídos lo presentan más bien defendiendo un transformismo limitado al interior de las especies, con variaciones por el clima, y sin una doctrina de nuevas especies inscritas en los genes."
+      }
+     ]
+    },
+    {
+     "titulo": "Censuras, polémicas y herencia",
+     "cuando": "1751 – siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 15 de enero de 1751 la Facultad de Teología de la Sorbona envió a Buffon una carta en la que le exigía retractarse de su cronología de la Tierra. Para evitar problemas, se disculpó por carta y explicó que había sido una «pura suposición filosófica»; incluyó ambas cartas al principio del cuarto volumen de la Historia natural, en 1753, y siguió publicando. En su vejez dio cifras mayores sin temor a nuevas censuras. La Facultad también condenó sus ideas sobre la historia de la Tierra, poco relacionadas con el relato bíblico, y su teoría de la reproducción contraria a la preexistencia. En el terreno de las polémicas, mantuvo una larga disputa con Thomas Jefferson y otros estudiosos norteamericanos porque creía que en América prevalecía un estado de evolución retardada para las plantas, los animales y los indígenas; reconoció su error cuando recibió un espécimen de alce.\n\nEn cuanto a su lugar en la historia de la biología, los artículos recogen valoraciones encontradas. Ernst Mayr lo llamó «padre de todo el pensamiento en historia natural de la segunda mitad del siglo XVIII» y dijo que no fue biólogo evolutivo, pero sí padre del evolucionismo; Charles Darwin lo consideró el primer autor moderno que trató la evolución con espíritu científico, aunque sus opiniones fluctuaron mucho. Sus ideas influyeron en las siguientes generaciones de naturalistas, en particular en Jean-Baptiste Lamarck, Georges Cuvier y el propio Darwin. La idea de que fue un evolucionista convencido que se corrigió por miedo a la Iglesia ya no es aceptada por los especialistas: rechazó el transformismo por razones racionales, como la constancia de las especies y la falta de eslabones intermedios."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto el alcance exacto de su anticipación evolucionista. Mayr lo proclama padre del evolucionismo aunque no biólogo evolutivo, y Darwin le atribuye haber tratado la evolución con espíritu científico, pero Buffon afirmó la constancia de las especies y rechazó el transformismo general. Tampoco se ha establecido aquí cuánto hay de hipótesis y de concesión en sus retractaciones ante la Sorbona.\n\nNo se ha documentado en lo leído una explicación de la nueva especie basada en «genes» ni en una herencia grabada que se manifieste según el entorno; su embriología se apoyaba en moléculas orgánicas y en un molde interior. Tampoco se ha fijado la cuota exacta de autoría de cada volumen: la ficha da 36 tomos publicados en vida y ocho añadidos por Lacépède, y la Wikipedia en español advierte de que las descripciones de animales solían confiarse a colaboradores. No se han consultado los volúmenes originales."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -72677,9 +73776,87 @@ window.CRONO = {
       "titulo": "Tartaria on medieval and early modern maps, Brewminate",
       "url": "https://brewminate.com/tartaria-medieval-early-modern-maps-cartography/",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Tartary",
+      "url": "https://en.wikipedia.org/wiki/Tartary",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Island of California",
+      "url": "https://en.wikipedia.org/wiki/Island_of_California",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Terra incognita",
+      "url": "https://en.wikipedia.org/wiki/Terra_incognita",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Tartaria: una etiqueta cartográfica para un vasto territorio",
+     "cuando": "siglos XIII – XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Tartaria» (en latín, Tartaria) fue un término general que la literatura y la cartografía de Europa occidental emplearon para una vasta parte de Asia cuando esta era aún poco conocida por los geógrafos europeos. La región está aproximadamente entre el mar Caspio, los Urales, el océano Pacífico y las fronteras septentrionales de China, India y Persia. El nombre procede de los tártaros, grupo étnico y lingüístico de Europa oriental y Asia occidental, y su uso activo se documenta entre los siglos XIII y XIX, probablemente desde la invasión mongola de Europa. Hasta el siglo XIX el conocimiento europeo de la zona fue escaso y fragmentario, y Tartaria fue en origen el nombre más común para Asia central.\n\nEn la Edad Moderna los europeos fueron subdividiendo Tartaria: Siberia era la Gran Tartaria o Tartaria rusa, el kanato de Crimea la Pequeña Tartaria, Manchuria la Tartaria china y el Asia central occidental la Tartaria independiente. Por influencia de escritos de misioneros católicos, en el siglo XVII «tártaro» pasó a designar a los manchúes y «Tartaria» las tierras que gobernaban. El uso declinó conforme la región se fue conociendo: en el siglo XIX los viajes de Meyendorff y Humboldt dieron paso al término Asia Central. El atlas de Ortelius (1570) representa de forma vaga el antiguo imperio mongol, y la Biblioteca del Congreso señala que ningún gran kan gobernaba ya tanta extensión. La versión oficial de la ficha insiste en que era una etiqueta cartográfica, no un estado.\n\nEl artículo en inglés añade que las interpretaciones erróneas de Tartaria como un imperio distinto del mongol alimentaron la teoría conspirativa de un «Imperio tartárico» avanzado, destruido y silenciado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los mapas de Ortelius, Mercator y Hondius, más exactos, serían falsificaciones del siglo XIX. Los artículos consultados sitúan a Mercator y a Ortelius en el siglo XVI y les atribuyen mapas que ya representaban correctamente la península de California; no mencionan a Hondius."
+      }
+     ]
+    },
+    {
+     "titulo": "California como isla: un error cartográfico difundido por copias",
+     "cuando": "1510 – 1622",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo en inglés sobre la isla de California la define como una idea errónea mantenida desde el siglo XVI: la creencia de que California no formaba parte de América del Norte, sino que era una gran isla separada del continente por un estrecho que hoy es el golfo de California. Fue uno de los errores cartográficos más famosos de la historia y se propagó en muchos mapas de los siglos XVII y XVIII pese a las pruebas contradictorias de varios exploradores.\n\nLa leyenda procede de la novela de caballerías «Las sergas de Esplandián», de Garci Rodríguez de Montalvo (1510), donde se describe una isla llamada California, habitada por mujeres negras como amazonas, cerca del paraíso terrenal; el artículo considera razonable que el libro inspirara el nombre. En 1533 Fortún Ximénez descubrió el sur de Baja California y en 1535 Hernán Cortés intentó colonizar aquel lugar. En 1539 Francisco de Ulloa llegó a la desembocadura del Colorado, lo que parecía probar que la región era una península, y Hernando de Alarcón lo confirmó. Los mapas de Mercator (1538) y de Ortelius (1570) ya la mostraban como península.\n\nAun así, en 1603 el fraile carmelita Antonio de la Ascensión, de la expedición de Sebastián Vizcaíno, fue la primera persona de la que se conoce que la dibujó como isla. Unos piratas neerlandeses hallaron y confiscaron su mapa y poco después aparecieron mapas neerlandeses con la isla. En 1622 el matemático inglés Henry Briggs publicó un panfleto con un mapa que la presentaba como isla y difundió la idea por Europa. A lo largo del siglo XVII la dibujaron así neerlandeses, japoneses, franceses, alemanes, británicos y otros. La colección de Glen McLaughlin en Stanford reúne más de mil mapas de California como isla.\n\nEl artículo apunta varios factores que pudieron contribuir a la confusión: el relato del viaje de Juan de Fuca en 1592, la expedición de Juan de Oñate por el río Colorado en 1604-1605 y los informes de Nicolás de Cardona de 1619, que creyeron ver el golfo prolongándose hacia el noroeste. Recuerda también que fray Antonio defendía activamente la colonización española de California."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que «California» sería «tierra del califa» (Batu). Los artículos leídos no recogen esa etimología: el de la isla de California considera probable que el nombre viniera del relato de Garci Rodríguez de Montalvo."
+      }
+     ]
+    },
+    {
+     "titulo": "La península se impone: Kino, los jesuitas y Anza",
+     "cuando": "1698 – 1776",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El misionero jesuita y cartógrafo Eusebio Francisco Kino puso en duda la insularidad cuando llegó a México. Entre 1698 y 1706 recorrió por tierra zonas del norte de Sonora y del delta del Colorado; se convenció de que existía la conexión con el continente y su mapa de 1701 mostraba California como península. Los jesuitas del siglo XVIII siguieron su ejemplo, aunque su compañero de viaje Juan Mateo Mange expresó sus dudas y los cartógrafos europeos permanecieron divididos.\n\nLos jesuitas Juan de Ugarte (1721), Ferdinand Konščak (1746) y Wenceslaus Linck (1766) intentaron zanjar la cuestión. El asunto quedó resuelto sin disputa con los viajes de Juan Bautista de Anza entre Sonora y la costa occidental de Alta California en 1774-1776."
+      }
+     ]
+    },
+    {
+     "titulo": "El noroeste en blanco y la búsqueda del paso del Noroeste",
+     "cuando": "1778",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo sobre la terra incognita explica que es el término cartográfico para las regiones que no se han cartografiado ni documentado; se usó desde Ptolomeo, se reintrodujo en el siglo XV y desapareció de los mapas en el siglo XIX, cuando se exploraron las costas y el interior de los continentes. Los espacios en blanco de los mapas correspondían a esas zonas desconocidas o poco exploradas.\n\nEl artículo sobre la isla de California recuerda que la búsqueda del paso del Noroeste movió a muchos exploradores. En 1592 Juan de Fuca afirmó haber encontrado un gran estrecho, relato que sigue siendo controvertido porque solo se conserva la versión que dio a un inglés, Michael Locke. En 1778 James Cook pasó cerca del estrecho de Juan de Fuca sin verlo; bautizó el cabo Flattery, se detuvo en Nootka Sound, en la isla de Vancouver, y cartografió buena parte de la costa exterior del Pacífico norteamericano, desde el norte de California hasta el estrecho de Bering."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura alternativa sostiene que mapas de 1634, 1688 y de la Británica de 1771 dejaron en blanco el noroeste de América y mostraron California como isla porque esas tierras estaban cerradas a los europeos (Tartaria moscovita) hasta Pugachov. Los artículos leídos no mencionan a Pugachov ni una Tartaria moscovita que cerrara esas tierras: describen Tartaria como una etiqueta para una región poco conocida y explican la isla como un error cartográfico. La versión oficial de la ficha tampoco ha contrastado con fuente propia la isla ni el vacío del noroeste."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha no identifica con precisión los mapas de 1634, 1688 y 1771 ni cita una fuente primaria. Los artículos leídos no mencionan a Hondius, a Batu, a Pugachov ni una Tartaria moscovita que cerrara el noroeste a los europeos; tampoco recogen la etimología del califa ni que los mapas de Ortelius, Mercator y Hondius sean falsificaciones del siglo XIX. El artículo sobre la terra incognita no se refiere en concreto a esos mapas.\n\nEl relato del viaje de Juan de Fuca sigue siendo controvertido, porque solo se conserva la versión transmitida por Michael Locke, y los cartógrafos europeos continuaron divididos tras el mapa de Kino. La versión oficial de la ficha no ha contrastado por su cuenta la isla de California ni el vacío del noroeste."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -73898,12 +75075,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mayer Amschel Rothschild",
       "url": "https://es.wikipedia.org/wiki/Mayer_Amschel_Rothschild",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Mayer Amschel Rothschild",
       "url": "https://en.wikipedia.org/wiki/Mayer_Amschel_Rothschild",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (de): Mayer Amschel Rothschild",
@@ -73926,29 +75103,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "De la Judengasse a Hannover",
-     "nivel": "hecho",
-     "texto": "Mayer Amschel Rothschild nació en 1744 (o 1743) en la Judengasse, la judería de Fráncfort, donde su padre, Amschel Moses, comerciaba con mercancías y cambio de moneda. Según la versión alemana, desde 1755 estudió en la yeshivá de David Strauss en Fürth, y dejó los estudios tras la muerte de su padre (1755) y de su madre (1756).\n\nDespués trabajó unos años en Hannover en una casa de banca de los Oppenheim, donde aprendió comercio exterior y cambio. La versión inglesa dice que le ayudaron parientes y fecha la estancia entre 1757 y 1763."
+     "titulo": "Nacimiento y orfandad en la Judengasse",
+     "cuando": "1743 – 1756",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mayer Amschel Rothschild nació el 23 de febrero de 1744 en la Judengasse, el gueto judío de Fráncfort del Meno, aunque la versión inglesa admite también 1743. Fue uno de los ocho hijos de Amschel Moses Rothschild —comerciante de mercancías y de cambio y orfebre, que abrió su negocio en 1743 y era proveedor personal de monedas del príncipe de Hesse— y de Schönche Lechnich, que murió en 1756; el padre había muerto en 1755. La familia procedía de Izaak Elchanan Rothschild, cuyo apellido venía del escudo rojo (rothen Schild) que identificaba su casa, y desde 1664 vivía y tenía el negocio en el Judengasse. La casa tenía una fachada de unos 3,4 metros y llegó a albergar a más de treinta personas; la versión española describe la infancia en el gueto como de extrema pobreza. El joven Mayer estudió desde 1755 en la yeshivá de David Strauss, en Fürth, y dejó los estudios al morir sus padres."
+      }
+     ]
     },
     {
-     "titulo": "El nombre de la casa no coincide entre fuentes",
-     "nivel": "hecho",
-     "texto": "La versión alemana lo sitúa en la firma de Wolf Jakob Oppenheim; la inglesa, como aprendiz de Jacob Wolf Oppenheimer en la banca de Simon Wolf Oppenheimer, nieto de Samuel Oppenheimer; la española habla de la casa Oppenheimer y dice que llegó a socio menor."
+     "titulo": "Aprendiz en la banca de los Oppenheimer en Hanóver",
+     "cuando": "1757 – 1763",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Poco después de quedar huérfano, Mayer Amschel entró como ayudante en una casa de banca de los Oppenheimer en Hanóver. La versión inglesa precisa que, con ayuda de parientes, fue aprendiz de Jacob Wolf Oppenheimer en la firma de Simon Wolf Oppenheimer, nieto de Samuel Oppenheimer, y que allí aprendió comercio exterior y cambio de monedas. En 1763 regresó al negocio de sus hermanos en Fráncfort. La versión española dice que llegó a socio «júnior» y que adoptó el nombre Rothschild al volver a Fráncfort y adquirir el antiguo negocio de su padre."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que Mayer fue aprendiz entre 1757 y 1763 en la casa de banca de los Oppenheimer en Hanóver, lo que coincide con la versión inglesa de Wikipedia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una conjetura del mismo relato, presentada como propia, sostiene que fueron los jesuitas quienes facilitaron aquella entrada y que allí aprendió a financiar a los dos bandos."
+      }
+     ]
     },
     {
-     "titulo": "Qué sacó de allí",
-     "nivel": "hecho",
-     "texto": "Según la versión alemana, en esos años conoció al general von Estorff, coleccionista de monedas. Gracias a esa relación vendió piezas al gabinete del príncipe heredero Guillermo de Hesse en Hanau; la única factura conservada de ese trato es de 1765, por poco más de 38 florines.\n\nEn 1769 pidió y obtuvo el título de proveedor de la corte (Hoffaktor) de Hesse-Hanau. Ese vínculo con Guillermo fue después la base de su negocio bancario."
+     "titulo": "Monedas, boda y proveedor de la corte",
+     "cuando": "1760 – 1785",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Fráncfort, Mayer Amschel se dedicó al comercio de monedas raras. La versión española sitúa hacia 1760 el comienzo de sus negocios con la corte de Hanau gracias a su relación con el general von Estorff, coleccionista de monedas. La versión alemana recogida en la ficha añade que vendió piezas al gabinete del príncipe heredero Guillermo de Hesse en Hanau y que la única factura conservada de ese trato es de 1765, por poco más de 38 florines. El 21 de septiembre de 1769 obtuvo la plaquilla con el escudo de Hesse-Hanau y el título de proveedor de la corte (Hoffaktor) del príncipe Guillermo, conde de Hanau.\n\nEl 29 de agosto de 1770 se casó con Gutele Schnaper (1753–1849), con quien tuvo cinco hijas y cinco hijos varones: Amschel, Salomon, Nathan, Kalman y Jakob. En 1780 compró una casa en el Judengasse. Su negocio de monedas creció hasta incluir varios clientes principescos y se amplió a la prestación de servicios bancarios a Guillermo, que en 1785 pasó a ser landgrave de Hesse-Kassel como Guillermo IX."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Mayer entró de aprendiz entre 1757 y 1763 en la casa de banca de los Oppenheimer en Hannover. Como conjetura propia, añade que los jesuitas habrían facilitado la entrada y que allí aprendió a financiar a ambos bandos."
+     "titulo": "Banquero de Hesse y de media Europa",
+     "cuando": "1785 – 1806",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo IX de Hesse-Kassel —Guillermo I a partir de 1803— era uno de los gobernantes más ricos de Europa y uno de los grandes prestamistas del continente. La versión inglesa explica que su padre, Federico II, había sentado las bases de aquella fortuna alquilando soldados a otros gobernantes. El negocio de Mayer Amschel se expandió rápidamente tras la Revolución francesa, cuando gestionó los pagos de Gran Bretaña por el alquiler de mercenarios de Hesse. A comienzos del siglo XIX se había consolidado como banquero internacional principal del landgrave y empezó a emitir sus propios préstamos internacionales con capital del propio príncipe.\n\nEn 1798 envió a su tercer hijo, Nathan, a Inglaterra con un capital de 20.000 libras para extender el negocio familiar de importación de tejidos; fue la primera sucursal exterior. Nathan se nacionalizó británico en 1804 y fundó un banco en la City de Londres. La versión española añade que en 1801 Mayer se hizo gerente de la corte (Hoffaktor) y que entre 1802 y 1804 concedió su primer préstamo estatal a Dinamarca por más de diez millones de florines. Mantenía además estrecho contacto con Carl Buderus, el principal consejero de finanzas del príncipe."
+      }
+     ]
+    },
+    {
+     "titulo": "Los hijos y la banca bajo la ocupación napoleónica",
+     "cuando": "1807 – 1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1807 o 1808 pudo invertir libremente en Gran Bretaña, tarea que asumió Nathan. En 1810 fundó con sus hijos varones el banco M. A. Rothschild e hijos; la versión inglesa concreta que fue una sociedad formal con sus tres hijos mayores. Al año siguiente envió a su hijo menor, Jakob, a París. Ese mismo año 1811 el gran duque de Fráncfort decretó que los judíos de la ciudad y sus descendientes disfrutaran de los mismos derechos civiles que los demás ciudadanos a cambio de 440.000 florines, suma que financió Mayer Amschel con un beneficio sustancial; según la versión inglesa, la red familiar pudo entonces financiar los ejércitos de Wellington en Portugal y comprar grandes cantidades de oro para el Gobierno británico.\n\nEn 1806, Napoleón invadió Alemania por el apoyo de Guillermo a Prusia. La versión inglesa dice que el landgrave se exilió en el ducado de Holstein; la española, en Dinamarca. Mayer continuó como su banquero e invirtió fondos en Londres y, según la versión inglesa, obtuvo beneficios importando mercancías al margen del bloqueo continental. La versión española cuenta que durante la ocupación Buderus sobornó al general francés Lagrange para asegurar valores en papel por más de quince millones de escudos del príncipe; gracias a sus contactos con Buderus y con el príncipe, Mayer Amschel consolidó su casa bancaria y obtuvo el control de los valores y canjes de deuda. Con ayuda de los banqueros Lennap y Lawatz obtuvo crédito en toda Europa y pudo especular con el dinero que controlaba. La misma versión añade que sobornó a Carlos Alejandro de Thurn und Taxis, dueño del monopolio postal, para conocer el contenido de cartas importantes, y que de ahí aprendió el valor de la información rápida y estableció un servicio de correo propio."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y dinastía",
+     "cuando": "1812 – años 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mayer Amschel murió el 19 de septiembre de 1812 en Fráncfort del Meno y fue enterrado en el viejo cementerio judío, junto al Judengasse. En 1817 el emperador Francisco I de Austria lo ennobleció a título póstumo. Según la versión española, su testamento, redactado pocos días antes de morir, fijó reglas estrictas para el negocio familiar: los puestos clave debían ocuparlos miembros de la familia; solo los varones podían participar en los negocios; la cabeza de la familia sería el hijo mayor del hijo mayor, salvo decisión en contra de la mayoría; los matrimonios se harían entre primos de primero y segundo grado; y no habría auditoría jurídica ni publicación de bienes.\n\nSus cinco hijos varones repartieron la banca por Europa: Amschel quedó en Fráncfort, Salomon se estableció en Viena, Nathan convirtió la sucursal londinense en N. M. Rothschild & Sons —una de las entidades financieras más poderosas de Europa—, Calmann (Carl) abrió en Nápoles y Jakob (James) en París. La dinastía dominó las finanzas internacionales entre los años 1820 y 1870. La versión española añade que después los Rothschild financiaron la industria, los ferrocarriles y la construcción del canal de Suez."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La estancia en Hannover está en las tres versiones leídas. Ninguna menciona intervención de los jesuitas ni que allí se enseñara a financiar a los dos bandos; el propio autor presenta lo primero como conjetura.\n\nPendientes: los libros de Amos Elon y Niall Ferguson sobre la casa Rothschild, no leídos, para fijar la firma y las fechas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las versiones consultadas menciona a los jesuitas en el aprendizaje de Mayer ni dice que allí se enseñara a financiar a los dos bandos: esa relación es una conjetura. Tampoco coincide el nombre de la firma de Hanóver. La versión inglesa habla de Jacob Wolf Oppenheimer en la casa de Simon Wolf Oppenheimer; la alemana recogida en la ficha, de Wolf Jakob Oppenheim; la española escribe «Openheimer» y afirma que llegó a socio «júnior», extremo que la inglesa no confirma. Queda por fijar con precisión la firma y las fechas; no se han consultado las monografías de Amos Elon y Niall Ferguson sobre los Rothschild. El año de nacimiento tampoco es seguro: la versión inglesa da 1743 o 1744.\n\nLa versión española recoge, marcada como «cita requerida», la afirmación de que el servicio de correo propio reportó a Nathan una ganancia millonaria en la bolsa de Londres tras la batalla de Waterloo por conocer los acontecimientos horas antes que el Gobierno; no se ha podido comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -83306,7 +84535,7 @@ window.CRONO = {
      {
       "titulo": "Military Order of Christ, Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Military_Order_of_Christ",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Supreme Order of Christ, Wikipedia",
@@ -83316,35 +84545,88 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Suprema Orden de Cristo",
       "url": "https://es.wikipedia.org/wiki/Suprema_Orden_de_Cristo",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Order of the Golden Spur",
+      "url": "https://en.wikipedia.org/wiki/Order_of_the_Golden_Spur",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "La Orden de Cristo portuguesa",
-     "nivel": "hecho",
-     "texto": "Nace al suprimirse el Temple (1312): el rey Dionisio negoció que una nueva orden heredara sus bienes en Portugal, y Juan XXII lo concedió con la bula Ad ea ex quibus (14 de marzo de 1319)."
+     "titulo": "La caída del Temple y la Orden de Cristo en Portugal",
+     "cuando": "1312 – 1319",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden del Temple, fundada hacia 1118, fue abolida por el papa Clemente V en 1312 con la bula Vox in excelso. En Portugal, el rey Dionisio se negó a perseguir a los antiguos caballeros como ocurrió en otros reinos y creó en 1318 la Orden de Cristo, con el propósito de que sucediera a la orden del Temple y heredara sus bienes. El papa Juan XXII reconoció la nueva orden y su derecho a los bienes y propiedades templarios mediante la bula Ad ea ex quibus, del 14 de marzo de 1319."
+      }
+     ]
     },
     {
-     "titulo": "La orden pontificia",
-     "nivel": "hecho",
-     "texto": "Existe en paralelo una Orden Suprema de Cristo de la Santa Sede, que algunos estudiosos derivan de la del Temple. El papado defendió sobre la bula de 1319 su derecho respecto a las concesiones portuguesas, cuestión que se disputó. Pío X la puso en 1905 a la cabeza de las órdenes pontificias y Pablo VI la reservó en 1966 a jefes de Estado católicos; está sin miembros desde 1993."
+     "titulo": "El patrimonio del Temple y la Corona de Portugal",
+     "cuando": "1319 – 1551",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los bienes de los templarios pasaron a la nueva orden, que tuvo su primera sede en la iglesia de Santa María do Castelo, en Castro Marim, y en 1356 la trasladó al castillo de Tomar, antiguo asiento del Temple en Portugal. Cuando el infante Enrique, duque de Viseo, fue nombrado gobernador y administrador, los cuantiosos recursos de la orden se emplearon en los descubrimientos; la cruz de Cristo se pintó en las velas de las carabelas. La Corona portuguesa ejercía el control efectivo de la orden, si bien la Santa Sede la seguía considerando religiosa. Manuel I llegó a ser su primer rey gran maestre. Bajo Juan III, el papa Julio III concedió a perpetuidad a la Corona los maestrazgos de las órdenes militares mediante la bula Praeclara Clarissimi, del 30 de noviembre de 1551."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "En su origen portugués estaba en juego el patrimonio templario."
+     "titulo": "La Suprema Orden de Cristo de la Santa Sede",
+     "cuando": "1319 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En paralelo a la portuguesa existe la Suprema Orden de Cristo, máxima distinción pontificia, destinada a premiar servicios eminentes a la Iglesia católica. La Wikipedia en español sitúa su institución en Aviñón el 14 de marzo de 1319 por el papa Juan XXII. El papado defendió sobre aquella bula su derecho frente a las concesiones a Portugal, una cuestión que se disputó.\n\nEn la reforma de 1905, Pío X la colocó a la cabeza de las órdenes pontificias. Ese mismo año la Santa Sede, sosteniendo que la orden portuguesa había perdido su carácter religioso, creó el gran collar de su Suprema Orden de Cristo. Pablo VI reservó la distinción, mediante bula del 15 de abril de 1966, a reyes y jefes de Estado católicos que se hubieran distinguido por méritos especiales hacia la Iglesia. La orden tiene un único grado, caballero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos estudiosos derivan la orden pontificia de la del Temple, sin que esa filiación esté establecida."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, las órdenes de la Espuela de Oro y de Cristo se crearon en 1725, equivalente a 1540 en su cronología, y la del Temple pasó a ser la de Malta en los siglos XVIII y XIX."
+     "titulo": "La Espuela de Oro: del conde palatino a la orden papal",
+     "cuando": "1357 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de la Espuela de Oro, también llamada Orden de la Milicia Dorada, es una orden papal de caballería; la Wikipedia inglesa la considera la más antigua institución caballeresca pontificia. No le asigna una fecha única de fundación: rastrea sus orígenes en el título de conde palatino del Palacio de Letrán, que el emperador Carlos IV concedió a Fenzio di Albertino di Prato el 15 de agosto de 1357 en Praga. En el Renacimiento se vinculó a patentes hereditarias de nobleza y se concedió ampliamente; su refundación en manos papales se atribuye a Pío IV en 1559.\n\nEn 1841 el papa Gregorio XVI la reformó y la renombró Orden de San Silvestre y Milicia Dorada. El 7 de febrero de 1905, Pío X la dividió en dos: la Orden de San Silvestre y la Orden de la Espuela de Oro, que conservó este nombre. La Espuela de Oro tiene un solo grado, caballero, con un máximo de cien miembros, y es la segunda orden papal en dignidad, detrás de la Suprema Orden de Cristo."
+      }
+     ]
+    },
+    {
+     "titulo": "El siglo XX y las órdenes hoy",
+     "cuando": "1910 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Portugal, la Orden Militar de Cristo fue abolida el 15 de octubre de 1910 junto con las demás antiguas órdenes nobiliarias y restablecida por decreto del 1 de diciembre de 1918 para premiar servicios distinguidos a la nación o a la humanidad, militares o civiles. Las leyes de 1962 y 1986 la vincularon al ejercicio de funciones soberanas, y la de 2011 volvió a una referencia más amplia a esas funciones. Sigue siendo una orden honorífica portuguesa.\n\nLa Suprema Orden de Cristo está sin miembros desde 1993. La Espuela de Oro quedó dormida al morir el 23 de abril de 2019 el gran duque Juan de Luxemburgo, su último caballero vivo."
+      }
+     ]
+    },
+    {
+     "titulo": "Una cronología alternativa: 1725",
+     "cuando": "1725 (= 1540)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Orden de la Espuela de Oro y la Orden de Cristo, presentadas como las dos órdenes principales de la Iglesia católica, se crearon en 1725, año que esa lectura equipara a 1540 en la Nueva Cronología. La misma tesis afirma que la Orden del Temple se convirtió en la Orden de Malta durante los siglos XVIII y XIX. Esa datación choca con la versión oficial: la creación de la orden portuguesa se sitúa en 1318-1319, la refundación papal de la Espuela se atribuye a Pío IV en 1559 y la extinción del Temple se fecha en 1312."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Para la Orden de Cristo la fecha documentada es 1319. La de la Espuela de Oro no se ha contrastado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Para la Orden de Cristo la fecha documentada es 1319. La de la Espuela de Oro sigue sin una fundación única contrastada: lo leído remite a un título de 1357, a una refundación papal atribuida a 1559 y a la reorganización de 1905, no a 1725.\n\nNo consta en los artículos consultados que la Orden del Temple se transformara en la de Malta en los siglos XVIII y XIX. Tampoco se ha aclarado aquí el alcance de la disputa entre la Santa Sede y Portugal sobre la bula de 1319, ni la fecha exacta en que la Suprema Orden de Cristo dejó de tener miembros: la ficha da 1993."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -87589,35 +88871,87 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pedro I de Rusia",
       "url": "https://es.wikipedia.org/wiki/Pedro_I_de_Rusia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Peter the Great",
       "url": "https://en.wikipedia.org/wiki/Peter_the_Great",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Sankt-Peterburgskie Vedomosti",
+      "url": "https://en.wikipedia.org/wiki/Sankt-Peterburgskie_Vedomosti",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El calendario tradicional ruso empezaba el año el 1 de septiembre y contaba los años desde la fecha en que se creía creado el mundo."
+     "titulo": "Antes de la reforma: el calendario ruso tradicional",
+     "cuando": "hasta 1699",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El calendario tradicional ruso empezaba el año el 1 de septiembre y contaba los años desde el momento en que se creía producida la creación del mundo. Pedro I el Grande, zar de Rusia, había viajado por Europa occidental y, según el artículo en español, de esas visitas sacó la idea de que algunas costumbres europeas eran superiores a las rusas; entre otras medidas ordenó a los miembros de su corte y a sus oficiales cortarse las largas barbas.\n\nMientras buena parte de Europa adoptaba el calendario gregoriano, Rusia cambió al juliano, que comienza el año el 1 de enero."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1699 Pedro I lo abolió e introdujo el calendario juliano con comienzo del año el 1 de enero; los años pasaron a contarse desde el nacimiento de Cristo. Rusia adoptó el juliano cuando buena parte de Europa pasaba al gregoriano, y lo mantuvo hasta la revolución de 1917. En 1703 apareció el primer periódico ruso."
+     "titulo": "El decreto de diciembre de 1699",
+     "cuando": "19–20 de diciembre de 1699",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por decreto del 19-20 de diciembre de 1699, Pedro I ordenó contar los años desde el nacimiento de Cristo y no desde la creación del mundo, y empezar el año el 1 de enero y no el 1 de septiembre. El artículo en inglés sitúa la decisión en diciembre de 1699 y la presenta como la introducción del calendario juliano; el español dice que en 1699 Pedro abolió el calendario tradicional ruso en favor del juliano.\n\nDe este modo, al año 7208 del cómputo antiguo siguió el 1700."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, al cambiar 7208 por 1700 desaparecieron 5500 años de historia rusa, y Pedro fue el primer magnate de prensa del país."
+     "titulo": "Un cambio de era, no una pérdida de historia",
+     "cuando": "1700",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial precisa que el cambio afectó al cómputo: entre ambos sistemas hay unos 5508 años de diferencia. No suprimió años de historia, sino que cambió el punto desde el que se cuentan; contar desde la creación del mundo y contar desde el nacimiento de Cristo son dos formas distintas de numerar los mismos años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, al cambiar 7208 por 1700, desaparecieron 5500 años de historia rusa. La versión oficial de la ficha lo discute: lo describe como un cambio de era, de punto de partida del cómputo, que no borró años de la historia del país."
+      }
+     ]
+    },
+    {
+     "titulo": "Pedro y la prensa: el primer periódico ruso",
+     "cuando": "16 de diciembre de 1702 – 1703",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1703 apareció el primer periódico ruso. Según el artículo en inglés sobre el Vedomosti, el periódico más antiguo de Rusia, lo estableció un ukase de Pedro el Grande fechado el 16 de diciembre de 1702 y su primer número salió el 2 de enero de 1703. Seguía la línea de los Kuranty manuscritos del siglo XVII y contenía sobre todo noticias de victorias militares y relaciones diplomáticas, escritas por el propio zar o traducidas de periódicos neerlandeses a su elección.\n\nSe imprimía al principio en la Imprenta de Kitai-gorod, en Moscú. Desde 1710 llevó grabados y desde 1711 la mayoría de los números se imprimieron en San Petersburgo. Salía de forma irregular y su tirada oscilaba entre varias decenas y cuatro mil ejemplares; de los primeros números solo se conserva una parte y fueron reimpresos en 1855.\n\nEl artículo en español sobre Pedro I dice que estimuló la impresión de textos y que en 1703 apareció el primer periódico ruso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Pedro I como el primer magnate de prensa de Rusia."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1700 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rusia mantuvo el calendario juliano hasta la Revolución de Octubre de 1917. Entre sus contemporáneos, los viejos creyentes tuvieron a Pedro por el Anticristo por los cambios del calendario y el impuesto de capitación."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cambio consta como un cambio del punto desde el que se cuentan los años, no como una supresión de historia. El periódico de 1703 consta, impulsado por el propio zar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El cambio consta en la ficha y en los artículos como un cambio del punto desde el que se cuentan los años, no como una supresión de la historia. El periódico de 1703 consta, impulsado por el propio zar.\n\nNo coinciden las fuentes en la numeración del año antiguo: la ficha oficial dice que al 7208 siguió el 1700, mientras el artículo en inglés habla del año 7207 del calendario ruso antiguo. No se ha leído el texto del decreto ni el estudio académico citado en la ficha."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -88548,7 +89882,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pleitos colombinos",
       "url": "https://es.wikipedia.org/wiki/Pleitos_colombinos",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Pleitos colombinos",
@@ -88559,34 +89893,67 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "De dónde venía la disputa",
-     "nivel": "hecho",
-     "texto": "Las Capitulaciones de Santa Fe (17 de abril de 1492) concedieron a Colón cargos sobre las islas y tierra firme que descubriera y una décima parte de las riquezas. En 1500, tras las quejas contra el gobierno de los hermanos Colón en La Española, el juez Francisco de Bobadilla los detuvo y los envió presos a España. Colón recuperó la libertad pero perdió poder.\n\nMurió en 1506. En 1508 Fernando el Católico nombró a Diego Colón gobernador de las Indias solo mientras fuera la voluntad real; Diego sostenía que el cargo era perpetuo y demandó a la Corona."
+     "titulo": "Las promesas de 1492 y la pérdida del gobierno",
+     "cuando": "1492 – 1506",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las Capitulaciones de Santa Fe, del 17 de abril de 1492, concedieron a Cristóbal Colón cargos sobre las islas y la tierra firme que descubriera y una décima parte de las riquezas. En 1500, las quejas por el gobierno de los hermanos Colón en La Española llegaron a los Reyes Católicos, que enviaron al juez pesquisador Francisco de Bobadilla. Este llegó a Santo Domingo el 23 de agosto, detuvo a Cristóbal y a sus hermanos y los embarcó encadenados hacia España; arribaron a Cádiz el 25 de noviembre. Isabel la Católica liberó a Colón, pero este debió renunciar a los derechos otorgados en el Nuevo Mundo. En 1501 Nicolás de Ovando fue nombrado gobernador de La Española.\n\nColón murió en 1506. Su hijo mayor, Diego Colón, le sucedió como almirante de las Indias. En 1508, siendo Fernando el Católico regente de Castilla, lo nombró además gobernador de las Indias, pero solo «el tiempo que mi merced e voluntad fuere»."
+      }
+     ]
     },
     {
-     "titulo": "Qué se discutió y cómo se falló",
-     "nivel": "hecho",
-     "texto": "En 1511, en Sevilla, los jueces reconocieron a los Colón el virreinato perpetuo y el 10 % de los beneficios de las Indias; apelaron las dos partes. En 1512 se añadió el pleito del Darién, sobre el alcance de los derechos en tierra firme. En 1520 llegó la declaración de La Coruña.\n\nDestituido en 1524, Diego presentó nueva demanda y murió dos años después; continuó su viuda, María Álvarez de Toledo, en nombre de su hijo Luis, con Hernando Colón como principal representante de la familia. La sentencia de Valladolid (25 de junio de 1527) anuló las anteriores. La fiscalía intentó demostrar que el descubrimiento se debía sobre todo a Martín Alonso Pinzón. Hubo sentencias en Dueñas (1534) y Madrid (1535), ambas apeladas."
+     "titulo": "Diego Colón demanda a la Corona",
+     "cuando": "1508 – 1520",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Diego Colón consideraba que el gobierno de las Indias le correspondía a perpetuidad e inició un pleito contra la Corona. El 5 de mayo de 1511 los jueces dictaron en Sevilla la primera sentencia: le reconocieron el virreinato perpetuo y el derecho al 10 % de los beneficios de las Indias. Se apoyaban en las Capitulaciones de Santa Fe; la Corona conservaba, entre otras facultades, la de nombrar jueces de apelación. Ninguna de las partes quedó satisfecha y ambas apelaron.\n\nEn 1512 se sumó el llamado «pleito del Darién», sobre la extensión de la jurisdicción de los Colón a tierra firme. En 1520 llegó una nueva sentencia, la «declaración de La Coruña»."
+      }
+     ]
     },
     {
-     "titulo": "El arreglo de 1536",
-     "nivel": "hecho",
-     "texto": "El laudo del 28 de junio de 1536, dictado por el obispo García de Loaysa, presidente del Consejo de Indias, y Gaspar de Montoya, dejó a los Colón el almirantazgo perpetuo, suprimió los cargos de virrey y gobernador general, creó un señorío en Jamaica y Veragua y les asignó 10.000 ducados anuales, además de rentas a las hermanas de Luis Colón.\n\nSiguieron litigios menores entre 1537 y 1541, entre 1555 y 1563 y, de forma esporádica, hasta finales del siglo XVIII."
+     "titulo": "Nueva demanda, muerte de Diego y sentencias apeladas",
+     "cuando": "1524 – 1535",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1524 Diego Colón fue depuesto como gobernador y presentó una nueva demanda. Murió dos años después; su viuda, María Álvarez de Toledo, continuó el pleito en nombre de su hijo menor, Luis Colón y Toledo, aunque quien representó de hecho a la familia fue el hermano de Diego, Hernando Colón.\n\nEl 25 de junio de 1527 la sentencia de Valladolid anuló las dos anteriores y ordenó reiniciar el proceso. El nuevo fiscal de la Corona intentó demostrar que el descubrimiento se debía principalmente a Martín Alonso Pinzón y no a Colón, para lo cual recurrió a testigos del primer viaje. El proceso desembocó en dos nuevas sentencias, la de Dueñas (1534) y la de Madrid (1535), y ambas fueron apeladas."
+      }
+     ]
     },
     {
-     "titulo": "Por qué importan",
-     "nivel": "hecho",
-     "texto": "Las dos partes tomaron declaración a testigos de los viajes, lo que hace de los pleitos una fuente básica sobre los descubrimientos, aunque la veracidad de algunas declaraciones se discute. Cesáreo Fernández Duro publicó documentos de los pleitos en 1892 para la Real Academia de la Historia."
+     "titulo": "El laudo de 1536",
+     "cuando": "1536",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ambas partes se sometieron a un laudo arbitral dictado el 28 de junio de 1536 por el obispo García de Loaysa, presidente del Consejo de Indias, y por el consejero de Castilla Gaspar de Montoya. Confirmó a los Colón el almirantazgo perpetuo, con privilegios análogos a los del almirante de Castilla, y suprimió los cargos de virrey y gobernador general.\n\nConstituyó un señorío colombino sobre toda la isla de Jamaica, con el título de marquesado de Jamaica, y 25 leguas cuadradas en Veragua, con el de ducado de Veragua. Confirmó a los Colón la posesión de sus tierras en La Española y, a perpetuidad, los cargos de alguacil mayor de Santo Domingo y de la Audiencia de la isla. Asignó a los Colón 10 000 ducados anuales y, a cada una de las hermanas de Luis Colón, 500 000 maravedíes al año."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, entre 1713 y 1725 se negoció el reparto de tierras y derechos coloniales, y los pleitos de 1529-1536 serían esa negociación (1714-1721), con tratados en Utrecht (1713), Rastatt (1714), La Haya (1717 y 1720), Londres (1718), Cambrai (1721-1724) y Viena (1725); en 1720 se habría pactado el reparto y anulado los derechos de los Láscaris-Comneno."
+     "titulo": "Después del laudo: litigios, memoria y otra lectura",
+     "cuando": "1536 – 1725",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el laudo hubo entre los Colón y la Corona otros pleitos de menor entidad: entre 1537 y 1541, entre 1555 y 1563 y, de forma esporádica, hasta finales del siglo XVIII.\n\nAmbas partes tomaron declaración a testigos de los viajes castellanos de descubrimiento. Esos testimonios son una fuente fundamental para los historiadores de la época, aunque a menudo se discute la veracidad de algunas declaraciones. Cesáreo Fernández Duro publicó en 1892, para la Real Academia de la Historia, la edición de los documentos de los pleitos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Frente a la cronología anterior, una lectura minoritaria traslada el asunto a las paces europeas del siglo XVIII. Sostiene que entre 1713 y 1725 se negoció un reparto de tierras y derechos coloniales y que los «pleitos colombinos» de 1529-1536 equivaldrían a esa negociación, fechada en 1714-1721. Esa reconstrucción incluye los tratados de Utrecht (1713), Rastatt (1714), La Haya (1717 y 1720), Londres (1718), Cambrai (1721-1724) y Viena (1725), y afirma que en 1720 se pactó el reparto y se anularon los derechos de los Láscaris-Comneno. Esta lectura choca con la versión oficial, según la cual los pleitos enfrentaron a los herederos de Colón con la Corona de Castilla por los privilegios de 1492 y terminaron con el laudo de 1536."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los pleitos documentados empiezan en 1508, antes del tramo que elige el autor, y enfrentan a la familia Colón con la Corona, no a potencias entre sí. En lo leído no consta ninguna conexión con los tratados de 1713-1725.\n\nLo único que llega al siglo XVIII son litigios menores de los herederos; no se ha comprobado cuáles ni sobre qué."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los pleitos documentados comienzan en 1508, antes del tramo de 1529-1536 que destaca esa lectura minoritaria, y fueron litigios de la familia Colón contra la Corona, no entre potencias. En las fuentes consultadas no consta relación entre los pleitos colombinos y los tratados de 1713-1725.\n\nDel siglo XVIII solo consta que hubo litigios menores y esporádicos de los herederos hasta finales de esa centuria; no se ha comprobado cuáles fueron ni sobre qué versaron. Tampoco se ha aclarado aquí el alcance de los derechos de los Láscaris-Comneno que la lectura minoritaria dice anulados en 1720."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -90357,6 +91724,21 @@ window.CRONO = {
       "titulo": "Wikipedia: Philosophiæ Naturalis Principia Mathematica",
       "url": "https://en.wikipedia.org/wiki/Philosophiæ_Naturalis_Principia_Mathematica",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (en): Philosophiæ Naturalis Principia Mathematica",
+      "url": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Philosophiæ naturalis principia mathematica",
+      "url": "https://es.wikipedia.org/wiki/Philosophi%C3%A6_naturalis_principia_mathematica",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Isaac Newton's occult studies",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Newton%27s_occult_studies",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -90367,6 +91749,101 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antes de los Principia: de Copérnico a Newton",
+     "cuando": "1543 – 1679",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nicolás Copérnico había sacado la Tierra del centro del universo con su teoría heliocéntrica, expuesta en «De revolutionibus orbium coelestium» (1543). Johannes Kepler demostró en «Astronomia nova» (1609) que los planetas se mueven en órbitas elípticas con el Sol en uno de los focos y que barren áreas iguales en tiempos iguales; en «Harmonices Mundi» (1619) añadió que el cubo de la distancia característica de un planeta al Sol es proporcional al cuadrado de su año. Galileo había usado ya la inercia en su «Diálogo sobre los dos máximos sistemas del mundo», y sus experimentos con planos inclinados dieron relaciones matemáticas precisas entre tiempo, aceleración, velocidad y distancia. Descartes, en sus «Principios de filosofía» (1644), había sostenido que los cuerpos solo actúan unos sobre otros por contacto, lo que llevó a postular un medio universal o éter para la luz y la gravedad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Newton estudió estas obras, o fuentes secundarias basadas en ellas, y tomó notas de estudiante tituladas «Quaestiones quaedam philosophicae». Entre 1664 y 1666 creó las bases del cálculo y realizó sus primeros experimentos de óptica del color: su prueba de que la luz blanca era una combinación de colores primarios, obtenida con prismas, sustituyó a la teoría predominante de los colores y le valió agrias disputas con Robert Hooke y otros. En los años 1670 compuso ya secciones de su futuro «Opticks». Fue miembro de la Royal Society y segundo profesor lucasiano de matemáticas en el Trinity College de Cambridge, sucediendo a Isaac Barrow. En la década de 1660 estudió el choque de cuerpos y dedujo que el centro de masas de dos cuerpos que chocan permanece en movimiento uniforme; en 1669 había demostrado, para el caso circular del movimiento planetario, que la fuerza que llamaba «esfuerzo por retroceder» (hoy centrífuga) era inversamente proporcional al cuadrado de la distancia.\n\nHooke había publicado ideas sobre la gravitación en 1665 («Micrographia»), en una conferencia de la Royal Society de 1666 y de nuevo en 1674: postulaba atracciones mutuas entre el Sol y los planetas y la inercia lineal, pero no había dicho que siguieran una ley del cuadrado inverso, ni su gravitación era aún universal, y no aportó demostraciones matemáticas. En noviembre de 1679 Hooke escribió a Newton para reabrir la correspondencia de la Royal Society y le preguntó, entre otras cosas, por «la composición de los movimientos celestes de los planetas de un movimiento directo por la tangente y un movimiento de atracción hacia el cuerpo central». Newton respondió con una experiencia imaginaria sobre un cuerpo que cae y Hooke replicó. El 6 de enero de 1680 Hooke le escribió que la atracción era recíprocamente proporcional al cuadrado de la distancia. Newton adoptó entonces el lenguaje de la fuerza centrípeta y reconocería que aquella correspondencia despertó de nuevo su dormido interés por la astronomía, aunque negó deberle ideas nuevas; su curiosidad recibió otro estímulo con el cometa del invierno de 1680/1681, sobre el que intercambió cartas con John Flamsteed."
+      }
+     ]
+    },
+    {
+     "titulo": "Hooke, Halley y el estímulo",
+     "cuando": "enero de 1684 – noviembre de 1684",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 1684 Edmond Halley, Christopher Wren y Robert Hooke conversaron y Hooke aseguró haber deducido no solo la ley del cuadrado inverso sino todas las leyes del movimiento planetario. Wren no quedó convencido y Hooke no presentó la derivación. Halley, que sabía deducir la ley para el caso circular pero no para el general, decidió preguntar a Newton. Su visita a Cambridge, probablemente en agosto de 1684, hizo que Newton dijera que ya había hecho las derivaciones, pero que no encontraba los papeles. En noviembre de 1684 Newton le envió un manuscrito de nueve páginas, «De motu corporum in gyrum» («Sobre el movimiento de los cuerpos en una órbita»), que derivaba las tres leyes de Kepler suponiendo una fuerza inversamente proporcional al cuadrado de la distancia y generalizaba el resultado a las secciones cónicas. El texto entusiasmó a Halley, que volvió a visitar a Newton en noviembre para pedirle más trabajo para la Royal Society."
+      }
+     ]
+    },
+    {
+     "titulo": "La redacción y la disputa por la ley del cuadrado inverso",
+     "cuando": "1684 – 1686",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los resultados de aquellos encuentros animaron a Newton a un período de trabajo muy concentrado que duró al menos hasta mediados de 1686. Su secretario y copista Humphrey Newton contó cómo se absorbía en el estudio: a veces olvidaba comer, dormir o el estado de su ropa, y paseando por su jardín volvía corriendo a su cuarto con una idea nueva. Mientras tanto abandonó durante más de año y medio sus investigaciones químicas: sus cuadernos de química no tienen anotaciones entre mayo de 1684 y abril de 1686.\n\nPrimero concibió un libro en dos tomos. El primero sería «De motu corporum, Liber primus», base de lo que después fue el Libro I; del segundo, «Liber Secundus», sobrevive una copia en limpio terminada hacia el verano de 1685, que trataba de la Tierra, la Luna, las mareas y el sistema solar. No se sabe por qué cambió de plan tan radicalmente: reescribió el que sería Libro III en un estilo matemático y austero, «en forma de proposiciones», para que solo lo leyeran quienes dominaran los libros anteriores. El antiguo «Liber Secundus» se publicó póstumamente en 1728 como «Tratado del sistema del mundo»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Libro I se presentó a la Royal Society a finales de abril de 1686. Hooke reclamó entonces haber sido el primero en dar la «noción» del cuadrado inverso; según Halley, aceptaba que la demostración de las curvas era enteramente de Newton. Newton, que odiaba las disputas, amenazó con retirar la obra y suprimir el Libro III, y Halley le convenció con tacto para que siguiera adelante. Newton negó que Hooke tuviera derecho a la idea y alegó trabajos anteriores de otros; pero en todas las ediciones de los Principia reconoció a Hooke, Wren y Halley en el escolio a la proposición 4 del Libro I, y admitió a Halley que la correspondencia de 1679-1680 le había despertado el interés astronómico sin enseñarle nada nuevo. En 1759 Alexis Clairaut escribió que el ejemplo de Hooke servía para mostrar la distancia entre una verdad entrevista y una verdad demostrada."
+      }
+     ]
+    },
+    {
+     "titulo": "La publicación: Halley costea la obra",
+     "cuando": "1686 – julio de 1687",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El presidente de la Royal Society, Samuel Pepys, dio el imprimatur en 1686. La Society acababa de gastar su presupuesto en libros en «De Historia piscium», de modo que el coste de la impresión lo sufrió Edmond Halley, que también hacía de editor de las «Philosophical Transactions». El libro apareció en julio de 1687, en latín, con el título «Philosophiæ Naturalis Principia Mathematica» («Principios matemáticos de la filosofía natural»). Cuando Halley hubo financiado de su bolsillo la edición, le comunicaron que la sociedad no podía pagarle las cincuenta libras anuales prometidas y le pagó con ejemplares sobrantes de «De Historia piscium». La Wikipedia española fecha la publicación el 5 de julio de 1687 y dice que se hizo a instancias de Halley; la versión oficial de la ficha, en julio de 1687. Newton tenía entonces 44 años, pues nació en enero de 1643 según el calendario actual; la versión oficial corrige así la idea de que tuviera 25 o 26 años."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué contienen los Principia",
+     "cuando": "1687",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La obra, escrita en latín y dividida en tres libros, expone las leyes del movimiento de Newton y su ley de gravitación universal. En el prefacio, Newton dice que ofrece el trabajo como «principios matemáticos» de su filosofía: investigar desde los fenómenos del movimiento las fuerzas de la naturaleza y demostrar desde esas fuerzas los demás fenómenos. Se sitúa en el movimiento científico que había abandonado las formas sustanciales y las cualidades ocultas. El libro se abre con definiciones —masa, cantidad de movimiento, fuerza centrípeta, espacio y tiempo absolutos— y con los axiomas o leyes del movimiento: la inercia (todo cuerpo permanece en reposo o en movimiento rectilíneo uniforme si no actúa sobre él una fuerza), la segunda ley (el cambio de movimiento es proporcional a la fuerza motriz impresa y se hace en la dirección de la fuerza) y la tercera (a toda acción corresponde una reacción igual y opuesta). Newton atribuye los principios a Galileo, Wren, Wallis y Huygens.\n\nEl Libro I, «Del movimiento de los cuerpos», se ocupa del movimiento sin medio resistente: lemas sobre el método de las «primeras y últimas razones» (una forma geométrica del cálculo infinitesimal), la relación entre fuerzas centrípetas y la ley de las áreas (segunda ley de Kepler), la proporción inversa al cuadrado de la distancia y las órbitas cónicas, primeros pasos en el problema de tres cuerpos (proposición 66) y el teorema de la corteza, que permite tratar un cuerpo esféricamente simétrico como si toda su masa estuviera en su centro. El Libro II, «Del movimiento de los cuerpos en medios resistentes», estudia la resistencia proporcional a la velocidad o a su cuadrado, la hidrostática y los fluidos compresibles, la resistencia del aire sobre los péndulos y la velocidad de las ondas; casi todas sus 53 proposiciones son correctas, pero la demostración de la ley de Boyle es incorrecta, y sirve en gran parte para refutar la teoría de los vórtices de Descartes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Libro III, «Del sistema del mundo», aplica la gravitación universal a la astronomía: explica las irregularidades del movimiento de la Luna, establece a partir de las observaciones que la ley del cuadrado inverso rige en el sistema solar, estudia los cometas con datos de John Flamsteed y Edmond Halley, las mareas y la precesión de los equinoccios. Newton defiende una visión heliocéntrica en la que el centro de gravedad común de la Tierra, el Sol y los planetas es el centro del mundo, y estima las proporciones de masa entre el Sol y Júpiter y Saturno. En la segunda y la tercera edición añadió las «Reglas del razonamiento en filosofía» y el «Escolio general», donde escribió «hypotheses non fingo» («no formulo hipótesis»): bastaban los fenómenos para inferir la atracción gravitatoria, cuya causa no indicaban, y rechazaba las hipótesis no implicadas por los fenómenos. También criticó los vórtices de Descartes y dedujo de la constitución del sistema del mundo la existencia de Dios."
+      }
+     ]
+    },
+    {
+     "titulo": "Ediciones, difusión y legado",
+     "cuando": "1713 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los ejemplares de la primera edición se volvieron raros y caros en pocos años. Newton preparó una segunda, publicada en 1713, con errores corregidos; Richard Bentley asumió la responsabilidad financiera y el beneficio y puso la edición en manos de Roger Cotes, que hizo un trabajo enorme y no cobró. Newton omitió reconocimientos a algunos colaboradores por sus disputas sobre la prioridad del cálculo con Leibniz. La segunda edición fue la base de la primera impresa en el extranjero, en Ámsterdam en 1714. En la tercera, aparecida el 25 de marzo de 1726, colaboró Henry Pemberton; Newton, ya con ochenta años y tras su grave enfermedad de 1722, había comenzado a revisar la obra en el otoño de 1723. Las tres ediciones se imprimieron en latín."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hubo ediciones comentadas, como la de los sacerdotes franceses Thomas LeSeur y François Jacquier (1739-1742), y Émilie du Châtelet hizo la única traducción completa al francés, con comentario y un suplemento analítico, que sigue siendo la estándar. La primera traducción completa al inglés es de Andrew Motte (1729), basada en la tercera edición. La obra se difundió por Europa: un censo de 2020 identificó 387 ejemplares de la primera edición, muchos más de los 250 que solían calcularse, lo que sugiere un público inicial amplio y una gran influencia en la ciencia de la Ilustración. Aun así, la tirada exacta de la primera edición se discute, entre unos 500 y 750 ejemplares.\n\nSu prestigio es enorme. Alexis Clairaut escribió en 1747 que marcó una revolución en la física; Lagrange la llamó «la mayor producción del espíritu humano»; Laplace la consideró superior a cualquier otra obra del ingenio humano; Boltzmann, el primer y mayor tratado de física teórica; Hawking, probablemente la obra publicada más importante de las ciencias físicas. Una evaluación reciente dice que, aunque la aceptación de las leyes de Newton no fue inmediata, al final del siglo XVIII nadie podía negar que de ella había salido una ciencia ejemplar. En 1977 las sondas Voyager llevaron al espacio una página de los Principia en el disco de oro, y el astronauta Tim Peake bautizó su misión de 2015 con el nombre de la obra."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Newton no fue solo el de los Principia. La Wikipedia inglesa sobre sus estudios ocultos recuerda que escribió obras de cronología, interpretación bíblica (sobre todo del Apocalipsis) y alquimia, algunas de las cuales pueden considerarse estudios del ocultismo, y que para él la ciencia pudo tener menos importancia personal que su empeño por redescubrir la sabiduría de los antiguos. Se interesó por la piedra filosofal y dejó numerosos manuscritos alquímicos sin publicar; parte de sus papeles se subastó en 1936, y John Maynard Keynes, que compró muchos, lo describió como «el último de los magos». Sus cuadernos muestran que no separaba la alquimia de lo que hoy llamamos ciencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura pide separar a Newton, que escribió también obras esotéricas, del newtonianismo posterior, y recuerda que los Principia intentan explicar con matemáticas la filosofía natural, que entonces era una rama de la filosofía. Las fuentes consultadas hoy confirman que cultivó la alquimia, la cronología y la exégesis bíblica al mismo tiempo que la matemática y la óptica; el propio libro se presenta como principios matemáticos de la filosofía natural y rechaza las hipótesis no deducidas de los fenómenos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza cuántos ejemplares tuvo la primera edición: se han propuesto cifras de 500, 750 o más, y un censo de 2020 localizó 387. Tampoco se sabe por qué Newton cambió de plan de manera tan radical y reescribió en estilo matemático el Libro III, que antes había redactado como narración accesible.\n\nLa versión oficial corrige la idea de que Newton tenía 25 o 26 años en 1687: nació en enero de 1643 según el calendario actual y tenía 44. Queda sin explicar en la obra la causa de la gravedad, que el propio Newton dijo no formular como hipótesis. Sobre sus estudios ocultos, la fuente leída no permite demostrar su pertenencia a sociedades secretas; la Wikipedia inglesa dice que su membresía en logias es especulativa."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -97932,7 +99409,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Banco de Suecia",
       "url": "https://es.wikipedia.org/wiki/Banco_de_Suecia",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Sveriges Riksbank",
+      "url": "https://en.wikipedia.org/wiki/Sveriges_Riksbank",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -97946,24 +99428,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo nació",
-     "nivel": "hecho",
-     "texto": "El Banco de Suecia (Sveriges Riksbank), fundado en 1668, es el banco central más antiguo del mundo y la autoridad monetaria de Suecia: acuña sus monedas y emite los billetes de la corona sueca, y es miembro del Sistema Europeo de Bancos Centrales. Se fundó cuando quebró el Banco de Estocolmo en 1668 y lo adquirió el Parlamento sueco. El Banco de Estocolmo había sido el banco más antiguo de Suecia y el primero de Europa en emitir billetes; quebró por una retirada masiva de fondos y por la desconfianza tras el revés que sufrió su fundador, Johan Palmstruch.\n\nLa propia fuente matiza que hay otros bancos que pueden considerarse centrales pioneros: el Banco de Núremberg (1498), el Banco de Hamburgo (1619) y el Banco Prusiano (1766), que tras la unificación alemana de 1871 formaron parte del Reichsbank; y algunos bancos franceses, como el Banque Générale (1716) y la Caisse d'Escompte (1776). Pero el Riksbank puede considerarse probablemente el banco central más antiguo aún en funcionamiento."
+     "titulo": "La quiebra que le dio origen",
+     "cuando": "1656 – 1668",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Suecia tuvo antes el Stockholms Banco, también llamado Banco de Palmstruch, fundado en 1656 por Johan Palmstruch. Era privado, pero el rey escogía su dirección: una carta le daba permiso a Palmstruch para operar con unas reglas fijadas. Fue el primer banco de Europa en emitir billetes y quebró en 1668 por emitir demasiados billetes sin la garantía necesaria, por una retirada masiva de fondos y por la desconfianza surgida tras el revés de su fundador. Palmstruch, tenido por responsable de las pérdidas, fue condenado a muerte, aunque después recibió clemencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa al Banco de Suecia, junto con el Banco de Ámsterdam, entre los antecedentes de la banca central."
+      }
+     ]
     },
     {
-     "titulo": "Oro, independencia y cambio flotante",
-     "nivel": "hecho",
-     "texto": "La moneda sueca estuvo respaldada por oro hasta 1931, y los billetes podían canjearse por monedas de oro. Según la Constitución sueca, el banco estaba obligado a poder canjear billetes por oro hasta 1975. Sin embargo, en 1931 se promulgó una ley transitoria especial que eximía al banco de esa obligación, y se renovó cada año hasta la ratificación de la nueva Constitución en 1975. Entonces el banco se independizó del gobierno y se convirtió en una organización autónoma, sin la obligación de canjear billetes por oro.\n\nEn noviembre de 1992 se hundió el régimen de tipo de cambio fijo de la corona. Pocos meses después, en enero de 1993, el consejo de gobierno del Riksbank desarrolló un nuevo régimen de política monetaria, con tipo de cambio flotante y objetivo de inflación, en el que influyó mucho la asistencia del Banco de Canadá, con amplia experiencia en el control de la inflación en una economía pequeña y abierta parecida."
+     "titulo": "Del Banco de los Estados al Riksbank",
+     "cuando": "17 de septiembre de 1668 – 1897",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Suecia (Sveriges Riksbank) es el banco central del Reino de Suecia, autoridad monetaria que acuña sus monedas y emite los billetes de la corona sueca, y miembro del Sistema Europeo de Bancos Centrales. La ficha oficial lo presenta como el banco central más antiguo del mundo. La propia fuente matiza que hay otros bancos que pueden considerarse centrales pioneros: el Banco de Núremberg (1498), el Banco de Hamburgo (1619) y el Banco Prusiano (1766), que tras la unificación alemana de 1871 formaron parte del Reichsbank; y algunos bancos franceses, como el Banque Générale (1716) y la Caisse d'Escompte (1776). Aun así, el Riksbank probablemente es el banco central más antiguo aún en funcionamiento.\n\nEl 17 de septiembre de 1668 la licencia de Palmstruch pasó al Riksens Ständers Bank (Banco de los Estados del Reino), que comenzó a operar ese año bajo el Parlamento sueco. Para evitar la injerencia del rey, quedó bajo el control directo del Riksdag de los Estados; con el nuevo Riksdag de 1866 cambió su nombre por el de Sveriges Riksbank. El Parlamento había adquirido el Banco de Estocolmo quebrado y por eso se considera que el Riksbank se fundó en 1668.\n\nTras la experiencia de la quiebra no se le permitió emitir billetes hasta 1701, cuando se autorizaron los llamados «créditos-notes». A mediados del siglo XVIII aparecieron billetes falsos que causaron graves problemas; el banco fabricó su propio papel en la fábrica Tumba Bruk, fundada en Tumba, a las afueras de Estocolmo. Cuando más tarde se crearon los primeros bancos comerciales también se les permitió emitir billetes, que eran un derecho de crédito sin interés y una fuente notable de ingresos; para cubrir su valor se exigía un depósito en el Riksbank.\n\nDurante el siglo XIX el banco mantuvo una posición dominante como entidad de crédito y emisor de billetes, gestionó las operaciones comerciales del Estado y siguió prestando al público. En 1824 abrió su primera sucursal y después se extendió por los condados. En 1897 se aprobó la primera Ley del Riksbank, que junto con la exclusividad de la emisión de billetes definió su papel de banco central; la decisión respondía a las demandas de que los bancos privados dejaran de emitir billetes y de que los beneficios revirtieran en el público."
+      }
+     ]
     },
     {
-     "titulo": "Innovaciones y el «Nobel de economía»",
-     "nivel": "hecho",
-     "texto": "El 2 de julio de 2009, el Riksbank fue el primer banco central del mundo en aplicar un tipo de interés negativo: bajó su tasa de recompra al 0,25 %, con lo que la tasa de depósito a un día cayó al -0,25 % y la de préstamo a un día, al 0,75 %, para contrarrestar la desaceleración económica. Publicó en septiembre de 2017 su primer informe sobre una corona digital, que concluyó que no se había identificado ningún obstáculo insalvable.\n\nEn 1968, con ocasión del tricentenario del banco, se creó el Premio del Banco de Suecia de Ciencias Económicas en memoria de Alfred Nobel, llamado por error «Nobel de economía». Se entrega en la misma ceremonia de los Premios Nobel, en Estocolmo, el 10 de diciembre, aniversario de la muerte de Nobel. La fuente subraya que el nombre de «Nobel» es erróneo."
+     "titulo": "Banco central, oro y exclusividad de los billetes",
+     "cuando": "1897 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La exclusividad de la emisión de billetes se consideró condición necesaria para dirigir la política monetaria y defender el valor de la moneda. La corona sueca estuvo respaldada por oro y los billetes podían canjearse por monedas de oro hasta 1931. Antes de la Primera Guerra Mundial, el Riksbank era el único banco central estatal fuera del Imperio ruso, según la fuente inglesa."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados. Siguiendo la regla de seguir el dinero y el poder, el origen del banco central más antiguo es una quiebra de un banco privado que emitía billetes: el Estado lo adquirió para sostener un sistema que no se sostenía solo. Qué intereses de acreedores, o de la corona, estaban detrás no consta en esta fuente. Y sobre el premio de 1968, lo comprobado es que se creó con motivo del tricentenario del banco y que el nombre de «Nobel de economía» es erróneo; qué papel tiene el banco en su concesión no consta en esta fuente y queda como tema abierto."
+     "titulo": "Patrón oro suspendido, tricentenario y autonomía",
+     "cuando": "1931 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1931 una ley transitoria especial liberó al banco de la obligación de canjear billetes por oro; se renovó cada año hasta la ratificación de la nueva Constitución en 1975. Entonces el banco se separó del Gobierno y pasó a ser una organización autónoma, sin obligación de convertir billetes en oro.\n\nEn 1968, con motivo del tricentenario de su creación, se instituyó el premio anual del Banco de Suecia de Ciencias Económicas en memoria de Alfred Nobel, llamado erróneamente «Nobel de economía». Se entrega en la misma ceremonia que los Premios Nobel, en Estocolmo, el 10 de diciembre, aniversario de la muerte de Nobel."
+      }
+     ]
+    },
+    {
+     "titulo": "La crisis cambiaria de 1992 y el nuevo régimen",
+     "cuando": "1991 – 1993",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1991 y 1993 Suecia sufrió su recesión más grave desde los años treinta, conocida como el rescate bancario sueco; la inflación bajó hasta cerca del 2 % y siguió baja durante los años de fuerte crecimiento del final de la década. En noviembre de 1992 se hundió el régimen de tipo de cambio fijo de la corona. Pocos meses después, en enero de 1993, el consejo de gobierno del Riksbank adoptó un nuevo régimen de política monetaria con tipo de cambio flotante y objetivo de inflación. La asistencia del Banco de Canadá influyó mucho: tenía amplia experiencia en controlar la inflación en una economía pequeña y abierta parecida."
+      }
+     ]
+    },
+    {
+     "titulo": "Tasas negativas, corona digital y reconocimiento",
+     "cuando": "2000 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la década de 2000 el banco redujo sus departamentos operativos y administrativos en favor de los de Estabilidad Financiera y Política Monetaria. Cerró todas sus sucursales en Suecia y externalizó la gestión de monedas y billetes a una empresa privada; los departamentos de política son hoy el núcleo del banco y emplean aproximadamente la mitad de sus 350 puestos a tiempo completo.\n\nEl 2 de julio de 2009 el Riksbank fue el primer banco central del mundo en aplicar un tipo de interés negativo: bajó su tasa de recompra al 0,25 %, lo que llevó la tasa de depósito a un día al -0,25 % y la de préstamo a un día al 0,75 %, para contrarrestar la desaceleración económica derivada de la crisis financiera de 2008. Después bajó la tasa de recompra al 0,00 % en octubre de 2014, al -0,10 % en febrero de 2015 y al -0,50 % en febrero de 2016, y compró deuda del Estado para evitar que la corona se apreciara y frenara la inflación.\n\nAnte el menor uso del efectivo, el banco propuso una corona digital regulada por ley (e-krona), con las propiedades del efectivo pero en formato digital. En noviembre de 2016 anunció un programa de investigación y en septiembre de 2017 publicó su primer informe, que no identificó ningún obstáculo insalvable para introducirla. En 2023 había completado el piloto técnico sin decidir si la emitiría y optó por seguir de cerca el desarrollo mundial de las divisas digitales; al cierre de 2021 tampoco había decidido emitirla.\n\nEs miembro del Sistema Europeo de Bancos Centrales y del Consejo Europeo de Riesgo Sistémico (ESRB). En 2025 fue incluido en el canon cultural de Suecia en la categoría de Economía."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Qué intereses de acreedores o de la Corona había detrás de la quiebra del banco privado y de su adquisición por el Parlamento no consta en las fuentes leídas; tampoco si la operación buscaba sostener un sistema que no se sostenía solo.\n\nTampoco se detalla en las fuentes consultadas qué papel exacto tiene el Riksbank en la concesión del premio que instituyó en 1968."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -98258,12 +99793,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Rosacruz",
       "url": "https://es.wikipedia.org/wiki/Rosacruz",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Rosicrucianism",
       "url": "https://en.wikipedia.org/wiki/Rosicrucianism",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -98277,29 +99812,77 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Los manifiestos",
-     "nivel": "hecho",
-     "texto": "La Fama Fraternitatis circuló manuscrita desde hacia 1610 y se imprimió en Kassel en 1614; la Confessio siguió en 1615 y Las bodas alquímicas de Christian Rosenkreutz en 1616, todas sin firma. La Fama cuenta la historia del hermano C. R., supuestamente nacido en 1378, y de la hermandad secreta que fundó."
+     "titulo": "El hermano C.R., fundador legendario",
+     "cuando": "1378 – 1604",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Fama Fraternitatis presenta a Christian Rosenkreuz (C.R.) como un legendario médico y místico alemán, «Padre Divino y altamente iluminado», supuestamente nacido en 1378 y que habría vivido 106 años. Según el relato, desde 1393 viajó por Damcar, Palestina, Tierra Santa, Egipto y Marruecos, entre otros lugares, y estudió durante años con maestros de las ciencias ocultas. De vuelta en Alemania en 1407 fundó la Orden Rosa-Cruz con no más de ocho miembros, todos médicos y «solteros de virginidad votada». Cada uno juraba curar a los enfermos sin cobrar, guardar secreto sobre la hermandad y buscar a su sucesor antes de morir. Se dice que la Orden se extinguió al morir C.R. en 1484 y que su tumba estuvo perdida hasta que fue redescubierta en 1604, lo que habría dado lugar al «renacimiento» de la Orden. El símbolo habitual de la tradición es la Rosa Cruz."
+      }
+     ]
     },
     {
-     "titulo": "Quién los escribió",
-     "nivel": "hecho",
-     "texto": "Se ha atribuido la Fama a Johann Valentin Andreae sin prueba formal. Andreae reconoció en su autobiografía póstuma las Bodas como un relato escrito en su juventud y llamó al rosacrucismo «ludibrium», burla."
+     "titulo": "Los tres manifiestos y la atribución a Andreae",
+     "cuando": "1602 – 1616",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El rosacrucismo nace de tres manifiestos anónimos publicados en Alemania entre 1614 y 1616. La Fama Fraternitatis Rosae Crucis circuló como manuscrito entre ocultistas alemanes desde hacia 1610 y se imprimió en Kassel en 1614. La Confessio Fraternitatis apareció en 1615 —Fráncfort según la versión inglesa; Kassel según la española y la ficha—, ligada a la Fama, respondía a confusiones y críticas y precisaba algunos de sus puntos. Las bodas químicas de Christian Rosenkreutz se publicaron en 1616 y exponen en lenguaje simbólico y alquímico el proceso místico de Christian Rosenkreuz.\n\nSus enseñanzas combinan hermetismo, misticismo judío, cábala, alquimia, gnosticismo cristiano y mística cristiana en torno a la idea de una sabiduría secreta heredada de la Antigüedad. Los manifiestos prometían una «reforma universal de la humanidad» mediante una ciencia construida sobre verdades esotéricas del pasado remoto, ocultas al hombre común, que darían acceso a la naturaleza, al universo físico y al ámbito espiritual.\n\nLa autoría se ha atribuido a Johann Valentin Andreae (1586–1654) sin prueba formal. En su autobiografía, publicada póstumamente, Andreae reconoció Las bodas como obra suya, escrita antes de los 16 años y elaborada después a partir de la Fama y la Confessio, y la calificó de «ludibrium», burla o farsa; también llamó así al rosacrucismo en escritos de su vida que propugnaban una reforma social y religiosa. La versión española añade que Las bodas han sido atribuidas por algunos a Francis Bacon."
+      }
+     ]
     },
     {
-     "titulo": "De la ficción a las órdenes",
-     "nivel": "hecho",
-     "texto": "Al principio los rosacruces eran personajes literarios; las primeras organizaciones reales aparecen en el siglo XVIII, como la Rosacruz de Oro de ámbito masónico, y después la Societas Rosicruciana in Anglia y la Golden Dawn."
+     "titulo": "La fiebre rosacruz europea",
+     "cuando": "1614 – 1622",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La publicación de los textos provocó una intensa excitación en toda Europa, con innumerables reediciones y panfletos; entre 1614 y 1620 se publicaron unos 400 manuscritos y libros que comentaban los documentos rosacruces. La fiebre llegó a su punto álgido cuando en 1622 aparecieron en las paredes de París dos carteles misteriosos con pocos días de diferencia: el primero anunciaba que los «Diputados del Colegio Superior de la Rosa-Cruz» se hospedaban, visible e invisiblemente, en la ciudad.\n\nLos manifiestos influyeron en figuras como Michael Maier, Robert Fludd, Thomas Vaughan y Elias Ashmole, y se asociaron sobre todo con el protestantismo luterano. Maier sostuvo que los Hermanos de la Rosa Cruz existían para impulsar las artes y las ciencias inspiradas, incluida la alquimia; sus escritos, como los de Heinrich Khunrath, apuntan a una alquimia simbólica y espiritual más que operativa. En 1617 Maier situó las raíces del rosacrucismo en escuelas filosóficas de África del Norte, Grecia, Irán, India, Italia y Arabia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés les atribuye el control de la OMS y la FDA, el uso de arsénico, plomo y mercurio en pandemias y la propaganda del ébola."
+     "titulo": "De los personajes literarios a la Rosa Cruz de Oro",
+     "cuando": "1710 – 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al principio los rosacruces eran personajes literarios; los primeros rosacruces «reales» aparecieron en el siglo XVIII, probablemente en 1763, y las órdenes se dotaron de rituales próximos a la masonería. La Orden de la Rosa Cruz de Oro, de ámbito masónico y alquímico, floreció entre las décadas de 1750 y 1790.\n\nEn 1710 Sincerus Renatus, seudónimo de Samuel Richter, publicó en Breslau un tratado alquímico sobre la preparación de la piedra filosofal por la Hermandad de la Orden de la Rosa Cruz de Oro, con 62 reglas sobre admisión, iniciación, reuniones en Núremberg y Ancona, el oficio de Imperator y la etiqueta entre hermanos. Richter dijo haberlo copiado de un antiguo manuscrito de un «Profesor del Arte» cuyo nombre no revelaba. La versión inglesa lo presenta como fundador de la sociedad secreta Gold und Rosenkreuzer; la española recoge que historiadores como Christian Rebisse no hallan pruebas de que la Orden descrita existiera alguna vez.\n\nEn 1776, miembros de la logia alemana Las Tres Espadas fundaron la Rosa Cruz de Oro del Antiguo Sistema, interesada sobre todo en alquimia, cábala y las enseñanzas atribuidas a los rosacruces. Adoptó nueve grados —Juniors, Theoricus, Practicus, Philosophus, Adeptus Minor, Adeptus Major, Adeptus Exemptus, Magistri y Magi— ratificados en la convención de Praga de 1777. La versión inglesa añade que, bajo Hermann Fictuld, el grupo se reformó en 1767 y 1777, y que sus miembros afirmaban que los líderes de la Orden Rosacruz habían inventado la masonería. En 1785 y 1788 se publicaron en Altona Los símbolos secretos de los rosacruces de los siglos XVI y XVII, con grabados alquímicos y esotéricos, considerada por algunos la obra rosacruz más importante después de los manifiestos."
+      }
+     ]
+    },
+    {
+     "titulo": "El renacimiento del siglo XIX",
+     "cuando": "1842 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La novela Zanoni (1842), de Edward Bulwer-Lytton, sobre dos rosacruces que intentan transmitir la iniciación, despertó de nuevo el interés por la Orden en Inglaterra y Francia, donde se tradujo en 1858. En 1858 Pascal Beverly Randolph fundó en Estados Unidos la Fraternitas Rosae Crucis, que reivindica una filiación ininterrumpida desde los manifiestos —y considera a Paracelso su fundador— aunque no existe documentación fidedigna que la respalde.\n\nEn 1865 se fundó en Londres la Societas Rosicruciana in Anglia (S.R.I.A.), con Robert Wentworth Little como «Magus Supremus», quien dijo haber encontrado manuscritos y rituales antiguos en la biblioteca de la Gran Logia Unida de Inglaterra. Exige ser maestro masón y cristiano y adoptó el sistema de grados de la Rosa Cruz de Oro del Antiguo Sistema. Entre sus miembros hubo esoteristas como Eliphas Lévi, William Wynn Westcott y Samuel Liddell Mathers. En 1887–1888 surgió la Hermetic Order of the Golden Dawn, derivada de la S.R.I.A. y tenida por la sociedad rosacruz más influyente; reunió a Arthur Edward Waite y Aleister Crowley. De ella derivó en 1892 la Rosae Rubeae et Aureae Crucis, su orden interior. En 1888 el marqués Stanislas de Guaita fundó en Francia la Orden Cabalística de la Rosa Cruz, y en 1890 uno de sus fundadores, Josephin Péladan, se separó para crear la Orden de la Rosa Cruz del Templo y del Grial, de propósito estético y católico."
+      }
+     ]
+    },
+    {
+     "titulo": "El legado masónico y las órdenes actuales",
+     "cuando": "siglo XVIII – presente",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «rosacruz» designa también en masonería el séptimo y último grado del Rito Francés y el grado dieciocho del Rito Escocés Antiguo y Aceptado y del Rito de Memphis y Mizraim, llamado «Soberano Príncipe Rosacruz, Caballero del águila y el pelícano»; quien alcanza ese grado recibe el nombre de Caballero Rosacruz. A finales del siglo XVIII surgieron dos ritos masónicos de inspiración rosacruz: el Rito Escocés Rectificado, extendido por Europa central donde había una fuerte presencia de la Rosa Cruz de Oro, y el Rito Escocés Antiguo y Aceptado, practicado primero en Francia, cuyo grado 18 se llama Caballero de la Rosa Cruz. La mayor organización rosacruz actual es la Orden Rosacruz AMORC, con sede en Rosicrucian Park, San José (California)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria atribuye a los rosacruces el control de la Organización Mundial de la Salud y de la FDA estadounidense, el uso de arsénico, plomo y mercurio en pandemias y la propaganda del ébola. Choca con lo documentado: las fuentes consultadas presentan el rosacrucismo como un movimiento esotérico nacido de unos manifiestos del siglo XVII y no mencionan relación alguna con organismos sanitarios, con el uso de esos metales ni con el ébola."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Se discute si los manifiestos fueron una broma, una alegoría o el reflejo de un grupo real. Nada de lo leído sostiene las afirmaciones sobre organismos sanitarios ni sobre pandemias."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se discute si los manifiestos fueron una broma, una alegoría o el reflejo de un grupo real. La versión inglesa recoge que muchos no los tomaron al pie de la letra, sino como engaños o alegorías, y que algunos estudiosos explican la retractación de Andreae por su deseo de proteger su carrera eclesiástica, mientras otros dan por aceptada su intervención. La española dice que la existencia de Christian Rosenkreuz divide a los rosacruces actuales: algunos lo aceptan como hecho histórico, otros como leyenda simbólica y otros como seudónimo de personajes reales, por ejemplo Francis Bacon, a quien también se atribuyen Las bodas. Nada de esto está zanjado.\n\nTampoco está demostrada la existencia histórica de la Orden descrita en la Fama ni la filiación ininterrumpida que reivindican organizaciones modernas. Nada de lo leído sostiene las afirmaciones sobre organismos sanitarios, metales pesados en pandemias ni propaganda del ébola; quedan como atribución no comprobada."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -98940,7 +100523,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Venetian Interdict",
-      "url": "https://en.wikipedia.org/wiki/Venetian_Interdict"
+      "url": "https://en.wikipedia.org/wiki/Venetian_Interdict",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -98966,29 +100555,71 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Venecia ya había sufrido interdictos antes, como el de Julio II en 1509. En 1605 defendió su control sobre el clero frente a una ofensiva papal; Pablo V consideró anticlerical su trato de la jurisdicción sobre clérigos y bienes de la Iglesia."
+     "titulo": "Antecedentes: Venecia y los entredichos papales",
+     "cuando": "1202 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Venecia ya había sufrido interdictos papales antes. En 1202, durante la Cuarta Cruzada, el papa Inocencio III excomulgó a su ejército por el sitio veneciano de Zadar; en 1284, Martín IV le impuso entredicho por negarse a apoyar una cruzada contra la Corona de Aragón; Clemente V tomó medidas contra ella tras la captura de Ferrara en 1308; Sixto IV lo hizo en la Guerra de Ferrara de los años 1480, y Julio II en 1509, durante la Guerra de la Liga de Cambrai, para favorecer la causa papal en la Romaña.\n\nEn 1605 Venecia tomó medidas para contrarrestar la ofensiva papal sobre el modo en que la República controlaba a su clero católico. Dos leyes antiguas, extendidas a todo el territorio, prohibían fundar nuevas iglesias o congregaciones eclesiásticas sin consentimiento del Estado y adquirir bienes a sacerdotes u órdenes religiosas. Pablo V consideró anticlerical el trato veneciano de la jurisdicción civil sobre los clérigos y los bienes de la Iglesia."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "A comienzos de 1606 fue elegido dux Leonardo Donato, contrario al poder papal, y en abril el papa lanzó el interdicto, a raíz del caso de dos clérigos detenidos. Hubo expulsión de algunas órdenes, guerra de panfletos y una intensa diplomacia: Felipe III de España animaba al papa y Enrique IV de Francia apoyaba a Venecia. Los jesuitas Belarmino y Possevino defendieron el interdicto y Sarpi encabezó la réplica. La crisis acabó en 1607."
+     "titulo": "El choque de jurisdicciones y el entredicho",
+     "cuando": "marzo de 1605 – abril de 1606",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clemente VIII murió en marzo de 1605 y le sucedió Pablo V. A comienzos de 1606 fue elegido dux Leonardo Donato, contrario al poder papal. En enero de 1606 el nuncio papal entregó un breve que exigía la sumisión incondicional de los venecianos; el Senado prometió protección a los eclesiásticos que ayudaran a la República. Paolo Sarpi presentó un memorial que señalaba dos vías frente a las censuras amenazadas: de hecho, prohibir su publicación, y de derecho, apelar a un concilio general. El documento fue bien recibido y Sarpi fue nombrado canonista y consejero teológico de la República.\n\nEn abril de 1606, a raíz del caso de dos clérigos detenidos, el papa lanzó el interdicto contra Venecia. Estaban en juego la jurisdicción civil sobre los clérigos y los bienes eclesiásticos: las leyes en disputa limitaban la construcción de iglesias y la cesión de bienes al clero. Los dos clérigos serían entregados en 1607 al embajador francés."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según otra versión, en 1606 Pablo V (Camillo Borghese) reclamó la abrogación de la norma que ponía coto a la edificación de templos y la entrega de dos sacerdotes implicados en un asesinato; ante la negativa veneciana, pronunció el entredicho, y Sarpi contestó que la República no venía obligada a obedecerlo. Esta versión añade que el pontífice solicitó el respaldo español, que Venecia procuró el francés y llegó a plantear acudir a los protestantes, y que el papa acabó cediendo. La versión oficial solo habla de dos clérigos detenidos, sin precisar el delito, y de un supuesto recurso a los protestantes no hay constancia en los artículos leídos."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Estaban en juego la jurisdicción civil sobre los clérigos y los bienes eclesiásticos."
+     "titulo": "La guerra de las escrituras y la amenaza militar",
+     "cuando": "1606 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El conflicto desató una guerra de panfletos, la «guerra delle scritture», en la que intervinieron intelectuales de los dos bandos. Entre quienes negaban la legitimidad del interdicto estaban Paolo Sarpi, Giovanni Marsilio, Antonio Querini y Marcantonio Capello; lo defendieron los jesuitas Robert Bellarmine y Antonio Possevino y Cesare Baronio. Sarpi republicó las tesis antipapales del canonista Jean Gerson, publicó de forma anónima la «Risposta di un Dottore in Teologia», incluida en el Índice de Libros Prohibidos, respondió a Bellarmine con una «Apologia» y dio a conocer las «Considerazioni sulle censure» y el «Trattato dell'interdetto». Recibió además el cargo de censor de todo lo que se escribiera en Venecia en defensa de la República.\n\nSiguiendo el consejo de Sarpi, el clero veneciano desatendió en gran parte el interdicto y siguió con sus funciones; la excepción principal fueron los jesuitas, que se marcharon por su cuenta y a la vez fueron expulsados por ley. No volvieron a Venecia hasta 1656 o 1657. La guerra fue una amenaza real: Roma calculó que necesitaría 50.000 infantes y 4.000 jinetes, más de lo que la Hacienda papal podía costear. Felipe III de España animaba al papa y ordenó al conde de Fuentes, en Milán, preparar caballería y cerca de la mitad de la infantería; Pablo V llamó a Alfonso d'Avalos y a Alessandro Monti para mandar sus fuerzas. Enrique IV de Francia apoyaba a Venecia, levantaba tropas y su enviado Philippe Canaye propuso al Senado veneciano animar a los grisones a invadir la provincia de Milán."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, hasta 1607 la nobleza negra veneciana era afín al papado, y Sarpi y la «revolución de los Giovani» provocaron la ruptura con el catolicismo tradicional."
+     "titulo": "La mediación francesa y el final del conflicto",
+     "cuando": "1607 – 1656",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra amenazaba, pero los franceses no estaban tan dispuestos a combatir por la causa como los españoles. La diplomacia de Enrique IV resolvió entonces lo más urgente: su objetivo era hacer de pacificador y ganar influencia en Italia, algo que chocaba con la postura pro-veneciana de Canaye. Este apremió a los venecianos a aceptar la mediación del cardenal François de Joyeuse. El interdicto se levantó y la reconciliación formal se produjo en abril de 1607. El día 21, Joyeuse, como legado pontificio, tomó en custodia a los dos sacerdotes en su alojamiento de la logia superior del Fondaco dei Turchi. Los clérigos volvieron a Roma, pero Venecia reservó su derecho a juzgar a los clérigos ante los tribunales civiles.\n\nEl artículo de Wikipedia recoge valoraciones de historiadores: William Bouwsma considera que el resultado fue satisfactorio para Venecia, pero que el episodio marca el inicio de su decadencia; John A. Marino destaca la influencia de los debates sobre la teoría del Estado surgidos de la polémica, que se dejó sentir bien entrado el siglo XVII, y Mazetti Petersson señala que los panfletos repetían a menudo debates medievales sobre la Iglesia, la autoridad y el papel de la historia. Fue el último interdicto papal aplicado a un territorio extenso, aunque después los hubo de alcance local."
+      }
+     ]
+    },
+    {
+     "titulo": "Las lecturas de la ruptura",
+     "cuando": "1606 – 1607",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la nobleza negra veneciana fue favorable al papado hasta 1607 —de sus filas salieron pontífices— y que Paolo Sarpi y la llamada «revolución de los Giovani» consumaron el alejamiento del catolicismo tradicional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura rebaja el alcance del interdicto: Pablo V no habría alterado nada, pues Venecia daba ya por inevitable su propia decadencia y Sarpi se habría servido del choque para desligar sus intereses de los del catolicismo. En la misma línea se recuerda el juicio de Quevedo sobre los venecianos como «disfrazados de católicos». Frente a ella, la versión oficial subraya que el interdicto se levantó en 1607 gracias a la mediación francesa y que Venecia expulsó a los jesuitas, que no regresaron hasta 1657."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El conflicto consta como disputa de jurisdicción entre dos estados católicos. En lo leído no aparece una ruptura religiosa con el catolicismo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El conflicto consta como una disputa de jurisdicción entre dos estados católicos. En lo leído hoy no aparece una ruptura religiosa con el catolicismo, ni se confirman la afinidad papal de la nobleza negra, la «revolución de los Giovani» o el supuesto carácter inevitable de la decadencia veneciana. Tampoco consta que Venecia llegara a recurrir a los protestantes ni que se libraran combates en gran escala."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -99133,12 +100764,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Jacob Frank",
       "url": "https://es.wikipedia.org/wiki/Jacob_Frank",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Jacob Frank",
       "url": "https://en.wikipedia.org/wiki/Jacob_Frank",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Sabbatai Zevi",
+      "url": "https://en.wikipedia.org/wiki/Sabbatai_Zevi",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -99146,29 +100782,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tras Sabbatai Zeví, que se proclamó mesías en el siglo XVII y acabó convertido al islam, quedaron grupos de seguidores en Podolia y Galitzia entre finales del XVII y el XVIII. La fuente en inglés relaciona este misticismo con cambios sociales y económicos entre los judíos de Polonia, Lituania y Rutenia."
+     "titulo": "Sabbatai Zeví: de Esmirna al mesianismo",
+     "cuando": "1626 – 1665",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sabbatai Zeví nació en la ciudad otomana de Esmirna en 1626, según la tradición el día del ayuno de Tisha b'Av. Su familia era de judíos romaniotas de Patras; su padre, Mordejai, fue comerciante de aves y agente en Esmirna de una casa comercial inglesa. Estudió el Talmud en la yeshivá del rabino jefe de Esmirna y se sintió atraído por la cábala y por Isaac Luria; practicó el ascetismo y ejercicios cabalísticos de purificación.\n\nEn 1648 anunció a sus seguidores que era el mesías y pronunció el Tetragrámaton, algo reservado al sumo sacerdote. Sus pretensiones provocaron la excomunión y, hacia 1651 o 1654, su expulsión de Esmirna. Pasó por Constantinopla, Salónica y otros lugares hasta instalarse en El Cairo (1660–1662), donde se ganó el apoyo de Raphael Joseph Halabi, rico recaudador de impuestos y maestro de la ceca otomana. Hacia 1663 estaba en Jerusalén, donde ayunaba y recitaba salmos; la comunidad, acuciada por los fuertes impuestos otomanos, lo envió a pedir fondos a Halabi. En El Cairo se casó con Sarah, una huérfana judía polaca llegada de Livorno, y en Gaza conoció a Nathan de Gaza, que en 1665 anunció el comienzo de la era mesiánica para 1666 e impulsó su causa. En el otoño de 1665, en la sinagoga de Esmirna, Zeví se proclamó mesías entre toques de shofar; sus seguidores lo llamaron AMIRAH. El movimiento se extendió por Italia, Alemania y los Países Bajos y ganó a rabinos importantes."
+      }
+     ]
     },
     {
-     "titulo": "Jacob Frank",
-     "nivel": "hecho",
-     "texto": "Frank (1726-1791) se presentó como sucesor de Sabbatai Zeví, predicó la «purificación por la transgresión» y sus seguidores fueron acusados ante un tribunal rabínico (1756) de romper las normas morales. La comunidad judía los excomulgó. En 1759 negociaron con la jerarquía católica polaca y después se bautizaron en masa, conservando en secreto creencias propias."
+     "titulo": "La doctrina de la transgresión y la conversión de 1666",
+     "cuando": "1665 – 1676",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El núcleo de su enseñanza era que, en la era mesiánica, actos considerados pecaminosos se transforman en justos. De ahí la tendencia antinomista: Zeví y sus seguidores infringieron preceptos judíos, cambiaron ayunos como el 17 de Tamuz y el 9 de Ab en fiestas y celebraron su cumpleaños en lugar de la memoria de la destrucción del Templo. El artículo inglés precisa que no hay unanimidad: un estudio sostiene que Zeví no pretendía abolir toda la halajá, sino modificar aspectos concretos con justificación legal propia.\n\nA comienzos de 1666 marchó a Constantinopla; el gran visir ordenó detenerlo y lo mantuvo primero preso allí y luego en la fortaleza de Abidos. Los cuantiosos fondos de sus seguidores ricos le permitieron sostener en prisión casi un lujo real, y las noticias de sus milagros avivaron la espera mesiánica en la diáspora. En septiembre de 1666 el cabalista polaco Nehemías HaKohen lo visitó, lo declaró impostor y huyó a Constantinopla; llevado ante el sultán Mehmed IV, Zeví eligió convertirse al islam el 16 de septiembre de 1666 antes que morir. Fue agasajado con el título de efendi, un salario y un puesto de portero del sultán; Sarah y unas 300 familias de sus seguidores se hicieron musulmanas y pasaron a ser conocidos como dönme. Muchos partidarios siguieron creyendo en él e interpretaron la conversión como parte del plan mesiánico. Con los años perdió el favor, fue desterrado a Ulcinj en 1673 y murió en el aislamiento hacia el 17 de septiembre de 1676. Los dönme se mantuvieron como grupo de origen sabateo; el artículo inglés estima que en 2016 quizá unos 2000 creyentes vivían en Turquía."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Frank acabó en Offenbach, con el título de barón, viviendo como un noble gracias al dinero que le llevaban sus seguidores polacos y moravos. A su muerte le sucedió su hija Eva."
+     "titulo": "Los herederos en Polonia y la irrupción de Jacob Frank",
+     "cuando": "finales del siglo XVII – 1756",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El movimiento de Zeví dejó focos en la Europa oriental. Entre finales del siglo XVII y principios del XVIII hubo brotes de sabbateos en Podolia y Galicia, entonces Polonia y hoy Ucrania, que en espera de la gran revolución mesiánica infringían leyes y costumbres judías. El artículo inglés relaciona este misticismo con los cambios sociales y económicos de los judíos de Polonia, Lituania y Rutenia, y señala que los rabinos polacos intentaron sin éxito imponer el herem a la «herejía sabbateana» en la asamblea de Leópolis en 1722, porque era popular entre la naciente clase media judía.\n\nJacob Frank nació con el nombre de Jakub Lejbowicz hacia 1726 en Korolówka (Podolia), hijo de un sabbateo; su familia se trasladó a Czernowitz hacia 1730. Fue mercader viajero de tejidos y piedras preciosas, visitó territorios otomanos y tomó el apodo de Frank; conoció los centros sabbateanos de Salónica y Esmirna y trabó amistad con sus dirigentes. Se casó en 1752 y hacia 1755 reapareció en Podolia, reunió seguidores y empezó a predicar revelaciones que decía recibidas de los dönme de Salónica. Una reunión en Lanckorón acabó en escándalo, con la acusación de que sus partidarios danzaban alrededor de una mujer semidesnuda que representaba a la Shejiná. Los rabinos los denunciaron ante las autoridades en 1756 y un tribunal rabínico reunido en Satanów los acusó de quebrantar leyes fundamentales de moral y modestia; Frank tuvo que abandonar Podolia y sus seguidores fueron perseguidos y excomulgados por las autoridades judías."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, los sabateo-frankistas creen que el pecado acelera la llegada del Mesías y en la reencarnación, y su Mesías sería el anticristo en términos cristianos."
+     "titulo": "El mesías Frank: transgresión, conversión y bautismo en masa",
+     "cuando": "1757 – 1760",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En sus prédicas, Frank se presentó como sucesor directo de Sabbatai Zeví y de Otman Baba, afirmó recibir revelaciones del cielo y enseñó una «purificación por la transgresión»: según el artículo inglés, sostenía que la violación deliberada de las leyes morales era necesaria para apresurar la redención mesiánica, y sus ritos incluían supuestas orgías y actos incestuosos. El mismo artículo dice que se hacía adorar como parte de una trinidad y que se proclamó reencarnación de Sabbatai Zeví y del patriarca Jacob. Hacia 1757 se convirtió exteriormente al islam en territorio otomano, a imitación de Zeví.\n\nEn 1759 negoció con los altos representantes de la Iglesia católica polaca la conversión de su grupo. El primado Łubieński y el nuncio papal Nicholas Serra desconfiaban, pero el canónigo Mikulski, administrador de la diócesis de Lwów, convocó un debate en Lwów entre frankistas y rabinos. Los rabinos rechazaron con fuerza sus argumentos. Frank, ya en Lwów, animó a sus seguidores a dar el paso y estos se bautizaron solemnemente en las iglesias de la ciudad, con miembros de la nobleza polaca como padrinos; adoptaron los nombres de sus padrinos. Frank fue bautizado el 17 de septiembre de 1759 en Lwów y al día siguiente en Varsovia, apadrinado por el rey Augusto III, con el nombre de Józef. En un año se bautizaron más de 500 frankistas en Lwów y casi un millar al año siguiente; el artículo añade que hacia 1790 se registraban 26 000 judíos bautizados en Polonia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que, para los sabateo-frankistas, el pecado acelera la llegada del Mesías; en esa misma lectura creen también en la reencarnación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma interpretación sostiene que su Mesías sería el anticristo en términos cristianos."
+      }
+     ]
+    },
+    {
+     "titulo": "Trece años de prisión en Częstochowa y la corte de Brno",
+     "cuando": "1760 – 1786",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 6 de febrero de 1760 Frank fue detenido en Varsovia y entregado al tribunal eclesiástico acusado de herejía. Condenado, pasó trece años preso en el monasterio de Częstochowa. La prisión acrecentó su prestigio entre los suyos, que se establecieron cerca y mantuvieron correspondencia con él; en sus discursos y cartas hablaba de una religión futura que llamaba daas. En agosto de 1772, tras la primera partición de Polonia, lo liberó el general ruso Bibikov, que había ocupado Częstochowa.\n\nHasta 1786 vivió en Brno (Moravia), rodeado de seguidores y peregrinos llegados de Polonia; su hija Eva empezó a tener un papel importante en la secta y él mantuvo una guardia armada en su «corte». Según el artículo inglés, lo visitaron el futuro zar Pablo I y el emperador José II. Viajó con su hija a Viena y logró el favor de la corte: María Teresa lo veía como un propagador del cristianismo entre los judíos y se decía que José II se mostraba favorable a Eva. Una vez que lo consideraron ingobernable, se lo obligó a salir de Austria."
+      }
+     ]
+    },
+    {
+     "titulo": "Offenbach: el barón y su corte",
+     "cuando": "1786 – 1791",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se trasladó entonces a Offenbach del Meno (Alemania), donde asumió el título de barón de Offenbach y vivió como un noble acomodado en el castillo de Isenburg. Se sostenía con el dinero que le llevaban sus seguidores polacos y moravos, que peregrinaban con frecuencia a Offenbach.\n\nFrank murió en Offenbach el 10 de diciembre de 1791 (el texto inglés da también 1790 en un pasaje). Le sucedió al frente de la secta su hija Eva como «señora santa»; su fortuna decayó tras las guerras napoleónicas y murió en Offenbach en 1816. Algunos frankistas, como Moses Dobruška, fueron activos durante la Revolución francesa, y muchos vieron en Napoleón un mesías potencial. Los frankistas dispersos por Polonia y Bohemia acabaron emparentando con la nobleza y la clase media."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La idea de la transgresión como purificación aparece en las fuentes. La identificación con el anticristo es una lectura del autor. No se pudo leer el artículo sobre Sabbatai Zeví."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La identificación del Mesías sabateo-frankista con el anticristo cristiano no aparece en los artículos consultados: es una tesis de algunos autores que aquí queda sin confirmar. Tampoco describe la fuente una creencia general en la reencarnación; solo consta que Frank se proclamó reencarnación de Sabbatai Zeví y del patriarca Jacob."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo en español sobre Sabbatai Zeví no devolvió ningún extracto, de modo que su contenido no se ha podido comprobar. Tampoco hay acuerdo sobre hasta dónde llevó Zeví su antinomismo: frente a la imagen de una abolición general de la halajá, un estudio sostiene que solo buscaba cambios concretos con justificación legal. El lugar y el año de nacimiento de Frank son aproximados y varían según las fuentes; la cifra de 26 000 bautizados corresponde a judíos bautizados en Polonia, no necesariamente a frankistas."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -102232,12 +103924,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sitio de Játiva (1707)",
       "url": "https://es.wikipedia.org/wiki/Sitio_de_J%C3%A1tiva_(1707)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Játiva",
       "url": "https://es.wikipedia.org/wiki/J%C3%A1tiva",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Guerra de sucesión española",
@@ -102248,39 +103940,87 @@ window.CRONO = {
       "titulo": "elDiario.es: Felipe de Borbón, el rey de la infamia en Xàtiva",
       "url": "https://www.eldiario.es/comunitat-valenciana/felipe-borbon-rey-infamia-xativa_1_4845208.html",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Germanías",
+      "url": "https://es.wikipedia.org/wiki/German%C3%ADas",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "El contexto",
-     "nivel": "hecho",
-     "texto": "Játiva (Xàtiva), capital de la gobernación del Júcar, tomó partido por el archiduque Carlos en la Guerra de Sucesión y ya había sufrido un asedio en 1706. Tras la victoria borbónica de Almansa (25 de abril de 1707), Claude-François Bidal d’Asfeld avanzó hacia el sur del reino de Valencia."
+     "titulo": "Antecedentes: las Germanías, la Guerra de Sucesión y Játiva",
+     "cuando": "1519 – abril de 1707",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Játiva ya había sido escenario de la revuelta de las Germanías (1519-1522). Los agermanados tomaron su castillo el 14 de julio de 1521 y la ciudad, último núcleo sublevado del reino junto con Alcira, se rindió el 5 de diciembre de 1522.\n\nLa Guerra de Sucesión española enfrentó a Felipe de Anjou, proclamado rey como Felipe V, con el archiduque Carlos de Habsburgo, candidato de las potencias aliadas. En el Reino de Valencia los partidarios del archiduque, los maulets, se levantaron en 1705. Ese año Barcelona capituló ante los aliados el 9 de octubre, el archiduque entró en la ciudad el 22 de octubre y juró las constituciones catalanas el 7 de noviembre, con el nombre de Carlos III.\n\nJátiva, capital de la gobernación del Júcar y segunda ciudad del Reino de Valencia, tomó partido por el archiduque Carlos y sufrió en 1706 un asedio borbónico. El 25 de abril de 1707 la derrota austracista en la batalla de Almansa dejó el sur valenciano al alcance de Felipe V."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el sitio de 1522, el de las Germanías, sería el mismo que el de 1707, 185 años después. La misma lectura afirma que los Láscaris se instalaron en Játiva bajo la Orden de Montesa y que el capítulo del Toisón de Oro de 1519 precedió a las Cortes de 1705-1706, en las que se coronó a Carlos III. La versión oficial de la ficha separa ambos episodios y no ha contrastado la presencia de los Láscaris ni el sitio de 1522."
+      }
+     ]
+    },
+    {
+     "titulo": "La defensa de Játiva",
+     "cuando": "finales de abril – 8 de mayo de 1707",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras Almansa, las tropas borbónicas se dividieron en dos brazos: el del duque de Berwick avanzó hacia Valencia y el de Claude-François Bidal d'Asfeld hacia el sur, con Játiva, Gandía y Alcoy como objetivos.\n\nEl gobernador Onofre Assio, tras el paso de los derrotados por la ciudad, entendió que no había nada que hacer y era partidario de ofrecer la plaza sin resistencia. Los Jurados escribieron al virrey, conde de Corzana, que la voluntad popular era otra. Corzana destituyó a Assio y puso en su lugar al aragonés Miguel Purroi, que llegó hacia el 30 de abril y anunció que defendería la ciudad hasta las últimas consecuencias. Purroi reforzó las defensas, construyó barricadas, obstruyó las calles y encarceló en el castillo a los partidarios de los Borbones.\n\nLa defensa reunió unos 2000 hombres: milicias de Játiva y de la gobernación, voluntarios valencianos y catalanes —el capitán Josep Marco mandaba unos 400 miqueletes— y una guarnición inglesa. Frente a ellos, los borbónicos desplegaron entre 9000 y 11 000 soldados castellanos y franceses mandados por d'Asfeld y José Antonio de Chaves Osorio."
+      }
+     ]
     },
     {
      "titulo": "El asedio",
-     "nivel": "hecho",
-     "texto": "Entre 9.000 y 11.000 soldados franceses y castellanos, con D’Asfeld y José Antonio de Chaves, atacaron una ciudad defendida por unos 2.000 hombres al mando de Miguel Purroi y Josep Marco, con milicias locales, voluntarios valencianos y catalanes y una guarnición inglesa.\n\nLos atacantes abrieron brecha en la muralla, combatieron calle por calle y cercaron la ciudadela y el castillo. La capitulación del castillo permitió salir a los ingleses y a parte de los dirigentes austracistas hacia Cataluña."
+     "cuando": "mayo de 1707",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo sobre el asedio lo sitúa entre el 8 de mayo y el 6 de junio de 1707, mientras que el cronista borbónico José Manuel Miñana lo hace empezar el 3 de mayo en su «De bello rustico Valentino» (La Haya, 1752).\n\nD'Asfeld instaló su campamento extramuros, cavó trincheras frente a la muralla de poniente y bombardeó la ciudad. Viendo insuficiente la artillería, mandó traer cañones de Villena. También atacó el Calvario Alto, que dominaba la ciudad y el castillo y donde Purroi había apostado una guarnición; el asalto, dirigido por el valenciano borbónico Joan Martorell, fracasó y Martorell murió.\n\nCon los cañones de Villena se abrió brecha en la muralla, pero los defensores habían levantado detrás un segundo muro y un foso. D'Asfeld batió el adarve, pasó la brecha con la artillería por delante y dividió a los atacantes en dos columnas, la francesa a su mando y la castellana de Chaves, para avanzar calle por calle. Hubo combates duros en Santa Tecla, San Francisco, San Agustín y San Miguel; las milicias de Oliva resistieron en este último. Según Miñana, en San Agustín los franceses mataron a los religiosos y a las mujeres y niños refugiados en el templo. Los defensores se replegaron a la ciudadela."
+      }
+     ]
     },
     {
-     "titulo": "El castigo",
-     "nivel": "hecho",
-     "texto": "Después hubo saqueo y ejecuciones, salvo un grupo de unas 55 personas perdonadas por borbónicas; el resto de la población fue deportada a Castilla, y muchos murieron en el camino. Felipe V autorizó quemar la ciudad tras los informes de Berwick y D’Asfeld, y la rebautizó como San Felipe.\n\nLas Cortes de Cádiz le devolvieron el nombre en 1811. A los setabenses se les llama «socarrats» (chamuscados) y el retrato de Felipe V se exhibe boca abajo en recuerdo del episodio."
+     "titulo": "La rendición y la salida de los ingleses",
+     "cuando": "24 de mayo – 6 de junio de 1707",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cercada la ciudadela y sin comida suficiente, Purroi se opuso primero a rendirse e incluso amenazó con ahorcar a quienes lo propusieran, pero hacia el 24 de mayo pactó con d'Asfeld una capitulación para los habitantes. Las milicias, los miqueletes de Josep Marco, algunos nobles y mandos y Purroi se retiraron al castillo con la guarnición inglesa. Los vecinos que volvieron a sus casas confiando en lo pactado sufrieron robos y violencia de los soldados.\n\nDesde el Calvario Alto los borbónicos bombardearon el castillo. Los ingleses pidieron una tregua de 22 días mientras esperaban refuerzos que no llegaron y el 6 de junio se pactó la capitulación: ingleses, Purroi y algunos dirigentes austracistas podían salir hacia Cataluña. La noche anterior, Josep Marco, sus miqueletes y unos 200 setabenses habían escapado por la zona de Bixquert; otros austracistas salieron disfrazados de soldados ingleses y algunos fueron reconocidos y detenidos."
+      }
+     ]
     },
     {
-     "titulo": "Las fechas",
-     "nivel": "hecho",
-     "texto": "El artículo sobre el asedio lo sitúa entre el 8 de mayo y el 6 de junio de 1707, y recoge que el cronista borbónico Miñana lo hace empezar el 3 de mayo.\n\nSobre la quema, elDiario.es fecha el 19 de junio la orden de Felipe V de incendiar la ciudad, y ValenciaBonita sitúa los hechos entre el 19 y el 26 de junio. El artículo general sobre la guerra habla del 20."
+     "titulo": "El castigo ejemplar",
+     "cuando": "junio de 1707",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El duque de Berwick escribió que nunca había visto una resistencia como la de Játiva y que había ordenado a d'Asfeld destruirla entera para que sirviera de ejemplo y conducir a todos sus habitantes a La Mancha. Aunque había pactado una capitulación, d'Asfeld ordenó pasar a cuchillo a los defensores. Tras días de saqueo y ejecuciones reunió a la población en la ciudadela y se leyó una lista de unas 55 personas perdonadas por ser partidarias de los Borbones; el resto fue deportado a Castilla y muchos murieron en el camino.\n\nPoco después llegó la orden de quemar la ciudad, dada por Felipe V tras los informes de Berwick y d'Asfeld y ejecutada por el brigadier Chaves. La ficha oficial fecha el incendio el 19 de junio de 1707. Otras referencias recogidas en la ficha datan la orden el 19 de junio (elDiario.es), sitúan los hechos entre el 19 y el 26 (ValenciaBonita) o hablan del 20 (artículo general sobre la guerra). Felipe V cambió el nombre por el de San Felipe o Nueva Colonia de San Felipe. También fueron quemadas después otras ciudades que resistieron a los felipistas, como Villarreal, Ares del Maestre y Lérida.\n\nEl artículo de Játiva recoge la tradición de que la ciudad ardió durante un año entero, de donde vendría el apodo de «socarrats» («chamuscados») de los setabenses. Añade que hubo un proyecto para derribar gran parte del casco urbano y abrir calles nuevas, pero no se llevó a cabo por problemas técnicos y de propiedad."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los Láscaris se instalaron en Játiva (Orden de Montesa) y el sitio de 1522, el de las Germanías, sería el mismo que el de 1707, con 185 años de diferencia; el capítulo del Toisón de Oro de 1519 precedería a las Cortes de 1705-1706 en que se corona a Carlos III."
+     "titulo": "Qué vino después: el nombre y la memoria",
+     "cuando": "Siglo XVIII – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ciudad fue recuperándose a lo largo del siglo XVIII: en 1787 tenía ya 12 655 habitantes en el término municipal, aunque los terremotos de 1748 dañaron gravemente Santa Tecla y dejaron el castillo casi abandonado. Las Cortes de Cádiz le devolvieron el nombre en 1811, en la forma castellanizada Xátiva. En 1980 se restituyó oficialmente la forma valenciana Xàtiva, por decreto del Consejo de 7 de enero.\n\nEn el Museo del Almudín de Xàtiva se conserva un retrato de Felipe V colgado boca abajo como recuerdo del episodio."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no hay nada que identifique el episodio de 1707 con uno de 1522. No se ha consultado ninguna fuente sobre las Germanías en Játiva, así que la comparación entre los dos asedios está sin hacer.\n\nPendientes: la obra de Miñana, los estudios locales sobre la destrucción de 1707."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos consultados no identifican el episodio de 1707 con uno de 1522: tratan la revuelta de las Germanías y la Guerra de Sucesión como conflictos distintos. Tampoco confirman la instalación de los Láscaris en Játiva ni la relación entre el capítulo del Toisón de Oro de 1519 y las Cortes de 1705-1706. La versión oficial deja esos puntos sin contrastar y considera tesis la equiparación de los dos sitios.\n\nQuedan diferencias de fechas: el asedio se data entre el 8 de mayo y el 6 de junio, mientras Miñana lo hace empezar el 3 de mayo; la ficha oficial fecha el incendio el 19 de junio, pero el artículo de Játiva recoge la tradición de un año de fuego y el del asedio no fija el día. Tampoco se ha consultado la obra de Miñana ni los estudios locales sobre la destrucción de 1707."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -108544,7 +110284,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Orden de Montesa",
       "url": "https://es.wikipedia.org/wiki/Orden_de_Montesa",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Orden de Cristo",
@@ -108564,7 +110304,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Tratado de Tordesillas",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Tordesillas",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Reyes Católicos",
@@ -108575,24 +110315,81 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La Orden del Temple fue disuelta en 1312, lo que en la Corona de Aragón llevó a crear una orden militar propia."
+     "titulo": "Las órdenes militares que se dijeron herederas del Temple",
+     "cuando": "1307 – 1550",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden del Temple fue disuelta en 1312. El rey Felipe IV de Francia la había acusado en 1307 de crímenes y herejías, y bajo la presión del papa Clemente V muchos templarios fueron arrestados, torturados y ejecutados. En la Corona de Aragón, Jaime II no creyó las acusaciones, pero obedeció al papa; tras la disolución quiso crear una orden militar propia y envió a Vidal de Vilanova a negociar con Clemente V los bienes de templarios y hospitalarios en Valencia. El papa murió sin acuerdo, pero su sucesor, Juan XXII, aprobó en 1317 la Orden de Santa María de Montesa, una de las cuatro grandes órdenes militares españolas. Recibió los bienes de templarios y hospitalarios en Valencia, el rey le cedió el castillo y la villa de Montesa y la alquería de Vallada, y adoptó la regla del Císter. El 22 de julio de 1319 impuso el hábito al primer maestre, Guillem de Eril.\n\nEn Portugal, la Orden de Cristo se creó en 1319 con la aprobación del papa Juan XXII para recibir los bienes del Temple, suprimido en 1314. Se considera su sucesora, aunque quedó ligada a la Corona portuguesa y abandonó la regla templaria. La Orden de la Espuela de Oro se atribuye vagamente a Constantino. De la Sagrada Orden Militar Constantiniana de San Jorge se dice también que se remonta a Constantino, origen que la Wikipedia llama leyenda, y fue reconocida por el papa Julio III en 1550."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Jaime II fundó la Orden de Montesa en 1317, entre otras razones para evitar que creciera el Hospital, y negoció con Clemente V sobre los bienes templarios. El Tratado de Tordesillas, firmado el 7 de junio de 1494, repartió las tierras descubiertas entre Castilla y Portugal por un meridiano a 370 leguas al oeste de Cabo Verde. La Orden de la Espuela de Oro se atribuye vagamente a Constantino."
+     "titulo": "Antes del tratado: Alcáçovas, Colón y las bulas",
+     "cuando": "1479 – 1493",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Tratado de Alcáçovas, firmado el 4 de septiembre de 1479 entre Isabel de Castilla y Fernando de Aragón y el rey Alfonso V de Portugal, selló la paz de la guerra de sucesión castellana y repartió áreas del Atlántico: Castilla recibió las islas Canarias, mientras Portugal vio reconocido su dominio sobre Madeira, Azores y Cabo Verde, Guinea y la costa africana. En 1492 los Reyes Católicos autorizaron a Cristóbal Colón a navegar hacia el oeste; la expedición llegó a la isla de Guanahani el 12 de octubre. Al regresar, Colón hizo escala en las Azores y el 4 de marzo de 1493 recaló en Lisboa, donde fue interrogado por Juan II. El rey portugués reclamó enseguida la pertenencia de las tierras nuevas por el Tratado de Alcáçovas, y los castellanos lo negaron aduciendo que la navegación se había hecho siempre al oeste, «y no al sur de Canarias»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Para afirmar su soberanía sobre lo hallado, Isabel y Fernando pidieron ayuda al papa Alejandro VI, que emitió entre mayo y septiembre de 1493 cuatro bulas, las Alejandrinas: las dos Inter caetera, Eximiae devotionis y Dudum siquidem. Establecían que pertenecían a Castilla las tierras y mares al oeste de un meridiano a 100 leguas al oeste de las Azores y Cabo Verde, con excomunión para quien lo cruzase sin autorización de los reyes de Castilla. Portugal quedaba en la práctica excluido de las empresas americanas. Juan II ordenó aprestar una escuadra y retuvo a dos pilotos portugueses que habían vuelto de las Indias, aunque suspendió la expedición al recibir a un emisario de los Reyes Católicos que le pedía enviar embajadores a Barcelona."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Montesa y la Orden de Cristo nacen del Tratado de Tordesillas, datado en 1679 y no en 1494, como herederas imperiales del Temple, y la Espuela de Oro reflejaría la orden Constantiniana."
+     "titulo": "La negociación y la firma en Tordesillas",
+     "cuando": "1493 – 1494",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las delegaciones de ambas monarquías negociaron durante varios meses en Tordesillas. Según el cronista portugués García de Resende, Juan II tenía una red de espionaje formada por personas cercanas a los Reyes Católicos y un sistema de correos a caballo que llevaba las noticias a Lisboa; sus embajadores recibían informes secretos sobre la posición castellana e instrucciones directas del rey. El acuerdo se firmó el 7 de junio de 1494. Por los Reyes Católicos firmaron Enrique Enríquez de Quiñones, mayordomo mayor, Gutierre de Cárdenas, comendador mayor de la Orden de Santiago y contador real, y el doctor Rodrigo Maldonado; por Portugal, Ruy de Sousa, su hijo Juan de Sousa y el magistrado Arias de Almadana. Se fijó un plazo de cien días para ratificarlo: los Reyes Católicos lo refrendaron el 2 de julio de 1494 en Arévalo y Juan II el 5 de septiembre en Setúbal.\n\nEl tratado pedía la confirmación de la Santa Sede, pero estipulaba que ninguna parte podía quedar dispensada de cumplirlo alegando un «motu proprio» papal. Alejandro VI nunca lo confirmó; lo hizo Julio II en 1506 con la bula Ea quae pro bono pacis. Los originales se conservan en el Archivo General de Indias de Sevilla y en la Torre do Tombo de Lisboa, y la Unesco lo inscribió en 2007 en el Registro de la Memoria del Mundo. El historiador Ramón Menéndez Pidal lo calificó como el primer tratado moderno de la historia europea, porque junto a los diplomáticos había dos grupos de peritos que asesoraban técnicamente."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se repartió y cómo se dibujó la línea",
+     "cuando": "1494 – 1529",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tratado sustituyó la línea de las bulas por otra de polo a polo situada a 370 leguas (unos 2062 km) al oeste de las islas de Cabo Verde: lo situado al oeste era de Castilla y lo situado al este, de Portugal. En la práctica garantizaba a Portugal que Castilla no interferiría en su ruta del cabo de Buena Esperanza, y a Castilla que Portugal no lo haría en las recién descubiertas Antillas. El extremo oriental de Sudamérica, Brasil, quedó del lado portugués, lo que permitió reclamarlo cuando Pedro Álvares Cabral llegó a esas costas en 1500. Ese mismo 7 de junio se firmó otro tratado en Tordesillas: una veda de tres años para que los españoles no pescaran entre el cabo Bojador y el Río de Oro, y la delimitación de las zonas de influencia en el Reino de Fez.\n\nEl texto no decía en grados dónde caía la línea, ni cuántas leguas entraban en un grado, ni desde qué isla de Cabo Verde contarlas; remitía esos puntos a una expedición conjunta de expertos que nunca se celebró. Los navegantes no se ponían de acuerdo sobre las leguas por grado y la longitud en el mar era muy imprecisa. La línea nunca se demarcó y cada parte interpretó el tratado a su conveniencia. En 1524, la junta de Badajoz y Elvas que debía resolver la disputa por las Molucas terminó sin acuerdo, y el Tratado de Zaragoza, firmado el 22 de abril de 1529 por Carlos I y Juan III, fijó las esferas de España y Portugal a 297,5 leguas al este de las Molucas, cerca del meridiano 135° E."
+      }
+     ]
+    },
+    {
+     "titulo": "Infracciones, unión de coronas y abandono del tratado",
+     "cuando": "1532 – 1777",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Portugal transgredió la línea al avanzar hacia el oeste y el sur de Sudamérica antes de 1750, amparándose en la dificultad de fijar longitudes. En 1532 Juan III creó las capitanías hereditarias de Brasil y en algunos mapas portugueses la boca del Río de la Plata o el estrecho de Magallanes aparecían al este de Tordesillas. Entre 1580 y 1640, con la unión dinástica bajo la Casa de Austria, el tratado dejó de tener sentido legal durante sesenta años: los portugueses pudieron establecerse y penetrar más allá del meridiano y, al independizarse en 1640, retuvieron lo ocupado. El Tratado de Madrid de 1750 anuló Tordesillas; el de El Pardo de 1761 lo restableció, y el de San Ildefonso del 1 de octubre de 1777 lo abandonó definitivamente."
+      }
+     ]
+    },
+    {
+     "titulo": "La cronología alternativa que lo fecha en 1679",
+     "cuando": "1679 – 1697 (lectura alternativa)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha explica que 1679 no figura en ninguna fuente de historia convencional: está 185 años desplazada respecto a la fecha oficial de 1494 y pertenece a la «Nueva Cronología» que no acepta la historiografía académica. Las fechas entre paréntesis de esa lectura salen de desplazar 185 años o un múltiplo, de modo que 1687 y 1689 son 370 años más que 1317 y 1319."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Tratado de Tordesillas se firmó en 1679 y no en 1494, y que de él surgieron como herederas imperiales del Temple, en Aragón y en Portugal, la Orden de Montesa (1687, es decir, 1317) y la Orden de Cristo (1689, es decir, 1319). La misma lectura sostiene que la Orden de la Espuela de Oro reflejaría a la Orden Constantiniana de San Jorge (1697). Esto choca con la versión oficial, que sitúa Montesa en 1317 y Cristo en 1319, unos 175 a 180 años antes del tratado de 1494."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El vínculo de Montesa con la disolución del Temple consta y es anterior en casi dos siglos a Tordesillas. En lo buscado no aparece nada que apoye la datación en 1679."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes consultadas no apoyan la fecha de 1679. La relación de Montesa con la disolución del Temple consta y es anterior en casi dos siglos a Tordesillas. Que estas órdenes fueran «herederas imperiales» del Temple, o que la Espuela de Oro «reflejara» a la Constantiniana, es una interpretación que no aparece en los artículos leídos. Tampoco se sabe dónde pasaba exactamente la línea, porque nunca llegó a demarcarse."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -110982,17 +112779,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Unión Protestante",
       "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Protestante",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Protestant Union",
       "url": "https://en.wikipedia.org/wiki/Protestant_Union",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Paolo Sarpi",
       "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (de): Christoph von Dohna",
@@ -111016,29 +112813,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En 1607 el emperador Rodolfo II y Maximiliano de Baviera restablecieron el catolicismo en Donauwörth, y en 1608 la mayoría de la Dieta quiso condicionar la renovación de la Paz de Augsburgo a devolver los bienes eclesiásticos apropiados desde 1552."
+     "titulo": "Antecedentes: la Paz de Augsburgo y el pleito por los bienes de la Iglesia",
+     "cuando": "1555 – 1607",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Paz de Augsburgo, firmada el 25 de septiembre de 1555 entre Carlos V y los príncipes luteranos, dio a los príncipes católicos y luteranos la libertad de decidir la religión de su respectivo territorio, pero no dio esa protección a los príncipes calvinistas. El choque que llevó a la Unión tuvo un fondo material: quién se quedaba con las propiedades de la Iglesia secularizadas desde 1552.\n\nEn 1607 el emperador Rodolfo II y el duque Maximiliano I de Baviera restablecieron el catolicismo en Donauwörth. En 1608 una mayoría de la Dieta Imperial decidió que la renovación de la Paz de Augsburgo debiera condicionarse a la devolución de todos los territorios eclesiásticos apropiados desde 1552."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 14 de mayo de 1608 Federico IV del Palatinado formó la Unión Protestante, con estados calvinistas y luteranos y varias ciudades libres. En 1609 los católicos respondieron con la Liga, encabezada por Maximiliano de Baviera. La Unión, debilitada por la ausencia de príncipes como el elector de Sajonia, no apoyó a Federico V en Bohemia, pactó la neutralidad con la Liga y se disolvió en 1621."
+     "titulo": "La Unión Protestante: quién la formó y cómo se sostenía",
+     "cuando": "1608",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 14 de mayo de 1608 los príncipes protestantes se reunieron en Auhausen, cerca de Nördlingen, y formaron bajo el liderazgo de Federico IV del Palatinado una coalición de Estados protestantes para defender los derechos, las tierras y la seguridad de cada miembro. Se llamó Unión Protestante, también Unión Evangélica, Unión de Auhausen, Unión alemana o Partido Acción Protestante. Reunió a Estados calvinistas y luteranos. Según la versión oficial, Cristián de Anhalt fue su principal impulsor.\n\nLa integraban el Palatinado, Palatinado-Neoburgo (que la abandonó en 1614 por la conversión al catolicismo de Wolfgang Guillermo), Wurtemberg, Baden-Durlach, Ansbach, Bayreuth, Anhalt, Zweibrücken, Oettingen, Hesse-Kassel, Brandeburgo y las ciudades libres de Ulm, Estrasburgo, Núremberg, Rothenburg, Windsheim, Schweinfurt, Weissenburg, Nördlingen, Schwäbisch Hall, Heilbronn, Memmingen, Kempten, Landau, Worms, Espira, Aalen y Giengen.\n\nSus directrices obligaban a cada miembro a guardar buena fe con el orden, los herederos, la tierra y la gente, y a no entrar en otra alianza; a mantener correspondencia secreta sobre los asuntos peligrosos; a darse consejo fiel; a defender las libertades y jurisdicciones de los electores y Estados ante las asambleas imperiales; a no atacarse en libros ni púlpitos, dejando a salvo el derecho de disputa teológica; y a socorrer con todos los recursos de la Unión al miembro que fuera atacado.\n\nNació debilitada: no participaron gobernantes protestantes poderosos, en particular el elector de Sajonia, y hubo luchas internas entre sus miembros luteranos y calvinistas."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El choque tenía un fondo material: quién conservaba las propiedades de la Iglesia secularizadas desde 1552."
+     "titulo": "La respuesta católica y las cartas de Sarpi",
+     "cuando": "1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1609 los católicos respondieron con la Liga Católica, encabezada por el duque Maximiliano de Baviera. La Unión Protestante lucharía contra ella en la Guerra de los Treinta Años, pero era militarmente inferior.\n\nEn otro frente, consta que Paolo Sarpi, fraile servita y consejero teológico y canónico de la República de Venecia durante el entredicho papal, mantuvo correspondencia con Christoph von Dohna, enviado a Venecia de Cristián de Anhalt. En esas cartas Sarpi hablaba de sus creencias íntimas y de su actitud ante la misa. El artículo sobre Sarpi añade que entre sus corresponsales estuvieron Francis Bacon y William Harvey y que se conservan unas 430 cartas suyas. No se ha comprobado correspondencia directa entre Sarpi y Anhalt."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1875 se halló correspondencia entre Paolo Sarpi y Cristián de Anhalt, organizador de la Unión Protestante de 1608, y que al año siguiente se formó la Liga Católica de Maximiliano de Baviera. La afirmación sobre las cartas choca con la versión oficial: lo que consta es la correspondencia de Sarpi con Christoph von Dohna, enviado de Anhalt a Venecia, no una correspondencia directa con Anhalt, y los artículos leídos hoy no recogen el hallazgo de 1875. La fecha de la Liga coincide: se formó en 1609, un año después de la Unión."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, en 1875 se halló correspondencia entre Sarpi y Cristián de Anhalt, organizador de la Unión, y al año siguiente se formó la Liga de Maximiliano."
+     "titulo": "La guerra, la neutralidad de Ulm y la disolución",
+     "cuando": "1610 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1610 la Unión intervino en la guerra de sucesión de Jülich. En 1618 comenzó la Guerra de los Treinta Años con la revuelta de Bohemia. En 1619 su líder, Federico V del Palatinado, elector desde 1610, aceptó la corona de Bohemia en oposición al emperador Fernando II. El 3 de julio de 1620 la Unión Protestante firmó el Tratado de Ulm: se declaró neutral y se negó a apoyar a Federico V.\n\nEn enero de 1621 Fernando II impuso la prohibición imperial a Federico V y trasladó a Maximiliano su derecho a elegir emperador; el Palatinado electoral perdió además el Alto Palatinado en favor de Baviera. La Unión se reunió en Heilbronn en febrero y protestó formalmente por esas acciones. El emperador hizo caso omiso y ordenó a la Unión que disolviera su ejército; los miembros cumplieron bajo el acuerdo de Maguncia y el 14 de mayo de 1621 la Unión se disolvió formalmente."
+      }
+     ]
+    },
+    {
+     "titulo": "Después: la Liga de Heilbronn",
+     "cuando": "1632 – 1633",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una unión distinta y sin conexión con la anterior surgió el 23 de abril de 1633, tras la batalla de Lützen de 1632: la Liga de Heilbronn. Agrupó a algunos Estados protestantes del oeste, el centro y el sur de Alemania y luchó contra el Sacro Imperio Romano Germánico bajo la dirección de Suecia y Francia, que también formaban parte de ella."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La Unión y la Liga constan. Sarpi se carteó con Christoph von Dohna, enviado de Anhalt a Venecia en 1608. En lo leído no aparecen cartas directas con Anhalt ni el hallazgo de 1875. La bibliografía de Treccani sobre Sarpi recoge un estudio de Boris Ulianich (1976) sobre Anhalt y Sarpi, que no se ha leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La Unión Protestante y la Liga Católica constan, y también la correspondencia de Sarpi con Christoph von Dohna, enviado de Anhalt a Venecia en 1608. En lo leído hoy no aparecen cartas directas entre Sarpi y Anhalt ni noticia del hallazgo de 1875. La bibliografía de Treccani sobre Sarpi que recoge la ficha incluye un estudio de Boris Ulianich (1976) sobre Anhalt y Sarpi, que no se ha leído: queda por comprobar si sostiene esa correspondencia."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -112801,22 +114636,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Colonial colleges",
       "url": "https://en.wikipedia.org/wiki/Colonial_colleges",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Harvard University",
       "url": "https://en.wikipedia.org/wiki/Harvard_University",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Yale University",
       "url": "https://en.wikipedia.org/wiki/Yale_University",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Columbia University",
       "url": "https://en.wikipedia.org/wiki/Columbia_University",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -112830,24 +114665,69 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Las universidades coloniales de lo que hoy es EE. UU. son las nueve creadas antes de la independencia, y las únicas con antiguos alumnos que participaron en ella."
+     "titulo": "Las nueve universidades coloniales",
+     "cuando": "1629 – 1776",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las universidades coloniales son las nueve instituciones de educación superior fundadas en las Trece Colonias antes de la independencia de Estados Unidos. Son las únicas universidades estadounidenses con antiguos alumnos que participaron en la Revolución y en la fundación del país, y se las estudia como grupo por su influencia en la historia de Estados Unidos.\n\nLas nueve nacieron como instituciones privadas. Dos pasaron después a ser públicas: el College of William & Mary en 1906 y la Universidad de Rutgers en 1945. Las otras siete son miembros de la Ivy League y siguen siendo privadas: Harvard, Yale, Princeton, Columbia, Penn, Brown y Dartmouth.\n\nSiete de las nueve empezaron como instituciones de educación superior; las otras dos surgieron de escuelas preparatorias. La Universidad de Pensilvania funciona desde 1751 como Academia de Filadelfia, escuela secundaria fundada por Benjamin Franklin, y añadió enseñanza superior en 1755 tras recibir la carta del College of Philadelphia. Dartmouth comenzó en 1768 como departamento colegiado de la Moor's Charity School, escuela secundaria fundada en 1754 por Eleazar Wheelock, y fecha su fundación en 1769, cuando recibió su carta colegiada."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Harvard se fundó en 1636 por la Corte General de la colonia de la bahía de Massachusetts, el órgano legislativo local, y en 1650 recibió carta su corporación de gobierno. Las nueve nacieron como instituciones privadas; dos pasaron a ser públicas en el siglo XX y las otras siete, entre ellas Harvard, Yale y Columbia, siguen siendo privadas."
+     "titulo": "Harvard: la autorización de la legislatura colonial",
+     "cuando": "1636 – 1650",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Harvard fue fundada en 1636 por un voto de la Corte General de la colonia de la bahía de Massachusetts, el órgano legislativo local, y es la institución de educación superior más antigua de Estados Unidos. Su primer director, Nathaniel Eaton, tomó el cargo al año siguiente. En 1638, al morir, el clérigo puritano John Harvard le legó 780 libras y una biblioteca de unos 320 volúmenes; al año siguiente la escuela tomó el nombre de Harvard College.\n\nEn sus primeros años formó a muchos ministros congregacionales con un plan de estudios clásico basado en el modelo de la Universidad de Cambridge. Aunque nunca se afilió formalmente a una confesión protestante, su currículo se ajustó a los principios del puritanismo hasta su paulatina secularización en el siglo XVIII. En 1650 se concedió la carta de la Harvard Corporation, su órgano de gobierno. En 1780 la Constitución de Massachusetts la llamó universidad. La Wikipedia inglesa la describe hoy como una universidad privada de la Ivy League, con una enorme riqueza y una de las más prestigiosas del mundo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta a Harvard entre las universidades nacidas de una carta real, con una de Massachusetts de 1629 y la de 1650. Los artículos leídos no mencionan ninguna carta real de 1629 para Harvard: dicen que la fundó la legislatura colonial en 1636 y que la carta de 1650 fue la de su corporación de gobierno."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Yale, Harvard y Columbia nacieron de cartas reales y son técnicamente propiedad de la Corona, que recluta allí a sus agentes."
+     "titulo": "Yale: la fundación de los clérigos de Connecticut",
+     "cuando": "1701 – 1718",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Yale fue fundada en 1701, es la tercera institución de educación superior más antigua de Estados Unidos y una de las nueve universidades coloniales con carta antes de la Revolución. La Wikipedia inglesa traza sus orígenes a la «An Act for Liberty to Erect a Collegiate School», una ley aprobada en New Haven por la Corte General de la Colonia de Connecticut el 9 de octubre de 1701, que describe como una carta proyectada. La ley buscaba crear una institución para educar a ministros y a líderes laicos.\n\nLa escuela nació como Collegiate School. Poco después, diez clérigos congregacionales, todos antiguos alumnos de Harvard, se reunieron en el estudio del reverendo Samuel Russell, en Branford, para donar libros con los que formar la biblioteca. El grupo, dirigido por James Pierpont, es conocido como los «Fundadores». El primer rector, Abraham Pierson, abrió la escuela en su casa de Killingworth y es considerado su primer presidente. En 1702 Nathaniel Chauncey obtuvo el primer título, tras un examen oral. El colegio se trasladó a Saybrook en 1707 y a New Haven en 1716.\n\nEn 1718 Cotton Mather pidió dinero al comerciante nacido en Boston Elihu Yale, que había hecho fortuna en Madrás trabajando para la Compañía Británica de las Indias Orientales. Yale donó nueve fardos de mercancías que se vendieron por más de 560 libras, y Mather propuso que la escuela se llamara Yale College."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura cuenta a Yale entre las universidades fundadas por carta real, la de Connecticut de 1701. El artículo leído describe esa norma como una ley de la Corte General de la colonia, no de la Corona."
+      }
+     ]
+    },
+    {
+     "titulo": "Columbia: King's College por carta real de Jorge II",
+     "cuando": "1754 – 1787",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Columbia se estableció en 1754 como King's College, mediante carta real de Jorge II de Gran Bretaña, en terrenos de la Iglesia de la Trinidad en Manhattan. Es la institución de educación superior más antigua de Nueva York y la quinta de Estados Unidos. Las clases empezaron en julio de 1754 bajo su primer presidente, Samuel Johnson, y el colegio se fundó oficialmente el 31 de octubre de 1754.\n\nEn 1763 le sucedió en la presidencia Myles Cooper, graduado de Oxford y tory convencido. Al estallar la guerra de Independencia, en 1776, la enseñanza se interrumpió durante ocho años; la biblioteca fue saqueada y su único edificio fue requisado como cuartel y hospital, primero por las fuerzas estadounidenses y después por las británicas. El 1 de mayo de 1784 la legislatura de Nueva York la renombró Columbia College; en abril de 1787 adoptó una nueva carta que daba el poder a un consejo privado de 24 fideicomisarios. En 1896 el campus tomó el nombre de Columbia University. La Wikipedia inglesa la describe hoy como una universidad privada de la Ivy League."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Columbia también nació de una carta real; el artículo leído lo confirma: la carta real de Jorge II de 1754."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que Harvard, Yale y Columbia son técnicamente propiedad de la Corona británica, que recluta allí a sus «agentes». Ninguna de las fuentes leídas hoy respalda esa propiedad ni esa red de reclutamiento. La ficha oficial señala que las tres son hoy universidades privadas sin dependencia de la Corona británica, y el artículo de Columbia indica que desde 1787 se rige por un consejo privado de fideicomisarios."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Harvard fue autorizada por el legislativo colonial. Según la versión oficial, Columbia sí tuvo carta real en 1754, como King's College. En lo buscado no aparece propiedad de la Corona británica."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído hoy ningún documento que llame «carta real» a la autorización de Massachusetts de 1629 ni a la ley de Connecticut de 1701; las wikipedias consultadas solo atribuyen carta real a Columbia, la de Jorge II en 1754. Ninguna fuente leída menciona que universidades como Harvard, Yale o Columbia sean propiedad de la Corona británica ni que recluten «agentes» para ella. Tampoco consta de dónde procede esa lectura ni cuándo empezó a difundirse."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -113426,17 +115306,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Variolation",
       "url": "https://en.wikipedia.org/wiki/Variolation",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Lady Mary Wortley Montagu",
       "url": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Variolización",
       "url": "https://es.wikipedia.org/wiki/Variolizaci%C3%B3n",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Edward Jenner",
@@ -113459,39 +115339,89 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "En qué consistía",
-     "nivel": "hecho",
-     "texto": "La variolización ponía en rasguños de la piel costras molidas o líquido de las pústulas de un enfermo de viruela, buscando una forma leve que dejara inmunidad. Moría entre el 1 y el 2 % de los inoculados, frente a cerca del 30 % de quienes cogían la viruela de forma natural, y el paciente se recuperaba en dos a cuatro semanas. Podía contagiar a otros."
+     "titulo": "Qué era y de dónde venía",
+     "cuando": "Siglos XI – 1714",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La variolización, inoculación de la viruela o variolación consistía en introducir en rasguños superficiales de la piel costras molidas o líquido de las pústulas de un enfermo de viruela, para provocar una infección leve que dejara inmunidad. Moría entre el 1 y el 2 % de los inoculados, frente a cerca del 30 % de quienes cogían la viruela de forma natural. Las pústulas aparecían y remitían en unas dos a cuatro semanas, y el inoculado podía contagiar a otros.\n\nEl uso más antiguo documentado es el chino: desde el siglo XVI y, según algunas fuentes, desde el XI, se soplaba por la nariz polvo de costras secas. El emperador Kangxi lo aprobó e hizo inocular a sus hijos y a sus tropas. También se practicaba en la India, en África y en Oriente Próximo. En la India hay relatos del siglo XVIII sobre su gran antigüedad, pero están discutidos: no se ha encontrado el texto antiguo que los respalde. En Gales, unas cartas de médicos de 1722 indican su uso desde hacia 1600 cerca del puerto de Haverfordwest. En Turquía se practicaba desde el siglo XVI y en Constantinopla la administraban sobre todo mujeres mayores con experiencia; allí se valoraba porque protegía a las esclavas caucásicas de las marcas que dejaba la enfermedad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1700 la Royal Society de Londres recibió dos informes sobre la práctica china, uno de Martin Lister y otro del médico Clopton Havers, y no hizo nada. El médico Emmanuel Timoni describió el método que había visto en Constantinopla en una carta que se publicó en las «Philosophical Transactions» en 1714 y se leyó ante la Royal Society; el también griego Iacob Pylarino lo dio a conocer por esos años. En Boston, el pastor Cotton Mather conoció la operación por Onésimo, un esclavo africano, y en 1714 leyó el artículo de Timoni."
+      }
+     ]
     },
     {
-     "titulo": "Un método mucho más antiguo",
-     "nivel": "hecho",
-     "texto": "Su uso más antiguo documentado es chino: desde el siglo XVI, y según algunas fuentes desde el XI, se soplaba polvo de costras por la nariz; el emperador Kangxi lo hizo aplicar a sus hijos y a sus tropas. Se practicaba también en África y Oriente Próximo; en Gales consta desde hacia 1600. Los relatos que la sitúan en la India en tiempos antiguos están discutidos."
+     "titulo": "Lady Montagu: de Constantinopla a Londres",
+     "cuando": "1713 – 1721",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lady Mary Wortley Montagu nació en 1689, hija del duque de Kingston. Su hermano murió de viruela en 1713 y ella la contrajo en 1715: sobrevivió, pero le quedaron cicatrices en la cara. En 1716 acompañó a su marido, Edward Wortley Montagu, nombrado embajador británico ante la Sublime Puerta, a Viena y luego a Adrianópolis y Constantinopla.\n\nEn abril de 1717 escribió desde el Imperio otomano a su amiga Sarah Chiswell una carta en la que describía la inoculación que practicaban allí mujeres mayores. En marzo de 1718 hizo inocular en la embajada a su hijo Edward, de casi cinco años, con ayuda del cirujano de la embajada, Charles Maitland. El niño fue el primer inglés en someterse a la operación. Ese año nació su hija Mary y la familia regresó a Londres."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1721, durante una epidemia de viruela en Inglaterra, Maitland inoculó a su propia hija, de cuatro años, en presencia de médicos de la corte. Fue la primera operación de ese tipo realizada en Inglaterra. Montagu la publicitó, pero se encontró con una gran resistencia de la medicina establecida, que veía la técnica como un remedio popular."
+      }
+     ]
     },
     {
-     "titulo": "Las primeras noticias en Londres",
-     "nivel": "hecho",
-     "texto": "En 1700 la Royal Society recibió dos informes sobre la práctica china y no hizo nada. El médico Emmanuel Timoni, que la había visto en Constantinopla, envió una descripción detallada que se publicó en las «Philosophical Transactions» en 1714; también la dio a conocer otro médico, Pylarino. En Boston, el pastor Cotton Mather la conoció por Onésimo, un africano."
+     "titulo": "La prueba de Newgate y la corte",
+     "cuando": "1721 – 1722",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1721 Maitland propuso probar la inoculación con presos de la cárcel de Newgate condenados a muerte, a cambio de la libertad si sobrevivían. Un artículo habla de seis presos y otro de siete. Todos sobrevivieron y quedaron libres; después se les expuso a la viruela. El experimento fue un éxito y atrajo la atención de la familia real.\n\nMontagu convenció a Carolina de Ansbach, princesa de Gales, para que probara el tratamiento. En abril de 1722 el cirujano Claudius Amyand inoculó con éxito a sus hijas Amelia y Carolina. En septiembre de 1722 Montagu publicó con seudónimo un artículo que describía la inoculación y la defendía frente al miedo general. Otras casas reales siguieron el ejemplo: en 1768 Catalina la Grande de Rusia se hizo inocular con su hijo Pablo."
+      }
+     ]
     },
     {
-     "titulo": "Lady Montagu",
-     "nivel": "hecho",
-     "texto": "Mary Wortley Montagu (nacida en 1689), esposa del embajador británico ante el Imperio otomano, había perdido un hermano por la viruela en 1713 y quedó marcada por ella en 1715. En abril de 1717 describió en una carta la inoculación que practicaban mujeres mayores, y en marzo de 1718 hizo inocular allí a su hijo, de casi cinco años, con ayuda del cirujano de la embajada, Charles Maitland.\n\nYa en Londres, en la epidemia de 1721, Maitland inoculó a su hija. En agosto se ofreció la prueba a presos de Newgate condenados a muerte a cambio de la libertad; todos sobrevivieron (un artículo cuenta seis y otro siete). En 1722 se inoculó a dos hijas de la princesa de Gales, Carolina, y Montagu publicó con seudónimo un artículo en su defensa. Encontró fuerte resistencia médica por tratarse de un remedio popular."
+     "titulo": "Médicos, negocio y extensión",
+     "cuando": "1721 – 1796",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La inoculación se consolidó como tratamiento médico en Inglaterra. Parte de su éxito se apoyó en la observación estadística, que la mostraba más segura que la viruela natural, reforzada por la suposición de que protegía de por vida. En 1738 se incluyó en la segunda edición de la «Cyclopædia» de Chambers y en 1754 recibió el respaldo del Real Colegio de Médicos; Inglaterra llegó a ser el centro internacional de la práctica.\n\nLos médicos intentaron monopolizar un remedio sencillo convenciendo al público de que solo un profesional podía aplicarlo. Empezaron a sangrar antes al paciente, a menudo hasta hacerle desmayar, y a preferir incisiones profundas, lo que también disuadía a los aficionados."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La familia Sutton, cirujanos de Suffolk, revolucionó la práctica. El patriarca, Robert Sutton, tras un fracaso en uno de sus hijos en 1757, buscó un método más suave; hacia 1762 anunciaba «Un nuevo método de inocular la viruela». Lo mantuvo en secreto y solo lo compartió con sus tres hijos. Su método consistía en un rasguño superficial, en elegir donantes con casos leves y en no sangrar ni purgar. Crearon una red de casas de inoculación y clínicas y ofrecieron franquicias a otros inoculadores a cambio de parte de los beneficios, con la condición de no revelar el secreto. En 1770 decían haber tratado a más de 300.000 personas. Daniel Sutton, el hijo mayor, reveló el secreto en su libro «The Inoculator», publicado en 1796."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Boston, el cirujano Zabdiel Boylston, apoyado por Cotton Mather, inoculó a 300 pacientes con seis muertes, frente a 1000 muertes entre 6000 enfermos de viruela natural; viajó a Londres en 1724 y fue elegido miembro de la Royal Society en 1726. En 1775 George Washington ordenó inocular al Ejército Continental.\n\nEn Rusia, Thomas Dimsdale inoculó en 1769 a Catalina la Grande, a su hijo de catorce años y a más de 140 personas de la corte. Fue nombrado barón y recibió 10.000 libras, 2000 para gastos y una renta anual de 500; la zarina había dispuesto relevos de caballos para huir si el resultado era malo. En Francia, una epidemia de viruela en París en 1752 que casi mató al heredero del trono hizo que la práctica se aceptara al verlo inoculado."
+      }
+     ]
     },
     {
-     "titulo": "Riesgos y negocio",
-     "nivel": "hecho",
-     "texto": "Hubo muertes y complicaciones; en 1783 murió por ella el príncipe Octavio, hijo de Jorge III. Los médicos tendieron a reservarse una técnica sencilla, añadiendo sangrías y cortes profundos. La familia Sutton, desde Suffolk, ideó hacia 1762 un método más suave que mantuvo en secreto y explotó con una red de casas de inoculación y franquicias a cambio de parte de los beneficios; en 1770 decían haber tratado a más de 300.000 personas. Daniel Sutton publicó el secreto en 1796.\n\nLa vacuna de Jenner la fue sustituyendo, y en 1840 el Gobierno británico la prohibió."
+     "titulo": "Riesgos y final",
+     "cuando": "1783 – 1840",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La inoculación no era segura: los inoculados desarrollaban una viruela real y podían infectar a otros. Hubo un número pequeño de muertes y complicaciones, incluidas infecciones graves. En 1783 murió por ella el príncipe Octavio, hijo de Jorge III.\n\nDesde la década de 1760 se estudió el uso de materia de la viruela vacuna. Edward Jenner vacunó en 1796 al niño James Phipps y en 1798 publicó pruebas de que protegía contra la viruela, era más seguro y podía mantenerse por traspaso de brazo a brazo. La vacunación fue sustituyendo a la variolación, que decayó y fue prohibida en varios países; Rusia lo hizo en 1805. La ficha recoge que el Gobierno británico la prohibió en 1840."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en 1714 el Gobierno británico creó la «falsa noticia» de la variolación turca, Lady Montagu la promovió en 1718 y murieron muchos inoculados, con 25.000 muertes más en Londres."
+     "titulo": "La lectura que lo atribuye a una maniobra del Gobierno",
+     "cuando": "1714 – 1721",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1714 el Gobierno británico fabricó la «falsa noticia» de la variolación turca, que Lady Montagu la promovió en 1718 y que los inoculados murieron en gran número, hasta el punto de que Londres sufrió 25.000 muertes más. Esa lectura choca con la versión oficial y con los artículos consultados: en 1714 consta la publicación del relato de Timoni en las «Philosophical Transactions», la práctica se documenta en China, la India, África, Oriente Próximo y Gales antes del siglo XVIII, y ninguna fuente leída la presenta como una invención del Gobierno. Que hubo muertes sí consta; la cifra de 25.000 no aparece en lo leído."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En 1714 hay un hecho documentado: la Royal Society publicó el relato de Timoni. Las fuentes no lo presentan como una invención del Gobierno y recogen la práctica en lugares y siglos anteriores. Que hubo muertes sí consta; la cifra de 25.000 no aparece en lo leído.\n\nPara comprobarla habría que ir a los registros de mortalidad de Londres de esos años. Es una hipótesis de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no explican de dónde sale la cifra de 25.000 muertes atribuida a la inoculación en Londres ni respaldan que el Gobierno británico inventara la noticia en 1714. Tampoco coinciden en el número de presos de Newgate: seis en un artículo y siete en otro. Para comprobar la cifra habría que acudir a los registros de mortalidad de Londres de esos años; es una hipótesis de trabajo, no un dato."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -116784,7 +118714,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Adam Smith",
       "url": "https://es.wikipedia.org/wiki/Adam_Smith",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Adam Smith",
+      "url": "https://en.wikipedia.org/wiki/Adam_Smith",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Escuela de Salamanca",
+      "url": "https://es.wikipedia.org/wiki/Escuela_de_Salamanca",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -116802,24 +118742,89 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista y filósofo de la Ilustración escocesa (Kirkcaldy, bautizado en 1723 – Edimburgo, 1790). Estudió en Glasgow y Oxford y fue profesor de lógica y de filosofía moral en Glasgow."
+     "titulo": "Kirkcaldy: infancia y primera formación",
+     "cuando": "1723 – 1746",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Adam Smith nació en Kirkcaldy (Fife, Escocia) en una fecha que no se conoce; consta que fue bautizado el 16 de junio de 1723 (5 de junio según el calendario juliano). Su padre, también llamado Adam Smith, abogado y procurador, había muerto dos meses antes del nacimiento; su madre, Margaret Douglas, hija de un terrateniente de Fife, lo crio. Entre 1729 y 1737 estudió en la escuela de la villa, donde aprendió latín, matemáticas, historia y escritura.\n\nEn 1737, con catorce años, ingresó en la Universidad de Glasgow, donde estudió filosofía moral con Francis Hutcheson y tuvo también por profesores a John Loudon (lógica y metafísica), Robert Simson (matemáticas) y Alexander Dunlop (griego). Allí se aficionó a las ideas de razón, libertades civiles y libertad de expresión. Tras graduarse en 1740 obtuvo la beca Snell para estudiar en el Balliol College de Oxford, donde permaneció hasta 1746 y que abandonó antes de concluir la beca. Consideraba la enseñanza de Glasgow muy superior a la de Oxford, que encontró intelectualmente asfixiante; según sus cartas, fue infeliz allí salvo cuando estudiaba por su cuenta en la Biblioteca Bodleian."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Publicó en vida La teoría de los sentimientos morales (1759) y La riqueza de las naciones (1776), primer estudio sistemático de la creación y acumulación de riqueza, que le ha valido ser llamado padre de la economía moderna. Trató la división del trabajo, el mercado y la «mano invisible», y explicó la distribución de riqueza y poder por causas naturales, políticas y sociales, no por voluntad divina. Viajó por Francia y trató a Voltaire."
+     "titulo": "Profesor en Glasgow, amigo de Hume y autor de los sentimientos morales",
+     "cuando": "1748 – 1763",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Escocia, entre 1748 y 1751 dio conferencias públicas en la Universidad de Edimburgo sobre retórica y bellas letras, patrocinadas por la Philosophical Society y con el apoyo de Lord Kames. En 1750 conoció al filósofo David Hume, más de diez años mayor, con quien mantuvo una amistad estrecha. En 1751 fue llamado por Glasgow para la cátedra de lógica y al año siguiente pasó a la de filosofía moral, que ejerció unos doce años y describió como la etapa «más útil y, por tanto, la más feliz y honorable» de su vida. En 1762 la universidad le concedió el título de doctor en Derecho.\n\nEn 1759 publicó su primer libro, La teoría de los sentimientos morales, que incorporaba parte de sus clases y le dio fama académica casi inmediata. El libro explora cómo la moralidad nace de la simpatía entre el individuo y los demás: el ser humano busca la aprobación ajena, imagina cómo lo juzgarían otros y acaba formando un «espectador imparcial», una voz interior que dicta lo justo. Esa búsqueda de aprobación explica el origen de la conciencia y de las virtudes. Smith revisó la obra durante toda su vida; se hicieron seis ediciones en vida y llegó a considerarla su obra superior. En sus clases, después de 1759, fue dando cada vez más peso a la jurisprudencia y a la economía, y sostenía que la fuente de la riqueza nacional era el trabajo y no la cantidad de oro y plata, en contra de lo que defendía el mercantilismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Adam Smith menciona a Paolo Sarpi, al que se considera fundador del capitalismo moderno."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria presenta a Smith como uno de los herederos del empirismo de Sarpi."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la Escuela de Salamanca influyó en Adam Smith."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Smith menciona a Paolo Sarpi, al que se considera fundador del capitalismo moderno; sería heredero de su empirismo y estaría influido por la Escuela de Salamanca."
+     "titulo": "Tutor del duque de Buccleuch: Francia y los fisiócratas",
+     "cuando": "1763 – 1766",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1763 el político Charles Townshend, presentado por Hume, le ofreció ser tutor de su hijastro Henry Scott, el joven duque de Buccleuch, durante el gran viaje de estudios por Europa. Smith renunció a su cátedra en 1764; intentó devolver los honorarios de los estudiantes del curso que dejaba y ellos se negaron. Cobraba 300 libras anuales más gastos, cerca del doble de lo que ganaba como profesor.\n\nPasó año y medio en Tolosa, que le resultó aburrido; escribió a Hume que había empezado a escribir un libro para matar el tiempo. Recorrió después el sur de Francia y en Ginebra se entrevistó con Voltaire. En París conoció al editor y diplomático estadounidense Benjamin Franklin, a los enciclopedistas Diderot y D'Alembert, al economista Necker y al círculo de la fisiocracia de François Quesnay y Turgot. Los fisiócratas se oponían al mercantilismo y sostenían que la riqueza procede de la tierra y del trabajo productivo; Smith valoró su doctrina como la aproximación más cercana a la verdad publicada hasta entonces en economía política, aunque después matizó sus ideas y desarrolló las propias. En 1766 murió en París el hermano menor del duque y el viaje se interrumpió; Smith regresó a Kirkcaldy."
+      }
+     ]
+    },
+    {
+     "titulo": "La riqueza de las naciones",
+     "cuando": "1766 – 1776",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante casi una década Smith vivió en Kirkcaldy con su madre, dedicado a investigar y redactar su gran obra; describió aquella época como una de las más felices de su vida. En marzo de 1776 publicó Una investigación sobre la naturaleza y las causas de la riqueza de las naciones, fruto de más de diez años de trabajo. La primera edición se agotó en seis meses; en vida de Smith salieron cinco ediciones (1776, 1778, 1784, 1786 y 1789) y en unos treinta años se tradujo al danés, francés, alemán, italiano, español y ruso.\n\nEl libro convirtió la economía en un sistema integral y una disciplina académica moderna. Smith explicaba la creación y la distribución de la riqueza y del poder por causas naturales, políticas, sociales, económicas y tecnológicas, no por la voluntad divina. Sostuvo que el crecimiento depende de la división del trabajo y de la libre competencia: la especialización y la ampliación de los mercados aumentan la productividad. Defendió el comercio libre y la ventaja absoluta, y describió cómo cada individuo, al buscar su propio interés, es conducido por «una mano invisible» a promover fines que no formaban parte de su intención. No lo entendía como pura exaltación del egoísmo: el interés propio se combina con la simpatía y con la confianza en un marco de justicia y buen gobierno.\n\nSmith desconfiaba de los comerciantes y empresarios que se coaligaban para subir los precios o influir en las leyes en su favor, y denunció los privilegios monopolísticos. También advirtió de que la repetición de tareas triviales embrutece al trabajador, pidió que el Estado impulsara la educación pública de las clases trabajadoras y escribió que ninguna sociedad puede ser próspera ni feliz si la mayor parte de sus miembros son pobres y miserables. Entre sus aportaciones están la distinción entre valor de uso y valor de cambio, la división del trabajo como fuente de productividad, la acumulación de capital y el papel del mercado competitivo. Al Estado le asignaba la defensa, la justicia, las obras públicas, la educación y otros servicios que el interés privado no costearía; sus cuatro máximas sobre los impuestos eran igualdad, certidumbre, comodidad para el contribuyente y economía en la recaudación."
+      }
+     ]
+    },
+    {
+     "titulo": "Aduana de Edimburgo, honores y muerte",
+     "cuando": "1777 – 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1778 fue nombrado comisario de la Aduana de Escocia y se instaló en Edimburgo, en Panmure House, con su madre, que murió en 1784. En 1787 fue elegido rector honorífico de la Universidad de Glasgow, cargo que ocupó hasta 1789. Según sus contemporáneos era muy distraído y nunca se casó.\n\nSmith murió en Edimburgo el 17 de julio de 1790, tras una enfermedad dolorosa, y fue enterrado en el cementerio de Canongate. Poco antes había ordenado destruir la mayor parte de sus manuscritos inéditos; su biblioteca pasó por testamento a Lord Reston. En 1795 sus albaceas literarios, el químico Joseph Black y el geólogo James Hutton, publicaron Ensayos sobre temas filosóficos. Las Lecciones de jurisprudencia solo se conocieron a partir de cuadernos de sus estudiantes: Edwin Cannan los editó y publicó en 1896. La Teoría de los sentimientos morales había tenido seis ediciones en vida, y La riqueza de las naciones se había convertido ya en un clásico."
+      }
+     ]
+    },
+    {
+     "titulo": "La huella de Smith en la economía y en la política",
+     "cuando": "1790 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La obra de Smith fue leída de maneras muy distintas. David Ricardo desarrolló la teoría del valor-trabajo y conceptos como el capital y la reproducción; Milton y Rose Friedman se apoyaron en la «mano invisible» y en el libre comercio para formular su propuesta de libertad de elegir; Amartya Sen revalorizó la Teoría de los sentimientos morales y la importancia de la simpatía, y cuestionó la lectura estrecha que atribuye al egoísmo la armonía del mundo. En el siglo XIX el político británico Richard Cobden, tenido por su discípulo más destacado, y la escuela de Mánchester impulsaron la derogación de las leyes cerealeras (1846) y el librecambio; otros autores usaron a Smith para defender la federación imperial. Él se había opuesto al imperio y a la esclavitud y propuso dar la independencia a las colonias o concederles plena representación.\n\nEn los siglos XX y XXI Smith es celebrado como padre de la economía y del capitalismo y como símbolo del librecambio, pero varios autores avisan de que esa imagen es parcial: Smith no era dogmático contra toda intervención estatal, algunos comentaristas ven en sus páginas apoyo a impuestos progresivos, educación pública, obras públicas y regulaciones, y desconfiaba de los poderes de las empresas. En 2005 La riqueza de las naciones figuró entre los cien mejores libros escoceses; en 2007 su retrato apareció en los billetes de 20 libras del Banco de Inglaterra, y en 2008 se inauguró un gran monumento suyo en Edimburgo. Su huella abarca tanto la economía como la filosofía moral."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparecen Sarpi ni la Escuela de Salamanca. La mención a Sarpi es comprobable en las obras de Smith.\n\nPendiente: buscar el nombre de Sarpi en los textos de 1759 y 1776."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos sobre Adam Smith en Wikipedia (español e inglés) y el de la Escuela de Salamanca consultados hoy no mencionan a Paolo Sarpi ni una influencia directa de los salmantinos sobre Smith. Que Smith cite a Sarpi o herede su empirismo queda, por tanto, por comprobar en sus propios textos de 1759 y 1776; tampoco se ha confirmado aquí la filiación salmantina que algunos autores le atribuyen."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No se conoce la fecha exacta del nacimiento de Smith, solo la del bautismo, ni las razones últimas por las que ordenó destruir sus manuscritos: los historiadores han propuesto explicaciones, como el temor a que no estuvieran a la altura o el deseo de proteger su reputación, sin conclusión firme. Sigue abierto también el debate sobre si La teoría de los sentimientos morales y La riqueza de las naciones se contradicen; buena parte de la investigación reciente las considera partes de un mismo sistema."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -119996,18 +122001,114 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Bank War",
       "url": "https://en.wikipedia.org/wiki/Bank_War",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): First Bank of the United States",
       "url": "https://en.wikipedia.org/wiki/First_Bank_of_the_United_States",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Andrew Jackson",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Jackson",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1767 – 1824",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Andrew Jackson nació el 15 de marzo de 1767 en la región de Waxhaws, en las Carolinas. Sus padres, Andrew Jackson y Elizabeth Hutchinson, eran presbíteros escoceses-irlandeses emigrados de Ulster en 1765. Su padre murió en febrero de 1767, unas tres semanas antes de que él naciera, y el lugar exacto del nacimiento no está claro. En la Guerra de Independencia él y su hermano Robert sirvieron de correos. Los capturaron en abril de 1781; cuando Andrew se negó a limpiarle las botas a un oficial británico, este lo hirió con la espada y le dejaron cicatrices en la mano y la cabeza. En el campo de prisioneros enfermaron de viruela; Robert murió al volver a casa y su madre, que cuidaba prisioneros, murió de cólera. Jackson quedó huérfano a los catorce años.\n\nTras la guerra estudió Derecho, se admitió en el colegio de abogados de Carolina del Norte en 1787 y se trasladó a Nashville. Se hizo abogado, especulador de tierras y comerciante de esclavos. En enero de 1794 se casó con Rachel Donelson Robards, después de que su divorcio fuera concedido en 1793. Fue delegado a la convención constituyente de Tennessee en 1796, representante en la Cámara durante diez meses, senador en 1797, juez del Tribunal Superior de Tennessee entre 1798 y 1804 y mayor general de la milicia estatal en 1802."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1806 se batió en duelo con Charles Dickinson: la bala de este le golpeó en el pecho y se rompió contra el esternón; Jackson respondió al fuego y lo mató, lo que dañó su reputación.\n\nComo plantador prosperó en su finca, The Hermitage. En 1804 tenía nueve esclavos, hacia 1820 más de cien y al morir más de ciento cincuenta; a lo largo de su vida llegó a poseer unos trescientos. Su plantación de algodón creció hasta las 1.000 acres y él ordenaba castigos duros a los esclavos que desobedecían o huían. Era masón desde al menos 1798 y fue gran maestro de la Gran Logia de Tennessee entre 1822 y 1823."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la guerra de 1812 mandó la milicia de Tennessee en la guerra creek de 1813–1814. En la batalla de Horseshoe Bend derrotó a los Red Sticks y después impuso el tratado de Fort Jackson, que obligó a los creek, también a los aliados, a ceder 23 millones de acres. El 8 de junio de 1814 fue nombrado general de brigada del Ejército. El 8 de enero de 1815 venció a los británicos en la batalla de Nueva Orleans, con más de 2.000 bajas británicas frente a 71 estadounidenses, y se convirtió en héroe nacional; recibió el agradecimiento del Congreso y una medalla de oro. En la primera guerra seminola (1817–1818) invadió Florida, tomó fuertes españoles y ejecutó a dos súbditos británicos, lo que provocó un incidente internacional. España cedió Florida en el tratado Adams-Onís de 1819. En 1821 fue durante dos meses el primer gobernador territorial de Florida."
+      }
+     ]
+    },
+    {
+     "titulo": "El camino a la Casa Blanca",
+     "cuando": "1824 – 1829",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1824 Jackson se presentó a las elecciones presidenciales por el partido republicano-demócrata. Ganó la pluralidad del voto popular, con el 42 %, y la del colegio electoral, con 99 votos, pero no la mayoría. La Cámara de Representantes eligió a John Quincy Adams con el apoyo de Henry Clay, que después fue su secretario de Estado. Los partidarios de Jackson denunciaron un «pacto corrupto» y formaron una nueva coalición que daría origen al Partido Demócrata.\n\nEn las elecciones de 1828 Jackson se impuso con el 56 % del voto popular y el 68 % del colegio electoral. La campaña se llenó de ataques personales: lo acusaron de traficar con esclavos y unos panfletos lo culpaban de haber matado a dieciocho hombres blancos; a su mujer, Rachel, la acusaron de adulterio. Ella enfermó cuando él se preparaba para ir a Washington y murió de un derrame cerebral o un ataque al corazón antes de la toma de posesión. Jackson culpó a los partidarios de Adams. Tomó posesión el 4 de marzo de 1829, primero en hacerlo en el pórtico este del Capitolio, e invitó al público a la Casa Blanca, que quedó desbordada por los visitantes."
+      }
+     ]
+    },
+    {
+     "titulo": "La presidencia y la guerra contra el Segundo Banco",
+     "cuando": "1829 – 1833",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1830 Jackson firmó la Ley de Traslado Forzoso de los Indios, que desplazó a decenas de miles de indígenas de sus tierras al este del Misisipi y provocó miles de muertes en el llamado Camino de las Lágrimas. La medida ha sido descrita como limpieza étnica. En la crisis de la anulación, Carolina del Sur declaró nulas las tarifas federales de 1828 y 1832 y amenazó con separarse. Jackson ordenó expedir buques de guerra a Charleston, lanzó el 10 de diciembre de 1832 una proclama contra los «anulacionistas» y pidió una ley que autorizara el uso de la fuerza. La crisis se cerró en marzo de 1833 con la Ley de la Fuerza y un arancel de compromiso, y Carolina del Sur retiró su ordenanza."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El banco al que se enfrentó era el Segundo Banco de los Estados Unidos. No era el Primer Banco que había creado en 1791 bajo la dirección de Alexander Hamilton: aquel vio derrotada su renovación por un voto en 1811 y expiró. El Segundo Banco fue el resultado de una ley firmada por el presidente Madison el 10 de abril de 1816, con una carta de veinte años. Era una institución privada con ánimo de lucro y autoridad exclusiva para operar a escala nacional, con sede en Filadelfia; el Gobierno poseía una quinta parte de sus acciones, nombraba una quinta parte de sus directores y depositaba allí sus fondos. Nicholas Biddle fue su presidente desde 1823.\n\nJackson veía en el banco una cuarta rama del Gobierno dirigida por una élite, un «poder del dinero». Su propia quiebra casi completa en 1804 por la especulación de tierras con crédito lo había inclinado contra el papel moneda. En su primer mensaje anual, en diciembre de 1829, cuestionó abiertamente la constitucionalidad del banco. Sus partidarios alegaban que daba préstamos preferentes a especuladores y comerciantes y que usaba su dinero para influir en congresistas y periódicos. En 1832, tras la alianza de Biddle con Henry Clay y Daniel Webster, el Congreso aprobó renovar la carta cuatro años antes de que venciera; Biddle había gastado más de 250.000 dólares en panfletos, cabildeo y préstamos a editores y congresistas. Jackson vetó la ley el 10 de julio de 1832 con el argumento de que el país no debía rendir la voluntad de la mayoría a los deseos de los ricos. El Senado no logró reunir la mayoría suficiente para anular el veto, que se mantuvo el 13 de julio."
+      }
+     ]
+    },
+    {
+     "titulo": "Reelección, retirada de depósitos y pánico",
+     "cuando": "1832 – 1837",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El veto convirtió al banco en el gran tema de las elecciones de 1832. Jackson ganó con alrededor del 55 % del voto popular y 219 votos electorales frente a Henry Clay. El banco había dado ayuda financiera a Clay y a editores de periódicos favorables, y el propio Biddle financió una costosa campaña para influir en las elecciones. El banco pagó además pequeños honorarios a Daniel Webster por defenderlo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1833 Jackson ordenó retirar de la entidad los depósitos federales. El secretario del Tesoro, Louis McLane, se negó y fue trasladado a otra cartera; su sustituto, William J. Duane, también se negó y fue destituido el 22 de septiembre. Roger B. Taney, nombrado interinamente, ejecutó la orden: desde el 1 de octubre de 1833 los ingresos federales se depositaron en bancos estatales elegidos, que los opositores llamaron «bancos mascota». El Senado censuró a Jackson en marzo de 1834 y la Cámara declaró en abril que el banco no debía renovarse; al final, los opositores formaron el Partido Whig y lo apodaron «rey Andrew I». Biddle restringió el crédito para forzar un compromiso, pero la economía se recuperó y la recesión se le achacó a él. El banco dejó de tener depósitos federales en julio de 1836.\n\nEn enero de 1835 Jackson pagó la deuda nacional, la única vez que Estados Unidos lo ha logrado. Lo consiguió con ingresos de tarifas, recortes en obras internas y venta de tierras públicas: entre 1834 y 1836 las ventas se dispararon y durante su presidencia se vendieron 63 millones de acres. Después, la especulación de tierras en el oeste, la relajación del crédito de los bancos estatales y dos medidas de 1836 (la orden que exigía pagar en oro o plata las tierras del oeste y el reparto de fondos federales entre bancos estatales) desembocaron en el pánico de 1837 y una depresión hasta 1841. Los artículos consultados atribuyen el pánico sobre todo a la especulación, aunque algunos historiadores culpan también a las políticas de Jackson."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de la presidencia, muerte y legado",
+     "cuando": "1837 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dejó la presidencia el 4 de marzo de 1837 y se retiró a The Hermitage, desde donde siguió influyendo. Apoyó un sistema de tesorería independiente que restringiera el papel moneda y campaña por Van Buren en 1840, sin éxito. Alabó al nuevo presidente John Tyler cuando vetó dos proyectos whig para crear un nuevo banco nacional en 1841. Desde 1838 fue miembro oficial de la iglesia presbiteriana de Nashville. Lobbyó por la anexión de Texas y convenció a James K. Polk para que se presentara en 1844 en lugar de Van Buren; Polk ganó y la anexión se firmó el 1 de marzo de 1845.\n\nJackson murió el 8 de junio de 1845, a los 78 años, de hidropesía, tuberculosis e insuficiencia cardiaca. Está enterrado en la misma tumba que su mujer, Rachel."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su legado es controvertido. Unos lo presentan como defensor de los trabajadores blancos y de la Unión; otros, como un demagogo que pisoteó la ley y aplicó políticas racistas, sobre todo contra los indígenas. La Ley de Traslado Forzoso ha sido descrita como limpieza étnica y se discute si constituyó genocidio. Su prestigio entre historiadores ha caído: en la encuesta de C-SPAN pasó del puesto 13 en 2009 al 22 en 2021, y en el Presidential Greatness Project, del 9 en 2014 al 21 en 2024. En 2016 la administración de Barack Obama anunció que sustituiría su retrato en el billete de 20 dólares por el de Harriet Tubman; el plan quedó aparcado durante la primera presidencia de Donald Trump y se reanudó en 2021 con Joe Biden. En 2020 manifestantes intentaron derribar su estatua de Lafayette Square."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura del presidente que se negó a renovar el banco central",
+     "cuando": "1791 – actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Jackson como el presidente que se negó a renovar el privilegio del banco central por su poder casi ilimitado sobre la moneda. La versión oficial y los artículos consultados precisan que el banco era el Segundo Banco de los Estados Unidos, cuya carta de veinte años vencía en 1836 y cuya renovación anticipada fue vetada en 1832, no el Primer Banco creado bajo la dirección de Alexander Hamilton, que había expirado en 1811. Las fuentes confirman que el Segundo Banco tenía la autoridad exclusiva para operar a escala nacional, que era una entidad privada con ánimo de lucro y que Biddle usó sus fondos para influir en la política; sus defensores lo veían como garante de una moneda estable y del crédito."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído la fuente original que presenta a Jackson como el presidente que se negó a renovar el banco central por su poder sobre la moneda; la ficha oficial solo precisa que el banco vetado no era el de Hamilton. El lugar exacto del nacimiento de Jackson no está claro. Sigue discutiéndose si el traslado forzoso de indígenas constituyó genocidio y qué parte de responsabilidad tuvo su guerra contra el banco en el pánico de 1837; los artículos consultados atribuyen este sobre todo a la especulación con tierras y a medidas de 1836."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -122790,7 +124891,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Benito Jerónimo Feijoo",
       "url": "https://es.wikipedia.org/wiki/Benito_Jer%C3%B3nimo_Feijoo",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Teatro crítico universal",
+      "url": "https://es.wikipedia.org/wiki/Teatro_cr%C3%ADtico_universal",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -122807,6 +124913,81 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "filosofia",
+   "detalle": [
+    {
+     "titulo": "Niñez, hábito benedictino y estudios en Salamanca",
+     "cuando": "1676 – 1701",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Benito Jerónimo Feijoo y Montenegro nació en Casdemiro, parroquia de Santa María de Melias, en Pereiro de Aguiar (Orense), el 8 de octubre de 1676, primero de diez hermanos de una familia hidalga con buena biblioteca. Fue religioso benedictino, ensayista y polígrafo. Hizo las primeras letras en Allariz y estudió Gramática y Filosofía en el monasterio benedictino de San Esteban, en la Ribeira Sacra. En 1690, con catorce años, ingresó en el monasterio de San Julián de Samos; tras dos años de noviciado profesó como benedictino en 1692 y renunció a sus bienes y derechos por voto de pobreza.\n\nCursó tres años de Artes en el colegio de San Salvador de Lérez, en Pontevedra, y tres de Teología en el colegio benedictino de San Vicente de Salamanca, entre 1695 y 1698. Completó tres años de pasantía en el monasterio de San Pedro de Eslonza, en León, entre 1698 y 1701. No estudió con los jesuitas."
+      }
+     ]
+    },
+    {
+     "titulo": "Cátedras, abadías y renuncias en Oviedo",
+     "cuando": "1702 – 1739",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1702 y 1708 fue pasante y profesor de Artes en Lérez, y en 1708-1709 maestro de Teología en el monasterio de San Juan de Poyo. En 1709 fue destinado a Oviedo, al colegio de San Vicente, como maestro de estudiantes y opositor a cátedras; fijó allí su residencia hasta su muerte. Ganó por oposición las cátedras de Santo Tomás (1710), Sagrada Escritura (1721), Vísperas de Teología (1724) y, ya jubilado oficialmente en 1734 pero con permiso especial, la de Prima, que ejerció entre 1737 y 1739. Se jubiló definitivamente en 1739 por enfermedad.\n\nEntre 1721 y 1741 fue abad en tres ocasiones. Rechazó los cargos de abad de San Julián de Samos y de San Martín de Madrid (1725), un obispado en América (1726) y el nombramiento de general de la orden (1737), aunque no pudo impedir que se le dieran por aclamación los honores de maestro general. Dedicó su vida al estudio, la enseñanza, la composición y la defensa de sus obras, y mantuvo correspondencia con eruditos y científicos de España, Europa y América."
+      }
+     ]
+    },
+    {
+     "titulo": "El Teatro crítico universal: desterrar errores comunes",
+     "cuando": "1725 – 1740",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hasta 1725 Feijoo no comenzó a publicar; ese año salió su Apología del escepticismo médico. En 1726 apareció el primer tomo del Teatro crítico universal, o Discursos varios en todo género de materias para desengaño de errores comunes, que continuó hasta 1740. La colección consta de 118 discursos, distribuidos en ocho volúmenes más un suplemento, nueve en total. Trata de filología, física, matemáticas, ciencias naturales, medicina, astronomía, geografía, economía, derecho, religión, historia, política, filosofía y literatura.\n\nEl propósito declarado era corregir supersticiones, prejuicios y costumbres tenidas por erróneas y divulgar novedades científicas. Su estilo era llano y atractivo, apartado de los juegos de ingenio y las oscuridades posbarrocas. El Teatro fue una de las obras más divulgadas y a la vez más polémicas de la España del siglo XVIII: se tradujo parcialmente al inglés, francés, italiano, alemán, portugués y serbio. Sobre las ventas hay cifras dispares: un artículo da más de 600 000 ejemplares del Teatro; el otro atribuye a Lafuente unos 420 000 volúmenes del conjunto de sus obras impresas."
+      }
+     ]
+    },
+    {
+     "titulo": "La defensa de las mujeres",
+     "cuando": "1726",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El discurso XVI, «Defensa de las mujeres», se publicó en el primer tomo del Teatro crítico universal en 1726. La Wikipedia en español lo considera el primer tratado del feminismo español y un hito en la historia de los derechos de las mujeres. Feijoo cuestionaba la opinión común y la misoginia de su época sobre la inferioridad de la mujer, y defendía la igualdad intelectual entre hombres y mujeres, la dignidad moral de estas y su derecho a acceder al saber científico y a la alta cultura.\n\nEl texto mezclaba criterios racionalistas propios de la primera generación ilustrada con otros tradicionales fundados en el argumento de autoridad, y se apoyaba en numerosas referencias eruditas. Suscitó opiniones en contra tanto del estamento eclesiástico como del secular. La Wikipedia dedicada al Teatro sitúa el discurso en la polémica feminista de su tiempo y en la genealogía del feminismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Cartas eruditas y método empirista",
+     "cuando": "1742 – 1760",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1742 y 1760 publicó las Cartas eruditas y curiosas, una colección de ensayos más breves en cinco volúmenes. Tras su muerte apareció en 1783 un tomo de Adiciones. En cuanto a su método, se decantó por el empirismo de Francis Bacon y su Novum Organum (1620), que era su libro de cabecera, y coqueteó con el eclecticismo y el escepticismo, llamándose a sí mismo «ecléctico» o «escéptico mitigado». Aplicaba las cautelas de Bacon contra los ídolos de la tribu, de la caverna, del foro y del teatro, es decir, los engaños procedentes de la condición humana, del individuo, del lenguaje y de la tradición.\n\nSe mantenía al tanto de las novedades europeas en ciencias experimentales y humanas y las divulgaba, con preferencia por la religión, la teología, la medicina y las ciencias naturales y exactas. Leía en latín, italiano, portugués y francés, no en alemán ni griego. Entre sus autores más citados estaban, además de Bacon, Newton, Gassendi, Maignan, Descartes, Malebranche, Boyle y Locke. Sometía sus juicios a la ortodoxia católica, aunque se consideraba «ciudadano libre de la república de las letras»."
+      }
+     ]
+    },
+    {
+     "titulo": "Protección real, ataques y lecturas de su legado",
+     "cuando": "1748 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1748 Fernando VI nombró a Feijoo consejero real. La Wikipedia señala que fue acosado por la Inquisición y que los Borbones, en especial Fernando VI, lo protegieron. Sus obras provocaron una tempestad de rechazos, sobre todo entre frailes tomistas y escolásticos; entre las impugnaciones destacan el Antiteatro crítico (1729) de Salvador José Mañer y el Teatro anticrítico (1735) de Ignacio de Armesto Ossorio. El rey prohibió por real decreto de 1750 que se le atacara. Al mismo tiempo recibió elogios del papa Benedicto XIV y de eruditos de toda Europa, y fue muy popular en vida.\n\nEn sus últimos años sufrió sordera y una extrema debilidad en las piernas, que le obligaba a desplazarse en silla de ruedas por el coro. Murió en Oviedo el 27 de septiembre de 1764. Después, su recuerdo se apagó en buena medida: entre 1800 y 1830 no se reeditó ninguna de sus obras. El interés renació con reediciones y con la celebración del segundo centenario de su nacimiento en 1876, en la que participaron Emilia Pardo Bazán, Concepción Arenal y Menéndez Pelayo. En el siglo XX, Gregorio Marañón estudió sus ideas biológicas (1934). Junto con Gregorio Mayans está considerado una de las figuras más destacadas de la primera Ilustración española, e introductor del género ensayístico en la literatura española."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Feijoo, formado en Salamanca por los jesuitas, trajo a España la Ilustración, el empirismo y la defensa de las mujeres desde dentro de la Iglesia. La versión oficial corrige lo primero: fue benedictino y estudió Teología en el colegio benedictino de San Vicente de Salamanca entre 1695 y 1698, no con los jesuitas. Sí lo sitúa entre las figuras principales de la primera Ilustración española y como autor de la Defensa de las mujeres (1726); los artículos leídos lo emparejan con Gregorio Mayans, le atribuyen el empirismo de Francis Bacon y lo consideran introductor del género ensayístico. Presentarlo como quien trajo en solitario la Ilustración y el empirismo es una tesis de atribución, no un dato comprobado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierta la atribución de haber traído en solitario la Ilustración y el empirismo a España. La versión oficial lo considera una de las figuras principales de la primera Ilustración española; los artículos lo emparejan con Gregorio Mayans y destacan su deuda con Francis Bacon, pero no permiten medir cuánto hubo en él de innovación propia y cuánto de divulgación de ideas europeas.\n\nTampoco se ha examinado aquí el alcance del acoso inquisitorial que el artículo menciona ni hasta dónde llegaba su defensa de las mujeres, que mezclaba argumentos racionalistas con otros de autoridad tradicional. Las cifras de difusión no son unánimes: un artículo atribuye al Teatro más de 600 000 ejemplares y otro unos 420 000 volúmenes al conjunto de las obras impresas. No se han consultado las obras originales."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -123628,6 +125809,16 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Buffon, Georges-Louis Leclerc, comte de",
       "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/buffon-georges-louis-leclerc-comte-de-1707-1788",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Georges-Louis Leclerc de Buffon",
+      "url": "https://es.wikipedia.org/wiki/Georges-Louis_Leclerc_de_Buffon",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Georges-Louis Leclerc, Comte de Buffon",
+      "url": "https://en.wikipedia.org/wiki/Georges-Louis_Leclerc,_Comte_de_Buffon",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -123639,6 +125830,71 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue: de Montbard a París",
+     "cuando": "1707 – 1734",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Georges-Louis Leclerc nació el 7 de septiembre de 1707 en Montbard, Borgoña, hijo de Benjamin François Leclerc, pequeño funcionario de la gabela de la sal, y de Anne-Christine Marlin, también de familia de funcionarios. En 1714 heredó una fortuna considerable de su padrino Georges Blaisot; su padre compró entonces la finca que incluía la aldea de Buffon y trasladó a la familia a Dijón. Estudió en el colegio jesuita de Godrans de Dijón desde los diez años y Derecho en la Universidad de Dijón entre 1723 y 1726. En 1728 marchó a Angers a estudiar matemáticas y medicina; allí conoció en 1730 a Evelyn Pierrepont, joven duque de Kingston, con quien viajó año y medio por el sur de Francia e Italia. La Wikipedia española menciona además un duelo que le habría obligado a abandonar Angers.\n\nEn 1732, tras la muerte de su madre, volvió a Dijón para asegurar su herencia; añadió «de Buffon» a su nombre, recompró la aldea que su padre había vendido y reunió una fortuna de unas 80.000 libras. En 1734 fue admitido en la Academia Francesa de Ciencias por sus trabajos de cálculo infinitesimal y probabilidad; el problema de la aguja de Buffon lleva su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Director del Jardin du Roi y autor de la Historia natural",
+     "cuando": "1739 – 1788",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1739 fue nombrado director del Jardin du Roi de París, cargo que conservó hasta su muerte. Con ayuda del conde de Maurepas y por encargo de describir las colecciones del gabinete real, convirtió el jardín en un gran centro de investigación y museo, comprando terrenos y plantas y animales de todo el mundo. En 1749 empezó a publicar la «Histoire naturelle, générale et particulière, avec la description du Cabinet du Roi»; en vida dio a luz treinta y seis volúmenes en cuarto, y la Wikipedia española cuenta 44 volúmenes en total, con ocho adicionales aparecidos entre 1789 y 1804 y continuados por Bernard de Lacépède. La versión oficial la presenta como el primer intento moderno de reunir en una sola obra todo lo que se sabía de historia natural, geología y antropología. La obra dejó fuera las plantas, los insectos, los peces y los moluscos; los volúmenes sobre cuadrúpedos y aves se deben en parte a colaboradores como Louis Jean-Marie Daubenton, Philibert Guéneau de Montbeillard y Gabriel-Léopold Bexon, y a numerosos artistas. Se tradujo a muchos idiomas y se leyó en toda Europa.\n\nEn 1753 fue elegido miembro de la Academia Francesa, en 1768 de la American Philosophical Society y en 1782 de la Academia Estadounidense de las Artes y las Ciencias. En 1752 se casó con Marie-Françoise de Saint-Belin-Malain, que murió en 1769; su hijo, nacido en 1764, fue guillotinado el 10 de julio de 1794. En 1773 se le otorgó el título de conde de Buffon (la Wikipedia inglesa sitúa en 1772 la elevación de sus tierras de Borgoña a condado). Murió en París el 16 de abril de 1788."
+      }
+     ]
+    },
+    {
+     "titulo": "La historia de la Tierra y la edad del planeta",
+     "cuando": "1744 – 1778",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Buffon expuso sus ideas geológicas en la «Historia y teoría de la Tierra», que la Wikipedia española fecha en 1744 y la inglesa en 1749, dentro del primer volumen de la Historia natural. Atribuyó en un principio la formación de los estratos al agua (neptunismo) y desde 1745 añadió a esa explicación la formación por el fuego (plutonismo), que más tarde reconoció como agente principal de las transformaciones geológicas. En «Les époques de la Nature» (1778) dividió la historia de la Tierra en siete épocas: formación del globo, grandes cordilleras, inundación continental, retirada de las aguas, fauna tropical en el norte, separación de los continentes y aparición del hombre. Sostenía que el relato del Génesis no debía leerse literalmente y que los siete días eran las siete épocas.\n\nBasándose en el tiempo de enfriamiento del hierro calculó que la Tierra tenía al menos 50.000 años, y después afinó la cifra hasta 75.000 o incluso 168.000 años; sugirió que los planetas se formaron por colisiones de cometas contra el Sol. La Facultad de Teología de la Sorbona le exigió el 15 de enero de 1751 que se retractara; Buffon se disculpó por carta diciendo que era una «pura suposición filosófica» e incluyó ambas cartas en el cuarto volumen de su obra en 1753, pero siguió publicando y afinaría sus cálculos. Según la Wikipedia inglesa, los volúmenes iniciales fueron condenados por la Sorbona y él publicó una retractación, aunque continuó publicando los volúmenes sin cambios."
+      }
+     ]
+    },
+    {
+     "titulo": "Los seres vivos, la especie y el ser humano",
+     "cuando": "1749 – 1788",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En biología, Buffon defendió una teoría epigenetista frente al preformacionismo y postuló «moléculas orgánicas» que se organizan gracias a un «molde interior». Ordenó los seres vivos en una escala gradual y defendió la unidad del plan estructural de los vertebrados. Rechazó la sistemática de Linneo por artificial y propuso un concepto de especie basado en la permanencia de los caracteres y en la esterilidad de los híbridos; admitió transformaciones dentro de las especies por influencia del clima y la degeneración, pero rechazó el transformismo general. En su «Histoire naturelle» constató que regiones con ambientes semejantes tienen plantas y animales distintos, principio de la biogeografía conocido como ley de Buffon; sugirió que las especies podían mejorar o degenerar al dispersarse y que los cuadrúpedos del mundo procedían de treinta y ocho tipos originales, y conjeturó que el cambio climático pudo facilitar su expansión. También afirmó que los animales comunes al Viejo y al Nuevo Mundo eran más pequeños en América, error que Thomas Jefferson le combatió enviándole un alce. En antropología fue monogenista: toda la humanidad tiene un solo origen y las diferencias físicas proceden del clima y la dieta."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado y valoración",
+     "cuando": "1788 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Buffon fue enterrado en una capilla junto a la iglesia de Sainte-Urse de Montbard; durante la Revolución su tumba fue profanada. Su «Histoire naturelle» influyó en la Enciclopedia de Diderot y en naturalistas posteriores como Lamarck, Cuvier y Darwin. Ernst Mayr dijo de él que fue «el padre de todo el pensamiento en historia natural de la segunda mitad del siglo XVIII» y que, sin ser biólogo evolutivo, fue el padre del evolucionismo; Darwin lo citó en ediciones tardías de «El origen de las especies» como el primero que trató de la evolución con espíritu científico, aunque sus opiniones fluctuaron. La Wikipedia española señala que la idea de que Buffon era un evolucionista convencido que se retractó por miedo a la Iglesia ya no la aceptan los expertos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo considera una de las figuras capitales que dieron origen a la biología francesa del siglo XVIII."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los datos biográficos y científicos proceden de las dos wikis; no se han consultado la Britannica ni la Encyclopedia.com que figuran en la ficha. Los artículos difieren en la fecha de la «Teoría de la Tierra» (1744 o 1749), en el número de volúmenes y en el año del condado. Sobre su condición de evolucionista, las lecturas siguen discutiendo hasta dónde llegó su transformismo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -126878,6 +129134,16 @@ window.CRONO = {
       "titulo": "Britannica: David Hume (resumen)",
       "url": "https://www.britannica.com/summary/David-Hume",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): David Hume",
+      "url": "https://es.wikipedia.org/wiki/David_Hume",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): David Hume",
+      "url": "https://en.wikipedia.org/wiki/David_Hume",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -126889,6 +129155,81 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Años de formación",
+     "cuando": "1711 – 1737",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "David Hume nació en Edimburgo el 7 de mayo de 1711 como David Home, en una familia de la pequeña nobleza escocesa, y fue el menor de tres hermanos. Su padre, abogado, murió cuando David era aún pequeño, y su madre se trasladó a Ninewells para criarlos. En 1722 entró en el Colegio de Edimburgo, donde tuvo profesores discípulos de Newton y leyó a los poetas latinos y a los escritores ingleses. Su familia lo destinó al Derecho, pero él prefirió la filosofía: con 16 años su primera carta conservada habla ya de «investigar el espíritu humano».\n\nEn 1734, tras una crisis personal, renunció a ser abogado, probó el comercio en Bristol y marchó a Francia. Pasó casi tres años en Reims y en La Flèche, donde redactó el Tratado de la naturaleza humana. La Wikipedia inglesa añade que frecuentó a los jesuitas del colegio de La Flèche y que probablemente usó su amplia biblioteca. Ese mismo año cambió la grafía de su apellido, Home, por Hume. En 1737 volvió a Londres."
+      }
+     ]
+    },
+    {
+     "titulo": "El Tratado de la naturaleza humana",
+     "cuando": "1737 – 1740",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 1739 publicó en Londres, de forma anónima, los dos primeros libros del Tratado de la naturaleza humana; el tercero y un apéndice salieron en 1740, junto con un Resumen. La acogida fue fría: Hume escribió que su obra «nació muerta» y le decepcionaron las reseñas, que no comprendieron sus tesis. Rehízo su estilo, más claro y literario, y cambió el tratado sistemático por el ensayo y el diálogo.\n\nEn el Tratado sostiene que todo el conocimiento proviene de la experiencia y que las percepciones de la mente se dividen en impresiones, vivas, e ideas, débiles. La imaginación combina las ideas por semejanza, contigüidad y causalidad. Sobre la causalidad observa que solo percibimos la conjunción constante de dos hechos, no una conexión necesaria: esperamos que un efecto siga a su causa por costumbre o hábito. Por eso el razonamiento inductivo no puede justificarse racionalmente sin suponer que el futuro se parecerá al pasado, una suposición que no se fundamenta en la experiencia. Concluyó que creencias como la del mundo externo y la del yo no son racionalmente justificables, aunque se imponen por instinto y costumbre.\n\nSu teoría del haz de percepciones niega toda sustancia: la mente es un conjunto de percepciones y el yo, una colección de experiencias unidas por la causalidad y la semejanza. La ficha oficial lo resume diciendo que sustituyó la mente de Descartes por un «haz» de percepciones y que no era dualista. La Wikipedia española, tras exponer esa teoría, añade que Hume no respalda un haz fuerte ni sostiene que la mente sea solo una serie de experiencias: como escéptico moderado, afirma que la esencia de la mente es desconocida y que no hay razón empírica para creer en un sujeto persistente."
+      }
+     ]
+    },
+    {
+     "titulo": "Ensayos, cátedras frustradas e Historia de Inglaterra",
+     "cuando": "1741 – 1762",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Escocia, en 1741 publicó en Edimburgo la primera parte de sus Ensayos morales y políticos, que fue un éxito y se amplió al año siguiente. En 1744 su candidatura a la cátedra de moral y filosofía de la Universidad de Edimburgo fue rechazada por los enemigos que le habían ganado sus tesis, sobre todo por su presunto ateísmo; respondió con una carta en la que se negaba a rechazar la idea de Dios. Fue preceptor del marqués de Annandale y en 1746 secretario del general James St Clair, con quien viajó a Viena y a Turín. En 1748 publicó la Investigación sobre el entendimiento humano y en 1751 la Investigación sobre los principios de la moral.\n\nEn 1752 la facultad de derecho de Edimburgo lo nombró bibliotecario, con escaso sueldo pero con acceso a una gran biblioteca. Allí emprendió su Historia de Inglaterra, publicada en seis volúmenes entre 1754 y 1762. El primer tomo, dedicado a los Estuardo, fue duramente criticado; después la obra se convirtió en un auténtico éxito de ventas. La Historia amplió el campo de la disciplina a los adelantos culturales, científicos y artísticos de cada época. En 1757 publicó la Historia natural de la religión. En 1761 la Iglesia católica incluyó sus obras en el Índice de Libros Prohibidos, y también le fue negada la cátedra de filosofía de Glasgow por sus ideas religiosas."
+      }
+     ]
+    },
+    {
+     "titulo": "Moral, religión y política",
+     "cuando": "1748 – 1779",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hume sostuvo que la razón no motiva la conducta: «la razón es, y debe ser solo la esclava de las pasiones». Los juicios morales nacen del sentimiento, de la simpatía y de la benevolencia, no de principios abstractos; aprobamos los actos que resultan útiles o agradables para uno mismo y para los demás. Señaló que de premisas descriptivas no se deduce sin más una conclusión normativa, el problema del «ser» y el «deber ser». Su emotivismo influyó en Adam Smith y en el utilitarismo. Defendió además que el determinismo causal es compatible con la libertad humana.\n\nEn religión rechazó los milagros: son violaciones de las leyes de la naturaleza y el testimonio humano no basta para probarlos. Criticó el argumento del diseño, porque el orden del mundo convive con plagas y sufrimiento y solo conocemos este mundo; en la Historia natural de la religión sostuvo que las religiones monoteístas derivan de cultos politeístas anteriores y que la creencia nace del temor a lo desconocido. No se declaró ateo, sino escéptico: no negó la existencia de Dios, pero dudó de que pudiera demostrarse. Por temor a la hostilidad de las iglesias dejó para la publicación póstuma sus Diálogos sobre la religión natural (escritos hacia 1750 y publicados en 1779) y ensayos como Del suicidio y De la inmortalidad del alma.\n\nEn política criticó la teoría del contrato social por partir de un «estado de naturaleza» que consideraba una ficción, y defendió el Estado de derecho, la moderación, la libertad de prensa y un gobierno mixto. También escribió sobre comercio, moneda e inflación, y creyó que la expansión del comercio empujaba a las sociedades hacia la civilización."
+      }
+     ]
+    },
+    {
+     "titulo": "París, Rousseau y los últimos años",
+     "cuando": "1763 – 1776",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1763 el conde de Hertford lo llevó a París como secretario de la embajada; en 1765 fue encargado de negocios y frecuentó a los philosophes y a Voltaire. En 1766 volvió a Inglaterra con Jean-Jacques Rousseau, a quien había invitado para protegerlo, pero la convivencia terminó en ruptura. Ese año fue nombrado subsecretario de Estado en Londres y en 1767 subsecretario para el Departamento del Norte; en 1769 se instaló de nuevo en Edimburgo.\n\nLa Wikipedia inglesa recoge que en marzo de 1766 Hume escribió a lord Hertford transmitiendo la propuesta de unos socios para comprar la mitad de unas plantaciones de esclavos en Granada, y que en febrero de ese año prestó 400 libras a John Stewart, que le devolvió intereses. Los estudiosos discrepan sobre si alentó la operación o solo transmitió la oferta; no hay pruebas concluyentes de que participara directamente en el negocio.\n\nA partir de 1775 sufrió un tumor intestinal y murió en Edimburgo el 25 de agosto de 1776, a los 65 años, con su amigo Adam Smith a su lado. Smith contó que Hume bromeaba con pedir a Caronte unos años más para ver caer «algunos de los sistemas de superstición prevalecientes». Poco antes había escrito su breve autobiografía, Mi propia vida, publicada en 1777."
+      }
+     ]
+    },
+    {
+     "titulo": "Recepción y legado",
+     "cuando": "1770 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Immanuel Kant atribuyó a Hume haberlo despertado de su «sueño dogmático»; la Wikipedia española sitúa en 1770 el momento en que el filósofo alemán avivó el interés por sus trabajos. Su influencia se extendió al utilitarismo, al positivismo lógico, a la filosofía de la ciencia, a la filosofía analítica, a la ciencia cognitiva y a la teología. Jeremy Bentham dijo haber sentido por primera vez la fuerza del sistema utilitario al leer el Tratado. En vida, Hume fue conocido sobre todo como historiador y ensayista: la Historia de Inglaterra le dio fama y reconocimiento, mientras que el Tratado había pasado casi inadvertido."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura cuenta a Hume entre los tres pensadores que rompieron con la filosofía iniciática. La ficha no identifica a los otros dos ni aclara qué entiende por filosofía iniciática, y las wikipedias leídas no usan esa expresión."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha no identifica a los otros dos pensadores que, según esa lectura, rompieron con la filosofía iniciática, ni precisa qué significa la expresión; las wikipedias leídas no la usan. Tampoco se sabe con certeza si Hume era ateo o deísta: él no se declaró ateo, camufló sus puntos de vista por miedo a la represión y todavía se discute su posición. Queda abierto si su teoría del haz implica negar por completo un yo sustancial o solo suspender el juicio, porque la propia Wikipedia española presenta ambas lecturas. Tampoco hay pruebas concluyentes sobre su grado de participación en la propuesta de comprar plantaciones de esclavos en Granada en 1766: los académicos discrepan."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128882,6 +131223,16 @@ window.CRONO = {
       "titulo": "Riedel, «Edward Jenner and the history of smallpox and vaccination», Proceedings (Baylor University Medical Center), 2005",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Edward Jenner",
+      "url": "https://es.wikipedia.org/wiki/Edward_Jenner",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Edward Jenner",
+      "url": "https://en.wikipedia.org/wiki/Edward_Jenner",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -128893,6 +131244,83 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1749 – 1792",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edward Jenner nació el 17 de mayo de 1749 en Berkeley, Gloucestershire, octavo de los nueve hijos del reverendo Stephen Jenner, vicario de la parroquia. Quedó huérfano a los cinco años y lo cuidaron su tía Deborah y su hermana mayor Mary. Estudió en Wotton-under-Edge y, a los trece años, fue aprendiz durante siete años del cirujano Daniel Ludlow en Chipping Sodbury. En 1770 pasó a Londres, al hospital de San Jorge, con el cirujano John Hunter; hacia 1773 volvió a Berkeley como médico de familia y cirujano, y en 1792 obtuvo el doctorado en Medicina por la Universidad de St Andrews.\n\nDe niño, a los ocho años, lo variolaron durante un brote de viruela en Berkeley: el boticario le hizo un corte en el brazo y le aplicó materia purulenta de un enfermo, y después lo aislaron cuarenta días en un establo. El artículo inglés dice que aquella inoculación tuvo un efecto duradero en su salud."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Jenner se hizo conocido como naturalista. En 1788 fue elegido miembro de la Royal Society tras publicar en las «Philosophical Transactions» un estudio sobre el cuco: el polluelo recién nacido empuja fuera del nido los huevos y los polluelos del ave que lo cría, gracias a una depresión en su espalda que desaparece a los doce días de vida. La artista Jemima Blackburn observó después el comportamiento y convenció a Charles Darwin de revisar una edición posterior de «El origen de las especies».\n\nSe casó en marzo de 1788 con Catherine Kingscote, con quien tuvo tres hijos: Edward Robert (1789–1810), Catherine Fitzhardinge (1794–1833) y Robert Fitzhardinge (1797–1854). La versión oficial de la ficha indica que el hijo mayor murió de tuberculosis a los 21 años."
+      }
+     ]
+    },
+    {
+     "titulo": "La viruela, los intentos anteriores y el experimento con James Phipps",
+     "cuando": "1721 – 1798",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En tiempos de Jenner la viruela mataba alrededor del 10 % de la población mundial y hasta el 20 % en las ciudades. La inoculación de la viruela, importada a Gran Bretaña por Lady Mary Wortley Montagu en 1721, era una práctica común pero arriesgada. En 1768 el médico inglés John Fewster se dio cuenta de que haber pasado la viruela bovina hacía inmune a la viruela humana. En los años posteriores a 1770 al menos cinco investigadores de Inglaterra y Alemania probaron con éxito vacunas de viruela bovina en personas; el granjero de Dorset Benjamin Jesty vacunó con ella a su mujer y a sus dos hijos durante la epidemia de 1774. El procedimiento no se entendió ampliamente hasta el trabajo de Jenner, que pudo conocer el de Jesty.\n\nA Jenner le llamó la atención que las lecheras fueran en general inmunes a la viruela y supuso que el pus de las ampollas de la viruela bovina las protegía. La historia de que llegó a esa idea al observar la piel sin marcas de las lecheras procede de su biógrafo John Baron y se repite mucho, aunque parece un mito."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 14 de mayo de 1796 Jenner inoculó a James Phipps, hijo de ocho años de su jardinero, raspando el pus de las ampollas de viruela bovina de las manos de Sarah Nelmes, una lechera contagiada por una vaca llamada Blossom. Le hizo dos pequeños cortes en el brazo; el niño tuvo fiebre y cierta inquietud, pero ninguna infección grave. El 1 de julio de 1796 le inyectó materia variolosa y no apareció la enfermedad; más tarde lo expuso de nuevo al contagio y tampoco mostró signos de viruela.\n\nJenner siguió investigando y comunicó el hallazgo a la Royal Society, que no publicó el primer trabajo. Tras revisiones publicó en 1798 «An Inquiry into the Causes and Effects of the Variolae Vaccinae», con veintitrés casos, entre ellos su hijo Robert, de once meses, a quien había vacunado. Algunas de sus conclusiones eran correctas y otras erróneas. También demostró que el pus protector de la viruela bovina podía inocularse de persona a persona, y no solo directamente del ganado. El médico Donald Hopkins destacó que su aportación no fue haber inoculado a unas personas con viruela bovina, sino haber demostrado después que eran inmunes a la viruela."
+      }
+     ]
+    },
+    {
+     "titulo": "Reconocimiento, dinero y logias",
+     "cuando": "1799 – 1813",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La comunidad médica debatió largo tiempo antes de aceptar la vacunación. Jenner continuó publicando sobre ella en 1799, 1800 y 1801, y su trabajo le impidió seguir con su consulta ordinaria. Con el apoyo de colegas y del rey Jorge III, el Parlamento le concedió 10.000 libras en 1802 y otras 20.000 en 1807, después de que el Real Colegio de Médicos confirmara la eficacia general de la vacuna. Le ofrecieron establecerse en Londres y ganar mucho dinero, pero lo declinó; aun así, el dinero y las distinciones recibidas le permitieron una vejez económicamente holgada.\n\nEn 1803 fue presidente de la Sociedad Jenneriana de Londres, que cesó en 1809. En 1808 se fundó con ayuda del Gobierno el Instituto Nacional de Vacunación; Jenner renunció a su dirección por sentirse deshonrado con los hombres elegidos para gestionarlo. Fue miembro de la Sociedad de Cirugía y Medicina desde su fundación en 1805, miembro honorario extranjero de la Academia Estadounidense de las Artes y las Ciencias en 1802, de la Sociedad Filosófica Estadounidense en 1804 y de la Real Academia Sueca de Ciencias en 1806."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El descubrimiento se extendió pronto por Europa. La Real Expedición Filantrópica de la Vacuna, dirigida por Francisco Javier de Balmis entre 1803 y 1806, llevó la vacuna a América, Filipinas, Macao y China. Napoleón, en guerra con Gran Bretaña, hizo vacunar a sus tropas, concedió una medalla a Jenner y, a petición suya, liberó a dos prisioneros ingleses; dijo que no podía negar nada a uno de los mayores benefactores de la humanidad.\n\nJenner fue maestro masón desde el 30 de diciembre de 1802, en la logia Faith and Friendship n.º 449, y entre 1812 y 1813 fue maestro de la Royal Berkeley Lodge of Faith and Friendship."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, muerte y legado",
+     "cuando": "1811 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su mujer, Catherine Kingscote, murió de tuberculosis en 1815. En 1821 Jenner fue nombrado médico extraordinario del rey Jorge IV, alcalde de Berkeley y juez de paz. En 1823, el último año de su vida, presentó a la Royal Society sus observaciones sobre la migración de las aves. El 25 de enero de 1823 fue encontrado con un ataque de apoplejía y el lado derecho paralizado; murió al día siguiente, 26 de enero, de un segundo ataque, a los 73 años. Está enterrado en la cripta familiar de la iglesia de Santa María de Berkeley.\n\nEn 1840 el Gobierno británico prohibió la variolación, el uso de la viruela para inducir inmunidad, y proporcionó gratuitamente la vacunación con viruela bovina. La Organización Mundial de la Salud declaró la viruela erradicada en 1980 gracias a la vacunación y otras medidas de salud pública. A Jenner se le llama con frecuencia «padre de la inmunología» y se dice que su obra ha salvado más vidas que la de cualquier otra persona. En 2002 figuró en la lista de los cien mejores británicos de la BBC. Su casa de Berkeley es hoy un pequeño museo que guarda, entre otros objetos, los cuernos de la vaca Blossom."
+      }
+     ]
+    },
+    {
+     "titulo": "La acusación de dañar a su hijo y de ser masón",
+     "cuando": "1796 – actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien acusa a Jenner de haber dañado a su hijo y a otras personas con su mezcla de pus y de ser masón. Esa lectura choca con la versión oficial de la ficha, que recoge que su hijo mayor murió de tuberculosis a los 21 años y no recoge daños causados por la vacuna."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La acusación de masonería se apoya en un dato que el artículo inglés sí recoge: Jenner fue maestro masón desde el 30 de diciembre de 1802 y llegó a presidir su logia. Sobre el hijo, los artículos consultados dicen que Jenner vacunó con viruela bovina a su hijo Robert, de once meses, que vivió hasta 1854, y que el primogénito, Edward Robert, murió en 1810, a los 21 años. La versión oficial de la ficha atribuye esa muerte a la tuberculosis. En el primer experimento, James Phipps tuvo fiebre e inquietud, pero ninguna infección grave, y los artículos consultados no describen daños duraderos de la vacuna en él ni en otros vacunados."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas presenta pruebas de que la vacuna de Jenner dañara a su hijo o a otras personas; describen efectos leves y pasajeros. Queda sin comprobar qué hechos concretos sostienen la acusación de dañar a su hijo. Los artículos en español e inglés no coinciden en el año de ingreso en la Royal Society (1786 frente a 1788); se ha seguido la versión inglesa. Tampoco se ha consultado la Britannica ni la fuente original citada en la ficha."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -130296,7 +132724,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Ernst_Chladni",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Deutsche Biographie",
@@ -130306,7 +132734,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Ernst Chladni",
       "url": "https://es.wikipedia.org/wiki/Ernst_Chladni",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (de): Ernst Florens Friedrich Chladni",
+      "url": "https://de.wikipedia.org/wiki/Ernst_Florens_Friedrich_Chladni",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -130318,6 +132751,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Una familia académica: infancia y estudios de Derecho",
+     "cuando": "1756 – 1782",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ernst Florens Friedrich Chladni nació el 30 de noviembre de 1756 en Wittenberg, en Sajonia. Su familia procedía de Kremnica, entonces parte del Reino de Hungría y hoy ciudad minera del centro de Eslovaquia: de allí había salido en 1673 su bisabuelo, el clérigo luterano Georg Chladni (1637-1692), durante la Contrarreforma. Por eso se le ha identificado como alemán, húngaro y eslovaco. Pertenecía a una familia acomodada de académicos: su abuelo Martin Chladni (1669-1725) fue profesor de Teología en Wittenberg, decano de la facultad y rector de la universidad; sus tíos Justus Georg y Johann Martin fueron profesores de Derecho y de Teología; su padre, Ernst Martin Chladni (1715-1782), era catedrático y rector de Derecho en Wittenberg, y su madre se llamaba Johanna Sophia. Fue hijo único.\n\nSu padre desaprobaba el interés del niño por la ciencia e insistió en que estudiara Derecho. De 1771 a 1774 asistió a la Fürstenschule Grimma y después estudió Derecho y Filosofía en las universidades de Wittenberg y Leipzig, donde obtuvo el grado en Derecho en 1782. Ese mismo año murió su padre y Chladni, que tenía talento musical, se volcó en la física y en la acústica experimental."
+      }
+     ]
+    },
+    {
+     "titulo": "De la ley a la acústica: las figuras de Chladni",
+     "cuando": "1782 – 1787",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1783 hasta 1792 dio clases de Derecho, Matemáticas y Ciencias Naturales en la Universidad de Wittenberg. En esos años comenzó sus primeros experimentos de acústica, orientándose por las ideas de los matemáticos Leonhard Euler y Daniel Bernoulli.\n\nEn 1787 publicó en Leipzig Entdeckungen über die Theorie des Klanges («Descubrimientos sobre la teoría del sonido»), donde expuso una técnica para mostrar los distintos modos de vibración de una superficie rígida. Tomaba una lámina delgada —de metal según la versión inglesa, de vidrio o metal según la española— ligeramente cubierta de arena y frotaba un arco por su borde hasta hacerla resonar. Al vibrar, la placa se divide en zonas que oscilan en sentidos opuestos, separadas por líneas donde no hay vibración (líneas nodales); la arena se mueve y se concentra sobre esas líneas, dibujando el patrón. Según la versión española, los patrones geométricos de arena sobre la placa que se hace vibrar a frecuencias diferentes se llaman figuras sonoras de Chladni, y la alemana precisa que Chladni describió en 1787 las figuras sonoras que llevan su nombre.\n\nLa versión inglesa recuerda que Chladni repitió los experimentos pioneros de Robert Hooke, quien el 8 de julio de 1680 había observado los patrones nodales de placas de vidrio frotando con un arco de violín el borde de una placa cubierta de harina. Hooke había visto el fenómeno nueve años antes, en 1671, inspirado por una sugerencia de Francis Bacon en su Sylva Sylvarum sobre cómo al frotar el borde de un vaso lleno de agua esta «salta y salpica»; lo presentó a la Royal Society en 1680 y no hubo continuidad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Chladni descubrió que una placa con sal frotada con un arco de violín forma figuras distintas según el sonido. Las fuentes consultadas coinciden en lo esencial —la placa vibra al frotarla con un arco y las figuras dependen del modo de vibración—, pero hablan de arena esparcida sobre metal o vidrio, no de sal, y no atribuyen a Chladni la observación de las primeras figuras, pues Robert Hooke las había visto en 1680."
+      }
+     ]
+    },
+    {
+     "titulo": "De las placas vibrantes a la acústica general",
+     "cuando": "1794 – 1802",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Chladni siguió ampliando el campo de la acústica. En 1794 llegó a la conclusión de que la teoría del sonido y de los tonos no debía tratarse solo como una enseñanza sobre el aire, sino como una teoría de las vibraciones periódicas de los cuerpos elásticos. En 1796 describió las vibraciones longitudinales de cuerdas y varillas, en las que el movimiento va a lo largo de ellas y no de forma transversal. En 1797 investigó la determinación de la velocidad del sonido en sólidos y gases; según la versión inglesa lo hizo colocando distintos gases en un tubo de órgano y midiendo las características del sonido que producía. Comprobó también que los tonos que se producen al encender hidrógeno en un tubo se podían comparar con silbidos verdaderos, e incluyó en sus estudios las vibraciones de campanas y diapasones.\n\nSu obra de ese periodo, Die Akustik (1802), fue traducida al francés como Traité d'Acoustique (1809). Se le atribuye asimismo la ley de Chladni, una relación algebraica sencilla que aproxima las frecuencias modales de las oscilaciones libres de placas y otros cuerpos. La versión española lo considera fundador de la acústica por sus trabajos sobre las vibraciones y el cálculo de la velocidad del sonido, y la inglesa lo llama a veces padre de la acústica."
+      }
+     ]
+    },
+    {
+     "titulo": "Los meteoritos: piedras caídas del espacio",
+     "cuando": "1791 – 1803",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1791 conversó con Georg Christoph Lichtenberg a propósito de un bólido que este creyó ver en el cielo de Gotinga en noviembre de aquel año. El caso lo animó a investigar relatos de fenómenos semejantes y de masas caídas en Europa y Norteamérica durante el siglo anterior; la uniformidad de los testimonios lo llevó a concluir que los bólidos y las masas que caen eran reales.\n\nEn 1794 publicó Über den Ursprung der von Pallas gefundenen und anderer ihr ähnlicher Eisenmassen... («Sobre el origen de las masas de hierro halladas por Pallas y otras semejantes...»), donde propuso que los meteoritos tenían origen extraterrestre. Explicaba así su gran velocidad y su relación con los bólidos, y aventuró que eran fragmentos de material que nunca llegó a consolidarse en la formación de masas mayores, o restos de la formación y destrucción de planetas. La idea era muy controvertida porque entonces se creía que los meteoritos eran de origen volcánico y chocaba con la idea establecida de que más allá de la Luna no había más que estrellas y planetas.\n\nAl principio fue ridiculizada por físicos contemporáneos, incluido Lichtenberg, y rechazada por sabios como Goethe y Alexander von Humboldt, sobre todo porque unas mediciones de dos discípulos de Lichtenberg parecían indicar que los meteoros eran de origen atmosférico; el propio Lichtenberg llegó a considerar que Chladni podía tener razón y fue quien lo animó a investigar el origen de los meteoritos. Las pruebas cambiaron pronto: en 1795 se observó la caída de un meteorito en Wold Cottage (Yorkshire) y Edward Howard y Jacques de Bournon analizaron un fragmento; en 1803 Jean-Baptiste Biot investigó la lluvia de meteoritos de L'Aigle y su relato convenció a más gente. Con el tiempo Chladni ha sido considerado por algunos padre de la meteorítica, aunque otros valoran su papel con más cautela; siguió reuniendo testimonios y meteoritos y en 1827 donó su colección al Museo Mineralógico de la Universidad de Berlín. En 1993 un mineral descrito en el meteorito de hierro Carlton fue bautizado chladniita en su honor."
+      }
+     ]
+    },
+    {
+     "titulo": "Instrumentos, viajes, reconocimiento y muerte",
+     "cuando": "1790 – 1827",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Chladni no vivió de un puesto universitario fijo: se ganó la vida con sus instrumentos y con giras de conferencias. En 1790 (1791 según la versión inglesa) ideó el euphon, hecho de varillas de vidrio que se frotan y antecedente del Cristal Baschet; en 1799 mejoró el «cilindro musical» de Hooke y construyó el clavicilindro. Con estos instrumentos viajó por Europa dando demostraciones, y según la versión alemana se presentó ante Napoleón, Goethe, Lichtenberg y Laplace.\n\nEn 1808 visitó la Academia de París y exhibió los patrones de vibración ante una audiencia que incluía a los principales científicos franceses y al propio Napoleón. El emperador ofreció un premio a la mejor explicación matemática del fenómeno; la respuesta de Sophie Germain, aunque rechazada por defectos, fue la única que contenía el enfoque correcto. La versión alemana añade que fue miembro de la logia masónica Minerva zu den drei Palmen de Leipzig, que vivió en Wittenberg hasta 1813 y después en la cercana Kemberg, y que fue elegido miembro correspondiente de las academias de Gotinga (1793), San Petersburgo (1794), Múnich (1804), Turín (1812) y Berlín (1815).\n\nChladni murió el 3 de abril de 1827 en Breslau, hoy Wrocław, durante una gira de conferencias, y fue enterrado en su cementerio. En su memoria se bautizaron el cráter lunar Chladni y el asteroide (5053) Chladni."
+      }
+     ]
+    },
+    {
+     "titulo": "La posteridad de las figuras y de la acústica",
+     "cuando": "1802 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las figuras de Chladni impulsaron la teoría de la placa elástica, y sus experimentos estimularon a físicos como Wilhelm Eduard y Ernst Heinrich Weber, Charles Wheatstone, Michael Faraday y Félix Savart. Varias de sus técnicas se siguen usando hoy en el diseño y la construcción de instrumentos acústicos como violines, guitarras y violonchelos; desde el siglo XX es más común colocar un altavoz movido por un generador de señales electrónicas encima o debajo de la placa para obtener una frecuencia ajustable con más precisión. La versión alemana añade aplicaciones en alta frecuencia y en la arquitectura de salas de conciertos.\n\nEn mecánica cuántica, los patrones nodales de las figuras de Chladni se relacionan con las soluciones de la ecuación de Schrödinger para los átomos de un electrón, y la matemática que describe esos patrones fue usada por Erwin Schrödinger para comprender los orbitales electrónicos. La técnica también se ha comparado con los patrones nodales que se forman al ensamblar materiales microscópicos sobre ondas de Faraday."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La afirmación de que Chladni usó sal no aparece confirmada en los artículos leídos: las fuentes hablan de arena esparcida sobre una placa de metal o de vidrio. Tampoco aclaran si Chladni conocía los trabajos anteriores de Hooke o si llegó a las figuras por su cuenta; se limitan a decir que repitió aquellos experimentos pioneros. No hay acuerdo en el título de padre: la versión española lo considera fundador de la acústica y la inglesa dice que a veces se le llama padre de la acústica, mientras algunos valoran con más cautela su papel como padre de la meteorítica. Lo leído no detalla cuánto ganó con sus instrumentos ni cómo financió sus viajes."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -134465,12 +136973,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Quesnay",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: François Quesnay",
       "url": "https://es.wikipedia.org/wiki/Fran%C3%A7ois_Quesnay",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Physiocracy",
+      "url": "https://en.wikipedia.org/wiki/Physiocracy",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -134484,24 +136997,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista francés de la escuela fisiocrática y médico cirujano, nacido el 4 de junio de 1694 y muerto en Versalles en diciembre de 1774."
+     "titulo": "Méré, aprendiz de cirujano y médico de Mantes",
+     "cuando": "1694 – 1744",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "François Quesnay, economista y médico francés, fundador de la fisiocracia, nació el 4 de junio de 1694 en Méré, localidad del actual departamento de Yonne, cerca de París. Sobre su padre, las dos biografías consultadas no coinciden: la española lo presenta como un pequeño terrateniente y descarta la leyenda de que fuera abogado; la inglesa lo describe como abogado y pequeño propietario.\n\nEmpezó a los dieciséis años su aprendizaje de cirujano, marchó a París para estudiar medicina y cirugía y, ya maestro cirujano, se estableció en Mantes. En 1737 fue nombrado secretario perpetuo de la Academia de Cirugía fundada por François Gigot de La Peyronie y cirujano del rey. Formó una familia con Jeanne-Cathérine Dauphin, con quien tuvo un hijo y una hija; un nieto llegaría a la Asamblea Legislativa."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Publicó en 1758 el «Tableau économique», base de las ideas fisiocráticas y quizá la primera obra que intentó describir analíticamente el funcionamiento de la economía. En «Le despotisme de la Chine» (1767) apoyó el despotismo ilustrado."
+     "titulo": "Médico de Luis XV y el círculo de los economistas",
+     "cuando": "1744 – 1757",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1744 se graduó como doctor de medicina. Pasó a ser médico del rey y después primer médico consultor, con aposentos en el entresuelo del palacio de Versalles. Luis XV lo apreciaba y lo llamaba «mi pensador»; al ennoblecerlo le dio como armas tres flores de pensamiento, juego con la palabra francesa pensée, que significa pensamiento.\n\nSe dedicó principalmente al estudio de la economía. Hacia 1750 conoció a Vincent de Gournay (1712–1759), también estudioso de la materia, y en torno a ambos se formó poco a poco el grupo de los economistas, después llamados fisiócratas. En 1756 y 1757 publicó en la Encyclopédie de Diderot y d'Alembert los artículos «Fermiers» (granjeros) y «Grains» (granos), precedidos por «Évidence» en 1756, donde ya exponía su sistema."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la Escuela de Salamanca influyó en la formación del pensamiento económico de Quesnay."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la Escuela de Salamanca influyó en él."
+     "titulo": "El «Tableau économique»: circulación y prestigio",
+     "cuando": "1758",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1758 Quesnay publicó el «Tableau économique», base de las ideas fisiocráticas y quizá el primer intento de describir analíticamente el funcionamiento de la economía. La biografía inglesa lo considera el manifiesto principal de la escuela: un texto seco y abstracto, con poca acogida general, pero que sus seguidores tenían por uno de los mayores productos de la sabiduría humana. El marqués de Mirabeau lo situó, junto con la escritura y la moneda, entre los tres grandes inventos que más habían contribuido a la estabilidad de las sociedades políticas.\n\nLa edición de lujo se imprimió en Versalles bajo la supervisión inmediata del rey; se cuenta que algunas hojas fueron tiradas por la mano real. La misma biografía dice que ya en 1767 la obra había desaparecido de la circulación, aunque su sustancia se conservó en «L'Ami des hommes» de Mirabeau y en la «Physiocratie» de Dupont de Nemours."
+      }
+     ]
+    },
+    {
+     "titulo": "La tierra como única fuente de riqueza",
+     "cuando": "1758 – 1768",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para los fisiócratas, la riqueza de las naciones procedía únicamente de la agricultura; solo el trabajo agrícola creaba valor, mientras que la industria y el comercio quedaban como actividades estériles o accesorias. Quesnay distinguió tres clases: los propietarios de la tierra, los agricultores productivos y los artesanos y comerciantes estériles. En su modelo, la producción y el dinero circulaban entre esas tres clases, y el flujo arrancaba de los propietarios, dueños de la tierra y compradores de los otros dos grupos.\n\nDe ahí su preferencia por gravar a los propietarios y no a los cultivadores. Sostenía que los impuestos sobre quienes trabajan la tierra reducían su incentivo a producir y, con él, el producto neto y el excedente que alimentaban la economía; también le parecían perjudiciales los impuestos indirectos. El artículo sobre Quesnay añade que su programa suponía reformar la hacienda y los privilegios que la bloqueaban, y que estas opiniones no eran populares entre los ricos con quienes convivía.\n\nLa escuela defendía un orden natural frente a la intervención arbitraria y confiaba en que cada cual, al buscar su propio interés, ocupara su lugar en la economía; de ahí su defensa de la libertad de comercio y de la propiedad privada. Sus miembros se llamaban a sí mismos «economistas» y fueron conocidos como fisiócratas para distinguirlos de escuelas posteriores."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien relaciona su idea de que la riqueza debe circular por la economía, como la sangre por el cuerpo, con su formación médica y con la descripción de la circulación sanguínea de William Harvey."
+      }
+     ]
+    },
+    {
+     "titulo": "China y el despotismo ilustrado",
+     "cuando": "1767 – 1768",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1767 Quesnay publicó «Le Despotisme de la Chine», que describe la política y la sociedad chinas y expresa su apoyo al despotismo ilustrado. Admiraba un sistema en el que los letrados tenían el poder político sin el estorbo de una aristocracia hereditaria y en el que la agricultura ocupaba un lugar central. La biografía inglesa le atribuye haber elogiado a China como un «despotismo constitucional» y haber propuesto adoptar instituciones chinas, entre ellas un sistema fiscal estandarizado y la educación universal.\n\nLos fisiócratas veían en China una inspiración agraria y confuciana. Sus seguidores llegaron a llamar a Quesnay el «Confucio de Europa», y él persuadió al hijo de Luis XV de imitar el rito chino de arar una tierra sagrada para simbolizar el vínculo entre el Gobierno y la agricultura. En 1767 publicó también las «Maximes générales du gouvernement économique d'un royaume agricole» y al año siguiente aparecieron sus textos sobre las leyes naturales en la «Physiocratie», recopilación de Dupont de Nemours."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "No toda lectura es favorable: hay quien califica su defensa de China de apología del despotismo oriental. Otra línea interpretativa remonta el ideal fisiocrático del orden natural y del «laissez faire» a la tradición china, al taoísmo, al «wu wei» y a los propios escritos de Quesnay sobre China."
+      }
+     ]
+    },
+    {
+     "titulo": "Los discípulos, la muerte y la huella",
+     "cuando": "1767 – 1776 y después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En torno a Quesnay se reunió un grupo de discípulos y colaboradores: el marqués de Mirabeau, Nicolas Baudeau, Guillaume-François Le Trosne, André Morellet, Lemercier de La Rivière y Dupont de Nemours, entre otros. Adam Smith conoció a Quesnay y a algunos de sus seguidores durante su estancia en París y rindió homenaje a sus servicios científicos en «La riqueza de las naciones» (1776).\n\nQuesnay murió en Versalles el 16 de diciembre de 1774, después de ver a su antiguo discípulo Turgot convertido en ministro de Finanzas. La fisiocracia fue una de las primeras teorías económicas bien desarrolladas y precedió inmediatamente a la economía clásica inaugurada por Smith en 1776. El artículo sobre la fisiocracia menciona la influencia de sus ideas en David Ricardo y John Stuart Mill, y añade que Henry George y Silvio Gesell llegaron a ideas similares de manera independiente. La biografía española lo considera además pionero en el uso de modelos primitivos de programación matemática en economía, antecedente de la investigación operativa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes buscados no aparece Salamanca; la influencia queda sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La posible influencia de la Escuela de Salamanca en Quesnay queda sin comprobar. Ninguno de los tres artículos leídos la menciona al tratar de su formación o de su obra, y la versión oficial de la ficha tampoco la recoge. Que no aparezca en esas páginas no demuestra que la influencia no exista: solo indica que las fuentes consultadas hoy no la acreditan.\n\nPersisten otras discrepancias. La biografía española hace hijo de un pequeño terrateniente a Quesnay y rechaza la leyenda del padre abogado; la inglesa afirma que su padre era abogado y pequeño propietario. Sobre el «Tableau économique», la ficha oficial y las dos biografías dan 1758, mientras el artículo sobre la fisiocracia escribe 1759. Ese mismo artículo presenta como probable, y no demostrada, la influencia de la formación médica de Quesnay y de la obra de William Harvey en su idea de la circulación de la riqueza."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -137180,6 +139754,26 @@ window.CRONO = {
       "titulo": "R. D. Gray, «Goethe the Alchemist» (Cambridge University Press)",
       "url": "https://cambridge.org/core/books/goethe-the-alchemist/theory-of-colours/9B24714A31551BFD239A0FA050D9A7A2",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Johann Wolfgang von Goethe",
+      "url": "https://es.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Teoría de los colores",
+      "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_de_los_colores",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Theory of Colours",
+      "url": "https://en.wikipedia.org/wiki/Theory_of_Colours",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Goethean science",
+      "url": "https://en.wikipedia.org/wiki/Goethean_science",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -137203,6 +139797,99 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Formación y primeros éxitos",
+     "cuando": "1749 – 1775",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Johann Wolfgang von Goethe nació en Fráncfort del Meno el 28 de agosto de 1749 y murió en Weimar el 22 de marzo de 1832. Fue polímata, dramaturgo, novelista, poeta, filósofo y naturalista, principal representante del Clasicismo de Weimar y uno de los escritores más influyentes de la lengua alemana.\n\nEra hijo de Johann Caspar Goethe, doctor en derecho y consejero imperial, y de Katharina Elisabeth Textor, hija del burgomaestre de Fráncfort. Estudió Derecho en Leipzig desde 1765; una grave enfermedad le obligó a dejar los estudios en 1768 y volver a Fráncfort, donde Katharina von Klettenberg lo cuidó y lo introdujo en el misticismo pietista. En 1770 volvió a la Universidad, en Estrasburgo, donde trabó amistad con el teólogo y teórico del arte Johann Gottfried von Herder, que despertó su interés por la poesía popular y por Shakespeare. Al año siguiente obtuvo la licenciatura en Derecho.\n\nEn 1773 publicó la tragedia Götz von Berlichingen y en 1774 su novela Las penas del joven Werther, un éxito que le dio fama y que lo vinculó al movimiento Sturm und Drang. Publicó también Clavijo (1774) y Stella (1775). En la primavera de 1775 se comprometió con Lili Schönemann, pero las diferencias sociales y de estilo de vida de ambas familias desbarataron el compromiso en el otoño; aceptó entonces la invitación del heredero del ducado de Sajonia-Weimar, Carlos Augusto, y marchó a Weimar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha, que cita a la Linda Hall Library y el estudio de Ronald Gray «Goethe the Alchemist» (Cambridge University Press), recoge que de joven Goethe leyó textos alquímicos, de Paracelso o van Helmont, entre otros. El mismo estudio clásico de Ronald Gray (1952) sostiene que la alquimia marcó toda su obra literaria y científica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien clasifica su obra científica, centrada en los arquetipos de la naturaleza, dentro de la ciencia vitalista, y se dice que buscó la piedra filosofal. Las fuentes consultadas hoy no confirman que llegara a buscarla."
+      }
+     ]
+    },
+    {
+     "titulo": "Weimar: el duque, la administración y el teatro",
+     "cuando": "1775 – 1805",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al servicio del príncipe heredero Carlos Augusto, Goethe fijó su residencia en Weimar hasta su muerte. Fue consejero secreto de legación (1776), consejero secreto (1779) y una especie de ministro supremo. Formó parte del consejo privado del duque entre 1776 y 1785, de las comisiones de guerra y de carreteras, supervisó la reapertura de las minas de plata cerca de Ilmenau e impulsó reformas administrativas en la Universidad de Jena; contribuyó al jardín botánico de Weimar y a la reconstrucción del Palacio Ducal. En 1782 Carlos Augusto le concedió el título de nobleza, y Goethe antepuso el «von» a su apellido. En 1780 ingresó en la masonería.\n\nLa duquesa Ana Amalia, madre del duque, había reunido un círculo de intelectuales que se amplió con Goethe, Herder y después Friedrich Schiller; las fuentes llaman a este círculo y a sus conversaciones de la década de 1790 el Clasicismo de Weimar. Por él pasaron también los hermanos Alexander y Wilhelm von Humboldt, Johann Gottlieb Fichte y los hermanos Schlegel."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1786 y 1788 viajó por Italia, hasta Roma, y a su regreso a Weimar en 1788 su estética romántica acabó desembocando en el equilibrio clásico. Comenzó entonces su relación con Christiane Vulpius, con quien tuvo en 1789 a su hijo Julius August Walther; se casaron en 1806.\n\nEn 1791 fue nombrado director general del teatro de Weimar, cargo que ocupó hasta 1813. En 1794 entabló amistad con Friedrich Schiller, que duró hasta la muerte de este en 1805. En esos años aparecieron las Elegías romanas (1795), Los años de aprendizaje de Wilhelm Meister (1795-1796), Hermann y Dorothea (1798) y, en 1808, la primera parte de Fausto. En 1808 se entrevistó con Napoleón en Erfurt."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sitúa a Goethe en un círculo de intelectuales de Weimar, junto con los Humboldt y Pestalozzi, que habría sentado las bases del pensamiento romántico frente a la deriva positivista. Las fuentes consultadas hoy describen ese círculo como el del Clasicismo de Weimar y no mencionan a Pestalozzi entre sus miembros."
+      }
+     ]
+    },
+    {
+     "titulo": "La naturaleza observada: morfología, osteología y método",
+     "cuando": "1784 – 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Weimar Goethe inició sus investigaciones científicas. En marzo de 1784 descubrió el hueso intermaxilar humano, que puso una de las primeras piedras de la teoría de la evolución; el anatomista francés Vicq d'Azyr se le adelantó por poco, lo que le supuso una gran frustración. Investigó también en geología, química, botánica y mineralogía, y reunió una gran colección de minerales y fósiles que aún se conserva; la goethita lleva su nombre.\n\nEn 1790 publicó «La metamorfosis de las plantas» (de título completo «Intento de explicar la metamorfosis de las plantas»). En esa obra presenta todas las estructuras vegetales como variaciones de la hoja, entendida como una estructura ideal: los cotiledones, a los que considera hojas imperfectas, se metamorfosean bajo la influencia de la savia en sépalos, pétalos, estambres y pistilos. Todos los órganos vegetales serían así apéndices idénticos que difieren por su forma y su grado de expansión. Sus ideas sobre las plantas y sobre la homología animal fueron desarrolladas después por naturalistas del siglo XIX, entre ellos Charles Darwin."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las fuentes describen su método como un enfoque fenomenológico de la naturaleza, alternativo a la ciencia natural de la Ilustración y todavía discutido. En su ensayo sobre el experimento como mediador entre el sujeto y el objeto sostuvo que el ser humano, en cuanto hace buen uso de sus sentidos, es el aparato físico más exacto que puede existir. Frente a la clasificación mecánica de Linneo, Goethe buscaba el arquetipo o fenómeno originario (Urphänomen) que late tras los fenómenos particulares, y entendía el experimento como una experiencia viva en la que el observador también se transforma. Para Goethe el color nace del encuentro entre luz y oscuridad, y no de la sola descomposición de la luz."
+      }
+     ]
+    },
+    {
+     "titulo": "La teoría de los colores contra Newton",
+     "cuando": "1790 – 1810",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Interesado por la óptica y por los problemas del color en la pintura, Goethe concibió una teoría distinta de la de Isaac Newton, que expuso en «Teoría de los colores» (Zur Farbenlehre, 1810). Su punto de partida fue una observación con un prisma: una pared blanca vista a través de él seguía siendo blanca, y solo aparecían colores en los bordes y zonas oscuras. Hacia 1793 había formulado ya sus argumentos contra Newton, y en 1794 empezó a dar importancia al aspecto fisiológico de la percepción del color.\n\nLa primera edición se imprimió en la editorial Cotta el 16 de mayo de 1810, con 250 ejemplares en papel gris y 500 en papel blanco. Contenía tres secciones: una didáctica con sus observaciones, otra polémica contra Newton y otra histórica; esta última se ha considerado un antecedente de la primera historia general de la ciencia. Goethe describió con precisión sombras coloreadas, la refracción, el acromatismo y el hipercromatismo, y sostuvo que la luz incolora y la oscuridad, como polos, producen el color al encontrarse: la luz que se oscurece tiende al amarillo y la oscuridad que se aclara tiende al azul. Consideraba que las observaciones de Newton eran casos especiales de su propia explicación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Goethe observó que con una abertura amplia el prisma no producía un espectro completo, sino bordes amarillo-rojizos y azul-verdosos con blanco en medio, y que el espectro de Newton solo aparecía cuando esos bordes se superponían. La comunidad física de su tiempo recibió la obra con rechazo en buena parte, y los historiadores actuales de la ciencia apenas la tratan. El propio Goethe la consideró su mayor logro. En cambio, influyó en el arte —pintores como Philipp Otto Runge, J. M. W. Turner, los prerrafaelitas, Hilma af Klint o Wassily Kandinsky— y en filósofos y científicos como Schopenhauer, Helmholtz, Wittgenstein, Heisenberg, Gödel y Mitchell Feigenbaum. Cuando Charles Eastlake la tradujo al inglés en 1840, suprimió la polémica contra Newton."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los estudios naturalistas de Goethe sobre las plantas y sobre el color incluyen fenómenos que la óptica convencional no explica —los colores de la oscuridad o las sombras de color— y que exigirían una componente longitudinal de la luz. La versión oficial de la ficha y la física moderna rechazan que la oscuridad sea algo distinto de la ausencia de luz."
+      }
+     ]
+    },
+    {
+     "titulo": "Recepción de su ciencia y últimos años",
+     "cuando": "1810 – 1832",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante su vida, entre 1810 y 1832, numerosos científicos y matemáticos comentaron la crítica de Goethe a Newton: algo menos de la mitad se manifestaron en contra, un tercio a favor y una quinta parte de forma ambivalente. En 1853 Hermann von Helmholtz elogió sus descripciones por rigurosas y fieles a la naturaleza, pero rechazó su teoría por considerarla obra de un poeta. La física moderna acepta que hay que distinguir entre el espectro óptico observado por Newton y la percepción humana del color, pero rechaza que la oscuridad sea un principio positivo. La teoría goetheana del color ha tenido descendencia sobre todo en el arte, la fisiología y la estética.\n\nGoethe murió en Weimar el 22 de marzo de 1832. Ese mismo año apareció póstuma la segunda parte de Fausto. Su prestigio fue enorme ya en vida: se ha dicho de él que fue el último hombre universal, y sus conversaciones con su secretario Johann Peter Eckermann se publicaron como «Conversaciones con Goethe» (1836)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que para Goethe hay que desarrollar un «empirismo fino» y capacidades suprasensibles, y que su obra científica, menospreciada por los científicos, se estudia hoy en Bellas Artes sin atender a su física. Las fuentes consultadas recogen, en efecto, su enorme influencia en la pintura y en la teoría del arte, y su rechazo por gran parte de los físicos de la época."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe si Goethe buscó la piedra filosofal: ninguna fuente leída hoy lo confirma. Tampoco he comprobado directamente el estudio de Ronald Gray, que la versión oficial cita como sostén de que la alquimia marcó toda su obra; la lectura que ve en su ciencia un vitalismo con raíces alquímicas queda, por ahora, como tesis. Ninguna fuente leída menciona a Pestalozzi en el círculo de Weimar, y las fuentes describen a Goethe ante todo como representante del clasicismo, no del romanticismo. La idea de que sus observaciones sobre el color exigirían una componente longitudinal de la luz no aparece confirmada en la física actual."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -137844,7 +140531,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/William_I,_Elector_of_Hesse",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Landgraviate of Hesse-Kassel",
+      "url": "https://en.wikipedia.org/wiki/Landgraviate_of_Hesse-Kassel",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Hesse-Kassel",
+      "url": "https://en.wikipedia.org/wiki/Hesse-Kassel",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -137866,24 +140563,67 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Kassel en 1743, hijo de Federico II de Hesse-Kassel y de María de Gran Bretaña. Su padre se convirtió al catolicismo y dejó la familia; él se crió protestante, en parte en Dinamarca. Landgrave desde 1785 como Guillermo IX y elector desde 1803 como Guillermo I; murió en 1821."
+     "titulo": "Un principado que alquilaba sus soldados",
+     "cuando": "1567 – 1785",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El landgraviato de Hesse-Kassel nació en 1567 al dividirse el landgraviato de Hesse a la muerte de Felipe I; su hijo mayor, Guillermo IV el Sabio, recibió la mitad norte con capital en Kassel. Durante los siglos XVII y XVIII sus landgraves fueron famosos por alquilar su ejército a otras naciones europeas. Era una práctica extendida entre los Estados pequeños, que rentaban tropas a cambio de subsidios; los juristas internacionales distinguían entre mercenarios, que servían a título individual en ejércitos extranjeros, y auxiliares, enviados por su gobernante para ayudar a otro.\n\nHesse-Kassel llevó esa práctica al extremo: mantenía en armas en tiempo de paz entre el 5,3 % y el 7,3 % de su población, el doble en tiempo de guerra, una proporción superior incluso a la de Prusia. Su ejército funcionaba como una reserva disponible para las potencias europeas. Carlos I alquiló sus soldados a potencias extranjeras como auxiliares para mejorar las finanzas del principado. Durante la guerra de los Treinta Años el Estado estuvo muy militarizado, con unos 10.000 soldados en campaña entre 1635 y 1648, sostenidos en parte con subsidios franceses y saqueos. Federico II, padre de Guillermo, arrendó tropas hessianas a Gran Bretaña para servir en América durante la guerra de Independencia de los Estados Unidos; allí los colonos llamaron «hessianos» a todos los alemanes que servían con los británicos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Heredó una de las mayores fortunas de Europa, levantada en parte por su padre alquilando súbditos como soldados, y fue un gran prestamista. En 1769 nombró a Mayer Amschel Rothschild proveedor de la corte y en 1801 le dio un cargo formal de administración. En las guerras napoleónicas usó a los Rothschild de Fráncfort para poner su dinero a salvo; parte pasó por Nathan a Londres. Estuvo exiliado de 1806 a 1813. Fue miembro del Tugendbund, sociedad secreta de rasgos masónicos."
+     "titulo": "Infancia, formación y matrimonio",
+     "cuando": "1743 – 1764",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo nació el 3 de junio de 1743 en Kassel, capital del landgraviato de Hesse-Kassel, en el Sacro Imperio Romano Germánico. Era el segundo hijo, pero el mayor de los supervivientes, del príncipe Federico de Hesse-Kassel —el futuro landgrave Federico II— y de la princesa María de Gran Bretaña, hija de Jorge II. Un hermano mayor también llamado Guillermo había muerto en la infancia en 1742. Tuvo dos hermanos menores, Carlos y Federico.\n\nEl matrimonio de sus padres fue infeliz: Federico abandonó a la familia en 1747 y se convirtió al catolicismo en 1749; en 1755 anuló formalmente el matrimonio. El abuelo, el landgrave Guillermo, concedió a su nuera y a sus nietos el condado de Hanau, recién adquirido; el pequeño Guillermo fue técnicamente su príncipe reinante bajo la regencia de su madre. Desde 1747 fueron auxiliados por parientes protestantes y se trasladaron a Dinamarca, donde vivieron con Luisa de Gran Bretaña, hermana de María, y su familia; Luisa murió en 1751. El príncipe se crió así protestante, en parte en Dinamarca.\n\nEl 1 de septiembre de 1764 se casó en el palacio de Christiansborg con su prima hermana Guillermina Carolina de Dinamarca y Noruega (1747-1820), segunda hija superviviente de Federico V. Pasaron dos décadas residiendo principalmente en Dinamarca. Tuvieron cuatro hijos: María Federica, Carolina Amalia, Federico —muerto en la infancia en 1784— y Guillermo, su sucesor."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los Rothschild empezaron como banqueros personales de Guillermo IX en 1769, y los Rothschild suizos siguen trabajando para Hesse."
+     "titulo": "Landgrave, elector y los Rothschild en su corte",
+     "cuando": "1769 – 1803",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo buscó ayuda para administrar su patrimonio y en 1769 contrató a Mayer Amschel Rothschild como «Hoffaktor» (agente de corte) para supervisar la explotación de sus propiedades y la recaudación de impuestos. La riqueza de la casa dio a Rothschild un buen medio de vida y ambos mantuvieron una relación estrecha; el agente fundó la dinastía bancaria Rothschild. Aunque se conocían desde 1775, Guillermo IX no lo designó formalmente como administrador hasta 1801. El patrimonio del landgrave era una de las mayores fortunas heredadas de Europa y Guillermo fue un gran prestamista; en época de su padre ya había recibido el principado de Hanau, cuyos habitantes no querían un gobernante católico.\n\nAl morir su padre el 31 de octubre de 1785, Guillermo se convirtió en landgrave como Guillermo IX de Hesse-Kassel y la pareja se trasladó a Kassel. En 1801 Hesse se vio obligada a ceder tierras al oeste del Rin a la Francia revolucionaria. Durante la reorganización napoleónica de 1803, el landgraviato fue compensado con tierras en torno al antiguo electorado de Maguncia y elevado a electorado de Hesse: Guillermo IX pasó a ser el elector Guillermo I y tomó asiento como príncipe elector imperial. La versión oficial le atribuye además el alquiler de tropas a Gran Bretaña y la designación de Mayer Amschel Rothschild como agente de su corte."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los Rothschild empezaron como banqueros personales de Guillermo IX en 1769 y que los Rothschild suizos siguen trabajando para Hesse. La versión oficial matiza lo primero: en 1769 lo contrató como Hoffaktor para supervisar propiedades y recaudar impuestos, y la designación formal como administrador data de 1801; no menciona una banca personal ni a los Rothschild suizos.\n\nUna lectura de trabajo añade que el alquiler de tropas, el préstamo y la custodia del dinero durante la guerra explican de dónde salió el capital."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerras napoleónicas: esconder el dinero y el exilio",
+     "cuando": "1806 – 1813",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1806 Guillermo fue desposeído por Napoleón Bonaparte por su apoyo al reino de Prusia en la guerra de la Cuarta Coalición; su electorado fue anexionado al reino de Westfalia, gobernado por Jérôme Bonaparte, hermano de Napoleón. Guillermo huyó a Dinamarca con su familia y vivió allí exiliado hasta que los franceses fueron expulsados de Alemania.\n\nDurante las guerras napoleónicas utilizó a los Rothschild de Fráncfort para ocultar su fortuna a Napoleón. Ese dinero llegó hasta Nathan Mayer Rothschild en Londres, donde contribuyó a financiar las operaciones británicas en Portugal y España. Los intereses que dio ese negocio los aprovecharon los banqueros emergentes para desarrollar con rapidez su fortuna y su prestigio en Europa y Gran Bretaña; no tardaron en superar en riqueza a su benefactor. Tras la derrota de los ejércitos napoleónicos en la batalla de Leipzig, Guillermo fue restaurado en 1813."
+      }
+     ]
+    },
+    {
+     "titulo": "Restauración, títulos y muerte",
+     "cuando": "1813 – 1821",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Restaurado el electorado, Guillermo empezó en Kassel un palacio monumental, el Chattenburg, cuya construcción se detuvo a su muerte. Fue miembro del Tugendbund, sociedad secreta de rasgos casi masónicos fundada tras la batalla de Jena-Auerstedt en junio de 1808 en Königsberg. En el Congreso de Viena de 1815 otros príncipes electores del Sacro Imperio fueron reconocidos como reyes; Guillermo intentó sumarse declarándose rey de los catos, pero las potencias europeas rechazaron el título en el Congreso de Aquisgrán de 1818 y le concedieron el estilo de «Alteza Real» propio de un gran duque. Considerando el título de príncipe elector superior al de gran duque, prefirió seguir siendo elector aunque ya no hubiera emperador al que elegir; Hesse-Kassel siguió siendo electorado hasta su anexión por Prusia en 1866.\n\nTenía varias amantes y más de veinte hijos naturales reconocidos, a cada uno de los cuales procuró medios económicos. Murió en Kassel en 1821 y lo sucedió su hijo Guillermo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La relación desde 1769 consta; la designación formal es de 1801. En lo leído no aparece nada sobre los Rothschild suizos ni sobre una relación actual.\n\nLectura de trabajo de Nexus: alquiler de tropas, préstamo y custodia en la guerra explican de dónde salió el capital."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la relación con Mayer Amschel Rothschild empezara en 1769 consta, pero la designación formal como administrador es de 1801. En lo leído no aparece nada sobre los Rothschild suizos ni sobre un vínculo actual con Hesse. Tampoco consta que en 1769 fueran ya banqueros personales del landgrave: la versión oficial los presenta como agentes de corte encargados de propiedades e impuestos. Las fuentes leídas no cuantifican cuánto de la fortuna heredada procedía del alquiler de tropas ni cuánto del préstamo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -141507,6 +144247,16 @@ window.CRONO = {
       "titulo": "Britannica: David Hume (resumen)",
       "url": "https://www.britannica.com/summary/David-Hume",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Immanuel Kant",
+      "url": "https://es.wikipedia.org/wiki/Immanuel_Kant",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Immanuel Kant",
+      "url": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -141522,6 +144272,85 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1724 – 1755",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Immanuel Kant nació el 22 de abril de 1724 en Königsberg, capital de Prusia Oriental (hoy Kaliningrado), y murió en la misma ciudad el 12 de febrero de 1804. Fue bautizado Emanuel y cambió su nombre a Immanuel tras aprender hebreo. Era el cuarto de nueve hermanos, de los que cinco alcanzaron la adolescencia. Su padre, Johann Georg Kant, era un artesano alemán de Memel; su madre, Anna Regina Reuter, hija de un fabricante de sillas de montar. Creció en un hogar pietista que daba gran peso a la devoción, la humildad y la lectura literal de la Biblia.\n\nEstudió en el Collegium Fridericianum y se matriculó en la Universidad de Königsberg en 1740, a los 16 años. Allí estudió a Leibniz y Wolff con Martin Knutzen, que lo introdujo en la física matemática de Newton. La muerte de su padre en 1746 interrumpió sus estudios: fue profesor particular en los pueblos cercanos y en 1749 publicó su primera obra filosófica, sobre la verdadera estimación de las fuerzas vivas. En 1755 llegó a ser profesor universitario. Ese año publicó «Historia general de la naturaleza y teoría del cielo», donde propuso que el sistema solar se formó de una nebulosa, describió la Vía Láctea como un disco de estrellas y sugirió que otras nebulosas podían ser discos semejantes. Pasó casi toda su vida en Königsberg, sin viajar jamás más allá de 150 kilómetros de la ciudad, y nunca se casó."
+      }
+     ]
+    },
+    {
+     "titulo": "De la cátedra al despertar de Hume",
+     "cuando": "1755 – 1770",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kant enseñó metafísica durante casi cuarenta años. A comienzos de los años 1760 publicó obras sobre lógica, sobre las magnitudes negativas y sobre la existencia de Dios. En 1764 publicó «Observaciones sobre el sentimiento de lo bello y lo sublime» y quedó segundo, tras Moses Mendelssohn, en un concurso de la Academia de Berlín; también fue muy leído su opúsculo sobre el terremoto de Lisboa.\n\nEn 1770, a los 45 años, fue nombrado profesor de Lógica y Metafísica de la Universidad de Königsberg. Para el cargo escribió la disertación inaugural «De mundi sensibilis atque intelligibilis forma et principiis», donde distinguió entre las facultades intelectuales y la receptividad sensible. Pronto reconoció que no había logrado explicar la conexión entre ambas, y también que David Hume lo había despertado de su «sueño dogmático»: Hume había puesto en duda la realidad de la causalidad y de otros conceptos que parecían evidentes. Kant se propuso responder a ese escepticismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Once años de silencio y la «Crítica de la razón pura»",
+     "cuando": "1770 – 1787",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kant no publicó ningún trabajo de filosofía durante los once años siguientes. Se aisló, pese a los intentos de sus amigos por sacarlo de ese retiro. En 1781 publicó la «Crítica de la razón pura», más de 800 páginas escritas en un estilo seco y académico. Al principio fue ignorada: tuvo pocas reseñas y poco favorables, y Herder la llamó un «hueso duro de roer». Kant escribió en 1783 los «Prolegómenos a toda metafísica futura» como resumen y en 1787 publicó una segunda edición revisada."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la primera Crítica Kant intentó superar a la vez el escepticismo empirista y la metafísica dogmática de los racionalistas. Sostuvo que el conocimiento empieza con la experiencia, pero que no todo viene de ella: hay conocimiento a priori, independiente de la experiencia. Defendió que existen juicios sintéticos a priori, que amplían el saber sin recurrir a la experiencia, y puso como ejemplo las matemáticas («5 + 7 = 12»).\n\nEn su idealismo trascendental, el espacio y el tiempo son formas puras de la intuición sensible que el sujeto aporta y no cosas en sí mismas. El entendimiento ordena lo que dan los sentidos con conceptos a priori, las categorías, doce agrupadas en cuatro series de tres. Por eso solo conocemos los fenómenos, las cosas tal como se nos aparecen, y no las cosas en sí mismas, los noúmenos. Kant comparó este planteamiento con la revolución copernicana: los objetos de los sentidos se ajustan a nuestras formas de intuir. La razón pura, al intentar conocer el alma, el mundo y Dios, produce ideas que parecen conocimiento pero caen en antinomias; esas ideas tienen un uso práctico y moral."
+      }
+     ]
+    },
+    {
+     "titulo": "La fama, la ética y las otras críticas",
+     "cuando": "1784 – 1799",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La reputación de Kant creció en la década de 1780. En 1784 publicó «Respuesta a la pregunta: ¿Qué es la Ilustración?» y en 1785 la «Fundamentación de la metafísica de las costumbres». En 1786 Karl Leonhard Reinhold empezó a publicar unas cartas que presentaban la filosofía kantiana como respuesta a la disputa sobre el panteísmo entre Friedrich Heinrich Jacobi y Moses Mendelssohn; las cartas se leyeron mucho e hicieron de Kant el filósofo más famoso de su época.\n\nEn 1788 publicó la «Crítica de la razón práctica», en 1790 la «Crítica del juicio», dedicada a la estética y a la teleología, y en 1797 la «Metafísica de las costumbres». Su ética parte de que la única virtud incondicionalmente buena es la buena voluntad y de que solo los actos realizados por deber tienen valor moral. La ley moral es autónoma, anterior a la experiencia e igual para todo agente racional, y se resume en el imperativo categórico: «Obra sólo según aquella máxima por la cual puedas querer que al mismo tiempo se convierta en ley universal». Otra fórmula manda tratar a la humanidad, en uno mismo y en los demás, siempre como fin y nunca solamente como medio. En política defendió una teoría republicana que exige al Estado garantizar las libertades y sostenía que la paz podía asegurarse mediante repúblicas constitucionales y la cooperación internacional. En 1799 denunció públicamente a Fichte en una carta abierta, porque sus discípulos llevaban su pensamiento hacia un idealismo cada vez más radical."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, reconocimiento y legado",
+     "cuando": "1804 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kant murió a las once de la noche del domingo 12 de febrero de 1804 en Königsberg, murmurando «Genug» («basta»). Su obra final, el fragmentario «Opus postumum», se publicó póstumamente. A su entierro asistió multitud de personas de todas las clases sociales. En 1827 la Iglesia católica incluyó la «Crítica de la razón pura» en el Índice de Libros Prohibidos. Su tumba está fuera de la catedral de Königsberg, hoy Kaliningrado, y junto a ella hay una placa con la frase de la «Crítica de la razón práctica»: «Dos cosas me llenan la mente con un siempre renovado y acrecentado asombro y admiración...: el firmamento estrellado sobre mí y la ley moral dentro de mí».\n\nEn 1905 Hans Vaihinger fundó la Sociedad Kantiana en Halle, que fue desmantelada por los nazis y reabierta en 1945. Hoy existen sociedades kantianas en varios países y en 2024 se celebraron actos por el tricentenario de su nacimiento. Su pensamiento influyó en Fichte, Schelling, Hegel, Schopenhauer, Nietzsche, Heidegger, Foucault, Jean-François Lyotard y Jacques Derrida, y sigue teniendo gran presencia en la filosofía analítica y en la continental.\n\nLa imagen de una vida estrictamente reglada, con vecinos que ponían en hora los relojes a su paso, solo es cierta en parte: Kant fue sociable, aficionado a los convites, al billar y al vino, y solo de mayor adoptó un estilo de vida más regular por influencia de su amigo el comerciante inglés Joseph Green."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura que lo ve como ruptura y la objeción al límite del conocimiento",
+     "cuando": "1781 – actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Kant fue uno de los tres pensadores que rompieron con la filosofía iniciática."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien, en la línea de Rudolf Steiner, sostiene que Kant se equivoca al decir que solo conocemos fenómenos y nunca la verdad: para esa lectura el pensamiento es activo y participa en lo real. Es una objeción a la tesis kantiana central; la versión oficial y los artículos consultados presentan el límite del conocimiento a las apariencias como una doctrina de Kant, no como un error demostrado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída identifica a los otros dos pensadores que, según esa lectura, rompieron con la filosofía iniciática, ni desarrolla qué se entiende por ella. Tampoco se ha leído aquí la obra de Rudolf Steiner en que se basa la objeción al límite del conocimiento. Entre los especialistas sigue discutiéndose la interpretación del idealismo trascendental: unos leen que el fenómeno y la cosa en sí son el mismo objeto considerado de dos maneras y otros que son dos mundos distintos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -142041,12 +144870,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Isabel Farnesio",
       "url": "https://es.wikipedia.org/wiki/Isabel_Farnesio",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Elisabeth Farnese",
       "url": "https://en.wikipedia.org/wiki/Elisabeth_Farnese",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -142063,24 +144892,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Aristócrata italiana nacida en Parma el 25 de octubre de 1692, descendiente de Alejandro Farnesio y heredera de la sucesión parmesana; murió en Aranjuez en julio de 1766."
+     "titulo": "Heredera de Parma",
+     "cuando": "1692 – 1714",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isabel Farnesio nació el 25 de octubre de 1692 en Parma, en el Palacio de la Pelota (Palazzo della Pilotta). Era hija de Odoardo II Farnese, príncipe heredero de Parma, y de la condesa palatina Dorotea Sofía de Neoburgo, y descendiente directa de Alejandro Farnesio, duque de Parma. De los hijos del matrimonio fue la única que llegó a la edad adulta; sus hermanos murieron en la infancia. Su padre murió en 1693 y su madre se casó después con su cuñado Francisco, hermano menor del difunto, con la esperanza de tener otro heredero; no lo hubo e Isabel quedó como única heredera del ducado.\n\nSe crio en reclusión en un apartamento del Palacio Ducal de Parma, bajo la tutela de su abuelo Ranuccio II y luego de su tío y padrastro Francisco. Tuvo una relación difícil con su madre y, según los informes, estaba profundamente apegada a su tío-padrastro. Su educación fue excelente: hablaba y escribía latín, francés y alemán y estudió retórica, filosofía, geografía e historia, aunque, según se cuenta, no le interesaban los estudios. Fue mejor estudiante en danza, aprendió pintura con Pietro Antonio Avanzini y disfrutó de la música y el bordado. Sobrevivió a un fuerte ataque de viruela que le dejó marcas visibles en el rostro.\n\nFue pretendida por importantes príncipes italianos —Víctor Amadeo, príncipe de Piamonte; Francisco d’Este, príncipe heredero de Módena, y el príncipe Pico della Mirandola—, pero las negociaciones fracasaron. Su matrimonio era de gran importancia política porque era la heredera del trono de Parma y porque la Corona española tenía intereses tradicionales en las provincias italianas."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Casó por poderes con Felipe V en septiembre de 1714, boda impulsada por Alberoni, y ejerció de hecho el poder ante la frecuente incapacidad mental del rey. Su ambiciosa política exterior provocó la guerra contra la Cuádruple Alianza; con las guerras de sucesión polaca y austriaca situó a sus hijos en Nápoles, Sicilia y Parma, y casó a sus hijas con las casas de Francia, Portugal y Saboya. Fue madre de Carlos III."
+     "titulo": "Boda por poderes y conquista de la corte",
+     "cuando": "1714 – 1719",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 16 de septiembre de 1714 Isabel y Felipe V se casaron por poderes en Parma. El enlace lo preparó el embajador de Parma en Madrid, el cardenal Alberoni, con el visto bueno de la princesa de los Ursinos, camarera mayor del rey. Alberoni la convenció de que Isabel era una joven simple, acostumbrada solo al bordado y fácil de manejar; a Isabel le dijo en cambio que el rey deseaba dejarse gobernar y que solo sería feliz como reina si tomaba pronto el control y se ganaba a los españoles echando al partido francés que encabezaba la Ursinos.\n\nIsabel salió de Parma en septiembre, tuvo que viajar por tierra porque enfermó en Génova y, al entrar en España, se negó a cambiar su séquito italiano por uno español. El 23 de diciembre se encontró en Jadraque con la princesa de los Ursinos; tras una discusión privada que se oyó desde fuera, esta fue detenida, destituida y escoltada inmediatamente hasta Francia. Al día siguiente, 24 de diciembre, Isabel se encontró con Felipe V en Guadalajara; el rey se enamoró de ella a primera vista, como le había ocurrido con su primera esposa, y allí se volvió a celebrar el matrimonio con ambos presentes. La pareja fue inseparable desde el principio.\n\nEn la corte, Isabel se mostró dominante y de fuerte carácter. Con la ayuda de sus cortesanos italianos eliminó la influencia francesa y la sustituyó por una red de clientes y partidarios creada con ayuda de su nodriza italiana Laura Pescatori; su consejero principal fue Alberoni. Felipe V prefirió compartir los aposentos de la reina antes que tener los suyos, y allí despachaba con los ministros: Isabel estuvo presente en todas las reuniones de gobierno desde el principio, primero bordando y luego hablando cada vez más hasta hacerlo por su marido. Sus episodios depresivos lo dejaban a veces paralizado e incapaz de atender los asuntos, como ocurrió en 1717, 1722, 1728, 1731, 1732-33 y 1737, y en esas etapas ella se ocupaba del gobierno. La versión inglesa la considera gobernante de hecho de España desde 1714 hasta 1746. Tuvo al principio popularidad por haber expulsado a la Ursinos, pero su influencia creciente le granjeó la misma impopularidad; la nobleza española censuraba además la decadencia del ceremonial de corte, y los panfletos del «partido español» la acusaban de tener al rey esclavizado, de favorecer a extranjeros y de querer asesinar a sus hijastros."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, su boda con Felipe V dio origen a las dos ramas borbónicas italianas."
+     "titulo": "La ambición italiana, la guerra de la Cuádruple Alianza y el trono",
+     "cuando": "1717 – 1724",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isabel se interesó sobre todo por la política exterior. Su meta era afirmar la presencia española en los Estados italianos y, a la vez, asegurar tronos para sus propios hijos, que al principio no eran los llamados a reinar en España por delante de sus hijastros. Apoyó la política de Alberoni, uno de cuyos fines era recuperar las antiguas posesiones italianas de España, y respaldó la conspiración de Cellamare, que pretendía instalar a Felipe como regente de Francia; eso le habría dado a ella el control simultáneo de España y Francia. El fracaso de la conspiración empujó a Francia, patria de la casa de Borbón, a unirse a la Cuádruple Alianza contra España.\n\nSu influencia también llevó a la ocupación de Cerdeña y Sicilia, lo que provocó la guerra de la Cuádruple Alianza (1718-1720). Isabel entró con tanto brío en la guerra que, cuando las fuerzas francesas avanzaron hacia los Pirineos, se puso al frente de una división del ejército español; en abril de 1719 acompañó al rey a la campaña del frente con motivo de la invasión francesa, vestida con un hábito azul y plata, y no dejó de pasar revista y alentar a sus tropas a caballo. Sus planes fracasaron: las tropas británicas atacaron Vigo y en 1720 los aliados exigieron el destierro de Alberoni como condición de paz. Además hubo que evacuar Sicilia y Cerdeña. La versión española añade que sus aspiraciones despertaron la antipatía de sus súbditos y que llegó a intentar controlar España y Francia al mismo tiempo.\n\nEn 1724 Felipe V abdicó en su primogénito Luis I y se retiró al palacio de La Granja; durante el breve reinado de Luis, Isabel conservó su influencia. Siete meses después murió el joven rey y Felipe fue llamado de nuevo al trono; fue Isabel quien, con la ayuda de los ministros, el nuncio papal, los teólogos y su red de contactos, lo presionó para que volviera a reinar."
+      }
+     ]
+    },
+    {
+     "titulo": "Los hijos en los tronos de Italia",
+     "cuando": "1729 – 1748",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los últimos años de Felipe V, ya casi senil, Isabel dirigió toda la política de España para conseguir tronos en Italia para sus hijos. En 1731 el Tratado de Viena hizo que las potencias reconocieran a su hijo Carlos como duque de Parma; tras el Tratado de Viena de 1738, Carlos accedió a los tronos de Nápoles y Sicilia. Su segundo hijo, Felipe, fue duque de Parma en 1748. La versión española atribuye esos resultados a las guerras de sucesión polaca y austriaca, que entronizaron a sus hijos en Nápoles, Sicilia y su Parma natal y recuperaron territorios históricos de la casa real española en Italia. Mediante matrimonios políticos emparentó a sus hijas con las casas reales de Francia, Portugal y Saboya: Mariana Victoria fue reina de Portugal por su boda con José; María Teresa Rafaela se casó con Luis, delfín de Francia, y Mariana Antonieta Fernanda con Víctor Amadeo III de Cerdeña. Su hijo Carlos fue rey de España como Carlos III.\n\nLa versión oficial de esta ficha precisa que las dos ramas italianas de los Borbones no nacen de ese matrimonio sino de sus hijos: la de Dos Sicilias, de Fernando IV y III (1759), y la de Parma, de Felipe I (1748)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la boda de Isabel con el rey español Felipe V dio origen a las dos ramas borbónicas italianas. La versión oficial matiza la afirmación: las dos ramas no nacen del matrimonio sino de sus hijos, la de Dos Sicilias de Fernando IV y III (1759) y la de Parma de Felipe I (1748)."
+      }
+     ]
+    },
+    {
+     "titulo": "Reina viuda, desterrada y regente",
+     "cuando": "1746 – 1760",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 9 de julio de 1746 murió Felipe V y le sucedió su hijastro Fernando VI. Como reina viuda, Isabel no aceptó de buen grado entregar el poder: se instaló con su corte de partidarios en una mansión alquilada de Madrid, exigió seguir informada de la política del Gobierno y criticó abiertamente a los nuevos reyes. A mediados de 1747, la reina Bárbara fue animada a actuar contra ella por Portugal y por José de Carvajal y Lancáster, y el 23 de julio de 1747 Isabel fue desterrada con su corte al palacio de La Granja. La versión española sitúa primero su traslado del Buen Retiro al palacio del duque de Osuna, en la actual plaza de España, y el destierro a La Granja en agosto de 1747. Pasó el resto del reinado de su hijastro apartada de la corte y sin influencia política, aunque organizaba grandes recepciones a diplomáticos extranjeros y alentaba las críticas de la oposición a Fernando VI.\n\nEn esos años se dedicó a sus asuntos privados sin dejar de seguir la evolución del reinado de su hijastro, sobre todo su salud después de la muerte de su esposa Bárbara de Braganza. En 1752 mandó construir como residencia viudal el Palacio Real de Riofrío. Al morir Fernando VI sin descendencia en 1759 subió al trono su propio hijo Carlos III y ella volvió a la corte. La versión inglesa añade que fue regente interina de España desde la muerte de Fernando VI en 1759 hasta la llegada de Carlos III en 1760. La muerte de su nuera María Amalia de Sajonia a los pocos meses de llegar a España desde Nápoles la llevó a hacerse cargo de sus nietos y a ejercer como reina madre."
+      }
+     ]
+    },
+    {
+     "titulo": "Arte, imagen y muerte",
+     "cuando": "1714 – 1766",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante su reinado formó una importante colección de arte. Cada cónyuge marcaba sus cuadros con un símbolo dinástico distinto: la flor de lis ella y la Cruz de Borgoña el rey. Isabel se aficionó especialmente a Murillo y compró muchas de sus obras, entre ellas La Sagrada Familia del pajarito; reunió además piezas célebres hoy en el Museo del Prado, como El triunfo de la Muerte de Pieter Brueghel el Viejo, Sir Endymion Porter de Anton van Dyck y dos lienzos de Watteau. La pareja real fue responsable de la compra de la colección escultórica de Cristina de Suecia, que incluye el Grupo de San Ildefonso y las ocho «Musas». Isabel destacó también como miniaturista y se conservan obras suyas en La Granja de San Ildefonso. Este Real Sitio está muy ligado a ella: se construyó en gran medida gracias a la reina, que le dio un estilo italiano combinado con el versallesco; por su impulso se hicieron fuentes de altos surtidores, esculturas de plomo pintado imitando bronce y se trajeron árboles de distintos lugares del mundo. Fue asimismo patrona de la Real Fábrica de Vidrio de La Granja.\n\nSus contemporáneos la detestaron y a la vez la temieron: la consideraron una reina autoritaria, manipuladora y codiciosa, y la apodaron despectivamente «la parmesana». Federico II el Grande de Prusia dijo de ella que avanza audazmente hacia el cumplimiento de sus designios y que nada puede sorprenderla ni detenerla. Según la versión inglesa del artículo, murió en Aranjuez el 11 de julio de 1766, a los 73 años; la versión española y la ficha oficial dan el 10 de julio. Fue enterrada junto a su marido en la colegiata de San Ildefonso, en La Granja, y su extensa colección de arte se repartió entre sus tres hijos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que sus hijos se sentaron en los tronos italianos de Nápoles, Sicilia y Parma, lo que apoya en lo esencial la afirmación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que sus hijos se sentaron en los tronos italianos de Nápoles, Sicilia y Parma, lo que apoyaría en lo esencial la afirmación sobre las ramas borbónicas italianas. Sin embargo, la versión oficial precisa que esas ramas no nacen del matrimonio sino de sus hijos, y las fuentes leídas no permiten medir cuánto pesó la política de Isabel frente a las circunstancias dinásticas. Tampoco coinciden en el día de su muerte: el 10 o el 11 de julio de 1766."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -145486,6 +148368,16 @@ window.CRONO = {
       "titulo": "«Johann Gottfried von Herder», Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/herder/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Johann Gottfried Herder",
+      "url": "https://es.wikipedia.org/wiki/Johann_Gottfried_Herder",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Johann Gottfried Herder",
+      "url": "https://en.wikipedia.org/wiki/Johann_Gottfried_Herder",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -145497,6 +148389,85 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia, Königsberg y los primeros escritos",
+     "cuando": "1744 – 1764",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Johann Gottfried Herder nació el 25 de agosto de 1744 en Mohrungen (hoy Morąg, Polonia), entonces en el reino de Prusia, hijo del maestro Gottfried Herder y de Anna Elizabeth Peltz. Creció en un hogar pobre y de padres fervorosamente pietistas, y se educó en buena parte con la Biblia y el cancionero de su padre. En 1762, con diecisiete años, ingresó en la Universidad de Königsberg, donde fue alumno de Immanuel Kant y protegido del filósofo Johann Georg Hamann, crítico del racionalismo ilustrado. En 1764, ya pastor luterano, marchó a Riga para enseñar en una escuela luterana; allí compuso sus primeros escritos importantes, de crítica literaria, entre ellos los Fragmentos acerca de la literatura alemana moderna (1766–1767), que reclamaban la emancipación de la literatura alemana respecto de las influencias extranjeras."
+      }
+     ]
+    },
+    {
+     "titulo": "Riga, el viaje por mar y el encuentro con Goethe",
+     "cuando": "1764 – 1771",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1769 emprendió un viaje por mar que, con escalas, lo llevó de Riga a Nantes y a París; de él salió su Diario de mi viaje en el año 1769, publicado mucho después, en 1846. En él predijo que las naciones eslavas desempeñarían un gran papel en Europa y elogió el cielo, el talento musical y la fertilidad de Ucrania. En septiembre de 1770 llegó a Estrasburgo, donde conoció al joven Goethe: el encuentro fue clave para la literatura alemana, porque Goethe se inspiró en la crítica de Herder para forjar su propio estilo, y se considera el arranque del movimiento Sturm und Drang. En 1771 Herder fue nombrado pastor principal y predicador de la corte en Bückeburg, al servicio del conde Guillermo de Schaumburg-Lippe."
+      }
+     ]
+    },
+    {
+     "titulo": "El origen del lenguaje, el Sturm und Drang y las canciones populares",
+     "cuando": "1772 – 1779",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1772 publicó su Ensayo sobre el origen de la lengua, escrito como respuesta a la pregunta que había planteado la Academia de las Ciencias de Berlín, que premió y publicó la obra. Rechazaba la teoría del origen divino del lenguaje de Johann Peter Süßmilch y explicaba su aparición como un acto propio del ser humano: el lenguaje es «el órgano natural del entendimiento», está unido al pensamiento y crece con la vida del pueblo, no como un simple instrumento artificial. El 2 de mayo de 1773 se casó en Darmstadt con Maria Karoline Flachsland, con quien tuvo siete hijos.\n\nEn 1773 publicó, con Goethe, Sobre el estilo y el arte alemán, un manifiesto del Sturm und Drang que celebraba la poesía popular, Homero y Shakespeare y desarrollaba la idea del Volksgeist, el «espíritu del pueblo», que se expresa en la lengua y la literatura de una nación. Recopiló y publicó cantos populares en Folk Songs (1778–1779), reeditados póstumamente en 1807 como Las voces de los pueblos en sus canciones: baladas y poesías de la tradición oral que consideraba clave para entender el alma de un pueblo. También escribió que el poeta es el creador de la nación que lo rodea y que la poesía alcanza su mayor pureza en los pueblos anteriores a la civilización, como mostraban el Antiguo Testamento, la Edda y Homero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Herder escribió en sus «Reflexiones» que lo que en Roma está a la vista se busca muchas veces bajo tierra."
+      }
+     ]
+    },
+    {
+     "titulo": "Weimar y las Ideas para una filosofía de la historia de la humanidad",
+     "cuando": "1776 – 1791",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1776, con el apoyo de Goethe, ya escritor famoso, obtuvo el cargo de superintendente general en Weimar, adonde se trasladó ese año; su pensamiento giró entonces hacia el clasicismo. En Weimar escribió su obra más ambiciosa, los cuatro volúmenes de Ideas para una filosofía de la historia de la humanidad (1784–1791). En ella trazó el desarrollo de la cultura humana desde sus orígenes y sostuvo que la naturaleza y la historia humana obedecen a las mismas leyes; que el progreso sigue leyes naturales hacia más razón y justicia, y que cada cultura y cada nación tienen su propia lógica, su propio centro de felicidad y su valor, por lo que el historiador debe comprenderlas desde dentro y no medirlas con una vara universal. También publicó El Espíritu de la poesía hebrea (1782–1783), Dios. Algunas conversaciones (1787) y los Diálogos orientales (1787)."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años: la Revolución francesa, la ruptura con Goethe y el ataque a Kant",
+     "cuando": "1791 – 1802",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1793–1797 las Cartas sobre el progreso del hombre lo apartaron de Goethe y del clasicismo alemán: defendió una poesía de sentido didáctico y atacó la filosofía de Kant en dos libros, uno de ellos titulado Entendimiento y experiencia. Metacrítica de la Crítica de la razón pura (1799), que no fueron bien recibidos. Su crítica a Kant se apoyaba en que este no situaba la razón en el contexto del lenguaje. Hacia el final de su carrera aprobó la Revolución francesa, lo que le ganó la enemistad de muchos colegas, y sufrió la ruptura personal con Goethe. En 1802 el elector príncipe de Baviera lo ennobleció con el «von»."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y legado",
+     "cuando": "1803 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Herder murió en Weimar el 18 de diciembre de 1803, a los 59 años. Sus escritos contribuyeron al nacimiento del romanticismo alemán y, como instigador del Sturm und Drang, inspiró muy especialmente al joven Goethe; también influyó en Hegel, Nietzsche, Samuel Taylor Coleridge, John Stuart Mill, Friedrich Schlegel, Wilhelm von Humboldt, Franz Boas y Walter Rauschenbusch. Se le atribuye haber fundado o impulsado la hermenéutica, la lingüística, la antropología y una filosofía secular de la historia; su atención a la lengua y a las tradiciones populares inspiró a los hermanos Grimm la recopilación de cuentos y se le considera fundador de la filología eslava. Tuvo una importante recepción en el romanticismo alemán, aunque la mayoría de los románticos no lo reconoció explícitamente, y su influencia se fue diluyendo al final del siglo XVIII, si bien su aportación a los estudios literarios y al pensamiento histórico alemán es muy grande. Defendió los derechos plenos de los judíos en Alemania y escribió que, pese a la variedad de las formas humanas, hay una sola especie de hombre en toda la tierra."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cita sobre Roma que se atribuye a las «Reflexiones» de Herder no aparece en los artículos consultados y sigue pendiente de comprobación. El artículo inglés enumera unas Critical Forests, or Reflections on the Science and Art of the Beautiful (1769–), pero no se ha comprobado que la frase proceda de esa obra ni a qué escritos corresponde exactamente el título «Reflexiones»."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco están cerrados otros debates: el artículo inglés recoge que unos historiadores de la ciencia lo consideran un precursor de la evolución y otros lo discuten. Su encaje entre la Ilustración, el Sturm und Drang, el clasicismo de Weimar y el romanticismo es también discutido por las fuentes, que lo describen a la vez como ilustrado, romántico y clasicista."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -145532,7 +148503,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Johann Joachim Christoph Bode",
       "url": "https://en.wikipedia.org/wiki/Johann_Joachim_Christoph_Bode",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (de): Johann Joachim Christoph Bode",
+      "url": "https://de.wikipedia.org/wiki/Johann_Joachim_Christoph_Bode",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Illuminati",
+      "url": "https://en.wikipedia.org/wiki/Illuminati",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -145550,24 +148531,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Traductor alemán (1731-1793), nacido en Brunswick, hijo de un jornalero pobre. Fue pastor de niño, oboísta y profesor de música y lenguas; un segundo matrimonio le dio una fortuna que perdió en parte en una librería e imprenta montada con relación con Lessing."
+     "titulo": "Infancia, música y primeras letras",
+     "cuando": "16 de enero de 1731 – 1757",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Johann Joachim Christoph Bode fue un conocido traductor y editor alemán de la época de la Ilustración. Nació en Brunswick el 16 de enero de 1731, hijo de un jornalero pobre. De niño fue pastor de ovejas en casa de su abuelo, en Barum, y allí despertó su interés por la literatura y la música. Desde 1745 estudió música en Brunswick y en 1750 era oboísta en un conjunto de la ciudad. Siguió sus estudios musicales en la Universidad de Helmstedt, donde aprendió francés e inglés; en 1752 compuso varias obras en Hannover y empezó a escribir. Tras la muerte de su primera esposa se trasladó a Hamburgo, trabajó como profesor de música y de lenguas y comenzó a traducir del francés y del inglés.\n\nLa Wikipedia alemana discrepa de la fecha y el lugar: da el 12 de enero de 1730 en Barum, junto a Brunswick, como una posibilidad, o el 16 de enero de 1731 en Brunswick. También precisa que el padre era un soldado inválido y jornalero, y que Bode recibió formación musical de un músico municipal de Brunswick."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Tradujo al alemán a Sterne, Goldsmith, Fielding y otros. Desde 1778 sirvió en Weimar a la condesa de Bernstorff. Masón en Hamburgo, rompió en 1782 con el misticismo de Willermoz, entró en los Iluminados (enero de 1783) y, tras la prohibición y la salida de Knigge y la huida de Weishaupt, dirigió de hecho la orden. En 1787 visitó logias en Estrasburgo y París."
+     "titulo": "Traductor, impresor y librero",
+     "cuando": "1757 – 1797",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1759 trabajó para el teatro de Hamburgo que dirigía Heinrich Gottfried Koch, y allí conoció a Friedrich Gottlieb Klopstock y a Gotthold Ephraim Lessing. Entre 1762 y 1763 editó el Hamburgischer Unpartheyischer Correspondent. Su segundo matrimonio, con una alumna rica, Simonetta Tamm, le aportó una gran fortuna; con ese dinero compró en 1765 una imprenta en Hamburgo, donde se imprimió la Dramaturgia hamburguesa de Lessing. En 1767 fundó con Lessing la librería editorial Buchhandlung der Gelehrten. La sociedad terminó en 1768, porque Lessing pensaba marchar a Roma y Bode era aún inexperto en los negocios; la fuente inglesa dice que la empresa fracasó y le costó buena parte de su fortuna, mientras la alemana afirma que la imprenta prosperó.\n\nSu obra más influyente fueron las traducciones al alemán. Lessing le recomendó verter Laurence Sterne: Yoricks empfindsame Reise (1768–1769) fue un gran éxito y el neologismo «empfindsam», sugerido por Lessing, dio nombre a la época de la Empfindsamkeit. Tradujo también Tristram Shandy, de Sterne (1774); El vicario de Wakefield, de Oliver Goldsmith (1776); Tom Jones, de Henry Fielding (1786–1788), y Pensamientos y opiniones, de Michel de Montaigne (1793–1797, siete volúmenes). Entre otros autores tradujo a Charles Burney y Tobias Smollett. En su imprenta salieron obras de Goethe, Klopstock y Herder, y con Matthias Claudius fundó el Wandsbecker Bote. En 1778 abandonó el negocio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, hay que leer a Bode sobre la infiltración jesuita en la masonería."
+     "titulo": "Masón en Hamburgo",
+     "cuando": "1761 – 1779",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bode era desde 1761 un entusiasta de la masonería. Según los papeles de la logia hamburguesa Absalom zu den drei Nesseln, fue su maestro de silla de 1765 a 1768 y de 1773 a 1778; la fuente inglesa añade que llegó a ser gran maestre adjunto de la Gran Logia de Hamburgo. Usaba en la orden el nombre de Aemelius. Entre 1776 y 1779 publicó un almanaque masónico, el Almanach oder Taschen-Buch für die Brüder Freymäurer der vereinigten Deutschen Logen, cuyos artículos eran todos suyos y que fue el precursor de las publicaciones masónicas periódicas alemanas. Dejó de aparecer porque sus hermanos le impusieron reglas de censura que no estaba dispuesto a aceptar."
+      }
+     ]
+    },
+    {
+     "titulo": "Weimar, Wilhelmsbad y los Iluminados",
+     "cuando": "1775 – enero de 1783",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1778 se trasladó a Weimar, donde sirvió como secretario principal y consejero de corte a la condesa de Bernstorff, viuda de un ministro danés; la Wikipedia alemana cuenta que la había conocido en 1775 y que la acompañó a Weimar en 1779. Frecuentó la corte y trató a Goethe, Wieland y Schiller, entre otros. Instaló en el palacio de la condesa una imprenta privada para las publicaciones de la unión masónica alemana.\n\nLos Iluminados de Baviera se habían fundado el 1 de mayo de 1776 en Ingolstadt por Adam Weishaupt como una sociedad secreta de la Ilustración, con un sesgo anticlerical y antijesuita, y se extendieron por las logias mediante el reclutamiento de Adolph von Knigge. En el convento de Wilhelmsbad, abierto el 16 de julio de 1782, Bode fue, junto con Franz Dietrich von Ditfurth, la única voz disidente frente a los grados místicos; rechazó el misticismo cristiano de Jean-Baptiste Willermoz y se inclinó por una interpretación radical de la Ilustración. Poco después entró en negociaciones con Knigge y se unió a los Iluminados. La Wikipedia inglesa data su ingreso y su grado de mayor iluminado en enero de 1783; la ficha oficial lo data en 1782."
+      }
+     ]
+    },
+    {
+     "titulo": "Orden prohibida, polémica anticatólica y viaje a Francia",
+     "cuando": "1784 – 13 de diciembre de 1793",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El elector de Baviera, Carlos Teodoro, prohibió las sociedades secretas, entre ellas los Iluminados, con el aliento de la Iglesia católica, mediante edictos de 1784, 1785, 1787 y 1790. Weishaupt huyó y los documentos incautados en 1786 y 1787 fueron publicados por el Gobierno en 1787. Knigge dejó la orden en julio de 1784 y Bode pasó a dirigirla de hecho. El entorno iluminado era anticlerical y antijesuita: la Wikipedia inglesa atribuye a Knigge unos panfletos que pretendían demostrar que los jesuitas proscritos seguían prosperando y reclutando en Baviera, y una acusación de que la masonería de la Gran Logia de Royal York estaba corrompida por los jesuitas. El artículo sobre Bode añade que intervino en la polémica alemana por los rumores de conversión al catolicismo de un príncipe protestante y las reacciones anticatólicas que siguieron.\n\nEn 1787 viajó a Francia por asuntos masónicos, pasó por Estrasburgo y París y se reunió allí con miembros de la logia de los Filaletes; según su diario de viaje, algunos de ellos formaban un núcleo secreto, los «filadelfos», a la manera de los Iluminados. Según la Wikipedia alemana, contó a Schiller que traía de París algo importante sobre la masonería. Murió en Weimar el 13 de diciembre de 1793 y fue enterrado en el cementerio de San Jacobo. Sus papeles masónicos y su legado, la llamada Schwedenkiste, fueron comprados tras su muerte por el duque Ernesto II de Sajonia-Gotha-Altenburgo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que para estudiar la infiltración de los jesuitas en la masonería hay que leer a Bode."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído consta su implicación en controversias contra el catolicismo, pero no se resume ningún escrito suyo sobre jesuitas.\n\nPendiente: identificar la obra de Bode a la que se refiere el autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas hoy identifica el escrito concreto de Bode sobre los jesuitas al que alude esa recomendación, ni resume su contenido. Queda pendiente identificar la obra. Lo que consta es su participación en la controversia anticatólica de la época y el clima antijesuita de la orden a la que perteneció."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -146304,12 +149328,23 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: John Locke",
-      "url": "https://es.wikipedia.org/wiki/John_Locke"
+      "url": "https://es.wikipedia.org/wiki/John_Locke",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«John Locke», Stanford Encyclopedia of Philosophy",
       "url": "https://plato.stanford.edu/entries/locke/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): John Locke",
+      "url": "https://en.wikipedia.org/wiki/John_Locke",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Fernando Vázquez de Menchaca",
+      "url": "https://es.wikipedia.org/wiki/Fernando_V%C3%A1zquez_de_Menchaca",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -146329,6 +149364,97 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Nacimiento, formación y oficio de médico",
+     "cuando": "1632 – 1675",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Locke nació el 29 de agosto de 1632 en Wrington (Somerset), cerca de Bristol, en una familia puritana. Su padre, abogado rural y empleado de los juzgados de paz de Chew Magna, había sido capitán de caballería de las fuerzas parlamentarias en la guerra civil inglesa. En 1647, con el patrocinio del diputado Alexander Popham, entró en la Westminster School de Londres, y en el otoño de 1652 fue admitido en Christ Church, Oxford. Le irritó el plan de estudios escolástico y se interesó por Descartes, por la medicina y por la filosofía experimental. Se licenció en 1656, obtuvo el máster en 1658 y se graduó en Medicina en 1675. Trabajó junto a científicos como Robert Boyle, Thomas Willis, Robert Hooke y Richard Lower, y en 1668 fue elegido miembro de la Royal Society."
+      }
+     ]
+    },
+    {
+     "titulo": "Shaftesbury: medicina, política y dinero",
+     "cuando": "1666 – 1683",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1666 conoció a Anthony Ashley Cooper, después primer conde de Shaftesbury, que había ido a Oxford a tratarse una infección de hígado. En 1667 se instaló como médico personal en la casa londinense de su protector, Exeter House, y amplió sus estudios de medicina con Thomas Sydenham. Cuando la infección de Shaftesbury se volvió mortal, Locke coordinó a varios médicos y probablemente lo convenció para operarse de un quiste; su protector sobrevivió y le acreditó haberle salvado la vida. Locke fue secretario de los lords propietarios de Carolina y del Consejo de Comercio y Plantaciones. Se le atribuye la redacción de las Constituciones Fundamentales de Carolina (1669), aunque su papel fue más bien el de secretario de Shaftesbury, uno de los propietarios.\n\nShaftesbury, figura clave del partido whig, fue lord canciller en 1672 y conde en 1673. Tras su caída, Locke viajó por Francia entre 1675 y 1679 como tutor y asistente médico de Caleb Banks. Regresó cuando la suerte política de su protector mejoró. Se cree que por entonces, hacia 1679-1680, compuso la mayor parte de los Dos tratados sobre el gobierno civil; aunque durante mucho tiempo se pensó que los escribió para defender la Revolución Gloriosa de 1688, estudios recientes sitúan su redacción antes. En 1683 huyó a los Países Bajos, sobre él pesaba la sospecha de haber participado en el complot de Rye House, aunque hay poca prueba de que estuviera implicado directamente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa dice que Locke fue brevemente inversor y beneficiario de la Real Compañía Africana, dedicada a la trata de esclavos. La española afirma que estaba a favor de la esclavitud y de la expropiación de africanos y pueblos nativos, y que fue uno de los principales inversores en la trata inglesa a través de la Royal African Company y de la compañía Bahama Adventurers. Como secretario de Shaftesbury participó en las Constituciones Fundamentales de Carolina, que daban a los propietarios de plantaciones poder absoluto sobre sus esclavos. La Wikipedia inglesa recoge también la objeción de la historiadora Holly Brewer: su papel en esas constituciones se ha exagerado, fue un trabajo pagado con acciones de la compañía que vendió a los pocos años y, desde la Junta de Comercio, atacó políticas que favorecían a los esclavistas."
+      }
+     ]
+    },
+    {
+     "titulo": "Exilio neerlandés y las grandes obras de 1689",
+     "cuando": "1683 – 1690",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Locke pasó unos cinco años en la República Neerlandesa, en varias ciudades, con alias y vigilado por las autoridades británicas; en 1684 Carlos II le hizo revocar su plaza en Christ Church. Fue una etapa intelectualmente muy productiva: trabajó en los Dos tratados, avanzó el Ensayo sobre el entendimiento humano y compuso la Carta sobre la tolerancia. Volvió a Inglaterra en 1689 acompañando a la reina María II tras la Revolución Gloriosa. Poco después publicó en rápida sucesión la Carta sobre la tolerancia (1689), los Dos tratados sobre el gobierno civil (1689/90) y el Ensayo sobre el entendimiento humano (1689/90). Las tres circularon primero como obras anónimas, salvo el Ensayo, que sí se le atribuyó."
+      }
+     ]
+    },
+    {
+     "titulo": "La mente: empirismo, tabula rasa y el yo",
+     "cuando": "1690",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Ensayo sobre el entendimiento humano (1690), Locke sostiene que al nacer la mente es una hoja en blanco, una tabula rasa, y que no hay ideas innatas. Todo conocimiento procede de la experiencia a través de dos fuentes, la sensación y la reflexión; las ideas simples se combinan luego en ideas complejas. Se le considera uno de los primeros empiristas británicos, en la tradición de Francis Bacon. También definió el yo como la continuidad de la conciencia y no de la sustancia, por lo que se le cita como origen de las concepciones modernas de la identidad personal. Su obra influyó en la Ilustración, en autores como Hume, Rousseau y Kant, y en los revolucionarios estadounidenses."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Locke es uno de los herederos del pensamiento empirista de Paolo Sarpi."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos consultados hoy sitúan su empirismo en la estela de Bacon y citan entre sus influencias a Descartes, Gassendi, Hobbes y Shaftesbury; ninguno de ellos menciona a Paolo Sarpi."
+      }
+     ]
+    },
+    {
+     "titulo": "El gobierno, la propiedad y la tolerancia",
+     "cuando": "1689 – 1695",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría política de Locke arranca del contrato social. A diferencia de Hobbes, cree que en el estado de naturaleza los hombres son iguales y libres y se rigen por la razón y la tolerancia, y que tienen derechos naturales a la vida, la salud, la libertad y las posesiones. Para protegerlos se unen en sociedad y confían el poder al gobierno, cuya legitimidad nace del consentimiento. Si el gobierno no garantiza esos derechos y tiraniza, el pacto se rompe y hay derecho a rebelarse. Defendió la separación de poderes y sostuvo que la propiedad es un derecho natural derivado del trabajo: al mezclar su trabajo con la naturaleza, el individuo se apropia de lo que produce. La aparición del dinero permitiría, según él, acumular riqueza sin que se estropee, aunque la propiedad nace limitada por lo que cada uno puede usar.\n\nEn la Carta sobre la tolerancia (1689) defiende la religión como asunto individual y las iglesias como asociaciones voluntarias, separadas del Estado. Da tres razones: los jueces terrenos no pueden evaluar con fiabilidad la verdad de las religiones; la coacción no puede forzar la creencia, y obligar a la uniformidad religiosa produce más desorden social que permitir la diversidad. Aun así, no extendía la tolerancia a los ateos, cuyo escepticismo creía que socavaría el orden social, ni a los católicos, a los que consideraba atados a la obediencia al papa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha lo relaciona con la tradición del derecho natural, en la que Fernando Vázquez de Menchaca influyó a través de Grocio. El artículo leído hoy sobre Vázquez de Menchaca, jurista y humanista de la Escuela de Salamanca (1512-1569), dice que su discusión sobre la imposibilidad de apropiarse de los mares inspiró a Grocio y que, a través de él, sus planteamientos se difundieron por Europa. Recoge que Francisco Carpintero Benítez lo considera un precedente valioso de la tendencia iusnaturalista representada por Hobbes, Locke y Rousseau, pero no afirma que Locke lo leyera ni que tomara textos suyos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Locke se inspiró en Fernando Vázquez de Menchaca, de la Escuela de Salamanca, hasta el punto de que su pensamiento sería «casi un calco» del suyo. Esa inspiración directa no aparece en las fuentes consultadas hoy, que solo los sitúan en una tradición común."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y descendencia intelectual",
+     "cuando": "1691 – 1776",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1691 vivió en la casa de los Masham en Oates (Essex), con una salud quebrada por el asma, y llegó a ser un héroe intelectual de los whigs. Murió el 28 de octubre de 1704 en Oates y fue enterrado en High Laver; nunca se casó ni tuvo hijos. Entre sus obras posteriores están la Segunda Carta sobre la tolerancia (1690), la Tercera Carta (1692), Algunos pensamientos sobre la educación (1693), Racionalidad del cristianismo (1695) y sus escritos sobre el interés y el valor del dinero (1691 y 1695). Reunió una biblioteca de más de 3000 libros, hoy en gran parte dispersa y parcialmente conservada en la Biblioteca Bodleiana.\n\nSu huella es amplia. La Wikipedia española dice que sus escritos influyeron en Voltaire y Rousseau y en los revolucionarios estadounidenses, y que su aportación al republicanismo clásico y a la teoría liberal se refleja en la Declaración de Derechos de 1689 y en la Declaración de Independencia de Estados Unidos. La inglesa añade que se le considera el «padre del liberalismo» y que los Dos tratados contribuyeron a la teoría del contrato social, el gobierno por consentimiento y el derecho a resistir a la tiranía; recuerda además que Thomas Jefferson reprodujo sus ideas al redactar la declaración de 1776. Matiza que los Dos tratados se citaron poco en su tiempo y se leyeron más tarde, cuando las colonias americanas se enfrentaron a nuevos impuestos; la primera impresión americana es de 1773."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las cuentas sobre la descendencia intelectual de Locke no están cerradas. Ninguna fuente leída hoy menciona a Paolo Sarpi como maestro suyo, ni acredita que copiara a Vázquez de Menchaca: como mucho, comparten una tradición iusnaturalista que llegó a Locke a través de Grocio. Tampoco consta cuánto influyeron directamente sus libros en la Declaración de Independencia estadounidense, más allá de coincidencias de lenguaje que los estudiosos señalan. Sigue discutiéndose cuándo escribió realmente los Dos tratados y cuánto pesó su propia vinculación con la Real Compañía Africana en sus ideas sobre la esclavitud."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -146367,7 +149493,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: John Robison (physicist)",
       "url": "https://en.wikipedia.org/wiki/John_Robison_(physicist)",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): John Robison",
+      "url": "https://es.wikipedia.org/wiki/John_Robison",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -146383,6 +149514,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia, formación y años de mar",
+     "cuando": "1739 – 1762",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Robison FRSE nació el 4 de febrero de 1739 en Boghall, Baldernock, Stirlingshire (hoy Dunbartonshire del Este), hijo de John Robison, un comerciante de Glasgow, y se crió en una familia presbiteriana escocesa. Cursó la Glasgow Grammar School y la Universidad de Glasgow, donde obtuvo el título de MA en 1756. Tras una breve estancia en Londres en 1758, fue tutor del hijo guardiamarina del almirante Knowles y navegó con la Royal Navy en la expedición del general Wolfe a Quebec y en Portugal; sus conocimientos matemáticos se emplearon en navegación y topografía. Regresó a Gran Bretaña en 1762 y se incorporó al Board of Longitude, el equipo de científicos que probó el cronómetro marino de John Harrison en un viaje a Jamaica."
+      }
+     ]
+    },
+    {
+     "titulo": "Profesor de química en Glasgow y la ley eléctrica",
+     "cuando": "1762 – 1769",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Glasgow, Robison se dedicó a la ciencia práctica de James Watt y Joseph Black, frente a la química sistemática de la Europa continental de Antoine Lavoisier y sus partidarios como Joseph Priestley. En 1766 sucedió a Black como profesor de Química en la Universidad de Glasgow; en 1770 lo reemplazó William Irvine, ayudante de Black. En 1769 anunció que dos esferas con cargas eléctricas del mismo signo se repelen con una fuerza inversamente proporcional al cuadrado de la distancia entre ellas, lo que anticipaba la ley de Coulomb de 1785."
+      }
+     ]
+    },
+    {
+     "titulo": "San Petersburgo, Edimburgo y la Royal Society",
+     "cuando": "1770 – 1798",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1770 marchó a San Petersburgo como secretario del almirante Charles Knowles; allí enseñó matemáticas a los cadetes de la Academia Naval de Kronstadt, con doble sueldo y el rango de teniente coronel. En 1773 regresó a Escocia y ocupó la cátedra de filosofía natural de la Universidad de Edimburgo, desde la que disertó sobre mecánica, hidrostática, astronomía, óptica, electricidad y magnetismo. Su concepción de la filosofía mecánica influyó en la física británica del siglo XIX. Su nombre figura en el libro de actas de 1776 del Poker Club, foco de la Ilustración escocesa. En 1783 fue nombrado primer secretario general de la Royal Society de Edimburgo, cargo que ejerció hasta 1798, y en 1797 sus artículos para la Encyclopædia Britannica dieron un buen panorama de los conocimientos científicos, matemáticos y técnicos de la época.\n\nTambién inventó la sirena, aunque fue Charles Cagniard de la Tour quien le puso el nombre tras mejorar el modelo, y trabajó con James Watt en un primer vehículo de vapor; el proyecto no prosperó y no tuvo relación directa con la mejora posterior de la máquina de Newcomen. Junto con Joseph Black y otros testificó sobre la originalidad de Watt y la ajenidad de ellos respecto de la idea clave del condensador separado."
+      }
+     ]
+    },
+    {
+     "titulo": "«Proofs of a Conspiracy»: masones, Illuminati y jesuitas",
+     "cuando": "1797 – 1798",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Revolución francesa, Robison se desencantó de elementos de la Ilustración; la versión española lo describe como profundamente crítico y hostil a la ilustración francesa. Hacia el final de su vida se volvió un entusiasta teórico de la conspiración. En 1797 publicó «Proofs of a Conspiracy against all the Religions and Governments of Europe, carried on in the Secret Meetings of Free Masons, Illuminati, and Reading Societies», una polémica que acusaba a la masonería de estar infiltrada por la Orden de los Iluminados de Weishaupt y de conspirar contra las religiones y los gobiernos de Europa.\n\nLa versión española añade que era un exmasón iniciado en Lieja (Bélgica) y que denunció una conspiración masónico-illuminati contra los poderes monárquicos cristianos establecidos en Europa. Según ella, Robison sostuvo que la estructura de la masonería fue infiltrada en varias ocasiones por los jesuitas y, sobre todo, por los Iluminados de Baviera, y que se utilizó para promover acciones subversivas contra los gobiernos y el cristianismo, en particular durante la Revolución francesa. Declaró también que los Iluminados de Baviera se reorganizaron inmediatamente bajo otro nombre tras su disolución oficial el 22 de junio de 1784 por el príncipe elector de Baviera, el duque Karl Theodor.\n\nLa versión inglesa indica que el monje y agente secreto Alexander Horn proporcionó gran parte del material de las acusaciones de Robison. El libro conoció pronto varias ediciones: la segunda, en Londres ese mismo 1797 con un Postscript, y en 1798 ediciones en Filadelfia, Nueva York y Dublín."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recomienda leer a Robison sobre la infiltración jesuita en la masonería. La versión española de Wikipedia recoge en efecto que él sostuvo esa infiltración, aunque la inglesa destaca sobre todo la de los Iluminados de Baviera; ninguna de las dos presenta sus acusaciones como hechos probados."
+      }
+     ]
+    },
+    {
+     "titulo": "Repercusión: Barruel, Washington y las polémicas",
+     "cuando": "1798 – 1802",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El sacerdote francés y abad Augustin Barruel desarrolló de forma independiente tesis parecidas: que los Iluminados habían infiltrado la masonería continental y que eso había llevado a los excesos de la Revolución francesa. Las teorías de Robison son similares pero independientes de las de Barruel. En 1798 el reverendo G. W. Snyder envió el libro de Robison a George Washington para conocer su opinión. Washington respondió que no dudaba de que las doctrinas de los Iluminados y los principios del jacobinismo se hubieran extendido en Estados Unidos, pero que no creía que las logias masónicas de ese país, como sociedades, se hubieran esforzado por propagar tales principios; que algunos individuos pudieran haberlo hecho, o que los fundadores de las sociedades democráticas pudieran tener esos objetivos, le parecía demasiado evidente para discutirlo.\n\nEl libro se reimprimió y se discutió: en 1799 William Bentley y John Bacon publicaron en Boston unos extractos con reflexiones sobre las acusaciones de Robison, y en 1802 Abraham Bishop publicó «Proofs of a Conspiracy, Against Christianity, and the Government of the United States». La versión inglesa menciona también una traducción alemana de 1800."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y legado",
+     "cuando": "1799 – después de 1805",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1799 Robison preparó para su publicación las lecciones de química de su amigo y maestro Joseph Black. Murió el 30 de enero de 1805. Su hijo, Sir John Robison (1778–1843), fue inventor. Su libro siguió reimprimiéndose en los siglos XIX y XX, con ediciones en 1900, 1964, 1978 y 2003, una quinta edición anotada en 2014 y una sexta en 2022; la versión española recuerda que sus teorías se parecen a las de Barruel. La sirena que inventó recibió su nombre de Charles Cagniard de la Tour, quien mejoró el modelo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las dos versiones consultadas presenta como probadas las acusaciones de Robison contra los masones, los Iluminados o los jesuitas: las describen como alegato, polémica, denuncia o teoría conspirativa. No se ha consultado el libro original ni la bibliografía posterior para medir su fiabilidad.\n\nTampoco se ha podido comprobar la condición de exmasón iniciado en Lieja ni el alcance exacto de la supuesta infiltración jesuita: la versión inglesa no menciona a los jesuitas ni ese pasado masónico, y la española no detalla las pruebas. El papel exacto de Alexander Horn como fuente queda solo apuntado. Todo ello queda abierto."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -149413,12 +152619,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Junípero Serra",
       "url": "https://es.wikipedia.org/wiki/Junípero_Serra",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Junípero Serra",
       "url": "https://en.wikipedia.org/wiki/Jun%C3%ADpero_Serra",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -149432,29 +152638,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Petra (Mallorca) en 1713 en familia labradora, franciscano desde 1730 y catedrático de teología en Palma, marchó a Nueva España; evangelizó Sierra Gorda, Baja California y California."
+     "titulo": "Quién fue: de Petra a la cátedra de Palma",
+     "cuando": "1713 – 1749",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Junípero Serra nació como Miquel Josep Serra i Ferrer (Miguel José Serra y Ferrer en castellano) en Petra, Mallorca, el 24 de noviembre de 1713, hijo de los labradores Antonio Serra y Margarita Ferrer, que eran analfabetos. Aprendió lectura, escritura, matemáticas, latín y canto en la escuela de los franciscanos de San Bernardino. En 1730, con dieciséis años, entró como novicio en la orden franciscana en Palma, donde tomó el nombre de fray Junípero; profesó en 1731 y fue ordenado sacerdote, según la Wikipedia inglesa en 1737. Se doctoró en Teología en la Universidad Luliana de Palma y en 1743 ocupó la cátedra de Teología de esa universidad; antes había enseñado Filosofía en el convento de San Francisco.\n\nEn 1749 dejó Mallorca para ser misionero en Nueva España y embarcó en Cádiz con un grupo de franciscanos. Llegó a Veracruz el 6 de diciembre de 1749 y, mientras sus compañeros iban a caballo, él y otro fraile recorrieron a pie unos 500 kilómetros hasta el Colegio de San Fernando de Ciudad de México, adonde llegó el 1 de enero de 1750. Una infección en un pie le acompañó el resto de la vida."
+      }
+     ]
     },
     {
-     "titulo": "Las misiones",
-     "nivel": "hecho",
-     "texto": "Él o frailes bajo su dirección fundaron nueve misiones en California entre 1769 y 1782, empezando por San Diego."
+     "titulo": "Misionero en la Sierra Gorda y la Baja California",
+     "cuando": "1750 – 1768",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 1750 llegó a la misión de Santiago de Jalpan, en la Sierra Gorda, donde permaneció ocho años y desde 1751 presidió las misiones. Los pames apenas sabían castellano y los misioneros apenas su idioma; Serra alternó español y pame en la doctrina y, con ayuda de un indígena, tradujo oraciones. Invirtió su paga anual de 300 pesos de la Corona y sus limosnas en ganado y aperos; los indígenas aprendieron oficios y construyeron la iglesia de Jalpan y otras en Tilaco, Tancoyol, Landa y Concá. En 1752 fue nombrado comisario del Santo Oficio en la zona y denunció a varias personas por brujería.\n\nEn 1758 volvió al Colegio de San Fernando de Ciudad de México. En 1767 el rey Carlos III expulsó a los jesuitas y el colegio recibió sus misiones de la Baja California; Serra fue nombrado presidente de ellas y llegó a Loreto el 1 de abril de 1768. La población indígena de esas misiones bajó de unos 7.150 a unos 5.000 cuando los franciscanos las entregaron a los dominicos en 1772: las epidemias, sobre todo la sífilis introducida por las tropas españolas, hicieron estragos."
+      }
+     ]
     },
     {
-     "titulo": "El trabajo indígena",
-     "nivel": "hecho",
-     "texto": "Los bautizados debían vivir en la misión, sin salir a voluntad, y trabajar a la fuerza como labradores, pastores y artesanos; enfermedad, hambre, exceso de trabajo y torturas diezmaron a las tribus. Fue beatificado en 1988 y canonizado en 2015, con críticas antes y después."
+     "titulo": "La expedición a la Alta California y las misiones",
+     "cuando": "1768 – 1782",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1768 el visitador José de Gálvez, que preparaba la expansión hacia la Alta California para cristianizar a su población y frenar posibles pretensiones rusas, eligió a Serra para dirigir la expedición misionera. En 1769 salieron de la Baja California los barcos San Carlos y San Antonio y la expedición terrestre de Gaspar de Portolá. Serra fundó el 16 de julio de 1769 la misión de San Diego de Alcalá, la primera de la Alta California; en abril de 1770 partió hacia Monterrey y el 3 de junio fundó la de San Carlos Borromeo, que poco después trasladó a Carmel. Él o los frailes bajo su presidencia fundaron nueve misiones entre 1769 y 1782: San Diego (1769), San Carlos Borromeo (1770), San Antonio de Padua (1771), San Gabriel Arcángel (1771), San Luis Obispo de Tolosa (1772), San Francisco de Asís (1776), San Juan Capistrano (1776), Santa Clara de Asís (1777) y San Buenaventura (1782).\n\nEntre 1772 y 1773 viajó a Ciudad de México para pedir al virrey Bucareli la destitución de Pedro Fages, comandante militar con el que chocaba. Presentó la Representación, de 32 puntos, que dejaba a los franciscanos el gobierno y la educación de los indígenas de las misiones y pedía protegerlos de los abusos de los soldados; el virrey le dio la razón en la mayoría de los puntos y Fages fue sustituido en 1774 por Fernando Rivera y Moncada. Murió el 28 de agosto de 1784 en la misión de San Carlos Borromeo, en Carmel, y le sucedió al frente de las misiones Fermín Lasuén."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés ve en franciscanos, Coronado y Serra el trazado del control noble sobre territorios de los actuales cárteles del norte de México."
+     "titulo": "El sistema de las misiones y las críticas",
+     "cuando": "1769 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los frailes veían a los indígenas como hijos de Dios a los que salvar, pero el régimen de las misiones era estricto: los bautizados debían vivir en la misión, no podían ir y venir a voluntad y estaban obligados a trabajar como labradores, pastores, vaqueros, herreros y carpinteros. La Wikipedia en inglesa afirma que la enfermedad, el hambre, el exceso de trabajo y las torturas diezmaron a las tribus. Serra escribió en 1775 a Fernando Rivera y Moncada que se azotara y encadenara a unos indígenas huidos de la misión de San Carlos para escarmiento de todos. Defensores y críticos discrepan: historiadores católicos y algunos indígenas apoyaron su canonización y destacan su protección frente a los soldados; otros indígenas y académicos lo acusan de imponer conversiones y de dirigir un sistema de trabajo forzado. Las estatuas de Serra fueron decapitadas o derribadas en varias ciudades entre 2015 y 2020.\n\nSerra fue beatificado por Juan Pablo II el 25 de septiembre de 1988 y canonizado por Francisco el 23 de septiembre de 2015 en Washington D. C., con críticas antes y después de la canonización."
+      }
+     ]
+    },
+    {
+     "titulo": "El dinero y el poder: misiones, Corona y colonos",
+     "cuando": "1769 – 1784",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las misiones no eran solo religiosas: servían a fines económicos y políticos de la Corona. Los colonos civiles en la Alta California nunca pasaron de 3.200, y las misiones con su población indígena fueron clave para mantener la región en la órbita política de España. Económicamente producían todo el ganado y el grano de la colonia y en los años 1780 tenían excedentes para comerciar con México a cambio de artículos de lujo. Los franciscanos plantaron en 1779 el primer viñedo estable de California en la misión de San Diego, por lo que Serra ha sido llamado «padre del vino de California».\n\nEl gobernador Felipe de Neve quiso reducir el papel económico y civil de los misioneros; Serra se opuso a su reglamento y a la rebaja de precios de los productos de las misiones, que beneficiaba a los militares y pobladores de los presidios. En sus últimos años escasearon la financiación real y el envío de nuevos misioneros."
+      }
+     ]
+    },
+    {
+     "titulo": "Las lecturas sobre su legado",
+     "cuando": "siglos XVI – XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria ve en los franciscanos, en Coronado y en Junípero Serra los eslabones con que la nobleza habría ido extendiendo su dominio sobre las tierras que hoy ocupan los cárteles del norte de México. Los artículos leídos no mencionan a Coronado ni relacionan las misiones con los cárteles; la versión oficial lo presenta como fraile misionero, sin esa lectura."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El sistema coercitivo está documentado; la línea hasta los cárteles no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El sistema coercitivo de las misiones está documentado en los artículos leídos, aunque las cifras de mortalidad y la responsabilidad personal de Serra se discuten. La continuidad que sostiene la tesis sobre la nobleza —de los franciscanos y Serra hasta los cárteles del norte de México— no aparece en lo leído. Tampoco se ha consultado la Encyclopaedia Britannica que figura en la ficha."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -150157,12 +153407,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Lady Mary Wortley Montagu",
       "url": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Lady Mary Wortley Montagu",
       "url": "https://es.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -150174,6 +153424,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia, formación autodidacta y matrimonio",
+     "cuando": "1689 – 1716",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lady Mary Pierrepont nació el 15 de mayo de 1689 en Holme Pierrepont Hall, Nottinghamshire, según la Wikipedia inglesa, y fue bautizada el 26 de mayo en Covent Garden, Londres; la española da Nottingham como lugar de nacimiento y el 26 de mayo como fecha, y la ficha oficial, Londres. Era la hija mayor de Evelyn Pierrepont, primer duque de Kingston-upon-Hull, y de Mary Feilding; su madre murió en 1697 y su padre no se ocupó de su educación. Aprendió por su cuenta en la biblioteca de Thoresby Hall, se enseñó latín con un diccionario y una gramática y a los trece años lo manejaba como la mayoría de los hombres. Escribió poesía desde joven y mantuvo correspondencia con los obispos Thomas Tenison y Gilbert Burnet.\n\nSe carteó primero con Anne Wortley; tras la muerte de Anne en noviembre de 1709, la correspondencia con su hermano Edward Wortley Montagu, hijo de Sidney Wortley Montagu, continuó sin intermediarios. Su padre rechazó la boda porque Wortley no quiso vincular su patrimonio al primer hijo varón, lo que le habría costado unas 10.000 libras. Ante la presión paterna para que se casara con Clotworthy Skeffington, se fugó con Edward. La licencia de matrimonio está fechada el 17 de agosto de 1712 y la boda tuvo lugar probablemente el 23 de agosto de ese año. Su hijo Edward nació en Westminster el 16 de mayo de 1713. Su marido fue diputado por Westminster desde 1715 y comisario del Tesoro, y Lady Mary brilló en la corte de Jorge I. Su hermano había muerto de viruela en 1713 y ella misma contrajo la enfermedad en diciembre de 1715: sobrevivió, pero le quedó la cara desfigurada."
+      }
+     ]
+    },
+    {
+     "titulo": "Embajada en Constantinopla y las cartas turcas",
+     "cuando": "1716 – 1718",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1716 Edward Wortley Montagu fue nombrado embajador ante la Sublime Puerta para negociar el fin de la guerra austro-turca. Lady Mary lo acompañó: pasaron por Viena y Adrianópolis camino de Constantinopla. Él fue llamado de vuelta en 1717, pero permanecieron en la ciudad hasta 1718. Su hija Mary, futura condesa de Bute, nació el 19 de enero de 1718. La embajada no tuvo éxito y emprendieron el regreso por el Mediterráneo; llegaron a Londres el 2 de octubre de 1718.\n\nDe aquel viaje nacieron las «Cartas de la Embajada Turca» (Turkish Embassy Letters), que escribió durante y después del viaje y revisó después. En ellas describió la vida de las mujeres otomanas, los baños, el vestido, las costumbres y su condición, y se mostró encantada por su belleza y hospitalidad. Su condición de mujer y de aristócrata le dio acceso a espacios femeninos cerrados a los viajeros varones, y presentó sus observaciones como más exactas que las de ellos. La Wikipedia inglesa recoge también que escribió sobre la esclavitud en círculos otomanos con una mirada que a algunos lectores cristianos resultó escandalosa."
+      }
+     ]
+    },
+    {
+     "titulo": "La variolación: de Turquía a Inglaterra",
+     "cuando": "1717 – 1722",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1717, en Constantinopla, Lady Mary presenció la inoculación contra la viruela, la variolación, que ella llamó «injerto», y la describió en cartas, entre ellas la «Carta a un amigo» del 1 de abril de 1717. La práctica consistía en introducir en la piel arañada de una persona sana pus de una pústula leve de viruela para provocar un caso más benigno y la inmunidad. En marzo de 1718 hizo inocular a su hijo, de casi cinco años, con ayuda del cirujano de la embajada, Charles Maitland; fue el primer inglés sometido a la operación.\n\nDe vuelta en Londres promovió la práctica, pero topó con una fuerte resistencia del estamento médico, que la consideraba un tratamiento popular. En abril de 1721, con una epidemia de viruela en Inglaterra, hizo inocular a su hija por Maitland y publicitó el hecho: fue la primera operación de ese tipo hecha en Inglaterra. Persuadió a Carolina de Ansbach, princesa de Gales, para que la probara. En agosto de 1721 siete presos condenados a muerte en la cárcel de Newgate se ofrecieron a la variolación a cambio de salvar la vida: todos sobrevivieron y fueron liberados. Las hijas de la princesa, Amelia y Carolina, fueron inoculadas con éxito en abril de 1722. En septiembre de 1722 Lady Mary publicó bajo seudónimo un artículo en defensa de la inoculación. En 1768 Catalina la Grande de Rusia se hizo inocular junto a su hijo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria, recogida en un artículo que califica la vacunación de método eugenésico ideado por templarios y aristócratas masones, afirma que la fama de Lady Mary sirvió de altavoz a la variolación y que numerosos inoculados perdieron la vida. Los artículos leídos vinculan su prestigio e influencia con la difusión de la práctica y reconocen riesgos y alguna muerte, pero no dan la cifra de «muchos» muertos ni mencionan a templarios, masones o eugenesia."
+      }
+     ]
+    },
+    {
+     "titulo": "Escritora, viajera y exilio",
+     "cuando": "1724 – 1762",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lady Mary escribió poesía y ensayos, a menudo en coplas heroicas, que circulaban en manuscrito entre su círculo. Entre sus poemas figuran «Constantinople» (1718) y «Epistle from Mrs. Yonge to her Husband» (1724), sobre la doble moral que castigaba a la mujer divorciada. En 1734 respondió al poema de Jonathan Swift «The Lady's Dressing Room» con «The Reasons that Induced Dr. S. to Write a Poem Call'd the Lady's Dressing Room». En 1737 y 1738 publicó anónimamente el periódico político «The Nonsense of Common-Sense», favorable al gobierno de Robert Walpole. Mantuvo amistad con Alexander Pope, John Gay, Mary Astell y otros; la relación con Pope se agrió y este la atacó en «The Dunciad» (1728) y en escritos posteriores.\n\nEn julio de 1739 dejó Inglaterra y a su marido; siguieron escribiéndose, pero no se volvieron a ver. Se instaló primero en Venecia, cerca del conde Francesco Algarotti, con quien mantuvo una relación que terminó en 1741; vivió después en Florencia, Roma, Génova, Aviñón desde 1742, Brescia y Lovere. Una dolorosa enfermedad de la piel la desfiguró. Enterada de la muerte de su marido en enero de 1761, regresó a Inglaterra y llegó a Londres en enero de 1762. En junio se supo que padecía cáncer; murió el 21 de agosto de 1762 en su casa de Great George Street, Londres, y fue enterrada en Grosvenor Chapel."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: cartas póstumas y legado",
+     "cuando": "1763 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La inoculación no era siempre segura: los inoculados desarrollaban una viruela real y podían contagiar a otros, y hubo un pequeño número de muertes y complicaciones, incluidas infecciones graves. Edward Jenner desarrolló después una técnica más segura con la vacuna de la viruela bovina, y la vacunación fue desplazando a la variolación. La campaña de la Organización Mundial de la Salud basada en la vacunación erradicó la viruela en 1979.\n\nLas «Cartas de la Embajada Turca» se publicaron en Londres en 1763, un año después de su muerte, en tres volúmenes y a partir de una copia manuscrita entregada por ella al pastor Benjamin Sowden en Róterdam. La primera edición se agotó y tuvo gran éxito; Tobias Smollett y Voltaire las elogiaron. En 1767 el editor John Cleland añadió cinco cartas falsas. Su hija, Mary Stuart, condesa de Bute, se enfadó por la publicación y en 1794 quemó el diario de su madre.\n\nEn la historiografía literaria se la tiene por una de las autoras que describieron la sociedad otomana desde dentro, y se la considera inspiración de viajeras y escritoras posteriores y de parte del orientalismo. Un obelisco en Wentworth Castle la recuerda como quien en 1720 introdujo la inoculación de la viruela en Inglaterra desde Turquía. La Wikipedia inglesa señala que su obra, pese a su fama, no ha sido reconocida en toda su amplitud."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído el artículo que sostiene la lectura eugenésica de la vacunación: sus afirmaciones sobre muchos muertos no aparecen cuantificadas ni confirmadas en los artículos consultados. Queda abierto cuántos inoculados murieron o sufrieron complicaciones graves en la difusión inglesa de la variolación. Tampoco consta en lo leído que Lady Mary tuviera algún papel en una trama nobiliaria o masónica."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -150744,12 +154059,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Leopoldo I",
       "url": "https://es.wikipedia.org/wiki/Leopoldo_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Leopold I, Holy Roman Emperor",
       "url": "https://en.wikipedia.org/wiki/Leopold_I,_Holy_Roman_Emperor",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Samuel Oppenheimer",
+      "url": "https://es.wikipedia.org/wiki/Samuel_Oppenheimer",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -150767,24 +154087,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Viena el 9 de junio de 1640 y muerto allí en mayo de 1705; rey de Hungría desde 1655, de Bohemia desde el año siguiente y emperador desde 1658."
+     "titulo": "Quién fue y cómo se educó",
+     "cuando": "1640 – 1658",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leopoldo I nació en Viena el 9 de junio de 1640, segundo hijo del emperador Fernando III y de María Ana de España, hija de Felipe III. Su hermano mayor, Fernando IV, murió en 1654 y Leopoldo quedó como heredero. Recibió una formación amplia en artes liberales, historia, literatura, ciencias naturales y astronomía; hablaba alemán, latín, italiano y español, y destacó como compositor y mecenas de la música. La Wikipedia inglesa dice que se había preparado para la carrera eclesiástica y que tuvo tutores jesuitas, cuya influencia lo acompañó toda su vida y le transmitió el interés por la astrología y la alquimia.\n\nFue elegido rey de Hungría en 1655, rey de Bohemia en 1656 y rey de Croacia en 1657. En julio de 1658, más de un año después de la muerte de su padre, fue elegido emperador del Sacro Imperio en Fráncfort, frente al candidato que apoyaba el cardenal Mazarino. Para conciliar a Francia prometió no auxiliar a España, entonces en guerra con ella. La endogamia de los Habsburgo le dejó un marcado prognatismo, que sus enemigos llamaron «boca de camello». Le sucedió su hijo José I."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura destaca de Leopoldo I que fue educado por los jesuitas, que fue rey de Hungría en 1655 y de Bohemia en 1656, y que ciñó la corona imperial en 1658."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Contrapesó la preponderancia de Luis XIV y rechazó la amenaza otomana, vencida ante Viena en 1683; reunificó Hungría, ratificado en Karlowitz (1699). En 1701, en la Guerra de Sucesión Española, dirigió la ocupación de Lombardía y afrontó la rebelión de Francisco Rákóczi."
+     "titulo": "El gobierno del Imperio",
+     "cuando": "1658 – 1700",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Paz de Westfalia (1648) había debilitado la autoridad del emperador. Leopoldo convirtió la Dieta Imperial, reunida en Ratisbona desde 1663 de forma permanente, en instrumento de consolidación de su poder; impulsó reformas para construir un Estado absolutista a la manera francesa y dependió cada vez más de sus dominios propios de Austria, Hungría y Bohemia. En 1692 elevó al duque de Hannover a la dignidad de elector, el noveno, y en 1700 concedió al elector de Brandeburgo el título de Rey en Prusia.\n\nEn sus territorios fomentó el catolicismo y fue duro con el protestantismo. En Hungría hubo revueltas y la llamada conjura de los magnates; una sublevación fue sofocada en 1671 y durante años se aplicó gran severidad, hasta que en 1681 se aliviaron algunas quejas y se adoptó una política menos represiva. La Wikipedia inglesa añade que expulsó a comunidades judías de su territorio, entre ellas la de Viena, que vivía en «Im Werd»; el barrio pasó a llamarse Leopoldstadt y el elector de Brandeburgo dio protección en 1677 a cincuenta familias expulsadas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue el emperador al que Oppenheimer adelantó dinero, educado por jesuitas."
+     "titulo": "El Imperio Otomano y el sitio de Viena",
+     "cuando": "1663 – 1699",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la batalla de Mohács (1526), Hungría había quedado dividida y en gran parte bajo poder turco. La guerra con el Imperio Otomano se reanudó en 1663; en agosto de 1664 el general Raimondo Montecuccoli venció en San Gotardo, pero Leopoldo firmó la Paz de Vasvár, una tregua de veinte años con condiciones más generosas de lo que la victoria parecía exigir.\n\nEn 1682 Emeric Thököly, con apoyo otomano, se alzó contra él, y el sultán Mehmed IV envió un ejército que sitió Viena de julio a septiembre de 1683. Leopoldo se refugió en Passau. El 12 de septiembre un ejército cristiano coaligado, mandado por el duque Carlos V de Lorena y el rey polaco Juan III Sobieski, derrotó a los turcos ante Viena.\n\nLos imperiales reconquistaron Buda en 1686 y sumaron victorias como Mohács (1687) y Zenta (1697), con Eugenio de Saboya al frente. En 1687 la Dieta húngara reunida en Pressburg aceptó el derecho hereditario de los Habsburgo al trono y coronó rey al hijo de Leopoldo, José. En 1690 el Diploma Leopoldinum fijó la nueva situación jurídica de Transilvania, y el emperador atrajo a su corte al joven príncipe Miguel Apafi II, que en 1701 recibió el título de Príncipe Imperial y renunció al trono transilvano. La Paz de Karlowitz, firmada en enero de 1699 por el sultán Mustafá II, cedió a la monarquía Habsburgo casi toda Hungría. La Wikipedia española dice que con ello Leopoldo reunificó las tres partes del reino, separadas desde la invasión otomana."
+      }
+     ]
+    },
+    {
+     "titulo": "Los préstamos de Samuel Oppenheimer",
+     "cuando": "1670 – 1703",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Samuel Wolf Oppenheimer nació en Heidelberg el 21 de junio de 1630 y murió en Viena el 3 de mayo de 1703. Judío asquenazí, banquero y proveedor militar, fue el principal financiero del emperador. Aunque Leopoldo había expulsado a los judíos de Viena en 1670, le pidió personalmente que se estableciera allí con su séquito, le concedió edificar una casa en el centro de la ciudad y lo nombró factor principal de la corte (Oberhoffaktor).\n\nOppenheimer adelantó al emperador «exorbitantes sumas de dinero» para la Gran Guerra Turca. Sus préstamos, con intereses de entre el 12 % y el 20 %, llegaron a ser la mayor partida de la deuda pública austriaca: se estiman en unos seis millones de florines, refinanciados en gran parte a través de terceros. Cuando en 1701 las arcas del Estado estuvieron al borde de la quiebra por la Guerra de Sucesión Española, aportó todos los fondos necesarios. En 1700 su residencia fue saqueada en un motín vienés; un hombre fue ahorcado y otros cómplices encarcelados. Tras la muerte de Oppenheimer, el Estado austriaco dejó de pagar y declaró la bancarrota de su patrimonio hereditario, lo que arruinó a muchos prestamistas y afectó a la Bolsa de Fráncfort.\n\nEl artículo sobre Oppenheimer añade que destinó grandes sumas a ganarse el favor de la corte católica y de los jesuitas para frenar el tratado antisemita «Entdecktes Judenthum», de Johann Andreas Eisenmenger; Leopoldo prohibió su circulación y confiscó 2000 ejemplares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien señala a Leopoldo I como el emperador al que Samuel Oppenheimer adelantó dinero; los artículos leídos detallan esa relación."
+      }
+     ]
+    },
+    {
+     "titulo": "El contrapeso a Luis XIV",
+     "cuando": "1670 – 1697",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su política exterior se orientó a contrarrestar la preponderancia de Francia, regida por su primo hermano por vía materna, Luis XIV. En 1670 Luis XIV se apoderó del estratégico ducado de Lorena y en 1672 atacó la República Holandesa; Leopoldo firmó una alianza con Brandeburgo-Prusia y los holandeses el 25 de junio, pero también afrontaba una revuelta en Hungría y mandó a Montecuccoli mantenerse a la defensiva. En agosto se formó la Cuádruple Alianza antifrancesa, con los holandeses, España, el emperador y el duque de Lorena, y en mayo de 1674 la Dieta imperial declaró la guerra. La Paz de Nimega (1678) se considera en general una victoria francesa, aunque la alianza limitó sus ganancias.\n\nDespués Luis XIV reanudó sus agresiones con la política de las Reuniones. Leopoldo se unió a la Liga de Asociación contra Francia en 1682, aunque firmó una tregua en Ratisbona dos años más tarde. En 1686 formó con los príncipes imperiales la Liga de Augsburgo, y en mayo de 1689 la Gran Alianza con Inglaterra, España, Dinamarca y Brandeburgo, entre otros. En septiembre de 1697 Inglaterra, España y las Provincias Unidas firmaron con Francia la Paz de Rijswijk; Leopoldo no quiso aceptarla al principio, porque consideraba que sus aliados habían descuidado sus intereses, pero un mes después llegó a un acuerdo y varias plazas pasaron de Francia a Alemania."
+      }
+     ]
+    },
+    {
+     "titulo": "La Guerra de Sucesión Española y la muerte",
+     "cuando": "1700 – 1705",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El rey Carlos II de España murió en noviembre de 1700 sin hijos y dejó la corona a Felipe, duque de Anjou, nieto de Luis XIV. Leopoldo se había negado siempre a aceptar una división del reino y rechazó el testamento. En 1701 dirigió la ocupación de Lombardía y en 1703 transfirió su derecho a la monarquía española a su segundo hijo, el archiduque Carlos. Aprovechando la guerra, el noble húngaro Francisco Rákóczi II había intentado aliarse con el rey de Francia y movilizó tropas contra el poder germánico; su rebelión fracasó, pero Leopoldo no vivió para verla terminar: la concluyó su hijo José I obligando a los nobles húngaros a firmar la paz.\n\nEl curso inicial de la guerra no fue favorable a los imperiales, pero la victoria de Blenheim frenó la derrota antes de que Leopoldo muriera en Viena el 5 de mayo de 1705. Le sucedió su hijo José I; el segundo varón, Carlos, llegó a ser el emperador Carlos VI."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El préstamo consta en lo leído sobre Oppenheimer. En los pasajes buscados sobre Leopoldo no aparece la educación jesuita."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas confirman la educación jesuita de Leopoldo y el dinero que Samuel Oppenheimer le adelantó. No detallan qué importe correspondió a cada campaña ni cuánto de esa deuda se llegó a pagar. La Wikipedia inglesa advierte de que algunos historiadores consideran exagerada su aversión al alemán y su preferencia por el italiano. Tampoco se ha leído hoy una valoración de conjunto sobre cómo encajaba su dependencia de un financiero judío con la expulsión de los judíos de Viena que él mismo ordenó."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -152662,7 +156039,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Luis XIV de Francia",
       "url": "https://es.wikipedia.org/wiki/Luis_XIV_de_Francia",
-      "consultado": "2026-12-01"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Encyclopedia of World Biography (Gale), en Encyclopedia.com, «Louis XIV»",
@@ -152672,6 +156049,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Secret Treaty of Dover",
       "url": "https://en.wikipedia.org/wiki/Secret_Treaty_of_Dover",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Louis XIV",
+      "url": "https://en.wikipedia.org/wiki/Louis_XIV",
       "consultado": "2026-12-19"
      }
     ]
@@ -152694,19 +156076,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Reina de 1643 a 1715, 72 años y 110 días."
+     "titulo": "Niñez, regencia y Fronda",
+     "cuando": "1638 – 1661",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luis XIV nació el 5 de septiembre de 1638 en Saint-Germain-en-Laye, hijo de Luis XIII y Ana de Austria, que llevaban veintitrés años de matrimonio sin descendencia; por eso lo llamaron Luis Diosdado (Dieudonné). Su padre murió el 14 de mayo de 1643 y Luis, con cinco años, fue proclamado rey. Ana anuló el testamento de su marido ante el Parlamento de París, apartó el consejo de regencia y gobernó como única regente con el cardenal Mazarino como primer ministro.\n\nDesde 1648 la guerra civil de la Fronda enfrentó al poder real con el Parlamento y con la nobleza. El rey, que huyó de París con su familia, aprendió a desconfiar de la nobleza. La guerra con España terminó con el Tratado de los Pirineos (1659), y en 1660 se casó en San Juan de Luz con la infanta María Teresa de Austria, hija de Felipe IV. Cuando Mazarino murió, en marzo de 1661, Luis decidió no nombrar primer ministro y gobernar en persona. En total reinó 72 años y 110 días, el periodo más largo entre los monarcas con fechas verificables."
+      }
+     ]
     },
     {
-     "titulo": "Hacienda y guerras",
-     "nivel": "hecho",
-     "texto": "Gobernó en persona desde la muerte de Mazarino (marzo de 1661). Puso a Colbert al frente de la economía, la marina y las colonias; Fouquet, superintendente de finanzas, fue condenado por malversación. Según la enciclopedia, la guerra contra los holandeses (1672) frenó las reformas, y la de Sucesión dejó una carga fiscal sin precedentes sobre los campesinos, hambre y comercio paralizado. El gobierno estuvo en Versalles desde 1682."
+     "titulo": "El gobierno personal y la economía",
+     "cuando": "1661 – 1685",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Partidario de la legitimación divina, Luis continuó la centralización del Estado. Para reducir el poder de la nobleza la retuvo en la corte de Versalles, donde las pensiones y los privilegios dependían del favor real; a la vez nombró ministros a plebeyos o a miembros de una nueva aristocracia, más fáciles de destituir que los grandes nobles. El 6 de mayo de 1682 trasladó allí oficialmente la corte. También reforzó el galicanismo frente al papado.\n\nEn 1661 la tesorería real estaba al borde de la bancarrota. El rey hizo procesar a Nicolas Fouquet, superintendente de finanzas, acusado de malversación: el Parlamento lo declaró culpable y lo condenó, y Luis conmutó la pena por prisión perpetua. Puso la economía, la marina y las colonias en manos de Jean-Baptiste Colbert, controlador general de finanzas desde 1665. Colbert combatió el fraude, subastó contratos de recaudación y redujo la deuda: el déficit de 1661 se convirtió en superávit en 1666, el interés de la deuda bajó de 52 a 24 millones de libras y los ingresos de la corona se triplicaron bajo su gestión. Fomentó industrias como las sedas de Lyon y los tapices de los Gobelinos y el comercio exterior.\n\nEl sistema fiscal seguía siendo regresivo: los nobles estaban exentos de los impuestos directos principales, que recaían sobre los campesinos y las clases no privilegiadas. Solo al final del reinado, y por la urgencia de la guerra, Luis impuso por primera vez impuestos directos a la aristocracia. La enciclopedia biográfica citada en la ficha añade que la guerra contra los holandeses de 1672 frenó las reformas.\n\nLuis también protegió las artes y las letras (Molière, Racine, Lully, Le Brun, Le Nôtre), convirtió el palacio de Versalles en escenario de la monarquía absoluta, construyó el Canal del Mediodía y fundó la Academia de Ciencias."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Cifras de deuda y quién prestaba a la corona."
+     "titulo": "Las guerras y el Tratado secreto de Dover",
+     "cuando": "1667 – 1697",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1667, tras la muerte de Felipe IV de España, Luis reclamó los Países Bajos españoles en nombre de su esposa y desencadenó la Guerra de Devolución. Ocupó Flandes y el Franco Condado; ante la Triple Alianza (Holanda, Inglaterra y Suecia) aceptó la Paz de Aquisgrán (1668), quedándose con Flandes y devolviendo el Franco Condado.\n\nPara romper esa alianza, en 1670 pagó a Suecia para que se mantuviera neutral y firmó con Carlos II de Inglaterra el Tratado secreto de Dover (1 de junio de 1670). En la parte pública el acuerdo solo prometía asistencia diplomática; en las cláusulas secretas, Carlos II daría respaldo militar a la invasión francesa de Holanda y se comprometía a convertirse al catolicismo, a cambio de una pensión secreta de 230 000 libras esterlinas al año y una prima cuando hiciera pública su conversión. Carlos II buscaba independizarse financieramente del Parlamento. La cláusula de conversión nunca se activó y el tratado llevó a la tercera guerra anglo-holandesa (1672-1674). Sus disposiciones secretas no se conocieron hasta que las publicó en 1771 el historiador John Dalrymple.\n\nEn 1672 Francia invadió las Provincias Unidas; Guillermo III de Orange se hizo con el poder y, tras la paz inglesa de 1674, la guerra continuó hasta la Paz de Nimega (1678): Luis devolvió los territorios holandeses pero retuvo el Franco Condado y ganó ciudades en los Países Bajos. Después usó los «tribunales de reunión» para anexionarse territorios, ocupó Estrasburgo en 1681 y obtuvo la Tregua de Ratisbona (1684). La guerra de los Nueve Años (1688-1697) terminó con la Paz de Rijswijk: Luis devolvió Luxemburgo y otras plazas pero conservó Estrasburgo y reconoció a Guillermo III y María II como reyes de Inglaterra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Luis XIV fue tirano encubierto de Inglaterra al pensionar a Carlos II. La fuente oficial confirma la pensión secreta del Tratado de Dover, y el artículo inglés precisa que Carlos II era rey de Inglaterra y que el dinero buscaba hacerlo independiente del Parlamento. Llamar «tirano encubierto» a Luis XIV es una interpretación que va más allá de los documentos leídos."
+      }
+     ]
+    },
+    {
+     "titulo": "La revocación del Edicto de Nantes",
+     "cuando": "1681 – 1685",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para imponer la unidad religiosa, Luis XIV persiguió a los hugonotes protestantes. Desde 1681 desplegó las «dragonadas»: alojó dragones en sus casas para forzar conversiones; entre 300 000 y 400 000 hugonotes se convirtieron. En octubre de 1685 publicó el Edicto de Fontainebleau, que revocó el Edicto de Nantes de Enrique IV: ordenó desterrar a los pastores que no se convirtieran, cerró escuelas y templos protestantes, prohibió el culto y mandó bautizar católicamente a los hijos. Unas 200 000 personas huyeron clandestinamente a Inglaterra, Holanda, los estados protestantes alemanes y Norteamérica.\n\nLa historiografía debate las razones del rey (granjearse al papa Inocencio XI, recuperar prestigio tras la victoria de Leopoldo I sobre los turcos en Viena o cumplir su juramento de extirpar la herejía) y el alcance del daño: muchos historiadores lo llaman gravemente perjudicial para Francia por la pérdida de población cualificada; otros consideran exagerado el número de exiliados y recuerdan que la mayoría de los grandes empresarios protestantes se convirtió y se quedó. La revocación aumentó el sentimiento antifrancés en los países protestantes y ayudó a formar la Liga de Augsburgo (1686)."
+      }
+     ]
+    },
+    {
+     "titulo": "La sucesión española, la gran guerra y la muerte",
+     "cuando": "1700 – 1715",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos II de España murió en noviembre de 1700 sin descendencia y dejó toda su herencia a Felipe, duque de Anjou, nieto de Luis XIV, con la condición de que el imperio español no se dividiera. Luis había firmado antes tratados de partición con Guillermo III, pero aceptó el testamento. En 1701 Felipe V transfirió a Francia el asiento de negros, el permiso para vender esclavos en las colonias españolas, y Luis reconoció como rey de Inglaterra a Jacobo Estuardo, el Viejo Pretendiente, tras la muerte de Jacobo II. Gran Bretaña, las Provincias Unidas, el Imperio y la mayoría de los estados alemanes formaron una nueva Gran Alianza y declararon la guerra a Francia en 1702; Baviera, Portugal y Saboya fueron aliados de Luis y Felipe V.\n\nLa guerra de Sucesión española duró casi todo el resto del reinado. Las victorias aliadas de Blenheim (1704), Ramillies y Oudenaarde, junto con la hambruna y la deuda creciente, pusieron a Francia a la defensiva; entre 1693 y 1710 más de dos millones de personas murieron en dos hambrunas. Hacia 1709 Luis rogaba la paz, pero las condiciones aliadas eran inaceptables. Luego las victorias franco-españolas de Almansa y Villaviciosa mantuvieron a Felipe V en España, y en 1711 la muerte del emperador José I, que dejaba a su hermano el archiduque Carlos como heredero del Imperio, hizo que Gran Bretaña temiera una monarquía universal como la de Carlos V y abriera negociaciones con Francia. La Paz de Utrecht (1713) reconoció a Felipe V como rey de España y de las colonias, dio Gibraltar y Menorca a Gran Bretaña y los Países Bajos e Italia a Austria y Saboya; Luis se comprometió a no apoyar más al Viejo Pretendiente. Con el Imperio la paz llegó en 1714 (Rastatt y Baden). La enciclopedia biográfica de la ficha añade que la guerra dejó una carga fiscal sin precedentes sobre los campesinos, hambre y comercio paralizado.\n\nLuis XIV murió en Versalles el 1 de septiembre de 1715 de gangrena. Le sucedió su bisnieto Luis XV, de cinco años, porque le habían precedido en la muerte su hijo el Gran Delfín (1711) y el duque de Borgoña (1712). Dejó un reino poderoso, pero muy endeudado por la guerra."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las cifras exactas de la deuda al final del reinado y quiénes prestaban a la Corona no quedan resueltas en lo leído: las wikipedias hablan de deuda creciente y de un reino muy endeudado, pero no identifican a los acreedores. Tampoco se sabe con certeza cuántos hugonotes emigraron ni cuánto pesó su pérdida en la economía francesa, porque los historiadores discuten esas cifras. El alcance de su responsabilidad personal en las hambrunas y en la crisis final sigue siendo materia de interpretación."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -152863,12 +156293,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Gabriel Bonnot de Mably",
       "url": "https://es.wikipedia.org/wiki/Gabriel_Bonnot_de_Mably",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Gabriel Bonnot de Mably",
       "url": "https://en.wikipedia.org/wiki/Gabriel_Bonnot_de_Mably",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (fr): Gabriel Bonnot de Mably",
@@ -152896,24 +156326,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Filósofo francés (Grenoble, 1709 – París, 1785), de una familia de la nobleza de toga, hermanastro de Condillac. Estudió en el colegio jesuita de Lyon y en el seminario de Saint-Sulpice, y dejó la carrera eclesiástica como subdiácono."
+     "titulo": "Quién fue: familia y formación",
+     "cuando": "1709 – 1740",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gabriel Bonnot de Mably nació el 14 de marzo de 1709 y murió en París el 2 de abril de 1785. La ficha y el artículo en español lo hacen nacer en Grenoble; el artículo en inglés dice que nació en Mably, en el Loira. Se le conoció también como abate de Mably.\n\nPertenecía a una familia de la nobleza de toga, la de los nobles con cargos judiciales o administrativos. Su padre fue vizconde de Mably y fue hermanastro de Étienne Bonnot de Condillac. Estudió en el Colegio de los Jesuitas de Lyon y después en el Seminario de Saint-Sulpice, en París; abandonó la carrera eclesiástica cuando era subdiácono.\n\nEn abril de 1740 su hermano mayor Jean empleó como preceptor de sus hijos a un joven Rousseau, que conservó la amistad de Mably y de su familia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Trabajó en el gabinete del cardenal Tencin, ministro de Exteriores, y rompió con él en 1746 en defensa de la tolerancia; desde entonces se dedicó a estudiar. Criticó la desigualdad y la propiedad privada como origen de los males sociales, atacó el «despotismo legal» de los fisiócratas y el sistema inglés, y defendió límites a la propiedad agraria. Se le considera precursor del socialismo utópico."
+     "titulo": "Al servicio del cardenal Tencin",
+     "cuando": "1742 – 1746",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Formó parte del gabinete del cardenal Pierre Guérin de Tencin cuando este fue ministro de Asuntos Exteriores. Durante la Guerra de Sucesión Austriaca (1740-1748) cumplió encargos diplomáticos: participó en la negociación de la alianza con Prusia en 1743 y preparó los términos del Congreso de Breda de 1746, que buscaba una paz separada con Gran Bretaña. El artículo en español le atribuye además la redacción de un proyecto de tratado que Voltaire entregó a Federico II de Prusia.\n\nEn 1746 rompió con Tencin al defender la tolerancia: el cardenal había disuelto el matrimonio entre un católico y una protestante. Desde entonces se apartó de la vida pública y se dedicó al estudio hasta su muerte."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, reabrió en Francia la reflexión sobre la ciudadanía con De los derechos y deberes del ciudadano (escrito en 1758, publicado tras su muerte), cuyo preámbulo resumiría las tesis de Juan de Mariana."
+     "titulo": "Su pensamiento: desigualdad, propiedad y virtud",
+     "cuando": "1763 – 1776",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El pensamiento de Mably se nutría de sus lecturas de Locke y Rousseau. Hizo una crítica moralizante de la sociedad del Antiguo Régimen y denunció la desigualdad y la propiedad privada como causa de los males sociales. Consideraba la propiedad privada incompatible con la simpatía y el altruismo y defendía su abolición; veía la propiedad comunal y la igualdad como medio para alcanzar la virtud, más valiosa que la riqueza, y censuraba la holgazanería. Admiraba Esparta y tomaba a Foción como modelo; elogió el pensamiento estoico sobre la igualdad natural de los hombres y fue más allá de la igualdad liberal ante la ley para defender la igualdad de necesidades.\n\nLo expuso en obras como «Entretiens de Phocion» (1763), las «Observaciones sobre la historia de Francia» (1765) y «De la legislación o los principios de las leyes» (1776). Criticó el «despotismo legal» de los fisiócratas (1768) y el sistema político inglés, que a su juicio subordinaba el poder legislativo al ejecutivo, y reprochó a sus contemporáneos ilustrados su idea de progreso. Desde la libertad e igualdad naturales propuso volver al comunismo primitivo. Consideró la revolución como vía para abolir la esclavitud, suprimir los impuestos indirectos, limitar el derecho hereditario, eliminar los arrendamientos de tierras de cultivo y fijar máximos a la propiedad agraria individual.\n\nSe le considera precursor del socialismo utópico, y su análisis del porvenir del sistema institucional francés contiene ideas importantes para la creación del Estado constitucional moderno."
+      }
+     ]
+    },
+    {
+     "titulo": "La obra póstuma y el 1789",
+     "cuando": "1758 – 1795",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Escribió «Des droits et des devoirs du citoyen» («De los derechos y deberes del ciudadano») en 1758, pero la obra se publicó tras su muerte. La edición ampliada de su «Histoire de France», publicada por primera vez en 1765, apareció en mayo de 1789 con gran acogida; las autoridades intentaron sin éxito suprimirla confiscando muchos ejemplares. Las dos obras póstumas influyeron mucho en las primeras deliberaciones de los Estados Generales de 1789: en «Des droits et des devoirs du citoyen» advertía contra hechos que después ocurrieron durante la Revolución Francesa. Ambas contribuyeron a las ideas posteriores de comunismo y republicanismo. Sus obras completas se publicaron en 15 volúmenes entre 1794 y 1795, con una biografía por Gabriel Brizard."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Mably reabrió en Francia la reflexión sobre la ciudadanía con «De los derechos y deberes del ciudadano», escrito en 1758 y publicado tras su muerte a principios de 1789, y que su preámbulo resumiría las tesis de Juan de Mariana. La versión oficial de la ficha contradice ese extremo: las fuentes consultadas no dicen que la obra resuma a Mariana y en una edición de 1789 digitalizada la advertencia inicial es solo una cita latina."
+      }
+     ]
+    },
+    {
+     "titulo": "Influencia y lecturas posteriores",
+     "cuando": "1909 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1909 el anarquista Peter Kropotkin le reconocía haber hecho popular en el siglo XVIII el estudio de la política, las constituciones y la representación electiva, haber inspirado el talante igualitario, comunal y contrario a la desigualdad de la Revolución Francesa y haber sido defensor temprano de la propiedad comunal de la tierra. Su legado lo han reclamado tanto monárquicos como republicanos, moderados como radicales. Aunque es una figura central del republicanismo francés del siglo XVIII, no hubo sobre él un debate académico sostenido hasta después de la Segunda Guerra Mundial."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta su formación con jesuitas. Se buscó en una edición de 1789 (ejemplar de la Universidad Duke en Internet Archive): la advertencia es una cita en latín y «Mariana» no aparece en el texto reconocido por OCR. Puede haber otras ediciones con prólogo, y el OCR tiene errores.\n\nPendiente: comparar las ideas de la obra con las de Mariana."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no acreditan que el preámbulo de «De los derechos y deberes del ciudadano» resuma a Juan de Mariana. Se buscó en una edición de 1789 (ejemplar de la Universidad Duke en Internet Archive): la advertencia que la abre es una cita en latín y «Mariana» no aparece en el texto reconocido por OCR. Puede haber otras ediciones con prólogo y el OCR tiene errores.\n\nQueda pendiente comparar las ideas de la obra con las de Mariana. Tampoco coinciden las fuentes sobre el lugar de nacimiento: la ficha y el artículo en español dicen Grenoble; el inglés, Mably (Loira)."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -161159,35 +164632,96 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pedro I de Rusia",
       "url": "https://es.wikipedia.org/wiki/Pedro_I_de_Rusia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Peter the Great",
       "url": "https://en.wikipedia.org/wiki/Peter_the_Great",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Hijo del zar Alejo I, nacido en Moscú en junio de 1672; gobernó desde 1682, hasta 1696 junto a su hermano Iván V, y murió en San Petersburgo en 1725."
+     "titulo": "Nacimiento, infancia y lucha por el trono",
+     "cuando": "1672 – 1696",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pedro I Alekséievich nació en Moscú el 30 de mayo (9 de junio gregoriano) de 1672, hijo del zar Alejo I y de su segunda esposa, la boyarda tártara Natalia Narýshkina. Su padre murió en 1676 y lo sucedió su hermano mayor, Teodoro III. Al morir este sin descendencia en 1682, el Consejo de boyardos eligió zar a Pedro, de diez años, con su madre como regente. La zarevna Sofía, hermana de su medio hermano Iván, dirigió entonces una rebelión de los streltsí en la que murieron parientes y amigos de Pedro; Sofía hizo proclamar zares conjuntos a Pedro e Iván V, con Iván como mayor, y gobernó como regente durante siete años.\n\nEn esa etapa la educación de Pedro quedó descuidada; el joven se interesó por la navegación y la construcción de barcos, se relacionó en el barrio extranjero de Moscú con comerciantes y técnicos europeos y organizó batallas simuladas con un ejército de juguete. En 1689 su madre lo casó con Eudoxia Lopujiná. Ese verano se enfrentó a Sofía, que fue depuesta y obligada a entrar en un convento; Pedro y su madre ejercieron el poder hasta la muerte de ella en 1694. Al morir Iván V en 1696, Pedro quedó como único gobernante. Fue un hombre de enorme estatura, cerca de 2,03 metros, con tics faciales y una salud frágil."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Occidentalizó y expandió Rusia: luchó contra Suecia en la Gran Guerra del Norte, fundó San Petersburgo y la hizo capital en 1712, creó la Tabla de Rangos y un impuesto por cabeza, gravó las barbas de los boyardos, reformó el calendario y la escritura civil e impulsó en 1703 el primer periódico ruso."
+     "titulo": "Azov y la Gran Embajada por Europa",
+     "cuando": "1695 – 1698",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer objetivo militar de Pedro fue Azov, fortaleza otomana cerca del Don. La campaña de verano de 1695 fracasó; el zar regresó a Moscú en noviembre, mandó construir una gran flota en Vorónezh y en julio de 1696 tomó Azov con unas treinta naves. El 12 de septiembre de 1698 fundó oficialmente Taganrog, la primera base naval rusa.\n\nEn marzo de 1697 viajó de incógnito, bajo nombre falso, con una gran delegación, la Gran Embajada, durante unos dieciocho meses. Fracasó en su intento de formar una alianza europea contra los otomanos, pero aprendió de Occidente: estudió artillería en Königsberg, observó la construcción naval en Zaandam y durante cuatro meses trabajó en un astillero de la Compañía Neerlandesa de las Indias Orientales en Ámsterdam; pasó también por Inglaterra, donde residió en Deptford y visitó astilleros y el Real Observatorio de Greenwich. La noticia de una nueva rebelión de los streltsí le hizo volver en septiembre de 1698. La revuelta ya había sido aplastada, pero ordenó castigos severos: unos 4600 rebeldes fueron encarcelados y alrededor de 1182, torturados y ejecutados; los streltsí fueron disueltos y Sofía quedó recluida en el convento Novodévichi."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, al cambiar el calendario de 7208 a 1700 desaparecieron 5500 años de historia rusa, y fue el primer magnate de prensa de Rusia."
+     "titulo": "La occidentalización cotidiana, el calendario y la prensa",
+     "cuando": "1698 – 1703",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta, Pedro impuso a la corte y a los funcionarios el traje europeo y la barba afeitada; los boyardos que quisieran conservarla debían pagar un impuesto anual de cien rublos. También quiso acabar con los matrimonios concertados por la nobleza. En diciembre de 1699, según el artículo inglés, cambió la celebración del Año Nuevo del 1 de septiembre al 1 de enero e introdujo el calendario juliano: el año 7207 del cómputo tradicional ruso, que se contaba desde la creación del mundo, pasó a ser el año 1700, contado desde el nacimiento de Cristo. La reforma rigió desde el 1 de enero de 1700. Rusia siguió con el calendario juliano mientras Europa occidental adoptaba el gregoriano.\n\nPedro fomentó la instrucción y la edición de libros. En 1703 apareció el primer periódico ruso, que el artículo español traduce como Noticias de acontecimientos militares y otros sucesos dignos de recordar y que el inglés identifica con Sankt-Peterburgskie Vedomosti. Mandó además sustituir la grafía cirílica por la llamada escritura civil (entre 1708 y 1710), en cuya concepción intervino personalmente, y reemplazó los números cirílicos por cifras árabes (1705–1710)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que ese cambio de calendario, por el que un año que contaba 7208 pasó a ser 1700, hizo desaparecer de golpe 5500 años de historia rusa. Esta lectura choca con la versión académica de la ficha, que lo describe como un cambio de la era desde la que se cuenta el tiempo, no como una pérdida de años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma explicación presenta a Pedro como el primer magnate de prensa de Rusia; los artículos consultados solo acreditan que en 1703 apareció el primer periódico ruso."
+      }
+     ]
+    },
+    {
+     "titulo": "La Gran Guerra del Norte y San Petersburgo",
+     "cuando": "1700 – 1721",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1700 Rusia declaró la guerra a Suecia, que entonces reinaba Carlos XII. La primera acometida rusa en el Báltico terminó en el desastre de Narva (1700), pero Carlos XII desvió su ejército hacia Polonia y dio a Pedro tiempo para reorganizarse. En 1703, mientras los polacos combatían a los suecos, Pedro fundó San Petersburgo el 29 de junio en la isla de las Liebres, en la desembocadura del Neva; prohibió levantar edificios de piedra fuera de la nueva ciudad para que todos los canteros trabajaran en ella. En 1712 trasladó allí la capital desde Moscú.\n\nCarlos XII invadió Rusia en 1708 y venció en Golovchin, pero fue derrotado en Lesnaya y luego, el 27 de junio de 1709, en Poltava, derrota decisiva que lo llevó a refugiarse en territorio otomano. En 1711 la campaña rusa contra los otomanos fue desastrosa: por el tratado de Prut, Pedro devolvió los puertos del mar Negro que había tomado y el sultán expulsó a Carlos XII. Las tropas rusas ocuparon Livonia y en 1714 buena parte de Finlandia; la flota rusa venció en Gangut. En 1718 murió Carlos XII y en 1721 el tratado de Nystad puso fin a la Gran Guerra del Norte: Rusia recibió Ingria, Estonia, Livonia y una parte sustancial de Carelia, pagó dos millones de riksdaler y devolvió la mayor parte de Finlandia."
+      }
+     ]
+    },
+    {
+     "titulo": "El Estado reformado: Senado, Sínodo, rangos e impuestos",
+     "cuando": "1711 – 1724",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pedro reformó también la administración. En 1711, desconfiado de la Duma de boyardos, creó el Senado Gobernante, de diez miembros, para dirigir los asuntos judiciales, financieros y administrativos; en 1718 sustituyó los antiguos organismos centrales por colegios. En 1721, siguiendo el consejo de Teofán Prokopóvich, instituyó el Santísimo Sínodo Gobernante, un colegio de diez clérigos que ocupó el lugar del patriarca —cargo que Pedro había dejado vacante desde 1700—; la Iglesia ortodoxa quedó así supeditada al Estado. En 1722 la Tabla de Rangos sustituyó la preeminencia por nacimiento por la del mérito y el servicio al emperador; el nuevo ordenamiento de precedencias estuvo en vigor hasta 1917. Ese mismo año, sin hijo varón vivo, Pedro decretó que el soberano pudiera designar sucesor, rompiendo la costumbre de transmitir el trono a los descendientes directos varones.\n\nPara financiar las mejoras de la nueva capital sustituyó el impuesto sobre la tierra y las casas por un impuesto por cabeza que pagaban también siervos y pobres. La hacienda y la economía quedaron bajo control estatal: en 1719 el privilegio de las minas permitió a todas las clases buscar minerales y levantar fábricas, y en 1721 se autorizó a los dueños de fábricas comprar siervos. A los artesanos y fabricantes se les eximió de impuestos y reclutamiento. Pedro hizo traer especialistas extranjeros, abrió escuelas de matemáticas y navegación, cirugía e ingeniería, y en 1724 fundó la Academia de Ciencias de San Petersburgo."
+      }
+     ]
+    },
+    {
+     "titulo": "Imperio, últimos años y muerte",
+     "cuando": "1721 – 1725",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 22 de octubre (2 de noviembre) de 1721, poco después de la paz con Suecia, fue proclamado emperador de Toda Rusia; el título fue reconocido por Polonia, Prusia y Suecia, pero no por los demás monarcas europeos. En 1724 hizo coronar emperatriz a su segunda esposa, Catalina, aunque él conservó todo el poder. Su hijo mayor, Alejo Petróvich, había muerto en 1718 tras ser torturado por orden de su padre a causa de su oposición a las políticas imperiales; todos los hijos varones de Pedro murieron antes que él.\n\nDesde 1723 padecía problemas urinarios y de vejiga. En 1724 lo operaron para vaciarle la orina retenida y quedó en cama hasta el otoño; se cuenta que en noviembre, al ver a unos soldados ahogándose en el golfo de Finlandia, se metió en el agua para rescatarlos y que aquel baño le agravó la enfermedad, aunque varios historiadores dudan de que el episodio ocurriera. Murió en San Petersburgo entre las cuatro y las cinco de la mañana del 28 de enero (8 de febrero) de 1725, con 52 años y siete meses, tras cuarenta y dos años de reinado; la autopsia halló gangrena en la vejiga. Fue enterrado en la catedral de San Pedro y San Pablo. Le sucedió Catalina I."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cambio de calendario consta como cambio de la era desde la que se cuenta, no como borrado de años."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El cambio de calendario está comprobado como sustitución del cómputo desde la creación del mundo por el juliano desde 1700; que con ello desaparecieran 5500 años de historia rusa es la lectura de algunos autores y no figura en la versión académica. Tampoco coinciden las fuentes en el año del calendario antiguo que se toma como punto de partida: el artículo inglés escribe 7207 y la tesis atribuida a algunos autores habla de 7208; en ambos casos se pasa al año 1700."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Pedro fuera el primer magnate de prensa de Rusia es una valoración de algunos autores; los artículos consultados solo confirman la aparición del primer periódico en 1703. La leyenda de su baño en el golfo para salvar a unos soldados procede de un único cronista y está puesta en duda. Tampoco está claro a quién quiso nombrar heredero: el relato de la carta incompleta «Lego todo a…» procede de un solo narrador y su credibilidad es discutida; el trono pasó finalmente a su viuda, Catalina I."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -164691,7 +168225,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Robert Hooke",
       "url": "https://es.wikipedia.org/wiki/Robert_Hooke",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Robert Hooke",
+      "url": "https://en.wikipedia.org/wiki/Robert_Hooke",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Ernst Chladni",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Chladni",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -164711,6 +168255,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia, estudios y los años con Boyle",
+     "cuando": "1635 – 1662",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Hooke nació el 18 de julio de 1635 (calendario juliano) en Freshwater, en la isla de Wight, hijo de Cecily Gyles y del sacerdote anglicano John Hooke, párroco de la iglesia de Todos los Santos. Era el menor de cuatro hermanos, dos varones y dos mujeres, y de salud frágil; su padre le dio alguna instrucción en inglés, gramática latina y teología, aunque su educación fue en gran parte descuidada. De niño construía pequeños juguetes mecánicos y, al ver desmontado un reloj de latón, hizo una réplica de madera que «funcionaba». Su padre murió en octubre de 1648 y le dejó 40 libras en su testamento, más otras 10 que guardaba de su abuela.\n\nA los trece años llevó ese dinero a Londres para ser aprendiz del célebre pintor Peter Lely; recibió alguna enseñanza de dibujo del pintor Samuel Cowper, pero el olor de los colores al óleo le dañaba la cabeza, y pasó a ser alumno de la Westminster School, donde vivió con su director Richard Busby. Dominó pronto el latín, el griego y los Elementos de Euclides, aprendió a tocar el órgano y comenzó su estudio permanente de la mecánica.\n\nEn 1653 obtuvo plaza en Christ Church, Oxford, con matrícula y alojamiento gratuitos como organista y cantor, y un ingreso básico como servidor; no se matriculó oficialmente hasta 1658. Allí fue ayudante del médico y químico Thomas Willis y entró en contacto con el club filosófico que dirigía John Wilkins, warden de Wadham College, germen de la Royal Society; por ese círculo conoció a Christopher Wren. En 1659 describió al club algunos elementos de un método de vuelo más pesado que el aire, pero concluyó que los músculos humanos no bastaban para la tarea.\n\nWillis le presentó a Robert Boyle, que se instaló en Oxford en 1655. Hooke fue formalmente su ayudante entre 1655 y 1662, aunque en la práctica actuó como coexperimentador: construyó para él una bomba de aire mejor que la de Ralph Greatorex, que consideraba «demasiado tosca para hacer algo grande», y con ella se realizaron los experimentos sobre la presión de los gases que llevaron a la ley de Boyle. La versión española añade que Hooke enseñó a Boyle los Elementos de Euclides y los Principios de Descartes y que probablemente hizo observaciones y cálculos para la ley de Boyle-Mariotte. En 1662 obtuvo el título de maestro en Artes."
+      }
+     ]
+    },
+    {
+     "titulo": "La Royal Society y la cátedra de Gresham",
+     "cuando": "1660 – 1667",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Royal Society se fundó en 1660 y recibió su carta real en julio de 1662. En abril de 1661 ya debatía un tratado sobre el ascenso del agua en tubos de vidrio delgados, en el que Hooke relacionó la altura con el diámetro del tubo (la capilaridad). El 5 de noviembre de 1661 Robert Moray propuso nombrar un curador que surtiera de experimentos a la sociedad; la propuesta se aprobó por unanimidad y Hooke fue designado el 12 de noviembre por recomendación de Boyle.\n\nLa sociedad no tenía ingresos estables para pagar bien el cargo. En 1664 John Cutler dejó una gratificación anual de 50 libras para fundar en Gresham College una cátedra de mecánica, con el entendimiento de que se nombrara a Hooke; el 27 de junio de 1664 se le confirmó en esa tarea y el 11 de enero de 1665 fue nombrado curador de oficio vitalicio, con un sueldo anual de 80 libras. En junio de 1663 había sido elegido miembro de la Royal Society y en 1665 se convirtió en profesor de Geometría de Gresham College, cátedra que ocupó hasta su muerte; en 1677 fue secretario adjunto de la sociedad.\n\nSu papel era demostrar experimentos por sus propios métodos o a sugerencia de los miembros. Entre sus primeras demostraciones estuvieron la naturaleza del aire, la implosión de burbujas de vidrio selladas con aire caliente, la disección de un perro cuyo tórax se mantenía abierto mientras se le bombeaba aire a los pulmones —lo que mostró la diferencia entre sangre venosa y arterial—, experimentos sobre la gravedad, la caída de los cuerpos y la presión atmosférica a distintas alturas, y péndulos de hasta 60 metros. Ideó instrumentos para medir hasta un segundo de arco, para medir la fuerza de la pólvora y una máquina de cortar dientes de engranajes mucho más finos que los hechos a mano. Un bibliotecario de la Royal Society resumió en 1935 que sin sus experimentos semanales y su prolífica obra la sociedad apenas habría podido sobrevivir."
+      }
+     ]
+    },
+    {
+     "titulo": "Micrographia: la célula, los fósiles y las estrellas",
+     "cuando": "1663 – 1665",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1663 y 1664 Hooke hizo sus observaciones microscópicas y algunas astronómicas, que reunió en Micrographia (1665), descripción de cincuenta observaciones con detallados dibujos. El libro contiene el primer término «célula»: al observar una lámina fina de corcho vio pequeñas cavidades poliédricas que le recordaron las celdillas de un panal y las celdas de los monjes, y llamó célula a cada una. No supo explicar qué significaban como constituyentes de los seres vivos; lo que veía eran células vegetales muertas. Su microscopio compuesto fue diseñado por él y fabricado en Londres por Christopher Cock. Micrographia contiene también la primera observación registrada de un microorganismo, el microhongo Mucor, y el diario de Samuel Pepys lo llamó, el 21 de enero de 1664/65, «el libro más ingenioso que he leído en mi vida».\n\nEl libro recoge asimismo observaciones de madera fosilizada cuyo tejido microscópico comparó con el de la madera ordinaria. De ahí concluyó que objetos como la madera petrificada y las conchas fósiles o amonites eran restos de seres vivos empapados en aguas minerales petrificantes. Sostuvo que los fósiles eran pistas fiables de la historia de la vida en la Tierra y, frente a naturalistas como John Ray, para quienes la extinción era teológicamente inaceptable, admitió que algunas especies pudieran haber desaparecido por alguna catástrofe geológica.\n\nEn mayo de 1664, con un telescopio refractor de 3,7 metros, observó durante dos horas la Gran Mancha Roja de Júpiter mientras cruzaba el disco del planeta; publicó sus resultados en marzo de 1665 y a partir de ellos Giovanni Cassini calculó que la rotación de Júpiter duraba nueve horas y cincuenta y cinco minutos. Ese mismo año 1664 descubrió una de las primeras estrellas dobles conocidas, Gamma Arietis. La versión española añade que detectó la rotación de Marte y Júpiter y que hizo la primera descripción conocida de Urano."
+      }
+     ]
+    },
+    {
+     "titulo": "La elasticidad, la luz y la disputa con Newton por la gravitación",
+     "cuando": "1665 – 1686",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A Hooke se debe la ley de elasticidad que lleva su nombre, que describe cómo un cuerpo elástico se estira de forma proporcional a la fuerza que se ejerce sobre él. La versión inglesa data el descubrimiento en 1660 y la española en 1665. Lo anunció primero con un anagrama, «ceiiinosssttuv», y lo explicó en 1678 con la frase Ut tensio, sic vis («como la extensión, así la fuerza»). Su trabajo sobre elasticidad culminó en el resorte espiral de equilibrio que permitió por primera vez a un reloj portátil medir el tiempo con razonable precisión; sostuvo con Christiaan Huygens una larga disputa de prioridad por ese invento, pues fue Huygens quien construyó el primer reloj de bolsillo con resorte espiral. Ideó además la junta universal que lleva su nombre, un tornillo micrométrico, un torno para cortar dientes de ruedas de reloj, el primer telescopio gregoriano práctico y mejoras en barómetros, higrómetros y anemómetros.\n\nAl investigar la refracción de la luz dedujo una teoría ondulatoria, y mantuvo con Isaac Newton una durísima polémica sobre la teoría de la luz, que Hooke decía haber descrito ya en Micrographia. En gravitación, defendió en Micrographia (1665) un principio atractivo. En una comunicación a la Royal Society de 1666 sostuvo que los cuerpos celestes se atraen mutuamente, que todo cuerpo con movimiento simple sigue en línea recta salvo que una fuerza exterior lo desvíe y que la atracción es mayor cuanto más cerca están los cuerpos; reconoció que no había descubierto en qué proporción disminuye con la distancia. Su conferencia de Gresham de 1674, publicada en 1679, extendió la gravitación a todos los cuerpos celestes, pero sus escritos hasta 1674 no mencionan la ley del cuadrado inverso; la versión española afirma en cambio que dedujo que la gravedad obedece a una ley de la inversa del cuadrado y que posiblemente fue el primero en plantear esa relación para el movimiento planetario.\n\nEn noviembre de 1679 inició con Newton un intercambio de cartas y el 6 de enero de 1680 le escribió que sospechaba que la atracción era siempre inversamente proporcional al cuadrado de la distancia. Cuando en 1686 se presentó el primer libro de los Principia, Hooke reclamó haber dado a Newton la idea de que la gravedad disminuye inversamente al cuadrado de la distancia; según un informe contemporáneo de Edmond Halley, aceptó que la demostración de las curvas era enteramente de Newton. Newton negó deberle nada y respondió que, aun suponiendo que hubiera oído de Hooke esa proporción, sus desarrollos matemáticos y demostraciones le daban derecho a ella; reconoció en las ediciones de los Principia que Hooke y otros habían apreciado por separado la ley en el sistema solar, y lo citó junto a Wren y Halley en el escolio a la proposición 4 del libro I."
+      }
+     ]
+    },
+    {
+     "titulo": "El Gran Incendio de Londres: agrimensor, arquitecto y fortuna",
+     "cuando": "1666 – 1696",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después del Gran Incendio de Londres de 1666, Hooke obtuvo riqueza y estima como agrimensor y arquitecto: hizo más de la mitad de los estudios de lindes de propiedades y contribuyó a la rápida reconstrucción de la ciudad. Fue agrimensor de la City y ayudante principal de Christopher Wren. En las cuatro semanas siguientes al 4 de octubre ayudó a levantar el mapa de la zona incendiada, empezó a compilar un sistema de información del suelo de Londres y redactó normas de edificación para una ley del Parlamento. Propuso rehacer las calles en cuadrícula con anchos bulevares, pero el rey decidió que la reconstrucción siguiera las líneas originales de las propiedades por el coste y la necesidad de recuperar pronto el comercio. Hooke recibió la tarea de medir las ruinas para identificar cimientos y límites, participó en la redacción de la ordenanza de abril de 1667 que regulaba el reconocimiento de los antiguos solares y midió los terrenos que se expropiarían para ensanchar calles. En 1670 fue nombrado Surveyor of the Royal Works; sus minuciosos levantamientos hicieron posible el gran plano de Ogilby y Morgan de 1677, el primero conocido a escala fija (1:1200).\n\nDiseñó el Monumento al Gran Incendio de Londres (1672), concebido también como telescopio cenital para observar el paso de las estrellas, aunque la vibración del tráfico lo volvió inservible; su escalera de caracol no tiene columna central y se conserva la cámara de observación subterránea. Diseñó la Montagu House de Bloomsbury (1674), el Hospital Real de Bethlem (1674), conocido como Bedlam, el Real Colegio de Médicos (1679), el Aske's Hospital (1679), Ragley Hall en Warwickshire (1680), la iglesia de Santa María Magdalena de Willen (1680) y Ramsbury Manor (1681). Trabajó en muchas de las iglesias londinenses reconstruidas tras el incendio, normalmente como subcontratado de Wren, y determinó que la forma ideal de un arco es la catenaria invertida y que una serie circular de esos arcos es la forma ideal de la cúpula de la catedral de San Pablo. Entre 1671 y 1696 la oficina de Wren le pagó 2820 libras en honorarios, más de lo que ganó nunca con sus cargos de la Royal Society y la cátedra de Cutler. La versión española menciona también su colaboración con Wren en el Real Observatorio de Greenwich y en el Monumento de 62 metros."
+      }
+     ]
+    },
+    {
+     "titulo": "Fósiles, sonido de las placas y últimos años",
+     "cuando": "1668 – 1703",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En una serie de conferencias en 1668 propuso que la superficie terrestre se había formado por volcanes y terremotos, y que estos explicaban que se hallaran conchas fósiles muy por encima del nivel del mar. La versión española añade que cuestionó así la perspectiva bíblica de la edad de la Tierra y que sostuvo que las colinas y montañas se elevaron por procesos geológicos.\n\nEl 8 de julio de 1680 Hooke observó los patrones nodales asociados a los modos de vibración de placas de vidrio: pasó un arco de violín por el borde de una placa de vidrio cubierta de harina y vio aparecer las figuras nodales. La versión inglesa del artículo sobre Chladni añade que ya había observado el fenómeno nueve años antes, en 1671, inspirado por una sugerencia que leyó en la Sylva Sylvarum de Francis Bacon, quien describe cómo al frotar el borde de un vaso lleno de agua esta «salta y salpica»; Hooke presentó su resultado en 1680 a la Royal Society y no hubo continuidad. En 1681 mostró a la sociedad que se pueden generar tonos musicales con ruedas dentadas de latón que giran, cortadas con dientes en proporciones particulares.\n\nChladni repitió aquellos experimentos pioneros y publicó su técnica por primera vez en 1787, en Entdeckungen über die Theorie des Klanges: frotaba con un arco una placa metálica cubierta de arena, que al resonar se concentraba en las líneas nodales; los dibujos resultantes se llaman figuras de Chladni. En 1799 Chladni mejoró el «cilindro musical» de Hooke para construir el clavicilindro.\n\nHooke murió en Londres el 3 de marzo de 1703, tras haber estado ciego y postrado durante su último año. En su habitación del Gresham College se halló un cofre con 8000 libras en dinero y oro, y su biblioteca reunía más de 3000 libros en latín, francés, italiano e inglés. Aunque había hablado de dejar un generoso legado a la Royal Society para que diera su nombre a una biblioteca, un laboratorio y una cátedra, no se halló testamento y el dinero pasó a una prima, Elizabeth Stephens, analfabeta según la versión española. Fue enterrado en St Helen's Bishopsgate, pero se desconoce el lugar exacto de su tumba. Nunca se casó. Tenía fama de irascible y orgulloso, y la primera biografía lo pintó como melancólico, desconfiado y celoso; los estudios del siglo XX revisaron esa imagen. No existe ningún retrato autenticado de Hooke."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, con la cautela de un «creo recordar», que Hooke hizo antes que Chladni experimentos de figuras con sonido. Lo leído hoy respalda esa prioridad: las observaciones de Hooke en placas de vidrio están registradas en 1680 y los artículos consultados dicen que Chladni repitió aquellos experimentos pioneros y publicó los suyos en 1787."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos versiones de Wikipedia discrepan en algunos puntos: la española afirma que Hooke dedujo la ley del cuadrado inverso y que fue posiblemente el primero en plantearla para el movimiento planetario, mientras la inglesa sostiene que sus escritos hasta 1674 no mencionan esa ley y que la proporción la comunicó a Newton en 1680. También difieren en la fecha de la ley de elasticidad (1660 o 1665). Las fuentes leídas no aclaran si Chladni conoció directamente los trabajos de Hooke sobre placas vibrantes o si llegó a ellos por su cuenta. Se ignora el paradero exacto de su tumba y no se conserva un retrato autenticado."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -165214,7 +168833,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Maximilien Robespierre",
       "url": "https://es.wikipedia.org/wiki/Maximilien_Robespierre",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Maximilien Robespierre",
+      "url": "https://en.wikipedia.org/wiki/Maximilien_Robespierre",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -165228,24 +168852,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado, escritor y político francés (Arras, 1758 – París, 1794), de familia de juristas. Fue juez en la diócesis de Arras y defensor de gente sin recursos."
+     "titulo": "Quién fue: de Arras a París",
+     "cuando": "1758 – 1788",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Maximilien François Marie Isidore de Robespierre nació en Arras el 6 de mayo de 1758, el mayor de los hijos de un abogado ante el Consejo Supremo de Artois y de la hija de un cervecero. Su madre murió en 1764, cuando él tenía seis años, y años después se perdió el rastro de su padre; los dos niños quedaron al cuidado de su abuelo materno. La familia paterna era de juristas: su abuelo había sido miembro del Consejo Supremo de Artois y sus antepasados, fiscal y notario.\n\nEstudió en el Colegio de Oradores de Arras y en 1769 obtuvo una beca para el Liceo Louis-le-Grand de París, donde fue compañero de Camille Desmoulins y Georges Danton. Se graduó en Derecho y ejerció en Arras; la Wikipedia en español fecha la graduación en 1781 y la inglesa en julio de 1780. Fue uno de los cinco jueces del tribunal criminal local, cargo al que renunció por su rechazo a juzgar casos castigados con la pena de muerte, y defendió sobre todo a los más desposeídos. En 1783 entró en la Academia de Arras y al año siguiente la de Metz le premió un ensayo sobre el castigo colectivo.\n\nSegún la Wikipedia inglesa, admiraba la República romana y la oratoria de Cicerón, Catón y Bruto, y le atraían las ideas políticas de Rousseau, en particular «El contrato social»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Robespierre pasa por jesuita y que ese supuesto no es casual. Choca con la versión oficial, que afirma que no consta que fuera jesuita; ninguna de las dos wikipedias leídas menciona una formación jesuita."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sitúan a Robespierre en la línea del derecho natural moderno y sostienen que recogió ideas de Juan de Mariana, que entonces se discutían mucho. Las wikipedias leídas no mencionan a Mariana."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Diputado del tercer estado en 1789 y figura de los jacobinos, defendió abolir la pena de muerte y la esclavitud, el sufragio universal y los derechos de judíos y personas de color. Presidió dos veces la Convención y entró en el Comité de Salvación Pública, que en 1793-1794 gobernó de forma autocrática durante el Terror, con persecuciones y ejecuciones. Fue guillotinado en julio de 1794."
+     "titulo": "Diputado del Tercer Estado y la Asamblea",
+     "cuando": "1789 – 1791",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1789 fue elegido quinto diputado del Tercer Estado por Artois, después de darse a conocer con el panfleto «Adresse à la nation artésienne». Los Estados Generales se abrieron en Versalles el 5 de mayo. En la Asamblea Constituyente pronunció unos 150 discursos y se perfiló como uno de los líderes del pequeño grupo de extrema izquierda que Mirabeau llamó «Las treinta voces».\n\nDefendió la abolición de la pena de muerte y de la esclavitud, el sufragio universal, la igualdad de derechos frente al sufragio censitario y los derechos de judíos, protestantes y personas de color. Su intransigencia le valió el apodo de «el Incorruptible». Era miembro del Club Jacobino desde sus comienzos y fue ganando peso en él hasta dirigirlo en el verano de 1792.\n\nLa fuga del rey y su detención en Varennes (1791) arruinaron la monarquía constitucional. Tras la matanza del Campo de Marte, se refugió en casa del ebanista Maurice Duplay, en la rue Saint-Honoré, y en abril de 1792 fundó el periódico «Le Défenseur de la Constitution»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que pasa por jesuita y que no es casual, y que siguió la línea del derecho natural moderno recogiendo ideas de Juan de Mariana."
+     "titulo": "La República, la guerra y los girondinos",
+     "cuando": "1792 – julio de 1793",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robespierre se opuso a la guerra contra Austria: creía que Francia no estaba preparada y que «nadie quiere a los misioneros armados». Fue elegido para la Convención Nacional, surgida del sufragio universal, y se sentó entre los montañeses. Defendió la ejecución de Luis XVI y atacó a los girondinos, diputados moderados inclinados a frenar la revolución.\n\nLa República estaba acosada en las fronteras y sacudida por disturbios internos, como la guerra civil de la Vendée. En 1793, apoyado por las masas populares, Robespierre desmanteló el grupo girondino y detuvo a sus principales dirigentes. El 27 de julio de 1793 entró a formar parte del Comité de Salvación Pública y, por su prestigio, se convirtió en el principal dirigente de la nueva república."
+      }
+     ]
+    },
+    {
+     "titulo": "El Terror",
+     "cuando": "1793 – junio de 1794",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1793 y 1794, en un contexto de amenazas militares en las fronteras y de revueltas en el país, el Comité de Salvación Pública lideró el «Reino del Terror» y gobernó Francia de forma autocrática. El periodo se saldó, según la Wikipedia española, con entre 20 000 y 40 000 muertos y con continuas ejecuciones en la guillotina por traición, sedición o conspiración, muchas de ellas de obreros y campesinos. Robespierre, que antes había defendido abolir la pena de muerte, llegó a justificarla para los «enemigos» de la República. Impulsó el culto al Ser Supremo y un sistema administrativo centralista.\n\nEl Comité eliminó a los ultrarrevolucionarios hebertistas (24 de marzo de 1794) y a los «indulgentes» reunidos en torno a Danton y Desmoulins (5 de abril). La Ley de Pradial del año II (10 de junio de 1794) instauró el «Gran Terror». Las victorias militares, como la de Fleurus (26 de junio de 1794), hicieron considerar innecesario el régimen extremista.\n\nLa responsabilidad de Robespierre en las ejecuciones es objeto de debate. La Wikipedia española señala que el poder estaba repartido entre poderes paralelos, mal coordinados y a veces rivales, sobre los que el Comité solo tenía una autoridad limitada, y que Robespierre intentó limitar los excesos del Terror. También recoge dos lecturas de su figura: sus detractores destacan su papel en la instauración del Terror y el carácter dictatorial del Comité; otros historiadores lo presentan como un defensor de la paz, la democracia directa y la justicia social, portavoz de los pobres y uno de los actores de la primera abolición de la esclavitud en Francia."
+      }
+     ]
+    },
+    {
+     "titulo": "Termidor: caída y muerte",
+     "cuando": "26 – 28 de julio de 1794",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 26 de julio de 1794 (8 de Termidor) Robespierre pronunció un discurso que podía interpretarse como testamento político o como aviso de nuevas denuncias. Al día siguiente, su colaborador Saint-Just presentó un informe sin haberlo leído antes a los demás miembros del Comité; un grupo de diputados, temeroso de ser purgado, le impidió seguir hablando. Después de que el centro le negara el apoyo, Robespierre fue acusado de dictador y detenido junto a Saint-Just y Couthon; su hermano Augustin y Philippe Le Bas pidieron ser arrestados con ellos.\n\nLa Comuna de París los liberó y los robespierristas se refugiaron en el Ayuntamiento, respaldados por un sector del ejército mandado por el general Hanriot. Esa noche las tropas leales a la Convención asaltaron el edificio; en el tiroteo Robespierre resultó herido en la cara, a la altura de la boca. Al día siguiente, 28 de julio (10 de Termidor), fue guillotinado en la plaza de la Revolución junto a veintiún colaboradores, entre ellos Saint-Just, Couthon y Hanriot; la Wikipedia inglesa precisa que fue ejecutado sin juicio. Los cuerpos fueron enterrados en una fosa común del cementerio de Errancis con cal viva.\n\nLe siguió la reacción termidoriana, que desmanteló el Terror y sustituyó el gobierno revolucionario por el Directorio. La Wikipedia española anota que la caída de Robespierre coincidió con el fin de las medidas sociales que había tomado a favor de los pobres, como la ley del máximo general que controlaba el precio del pan y del grano, y con el triunfo del liberalismo económico."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no consta que fuera jesuita ni aparece Mariana.\n\nPendiente: dónde estudió y qué leyó."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha oficial niega que conste un pasado jesuita de Robespierre, y ninguna de las dos wikipedias leídas lo menciona ni cita a Juan de Mariana: el peso real de esas ideas en su formación no queda comprobado con las fuentes leídas. Tampoco se sabe si la herida de la mandíbula fue autoinfligida o se produjo en el tiroteo, ni cuánta responsabilidad personal tuvo en las ejecuciones del Terror frente a los demás poderes revolucionarios. La Wikipedia española recoge que su figura sigue siendo objeto de controversia entre historiadores."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -166249,6 +169920,16 @@ window.CRONO = {
       "titulo": "NHMRC: Evidence on the effectiveness of homeopathy (2015)",
       "url": "https://apo.org.au/node/53563",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Samuel Hahnemann",
+      "url": "https://es.wikipedia.org/wiki/Samuel_Hahnemann",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Homeopatía",
+      "url": "https://es.wikipedia.org/wiki/Homeopat%C3%ADa",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -166268,6 +169949,75 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Formación y primeros oficios",
+     "cuando": "1755 – 1784",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Christian Friedrich Samuel Hahnemann nació el 10 de abril de 1755 en Meissen, Sajonia, cerca de Dresde. Su padre, Christian Gottfried Hahnemann, era pintor y diseñador de porcelana. Aprendió inglés, francés, italiano, griego y latín, y con el tiempo también árabe, siríaco, caldeo y hebreo; se ganó la vida como traductor y profesor de idiomas.\n\nEstudió Medicina dos años en Leipzig y diez meses en Viena, y se graduó en la Universidad de Erlangen el 10 de agosto de 1779 con la calificación de sobresaliente. La pobreza lo llevó a elegir Erlangen por sus matrículas más bajas. Su tesis trató las causas y el tratamiento de las enfermedades espasmódicas. En 1781 fue médico de aldea en la zona minera de cobre de Mansfeld y se casó con Johanna Henriette Kuchler, con la que tuvo once hijos. Hacia 1784 abandonó el ejercicio de la medicina y se ganó la vida como traductor de textos científicos y médicos."
+      }
+     ]
+    },
+    {
+     "titulo": "La quina, la insatisfacción y el nombre de homeopatía",
+     "cuando": "1784 – 1807",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La medicina que Hahnemann había aprendido a practicar le parecía a veces más dañina que beneficiosa. Rechazaba en particular la sangría y otras prácticas de la medicina dominante de su tiempo, como la purgación y las mezclas complejas de muchas sustancias, que podían agravar los síntomas y resultar letales. Hizo campaña por el trato humano de los enfermos mentales en 1792.\n\nMientras traducía el Tratado de materia médica de William Cullen, se interesó por la corteza de cinchona o quina, eficaz contra el paludismo. Creía que su eficacia se debía a la astringencia y que otros astringentes no funcionaban, así que se administró la corteza a sí mismo. Observó fiebre, escalofríos y dolores articulares semejantes a los del paludismo y concluyó que un remedio que produce síntomas en una persona sana puede tratar síntomas similares en una persona enferma. De ahí surgió la «ley de los similares», base de la homeopatía. Publicó su primer artículo sobre este enfoque en 1796 y usó por primera vez el término «homeopatía» en un ensayo de 1807 publicado en el diario de Christoph Wilhelm Hufeland."
+      }
+     ]
+    },
+    {
+     "titulo": "El Organon: miasmas, diluciones y fuerza vital",
+     "cuando": "1801 – 1843",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hahnemann probó sustancias en personas sanas para registrar los síntomas que producían, método que llegaría a conocerse como «comprobación homeopática». Publicó una colección de comprobaciones en 1805 y reunió su sistema en el Organon del arte de curar (1810), del que hubo ediciones posteriores y cuya sexta, redactada en 1842, se publicó póstumamente en 1921.\n\nEn el Organon presentó los miasmas como principios infecciosos subyacentes a las enfermedades crónicas. El principal era la psora, que relacionó con la sarna y con otras muchas dolencias. Antes había sostenido, en un ensayo de 1803, que el café causaba numerosas enfermedades, teoría que después abandonó en favor de la psora. En ediciones posteriores del Organon apoyó su doctrina en una «fuerza vital» inmaterial, por lo que la homeopatía se considera una doctrina vitalista. Para reducir la toxicidad de las sustancias ideó diluciones extremas acompañadas de agitación, convencido de que el preparado conservaba y aumentaba sus propiedades curativas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Hahnemann como heredero de la escuela vitalista de Paracelso. La versión oficial sí subraya el carácter vitalista de su doctrina por la fuerza vital inmaterial, pero no documenta una filiación directa con Paracelso. El artículo sobre la homeopatía solo recuerda que en el siglo XVI Paracelso afirmó que pequeñas dosis de lo que enferma también pueden curar, sin establecer por ello una escuela común."
+      }
+     ]
+    },
+    {
+     "titulo": "Difusión, críticas y últimos años",
+     "cuando": "1811 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1811 Hahnemann se trasladó a Leipzig para enseñar su nuevo sistema. Los estatutos exigían defender una tesis para ingresar en la facultad; el 26 de junio de 1812 presentó en latín una disertación sobre el heleborismo de los antiguos. En junio de 1835 se trasladó a París, donde murió el 2 de julio de 1843 a los 88 años; está enterrado en un mausoleo del cementerio de Père Lachaise.\n\nLa homeopatía alcanzó su mayor popularidad en el siglo XIX. Llegó a Estados Unidos en 1825 de la mano de Hans Birch Gram, discípulo de Hahnemann; la primera escuela homeópata estadounidense abrió en 1835, la American Institute of Homeopathy se fundó en 1844 y en 1900 había en ese país 22 escuelas y 15 000 practicantes. El auge se explica en parte porque la medicina convencional de la época recurría a tratamientos ineficaces y a menudo peligrosos: los remedios homeopáticos, aunque ineficaces, casi con seguridad no causaban daño. La última escuela estadounidense dedicada exclusivamente a la homeopatía cerró en 1920.\n\nDesde sus comienzos hubo críticas científicas a las dosis extremadamente pequeñas. El médico John Forbes las calificó en 1843 de atentado a la razón humana, y Oliver Wendell Holmes publicó en 1842 un ensayo contra la homeopatía y sus ilusiones afines. En 1867 algunos homeópatas franceses advirtieron de que los líderes europeos abandonaban las dosis infinitesimales o ya no las defendían."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien incluye a Hahnemann entre quienes dejaron el legado que Steiner recogió, junto con Goethe, Schiller, los alquimistas y los espagiristas. Esa lectura lo sitúa en una línea de transmisión distinta de la valoración médica de sus remedios; ninguna de las fuentes oficiales consultadas recoge esa filiación."
+      }
+     ]
+    },
+    {
+     "titulo": "Renacimiento comercial y evaluación sanitaria",
+     "cuando": "1938 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Estados Unidos, la Ley de Alimentos, Medicamentos y Cosméticos de 1938, propuesta por el senador y médico homeópata Royal Copeland, reconoció los remedios homeopáticos como medicamentos. En la década de 1950 quedaban solo 75 practicantes exclusivamente homeópatas en ese país, pero en la segunda mitad de los años setenta las ventas de algunas compañías homeopáticas se multiplicaron por diez. Entre las explicaciones del resurgimiento figuran el movimiento de la nueva era y el interés de la industria farmacéutica por su potencial comercial; también se ha señalado que los pacientes valoran las consultas más largas y los productos tenidos por naturales.\n\nLas revisiones sanitarias no han encontrado pruebas fiables de eficacia. La evaluación del National Health and Medical Research Council de Australia (NHMRC) de 2015 concluyó que no hay ninguna enfermedad para la que existan pruebas fiables de que la homeopatía sea eficaz. La versión en español de Wikipedia la califica de pseudociencia y señala que las revisiones sistemáticas de mayor calidad no muestran efectos superiores al placebo, que las diluciones extremas a menudo no dejan nada de la sustancia original y que su mecanismo propuesto no es biológicamente verosímil. También recuerda que la quina cura el paludismo por su quinina, que mata al parásito, y no por producir síntomas parecidos; un informe de 1861 no pudo reproducir los síntomas que Hahnemann dijo haber sentido."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda sin documentar una filiación directa de Hahnemann con la escuela vitalista de Paracelso; la relación con el legado recogido por Steiner es una lectura atribuida y las fuentes consultadas no la desarrollan.\n\nNo hay un mecanismo biológico verosímil establecido para la homeopatía ni pruebas fiables de eficacia más allá del placebo. Las causas exactas y la magnitud del resurgimiento comercial de los años setenta no se cuantifican en lo leído: se mencionan el interés comercial, las consultas más largas y la preferencia por lo natural, sin medir su peso."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -166449,12 +170199,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Samuel Oppenheimer",
       "url": "https://en.wikipedia.org/wiki/Samuel_Oppenheimer",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Samuel Oppenheimer",
       "url": "https://es.wikipedia.org/wiki/Samuel_Oppenheimer",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Johann Andreas Eisenmenger",
+      "url": "https://en.wikipedia.org/wiki/Johann_Andreas_Eisenmenger",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -166472,24 +170227,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero judío nacido en Heidelberg el 21 de junio de 1630 y muerto en Viena el 3 de mayo de 1703, representante de la comunidad judía."
+     "titulo": "Quién fue: de Heidelberg a la Viena de Leopoldo I",
+     "cuando": "1630 – 1670",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Samuel Oppenheimer nació en Heidelberg el 21 de junio de 1630 y murió en Viena el 3 de mayo de 1703. Fue un banquero judío asquenazí, diplomático de la corte imperial, factor y proveedor militar del emperador del Sacro Imperio. Su familia procedía de Fráncfort del Meno: su padre fue Simon Wolf Oppenheim «Zur Blume» y su madre Edel Bacharach. Se casó con Sandela Karcassone y tuvo al menos cinco hijos y tres hijas.\n\nEn 1670 Leopoldo I expulsó a los judíos de Viena. A pesar de esa expulsión, el propio emperador le pidió a Oppenheimer que se instalara allí con su «Gesinde», su séquito, que incluía a varias familias judías, y le concedió el privilegio de edificar una casa residencial en el corazón de Viena."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue el principal proveedor militar de Leopoldo I y le adelantó sumas enormes para la guerra contra los turcos. Hacia 1700 una revuelta en Viena saqueó su casa. Destinó mucho dinero a ganar a la corte y a los jesuitas para prohibir el tratado antisemita de Eisenmenger, que el emperador confiscó. Tras su muerte la corte declaró una bancarrota que arrastró a sus prestamistas y se notó en la Bolsa de Fráncfort."
+     "titulo": "El judío de la corte: factor, financista y proveedor militar",
+     "cuando": "1670 – 1700",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A propuesta del margrave Luis Guillermo de Baden-Baden, general imperial en Hungría, a quien había adelantado 100.000 florines para gastos de guerra, fue nombrado factor principal de la corte (Oberhoffaktor) y judío de corte. También fue «obispo de los judíos» (Judenbischof) de Worms, máximo representante de la población judía de la ciudad. Mantuvo amistad con el príncipe Eugenio de Saboya y desempeñó un papel fundamental en la financiación de las guerras otomanas como proveedor de su ejército; permitió a Eugenio enviar suministros médicos a sus tropas y adelantó a Leopoldo I sumas enormes para la Gran Guerra Turca. El emperador lo empleó además en misiones políticas, a menudo delicadas.\n\nSus préstamos, con intereses del 12 % al 20 %, llegaron a representar la mayor partida de la deuda pública austriaca: se calculan en unos seis millones de florines, refinanciados en gran parte a través de terceros. Cuando en 1701 las arcas del Estado austriaco estuvieron al borde de la quiebra por el estallido de la Guerra de Sucesión Española, Oppenheimer aportó todos los fondos necesarios para superar la crisis."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta, ante todo, como banquero y proveedor militar del Sacro Imperio, favorecido por Leopoldo I, a quien prestó dinero para la guerra contra los turcos. Lo leído hoy confirma ese retrato y añade su papel de factor de la corte y de diplomático."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, que cita la Wikipedia y la Enciclopedia Judaica, financió al emperador contra los turcos y gastó mucho para ganarse a los jesuitas en la controversia de Eisenmenger."
+     "titulo": "La revuelta de 1700 y la campaña contra «Entdecktes Judenthum»",
+     "cuando": "1700 – 1702",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1700 estalló en Viena una revuelta popular durante la cual se asaltaron y saquearon viviendas y bienes, incluida la residencia de Oppenheimer. Por ese saqueo un hombre fue ejecutado en la horca y otros participantes acabaron en prisión. El artículo en inglés dice que el motín pudo contar con el consentimiento de la corte para obligar a Oppenheimer a aliviar la deuda que esta tenía con él; el artículo en español no menciona esa circunstancia.\n\nEn 1700 apareció en Fráncfort, en dos tomos, «Entdecktes Judenthum» («El judaísmo al descubierto»), obra antisemita del orientalista luterano Johann Andreas Eisenmenger. Oppenheimer la denunció como un libelo malicioso y trató de que se prohibiera. Destinó grandes sumas de dinero a ganarse el favor de la corte católica vienesa y de los jesuitas en defensa de la causa judía, y consiguió un edicto imperial de Leopoldo I que prohibió la circulación de la obra y ordenó confiscar y guardar bajo llave la edición completa de 2.000 ejemplares. El artículo dedicado a Eisenmenger añade que su primer intento fracasó, que fue su rival, el financiero y rabino Samson Wertheimer, quien obtuvo del emperador la prohibición, y que los jesuitas también se habían quejado de que el libro difamaba al catolicismo; Oppenheimer habría conseguido después la orden de confiscación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que gastó mucho dinero para ganarse a los jesuitas en la controversia de Eisenmenger. Lo leído hoy coincide en el gasto y en el propósito de defender a la comunidad judía frente a un libro antisemita, y el artículo en español atribuye al dinero de Oppenheimer la prohibición y la confiscación de la edición."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, bancarrota del Estado y crisis de crédito",
+     "cuando": "1703 – 1763",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Oppenheimer murió el 3 de mayo de 1703 y fue enterrado en el cementerio judío de Rossau (Seegasse 9), el más antiguo de Viena. Al morir, el Estado se negó a reconocer sus deudas a su heredero Emanuel y declaró en quiebra su patrimonio. La decisión imperial arrastró a una grave crisis a todos los prestamistas vinculados a Oppenheimer y se dejó sentir en la Bolsa de Fráncfort; el Estado austriaco tuvo grandes dificultades para obtener el crédito que necesitaba.\n\nEmanuel acudió a los gobernantes europeos a quienes el Estado debía dinero y que intercedieron por él. Tras dilaciones deliberadas, el Estado rechazó su exigencia de seis millones de florines y a cambio le reclamó cuatro millones, cantidad basada en una suma que, según el Estado, Oppenheimer había obtenido fraudulentamente al comienzo de su carrera. Emanuel murió en 1721 y el patrimonio de Oppenheimer se subastó en 1763."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: mecenazgo, biblioteca y descendencia",
+     "cuando": "1700 – 1763",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque no era erudito, Oppenheimer fue un benefactor a una escala desconocida hasta entonces: construyó numerosas sinagogas y yeshivás, mantuvo a sus eruditos, pagó rescates por judíos capturados durante las guerras turcas y financió en 1700 el viaje del rabino Judah he-Hasid a Eretz Israel. Sus contemporáneos lo llamaron el «Judenkaiser» («emperador de los judíos»). Veinte años después de su muerte se calculaba que más de cien personas residían en Viena por estar incluidas en los privilegios que había recibido.\n\nFue además coleccionista de manuscritos y arte: el príncipe Eugenio de Saboya le trajo de Turquía numerosos manuscritos hebreos valiosos, que fueron el núcleo de la Biblioteca David Oppenheim, hoy parte de la Biblioteca Bodleiana de Oxford. Parte de su lápida, como la de varios descendientes, se recuperó en excavaciones de 2008 y se volvió a colocar en su sitio.\n\nUno de sus hijos, Simon Wolf Oppenheimer, estableció una casa bancaria en Hannover; el hijo de este, Jakob Wolf Oppenheimer, continuó el negocio familiar. Allí trabajó como aprendiz Mayer Amschel Rothschild entre 1757 y 1763 y aprendió el negocio bancario que haría famoso su apellido. Entre los descendientes de Oppenheimer figura el compositor Felix Mendelssohn."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las dos cosas constan en lo leído, con su motivo: defender a la comunidad judía frente a un libro antisemita."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que Oppenheimer financió al emperador y que gastó grandes sumas en la corte y en los jesuitas frente al libro de Eisenmenger, pero no se cuantifica ese gasto: las fuentes hablan de sumas grandes o gigantescas sin dar cifra. Tampoco es seguro que el motín de hacia 1700 tuviera el permiso de la corte: el artículo en inglés lo presenta como posible y el español no lo recoge.\n\nLos artículos discrepan sobre quién logró la prohibición: el español atribuye el éxito a las gestiones de Oppenheimer y el inglés dice que su primer intento fracasó, que fue su rival Samson Wertheimer quien obtuvo la prohibición y que Oppenheimer consiguió después la orden de confiscación. No se ha consultado la Enciclopedia Judaica que la ficha cita como fuente de la tesis."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -167623,30 +171425,88 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Steñka Razin",
       "url": "https://es.wikipedia.org/wiki/Ste%C3%B1ka_Razin",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Stenka Razin",
+      "url": "https://en.wikipedia.org/wiki/Stenka_Razin",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Cosaco del Don nacido hacia 1630 y ejecutado en junio de 1671; consta desde 1661 como enviado de los cosacos ante los calmucos."
+     "titulo": "Origen, familia y primeros datos",
+     "cuando": "hacia 1630 – 1666",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stepán (Stenka) Timoféyevich Razin nació hacia 1630 y era un cosaco del Don. La versión inglesa recoge que su padre, Timofey Razya, procedía supuestamente de un arrabal de Vorónezh, en la frontera esteparia. La primera mención documental sería de 1652, cuando pidió permiso para peregrinar al gran monasterio de Solovetsky, en el mar Blanco; la versión española y la inglesa coinciden en que en 1661 aparece como enviado de los cosacos del Don en una misión diplomática ante los calmucos, y la española añade que ese mismo año hizo la peregrinación. Después se pierden seis años de rastro hasta que reaparece como jefe de una comunidad de ladrones y perseguidos establecida en Panshinskoye, en los pantanos entre los ríos Tishiná e Ilovlya, desde donde imponía peaje a todas las embarcaciones que subían y bajaban el Volga. En 1665 su hermano mayor, Iván, fue ejecutado por orden de Yuri Dolgorukov por desertar sin permiso de la guerra con Polonia.\n\nEl trasfondo era de penuria. Tras el Período de Turbulencias (1598–1613), los zares Miguel y Alexis Romanov fortalecieron el poder del zar y redujeron la influencia del Zemski Sobor y del consejo de boyardos; el Código de Leyes de 1649 institucionalizó la servidumbre de los campesinos. Las guerras con Polonia (1654–1667) y Suecia (1656–1658) trajeron más impuestos y levas, y muchos campesinos huyeron al sur y se unieron a los cosacos de Razin, junto con descontentos del Gobierno, gente de las clases más bajas y minorías étnicas oprimidas como los calmucos. Los cosacos del Don, grupo en gran parte de clases bajas que vivía con autonomía junto al Don, recibían subsidios del zar a cambio de defender la frontera sur. El historiador Paul Avrich describe la revuelta de Razin como una «curiosa mezcla de bandolerismo y rebelión»."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1668 venció a un voivoda enviado desde Astracán y pasó dieciocho meses saqueando las costas persas del Caspio. En 1670 se alzó contra los boyardos y la aristocracia, tomó Astracán y siguió Volga arriba; derrotado y entregado por cosacos, fue llevado a Moscú y ejecutado."
+     "titulo": "Del Don al Caspio y la campaña de Persia",
+     "cuando": "1667 – 1669",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1667 Razin reunió a un pequeño grupo de cosacos y dejó el Don para una expedición por el Caspio; quería establecerse en Yaitsk (hoy Oral, en el río Ural) y saquear aldeas desde allí. Moscú conoció sus planes e intentó detenerlo. Al pasar por Tsaritsyn, su gobernador Andrei Unkovsky intentó negociar, y Razin amenazó con incendiar la ciudad si se interponía. Según la versión inglesa, al encontrarse con unos presos políticos dijo que venía a combatir solo a los boyardos y a los señores ricos y que trataría como hermanos a los pobres y a la gente común. Venció a varios destacamentos de streltsi y en julio de 1667 tomó Yaitsk disfrazándose de peregrino con algunos compañeros para entrar en la catedral y abrir las puertas al resto de la tropa. En la primavera de 1668, mientras la mayoría bajaba por el Yaik, el Gobierno derrotó a los que guardaban Yaitsk y Razin perdió esa base.\n\nSu primera hazaña notable fue destruir una gran caravana fluvial formada por las barcazas del tesoro del zar, del patriarca y de ricos comerciantes de Moscú; después navegó Volga abajo con una flota de treinta y cinco embarcaciones, tomó las fortalezas más importantes y devastó la comarca. A principios de 1668 derrotó al voivoda Yákov Bezobrazov, enviado desde Astracán, y emprendió una expedición de saqueo por el Daguestán y Persia que duró dieciocho meses. La versión española dice que asoló las costas persas de Derbent a Bakú y masacró a los habitantes del emporio de Rasht; la inglesa, más detallada, cuenta que no pudo tomar la fortaleza de Derbent, que atacó el puerto de Bakú y que en Rasht los persas mataron por sorpresa a unos 400 cosacos. Razin fue a Isfahán a pedir al sha tierras a cambio de fidelidad, pero partió antes de llegar a un acuerdo; en Farahabad se hizo pasar por mercader y saqueó la ciudad durante dos días. Pasó el invierno en la península de Miankaleh combatiendo el hambre y la enfermedad; en la primavera de 1669 se estableció en la isla de Suina y en julio aniquiló una flota persa enviada contra él. En agosto de 1669 reapareció en Astracán y aceptó una nueva oferta de perdón del zar Alexis Mijáilovich; el pueblo común seguía fascinado por sus aventuras."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue comandante de la Horda de Astracán y su guerra enfrentó a dos estados del antiguo imperio, con los Romanov dependiendo de mercenarios alemanes."
+     "titulo": "La gran rebelión cosaca y campesina",
+     "cuando": "1670 – 1671",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1670, mientras decía dirigirse a informar al cuartel cosaco del Don, Razin se sublevó abiertamente contra el Gobierno y tomó Cherkassk y Tsaritsyn. La versión española dice que proclamó la República Cosaca y combatió a los boyardos y a la aristocracia. Al frente de casi 7000 hombres bajó el Volga hacia Cherny Yar, cuyos streltsi se alzaron contra sus oficiales y se unieron a la causa cosaca en junio. El 24 de junio alcanzó Astracán, la rica «ventana al Este» de Rusia, situada en la desembocadura del Volga y fuerte por sus muros y cañones; la rebelión local de los streltsi le permitió entrar. Saqueó la ciudad, masacró a cuantos se le opusieron —entre ellos dos príncipes Prozorovsky— y la convirtió en una república cosaca: dividió a la población en miles, cientos y decenas con sus oficiales, nombrados por una asamblea o veche que en su primera sesión lo proclamó gosudar, soberano.\n\nTras tres semanas en Astracán salió con doscientas barcazas cargadas de tropas; quería establecer una república cosaca a lo largo de todo el Volga como paso previo hacia Moscú. La versión española dice que proclamó la abolición de la esclavitud, la igualdad y el fin de los privilegios, y que envió mensajeros por todo el territorio ruso prometiendo una «igualdad total» entre todas las capas de la población, al modo de las comunidades cosacas. Según la versión inglesa, proclamaba que su objeto era arrancar a los boyardos y a todos los funcionarios, nivelar rangos y dignidades e implantar el cosacismo con su igualdad absoluta en toda Rusia; esa misma versión señala que se alzaba contra los boyardos «traidores» y no contra el zar, y que los cosacos servían al zar como fuerza militar contratada. Capturó Sarátov y Samara, pero Simbirsk resistió; tras dos combates sangrientos a orillas del Sviyaga, el 1 y el 4 de octubre, Yuri Baryatinsky lo derrotó y Razin huyó Volga abajo, dejando a la mayor parte de sus seguidores a merced de los vencedores. La versión española dice que sus tropas fueron detenidas ocho días en Simbirsk y que los boyardos, reforzados, casi exterminaron a los rebeldes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que Razin fue comandante de la Horda de Astracán y que su guerra contra los Romanov fue un conflicto entre dos estados del antiguo imperio, Moscú y Astracán, en el que los Romanov dependieron de mercenarios alemanes —regimientos de Reiter— y anexionaron Astracán. Esta lectura choca con la versión académica recogida en la ficha, que describe una gran sublevación cosaca y campesina contra la nobleza y la burocracia del zar Alexis, no una guerra entre dos estados."
+      }
+     ]
+    },
+    {
+     "titulo": "Derrota, captura y ejecución",
+     "cuando": "1671",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque derrotado en Simbirsk, Razin no estaba acabado: sus emisarios, armados con proclamas incendiarias, agitaron las tierras que luego serían gobernaciones de Nizhni Nóvgorod, Tambov y Penza y llegaron incluso hasta Moscú y Nóvgorod. A principios de 1671 el resultado seguía en duda; se libraron ocho batallas más y la insurrección continuó seis meses después de su captura. La versión española dice que en 1671 la revuelta se extendió por toda la región meridional de Rusia, aunque la desorganización de los cosacos les impidió aprovechar sus victorias. El prestigio de Razin quedó dañado tras Simbirsk: Sarátov y Samara se negaron a abrirle las puertas por miedo a las represalias de los boyardos, y los cosacos del Don, al saber que el Patriarcado de Moscú lo había anatematizado por presión del zar, también se declararon contra él. El zar envió tropas; el historiador Paul Avrich señala que la brutalidad de la represión superó con mucho las atrocidades de los insurgentes, y que los cuerpos de los rebeldes eran mutilados y exhibidos en público como advertencia.\n\nEn 1671 Stepán y su hermano Frol fueron capturados en la fortaleza de Kagalnik (Kaganlyk según la versión española) por ancianos cosacos y entregados a funcionarios del zar, que los llevaron a Moscú. El 16 de junio de 1671 (6 de junio del calendario antiguo), tras anunciarse la sentencia, Stepán Razin fue descuartizado en el cadalso de la Plaza Roja. La versión inglesa detalla que escuchó la sentencia con calma, se volvió hacia la iglesia e inclinó la cabeza en tres direcciones, pasando por el Kremlin y el zar, y dijo «Perdóname»; el verdugo le cortó primero la mano derecha hasta el codo y luego el pie izquierdo hasta la rodilla. Cuando Frol gritó que conocía «la palabra y el asunto del soberano», Stepán le contestó «Cállate, perro»; fueron sus últimas palabras antes de que le cortaran la cabeza. Sus manos, piernas y cabeza se clavaron en cinco estacas, según el testimonio del inglés Thomas Hebdon. La confesión de Frol le aplazó la ejecución, pero también fue ejecutado cinco años después, en 1676. La versión española resume que fue torturado y descuartizado aún vivo en la Plaza Roja."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué buscaba y qué cambió",
+     "cuando": "1670 – 1671",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión inglesa explica que Razin partió del saqueo de aldeas, pero que, al convertirse en símbolo del descontento campesino, su movimiento se volvió político: quería proteger la independencia de los cosacos y protestar contra un Gobierno cada vez más centralizado. Los cosacos apoyaban al zar y la autocracia, pero deseaban un zar atento a las necesidades del pueblo y no solo a las de la clase alta; destruyendo y saqueando aldeas, Razin pretendía quitar poder a los funcionarios y dar más autonomía a los campesinos. Su revuelta fracasó y condujo a un mayor control gubernamental: los cosacos perdieron parte de su autonomía y el zar se unió más estrechamente a la clase alta por el miedo a nuevas rebeliones. Aun así, el historiador Paul Avrich afirma que la revuelta «despertó, aunque débilmente, la conciencia social de los pobres, les dio un nuevo sentido de su poder e hizo temblar a la clase alta por su vida y sus bienes». Durante la Guerra Civil rusa, el escritor exiliado blanco Iván Bunin comparó a Razin con los dirigentes bolcheviques."
+      }
+     ]
+    },
+    {
+     "titulo": "Memoria, canción y legado",
+     "cuando": "1671 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tradición popular convirtió a Razin en héroe. Una de las leyendas más difundidas es la de la «princesa persa» arrojada al río, cuya realidad dudan los historiadores modernos. Hay dos testimonios de extranjeros que estuvieron en Astracán durante la sublevación: las memorias del holandés Jan Struis, que hablan de una princesa persa ahogada en el Volga y presentan el hecho como crueldad de borrachos, y las notas del también holandés Ludwig Fabricius, conocidas solo después de la Segunda Guerra Mundial, que hablan de una «doncella tártara» ahogada en el Yaik para cumplir el juramento de Razin al dios del agua Iván Gorinovich. La canción de Stenka Razin procede de un poema que el poeta ruso Dmitri Sadovnikov publicó en 1883 presentándolo como epopeya popular; según la versión inglesa, el texto, con pequeños cambios, recibió música de autor desconocido y se hizo inmensamente popular, mientras la española atribuye la letra a Sadovnikov. La canción cuenta que Razin se casó a bordo con la princesa persa y que, ante las burlas de sus hombres por haberse «ablandado», la arrojó al Volga.\n\nEl texto se llevó al cine en 1908 en una de las primeras películas narrativas rusas, dirigida según la versión inglesa por Vladímir Romashkov y producida por Alexander Drankov, con guion de Vasily Goncharov y música de Mijail Ippolitov-Ivanov; la española la atribuye al director Vasily Goncharov. La melodía sirvió a Tom Springfield para «The Carnival Is Over», que en 1965 llevó a The Seekers al número uno en Australia y el Reino Unido. La figura de Razin inspiró además un poema sinfónico de Alexander Glazunov (1885), la cantata «La ejecución de Stenka Razin» de Dmitri Shostakovich y un poema de Yevgeny Yevtushenko (1964), así como una novela de Vasily Shukshin; en 1972 se le erigió un monumento en Rostov del Don."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes lo presentan como jefe de una sublevación contra la nobleza y la burocracia del zar. En lo buscado no aparecen la Horda ni los mercenarios."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La identidad de la madre de Razin está discutida. La versión inglesa recoge la hipótesis de que fuera una cautiva «turca» o tártara de Crimea, a partir del término «tuma cosaco» que también se usaba despectivamente para todos los cosacos pobres, y otra que parte de los datos de su madrina, Matrena Govorukha; nada de ello se ha comprobado. Tampoco consta documentalmente la realidad de la princesa persa ahogada en el Volga, que los historiadores modernos ponen en duda.\n\nEn cuanto a la lectura que hace de Razin un comandante de la Horda de Astracán y a su guerra como un conflicto entre dos estados del antiguo imperio, ni las versiones consultadas hoy ni la versión académica de la ficha la respaldan: presentan una sublevación cosaca y campesina contra la nobleza y la burocracia zaristas. En lo consultado no aparecen la Horda de Astracán, los mercenarios alemanes ni los regimientos de Reiter, ni una anexión de Astracán como Estado. Queda sin comprobar."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -171422,30 +175282,117 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Yemelián Pugachov",
       "url": "https://es.wikipedia.org/wiki/Yemeli%C3%A1n_Pugachov",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Yemelyan Pugachev",
+      "url": "https://en.wikipedia.org/wiki/Yemelyan_Pugachev",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Pugachev's Rebellion",
+      "url": "https://en.wikipedia.org/wiki/Pugachev%27s_Rebellion",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Cosaco del Don (hacia 1742 – Moscú, 21 de enero de 1775), de la stanitsa Zimovéiskaya."
+     "titulo": "Quién fue: un cosaco del Don",
+     "cuando": "hacia 1742 – 1770",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Yemelián Ivánovich Pugachov (hacia 1742 – 21 de enero de 1775, 10 de enero del calendario juliano) fue un atamán de los cosacos del Yaik y el líder de la rebelión de Pugachov, el mayor levantamiento popular del Imperio ruso durante el reinado de Catalina la Grande. Nació en la stanitsa Zimovéiskaya, en el óblast del Voisko del Don (hoy distrito de Kotélnikov, en el óblast de Volgogrado), hijo de un pequeño terrateniente cosaco del Don, y fue el menor de cuatro hermanos. Su padre, Iván Mijáilovich Pugachov, murió en 1762, y su madre, Anna Mijáilovna, en 1771; sus hermanos se llamaban Dementi, Uliana y Fedosia. El apellido procede del apodo de su abuelo, Mijaíl Pugach, «que asusta». Después de la insurrección la localidad fue rebautizada Potiómkinskaya y trasladada dos kilómetros del lugar original; desde 1917 lleva el nombre de Pugachóvskaya. Se especula con que fuera también la cuna de Stenka Razin."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el interrogatorio declaró que su familia pertenecía a la Iglesia ortodoxa rusa, a diferencia de la mayoría de los cosacos del Don y del Yaik, que eran viejos creyentes. A los 17 o 18 años fue llamado al Ejército Imperial ruso; poco después se casó con la cosaca Sofía Nedyuzheva, con la que tuvo cinco hijos, dos de ellos muertos en la infancia. Combatió a los prusianos en la guerra de los Siete Años (1756-1763), estuvo bajo el mando del conde Zajar Chernyshov y regresó a casa en 1762. En los siete años siguientes alternó la aldea natal con distintos destinos militares, alcanzó el rango cosaco de jorunzhi, equivalente a jefe de compañía, y, según la Wikipedia inglesa, en el sitio de Bender (1770), durante la guerra ruso-turca, presumió ante sus compañeros de que su espada se la había regalado su «padrino», Pedro I."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se hizo pasar por el zar Pedro III, aprovechando rumores de que vivía; fue uno de muchos impostores con ese nombre y el más famoso. Encabezó la insurrección cosaca y popular de 1773-1775 contra Catalina II, fue entregado y ejecutado en Moscú. Declaró que su familia era ortodoxa, a diferencia de la mayoría de los cosacos del Don y del Yaik, viejos creyentes."
+     "titulo": "De desertor a pretendiente",
+     "cuando": "1770 – septiembre de 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1770 pidió permiso para volver a casa a recuperarse de una grave enfermedad y después el licenciamiento definitivo; se negó a tratarse en una enfermería militar o a regresar al frente. Convencido por su cuñado Simón Pavlov, se sumó a un grupo de cosacos descontentos que huían hacia el este para formar una comunidad cosaca independiente en el río Terek; tras cruzar el Don volvió a Zimovéiskaya, sus compañeros fueron capturados y Pavlov lo implicó, por lo que estuvo detenido 48 horas antes de fugarse. A comienzos de enero de 1772 llegó al Terek, pasó seis semanas en la zona, se unió a un grupo de protesta y fue elegido su representante; de camino a San Petersburgo para presentar una queja lo descubrieron en Mozdok, lo arrestaron de nuevo y se fugó el 13 de febrero. Volvió a casa y lo detuvieron otra vez; enviado a Cherkassk, engañó a Lukyan Ivánovich Judiakov para que lo liberara y huyó a Vetka, una localidad polaca de la frontera, con ayuda de muchos viejos creyentes. En otoño de 1772 regresó a Rusia haciéndose pasar por un viejo creyente que volvía a casa, obtuvo un visado para instalarse en el distrito de Malykovka (actual Volsk) y allí oyó hablar, al parecer, por primera vez de la rebelión de los cosacos del Yaik."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La idea de hacerse pasar por el difunto emperador Pedro III se le ocurrió pronto, antes de llegar a los cosacos del Yaik; había otro impostor campesino reciente, Fedot Bogmolov, y Rusia tenía ya una historia de impostores. Disfrazado de comerciante rico, tanteó a los cosacos de Yaitsk proponiéndoles una emigración masiva a Turquía; cuando la mayoría pareció dispuesta, juzgó llegado el momento de sublevarse. Poco después lo detuvieron otra vez y lo tuvieron cinco meses en Kazán, de donde se fugó para volver a Yaitsk. Prometiendo devolver a los cosacos varios privilegios y restaurar la Vieja Fe, consiguió apoyo para hacerse pasar por Pedro III. La historia de su gran parecido con el zar, derrocado y asesinado en 1762 por los partidarios de su esposa, la futura Catalina II, procede de una leyenda posterior; Pugachov contaba que él y sus principales seguidores habían escapado de las garras de Catalina. Aprovechándose de los rumores de que el emperador seguía vivo, se apropió de su nombre; fue uno de los muchos impostores que fingieron ser Pedro III y el más famoso de ellos. En septiembre de 1773 inició la revuelta abierta."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la victoria de los Romanov sobre Razin y sobre Pugachov fue la derrota final de la Horda y de la Gran Tartaria, con capital en Tobolsk."
+     "titulo": "Por qué estalló y quién la apoyó",
+     "cuando": "1762 – 1774",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El reinado de Catalina II confirmó la autoridad de los nobles sobre los siervos a cambio de su cooperación política; Pedro I había cedido aldeas enteras a nobles favorecidos. Los siervos dejaron de estar atados a la tierra para estarlo a su dueño, y los señores, muchos de ellos vueltos a sus fincas después de 1762, impusieron reglas más duras. El decreto de 1767 prohibió a los campesinos dirigir peticiones directamente a la emperatriz; aumentaron los impuestos indirectos y la inflación, y hubo malas cosechas, plagas y epidemias, como la de Moscú de 1771. Entre 1762 y 1769 hubo más de cincuenta revueltas campesinas. La guerra ruso-turca de 1768-1774 mantenía al Ejército en el sur y dejaba mal atendidas las regiones del Volga y los Urales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Pugachov se ganó a las masas empobrecidas proclamándose directamente el zar Pedro III y prometiendo el fin de la servidumbre, tierra propia y liberación de los señores. No prometió a los campesinos una libertad total: concedía alivios temporales, los veía como siervos del Estado que debían servir como cosacos, y a los nobles como servidores asalariados del zar. Los cosacos del Yaik, en su mayoría viejos creyentes, se oponían a la modernización y a la pérdida de su autonomía; a ellos se unieron campesinos rusos, trabajadores de las factorías de los Urales, tártaros, baskires, chuvasios, ortodoxos y disidentes religiosos, y otros pueblos indígenas como los kalmukos y los kazajos, cada uno con motivos propios. Destacó el caudillo baskir Salawat Yuláiev. Los decretos (ukases) del pretendiente se escribieron en ruso y en tártaro por curas y mulás —Pugachov era analfabeto— y prometían tierra, sal, grano y menores impuestos a los que le sirvieran y castigo a los que no. Parte del clero local, ortodoxo y de otras confesiones, apoyó la revuelta."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El levantamiento empezó como una insurrección organizada de los cosacos del Yaik al mando de un ex oficial del Ejército Imperial y se convirtió en una guerra popular. Llegó a poner en peligro la estabilidad del gobierno en la región del Volga, aunque al principio las autoridades le hicieron poco caso: Catalina lo tomó a broma y puso un precio de unos 500 rublos a su cabeza, que en noviembre de 1774 era de más de 28 000. Pugachov se pintó la cara sobre un retrato de Catalina y dejó solo los ojos de la zarina, como humillación, y creó una burocracia civil y militar improvisada copiando la estructura zarista."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra: de Oremburgo a Kazán",
+     "cuando": "octubre de 1773 – julio de 1774",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los rebeldes dominaron pronto varios puestos del río Yaik y a principios de octubre de 1773 pusieron sitio a Oremburgo, que no lograron tomar; mientras lo cercaban, destruyeron una expedición de socorro del gobierno y extendieron la revuelta hacia el norte de los Urales, el oeste del Volga y el este de Siberia. En noviembre de 1773 tomaron Samara, centro comercial importante, y llegaron a controlar una extensa zona entre los Urales y el Volga. A finales de marzo y principios de abril de 1774 el general Aleksandr Bibikov derrotó a los rebeldes; Pugachov huyó al sur de los Urales, a Bashkiria, donde reclutó nuevos partidarios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Organizó un «Colegio de Guerra» con cuatro jueces, tesorería propia para pagar a los cosacos y repartir recompensas, y fondos para que los campesinos industriales compraran materias primas y repararan máquinas; los rebeldes fabricaron algunos cañones y municiones, pero la actividad económica de sus zonas no pudo sostenerse por falta de dinero. También montó una red de mensajeros y espías. Su mayor victoria fue la toma de Kazán, en julio de 1774: la ciudad fue incendiada en gran parte, aunque los rebeldes no pudieron dominar la ciudadela fortificada y fueron derrotados tres veces por las tropas zaristas; Pugachov escapó por el Volga y reunió nuevas fuerzas río abajo, por la orilla oeste, apoderándose de las principales ciudades. Las fuentes discrepan en la fecha de la toma: la española da el 12 de julio de 1774 y la inglesa el 23 de julio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En su avance, el ejército rebelde atacó las grandes fincas de los terratenientes, mató a muchos de sus antiguos señores y violó y mató a sus mujeres e hijas. El gobierno hubo de enviar más tropas; el general Panin no logró organizar la campaña durante meses por las dificultades de transporte, la falta de disciplina y la insubordinación de sus soldados mal pagados. Las autoridades también capturaron a la familia de Pugachov y la exhibieron pueblo por pueblo para demostrar que él no era el zar asesinado. La firma de la paz con el Imperio otomano permitió al fin destinar al sur las tropas que luchaban contra los turcos."
+      }
+     ]
+    },
+    {
+     "titulo": "La derrota, la entrega y la muerte",
+     "cuando": "agosto de 1774 – 21 de enero de 1775",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1774 el general Johann von Michelsohn derrotó duramente a los rebeldes cerca de Tsaritsyn, con 9000 o 10 000 muertos o prisioneros; el 21 de agosto los cosacos del Don dejaron de reconocer a Pugachov como Pedro III. La Wikipedia española y la biografía inglesa sitúan la derrota en agosto de 1774; el artículo inglés sobre la rebelión dice que el 5 de septiembre de 1774 Pugachov fracasó ante Tsaritsyn y fue derrotado en la estepa situada aguas abajo. La versión oficial de la ficha dice que Suvórov lo derrotó y que los propios cosacos lo entregaron. Las wikipedias leídas atribuyen la derrota militar decisiva a Michelsohn y presentan a Suvórov como quien lo mandó encerrar en una jaula metálica y lo envió primero a Simbirsk y luego a Moscú.\n\nTraicionado por sus propios soldados en septiembre de 1774, después de que se ofrecieran 10 000 rublos de plata por él, sus cosacos lo entregaron a las autoridades el 14 de septiembre de 1774 en Yaitsk. Las represalias del general Panin tras la toma de Penza fueron feroces. En Moscú lo juzgó un tribunal especial. El veredicto preveía una muerte cruel, arrancarle las vísceras, pero Catalina ordenó que fuera rápida: fue decapitado públicamente el 21 de enero de 1775 (10 de enero del calendario juliano) y su cuerpo fue descuartizado y quemado, con las cenizas esparcidas. La Wikipedia inglesa concreta que la ejecución fue en la plaza de Bolotnaya y que, tras la decapitación, el cuerpo fue descuartizado en público."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: castigo, reformas y memoria",
+     "cuando": "1775 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue el mayor levantamiento campesino de la historia del Imperio ruso. Aunque el campesinado que había formado su ejército terminó siendo mayormente indultado, hubo feroces represalias contra sus líderes. Catalina II, que pensaba reformar la administración provincial, renunció a otras reformas por causa de la revuelta, sobre todo a los intentos de emancipar a los siervos. Redujo además los privilegios de los cosacos, estableció más guarniciones, multiplicó las provincias, dividió ciertos poderes entre varias agencias e introdujo funcionarios elegidos.\n\nEl escritor Aleksandr Radíshchev, en su «Viaje de San Petersburgo a Moscú», atacó el gobierno y la servidumbre y se refirió a Pugachov y su revuelta como una advertencia. Los dirigentes de la Revolución rusa de 1917 lo consideraron un héroe nacional y vieron en la suya una continuación de la rebelión; durante el poder soviético se le rindieron homenajes, su aldea natal fue rebautizada en su honor en 1917, varias ciudades le dedicaron calles y la plaza central de Uralsk lleva su nombre. En 1991 se abrió en Uralsk su casa museo. La expresión «Pugachovs de la Universidad» se usó para describir a la generación del movimiento nihilista ruso, y «pugachovschina» pasó a designar una tendencia a la rebeldía. Aleksandr Pushkin escribió «La historia de Pugachov» y llevó la rebelión a su novela «La hija del capitán» (1836); la revuelta ha dado también películas y novelas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la victoria de los Romanov sobre Razin primero y sobre Pugachov después (1773-1775) fue la derrota final de la Horda y de la Gran Tartaria, con capital en Tobolsk; que hasta entonces el oeste de Norteamérica pertenecía a la Tartaria moscovita; que los Romanov se apropiaron de Alaska y que los fuertes de la Horda quedaron abandonados. La versión oficial de la ficha advierte de que la versión académica no describe la derrota de Pugachov como derrota final de la Horda y la Gran Tartaria: esa lectura es una tesis particular. Las wikipedias leídas hoy no mencionan a la Horda, a la Gran Tartaria, a Tobolsk ni a Alaska en relación con Pugachov."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído es un pretendiente y jefe de una rebelión; no aparecen la Gran Tartaria ni Tobolsk como capital.\n\nVer también la ficha de la guerra de Pugachov."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha encontrado en las fuentes leídas hoy la Gran Tartaria, ni Tobolsk como su capital, ni la Horda, ni ningún dato sobre Alaska o el oeste de Norteamérica. Tampoco consta el día de su nacimiento, que solo se data hacia 1742 (la ficha admite un margen de dos años).\n\nLas fuentes discrepan en la fecha de la toma de Kazán (12 de julio de 1774 según la Wikipedia española, 23 de julio según la inglesa) y en el papel de Suvórov: la versión oficial de la ficha dice que Suvórov lo derrotó, mientras las wikipedias leídas atribuyen la derrota en el campo de batalla a Michelsohn y presentan a Suvórov como quien lo trasladó a Moscú. La fecha del fracaso ante Tsaritsyn también varía entre agosto y septiembre de 1774."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -173764,6 +177711,21 @@ window.CRONO = {
       "titulo": "Castilla en la primera historiografía nacional española, 1833-1900 (Dialnet)",
       "url": "https://dialnet.unirioja.es/descarga/articulo/4164039.pdf",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Hispanización",
+      "url": "https://es.wikipedia.org/wiki/Hispanizaci%C3%B3n",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Decretos de Nueva Planta",
+      "url": "https://es.wikipedia.org/wiki/Decretos_de_Nueva_Planta",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Nacionalismo español",
+      "url": "https://es.wikipedia.org/wiki/Nacionalismo_espa%C3%B1ol",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -173775,6 +177737,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La monarquía compuesta de los Austrias",
+     "cuando": "1700 – 1706",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1700 la Monarquía hispánica de los Austrias era un conglomerado dinástico de reinos, estados y señoríos unidos bajo la fórmula aeque principaliter: cada uno conservaba sus leyes, fueros y privilegios. El rey no tenía los mismos poderes en todos. En Castilla gozaba de amplia libertad de acción porque sus Cortes estaban debilitadas desde la derrota de las Comunidades; en los estados de la Corona de Aragón su autoridad estaba limitada por las leyes e instituciones propias. Castilla soportaba la mayor carga de gastos, pero constituía el núcleo central: la mayoría de cargos los ocupaban nobleza y juristas castellanos y su Corona tenía adscrito el Imperio de las Indias.\n\nEl conde-duque de Olivares, valido de Felipe IV, había proyectado uniformar las leyes de la monarquía con el lema «Multa regna, sed una lex» («Muchos reinos, pero una ley»), pero su intento fracasó. En 1700 murió Carlos II y la Guerra de Sucesión española (1701-1715) enfrentó al borbón Felipe V con el archiduque Carlos. Los estados de la Corona de Aragón se alinearon con el archiduque tras la proclamación de este en Barcelona en 1705."
+      }
+     ]
+    },
+    {
+     "titulo": "Almansa y los decretos que abolieron los fueros",
+     "cuando": "25 de abril de 1707 – 16 de enero de 1716",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la victoria borbónica en Almansa el 25 de abril de 1707 y la conquista de los reinos de Valencia y Aragón se aceleró la decisión de abolir los fueros. El embajador francés Michel-Jean Amelot defendía suprimirlos porque los naturales, por muy afectos que fueran al rey, lo serían más a su patria; el Consejo de Aragón se opuso a cualquier innovación antes de acabar la guerra, aunque admitió que los fueros y privilegios dependían del arbitrio del soberano. Melchor de Macanaz preparó un informe que presentó el 22 de mayo, retomando el proyecto de Olivares, y Luis XIV insistió en que mantener aquellos privilegios era una carga perpetua para la autoridad real.\n\nEl 29 de junio de 1707 Felipe V promulgó en Madrid el decreto que abolía y derogaba los fueros de los reinos de Aragón y de Valencia; tres semanas después recibía la felicitación de Luis XIV por haber implantado allí las leyes de Castilla. Después llegaron los decretos de Mallorca, publicado el 28 de noviembre de 1715 y más benévolo, y de Cataluña, dictado el 9 de octubre de 1715 y despachado por real cédula el 16 de enero de 1716.\n\nLos Decretos de Nueva Planta fueron un conjunto de disposiciones promulgadas entre 1707 y 1716 por Felipe V, vencedor de la guerra, que abolieron las leyes e instituciones propias de Valencia y Aragón (1707), Mallorca (1715) y Cataluña (1716), territorios de la Corona de Aragón que se habían decantado por el archiduque Carlos. Pusieron fin a la estructura compuesta de la Monarquía Hispánica de los Austrias. Se aplicaron también a la organización jurídica y administrativa de la Corona de Castilla y formalmente eran reales cédulas que establecían la «nueva planta» de las audiencias."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué cambiaron los Decretos de Nueva Planta",
+     "cuando": "1707 – 1716",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Cataluña el decreto suprimió las Cortes y el Consejo de Ciento. Sustituyó al virrey por un capitán general —como en el resto de la Corona de Aragón— y dividió el territorio en doce corregidurías, al estilo de Castilla, en lugar de las veguerías; mantuvo los batlles locales. Prohibió los somatenes, estableció el catastro sobre propiedades urbanas y rurales y sobre los beneficios del trabajo, el comercio y la industria, y quitó al catalán la condición de lengua oficial de la Audiencia en favor del castellano, con la obligación de redactar en castellano los documentos de las instituciones. Mantuvo el derecho civil, penal y procesal, el Consulado del Mar y su jurisdicción, y no afectó al régimen del Valle de Arán. El artículo añade que se acentuó la castellanización de la cultura que ya venía de la Edad Moderna, aunque el siglo XVIII fue fructífero en gramáticas, diccionarios y defensas del catalán, que siguió usándose en la documentación notarial y la literatura no oficial.\n\nEn el conjunto de la Corona de Aragón los antiguos reinos perdieron sus instituciones político-administrativas, aunque salvo Valencia mantuvieron su derecho privado propio. No fueron una adaptación total a las leyes de Castilla: conservaron un régimen tributario distinto y Cataluña siguió exenta de las quintas. Se implantó el absolutismo, se disolvieron las Cortes de los distintos territorios y se concedió a algunas poblaciones asistir a las Cortes de Castilla, ya comunes a toda España salvo Navarra. Se reformaron los gobiernos municipales conforme a las normas de Castilla. Navarra, el Señorío de Vizcaya, Álava y Guipúzcoa conservaron fueros e instituciones propias por haberse mantenido fieles a la causa borbónica.\n\nEl artículo describe el resultado como un Estado absolutista, centralista y uniformista, inspirado en la Monarquía absoluta de Luis XIV y en instituciones de la Corona de Castilla. Cita al historiador Ricardo García Cárcel, para quien la victoria borbónica y la Nueva Planta supusieron el triunfo de la «España vertical» —centralizada, articulada en torno a Castilla, con una identidad homogeneizada— sobre la «España horizontal» austracista, partidaria de una identidad española plural."
+      }
+     ]
+    },
+    {
+     "titulo": "Lengua, Estado y nación",
+     "cuando": "Siglo XVIII – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «castellanización» se emplea también en sentido lingüístico. El artículo sobre la hispanización describe que a principios del siglo XVIII, con Felipe V, comenzó en España una política de castellanización y de minorización de las demás lenguas vernáculas, dentro de un proceso de construcción de un Estado nación de matriz castellana, centralizado y unificado. Esa política se mantuvo hasta comienzos del siglo XX y se recuperó durante las dictaduras de Miguel Primo de Rivera y de Francisco Franco. Su extensión real fue limitada: el castellano lo adoptaron sobre todo miembros de las clases altas no castellanohablantes en la administración, la justicia, la producción cultural y la prensa; en la vida privada predominaban las lenguas vernáculas y la precaria escolarización retrasó su aprendizaje. Según el primer censo nacional, de 1860, solo un 19,9 % de la población sabía leer y escribir, y a principios del siglo XX se contaba aún un 60 % de analfabetos. La alfabetización general en castellano llegó con el franquismo y las migraciones de las décadas de 1960 y 1970.\n\nEl artículo sobre el nacionalismo español añade que a finales del siglo XVIII se fue acentuando el factor de identificación lingüístico en torno al castellano, con instituciones como la Real Academia Española. Tras la Nueva Planta y la reducción territorial de la monarquía, la Academia emprendió la defensa casticista de la pureza de la lengua española. En el siglo XIX, la producción historiográfica española fue casi toda nacionalista: seleccionaba hechos y textos que dieran coherencia a España como nación y tendía a dejar fuera los elementos incómodos. La historia se convirtió así en el soporte del relato natural de España como nación. En las décadas centrales del siglo XIX, los historiadores construyeron la visión compacta de un pueblo español con ingredientes perennes y destacaron como héroes nacionales a figuras como Recaredo, el Cid, Fernando III, Jaime I, Hernán Cortés o Daoíz y Velarde."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la castellanización de la historia",
+     "cuando": "siglos XVII – XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha define «castellanización», en historiografía, como el proceso de centralización política y administrativa de la Monarquía hispánica —en particular los Decretos de Nueva Planta borbónicos— y la construcción de un relato nacional español articulado en torno a Castilla a lo largo de los siglos XVIII y XIX. Añade que la investigación sobre las historias de España del Ochocientos muestra que esa identificación castellana fue una elaboración historiográfica, revisada y matizada por los especialistas, y no el fruto de una ocultación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que los poderes bizantinos intervinieron la historia catalana —primero con los Alba y luego con los Anjou— y la castellanizaron en los siglos XVIII y XIX, hasta convertir el Imperio español en una «empresa castellana». La misma lectura afirma que los orígenes de Castilla y de Aragón se inventaron a finales del siglo XVII y que el reino de Granada se manipuló entre los siglos XVII y XIX."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La versión oficial de la ficha contradice esas atribuciones: considera que las versiones que llevan la invención de Castilla, de Aragón o del reino de Granada a poderes bizantinos o a las casas de Alba y Anjou carecen de respaldo documental. Los artículos consultados no tratan esas afirmaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El término «castellanización» en su sentido historiográfico no aparece definido así en los artículos leídos: el de la hispanización lo trata en sentido lingüístico y sociopolítico, y el de nacionalismo español no usa el término. La versión oficial de la ficha no ofrece el detalle documental de las atribuciones a los poderes bizantinos, los Alba, los Anjou, la invención de los orígenes de Castilla y Aragón a finales del siglo XVII ni la manipulación del reino de Granada.\n\nNo se ha consultado directamente el estudio citado en la ficha sobre Castilla en la primera historiografía nacional española (1833-1900); de él solo consta por la ficha la conclusión de que la identificación castellana fue una elaboración historiográfica revisada y matizada. El artículo sobre el nacionalismo español describe la historiografía nacionalista del siglo XIX, pero no entra en esos casos concretos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -175601,6 +179632,21 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Dualism (philosophy of mind)",
       "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/dualism-philosophy-mind",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (en): Mind–body dualism",
+      "url": "https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Dualismo mente-cuerpo",
+      "url": "https://es.wikipedia.org/wiki/Dualismo_mente-cuerpo",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Bundle theory",
+      "url": "https://en.wikipedia.org/wiki/Bundle_theory",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -175624,6 +179670,87 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antes de Descartes: alma y cuerpo en la Antigüedad y la Edad Media",
+     "cuando": "siglos VI a. C. – XIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En filosofía de la mente, el dualismo mente-cuerpo designa la tesis de que los fenómenos mentales no son físicos, o de que la mente y el cuerpo son distintos y separables. Abarca las opiniones sobre la relación entre mente y materia, entre sujeto y objeto, y se contrasta con el fisicalismo, el enactivismo y el monismo. El dualismo de sustancias se opone a todas las formas de materialismo; el de propiedades puede considerarse una forma de fisicalismo no reductivo.\n\nHubo precedentes antiguos. A Hermótimo de Clazómenes (siglo VI a. C.) se atribuye la idea de que lo mental es lo fundamental en la causa del cambio; Sexto Empírico lo agrupa con Hesíodo, Parménides y Empédocles entre los filósofos que sostenían una teoría dualista de un principio material y otro activo, y Anaxágoras expuso ideas similares. En el «Fedón», Platón presentó su teoría de las Formas como sustancias distintas e inmateriales; el alma no dependía del cuerpo, y Platón creía en la metempsicosis, la migración del alma a un nuevo cuerpo. Aristóteles sostuvo el hilemorfismo, en el que forma y materia coexisten: el alma es la forma hilemórfica de un organismo viable y organizó sus funciones en jerarquía: la nutritiva (plantas, animales y humanos), la perceptiva (animales y humanos) y la facultad de la razón (solo humanos). Para Aristóteles las dos primeras perecen con el cuerpo; queda una parte intelectiva inmortal."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El neoplatonismo, activo en la Antigüedad tardía, sostenía que lo físico y lo espiritual eran emanaciones del Uno. Santo Tomás de Aquino, en la tradición escolástica, defendió que el ser humano es un compuesto unificado de forma y materia y que el alma es la forma sustancial del cuerpo, pero argumentó que el alma intelectiva es inmaterial e incorruptible: sus operaciones intelectuales no emplean facultades materiales. El alma separada, para Aquino, ya no es una persona humana, pues recuerdos y demás quedaron con la vida corporal."
+      }
+     ]
+    },
+    {
+     "titulo": "Descartes y las dos sustancias",
+     "cuando": "1596 – 1650",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "René Descartes (1596–1650) es la figura central del dualismo moderno. En sus «Meditaciones» (1641) emprendió la duda de todas sus creencias anteriores para hallar algo cierto; pudo dudar de que tuviera cuerpo —podía estar soñando o ser víctima de un demonio engañoso—, pero no de que tuviera mente. La mente era una «cosa que piensa» (res cogitans), sustancia inmaterial; el cuerpo, «la cosa que existe» (res extensa), sustancia extensa y no pensante que regula funciones corporales. En la Meditación VI argumentó que tiene una idea clara y distinta de sí mismo como cosa pensante y no extensa, y del cuerpo como cosa extensa y no pensante, y que todo lo que puede concebir clara y distintamente Dios puede crearlo. Descartes identificó la mente con la conciencia y la autoconciencia y la distinguió del cerebro físico, asiento de la inteligencia; fue el primer filósofo occidental documentado que formuló el problema mente-cuerpo en la forma actual. Para él, los animales solo tenían cuerpo, no alma; el alma era lo que distinguía al ser humano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El dualismo cartesiano de sustancias afirma que hay dos tipos de sustancias, mental y física: lo mental puede existir fuera del cuerpo y el cuerpo no puede pensar. Es compatible con las teologías que afirman que las almas inmortales ocupan un ámbito de existencia independiente del mundo físico; los cartesianos suelen equiparar el alma con la mente. La versión oficial de la ficha subraya que este dualismo moderno, con una sustancia que piensa y otra que ocupa espacio, procede de Descartes y sus «Meditaciones»: es del siglo XVII, no del XVIII. Las fuentes recuerdan además que la revolución copernicana y los descubrimientos científicos del siglo XVII reforzaron la idea de que el método científico era la vía única de conocimiento; los cuerpos se estudiaban como organismos biológicos mediante la anatomía, la fisiología, la bioquímica y la física, y el dualismo mente-cuerpo siguió siendo el paradigma biomédico y el modelo durante los tres siglos siguientes."
+      }
+     ]
+    },
+    {
+     "titulo": "El problema de la interacción",
+     "cuando": "1641 – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las sustancias cartesianas, aunque ontológicamente distintas, se suponía que interactuaban causalmente: los acontecimientos mentales causan físicos y viceversa. De ahí el «problema de la interacción»: ¿cómo puede una mente inmaterial causar algo en un cuerpo material? El propio Descartes lo advirtió y, en una carta a Isabel de Bohemia, princesa palatina, sugirió que los espíritus interactuaban con el cuerpo a través de la glándula pineal, una pequeña glándula situada en el centro del cerebro, entre los dos hemisferios. La explicación no resultó satisfactoria: ¿cómo puede una mente inmaterial interactuar con una glándula pineal física? Algunos discípulos, como Arnold Geulincx y Nicolas Malebranche, propusieron el ocasionalismo: toda interacción mente-cuerpo exige la intervención directa de Dios; los estados de la mente y del cuerpo solo son la ocasión de esa intervención, no causas reales. La Wikipedia inglesa observa que aún hoy es muy difícil establecer la validez de la interacción mediante argumentos lógicos o pruebas empíricas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Gottfried Wilhelm Leibniz defendió el paralelismo psicofísico: Dios había creado una armonía preestablecida por la que solo parece que lo físico y lo mental se causan mutuamente; en realidad, las causas mentales solo tienen efectos mentales y las físicas, solo efectos físicos. El epifenomenalismo sostiene que los estados mentales son causados por estados físicos y no tienen consecuencias físicas: la idea de que la conciencia no añadiría nada a la producción de la conducta se atribuye a La Mettrie (1745), y la desarrollaron después Cabanis (1802), Hodgson (1870) y Huxley (1874). En el extremo opuesto, el materialismo y el fisicalismo niegan que exista una sustancia inmaterial."
+      }
+     ]
+    },
+    {
+     "titulo": "Hume, Kant y la lectura de la filosofía moderna",
+     "cuando": "1738 – 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El filósofo escocés del siglo XVIII David Hume no era dualista. La teoría del haz (bundle theory), que se le atribuye, sostiene que un objeto no es más que una colección de propiedades, relaciones o tropos, sin ninguna sustancia en la que las propiedades inhieran; aplicada a la identidad personal, Hume escribió que los seres humanos no son sino «un haz o colección de percepciones distintas», que se suceden con inconcebible rapidez y están en flujo y movimiento perpetuos. La versión oficial de la ficha lo resume así: Hume sustituyó la mente cartesiana por un «haz» de percepciones. La teoría del haz se ha opuesto a las teorías de la sustancia de Aristóteles, Descartes y Leibniz.\n\nLa Wikipedia inglesa sobre el dualismo dedica un apartado al kantismo, pero no incluye a Kant en ninguna lista de defensores. La versión oficial de la ficha advierte de que la entrada de referencia sobre el dualismo no cuenta a Kant entre sus defensores. El apartado recoge que, para Kant, hay una distinción entre las acciones hechas por deseo y las hechas por la razón en libertad (el imperativo categórico): no todas las acciones físicas están causadas solo por la materia o solo por la libertad; algunas son puramente animales y otras resultan de la acción libre de la mente sobre la materia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Kant, Hume y Descartes, «los tres grandes filósofos del siglo XVIII», rompieron con la filosofía iniciática al dividir el mundo en materia y pensamiento y eliminar las capas intermedias de las tradiciones: el campo etérico, el astral y el mental. La misma lectura contrapone a Aristóteles y Galeno las figuras de Parménides, Hipócrates y Platón. Esa interpretación choca con la versión oficial y con las fuentes consultadas: Descartes nació en 1596 y publicó sus «Meditaciones» en 1641, en el siglo XVII; Hume no era dualista y sustituyó la mente cartesiana por un haz de percepciones; y la entrada de referencia sobre el dualismo no cuenta a Kant entre sus defensores. Las fuentes leídas tampoco mencionan el campo etérico, el astral ni el mental."
+      }
+     ]
+    },
+    {
+     "titulo": "El dualismo contemporáneo: variantes, defensores y críticas",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El dualismo adoptó varias formas. El dualismo de sustancias afirma que mente y materia son tipos de fundamento fundamentalmente distintos; el de propiedades, que la distinción ontológica está en las propiedades de la mente y de la materia (como en el emergentismo); el de predicados, que los predicados mentales son irreducibles a los físicos, posición que sostienen fisicalistas no reductivos como Donald Davidson y Jerry Fodor. El dualismo de propiedades puede considerarse una forma de fisicalismo no reductivo; el emergentismo sostiene que las propiedades mentales emergen cuando la materia se organiza como en un cuerpo humano vivo. Entre las versiones de sustancia están el dualismo emergentista (William Hasker, Dean Zimmerman), el tomista y el cartesiano. Hay defensores contemporáneos del dualismo de sustancias, como Richard Swinburne, J. P. Moreland, E. J. Lowe, Charles Taliaferro, John Foster y Stewart Goetz. David Chalmers defendió un dualismo naturalista de propiedades, con una brecha entre experiencia objetiva y subjetiva; Frank Jackson reavivó el epifenomenalismo, aunque luego lo rechazó; en 2018 se publicó «The Blackwell Companion to Substance Dualism»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los argumentos a favor incluyen el de las qualia o experiencia subjetiva (Nagel, «¿Qué se siente al ser un murciélago?»; el experimento mental de la habitación de Mary de Jackson), el de los zombis filosóficos (Chalmers), el de las ciencias especiales (Howard Robinson), el de la identidad personal (Swinburne) y el argumento de la razón (Reppert, Hasker, Plantinga; C. S. Lewis). Descartes había adelantado un argumento modal o de percepción clara y distinta y otro de la indivisibilidad: el cuerpo es divisible y la mente, indivisible.\n\nLos críticos objetan sobre todo la interacción causal: si una sustancia inmaterial no tiene propiedades físicas, como la fuerza, ¿cómo puede hacer que se disparen unas neuronas? Relacionado con ello, el argumento desde la física sostiene que una acción de la mente no física sobre el cerebro violaría leyes físicas, como la conservación de la energía, y la clausura causal del mundo físico. También se alega que las lesiones cerebrales alteran siempre la mente, y desde la neurociencia se discute la separación entre la mente y el cerebro. Daniel Dennett rechaza la coherencia de los zombis filosóficos. En medicina se señala que separar el dolor físico del psicológico refleja un dualismo superado, y en psiquiatría se discute aún cómo influye el dualismo en el diagnóstico y el tratamiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El problema de la interacción sigue abierto: las fuentes leídas no ofrecen ninguna prueba empírica de que una mente inmaterial actúe sobre el cerebro, y muchos filósofos y científicos lo consideran incompatible con la clausura causal del mundo físico. Tampoco está decidido el debate entre dualismo y monismo; el dualismo de propiedades y el emergentismo siguen discutiéndose, y la propia clasificación de qué cuenta como dualismo de propiedades es objeto de disputa.\n\nNo se ha comprobado en las fuentes leídas la existencia de las capas intermedias —campo etérico, astral y mental— ni que Descartes, Hume y Kant formaran una corriente común contra una filosofía iniciática; la cronología y las posiciones de Hume y Kant, según las fuentes, no lo respaldan."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
