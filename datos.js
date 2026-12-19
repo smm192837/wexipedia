@@ -12551,12 +12551,23 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Banco Santander",
-      "url": "https://es.wikipedia.org/wiki/Banco_Santander"
+      "url": "https://es.wikipedia.org/wiki/Banco_Santander",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Marquess of O'Shea",
       "url": "https://en.wikipedia.org/wiki/Marquess_of_O%27Shea",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Santander Group",
+      "url": "https://en.wikipedia.org/wiki/Banco_Santander",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Emilio Botín",
+      "url": "https://es.wikipedia.org/wiki/Emilio_Bot%C3%ADn-Sanz_de_Sautuola_y_Garc%C3%ADa_de_los_R%C3%ADos",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -12569,29 +12580,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Se constituyó en Santander como banco de emisión por real decreto de 15 de mayo de 1857, en el reinado de Isabel II. Los promotores fueron seis comerciantes de la ciudad (Roiz de la Parra, Abarca, Labat, Ferrer de la Vega, López-Dóriga y Gutiérrez), con un capital de cinco millones de reales de vellón. Nació ligado al comercio marítimo del puerto."
+     "titulo": "Fundación de un banco emisor",
+     "cuando": "1857 – 1875",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El banco se constituyó en Santander como banco de emisión por real decreto de 15 de mayo de 1857, en el reinado de Isabel II. Los promotores fueron seis comerciantes de la ciudad: Jerónimo Roiz de la Parra, Juan de Abarca, Antonio Labat, Bonifacio Ferrer de la Vega, Antonio López-Dóriga Aguirre y Agustín G. Gutiérrez. El capital inicial era de cinco millones de reales de vellón. El Gobierno nombró un comisario regio. En sus primeras décadas financió la exportación de trigo y harina por el puerto.\n\nEmitió billetes hasta 1874, cuando la emisión quedó reservada al Banco de España. En enero de 1875 se reconstituyó como sociedad de crédito con los mismos accionistas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, al nacer por real decreto de Isabel II, el banco pertenece a los Borbones y que la familia que lo dirige solo lo administra. Otra voz afirma que la monarquía española tiene en él un capital importante."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Un real decreto de autorización no convierte a la Corona en propietaria, y los promotores documentados son comerciantes. En lo leído no consta ningún capital de la monarquía."
+      }
+     ]
     },
     {
-     "titulo": "De banco local a grupo",
-     "nivel": "hecho",
-     "texto": "Emitió billetes hasta 1874, cuando la emisión quedó reservada al Banco de España; en 1875 se reconstituyó como sociedad de crédito con los mismos accionistas. Emilio Botín López lo presidió desde 1909. Absorbió el Mercantil en 1946, recibió bancos de Rumasa en 1984, compró Banesto en 1994 y se fusionó con el Central Hispano en 1999. Ana Botín lo preside desde 2014."
+     "titulo": "Los Botín y el crecimiento",
+     "cuando": "1909 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Emilio Botín López accedió a la presidencia en 1909. Después lo presidió Emilio Botín-Sanz de Sautuola y López, y en 1986 le sucedió su hijo Emilio Botín-Sanz de Sautuola y García de los Ríos. El banco absorbió el Mercantil de Santander en 1946; en 1984, el Ministerio de Economía y Hacienda le adjudicó dos bancos del grupo Rumasa, el de Murcia y el Comercial de Cataluña; en 1994 compró Banesto."
+      }
+     ]
     },
     {
-     "titulo": "Sobre la fuente",
-     "nivel": "hecho",
-     "texto": "El propio artículo recoge una acusación del periódico Expansión: empleados del banco controlarían las páginas de Wikipedia de la entidad y de la familia Botín. Conviene leerlo con esa reserva."
+     "titulo": "Grupo mundial y causas judiciales",
+     "cuando": "1999 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1999 se fusionó con el Central Hispano. Botín fue juzgado por los pagos millonarios a los dos directivos del Central Hispano que dejaron el mando, y en 2005 quedó absuelto. El banco compró además entidades en América Latina, el británico Abbey (2004) y el estadounidense Sovereign.\n\nEn 2011 se investigó a Botín, a su hermano y a sus hijos por cuentas no declaradas en Suiza, cuyo titular inicial había sido su padre, que figuraba en la lista filtrada por Hervé Falciani. La Audiencia Nacional archivó la causa en 2012 después de que la familia regularizara y pagara a Hacienda 200 millones de euros. Alfredo Sáenz, mano derecha de Botín, fue condenado por acusación falsa y después indultado; dejó el banco en 2013."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la entidad ha lavado dinero de cárteles latinoamericanos, incluido el de Pablo Escobar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni los artículos leídos ni las fuentes de la ficha recogen resolución alguna que acredite ese blanqueo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, al crearse por real decreto de Isabel II pertenece a los Borbones; lo administran los Botín, con títulos nobiliarios dados por ellos, y habría lavado dinero de cárteles latinoamericanos, entre ellos el de Pablo Escobar.\n\nGiuseppe Nocera (voz probable) afirma que tiene un fuerte capital de la monarquía española."
+     "titulo": "Quién tiene el dinero y el poder",
+     "cuando": "2008 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2008 Juan Carlos I creó el marquesado de O'Shea para Paloma O'Shea, esposa de Emilio Botín. En 2010, la participación de Botín en el banco era del 0,951 %. A su muerte, en septiembre de 2014, el consejo nombró presidenta a su hija Ana Botín. En 2017 el banco adquirió el Popular por un euro. En 2022 el fondo estadounidense Dodge & Cox declaró un 3,038 % del capital y pasó a ser su segundo accionista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en los títulos nobiliarios concedidos por los Borbones a la familia una prueba del vínculo entre la Corona y quienes dirigen el banco."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Un real decreto de autorización no convierte en propietaria a la Corona: los promotores documentados son comerciantes. En lo leído no consta capital de la monarquía ni blanqueo para cárteles, y sobre eso no hay prueba en la ficha.\n\nEn 2008 Juan Carlos I creó el marquesado de O'Shea para Paloma O'Shea, esposa de Emilio Botín. Pendientes: la composición del accionariado y fuentes independientes sobre las acusaciones."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído la composición completa y actual del accionariado. Según una acusación del diario Expansión recogida en Wikipedia, empleados del banco controlarían las páginas sobre la entidad y la familia Botín, así que conviene leerlas con esa reserva."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -31731,12 +31786,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Antoine Béchamp",
       "url": "https://en.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Antoine Béchamp",
       "url": "https://es.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Louis Pasteur",
+      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -31797,34 +31857,75 @@ window.CRONO = {
    ],
    "detalle": [
     {
-     "titulo": "Quién era Béchamp",
-     "nivel": "hecho",
-     "texto": "Pierre Jacques Antoine Béchamp (1816-1908) nació en Bassing, en Lorena, hijo de un molinero, y vivió en Bucarest de los 7 a los 18 años con un tío que trabajaba en la oficina del embajador de Francia. Se formó en la Universidad de Estrasburgo: doctor en ciencias en 1853 y en medicina en 1856, con una farmacia en la ciudad. En 1854 fue nombrado profesor de química en Estrasburgo, una cátedra que antes había ocupado Louis Pasteur (que había nacido en 1822: no eran maestro y alumno, sino colegas; Béchamp dedicó su tesis de 1853 a Pasteur). En 1856 pasó a la Universidad de Montpellier, donde estuvo hasta 1876, y después fue decano de la Facultad Católica de Medicina de Lille. Terminó en París, con un pequeño laboratorio en la Sorbona, y murió a los 91 años.\n\nNo fue un perdedor de la química. Desarrolló la reducción de Béchamp, un método barato de obtener anilina que permitió a William Perkin iniciar la industria de los colorantes sintéticos. Sintetizó el ácido arsenílico, el primer fármaco organoarsenical, de cuya familia salió el Atoxyl y a partir del cual Paul Ehrlich sintetizaría la arsfenamina, el primer medicamento quimioterapéutico. Y se le reconoce el descubrimiento de la zimasa, la mezcla de enzimas de la fermentación alcohólica, que el alemán Buchner logró aislar unos treinta años después."
+     "titulo": "Quiénes eran",
+     "cuando": "1816 – 1856",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antoine Béchamp nació en 1816 en Bassing (Lorena), hijo de un molinero, y vivió en Bucarest de los 7 a los 18 años. Se doctoró en ciencias (1853) y en medicina (1856) en Estrasburgo, donde además tenía una farmacia. En 1854 ocupó allí una cátedra de química que antes había tenido Louis Pasteur, nacido en 1822: no fueron maestro y alumno. En 1856 pasó a Montpellier.\n\nNo fue un químico menor: la reducción de Béchamp abarató la anilina y permitió a William Perkin iniciar la industria de los colorantes sintéticos; también sintetizó el ácido arsanílico, punto de partida del salvarsán de Paul Ehrlich."
+      }
+     ]
     },
     {
-     "titulo": "Las tres disputas",
-     "nivel": "hecho",
-     "texto": "La rivalidad con Pasteur tuvo tres frentes sucesivos. El primero fue la fermentación: quién atribuyó antes a los microorganismos el origen de la fermentación. El segundo fue la pebrina, una enfermedad del gusano de seda causada por microorganismos que arruinaba la sericultura francesa. Pasteur la estudió de 1865 a 1870 por encargo del Gobierno y a petición de su maestro J.-B. Dumas; Béchamp también trabajó en ella. El tercero, y el de más alcance, fue la validez de la teoría de los gérmenes de la enfermedad.\n\nLa disputa fue amarga en lo personal. En Lille, Béchamp llegó a proponer que las obras de Pasteur entraran en el Índice de libros prohibidos de la Iglesia católica. Se retiró en 1886, metido en la polémica, y el historiador Gerald Geison (1995), que estudió los cuadernos privados de Pasteur, concluyó que Pasteur trató muy mal a Béchamp, pero no que lo plagiara en un sentido significativo. Al morir Béchamp, un breve obituario del British Medical Journal dijo que su nombre estaba asociado a controversias de prioridad cuyo recuerdo no hacía bien a nadie."
+     "titulo": "La fermentación y la prioridad",
+     "cuando": "1855 – 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1855 Béchamp experimentó con disoluciones de sacarosa y atribuyó la fermentación al agua; en 1858 rectificó y la ligó al crecimiento de mohos que necesitaban aire. Pasteur empezó en 1857 y publicó en abril de 1858; el trabajo de Béchamp había salido en enero. Béchamp sostuvo que él fue el primero y que Pasteur no aportaba nada nuevo, y la disputa por la prioridad duró toda la vida de ambos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Béchamp mostró seis años antes que Pasteur que el aire lleva organismos vivos que fermentan el azúcar. En la misma línea, se presenta a Pasteur como un químico mediocre y plagiario, sostenido por sus contactos. Otros añaden que Béchamp trabajaba con su dinero mientras Pasteur tenía el apoyo de Napoleón III, y que Béchamp respondió siempre con educación."
+      }
+     ]
     },
     {
-     "titulo": "Las ideas de Béchamp: microzimas y pleomorfismo",
-     "nivel": "hecho",
-     "texto": "Béchamp sostenía que las «granulaciones moleculares» halladas en los líquidos biológicos eran las unidades elementales de la vida. Las llamó microzimas, «pequeñas enzimas», y afirmó que producían las enzimas necesarias para construir las células y que, en condiciones favorables, podían evolucionar a bacterias. De ahí salía su posición en dos debates de su tiempo: se oponía al monomorfismo (que cada microbio mantiene siempre su forma y su especie) y defendía el pleomorfismo, la capacidad de algunos microorganismos de cambiar de aspecto según el medio.\n\nTambién negaba que las bacterias invadieran a un animal sano y le causaran la enfermedad. Para él, eran las condiciones desfavorables del ambiente y del huésped las que desestabilizaban las microzimas del propio organismo, que descomponían entonces el tejido y producían bacterias patógenas. Es la idea que se ha resumido como «el terreno» frente al «germen». Afirmaba además que toda materia orgánica protegida de los gérmenes atmosféricos se altera y fermenta por los agentes que lleva dentro.\n\nEsa propuesta, la teoría microzimiana, no ganó aceptación. La teoría celular y la teoría de los gérmenes se impusieron y las teorías granulares fueron perdiendo presencia. Hoy la mantienen pequeños grupos, sobre todo en la medicina alternativa y entre quienes trabajan con microscopía de campo oscuro."
+     "titulo": "El gusano de seda",
+     "cuando": "1865 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pebrina arruinaba la sericultura francesa. Jean-Baptiste Dumas, químico, senador y exministro de Agricultura, pidió a Pasteur que la estudiara. Pasteur empezó negando que fuera parasitaria, algo que Béchamp y otros daban por establecido, y confundió la pebrina con la flacherie, otra enfermedad. Cambió de opinión en 1867 y acabó ideando un método de selección de huevos con microscopio que frenó la pebrina."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Artur Sala la considera la controversia más importante de la ciencia moderna, porque sobre ella se construyó la medicina. Según él, Pasteur se apropió de los descubrimientos de Béchamp, que trabajaba con su propio dinero mientras Pasteur tenía el apoyo de Napoleón III; Béchamp, dice, respondió siempre con educación. Añade que todo lo que aparece en la lápida de Pasteur lo descubrió Béchamp, aunque también que sin Pasteur no habría existido el paradigma de los antibióticos. Vuelve a ella en su libro 2, «El verdadero origen de la vida», junto a la obra de Reich, y cita el libro de James Strick sobre el debate victoriano de la generación espontánea: según él, los experimentos del cuello de cisne tuvieron trampas y la historia falseó datos para enterrar la teoría contraria. Para Sala, la raíz de los grandes relatos médicos recientes no está en el informe Flexner ni en la posguerra, sino en esta disputa dentro de la ciencia victoriana.\n\nNacho López Cabanas cuenta que Béchamp, con azúcar de caña en recipientes sellados (1854-1857), mostró que el aire llevaba organismos vivos que fermentaban el azúcar, seis años antes que Pasteur, y que con tiza natural halló las microzimas, a las que presenta como la semilla de la vida.\n\nJorge Guerra dice que el trabajo de Béchamp demostró que la enfermedad causa los gérmenes y no al revés, mientras que Pasteur, contemporáneo y antiguo alumno suyo, anunció lo contrario, y que uno quedó olvidado y el otro es el padre de la medicina moderna. Para Guerra la teoría de Pasteur encantó a la industria farmacéutica emergente porque, si los gérmenes son invasores, se pueden vender armas para matarlos; con Béchamp bastaría restablecer el equilibrio y aportar los gérmenes naturales que faltan.\n\nRubén (NDM) presenta a Pasteur como químico y empresario, no médico, que apuntaló una teoría germinal que califica de falsa y se enriqueció patentando productos; recoge la tesis de Béchamp, según la cual la enfermedad vuelve patógenos a los microbios, y dice que Pasteur lo plagió. Afirma también que la industria química financió la teoría microbiana y que se probaron vacunas en niños de orfanatos y en víctimas de guerra.\n\nTodo esto son tesis con su nombre. Entre los hechos que sí constan en la ficha está que Pasteur, a diferencia de lo que dice Guerra, no fue alumno de Béchamp, y que la supuesta «confesión» de Pasteur al morir no figura en las fuentes consultadas."
+     "titulo": "Microzimas contra gérmenes",
+     "cuando": "1870 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Béchamp sostenía que las unidades elementales de la vida eran unas granulaciones que llamó microzimas. Negaba que las bacterias invadieran un animal sano: las malas condiciones del ambiente y del huésped desestabilizaban sus propias microzimas, que producían las bacterias patógenas. Su teoría no fue aceptada y la de los gérmenes se impuso. Pasteur siguió con las vacunas (carbunco, rabia) y en 1887 se creó el Instituto Pasteur con donaciones de muchos países.\n\nBéchamp pasó en 1876 al decanato de la Facultad Católica de Medicina de Lille. La pelea fue agria: hubo intentos de llevar obras al Índice de libros prohibidos. Se retiró en 1886 y acabó en París con un pequeño laboratorio en la Sorbona."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que Béchamp tenía razón: la enfermedad crea los gérmenes y no al revés. Ven en la disputa el origen de la medicina actual y de un negocio: si el germen es un invasor, se pueden vender fármacos y vacunas para matarlo, mientras que con Béchamp bastaría restablecer el equilibrio del organismo y aportar lo que falta, en la línea de la medicina nutricional. Hay quien presenta a Pasteur como un químico y empresario, no médico, enriquecido con patentes; quien afirma que la industria química financió la teoría microbiana y que se probaron vacunas en huérfanos y víctimas de guerra; y quien sitúa aquí, y no en el siglo XX, la raíz de los grandes relatos médicos actuales, aun admitiendo que sin Pasteur no habría existido el paradigma de los antibióticos. También se ha dicho que Claude Bernard dio la razón a Béchamp y que Pasteur y Koch inventaron resultados."
+      }
+     ]
     },
     {
-     "titulo": "El libro que sostiene la acusación de plagio",
-     "nivel": "hecho",
-     "texto": "La acusación de que Pasteur plagió y suprimió el trabajo de Béchamp se apoya sobre todo en el libro de Ethel Douglas Hume «Béchamp o Pasteur: un capítulo perdido en la historia de la biología». Wikipedia en español lo fecha en 1920; la ficha propia del libro da 1923 (con segunda edición en 1932) y recoge que Nature lo reseñó en 1924 como un intento de resucitar las microzimas al servicio de ideas contra las vacunas. Quienes defienden hoy las ideas de Béchamp, incluidos partidarios de teorías alternativas del cáncer, acusan a Pasteur y a la Academia de Ciencias de Francia de plagiar y luego suprimir su obra, y rechazan la teoría de los gérmenes de Pasteur. Es la fuente de casi todo lo que se sabe de la controversia fuera de la academia."
+     "titulo": "Después: cuadernos y relato",
+     "cuando": "1895 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasteur murió en 1895 y Béchamp en 1908, ya casi olvidado. La acusación de plagio se difundió sobre todo con el libro de Ethel Douglas Hume «Béchamp or Pasteur?», de los años veinte, y la mantienen pequeños grupos de medicina alternativa y quienes rechazan la teoría de los gérmenes.\n\nPasteur había pedido a su familia que no enseñara sus cuadernos; se pudieron estudiar tras 1971. Gerald Geison publicó en 1995 que Pasteur dio versiones engañosas de algunos de sus descubrimientos principales; Max Perutz lo defendió. Sobre Béchamp, la ficha recoge que Geison vio un trato muy malo de Pasteur, pero no un plagio significativo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que los experimentos con matraces de cuello de cisne tuvieron trampas y que la historia se falseó para enterrar la idea contraria. También circula que todo lo que honra la tumba de Pasteur lo descubrió Béchamp, y que Pasteur admitió al morir que el terreno lo es todo."
+      }
+     ]
     },
     {
-     "titulo": "Qué sigue abierto",
-     "nivel": "hipotesis",
-     "texto": "La medicina actual se basa en la teoría de los gérmenes y la historia académica no recoge un plagio significativo. Pero la pregunta de fondo, qué papel tiene el organismo y qué papel el microbio en la enfermedad, no es una cuestión de quién se adelantó: es la que separa hoy a la teoría de los gérmenes de la teoría del terreno, y la ficha de `teoria-del-terreno` la desarrolla.\n\nDos lecturas de los hechos son compatibles con lo comprobado. En una, Béchamp acertó en cosas concretas, la zimasa y las enzimas, pero se equivocó en que las microzimas fueran el origen de toda la vida. En la otra, se descartó injustamente una línea entera de trabajo. Esta ficha no decide: sigue la regla de seguir el dinero y el poder, que muestra quién financió y apoyó a cada uno (Pasteur con encargos del Gobierno y el respaldo de Napoleón III, según Sala; Béchamp con su dinero), y deja lo demás abierto. Es una hipótesis de Nexus sobre el estado de la cuestión, no un dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La confesión de Pasteur en su lecho de muerte no consta en las fuentes consultadas, y ninguna de las leídas hoy confirma el respaldo de Napoleón III como explicación del desenlace. Qué pesa más en una enfermedad, el microbio o el estado del organismo, es una cuestión distinta de quién se adelantó a quién."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -40925,7 +41026,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Prussian education system",
       "url": "https://en.wikipedia.org/wiki/Prussian_education_system",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Battle of Jena–Auerstedt",
@@ -40940,12 +41041,17 @@ window.CRONO = {
      {
       "titulo": "Prussian education system (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Prussian_education_system",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Encyclopaedia Britannica, 11.ª ed. (1911): Education, Prussia",
       "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_08.djvu/992",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Prussian Reform Movement",
+      "url": "https://en.wikipedia.org/wiki/Prussian_Reform_Movement",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -40963,29 +41069,75 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antes de la derrota",
-     "nivel": "hecho",
-     "texto": "Federico II fijó las bases de la escuela primaria con el reglamento general de 1763, redactado por Johann Julius Hecker, que había fundado en 1748 el primer seminario de maestros. Obligaba a niños y niñas a ir a la escuela, pagada sobre todo por los municipios, desde los 5 hasta los 13 o 14 años. Enseñaba a leer y escribir, canto y religión, e inculcaba deber, sobriedad y disciplina. En Francia y Gran Bretaña la obligatoriedad no llegó hasta la década de 1880."
+     "titulo": "Antecedentes: escuela obligatoria antes de Napoleón",
+     "cuando": "1748 – 1794",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Johann Julius Hecker fundó en 1748 el primer seminario de maestros de Prusia y redactó el reglamento general de escuelas que Federico II promulgó en 1763. Niños y niñas debían ir a la escuela, pagada sobre todo por los municipios, desde los 5 hasta los 13 o 14 años; aprendían lectura, escritura, canto y religión, con una disciplina de deber y sobriedad. El examen final de bachillerato, el Abitur, se creó en 1788.\n\nDetrás había una alianza entre los reyes y el pietismo, una corriente luterana que insistía en leer la Biblia, contra el peso de la iglesia luterana oficial y la nobleza de las provincias. Parte de la nobleza temía que campesinos y obreros alfabetizados dieran problemas, y las familias pobres preferían poner a sus hijos a trabajar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el modelo lo formaron los jesuitas pensando en las tropas del rey Guillermo y que de ahí pasó a la escuela."
+      }
+     ]
     },
     {
-     "titulo": "La reforma tras Jena",
-     "nivel": "hecho",
-     "texto": "La derrota de Jena-Auerstedt (1806) ante el ejército francés abrió paso a quienes pedían mejorar la educación. Fichte, en sus Discursos a la nación alemana (1807), pidió formar la personalidad de los alumnos para que usaran su propia cabeza al servicio de un futuro Estado alemán.\n\nEn 1809 Wilhelm von Humboldt, ya al frente de la educación, defendió una formación general de ideal neohumanista, con libertad académica y sin distinción de estamento u oficio. El coste del instituto y de la universidad seguía separando a las clases sociales."
+     "titulo": "La derrota: un Estado arruinado",
+     "cuando": "1806 – 1807",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ejército francés deshizo al prusiano en Jena-Auerstedt en 1806. En el tratado de Tilsit (1807) Prusia perdió la mitad de su territorio y cerca de la mitad de sus nueve millones de habitantes, y tuvo que pagar 120 millones de francos y mantener tropas de ocupación.\n\nEl rey Federico Guillermo III, dubitativo, aceptó un programa de reformas empujado por Stein, Hardenberg y la reina Luisa, con fuerte resistencia de la nobleza y los conservadores: administración, fin de la servidumbre, gremios, ejército y enseñanza. En 1807 Fichte, en sus «Discursos a la nación alemana», pidió una educación que formara a ciudadanos capaces de usar su propia cabeza al servicio de una futura Alemania unida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que Prusia, vencida por un ejército menor, rehízo su enseñanza como un ensayo militar de adoctrinamiento."
+      }
+     ]
+    },
+    {
+     "titulo": "La reforma de Humboldt",
+     "cuando": "1808 – 1819",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wilhelm von Humboldt dirigió desde finales de 1808 la sección de religión y educación del Ministerio del Interior, por poco tiempo. Propuso sustituir la variedad de centros religiosos, privados y municipales por tres niveles: escuela popular, instituto y universidad. Buscaba una formación general humanista, con las lenguas antiguas en el centro, y no solo súbditos útiles.\n\nEn 1810 se abrió la Universidad de Berlín y se exigió a los maestros un título del Estado; en 1812 el Abitur regía en todos los institutos y abría la universidad. El rendimiento pasaba a pesar más que la cuna para ser funcionario. El Estado controlaba las escuelas y los exámenes, aunque las iglesias siguieron inspeccionándolas."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién se benefició",
+     "cuando": "Siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La escuela elemental llegó a todos, pero el coste del instituto y la universidad separaba a las clases altas de las medias y bajas. El ascenso social que esperaban los reformadores fue mucho menor de lo previsto, y el ideal de estudio de las lenguas clásicas acabó aliado con las tendencias de la Restauración. El Estado ganó funcionarios seleccionados por examen y una enseñanza que difundía una identidad nacional; desde 1870 impuso el alto alemán frente a polacos, sorabos y daneses."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay lecturas según las cuales este modelo, junto al de los jesuitas, funcionó como una máquina que aplastó el pensamiento vitalista. Otras le reprochan que fomenta la competencia y frena la imaginación del niño."
+      }
+     ]
     },
     {
      "titulo": "Difusión y debate",
-     "nivel": "hecho",
-     "texto": "El modelo se extendió por Europa y a Estados Unidos, que adoptó algunos aspectos. Sus críticos sostienen que estaba pensado para la obediencia y el control social, una educación de fábrica."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, cuando Napoleón venció a Prusia con un ejército menor, Prusia rehízo su sistema educativo como un ensayo militar de adoctrinamiento que, junto al modelo jesuita, sería la «máquina de aplastar» que barrió el pensamiento vitalista."
+     "cuando": "1774 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Austria usó métodos prusianos desde 1774, y después lo tomaron como referencia países escandinavos, Japón y Estados Unidos, este en algunos aspectos. Se admiró su eficacia contra el analfabetismo. Sus críticos sostienen que se diseñó para la obediencia y el control social, una «educación de fábrica»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La relación entre la derrota y la reforma consta. La crítica de adoctrinamiento existe también fuera del autor. Pero la escuela obligatoria era anterior a Napoleón, la reforma de Humboldt se planteó como formación general con libertad académica y Fichte pedía alumnos capaces de usar su propia cabeza.\n\nEn lo leído no aparece nada sobre jesuitas ni sobre el vitalismo; no se ha comprobado la cifra de los ejércitos en Jena."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación entre la derrota y la reforma consta, pero la escuela obligatoria era anterior y el plan de Humboldt se planteó como formación general. Cuánto había de adoctrinamiento sigue en debate.\n\nNinguna fuente leída hoy atribuye el modelo a los jesuitas ni habla de un efecto sobre el vitalismo; tampoco se ha comprobado que el ejército francés de Jena fuera menor."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -42673,12 +42825,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Expedición de los Mil",
-      "url": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_de_los_Mil"
+      "url": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_de_los_Mil",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Expedition of the Thousand",
       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (it): Esercito delle Due Sicilie",
@@ -42706,34 +42859,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién la quiso",
-     "nivel": "hecho",
-     "texto": "Fue la única acción que decidieron juntos Mazzini, Garibaldi, Víctor Manuel II y Cavour, con fines distintos. Unos mil voluntarios salieron de Quarto, junto a Génova, y desembarcaron en Marsala el 11 de mayo de 1860. Antes habían ido a Sicilia agitadores como Rosolino Pilo y Francesco Crispi para ganar apoyos."
+     "titulo": "Antecedentes",
+     "cuando": "1859 – abril de 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1860 el reino de las Dos Sicilias, con un rey joven, Francisco II, estaba aislado: había roto el entendimiento con los británicos y no acudió a la guerra de Crimea. El Reino Unido apoyaba al Piamonte para frenar la influencia francesa. En Sicilia seguía vivo el recuerdo de la revolución de 1848. El 4 de abril estalló en Palermo la revuelta de la Gancia; Francesco Crispi, que la coordinaba desde fuera, convenció a Garibaldi con una versión, probablemente falseada, de un telegrama sobre su marcha."
+      }
+     ]
     },
     {
-     "titulo": "El desembarco y los barcos británicos",
-     "nivel": "hecho",
-     "texto": "Dos buques de la Marina británica en el puerto de Marsala, Argus e Intrepid, disuadieron a los barcos borbónicos de intervenir. El historiador Trevelyan sostiene que no hicieron nada, ni podían: tenían las calderas apagadas y parte de la tripulación en tierra. En Palermo los británicos negaron pólvora a Garibaldi."
+     "titulo": "Quién la quiso y quién pagó",
+     "cuando": "Marzo – mayo de 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue la única acción que decidieron juntos Mazzini, Garibaldi, Víctor Manuel II y Cavour, con fines distintos. Cavour la veía arriesgada, esperó y la ayudó con cautela. Rosolino Pilo, seguidor de Mazzini, fue antes a Sicilia y obtuvo el apoyo de familias principales y terratenientes; los barones pusieron a disposición sus cuadrillas, los picciotti. Según Wikipedia en español, Cavour invirtió unos dos millones de francos oro en la expedición."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fue Mazzini quien puso a Garibaldi al frente."
+      }
+     ]
     },
     {
-     "titulo": "Cómo ganaron con tan pocos",
-     "nivel": "hecho",
-     "texto": "En Calatafimi (15 de mayo) los Mil, con unos 500 insurgentes, se enfrentaron a unos 3.000 soldados. Una insurrección ayudó a tomar Palermo. Llegaron más de veinte expediciones con unos 21.000 voluntarios además de los primeros mil, y se sumaron sicilianos y calabreses.\n\nEl ejército borbónico tenía unos 90.000 soldados en activo y más de 50.000 de reserva, pero en el continente gran parte se disolvió o resistió poco. En el Volturno unos 50.000 borbónicos perdieron ante fuerzas de la mitad de tamaño. Gaeta cayó en febrero de 1861 ante el ejército sardo."
+     "titulo": "Marsala, Calatafimi y Palermo",
+     "cuando": "Mayo – junio de 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Unos mil voluntarios salieron de Quarto, junto a Génova, y desembarcaron en Marsala el 11 de mayo. La presencia de barcos de guerra británicos en el puerto se relaciona con que los borbónicos no intervinieran a tiempo, aunque la Marina británica mantuvo una neutralidad formal y en Palermo negó pólvora a Garibaldi. El 15 de mayo, en Calatafimi, los Mil y unos 500 insurgentes vencieron a unos 3000 soldados. Con una insurrección, Palermo cayó a finales de mayo, pese al bombardeo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores atribuyen el éxito a la ayuda de la Cosa Nostra y a dos buques británicos."
+      }
+     ]
     },
     {
-     "titulo": "La sospecha de soborno",
-     "nivel": "hecho",
-     "texto": "Algunas interpretaciones atribuyen victorias a oficiales borbónicos comprados; según el artículo, en realidad los generales estaban divididos. También hubo dinero y voluntarios llegados de Europa y América."
+     "titulo": "El continente y el Volturno",
+     "cuando": "Julio de 1860 – febrero de 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con refuerzos y voluntarios locales, el ejército de Garibaldi creció hasta unos 20.000 hombres frente a 80.000 borbónicos, muchas de cuyas unidades se deshicieron solas. Francisco II abandonó Nápoles el 6 de septiembre y Garibaldi entró al día siguiente. En el Volturno ganó por poco, y el ejército piamontés remató la campaña con el sitio de Gaeta, rendida en febrero de 1861. El plebiscito de octubre confirmó la anexión."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien no cree que mil hombres pudieran vencer a más de 120.000 y concluye que es un engaño."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera no cree que mil hombres vencieran a más de 120.000 y concluye que es un engaño. Jorge Guerra dice que Mazzini puso a Garibaldi al frente y que salió adelante por la ayuda de la Cosa Nostra y de dos buques británicos."
+     "titulo": "Dinero, tierra y sobornos",
+     "cuando": "1860 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La expedición obtuvo el apoyo de los grandes terratenientes a cambio de respetar sus propiedades, mientras muchos campesinos se sumaron esperando un reparto de tierras. En Bronte, en agosto, Nino Bixio reprimió con sangre una de sus revueltas.\n\nSobre los sobornos, Wikipedia en español afirma que Cavour destinó un millón de ducados, manejados por el almirante Persano, a comprar mandos borbónicos, y que Garibaldi tomó 5 millones del banco de Palermo para repartirlos entre sus hombres y oficiales pasados a su causa. El artículo en inglés sostiene que las derrotas se explican sobre todo por las rivalidades entre generales borbónicos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La objeción de Nocera tiene respuesta documentada: no fueron mil contra todo un ejército, porque los refuerzos superaron con mucho al contingente inicial y el ejército se deshizo. Los dos buques existieron; su efecto se discute.\n\nEn lo leído sobre la expedición no aparece la Cosa Nostra; sí contactos con familias influyentes sicilianas, sin que se las califique de mafiosas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No fueron mil contra todo un ejército: hubo refuerzos, sublevados locales y unidades que se disolvieron. Cuánto pesaron los sobornos y la ayuda británica sigue en discusión. En lo leído constan cuadrillas de los barones, pero no que se las identifique con la Cosa Nostra."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -47295,6 +47489,26 @@ window.CRONO = {
       "titulo": "Fortune: No one knows what Donald Trump did at Wharton",
       "url": "https://fortune.com/2015/08/14/donald-trump-wharton/",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Georgetown University",
+      "url": "https://en.wikipedia.org/wiki/Georgetown_University",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): History of Georgetown University",
+      "url": "https://en.wikipedia.org/wiki/History_of_Georgetown_University",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Walsh School of Foreign Service",
+      "url": "https://en.wikipedia.org/wiki/Walsh_School_of_Foreign_Service",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Donald Trump",
+      "url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -47313,6 +47527,79 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: las escuelas jesuitas de Maryland",
+     "cuando": "1634 – 1786",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los jesuitas llegaron en 1634 a la colonia de Maryland con la expedición financiada por Lord Baltimore y abrieron escuelas, que tras las leyes contra los católicos funcionaron a escondidas. John Carroll estudió en una de ellas, entró en la Compañía en 1753 y volvió a Maryland en 1774, tras su supresión. Trató con Benjamin Franklin, que en 1784 lo recomendó para encabezar la Iglesia católica en Estados Unidos. Desde 1783 reunió al clero local, en su mayoría antiguos jesuitas, que en 1786 acordó crear una escuela en Georgetown."
+      }
+     ]
+    },
+    {
+     "titulo": "Fundación y vuelta de los jesuitas",
+     "cuando": "1789 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de enero de 1789, fecha que se celebra como fundación, Carroll completó la compra del terreno. Las clases empezaron en enero de 1792. No se pensó solo para católicos: en sus primeros diez años casi una quinta parte del alumnado era protestante.\n\nPasó apuros de dinero y vivía de fondos privados y de tierras donadas a los jesuitas, algunas con trabajadores esclavizados. Desde 1805 varios antiguos jesuitas volvieron a la Compañía y esta se implicó en la escuela. El 1 de marzo de 1815 el presidente Madison firmó la primera carta federal concedida a una universidad. Es la institución católica de enseñanza superior más antigua del país."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: la venta de 1838 y la reconstrucción",
+     "cuando": "1838 – 1881",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1838 los jesuitas de Maryland vendieron 272 personas esclavizadas a plantaciones de Luisiana para poner fin a su propiedad y recaudar fondos; una pequeña parte pagó deudas de la ampliación del colegio y otra sirvió para fundar dos centros en Nueva York y Filadelfia. La guerra de Secesión vació las aulas y el ejército de la Unión ocupó edificios. Patrick Francis Healy, rector entre 1873 y 1881 y nacido legalmente esclavo, reformó los estudios y levantó el edificio que lleva su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "La escuela de diplomáticos y el poder",
+     "cuando": "1919 – 2000",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edmund A. Walsh, jesuita y diplomático, fundó en 1919 la Escuela de Servicio Exterior, seis años antes de que existiera el servicio exterior de Estados Unidos. Allí se graduó Bill Clinton en 1968. Entre los antiguos alumnos figuran dos exdirectores de la CIA, Robert Gates y George Tenet, este también profesor. En 1962 nació en la universidad el centro de estudios estratégicos CSIS, que Henry Kissinger usó como base tras dejar el Gobierno y del que la universidad se desligó en 1986. En 1975 el Centro de Estudios Árabes pidió fondos a Estados Unidos, Arabia Saudí, Omán, Libia y empresas con intereses en Oriente Próximo; el dinero libio y donaciones iraquíes se devolvieron."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según una afirmación recogida, en 1921 la universidad concedió a Foch un doctorado honorario en Derecho Civil y Canónico, y él dio las gracias a los jesuitas de Saint-Clément. No se ha comprobado en las fuentes leídas."
+      }
+     ]
+    },
+    {
+     "titulo": "Hoy: rectores, dinero extranjero y teorías",
+     "cuando": "2001 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John J. DeGioia, primer presidente laico, la dirigió de 2001 a 2024 y dejó el cargo tras un ictus. Joel Hellman, antes economista del Banco Mundial, es decano de la Escuela de Servicio Exterior desde 2015. Entre 1992 y 2025 la universidad recibió casi 1500 millones de dólares en contratos y donaciones extranjeras, 1100 de ellos de Catar, donde tiene campus. Es de las diez universidades de las que más empleados de la banca de Wall Street dicen proceder."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, junto con Fordham, es cantera de políticos y directivos de las grandes multinacionales y que de una de las dos salió Donald Trump. Otra afirmación la presenta como base estadounidense de la Orden de Malta, con su presidente como miembro secreto y la escuela diplomática como cuartel oculto."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Donald Trump estudió en Fordham desde 1964 y se graduó en 1968 en la escuela Wharton de la Universidad de Pensilvania; no pasó por Georgetown según su biografía leída."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los lazos con la diplomacia, la inteligencia y la banca están documentados a través de sus alumnos y profesores. En las fuentes leídas no hay nada que vincule la universidad ni a DeGioia con la Orden de Malta."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -48487,10 +48774,97 @@ window.CRONO = {
      {
       "titulo": "Encyclopaedia Britannica, 1.ª ed. (1771), vol. 3, entrada «Tartary» (transcripción)",
       "url": "https://jimclifford.ca/early_encyclopedia_britannica/articles/1771/eb_1st_1771_012376.html",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Tartary",
+      "url": "https://en.wikipedia.org/wiki/Tartary",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Tartaria",
+      "url": "https://es.wikipedia.org/wiki/Tartaria",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "El origen del nombre",
+     "cuando": "Siglos XIII – XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Tartaria» fue un nombre amplio que la literatura y la cartografía de Europa occidental dieron a gran parte de Asia, desde el mar Caspio y los Urales hasta el Pacífico, cuando los geógrafos europeos conocían muy poco de la región. Viene de los tártaros, y se aplicó a pueblos túrquicos y mongoles muy distintos. El uso arranca probablemente con la invasión mongola de Europa, y la «r» añadida recordaba al Tártaro, el infierno griego."
+      }
+     ]
+    },
+    {
+     "titulo": "Una Tartaria dividida según quién mandaba",
+     "cuando": "Siglos XVII – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al mejorar la geografía, los europeos la partieron con apellidos según el poder que gobernaba cada zona o su situación: Siberia era la Gran Tartaria o Tartaria rusa; el kanato de Crimea (1441 – 1783), la Pequeña Tartaria; Manchuria, la Tartaria china; y el Asia central occidental, la Tartaria independiente. Buena parte de los datos llegaba por misioneros jesuitas, viajeros y comerciantes."
+      }
+     ]
+    },
+    {
+     "titulo": "La Británica de 1771 y otras obras",
+     "cuando": "1771 – 1806",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera edición de la Enciclopedia Británica (1771) tiene una entrada «Tartary» de 77 palabras. La describe como un vasto país del norte de Asia que linda con Siberia al norte y al oeste, lo llama Gran Tartaria y enumera varios grupos tártaros: de Astracán, calmucos, mogoles, del Tíbet y otros. No habla de un Estado, ni de un gobierno ni de una capital. En 1806 el mapa del británico John Cary seguía mostrando Tartarias moscovita, china, oriental e independiente."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que esa edición no menciona el Imperio ruso y presenta la Gran Tartaria como un país que ocupaba casi toda Eurasia, con Siberia independiente y capital en Tobolsk, y que el volumen 3 de 1781 y el Diccionario Geográfico Universal de España (1795) también la recogen."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "En la entrada leída no aparecen Tobolsk ni una Siberia independiente; podrían estar en otras entradas, que no se han leído. Tampoco se ha comprobado el volumen de 1781 ni el diccionario de 1795."
+      }
+     ]
+    },
+    {
+     "titulo": "El nombre cae en desuso",
+     "cuando": "Siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los viajes de Meyendorff y Humboldt popularizaron «Asia Central», la expansión rusa extendió el nombre de Siberia y en Europa «Manchuria» había sustituido ya a la Tartaria china. A mediados de siglo el término estaba en declive y pasó a sonar legendario y a sinónimo de barbarie, una imagen que los rusos aprovecharon para justificar su avance hacia el este."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que desde entonces la Gran Tartaria fue borrada de la historia."
+      }
+     ]
+    },
+    {
+     "titulo": "La teoría del imperio oculto",
+     "cuando": "Siglos XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mala interpretación de Tartaria como un imperio aparte dio lugar a teorías sobre una civilización avanzada destruida y silenciada, que se consideran pseudohistoria porque ignoran la historia bien documentada de Asia. En el mundo postsoviético, con un componente nacionalista, se ha presentado como el nombre original de una antigua Rusia imperial ocultada por Occidente; Svetlana Gorshenina lo estudió en una monografía de 2014."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que mapas, banderas y nombres antiguos como este ayudan a recuperar un conocimiento ocultado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída documenta un Estado llamado Tartaria con esa extensión ni una decisión de borrarlo. Que los europeos usaran el nombre está comprobado; que detrás hubiera un imperio, no."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -55387,7 +55761,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Homeopatía",
       "url": "https://es.wikipedia.org/wiki/Homeopat%C3%ADa",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Homeopathy",
+      "url": "https://en.wikipedia.org/wiki/Homeopathy",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -55413,44 +55792,85 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "La idea y de dónde viene",
-     "nivel": "hecho",
-     "texto": "La homeopatía (del griego hómoios, «similar», y páthos, «dolencia») es un sistema de medicina alternativa que creó Samuel Hahnemann (1755-1843) en 1796. Se apoya en la doctrina de que «lo similar cura lo similar» (similia similibus curantur): una sustancia que causa los síntomas de una enfermedad en personas sanas curaría esos mismos síntomas en personas enfermas. El término «homeopatía» lo acuñó Hahnemann y se publicó por primera vez en 1807.\n\nLos propios homeópatas dicen que la idea viene de lejos: Hipócrates habría recetado hacia el 400 a. C. una dosis pequeña de raíz de mandrágora contra la manía, sabiendo que en dosis mayores la produce, y en el siglo XVI Paracelso declaró que en pequeñas dosis lo que enferma al hombre también lo cura. En tiempos de Hahnemann dominaba la llamada «medicina heroica», con sangrías, purgas y mezclas complejas como la triaca veneciana, de 64 sustancias, que incluía opio, mirra y carne de víbora, y que muchas veces empeoraba los síntomas y a veces mataba. Hahnemann rechazó todo eso como irracional y defendió medicamentos únicos, a dosis más pequeñas, y una visión inmaterial y vitalista de los seres vivos, con causas espirituales además de físicas."
+     "titulo": "Antecedentes: la medicina que combatía",
+     "cuando": "c. 400 a. C. – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los homeópatas afirman que la idea viene de lejos: Hipócrates habría recetado hacia el 400 a. C. una dosis pequeña de mandrágora contra la manía, sabiendo que en dosis mayores la produce, y en el siglo XVI Paracelso declaró que en pequeñas dosis lo que enferma al hombre también lo cura.\n\nA finales del siglo XVIII dominaba la llamada «medicina heroica»: sangrías, purgas y mezclas complejas como la triaca veneciana, de 64 sustancias. A menudo empeoraba al enfermo y a veces lo mataba."
+      }
+     ]
     },
     {
-     "titulo": "La quina y las «comprobaciones»",
-     "nivel": "hecho",
-     "texto": "Según la historia que cuenta el propio Hahnemann, concibió la homeopatía mientras traducía al alemán un tratado del médico escocés William Cullen. Dudaba de la explicación de Cullen sobre el uso de la quina contra la malaria y, para ver qué pasaba, ingirió corteza de quina: tuvo fiebre, escalofríos y dolor articular, síntomas parecidos a los de la malaria. De ahí dedujo que todo medicamento eficaz produce en una persona sana los síntomas de la enfermedad que cura. Un informe publicado en 1861 por Oliver Wendell Holmes, que repitió la prueba con corteza de quina, no logró reproducir los síntomas que declaró Hahnemann. Y la ciencia posterior mostró que la quina cura la malaria porque contiene quinina, que mata al parásito (Plasmodium falciparum), por un mecanismo que no tiene relación con los síntomas del cinconismo. La «ley de los similares» es, pues, un postulado y no una ley científica.\n\nHahnemann empezó entonces a examinar qué efectos producía cada sustancia en el hombre: lo que se llamó la «comprobación homeopática», en la que los sujetos anotaban todos sus síntomas. Publicó una primera colección de comprobaciones en 1805 y una segunda, con 65 remedios, en su «Materia Medica Pura» (1810). Ese año publicó también el «Organon del arte de curar», con el resumen de su sistema; la sexta edición, que escribió en 1842 y se publicó póstumamente en 1921, aún la usan los homeópatas actuales."
-    },
-    {
-     "titulo": "Miasmas y fuerza vital",
-     "nivel": "hecho",
-     "texto": "En el «Organon» Hahnemann introdujo los «miasmas» como principios infecciosos que estarían debajo de las enfermedades crónicas. Pensaba que la exposición inicial a un miasma causa síntomas locales, como enfermedades de la piel o venéreas, y que si esos síntomas se suprimen con medicación, la causa se interna y se manifiesta después como enfermedad de órganos internos. De ahí que la homeopatía considere ineficaz tratar una enfermedad solo aliviando sus síntomas: las enfermedades se rastrearían hasta una tendencia latente y crónica, y solo se corregirían quitando la perturbación interior de la fuerza vital.\n\nPostuló al principio tres miasmas, y el principal era la psora («picazón», en griego), ligada a cualquier enfermedad cutánea con picor, que según él venía de la supresión de la sarna y estaba en la base de muchas otras, como la epilepsia, el cáncer, la ictericia, la sordera y las cataratas. Después se han propuesto otros, como el miasma tuberculoso o el del cáncer. Hahnemann rechazó que una enfermedad sea una entidad independiente que invade, e insistió en que siempre forma parte del «organismo completo»; acuñó la expresión «medicina alopática», que se usó con intención despectiva para la medicina occidental tradicional. La teoría de los miasmas sigue discutida dentro de la propia homeopatía y se la ha criticado como una explicación inventada para proteger el sistema de los fracasos terapéuticos."
+     "titulo": "Hahnemann y su sistema",
+     "cuando": "1796 – 1843",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Samuel Hahnemann (1755-1843) creó la homeopatía en 1796. Traduciendo un tratado del médico escocés William Cullen dudó de su explicación sobre la quina contra la malaria, tomó la corteza y notó fiebre, escalofríos y dolor articular. Dedujo que un medicamento cura en el enfermo lo que provoca en el sano: «lo similar cura lo similar». Oliver Wendell Holmes repitió la prueba y no logró esos síntomas (informe de 1861), y después se supo que la quina cura porque su quinina mata al parásito.\n\nHahnemann anotó los efectos de muchas sustancias en personas sanas (las «comprobaciones»), publicó su «Organon del arte de curar» en 1810 y atribuyó las enfermedades crónicas a «miasmas» que perturban la fuerza vital. Tenía una visión vitalista de los seres vivos, con causas espirituales además de físicas. La sexta edición del «Organon», escrita en 1842 y publicada en 1921, todavía se usa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Hahnemann como heredero de la medicina vitalista y sostiene además que tenía una obra espagírica y alquímica secreta."
+      }
+     ]
     },
     {
      "titulo": "Cómo se prepara un remedio",
-     "nivel": "hecho",
-     "texto": "Para producir los remedios se usa un proceso llamado dinamización o potenciación: la sustancia se diluye en alcohol o agua destilada y se agita enérgicamente, con diez golpes duros contra un cuerpo elástico (tradicionalmente un libro encuadernado en cuero; Hahnemann encargó a un artesano una tabla para golpear forrada de cuero y rellena de crin). Esa agitación se llama sucusión, y Hahnemann creía que activaba la «energía vital» de la sustancia. Los sólidos insolubles, como el granito o el platino, se diluyen triturándolos con lactosa. Hahnemann veía que las dosis sin diluir intensificaban los síntomas y a veces causaban reacciones tóxicas peligrosas, y por eso defendió las diluciones extremas.\n\nHay tres escalas. La centesimal o «C», que creó Hahnemann y prefirió casi toda la vida, diluye por un factor de 100 en cada etapa: 2C deja una parte de la sustancia por cada 10.000 de solución, y 6C es un factor de 10⁻¹², una parte en un billón. La decimal, «X» o «D», diluye por 10 en cada etapa. Una solución más diluida se considera más potente y de acción más profunda. Hahnemann defendía 30C para la mayoría de los casos, un factor de 10⁻⁶⁰. En su tiempo era razonable suponer que las sustancias podían diluirse sin límite, porque átomo y molécula se empezaban a conocer; hoy se sabe que la mayor dilución en la que es razonablemente probable que quede al menos una molécula de la original es de 10⁻²⁴, es decir 12C.\n\nLas analogías dan idea de la escala. 12C equivale aproximadamente a una pizca de sal en los océanos Atlántico norte y sur juntos, y un tercio de una gota diluida en todas las aguas de la Tierra daría una concentración de unos 13C. Un remedio muy vendido contra la gripe, Oscillococcinum, es una dilución 200C de hígado de pato; como hay unos 10⁸⁰ átomos en el universo observable, una molécula repartida en todo el universo correspondería a unos 40C, y el producto requeriría 10³²⁰ universos más para conservar una sola molécula. Por eso las diluciones altas se consideran el aspecto más inverosímil de la homeopatía, aunque no todos los homeópatas las defienden: los primeros eran médicos y solían usar 3X o 6X, y rara vez pasaban de 12X. El reparto entre bajas y altas era también ideológico: quienes preferían las bajas daban peso a la patología y a la medicina convencional; quienes preferían las altas, a la fuerza vital, los miasmas y una lectura espiritual de la enfermedad."
+     "cuando": "Método fijado por Hahnemann",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La sustancia se diluye en alcohol o agua destilada y se golpea con fuerza contra un cuerpo elástico, por lo común un libro encuadernado en cuero. En la escala centesimal cada paso diluye cien veces. Hahnemann defendía 30C para la mayoría de los casos. Más allá de 12C ya no es razonable esperar que quede una sola molécula de la sustancia original. Quienes practican la homeopatía no han coincidido siempre: los primeros médicos homeópatas solían usar diluciones bajas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores entienden que lo esencial no son las pastillas sino la dinamización del agua, que estaría también en los preparados de la agricultura biodinámica y en la homeopatía aplicada a las plantas del matrimonio Kolisko.\n\nOtros explican el efecto diciendo que el agua memoriza información de campos de torsión, y se apoyan en Dankachov y Benveniste. En esa línea, la radiónica de Malcolm Rae prescindiría de la sustancia y prepararía remedios con tarjetas que llevan patrones de forma y color."
+      }
+     ]
     },
     {
-     "titulo": "Siglo XIX: auge y críticas",
-     "nivel": "hecho",
-     "texto": "La homeopatía llegó a su mayor popularidad en el siglo XIX. Hans Birch Gram, alumno de Hahnemann, la introdujo en Estados Unidos en 1825; la primera escuela homeopática se abrió allí en 1835 y la primera asociación médica nacional del país, el American Institute of Homeopathy, se fundó en 1844. En 1900 había 22 escuelas homeopáticas y 15.000 practicantes solo en Estados Unidos. Una razón del auge fue su aparente éxito en las epidemias: en las de cólera del siglo XIX, las tasas de letalidad eran a menudo menores en los hospitales homeopáticos que en los convencionales, donde el tratamiento dominante era a menudo dañino. Como los remedios homeopáticos, aunque ineficaces, casi seguro no hacían daño, quienes los usaban tenían menos probabilidad de morir por el tratamiento. Es posible que el éxito relativo de la homeopatía contribuyera a abandonar la sangría y la purga y empezara así el camino hacia una medicina más eficaz y científica.\n\nDesde el principio, sin embargo, la comunidad científica la criticó. Sir John Forbes, médico de la reina Victoria, dijo en 1843 que las dosis extremadamente pequeñas se ridiculizaban a menudo como inútiles, «un atentado a la razón humana». James Young Simpson afirmó en 1853 que ningún veneno, por fuerte que fuera, en su milmillonésima o quintillonésima parte podría afectar a un hombre ni dañar a una mosca. Oliver Wendell Holmes publicó en 1842 «La homeopatía y sus engaños afines». En 1867 miembros de la Sociedad Francesa de Homeopatía notaron que algunos de los líderes europeos habían dejado de defender las dosis infinitesimales. La última escuela estadounidense dedicada solo a la homeopatía cerró en 1920."
+     "titulo": "Auge y críticas",
+     "cuando": "1825 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hans Birch Gram, alumno de Hahnemann, la llevó a Estados Unidos en 1825; en 1900 había allí 22 escuelas homeopáticas y 15.000 practicantes. En las epidemias de cólera los hospitales homeopáticos tenían a menudo menos muertes que los convencionales, cuyo tratamiento solía ser dañino: un remedio inerte al menos no hacía daño.\n\nLa crítica fue temprana: Oliver Wendell Holmes publicó en 1842 «La homeopatía y sus engaños afines», John Forbes, médico de la reina Victoria, la ridiculizó en 1843 y James Young Simpson en 1853. La última escuela estadounidense dedicada solo a ella cerró en 1920."
+      }
+     ]
     },
     {
-     "titulo": "Siglo XX y las evaluaciones oficiales",
-     "nivel": "hecho",
-     "texto": "Según Paul Ulrich Unschuld, el régimen nazi estaba fascinado con la homeopatía y gastó grandes sumas en investigar sus mecanismos sin resultado positivo; en Estados Unidos no volvió a echar raíces, pero se mantuvo más arraigada en el pensamiento europeo. La Ley de alimentos, medicamentos y cosméticos de 1938, propuesta por el senador y médico homeópata Royal Copeland, reconoció los remedios homeopáticos como medicamentos. En los años 50 quedaban solo 75 practicantes exclusivos en el país, pero en la segunda mitad de los 70 resurgió y las ventas de algunas compañías se multiplicaron por diez. Algunos homeópatas lo atribuyen al griego George Vithoulkas; Ernst y Singh lo asocian con el movimiento New Age; Bruce Hood apunta a las consultas largas y a la preferencia irracional por lo «natural».\n\nLa evaluación oficial ha sido sistemática. La ficha recoge que en 2015 el NHMRC australiano revisó 57 revisiones sistemáticas (176 estudios) y concluyó que no hay ninguna enfermedad para la que haya pruebas fiables de que funcione, lo mismo que dijo en 2010 el comité de Ciencia y Tecnología de la Cámara de los Comunes británica. También la Oficina Federal de Salud Pública de Suiza la evaluó, y los tres desaconsejaron seguir financiándola. El Servicio Nacional de Salud británico cesó la financiación de productos homeopáticos en noviembre de 2017, por considerarla un mal uso de recursos. La Organización Mundial de la Salud ha alertado contra su empleo para enfermedades graves, como el sida o la malaria. Wikipedia la califica de pseudociencia; algunos ensayos clínicos dan resultados positivos, pero las revisiones sistemáticas los atribuyen al azar, a métodos defectuosos y a sesgos."
+     "titulo": "Seguir el dinero: ley, mercado y regreso",
+     "cuando": "1938 – años 70",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ley estadounidense de alimentos, medicamentos y cosméticos de 1938, impulsada por el senador Royal Copeland, que era médico homeópata, reconoció los remedios homeopáticos como medicamentos. El régimen nazi gastó mucho dinero en investigar la homeopatía sin resultado positivo.\n\nEn los años cincuenta quedaban 75 homeópatas exclusivos en Estados Unidos. En los setenta resurgió y las ventas de algunas compañías se multiplicaron por diez. Unos lo atribuyen al griego George Vithoulkas; Ernst y Singh, a la New Age. El mayor fabricante mundial de medicamentos alternativos, Boiron, tiene su sede en Francia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha defendido que, si bastara con programar agua con la frecuencia de un medicamento, esa técnica acabaría no solo con la industria farmacéutica sino también con la homeopática."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Artur Sala presenta a Hahnemann como heredero de la medicina vitalista y menciona que tenía una obra espagírica y alquímica secreta. Entiende la homeopatía más allá de las pastillas: sería la dinamización del agua, la misma que estaría en el origen de los preparados de la agricultura biodinámica, y menciona la agrohomeopatía del matrimonio Kolisko. Concluye que una tecnología de ese tipo acabaría no solo con la industria farmacéutica sino con la homeopática, porque bastaría programar agua con la frecuencia del medicamento.\n\nNacho López Cabanas explica la homeopatía porque el agua memorizaría información de campos de torsión (cita a Dankachov y a Benveniste) y añade la radiónica de Malcolm Rae, que llevaría el principio más lejos, con medicamentos homeopáticos sin sustancia, usando tarjetas con patrones de forma y color. La radiónica, por cierto, la critican como infundada los propios homeópatas clásicos, que dicen que roza la magia y la superstición.\n\nSon tesis con su nombre. La parte del agua se desarrolla en la ficha `memoria-del-agua`."
+     "titulo": "Las evaluaciones oficiales",
+     "cuando": "2005 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El comité de Ciencia y Tecnología de los Comunes británicos (2010), la sanidad suiza y el NHMRC australiano (2015, 57 revisiones sistemáticas con 176 estudios) no hallaron pruebas fiables de que funcione para ninguna enfermedad. Algunos ensayos dan resultados positivos, que las revisiones atribuyen al azar, a malos métodos y a sesgos. La Organización Mundial de la Salud advirtió contra usarla en enfermedades graves.\n\nEl servicio de salud británico dejó de pagarla en 2017 y Francia retiró el reembolso en 2021. Suiza la sacó de la cobertura en 2005, pero tras un referéndum en 2009 volvió a incluirla a prueba."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay dos cosas que se pueden separar. Que los estudios a gran escala no encuentren efecto superior al placebo es un resultado repetido y recogido por organismos oficiales, y que las diluciones altas no dejan ni una molécula es una cuenta. Lo que queda abierto no es si la homeopatía cura, sino si el agua guarda alguna huella de la sustancia que ha contenido, que es la hipótesis de los autores de esta ficha. La física oficial la rechaza y los experimentos a favor no se han replicado de forma aceptada, pero la ficha de la memoria del agua los recoge con su discusión.\n\nTambién queda sin cerrar el dato histórico del siglo XIX: las fuentes dicen que los resultados en las epidemias pudieron deberse a que los remedios no dañaban frente a una medicina que sí dañaba, pero no hay un estudio que lo cuantifique. La posición de Nexus es dejarlo como lo que es, una explicación plausible no demostrada: es una hipótesis de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que los estudios grandes no vean efecto superior al placebo es un resultado repetido. Que el agua guarde una huella de lo que contuvo es la hipótesis que sostiene las lecturas minoritarias; la física aceptada la rechaza y ninguna fuente leída hoy la confirma.\n\nTampoco está medido cuánto de la ventaja en las epidemias del siglo XIX se debió a que la medicina de entonces dañaba."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -56605,12 +57025,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Iluminados de Baviera",
       "url": "https://es.wikipedia.org/wiki/Iluminados_de_Baviera",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Illuminati",
       "url": "https://en.wikipedia.org/wiki/Illuminati",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Britannica: Adam Weishaupt",
@@ -56638,34 +57058,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo surgieron",
-     "nivel": "hecho",
-     "texto": "Adam Weishaupt, profesor de derecho canónico en Ingolstadt, fundó el 1 de mayo de 1776, con dos alumnos, una asociación que pasó a llamarse Orden de los Iluminados. La universidad seguía dominada por antiguos jesuitas, orden suprimida tres años antes, y Weishaupt, partidario de la Ilustración, quería dar a sus estudiantes acceso a literatura crítica con la Iglesia. Era al principio un círculo de lectura anticlerical de no más de veinte miembros.\n\nSu organización tomó como modelo, en parte, la de la Compañía de Jesús.\n\nSobre su relación con la Compañía, Britannica llama a Weishaupt antiguo jesuita; otras fuentes precisan que fue alumno de los jesuitas y el único profesor laico de su facultad, no sacerdote."
+     "titulo": "Antecedentes: una universidad con peso jesuita",
+     "cuando": "1773 – 1776",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clemente XIV suprimió la Compañía de Jesús en 1773. En la universidad de Ingolstadt, en Baviera, los antiguos jesuitas conservaban sin embargo la bolsa y parte del poder, y trataban de frustrar y desacreditar al personal no clerical. Ese año Adam Weishaupt (1748 – 1830), antiguo alumno de los jesuitas, obtuvo la cátedra de Derecho canónico; era el único profesor no clérigo de su institución y se volvió hondamente anticlerical. No era por tanto sacerdote."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien hace remontar la orden a los alumbrados españoles, muy anteriores."
+      }
+     ]
     },
     {
-     "titulo": "Expansión y disputas",
-     "nivel": "hecho",
-     "texto": "Adolph Knigge, reclutado en 1780, rediseñó los grados y orientó la orden hacia la masonería. En el convento masónico de Wilhelmsbad (1782) los Iluminados ganaron adeptos. A finales de 1784 había unos 650 miembros comprobables, con núcleos en Alemania, Austria y otros lugares.\n\nWeishaupt y Knigge chocaron por el poder y por los rituales, y Knigge se marchó en julio de 1784."
+     "titulo": "La fundación",
+     "cuando": "1776 – 1779",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de mayo de 1776 Weishaupt fundó con unos pocos alumnos la Asociación de los Perfectibilistas, con el mochuelo de Atenea como símbolo y alias para los miembros. Quería dar a sus estudiantes acceso a la literatura crítica con la Iglesia y protegerlos de las intrigas jesuíticas. En 1778 pasó a llamarse Orden de los Iluminados.\n\nSus fines declarados eran oponerse a la superstición, a la influencia religiosa en la vida pública y a los abusos de poder. Usaba grados, secreto y vigilancia mutua, con un modelo de organización influido por la Compañía de Jesús. Se buscaban candidatos ricos, dóciles y jóvenes; quedaban excluidos judíos, mujeres y monjes. En 1779 sus miembros ya controlaban una logia masónica en Múnich."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en subrayar que nació tres años después de la supresión y sostienen que con ella los jesuitas continuaron su labor por otro camino."
+      }
+     ]
     },
     {
-     "titulo": "Prohibición",
-     "nivel": "hecho",
-     "texto": "Las indiscreciones de sus propios miembros y su presencia en cargos públicos de Baviera levantaron alarma. El elector Carlos Teodoro prohibió las sociedades secretas; el edicto del 2 de marzo de 1785 parece haber sido el golpe definitivo. El gobierno incautó documentos en 1786 y 1787 y los publicó."
+     "titulo": "La expansión dentro de la masonería",
+     "cuando": "1780 – 1784",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Adolph Knigge, reclutado en 1780, descubrió que los grados superiores y la antigüedad de la orden eran una ficción de Weishaupt, y redactó él los grados con estructura masónica. En el convento de Wilhelmsbad (1782) ganó adeptos y atrajo a príncipes; entraron Goethe, Herder y los duques de Gotha y Weimar, algunos para investigarla. La meta declarada era ocupar puestos clave del Estado sin recurrir a la revolución. A finales de 1784 había unos 650 miembros comprobables. Knigge y Weishaupt chocaron por el poder y Knigge se marchó en julio de 1784."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que, tras las grandes logias creadas en Inglaterra, Irlanda, Francia, Escocia y Prusia entre 1717 y 1737, la orden se fundó para infiltrar y controlar las demás órdenes masónicas, y llama a su fundador sacerdote jesuita."
+      }
+     ]
+    },
+    {
+     "titulo": "Prohibición y disolución",
+     "cuando": "1784 – 1790",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las disputas internas atrajeron la atención de las autoridades. El elector Carlos Teodoro prohibió en junio de 1784 las sociedades no autorizadas, y el 2 de marzo de 1785 un edicto nombró a Iluminados y francmasones como traidores y enemigos de la religión. Pío VI declaró la pertenencia incompatible con la fe católica. Hubo registros, pérdida de cargos y destierros, pero nadie fue encarcelado. Weishaupt acabó en Gotha. En 1787 se endureció la prohibición, y un intento de Bode de mantenerla viva se abandonó en 1790. Los investigadores coinciden en que el desmantelamiento fue completo."
+      }
+     ]
     },
     {
      "titulo": "La leyenda posterior",
-     "nivel": "hecho",
-     "texto": "En 1797-1798 Augustin Barruel, jesuita exiliado de Francia, y John Robison difundieron que la orden había sobrevivido y estaba detrás de la Revolución francesa. Barruel extendió la acusación a un complot que incluía a los judíos. La versión española concluye que, como la orden no sobrevivió a la supresión, ese papel de conspiradores es invención de esos autores."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la orden se creó tres años después de la supresión de los jesuitas, deriva de los alumbrados españoles y fue la forma en que los jesuitas continuaron su labor.\n\nSegún Rubén Avilés, tras las grandes logias de 1717 a 1737, el «sacerdote jesuita» Weishaupt los fundó para infiltrar y controlar las demás órdenes masónicas."
+     "cuando": "1797 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Augustin Barruel, jesuita exiliado, y John Robison difundieron que la orden había sobrevivido y estaba detrás de la Revolución francesa. Como no sobrevivió a la supresión, ese papel se considera invención suya. De ahí derivan teorías de conspiración que atribuyen a unos supuestos Illuminati el control del mundo, sin vínculos demostrados con la orden original."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha coincide y hay un parecido de organización con la Compañía, pero las fuentes leídas presentan una orden nacida contra la influencia jesuita, no al servicio de ella. En lo leído no consta que derive de los alumbrados.\n\nLectura de trabajo de Nexus: que un jesuita (Barruel) fuera uno de los grandes difusores de la conspiración iluminada es un dato que conviene poner al lado de la tesis; no la confirma ni la descarta.\n\nWeishaupt no fue sacerdote jesuita según las fuentes leídas. Que la orden buscara peso dentro de la masonería sí aparece; el control del resto de órdenes, no."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha coincide y el parecido de organización existe, pero lo leído presenta una orden nacida contra la influencia jesuita, no a su servicio. No consta que derive de los alumbrados. Que buscó peso dentro de la masonería está documentado; que controlara las demás órdenes, no. Que un jesuita fuera gran difusor de la leyenda es un dato a tener presente, que no confirma ni descarta ninguna lectura."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -75442,12 +75903,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): El origen de las especies",
       "url": "https://es.wikipedia.org/wiki/El_origen_de_las_especies",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Época victoriana",
       "url": "https://es.wikipedia.org/wiki/%C3%89poca_victoriana",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): On the Origin of Species",
+      "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -75467,6 +75933,79 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "Antes de 1831",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de que las especies cambian no nació con este libro: circulaban las propuestas de Lamarck, y en Inglaterra pesaba la teología natural de William Paley, que veía en la adaptación la prueba de un diseño del Creador. Los naturalistas de Oxford y Cambridge eran clérigos anglicanos. El propio Darwin reconoció en ediciones posteriores que Patrick Matthew, en 1831, y William Charles Wells, en 1813, se habían anticipado a la selección natural."
+      }
+     ]
+    },
+    {
+     "titulo": "Del Beagle a la teoría",
+     "cuando": "1831 – 1856",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Darwin, nieto del médico Erasmus Darwin y del industrial Josiah Wedgwood, embarcó en 1831 en el Beagle como naturalista. En 1838 leyó el ensayo de Malthus sobre la población y relacionó la lucha por la existencia con la variación. Después dedicó ocho años a estudiar los percebes, crió palomas e hizo experimentos de dispersión de semillas. En 1844 el libro anónimo «Vestiges», de Robert Chambers, había popularizado la transmutación de las especies."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como un aficionado que pasaba por allí, sobrino de Herbert Spencer. Lo segundo no es cierto: no había ese parentesco y Spencer era once años menor. Tampoco la idea de aficionado casa con la reputación científica que Darwin ya tenía cuando publicó."
+      }
+     ]
+    },
+    {
+     "titulo": "La carta de Wallace",
+     "cuando": "1855 – 1858",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alfred Russel Wallace publicó en 1855 un artículo sobre la aparición de especies, y Charles Lyell urgió a Darwin a publicar para asegurarse la prioridad. El 18 de junio de 1858 Darwin recibió desde las Molucas un texto de Wallace con un mecanismo parecido al suyo. Lyell y Joseph Hooker organizaron una presentación conjunta en la Sociedad Linneana, leída el 1 de julio de 1858."
+      }
+     ]
+    },
+    {
+     "titulo": "El libro y el negocio",
+     "cuando": "1859 – 1872",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El editor John Murray aceptó la obra sin ver el manuscrito y ofreció a Darwin dos tercios de los beneficios. Salió el 24 de noviembre de 1859, a quince chelines, con una tirada de 1250 ejemplares que se agotó al ofrecerse a los libreros; la biblioteca circulante de Mudie se quedó con 500. Darwin cobró 180 libras por la primera edición y, hasta su muerte en 1882, casi 3000 en total.\n\nEl título completo hablaba de la preservación de las «razas favorecidas» en la lucha por la vida; Darwin usaba «razas» como sinónimo de variedades. En 1872 la sexta edición, abaratada a la mitad para llegar a obreros, acortó el título. En la quinta había adoptado la expresión de Spencer «supervivencia del más apto»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha dicho que las primeras ediciones llevaban en el título la supremacía de unas especies sobre otras y que hablaban de los científicos en tercera persona, como quien no es uno de ellos."
+      }
+     ]
+    },
+    {
+     "titulo": "Recepción y uso político",
+     "cuando": "1860 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El debate sirvió a Thomas Huxley y a sus compañeros del X Club en su campaña para secularizar la ciencia. Huxley defendió a Darwin, aunque dudaba del gradualismo y pedía pruebas experimentales de la selección natural. Richard Owen, el anatomista más destacado del país, atacó con dureza. Hubo clérigos anglicanos, como Charles Kingsley, que vieron en la selección un instrumento de Dios. La obra se tradujo mucho en vida de Darwin, a veces con añadidos de los traductores. En dos décadas se aceptaba ampliamente la evolución, pero la selección natural tardó mucho más en imponerse.\n\nSpencer usó la analogía contra la intervención del Estado en favor de los pobres; Wallace sostuvo lo contrario. Otros la aplicaron a la competencia entre naciones y razas para justificar el imperialismo europeo. Darwin se opuso a que sus ideas justificaran la agresión militar o los negocios sin escrúpulos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura atribuye el éxito del libro a Huxley, y añade que es la única obra traducida a todos los idiomas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Huxley fue un apoyo decisivo, pero las fuentes leídas no permiten atribuirle a él solo el éxito: el libro se agotó antes de que hubiera debate. Ninguna de ellas respalda que se haya traducido a todos los idiomas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -80270,16 +80809,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Rothschild loans to the Holy See",
       "url": "https://en.wikipedia.org/wiki/Rothschild_loans_to_the_Holy_See",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Rothschild banking family of Naples",
-      "url": "https://en.wikipedia.org/wiki/Rothschild_banking_family_of_Naples"
+      "url": "https://en.wikipedia.org/wiki/Rothschild_banking_family_of_Naples",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (it): Banca del Fucino",
       "url": "https://it.wikipedia.org/wiki/Banca_del_Fucino",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -80296,29 +80836,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Por qué pidió dinero el papado",
-     "nivel": "hecho",
-     "texto": "El Congreso de Viena devolvió al papa sus Estados, pero sus finanzas empeoraron en los años siguientes. Gregorio XVI fue elegido en 1831. Los Rothschild tenían crédito entre los conservadores por haber ayudado a sanear las finanzas austriacas y por sostener a los Borbones de Nápoles frente a dos revoluciones. Austria y Francia presionaron para que prestaran a Roma."
+     "titulo": "Antecedentes: un papado sin dinero",
+     "cuando": "1815 – 1831",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Congreso de Viena devolvió al papa sus Estados, pero en los años siguientes las finanzas de la Santa Sede empeoraron. En 1831 fue elegido Gregorio XVI. Los Rothschild, banqueros judíos de Fráncfort repartidos por varias capitales, tenían crédito entre los conservadores: habían ayudado a sanear las finanzas austriacas y a financiar la represión de dos revoluciones contra los Borbones de Nápoles.\n\nJames y Carl Rothschild desconfiaron al principio, pero Austria, con Metternich, y Francia presionaron para que hubiera préstamo."
+      }
+     ]
     },
     {
      "titulo": "El contrato",
-     "nivel": "hecho",
-     "texto": "Hubo resistencias en el gobierno romano. Alessandro Torlonia, por la Santa Sede, negoció directamente con James de Rothschild y se firmó el 30 de noviembre de 1831. El préstamo, de 400.000 libras, entró en vigor en 1832.\n\nJames pasó a ser banquero oficial del papado. Su hermano Carl, de la casa de Nápoles, visitó al papa en enero de 1832 y recibió una condecoración; que se le dispensara de besar los pies del papa escandalizó a críticos católicos."
+     "cuando": "noviembre de 1831 – 1832",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pese a resistencias en el gobierno romano, Alessandro Torlonia, en nombre de la Santa Sede, negoció directamente con James Rothschild, y el acuerdo se firmó el 30 de noviembre de 1831. El préstamo, de 400 000 libras al 5 %, entró en vigor en 1832.\n\nJames pasó a ser banquero oficial del papado. Carl, que dirigía la casa de Nápoles, visitó al papa en enero de 1832 y recibió una condecoración; se le permitió besarle el anillo en lugar de los pies."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fueron los Torlonia quienes negociaron los préstamos de los Rothschild al Vaticano, y quien recuerda que aquel dinero no fue solo de los Rothschild, sino también de los Torlonia. Lo leído confirma a Torlonia como negociador por la Santa Sede, no como prestamista."
+      }
+     ]
     },
     {
-     "titulo": "Reacciones y continuidad",
-     "nivel": "hecho",
-     "texto": "El acuerdo recibió críticas duras en el mundo cristiano, casi todas centradas en que los banqueros eran judíos. La casa de Nápoles prestó a los Estados Pontificios, a Nápoles, a Parma y a Toscana. Hubo un segundo préstamo a comienzos de la década de 1850, bajo Pío IX, tras la caída de la República Romana. Otros banqueros de París intentaron competir por el negocio.\n\nLa casa de Nápoles empezó a apagarse en la década de 1830 con el cambio en la forma de emitir deuda, y la entrada de Garibaldi en Nápoles en 1860 marcó su final."
+     "titulo": "Quién ganaba: reacciones y condiciones",
+     "cuando": "1832 – principios de la década de 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El acuerdo recibió críticas duras en el mundo cristiano, casi todas centradas en que los banqueros eran judíos. El contrato llevaba una cláusula secreta: Roma no podía pedir otro préstamo sin avisar antes a los Rothschild y darles preferencia a igualdad de condiciones. Cuando en 1834 el nuevo tesorero, el cardenal Tosti, buscó mejores condiciones con seis bancos de París, Carl sacó el contrato, y al final rivales y Rothschild entraron juntos en el nuevo préstamo.\n\nA través de Metternich, los Rothschild pidieron además al papa concesiones para los judíos de sus Estados. Hubo otro préstamo a comienzos de la década de 1850, bajo Pío IX, tras la caída de la República Romana."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los Torlonia negociaron los préstamos de los Rothschild al Vaticano desde 1832; desde entonces los Rothschild protegerían a los Torlonia, y en 2018 la Banca del Fucino volvió a trabajar con ellos.\n\nJorge Guerra recuerda que los préstamos no fueron solo de los Rothschild sino también de los Torlonia."
+     "titulo": "Qué vino después",
+     "cuando": "1830 – 1863",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La casa de Nápoles prestó a los Estados Pontificios, a los reyes de Nápoles, a Parma y a Toscana, pero desde la década de 1830 el cambio en la forma de emitir deuda frenó su negocio. Garibaldi tomó Nápoles en 1860 y la casa cerró en 1863."
+      }
+     ]
+    },
+    {
+     "titulo": "Torlonia y Rothschild, de nuevo",
+     "cuando": "1923 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Torlonia fundaron la Banca del Fucino en 1923. En 2018, necesitada de capital, la entidad encargó a un asesor, Rothschild, que le buscara un socio; este propuso a Barents Reinsurance, las negociaciones se rompieron en octubre y el banco acabó integrándose con Igea Banca."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que desde 1832 los Rothschild, a quienes una enciclopedia judía llamó «guardianes del tesoro papal», habrían protegido a los Torlonia, y que la prueba es que la Banca del Fucino volvió a trabajar con ellos en 2018."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La mediación de Torlonia en 1831 consta. En lo leído no aparece una protección de una familia sobre la otra.\n\nSobre 2018: la Wikipedia en italiano recoge que un asesor, Rothschild, propuso en marzo de ese año un socio para el banco; no precisa qué sociedad ni consta que sea la relación que describe el autor.\n\nLectura de trabajo de Nexus: al seguir el dinero, el préstamo une a los banqueros con las potencias que sostenían el orden de Viena."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La mediación de Torlonia en 1831 consta. No aparece en lo leído ninguna protección de una familia sobre la otra: el encargo de 2018 es un asesoramiento puntual. Tampoco se ha visto cuánto ganaron los banqueros con la operación."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -84653,12 +85235,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Reino de las Dos Sicilias",
-      "url": "https://es.wikipedia.org/wiki/Reino_de_las_Dos_Sicilias"
+      "url": "https://es.wikipedia.org/wiki/Reino_de_las_Dos_Sicilias",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Kingdom of the Two Sicilies",
       "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -84680,29 +85263,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué era",
-     "nivel": "hecho",
-     "texto": "Reino del sur de Italia bajo los Borbón-Dos Sicilias, de 1816 a 1861, formado al unir los reinos de Nápoles y de Sicilia. Era el mayor Estado italiano en población y superficie. Garibaldi derrocó al rey en 1860, hubo plebiscito de unión con el reino de Cerdeña y en 1861 se proclamó el Reino de Italia."
+     "titulo": "Antecedentes: los Borbones en Nápoles",
+     "cuando": "c. 1700 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1734 Carlos de Borbón, con tropas de su padre Felipe V de España, arrebató Nápoles y Sicilia a los austriacos y fundó una rama propia de la dinastía. Reformó una economía que estaba en mal estado y recortó privilegios de la Iglesia. Su hijo Fernando perdió Nápoles dos veces ante los franceses (1799 y 1806-1815) y se refugió en Sicilia bajo protección británica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ven ya antes señales de empuje: hacia 1700, un decreto del ducado de Florencia habría prohibido a los artistas famosos emigrar a Nápoles. También se ha sostenido que el griego, hablado en Nápoles siglos después de la conquista romana, la unió comercialmente con la Rusia ortodoxa de Catalina la Grande."
+      }
+     ]
     },
     {
-     "titulo": "Lo que apunta a prosperidad",
-     "nivel": "hecho",
-     "texto": "La versión española recoge que tenía las mejores finanzas públicas de los Estados italianos anteriores a la unificación y más de dos tercios del oro de la península, la moneda más fuerte y la mayor flota mercante de Italia, con unos 9.800 buques.\n\nLa fábrica de Pietrarsa, cerca de Nápoles, era la mayor planta industrial de la península y hacía cañones, raíles y locomotoras; estaban además el astillero de Castellammare, las ferrerías de Calabria y el azufre siciliano, que cubría casi toda la demanda mundial. Salerno concentraba más de 10.000 obreros textiles."
+     "titulo": "El reino unido",
+     "cuando": "1816 – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1816 Fernando unió los dos reinos y anuló la constitución siciliana de 1812; Sicilia no aceptó perder su autonomía. Recuperó el trono pagando con concesiones a Gran Bretaña, entre ellas Malta. La revolución liberal de 1820 acabó en 1821 con tropas austriacas en Nápoles. Con Fernando II hubo rebaja de impuestos y el primer ferrocarril, Nápoles-Portici (1839). El monopolio del azufre siciliano concedido a una empresa francesa provocó en 1840 una crisis con Londres, que envió la flota."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a sus Borbones como herederos de los Farnese, cofundadores de los jesuitas, y como parte de la «nobleza negra» (la ligada al papado)."
+      }
+     ]
     },
     {
-     "titulo": "Lo que apunta a atraso",
-     "nivel": "hecho",
-     "texto": "La versión inglesa subraya la concentración de la tierra en pocas familias nobles, un proletariado rural muy pobre y ciudades con poca industria, incapaces de absorber la población del campo. La española admite déficit entre 1848 y 1860."
+     "titulo": "Riqueza y pobreza",
+     "cuando": "1816 – 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tenía las mejores finanzas públicas de los Estados italianos y más de dos tercios del oro de la península, aunque entre 1848 y 1860 hubo años de déficit. Su flota mercante, de unos 9.800 buques, era la mayor de Italia. Pietrarsa, cerca de Nápoles, era la mayor fábrica de la península (cañones, raíles, locomotoras); había astilleros, ferrerías en Calabria, textiles en Salerno, en buena parte de empresarios suizos, y azufre que cubría casi todo el consumo mundial.\n\nLa tierra estaba concentrada en pocas familias nobles, el campesinado era muy pobre y las ciudades tenían poca industria para absorberlo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que era muy próspero. La versión más fuerte lo sitúa entre los cinco primeros países del mundo hasta mediados del XIX, con la siderurgia más importante del momento, exportación de manufacturas, industria y empleo en el sur y el principal puerto del Mediterráneo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera sostiene, apoyándose en un gráfico, que estaba entre los cinco primeros países del mundo hasta mediados del XIX, con la siderurgia más importante del momento, exportación de manufacturas y el principal puerto del Mediterráneo.\n\nJorge Guerra lo pinta como un territorio muy próspero en manos de los Borbón-Dos Sicilias, a los que llama herederos de los Farnese y nobleza negra."
+     "titulo": "Aislamiento y caída",
+     "cuando": "1848 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la revolución de 1848 Fernando II gobernó con mano dura. Gladstone denunció las cárceles y Gran Bretaña y Francia rompieron relaciones en 1856. Francisco II, que heredó el trono en 1859, rechazó una alianza con el Piamonte que habría conservado su dinastía. En mayo de 1860 Garibaldi desembarcó en Marsala con unos mil hombres, con la connivencia del primer ministro piamontés Cavour, entró en Nápoles y venció en el Volturno. Gaeta cayó en febrero de 1861 y en marzo se proclamó el Reino de Italia."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién se quedó con el dinero",
+     "cuando": "1861 – c. 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Piamonte arrastraba una enorme deuda pública; el nuevo Estado declaró bien nacional el oro depositado en las Dos Sicilias y aplicó impuestos que favorecían al norte. El Banco de Nápoles quedó en desventaja frente al piamontés. Los levantamientos campesinos del llamado bandolerismo, alentados en parte por los Borbones en el exilio, duraron casi diez años."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay datos de fortaleza fiscal e industrias punteras y datos de pobreza rural; se pueden sostener a la vez. En lo leído no aparece ninguna clasificación mundial que lo ponga entre los cinco primeros.\n\nPendiente: el gráfico que usa Nocera y estudios de historia económica con comparaciones por habitante."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fortaleza fiscal y las industrias punteras conviven en las fuentes con la pobreza rural. Ninguna fuente leída hoy lo coloca entre los cinco primeros países del mundo, ni confirma el decreto florentino, el vínculo con Rusia o el papel atribuido a los Farnese. Faltan comparaciones por habitante."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -92443,7 +93072,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Skull and Bones",
       "url": "https://en.wikipedia.org/wiki/Skull_and_Bones",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Prescott Bush",
+      "url": "https://en.wikipedia.org/wiki/Prescott_Bush",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): William Huntington Russell",
+      "url": "https://en.wikipedia.org/wiki/William_Huntington_Russell",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -92466,28 +93105,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "William Huntington Russell y Alphonso Taft la fundaron en Yale en diciembre de 1832, tras una disputa entre sociedades de debate por los premios Phi Beta Kappa. Es la sociedad de último curso más antigua de la universidad. Desde 1879 escoge cada primavera a estudiantes destacados del curso anterior, quince al año."
+     "cuando": "1832 – 1856",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Huntington Russell y Alphonso Taft la fundaron en Yale en diciembre de 1832, tras una disputa entre sociedades de debate por el reparto de los premios Phi Beta Kappa. Es la sociedad de último curso más antigua de la universidad. Russell, de viejas familias de Nueva Inglaterra y con apuros de dinero al entrar en Yale, fue luego maestro, militar y político abolicionista; un primo mayor suyo fundó la casa comercial Russell & Co., con la que William no tuvo relación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a los Russell, que identifica con los duques de Bedford y marqueses de Tavistock, la dirección del Instituto Tavistock y la cofundación de Yale y de la sociedad. También se ha leído su calavera como iconografía mistérica de las catacumbas, ligada al culto a Saturno; es una interpretación simbólica sin fuente."
+      }
+     ]
     },
     {
-     "titulo": "Patrimonio",
-     "nivel": "hecho",
-     "texto": "La Russell Trust Association, constituida en 1856 con Russell como presidente y Daniel Coit Gilman como tesorero, guarda sus bienes, entre ellos la sede y la isla Deer. Declaró activos por unos 3,9 millones de dólares en 2016 y en 2024 el fondo era de 17 millones."
+     "titulo": "Seguir el dinero y el acceso",
+     "cuando": "1856 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1856 Russell y otros miembros constituyeron la Russell Trust Association, con Daniel Coit Gilman de tesorero, que guarda los bienes: la sede y la isla Deer, en el río San Lorenzo. Desde 1879 la sociedad escoge cada primavera a quince estudiantes destacados.\n\nDurante gran parte de su historia fue casi exclusivamente de varones blancos protestantes; los judíos rara vez entraban. Admitió al primer miembro negro en 1965 y a mujeres desde 1992, tras un pleito promovido por antiguos miembros."
+      }
+     ]
     },
     {
-     "titulo": "Quién entraba",
-     "nivel": "hecho",
-     "texto": "Durante gran parte de su historia fue casi exclusivamente de hombres blancos protestantes; los judíos rara vez entraban. Admitió mujeres desde 1992, tras un conflicto con los antiguos miembros. Tiene fama de formar parte de una élite de poder y es objeto de teorías de conspiración, como que es una rama de los Iluminados o que controla la CIA."
+     "titulo": "Los Bush y el banco de Thyssen",
+     "cuando": "1918 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Prescott Bush fue miembro, como después su hijo George H. W. Bush y su nieto George W. Bush, ambos presidentes; también lo fue el presidente William Howard Taft, hijo de un fundador. Prescott Bush fue uno de los siete directores de la Union Banking Corporation, que gestionaba en EE. UU. activos del industrial alemán Fritz Thyssen, financiador temprano del partido nazi. En 1942 se sospechó que guardaba oro de jerarcas nazis; la investigación lo desmintió, pero confirmó el control de los Thyssen, y el Gobierno incautó el banco en octubre de ese año."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura subraya las tres generaciones de Bush iniciadas, relaciona la calavera de la sociedad con la que usaron las SS y sostiene que Prescott Bush se benefició de empresas vinculadas a la Alemania nazi."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, tres generaciones de Bush fueron iniciadas; las élites reclutan «agentes de la Corona» en sociedades universitarias como esta; relaciona su símbolo con las SS y a Prescott Bush con empresas vinculadas a la Alemania nazi, y atribuye a los Russell la dirección del Tavistock y la cofundación de Yale."
+     "titulo": "Élite y teorías",
+     "cuando": "siglo XX – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus miembros se han asociado a la élite del poder: entre ellos estuvieron Averell Harriman, Henry Luce y McGeorge Bundy, y en 2004 los dos candidatos a la presidencia, Bush y John Kerry, eran miembros. Es objeto de teorías de conspiración. En las últimas décadas ha cambiado mucho: entran pocos descendientes de miembros. En 2024 su fondo era de 17 millones de dólares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las élites reclutan en sociedades universitarias como esta a sus «agentes de la Corona» británica."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no consta reclutamiento para la Corona británica ni relación del símbolo con las SS. No se ha comprobado que el fundador Russell pertenezca a la familia de los duques de Bedford.\n\nPendiente: fuentes sobre Prescott Bush y sobre el parentesco de los Russell."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El paso de los Bush por la sociedad y el cargo de Prescott Bush en el banco de Thyssen constan, pero nada de lo leído une ese negocio con la sociedad. Tampoco consta reclutamiento para la Corona, relación del símbolo con las SS ni parentesco del fundador con los duques de Bedford."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -99735,12 +100410,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Unification of Italy",
       "url": "https://en.wikipedia.org/wiki/Unification_of_Italy",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Expedition of the Thousand",
       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Historical Journal (Cambridge): representantes británicos en Italia, 1860-1870",
@@ -99783,34 +100458,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "El Risorgimento, movimiento político y social del XIX, se inspiró en las rebeliones de las décadas de 1820 y 1830 contra el orden de Viena y se aceleró con las revoluciones de 1848. Sus figuras principales fueron Víctor Manuel II, Cavour, Garibaldi y Mazzini."
+     "titulo": "Antecedentes",
+     "cuando": "1815 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Risorgimento creció contra el orden posterior a Napoleón, con sociedades secretas como los carbonarios, las rebeliones de las décadas de 1820 y 1830 y las revoluciones de 1848. Sus figuras principales fueron Mazzini, Garibaldi, Víctor Manuel II y Cavour."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Mazzini y Garibaldi fueron personajes fabricados para vender una historia romántica. Otra lectura ve en las temporadas de Mazzini en Londres, bien acogido y aconsejado, el rastro de una agenda anglo-veneciana."
+      }
+     ]
     },
     {
-     "titulo": "Guerra y diplomacia",
-     "nivel": "hecho",
-     "texto": "El reino de Cerdeña ganó crédito ante las potencias aliándose con Gran Bretaña y Francia en la guerra de Crimea (1855). Cavour pactó en secreto con Napoleón III, provocó a Austria y en 1859 estalló la guerra, con las victorias de Magenta y Solferino.\n\nCerdeña se anexionó Lombardía y, en marzo de 1860, la Italia central, incluidas las legaciones pontificias; a cambio cedió Saboya y Niza a Francia."
+     "titulo": "Cavour, la guerra y el pago a Francia",
+     "cuando": "1852 – marzo de 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cavour, primer ministro del Piamonte desde 1852, impulsó bancos, ferrocarriles y libre comercio, y entró en la guerra de Crimea junto a Francia y el Reino Unido para ganar peso diplomático. Pactó con Napoleón III y en 1859 llegó la guerra contra Austria, con Magenta y Solferino. El Piamonte se anexionó Lombardía y después la Italia central, incluidas las legaciones pontificias; el 24 de marzo de 1860 cedió Saboya y Niza a Francia a cambio de su consentimiento."
+      }
+     ]
     },
     {
-     "titulo": "Del sur a Roma",
-     "nivel": "hecho",
-     "texto": "En 1860 la expedición de Garibaldi conquistó las Dos Sicilias y un plebiscito las unió a Cerdeña. El Reino de Italia se proclamó el 17 de marzo de 1861. El ejército italiano cruzó la frontera pontificia en septiembre de 1870 y tomó Roma, designada capital en 1871. Trento y Trieste llegaron en 1918."
+     "titulo": "El sur y el nuevo reino",
+     "cuando": "1860 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La expedición de Garibaldi conquistó las Dos Sicilias, un plebiscito las unió al Piamonte y el 17 de marzo de 1861 se proclamó el Reino de Italia. La unificación se hizo en los términos del Piamonte: su constitución, sus impuestos y sus funcionarios se extendieron a todo el país, y las promesas de autonomía regional no se cumplieron. Cavour murió en junio de 1861."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que no fue una unión de italianos sino una operación dirigida desde arriba. Unos la llaman una estafa pactada por los Saboya, los Pallavicini, los Grimaldi y otras familias, que borró el reino de las Dos Sicilias del mapa y del que en la escuela no se habla. Otros la atribuyen a un bloque anglo-veneciano, con bancos centrales según el modelo de otros países, y añaden que a la mayoría de los italianos les era indiferente y se les arrastró con la guerra en el sur y los Estados Pontificios y con plebiscitos en el norte."
+      }
+     ]
     },
     {
-     "titulo": "Resistencia posterior",
-     "nivel": "hecho",
-     "texto": "En el antiguo reino del sur surgió el bandolerismo, que obligó a mantener unos 140.000 soldados piamonteses. La historiografía italiana lo trató tradicionalmente con dureza, en contraste con el heroísmo atribuido a la unificación."
+     "titulo": "Resistencia y coste para el sur",
+     "cuando": "1861 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera década tuvo insurrecciones violentas en Sicilia y Nápoles; el bandolerismo obligó a mantener en el sur un ejército numeroso. El economista Francesco Saverio Nitti criticó que al extender de golpe el libre mercado la economía meridional, hasta entonces protegida, se hundiera."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que hacia 1870 el empobrecimiento y el hambre empujaron a los meridionales a emigrar a América."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera sostiene que no fue unificación sino una estafa pactada por los Saboya, los Pallavicini, los Grimaldi y otras familias, que crearon figuras como Mazzini o Garibaldi, y que la emigración del sur empezó hacia 1870 por el empobrecimiento.\n\nJorge Guerra la atribuye al bando anglo-veneciano, contra el poder papal, con bancos centrales según el modelo de otros países, y cree que a la mayoría de los italianos les era indiferente."
+     "titulo": "Venecia y Roma",
+     "cuando": "1866 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Venecia se anexionó en 1866. El 20 de septiembre de 1870 el ejército italiano entró en Roma, que pasó a ser capital en 1871. El papa prohibió a los católicos colaborar con el nuevo Estado, una decisión que no se revirtió del todo hasta 1929."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que el objetivo último era acabar con el poder papal, sometido con ideas más que con fuerza militar, y que el resultado fue una monarquía parlamentaria frente a los Habsburgo y los Borbón-Dos Sicilias; la república no llegó hasta 1946."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan el acuerdo entre un rey y potencias extranjeras, la cesión de territorios como pago y una resistencia armada larga en el sur. En lo leído no consta un pacto de esas familias ni que los dirigentes fueran personajes fabricados.\n\nPendientes: la financiación de la guerra, los bancos y las cifras de emigración."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído constan pactos entre un gobierno y potencias extranjeras, territorios cedidos como pago y resistencia armada en el sur, pero no un acuerdo entre las familias citadas ni dirigentes inventados. Quedan sin comprobar la financiación completa, el papel de los bancos y las cifras de emigración."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -104497,7 +105217,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pope in the White House",
       "url": "https://en.wikipedia.org/wiki/Pope_in_the_White_House",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Live Science: cómo consiguió el Pentágono su forma",
@@ -104511,21 +105231,43 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: Washington, D.C.",
-      "url": "https://en.wikipedia.org/wiki/Washington,_D.C."
+      "url": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Province of Maryland",
-      "url": "https://en.wikipedia.org/wiki/Province_of_Maryland"
+      "url": "https://en.wikipedia.org/wiki/Province_of_Maryland",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Residence Act",
       "url": "https://en.wikipedia.org/wiki/Residence_Act",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): The Pentagon",
       "url": "https://en.wikipedia.org/wiki/The_Pentagon",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): History of Washington, D.C.",
+      "url": "https://en.wikipedia.org/wiki/History_of_Washington,_D.C.",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Fasces",
+      "url": "https://en.wikipedia.org/wiki/Fasces",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Villa Farnese",
+      "url": "https://en.wikipedia.org/wiki/Villa_Farnese",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Alfred E. Smith Memorial Foundation Dinner",
+      "url": "https://en.wikipedia.org/wiki/Alfred_E._Smith_Memorial_Foundation_Dinner",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -104542,29 +105284,83 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo se decidió la capital",
-     "nivel": "hecho",
-     "texto": "La Ley de Residencia, firmada por George Washington el 16 de julio de 1790, fijó la capital permanente junto al río Potomac, dejó a Filadelfia como sede provisional y puso como plazo diciembre de 1800.\n\nSalió de un acuerdo entre James Madison, Thomas Jefferson y Alexander Hamilton: el norte aceptó la ubicación sureña y a cambio el gobierno federal asumió las deudas de guerra de los estados, que interesaba sobre todo a los norteños."
+     "titulo": "Antecedentes: Maryland, los católicos y los jesuitas",
+     "cuando": "1632 – 1751",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "George Calvert, primer barón de Baltimore, católico, quiso fundar un refugio para los católicos ingleses; Carlos I concedió la carta de Maryland en 1632 a su hijo Cecil. Algunos historiadores la ven como compensación por el cargo que el padre perdió al declararse católico, y el rey tenía además razones prácticas frente a los neerlandeses. El nombre honra a la reina María, católica devota.\n\nEn 1634 llegaron los primeros colonos, con jesuitas entre ellos. La colonia fue pionera en tolerancia religiosa, con conflictos frecuentes, y su economía giró pronto en torno al tabaco y la esclavitud. En 1751 se fundó Georgetown, puerto del Potomac."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que detrás del nacimiento de Estados Unidos estuvo el Vaticano: Maryland remitiría a la Virgen María y Virginia también, y los jesuitas fueron los primeros en llegar. La versión oficial atribuye el nombre de Virginia a Isabel I, protestante."
+      }
+     ]
     },
     {
-     "titulo": "El territorio",
-     "nivel": "hecho",
-     "texto": "El distrito se formó con tierras cedidas por Maryland y Virginia. En 1846 el Congreso devolvió a Virginia la parte que había cedido, incluida Alejandría, cuyo comercio de esclavos pesó en la petición; quedó solo la parte de Maryland."
+     "titulo": "Por qué aquí: la capital a cambio de la deuda",
+     "cuando": "1783 – 1791",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1783 un motín de soldados que reclamaban su paga obligó al Congreso a salir de Filadelfia, y el problema de su seguridad llevó a prever en la Constitución un distrito propio bajo su autoridad exclusiva. El norte y el sur se disputaban la sede.\n\nEl acuerdo de 1790 entre Madison, Jefferson y Hamilton dio la capital al Potomac a cambio de que el Gobierno federal asumiera las deudas de guerra de los estados, que pesaban sobre todo en el norte. La Ley de Residencia, firmada por George Washington el 16 de julio de 1790, puso como plazo diciembre de 1800 y dejó a Filadelfia como sede provisional. El francés Pierre L'Enfant trazó la ciudad en 1791."
+      }
+     ]
     },
     {
-     "titulo": "Maryland, los católicos y los jesuitas",
-     "nivel": "hecho",
-     "texto": "George Calvert, primer barón de Baltimore, converso al catolicismo, quería un refugio para católicos ingleses; la carta de la colonia se concedió en 1632 a su hijo Cecil. Algunos historiadores la ven como compensación por el cargo que perdió el padre; el rey tenía además razones prácticas frente a los neerlandeses.\n\nLos primeros colonos, unos 200, llegaron en 1634 y en su mayoría eran protestantes. El jesuita Andrew White celebró la misa de llegada y el primer asentamiento se llamó St. Mary’s City. La colonia promovió una tolerancia religiosa pionera, con conflictos frecuentes."
+     "titulo": "La ciudad federal, la guerra y la esclavitud",
+     "cuando": "1800 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Congreso se trasladó en 1800. En 1814 los británicos incendiaron el Capitolio, la Casa Blanca y el Tesoro. La ciudad tuvo esclavitud desde su fundación y fue un gran mercado de esclavos. Alejandría, en declive y temiendo que se aboliera el comercio, pidió volver a Virginia, y en 1846 el Congreso devolvió todo lo que ese estado había cedido. En 1862 se emancipó a unos 3100 esclavos, y en 1871 la ciudad y el distrito quedaron unificados."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, si la City es el brazo financiero, Washington es el poder de las armas, con normas propias y símbolos de fasces romanas; el Pentágono imitaría el palacio de los Farnese en Caprarola. Sostiene que detrás del nacimiento de EE. UU. estuvo el Vaticano: Maryland remite a María, Virginia a la Virgen y los jesuitas fueron los primeros en llegar.\n\nEn la entrevista citada por Rubén Avilés se mencionan además el jesuita sentado entre los candidatos en una cena electoral y un túnel entre Roma y Washington del que habría hablado Hillary Clinton."
+     "titulo": "Seguir el poder: gobierno, ejército y grupos de presión",
+     "cuando": "1900 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Congreso tiene autoridad exclusiva sobre el distrito, que no es un estado ni tiene voto en el Congreso; desde 1973 hay alcalde y concejo elegidos, y desde 1961 vota para presidente. En 2025 el presidente Trump puso la policía local bajo control federal. Una cuarta parte de los empleados trabaja para el Gobierno federal. Aquí tienen su sede el Banco Mundial y el Fondo Monetario Internacional, y alrededor de la calle K se concentran los grupos de presión y los contratistas.\n\nEl Pentágono, al otro lado del río, tiene cinco lados porque se diseñó para un solar de forma aproximadamente pentagonal, Arlington Farms; Roosevelt cambió el emplazamiento y mantuvo la forma. Las fasces romanas aparecen en la iconografía federal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien describe Washington como el brazo armado de un poder cuyo brazo financiero sería la City de Londres, con normas propias y fasces como símbolo, ve en el Pentágono una imitación del palacio pentagonal de los Farnese en Caprarola y señala que por allí se mueven príncipes Borbón-Dos Sicilias."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La Villa Farnese de Caprarola es en efecto pentagonal, pero nada leído dice que inspirara al Pentágono."
+      }
+     ]
+    },
+    {
+     "titulo": "El miedo a Roma",
+     "cuando": "1870 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras perder el papa su poder temporal en 1870 surgió en Estados Unidos una teoría anticatólica sobre un traslado del papado a Washington. En la campaña de 1928, impulsada por el Ku Klux Klan contra el católico Al Smith, llegó a hablarse de un túnel transatlántico; Kennedy bromeó con él en 1958. La cena Al Smith, de la archidiócesis de Nueva York, suele reunir a los dos candidatos presidenciales; en 2016 el cardenal Dolan se sentó entre Clinton y Trump."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha afirmado que en esa cena se sienta un jesuita entre los candidatos y que Hillary Clinton habló de un túnel entre Roma y Washington."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Dolan era arzobispo de Nueva York y lo leído no lo presenta como jesuita; ninguna fuente leída recoge que Clinton hablara de un túnel."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay un origen católico real en Maryland y presencia jesuita desde el primer viaje, pero con mayoría protestante entre los colonos, y la capital salió de un trato político y de deuda. La versión oficial de la ficha atribuye los nombres de Maryland y Virginia a dos reinas, no a la Virgen.\n\nEn lo leído la forma del Pentágono se explica por el solar de Arlington Farms. No se ha consultado nada sobre Caprarola ni sobre las otras afirmaciones de la entrevista."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen católico de Maryland y la presencia jesuita desde el primer viaje son reales, pero la capital salió de un trato político y de deuda, y no consta en lo leído una intervención del Vaticano."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -111901,6 +112697,11 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Charles Darwin",
       "url": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/charles-darwin",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Charles Darwin",
+      "url": "https://es.wikipedia.org/wiki/Charles_Darwin",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -111916,6 +112717,85 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue: familia y formación",
+     "cuando": "1809 – 1831",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Darwin nació en Shrewsbury el 12 de febrero de 1809, hijo de un médico y hombre de negocios acomodado y nieto de Erasmus Darwin y del fabricante de porcelana Josiah Wedgwood. Dejó medicina en Edimburgo, donde trabajó con Robert Grant en invertebrados marinos y conoció las ideas de Lamarck. Su padre lo envió a Cambridge como primer paso para hacerse pastor anglicano; allí se unió al botánico Henslow y se graduó en 1831."
+      }
+     ]
+    },
+    {
+     "titulo": "El viaje del Beagle",
+     "cuando": "1831 – 1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Henslow le propuso embarcar como naturalista sin sueldo y acompañante del capitán FitzRoy, en una expedición para cartografiar la costa de Sudamérica. Su padre se opuso hasta que Josiah Wedgwood lo convenció. En casi cinco años reunió rocas, fósiles de grandes mamíferos extintos y ejemplares, leyó a Lyell y vio en las Galápagos variaciones de una isla a otra. Aborreció la esclavitud."
+      }
+     ]
+    },
+    {
+     "titulo": "La teoría y quién la sostuvo",
+     "cuando": "1836 – 1858",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió convertido en una figura conocida. Su padre organizó inversiones que le permitieron vivir como caballero científico, y el Tesoro le dio 1000 libras para publicar la zoología del viaje. Se casó en 1839 con su prima Emma Wedgwood.\n\nLeyendo a Malthus llegó en 1838 a la selección natural: nacen más individuos de los que los recursos sostienen y las variaciones favorables se heredan. La guardó dos décadas, entre experimentos, ocho años con los percebes (Medalla Real en 1853) y una enfermedad crónica de causa desconocida. En 1858 Alfred Russel Wallace le envió la misma idea y Lyell y Hooker organizaron una presentación conjunta en la Sociedad Linneana."
+      }
+     ]
+    },
+    {
+     "titulo": "El origen de las especies y la pelea",
+     "cuando": "1859 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El libro salió en noviembre de 1859 y los 1250 ejemplares tenían más pedidos que copias. Sedgwick y Henslow, sus maestros, rechazaron la teoría. Huxley la defendió y combatió el control de la ciencia por clérigos y aficionados aristócratas, encabezados por Richard Owen, en favor de científicos profesionales. En 1869 Darwin adoptó la expresión de Herbert Spencer «supervivencia del más apto» y en 1871 aplicó la evolución al ser humano. La evolución se aceptó en vida suya; la selección natural como explicación principal, hacia los años treinta del siglo XX."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la teoría es falsa porque pinta una lucha constante, cuando la biología real sería cooperación y adaptación."
+      }
+     ]
+    },
+    {
+     "titulo": "Darwinismo social y eugenesia",
+     "cuando": "1859 – 1911",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría se usó para justificar desigualdades sociales y raciales, el capitalismo sin frenos y el colonialismo; también, al revés, autores como Kropotkin destacaron la cooperación. Darwin se oponía a la esclavitud, pero en «El origen del hombre» habló de razas «salvajes» y «civilizadas» y de la superioridad intelectual masculina. Se interesó por las ideas de su pariente Francis Galton, padre de la eugenesia, con reservas: advirtió que negar ayuda a los débiles dañaría la solidaridad. Su hijo Leonard presidió la Sociedad Eugenésica en 1911."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura crítica lo presenta como un aficionado al que se eligió para revestir de ciencia el darwinismo social."
+      }
+     ]
+    },
+    {
+     "titulo": "Final",
+     "cuando": "1872 – 1882",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguió publicando sobre plantas y lombrices. En sus últimos años se describió como agnóstico. Murió en Downe el 19 de abril de 1882 y, a petición de sus colegas, tuvo funeral de Estado y sepultura en la abadía de Westminster."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que su obra sirvió al darwinismo social consta. Que alguien lo eligiera para ese fin no aparece en ninguna fuente leída hoy. La cooperación también cabe en su planteamiento, que hablaba de la dependencia de unos seres respecto de otros."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -123072,12 +123952,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Helena Blavatsky",
       "url": "https://es.wikipedia.org/wiki/Helena_Blavatsky",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Helena Blavatsky",
       "url": "https://en.wikipedia.org/wiki/Helena_Blavatsky",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -123096,28 +123976,74 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacida en 1831 en Yekaterinoslav, hija de un coronel de origen alemán y de una novelista de la nobleza rusa. Viajó durante años, quizá financiada por su padre; de buena parte de esa época no hay relato fiable."
+     "cuando": "1831 – 1873",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Helena Petrovna Hahn nació en Yekaterinoslav, en el Imperio ruso (hoy Ucrania), el 12 de agosto de 1831 (31 de julio en el calendario juliano), en una familia aristocrática: su padre, de origen alemán, fue oficial de artillería y llegó a coronel; su madre era novelista y nieta, por línea materna, de la casa Dolgoruki. Fue en gran parte autodidacta y se interesó de joven por el esoterismo.\n\nSegún su propio relato, desde 1849 viajó por Europa, América y Asia y se formó en el Tíbet con unos «Maestros» de sabiduría. Críticos de su época y biógrafos posteriores sostienen que parte o todos esos viajes fueron inventados; ella misma dio versiones contradictorias de su vida, y casi no se conservan escritos suyos anteriores a 1873."
+      }
+     ]
     },
     {
-     "titulo": "La teosofía",
-     "nivel": "hecho",
-     "texto": "En Nueva York conoció a Olcott en 1874 y cofundó la Sociedad Teosófica en 1875; publicó Isis sin velo y La doctrina secreta. En 1882 fijaron la sede en Adyar (Madrás)."
+     "titulo": "Nueva York: la Sociedad Teosófica",
+     "cuando": "1873 – 1878",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Llegó a Nueva York en 1873, vivió de coser y heredó al poco una fortuna considerable de su padre. En 1874 conoció a Henry Steel Olcott, abogado y periodista que investigaba fenómenos espiritistas. El 7 de septiembre de 1875 fundaron, con William Quan Judge, la Sociedad Teosófica; entre los primeros miembros había figuras bien situadas, y después se unieron Thomas Edison y Abner Doubleday. La vida de la pareja se pagaba sobre todo con el trabajo de abogado de Olcott.\n\nEn 1877 publicó «Isis sin velo», que defiende que todas las religiones nacen de una única «sabiduría antigua». La primera tirada se agotó en una semana, pero se le reprochó tomar pasajes de unos cien libros sin reconocerlo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la sitúa, con su sociedad, dentro del renacimiento mágico del siglo XIX que alimentó la fascinación por Egipto. Otros la cuentan entre las figuras más influyentes de las sociedades esotéricas modernas."
+      }
+     ]
     },
     {
-     "titulo": "Polémica",
-     "nivel": "hecho",
-     "texto": "Fue acusada de producir fenómenos paranormales fraudulentos; volvió a Europa en 1885 y murió en Londres en 1891. Para unos sabia, para otros charlatana; extendió ideas hindúes y budistas en Occidente."
+     "titulo": "India: expansión y vigilancia",
+     "cuando": "1879 – 1885",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1879 se trasladó a Bombay con Olcott; en 1880 ambos se convirtieron al budismo en Ceilán, y en 1882 la sociedad fijó su sede en Adyar (Madrás). Creció entre indios cultos en un momento de afirmación frente al Imperio británico; la administración colonial y los misioneros la veían mal, y los servicios de inteligencia británicos la vigilaban porque sospechaban que trabajaba para Rusia.\n\nEn 1884 dos antiguos colaboradores, los Coulomb, expulsados de la sede, entregaron a una revista cristiana de Madrás cartas atribuidas a ella que indicaban que sus fenómenos paranormales eran un fraude."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algún autor sostiene que la teosofía nació con buena intención y fue infiltrada por los servicios secretos británicos para destruir las escuelas tradicionales de la India y China, una maniobra que llama «contrainiciación», y que Blavatsky inventó buena parte de lo que dijo sobre Oriente.\n\nOtra crítica es que los teósofos mezclaron doctrinas orientales sin rigor a partir de malas traducciones, algo que René Guénon rebatió con un examen filológico."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano le atribuye la idea de raza que tomó Madole; Artur Sala cree que la teosofía fue infiltrada por servicios británicos; Sergio Trallero la ve como mezcla poco rigurosa."
+     "titulo": "Últimos años en Europa",
+     "cuando": "1885 – 1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dejó la India en 1885, enferma. Ese diciembre un informe de Richard Hodgson para la Sociedad de Investigación Psíquica de Londres la acusó de fraude y de ser espía rusa; en 1986 esa sociedad admitió que la investigación había sido parcial y retiró las conclusiones, aunque quedan preguntas sin responder.\n\nEn Londres creó una logia propia, publicó «La doctrina secreta» (1888) y abrió una sección esotérica bajo su control exclusivo. La visitaron W. B. Yeats y Gandhi, y sumó a la reformadora Annie Besant. Murió de gripe en Londres el 8 de mayo de 1891; la sociedad rondaba entonces los 100 000 miembros."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "desde 1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Extendió en Occidente ideas hindúes y budistas, como la reencarnación y el karma, e influyó en el esoterismo posterior, la antroposofía y la Nueva Era. En Asia estimuló el orgullo religioso e inspiró en parte a líderes independentistas como Gandhi y Nehru.\n\nSu doctrina de las «razas raíz», que situaba a los arios como la quinta, fue tomada por la ariosofía germana y austriaca, por cuya vía algunos estudiosos la enlazan con la ideología nazi; otros niegan que se le pueda achacar. Guénon, Jung y Eliade criticaron su obra, y la mayoría de los especialistas cree que el libro tibetano que decía comentar fue invención suya."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que de ella tomó su idea de la raza el neonazi estadounidense James Madole, y que varios científicos de hacia 1900, entre ellos Einstein, Lodge, Crookes y los Curie, se sintieron atraídos por unas ideas que el mismo crítico considera contrainiciáticas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La infiltración por servicios secretos no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se sabe que la inteligencia británica la vigiló, pero nada de lo leído muestra que sus servicios infiltraran o dirigieran la teosofía. Tampoco se ha comprobado la atracción de Einstein, Crookes o los Curie por sus ideas, ni cuánto de sus viajes anteriores a 1873 ocurrió."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -126918,7 +127844,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Luminiferous aether",
       "url": "https://en.wikipedia.org/wiki/Luminiferous_aether",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "L. S. Swenson, «The Ethereal Aether» (University of Texas Press)",
@@ -126934,6 +127860,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): James Clerk Maxwell",
       "url": "https://es.wikipedia.org/wiki/James_Clerk_Maxwell",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (en): James Clerk Maxwell",
+      "url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -126947,34 +127878,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Origen y formación",
-     "nivel": "hecho",
-     "texto": "Nació en Edimburgo el 13 de junio de 1831, hijo de un abogado de familia terrateniente escocesa y de Frances Cay, que murió en 1839. Entró en la Academia de Edimburgo en 1841; a los 14 años escribió un trabajo sobre curvas ovaladas que presentó James Forbes por él. Estudió en la Universidad de Edimburgo (1847-1850) y después en Cambridge (Peterhouse y Trinity), donde se graduó en 1854 como segundo wrangler."
+     "titulo": "Quién fue",
+     "cuando": "1831 – 1856",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Edimburgo el 13 de junio de 1831, en una familia acomodada: su padre era abogado, propietario de la finca de Middlebie y hermano de un baronet, y el niño se crio en la casa de campo de Glenlair. Su madre murió de cáncer cuando él tenía ocho años. Estudió en la Academia de Edimburgo, donde a los 14 años escribió su primer trabajo científico, en la Universidad de Edimburgo (1847-1850) y en Cambridge, donde ingresó en los Apóstoles, una sociedad de debate muy selecta, y se graduó en 1854 como segundo de su promoción en matemáticas.\n\nEra presbiteriano evangélico; tuvo una conversión en 1853 y más tarde fue anciano de la Iglesia de Escocia."
+      }
+     ]
     },
     {
-     "titulo": "Cátedras",
-     "nivel": "hecho",
-     "texto": "Profesor de filosofía natural en el Marischal College de Aberdeen (1856-1860), hasta que la fusión con la Universidad de Aberdeen lo dejó sin plaza; catedrático en el King's College de Londres (1860-1865), su etapa más fecunda; y desde 1871 primer catedrático Cavendish de física en Cambridge, donde dirigió la construcción del laboratorio Cavendish."
+     "titulo": "Cátedras, Saturno y color",
+     "cuando": "1856 – 1865",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue catedrático de filosofía natural en el Marischal College de Aberdeen (1856-1860), donde se casó con Katherine Dewar, que le ayudó en el laboratorio. Demostró que los anillos de Saturno debían de estar formados por muchas partículas pequeñas, y ganó el premio Adams (1859). Al fusionarse el colegio con otro se quedó sin plaza y pasó al King's College de Londres (1860-1865), su etapa más fecunda. En 1861 presentó la primera fotografía en color duradera, y trabajó también en la teoría cinética de los gases."
+      }
+     ]
     },
     {
-     "titulo": "Aportaciones",
-     "nivel": "hecho",
-     "texto": "Demostró que los anillos de Saturno tenían que estar formados por muchas partículas (premio Adams, 1859). Propuso en 1855 la síntesis de tres colores y en 1861 presentó la primera fotografía en color duradera. Entre 1859 y 1866 desarrolló la distribución de velocidades de las moléculas de un gas, que Boltzmann generalizó. En 1864 publicó «A Dynamical Theory of the Electromagnetic Field»: los campos eléctrico y magnético viajan como ondas a la velocidad de la luz y la luz es una perturbación electromagnética. El «Tratado de electricidad y magnetismo» (1873) recoge sus ecuaciones; eran unas veinte y Heaviside las redujo a cuatro en la década de 1880. Suyos son también el «demonio de Maxwell» y un estudio de 1868 sobre reguladores, base de la teoría del control."
+     "titulo": "La luz como onda electromagnética",
+     "cuando": "1861 – 1873",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En «On Physical Lines of Force» (1861-1862) modeló las líneas de fuerza de Faraday como un mar de vórtices en un medio en parte hecho de éter. Hacia 1862 calculó que las perturbaciones electromagnéticas viajan aproximadamente a la velocidad de la luz, y en 1865 publicó que la luz es una de ellas, lo que permitía prever las ondas de radio. Su «Tratado de electricidad y magnetismo» (1873) expone las ecuaciones de forma completa; eran unas veinte y luego se reescribieron de forma mucho más compacta."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que sus ecuaciones unificaron la electricidad y el magnetismo, reuniendo las leyes de Ampère, Faraday y Ohm, y mostraron que el electromagnetismo se propaga."
+      }
+     ]
     },
     {
-     "titulo": "El éter y la fe",
-     "nivel": "hecho",
-     "texto": "Su teoría de la luz necesitaba un medio para las ondas, el éter lumínico; después, resultados como el de Michelson y Morley lo hicieron innecesario para la física oficial y Einstein formuló la relatividad especial sin él. Era presbiteriano evangélico: tuvo una conversión en 1853 y en sus últimos años fue anciano de la Iglesia de Escocia."
+     "titulo": "El éter",
+     "cuando": "1861 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para Maxwell las ondas necesitaban un medio, el éter lumínico, del que propuso modelos mecánicos con ruedas y engranajes. A finales de la década de 1870 observó que debía poder detectarse el movimiento de la Tierra respecto a él comparando la luz en distintas direcciones. Las propiedades que habría que atribuir al éter resultaban cada vez menos creíbles, y en 1905 Einstein formuló la relatividad especial sin depender de él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha subrayado que Maxwell entendía el vacío como lleno de éter, y que desde entonces este se buscó con interferómetros, ya como un medio físico muy alejado de la antigua quinta esencia."
+      }
+     ]
     },
     {
-     "titulo": "Muerte y legado",
-     "nivel": "hecho",
-     "texto": "Murió en Cambridge el 5 de noviembre de 1879, a los 48 años, de cáncer abdominal. Lewis Campbell publicó su biografía en 1882 y sus trabajos se reunieron en 1890. Einstein dijo apoyarse en sus hombros. Llevan su nombre una unidad de flujo magnético, un cráter lunar y una estatua en Edimburgo (2008)."
+     "titulo": "Cambridge, muerte y legado",
+     "cuando": "1865 – 1879 y después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1865 se retiró a Glenlair. En 1868 publicó un estudio sobre reguladores que es base de la teoría del control. En 1871 volvió a Cambridge como primer catedrático Cavendish y dirigió la construcción del laboratorio Cavendish. Murió allí de cáncer abdominal el 5 de noviembre de 1879, a los 48 años.\n\nSu obra preparó el terreno de la relatividad y de la física cuántica; Einstein dijo que se apoyaba en sus hombros."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lectura parcial de una sola fuente. Lo que pensaba Maxwell del éter más allá de lo que pedía su teoría lo recoge la versión oficial de esta ficha (modelos mecánicos, propuesta de 1879); la fuente de esta ampliación no lo trata."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El éter quedó fuera de la física oficial, pero en 1924 el propio Einstein aún hablaba de un «éter» en un sentido distinto. Las fuentes leídas hoy no permiten saber cuánto creía Maxwell en sus modelos mecánicos como descripción real."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -133452,12 +134420,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Louis Pasteur",
       "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (fr): Louis Pasteur",
       "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Institut Pasteur: history",
@@ -133484,44 +134452,75 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Formación",
-     "nivel": "hecho",
-     "texto": "Nació el 27 de diciembre de 1822 en Dole, hijo de un curtidor. Entró en la Escuela Normal Superior en 1843 y presentó sus dos tesis, en química y física, en 1847. Empezó investigando cristales y fue profesor de química en Estrasburgo, donde se casó en 1849 con Marie Laurent, hija del rector. De sus cinco hijos solo dos llegaron a adultos."
+     "titulo": "Quién fue: origen y formación",
+     "cuando": "1822 – 1855",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Louis Pasteur nació en Dole el 27 de diciembre de 1822, hijo de un curtidor pobre que había sido sargento de Napoleón. Se formó en la Escuela Normal Superior de París, investigó la asimetría de los cristales y fue profesor en Dijon y Estrasburgo, donde en 1849 se casó con Marie Laurent, hija del rector y después su ayudante. Era químico, no médico."
+      }
+     ]
     },
     {
-     "titulo": "Fermentación y pasteurización",
-     "nivel": "hecho",
-     "texto": "En Lille, desde 1856, un fabricante de alcohol de remolacha le pidió ayuda porque se le agriaba. Pasteur publicó en 1857 un trabajo sobre la fermentación láctica y sostuvo que la levadura causaba la alcohólica y otros microbios la acidez, contra la explicación química de Berzelius y Liebig. No fue el primero en ver que la levadura vivía: ya lo habían concluido Cagniard-Latour, Kützing y Schwann en los años treinta.\n\nDe ahí salió el calentamiento moderado para conservar vino, leche y cerveza. Con el vino tuvo una disputa de prioridad con el enólogo Vergnette de Lamotte."
-    },
-    {
-     "titulo": "Generación espontánea y gusanos de seda",
-     "nivel": "hecho",
-     "texto": "Frente a Félix Pouchet, usó matraces calentados y de cuello de cisne para mostrar que los microbios del caldo venían del polvo del aire; la Academia de Ciencias le dio el premio Alhumbert en 1862.\n\nDesde 1865 estudió en Alès las enfermedades del gusano de seda. Al principio confundió dos de ellas y negó que la pebrina fuera parasitaria. Acabó proponiendo examinar al microscopio las mariposas y destruir las puestas afectadas, lo que frenó la pebrina; no así la flacidez. Las dos Wikipedias no valoran igual cuánto salvó a la industria de la seda."
-    },
-    {
-     "titulo": "Las vacunas",
-     "nivel": "hecho",
-     "texto": "Tras el cólera de las gallinas anunció una vacuna contra el carbunco y la sometió a una prueba pública en Pouilly-le-Fort, en mayo y junio de 1881: las ovejas y cabras vacunadas sobrevivieron y las no vacunadas murieron o agonizaban. Dijo que era una vacuna viva; sus cuadernos muestran que usó bacilos inactivados con dicromato potásico, un método de Chamberland parecido al del veterinario Henry Toussaint, cuya idea de vacuna muerta Pasteur había rechazado.\n\nEl 6 de julio de 1885 se inoculó contra la rabia al niño Joseph Meister, de 9 años, con 13 inyecciones en 11 días que puso el médico Grancher, porque Pasteur no lo era. Los cuadernos recogen dos personas tratadas antes. En 1886 trató a 350, de las que una desarrolló la rabia."
-    },
-    {
-     "titulo": "Cuadernos y controversias",
-     "nivel": "hecho",
-     "texto": "En 1878 pidió a su familia que no mostrara sus cuadernos. Su nieto los donó en 1964 a la Biblioteca Nacional de Francia y no se abrieron al estudio hasta después de 1971. En 1995 Gerald Geison publicó su análisis y sostuvo que Pasteur había dado relatos engañosos de varios descubrimientos; según Geison, antes de Meister constaban 11 perros vacunados, no los 50 que Pasteur afirmaba. Max Perutz lo defendió y Patrice Debré reconoció defectos junto al genio. Joseph Gal concluyó en 2019 que las críticas de Geison sobre la quiralidad carecen en lo esencial de valor."
+     "titulo": "Fermentación, gérmenes y seda",
+     "cuando": "1855 – 1869",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sostuvo desde 1857 que la fermentación es obra de microbios, frente a la explicación puramente química, y propuso calentar el vino para conservarlo, el origen de la pasteurización. Antoine Béchamp, de Montpellier, reclamó la prioridad y la disputa duró toda su vida.\n\nFrente a Félix Pouchet mostró que los microbios no nacen espontáneamente en los caldos, y ganó el premio Alhumbert en 1862. Con la pebrina del gusano de seda negó al principio que fuera parasitaria, cosa que Béchamp y otros daban por establecida; luego dio un método para seleccionar puestas que la frenó, aunque no frenó la flacidez, otra enfermedad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que fue un manipulador de principio a fin que se apropió de los descubrimientos de Béchamp con el apoyo de Napoleón III."
+      }
+     ]
     },
     {
      "titulo": "Seguir el dinero y el poder",
-     "nivel": "hecho",
-     "texto": "Fue cercano a Napoleón III, que le encargó estudiar las enfermedades del vino (1863) y, según la Wikipedia en francés, las del gusano de seda. Patentó procedimientos de fermentación (1857), vinagre (1861), conservación del vino (1865) y cerveza (1871). Perdido el apoyo de la corte en 1870, en 1873 creó una sociedad con 250.000 francos de capital que le compró la patente de la cerveza por 150.000. La Asamblea Nacional le concedió una recompensa. El Instituto Pasteur, inaugurado el 14 de noviembre de 1888, se financió con una suscripción internacional. Murió el 28 de septiembre de 1895 y tuvo funeral de Estado."
+     "cuando": "1853 – 1881",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue caballero de la Legión de Honor en 1853 y cercano a Napoleón III, que le encargó estudiar las enfermedades del vino y del gusano de seda. Patentó procedimientos sobre fermentación (1857), vinagre (1861), vino (1865) y cerveza (1871). Perdido el apoyo de la corte en 1870, entró en los negocios: en 1873 creó una sociedad con 250.000 francos de capital que le compró la patente de la cerveza por 150.000, y más tarde otra para vender su vacuna. La República le concedió una pensión en 1875 y le dio la gran cruz de la Legión de Honor en 1881."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta ante todo como químico y empresario condecorado por los Bonaparte, que sostuvo en público una teoría infecciosa considerada falsa por esa lectura."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, fue un manipulador que, con el apoyo de Napoleón III, se apropió de los descubrimientos de Béchamp. Rubén Avilés subraya la Legión de Honor, lo describe como químico y empresario, sostiene que su teoría infecciosa es falsa y recoge acusaciones de plagio y falsificación."
+     "titulo": "Las vacunas",
+     "cuando": "1879 – 1888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras trabajar sobre el cólera de las gallinas, con sus ayudantes Émile Roux y Charles Chamberland, en 1881 probó en público en Pouilly-le-Fort una vacuna contra el carbunco: las ovejas y cabras vacunadas sobrevivieron y las otras murieron o agonizaban. Dijo que era una vacuna viva, pero usó bacilos inactivados con dicromato potásico, parecido al método del veterinario Henry Toussaint, cuya idea él había atacado.\n\nEl 6 de julio de 1885 aplicó la vacuna contra la rabia, desarrollada con Roux, al niño Joseph Meister: 13 inyecciones en 11 días puestas por el médico Grancher. Roux se negó a participar. El Instituto Pasteur, fundado en 1887 con donaciones de muchos países, se inauguró en 1888."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y cuadernos",
+     "cuando": "1878 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1878 pidió a su familia que no enseñara sus cuadernos. Murió el 28 de septiembre de 1895 y tuvo funeral de Estado. Su nieto donó los papeles a la Biblioteca Nacional de Francia en 1964. En 1995 el historiador Gerald Geison sostuvo que Pasteur dio relatos engañosos de varios descubrimientos; por ejemplo, decía haber vacunado 50 perros antes de Meister y los cuadernos recogen 11. Max Perutz lo defendió y Patrice Debré reconoció fallos junto al genio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le ha acusado también de plagio y de falsificación."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído constan la cercanía a Napoleón III, las patentes, el negocio de la cerveza y las discrepancias entre cuadernos y publicaciones. Un historiador citado por la ficha no ve plagio a Béchamp en sentido significativo, y no consta aquí nada que sostenga la falsedad de la teoría de los gérmenes.\n\nHipótesis de Nexus: conviene separar tres preguntas que se mezclan: si Pasteur contó bien sus experimentos (hay reparos documentados), si se apropió de ideas ajenas (discutido, y en el caso del carbunco el nombre es Toussaint) y si los microbios causan enfermedades (otra cuestión, que no se decide por la conducta de una persona). No se han leído los cuadernos ni el libro de Geison."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Conviene separar tres preguntas: si contó bien sus experimentos (hay reparos documentados), si se apropió de ideas ajenas (en el carbunco el nombre es Toussaint; el plagio a Béchamp se discute y, según el análisis de los cuadernos que cita la ficha, no lo hubo en sentido significativo) y si los microbios causan enfermedades, que no se decide por la conducta de una persona y que ninguna fuente leída hoy pone en duda. No se han leído los cuadernos ni el libro de Geison."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -137635,7 +138634,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Napoleón Bonaparte",
       "url": "https://es.wikipedia.org/wiki/Napoleón_Bonaparte",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Coup of 18 Brumaire",
+      "url": "https://en.wikipedia.org/wiki/Coup_of_18_Brumaire",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -137680,24 +138684,93 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar y político (Ajaccio, 1769 – Santa Elena, 1821), de la pequeña nobleza corsa de origen italiano; su padre, abogado, representó a Córcega en la corte de Luis XVI."
+     "titulo": "Quién fue: Córcega y la escuela militar",
+     "cuando": "1769 – 1793",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleone di Buonaparte nació en Ajaccio el 15 de agosto de 1769, poco después de que Francia comprara Córcega a la República de Génova, en una familia de la pequeña nobleza de origen italiano. Su padre, Carlo, abogado, fue nombrado en 1778 representante de la isla en la corte de Luis XVI.\n\nA los diez años entró en la escuela militar de Brienne y después estudió artillería en París; en 1785 salió como teniente segundo. Apoyó la Revolución, se unió en Córcega a los jacobinos, chocó con el líder nacionalista Pasquale Paoli y en junio de 1793 tuvo que huir con su familia a Francia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en la Córcega de su infancia abundaban los jesuitas expulsados de otros países y que probablemente ellos lo prepararon. La misma lectura presenta a los Bonaparte como un linaje de segundo grado de la nobleza."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Apoyó la Revolución, ascendió con las campañas de Italia y Egipto y dio el golpe de 1799. Primer cónsul hasta 1804 y emperador hasta 1814 y en 1815. Reformó la administración, la enseñanza superior y los impuestos, creó un banco central y firmó el concordato de 1801 con la Santa Sede. Venció a varias coaliciones y repartió tronos entre su familia. En las guerras napoleónicas murieron entre tres y seis millones de civiles y soldados."
+     "titulo": "El general que sube: Tolón, Italia y Egipto",
+     "cuando": "1793 – 1799",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Destacó en el sitio de Tolón y fue nombrado general de brigada. En 1795 defendió a la Convención en las Tullerías contra una insurrección realista, lo que le dio peso ante el Directorio y su principal dirigente, Paul Barras.\n\nEn 1796 tomó el mando del ejército de Italia. Prometió a sus soldados gloria y riqueza, derrotó a austriacos y a los Estados Pontificios, publicó periódicos propios y en 1797 envió a Augereau a París para apartar a los realistas en el golpe de fructidor. Sus adversarios lo acusaban de saquear Italia y de excederse al negociar con Austria, acusaciones que la fuente leída da por ciertas. En 1798 partió a Egipto para cortar la ruta británica a la India; Nelson destruyó la flota francesa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ven en la toma de Italia la actuación de un agente de la llamada «nobleza negra», que habría salido beneficiada y después emparentó con los Bonaparte."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés lo presenta como agente de la «nobleza negra», formado quizá por jesuitas expulsados en Córcega, que combatió a las naciones que los habían echado y atacó Moscú por la Tartaria. Jorge Guerra ve en la mano oculta un símbolo de la Compañía y dice que todo benefició a los jesuitas. Artur Sala liga su victoria sobre Prusia al sistema educativo prusiano."
+     "titulo": "El golpe de Brumario: quién estaba detrás",
+     "cuando": "1799",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió de Egipto con la República en bancarrota y el Directorio desprestigiado. El golpe lo preparaba el director Sieyès, que buscaba un militar que lo respaldara; antes había pensado en el general Joubert, muerto en agosto. En el núcleo de la trama estaban Sieyès, Bonaparte, Talleyrand, Fouché y Roger Ducos, y su hermano Luciano presidía el Consejo de los Quinientos.\n\nEl 9 y 10 de noviembre los consejos fueron trasladados a Saint-Cloud, rodeados de tropas y disueltos. Quedaron tres cónsules provisionales, y Bonaparte desplazó pronto a Sieyès y se aseguró el puesto de primer cónsul."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos no dicen quién financió el golpe."
+      }
+     ]
+    },
+    {
+     "titulo": "Consulado: administrar y concentrar el poder",
+     "cuando": "1799 – 1804",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Centralizó la administración, creó un banco central, un nuevo sistema de impuestos y carreteras, y en 1801 firmó con Pío VII un concordato que cerraba el conflicto con la Iglesia. En 1803 vendió Luisiana a Estados Unidos. El Código Civil de 1804 lo redactaron juristas bajo la supervisión de Cambacérès, con su participación. En 1802 se hizo cónsul vitalicio y creó la Legión de Honor.\n\nReorganizó la enseñanza con liceos estatales y escuelas avanzadas como la Politécnica, y dejó parte de la primaria a las órdenes religiosas."
+      }
+     ]
+    },
+    {
+     "titulo": "El Imperio en guerra",
+     "cuando": "1804 – 1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se proclamó emperador el 18 de mayo de 1804. Venció a austriacos y rusos en Austerlitz (1805), a Prusia en Jena y Auerstädt (1806), a Rusia en Friedland (1807) y a Austria en Wagram (1809). Disolvió el Sacro Imperio y repartió reinos entre sus hermanos y su cuñado Murat. Gran Bretaña pagaba a las potencias que ponían soldados contra él.\n\nOcupó los Estados Pontificios, emancipó a judíos, protestantes y católicos donde estaban restringidos, con un retroceso temporal para los judíos en 1808, y en 1810 se casó con María Luisa de Habsburgo. En 1812 invadió Rusia y tomó Moscú, que fue incendiada; la retirada destruyó su ejército."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores sostienen que sus guerras fueron contra las naciones que habían expulsado a los jesuitas, que respondían a un plan calculado y que todo lo que hizo benefició a la Compañía de Jesús. A favor de esa lectura se le atribuye una frase que describe a los jesuitas como una organización militar, de origen dudoso.\n\nHay también quien explica que marchara sobre Moscú y no sobre San Petersburgo, residencia del zar, porque el objetivo era la llamada Tartaria moscovita. Otra lectura afirma que su victoria sobre Prusia dio origen al sistema prusiano de adoctrinamiento escolar."
+      }
+     ]
+    },
+    {
+     "titulo": "Caída, exilio y lo que dejó",
+     "cuando": "1813 – 1840",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Derrotado en Leipzig (1813), abdicó en abril de 1814 y fue enviado a Elba. Volvió en 1815, gobernó los Cien Días y cayó en Waterloo. Los británicos lo desterraron a Santa Elena, donde dictó sus memorias y murió el 5 de mayo de 1821; sus restos volvieron a París en 1840.\n\nEntre tres y seis millones de civiles y soldados murieron en las guerras napoleónicas. Su Código sirvió de base a las leyes de muchos países. Se le suele representar con la mano dentro del chaleco."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien interpreta esa mano oculta de los retratos como un signo de la Compañía de Jesús, y quien sostiene que los Bonaparte, junto con otras familias como los Dreyfus y los Dupont, siguen detrás del conflicto entre Argelia y Marruecos y del uso de Marruecos como huerta de Europa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparece ninguna formación ni dirección jesuita. Consta que la República estaba en bancarrota cuando llegó al poder y que fundó un banco central.\n\nPendiente: quién financió el golpe de Brumario y las campañas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En las fuentes leídas no aparece ninguna formación ni dirección jesuita sobre Napoleón, ni un papel de la «nobleza negra» en su ascenso. Tampoco consta quién pagó el golpe de Brumario. La causa de su muerte se discute: se pensó en un cáncer de estómago y análisis de cabello hallaron arsénico, sin que se sepa si hubo envenenamiento."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -138185,17 +139258,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Nikola Tesla",
       "url": "https://es.wikipedia.org/wiki/Nikola_Tesla",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Wardenclyffe Tower",
       "url": "https://en.wikipedia.org/wiki/Wardenclyffe_Tower",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "PBS: Tesla, tower of dreams",
       "url": "https://www.pbs.org/tesla/ll/ll_todre.html",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): Nikola Tesla",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -138240,6 +139318,83 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1856 – 1884",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació el 10 de julio de 1856 en Smiljan, entonces frontera militar del Imperio austríaco (hoy Croacia), de familia serbia; su padre era sacerdote ortodoxo. Estudió ingeniería en Graz sin llegar a graduarse, trabajó en la telefonía de Budapest y en la compañía de Edison en París, y en 1884 emigró a Estados Unidos, donde trabajó unos seis meses para Edison antes de marcharse."
+      }
+     ]
+    },
+    {
+     "titulo": "La corriente alterna y quién la pagó",
+     "cuando": "1885 – 1897",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus primeros inversores le dejaron sin empresa ni patentes y en 1886 llegó a cavar zanjas. En 1887 Alfred Brown y Charles Peck le financiaron un laboratorio a cambio de repartir los beneficios, y en 1888 licenciaron su motor de inducción a Westinghouse por 60 000 dólares y una regalía por caballo de potencia. Tras el pánico de 1890, los acreedores de Westinghouse exigieron recortes y en 1891 Tesla renunció a la regalía. Las patentes le hicieron rico y le permitieron investigar por su cuenta: la bobina que lleva su nombre, la iluminación sin cables, los rayos X y, en 1898, un barco dirigido por radio. Su sistema polifásico sirvió para Chicago en 1893 y para las cataratas del Niágara."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Tesla está detrás del 90 % de la tecnología actual y lo llama el científico más importante de la historia; el porcentaje es una estimación que ninguna fuente leída respalda."
+      }
+     ]
+    },
+    {
+     "titulo": "Colorado y Wardenclyffe: seguir el dinero",
+     "cuando": "1899 – 1906",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Jacob Astor IV puso 100 000 dólares y con ello sus ensayos de Colorado Springs, donde Tesla concluyó, equivocadamente, que podía usar toda la Tierra para conducir electricidad. En marzo de 1901 J. P. Morgan le dio 150 000 dólares para una estación en Long Island a cambio del 51 % de la empresa y de las patentes inalámbricas. Tesla decidió en julio ampliar mucho el proyecto y pidió más; Morgan, que ya dudaba de su viabilidad y de la prioridad de sus patentes, se negó. En diciembre Marconi envió la letra S a través del Atlántico, el dinero de Wall Street fue hacia él y la crisis bursátil de 1903 secó más la inversión. Las obras pararon hacia 1905."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sobre si Morgan lo frenó hay dudas incluso entre quienes admiran a Tesla: se apunta que Morgan dominaba el negocio del cobre, pero no se conoce ningún escrito en que Tesla diga que le robaron."
+      }
+     ]
+    },
+    {
+     "titulo": "El éter contra Einstein",
+     "cuando": "1892 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Creía en un éter omnipresente que transmitía la energía eléctrica, pensaba que los átomos no podían dividirse, rechazaba la conversión de materia en energía y criticaba la relatividad. En 1937 anunció una «teoría dinámica de la gravedad» que acabaría con ideas como la del espacio curvo; nunca se ha encontrado en sus escritos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como un visionario, un «místico científico» al que los inventos le llegaban ya formados desde una «mente cósmica». Subrayan que negó que un espacio vacío pudiera curvarse, sostuvo que solo un campo de fuerza explica el movimiento de los cuerpos y creyó hasta su muerte que el éter era imprescindible; recuerdan además que no se le invitó al congreso Solvay de 1927.\n\nOtra lectura sostiene que entendía la electricidad como una onda longitudinal que atraviesa la materia, y que así consta en patentes de 1892, 1897 y 1905, la última sobre ondas que recorren la Tierra más deprisa que la luz. Añade que Maxwell habría tenido un término longitudinal que se anuló para eliminar el éter."
+      }
+     ]
+    },
+    {
+     "titulo": "Pleitos, ruina y muerte",
+     "cuando": "1906 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguió pidiendo dinero a Morgan y a su hijo, sin éxito, probó turbinas sin álabes y hacia 1915 estaba de hecho arruinado. Ese año demandó a la compañía de Marconi por sus patentes, sin resultado; en 1943, en un pleito de Marconi contra el Gobierno de EE. UU., el Tribunal Supremo restableció la prioridad de patentes de Lodge, Stone y Tesla, sin decidir quién inventó la radio. Vivió en hoteles dejando deudas, y desde 1934 Westinghouse le pagó el alquiler y una asignación. Murió solo en Nueva York el 7 de enero de 1943. El Gobierno incautó sus pertenencias; el ingeniero John G. Trump las revisó y no halló nada peligroso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según una versión, en 1919 la RCA, con Marconi, lo demandó por la radio y perdió, porque Tesla demostró que su sistema no usaba la ionosfera, sino ondas longitudinales por el suelo entre Bolinas y Wardenclyffe."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no recogen ese pleito de 1919 con la RCA ni las ondas más rápidas que la luz como algo comprobado. Las frases célebres sobre la «mente cósmica», los «fenómenos no físicos» o la burla de la fórmula de la energía tal como circulan no se han localizado en un texto suyo verificado."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
