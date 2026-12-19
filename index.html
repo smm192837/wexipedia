@@ -777,16 +777,18 @@ button, input, select { font: inherit; color: inherit; }
 // Las pestañas, iguales en todas las pantallas (08-12-2026; España entre Controversias y Calendario, 09-12-2026)
 // Calendario oculto (19-12-2026, smiguel1). Para recuperarlo: CALENDARIO = true.
 window.CALENDARIO = false;
+// Tránsitos oculto (19-12-2026, smiguel1). Para recuperarlo: VER_TRANSITOS = true.
+window.VER_TRANSITOS = false;
 window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transitos/ano/" + new Date().getFullYear(), mapa: "#/transitos", ciencia: "#/controversias" })[p];
-window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "anual" || window.CALENDARIO)
+window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => (p !== "anual" || window.CALENDARIO) && (p !== "mapa" || window.VER_TRANSITOS))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261219233644"></script>
-<script src="cielo.js?v=20261219233644"></script>
-<script src="datos.js?v=20261219233644"></script>
-<script src="transitos-datos.js?v=20261219233644"></script>
-<script src="transitos.js?v=20261219233644"></script>
-<script src="controversias.js?v=20261219233644"></script>
+<script src="cielo-datos.js?v=20261219234307"></script>
+<script src="cielo.js?v=20261219234307"></script>
+<script src="datos.js?v=20261219234307"></script>
+<script src="transitos-datos.js?v=20261219234307"></script>
+<script src="transitos.js?v=20261219234307"></script>
+<script src="controversias.js?v=20261219234307"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -2169,6 +2171,7 @@ function mostrarEje(desde) {
   }
 }
 function alCambiarHash() {
+  if (!window.VER_TRANSITOS && (location.hash || "").startsWith("#/transitos")) history.replaceState(null, "", "#/eje");
   const h = location.hash || "";
   marcarPestana(h.startsWith("#/transitos/ano") && window.CALENDARIO ? "anual" : h.startsWith("#/transitos") ? "mapa" : /^#\/(controversias|ciencia)/.test(h) ? "ciencia" : h.startsWith("#/espana") ? "espana" : "eje");
   if (h.startsWith("#/controversias")) { mostrarControversias(h); return; }   // tercer eje (06-12-2026)
