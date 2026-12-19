@@ -9904,50 +9904,72 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Bank of Amsterdam",
       "url": "https://en.wikipedia.org/wiki/Bank_of_Amsterdam",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Banco della Piazza di Rialto",
+      "url": "https://en.wikipedia.org/wiki/Banco_della_Piazza_di_Rialto",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "El Banco de Ámsterdam (Wisselbank) fue una de las primeras instituciones bancarias públicas de Europa. Lo estableció la ciudad de Ámsterdam el 31 de enero de 1609 y funcionó hasta su liquidación en 1819. Fue el primer banco público que ofreció cuentas no convertibles directamente en moneda, y por eso algunos lo consideran el primer banco central de verdad, aunque esa opinión no es unánime.\n\nA diferencia del Banco de Inglaterra, casi un siglo posterior, no gestionaba la moneda nacional ni prestaba (salvo al Gobierno en emergencias): su objetivo era defender el patrón de la moneda. Fue el centro del sistema de pagos nacional e internacional de su época, y el florín holandés fue de facto una moneda de reserva en Europa en los siglos XVII y XVIII."
+     "titulo": "Antecedentes: el modelo veneciano",
+     "cuando": "1356 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Venecia se propuso ya en 1356 y 1374 un banco público municipal, pero el Senado lo rechazó y la plaza vivió de banqueros privados en Rialto. Cuando el último, la casa Pisani-Tiepolo, cayó por una retirada masiva de depósitos en 1584, el Senado creó el 11 de abril de 1587 el Banco della Piazza di Rialto, primer banco público de la República. Desde 1593 sus depósitos tuvieron curso legal y las letras de cambio debían liquidarse en él. Duró hasta 1637 y fue el modelo directo del banco de Ámsterdam. No fue el primero de su clase: la Taula de canvi de Barcelona es de 1401."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien incluye el banco de Ámsterdam entre las herencias de la economía veneciana y lo describe como un simple clon del de Rialto. En el modelo coincide con la versión oficial."
+      }
+     ]
     },
     {
-     "titulo": "Para qué se creó: las monedas y el dinero bancario",
-     "nivel": "hecho",
-     "texto": "En Ámsterdam circulaban unas 500 monedas distintas, legales e ilegales, de muchos países y regiones, y no había un buen sistema para fijar los tipos de cambio. Cada provincia acuñaba más stuivers de la misma cantidad de plata, y la moneda se depreciaba. El banco permitía cambiar las monedas por moneda de comercio plena y ampliamente aceptada, protegía a los acreedores extranjeros liquidando las deudas a través del banco y ofrecía a los depositantes su propia moneda sin degradar.\n\nDespués de 1618 fijó el rijksdaalder de 25,4 gramos de plata fina en 2,5 florines o 50 stuivers, con lo que garantizaba 10,16 gramos de plata fina por cada florín bancario depositado."
+     "titulo": "Para qué se creó",
+     "cuando": "1609 – 1630",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ciudad de Ámsterdam fundó el Wisselbank («banco de cambio») el 31 de enero de 1609 y respondía de él. En la ciudad circulaban unas 500 monedas distintas, legales o no, sin un buen sistema para fijar el cambio. En el banco se podían cambiar por monedas de comercio de pleno valor, las deudas con acreedores extranjeros se liquidaban por sus libros y los depositantes recibían moneda sin rebajar. Fue el primer banco público con cuentas no convertibles directamente en monedas. Su ensayador enviaba oro y plata a las cecas de las Provincias Unidas para recibir moneda nueva.\n\nLo dirigían comisionados elegidos por el concejo (tres al principio, seis en el siglo XVIII), a menudo antiguos regidores. Dos tercios eran comerciantes o banqueros; algunos tenían lazos con la Compañía de las Indias Orientales (13 %) o la de las Occidentales (15 %), clientes del banco. Quien negociaba con la VOC debía hacerlo a través del Wisselbank."
+      }
+     ]
     },
     {
-     "titulo": "Las cuatro tareas y la gestión",
-     "nivel": "hecho",
-     "texto": "La ciudad le dio cuatro encargos: mantener estable el valor del dinero que los comerciantes le confiaban, resolver el problema de los pagos internos, facilitar los pagos internacionales con moneda de pleno valor y un buen sistema de transferencia por anotación en cuenta, y proteger sus reservas de la entrada de moneda ligera.\n\nLa gestión estaba en manos de tres comisionados, después cuatro, elegidos por el concejo de la ciudad. Dos tenían que estar a diario en la oficina y supervisaban a cuatro contables, dos escribientes con un sirviente, cuatro tenedores de libros de caja, tres receptores con otro sirviente y un ensayador que conocía los secretos de los metales y la acuñación. Dos tercios de los comisionados eran comerciantes o banqueros, y algunos tenían vínculos con la Compañía de las Indias Orientales (13 %) o la de las Indias Occidentales (15 %), que eran clientes del banco."
-    },
-    {
-     "titulo": "La unidad de cuenta",
-     "nivel": "hecho",
-     "texto": "El objetivo principal del banco era mantener una moneda bancaria de plata estable para el comercio internacional de la República, inmune a las depreciaciones que siguieron a la independencia de España. La provincia acuñaba cada vez más stuivers de la misma plata, y el banco fijó tipos de conversión estables.\n\nDesde la década de 1630 el banco se puso a prueba: las provincias intentaron subir el equivalente en florines de monedas importadas de los Países Bajos españoles, como el patagón de 24,55 gramos de plata, que pasó de 48 a 50 stuivers, y después el ducatón de 30,69 gramos, de 60 a 63. El banco defendía la unidad de cuenta frente a esas devaluaciones."
-    },
-    {
-     "titulo": "El 100 % de reserva y el crédito",
-     "nivel": "hecho",
-     "texto": "El banco se hizo famoso por su política de reservas del 100 % en especie, que David Hume elogió. Con el tiempo esa política se relajó: el banco prestó dinero para financiar el comercio de ultramar y sostener la economía holandesa, aunque siguió siendo líquido porque exigía buenas garantías en sus préstamos.\n\nEse fue el punto de equilibrio de la institución: custodiaba depósitos con respaldo pleno y, a la vez, financiaba el comercio. Mientras las garantías fueron buenas, el sistema funcionó; cuando dejaron de serlo, la confianza se rompió."
+     "titulo": "Seguir el dinero: el florín banco",
+     "cuando": "1630 – 1780",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El banco defendía una unidad de cuenta de plata estable frente a las devaluaciones de las provincias. En 1659 la República acuñó sus propios ducatones y patagones, valorados más bajos en el banco que en la calle: el florín banco valía en torno a un 5 % más (el agio). Desde 1683 introdujo recibos y dejó flotar ese agio entre el 4 y el 5 %.\n\nNo gestionaba la moneda nacional ni prestaba, salvo al Gobierno en emergencias, a diferencia del Banco de Inglaterra. Su fiabilidad lo hizo centro de los pagos nacionales e internacionales, y el florín fue de hecho moneda de reserva europea en los siglos XVII y XVIII. David Hume elogió su reserva del 100 % en metal. Con el tiempo esa regla se relajó: prestó para el comercio de ultramar, aunque con buenas garantías."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos lo ven como antecedente de los bancos centrales: unificaba los pagos de una ciudad comerciante y al principio solo emitía contra metal, pero aún no financiaba al Estado como haría el banco inglés. Por sus cuentas no convertibles, parte de la versión oficial lo llama primer banco central verdadero, opinión que no es unánime."
+      }
+     ]
     },
     {
      "titulo": "La caída",
-     "nivel": "hecho",
-     "texto": "El cambio llegó con la Cuarta Guerra Anglo-Holandesa, cuando la Compañía de las Indias Orientales (VOC) no pagó grandes anticipos sin garantía que había recibido del banco. A pesar de varios intentos de recapitalización, la confianza en el banco no se recuperó. En 1790 desapareció la prima del dinero del banco y, a finales de ese año, el banco se declaró insolvente.\n\nLa ciudad de Ámsterdam asumió su control en 1791. En 1814 se creó el Nederlandsche Bank, que asumió la emisión de dinero del nuevo Reino de los Países Bajos, y el Wisselbank entró en liquidación en 1819."
+     "cuando": "1780 – 1819",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la cuarta guerra anglo-neerlandesa, la Compañía de las Indias Orientales dejó de devolver grandes anticipos sin garantía que le había dado el banco. Hubo intentos de recapitalizarlo, pero la confianza no volvió. En 1790 desapareció el agio y a final de año el banco se declaró insolvente; la ciudad lo controló desde 1791. En 1814 se creó el Nederlandsche Bank, que asumió la emisión del nuevo reino, y el Wisselbank entró en liquidación en 1819."
+      }
+     ]
     },
     {
-     "titulo": "El dinero: por qué Ámsterdam mandaba",
-     "nivel": "hecho",
-     "texto": "El banco no era un banco central al uso: no gestionaba la moneda nacional ni prestaba salvo al Gobierno en emergencias. Su función era estimar correctamente el valor de las monedas para que la degradación no fuera rentable, y ofrecer un sistema de pagos fiable. Esa fiabilidad hizo de Ámsterdam el centro financiero del mundo en los siglos XVII y XVIII.\n\nEl florín holandés fue de facto una moneda de reserva europea, y el banco, el lugar donde se liquidaban las deudas internacionales. La lección para el dinero es la misma que siglos después: quien ofrece la unidad de cuenta fiable y el sistema de pagos que todos aceptan acaba controlando el comercio."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto cuánto pesó la relajación de la reserva del 100 % en la quiebra final y cuánto la deuda de la VOC y la guerra. También se discute si el Wisselbank fue el primer banco central o solo una institución de pagos, y cuál fue el papel exacto de los comisionados vinculados a las compañías de Indias en las decisiones de crédito.\n\nPara seguir el dinero harían falta los libros del banco (depósitos, préstamos y garantías) y las cuentas de la VOC, que esta ficha no ha consultado. El artículo en español es un esbozo de 1.000 caracteres; todo el detalle viene del inglés."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe cuánto pesaron en la quiebra la relajación de la reserva, la deuda de la VOC y la guerra, ni qué papel tuvieron en los préstamos los comisionados ligados a las compañías de Indias. Ninguna fuente leída hoy da los libros del banco ni las cuentas de la VOC. Sigue discutido si fue un banco central o solo una institución de pagos."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -10461,17 +10483,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Banco de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Banco_de_Inglaterra",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Bank of England",
       "url": "https://en.wikipedia.org/wiki/Bank_of_England",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Banco de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Banco_de_Inglaterra",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Bank of England Museum: Why was the Bank of England founded?",
@@ -10482,49 +10504,79 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "El Banco de Inglaterra es el banco central del Reino Unido. Se fundó en 1694, seis años después de la Revolución Gloriosa, y fue nacionalizado el 1 de marzo de 1946, después de la Segunda Guerra Mundial. Es el segundo banco central de la historia, después del de Suecia.\n\nSu nombre oficial es «Gobernador y Compañía del Banco de Inglaterra» y se le conoce como «la Vieja Dama de la calle Threadneedle» por su sede en el barrio financiero de Londres, obra de John Soane, construida entre 1792 y 1823."
+     "titulo": "Antecedentes: una guerra sin crédito",
+     "cuando": "1670 – 1694",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de un banco público se discutía en Inglaterra desde las décadas de 1670 y 1680; John Locke la apoyó y luego invirtió en él. En 1691 el comerciante escocés William Paterson propuso un banco nacional para sanear las finanzas públicas: un fondo de intereses garantizado por el Parlamento y administrado por una sociedad de «hombres de dinero».\n\nTras la derrota naval de Cabo Beachy (10 de julio de 1690), Guillermo III quería una flota capaz de vencer a la francesa, pero el crédito del Gobierno en Londres era tan bajo que no podía tomar prestadas las 1.200.000 libras que necesitaba."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sitúan en la llegada de Guillermo de Orange (1688) el arranque del capitalismo financiero británico: un sistema fiscal, parlamentario y militar puesto al servicio del imperio.\n\nUna lectura minoritaria va más atrás: el capital veneciano, presente en Londres desde el siglo XIV tras absorber la banca lombarda, habría fundado la Compañía de las Indias Orientales y esta, a su vez, el Banco de Inglaterra. Quien lo sostiene se apoya en asientos contables que no identifica."
+      }
+     ]
     },
     {
-     "titulo": "Por qué se fundó: la flota y el crédito",
-     "nivel": "hecho",
-     "texto": "Tras la derrota en la batalla de Cabo Beachy (10 de julio de 1690), Guillermo III quería una flota capaz de vencer a la francesa, pero el Gobierno no tenía fondos y su crédito en Londres era bajo: no podía tomar prestadas las 1.200.000 libras que necesitaba al 8 % anual.\n\nLa solución fue incorporar a los prestamistas como Gobernador y Compañía del Banco de Inglaterra. El banco recibió la posesión exclusiva de los saldos del Gobierno y el monopolio de la emisión de billetes como única sociedad de responsabilidad limitada autorizada. Los prestamistas daban oro al Gobierno y emitían billetes contra los bonos, que podían volver a prestarse. Las 1,2 millones de libras se reunieron en doce días, en buena parte con el botín de un galeón español, el Nuestra Señora de la Limpia y Pura Concepción; la mitad se destinó a la flota."
+     "titulo": "La fundación",
+     "cuando": "1694",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Montagu, diputado por Maldon y después ministro de Hacienda, sacó la propuesta adelante en el Parlamento, y Michael Godfrey convenció a los financieros de la City. La Ley del Tonelaje de 1694 garantizó los intereses con impuestos sobre la navegación. A cambio del préstamo, los suscriptores quedaban constituidos como «Gobernador y Compañía del Banco de Inglaterra», con un interés del 8 % anual y 4.000 libras al año por gestionarlo. La carta real se otorgó el 27 de julio de 1694.\n\nEl 1,2 millones se reunió en doce días. Según la Wikipedia inglesa suscribieron 1.268 personas, en su mayoría clase media mercantil de Londres: dos tercios pusieron menos de 1.000 libras; el 25 % del total vino de «esquires», el 21 % de comerciantes y el 15 % de aristócratas, y el 12 % de los suscriptores eran mujeres. Guillermo y María pusieron el máximo permitido, 10.000 libras, igual que John Houblon, primer gobernador. La Wikipedia española atribuye buena parte del dinero a William Phips, que invirtió el botín del galeón español Nuestra Señora de la Limpia y Pura Concepción; la mitad se destinó a la flota."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el banco lo crearon los Montagu, presentados como nobles de origen templario y fundadores de la Orden de la Jarretera, y que después lo hundieron a propósito para que pasara a manos de los Rothschild."
+      }
+     ]
     },
     {
-     "titulo": "La carta real y los primeros años",
-     "nivel": "hecho",
-     "texto": "La Carta Real se otorgó el 27 de julio de 1694 con la Ley del Banco de Inglaterra de 1694. Las condiciones eran duras: el préstamo se pagaba al 8 % anual y había un cargo de servicio de 4.000 libras al año por gestionarlo. El primer gobernador fue John Houblon.\n\nEl banco no tuvo edificio propio al principio: abrió el 1 de agosto de 1694 en Mercers' Hall, en Cheapside, y desde el 31 de diciembre de ese año operó en Grocers' Hall, donde estuvo casi cuarenta años. En 1700 un grupo de empresarios compró la Hollow Sword Blade Company para crear un banco competidor, pero el monopolio del Banco de Inglaterra se renovó en 1710 y el intento fracasó."
+     "titulo": "Seguir el dinero: la deuda como negocio",
+     "cuando": "1694 – 1797",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El banco nació como prestamista del Estado y su negocio fue la deuda. Los primeros años dio pérdidas, en parte por aceptar moneda recortada; en 1696 el Parlamento le permitió ampliar su capital a más de 2,2 millones. Desde la Ley de Medios de 1715 gestionó los títulos de deuda pública: emitirlos, pagar los intereses y llevar el registro, tarea que mantuvo hasta 1998.\n\nSus accionistas elegían cada año al gobernador, al subgobernador y a 24 consejeros, casi todos banqueros de la City. En 1734 se trasladó a Threadneedle Street, sobre la casa de Houblon. George Washington siguió siendo accionista durante la guerra de independencia de EE. UU."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores describen el mecanismo así: el banco obtuvo el poder de emitir billetes por varias veces sus reservas a cambio de prestar al Estado, creó un mercado para la deuda pública y la compraba él mismo cuando faltaban compradores."
+      }
+     ]
     },
     {
-     "titulo": "La deuda pública y la South Sea Company",
-     "nivel": "hecho",
-     "texto": "El banco nació como prestamista del Gobierno y su historia es la de la deuda británica. En 1711 Robert Harley creó la South Sea Company como alianza público-privada para consolidar y abaratar la deuda pública: los acreedores entregaban sus títulos a la compañía y recibían acciones por el mismo valor nominal, y el Gobierno pagaba un interés anual del 6 % más gastos.\n\nA la compañía se le dio el monopolio del comercio con América del Sur, aunque era ilegal sin permiso de España; el Tratado de Utrecht (1713) le concedió el asiento de esclavos por treinta años, con 4.800 esclavos al año. Entre 1715 y 1739 hizo 96 viajes y compró 34.000 esclavos, de los que 30.000 sobrevivieron a la travesía. En 1720 estalló la burbuja: las acciones llegaron a 1.000 libras y se desplomaron. La compañía siguió gestionando deuda hasta disolverse en 1853."
+     "titulo": "Guerras, oro y los Rothschild",
+     "cuando": "1797 – 1866",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las guerras con Francia vaciaron las reservas de oro. El 26 de febrero de 1797, tras el susto de invasión de Fishguard, la Ley de Restricción Bancaria prohibió al banco pagar sus billetes en oro; la prohibición duró hasta 1821.\n\nEn el pánico de 1825-1826 el banco evitó una crisis de liquidez gracias al oro que le suministró Nathan Mayer Rothschild, pero muchos bancos provinciales quebraron. La Ley de Carta Bancaria de 1844 ató la emisión de billetes a las reservas de oro y dio al banco la exclusiva de emisión en Inglaterra; el último banco privado en emitir, Fox, Fowler and Company, lo hizo en 1921. En el pánico de 1866 el banco actuó por primera vez como prestamista de última instancia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fueron los jesuitas, gracias a su influencia sobre Napoleón, quienes entregaron el control del banco a los Rothschild. Otra versión, ya citada, habla de una quiebra provocada por los Montagu. Ambas chocan con la versión oficial: el banco fue de accionistas privados hasta 1946 y nunca perteneció a los Rothschild."
+      }
+     ]
     },
     {
-     "titulo": "Las crisis y el patrón oro",
-     "nivel": "hecho",
-     "texto": "La crisis de 1772 se considera la primera crisis bancaria moderna a la que se enfrentó el banco, a raíz de la quiebra de Alexander Fordyce. En 1793, con la guerra contra la República francesa, el Gobierno de Pitt empezó a sobreemitir billetes: en 1797 había 10.865.050 libras en billetes frente a 5.322.010 en oro, y la Ley de Restricción Bancaria de 1797 eliminó la obligación de convertir billetes en oro.\n\nEn 1815 los billetes en circulación valían 28,4 millones de libras, con solo 2,2 millones en oro. En 1819 Robert Peel presentó el proyecto para volver al patrón oro, y la convertibilidad se reanudó el 1 de mayo de 1821, lo que afianzó a la libra como moneda mundial del siglo XIX. En el pánico de 1825 el banco evitó una crisis de liquidez con el oro que le suministró Nathan Mayer Rothschild, pero no actuó como prestamista de última instancia y el pánico se extendió."
+     "titulo": "De banco privado a banco del Estado",
+     "cuando": "1920 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Montagu Norman como gobernador (1920-1944) el banco dejó la banca comercial para ser solo banco central. El Gobierno laborista de Attlee lo nacionalizó en 1946. El 6 de mayo de 1997 Gordon Brown anunció su independencia operativa: desde la ley de 1998 su Comité de Política Monetaria fija los tipos de interés para cumplir un objetivo de inflación (hoy del 2 %), y la gestión de la deuda pasó a una oficina nueva. Desde 2012 supervisa también la estabilidad financiera de bancos y aseguradoras."
+      }
+     ]
     },
     {
-     "titulo": "La Ley de Carta Bancaria de 1844",
-     "nivel": "hecho",
-     "texto": "La Ley de Carta Bancaria de 1844, aprobada con Robert Peel como primer ministro, restringió los poderes de los bancos británicos y dio al Banco de Inglaterra el monopolio de la emisión de billetes. Antes, los bancos comerciales de Gran Bretaña e Irlanda emitían sus propios billetes. La ley estableció una proporción entre las reservas de oro y los billetes emitidos y prohibió nuevos bancos de emisión.\n\nLos bancos privados que ya emitían conservaron el derecho si tenían la sede fuera de Londres y depositaban garantías; el último en emitir en Inglaterra y Gales fue Fox, Fowler and Company, en 1921. La ley fue una victoria de la Escuela Monetaria, partidaria de respaldar cada billete con oro. El Gobierno se reservó el poder de suspenderla en crisis, y lo hizo en 1847, 1857 y 1866; en el pánico de 1866 el banco actuó por primera vez como prestamista de última instancia."
-    },
-    {
-     "titulo": "Del patrón oro a la nacionalización",
-     "nivel": "hecho",
-     "texto": "Gran Bretaña estuvo en el patrón oro hasta 1931, cuando la Gran Depresión obligó a abandonarlo. Entre 1920 y 1944, con Montagu Norman como gobernador, el banco se alejó deliberadamente de la banca comercial para convertirse estrictamente en banco central. Durante la Segunda Guerra Mundial, más del 10 % del valor nominal de los billetes en libras en circulación eran falsificaciones alemanas.\n\nEl banco fue nacionalizado el 1 de marzo de 1946. Su sede actual es obra de John Soane (1792-1823) y el gobernador actual, desde marzo de 2020, es Andrew Bailey, que sustituyó a Mark Carney."
-    },
-    {
-     "titulo": "El dinero: la deuda como negocio",
-     "nivel": "hecho",
-     "texto": "El Banco de Inglaterra nació para financiar una guerra con deuda y su modelo se repitió: los acreedores se convertían en accionistas del banco, el Gobierno pagaba intereses y el banco gestionaba la deuda. En 1719 la deuda británica era de 50 millones de libras, frente a un PIB estimado de 64,4 millones.\n\nEl banco también aprendió a sostener el sistema en las crisis: en 1825 le faltó oro y lo consiguió de los Rothschild, y en 1866 actuó por primera vez como prestamista de última instancia. La tensión entre ser un banco con accionistas y ser el banco del Estado se resolvió en 1946 con la nacionalización."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto el balance real de la fundación: cuánto pesó el botín del galeón, cuánto los intereses de la deuda y cuánto la política de Guillermo III. También la interpretación de las crisis: si el banco ayudó a estabilizar o si su política de tipos agravó los pánicos de 1825 y 1866.\n\nAviso sobre la fuente: el artículo en español abre diciendo que el banco estuvo controlado desde su fundación por «el clan Rothschild» y sus asociados, lo que es anacrónico para 1694 y no lo sostiene el resto del texto; no se ha trasladado a la ficha. Para seguir el dinero harían falta las cuentas de la deuda pública británica y los libros de suscripción de 1694, que aquí no se han consultado."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no coinciden en el número de suscriptores ni en el peso del botín del galeón en 1694. Ninguna fuente leída respalda el origen templario de los Montagu, la quiebra provocada, el papel de los jesuitas ni la propiedad Rothschild; tampoco el vínculo contable con el capital veneciano. La Wikipedia española abre afirmando que el banco estuvo controlado por «el clan Rothschild», algo anacrónico para 1694 que el resto del artículo no sostiene."
+      }
+     ]
     }
    ],
    "conexiones": [
@@ -18535,7 +18587,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): House of Borghese",
       "url": "https://en.wikipedia.org/wiki/House_of_Borghese",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Banco di Santo Spirito",
+      "url": "https://en.wikipedia.org/wiki/Banco_di_Santo_Spirito",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -18560,29 +18617,69 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Familia originaria de Siena, cuyo nombre viene de Borghese, nieto de un mercader de lanas del siglo XIII. Marcantonio I se trasladó a Roma en 1541 y la familia subió deprisa."
+     "titulo": "Antecedentes: mercaderes de Siena",
+     "cuando": "s. XIII – 1541",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La familia viene de Siena, donde destacó desde el siglo XIII y ocupó cargos en la comuna. Su origen es Tiezzo da Monticiano, mercader de lanas, cuyo sobrino Borghese dio nombre al linaje. En los siglos XV y XVI hubo Borghese soldados, juristas y senadores de Roma al servicio de los papas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien explica el apellido como «burgués»: gentes de ciudad amurallada, banqueros y comerciantes. Se añade que también habrían sido patricios venecianos."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1605 Camillo Borghese fue elegido papa como Pablo V. Hizo a un hermano duque y general del ejército pontificio, a otro castellano de Sant'Angelo y cardenal a su sobrino Scipione, mecenas de Bernini y origen de la Galería Borghese. Marcantonio II recibió de Felipe III el principado de Sulmona y la grandeza de España. Una de las ramas actuales es la Borghese-Torlonia. Junio Valerio Borghese (1906-1974), oficial de marina, fundó en 1967 un partido de extrema derecha y se refugió en España tras ser acusado de intentar un golpe."
+     "titulo": "Qué pasó: un papa de la familia",
+     "cuando": "1541 – 1621",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Marcantonio Borghese se instaló en Roma en 1541 y la familia subió deprisa en la sociedad romana hasta que su hijo Camillo fue elegido papa en 1605 como Paulo V. Fue un nepotista sin disimulo: hizo a su hermano Francesco duque de Rignano y general del ejército pontificio, a su otro hermano Giambattista castellano de Sant'Angelo, y a su sobrino Scipione Caffarelli, adoptado como Scipione Borghese, cardenal. Scipione fue mecenas de Bernini y reunió la colección que hoy es la Galería Borghese. Muchas inscripciones de Paulo V añaden ROMANUS a su nombre para subrayar el nuevo lazo con Roma."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que el nombre de Paulo V en la fachada de San Pedro se puso para dejar clara la unión de la familia con el Vaticano. Varios autores recuerdan que la casa dio un papa y cuatro cardenales."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El ascenso se apoyó en el nepotismo del papado de Pablo V, que repartió cargos y títulos entre sus parientes."
+     "titulo": "Seguir el dinero: tierras, molinos y un banco",
+     "cuando": "1605 – 1658",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 13 de diciembre de 1605 Paulo V fundó el Banco di Santo Spirito, primer banco público de depósitos de Roma y banco de los Estados Pontificios, para dar ingresos al hospital del Santo Spirito, que era su dueño. Desde 1606 prestó para iglesias, hospitales y obras públicas como el acueducto de Trajano.\n\nLos Borghese se hicieron grandes terratenientes de la Campiña romana y aumentaron su riqueza con monopolios de la molienda de grano y de las posadas. Marcantonio II recibió en 1610, por influencia del papa ante Felipe III, el principado de Sulmona y la grandeza de España de primera clase. Por boda heredó a los Orsini (1619) y a los Aldobrandini."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye la fundación de ese banco a la propia familia a través de Paulo V, y quien insiste en que fueron banqueros. Se dice además que tuvieron decenas de feudos en los Estados Pontificios, que llevan un dragón en el escudo y que su palacio en Roma es la sede de la embajada de España."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el nombre de Pablo V en la fachada de San Pedro reafirma la unión con el Vaticano, «Borghese» alude a burgueses y banqueros, fundaron el banco del Santo Spirito, Junio Valerio fue comandante naval de Mussolini y se aliaron con los Massimo. Según Jorge Guerra, dieron un papa y cuatro cardenales y enlazaron con los Torlonia."
+     "titulo": "Qué vino después: de Napoleón al fascismo",
+     "cuando": "1803 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Camillo Borghese, general de Napoleón, se casó en 1803 con su hermana Paulina y vendió la colección de antigüedades de la familia, que enriqueció el Louvre. La familia cuenta entre la llamada nobleza negra, cercana al Vaticano. Hoy hay cuatro ramas, una de ellas Borghese-Torlonia, nacida de la boda de Giulio Borghese con Anna Maria Torlonia.\n\nGiangiacomo Borghese fue gobernador fascista de Roma (1939-1944). Junio Valerio Borghese (1906-1974), oficial de marina con el fascismo y medalla de oro por sus acciones de comando en la Segunda Guerra Mundial, fue después un político de extrema derecha y huyó a España en 1970, acusado de preparar un golpe de Estado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se presenta a Junio Valerio, «el príncipe negro», como comandante naval de Mussolini. También se subraya el enlace con los Torlonia y una alianza con los Massimo por la boda de Bárbara Massimo Brancaccio con un Scipione Borghese."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El papa, los cardenales y la rama Torlonia constan. En lo buscado no aparece el enlace con los Massimo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo leído hoy atribuye el banco a Paulo V y no dice que fuera un negocio de la familia. Ninguna fuente leída recoge el enlace con los Massimo, el patriciado veneciano ni el número de feudos."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -22700,7 +22797,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): House of Romanov",
       "url": "https://en.wikipedia.org/wiki/House_of_Romanov",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -22708,24 +22805,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La familia procede de Román Zajarin-Yúriev, que le dio nombre; su hija Anastasia fue la esposa preferida de Iván IV y su nieto fue el patriarca Filareto."
+     "titulo": "Origen del linaje",
+     "cuando": "h. 1347 – 1598",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Romanov comparten antepasado con una veintena de familias nobles rusas: Andréi Kobyla, boyardo al servicio del príncipe de Moscú hacia 1347. Una genealogía del siglo XVIII le inventó un origen de príncipe prusiano; otra versión lo hace descender de boyardos de Nóvgorod. Sus descendientes se llamaron Koshkin, luego Zajarin, y los nietos de Román Zajarin-Yúriev tomaron el apellido Romanov.\n\nLa familia subió cuando Anastasia, hija de Román, se casó en 1547 con Iván IV y fue la primera zarina coronada. Su sobrino Fiódor Nikítich descendía además de los Rúrikidas por línea materna. Durante el reinado de Teodoro I los Romanov se disputaron el poder real con Borís Godunov."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los Romanov ni siquiera eran rusos sino de origen alemán, y que los príncipes italianos estaban a su altura o por encima. La versión oficial sitúa el origen del linaje en la nobleza rusa; el componente alemán llega en 1762."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Miguel I, hijo de Filareto, inició la dinastía en 1613. Pedro el Grande modernizó el país y tomó en 1721 el título de emperador. La línea directa se extinguió con Isabel en 1762 y heredó Pedro III, de la casa alemana de Holstein-Gottorp, que adoptó el apellido materno. Nicolás II abdicó en marzo de 1917 tras la Revolución de Febrero, y los bolcheviques fusilaron a la familia en Ekaterimburgo en julio de 1918. Su primo Cirilo se proclamó zar en el exilio en 1924."
+     "titulo": "Período Tumultuoso y elección de Miguel",
+     "cuando": "1598 – 1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la muerte sin hijos de Teodoro I en 1598 se extinguió la dinastía Rúrika y el Zemski Sobor eligió a Godunov. En 1600 este acusó a los Romanov de traición y brujería: la familia fue deportada al norte y a los Urales, donde muchos murieron, y Fiódor fue obligado a hacerse monje con el nombre de Filareto.\n\nCaído Godunov en 1605, los falsos Dmitri buscaron su apoyo: uno lo hizo metropolitano y otro patriarca. Expulsado el ejército polaco de Moscú en 1612, el Zemski Sobor ofreció la corona a varios príncipes, que la rechazaron. Al final eligió a Miguel, hijo de Filareto, de 16 años, como candidato de compromiso entre cosacos y nobleza; fue aclamado el 21 de febrero de 1613 y coronado el 11 de julio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria afirma que en 1613 subió una dinastía occidentalizada que impuso la servidumbre, expulsó a la Horda cosaca, exterminó a la dinastía anterior y reescribió la historia de Rusia, en el marco de una división del supuesto «Gran Imperio» en estados a comienzos del siglo XVII. Las fuentes leídas no recogen nada de esto: describen una elección por el Zemski Sobor tras la extinción natural de los Rúrikidas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, no eran ni rusos, sino de origen alemán, e impusieron la servidumbre. Según Jorge Guerra, su buena relación con el papa y no someterse al proyecto globalista causaron su caída. Según Giuseppe Nocera, siguen detrás de Putin."
+     "titulo": "El imperio y la rama Holstein-Gottorp",
+     "cuando": "1721 – 1894",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pedro I, nieto de Miguel, tomó en 1721 el título de emperador y convirtió Rusia en gran potencia. La línea masculina directa acabó con Isabel, que murió sin hijos en 1762. Heredó su sobrino Pedro III, de la casa alemana de Holstein-Gottorp (rama de los Oldemburgo daneses), que adoptó el apellido de su madre Romanov; el Almanaque de Gotha llama a la dinastía desde entonces Holstein-Gottorp-Romanov. Su esposa, la princesa alemana Sofía de Anhalt-Zerbst, lo derrocó y reinó como Catalina la Grande.\n\nPablo I fijó en las leyes paulinas la sucesión por primogenitura y la obligación de fe ortodoxa; Alejandro I exigió que los consortes fueran de igual rango. Reinaron después Alejandro I, Nicolás I, Alejandro II, Alejandro III y Nicolás II."
+      }
+     ]
+    },
+    {
+     "titulo": "Caída y asesinato",
+     "cuando": "1894 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nicolás II, considerado débil e indeciso, se casó con Alix de Hesse-Darmstadt. La guerra con Japón y la Primera Guerra Mundial erosionaron su autoridad; el origen alemán de la zarina y su relación con Rasputín dañaron a la dinastía. Tras la Revolución de Febrero abdicó el 15 de marzo de 1917 en su hermano Miguel, que no aceptó el trono. La familia fue confinada en Tobolsk y luego en la casa Ipátiev de Ekaterimburgo, donde los bolcheviques la fusilaron la noche del 16 al 17 de julio de 1918, probablemente por orden de Lenin. Al día siguiente mataron a otros miembros en Alapáyevsk. De 65 miembros de la casa, 47 se exiliaron."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores atribuyen la caída de los zares a causas ocultas: su buena relación con el papa, su negativa a someterse a un proyecto globalista y una mala jugada de los jesuitas. Las fuentes leídas explican la caída por la guerra, la crisis interna y la revolución, sin mencionar al papado ni a los jesuitas."
+      }
+     ]
+    },
+    {
+     "titulo": "Exilio y pretendientes",
+     "cuando": "1924 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1924 el gran duque Cirilo se proclamó emperador en el exilio. Le siguió su hijo Vladímir y, desde 1992, la hija de este, María Vladímirovna (nacida en 1953), cuyo derecho discuten otras ramas por la validez de los matrimonios; también reclama el trono Carlos Emico de Leiningen desde 2013. Los restos de Nicolás II y su familia se hallaron cerca de Ekaterimburgo, se identificaron por ADN y se enterraron en San Petersburgo en 1998."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que los Romanov siguen detrás de Putin junto a los Saboya y los Grimaldi, y que existen reuniones de Putin con la última heredera de la casa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El origen del linaje que dio nombre a la dinastía es ruso; el componente alemán consta desde 1762. En los pasajes buscados no aparecen la relación con el papa ni un vínculo con Putin."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy documenta un vínculo de la casa con Putin, una relación con el papa como causa de la caída ni un papel de los jesuitas. Tampoco se ha comprobado hoy qué papel tuvo la dinastía en la extensión de la servidumbre."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -23031,7 +23183,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Torlonia",
       "url": "https://en.wikipedia.org/wiki/Torlonia_family",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Villa Torlonia",
@@ -23044,7 +23196,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (it): Torlonia",
       "url": "https://it.wikipedia.org/wiki/Torlonia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (it): Giovanni Raimondo Torlonia",
@@ -23112,44 +23264,89 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "El primero en destacar fue Marin Tourlonias (1725-1785), hijo de agricultores de Augerolles, en Auvernia. Llegó a Roma hacia 1750; según la versión italiana entró al servicio del cardenal Acquaviva, que le dejó una renta con la que montó un negocio de telas y préstamos. Italianizó su nombre como Marino Torlonia. De ese comercio salió un pequeño banco."
+     "titulo": "Origen: un pañero de Auvernia en Roma",
+     "cuando": "1725 – 1785",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El fundador fue Marin Tourlonias (1725-1785), hijo de un agricultor de Augerolles, en Auvernia, donde la familia vivía desde el siglo XVI. Llegó a Roma en 1750; según la Wikipedia italiana entró como ayuda de cámara del cardenal Troiano Acquaviva d'Aragona, que le dejó una renta, y con ella abrió un negocio de telas y préstamos junto a la plaza de España. Italianizó su nombre como Marino Torlonia y en 1753 se casó con Mariangela Lanci. De ese comercio salió un pequeño banco, el Banco Marino Torlonia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria hace de los Torlonia una rama de los Conti de Segni que pasó por Francia y emparentó con banqueros alsacianos, y lee en el propio apellido el significado de «torre de préstamo»."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se hizo la fortuna",
-     "nivel": "hecho",
-     "texto": "Su hijo Giovanni Raimondo (1754 o 1755-1829) fue quien la levantó. Especuló con fortuna con los franceses durante la ocupación de Roma y prestó a una nobleza romana con tierras poco rentables y poco dinero líquido, tomando como garantía sus propiedades; así pasaron a sus manos grandes patrimonios y títulos. Tras la marcha de los franceses dominó además los suministros públicos del papado.\n\nCompró feudos y títulos (Bracciano, Poli y Guadagnolo, entre otros), un palacio en la plaza Venecia (1807) y la finca de la vía Nomentana que convirtió en Villa Torlonia con el arquitecto Valadier. Financió obras de caridad y restauraciones de iglesias."
+     "titulo": "Cómo se hizo la fortuna: Napoleón y la nobleza sin liquidez",
+     "cuando": "1794 – 1829",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su hijo Giovanni Raimondo (1754-1829) levantó la fortuna. Especuló con éxito con los franceses durante la ocupación napoleónica de Roma y, cuando se fueron, prestó a los nobles romanos con sus tierras e inmuebles como garantía. Por su administración de las finanzas vaticanas, Pío VI lo hizo duque de Bracciano en 1794 y Pío VII marqués de Romavecchia y primer príncipe de Civitella Cesi en 1803; fue patricio romano (1809) y duque de Poli y Guadagnolo (1820). Construyó Villa Torlonia.\n\nSegún la Wikipedia inglesa, la familia amasó una enorme fortuna en los siglos XVIII y XIX administrando las finanzas del Vaticano."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que el gran enriquecimiento llegó gestionando el dinero de la Santa Sede y prestando a la nobleza durante la ocupación francesa; los sitúan en la llamada nobleza negra y los presentan, junto a los Borghese, como las principales dinastías bancarias del Vaticano. Hay quien añade que los préstamos al papado no fueron solo de los Rothschild, sino también suyos."
+      }
+     ]
     },
     {
-     "titulo": "Títulos y relación con el papado",
-     "nivel": "hecho",
-     "texto": "La biografía de Daniela Felisini en el Dizionario Biografico de Treccani cuenta que el papa lo nombró banquero de corte y proveedor de los palacios apostólicos por su ayuda para pagar la contribución impuesta en Tolentino (1797), y que fue marqués de Roma Vecchia, finca que había comprado. Bracciano lo adquirió a los Odescalchi en 1803, con cláusula de rescate, y Civitella Cesi a los Pallavicino en 1814.\n\nLa Wikipedia inglesa fecha en cambio el título de príncipe en 1803 en un artículo y en 1809 o 1814 en otro. Sus hijos emparentaron con casas como Sforza Cesarini, Orsini y Colonna, y la familia más tarde con los Borghese."
-    },
-    {
-     "titulo": "Del Fucino a la banca",
-     "nivel": "hecho",
-     "texto": "El hijo de Giovanni, Alessandro (1800-1886), liquidó el banco familiar en 1863 y pagó el desecamiento del lago Fucino, concluido en la década de 1870, una obra que ya habían intentado emperadores romanos y que revalorizó mucho las tierras de la familia.\n\nEn 1923 Giovanni y Carlo Torlonia fundaron la Banca del Fucino, con la mayor parte del capital puesto por la familia, para financiar la agricultura de esa llanura. La banca pasó en 2019 al grupo Igea."
+     "titulo": "El Fucino y la banca",
+     "cuando": "1854 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alessandro Torlonia pagó la desecación del lago Fucino, terminada en 1878, que ya habían intentado Julio César y el emperador Claudio; el título principesco del Fucino fue la recompensa, y la obra revalorizó mucho las tierras de la familia en la zona de Avezzano. En 1872 su hija Anna Maria se casó con Giulio Borghese, que tomó el apellido Torlonia. Leopoldo Torlonia fue alcalde de Roma de 1882 a 1887.\n\nEn 1923 Giovanni Torlonia (1873-1938), tercer príncipe del Fucino, fundó la Banca del Fucino. La novela «Fontamara» (1930), de Ignazio Silone, recoge un poema campesino que pone al príncipe Torlonia justo detrás de Dios."
+      }
+     ]
     },
     {
      "titulo": "Los Torlonia y el fascismo",
-     "nivel": "hecho",
-     "texto": "En 1925 cedieron Villa Torlonia a Mussolini por un alquiler simbólico; vivió allí hasta julio de 1943. Giovanni Torlonia (1873-1938), senador desde 1920, acumuló cargos financieros durante el régimen. La Banca del Fucino colocó en 1926 suscripciones del préstamo del Littorio."
+     "cuando": "1925 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giovanni Torlonia alquiló por una cifra simbólica la casa noble de Villa Torlonia a Mussolini, que vivió allí con su familia del 22 de julio de 1925 al 25 de julio de 1943; el príncipe se mudó a la Casina delle Civette, en el mismo parque. Bien apoyado por el régimen, presidió la Banca del Fucino, el Instituto Italiano de Crédito Inmobiliario y varios consorcios de bonificación, y fue ministro en 1937."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, junto con los Borghese, financiaron sociedades secretas fascistas."
+      }
+     ]
     },
     {
-     "titulo": "El asistente al solio",
-     "nivel": "hecho",
-     "texto": "En enero de 1958 Pío XII retiró el cargo de príncipe asistente al solio a Filippo Orsini. En 1962 Juan XXIII llamó a Alessandro Torlonia (1925-2017) para que acompañara a Aspreno Colonna durante el Concilio Vaticano II. El motu proprio de 1968 declaró que ningún cargo de la Casa Pontificia es hereditario y, según Wikipedia en inglés, los dos conservaron el título personalmente hasta su muerte."
+     "titulo": "Bodas reales y el solio papal",
+     "cuando": "1935 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alessandro Torlonia, quinto príncipe de Civitella Cesi, se casó con la infanta Beatriz, hija de Alfonso XIII; una de sus nietas es la princesa Sibilla de Luxemburgo. Su hermana Marina fue abuela de la actriz Brooke Shields.\n\nSegún la Wikipedia inglesa, los Torlonia fueron de las pocas familias aristocráticas italianas que sobrevivieron a la reforma de la corte papal del motu proprio Pontificalis Domus. Fueron nombrados príncipes asistentes al solio en 1958, sucediendo a Filippo Orsini, cuya familia lo era desde 1735; el honor lo tuvieron hasta hace poco Alessandro Torlonia y Marcantonio Colonna."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores insisten en sus enlaces: con los Borbones (el conde Lecquio es nieto de Alessandro y de la infanta, y Juan Carlos I habría pasado parte de su infancia en su palacio romano), con los Saboya, con los Borghese, que dieron un papa y cuatro cardenales, con banqueros franceses y con la casa de Luxemburgo, a la que dirían «administrar» a través de Sibilla, esposa del príncipe Guillermo, que trabajó en el FMI.\n\nAlgunos autores sostienen que ocupan sin interrupción el cargo de asistente al solio, que es el único honor hereditario que sigue en uso en el Vaticano, que sobrevivieron a una reforma que atribuyen a los «anglovenecianos» y que el papa los volvió a condecorar recientemente. Les atribuyen más de 2.000 millones en activos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, con los Borghese son las principales dinastías bancarias del Vaticano, se enriquecieron prestando con tierras en garantía durante la ocupación francesa y supervisarían también el Tesoro de EE. UU. y cuentas suizas.\n\nJorge Guerra sostiene que supervisan el BPI, los sitúa en la nobleza negra y fecha su gran enriquecimiento entre los siglos XVIII y XIX, gestionando el dinero de la Santa Sede. Giuseppe Nocera les atribuye mucho poder en la actualidad. El resto de afirmaciones están en «Según los autores»."
+     "titulo": "Seguir el dinero: lo que se les atribuye hoy",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a los Torlonia como tesoreros del Vaticano que supervisan también el Tesoro de EE. UU. (cuyo edificio imitaría a Villa Torlonia), el Banco de Pagos Internacionales y las cuentas suizas de la nobleza negra italiana.\n\nUna lectura simbólica relaciona el principado de Civitella Cesi con la «civetta» (lechuza) de la Casina delle Civette, la estrella de siete puntas de su escudo con Neptuno y el templo de Saturno de la villa con acuerdos con los Rothschild.\n\nLa acusación más grave, de un solo autor, los presenta como los principales banqueros criminales del planeta y financiadores de redes de trata para sacrificios humanos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Coinciden con las fuentes leídas el origen bancario, los préstamos con garantía de tierras, la relación con las finanzas papales y el alquiler a Mussolini. En lo leído no aparece nada sobre el Tesoro de EE. UU., el BPI ni cuentas suizas, y no consta ningún delito.\n\nLectura de trabajo de Nexus: el mecanismo documentado de la fortuna es el crédito a una nobleza sin liquidez, la guerra y la ocupación, y los contratos públicos. Pendiente: los estudios de Daniela Felisini sobre Alessandro Torlonia, banquero del papa, que no se han leído.\n\nEl año 1962 se apoya en las Wikipedias en inglés e italiano y en Heritage Standard, que pueden depender entre sí; el breve del 24 de noviembre de 1962 que cita la italiana no se ha visto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas confirman el origen bancario, los préstamos con tierras en garantía, la gestión de las finanzas papales, los títulos pontificios, el alquiler a Mussolini y los enlaces con los Borbones y Luxemburgo. Ninguna menciona el Tesoro de EE. UU., el BPI ni cuentas suizas, ni consta ningún delito: no hay pruebas de trata ni de sacrificios. La fecha del nombramiento como asistentes al solio es dudosa: la Wikipedia inglesa da 1958 sin nota, y otras fuentes consultadas antes hablan de 1962."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -29303,15 +29500,75 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Bedmar Conspiracy",
       "url": "https://en.wikipedia.org/wiki/Bedmar_Conspiracy",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Real Academia de la Historia (DBE): Pedro Téllez Girón",
       "url": "https://dbe.rah.es/biografias/8570/pedro-tellez-giron",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Conjuración de Venecia",
+      "url": "https://es.wikipedia.org/wiki/Conjuraci%C3%B3n_de_Venecia",
+      "consultado": "2026-12-19"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Antecedentes: Venecia contra los Habsburgo",
+     "cuando": "1607 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el entredicho papal contra Venecia, levantado en 1607, siguieron años tensos. Los uscocos de Senj, piratas apoyados por la Austria de los Habsburgo, hostigaban el control veneciano del Adriático. La campaña veneciana de 1615 contra ellos llevó a la guerra con Austria, apoyada por España; en la disputa por Monferrato Venecia se alineó con Francia y Saboya. Su comercio en Levante sufría la competencia inglesa y holandesa, y desde 1615 contrataba barcos ingleses y holandeses para la guerra. La guerra de los uscocos terminó con el Tratado de Madrid de 1617, poco después de que la flota del virrey de Nápoles venciera a la veneciana en Ragusa."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué pasó en mayo de 1618",
+     "cuando": "18 – 19 de mayo de 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de mayo de 1618 un joven hugonote, Balthasar Juven, denunció un complot. Según la versión veneciana, el virrey de Nápoles (duque de Osuna, asistido por Quevedo), el gobernador de Milán (marqués de Villafranca) y el embajador español (marqués de Bedmar) habían usado a mercenarios franceses en Venecia para infiltrar soldados de paisano, sobornar a mercenarios holandeses y abrir paso a un desembarco de la flota napolitana en el Lido, con toma del Palacio Ducal y del Arsenal.\n\nEl Consejo de los Diez actuó enseguida: Jacques Pierre fue arrojado al mar en un saco y Nicolas Regnault y los hermanos Desbouleaux, ahorcados en la Piazzetta; la cifra de ejecutados se ha estimado en unos trescientos. Hubo un intento de asalto popular a la embajada española y Quevedo, según la tradición, huyó disfrazado de mendigo. Osuna y Bedmar quedaron impunes, pero fueron apartados de sus cargos. Ocurrió el día después de la elección del dux Antonio Priuli, que negociaba la paz con Austria."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién salió ganando",
+     "cuando": "1618 – 1648",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Venecia consiguió la salida de los cargos españoles que consideraba hostiles. Las fuentes españolas acusan a las autoridades venecianas de haber manipulado el caso para comprometerlos. La versión oficial veneciana se debe en buena parte a Paolo Sarpi, que publicó anónimamente un relato que atribuía la conjura a Osuna. Después las relaciones entre ambos estados fueron más cordiales; España se implicó en la guerra de los Treinta Años (1618-1648), en la que Venecia ocupaba una posición clave junto al Camino Español y la Valtelina. El episodio pasó a la propaganda antiespañola."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, apoyándose en una filóloga que estudió las cartas de Sarpi y documentos del Palacio Ducal, que la conjura fue un montaje de falsa bandera de los servicios secretos venecianos para expulsar del Adriático a las flotas española, genovesa y francesa; se cita una frase atribuida a Sarpi sobre escribir un relato «verdadero y completo» y publicar las cartas de los rebeldes. Otro autor coincide y añade que Venecia ganaba tiempo para preparar la guerra de los Treinta Años y que España no sabía que detrás estaba el capital anglo-veneciano."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dicen los historiadores",
+     "cuando": "1674 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El relato más difundido es el de Saint-Réal (1674), muy cuestionado como historiador, que inspiró la tragedia Venice Preserv'd de Otway (1682) y obras posteriores hasta Simone Weil. Garrett Mattingly (1956) aceptó la conjura como un fracaso no autorizado por Felipe III. Alessandro Luzio (1918), con los archivos de los Gonzaga, negó la acción conjunta de Bedmar, Osuna y Villafranca y vio el relato veneciano inflado por el miedo. Giorgio Spini halló en archivos españoles que Bedmar y Osuna habían hablado de un golpe, pero sus planes no coincidían con las confesiones. Hugh Trevor-Roper concluyó que no se sabe si fue un plan real o una fantasía de la época."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe si hubo complot. Ninguna fuente leída hoy confirma una operación de falsa bandera ni la intervención de capital inglés; tampoco que Venecia buscara con ello preparar la guerra de los Treinta Años. Las fuentes leídas hoy no tratan la quema en efigie de Osuna y Quevedo ni aclaran si Quevedo estaba en Venecia."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -43769,7 +44026,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Suppression of the Society of Jesus",
       "url": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Britannica: Jesuit",
@@ -43784,7 +44041,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Expulsión de los jesuitas de España de 1767",
       "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_jesuitas_de_Espa%C3%B1a_de_1767",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -43802,34 +44059,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Portugal expulsó a la Compañía en 1759 y Francia poco después. En el XVIII el antijesuitismo se alimentaba del jansenismo, la Ilustración y una monarquía más laica y absoluta que empezó a verlos como competidores. En 1766 estallaron los motines contra Esquilache."
+     "titulo": "Antecedentes: una orden rica y molesta",
+     "cuando": "1750 – 1764",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A mediados del siglo XVIII la Compañía de Jesús tenía fama en Europa de maniobrar en política y de prosperar en lo económico, y varios monarcas la veían como una injerencia extranjera. El jansenismo y la Ilustración habían dejado anticuados sus métodos educativos y su idea del Estado; según Antonio Domínguez Ortiz, una monarquía cada vez más laica y absoluta pasó a verlos como competidores molestos.\n\nLos choques empezaron con disputas comerciales y territoriales en Portugal (1750), Francia (1755) y Nápoles y Sicilia. Pombal, ministro de José I, los implicó en el atentado contra el rey de 1758 (caso Távora), secuestró sus bienes en enero de 1759 y deportó a unos mil a los Estados Pontificios. En Francia el Parlamento de París los condenó en 1762 tras una gran quiebra, y Luis XV disolvió la orden en noviembre de 1764."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores atribuyen la caída de la orden a su explotación económica y a su intromisión política, con ejemplos tomados de Chile, y datan los conflictos desde 1750."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El fiscal Campomanes abrió una pesquisa secreta sobre los instigadores y en enero de 1767 presentó un dictamen que culpaba a los jesuitas. Un consejo extraordinario formado por Aranda dio la acusación por probada, y el rey, tras otra junta presidida por el duque de Alba que aconsejó no explicar los motivos, la aprobó. La noche del 31 de marzo en Madrid y al amanecer del 2 de abril en el resto se cerraron las casas."
+     "titulo": "El motín de Esquilache y la pesquisa",
+     "cuando": "1766 – enero de 1767",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1766 estalló en Madrid el motín de Esquilache. El detonante fue un decreto que prohibía capas largas y sombreros de ala ancha, pero el fondo era el alza del pan tras malas cosechas y la liberalización del grano de 1765. Hubo cuarenta muertos y la revuelta se extendió a Zaragoza, Elche, Guipúzcoa y otros lugares.\n\nEl fiscal del Consejo de Castilla, Pedro Rodríguez de Campomanes, antijesuita declarado, abrió una pesquisa secreta sobre los instigadores. Según Domínguez Ortiz reunió correo violado, delaciones y chismes, material «de tan sospechoso origen y tan escasa fuerza probatoria» que solo podía acusar a individuos aislados. En enero de 1767 su dictamen culpó a los jesuitas de querer cambiar la forma de gobierno."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El secreto buscaba también que no vendieran bienes ni se llevaran archivos: las órdenes incluían confiscar sus «temporalidades». Carlos III pagó a los expulsos una pensión exigua con el producto de ventas. La fuente en inglés recoge que quedarse con su patrimonio beneficiaba a los gobiernos, pero el historiador Charles Gibson advierte que no se sabe cuánto pesó como motivo."
+     "titulo": "La expulsión",
+     "cuando": "enero – abril de 1767",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un consejo extraordinario formado por el conde de Aranda dio la acusación por probada y propuso la expulsión de España y las Indias. Una junta presidida por el duque de Alba, con los secretarios Grimaldi, Muniain, Múzquiz y Roda, la ratificó y aconsejó al rey no explicar los motivos: Carlos III invocó razones que reservaba «en su real ánimo». Aranda preparó la operación en secreto durante marzo y las casas se cerraron a principios de abril.\n\nSalieron 2.641 jesuitas de España y 2.630 de las Indias. Fueron llevados primero a Córcega, entonces genovesa; cuando la isla pasó a Francia en 1768, el papa Clemente XIII tuvo que admitirlos en los Estados Pontificios. Después el rey consultó a los 56 obispos españoles: seis desaprobaron, cinco no contestaron y el resto aprobó. En Nápoles, Tanucci los expulsó en noviembre sin acusación ni juicio."
+      }
+     ]
     },
     {
-     "titulo": "La prueba",
-     "nivel": "hecho",
-     "texto": "Según Domínguez Ortiz, la pesquisa era de origen sospechoso y escasa fuerza probatoria: a lo sumo acusaba a individuos. El rey pidió después su parecer a 56 obispos y solo seis se atrevieron a desaprobar."
+     "titulo": "Seguir el dinero: las temporalidades",
+     "cuando": "1767 – 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El secreto servía también para que no vendieran bienes. Sus «temporalidades» se confiscaron: las fincas rústicas se subastaron, los templos pasaron a los obispos y los colegios se convirtieron en seminarios, se cedieron a otras órdenes o siguieron enseñando, como el Colegio Imperial de Madrid. Con la venta de parte de esos bienes el rey pagó a los expulsos una pensión exigua. En México sus grandes haciendas se subastaron en beneficio del Tesoro y de los criollos que las compraron; muchas familias criollas lo vivieron como un acto despótico.\n\nLa Wikipedia inglesa encuadra la expulsión en las reformas borbónicas, que buscaban más control y más ingresos para la Corona. Apoderarse del patrimonio de la orden beneficiaba a los gobiernos, pero el historiador Charles Gibson advierte que no se sabe cuánto pesó como motivo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra se debió a su explotación económica y a su interferencia política, con ejemplos de Chile; desde 1750 hubo conflictos y en 1767 los habrían expulsado varios estados a la vez."
+     "titulo": "Qué vino después: supresión y supervivencia",
+     "cuando": "1767 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguieron Malta y Parma, cuya presión llevó a todas las cortes borbónicas a exigir al papa la disolución. Clemente XIV suprimió la Compañía con el breve Dominus ac Redemptor (21 de julio de 1773). La orden no desapareció: Federico II de Prusia no permitió publicar el breve y Catalina II de Rusia autorizó un nuevo noviciado. Austria y Hungría la suprimieron en 1782. Pío VII la restableció el 7 de agosto de 1814 y Fernando VII permitió su regreso a España en 1815.\n\nHoy se descartan tanto la lectura liberal del triunfo de las luces sobre el fanatismo como la conservadora de Menéndez Pelayo sobre una conspiración de jansenistas y filósofos: el dictamen de Campomanes muestra que no fue un problema religioso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, apoyándose en un libro de John Robison de 1797, que tras la expulsión los jesuitas se reorganizaron con Prusia y Rusia y se infiltraron en la masonería francesa a través de los Illuminati entre 1776 y 1789; incluso entre quienes lo defienden se duda de si fue algo pasajero o duradero. Algunos autores presentan además las expulsiones como simultáneas en 1767 en Portugal, Francia, las Dos Sicilias, Malta, Parma, España y Austria."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las expulsiones fueron escalonadas (1759, 1764 y 1767, Austria en 1782), no simultáneas. La culpa de los motines no está probada."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las expulsiones fueron escalonadas: Portugal en 1759, Francia en 1764, España y Nápoles en 1767, Parma y Malta después y Austria en 1782. La culpa de los jesuitas en los motines no se probó, y no se sabe cuánto pesó la codicia de sus bienes frente a la razón política. La supervivencia en Prusia y Rusia está documentada; su paso a la masonería y a los Illuminati no aparece en ninguna fuente leída."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -44259,12 +44553,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Court Jew",
-      "url": "https://en.wikipedia.org/wiki/Court_Jew"
+      "url": "https://en.wikipedia.org/wiki/Court_Jew",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: George Soros",
       "url": "https://en.wikipedia.org/wiki/George_Soros",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (es): Judío de la corte",
@@ -44287,29 +44582,75 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Excluidos de muchos oficios, algunos judíos ocuparon desde la Edad Media el nicho del préstamo: la prohibición de la usura obligaba a los cristianos, no a ellos. Sufrieron matanzas y expulsiones repetidas en Europa occidental."
+     "titulo": "Antecedentes: el préstamo en la Edad Media",
+     "cuando": "s. XII – s. XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Apartados de muchos oficios, algunos judíos ocuparon en la Edad Media el nicho del préstamo. La Iglesia condenaba la usura, pero el derecho canónico solo obligaba a los cristianos, y esa restricción dio a los prestamistas judíos rentas de monopolio. Hubo financieros capaces de prestar a la nobleza: Aaron de Lincoln, quizá el hombre más rico de Inglaterra en el siglo XII, o Vivelin de Estrasburgo, que en 1339 prestó 340 000 florines a Eduardo III de Inglaterra.\n\nEsa prosperidad no daba seguridad: hubo matanzas y, a finales de la Edad Media, expulsiones de todos los judíos de varias regiones de Europa occidental. En el siglo XVI Josef Goldschmidt de Fráncfort comerciaba con los Fugger, con la nobleza y con la Iglesia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los reyes usaban a estos prestamistas como escudo: como la fe cristiana vedaba la usura, el banquero judío cargaba con la culpa, y si el rey moría y el tesoro desaparecía, lo colgaban a él. Se añade que en Castilla y Aragón ya había prestamistas judíos antes y que expulsarlos era una manera de cancelar las deudas."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El «judío de corte» como figura aparece a comienzos del siglo XVII. Si moría el señor que lo protegía, podía acabar desterrado o ejecutado, como Joseph Süß Oppenheimer en Württemberg en 1737-1738. A finales del XVIII algunos, entre ellos Bleichröder, Mayer Amschel Rothschild y Seligmann, separaron sus negocios de las cortes y crearon bancos."
+     "titulo": "Qué fueron los judíos de corte",
+     "cuando": "ss. XVII – XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La figura del judío de corte (Hofjude, factor o agente de corte) surge a comienzos del siglo XVII, con el auge de las monarquías absolutas de Europa central, sobre todo en Alemania. Eran sobre todo asquenazíes que negociaban préstamos para las cortes y, en guerra, abastecían a los ejércitos. A cambio tenían privilegios: dependían del mariscal de la corte, no llevaban la señal de judío y podían vivir en cualquier punto del Sacro Imperio, incluso donde no se admitían judíos.\n\nLos Habsburgo tuvieron muchos: Jacob Bassevi, primer judío ennoblecido («von Treuenberg»); Samuel Oppenheimer y Samson Wertheimer, que prestaron millones de florines para las guerras contra Francia, los turcos y la de Sucesión española. Hannover tuvo a Leffmann Behrends; Sajonia, a Behrend Lehmann; Brandeburgo, a Jost Liebmann; y casi todas las pequeñas cortes alemanas tuvieron el suyo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se insiste en que basta buscar el término inglés court Jew para comprobar que eran empleados de los monarcas, sobre todo alemanes; en eso coincide la versión oficial."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La restricción religiosa creó rentas de monopolio en el préstamo, más rentable que otras actividades, según la fuente."
+     "titulo": "Seguir el dinero: privilegio y riesgo",
+     "cuando": "1700 – 1800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su posición era frágil: algunos nobles podían dejar de pagarles, y si moría el señor protector el financiero podía acabar desterrado o ejecutado. El caso más conocido es el de Joseph Süß Oppenheimer, juzgado y ejecutado en Württemberg en 1737-1738 tras la muerte del duque Carlos Alejandro. En Ansbach, Elkan Fränkel, consejero del margrave, fue denunciado, azotado y encarcelado de por vida en 1712.\n\nPara escapar de esa suerte, a finales del siglo XVIII Samuel Bleichröder, Mayer Amschel Rothschild y Aron Elias Seligmann separaron sus negocios de las cortes y fundaron lo que acabarían siendo bancos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los monarcas usaban a banqueros judíos como escudo y las casas reales siguen creando multimillonarios, como Soros (Schwartz de nacimiento), factor de corte de Karl Schwarzenberg. Según Jorge Guerra, expulsarlos era borrar deuda y la banca judía sionista es hoy el ministerio de Economía de un gobierno mundial."
+     "titulo": "Otras lecturas: Venecia y la nobleza",
+     "cuando": "ss. XVI – XVII",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sitúa en Venecia un origen del lazo entre la llamada nobleza negra y los banqueros judíos: Paolo Sarpi fue denunciado a la Inquisición por tratar con judíos destacados de la ciudad, y en esa relación interesada con el dinero empezaría un vínculo que llegaría hasta hoy."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después: el caso Soros",
+     "cuando": "1930 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "George Soros nació como György Schwartz en Budapest el 12 de agosto de 1930, en una familia judía acomodada y no practicante. En 1936 la familia cambió el apellido Schwartz por Soros para protegerse del antisemitismo creciente en Hungría. Se hizo inversor con fondos de cobertura y ha dado más de 32 000 millones de dólares a sus Open Society Foundations."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las casas reales siguen fabricando a sus multimillonarios y presenta a Soros como factor de corte del príncipe Karl Schwarzenberg. Se llega a afirmar que la banca judía sionista actúa hoy como ministerio de Economía de un gobierno mundial."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El riesgo que corrían y el cambio de apellido de la familia Soros en 1936, como protección frente al antisemitismo, constan. En lo buscado no aparece relación con Schwarzenberg; la idea de un gobierno mundial de banqueros judíos no tiene apoyo en lo leído y repite un tópico antisemita."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída relaciona a Soros con los Schwarzenberg: el cambio de apellido se explica como protección frente al antisemitismo. La idea de un gobierno mundial dirigido por banqueros judíos no tiene apoyo en lo leído y repite un tópico antisemita. Tampoco hay en lo leído nada sobre el trato de Sarpi con judíos venecianos."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -53370,70 +53711,81 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Guerra de los Treinta Años",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Treinta_A%C3%B1os",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-19"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La guerra de los Treinta Años (1618-1648) fue el gran conflicto europeo que empezó como una rebelión religiosa en Bohemia y acabó convertido en una guerra por la hegemonía entre los Habsburgo y Francia. Se suele dividir en fases: la revuelta bohemia y palatina (1618-1625), la intervención danesa (1625-1629), la fase italiana (1629-1631), la sueca (1630-1635) y la francesa (1635-1648).\n\nTerminó con la Paz de Westfalia, firmada en octubre de 1648, que rediseñó el mapa y el orden político de Europa. Se calcula que las tierras alemanas del Sacro Imperio perdieron alrededor del 40 % de su población: de 18-20 millones en 1600 a 11-13 millones en 1650."
+     "titulo": "Antecedentes: Augsburgo, Habsburgo y Francia",
+     "cuando": "1555 – 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Paz de Augsburgo de 1555 dividió el Sacro Imperio en estados católicos y luteranos según el principio cuius regio, eius religio: cada príncipe decidía la religión de su territorio. Evitó una gran guerra religiosa durante sesenta años, pero no se cumplió del todo: los obispos se negaban a dejar sus obispados, el calvinismo se extendió fuera de lo pactado y la Contrarreforma avanzaba con los jesuitas, muy influyentes en Bohemia.\n\nA la religión se sumaba la lucha por el poder. Los Habsburgo, divididos en rama española y austriaca, rodeaban Francia por el Rosellón, Milán, el Franco Condado y los Países Bajos; Milán era clave para llevar tropas españolas a Flandes. En el Báltico competían Polonia, Suecia y Dinamarca. Tensiones como la guerra de Colonia (1582) anunciaban el choque."
+      }
+     ]
     },
     {
-     "titulo": "Las causas: religión, Habsburgo y equilibrio",
-     "nivel": "hecho",
-     "texto": "La Paz de Augsburgo de 1555 había ordenado el Imperio con el principio cuius regio, eius religio: cada príncipe elegía entre luteranismo y catolicismo, y los calvinistas quedaban excluidos como herejes. El acuerdo contuvo la guerra religiosa sesenta años, pero no resolvió nada: los obispos no querían abandonar sus diócesis, el calvinismo se extendía por Alemania y la Contrarreforma avanzaba con los jesuitas como punta de lanza.\n\nA eso se sumaba la política de potencias. Los Habsburgo, divididos en rama española y austriaca, rodeaban Francia por todos lados; Francia, católica, se aliaría con los protestantes para romper el cerco. Suecia y Dinamarca se disputaban el dominio del Báltico, y España quería conservar el camino terrestre de Milán a Flandes. La tensión estalló primero en incidentes locales, como la conversión forzosa de Donauwörth (1607-1608), que llevó a la creación de la Unión Protestante (1608) y de la Liga Católica (1609)."
+     "titulo": "El estallido: la defenestración de Praga y la Montaña Blanca",
+     "cuando": "1618 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1618 el emperador Matías, anciano y sin hijos, iba a ser sucedido por Fernando de Estiria, católico devoto educado por los jesuitas de Ingolstadt. La nobleza protestante de Bohemia arrojó por una ventana del castillo de Praga a dos gobernadores católicos y a su escribano, que cayeron sobre estiércol y sobrevivieron: la tercera defenestración de Praga. El emperador estaba ocupado entonces en la guerra contra Venecia por los uscocos.\n\nLos bohemios ofrecieron la corona al calvinista Federico V del Palatinado. En 1620 el ejército de la Liga Católica, al mando de Tilly, los derrotó en la Montaña Blanca; siguieron confiscaciones masivas, supresión de títulos y la recatolización de Bohemia. Ese mismo año estalló la guerra de la Valtelina, el paso alpino entre Milán y Austria."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que detrás del estallido estuvo Paolo Sarpi con los patricios venecianos: según esta lectura, Sarpi quiso desordenar Europa para ganar tiempo mientras el capital patricio buscaba un refugio seguro fuera de Venecia, y en sus cartas habría estrategias y nombres para que el protestantismo apoyara la guerra, que los jesuitas, de buena fe, habrían favorecido. Otro autor plantea la pregunta de si Venecia la provocó sirviéndose de los jesuitas. La versión oficial explica la guerra por causas religiosas, dinásticas y políticas y no la atribuye a Venecia."
+      }
+     ]
     },
     {
-     "titulo": "La defenestración de Praga",
-     "nivel": "hecho",
-     "texto": "El emperador Matías, viejo y sin hijos, había designado heredero a su primo Fernando de Estiria, educado por los jesuitas y decidido a recatolizar. La nobleza bohemia, mayoritariamente protestante, se sintió amenazada. En mayo de 1618, cuando dos gobernadores católicos y su secretario llegaron al castillo de Hradčany, los calvinistas los secuestraron y los arrojaron por una ventana: cayeron sobre un montón de estiércol y no murieron. Es la Tercera Defenestración de Praga, el punto de referencia del inicio de la guerra.\n\nEl conflicto se extendió a Bohemia, Silesia, Lusacia y Moravia, que formaron un gobierno provisional y ofrecieron la corona a Federico V del Palatinado, calvinista y yerno de Jaime I de Inglaterra. Fernando II se alió con Maximiliano I de Baviera y con España; los bohemios buscaron apoyo en la Unión Protestante, en Saboya, en Sajonia y hasta en el Imperio Otomano, que les dio caballería a cambio de un tributo."
+     "titulo": "Fases danesa y sueca: el negocio de la guerra",
+     "cuando": "1625 – 1635",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1625 Cristián IV de Dinamarca entró en la guerra. Richelieu promovió en La Haya una alianza contra los Habsburgo con Inglaterra, Suecia, Dinamarca, Saboya, Venecia y estados alemanes; Venecia y Saboya acordaron atacar el Camino Español. Para hacer frente, el noble bohemio Albrecht von Wallenstein ofreció al emperador levantar un ejército por su cuenta; ocupó Mecklemburgo, Pomerania y Jutlandia. Dinamarca se retiró con el tratado de Lübeck (1629).\n\nGustavo Adolfo de Suecia entró en 1630, en defensa de los protestantes y de sus intereses en el Báltico, aliado con Francia. El emperador destituyó a Wallenstein en 1630, lo volvió a llamar y, sospechando traición, lo hizo matar en 1634. Ese año los suecos fueron derrotados por las fuerzas hispano-imperiales en Nördlingen. El uso masivo de mercenarios llevó a muchos estados a la bancarrota y los ejércitos esquilmaban las tierras por donde pasaban."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien subraya que la guerra desgastó y endeudó con los bancos a católicos y protestantes por igual."
+      }
+     ]
     },
     {
-     "titulo": "La Montaña Blanca y la fase palatina",
-     "nivel": "hecho",
-     "texto": "El 8 de noviembre de 1620, el ejército de la Liga Católica al mando de Tilly derrotó a los protestantes en la Montaña Blanca, cerca de Praga, en una o dos horas. Federico V huyó a Silesia sin intentar defender la ciudad y abandonó definitivamente las tierras checas en diciembre. La rebelión se hundió.\n\nLas consecuencias fueron enormes: ejecuciones de los sublevados, confiscaciones masivas de propiedades y una recatolicización forzosa de Bohemia, que quedó en manos de los Habsburgo casi trescientos años y dependiente de Viena por la ordenanza territorial de 1627. El Palatinado renano pasó a nobles católicos y el título de elector al duque Maximiliano I; el Imperio sumó así un elector católico más. La guerra, que podía haber terminado en Bohemia, se extendió al oeste de Alemania por la debilidad de ambos bandos."
+     "titulo": "Fase francesa y paz",
+     "cuando": "1635 – 1648",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1635 Francia entró abiertamente en la guerra aliada con holandeses y suecos. En 1640 se sublevaron Cataluña y Portugal, este con ayuda de Richelieu e Inglaterra. En 1643 España fue derrotada en Rocroi, y en 1648 Condé la venció en Lens. Solo entonces Fernando III firmó la Paz de Westfalia, el 24 de octubre de 1648; no participaron Inglaterra, Polonia, el Imperio otomano ni Rusia.\n\nFrancia ganó Alsacia y la frontera del Rin; Suecia, Pomerania occidental y enclaves en el norte; Brandeburgo y Baviera crecieron; Suiza fue reconocida independiente. Se reconoció el calvinismo, se fijó 1624 como año de referencia religiosa y el reconocimiento de la soberanía de príncipes y ciudades vació de contenido el título imperial. La guerra entre Francia y España siguió hasta la Paz de los Pirineos."
+      }
+     ]
     },
     {
-     "titulo": "La fase danesa y el Edicto de Restitución",
-     "nivel": "hecho",
-     "texto": "La guerra se internacionalizó con la intervención del rey Cristián IV de Dinamarca, que entró en el Imperio en 1625 para apoyar a los protestantes y frenar a los Habsburgo en el norte. El emperador respondió con un ejército propio, financiado por un contratista militar: Albrecht von Wallenstein, que acumuló propiedades y poder a medida que ganaba batallas.\n\nLa intervención danesa terminó con la Paz de Lübeck (1629), favorable a Dinamarca. Ese mismo año el emperador publicó el Edicto de Restitución, que obligaba a devolver a la Iglesia católica los bienes secularizados desde 1552: era la medida más agresiva de la Contrarreforma en el Imperio y volvió a encender a los protestantes."
+     "titulo": "Qué vino después: población y potencias",
+     "cuando": "1648 – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La población del Sacro Imperio cayó en torno a un 30 %; en Brandeburgo un 50 % y en algunas regiones, como Renania, dos tercios. La población masculina de Alemania se redujo a la mitad y la de los territorios checos en un tercio, por la guerra, el hambre, las enfermedades y la expulsión de protestantes. Solo los ejércitos suecos destruyeron unos dos mil castillos, dieciocho mil villas y mil quinientos pueblos.\n\nFrancia se confirmó como nueva potencia europea. Inglaterra y Holanda se afianzaron como potencias marítimas. Los Habsburgo de Viena reforzaron el control de sus tierras patrimoniales; la hegemonía española empezó a quebrarse desde la pérdida de Breda y las derrotas ante Francia y Holanda. La guerra se describe como la primera guerra paneuropea, religiosa en origen pero movida sobre todo por la competencia entre estados por la hegemonía."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en presentarla como «la primera guerra mundial», con la que nacen los estados nación y empieza el ocaso del imperio español. Una lectura afirma que eliminó a la mitad de la población alemana; las cifras oficiales hablan de un 30 % en el conjunto del Imperio, aunque sí de la mitad de la población masculina y de pérdidas mayores en algunas regiones."
+      }
+     ]
     },
     {
-     "titulo": "Wallenstein",
-     "nivel": "hecho",
-     "texto": "Wallenstein se convirtió en el hombre fuerte del emperador, pero su poder inquietaba a los príncipes y a la corte. Fernando II lo destituyó en 1630, y tuvo que llamarlo de nuevo cuando los suecos entraron en el Imperio y ganaron batallas.\n\nEn 1632 chocó con Gustavo Adolfo en Lützen: los suecos ganaron, pero el rey murió. En 1633 Wallenstein intentó arbitrar entre los bandos y el emperador lo interpretó como traición: le retiró el mando y mandó arrestarlo. Un grupo de mercenarios irlandeses al mando de Walter Butler lo asesinó el 25 de febrero de 1634 en Cheb. Su enorme propiedad fue confiscada y repartida."
-    },
-    {
-     "titulo": "La intervención sueca",
-     "nivel": "hecho",
-     "texto": "Gustavo II Adolfo de Suecia entró en el Imperio en 1630 para defender a los protestantes, pero también para asegurar la influencia sueca en el Báltico. Le subvencionaban Richelieu y las Provincias Unidas. En 1631 venció a Tilly en Breitenfeld, y en 1632 ocupó Múnich sin resistencia; Tilly murió en el Lech. Casi treinta mil escoceses sirvieron en el ejército sueco.\n\nLa suerte cambió con la muerte de Gustavo Adolfo en Lützen (1632) y, sobre todo, con la derrota sueca en Nördlingen (1634) frente a las fuerzas hispano-imperiales. Casi todos los estados protestantes rompieron con Suecia y firmaron la Paz de Praga (1635), que anuló el Edicto de Restitución, legalizó el calvinismo y unió los ejércitos alemanes al imperial. La guerra dejó de ser religiosa: Francia entró entonces abiertamente."
-    },
-    {
-     "titulo": "La intervención francesa",
-     "nivel": "hecho",
-     "texto": "Richelieu llevaba años financiando a los enemigos de los Habsburgo; en 1635 pasó a la guerra abierta: el 19 de mayo contra España y el 18 de septiembre contra el Imperio. El ejército francés pasó de 72 regimientos de infantería antes de la guerra a 202 en 1647, y de unos 130.000 hombres en 1635 a unos 100.000 en 1647, con oficiales inexpertos frente a los veteranos imperiales y suecos.\n\nEn 1648, el ejército del príncipe de Condé derrotó a los españoles en Lens, y las tropas suecas estaban a punto de tomar Praga. Esa presión militar fue la que empujó al emperador Fernando III a firmar la paz, que hasta entonces había resistido."
-    },
-    {
-     "titulo": "La Paz de Westfalia",
-     "nivel": "hecho",
-     "texto": "Las negociaciones duraron cuatro años y se repartieron por razones de precedencia y religión entre dos ciudades: en Osnabrück negociaron el Imperio, Suecia y los protestantes; en Münster, el Imperio, Francia y los católicos, además de la paz entre España y las Provincias Unidas. Asistieron 109 delegaciones, y no participaron Inglaterra, Polonia, el Imperio Otomano ni Rusia.\n\nEl acuerdo confirmó la Paz de Augsburgo con la fecha de 1624 como referencia para decidir la religión de cada territorio, reconoció al calvinismo, suprimió la reserva eclesiástica y dio a los príncipes el derecho de alianza con potencias extranjeras (ius foederationis). Francia ganó parte de Alsacia y obispados; Suecia, Pomerania occidental, Wismar y Bremen; Brandeburgo se expandió; Baviera conservó el Alto Palatinado y un nuevo electorado; Suiza y las Provincias Unidas fueron reconocidas como independientes. El Imperio salió vaciado: el emperador perdió poder real y los estados ganaron soberanía de hecho."
-    },
-    {
-     "titulo": "Las consecuencias humanas",
-     "nivel": "hecho",
-     "texto": "La devastación fue enorme y su magnitud sigue discutiéndose. Los historiadores modernos coinciden en una caída de población de alrededor del 40 % en las tierras alemanas del Imperio, y en que no se recuperaron los niveles de 1600 hasta 1750. Renania perdió dos tercios de su población; Bohemia, un tercio, y el 20 % de las haciendas de Bohemia y el 22 % de Moravia quedaron desiertas.\n\nLa mayoría de las muertes no fue en combate: un 3 % de las muertes civiles se debió a acciones militares, frente a un 64 % por la peste bubónica, un 12 % por hambruna, un 4 % por tifus y un 2 % por disentería. Las epidemias viajaron con los ejércitos y con los refugiados. La economía alemana colapsó por la inflación de 1619-1623 y las ciudades de la Liga Hanseática y del sur entraron en recesión; Hamburgo, en cambio, se quedó con buena parte del comercio de Alemania central."
-    },
-    {
-     "titulo": "El nuevo orden y quién ganó",
-     "nivel": "hecho",
-     "texto": "Westfalia se considera el punto de partida del sistema internacional moderno: la soberanía del Estado, la no injerencia y el equilibrio de poder sustituyeron a la idea medieval de una república cristiana. El Papa Inocencio X la denunció, y algunos exiliados protestantes la consideraron una traición, porque aceptaba el catolicismo como religión dominante en Bohemia y Austria.\n\nFrancia fue la gran ganadora: se confirmó como potencia dominante y mantuvo su representante en la dieta imperial. España salió debilitada y reconoció la independencia de las Provincias Unidas; Portugal se independizó de la Monarquía Hispánica. Suecia ganó territorios, pero efímeros, porque siguieron dentro del Imperio. Dinamarca perdió su condición de gran potencia. Alemania quedó fragmentada en más de trescientos estados con soberanía de hecho, sin acceso al mar salvo Bremen y Hamburgo, y su unificación se retrasó hasta el siglo XIX. Los Habsburgo conservaron sus tierras hereditarias, reforzaron el absolutismo y ganaron un bloque coherente en el Danubio."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto el balance humano: las cifras van del 20 % al 40 % de pérdida de población en Alemania, y algunos autores hablan de hasta cinco millones de muertos. También se discute si la guerra fue una «crisis general del siglo XVII» o un episodio más de una crisis europea más amplia, y cuánto pesó la religión frente a la razón de Estado en cada fase.\n\nPara seguir el dinero y el poder harían falta los papeles de los contratistas militares (Wallenstein es el caso), las cuentas de los subsidios franceses a Suecia y a los príncipes alemanes, y las actas completas de las negociaciones de Münster y Osnabrück, que esta ficha resume de segunda mano. No se han leído las secciones del artículo sobre la fase italiana, la guerra en la península ibérica ni la guerra fuera de Europa."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy atribuye un papel a Sarpi ni a Venecia en el origen de la guerra, ni documenta su financiación por bancos concretos. Las cifras de pérdida de población varían según la región y el autor. No se ha leído hoy la correspondencia de Sarpi."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -54506,7 +54858,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Paolo Sarpi",
       "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -54524,34 +54876,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo salió",
-     "nivel": "hecho",
-     "texto": "La obra se imprimió en Londres en 1619, en italiano, firmada Pietro Soave Polano, anagrama de Paolo Sarpi. La editó Marco Antonio de Dominis, luego declarado hereje. En 1620 aparecieron la traducción inglesa de Nathaniel Brent y una latina, y después francesa y alemana. Sarpi nunca reconoció ser el autor."
+     "titulo": "Antecedentes: Sarpi frente a Roma",
+     "cuando": "1606 – 1615",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paolo Sarpi (1552-1623), fraile servita, fue el gran defensor de Venecia durante el entredicho papal de 1606-1607. Defendió que el clero debía estar sometido al Estado y publicó tratados contra la autoridad del papa en asuntos temporales; uno entró enseguida en el Índice de libros prohibidos. El conflicto acabó en 1607 con una mediación de Enrique IV de Francia que salvó la dignidad del papa pero dio la razón a Venecia en lo esencial; los jesuitas salieron de la república.\n\nEn 1613 el Senado le pidió una historia y procedimiento de la Inquisición veneciana, que presentó como institución del Estado. Sarpi esperaba que Venecia tolerara el culto protestante y rechazara los decretos de Trento, y mantuvo correspondencia con Jacobo I de Inglaterra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores sitúan el libro en esta trayectoria: tras el encargo de 1613 sobre la Inquisición, la historia del concilio habría sido una dura crítica al Vaticano que anunciaba la ruptura de Venecia con Roma y con España. Una de estas lecturas fecha su publicación en 1616."
+      }
+     ]
     },
     {
-     "titulo": "Qué sostiene el libro",
-     "nivel": "hecho",
-     "texto": "Era una historia no encargada por Roma, que trataba los asuntos eclesiásticos como política y miraba con hostilidad el papel de la Curia."
+     "titulo": "Cómo salió el libro",
+     "cuando": "1619 – 1620",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Istoria del Concilio Tridentino se imprimió en Londres en 1619 con el nombre de Pietro Soave Polano, anagrama de Paolo Sarpi Veneto. La preparó Marco Antonio de Dominis, después declarado hereje por la Inquisición; se le acusó de falsearla, pero el cotejo con un manuscrito corregido por Sarpi muestra cambios sin importancia. En 1620 salieron la traducción inglesa de Nathaniel Brent y una latina, y luego francesa y alemana. Sarpi nunca reconoció ser el autor."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recuerda que el seudónimo servía para que Sarpi no fuera perseguido, y que la versión inglesa iba dedicada a Jacobo I."
+      }
+     ]
     },
     {
-     "titulo": "La respuesta",
-     "nivel": "hecho",
-     "texto": "Roma abrió sus archivos al jesuita Francesco Sforza Pallavicino para refutarla en tres volúmenes (1656-1657)."
+     "titulo": "Qué sostiene",
+     "cuando": "1619",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Era una historia no encargada por nadie, que trataba la historia eclesiástica como política y miraba con hostilidad a la Curia romana. Sostenía que el acuerdo de Trento no buscó conciliar sino que preparó nuevos conflictos. Denys Hay la describió como una visión casi anglicana de los debates; la leyeron mucho los protestantes y John Milton llamó a Sarpi «el gran desenmascarador»."
+      }
+     ]
     },
     {
-     "titulo": "Qué juzgaron los historiadores",
-     "nivel": "hecho",
-     "texto": "Leopold von Ranke vio parcialidad en ambos: acusó a Sarpi de deformar hechos movido por el odio y a Pallavicino de omitir documentos contrarios, aunque puso muy alta la calidad de la obra de Sarpi. Hubert Jedin, en su historia autorizada por el Vaticano (1961), también criticó el uso que Sarpi hace de las fuentes."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el Senado veneciano le encargó en 1613 una historia de la Inquisición, la del concilio fue una dura crítica al Vaticano que anunciaba la ruptura con Roma y con España, y estuvo vetada o muy restringida en países católicos hasta el siglo XX."
+     "titulo": "La respuesta de Roma y los historiadores",
+     "cuando": "1656 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Vaticano abrió sus archivos al cardenal jesuita Francesco Sforza Pallavicino para refutarla en tres volúmenes (1656-1657). Bossuet consideró a Sarpi un historiador sin valor. Leopold von Ranke juzgó que ninguno de los dos era objetivo: Sarpi, movido por el odio, deformaba la verdad; Pallavicino, correcto con los documentos que mostraba, callaba los contrarios. Aun así puso la obra de Sarpi por encima de Guicciardini. Hubert Jedin (1961), en una historia autorizada por el Vaticano, criticó su uso de las fuentes; David Wootton cree que pudo usar documentos originales hoy perdidos y que trató el concilio con cuidado pese a su sesgo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que estuvo inédita en los países católicos hasta finales del siglo XVII y muy restringida hasta después de la Segunda Guerra Mundial."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El juicio sobre su fiabilidad sigue dividido entre especialistas. La fecha de 1616 que da el autor no coincide con la impresión de 1619."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy no recogen la dedicatoria a Jacobo I, su inclusión en el Índice ni el grado de difusión en países católicos. La fecha de 1616 no coincide con la impresión de 1619. El juicio sobre su fiabilidad sigue dividido."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -83082,6 +83465,16 @@ window.CRONO = {
       "titulo": "Loyola University Chicago: Jesuit Reductions of Paraguay",
       "url": "https://specialcollections.luc.edu/exhibits/show/edifyingletters/edifyingletters4/edifyingletters4e",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Jesuit missions among the Guaraní",
+      "url": "https://en.wikipedia.org/wiki/Jesuit_missions_among_the_Guaran%C3%AD",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Reductions",
+      "url": "https://en.wikipedia.org/wiki/Reductions",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -83099,34 +83492,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué eran",
-     "nivel": "hecho",
-     "texto": "Los jesuitas, llegados a Paraguay en 1588, fundaron desde hacia 1610 una cincuentena de misiones en el alto Río de la Plata para transformar a los indígenas según pautas europeas y cristianas. Las famosas son unas treinta misiones guaraníes. Albergaron normalmente unas 100.000 personas, con un máximo de 140.000 en 1732."
+     "titulo": "Antecedentes: la política de reducciones",
+     "cuando": "1503 – 1609",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las reducciones eran poblados donde las autoridades españolas y los misioneros concentraban, muchas veces por la fuerza, a la población indígena para evangelizarla, gobernarla, cobrarle tributo y aprovechar su trabajo. La práctica empezó en el Caribe en 1503; en los Andes el virrey Francisco de Toledo reasentó desde 1570 a unos 1,4 millones de indios en 840 pueblos. Las leyes coloniales trataban a los indios como menores de edad bajo tutela.\n\nLos jesuitas, orden fundada en 1540, llegaron tarde a América y buscaron misiones en la frontera. En 1609, por instrucciones de Felipe III, el gobernador de Asunción pactó con el provincial jesuita del Paraguay fundar poblados de indios a lo largo del Paraná, separados de las ciudades españolas, con diez años sin impuestos. Para la Corona su función era asegurar la frontera."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La economía mezclaba trabajo comunal con huertos y ganado de cada familia. La venta de yerba mate de calidad pagaba hierro, armas y otros bienes europeos y competía con comerciantes criollos. Los varones de 18 a 50 años pagaban a la Corona un peso al año, un tributo bajo."
+     "titulo": "Fundación, esclavistas y huida",
+     "cuando": "1609 – 1641",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1609 tres jesuitas fundaron San Ignacio Guazú. En los 22 años siguientes levantaron 15 misiones en el Guayrá (hoy Paraná, Brasil). Los chamanes guaraníes se resistieron y murieron hasta siete jesuitas; desde 1618 las epidemias mataron a miles, favorecidas por la concentración de la gente. Aun así llegaron a vivir en ellas 40.000 guaraníes, mientras decenas de miles seguían fuera.\n\nDesde 1628 los bandeirantes de São Paulo, cazadores de esclavos, atacaron las misiones, donde los indios concentrados eran presa fácil. Entre 1631 y 1638 los jesuitas trasladaron a unos 12.000 supervivientes 500 km al suroeste, a territorio español. Lo que atraía a los guaraníes a las reducciones era sobre todo la protección frente a la esclavitud y la encomienda. Los jesuitas armaron milicias indígenas, con permiso de la Corona, y en 1641 vencieron a los bandeirantes en Mbororé."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fecha el sistema entre 1632 y 1767, tomando como inicio el traslado y no la primera fundación de 1609."
+      }
+     ]
     },
     {
-     "titulo": "Enemigos y final",
-     "nivel": "hecho",
-     "texto": "Colonos de Paraguay y Corrientes envidiaban el control jesuita de la mano de obra y temían a las milicias de las misiones; algunos administradores codiciaban su riqueza. El Tratado de Madrid de 1750 habría entregado siete misiones a Portugal. Carlos III ordenó la expulsión en 1767, ejecutada en el Plata en 1767-1768; después, funcionarios y colonos se hicieron con tierras y las misiones decayeron."
+     "titulo": "Cómo funcionaban: poder y dinero",
+     "cuando": "1641 – 1750",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la nueva zona hubo 30 reducciones, con entre 2.000 y 7.000 habitantes cada una. La población pasó de 36.190 en 1641 a un máximo de 141.242 en 1732. Las gobernaban caciques indígenas, pero bajo control de al menos dos jesuitas por pueblo. Las milicias llegaron a 4.000 hombres.\n\nLa mayoría se autoabastecía y producía excedentes que se vendían fuera, sobre todo cueros y yerba mate. Eso alimentó la creencia de que los jesuitas guardaban riquezas enormes sacadas del trabajo indio, aunque las misiones no fueron una fuente importante de ingresos para la orden. Cada familia tenía vivienda propia en largos pabellones comunes; la jornada se ordenaba con misa, música y procesiones hacia los campos.\n\nMontesquieu y Rousseau las alabaron; otros las llamaron «utopía socialista» o «república comunista cristiana», y otros criticaron su disciplina rígida y severa sobre la vida de los indios. Cuánto controlaban los jesuitas y cuánto dejaban vivir la cultura indígena sigue en debate."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores ven en las reducciones el origen del comunismo moderno o el precedente más claro del Manifiesto comunista, y apoyan esa lectura en que la propia Enciclopedia Católica les atribuyó una base económica comunista. Algunos las describen como un régimen sin propiedad privada, con un tributo solo simbólico, donde unos 300.000 indios vivían esclavizados y engañados; otro autor subraya la obediencia que los jesuitas imponían a los indígenas. Estas tesis chocan con la versión oficial en dos puntos: las familias tenían vivienda propia y las cifras documentadas no pasan de unos 141.000 habitantes."
+      }
+     ]
     },
     {
-     "titulo": "¿Comunismo?",
-     "nivel": "hecho",
-     "texto": "Se las ha llamado «comunismo primitivo», y socialistas del siglo XX como Cunninghame Graham las tomaron como modelo; Voltaire las condenó y Charlevoix, jesuita, las elogió."
+     "titulo": "Tratado de Madrid y guerra guaraní",
+     "cuando": "1750 – 1756",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por el Tratado de Madrid de 1750 España cedió a Portugal territorios con siete misiones. Los guaraníes, encabezados por Sepé Tiaraju, se resistieron al traslado; una fuerza hispano-portuguesa de 3.000 soldados aplastó la revuelta en 1756, con más de 1.500 guaraníes muertos en combate y matanzas posteriores. El éxito económico de las misiones y la independencia de los jesuitas empezaron a verse como una amenaza."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés afirma que los jesuitas crearon allí el comunismo moderno. Jorge Guerra las describe sin propiedad privada, con tributo simbólico y unos 300.000 indios esclavizados, y como precedente del Manifiesto."
+     "titulo": "Expulsión y final",
+     "cuando": "1767 – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1767 Carlos III expulsó a los jesuitas de sus dominios dentro de las reformas borbónicas para controlar más las colonias; las causas tenían más que ver con la política europea que con las misiones. Salieron 78 jesuitas y quedaron 89.000 guaraníes en 30 pueblos.\n\nSegún la historiadora Sarreal, muchos guaraníes recibieron bien la expulsión; los líderes de una misión agradecieron haber sido liberados de una servidumbre «como esclavos». En dos años la economía decayó y muchos se marcharon buscando libertad y mejores salarios. Un decreto de 1800 los liberó del trabajo comunal; en 1840 las misiones estaban en ruinas, mestizos ocupaban sus tierras y en 1848 Carlos Antonio López repartió las últimas tierras comunales. Las autoridades se quedaron con los bienes de las misiones."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Había propiedad familiar además de la comunal y las cifras leídas no llegan a 300.000. Sigue en debate cuánto beneficiaron las misiones a los guaraníes, que tenían poco margen para elegir su trabajo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy da la cifra de 300.000 indios ni habla de esclavitud formal en las reducciones, aunque hubo testimonios guaraníes de servidumbre. No se sabe con certeza cuánto beneficiaron a los guaraníes ni cuánto margen tenían para decidir. La relación con el comunismo moderno es una interpretación, no un hecho documentado en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -88583,12 +89013,18 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: Francesco Giorgi",
-      "url": "https://en.wikipedia.org/wiki/Francesco_Giorgi"
+      "url": "https://en.wikipedia.org/wiki/Francesco_Giorgi",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia (en): Pontifical Academy of Sciences",
       "url": "https://en.wikipedia.org/wiki/Pontifical_Academy_of_Sciences",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Royal Society",
+      "url": "https://en.wikipedia.org/wiki/Royal_Society",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -88608,6 +89044,73 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: cábala, Bacon y el «colegio invisible»",
+     "cuando": "1525 – 1659",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1525 el fraile franciscano veneciano Francesco Giorgi (Zorzi, 1466-1540) publicó «De harmonia mundi», donde presentaba un universo construido según proporciones matemáticas. La historiadora Frances Yates lo estudió como cabalista cristiano y como influencia en el ocultismo de la Inglaterra isabelina; John Dee tuvo un ejemplar de su obra.\n\nDesde hacia 1645 grupos de médicos y filósofos naturales se reunían en el Gresham College de Londres y en el Wadham College de Oxford, inspirados en la «nueva ciencia» de Francis Bacon y su «Nueva Atlántida». En cartas de 1646 y 1647 Robert Boyle habla de «nuestro colegio invisible»; una de ellas iba dirigida a Samuel Hartlib. La idea de un «colegio invisible» aparece en panfletos rosacruces alemanes de principios del siglo XVII."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en buscar el origen de la sociedad en un rosacrucismo traído de Venecia: unos señalan a Giorgi como el agente que lo llevó a Inglaterra en forma adulterada; otros, al contacto del veneciano Paolo Sarpi con Bacon. En esa lectura, la regla de la ciencia empírica de no aceptar nada que no se demuestre vendría del materialismo de Sarpi.\n\nOtra línea, apoyada en un artículo del historiador Hugh Trevor-Roper en la revista «Encounter» (1960), sostiene que el círculo de Hartlib era un grupo rosacruz que fundó el Colegio Invisible, del que salieron la Royal Society y la masonería inglesa."
+      }
+     ]
+    },
+    {
+     "titulo": "Fundación bajo Carlos II",
+     "cuando": "1660 – 1663",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 28 de noviembre de 1660, tras la Restauración, doce filósofos naturales reunidos en el Gresham College acordaron crear un colegio para promover el saber experimental. Entre ellos estaban Christopher Wren, Robert Boyle, John Wilkins, William Brouncker y Robert Moray. Moray comunicó que el rey Carlos II aprobaba las reuniones; la carta real del 15 de julio de 1662 creó la «Royal Society of London», con Brouncker como primer presidente, y otra de abril de 1663 nombró al rey fundador. Robert Hooke fue su encargado de experimentos.\n\nSu lema, «Nullius in verba» («no aceptes la palabra de nadie»), expresa la voluntad de fijar los hechos mediante experimentos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria, apoyada en una charla de un eclesiástico, afirma que la academia pontificia del Vaticano ayudó a crear las academias francesa e inglesa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Academia Pontificia de las Ciencias actual se fundó en 1936 y se considera heredera de la Accademia dei Lincei de Roma (1603)."
+      }
+     ]
+    },
+    {
+     "titulo": "La era de Newton y el servicio al Estado",
+     "cuando": "1703 – 1800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bajo la presidencia de Isaac Newton (1703-1727) la sociedad ganó prestigio y miembros, y las «Philosophical Transactions» empezaron a salir con regularidad; Newton usó su autoridad a su favor en la disputa con Leibniz por el cálculo. Desde mediados del siglo XVIII el Gobierno empezó a consultarle cuestiones científicas importantes, y hacia 1800 lo hacía de forma habitual."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la sociedad fue uno de los pilares del imperio británico, y que el saber académico europeo sobre otras civilizaciones, como la India, llegó filtrado por ella."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "cuando": "1850 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1850 aceptó administrar una subvención del Gobierno de 1000 libras anuales para investigación, que luego creció. Hoy reparte más de 100 millones de libras en casi mil becas de investigación, buena parte gracias a una subvención estatal, y asesora al Gobierno británico, a la Comisión Europea y a la ONU. Desde 1967 tiene su sede en Carlton House Terrace, en Londres. Todos los monarcas británicos desde 1663, salvo Guillermo y María y la reina Ana, han firmado su libro de miembros."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El papel de Giorgi en el ocultismo inglés es una interpretación de Yates; ninguna fuente leída lo une directamente con la Royal Society, ni prueba que el círculo de Hartlib fuera rosacruz, que de él saliera la masonería o que la academia vaticana interviniera en su fundación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -102748,7 +103251,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Virginia Company",
-      "url": "https://en.wikipedia.org/wiki/Virginia_Company"
+      "url": "https://en.wikipedia.org/wiki/Virginia_Company",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Edwin Sandys",
@@ -102757,7 +103261,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Edwin Sandys (1561–1629)",
       "url": "https://en.wikipedia.org/wiki/Edwin_Sandys_(1561%E2%80%931629)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -102771,29 +103275,71 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Compañía comercial inglesa autorizada por Jacobo I el 10 de abril de 1606 para colonizar la costa oriental de América, con accionistas londinenses."
+     "titulo": "Antecedentes: Edwin Sandys y Venecia",
+     "cuando": "1593 – 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edwin Sandys (1561-1629), diputado inglés, viajó por Europa entre 1593 y 1599. En Venecia trató de cerca a fray Paolo Sarpi, que le ayudó a componer su tratado sobre el estado religioso de Europa (Europae speculum). En 1605 se imprimió a partir de una copia robada; Sandys logró retirar la edición."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Fundó Jamestown el 14 de mayo de 1607. Edwin Sandys, que en Venecia se había relacionado estrechamente con Paolo Sarpi, fue su tesorero desde 1619 y repartió tierras para atraer inversores y colonos."
+     "titulo": "La carta real y Jamestown",
+     "cuando": "1606 – 1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jacobo I autorizó la compañía el 10 de abril de 1606 para colonizar la costa oriental de América, llamada Virginia por Isabel I. Sus accionistas eran londinenses; a la vez se autorizó la Plymouth Company, de caballeros de Plymouth. Un consejo de grandes accionistas, nombrados por el rey, la dirigía desde Londres.\n\nEl 14 de mayo de 1607 fundó Jamestown, a unos 65 km tierra adentro por el río James. Sandys fue uno de los fundadores de la compañía. En el «tiempo del hambre» murieron más del 85 % de los 500 colonos; la carta de 1609 amplió el territorio y puso un gobernador con poder absoluto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores dan importancia a esa carta de 1606. Una lectura la ve como el lazo de origen de Estados Unidos con la Corona inglesa y, a través de los antepasados de Jacobo I, con reyes católicos. Otra destaca que Sandys, amigo de Sarpi, estuvo entre los fundadores y sitúa en 1606 el primer asentamiento inglés permanente, que según lo leído es de 1607."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "No halló oro ni plata, para decepción de los inversores; vivió de varios comercios y de loterías en toda Inglaterra, hasta que la Corona las canceló."
+     "titulo": "Seguir el dinero: sin oro, tabaco y loterías",
+     "cuando": "1610 – 1619",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La compañía no encontró oro ni plata, para decepción de sus inversores. Vivió de varios comercios y de loterías por toda Inglaterra, hasta que la Corona las canceló. El negocio que funcionó fue el tabaco: John Rolfe llevó variedades más suaves del Caribe, que se convirtieron en el gran producto de exportación y ayudaron a equilibrar el déficit comercial inglés con España.\n\nEl 18 de noviembre de 1618 Thomas Smythe y Edwin Sandys enviaron al gobernador las instrucciones llamadas «Gran Carta»: autogobierno, una asamblea elegida (la Cámara de los Burgueses) y financiación por el tabaco en vez de por acciones."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Sandys, amigo de Sarpi, fue uno de sus fundadores, informaba a Sarpi, y la compañía estableció en 1606 el primer asentamiento inglés permanente y fue la primera en llevar esclavos negros. Según Giuseppe Nocera, la carta de 1606 liga a EE. UU. con la Corona y con reyes católicos."
+     "titulo": "Sandys al mando",
+     "cuando": "1619 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sandys sucedió a Smythe como tesorero en 1619. Repartió tierras a los colonos (100 acres a los llegados antes de 1616, 50 a los posteriores), envió cientos de arrendatarios y promovió la servidumbre por contrato de pobres ingleses. Hubo un auge, pero también explotación de criados y arrendatarios. Prestó 300 libras sin interés a los peregrinos de Plymouth; en 1624 lo acusaron de querer una república en Virginia. Nunca viajó allí."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Sandys informaba a Sarpi de los movimientos del oro español y de la flota holandesa, y que la compañía fue la primera en llevar esclavos negros a sus plantaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1622 – 1624",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La gran matanza de 1622, un ataque indígena, diezmó a los colonos. Tras un debate en Inglaterra, Jacobo I disolvió la compañía el 24 de mayo de 1624 y convirtió Virginia en colonia real, aunque los colonos con propiedades conservaron la Cámara de los Burgueses."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La carta de 1606 y la amistad de Sandys con Sarpi constan; el asentamiento es de 1607. En los pasajes buscados no aparecen la llegada de africanos ni los informes a Sarpi."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy menciona informes de Sandys a Sarpi sobre el oro español o la flota holandesa. Tampoco recogen la llegada de los primeros africanos a Virginia en 1619 ni si la compañía fue la primera en llevar esclavos."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -124386,12 +124932,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia (referencia de prueba, sin contrastar)",
-      "url": "https://es.wikipedia.org/wiki/Isaac_Newton"
+      "url": "https://es.wikipedia.org/wiki/Isaac_Newton",
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "«Isaac Newton», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/biography/Isaac-Newton",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Isaac Newton",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -124403,6 +124955,75 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1643 – 1669",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isaac Newton nació en Woolsthorpe (Lincolnshire) el 25 de diciembre de 1642 del calendario juliano, que corresponde al 4 de enero de 1643 del gregoriano. Nació prematuro y tan pequeño que se temió por su vida.\n\nA los dieciocho años entró en el Trinity College de Cambridge, donde se formó sobre todo por su cuenta en la biblioteca. Allí conoció a Isaac Barrow, primer profesor lucasiano de matemáticas, y en 1669 le sucedió en esa cátedra, que ocupó hasta 1696."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué hizo en la ciencia",
+     "cuando": "1666 – 1704",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Investigó la óptica y envió a la Royal Society un telescopio y varios descubrimientos, lo que le dio fama y le enfrentó con Robert Hooke. En 1684 contó a Edmund Halley que había resuelto el problema de la fuerza inversa al cuadrado de la distancia, y en 1687 publicó los «Principia», con la gravitación universal y las tres leyes del movimiento: mostró que las mismas leyes rigen en la Tierra y en el cielo.\n\nDesarrolló el cálculo al mismo tiempo que Leibniz; los historiadores de la ciencia creen que ambos lo hicieron por separado, pero la disputa por la prioridad, con acusaciones de plagio, amargó sus últimos años."
+      }
+     ]
+    },
+    {
+     "titulo": "Alquimia, religión y cronología",
+     "cuando": "1669 – 1728",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus escritos de alquimia y religión superan en volumen a los científicos: más de un millón de palabras sobre alquimia, firmadas a veces como «Jeova Sanctus Unus», anagrama latino de su nombre. Rechazaba en privado la Trinidad (era arriano) y se negó a ordenarse en la Iglesia de Inglaterra. Casi todo quedó sin publicar; en 1936 sus papeles se subastaron en Sotheby's y el economista John Maynard Keynes reunió cerca de la mitad de los de alquimia y los donó a Cambridge en 1946.\n\nTambién estudió la cronología bíblica y antigua, ayudándose de observaciones astronómicas como la precesión de los equinoccios. El resultado, «La cronología corregida de los reinos antiguos», salió en 1728, tras su muerte, y propuso una cronología del mundo antiguo muy revisada; el historiador Mordechai Feingold destaca su ingenio pero también su uso selectivo de las pruebas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien subraya que esa cronología acortaba la antigüedad de los pueblos antiguos, acercando la historia de Egipto unos 1800 años, y recomienda leerla en la traducción al español publicada por la Universidad de Málaga.\n\nOtros sostienen que la imagen de Newton como científico materialista es engañosa y que en realidad fue un hermético, un cabalista y un iniciado."
+      }
+     ]
+    },
+    {
+     "titulo": "Poder y dinero: la Royal Society y la Casa de la Moneda",
+     "cuando": "1689 – 1727",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1689 fue elegido diputado. En 1696 dejó la cátedra para ser guardián de la Casa de la Moneda, cargo que obtuvo gracias a Charles Montagu, canciller del Exchequer, y dirigió la gran reacuñación de Inglaterra; persiguió a los falsificadores, a los que se llevaba a la horca. En 1699 pasó a director de la Moneda, puesto que tuvo hasta su muerte. En 1703 fue elegido presidente de la Royal Society y en 1705 la reina Ana lo nombró caballero.\n\nUn informe suyo del 21 de septiembre de 1717 llevó a fijar por proclamación real que la guinea de oro no valiera más de 21 chelines de plata. Como la plata salía para pagar importaciones y las exportaciones se cobraban en oro, Gran Bretaña pasó en la práctica del patrón plata a su primer patrón oro. Se discute si Newton lo buscaba."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores atribuyen a su reforma en la Moneda haber atado la libra al oro durante unos dos siglos, y ven en la Royal Society que presidía uno de los pilares del poder imperial británico."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1727",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió en Londres el 31 de marzo de 1727, tras un cólico renal, y fue enterrado en la abadía de Westminster. Se le considera a menudo el mayor científico de todos los tiempos y la culminación de la revolución científica."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe si Newton pretendía llevar a Gran Bretaña al patrón oro en 1717. Su alquimia y su teología heterodoxa están documentadas, pero ninguna fuente leída lo describe como cabalista ni como iniciado en una sociedad: eso queda sin comprobar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -126646,7 +127267,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Jean-Baptiste Lamarck",
       "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Lamarck",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -126658,6 +127279,65 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue: soldado y botánico",
+     "cuando": "1744 – 1788",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jean-Baptiste de Monet, caballero de Lamarck, nació el 1 de agosto de 1744 en Bazentin (Picardía), undécimo hijo de una familia aristocrática empobrecida con tradición militar. Estudió en un colegio jesuita de Amiens y, muerto su padre en 1760, se alistó en el ejército francés en la guerra de los Siete Años, donde fue ascendido a oficial por su valor. Herido, dejó el ejército en 1766 con una pensión de 400 francos.\n\nTrabajó en una oficina bancaria mientras estudiaba medicina, que abandonó por la botánica bajo Bernard de Jussieu. Su «Flora francesa» (1778, tres tomos) le dio prestigio; con el apoyo de Buffon entró en la Academia de Ciencias en 1779 y fue nombrado botánico real en 1781. En 1788 pasó a conservador del herbario del Jardín del Rey."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué hizo: de los invertebrados a la evolución",
+     "cuando": "1790 – 1809",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1790, en plena Revolución, rebautizó el Jardín del Rey como Jardín de las Plantas. En 1793 el nuevo Museo Nacional de Historia Natural lo nombró profesor de insectos y gusanos. Acuñó el término «invertebrados» con su «Sistema de los animales sin vértebras» (1801) y en 1802 fue de los primeros en usar «biología» en su sentido moderno.\n\nEmpezó creyendo que las especies no cambian, pero el estudio de los moluscos fósiles de la cuenca de París lo convenció de lo contrario. El 11 de mayo de 1800 expuso por primera vez su idea de la evolución, que desarrolló en «Filosofía zoológica» (1809): una fuerza empuja a los seres vivos hacia formas más complejas y otra los adapta a su medio por el uso y desuso de los órganos. La herencia de los caracteres adquiridos, que hoy lleva su nombre, era solo una parte de su teoría y una idea anterior a él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que, frente a la competencia que se atribuye a Darwin, Lamarck veía a los seres vivos adaptándose al medio y cooperando entre sí."
+      }
+     ]
+    },
+    {
+     "titulo": "Enfrentamientos y muerte en la pobreza",
+     "cuando": "1794 – 1829",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Atacó durante años la química de Lavoisier; sus propias ideas fueron ignoradas y quedó convencido de que la ciencia de su tiempo la dominaban intereses egoístas. El paleontólogo Georges Cuvier, contrario a la evolución, ridiculizó su teoría.\n\nLamarck se quedó ciego y murió en París el 18 de diciembre de 1829. Su familia era tan pobre que pidió ayuda a la Academia; fue enterrado en una fosa común temporal de Montparnasse, sus restos se perdieron y sus libros se subastaron. Cuvier aprovechó el elogio fúnebre para denigrarlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó: Darwin y la epigenética",
+     "cuando": "1859 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su teoría, rechazada en vida, se hizo famosa tras «El origen de las especies» (1859), cuando los críticos de Darwin la usaron como alternativa. Darwin admitió el uso y desuso como mecanismo secundario y le reconoció el mérito de explicar el cambio por leyes y no por milagros. Stephen Jay Gould lo llamó el principal teórico de la evolución.\n\nLa epigenética ha reabierto el debate: algunos cambios en la expresión de los genes, causados por el ambiente o la conducta, se heredan durante unas pocas generaciones sin alterar el ADN. Eva Jablonka y Marion Lamb se declaran neolamarckistas; David Haig sostiene que esos mecanismos habrían surgido a su vez por selección natural."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que su obra quedó aplastada con el triunfo de Darwin, y lo cuentan entre los grandes biólogos franceses."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue abierto si la epigenética le da parte de razón: no se conoce ningún caso de herencia epigenética ligada al uso o desuso de un órgano. Que su obra se apartara a propósito para favorecer a Darwin no lo sostiene ninguna fuente leída; la que se leyó atribuye su marginación al rechazo en vida y a la hostilidad de Cuvier."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128049,7 +128729,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): John Law (economist)",
       "url": "https://en.wikipedia.org/wiki/John_Law_(economist)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -128068,23 +128748,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista escocés nacido en Edimburgo en abril de 1671 y muerto en Venecia en marzo de 1729. Defendía que el dinero es un medio de cambio, no riqueza en sí, y que la riqueza de una nación depende del comercio; conocía el modelo de Ámsterdam, con su banco y su bolsa."
+     "cuando": "1671 – 1694",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Law nació en Edimburgo en abril de 1671 en una familia de banqueros y orfebres de Fife; su padre compró la finca de Lauriston, junto al estuario del Forth. A los catorce años entró en el negocio familiar y aprendió banca hasta la muerte del padre en 1688. Después se marchó a Londres, donde perdió grandes sumas en el juego; era un jugador hábil, interesado por las reglas de la probabilidad.\n\nEl 9 de abril de 1694 mató en duelo a Edward Wilson en Bloomsbury Square. Fue condenado a muerte por asesinato; la pena se conmutó por una multa, pero el hermano de Wilson recurrió y Law huyó al continente."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Llegó en 1715 a una Francia arruinada, bajo la regencia de Felipe de Orleans. Creó un Banco General, que en 1718 pasó a ser Banco Real, y en 1717 la Compañía del Misisipi, con el monopolio del comercio con América del Norte. Su «sistema» duró hasta 1720."
+     "titulo": "Sus ideas sobre el dinero",
+     "cuando": "1694 – 1714",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Defendía crear un banco nacional que multiplicara el crédito y emitiera billetes respaldados por tierra, oro o plata. En Escocia, durante los debates previos a la unión con Inglaterra de 1707, publicó en 1705 «El dinero y el comercio considerados», donde adelantaba su plan de papel moneda y refinanciación de la deuda. Pasó diez años entre Francia y los Países Bajos especulando, y concibió un banco para las finanzas nacionales y una compañía estatal de comercio que concentrara todos los ingresos y pagara con sus beneficios la deuda pública.\n\nSostenía que crear dinero estimula la economía, que el papel es preferible al metal y que las acciones con dividendo son una forma superior de dinero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que la Escuela de Salamanca influyó en su pensamiento."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la Escuela de Salamanca influyó en él."
+     "titulo": "El «sistema» en Francia",
+     "cuando": "1715 – 1720",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Conoció a Felipe de Orleans, regente de Luis XV desde 1715, en una Francia endeudada. En mayo de 1716 el regente aprobó su banco privado, que recibía oro a cambio de billetes y prestaba ese oro; en 1718 el Estado lo compró y pasó a ser la Banque Royale. En 1717 fundó la Compañía del Misisipi para explotar la Luisiana; absorbió todas las compañías coloniales francesas, fundó Nueva Orleans en 1718 y en 1719 tomó el nombre de Compañía de las Indias. La compañía centralizó la recaudación de impuestos, la acuñación y el endeudamiento del Estado.\n\nEn septiembre de 1719 se convirtió al catolicismo y el 5 de enero de 1720 el regente lo nombró controlador general de finanzas: abolió peajes internos, impulsó carreteras e industrias e intentó repartir grandes fincas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otros autores presentan su proyecto como un intento francés de copiar el modelo financiero inglés que terminó en inflación, burbuja y quiebra."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: quién ganó",
+     "cuando": "1718 – 1720",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La palabra «millonario» nació para los que se enriquecieron con el sistema. El propio Law compró la mayor parte de la plaza Vendôme, el palacio Mazarin, donde instaló la compañía y luego la bolsa de París, y una larga lista de castillos y fincas (La Marche, Tancarville, Toucy, Valençay, Roissy, Guermantes y otras)."
+      }
+     ]
+    },
+    {
+     "titulo": "El hundimiento y la huida",
+     "cuando": "1720 – 1729",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1720 la inflación se disparó. Law intentó sostener la acción de la compañía en 9000 libras y, el 21 de mayo, rebajar a la vez billetes y acciones, medida que se anuló a los seis días. La gente corrió a cambiar billetes por moneda, el banco cerró diez días y luego limitó las retiradas; el 29 de mayo fue destituido y los alimentos subieron hasta un 60 %. La burbuja del Misisipi coincidió con la de los Mares del Sur en Inglaterra.\n\nEl 22 de diciembre de 1720 se fue a Bruselas, arruinado y con sus bienes en Francia confiscados. Jugó en Roma, Copenhague y Venecia, vivió cuatro años en Londres y murió pobre en Venecia el 21 de marzo de 1729, de neumonía; está enterrado en San Moisè."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes buscados no aparece Salamanca; el modelo que citan es el neerlandés."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se discute si el sistema estaba mal planteado desde el principio y si su caída fue una suspensión de pagos del Estado, porque la deuda francesa quedó casi igual. Las fuentes leídas lo relacionan con el modelo de banco y bolsa de Ámsterdam; ninguna menciona la Escuela de Salamanca. La fecha exacta de nacimiento varía según la fuente (16 o 21 de abril)."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -135716,6 +136443,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mayer Amschel Rothschild",
       "url": "https://es.wikipedia.org/wiki/Mayer_Amschel_Rothschild"
+     },
+     {
+      "titulo": "Wikipedia (en): Mayer Amschel Rothschild",
+      "url": "https://en.wikipedia.org/wiki/Mayer_Amschel_Rothschild",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -135736,24 +136468,65 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero judío alemán (Fráncfort, 1744 – 1812), fundador de la dinastía. Nació en la Judengasse; su padre, comerciante de moneda y orfebre, puso sobre su negocio un escudo rojo."
+     "titulo": "Quién fue: el gueto y el escudo rojo",
+     "cuando": "1569 – 1763",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mayer Amschel Rothschild nació en 1744 (algunas fuentes dicen 1743) en la Judengasse, el gueto judío de Fráncfort, uno de los ocho hijos de Amschel Moses Rothschild, que comerciaba con mercancías y cambio de moneda y suministraba monedas al príncipe de Hesse. El apellido viene de una casa con el letrero «zum rothen Schild» («al escudo rojo»), donde vivió la familia desde un antepasado documentado en 1569; en 1664 se mudaron a otra casa del gueto, de fachada de 3,4 metros, donde vivían más de 30 personas.\n\nHuérfano a los doce años, en 1757, con ayuda de parientes, entró de aprendiz en la banca de Simon Wolf Oppenheimer en Hannover, donde aprendió comercio exterior y cambio de divisas. En 1763 volvió al negocio de sus hermanos en Fráncfort."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su aprendizaje fue en la corte de un rey Leopoldo rodeada de cientos de jesuitas, que el apellido original de la familia era Bauer y que el escudo rojo del letrero era el águila roja del Sacro Imperio."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Huérfano joven, trabajó en una casa de banca de Hannover y volvió a Fráncfort al negocio familiar. Por el general von Estorff llegó a la corte de Hanau y en 1769 fue proveedor de la corte del príncipe Guillermo de Hesse. Desde 1801 fue su agente; hizo préstamos a Dinamarca (1802-1804) y, con el consejero Carl Buderus, controló valores y deudas del príncipe durante su exilio. En 1810 fundó la sociedad con sus cinco hijos. Su testamento reservaba los cargos a los varones de la familia y prohibía publicar los bienes."
+     "titulo": "Qué hizo: el banquero del príncipe de Hesse",
+     "cuando": "1769 – 1806",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se hizo comerciante de monedas raras y ganó el patrocinio del príncipe heredero Guillermo de Hesse, que ya había protegido a su padre: en 1769 recibió el título de factor de la corte. Después sumó otros clientes principescos y pasó a prestar servicios bancarios a Guillermo, que en 1785 se convirtió en el landgrave Guillermo IX de Hesse-Kassel.\n\nEl negocio creció tras la Revolución francesa, cuando gestionó los pagos británicos por el alquiler de los mercenarios de Hesse. A comienzos del siglo XIX era el principal banquero internacional del landgrave y emitía sus propios préstamos con capital prestado por él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que, por su edad y sus medios en las décadas de 1760 y 1770, no pudo levantar solo semejante fortuna, y que la familia tuvo desde el principio lazos con el Vaticano y con órdenes de caballería; como prueba citan un retrato suyo con una cruz de Malta al cuello."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, abrió una tienda de monedas con el «escudo rojo» y en 1769 fue agente de Guillermo IX. Jorge Guerra dice que empezó de aprendiz en la corte de un rey Leopoldo con más de 300 jesuitas, que la familia tuvo vínculos con el Vaticano y órdenes de caballería, que se llamaba Bauer y que no pudo levantar solo un imperio."
+     "titulo": "Seguir el dinero: guerra, exilio y bloqueo",
+     "cuando": "1806 – 1811",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1806 Napoleón invadió Hesse por el apoyo de Guillermo a Prusia. El landgrave se exilió en Holstein, pero Rothschild siguió siendo su banquero e invirtió sus fondos en Londres. También ganó dinero importando mercancías saltándose el bloqueo continental.\n\nEn 1811 el gran duque de Fráncfort concedió a los judíos de la ciudad los mismos derechos civiles que al resto a cambio de 440.000 florines, que financió Rothschild con un beneficio considerable."
+      }
+     ]
+    },
+    {
+     "titulo": "La dinastía: las cinco flechas",
+     "cuando": "1798 – 1817",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1798 envió a su tercer hijo, Nathan, a Inglaterra con 20.000 libras para el negocio textil; Nathan se naturalizó en 1804 y abrió banco en la City. En 1810 Mayer firmó la sociedad M. A. Rothschild & Söhne con sus tres hijos mayores, y en 1811 mandó al menor, Jacob (James), a París, lo que permitió a la familia financiar con oro a los ejércitos de Wellington en Portugal.\n\nMurió en Fráncfort el 19 de septiembre de 1812 y fue enterrado en el viejo cementerio judío junto al gueto. En 1817 el emperador Francisco I de Austria lo ennobleció a título póstumo. Sus hijos repartieron la casa por Europa: Amschel en Fráncfort, Salomon en Viena, Nathan en Londres, Carl en Nápoles y James en París."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que hoy los Rothschild actúan como nobles-contables al servicio de distintas casas reinantes: la rama alemana de los Hohenzollern, la suiza de los Hesse y la británica de los Windsor."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El nombre, 1769 y el vínculo con Guillermo constan. El aprendizaje documentado es en una banca, no en una corte, y en lo leído no hay jesuitas, Cruz de Malta ni el apellido Bauer. El ascenso se explica en lo leído por el patrimonio del príncipe y las guerras."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan el origen del apellido, el aprendizaje en la banca Oppenheimer, el título de 1769 y el vínculo con Guillermo de Hesse. Ninguna fuente leída menciona una corte con jesuitas, el apellido Bauer, la cruz de Malta ni lazos con el Vaticano; en 1757 no reinaba ningún Leopoldo. En lo leído, el ascenso se explica por el patrimonio del landgrave y las guerras, no por apoyos ocultos, aunque no se han consultado las cuentas de la casa."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -136619,7 +137392,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Montesquieu",
       "url": "https://en.wikipedia.org/wiki/Montesquieu",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Hérodote.net: Montesquieu",
@@ -136656,23 +137429,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Charles Louis de Secondat, barón de Montesquieu (18 de enero de 1689 - 10 de febrero de 1755), jurista, historiador y filósofo político de la Ilustración francesa."
+     "cuando": "1689 – 1716",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Louis de Secondat nació el 18 de enero de 1689 en el castillo de La Brède, a 25 km al sur de Burdeos, en una familia noble de origen hugonote. Su madre, que aportó la baronía de La Brède, murió cuando él tenía siete años. Estudió en el colegio católico de Juilly (1700-1711), escuela de la nobleza.\n\nEn 1714 fue consejero del Parlamento de Burdeos y en 1715 se casó con la protestante Jeanne de Lartigue. En 1716 heredó de su tío la fortuna, el título de barón de Montesquieu y el cargo de presidente en ese Parlamento, que ocupó doce años. Crecía viendo cómo Inglaterra se volvía monarquía constitucional tras la revolución de 1688 y cómo en Francia moría Luis XIV (1715)."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Publicó en Ginebra en 1748, anónimamente, «Sobre el espíritu de las leyes». Se le recuerda por la separación de poderes, recogida en muchas constituciones, y por clasificar el despotismo junto a la república y la monarquía."
+     "titulo": "De las «Cartas persas» a Inglaterra",
+     "cuando": "1721 – 1734",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1721 triunfó con las «Cartas persas», una sátira de la sociedad francesa vista por dos persas en París; una de las cartas se burla de John Law. En París se movió en los círculos del duque de Berwick y conoció al político inglés Bolingbroke, cuyas ideas se reflejan luego en su análisis de la constitución inglesa. Vendió su cargo en 1726 y entró en la Academia Francesa en 1728.\n\nViajó por Europa y llegó a Inglaterra en octubre de 1729 con lord Chesterfield; allí fue iniciado en la masonería en la logia de la Horn Tavern, en Westminster. Volvió a La Brède en 1731 y en 1734 publicó sus «Consideraciones sobre las causas de la grandeza de los romanos y de su decadencia», donde sostiene que la historia la mueven causas generales y no el azar."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, en 1748 fijó el derecho a la existencia al decir que la limosna no sustituye el deber del Estado de garantizar la subsistencia, el mismo proyecto de la Escuela de Salamanca."
+     "titulo": "«Del espíritu de las leyes»",
+     "cuando": "1748 – 1751",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1748 publicó en Ginebra, sin firma, «Del espíritu de las leyes». Distingue tres formas de gobierno, cada una sostenida por un principio: la virtud en la república, el honor en la monarquía y el miedo en el despotismo. Propone separar los poderes legislativo, ejecutivo y judicial, de modo que ninguno pueda imponerse a los otros, a partir de cómo creía que los ingleses habían logrado su libertad.\n\nLa Sorbona la condenó y en 1751 la Iglesia católica la incluyó en el Índice de libros prohibidos; en Gran Bretaña y en las colonias americanas fue muy bien recibida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee en esa obra la fundación del derecho a la existencia: el pasaje en que dice que dar limosna en la calle no cumple el deber del Estado de asegurar a todos la subsistencia se presenta como continuación del proyecto de la Escuela de Salamanca.\n\nOtra lectura toma de Montesquieu la idea de que el poder tiende por naturaleza a la tiranía si no hay mecanismos que lo frenen, y la enlaza con la tradición del tiranicidio."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1755 – 1787",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió de fiebre en París el 10 de febrero de 1755 y fue enterrado en Saint-Sulpice. Su separación de poderes pasó a muchas constituciones: los fundadores de Estados Unidos la estudiaron al redactar la suya, y Catalina la Grande reconoció haberle tomado mucho para su «Instrucción» legislativa. Es también quien difundió el término «despotismo» en el vocabulario político moderno, y se le considera precursor de la antropología por comparar las formas políticas de las sociedades."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La obra de 1748 consta. En los pasajes buscados no aparece la frase sobre la limosna ni el vínculo con Salamanca; habría que cotejarla en el libro."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído hoy no recoge la frase sobre la limosna ni la de la tendencia de todo poder a abusar: ambas figuran como citas verificadas en esta ficha, pero aquí no se han vuelto a cotejar. Ninguna fuente leída relaciona a Montesquieu con la Escuela de Salamanca."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -141822,6 +142628,11 @@ window.CRONO = {
       "titulo": "Britannica: René Descartes",
       "url": "https://www.britannica.com/biography/Rene-Descartes",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): René Descartes",
+      "url": "https://es.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -141844,6 +142655,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1596 – 1616",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "René Descartes nació el 31 de marzo de 1596 en La Haye en Touraine (hoy llamada Descartes), en una familia de baja nobleza: su padre, Joachim, era consejero del Parlamento de Bretaña. Su madre murió en 1597 y lo criaron su abuela materna y una nodriza.\n\nCon once años entró en el colegio jesuita de La Flèche, donde estudió hasta 1614 latín, griego, la filosofía de Aristóteles con comentarios de jesuitas como Suárez y Fonseca, y matemáticas con el manual de Clavius. Después estudió Derecho en Poitiers y en 1616 era licenciado."
+      }
+     ]
+    },
+    {
+     "titulo": "Soldado y viajero: Beeckman y los sueños de Ulm",
+     "cuando": "1618 – 1628",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1618 fue a los Países Bajos, al ejército de Mauricio de Nassau, y en Breda conoció a Isaac Beeckman, que trabajaba en una física corpuscular basada en las matemáticas. Para él escribió textos breves, entre ellos uno sobre la caída de una piedra en el vacío. En 1619 se alistó con Maximiliano de Baviera; aquel invierno, en Ulm, tuvo tres sueños que interpretó como una llamada a fundar una «ciencia maravillosa». De entonces data quizá su idea de una matemática universal y de la geometría analítica.\n\nDejó el ejército, viajó por Alemania e Italia y en 1622 vendió sus bienes en Francia para vivir de rentas. En París trató a Marin Mersenne y al círculo de los «libertinos»."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué hizo: el método, el cogito y la geometría",
+     "cuando": "1628 – 1649",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1629 se instaló en los Países Bajos, donde vivió hasta 1649 cambiando a menudo de casa. Allí escribió las Reglas para la dirección de la mente (1628), el Discurso del método (1637) y los Principios de la Filosofía (1644). Tomó como modelo el método matemático contra el silogismo escolástico. Su frase «pienso, luego existo» se convirtió en base del racionalismo, enfrentado al empirismo inglés; tenía precedentes, como Gómez Pereira (1554) y Francisco Sánchez (1576), y ya en su siglo Pierre Daniel Huet lo acusó de plagio.\n\nSeparó dos sustancias: el pensamiento (res cogitans) y la extensión (res extensa), y explicó la naturaleza en términos mecánicos, sin fines; los animales eran para él máquinas sin alma. En matemáticas se le tiene por padre de la geometría analítica, que une álgebra y geometría, y las coordenadas cartesianas llevan su nombre.\n\nTras la condena de Galileo (1633) escribió a Mersenne que pensaba quemar sus papeles, y fue cauto al publicar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo coloca, junto a otros dos pensadores, entre los filósofos que partieron el mundo en materia y pensamiento y desviaron la filosofía de su tiempo. Una lectura relacionada sostiene que al reunir alma y espíritu en una sola «sustancia pensante» rompió la división tradicional en cuerpo, alma y espíritu. Esas mismas lecturas lo sitúan a veces en el siglo XVIII, pero vivió en el XVII.\n\nOtra tesis ve su matemática como continuación de los métodos de Paolo Sarpi y Galileo: un universo de extensión lineal en un vacío infinito, sin singularidades. Esto choca con la versión oficial de la ficha, que lo presenta como racionalista y contrario al vacío.\n\nTambién se le atribuye una frase según la cual, si a alguien le cortan un brazo, solo cuentan el ángulo, la presión y la fuerza."
+      }
+     ]
+    },
+    {
+     "titulo": "Estocolmo y la muerte",
+     "cuando": "1649 – 1650",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1649 la reina Cristina de Suecia lo llamó a Estocolmo como profesor. Daba clase muy temprano, en un palacio frío. Murió el 11 de febrero de 1650, a los 53 años; la causa oficial fue una neumonía. En 1980 el médico e historiador Eike Pies halló en Leiden una carta del médico de la corte, Johan van Wullen, con síntomas (náuseas, vómitos, escalofríos) que a su juicio apuntan a envenenamiento por arsénico."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1663 – 1819",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1663 la Iglesia católica puso su obra filosófica y Las pasiones del alma en el Índice de Libros Prohibidos, «hasta ser corregidas». Sus restos se llevaron a París en 1667 y descansan desde 1819 en Saint-Germain-des-Prés, salvo el cráneo, que está en el Museo del Hombre.\n\nSu influencia marcó el siglo XVII: Malebranche y Arnauld siguieron sus ideas; Hobbes, Locke, Spinoza, Leibniz, Pascal y Hume las discutieron o rechazaron. Desde Hegel se le llama padre de la filosofía moderna."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza de qué murió: la neumonía es la versión aceptada y el envenenamiento es la conclusión de un solo estudio. Ninguna fuente leída hoy recoge la frase del brazo cortado; sigue siendo una atribución dudosa. Tampoco hay en lo leído nada que lo una a los métodos de Sarpi."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -152759,7 +153635,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Luminiferous aether",
       "url": "https://en.wikipedia.org/wiki/Luminiferous_aether",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-19"
      },
      {
       "titulo": "Wikipedia: Zero-point energy",
@@ -152785,6 +153661,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Lorentz ether theory",
       "url": "https://en.wikipedia.org/wiki/Lorentz_ether_theory",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (en): Casimir effect",
+      "url": "https://en.wikipedia.org/wiki/Casimir_effect",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -152818,59 +153699,75 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Un medio para la luz: el siglo XVII",
-     "nivel": "hecho",
-     "texto": "Robert Boyle defendió un éter de partículas sutiles que explicaba las interacciones mecánicas entre cuerpos y fenómenos como el magnetismo. Christiaan Huygens propuso que la luz es una onda que viaja por un éter, pero solo podía imaginarla longitudinal, como el sonido, y así no se explicaba la doble refracción de ciertos cristales.\n\nIsaac Newton defendió que la luz son corpúsculos y rechazó que llenara el espacio un medio que frenaría a planetas y cometas. Aun así, en su «Óptica» (1704) recurrió a un medio etéreo que transmite vibraciones para explicar la refracción y la difracción."
+     "titulo": "Un medio para la luz",
+     "cuando": "1660 – 1729",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El éter luminífero («portador de luz») se postuló para explicar cómo la luz, entendida como onda, cruza el espacio vacío, algo que una onda no debería poder hacer. En el siglo XVII Robert Boyle defendió un éter de partículas sutiles que explicaba la ausencia de vacío y fenómenos como el magnetismo. En su «Tratado de la luz» (1690) Christiaan Huygens propuso que la luz es una onda que viaja por un éter. Newton defendía que la luz son corpúsculos, pero en el libro tercero de su «Óptica» recurrió a un medio etéreo para explicar la refracción.\n\nHacia 1720, buscando el paralaje de las estrellas, James Bradley descubrió la aberración estelar y la explicó sumando la velocidad de la Tierra y la de los corpúsculos de luz."
+      }
+     ]
     },
     {
-     "titulo": "La aberración de la luz",
-     "nivel": "hecho",
-     "texto": "Buscando el paralaje de las estrellas, James Bradley encontró que sus posiciones aparentes cambian a lo largo del año según la velocidad de la Tierra: la aberración estelar. La explicó con los corpúsculos de Newton, sumando las dos velocidades, y con ello estimó la velocidad de la luz. Explicarla con ondas era más difícil: el éter tenía que estar quieto mientras la Tierra lo atravesaba sin efecto aparente."
+     "titulo": "Triunfa la onda y Maxwell une luz y electricidad",
+     "cuando": "1800 – 1864",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A comienzos del siglo XIX Thomas Young y Augustin-Jean Fresnel recuperaron la teoría ondulatoria proponiendo una onda transversal, que explicaba la polarización y la doble refracción; se dio por hecho que, como las ondas mecánicas, la luz necesitaba un medio que llenara el espacio. George Stokes imaginó un éter como la resina, fluido para lo lento y rígido para lo rápido.\n\nEn 1856 Weber y Kohlrausch midieron la relación entre las unidades eléctricas y magnéticas de carga. En 1861 James Clerk Maxwell modeló las líneas de fuerza magnéticas como un mar de vórtices moleculares, en parte de éter, y con aquella medida concluyó que la luz es una onda electromagnética. Como sus ecuaciones dan una velocidad fija para la luz en el vacío, el éter pasó a ser el sistema de referencia absoluto en que valían."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que Maxwell concebía el vacío lleno de éter: la luz lo necesitaba como un barco necesita el agua. Una lectura añade que, si las ondas electromagnéticas cruzan el vacío y este tiene propiedades eléctricas y magnéticas, el vacío tiene que ser un medio, el mismo quinto elemento de los antiguos."
+      }
+     ]
     },
     {
-     "titulo": "Triunfa la onda y el éter se vuelve sólido",
-     "nivel": "hecho",
-     "texto": "A comienzos del siglo XIX, Thomas Young y Augustin-Jean Fresnel recuperaron la teoría ondulatoria al proponer que la luz es una onda transversal, lo que explicaba la polarización y la doble refracción; tras una serie de experimentos de difracción se abandonó el modelo de partículas.\n\nPero una onda transversal parece pedir un medio que se comporte como un sólido. Augustin-Louis Cauchy ensayó propiedades de arrastre y de compresibilidad negativa, George Green señaló que un fluido así sería inestable y George Stokes propuso un éter rígido para las frecuencias muy altas y fluido para los movimientos lentos, como la resina."
+     "titulo": "Un material imposible y la búsqueda del viento de éter",
+     "cuando": "1818 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las propiedades exigidas al éter se volvieron contradictorias: debía ser un fluido para llenar el espacio, pero millones de veces más rígido que el acero para sostener las altas frecuencias de la luz. Fresnel lo suponía casi inmóvil, arrastrado solo en parte por la materia, y Fizeau confirmó su fórmula en 1851; Stokes, arrastrado por completo, lo que chocaba con la aberración.\n\nEl experimento de Michelson y Morley (1887) esperaba un desplazamiento de 0,4 franjas y midió unas 0,01, compatible con cero; otros experimentos lo confirmaron hasta los años veinte. Dayton Miller proclamó resultados positivos en esa década, que nadie logró repetir; un reanálisis concluyó que había subestimado el efecto de la temperatura. Desde entonces la precisión ha crecido muchos órdenes de magnitud sin hallar señal."
+      }
+     ]
     },
     {
-     "titulo": "Maxwell: la luz es electromagnética",
-     "nivel": "hecho",
-     "texto": "En 1856 Weber y Kohlrausch midieron la relación entre las unidades electromagnética y electrostática de carga, ligada a la velocidad de la luz, y en 1857 Kirchhoff halló que una señal recorre un cable a esa velocidad. En 1861 James Clerk Maxwell modeló las líneas de fuerza de Faraday con un mar de vórtices moleculares, hecho en parte de éter, y concluyó que la luz es una ondulación del mismo medio que causa la electricidad y el magnetismo. En 1864 reformuló la teoría con muchos menos detalles sobre el medio.\n\nSus ecuaciones daban una velocidad fija para las ondas electromagnéticas en el vacío, y en la física de Newton eso solo vale en un sistema de referencia: el éter en reposo pasó a ser ese sistema absoluto. Maxwell propuso modelos mecánicos de ruedas y engranajes, y George FitzGerald llegó a construir uno."
+     "titulo": "Lorentz, Poincaré y la relatividad",
+     "cuando": "1892 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para salvar el éter, FitzGerald y Lorentz propusieron que los cuerpos se contraen al moverse por él. Entre 1892 y 1904 Lorentz construyó una teoría de electrones y éter con un «tiempo local», y de su trabajo y el de Joseph Larmor salieron las transformaciones de Lorentz; Henri Poincaré formuló el principio de relatividad.\n\nEn 1905 la relatividad especial de Einstein dio las mismas matemáticas sin éter, y la hipótesis se abandonó por innecesaria; la defensa de Max Planck y la formulación de Hermann Minkowski aceleraron su aceptación. Ninguna fuente leída registra una decisión sobre el éter en 1927."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que el éter no cayó por un experimento sino por consenso teórico, en 1927. Otros autores recuerdan que Tesla rescató la idea, convencido de que ninguna explicación del universo prosperaría sin éter, y que no se le escuchó; añaden que hoy mencionarlo es tabú en la física."
+      }
+     ]
     },
     {
-     "titulo": "Un material imposible",
-     "nivel": "hecho",
-     "texto": "Al éter se le pedía llenar el espacio como un fluido, ser millones de veces más rígido que el acero para sostener las frecuencias de la luz, no tener masa ni viscosidad para no alterar las órbitas y ser transparente, incompresible y continuo. Los físicos conocían los problemas, pero la hipótesis estaba tan asentada que se daba por hecha; lord Salisbury ironizó con que el éter era poco más que el sujeto del verbo «ondular»."
-    },
-    {
-     "titulo": "¿Arrastra la materia al éter?",
-     "nivel": "hecho",
-     "texto": "Fresnel (1818) propuso un éter casi inmóvil, arrastrado solo en parte por los cuerpos transparentes; Stokes (1844), uno arrastrado por completo. El segundo no cuadraba con la aberración. Fizeau confirmó en 1851 la fórmula de Fresnel, aunque después Wilhelm Veltmann mostró que, al depender el índice de refracción del color, habría hecho falta un éter distinto para cada frecuencia.\n\nMuchos experimentos buscaron efectos del movimiento de la Tierra proporcionales a v/c (Arago en 1810, Hoek en 1868, Airy en 1871, Mascart en 1872, entre otros) y dieron resultado negativo, como permitía la teoría de Fresnel. Algún resultado positivo, como el de Klinkerfues (1870), se atribuyó a error al repetirlo."
-    },
-    {
-     "titulo": "La búsqueda del viento de éter",
-     "nivel": "hecho",
-     "texto": "Los experimentos de segundo orden sí debían dar señal. El de Michelson y Morley, publicado en 1887 (el ensayo de 1881 no fue concluyente), esperaba un desplazamiento de unas 0,4 franjas y observó cerca de 0,01, compatible con cero. Dieron también resultado nulo Rayleigh y Brace (1902 y 1904) con la doble refracción y Trouton y Noble (1903) con condensadores. Lodge no halló arrastre junto a masas en rotación (1893 y 1897), ni Hammar entre dos bloques de plomo (1935). El experimento de Michelson, Gale y Pearson (1925) midió el efecto de la rotación terrestre, compatible con la relatividad y también con teorías no relativistas.\n\nDayton Miller anunció resultados positivos en los años veinte; nadie los reprodujo y un reanálisis posterior concluyó que había subestimado el efecto de la temperatura. Otros experimentadores han afirmado resultados positivos, que la física no ha aceptado porque chocan con medidas de alta precisión coherentes con la relatividad."
-    },
-    {
-     "titulo": "Lorentz, Poincaré y 1905",
-     "nivel": "hecho",
-     "texto": "Para salvar el éter inmóvil, FitzGerald y Lorentz propusieron que los cuerpos se contraen en la dirección del movimiento, lo que anularía el efecto en el interferómetro. Entre 1892 y 1904 Hendrik Lorentz construyó una teoría de electrones y éter, con la contracción de longitudes y un «tiempo local»; de ese trabajo y del de Joseph Larmor salieron las transformaciones de Lorentz. Henri Poincaré formuló el principio de relatividad, pero conservó un éter indetectable.\n\nEn 1905 la relatividad especial de Albert Einstein obtuvo las mismas matemáticas sin referirse a ningún éter, y la hipótesis cayó por innecesaria. La aceptación fue rápida, ayudada por la defensa de Max Planck y la formulación de Hermann Minkowski. El mismo año Einstein trató la luz como partículas, que no necesitan medio."
-    },
-    {
-     "titulo": "Después de 1905",
-     "nivel": "hecho",
-     "texto": "Lorentz siguió usando el éter y hacia 1911 decía que, con ese nombre u otro, hacía falta un portador de los campos. En 1920 Einstein afirmó que, según la relatividad general, el espacio tiene cualidades físicas y en ese sentido hay un éter, al que no se puede aplicar la idea de movimiento. Paul Dirac volvió a proponerlo en 1951, sin apoyo de la mayoría, y John Bell sugirió en 1986 que había sido rechazado por razones filosóficas. Algunos describen el vacío cuántico como un equivalente moderno."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Nacho López Cabanas, Maxwell entendía el vacío lleno de éter, como el agua que necesita un barco; Tesla resucitó la idea y no se le hizo caso, y hoy hablar de éter es tabú en la física.\n\nSegún Artur Sala, el éter se enterró por consenso teórico en 1927 y no por un experimento, quedan problemas como el efecto Casimir sin resolver sin él, y la materia oscura, la energía oscura, el corrimiento al rojo y el Big Bang serían distintos «vientos» de un mismo éter.\n\nSegún Sergio Trallero, el éter tradicional es un principio metafísico anterior a los cuatro elementos, ligado al oído y al verbo, que no debe confundirse con el akasha de la nueva era."
+     "titulo": "Después: Einstein, Dirac y el vacío cuántico",
+     "cuando": "1911 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lorentz siguió usando el éter. En 1920, en Leiden, Einstein dijo que la relatividad especial no obliga a negarlo y que, según la relatividad general, el espacio tiene cualidades físicas y en ese sentido existe un éter. Paul Dirac escribió en 1951 en «Nature» que estamos casi forzados a tener un éter, pero no formuló una teoría completa y no tuvo aceptación.\n\nEl efecto Casimir, predicho por Hendrik Casimir en 1948 y medido por Steven Lamoreaux en 1997 con un 5 % de margen, se explica por las fluctuaciones cuánticas del campo en el vacío."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fenómenos como el efecto Casimir no se resuelven sin éter, y que la materia oscura, la energía oscura, el corrimiento al rojo o el Big Bang serían distintos «vientos» de un mismo éter, es decir, velocidades diferentes de un mismo medio.\n\nDesde la tradición metafísica se defiende otro sentido de la palabra: el éter como principio anterior a los cuatro elementos, ligado al oído y al verbo, distinto del akasha de la nueva era."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La palabra nombra cosas distintas: el medio mecánico del siglo XIX, con un sistema en reposo; el espacio con propiedades físicas de Einstein en 1920; y el principio metafísico del que habla Trallero. Lo que se abandonó es lo primero; citar lo segundo no lo recupera.\n\nEn el artículo leído no aparece ninguna decisión de 1927. Quedaría por documentar qué pasó ese año según Sala y quién financió los experimentos de deriva del éter. Es una hipótesis de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La palabra nombra cosas distintas: el medio mecánico del siglo XIX con un sistema en reposo, el espacio con propiedades físicas de Einstein en 1920 y el principio metafísico. Lo abandonado es lo primero; citar lo segundo no lo recupera. Ninguna fuente leída documenta qué pasó en 1927 ni explica el efecto Casimir con un éter. No se sabe quién financió los experimentos de deriva del éter."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
