@@ -791,13 +791,13 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "eje" && p !== "anual" && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220003718"></script>
-<script src="cielo.js?v=20261220003718"></script>
-<script src="datos.js?v=20261220003718"></script>
-<script src="transitos-datos.js?v=20261220003718"></script>
-<script src="transitos.js?v=20261220003718"></script>
-<script src="controversias.js?v=20261220003718"></script>
-<script src="paginas.js?v=20261220003718"></script>
+<script src="cielo-datos.js?v=20261220004531"></script>
+<script src="cielo.js?v=20261220004531"></script>
+<script src="datos.js?v=20261220004531"></script>
+<script src="transitos-datos.js?v=20261220004531"></script>
+<script src="transitos.js?v=20261220004531"></script>
+<script src="controversias.js?v=20261220004531"></script>
+<script src="paginas.js?v=20261220004531"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -911,12 +911,6 @@ for (const c of VISTAS) {
   b.setAttribute("aria-pressed", String(!st.ocultos.has(c.id)));
   b.onclick = () => { st.ocultos.has(c.id) ? st.ocultos.delete(c.id) : st.ocultos.add(c.id);
     b.setAttribute("aria-pressed", String(!st.ocultos.has(c.id))); guardar("crono.ocultos", [...st.ocultos]); maquetar(true); };
-  sw.appendChild(b);
-}
-{ // Quinto punto, gris: no filtra el eje; abre los relatos de época (20-12-2026).
-  const b = document.createElement("button");
-  b.type = "button"; b.className = "chip"; b.style.setProperty("--c", "#9a9a9a");
-  b.innerHTML = "<i></i>Relatos"; b.onclick = () => { location.hash = "#/relatos"; };
   sw.appendChild(b);
 }
 const selAutor = $("autor");
