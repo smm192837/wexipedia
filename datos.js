@@ -1181,6 +1181,62 @@ window.CRONO = {
    }
   }
  ],
+ "relatos": [
+  {
+   "id": "gran-guerra",
+   "nombre": "La Gran Guerra",
+   "desde": 1914,
+   "hasta": 1918,
+   "fuente": {
+    "titulo": "Primera Guerra Mundial — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Primera_Guerra_Mundial"
+   },
+   "relato": {
+    "parrafos": [
+     "El 28 de junio de 1914, en Sarajevo, asesinan al archiduque Francisco Fernando ({{atentado-de-sarajevo|el atentado}}). Fue el detonante; la causa de fondo, según la historiografía, fue la rivalidad imperial de las potencias. El 28 de julio Austria-Hungría ataca Serbia y {{primera-guerra-mundial|la guerra}} arrastra a {{bloques-de-la-primera-guerra-mundial|dos bloques}}: los Aliados y las Potencias Centrales.",
+     "La primera batalla del Marne, en septiembre de 1914, frena el avance alemán sobre París y el frente occidental se queda en trincheras. En 1916 llegan las grandes matanzas de Verdún y el Somme. Mientras tanto, británicos y franceses se reparten sobre el papel el Imperio otomano ({{acuerdo-sykes-picot-1916|Sykes-Picot}}) y en 1917 Londres apoya un hogar judío en Palestina ({{declaracion-balfour|declaración Balfour}}).",
+     "1917 cambia la guerra: la guerra submarina alemana empuja a Estados Unidos a entrar, y en Rusia estalla {{revolucion-rusa-1917|la revolución}}. La Rusia bolchevique sale del conflicto con {{tratado-de-brest-litovsk-1918|el tratado de Brest-Litovsk}} en marzo de 1918.",
+     "El armisticio del 11 de noviembre de 1918 pone fin a los combates. Deja unos 10 millones de militares muertos y cuatro imperios deshechos: el alemán, el austrohúngaro, el ruso y el otomano."
+    ]
+   }
+  },
+  {
+   "id": "entreguerras",
+   "nombre": "Entreguerras",
+   "desde": 1919,
+   "hasta": 1939,
+   "fuente": {
+    "titulo": "Período de entreguerras — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Período_de_entreguerras"
+   },
+   "relato": {
+    "parrafos": [
+     "La paz se decide en París en 1919. {{tratado-de-versalles|El Tratado de Versalles}} castiga a Alemania y nace {{sociedad-de-naciones|la Sociedad de Naciones}} para evitar otra guerra; el Congreso de Estados Unidos vota no entrar en ella.",
+     "La paz no trae calma: revoluciones en Alemania y Hungría, guerra en Turquía y, en Italia, {{marcha-sobre-roma-1922|la marcha sobre Roma}} que lleva al poder a {{benito-mussolini|Mussolini}}. En Alemania fracasa {{putsch-de-munich-1923|el golpe de Múnich de 1923}}.",
+     "Los años veinte son de prosperidad y consumo en buena parte del mundo desarrollado, hasta {{crac-de-1929|el crac de 1929}} y la Gran Depresión. Estados Unidos responde con {{new-deal-1933|el New Deal}}; en la Unión Soviética {{stalin-poder-1929|Stalin}} ya concentra el poder.",
+     "En 1933 {{adolf-hitler|Hitler}} llega al gobierno. Japón invade Manchuria y después China, Italia invade Etiopía, Alemania remilitariza Renania y se anexiona Austria. En 1938 {{acuerdos-de-munich-1938|los acuerdos de Múnich}} ceden ante Berlín; un año después empieza la guerra."
+    ]
+   }
+  },
+  {
+   "id": "segunda-guerra",
+   "nombre": "La Segunda Guerra Mundial",
+   "desde": 1939,
+   "hasta": 1945,
+   "fuente": {
+    "titulo": "Segunda Guerra Mundial — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Segunda_Guerra_Mundial"
+   },
+   "relato": {
+    "parrafos": [
+     "El 1 de septiembre de 1939 Alemania invade Polonia; dos días después Reino Unido y Francia le declaran la guerra, y el 17 la Unión Soviética invade Polonia por el este. {{segunda-guerra-mundial|La guerra}} enfrentará a los Aliados y al Eje.",
+     "En la primavera de 1940 Alemania invade los Países Bajos y Francia. En 1941 ataca a la Unión Soviética en {{operacion-barbarroja-1941|la operación Barbarroja}}, que se estanca ante Moscú, Leningrado y Stalingrado. El 7 de diciembre de 1941 {{ataque-a-pearl-harbor-1941|Japón ataca Pearl Harbor}} y Estados Unidos entra en la guerra.",
+     "La guerra borra la línea entre militares y civiles: ciudades bombardeadas y {{holocausto|el Holocausto}}. En 1943 los Aliados desembarcan en Sicilia y en junio de 1944 en Normandía, mientras el frente oriental se hunde para Alemania. En {{conferencia-de-yalta-1945|Yalta}}, en 1945, se prepara el mundo de después.",
+     "Alemania se rinde en mayo de 1945. En agosto Estados Unidos lanza bombas atómicas sobre Hiroshima y Nagasaki, y Japón firma la rendición el 2 de septiembre. Fue la guerra más mortífera conocida, con entre 50 y 70 millones de muertos. Le siguen {{juicios-de-nuremberg-1945|los juicios de Núremberg}}, {{onu|las Naciones Unidas}} y la Guerra Fría."
+    ]
+   }
+  }
+ ],
  "controversias": [
   {
    "id": "terreno-germen",

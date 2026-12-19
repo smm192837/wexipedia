@@ -252,17 +252,6 @@
     return (CIELO_ANO[y] = ev);
   }
 
-  /* Hechos con día exacto: los mismos que usa «Cielo ese día» (datos.js). */
-  function hechosDelAno(y) {
-    const C = window.CRONO && window.CRONO.cielo;
-    const titulo = {};
-    D.fichas.forEach(f => { titulo[f[0]] = f; });
-    return Object.entries((C && C.dias) || {}).map(([id, v]) => {
-      const p = String(v.fecha).split("-").map(Number);
-      return p[0] === y && titulo[id] ? { id, m: p[1], d: p[2], t: titulo[id][1] } : null;
-    }).filter(Boolean);
-  }
-
   function irAno(y, extra) { location.hash = `#/transitos/ano/${Math.max(ANO_A, Math.min(ANO_B, y))}${extra || ""}`; }
 
   function ano(y, q) {
@@ -273,7 +262,7 @@
       `<button type="button" class="chip" data-ano="${y + 1}"${y >= ANO_B ? " disabled" : ""} aria-label="Año siguiente">${y + 1} ›</button>` +
       (de ? `<a class="a-volver" href="#${esc(de)}">← Volver a la ficha</a>` : "") + `</div>`;
     if (!window.MOTOR || !window.MOTOR.lunaUt) return h + `<p class="t-vacio">El motor del cielo no está cargado.</p></main>`;
-    const cielo = cieloDelAno(y), hechos = hechosDelAno(y);
+    const cielo = cieloDelAno(y);
     // Resumen del año (08-12-2026): eclipses y cruces de los planetas lentos, lo que más pesa en el año.
     const fe = x => `${x.d} ${MESES[x.m - 1].slice(0, 3)}`;
     const ecl = cielo.filter(x => x.tipo === "eclipses").sort((a, b) => a.jd - b.jd);
@@ -282,7 +271,7 @@
       `<p><b>Lunas:</b> ${cielo.filter(x => x.txt.startsWith("Luna nueva")).length} nuevas y ${cielo.filter(x => x.txt.startsWith("Luna llena")).length} llenas.</p>` +
       `<p><b>Eclipses:</b> ${ecl.length ? ecl.map(x => `${fe(x)}, ${esc(x.txt.split(" · ")[1])}`).join(" · ") : "ninguno"}.</p>` +
       `<p><b>Cruces de planetas lentos:</b> ${len.length ? len.map(x => `${fe(x)}, ${esc(x.txt)}`).join(" · ") : "ninguno este año"}.</p></section>`;
-    h += `<div class="a-tabla"><div class="a-fila a-th"><span>Día</span><span>Cielo calculado · hora UT</span><span>Wexipedia · hechos con día</span></div>`;
+    h += `<div class="a-tabla"><div class="a-fila a-th"><span>Día</span><span>Cielo calculado · hora UT</span></div>`;
     let vacios = [];
     const volcar = () => {
       if (!vacios.length) return;
@@ -291,23 +280,22 @@
       vacios = [];
     };
     for (let m = 12; m >= 1; m--) {   // diciembre arriba, como el eje
-      const c = cielo.filter(x => x.m === m), w = hechos.filter(x => x.m === m);
-      if (!c.length && !w.length) { vacios.push(MESES[m - 1]); continue; }
+      const c = cielo.filter(x => x.m === m);
+      if (!c.length) { vacios.push(MESES[m - 1]); continue; }
       volcar();
       h += `<h3 class="a-mes">${MESES[m - 1]}</h3>`;
-      [...new Set([...c, ...w].map(x => x.d))].sort((a, b) => b - a).forEach(d => {
+      [...new Set(c.map(x => x.d))].sort((a, b) => b - a).forEach(d => {
         const marcado = marca[0] === y && marca[1] === m && marca[2] === d;
         h += `<div class="a-fila${marcado ? " a-marca" : ""}"><span class="a-d">${d}</span><div>` +
           c.filter(x => x.d === d).sort((a, b) => b.jd - a.jd).map(x =>
             `<div class="a-ev a-${x.tipo}"><span class="a-g">${x.g}</span><span><b>${esc(x.txt)}</b> <small>${x.hora} · ${esc(x.det)}</small></span></div>`).join("") +
-          `</div><div>` + w.filter(x => x.d === d).map(x =>
-            `<a class="a-h" style="--c:${window.colorDeFicha ? window.colorDeFicha(x.id) : "var(--linea)"}" href="#${esc(x.id)}">${esc(x.t)}</a>`).join("") + `</div></div>`;
+          `</div></div>`;
       });
     }
     volcar();
     h += `</div>` + (PUB ? "" : `<p class="t-nota">Cruces: solo el instante exacto de conjunción, cuadratura y oposición entre Marte, Júpiter, Saturno, Urano, Neptuno y Plutón. ` +
       `Lunas: lunas nuevas y llenas al minuto, con los aspectos de la Luna a Marte, Júpiter, Saturno, Urano, Neptuno y Plutón (orbe de 5°). Eclipses: calculados con la latitud y la distancia de la Luna; la visibilidad desde un lugar no se calcula. ` +
-      `Hechos: solo los que tienen día conocido en la ficha. Que caigan cerca no indica relación. El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`);
+      `El cielo es calculado y sin autor; no se usa ninguna carta natal.</p>`);
     return h + `</main>`;
   }
 

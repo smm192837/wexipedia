@@ -35,9 +35,15 @@
     ["#/controversias", "Controversias", "Cada debate, sus bandos y lo que sigue abierto."],
     ["#/relato-espana", "España", "Su historia contada de corrido, época a época."]
   ];
+  document.head.insertAdjacentHTML("beforeend", `<style>.pie-proyecto { max-width: 820px; margin: 0 auto; padding: 0 18px 60px; font-size: 13px; line-height: 1.6; color: var(--tenue); } .pie-proyecto a { color: var(--acento); }</style>`);
   const escena = document.getElementById("escena");
   if (escena) escena.insertAdjacentHTML("beforeend", `<nav class="puertas" aria-label="Más secciones">${PUERTAS.map(([h, t, d]) =>
-    `<a class="puerta" href="${h}"><b>${t}</b><span>${d}</span></a>`).join("")}</nav>`);
+    `<a class="puerta" href="${h}"><b>${t}</b><span>${d}</span></a>`).join("")}</nav>
+    <footer class="pie-proyecto">
+      <p><strong>Sobre el proyecto.</strong> Wexipedia es una cronología que ordena lo que sostienen unos autores elegidos y lo pone al lado de la versión oficial, tomada de fuentes abiertas. Es un trabajo en curso, redactado con ayuda de inteligencia artificial, y puede contener errores.</p>
+      <p><strong>Aviso.</strong> Recoger una tesis no es darla por cierta: lo que dice cada autor es suyo y muchas afirmaciones están discutidas o rechazadas. Nada de lo que hay aquí es consejo médico, financiero ni legal.</p>
+      <p><strong>Derechos de autor.</strong> Las obras, vídeos y textos citados pertenecen a sus autores y editores. Aquí se resumen con palabras propias y se citan fragmentos breves con su referencia; no sustituyen a la obra original. Los textos tomados o adaptados de Wikipedia se comparten bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Si tienes derechos sobre algún contenido y quieres que se corrija o se retire, se atenderá.</p>
+    </footer>`);
 
   // Cuántas fichas recogen algo de cada autor: se cuenta al pintar, sobre los datos compilados.
   const cuantas = id => (D.fichas || []).filter(f => (f.segun || []).some(s => s.autor === id)).length;
@@ -85,9 +91,18 @@
         <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || []).map(x =>
           `<li>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}</li>`).join("")}</ul></details></section>`).join("")}</div>`;
   }
+  function relatos() {
+    const E = D.relatos || [];
+    return `<div class="pg">${volver}<h1>Relatos</h1>
+      <div class="indice">${E.map(e => `<button type="button" data-ep="${esc(e.id)}">${esc(e.nombre)} · ${ano(e.desde)}</button>`).join("")}</div>
+      ${E.map(e => `<section id="ep-${esc(e.id)}"><h2>${esc(e.nombre)}</h2><div class="anos">${ano(e.desde)} – ${ano(e.hasta)}</div>
+        ${e.relato.parrafos.map(t => `<p>${enlazar(t)}</p>`).join("")}
+        <details class="fuentes-pg"><summary>Fuentes</summary><ul><li><a href="${esc(e.fuente.url)}" target="_blank" rel="noopener">${esc(e.fuente.titulo)}</a></li></ul></details></section>`).join("")}
+      <p><a href="#/relato-espana">España, un relato →</a></p></div>`;
+  }
   window.PAGINAS = {
     render(hash, el) {
-      el.innerHTML = hash.startsWith("#/autores") ? autores() : espana();
+      el.innerHTML = hash.startsWith("#/autores") ? autores() : hash.startsWith("#/relatos") ? relatos() : espana();
       el.scrollTop = 0;
       el.querySelectorAll("[data-ep]").forEach(b => b.onclick = () => el.querySelector(`#ep-${b.dataset.ep}`).scrollIntoView({ behavior: "smooth" }));
     }
