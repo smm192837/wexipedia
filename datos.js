@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-18",
+ "generado": "2026-12-19",
  "publica": false,
  "carriles": [
   {
@@ -2357,6 +2357,19 @@ window.CRONO = {
      "fecha": "2026-03-19",
      "duracion": "2 h 16 min",
      "resumen": "Tertulia de Guillermo Mas con Gonzalo Cañete e Iván sobre la guerra de Irán de 2026. Cañete sostiene que Israel arrastró a EE. UU. con el argumento nuclear, que Washington cambió cinco veces de objetivo en tres semanas y que el fin real sería estrangular la energía de Asia y rematar a Europa mediante Ormuz y el petrodólar. La segunda parte trata el Gran Israel teocrático, el tercer templo, Jabad Lubavitch, la City de Londres y el calendario astrológico y profético; cierra con la agenda digital y la herencia de 2020."
+    },
+    {
+     "id": "tiranicidio-pura-virtud",
+     "titulo": "«Tiranicidio»: entrevista a Javier Torrox (Pura Virtud) (título provisional)",
+     "tipo": "video",
+     "referencia": "Canal Pura Virtud: Cine y Literatura; última entrevista del canal. Fecha y enlace sin registrar.",
+     "url": null,
+     "estado": "procesada",
+     "duracion": "1 h 15 min",
+     "resumen": "Guillermo Mas entrevista a Javier Torrox sobre su libro «Tiranicidio» (Manuscritos, 2026). Según el autor, el tiranicidio es el último paso del derecho de resistencia; repasa a Salisbury, Bartolo, Mariana, Suárez, Cervantes, Quevedo, Azpilcueta y Donoso, y sostiene que todo poder sin freno es tiránico. Lee el manifiesto de Palantir como oferta de una tiranía encubierta.",
+     "con": [
+      "javier-torrox"
+     ]
     }
    ]
   },
@@ -2989,6 +3002,25 @@ window.CRONO = {
      "con": [
       "jorge-guerra",
       "pit-saliendo-de-la-caverna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "javier-torrox",
+   "nombre": "Javier Torrox",
+   "obras": [
+    {
+     "id": "tiranicidio-pura-virtud",
+     "titulo": "«Tiranicidio»: entrevista a Javier Torrox (Pura Virtud) (título provisional)",
+     "tipo": "video",
+     "referencia": "Canal Pura Virtud: Cine y Literatura; última entrevista del canal. Fecha y enlace sin registrar.",
+     "url": null,
+     "estado": "procesada",
+     "duracion": "1 h 15 min",
+     "resumen": "Guillermo Mas entrevista a Javier Torrox sobre su libro «Tiranicidio» (Manuscritos, 2026). Según el autor, el tiranicidio es el último paso del derecho de resistencia; repasa a Salisbury, Bartolo, Mariana, Suárez, Cervantes, Quevedo, Azpilcueta y Donoso, y sostiene que todo poder sin freno es tiránico. Lee el manifiesto de Palantir como oferta de una tiranía encubierta.",
+     "con": [
+      "guillermo-masarellano"
      ]
     }
    ]
@@ -7273,6 +7305,50 @@ window.CRONO = {
      "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-julio-cesar",
+   "tipo": "hecho",
+   "titulo": "El asesinato de Julio César (44 a.C.)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": -43,
+    "fuente": "oficial",
+    "texto": "15 de marzo del 44 a.C."
+   },
+   "resumen": "Un grupo de senadores apuñaló a César en una sesión del Senado.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "33:26",
+     "url": null,
+     "resumen": "Según el autor: los republicanos decidieron matar a César en público, en la curia, al pie de la estatua de Pompeyo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "El 15 de marzo del 44 a.C. senadores encabezados por Bruto y Casio mataron a César, nombrado poco antes dictador perpetuo, en la curia de Pompeyo, al pie de su estatua. Pompeyo llevaba muerto desde el 48 a.C. y Catón desde el 46: no pudieron participar en la decisión.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Asesinato de Julio César",
+      "url": "https://es.wikipedia.org/wiki/Asesinato_de_Julio_César",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tiranicidio-doctrina",
+     "nota": "El ejemplo romano clásico."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -20135,7 +20211,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Familia florentina que gobernó la Toscana durante más de tres siglos y se extinguió en 1737.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "10:03",
+     "url": null,
+     "resumen": "Según el autor: cosme de Médici gobernó Florencia sin ocupar cargo, por su poder económico; probablemente el hombre más rico de la historia.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Los Médici fueron una poderosa familia de Florencia, influyente en la política y el gobierno de la Toscana desde el Renacimiento hasta el siglo XVIII. Dieron cuatro papas y dos reinas de Francia y fueron mecenas de artistas y científicos. La dinastía que rigió Florencia más de tres siglos se extinguió en 1737, al morir sin hijos Juan Gastón de Médici, último gran duque de Toscana.",
     "fuentes": [
@@ -20151,7 +20237,14 @@ window.CRONO = {
      }
     ]
    },
-   "citas": [],
+   "citas": [
+    {
+     "resumen": "Cosme de Médici fue probablemente el hombre más rico de la historia",
+     "atribuida_a": "Javier Torrox",
+     "verificacion": "dudosa",
+     "fuente": "Sin fuente; es una estimación del autor"
+    }
+   ],
    "conexiones": [
     {
      "id": "banco-medici",
@@ -20159,7 +20252,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Qué pasó",
@@ -29504,6 +29596,72 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "conspiracion-de-la-polvora-1605",
+   "tipo": "hecho",
+   "titulo": "La conspiración de la pólvora (1605)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1605,
+    "fuente": "oficial"
+   },
+   "resumen": "Plan de un grupo de católicos ingleses para volar el Parlamento con el rey Jacobo I dentro.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "22:34",
+     "url": null,
+     "resumen": "Según el autor: la conspiración de la pólvora fue un intento frustrado de tiranicidio de católicos ingleses; delatados por un participante; un jesuita alumno de Suárez fue ajusticiado.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "24:01",
+     "url": null,
+     "resumen": "Según el autor: la ley posterior exigió a los católicos un juramento que rechazaba el tiranicidio y la deposición papal de reyes.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "La trama se descubrió por una carta anónima de aviso enviada a lord Monteagle, no por la delación probada de un participante; Guy Fawkes fue detenido con los barriles la noche del 4 de noviembre. El superior jesuita Henry Garnet fue ejecutado; alegó que lo sabido en confesión no podía revelarlo, y se discute cuánto sabía. Según su biografía estudió en Roma con Belarmino; no se ha confirmado que fuera alumno de Suárez. En 1606 se impuso a los católicos un juramento de fidelidad que negaba que el papa pudiera deponer al rey y abjuraba de que los súbditos pudieran matar a un príncipe excomulgado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Gunpowder Plot",
+      "url": "https://en.wikipedia.org/wiki/Gunpowder_Plot",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Henry Garnet",
+      "url": "https://en.wikipedia.org/wiki/Henry_Garnet",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Oath of Allegiance (United Kingdom)",
+      "url": "https://en.wikipedia.org/wiki/Oath_of_Allegiance_(United_Kingdom)",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "jacobo-i",
+     "nota": "El rey contra el que iba."
+    },
+    {
+     "id": "francisco-suarez",
+     "nota": "Respondió al juramento posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "conspiracion-de-los-iguales-1796",
    "tipo": "hecho",
    "titulo": "La Conspiración de los Iguales (1796)",
@@ -34403,6 +34561,49 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "deposicion-de-childerico-iii-751",
+   "tipo": "hecho",
+   "titulo": "Pipino depone al último rey merovingio (751)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 751,
+    "fuente": "oficial"
+   },
+   "resumen": "El mayordomo de palacio Pipino el Breve depuso a Childerico III y se hizo rey de los francos.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "9:16",
+     "url": null,
+     "resumen": "Según el autor: los mayordomos de palacio controlaban a los últimos merovingios; la deposición por un papa sería anterior a que ese papa fuera coronado.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "En 751 Childerico III fue destronado y tonsurado; antes Pipino había consultado al papa Zacarías, que respondió que el título debía tenerlo quien ejercía el poder. Zacarías fue papa de 741 a 752, así que ya lo era; la idea de que la deposición fue anterior al papa que la avaló puede venir de que Eginardo la atribuye a Esteban II, papa desde 752.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Childeric III",
+      "url": "https://en.wikipedia.org/wiki/Childeric_III",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "bartolo-de-sassoferrato",
+     "nota": "Ejemplo de poder encubierto."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "derogacion-de-la-ley-glass-steagall-1999",
    "tipo": "hecho",
    "titulo": "La derogación de la ley Glass-Steagall (1999)",
@@ -36919,6 +37120,60 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "don-quijote-gobierno-de-barataria",
+   "tipo": "hecho",
+   "titulo": "El Quijote y el gobierno de la ínsula Barataria (1615)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1615,
+    "fuente": "oficial"
+   },
+   "resumen": "En la segunda parte del Quijote, Sancho recibe el gobierno de una ínsula y consejos de su amo.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "22:07",
+     "url": null,
+     "resumen": "Según el autor: don Quijote advierte a Sancho que sus gobernados podrán armar comunidades contra él y llevarlo a la horca; para él, Cervantes conocía a Mariana y a Suárez.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "La segunda parte del Quijote se publicó en 1615. En el capítulo XLIII, don Quijote reprende a Sancho por sus refranes y le advierte que le pueden costar el gobierno y la horca, o provocar comunidades (revueltas) entre sus vasallos. El texto es una advertencia cómica; la lectura como doctrina de la resistencia es del autor.",
+    "fuentes": [
+     {
+      "titulo": "Don Quijote, segunda parte, cap. XLIII (edición digitalizada, Universidad de Paderborn)",
+      "url": "https://digital.ub.uni-paderborn.de/download/pdf/3143871.pdf",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [
+    {
+     "resumen": "Estos refranes te han de llevar un día a la horca; por ellos te han de quitar el gobierno tus vasallos, o ha de haber entre ellos comunidades",
+     "atribuida_a": "Don Quijote (Cervantes)",
+     "verificacion": "verificada",
+     "fuente": "Quijote II, cap. XLIII"
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "guerra-de-las-comunidades-de-castilla-1520",
+     "nota": "«Comunidades» remite a aquella revuelta."
+    },
+    {
+     "id": "juan-de-mariana",
+     "nota": "Contemporáneo."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "donacion-de-constantino",
@@ -39882,6 +40137,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6311s",
      "resumen": "El autor (voz probable) afirma que el dinero de la Escuela de Salamanca venía de Génova y Amberes, plazas cuya banca controlaban intereses venecianos.",
      "contradice": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "42:23",
+     "url": null,
+     "resumen": "Según el autor: azpilcueta relata que profesores de Salamanca debatieron ante Carlos V sobre la licitud de matar al rey.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -64939,6 +65203,66 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "manifiesto-palantir-2026",
+   "tipo": "hecho",
+   "titulo": "El manifiesto de Palantir (abril de 2026)",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 2026,
+    "fuente": "oficial"
+   },
+   "resumen": "Palantir publicó en X un resumen en 22 puntos del libro de su consejero delegado.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "7:26",
+     "url": null,
+     "resumen": "Según el autor: el manifiesto de Palantir sería un argumento de venta al Gobierno de EE. UU. de herramientas para hacer la guerra fuera y someter a sus gobernados.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "8:35",
+     "url": null,
+     "resumen": "Según el autor: bartolo de Sassoferrato llamó tiranía encubierta a la de quien manda oculto tras un gobernante aparente; la tecnología permitiría hoy esa tiranía.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "En abril de 2026 Palantir difundió en X 22 puntos que resumen «The Technological Republic», de Alex Karp y Nicholas Zamiska: defensa, deber nacional, cultura y tecnología. Recibió fuertes críticas. El libro se titula «La república tecnológica», no «digital» como se dice en el vídeo. La intención de venta que le da el autor es su lectura.",
+    "fuentes": [
+     {
+      "titulo": "TechCrunch: Palantir publica un resumen de 22 puntos",
+      "url": "https://techcrunch.com/2026/04/19/palantir-posts-mini-manifesto-denouncing-regressive-and-harmful-cultures/",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Fortune: el manifiesto de Palantir",
+      "url": "https://fortune.com/2026/04/22/palantir-alex-karp-mini-manifesto-national-security-defense-tech-ai/",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "palantir",
+     "nota": "La empresa que lo publica."
+    },
+    {
+     "id": "alex-karp",
+     "nota": "Autor del libro resumido."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "mapas-noroeste-america-mancha-blanca",
    "tipo": "hecho",
    "titulo": "Mapas con California como isla y el noroeste de América en blanco (1634-1771)",
@@ -75253,6 +75577,15 @@ window.CRONO = {
      "resumen": "El presentador pregunta por la empresa y la liga a la inteligencia militar y al control de la información.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "7:26",
+     "url": null,
+     "resumen": "Según el autor: el manifiesto de Palantir sería un argumento de venta al Gobierno de EE. UU. de herramientas para hacer la guerra fuera y someter a sus gobernados.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -75312,6 +75645,7 @@ window.CRONO = {
      "texto": "Los dos datos biográficos constan; ninguna relación con la casa de Hesse aparece en lo leído, y un lugar de nacimiento o de estudios no la prueba. El vínculo con la inteligencia sí es comprobable."
     }
    ],
+   "citas": [],
    "naturaleza": "banca",
    "vista": "economia"
   },
@@ -105194,6 +105528,15 @@ window.CRONO = {
      "resumen": "El presentador resume su libro La república tecnológica: las tecnológicas deben aliarse con el Estado.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "7:26",
+     "url": null,
+     "resumen": "Según el autor: el manifiesto de Palantir sería un argumento de venta al Gobierno de EE. UU. de herramientas para hacer la guerra fuera y someter a sus gobernados.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -108290,6 +108633,61 @@ window.CRONO = {
      "texto": "Su regencia (1840-1843) y su caída no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "bartolo-de-sassoferrato",
+   "tipo": "persona",
+   "titulo": "Bártolo de Sassoferrato",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1314,
+    "fuente": "oficial",
+    "hasta": 1357
+   },
+   "resumen": "Jurista italiano del siglo XIV, autor de un tratado sobre el tirano.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "8:35",
+     "url": null,
+     "resumen": "Según el autor: bartolo de Sassoferrato llamó tiranía encubierta a la de quien manda oculto tras un gobernante aparente; la tecnología permitiría hoy esa tiranía.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Bártolo de Sassoferrato (1314-1357), el jurista más influyente de su época. Escribió sobre los pequeños tiranos de las ciudades italianas, en el tratado De tyranno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Bartolo de Sassoferrato",
+      "url": "https://es.wikipedia.org/wiki/Bartolo_de_Sassoferrato",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Bartolus de Saxoferrato",
+      "url": "https://en.wikipedia.org/wiki/Bartolus_de_Saxoferrato",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [
+    {
+     "resumen": "Existe una tiranía encubierta: manda de verdad quien está oculto tras el gobernante visible",
+     "atribuida_a": "Bártolo de Sassoferrato",
+     "verificacion": "sin-comprobar",
+     "fuente": "El tratado De tyranno existe; el pasaje no se ha abierto"
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "tiranicidio-doctrina",
+     "nota": "Teoría del tirano."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -116784,6 +117182,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: Quevedo decía que los venecianos «ni eran católicos» sino disfrazados de católicos.",
      "contradice": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "38:49",
+     "url": null,
+     "resumen": "Según el autor: quevedo advierte al tirano del castigo de Dios sin precisar si será en este mundo; podría ser alusión velada al tiranicidio.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "34:29",
+     "url": null,
+     "resumen": "Guillermo Mas lee el pasaje del libro sobre los escritos políticos de Quevedo y destaca que no conocía esas tesis.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "conexiones": [
@@ -116817,6 +117233,14 @@ window.CRONO = {
      }
     ]
    },
+   "citas": [
+    {
+     "resumen": "El que gobierne como tirano será castigado: la advertencia de «Política de Dios»",
+     "atribuida_a": "Francisco de Quevedo",
+     "verificacion": "sin-comprobar",
+     "fuente": "Política de Dios, gobierno de Cristo: texto no abierto"
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -117258,10 +117682,19 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6311s",
      "resumen": "El autor (voz probable) incluye a Suárez, con Mariana y Azpilcueta, en el origen del liberalismo materialista.",
      "contradice": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "25:54",
+     "url": null,
+     "resumen": "Según el autor: el Papa encargó a Suárez la Defensio fidei (1613), que defiende el tiranicidio; el Vaticano no la ha impugnado, luego la doctrina seguiría siendo de la Iglesia.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Francisco Suárez de Toledo (Doctor Eximius; Granada, 5-1-1548 – Lisboa, 25-9-1617), teólogo, filósofo y jurista jesuita español, considerado uno de los mayores escolásticos junto con Francisco de Vitoria, y a veces enmarcado en la fase final de la Escuela de Salamanca. Su obra marca un punto de inflexión del segundo escolasticismo, entre la última gran escolástica y la filosofía moderna. Escribió las «Disputaciones metafísicas» (1597) y «De legibus» (1612).",
+    "resumen": "Francisco Suárez de Toledo (Doctor Eximius; Granada, 5-1-1548 – Lisboa, 25-9-1617), teólogo, filósofo y jurista jesuita español, considerado uno de los mayores escolásticos junto con Francisco de Vitoria, y a veces enmarcado en la fase final de la Escuela de Salamanca. Su obra marca un punto de inflexión del segundo escolasticismo, entre la última gran escolástica y la filosofía moderna. Escribió las «Disputaciones metafísicas» (1597) y «De legibus» (1612). La Defensio fidei (1613) la escribió a instancias de Paulo V contra el juramento exigido por Jacobo I, que la mandó quemar. Que la Iglesia mantenga hoy la doctrina del tiranicidio porque no la ha impugnado es inferencia del autor.",
     "fuentes": [
      {
       "titulo": "Encyclopaedia Britannica",
@@ -117277,6 +117710,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Francisco Suárez",
       "url": "https://es.wikipedia.org/wiki/Francisco_Suárez",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Francisco Suárez",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Suárez",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -127896,6 +128334,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6311s",
      "resumen": "El autor (voz probable) sitúa a Mariana, con Suárez y Azpilcueta, en el origen del liberalismo materialista.",
      "contradice": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "31:14",
+     "url": null,
+     "resumen": "Según el autor: salisbury defendió el tiranicidio en el Policraticus pero no el veneno; Mariana lo proscribió porque sería inducir al suicidio.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "19:08",
+     "url": null,
+     "resumen": "Según el autor: no promueve ni induce al tiranicidio, pero quiere que los tiranos sepan que se afilan los cuchillos; el tirano debe temer, como pedía Mariana.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -127921,7 +128377,20 @@ window.CRONO = {
      }
     ]
    },
-   "citas": [],
+   "citas": [
+    {
+     "resumen": "No es lícito matar al tirano con veneno, porque sería hacerle darse muerte a sí mismo (respuesta a un príncipe de Sicilia)",
+     "atribuida_a": "Juan de Mariana",
+     "verificacion": "sin-comprobar",
+     "fuente": "De rege, libro I: no abierto"
+    },
+    {
+     "resumen": "El tirano debe temer a sus gobernados",
+     "atribuida_a": "Juan de Mariana",
+     "verificacion": "sin-comprobar",
+     "fuente": "De rege: no abierto"
+    }
+   ],
    "conexiones": [
     {
      "id": "escuela-de-salamanca",
@@ -127969,6 +128438,67 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "juan-de-salisbury",
+   "tipo": "persona",
+   "titulo": "Juan de Salisbury",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1120,
+    "fuente": "oficial",
+    "hasta": 1180,
+    "aprox": true
+   },
+   "resumen": "Escritor, diplomático inglés y obispo de Chartres, autor del Policraticus.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "31:14",
+     "url": null,
+     "resumen": "Según el autor: salisbury defendió el tiranicidio en el Policraticus pero no el veneno; Mariana lo proscribió porque sería inducir al suicidio.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Juan de Salisbury (hacia 1120-1180), colaborador de Tomás Becket y obispo de Chartres. En el Policraticus (hacia 1159) distingue al príncipe, que obedece la ley, del tirano, y admite con condiciones que se le dé muerte.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juan de Salisbury",
+      "url": "https://es.wikipedia.org/wiki/Juan_de_Salisbury",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Policraticus",
+      "url": "https://en.wikipedia.org/wiki/Policraticus",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Tyrannicide",
+      "url": "https://en.wikipedia.org/wiki/Tyrannicide",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [
+    {
+     "resumen": "No ha leído en ninguna parte que sea lícito matar al tirano con veneno; hay que hacerlo sin daño de la honradez y la justicia",
+     "atribuida_a": "Juan de Salisbury",
+     "verificacion": "sin-comprobar",
+     "fuente": "Policraticus, libro VIII: no abierto"
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "tiranicidio-doctrina",
+     "nota": "Primer defensor medieval."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "religion"
   },
   {
    "id": "juan-domingo-peron",
@@ -128060,6 +128590,56 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "juan-donoso-cortes",
+   "tipo": "persona",
+   "titulo": "Juan Donoso Cortés",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1809,
+    "fuente": "oficial",
+    "hasta": 1853
+   },
+   "resumen": "Político, diplomático y pensador español del siglo XIX.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "57:56",
+     "url": null,
+     "resumen": "Según el autor: donoso recurre a la dictadura romana: la ley cuando es posible y, si no, la dictadura para proteger la libertad.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Juan Donoso Cortés (1809-1853). En su Discurso sobre la dictadura (enero de 1849), tras las revoluciones de 1848, sostuvo que cuando la legalidad no basta para salvar la sociedad cabe la dictadura, y que se elegía entre la del sable y la del puñal. Sobre el «fantasma» del Manifiesto comunista, de 1848: el alemán Gespenst significa fantasma o espectro, así que la traducción habitual es correcta.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juan Donoso Cortés",
+      "url": "https://es.wikipedia.org/wiki/Juan_Donoso_Cortés",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [
+    {
+     "resumen": "Cuando basta la legalidad, la legalidad; cuando no, la dictadura",
+     "atribuida_a": "Juan Donoso Cortés",
+     "verificacion": "sin-comprobar",
+     "fuente": "Discurso sobre la dictadura (1849): texto no abierto"
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "manifiesto-comunista-1848",
+     "nota": "Contexto del discurso."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -131399,9 +131979,19 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Rey de Francia durante 72 años, el reinado más largo entre los de fechas verificables.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "10:45",
+     "url": null,
+     "resumen": "Según el autor: luis XIV fue tirano encubierto de Inglaterra al pensionar a Carlos II.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
-    "resumen": "Luis XIV, apodado el Grande o el Rey Sol, fue rey de Francia desde 1643 hasta su muerte en 1715. Su reinado, de 72 años y 110 días, es el más largo de la historia entre los reyes cuyas fechas se pueden comprobar.",
+    "resumen": "Luis XIV, apodado el Grande o el Rey Sol, fue rey de Francia desde 1643 hasta su muerte en 1715. Su reinado, de 72 años y 110 días, es el más largo de la historia entre los reyes cuyas fechas se pueden comprobar. Por el tratado secreto de Dover (1670), Carlos II de Inglaterra recibió una pensión de Francia.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Luis XIV de Francia",
@@ -131412,6 +132002,11 @@ window.CRONO = {
       "titulo": "Encyclopedia of World Biography (Gale), en Encyclopedia.com, «Louis XIV»",
       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/louis-xiv",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Secret Treaty of Dover",
+      "url": "https://en.wikipedia.org/wiki/Secret_Treaty_of_Dover",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -131431,7 +132026,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Qué pasó",
@@ -132943,10 +133537,28 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3129s",
      "resumen": "Según el autor, Azpilcueta protegió a Sarpi de la curia y defendió que era lícito cambiar dinero con beneficio.",
      "contradice": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "40:40",
+     "url": null,
+     "resumen": "Según el autor: el Comentario resolutorio de usuras de Azpilcueta es la obra fundacional del capitalismo y Adam Smith repite sus tesis.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "42:23",
+     "url": null,
+     "resumen": "Según el autor: azpilcueta relata que profesores de Salamanca debatieron ante Carlos V sobre la licitud de matar al rey.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
-    "resumen": "Martín de Azpilcueta, el Doctor Navarro (Barásoain, 13-12-1492 – Roma, 1586), canonista y moralista de la escuela de Salamanca, formuló en 1556 una teoría cuantitativa del dinero y escribió el «Manual de confesores y penitentes».",
+    "resumen": "Martín de Azpilcueta, el Doctor Navarro (Barásoain, 13-12-1492 – Roma, 1586), canonista y moralista de la escuela de Salamanca, formuló en 1556 una teoría cuantitativa del dinero y escribió el «Manual de confesores y penitentes». Publicó el Comentario resolutorio de usuras en Salamanca en 1556. Llamarlo obra fundacional del capitalismo, repetida por Adam Smith, es tesis del autor.",
     "fuentes": [
      {
       "titulo": "Real Academia de la Historia",
@@ -132970,7 +133582,14 @@ window.CRONO = {
      }
     ]
    },
-   "citas": [],
+   "citas": [
+    {
+     "resumen": "Carlos V oyó en Salamanca debatir si era lícito dar muerte al rey",
+     "atribuida_a": "Martín de Azpilcueta",
+     "verificacion": "dudosa",
+     "fuente": "La biografía consultada dice que el emperador le oyó disertar sobre el origen democrático del poder, no sobre matar al rey"
+    }
+   ],
    "conexiones": [
     {
      "id": "escuela-de-salamanca",
@@ -134696,6 +135315,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Según el autor, en 1748 Montesquieu fijó el derecho a la existencia al decir que dar limosna en la calle no sustituye el deber del Estado de garantizar a todos la subsistencia; lo presenta como el mismo proyecto de la Escuela de Salamanca.",
      "contradice": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "48:59",
+     "url": null,
+     "resumen": "Según el autor: la tiranía es la forma natural del poder; todo poder es tiránico si no encuentra mecanismos que lo impidan.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -134715,6 +135343,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Montesquieu",
       "url": "https://en.wikipedia.org/wiki/Montesquieu",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Hérodote.net: Montesquieu",
+      "url": "https://www.herodote.net/Un_penseur_a_l_ecoute_du_monde-synthese-219.php",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -134724,6 +135357,12 @@ window.CRONO = {
      "atribuida_a": "Montesquieu",
      "verificacion": "verificada",
      "fuente": "Montesquieu, De l'esprit des lois (1748), libro XXIII, cap. XXIX «Des hôpitaux» (edición Nourse, 1772, en Wikisource fr): «Quelques aumônes que l'on fait à un homme nud, dans les rues, ne remplissent point les obligations de l'état, qui doit à tous les citoyens une subsistance assurée…». El sentido coincide con el del autor; Montesquieu habla de las obligaciones del Estado, no define con esas palabras el «derecho a la existencia»."
+    },
+    {
+     "resumen": "Es una experiencia eterna que todo hombre con poder se inclina a abusar de él, hasta que encuentra límites",
+     "atribuida_a": "Montesquieu",
+     "verificacion": "verificada",
+     "fuente": "Cita textual recogida en herodote.net; se sitúa en «Del espíritu de las leyes», libro XI, cap. 4 (capítulo no abierto)"
     }
    ],
    "conexiones": [
@@ -158400,6 +159039,111 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "tiranicidio-doctrina",
+   "tipo": "saber",
+   "titulo": "Tiranicidio: la doctrina de dar muerte al tirano",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": -513,
+    "fuente": "oficial",
+    "texto": "de la Antigüedad a hoy"
+   },
+   "resumen": "La idea de que en ciertos casos es lícito matar a un gobernante tiránico, discutida desde la Antigüedad.",
+   "segun": [
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "2:41",
+     "url": null,
+     "resumen": "Según el autor: el tiranicidio es la última consecuencia del derecho de resistencia a la opresión, tras intentar deponer al gobernante.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "19:08",
+     "url": null,
+     "resumen": "Según el autor: no promueve ni induce al tiranicidio, pero quiere que los tiranos sepan que se afilan los cuchillos; el tirano debe temer, como pedía Mariana.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "48:59",
+     "url": null,
+     "resumen": "Según el autor: la tiranía es la forma natural del poder; todo poder es tiránico si no encuentra mecanismos que lo impidan.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "16:00",
+     "url": null,
+     "resumen": "Según el autor: los países occidentales viven en tiranía; las violaciones constitucionales durante la COVID-19 le llevaron a escribir el libro.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "0:57",
+     "url": null,
+     "resumen": "Guillermo Mas sitúa este libro entre las obras de pensamiento político más relevantes publicadas en España en estos años.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "53:57",
+     "url": null,
+     "resumen": "La tiranía no es de derechas ni de izquierdas; el poder usa ambas ideologías.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "La discusión viene de Grecia y Roma. En la Edad Media Juan de Salisbury defendió el tiranicidio con condiciones; en la Edad Moderna lo hicieron los monarcómacos y Juan de Mariana. El concilio de Constanza había condenado una forma de la doctrina. Dar muerte a un gobernante no tiene hoy cobertura legal. De Fálaris, tirano de Agrigento citado como ejemplo extremo, la tradición cuenta que devoraba niños de pecho: es un relato antiguo sobre su crueldad, no un hecho comprobado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Tyrannicide",
+      "url": "https://en.wikipedia.org/wiki/Tyrannicide",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Phalaris",
+      "url": "https://en.wikipedia.org/wiki/Phalaris",
+      "consultado": "2026-12-19"
+     }
+    ]
+   },
+   "citas": [
+    {
+     "resumen": "El que manda sin freno tiende siempre a abusar; todo poder es tiránico salvo que algo lo detenga (conclusión propia, apoyada en Montesquieu)",
+     "atribuida_a": "Javier Torrox",
+     "verificacion": "sin-comprobar",
+     "fuente": "Libro «Tiranicidio», no abierto"
+    }
+   ],
+   "conexiones": [
+    {
+     "id": "juan-de-mariana",
+     "nota": "Defensor del tiranicidio."
+    },
+    {
+     "id": "francisco-suarez",
+     "nota": "Lo defiende en 1613."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "tragedia-griega",
