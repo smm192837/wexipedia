@@ -29670,8 +29670,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "Católicos perseguidos por el gobierno anglicano; fue un intento de tiranicidio."
+       "texto": "Algunos autores lo presentan como un intento de tiranicidio de católicos perseguidos por el gobierno anglicano."
       }
      ]
     },
@@ -29685,8 +29684,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "Los delató uno de los conjurados (la carta anónima no prueba quién la escribió)."
+       "texto": "Hay quien sostiene que los delató uno de los conjurados. La carta anónima no prueba quién la escribió."
       }
      ]
     },
@@ -29695,8 +29693,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "Querían matar al rey y a las dos cámaras reunidas en sesión conjunta, por la persecución religiosa."
+       "texto": "Según esa lectura, querían matar al rey y a las dos cámaras reunidas en sesión conjunta, por la persecución religiosa."
       },
       {
        "nivel": "hecho",
@@ -29714,8 +29711,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "Garnet había sido alumno de Suárez (la biografía consultada dice que estudió con Belarmino). El juramento llevó al papa a encargar a Suárez la «Defensio fidei» (1613)."
+       "texto": "Hay quien sostiene que Garnet había sido alumno de Suárez (la biografía consultada dice que estudió con Belarmino) y que el juramento llevó al papa a encargar a Suárez la «Defensio fidei» (1613)."
       }
      ]
     },
@@ -117835,8 +117831,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "El papa le encargó la obra para cerrar la disputa con Londres. Como el Vaticano nunca la ha impugnado, la doctrina del tiranicidio seguiría siendo de la Iglesia."
+       "texto": "Hay quien sostiene que el papa le encargó la obra para cerrar la disputa con Londres y que, como el Vaticano nunca la ha impugnado, la doctrina del tiranicidio seguiría siendo de la Iglesia."
       }
      ]
     },
@@ -117850,8 +117845,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "jorge-guerra",
-       "texto": "Influyó en el derecho internacional de Grocio, Gentili, Althusius, Pufendorf y Locke. Lo sitúa con Mariana y Azpilcueta en el origen del liberalismo materialista."
+       "texto": "Algunos autores sostienen que influyó en el derecho internacional de Grocio, Gentili, Althusius, Pufendorf y Locke, y lo sitúan con Mariana y Azpilcueta en el origen del liberalismo materialista."
       }
      ]
     },
@@ -117860,7 +117854,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Que la Iglesia mantenga hoy la doctrina del tiranicidio es una deducción de Torrox, no un pronunciamiento de Roma."
+       "texto": "Que la Iglesia mantenga hoy la doctrina del tiranicidio es una deducción de algunos autores, no un pronunciamiento de Roma."
       }
      ]
     }
@@ -128556,8 +128550,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "jorge-guerra",
-       "texto": "Lo hace nacer en 1535 y dice que se formó en tres países antes de entrar en la Compañía. Lo cuenta entre los grandes del derecho natural de la escuela de Salamanca."
+       "texto": "Hay quien lo hace nacer en 1535 y sostiene que se formó en tres países antes de entrar en la Compañía. Lo cuentan entre los grandes del derecho natural de la escuela de Salamanca."
       }
      ]
     },
@@ -128571,8 +128564,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "Ya en esos años debía de defender el tiranicidio en clase: un príncipe de Sicilia le preguntó si era lícito matar al tirano con veneno, y respondió que nunca, porque sería obligarle a darse muerte a sí mismo (sin comprobar en el original)."
+       "texto": "Hay quien sostiene que ya en esos años defendía el tiranicidio en clase: un príncipe de Sicilia le habría preguntado si era lícito matar al tirano con veneno, y él habría respondido que nunca, porque sería obligarle a darse muerte a sí mismo (sin comprobar en el original)."
       }
      ]
     },
@@ -128586,13 +128578,11 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "jorge-guerra",
-       "texto": "Siguiendo a la historiadora Florence Gauthier: Mariana pone la soberanía en el pueblo, por encima del rey, frente al poder absoluto que defendía Jean Bodin."
+       "texto": "Siguiendo a la historiadora Florence Gauthier, algunos autores leen en Mariana que la soberanía está en el pueblo, por encima del rey, frente al poder absoluto que defendía Jean Bodin."
       },
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "Mariana no aceptó la condena del tiranicidio del concilio de Constanza, por defecto de forma: ni Martín V ni sus sucesores la aprobaron. Y pedía que el tirano temiera a sus gobernados."
+       "texto": "También se sostiene que Mariana no aceptó la condena del tiranicidio del concilio de Constanza por defecto de forma, porque ni Martín V ni sus sucesores la aprobaron, y que pedía que el tirano temiera a sus gobernados."
       }
      ]
     },
@@ -128606,8 +128596,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "jorge-guerra",
-       "texto": "Un jesuita no se opone de verdad a su orden: el choque de Mariana habría sido interesado, con el aval del general de la Compañía."
+       "texto": "Una lectura minoritaria sostiene que un jesuita no se opone de verdad a su orden: el choque de Mariana habría sido interesado y habría contado con el aval del general de la Compañía."
       }
      ]
     },
@@ -128617,8 +128606,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "tesis",
-       "autor": "javier-torrox",
-       "texto": "Cervantes lo conocía: en la segunda parte del Quijote (1615) don Quijote avisa a Sancho de que sus vasallos podrían levantarse contra él."
+       "texto": "Hay quien sostiene que Cervantes lo conocía: en la segunda parte del Quijote (1615) don Quijote avisa a Sancho de que sus vasallos podrían levantarse contra él."
       },
       {
        "nivel": "hecho",
@@ -128626,8 +128614,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "autor": "jorge-guerra",
-       "texto": "Mariana fue pieza, lo supiera o no, de un juego de los jesuitas para derribar a reyes católicos en favor de repúblicas al modo veneciano; en la Revolución Francesa la llamaban «la mariana». Lo sitúa, con Suárez y Azpilcueta, en el origen del liberalismo materialista."
+       "texto": "Una lectura minoritaria lo ve como pieza, lo supiera o no, de un juego de los jesuitas para derribar a reyes católicos en favor de repúblicas al modo veneciano; en la Revolución Francesa, dicen, la llamaban «la mariana». Varios lo sitúan, con Suárez y Azpilcueta, en el origen del liberalismo materialista."
       }
      ]
     },

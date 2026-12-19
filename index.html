@@ -287,6 +287,11 @@ button, input, select { font: inherit; color: inherit; }
 .segun, .oficial { border-top: 2px solid var(--tinta); padding-top: 10px; font-family: var(--f-lectura); font-size: 15.5px; line-height: 1.55; }
 .oficial { border-top-color: var(--linea); }
 .segun + .segun { margin-top: 14px; }
+.anexo { border-top: 2px solid var(--tinta); padding-top: 8px; }
+.anexo > summary { cursor: pointer; font: 600 11px var(--f-ui); text-transform: uppercase; letter-spacing: .1em; color: var(--tenue); }
+.anexo > summary .pill { margin-left: 8px; text-transform: none; letter-spacing: 0; }
+.anexo[open] > summary { margin-bottom: 10px; }
+.anexo .segun { border-top: 1px solid var(--linea); }
 .segun .quien { font-family: var(--f-ui); font-size: 12px; color: var(--tenue); margin-bottom: 4px; }
 .segun .quien strong { color: var(--tinta); }
 .segun .quien a { text-decoration: none; }
@@ -771,12 +776,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261219190913"></script>
-<script src="cielo.js?v=20261219190913"></script>
-<script src="datos.js?v=20261219190913"></script>
-<script src="transitos-datos.js?v=20261219190913"></script>
-<script src="transitos.js?v=20261219190913"></script>
-<script src="controversias.js?v=20261219190913"></script>
+<script src="cielo-datos.js?v=20261219191156"></script>
+<script src="cielo.js?v=20261219191156"></script>
+<script src="datos.js?v=20261219191156"></script>
+<script src="transitos-datos.js?v=20261219191156"></script>
+<script src="transitos.js?v=20261219191156"></script>
+<script src="controversias.js?v=20261219191156"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -1000,13 +1005,14 @@ function oficialTarjeta(f) {
 }
 // «En detalle» (2026-11-25): secciones largas de la ficha; el texto se parte en párrafos por líneas en blanco.
 // Cada sección dice su nivel: hecho comprobado, tesis de un autor o hipótesis de Nexus / tema abierto.
-const NIVEL_DET = { hecho: "Hecho comprobado", tesis: "Tesis de un autor", hipotesis: "Hipótesis de Nexus / tema abierto" };
+// Relato sintetizado (2026-12-19): las tesis van sin nombre de autor; quién dice qué está en el anexo plegado del final.
+const NIVEL_DET = { hecho: "Hecho comprobado", tesis: "Según algunos autores", hipotesis: "Hipótesis de Nexus / tema abierto" };
 function detalleHTML(f) {
   const d = f.detalle;
   if (!Array.isArray(d) || !d.length) return "";
   // Secciones cronológicas (2026-12-19): «partes» mete en cada sección el hecho y lo que dice cada autor, cada párrafo con su etiqueta.
   const parrafos = t => String(t || "").split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join("");
-  const etiqueta = p => p.nivel === "tesis" && p.autor ? `Según ${(autores[p.autor] || {}).nombre || p.autor}` : (NIVEL_DET[p.nivel] || "");
+  const etiqueta = p => NIVEL_DET[p.nivel] || "";
   const sec = s => Array.isArray(s.partes)
     ? `<div class="det-sec"><h4>${esc(s.titulo || "")}${s.cuando ? `<span class="det-cuando">${esc(s.cuando)}</span>` : ""}</h4>${s.partes.map(p => `<div class="det-parte det-${esc(p.nivel || "")}"><span class="pill">${esc(etiqueta(p))}</span>${parrafos(p.texto)}</div>`).join("")}</div>`
     : `<div class="det-sec"><h4>${esc(s.titulo || "")}${NIVEL_DET[s.nivel] ? `<span class="pill">${NIVEL_DET[s.nivel]}</span>` : ""}</h4>${parrafos(s.texto)}</div>`;
@@ -1026,7 +1032,7 @@ const discrepan = f => (f.segun || []).some(s => (s.contradice || []).length);
 function sellosTarjeta(f) {
   const co = coincidencias(f), di = discrepan(f);
   if (!co.length && !di) return "";
-  return `<span class="tj-s">${co.map(c => `<span class="sello">Coincide con ${esc(c.nombre)}</span>`).join("")}${di ? `<span class="discrepa">Estos autores discrepan</span>` : ""}</span>`;
+  return `<span class="tj-s">${co.length ? `<span class="sello">Coincide con un autor de ciencia</span>` : ""}${di ? `<span class="discrepa">Los autores discrepan</span>` : ""}</span>`;
 }
 const GLIFO_PL = { "Marte": "♂", "Júpiter": "♃", "Saturno": "♄", "Urano": "♅", "Neptuno": "♆", "Plutón": "♇" };
 // Franja de tránsitos (2026-11-22): un carril por planeta lento a la izquierda del eje, con el signo que ocupa
@@ -2083,7 +2089,9 @@ function abrirFicha(f) {
     const contra = (s.contradice || []).length ? `<div class="contra">Contradice a: ${s.contradice.map(a => esc(autores[a]?.nombre || a)).join(", ")}</div>` : "";
     const sello = (s.coincide || []).map(a => { const aa = autores[a];
       return `<div class="sello">Coincide con <strong>${esc(aa?.nombre || a)}</strong></div>`; }).join("");
-    return `<div class="segun${(s.contradice || []).length ? " en-disputa" : ""}"><div class="quien">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener" title="Ver en la fuente"><strong>${esc(au?.nombre || s.autor)}</strong></a>` : `<strong>${esc(au?.nombre || s.autor)}</strong>`}</div><p>${esc(s.resumen)}</p>${sello}${contra}</div>`;
+    const obra = au?.obras?.find(o => o.id === s.obra)?.titulo || s.obra || "";
+    const donde = [obra ? `<em>${esc(obra)}</em>` : "", s.ubicacion ? esc(s.ubicacion) : "", s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">enlace</a>` : ""].filter(Boolean).join(" · ");
+    return `<div class="segun${(s.contradice || []).length ? " en-disputa" : ""}"><div class="quien"><strong>${esc(au?.nombre || s.autor)}</strong>${donde ? ` · ${donde}` : ""}</div><p>${esc(s.resumen)}</p>${sello}${contra}</div>`;
   }).join("") : `<div class="vacio">Ningún autor registrado todavía para esta ficha.${f.estado === "prueba" ? " Es un dato de prueba." : ""}</div>`;
   const of = f.oficial;
   const ofFuente = !!(of && (of.fuentes || []).length);
@@ -2101,12 +2109,9 @@ function abrirFicha(f) {
     <div><h2>${esc(f.titulo)}</h2><div class="fecha">${esc(fmtFecha(f, persona, f.vivo))}${f.fecha?.margen ? ` (± ${f.fecha.margen} años)` : ""}${f.fecha?.fuente === "oficial" ? " · fecha de la versión oficial" : ""}</div>${f.fecha_autor ? `<div class="fautor">Fecha que da el autor: ${esc(f.fecha_autor)}</div>` : ""}${enlaceAno(f)}</div>
     <p class="lead">${esc(f.resumen)}</p>
     ${enControversias(f)}${detalleHTML(f)}
-    <div class="cols">
-      <section class="col"><h3>Según los autores</h3>${discrepan(f) ? `<div class="discrepa grande">Estos autores discrepan: se muestran todas las versiones, sin elegir ganador.</div><div class="disputa">${segunHTML}</div>` : segunHTML}</section>
-      <section class="col"><h3>Versión oficial ${of && of.resumen ? (ofFuente ? `<span class="pill of-ok">con fuente</span>` : `<span class="pill of-sin">sin fuente</span>`) : ""}</h3>${oficialHTML}</section>
-    </div>
-    
+    <section class="bloque"><h3>Versión oficial ${of && of.resumen ? (ofFuente ? `<span class="pill of-ok">con fuente</span>` : `<span class="pill of-sin">sin fuente</span>`) : ""}</h3>${oficialHTML}</section>
     ${citas}${cieloAnio(f)}${cieloDia(f)}${conexHTML}${contemporaneos(f)}${temas}
+    ${segun.length ? `<details class="anexo"><summary>Anexo: qué dice cada autor <span class="pill">${new Set(segun.map(s => s.autor)).size} autor${new Set(segun.map(s => s.autor)).size === 1 ? "" : "es"} · ${segun.length} entrada${segun.length === 1 ? "" : "s"}</span></summary>${discrepan(f) ? `<div class="discrepa grande">Estos autores discrepan: se muestran todas las versiones, sin elegir ganador.</div><div class="disputa">${segunHTML}</div>` : segunHTML}</details>` : ""}
   </div>`);
 }
 
