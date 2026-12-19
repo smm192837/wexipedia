@@ -705,21 +705,24 @@ button, input, select { font: inherit; color: inherit; }
 .cv-banda span { position: sticky; top: calc(var(--cab) + 8px); display: block; padding: 6px 7px; font: 600 12px/1.3 var(--f-ui); overflow-wrap: break-word; hyphens: auto; }
 .carriles-sw[hidden] { display: none; }
 /* Barra única de la web (08-12-2026): marca y cuatro pestañas, igual en las cuatro pantallas */
-:root { --cima: 56px; }
+:root { --cima: 64px; }
 #cima { position: fixed; top: 0; left: 0; right: 0; height: var(--cima); box-sizing: border-box; z-index: 40; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 0 18px; background: var(--hoja); border-bottom: 2px solid var(--linea); }
-#cima h1 { margin: 0; font-family: var(--f-lectura); font-weight: 600; font-size: 26px; letter-spacing: .06em; text-transform: uppercase; }
+#cima .marca { display: flex; flex-direction: column; justify-content: center; gap: 3px; height: auto; white-space: nowrap; }
+#cima .marca p { margin: 0; font: 500 11px/1.2 var(--f-num); letter-spacing: .08em; text-transform: uppercase; color: var(--tenue); }
+#cima h1 { margin: 0; line-height: 1.1; font-family: var(--f-lectura); font-weight: 600; font-size: 26px; letter-spacing: .06em; text-transform: uppercase; }
 .app { margin-top: var(--cima); height: calc(100% - var(--cima)) !important; }
 #transitos, #controversias { top: var(--cima) !important; }
 #m-cab { top: 0 !important; }
 .cv-banda small { display: block; margin-top: 3px; font: 400 11px var(--f-num); color: var(--tenue); }
 </style>
 
-<header id="cima"><h1>Bienvenido a Wexipedia</h1><div id="cima-nav"></div></header>
+<header id="cima"><div class="marca"><h1>Bienvenido a Wexipedia</h1><p>Cronología rigurosa basada en autores</p></div><div id="cima-nav"></div></header>
 
 <div class="app">
   <header class="barra">
     <div class="fila1">
-            <div class="seg" role="group" aria-label="Tamaño de las tarjetas">
+            <!-- Compacto oculto (19-12-2026, smiguel1); «Detalle» solo no elige nada, así que se oculta el grupo. -->
+      <div class="seg" role="group" aria-label="Tamaño de las tarjetas" hidden style="display:none">
         <button type="button" data-modo="detalle">Detalle</button>
         <button type="button" data-modo="compacto">Compacto</button>
       </div>
@@ -778,12 +781,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "anual" || window.CALENDARIO)
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261219233212"></script>
-<script src="cielo.js?v=20261219233212"></script>
-<script src="datos.js?v=20261219233212"></script>
-<script src="transitos-datos.js?v=20261219233212"></script>
-<script src="transitos.js?v=20261219233212"></script>
-<script src="controversias.js?v=20261219233212"></script>
+<script src="cielo-datos.js?v=20261219233644"></script>
+<script src="cielo.js?v=20261219233644"></script>
+<script src="datos.js?v=20261219233644"></script>
+<script src="transitos-datos.js?v=20261219233644"></script>
+<script src="transitos.js?v=20261219233644"></script>
+<script src="controversias.js?v=20261219233644"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -868,7 +871,7 @@ const esEspana = f => (f.pais || []).includes("espana");
 const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const leer = (k, def) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } };
 // Los carriles ocultos guardados que ya no existen (antes de los tres carriles) se descartan
-const st = { ocultos: new Set(leer("crono.ocultos", []).filter(id => VISTAS.some(v => v.id === id))), autor: "", nat: "", q: "", sel: null, modo: leer("crono.modo", "detalle"), atras: [], cielo: false /* ciclos y sinergias fuera de tarjetas y fichas: viven en la pestaña Tránsitos (2026-12-01) */, epocas: leer("crono.epocas", true) };
+const st = { ocultos: new Set(leer("crono.ocultos", []).filter(id => VISTAS.some(v => v.id === id))), autor: "", nat: "", q: "", sel: null, modo: "detalle" /* Compacto oculto: se ignora lo guardado en crono.modo */, atras: [], cielo: false /* ciclos y sinergias fuera de tarjetas y fichas: viven en la pestaña Tránsitos (2026-12-01) */, epocas: leer("crono.epocas", true) };
 
 // Dos ejes con el mismo dibujo (08-12-2026): el cronológico sin ciencia y el científico (#/ciencia) solo con ella.
 st.ciencia = false;
