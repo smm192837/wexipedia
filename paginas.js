@@ -1,4 +1,4 @@
-/* Las cuatro puertas al final del Eje principal y las páginas «Autores» y «España, relato»
+/* Las cinco puertas al final del Eje principal y las páginas «Autores» y «España, relato»
    (20-12-2026, smiguel1). Autores: solo datos de autores/autores.json. España: los relatos por época
    de fichas/epocas-espana.json, seguidos. */
 (function () {
@@ -11,7 +11,7 @@
 
   const css = document.createElement("style");
   css.textContent = `
-.puertas { position: relative; max-width: 1100px; margin: 0 auto; padding: 24px 18px 70px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.puertas { position: relative; max-width: 1100px; margin: 0 auto; padding: 24px 18px 70px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
 .puerta { display: block; background: var(--hoja); border: 1px solid var(--linea); border-top: 4px solid var(--acento); border-radius: 8px; padding: 16px; color: var(--tinta); text-decoration: none; }
 .puerta:hover { border-color: var(--acento); }
 .puerta b { display: block; font-family: var(--f-lectura); font-size: 19px; margin-bottom: 6px; }
@@ -31,6 +31,7 @@
   const PUERTAS = [
     ["#/autores", "Autores", "Quiénes son y de qué tratan."],
     ["#/transitos", "Mapa de tránsitos", "Los planetas lentos por los signos."],
+    [`#/transitos/ano/${new Date().getFullYear()}`, "Calendario astrológico", "Cada año día a día: cruces, lunas y eclipses."],
     ["#/controversias", "Controversias", "Cada debate, sus bandos y lo que sigue abierto."],
     ["#/relato-espana", "España", "Su historia contada de corrido, época a época."]
   ];

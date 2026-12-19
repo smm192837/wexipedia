@@ -776,23 +776,23 @@ button, input, select { font: inherit; color: inherit; }
 <script>
 // Las pestañas, iguales en todas las pantallas (08-12-2026; España entre Controversias y Calendario, 09-12-2026)
 // Calendario oculto (19-12-2026, smiguel1). Para recuperarlo: CALENDARIO = true.
-window.CALENDARIO = false;
+window.CALENDARIO = true; // 20-12-2026: vuelve como sección al final del eje; la pestaña sigue oculta.
 // Tránsitos oculto (19-12-2026, smiguel1). Para recuperarlo: VER_TRANSITOS = true.
 window.VER_TRANSITOS = false;
 // Ejes controversial y castellano ocultos (20-12-2026, smiguel1). Para recuperarlos: true.
 window.VER_CONTROVERSIAS = false;
 window.VER_CASTELLANO = false;
 window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transitos/ano/" + new Date().getFullYear(), mapa: "#/transitos", ciencia: "#/ciencia" })[p];
-window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => (p !== "anual" || window.CALENDARIO) && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
+window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "eje" && p !== "anual" && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220001031"></script>
-<script src="cielo.js?v=20261220001031"></script>
-<script src="datos.js?v=20261220001031"></script>
-<script src="transitos-datos.js?v=20261220001031"></script>
-<script src="transitos.js?v=20261220001031"></script>
-<script src="controversias.js?v=20261220001031"></script>
-<script src="paginas.js?v=20261220001031"></script>
+<script src="cielo-datos.js?v=20261220001253"></script>
+<script src="cielo.js?v=20261220001253"></script>
+<script src="datos.js?v=20261220001253"></script>
+<script src="transitos-datos.js?v=20261220001253"></script>
+<script src="transitos.js?v=20261220001253"></script>
+<script src="controversias.js?v=20261220001253"></script>
+<script src="paginas.js?v=20261220001253"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -2185,6 +2185,7 @@ function alCambiarHash() {
   if (h.startsWith("#/transitos")) {   // pestaña aparte otra vez (2026-12-01): mapa de color de los tránsitos
     mostrarTransitos();
     if (window.TRANSITOS_APP) window.TRANSITOS_APP.render(h);
+    transitosEl.insertAdjacentHTML("afterbegin", `<p style="margin:0;padding:12px 18px 0"><a href="#/eje" style="color:var(--acento)">← Eje principal</a></p>`);   // sin botón en la barra, se vuelve por aquí
     return;
   }
   if (h.startsWith("#/ciencia")) { mostrarEje(); ponerEje(true); if (L) escena.scrollTop = L.T(2022); return; }   // eje controversial: se abre donde empiezan las bandas
