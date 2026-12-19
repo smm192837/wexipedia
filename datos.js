@@ -29659,6 +29659,76 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quiénes",
+     "cuando": "1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un grupo de católicos ingleses encabezado por Robert Catesby, con Guy Fawkes al cuidado de la pólvora, contra el rey Jacobo I."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "Católicos perseguidos por el gobierno anglicano; fue un intento de tiranicidio."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué pasó",
+     "cuando": "26 oct. – 5 nov. 1605",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 26 de octubre lord Monteagle recibió una carta anónima de aviso y la enseñó a las autoridades. La noche del 4 de noviembre detuvieron a Fawkes junto a 36 barriles bajo la Cámara de los Lores."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "Los delató uno de los conjurados (la carta anónima no prueba quién la escribió)."
+      }
+     ]
+    },
+    {
+     "titulo": "Por qué",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "Querían matar al rey y a las dos cámaras reunidas en sesión conjunta, por la persecución religiosa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Henry Garnet, superior jesuita en Inglaterra, habló con Catesby sobre la moralidad de dañar a inocentes; dijo luego que lo sabido en confesión no podía revelarlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién pagó y quién ganó",
+     "cuando": "1606 – 1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los conjurados fueron ejecutados; Garnet, preso el 27 de enero de 1606, también. En 1606 se impuso a los católicos un juramento de fidelidad: el papa no puede deponer al rey y es herejía que los súbditos maten a un príncipe excomulgado. Ganó la Corona, que obligó a los católicos a elegir entre el papa y el rey."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "Garnet había sido alumno de Suárez (la biografía consultada dice que estudió con Belarmino). El juramento llevó al papa a encargar a Suárez la «Defensio fidei» (1613)."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Cuánto sabía Garnet, y quién escribió la carta a Monteagle."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -117734,6 +117804,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1548 – 1564",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Teólogo, filósofo y jurista jesuita, nacido en Granada en 1548. Fue a Salamanca a estudiar leyes en 1561 y en 1564 entró en el noviciado jesuita."
+      }
+     ]
+    },
+    {
+     "titulo": "Dónde enseñó",
+     "cuando": "1572 – 1615",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se ordenó en Segovia en 1572 y enseñó en Ávila (1575), Valladolid (1576) y otra vez Salamanca (1593). Por petición de Felipe II pasó en 1597 a la Universidad de Coímbra, el año en que salieron sus «Disputationes metaphysicae». Se jubiló en 1615 y murió en Lisboa en 1617."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué escribió: la «Defensio fidei»",
+     "cuando": "1613",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A instancias del papa Paulo V escribió la «Defensio fidei catholicae» (1613) contra el juramento de fidelidad que Jacobo I exigía a los católicos ingleses tras la conspiración de la pólvora. Jacobo la hizo quemar. Suárez sostiene que contra un gobierno impuesto el pueblo puede defenderse y llegar a matar al tirano."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "El papa le encargó la obra para cerrar la disputa con Londres. Como el Vaticano nunca la ha impugnado, la doctrina del tiranicidio seguiría siendo de la Iglesia."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "siglo XVII – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Filmer criticó con dureza su idea del origen humano del poder y del tiranicidio. Se le considera, junto a Vitoria, uno de los grandes escolásticos."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "jorge-guerra",
+       "texto": "Influyó en el derecho internacional de Grocio, Gentili, Althusius, Pufendorf y Locke. Lo sitúa con Mariana y Azpilcueta en el origen del liberalismo materialista."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la Iglesia mantenga hoy la doctrina del tiranicidio es una deducción de Torrox, no un pronunciamiento de Roma."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128417,23 +128548,97 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jesuita, teólogo e historiador nacido en Talavera el 2 de abril de 1536 y muerto en Toledo en 1624. Ingresó en la Compañía y profesó en 1554; enseñó en Roma, donde tuvo de alumno a Belarmino, en Sicilia y en París."
+     "cuando": "1536 – 1554",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jesuita, teólogo e historiador, nacido en Talavera de la Reina el 2 de abril de 1536. Ingresó en la Compañía de Jesús y profesó en 1554."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "jorge-guerra",
+       "texto": "Lo hace nacer en 1535 y dice que se formó en tres países antes de entrar en la Compañía. Lo cuenta entre los grandes del derecho natural de la escuela de Salamanca."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En «De rege» (1599), escrito a petición del preceptor de Felipe III, sus acusadores vieron una justificación del tiranicidio, y el parlamento de París lo quemó en 1610 tras el asesinato de Enrique IV, cuyo asesino declaró no conocerlo. Su tratado contra la alteración de la moneda, que denuncia la devaluación para pagar gastos del Estado, le costó año y medio de encierro en Madrid."
+     "titulo": "Dónde enseñó",
+     "cuando": "1561 – 1574",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1561 fue profesor en el colegio jesuita de Roma, donde tuvo de alumno al futuro cardenal Belarmino. Después enseñó en Palermo, en Sicilia, y desde 1569 en París, donde se doctoró y enseñó cinco años."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "Ya en esos años debía de defender el tiranicidio en clase: un príncipe de Sicilia le preguntó si era lícito matar al tirano con veneno, y respondió que nunca, porque sería obligarle a darse muerte a sí mismo (sin comprobar en el original)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, siguiendo a Florence Gauthier, puso la soberanía en el pueblo, por encima del rey, y «Marianne» vendría de él; tesis del autor es que contó con el aval del general jesuita y fue pieza de un juego a favor de la nobleza negra veneciana."
+     "titulo": "Qué escribió: «De rege»",
+     "cuando": "1599",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En «De rege et regis institutione» (Toledo, 1599), escrito a petición del preceptor de Felipe III, distingue al rey del tirano; sus acusadores vieron en él una justificación del tiranicidio."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "jorge-guerra",
+       "texto": "Siguiendo a la historiadora Florence Gauthier: Mariana pone la soberanía en el pueblo, por encima del rey, frente al poder absoluto que defendía Jean Bodin."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "Mariana no aceptó la condena del tiranicidio del concilio de Constanza, por defecto de forma: ni Martín V ni sus sucesores la aprobaron. Y pedía que el tirano temiera a sus gobernados."
+      }
+     ]
+    },
+    {
+     "titulo": "Por qué chocó con el poder",
+     "cuando": "1609 – 1610",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por su tratado sobre la alteración de la moneda (en los «Tractatus septem», Colonia, 1609), que denuncia la devaluación para pagar los gastos del Estado, estuvo encerrado año y medio por orden de Felipe III y el duque de Lerma. En 1610, tras el asesinato de Enrique IV, el parlamento de París mandó quemar «De rege»; el asesino, Ravaillac, declaró no conocer el libro."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "jorge-guerra",
+       "texto": "Un jesuita no se opone de verdad a su orden: el choque de Mariana habría sido interesado, con el aval del general de la Compañía."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1615 – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "autor": "javier-torrox",
+       "texto": "Cervantes lo conocía: en la segunda parte del Quijote (1615) don Quijote avisa a Sancho de que sus vasallos podrían levantarse contra él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre «Marianne», el símbolo de la República francesa: que el nombre venga de Mariana es una hipótesis de Florence Gauthier; Maurice Agulhon propone que se eligió un nombre muy común."
+      },
+      {
+       "nivel": "tesis",
+       "autor": "jorge-guerra",
+       "texto": "Mariana fue pieza, lo supiera o no, de un juego de los jesuitas para derribar a reyes católicos en favor de repúblicas al modo veneciano; en la Revolución Francesa la llamaban «la mariana». Lo sitúa, con Suárez y Azpilcueta, en el origen del liberalismo materialista."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El choque con el poder consta. Sobre «Marianne», la Wikipedia en español la deriva de Mariana sin matices; la versión oficial lo recoge como hipótesis de Florence Gauthier frente a la explicación de Maurice Agulhon, un nombre popular muy común. En lo buscado no aparece el aval del general."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El choque con el poder consta. No aparece en las fuentes leídas el aval del general jesuita, ni se ha abierto el pasaje del veneno."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",

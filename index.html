@@ -275,6 +275,11 @@ button, input, select { font: inherit; color: inherit; }
 .det-sec h4 { margin: 0 0 6px; font: 600 15px/1.3 var(--f-ui); }
 .det-sec h4 .pill { margin-left: 8px; font-weight: 500; }
 .det-sec p { margin: 0 0 9px; font-family: var(--f-lectura); font-size: 15.5px; line-height: 1.6; }
+.det-cuando { margin-left: 8px; font: 500 12px var(--f-ui); color: var(--tenue); }
+.det-parte { margin: 0 0 10px; padding-left: 10px; border-left: 3px solid var(--linea); }
+.det-parte .pill { display: inline-block; margin-bottom: 4px; }
+.det-parte.det-tesis { border-left-color: var(--tenue); }
+.det-parte.det-hipotesis { border-left-style: dashed; }
 .cols { display: grid; gap: 16px; }
 @container (min-width: 500px) { .cols { grid-template-columns: 1fr 1fr; } }
 .col h3, .bloque h3 { margin: 0 0 8px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--tenue); font-weight: 600; }
@@ -766,12 +771,12 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Cronología"], ["ciencia", "Controversias"], ["espana", "España"], ["anual", "Calendario"], ["mapa", "Tránsitos"]]
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261219185410"></script>
-<script src="cielo.js?v=20261219185410"></script>
-<script src="datos.js?v=20261219185410"></script>
-<script src="transitos-datos.js?v=20261219185410"></script>
-<script src="transitos.js?v=20261219185410"></script>
-<script src="controversias.js?v=20261219185410"></script>
+<script src="cielo-datos.js?v=20261219190100"></script>
+<script src="cielo.js?v=20261219190100"></script>
+<script src="datos.js?v=20261219190100"></script>
+<script src="transitos-datos.js?v=20261219190100"></script>
+<script src="transitos.js?v=20261219190100"></script>
+<script src="controversias.js?v=20261219190100"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -999,7 +1004,13 @@ const NIVEL_DET = { hecho: "Hecho comprobado", tesis: "Tesis de un autor", hipot
 function detalleHTML(f) {
   const d = f.detalle;
   if (!Array.isArray(d) || !d.length) return "";
-  return `<section class="detalle"><h3>En detalle</h3>${d.map(s => `<div class="det-sec"><h4>${esc(s.titulo || "")}${NIVEL_DET[s.nivel] ? `<span class="pill">${NIVEL_DET[s.nivel]}</span>` : ""}</h4>${String(s.texto || "").split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join("")}</div>`).join("")}</section>`;
+  // Secciones cronológicas (2026-12-19): «partes» mete en cada sección el hecho y lo que dice cada autor, cada párrafo con su etiqueta.
+  const parrafos = t => String(t || "").split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join("");
+  const etiqueta = p => p.nivel === "tesis" && p.autor ? `Según ${(autores[p.autor] || {}).nombre || p.autor}` : (NIVEL_DET[p.nivel] || "");
+  const sec = s => Array.isArray(s.partes)
+    ? `<div class="det-sec"><h4>${esc(s.titulo || "")}${s.cuando ? `<span class="det-cuando">${esc(s.cuando)}</span>` : ""}</h4>${s.partes.map(p => `<div class="det-parte det-${esc(p.nivel || "")}"><span class="pill">${esc(etiqueta(p))}</span>${parrafos(p.texto)}</div>`).join("")}</div>`
+    : `<div class="det-sec"><h4>${esc(s.titulo || "")}${NIVEL_DET[s.nivel] ? `<span class="pill">${NIVEL_DET[s.nivel]}</span>` : ""}</h4>${parrafos(s.texto)}</div>`;
+  return `<section class="detalle"><h3>En detalle</h3>${d.map(sec).join("")}</section>`;
 }
 // Sello de coincidencia (REGLAS §2.5) y aviso de discrepancia (§2.3)
 function coincidencias(f) {
