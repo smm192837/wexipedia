@@ -1193,12 +1193,40 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "La Antigüedad empieza cuando aparece la escritura, hacia finales del cuarto milenio antes de Cristo, y con ella las ciudades, la ley y el Estado. Surgen a la vez, y en lugares distintos, Sumeria, Egipto, el valle del Indo y China, y más tarde las culturas de Mesoamérica y los Andes.",
+     "La Antigüedad empieza cuando aparece la escritura, hacia finales del cuarto milenio antes de Cristo, y con ella las ciudades, la ley y el Estado. En lugares y momentos distintos surgen Sumeria, Egipto, el valle del Indo y China, y también las culturas de Mesoamérica y los Andes.",
      "En el Mediterráneo oriental se forma la tradición judía: {{monarquia-unida-de-israel|la monarquía de Israel}}, {{templo-de-salomon|el templo de Jerusalén}}, {{destruccion-del-primer-templo-587-ac|su destrucción en 587 a. C.}} y el exilio. Grecia aporta la filosofía y la ciencia especulativa, del {{atomismo-griego|atomismo}} a Aristóteles, {{aristoteles-preceptor-de-alejandro-magno|preceptor de Alejandro Magno}}.",
      "Roma pasa de república a imperio y domina el Mediterráneo, desde {{conquista-romana-de-hispania|Hispania}} hasta Oriente. Bajo su poder nace {{origen-cristianismo|el cristianismo}} y cae {{destruccion-del-segundo-templo-70|el segundo templo}} en el año 70, lo que agranda {{diaspora-judia|la diáspora}}.",
-     "El Imperio sufre {{devaluacion-denario-imperio-romano|la pérdida de valor de su moneda}}, traslada su centro hacia Constantinopla y en {{concilio-nicea-325|Nicea, en 325}}, fija doctrina cristiana con el emperador presente. En 476 cae el Imperio de Occidente; el de Oriente sigue mil años más."
+     "El Imperio sufre {{devaluacion-denario-imperio-romano|la pérdida de valor de su moneda}}, traslada su centro hacia Constantinopla y en {{concilio-nicea-325|Nicea, en 325}}, fija doctrina cristiana en un concilio convocado por el emperador Constantino. En 476 cae el Imperio de Occidente; el de Oriente sigue mil años más."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Edad Antigua — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Edad_Antigua",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Cuneiforme — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Cuneiforme",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Templo de Jerusalén — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Templo_de_Jerusalén",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Antigua Roma — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Antigua_Roma",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Primer Concilio de Nicea — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Primer_Concilio_de_Nicea",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "edad-media-general",
@@ -1212,11 +1240,34 @@ window.CRONO = {
    "relato": {
     "parrafos": [
      "Por convención va de la caída de Roma en 476 a la de Constantinopla en 1453, o a 1492. En Occidente se mezclan la herencia romana, los pueblos germánicos y la Iglesia. La expansión del islam desde el siglo VII rompe la unidad del Mediterráneo.",
-     "En el año 800 el papa corona emperador a Carlomagno ({{coronacion-carlomagno-800|la coronación}}), que ordena el reino, la moneda y la escuela. Después se afirman el feudalismo y el poder del papado.",
+     "En el año 800 el papa León III corona emperador a Carlomagno ({{coronacion-carlomagno-800|la coronación}}), que ordena el reino, la moneda y la escuela. Después se afirman el feudalismo y el poder del papado.",
      "Entre los siglos XI y XIII las cruzadas llevan ejércitos cristianos a Oriente y dan origen a órdenes como {{orden-del-temple|la del Temple}}, que acabará haciendo también de banco. Las ciudades italianas levantan las primeras grandes finanzas: {{banco-de-venecia-1157|Venecia}}, {{banco-de-san-giorgio-1407|San Giorgio}} y, más tarde, {{banco-medici|los Médici}}.",
      "El siglo XIV trae la peste negra, hambres y guerras. {{imprenta-de-gutenberg-1450|La imprenta}}, hacia 1450, y {{caida-constantinopla-1453|la toma de Constantinopla por los otomanos}} cierran la época."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Edad Media — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Edad_Media",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Carlomagno — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Carlomagno",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Cruzadas — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Cruzadas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Orden del Temple — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Orden_del_Temple",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "edad-moderna",
@@ -1230,10 +1281,43 @@ window.CRONO = {
    "relato": {
     "parrafos": [
      "En 1492 los europeos llegan a América y en pocas décadas las potencias atlánticas reparten rutas y territorios. La plata americana y el aumento de la población traen {{revolucion-de-los-precios|una larga subida de precios}}.",
-     "La Iglesia de Occidente se rompe con {{reforma-protestante-1517|la Reforma de Lutero}} en 1517. Roma responde con {{compania-de-jesus|la Compañía de Jesús}}, la Inquisición y {{concilio-trento|el concilio de Trento}}. Las guerras de religión terminan en {{paz-de-westfalia-1648|la paz de Westfalia}} de 1648, base del sistema de Estados.",
-     "La ciencia cambia de método y culmina en {{principia-newton-1687|los Principia de Newton}}. Inglaterra limita a su rey en {{revolucion-gloriosa-1688|la Revolución Gloriosa}} y crea en 1694 {{banco-de-inglaterra|su banco central}}. El siglo XVIII es el de la Ilustración."
+     "La Iglesia de Occidente se rompe con {{reforma-protestante-1517|la Reforma de Lutero}} en 1517. La Iglesia católica responde con la Contrarreforma: {{compania-de-jesus|la Compañía de Jesús}}, la Inquisición y {{concilio-trento|el concilio de Trento}}. La guerra de los Treinta Años acaba en {{paz-de-westfalia-1648|la paz de Westfalia}} de 1648, punto de partida de un nuevo equilibrio europeo.",
+     "La ciencia cambia de método y culmina en {{principia-newton-1687|los Principia de Newton}}. Inglaterra limita a su rey en {{revolucion-gloriosa-1688|la Revolución Gloriosa}} y en 1694 nace {{banco-de-inglaterra|el Banco de Inglaterra}}. El siglo XVIII es el de la Ilustración."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Edad Moderna — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Edad_Moderna",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Reforma protestante — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Reforma_protestante",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Guerra de los Treinta Años — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Treinta_Años",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revolución de los precios — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revolución_de_los_precios",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revolución Gloriosa — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revolución_Gloriosa",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Banco de Inglaterra — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Banco_de_Inglaterra",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "revoluciones",
@@ -1249,8 +1333,41 @@ window.CRONO = {
      "En 1776 las colonias inglesas de Norteamérica declaran {{declaracion-de-independencia-eeuu-1776|su independencia}}. En 1789 {{revolucion-francesa-1789|la Revolución francesa}} proclama {{declaracion-de-derechos-1789|derechos}} y derriba el Antiguo Régimen; {{revolucion-haitiana-1791|Haití}} se levanta contra la esclavitud.",
      "{{guerras-napoleonicas|Las guerras napoleónicas}} extienden y a la vez frenan la revolución. {{congreso-de-viena-1814|El Congreso de Viena}} restaura tronos, pero vuelven los estallidos en {{revoluciones-de-1830|1830}} y {{revoluciones-de-1848|1848}}, y la América española se independiza.",
      "A la vez, {{revolucion-industrial|la Revolución Industrial}}, nacida en Gran Bretaña, cambia el trabajo, las ciudades y la riqueza. En 1848 aparece {{manifiesto-comunista-1848|el Manifiesto comunista}}."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Revoluciones burguesas — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revoluciones_burguesas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revolución francesa — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revolución_francesa",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revolución haitiana — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revolución_haitiana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Congreso de Viena — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Congreso_de_Viena",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revolución Industrial — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revolución_Industrial",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revoluciones de 1848 — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revoluciones_de_1848",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "industria-imperios",
@@ -1265,9 +1382,47 @@ window.CRONO = {
     "parrafos": [
      "La segunda mitad del siglo XIX es la del ferrocarril, el acero, la electricidad y las grandes migraciones. Se unifican Italia y Alemania, y Japón se moderniza a marchas forzadas con {{restauracion-meiji-1868|la Restauración Meiji}}.",
      "Las potencias europeas se lanzan al imperio: {{guerras-del-opio|las guerras del opio}} abren China, {{conferencia-de-berlin-1884|la conferencia de Berlín}} ordena el reparto de África y la India queda bajo la Corona británica.",
-     "Crecen el movimiento obrero y los nacionalismos. Caen o tiemblan viejos imperios: {{revolucion-rusa-1905|Rusia en 1905}}, {{revolucion-mexicana-1910|México en 1910}} y {{revolucion-de-xinhai-1911|China en 1911}}. La rivalidad entre potencias desemboca en 1914 en la Gran Guerra."
+     "Crecen el movimiento obrero y los nacionalismos. Estallan revoluciones en {{revolucion-rusa-1905|Rusia en 1905}}, {{revolucion-mexicana-1910|México en 1910}} y {{revolucion-de-xinhai-1911|China en 1911}}, donde cae el imperio. La rivalidad entre potencias desemboca en 1914 en la Gran Guerra."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Siglo XIX — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Siglo_XIX",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Unificación italiana — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Unificación_italiana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Unificación alemana — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Unificación_alemana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Restauración Meiji — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Restauración_Meiji",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Guerras del Opio — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Guerras_del_Opio",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Conferencia de Berlín — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Conferencia_de_Berlín",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "India británica — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/India_británica",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "gran-guerra",
@@ -1284,8 +1439,16 @@ window.CRONO = {
      "La primera batalla del Marne, en septiembre de 1914, frena el avance alemán sobre París y el frente occidental se queda en trincheras. En 1916 llegan las grandes matanzas de Verdún y el Somme. Mientras tanto, británicos y franceses se reparten sobre el papel el Imperio otomano ({{acuerdo-sykes-picot-1916|Sykes-Picot}}) y en 1917 Londres apoya un hogar judío en Palestina ({{declaracion-balfour|declaración Balfour}}).",
      "1917 cambia la guerra: la guerra submarina alemana empuja a Estados Unidos a entrar, y en Rusia estalla {{revolucion-rusa-1917|la revolución}}. La Rusia bolchevique sale del conflicto con {{tratado-de-brest-litovsk-1918|el tratado de Brest-Litovsk}} en marzo de 1918.",
      "El armisticio del 11 de noviembre de 1918 pone fin a los combates. Deja unos 10 millones de militares muertos y cuatro imperios deshechos: el alemán, el austrohúngaro, el ruso y el otomano."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Primera Guerra Mundial — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Primera_Guerra_Mundial",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "entreguerras",
@@ -1302,8 +1465,16 @@ window.CRONO = {
      "La paz no trae calma: revoluciones en Alemania y Hungría, guerra en Turquía y, en Italia, {{marcha-sobre-roma-1922|la marcha sobre Roma}} que lleva al poder a {{benito-mussolini|Mussolini}}. En Alemania fracasa {{putsch-de-munich-1923|el golpe de Múnich de 1923}}.",
      "Los años veinte son de prosperidad y consumo en buena parte del mundo desarrollado, hasta {{crac-de-1929|el crac de 1929}} y la Gran Depresión. Estados Unidos responde con {{new-deal-1933|el New Deal}}; en la Unión Soviética {{stalin-poder-1929|Stalin}} ya concentra el poder.",
      "En 1933 {{adolf-hitler|Hitler}} llega al gobierno. Japón invade Manchuria y después China, Italia invade Etiopía, Alemania remilitariza Renania y se anexiona Austria. En 1938 {{acuerdos-de-munich-1938|los acuerdos de Múnich}} ceden ante Berlín; un año después empieza la guerra."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Período de entreguerras — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Período_de_entreguerras",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "segunda-guerra",
@@ -1320,8 +1491,16 @@ window.CRONO = {
      "En la primavera de 1940 Alemania invade los Países Bajos y Francia. En 1941 ataca a la Unión Soviética en {{operacion-barbarroja-1941|la operación Barbarroja}}, que se estanca ante Moscú, Leningrado y Stalingrado. El 7 de diciembre de 1941 {{ataque-a-pearl-harbor-1941|Japón ataca Pearl Harbor}} y Estados Unidos entra en la guerra.",
      "La guerra borra la línea entre militares y civiles: ciudades bombardeadas y {{holocausto|el Holocausto}}. En 1943 los Aliados desembarcan en Sicilia y en junio de 1944 en Normandía, mientras el frente oriental se hunde para Alemania. En {{conferencia-de-yalta-1945|Yalta}}, en 1945, se prepara el mundo de después.",
      "Alemania se rinde en mayo de 1945. En agosto Estados Unidos lanza bombas atómicas sobre Hiroshima y Nagasaki, y Japón firma la rendición el 2 de septiembre. Fue la guerra más mortífera conocida, con entre 50 y 70 millones de muertos. Le siguen {{juicios-de-nuremberg-1945|los juicios de Núremberg}}, {{onu|las Naciones Unidas}} y la Guerra Fría."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Segunda Guerra Mundial — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Segunda_Guerra_Mundial",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "guerra-fria-relato",
@@ -1335,10 +1514,58 @@ window.CRONO = {
    "relato": {
     "parrafos": [
      "Acabada la guerra, Estados Unidos y la Unión Soviética se reparten la influencia sin combatir directamente entre sí. {{plan-marshall-1948|El Plan Marshall}}, {{bloqueo-de-berlin-1948|el bloqueo de Berlín}} y {{otan-1949|la OTAN}} marcan los primeros años; {{revolucion-china-1949|China}} se hace comunista en 1949.",
-     "Se hunden los imperios coloniales, empezando por {{independencia-y-particion-de-la-india-1947|la India en 1947}}; ese año empieza también el conflicto que sigue a la partición de Palestina, y en 1948 nace {{estado-de-israel|Israel}}. Hay guerra en Corea y en {{guerra-de-vietnam|Vietnam}}, {{revolucion-cubana|revolución en Cuba}} y, en 1962, la crisis de los misiles. En 1961 se alza {{muro-de-berlin-1961|el Muro de Berlín}}.",
+     "Se hunden los imperios coloniales, empezando por {{independencia-y-particion-de-la-india-1947|la India en 1947}}; también en 1947 la ONU aprueba partir Palestina, y en 1948 nace {{estado-de-israel|Israel}} en medio de la guerra. Hay guerra en Corea y en {{guerra-de-vietnam|Vietnam}}, {{revolucion-cubana|revolución en Cuba}} y, en 1962, la crisis de los misiles. En 1961 se alza {{muro-de-berlin-1961|el Muro de Berlín}}.",
      "En 1973 {{crisis-del-petroleo-1973|el petróleo}} sacude la economía; China abre la suya en {{reforma-economica-china-1978|1978}} e Irán hace {{revolucion-islamica-1979|su revolución}} en 1979. {{caida-del-muro-de-berlin-1989|El Muro cae en 1989}} y en 1991 {{disolucion-de-la-urss-1991|la URSS se disuelve}}."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Guerra Fría — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Guerra_Fría",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Plan Marshall — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Plan_Marshall",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Plan de las Naciones Unidas para la partición de Palestina — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Plan_de_las_Naciones_Unidas_para_la_partición_de_Palestina",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Declaración de independencia de Israel — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Declaración_de_independencia_de_Israel",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Muro de Berlín — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Muro_de_Berlín",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Crisis del petróleo de 1973 — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Crisis_del_petróleo_de_1973",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Reforma económica china — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Reforma_económica_china",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revolución iraní — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Revolución_iraní",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Disolución de la Unión Soviética — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Disolución_de_la_Unión_Soviética",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   },
   {
    "id": "desde-1991",
@@ -1352,10 +1579,58 @@ window.CRONO = {
    "relato": {
     "parrafos": [
      "Sin la URSS, Estados Unidos queda como la mayor potencia y el comercio y las finanzas se globalizan. Internet cambia la comunicación. Europa avanza en su unión y en 1999 nace {{nacimiento-del-euro-1999|el euro}}.",
-     "Los atentados del 11 de septiembre de 2001 abren las guerras de Afganistán e Irak. {{crisis-financiera-2008|La crisis financiera de 2008}} golpea a medio mundo y {{pandemia-covid-19|la pandemia de covid-19}}, desde 2020, detiene la economía.",
-     "China pasa a disputar el primer puesto. Rusia invade Ucrania en 2022 y vuelve la guerra a gran escala a Europa; en Oriente Próximo estalla la guerra de Gaza en 2023. Es historia abierta: lo que aquí se cuenta puede cambiar."
+     "Tras los atentados del 11 de septiembre de 2001, Estados Unidos invade Afganistán, y en 2003 invade Irak. {{crisis-financiera-2008|La crisis financiera de 2008}} golpea a medio mundo y {{pandemia-covid-19|la pandemia de covid-19}}, desde 2020, frena la economía.",
+     "China llega a ser la segunda economía del mundo. En 2022 Rusia invade Ucrania a gran escala, el mayor conflicto convencional en Europa desde la Segunda Guerra Mundial; y el ataque de Hamás del 7 de octubre de 2023 abre la guerra de Gaza. Es historia abierta: lo que aquí se cuenta puede cambiar."
+    ],
+    "fuentes": [
+     {
+      "titulo": "Historia contemporánea — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Historia_contemporánea",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Euro — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Euro",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Atentados del 11 de septiembre de 2001 — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Atentados_del_11_de_septiembre_de_2001",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Guerra de Irak — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Irak",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Gran Recesión — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Gran_Recesión",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Pandemia de COVID-19 — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Economía de la República Popular China — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Economía_de_la_República_Popular_China",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Guerra ruso-ucraniana — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Guerra_ruso-ucraniana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Guerra de Gaza — Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_Gaza",
+      "consultado": "2026-12-20"
+     }
     ]
-   }
+   },
+   "revisado": "2026-12-20 contrastador"
   }
  ],
  "controversias": [

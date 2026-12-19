@@ -97,7 +97,7 @@
       <div class="indice">${E.map(e => `<button type="button" data-ep="${esc(e.id)}">${esc(e.nombre)} · ${ano(e.desde)}</button>`).join("")}</div>
       ${E.map(e => `<section id="ep-${esc(e.id)}"><h2>${esc(e.nombre)}</h2><div class="anos">${ano(e.desde)} – ${ano(e.hasta)}</div>
         ${e.relato.parrafos.map(t => `<p>${enlazar(t)}</p>`).join("")}
-        <details class="fuentes-pg"><summary>Fuentes</summary><ul><li><a href="${esc(e.fuente.url)}" target="_blank" rel="noopener">${esc(e.fuente.titulo)}</a></li></ul></details></section>`).join("")}
+        <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || [e.fuente]).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a></li>`).join("")}</ul></details></section>`).join("")}
       <p><a href="#/relato-espana">España, un relato →</a></p></div>`;
   }
   window.PAGINAS = {
