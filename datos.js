@@ -9654,7 +9654,13 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: ARPANET",
-      "url": "https://es.wikipedia.org/wiki/ARPANET"
+      "url": "https://es.wikipedia.org/wiki/ARPANET",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): ARPANET",
+      "url": "https://en.wikipedia.org/wiki/ARPANET",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -9665,6 +9671,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Orígenes: ARPA y la «red galáctica»",
+     "cuando": "1958 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ARPA, agencia de proyectos avanzados del Departamento de Defensa de EE. UU. (hoy DARPA), impulsó la red. Desde 1958 Paul Baran trabajaba en la RAND Corporation en una red segura capaz de sobrevivir a un ataque nuclear; sus resultados, publicados a partir de 1960, describían una red descentralizada con múltiples caminos y la división de los mensajes en fragmentos que siguen rutas distintas. Leonard Kleinrock trabajaba por su parte en almacenar y reenviar mensajes en su tesis del MIT, y Donald Davies, del National Physical Laboratory británico, empezó a usar en 1965 el término «paquete».\n\nEn abril de 1963 Joseph C. R. Licklider formuló el concepto de una red de ordenadores en unas notas sobre la «red galáctica»; en octubre de ese año fue convocado por la ARPA y convenció a Ivan Sutherland y Robert Taylor de su importancia. En 1966 Taylor puso en marcha el proyecto ARPANET para compartir recursos entre ordenadores remotos y nombró jefe de programa a Larry Roberts, que tomó las decisiones clave sobre el pliego para construir la red e incorporó las ideas de conmutación de paquetes de Davies y Baran."
+      }
+     ]
+    },
+    {
+     "titulo": "Nacimiento de ARPANET",
+     "cuando": "1968 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 3 de junio de 1968 la Oficina de Procesamiento de Información presentó un plan para una red de intercambio de recursos entre computadoras, y la ARPA lo aprobó el 21 de junio de 1968. El 19 de diciembre de 1968 el contrato se adjudicó a Bolt, Beranek y Newman (BBN), que construyó los pequeños procesadores de interfaz de mensajes (IMP). El primer mensaje se transmitió el 29 de octubre de 1969 y el 21 de noviembre de 1969 se estableció el primer enlace entre UCLA y el Instituto de Investigación de Stanford. El primer nodo estuvo en UCLA. En diciembre de 1969 había cuatro nodos: UCLA, el Stanford Research Institute, la Universidad de California en Santa Bárbara y la Universidad de Utah."
+      }
+     ]
+    },
+    {
+     "titulo": "Crecimiento y protocolos",
+     "cuando": "1970 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1970 la red llegó a la costa este al unirse la propia BBN. En 1971 había 24 computadoras conectadas, en su mayoría de universidades y centros de investigación; en 1981 eran 213 y en 1983 llegaron a 500. La red se declaró operativa en 1971 y en 1975 el control pasó a la Agencia de Comunicaciones de Defensa. El protocolo NCP fue la base de las comunicaciones hasta 1981, cuando se diseñó TCP/IP. En 1972 Ray Tomlinson, de BBN, inventó el correo electrónico, y en 1973 ya estaba definido el protocolo de transferencia de ficheros (FTP); el 75 % del tráfico se debía ya al correo.\n\nBob Kahn y Vint Cerf formularon el Programa de Control de Transmisión en 1974. El Departamento de Defensa hizo de TCP/IP el estándar de comunicaciones para toda la red militar en 1980, y el 1 de enero de 1983, el llamado «día de la bandera», TCP/IP sustituyó a NCP como estándar de ARPANET."
+      }
+     ]
+    },
+    {
+     "titulo": "Fin de ARPANET y nacimiento de internet",
+     "cuando": "1983 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La transición a TCP/IP iniciada en 1983 culminó con el desmantelamiento de ARPANET el 28 de febrero de 1990. Para entonces la NSF había financiado la red CSNET en 1981 y NSFNET en 1986, y las alianzas con la industria de las telecomunicaciones y la informática aseguraban la expansión privada y la comercialización de la red mundial conocida como internet. La conmutación de paquetes y la suite TCP/IP se convirtieron en la base técnica de internet."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la familia Bush",
+     "cuando": "1969 – 1990 (lectura posterior)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que internet fue un proyecto de DARPA y que DARPA estaba controlada por la familia Bush."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen militar y estatal de ARPANET está documentado: la creó ARPA, agencia del Departamento de Defensa de EE. UU., y se diseñó para compartir recursos entre universidades y centros de investigación. Ninguna de las fuentes leídas menciona a la familia Bush ni prueba que controlara DARPA; que el proyecto saliera del Pentágono no demuestra esa tesis."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -9826,7 +9893,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Asesinato de Carrero Blanco",
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_Carrero_Blanco",
-      "consultado": "2026-12-09"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Real Academia de la Historia (DB~e): Luis Carrero Blanco",
@@ -9849,14 +9916,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Sin juicio",
-     "nivel": "hecho",
-     "texto": "La investigación se archivó al comienzo de la Transición y los autores no fueron juzgados: se beneficiaron de la amnistía de 1977."
+     "titulo": "Antecedentes: el hombre de confianza de Franco",
+     "cuando": "1941 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El almirante Luis Carrero Blanco estaba al lado de Franco desde 1941 y fue su máximo asesor: subsecretario de la Presidencia del Gobierno con rango de ministro desde 1951 y vicepresidente del Gobierno desde 1967. A medida que Franco envejecía, Carrero asumía las tareas cotidianas de gobierno. En junio de 1973 Franco lo nombró presidente del Gobierno, cargo que hasta entonces había ostentado él mismo con la jefatura del Estado. Era la primera vez que el dictador se lo cedía a otra persona y suponía oficializar a Carrero como garante de la continuidad del régimen. Franco había designado sucesor a Juan Carlos de Borbón en 1969, a instancias del propio Carrero, con la confianza de que el Movimiento sobreviviera tras su muerte."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las preguntas sobre ayuda o conocimiento previo de terceros no están en la introducción leída; no se tratan aquí. Segunda fuente añadida el 11-12-2026."
+     "titulo": "La planificación de la Operación Ogro",
+     "cuando": "1972 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El atentado lo perpetró ETA y se llamó Operación Ogro. Los preparativos duraron más de un año. El comando, autodenominado Txikia, lo integraban Jesús Zugarramurdi (Kiskur), José Miguel Beñarán (Argala) y Javier Larreategi (Atxulo). Todo empezó con varios viajes de Argala a Madrid en 1972, en los que entró en contacto con Eva Forest, esposa del dramaturgo Alfonso Sastre; ella le habría dado la información de que el coche de Carrero hacía cada mañana el mismo recorrido. En el túnel de la calle Claudio Coello colocaron tres cargas antitanque equivalentes a cincuenta kilos de dinamita para hacerlas estallar a su paso.\n\nLos propios autores relataron el plan en el libro «Operación Ogro. Cómo y por qué ejecutamos a Carrero Blanco», publicado en Hendaya al año siguiente. En realidad lo escribió Eva Forest, que ayudó al comando a preparar el atentado y a escapar y que lo llenó de pistas falsas para protegerlos, como que habían huido por Portugal; el nombre del supuesto autor del libro era inventado."
+      }
+     ]
+    },
+    {
+     "titulo": "El atentado del 20 de diciembre de 1973",
+     "cuando": "20 de diciembre de 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mañana del jueves 20 de diciembre de 1973 Carrero Blanco asistió a misa, como cada día, en la iglesia de San Francisco de Borja. Cuando su Dodge 3700 GT, de casi 1800 kilos, circulaba por la calle Claudio Coello, hacia las 09:27, los terroristas activaron las cargas a su paso. La explosión lo mató en el acto, abrió un gran cráter en el asfalto y lanzó el coche por los aires hasta la azotea de la Casa Profesa, de los jesuitas; fueron unos jesuitas quienes comunicaron a la policía que el coche estaba en la terraza. Kiskur dio la señal a Argala, que, subido a una escalera y camuflado con un mono de electricista, detonó las cargas; después huyó con Larreategi. A las once de la noche ETA asumió la autoría en un comunicado difundido por Radio París y lo llamó «justa respuesta revolucionaria» a la muerte de nueve de sus miembros. Según ETA, el atentado buscaba también ahondar las divisiones entre los «aperturistas» y los «puristas» del régimen, y uno de los etarras describió después a Carrero como «una pieza fundamental» e «insustituible» del franquismo puro."
+      }
+     ]
+    },
+    {
+     "titulo": "Reacción del régimen y de la sociedad",
+     "cuando": "diciembre de 1973 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El asesinato causó un hondo impacto: fue el mayor ataque contra el régimen franquista desde el final de la Guerra Civil en 1939. Los sectores más inmovilistas, el «búnker», salieron reforzados y lograron que Franco nombrara sucesor de Carrero a un miembro de la línea dura, Carlos Arias Navarro. ETA dio un salto cualitativo y se convirtió en uno de los principales actores de la oposición antifranquista. Franco tenía gripe y fiebre cuando su médico, Vicente Gil, le comunicó la muerte; respondió: «Estas cosas ocurren». Al día siguiente dijo a su ayudante que le habían cortado «el último hilo que unía al mundo». El Gobierno tardó en reconocer que era un atentado: el primer comunicado habló de una explosión de causas desconocidas y no fue hasta la tarde cuando la Dirección General de Prensa admitió el «criminal atentado». Muchos opositores descorcharon champán, aunque temían represalias de los grupos ultras."
+      }
+     ]
+    },
+    {
+     "titulo": "Las lecturas sobre el atentado",
+     "cuando": "1973 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La agencia oficial soviética Tass difundió ocho años más tarde que el atentado contó con el beneplácito o la colaboración, directa o indirecta, de Estados Unidos, porque Carrero se negaba a cumplir las órdenes de Washington. El historiador británico Charles Powell, tras examinar la documentación estadounidense desclasificada, afirma rotundamente que «no existe prueba alguna» de esa acusación. Además, un resumen diario de la CIA al presidente de EE. UU. del día siguiente al atentado admitía desconocer la causa de la muerte y la vinculaba con una posible fuga de gas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Carrero Blanco era el enlace con la CIA y con Gladio y el obstáculo entre Franco y Juan Carlos, por lo que su muerte no parece casual. Otra lectura lo sitúa en el Opus Dei y afirma que no se opuso a que la inteligencia de Estados Unidos interviniera en la creación de los servicios españoles.\n\nHay quien recuerda que el coche acabó en el patio de los jesuitas y lo presenta como indicio contra ellos."
+      }
+     ]
+    },
+    {
+     "titulo": "Archivo, amnistía y memoria",
+     "cuando": "1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque las autoridades iniciaron una investigación, el caso quedó archivado al comienzo de la transición a la democracia y los autores del atentado no llegaron a ser juzgados por estos hechos: tras la muerte de Franco se beneficiaron de la amnistía concedida en 1977."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La autoría de ETA y la mecánica del atentado constan. Que hubiera ayuda o conocimiento previo de terceros no está probado: el historiador Charles Powell niega que exista prueba de la acusación de complicidad estadounidense. Que Carrero fuera el obstáculo entre Franco y Juan Carlos o que su muerte no fuera casual es una tesis minoritaria. Que el coche cayera en la azotea de los jesuitas es un hecho, pero por sí solo no demuestra implicación de la Compañía de Jesús."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -10502,7 +10632,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Asesinato de John F. Kennedy",
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_John_F._Kennedy",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Archivos Nacionales: informe del comité de la Cámara (HSCA)",
@@ -10517,50 +10647,83 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Asesinato de John F. Kennedy",
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_John_F._Kennedy",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "El asesinato de John F. Kennedy, presidente número 35 de Estados Unidos, ocurrió el viernes 22 de noviembre de 1963 a las 12:30 (hora del centro, 18:30 UTC) en la plaza Dealey de Dallas, Texas. Kennedy fue herido de muerte por disparos mientras iba en el coche presidencial, y murió en el hospital Parkland a las 13:00.\n\nFue el cuarto presidente estadounidense asesinado en el cargo, después de Lincoln, Garfield y McKinley, y el octavo y último que murió en el cargo. Tres investigaciones oficiales concluyeron que el autor fue Lee Harvey Oswald, empleado del almacén de libros escolares; una dijo que actuó solo y otra sugirió que hubo al menos otra persona."
+     "titulo": "El magnicidio en Dealey Plaza",
+     "cuando": "22 de noviembre de 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John F. Kennedy, presidente número 35 de Estados Unidos, fue abatido a tiros el viernes 22 de noviembre de 1963 en la plaza Dealey de Dallas (Texas), hacia las 12:30 hora estándar del centro (18:30 UTC), mientras recorría la ciudad en un Lincoln Continental descapotable. Fue el cuarto presidente de EE. UU. asesinado en el cargo, después de Lincoln, Garfield y McKinley, y el octavo y último en morir en el cargo.\n\nEl Air Force One aterrizó en el aeropuerto Dallas Love a las 11:40. En el coche iban el gobernador de Texas, John Connally, y su esposa delante, y Kennedy y su esposa detrás. La comitiva entró en la plaza con seis minutos de retraso y, al girar de la calle Houston a la calle Elm, redujo la velocidad frente al edificio del Almacén de Libros Escolares de Texas. La Comisión Warren concluyó que hubo tres disparos: el primero no dio en el coche y probablemente rebotó en la acera, el segundo entró por la espalda de Kennedy y salió por su garganta, y el tercero, 4,8 segundos después del primero, le alcanzó la cabeza. El arma habría sido un fusil de cerrojo Carcano M91/38 italiano con mira telescópica. Abraham Zapruder filmó la escena y su película fue parte del material de prueba de la Comisión Warren."
+      }
+     ]
     },
     {
-     "titulo": "El recorrido y los disparos",
-     "nivel": "hecho",
-     "texto": "El Air Force One aterrizó en Dallas a las 11:40 y la comitiva subió a un Lincoln Continental descapotable, el SS-100-X. A las 12:30 el coche entró en la plaza Dealey, con seis minutos de retraso, y al girar de la calle Houston a Elm redujo la velocidad frente al almacén de libros escolares.\n\nLa Comisión Warren concluyó que se hicieron tres disparos: el primero no dio en el coche, el segundo entró por la espalda de Kennedy y salió por su garganta, hiriendo también al gobernador Connally, y el tercero, 4,8 segundos después del primero, le destrozó la cabeza. El arma, según la investigación, fue un fusil de cerrojo Carcano M91/38 italiano con mira telescópica. Abraham Zapruder filmó el momento y su película fue prueba en la investigación."
+     "titulo": "Heridos, muerte y funeral",
+     "cuando": "22 – 25 de noviembre de 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gobernador Connally resultó herido grave y sobrevivió; se cree que su esposa le ayudó al recostarlo, lo que evitó en mayor medida el neumotórax. El espectador James Tague recibió una herida leve en la cara por un rebote, a 82 metros del lugar. En el hospital Parkland los médicos intentaron reanimar a Kennedy y le practicaron una traqueotomía, pero tenía una evisceración de masa encefálica y se le declaró muerto a las 13:00.\n\nLa autopsia se realizó en el Hospital Naval de Bethesda, con tres médicos de la Armada y treinta oficiales militares como testigos. Varias fotos y radiografías de la autopsia desaparecieron de los informes oficiales. El cuerpo estuvo expuesto en la Casa Blanca y después en el Capitolio, donde lo visitaron cientos de miles de personas. El funeral fue el 25 de noviembre en la catedral de San Mateo y el entierro en el cementerio de Arlington; asistieron representantes de 90 países, incluida la Unión Soviética."
+      }
+     ]
     },
     {
-     "titulo": "Los heridos y la muerte",
-     "nivel": "hecho",
-     "texto": "El gobernador de Texas, John Connally, fue herido grave y sobrevivió; su esposa lo recostó y eso, al parecer, le salvó de un neumotórax mayor. El espectador James Tague, a 82 metros, recibió una herida leve en la cara por un rebote. Kennedy fue llevado al hospital Parkland, donde los doctores le practicaron una traqueotomía por la herida del cuello sin poder reanimarlo: tenía una evisceración de masa encefálica.\n\nLa autopsia se hizo en el Hospital Naval de Bethesda, con tres médicos de la Armada y treinta oficiales como testigos. Varias fotos y radiografías desaparecieron de los informes oficiales. El funeral fue el 25 de noviembre: el féretro estuvo expuesto en la Casa Blanca y en el Capitolio, y asistieron representantes de 90 países, incluida la Unión Soviética. Fue enterrado en Arlington."
-    },
-    {
-     "titulo": "Oswald y Ruby",
-     "nivel": "hecho",
-     "texto": "Lee Harvey Oswald fue detenido ochenta minutos después del asesinato del policía J.D. Tippit, y esa tarde fue acusado de las dos muertes. Siempre negó haber disparado al presidente. Nunca fue juzgado: dos días después, cuando lo trasladaban, el gánster de Dallas Jack Ruby le disparó y lo mató.\n\nRuby tenía conexiones con la mafia y con políticos, según la Comisión Warren. Su muerte cerró la posibilidad de un juicio con contradicción y dejó el caso abierto a la especulación."
+     "titulo": "Oswald, Ruby y la noche de Dallas",
+     "cuando": "22 – 24 de noviembre de 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lee Harvey Oswald fue detenido ochenta minutos después del asesinato del policía de Dallas J. D. Tippit y acusado esa misma tarde de las dos muertes. Negó siempre haber disparado contra el presidente. Nunca fue juzgado: dos días después, mientras lo trasladaban custodiado por la policía, el gánster de Dallas Jack Ruby le disparó y lo mató. Ruby, dueño de salas de baile, era conocido por las autoridades desde 1947; según la Comisión Warren, tenía conexiones con la mafia y con políticos. Su crimen eliminó la posibilidad de un juicio con contradicción. La policía de Dallas recogió las pruebas en la escena y a las 22:30 del mismo día envió todo el material al cuartel general del FBI."
+      }
+     ]
     },
     {
      "titulo": "Las investigaciones oficiales",
-     "nivel": "hecho",
-     "texto": "La policía de Dallas recogió las pruebas y, a las 22:30 del mismo día, envió el material al FBI. El FBI entregó su informe el 9 de diciembre de 1963, solo diecisiete días después: tres disparos, el primero a Kennedy, el segundo a Connally y el tercero a la cabeza, todos de Oswald.\n\nLa Comisión Warren se creó el 29 de noviembre de 1963 y publicó su informe en septiembre de 1964, tras diez meses: no encontró pruebas persuasivas de conspiración interna o exterior y concluyó que Oswald actuó solo. En 1976 se creó el Comité Selecto de la Cámara sobre Asesinatos (HSCA), que en 1979 concluyó que Kennedy fue «probablemente» asesinado como resultado de una conspiración, que hubo cuatro disparos y que un segundo tirador disparó desde el montículo de hierba y falló. El comité criticó con dureza al FBI, la CIA y la propia Comisión Warren, y al Servicio Secreto por su protección."
+     "cuando": "diciembre de 1963 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El FBI completó la primera investigación: entregó su informe el 9 de diciembre de 1963, diecisiete días después, y concluyó que Oswald hizo los tres disparos. La Comisión Warren la creó el presidente Lyndon B. Johnson el 29 de noviembre de 1963 y la presidió el jefe de la Corte Suprema, Earl Warren. Su informe final se publicó en septiembre de 1964, diez meses después, y concluyó que no había pruebas persuasivas de una conspiración interna o exterior y que Oswald actuó solo.\n\nEl Comité Selecto de la Cámara de Representantes sobre Asesinatos (HSCA), creado en 1976, emitió su informe en 1979. Concluyó que Kennedy fue probablemente asesinado como resultado de una conspiración, que se hicieron cuatro disparos y que un segundo tirador disparó desde el montículo de hierba y falló. Criticó con dureza al FBI, la CIA, la Comisión Warren y el Servicio Secreto por su actuación. En 1998 la Junta de Revisión de Registros de Asesinatos (ARRB) seguía trabajando en la desclasificación por entregas."
+      }
+     ]
     },
     {
-     "titulo": "Las teorías",
-     "nivel": "hecho",
-     "texto": "El asesinato sigue siendo objeto de especulación y de teorías conspirativas. Se ha estudiado repetidamente la posibilidad de que Oswald fuera un agente de la CIA, a partir de las revelaciones de Victor Marchetti. En 1967 el fiscal de Nueva Orleans Jim Garrison abrió su propia investigación, que Oliver Stone llevó al cine en 1991.\n\nEn 1994 James Files se autoinculpó de haber disparado desde el montículo de hierba. E. Howard Hunt, miembro de la CIA, habría confesado en su lecho de muerte, según su hijo, que Lyndon B. Johnson fue el autor intelectual; la viuda y otros hijos lo desmintieron y sugirieron que se manipuló su lucidez para obtener dinero, y el material fue considerado no concluyente por el Los Angeles Times."
+     "titulo": "Sospechas, dinero y poder",
+     "cuando": "1967 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El asesinato sigue siendo objeto de especulación y de teorías conspirativas. Se ha estudiado repetidamente la posibilidad de que Oswald fuera un agente de la CIA, a partir de las revelaciones de Victor Marchetti. En 1967 el fiscal de Nueva Orleans Jim Garrison abrió su propia investigación, que Oliver Stone llevó al cine en 1991. En 1994 James Files se autoinculpó de haber disparado desde el montículo de hierba. E. Howard Hunt, miembro de la CIA, habría confesado en su lecho de muerte, según su hijo, que Lyndon B. Johnson fue el instigador intelectual; la viuda y otros hijos lo desmintieron, sugirieron que se manipuló la lucidez del enfermo para obtener dinero y el material fue considerado no concluyente por el Los Angeles Times."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el petrolero H. L. Hunt figuró entre quienes estuvieron detrás del asesinato, y que el petróleo y las armas son las industrias que han mandado en la política estadounidense, de Standard Oil a Halliburton.\n\nSe afirma también que Kennedy alcanzó la presidencia gracias a mafiosos como Santo Trafficante y que luego los traicionó, y que por eso la mafia, Cohn y Hoover odiaban a los Kennedy. En la misma línea, se sostiene que Hoover imitó a los Minutemen de Nueva Orleans, grupo creado por Guy Banister —presentado como principal acusado en el juicio de Garrison—, para limpiar las calles de izquierdistas y homosexuales."
+      }
+     ]
     },
     {
-     "titulo": "La «maldición de Tecumseh»",
-     "nivel": "hecho",
-     "texto": "Los presidentes elegidos en años terminados en cero murieron en el cargo con una coincidencia llamativa: Harrison (1840), Lincoln (1860), Garfield (1880), McKinley (1900), Harding (1920), Roosevelt (1940) y Kennedy (1960). La serie se rompió con Reagan, elegido en 1980, que sobrevivió a un disparo en 1981.\n\nDespués de Kennedy se han creado muchas comparaciones falsas con el asesinato de Lincoln. El asesinato fue uno de los cuatro magnicidios que marcaron los años sesenta en Estados Unidos, junto a los de Malcolm X (1965), Martin Luther King (abril de 1968) y Robert F. Kennedy (junio de 1968)."
+     "titulo": "Lecturas rituales y simbólicas",
+     "cuando": "1963 – 1994 (interpretaciones posteriores)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria presenta el magnicidio como un «ritual de inmolación del rey»: las grandes familias no aprietan el gatillo, usan mafias, pero la orden viene de arriba. La misma lectura afirma que Kennedy, Clinton, Fitzgerald y Romney descienden de la nobleza europea.\n\nHay quien lo describe como la mayor operación mágica anterior al 11S y, apoyándose en un autor citado, como un rito antiguo de matar al rey que remite a Creta, Egipto y Osiris. Se sostiene que Kennedy, primer presidente católico y de un linaje preparado para el sacrificio, murió como Cristo, y que Camelot, el Grial y el rey pescador simbolizan el trauma.\n\nOtra lectura subraya que Dealey Plaza queda a unas diez millas del paralelo 33 y lo asocia a la prueba Trinity, y afirma que Dallas tuvo el primer templo masónico de EE. UU. Hay quien recuerda que la calle del magnicidio se llamó «Bloody Elm Street» en la época de los vaqueros y ve en la muerte un rito masónico vinculado a Hiram Abif."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto, y es el centro del caso, si Oswald actuó solo. La Comisión Warren dijo que sí; el HSCA dijo que probablemente hubo conspiración y un segundo tirador. Las pruebas físicas —el número de disparos, la trayectoria de la «bala mágica», las fotos y radiografías desaparecidas— siguen discutiéndose, y la documentación se ha desclasificado por entregas: la ARRB trabajaba en 1998.\n\nPara seguir el dinero y el poder harían falta los papeles de la CIA y del FBI sobre Oswald, sus viajes y su financiación, y los del entorno de Ruby, que esta ficha resume de segunda mano. Tampoco se ha leído el informe completo de la Comisión Warren ni el del HSCA."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto, y es el centro del caso, si Oswald actuó solo. La Comisión Warren dijo que sí; el HSCA dijo que probablemente hubo conspiración y un segundo tirador. Las pruebas físicas —el número de disparos, la trayectoria de la llamada bala mágica, las fotos y radiografías desaparecidas— siguen discutiéndose. Para seguir el dinero y el poder harían falta los papeles de la CIA y del FBI sobre Oswald, sus viajes y su financiación, y los del entorno de Ruby; no se han consultado aquí los informes completos de la Comisión Warren ni del HSCA."
+      }
+     ]
     }
    ],
    "conexiones": [
@@ -20725,12 +20888,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Jean-Christophe, Prince Napoléon",
       "url": "https://en.wikipedia.org/wiki/Jean-Christophe,_Prince_Napol%C3%A9on",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The Imperial Family – Maison Napoléon Bonaparte",
       "url": "https://www.maison-napoleon-bonaparte.fr/?p=1646",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Marie Louise, Duchess of Parma",
+      "url": "https://en.wikipedia.org/wiki/Marie_Louise,_Duchess_of_Parma",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -20748,24 +20916,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Jean-Christophe es jefe, disputado, de la Casa Imperial de Francia desde la muerte de su abuelo en 1997, y descendiente por su madre de los Borbón-Dos Sicilias."
+     "titulo": "Los novios: dos casas y una jefatura disputada",
+     "cuando": "1986 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jean-Christophe Louis Ferdinand Albéric Napoléon Bonaparte, príncipe Napoleón, nació el 11 de julio de 1986 en Saint-Raphaël (Var). Es hijo de Charles (Carlos María) Bonaparte y de su primera esposa, Beatrice de Borbón-Dos Sicilias. Su abuelo Louis murió en 1997 y dispuso en su testamento que su nieto, de once años, le sucediera al frente de la Casa Imperial de Francia en lugar de su padre, Charles, que había abrazado ideas republicanas; la jefatura sigue disputada entre padre e hijo. Jean-Christophe se graduó en HEC París en 2011, obtuvo un MBA en Harvard en 2017, trabajó en Morgan Stanley, en Advent International y en Blackstone (2017-2022), y en abril de 2022 fundó Leon Capital."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Olympia von und zu Arco-Zinneberg, condesa, nació en Múnich en 1988. Es hija del conde Riprand von Arco-Zinneberg, bisnieto del rey Luis III de Baviera, y de la archiduquesa María Beatriz de Austria-Este, hija del archiduque Roberto y de Margarita de Saboya-Aosta. Pertenece por nacimiento a la antigua casa de Arco y es bisnieta del emperador Carlos I de Austria. La Wikipedia en inglés confirma que es bisnieta de Carlos I y miembro de la casa de Arco; el resto de su filiación figura en la versión oficial de la ficha."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Se casó con la condesa Olympia von und zu Arco-Zinneberg por lo civil en Neuilly-sur-Seine el 17 de octubre de 2019 y por la Iglesia el 19, oficiando el obispo Antoine de Romanet. Ella pertenece a la antigua casa de Arco y es bisnieta de Carlos I de Austria; según la versión oficial se unían Habsburgo y Bonaparte por primera vez en más de dos siglos."
+     "titulo": "La boda civil y religiosa",
+     "cuando": "17 y 19 de octubre de 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 17 de octubre de 2019 Jean-Christophe y Olympia contrajeron matrimonio civil en Neuilly-sur-Seine. El 19 de octubre de 2019 celebraron el matrimonio religioso en la catedral de San Luis de los Inválidos de París, oficiado por Antoine de Romanet, obispo de las Fuerzas Armadas francesas. El baile de la boda tuvo lugar en el palacio de Fontainebleau. La Wikipedia en inglés recoge estos datos en el artículo dedicado a Jean-Christophe, adonde redirige la búsqueda por Olympia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Olimpia es de linaje real bávaro y descendiente lejana de María Luisa, segunda esposa de Napoleón I."
+     "titulo": "Habsburgo y Bonaparte: una unión dinástica",
+     "cuando": "1810 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial de la ficha destaca que fue la primera boda entre Habsburgo y Bonaparte en más de dos siglos. El precedente más conocido es el de Napoleón I y María Luisa de Austria, que se casaron por poderes el 11 de marzo de 1810 y en persona el 2 de abril de ese año, en una alianza entre el emperador francés y la casa de Habsburgo. Napoleón había abdicado el 6 de abril de 1814 y murió en 1821."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La unión de 2019 enlaza a la casa Bonaparte, que reclama un trono francés desaparecido, con la aristocracia bávara y la casa de Habsburgo. Jean-Christophe representa el patrimonio de su dinastía en actos públicos en Francia y Europa, y Olympia es miembro de la casa de Arco y bisnieta del último emperador de Austria, Carlos I."
+      }
+     ]
+    },
+    {
+     "titulo": "María Luisa y el parentesco discutido",
+     "cuando": "1810 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "María Luisa nació el 12 de diciembre de 1791, fue emperatriz de los franceses y duquesa de Parma desde 1814, y murió en 1847. Fue la segunda esposa de Napoleón, desde el 2 de abril de 1810 hasta la abdicación de este en 1814. Dio a luz a un hijo, Napoleón Francisco José Carlos, rey de Roma, el 20 de marzo de 1811. Viuda desde 1821, se casó dos veces morganáticamente: en 1821 con el conde Adam Albert von Neipperg, con quien tuvo tres hijos (Albertina, Guillermo Alberto y Matilde), y en 1834 con su chambelán el conde Charles-René de Bombelles."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura presenta a Olimpia como de linaje real bávaro y descendiente lejana de María Luisa, la segunda esposa de Napoleón I."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ficha recoge que una fuente citada la describe como sobrina lejana, no descendiente, de María Luisa, y lo da por no confirmado."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "2022 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pareja tiene dos hijos: Luis Carlos Riprando Víctor Jerónimo María Napoleón, nacido el 7 de diciembre de 2022 en París, y Fernando, nacido el 3 de agosto de 2026 en París."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La boda y sus ascendencias austríaca y, según la versión oficial, bávara constan. El parentesco con María Luisa sigue sin confirmar; una fuente citada en la ficha la hace sobrina lejana, no descendiente."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La boda y las ascendencias austríaca y bávara constan en la versión oficial y en Wikipedia. El parentesco con María Luisa sigue sin confirmar: una fuente citada en la ficha la hace sobrina lejana, no descendiente. Tampoco se ha establecido si la boda supuso algún acercamiento político o dinástico entre las dos casas, ni qué pasará con la jefatura disputada de la Casa Imperial de Francia."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -25650,17 +25873,18 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: House of Hesse",
-      "url": "https://en.wikipedia.org/wiki/House_of_Hesse"
+      "url": "https://en.wikipedia.org/wiki/House_of_Hesse",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Hessian (soldier)",
       "url": "https://en.wikipedia.org/wiki/Hessian_(soldier)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Mayer Amschel Rothschild",
       "url": "https://en.wikipedia.org/wiki/Mayer_Amschel_Rothschild",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -25681,29 +25905,69 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Desde finales del XVI la casa se dividió en ramas, sobre todo Hesse-Kassel y Hesse-Darmstadt. Varios estados alemanes pobres vivían de alquilar tropas, y Hesse-Kassel, el más militarizado de Europa, fue su principal proveedor."
+     "titulo": "Una casa dividida en ramas",
+     "cuando": "1241 – siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La casa de Hesse procede de la casa de Reginar y Brabante. Sus orígenes se remontan a 1241, cuando Sofía de Turingia, heredera de Hesse, se casó con Enrique II, duque de Brabante, y transmitió el territorio a su hijo Enrique.\n\nDesde finales del siglo XVI la casa se dividió en varias ramas: a la muerte de Felipe I de Hesse en 1567 el territorio pasó a sus cuatro hijos, y de ahí salieron Hesse-Kassel, Hesse-Marburg, Hesse-Rheinfels y Hesse-Darmstadt. Las dos más importantes fueron Hesse-Kassel y Hesse-Darmstadt. En 1803 el landgrave de Hesse-Kassel fue elevado a elector, y en 1806 el landgrave de Hesse-Darmstadt a gran duque; el gran ducado se convirtió en 1871 en parte del Imperio alemán."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "De una línea morganática de Hesse-Darmstadt salieron los Battenberg, descendientes por vía masculina de la casa de Hesse: proceden del matrimonio del príncipe Alejandro de Hesse con la condesa Julia von Hauke. Los Battenberg establecidos en Gran Bretaña cambiaron su nombre por el de Mountbatten en 1917, después de la Primera Guerra Mundial, a instancias del rey Jorge V, que sustituyó sus títulos alemanes por títulos británicos. La rama que siguió en Alemania conservó Battenberg."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Sus soldados se alquilaron a Suecia, a Gran Bretaña y a otros ejércitos; en la guerra de independencia de EE. UU. combatieron entre 30.000 y 37.000 «hessianos», cerca de una cuarta parte de las tropas británicas, aunque no todos eran de Hesse. En la Guerra de Sucesión Austriaca, Gran Bretaña y Baviera emplearon hessianos unos contra otros. Hesse-Kassel pasó a electorado en 1803 y Prusia lo anexionó en 1866. Los Battenberg, rama morganática de Hesse-Darmstadt, adoptaron en 1917 en Gran Bretaña el nombre Mountbatten."
+     "titulo": "Los hessianos: alquilar tropas",
+     "cuando": "1706 – 1784",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la Europa del siglo XVIII muchos estados alemanes pobres vivían de alquilar sus tropas. Hesse-Kassel, el estado más militarizado de Europa, fue el principal proveedor: todos los varones se inscribían a los siete años y desde los dieciséis hasta los treinta debían presentarse cada año para un posible reclutamiento. Hesse-Kassel solo empleaba nativos.\n\nSus soldados se alquilaron a otros ejércitos. Entre 1706 y 1707 sirvieron 10.000 hessianos en el ejército de Eugenio de Saboya; en 1714 se alquilaron 6.000 a Suecia para su guerra con Rusia y en 1715 otros 12.000 a Jorge I de Gran Bretaña; en 1744, en plena guerra de Sucesión Austriaca, 6.000 luchaban con el ejército británico en Flandes y otros 6.000 en el bávaro. En la guerra de independencia de Estados Unidos combatieron entre 30.000 y 37.000 «hessianos», cerca de una cuarta parte de las fuerzas británicas, aunque el nombre englobaba a todos los alemanes del bando británico y el 65 % procedía de Hesse-Kassel y Hesse-Hanau. Eran auxiliares contratados por su propio gobierno, que los cedía a un tercero, no mercenarios a título individual; luchaban en unidades enteras, con sus banderas y oficiales.\n\nEl alquiler era una fuente de ingresos central: los ingresos por rentar el ejército a los británicos equivalían a unos trece años de impuestos, y el landgrave Federico II pudo bajar los impuestos un tercio entre los años 1760 y 1784."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que los soldados de la casa lucharon en los dos bandos de muchas guerras y que los Rothschild financiaban a la vez a ambos lados. Otra afirma que la casa «creó» a los Rothschild como banqueros."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Mayer Amschel Rothschild, cuyo padre ya proveía de monedas al príncipe, obtuvo en 1769 el título de factor de la corte, se convirtió en banquero del futuro Guillermo IX y gestionó los pagos británicos por el alquiler de los mercenarios."
+     "titulo": "Seguir el dinero: la corte y los Rothschild",
+     "cuando": "1743 – 1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mayer Amschel Rothschild nació en 1743 o 1744 en el gueto judío de Fráncfort, hijo de Amschel Moses Rothschild, un comerciante que ya proveía personalmente de monedas al príncipe de Hesse. Huérfano pronto, se formó entre 1757 y 1763 como aprendiz de banca en Hannover. Se hizo comerciante de monedas raras y ganó el patronazgo del príncipe heredero Guillermo de Hesse, lo que le valió en 1769 el título de «factor de la corte».\n\nAmplió el negocio a los servicios bancarios para Guillermo, que en 1785 fue landgrave de Hesse-Kassel como Guillermo IX. Tras la Revolución Francesa gestionó los pagos que Gran Bretaña hacía por el alquiler de los mercenarios hessianos, y a comienzos del siglo XIX era su banquero internacional principal. En 1806, con la invasión napoleónica, Guillermo marchó al exilio y Rothschild siguió como su banquero, invirtiendo fondos en Londres. Murió en Fráncfort en 1812 y fue ennoblecido a título póstumo en 1817."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la casa de Hesse está por encima de la casa de Windsor porque habría creado el apellido Mountbatten, que los Windsor llevarían por línea masculina."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la casa está por encima de los Windsor, creó el apellido Mountbatten que estos llevan por línea masculina, «creó» a los Rothschild y sus mercenarios luchaban en los dos bandos, con los Rothschild financiando a ambos."
+     "titulo": "Qué vino después",
+     "cuando": "1803 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hesse-Kassel fue anexionada por Prusia en 1866; Hesse-Darmstadt se convirtió en el Estado Popular de Hesse cuando la monarquía fue abolida en 1918. La línea masculina de Hesse-Darmstadt se extinguió en 1968 y la de Hesse-Philippsthal en 1925, mientras los herederos varones de Hesse-Kassel y de Hesse-Philippsthal-Barchfeld siguen existiendo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Gran Bretaña, la casa real siguió siendo Windsor y Mountbatten no es su línea masculina: el príncipe Felipe procedía por línea paterna de la casa de Glücksburg y tomó en 1947 el apellido Mountbatten de su familia materna."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El alquiler de tropas, que en una guerra estuvieron en los dos bandos, y el vínculo con Rothschild constan. Según la versión oficial, la casa real sigue siendo Windsor y Mountbatten no es su línea masculina. En lo buscado no aparece que los Rothschild financiaran a las dos partes."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El alquiler de tropas y el vínculo de Rothschild con la corte de Hesse-Kassel constan. En cambio, en lo leído hoy no aparece que los Rothschild financiaran a la vez a los dos bandos de una guerra, ni que la casa de Hesse esté por encima de la casa de Windsor. Que Mountbatten sea el apellido de algunos Windsor no lo convierte en su línea masculina."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -28504,7 +28768,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Massimo family",
       "url": "https://en.wikipedia.org/wiki/Massimo_family",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Palazzo Massimo alle Colonne",
@@ -28530,29 +28794,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Según una obra de Onofrio Panvinio de 1556, la familia descendería de la antigua gens Fabia y de Fabio Máximo. Preguntado por Napoleón, un príncipe Massimo respondió que no podía probarlo, que era un rumor de familia de doce siglos."
+     "titulo": "Orígenes legendarios",
+     "cuando": "1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La casa Massimo es una de las grandes familias aristocráticas de Roma, miembro de la nobleza papal desde el siglo XVI y elevada al rango principesco en 1826. Según el historiador agustino Onofrio Panvinio, en su obra «De gente Maxima» de 1556, la familia descendía por línea masculina de la rama «Maximi o Massimi» de la antigua gens Fabia de la Roma republicana y de Quinto Fabio Máximo Verrucoso, llamado Cunctator.\n\nCuando Napoleón le preguntó si la familia descendía de Fabio Máximo, el príncipe Massimo respondió que no podía probarlo y que era un ruido que corría por su familia desde hacía mil doscientos años. A la familia se le atribuyen además dos papas santos: Anastasio I (399–401) y Pascual I (817–824). La atribución de ambos papas a los Massimo y el descenso de la familia de antiguos senadores romanos se consideran en general legendarios, aunque las tradiciones genealógicas sostienen que Pascual I fue descendiente directo de los Massimi y enlazan con el cardenal Camillo Massimi (1620–1677)."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La historia mejor documentada arranca hacia 950, con un Leo de Maximis en 1012; la genealogía sostenida empieza con un comerciante del arte de la lana en 1347. Su hijo y nieto tuvieron tienda de especias, banca y cargos municipales en Roma. Fueron barones de Pisterzo, marqueses de Roccasecca y señores de Arsoli desde 1574. En 1895 emparentaron con los Brancaccio y con una infanta de la rama carlista."
+     "titulo": "Lana, especias y banca",
+     "cuando": "hacia 950 – 1544",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La historia mejor documentada de la familia arranca con un Massimo que vivía hacia el año 950, identificado como Leo de Maximis en 1012. La genealogía que la familia sostiene empieza con Cecco di Lello de Maximo, comerciante del Arte della Lana en 1347, cuyos negocios iniciaron la prosperidad del linaje.\n\nSu hijo Lello, muerto en 1420, tuvo una tienda de especias en el rione de San Eustaquio y fue conservador de Roma en 1415. El hijo de Lello, Massimo, se dedicó a la banca y fue conservador jefe de Roma, cargo que desempeñaron después varios miembros de la familia. Luca Massimo obtuvo en 1544 el título de barón de Pisterzo, y Fabrizio Camillo Massimo, de la rama de Arsoli, fue hecho marqués de Roccasecca en 1686."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La fortuna familiar empezó en el comercio de la lana y siguió en la banca."
+     "titulo": "Mecenas y el palacio",
+     "cuando": "1467 – 1633",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Massimo fueron grandes mecenas. Los hermanos Pietro y Francesco Massimo protegieron a los impresores alemanes Arnold Pannartz y Konrad Sweynheim, llegados a Roma en 1467, y en el palacio Massimo se imprimieron los primeros libros de Italia. En el siglo XVII el cardenal Camillo II Massimo fue conocido como patrono de Velázquez y de Poussin.\n\nEl Palacio Massimo alle Colonne, de Roma, lo construyó el arquitecto sienés Baldassare Peruzzi por encargo de Pietro Massimo sobre las ruinas de un palacio anterior destruido en el saqueo de Roma de 1527. Su fachada curvada se alza sobre los cimientos de los graderíos del odeón del emperador Domiciano."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, son el linaje dominante de la nobleza negra, dieron dos papas, usan violencia y chantaje, son dueños de mafias y del Vaticano y tienen autoridad sobre los jesuitas y la Orden de Malta."
+     "titulo": "Príncipes de Arsoli y alianzas europeas",
+     "cuando": "1574 – 1989",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De los hijos de Angelo Massimo (1491–1550), primero señor de Intrafiumara en 1520, salieron dos ramas: la de Tiberio, cuyos descendientes fueron duques de Rignano y Calcata y se extinguió en 1907, y la de Fabrizio Massimo (1536–1633), que obtuvo el señorío de Arsoli en 1574.\n\nMassimiliano Camillo Massimi (1770–1840) fue hecho principe de Arsoli por el papa León XII en 1826, con el título para todos sus descendientes. Su nieto Carlo Camillo (1836–1921), tercer príncipe de Arsoli, fue además hecho príncipe romano en 1854. El hijo de este, Francesco Camillo, príncipe Massimo y de Arsoli (1865–1943), fue superintendente general de las postas pontificias, y su nieto Leone (1896–1979) recibió en 1904 el ducado de Anticoli-Corrado.\n\nAunque poderosa, la familia Massimo no fue soberana; aun así entroncó repetidas veces con casas reinantes europeas. En 1895 Francesco Massimo, cuarto príncipe de Arsoli, se casó con Eleonora Brancaccio, hija de Salvatore Brancaccio, príncipe de Triggiano, y su hermano Fabrizio se casó en 1897 con la princesa Beatriz de Borbón, hija del pretendiente carlista Carlos, duque de Madrid. El príncipe Carlo Massimo se casó en 1989 con Elisa Osorio de Moscoso, descendiente de la infanta Luisa Teresa de Borbón-Cádiz. La tradición de enlaces reales venía de lejos: Camillo Francesco Massimo se casó en 1765 con Barbara Savelli-Palombara, Massimiliano con la princesa Cristina de Sajonia en 1796 y Camillo Vittorio con María Gabriela de Saboya-Carignano en 1827."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que sostienen algunas lecturas",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria presenta a los Massimo como el linaje dominante de la «nobleza negra», encabezado de los linajes reales góticos y al frente de la agenda de un nuevo orden mundial encaminado a la «esclavitud total». Les atribuye haber dado dos papas a Roma, sin identificarlos.\n\nLa misma lectura describe a la familia como una organización que emplea la violencia, el terrorismo y el chantaje, dueña de docenas de mafias y supervisora de la cábala y del Club del Fuego Infernal. Sostiene que Fabrizio Massimo Brancaccio es propietario del Vaticano y de la mafia siciliana e italoamericana, con autoridad sobre los jesuitas y la Orden de Malta, y que el barrio romano de Brancaccio tomó el nombre de la familia. Lo llama «príncipe de Roma y pontifex Maximus» y traduce su nombre, por etimologías, como «el mayor constructor de sucursales».\n\nEsa versión añade que los Massimo están emparentados con los Wettin, de Sajonia-Coburgo-Gotha, y aliados con los Borghese por el matrimonio de Bárbara Massimo Brancaccio con Scipione Borghese."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "A la familia se le atribuyen dos papas santos, Anastasio I y Pascual I, atribución que el artículo en inglés da por legendaria en general. En los pasajes buscados no aparece nada sobre mafias, propiedad del Vaticano ni mando sobre los jesuitas o Malta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La procedencia de los Massimo de la gens Fabia y de dos papas santos se considera en general legendaria. En los artículos leídos hoy consta el entronque con los Brancaccio en 1895, pero no aparece nada sobre la propiedad del Vaticano, el mando de jesuitas o de la Orden de Malta, ni el control de mafias; tampoco consta un parentesco con los Wettin ni el matrimonio de una Bárbara Massimo Brancaccio con Scipione Borghese. Que el barrio de Brancaccio deba su nombre a la familia no se comprueba en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -30310,7 +30608,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Kabbalah Centre",
       "url": "https://en.wikipedia.org/wiki/Kabbalah_Centre",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "«The Kabbalah Centre», The Database of Religious History (Simon Dein, INFORM)",
@@ -30332,34 +30630,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "Se fundó en Estados Unidos en julio de 1965 como editorial, el National Institute for the Research in Kabbalah, por Philip Berg y el rabino Levi Krakovsky, probablemente para financiar la escuela cabalística de Brandwein en Jerusalén. Después Berg y su esposa Karen lo rehicieron en Nueva York."
+     "titulo": "Origen: una editorial en 1965",
+     "cuando": "1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El centro se fundó en Estados Unidos en 1965, al principio como una editorial llamada National Institute for the Research in Kabbalah (Instituto Nacional para la Investigación de la Cábala), por Philip Berg, nacido Feivel Gruberger, y el rabino Levi Isaac Krakovsky. Es probable que su maestro y tío de su primera esposa, Yehuda Tzvi Brandwein, animara a Berg a crear la editorial para ayudar a financiar la yeshivá Kol Yehuda de Jerusalén, de la que Brandwein era decano. Tras la muerte de Brandwein y de varios años en Israel, Philip Berg y su esposa Karen Berg restablecieron en Nueva York el centro independiente."
+      }
+     ]
     },
     {
-     "titulo": "Hoy",
-     "nivel": "hecho",
-     "texto": "Es una entidad sin ánimo de lucro en Los Ángeles con más de cincuenta sedes y fieles famosos como Madonna."
+     "titulo": "De Nueva York a Los Ángeles",
+     "cuando": "1965 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El centro de Los Ángeles se abrió en 1984. Tras la muerte de Philip Berg, Karen Berg y Michael Berg actuaron como directoras y maestras espirituales. Es una entidad sin ánimo de lucro registrada, con más de cincuenta sedes en el mundo, entre ellas las principales de Los Ángeles, Nueva York, Londres y Toronto. La presentación de la cábala que hace el centro fue desarrollada por Philip Berg con su esposa Karen."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Desde 2011 el fisco y el FBI lo investigaron por irregularidades financieras tras abandonarse un proyecto escolar en Malaui con millones de donantes sin justificar."
+     "titulo": "Qué enseña",
+     "cuando": "siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ofrece cursos sobre el Zóhar y las enseñanzas cabalísticas, en línea y a través de centros y grupos de estudio. Según sus planteamientos, contiene un suplemento de las religiones y no una alternativa: presenta el cristianismo, el judaísmo, el islam, el budismo y las enseñanzas de la nueva era como ramas de una sabiduría universal. Habla de la «Luz» como esencia de Dios, sostiene que los cinco sentidos solo captan el 1 % de la realidad y que el resto queda tras los «klippot», y mantiene una firme creencia en la astrología. Philip Berg escribió numerosos libros de astrología."
+      }
+     ]
     },
     {
-     "titulo": "Críticas",
-     "nivel": "hecho",
-     "texto": "Se le ha acusado de atraer a ricos y vulnerables prometiendo salud y riqueza, y llegó a afirmar que el agua que vendía ayudaba contra el cáncer, algo sin base médica."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés lista famosos miembros y llama «hechicería» con mensajes subliminales al cine y los videoclips de Hollywood."
+     "titulo": "Famosos, críticas e investigaciones",
+     "cuando": "2000 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Madonna estudia regularmente con un rabino personal del centro, no da conciertos los viernes por la noche, lleva el hilo rojo en la muñeca izquierda como protección contra el mal de ojo, ha introducido objetos rituales judíos como las filacterias en sus vídeos y diezma regularmente al centro. En 2006 se rumoreó que se iba por supuestas irregularidades financieras en las donaciones, rumor que resultó falso. Entre los famosos asociados al centro figuran Britney Spears, Diane Keaton, Roseanne Barr, Sandra Bernhard, Anthony Kiedis, Mick Jagger, Jerry Hall, Lucy Liu, Alex Rodríguez, Rosie O'Donnell, Naomi Campbell, Donna Karan, Elizabeth Taylor, Paris Hilton, Nicole Richie, Kyle Richards, Heather McComb y Lindsay Lohan.\n\nLas críticas acusan al centro de ser una rama oportunista de la fe cuyos líderes carismáticos tratan de atraer a ricos y vulnerables prometiendo salud, riqueza y felicidad. También se le atribuyó afirmar que el agua de manantial que vendía tenía efectos curativos contra el cáncer. En 2011 el fisco y el FBI lo investigaron por irregularidades financieras tras abandonar el proyecto escolar Raising Malawi con millones de dólares de donantes sin justificar. En 2012 una organización benéfica del centro aceptó una donación de 600 000 dólares de una mujer de 87 años que algunos decían que tenía demencia; en noviembre de 2013 dos antiguos donantes presentaron demandas por mal uso de sus donativos, y en noviembre de 2015 el centro fue condenado a pagar 42 500 dólares a una antigua alumna por negligencia en la supervisión del codirector Yehuda Berg, declarado responsable de daño emocional tras acusarle una miembro de acoso sexual y de presión para consumir drogas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el Centro Internacional de Cábala está en Los Ángeles, que tiene como miembros a Madonna, Demi Moore, Britney Spears, Ashton Kutcher, Rosie O'Donnell y Mick Jagger, y que el cine y los videoclips de Hollywood son «hechicería» con mensajes subliminales."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La segunda fuente (Dein, Database of Religious History) confirma la fundación en 1965 por Philip Berg, Karen Berg y Levi Isaac Krakovsky, la sede de Los Ángeles y las 50 sedes, y las críticas por explotación financiera y prácticas sectarias; no confirma el nombre «Centro Internacional de Cábala», la investigación del fisco y el FBI ni la afirmación sobre el agua contra el cáncer. Sigue sin constar el resultado final de la investigación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación en 1965 por Philip Berg, su sede en Los Ángeles y las más de cincuenta sedes constan en la fuente leída, igual que la investigación del fisco y del FBI desde 2011 por el proyecto de Malaui; no consta su resultado final. La versión en inglés se titula Kabbalah Centre International y no usa el nombre «Centro Internacional de Cábala». Demi Moore y Ashton Kutcher no aparecen en la lista de famosos asociados de la fuente. Que el cine y los videoclips sean «hechicería» es una tesis minoritaria, no un dato comprobado."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -31128,12 +31449,17 @@ window.CRONO = {
      {
       "titulo": "Psychic surgery (resumen enciclopédico, con FTC 1975 y ACS 1990)",
       "url": "https://en.wikipedia.org/wiki/Psychic_surgery",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "CIA Reading Room: informe sobre parapsicología en México (menciona a Pachita)",
       "url": "https://www.cia.gov/readingroom/print/1697755",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Jacobo Grinberg",
+      "url": "https://es.wikipedia.org/wiki/Jacobo_Grinberg",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -31152,6 +31478,57 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Qué es la cirugía psíquica",
+     "cuando": "mediados del siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La cirugía psíquica es un fraude médico en el que el practicante crea la ilusión de operar con las manos desnudas y usa juegos de manos, sangre falsa y partes de animales para convencer al paciente de que le han extraído lesiones y de que la incisión se ha curado sola. La técnica puede engañar al público, pero los magos de escena experimentados la detectan porque emplean los mismos trucos.\n\nNormalmente el practicante apoya las yemas de los dedos en la piel, aparenta que las manos se hunden sin dolor, muestra materia orgánica supuestamente extraída y acaba con la piel sin heridas. La falta de dolor se ha atribuido a una especie de hipnosis. Los relatos de este tipo aparecieron en comunidades espiritistas de Filipinas y Brasil a mediados del siglo XX: en Filipinas se empezó a conocer en los años cuarenta con Eleuterio Terte y su discípulo Tony Agpaoa, y en Brasil muchos practicantes estaban ligados al espiritismo kardecista."
+      }
+     ]
+    },
+    {
+     "titulo": "Pachita y el investigador que la siguió",
+     "cuando": "1946 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jacobo Grinberg Zylberbaum nació en Ciudad de México el 12 de diciembre de 1946. Neurofisiólogo y psicólogo, estudió en la UNAM, se formó en psicofisiología en el Instituto de Investigación Cerebral de Nueva York y fundó laboratorios de psicofisiología y en 1987 el Instituto Nacional para el Estudio de la Conciencia (INPEC), financiado por la UNAM y el Conacyt. Escribió más de cincuenta libros y artículos sobre la conciencia, el chamanismo y la telepatía, y su trabajo fue criticado por la comunidad científica. Desapareció el 8 de diciembre de 1994.\n\nSu teoría sintérgica propone que existe un continuo de energía del que el ser humano común solo percibe una parte, y que de ese proceso resulta lo que se entiende por «realidad». La teoría nació de su trabajo con Bárbara Guerrero, médium, curandera y sanadora mexicana conocida como Pachita, que practicaba cirugía psíquica. Grinberg escribió el libro «Pachita» para analizar las bases científicas de sus experiencias con ella, la incluyó en «Chamanes de México» y siguió sus procedimientos durante alrededor de un año. Concluyó que la capacidad de Pachita para sanar resultaba de la presencia de un campo neuronal que rodea el cerebro y de una red espacio-temporal."
+      }
+     ]
+    },
+    {
+     "titulo": "Las «curaciones imposibles»",
+     "cuando": "años 1970",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Grinberg presenció «curaciones imposibles» de Pachita, que operaba de una forma que, en condiciones normales, pondría en peligro la vida del paciente. Se reproduce un relato extenso suyo sobre un supuesto injerto de vejiga, en el que una vejiga se materializa y desaparece, y se explica por un campo neuronal de alta sintergia que permitiría al chamán influir en la creación de la realidad."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión oficial: un fraude",
+     "cuando": "1975 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1975 la Comisión Federal de Comercio de Estados Unidos (FTC) declaró que la «cirugía psíquica» es «un engaño total». El juez Daniel H. Hanscom, al conceder a la FTC una orden contra agencias de viajes que promocionaban circuitos de cirugía psíquica, la llamó «falsificación pura y sin paliativos». La FTC afirmó que el cuerpo no se abre, que no se practica ninguna operación y que no se extrae nada del cuerpo.\n\nEn 1990 la Sociedad Americana del Cáncer declaró que no había encontrado pruebas de que la cirugía psíquica produjera un beneficio objetivo en el tratamiento de ninguna enfermedad y desaconsejó acudir a ella. Los profesionales médicos y los escépticos la clasifican como juego de manos y atribuyen los resultados positivos al efecto placebo. También se advierte de que puede causar muertes evitables porque aleja al enfermo de la atención médica que le salvaría la vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay verificación independiente de las operaciones de Pachita. El relato del injerto de vejiga atribuido a Grinberg se reproduce en un libro, pero no se localizó en fuente abierta, de modo que la atribución queda como dudosa. En lo leído hoy no consta que Grinberg describiera el caso en una publicación suya accesible."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -32116,12 +32493,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Anton Rupert",
       "url": "https://en.wikipedia.org/wiki/Anton_Rupert",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Anton Rupert",
       "url": "https://es.wikipedia.org/wiki/Anton_Rupert",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): The 1001: A Nature Trust",
+      "url": "https://en.wikipedia.org/wiki/The_1001:_A_Nature_Trust",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -32139,24 +32521,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El WWF, fundado en 1961, necesitaba financiar su propia administración."
+     "titulo": "Antecedentes: el WWF y la falta de fondos",
+     "cuando": "1961 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El WWF, fundado en 1961, necesitaba dinero para su propia administración. Su cofundador Peter Scott esperaba que los ricos aportaran 25 millones de dólares, pero hasta 1968 las donaciones solo sumaron un millón de libras esterlinas, frente a un objetivo de gasto de 2,3 millones al año. El príncipe Bernardo de los Países Bajos escribió en el Anuario del WWF de 1968 que había que buscar nuevas fuentes de financiación. La organización obtenía más fácilmente donativos para proyectos concretos que fondos para cubrir sus gastos administrativos. En 1964 el banquero Samuel Schweizer ya había propuesto crear un fondo de capital y Max Nicholson había planteado un club exclusivo de grandes donantes."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El fondo «1001» se creó en 1970; según la versión oficial por iniciativa de Bernardo de Holanda y Anton Rupert, con 1001 donantes que aportaban 10.000 dólares. Rupert, empresario sudafricano del grupo Rembrandt, era cofundador del WWF y presidió su rama sudafricana."
+     "titulo": "La creación del fondo «1001»",
+     "cuando": "1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "The 1001: A Nature Trust, cuyos aportantes a veces son llamados Club de los 1001, se creó en 1970 por el entonces presidente del WWF, el príncipe Bernardo de los Países Bajos, con ayuda del empresario sudafricano Anton Rupert. Según el WWF, Bernardo lanzó una iniciativa para dar a la organización una base financiera sólida: se creó un fondo de 10 millones de dólares con ese nombre. Anton Rupert propuso encontrar a mil personas que aportaran 10.000 dólares cada una, y junto con Bernardo desarrolló en 1970 el concepto del club para cubrir los gastos generales del WWF. El capital se invirtió y los intereses permitieron pagar la administración, de modo que se podía asegurar a los donantes que el 100 % de lo donado a la secretaría internacional se gastaría en proyectos de conservación. El historiador Alexis Schwarzenbach lo describió como el «mayor legado» de Rupert."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en los años setenta Bernardo de Holanda y Anton Rupert crearon el Club de los 1001, con 10.000 dólares por miembro, para financiar el WWF."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en los años setenta Bernardo y Anton Rupert crearon el club, de 10.000 dólares por miembro, para financiar el WWF."
+     "titulo": "Cómo se reclutaron los 1.001",
+     "cuando": "1970 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 1970 Rupert presidió el nuevo comité de recaudación y, con Charles de Haes, ejecutivo de Rothmans, puso en marcha el plan de solicitar a mil donantes con invitaciones personalizadas del príncipe Bernardo. De Haes tuvo autoridad amplia durante dos años y siguió cobrando de Rupert. Rupert y De Haes presentaron el plan a Peter Scott y Fritz Vollmar en Slimbridge. Los diseñadores de Rothmans hicieron el logotipo del club, un globo con los números 1001 en oro, y Garrard fabricó los alfileres. En noviembre de 1970 la junta de la fundación del WWF aprobó el plan, que quedó plenamente implantado a finales de 1973: la membresía vitalicia se obtenía con un donativo único y los nombres se mantenían confidenciales. Los socios eran invitados a recepciones en el palacio de Bernardo, a reuniones internacionales y nacionales y a viajes especiales a proyectos del WWF, el primero un safari en África Oriental en 1974. Cada nuevo socio debía proporcionar direcciones de otros posibles donantes. En noviembre de 1973 se había llegado al millar de aportantes, sesenta de ellos alemanes; en los años noventa la contribución por socio se elevó a 25.000 dólares."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién estaba detrás del dinero",
+     "cuando": "1970 – 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Anton Rupert era un empresario sudafricano del grupo Rembrandt, del tabaco a los bienes de lujo (Rothmans, Richemont), y fue miembro fundador del WWF y presidente de su rama sudafricana. Estableció The 1001 en 1970 como fondo financiero de la organización. La membresía del club es confidencial y el WWF se niega a dar información sobre ella. La revista británica Private Eye publicó anónimamente datos de algunos miembros en 1980 y 1981, y una copia de la lista de socios de 1987 que poseía el historiador Stephen Ellis confirmó muchas de esas filtraciones. Entre los nombres que se han conocido figuran el barón von Thyssen, el dueño de Fiat Gianni Agnelli, Henry Ford, los políticos Mobutu Sese Seko, el expresidente del Comité Olímpico Internacional Juan Samaranch y el empresario cervecero Alfred Heineken.\n\nLa lista de 1987 incluía al menos sesenta sudafricanos, entre ellos miembros destacados del Afrikaner Broederbond que presidían empresas dependientes de su patrocinio, como Johannes Hurter (Volkskas), Etienne Rousseau (Federale) y Pepler Scholtz (Sanlam). El club fue especialmente popular entre ejecutivos sudafricanos durante el apartheid, porque les permitía relacionarse y hacer negocios internacionalmente sorteando las sanciones. Al menos tres de esos socios estaban implicados en el escándalo de Muldergate, en el que el Gobierno de Pretoria usó fondos secretos para comprar el control de periódicos; uno de ellos, Louis Luyt, había sido socio de Anton Rupert. Tras el artículo de Private Eye de 1980, el WWF discutió internamente la presencia en las listas confidenciales de empresas de sectores ecológicamente sensibles y de políticos controvertidos; en 1982 un órgano del WWF concluyó que «ninguna iglesia ha rechazado nunca donaciones de pecadores», reconociendo el riesgo de que las compañías compraran respetabilidad sin cambiar de conducta."
+      }
+     ]
+    },
+    {
+     "titulo": "La Operación Lock y los papeles de la época del apartheid",
+     "cuando": "1987 – años noventa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El príncipe Bernardo siguió muy vinculado al WWF Internacional después de su presidencia y estuvo relacionado con una iniciativa clandestina contra el furtivismo, la Operación Lock, ejecutada desde 1987 por la empresa de seguridad privada londinense KAS Enterprises, fundada por el creador del SAS David Stirling. Antiguos miembros del SAS adiestraron a unidades contra el furtivismo en Namibia y Mozambique y trataron de infiltrarse en las redes de tráfico de marfil y cuerno de rinoceronte en Sudáfrica. Investigaciones periodísticas y revisiones internas informaron después de que la inteligencia sudafricana se infiltró en la operación y de que algunos operativos se implicaron en actividades contra el ANC.\n\nSegún la cronología de Sofaer, Hanks y el príncipe Bernardo acordaron que el proyecto lo financiaría Bernardo a condición de que el WWF no participara. Dos cuadros de la colección de Bernardo se subastaron en Sotheby's en diciembre de 1988 por 610 000 libras y se donaron al WWF Internacional; poco después se transfirieron 500 000 libras de la cuenta del Club de los 1001 a la cuenta neerlandesa de la reina Juliana y se usaron para la Operación Lock, quedándose el WWF con las otras 110 000. Cuando se descubrió la operación, la dirección del WWF intentó responsabilizar a John Hanks, entonces jefe del programa para África. Una investigación de mediados de los noventa dirigida por el juez Mark Kumleben para el presidente Nelson Mandela examinó las actividades relacionadas con el WWF en la era del apartheid y describió una densa red de intereses económicos y de inteligencia en la que la conservación servía a veces de tapadera."
+      }
+     ]
+    },
+    {
+     "titulo": "Las teorías conspirativas",
+     "cuando": "1980 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Club de los 1001 ha dado origen a diversas teorías conspirativas en libros y foros de internet, posiblemente favorecidas por la falta de listas públicas de socios y de información sobre sus reuniones. Ramutsindela y otros autores advirtieron en 2011 de que uno de los mayores peligros al escribir sobre este tipo de redes de élite es que los lectores acusen a quienes escriben de crear o participar en teorías conspirativas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La creación en 1970 y la cuota constan. El artículo en inglés sobre el WWF atribuye la creación a Bernardo con el duque de Edimburgo y otros; el de Rupert lo liga a él sin cita. Un libro crítico habla de la influencia opaca de sus miembros, que el WWF niega."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La creación del fondo en 1970, la aportación de 10.000 dólares y su finalidad de cubrir los gastos administrativos del WWF constan. No se ha accedido a las listas completas de socios, que siguen siendo confidenciales, ni se ha comprobado que el club tuviera poder de decisión más allá de financiar la organización. La opacidad de las listas alimenta las teorías conspirativas, pero no las demuestra."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -33314,12 +33749,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Zapruder film (en)",
       "url": "https://en.wikipedia.org/wiki/Zapruder_film",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Comisión Warren",
       "url": "https://es.wikipedia.org/wiki/Comisi%C3%B3n_Warren",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Warren Commission",
@@ -33329,7 +33764,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Zapruder film",
       "url": "https://en.wikipedia.org/wiki/Zapruder_film",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -33352,24 +33787,67 @@ window.CRONO = {
    "naturaleza": "gobiernos",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Kennedy fue asesinado en Dallas el 22 de noviembre de 1963 y Jack Ruby mató a Oswald dos días después ante las cámaras, lo que dejó sin juicio público al acusado."
+     "titulo": "Antecedentes: el crimen y la muerte de Oswald",
+     "cuando": "22 – 24 de noviembre de 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John F. Kennedy fue asesinado en Dallas el 22 de noviembre de 1963. Dos días después, el 24 de noviembre, el dueño de un club nocturno Jack Ruby mató a tiros a Lee Harvey Oswald, el acusado, en el sótano de la comisaría de Dallas, ante las cámaras de la televisión nacional. Sin juicio público y con la policía de Dallas desacreditada, la duda creció en la opinión pública, y la Comisión Warren fue una consecuencia directa de ese crimen."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Johnson creó la comisión el 29 de noviembre, presidida por Earl Warren, con congresistas de los dos partidos, John McCloy, antiguo presidente del Banco Mundial, y Allen Dulles, director de la CIA al que Kennedy había apartado. El informe de 888 páginas, de septiembre de 1964, concluyó que hubo tres disparos desde un sexto piso y que Oswald actuó solo. La película de Zapruder, de 8 mm, 26,6 segundos y 486 fotogramas, fue prueba central; la compró la revista «Life» y no se emitió en televisión hasta 1975. El comité de la Cámara concluyó en 1979 que el presidente fue probablemente víctima de una conspiración."
+     "titulo": "La Comisión Warren: creación y miembros",
+     "cuando": "25 – 29 de noviembre de 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nuevo presidente Lyndon B. Johnson, originario de Texas, afrontaba el riesgo de que su presidencia quedara debilitada por el descrédito de las autoridades texanas. Tras consultar, entre otros, al director del FBI, J. Edgar Hoover, creó una comisión presidencial por la orden ejecutiva n.º 11 130 del 29 de noviembre de 1963. El asesor Nicholas Katzenbach había recomendado tres días antes una comisión y afirmado que el público debía quedar convencido de que Oswald era el asesino y no tenía cómplices huidos. La vía presidencial evitó una investigación independiente del Congreso y la intervención del fiscal general Robert F. Kennedy.\n\nLa presidió el presidente de la Corte Suprema, Earl Warren, que al principio se negó por principio a servir al poder ejecutivo y aceptó por la presión de Johnson. La integraron congresistas de ambos partidos: Hale Boggs, demócrata de Luisiana; John Sherman Cooper, republicano de Kentucky; Gerald Ford, republicano de Míchigan; Richard Russell Jr., demócrata de Georgia; además del diplomático John J. McCloy, antiguo presidente del Banco Mundial, y Allen Dulles, antiguo director de la CIA despedido por Kennedy tras el fracaso de la invasión de Bahía de Cochinos. Entre los asesores estaba el futuro senador Arlen Specter."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según SMiguel1, en una pista propia, el caso sigue abierto y conviene buscar fuente sobre la película, la comisión y la investigación de la Cámara de 1979."
+     "titulo": "El informe y sus conclusiones",
+     "cuando": "24 – 27 de septiembre de 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El informe final, de 888 páginas, se entregó al presidente Johnson el 24 de septiembre de 1964 y se hizo público tres días después. Concluyó que los disparos salieron de una ventana del sexto piso del Texas School Book Depository, que solo hubo tres, que la misma bala que hirió al presidente en el cuello hirió al gobernador John Connally y que los disparos los hizo Lee Harvey Oswald. Añadió que Oswald había matado al policía J. D. Tippit cuarenta y cinco minutos después del ataque, que Jack Ruby actuó solo al matarlo y que no hubo conspiración de Oswald ni de Ruby ni ningún agente del Gobierno implicado: Oswald actuó sin apoyo y por motivos personales. La comisión fue criticada después por numerosos estudios."
+      }
+     ]
+    },
+    {
+     "titulo": "La película de Zapruder",
+     "cuando": "22 de noviembre de 1963 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Abraham Zapruder filmó la comitiva desde un pedestal de hormigón de la calle Elm, en la plaza Dealey, con una cámara doméstica Bell & Howell. La película es muda, en color y de 8 milímetros: 26,6 segundos y 486 fotogramas rodados a una media de 18,3 por segundo. Recoge el momento en que la comitiva gira hacia Elm y el disparo mortal en la cabeza (fotograma 313). La cámara sirvió de reloj para reconstruir la secuencia de los disparos y la película fue una prueba esencial para las audiencias de la Comisión Warren y para todas las investigaciones posteriores.\n\nLa revista Life compró los derechos a Zapruder: primero por 50.000 dólares y luego por 150.000 con todos los derechos, incluido el cinematográfico. Life publicó unas 30 imágenes en blanco y negro el 29 de noviembre de 1963. La película no se emitió en la televisión nacional de EE. UU. hasta el 6 de marzo de 1975, en el programa «Good Night America» de ABC, con la intervención de Robert Groden y Dick Gregory. En 1994 la Biblioteca del Congreso la incluyó en el Registro Nacional de Cine, la primera película amateur elegida."
+      }
+     ]
+    },
+    {
+     "titulo": "La investigación de la Cámara y el caso abierto",
+     "cuando": "1975 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La reacción pública a la emisión de 1975 llevó a la investigación Hart-Schweiker del Senado, que contribuyó a la comisión Church sobre los abusos de las agencias de inteligencia y, a su vez, a la creación a finales de los setenta del Comité Selecto de la Cámara sobre Asesinatos (HSCA). En su informe de 1979 el HSCA concluyó que Kennedy fue probablemente víctima de una conspiración, conclusión que no coincide con la de la Comisión Warren."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien plantea el caso como sigue abierto y recomienda buscar fuentes sobre la película de Zapruder, la Comisión Warren y la investigación posterior de la Cámara de 1979."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las dos conclusiones oficiales, la de 1964 y la de 1979, no coinciden. La presencia de Dulles en la comisión es un dato que alimenta las dudas, pero no prueba nada por sí solo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos conclusiones oficiales, la de 1964 y la de 1979, no coinciden. La presencia de Allen Dulles, antiguo director de la CIA, en la comisión es un dato que alimenta las dudas, pero no prueba nada por sí solo. No se han leído aquí los textos completos de ambos informes."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -36287,17 +36765,37 @@ window.CRONO = {
      {
       "titulo": "Prosecution of Donald Trump in New York",
       "url": "https://en.wikipedia.org/wiki/Prosecution_of_Donald_Trump_in_New_York",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Prosecution of Donald Trump in New York",
       "url": "https://en.wikipedia.org/wiki/Prosecution_of_Donald_Trump_in_New_York",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Acusación contra Donald Trump en Nueva York",
       "url": "https://es.wikipedia.org/wiki/Acusaci%C3%B3n_contra_Donald_Trump_en_Nueva_York",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): New York business fraud lawsuit against the Trump Organization",
+      "url": "https://en.wikipedia.org/wiki/New_York_business_fraud_lawsuit_against_the_Trump_Organization",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Trump University",
+      "url": "https://en.wikipedia.org/wiki/Trump_University",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Donald J. Trump Foundation",
+      "url": "https://en.wikipedia.org/wiki/Donald_J._Trump_Foundation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Trump fake electors plot",
+      "url": "https://en.wikipedia.org/wiki/Trump_fake_electors_plot",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -36311,24 +36809,81 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En 2006 la actriz Stormy Daniels conoció a Trump; antes de las elecciones de 2016 recibió un pago a cambio de silencio, y la fiscalía de Manhattan investigó cómo se contabilizó."
+     "titulo": "Antecedentes: el pago a Stormy Daniels",
+     "cuando": "2006 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 2006 la actriz de cine para adultos Stephanie Clifford, conocida como Stormy Daniels, conoció a Donald Trump en un torneo de golf de famosos en Nevada. Según Daniels, mantuvieron relaciones sexuales. En 2011 intentó vender la historia por 15 000 dólares; su abogado, Michael Cohen, amenazó con demandar a la revista que preguntó a la Trump Organization. Cuando empezó la campaña presidencial de 2016, el National Enquirer negoció con Cohen un acuerdo de confidencialidad de 130 000 dólares. Cohen sacó el dinero de una línea de crédito sobre su casa y lo envió a través de una sociedad pantalla de Delaware. Trump escribió después cheques a Cohen por 420 000 dólares, pagados a lo largo de 2017, que se contabilizaron como gastos legales; incluían el reembolso del pago, una cantidad duplicada para compensar impuestos y 60 000 dólares más. En enero de 2018 el Wall Street Journal reveló el pago. En agosto de 2018 Cohen se declaró culpable de ocho delitos, entre ellos el pago a Daniels y otro a Karen McDougal, y dijo haber actuado «a indicación de un candidato a cargo federal»; en diciembre fue condenado a tres años de prisión."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Un gran jurado lo imputó el 30 de marzo de 2023 por 34 delitos graves de falsificación de registros mercantiles, la primera acusación penal contra un presidente o expresidente. El 30 de mayo de 2024 el jurado lo declaró culpable de todos. Tras varios aplazamientos y su victoria electoral, el juez Merchan le impuso el 10 de enero de 2025 una exención incondicional: condena sin prisión ni libertad vigilada. Trump la atribuyó a persecución política y la recurrió."
+     "titulo": "La imputación y el juicio",
+     "cuando": "2023 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fiscalía del distrito de Manhattan, dirigida por Alvin Bragg, investigó cómo se habían contabilizado los pagos. El 30 de marzo de 2023 un gran jurado de Manhattan aprobó la imputación de Trump por 34 delitos graves de falsificación de registros comerciales en primer grado; fue la primera acusación penal contra un presidente o expresidente de Estados Unidos. Trump se entregó el 3 de abril, fue detenido y fichado al día siguiente y se declaró no culpable. Los 34 cargos correspondían a documentos mercantiles fechados entre el 14 de febrero y el 5 de diciembre de 2017: facturas de Cohen, cheques y asientos contables. La acusación sostiene que se presentaron como gastos legales lo que eran reembolsos del pago a Daniels. El juicio comenzó en abril de 2024: la acusación presentó 20 testigos y descansó el 20 de mayo; la defensa, que alegó que Trump no conocía la trama, que Cohen no era fiable y que el acuerdo de retainer era válido, descansó el 21 de mayo tras dos testigos. Falsificar registros en primer grado exige intención de defraudar, incluida la de cometer o encubrir otro delito; la fiscalía mencionó posibles delitos subyacentes (financiación de campaña, leyes electorales y fiscales) sin acusarlos formalmente."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, acumula 34 delitos, una multa de más de 400 millones, demandas contra su universidad y su fundación, colaboradores condenados y la trama de electores falsos."
+     "titulo": "El veredicto y la sentencia",
+     "cuando": "30 de mayo de 2024 – 10 de enero de 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de mayo de 2024 el jurado declaró a Trump culpable de los 34 cargos, con lo que se convirtió en el primer presidente de Estados Unidos condenado por un delito grave. Cada cargo podía castigarse con hasta cuatro años de prisión, con un máximo de 20 años, aunque el juez podía no imponer prisión. Tras varios aplazamientos y la victoria de Trump en las elecciones de noviembre de 2024, el juez Juan Merchan le impuso el 10 de enero de 2025 una «exención incondicional»: la condena queda registrada, pero sin multa, libertad vigilada ni prisión. Trump compareció por videoconferencia. Merchan dijo que era la única sentencia legal que permitía anotar la condena sin invadir el cargo más alto del país. Trump atribuyó el proceso a una persecución política y anunció su apelación."
+      }
+     ]
+    },
+    {
+     "titulo": "La apelación",
+     "cuando": "2025 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 29 de enero de 2025 Trump, representado ya por Sullivan & Cromwell, presentó un aviso de apelación ante la División de Apelación del Tribunal Supremo de Nueva York. El 27 de octubre pidió que se anulara su condena. En julio de 2026 la fiscalía de Manhattan pidió al tribunal que rechazara el recurso, argumentando que pagar a una actriz para que callara fue una conducta privada, no presidencial; la vista oral se celebró el 5 de noviembre de 2026. En paralelo, la defensa intentó llevar el caso a un tribunal federal invocando la inmunidad presidencial reconocida por el Tribunal Supremo. El juez Alvin Hellerstein lo rechazó el 28 de agosto de 2026; el 16 de noviembre el Segundo Circuito escuchó los argumentos y una semana después permitió a Trump pedir a un juez de distrito que retirara el caso. El recurso estatal seguía pendiente al tiempo de las fuentes leídas."
+      }
+     ]
+    },
+    {
+     "titulo": "Otros procesos: fraude civil, Universidad Trump y fundación",
+     "cuando": "2013 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el caso civil de fraude de Nueva York, la fiscal general Letitia James acusó a Trump, a tres de sus hijos y a diez empresas de presentar valoraciones inmobiliarias muy dispares ante prestamistas y autoridades fiscales. Tras el juicio de octubre de 2023 a enero de 2024, el juez Arthur Engoron concluyó en febrero de 2024 que la defensa había presentado datos financieros «manifiestamente falsos» para pedir préstamos mayores y a tipos más bajos, y condenó a Trump y sus empresas a devolver 354,8 millones de dólares de beneficios ilícitos más intereses. La suma, con intereses, superaba los 400 millones. Donald Jr. y Eric fueron condenados además a 4 millones cada uno, y el exdirector financiero Allen Weisselberg a 1 millón; varios quedaron inhabilitados para dirigir empresas en Nueva York. El 21 de agosto de 2025, la apelación confirmó la responsabilidad de Trump pero anuló la sanción por excesiva."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Trump University, fundada en 2004, no era una universidad acreditada: vendía seminarios de tres y cinco días sobre inmuebles y finanzas. La fiscalía de Nueva York la demandó en agosto de 2013 y dos demandas colectivas federales le siguieron por publicidad engañosa y tácticas de venta agresivas; en noviembre de 2016 Trump pactó los tres casos por 25 millones de dólares. La Fundación Donald J. Trump, creada en 1988 y disuelta por orden judicial en 2018, fue demandada en junio de ese año por la fiscalía de Nueva York por un «patrón escandaloso de ilegalidad»; en noviembre de 2019 Trump admitió haberla usado para fines empresariales y políticos y fue condenado a pagar 2 millones de dólares como restitución. La condena no le impedía legalmente presentarse a las elecciones de 2024, que ganó."
+      }
+     ]
+    },
+    {
+     "titulo": "La trama de electores falsos y los colaboradores condenados",
+     "cuando": "2020 – 2024",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura enumera condenas y pleitos contra Trump: 34 delitos graves, multa de más de 400 millones, Universidad Trump y fundación demandadas, colaboradores condenados y la trama de electores falsos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La trama de electores falsos fue un intento de Trump y sus asociados de mantenerse en el poder tras perder las elecciones presidenciales de 2020. Con funcionarios republicanos de siete estados disputados (Arizona, Georgia, Míchigan, Nevada, Nuevo México, Pensilvania y Wisconsin) prepararon certificados fraudulentos para reclamar falsamente que Trump había ganado sus votos electorales; la intención era que el vicepresidente Mike Pence contara esos certificados en vez de los auténticos. La teoría legal fue elaborada por los abogados Kenneth Chesebro y John Eastman, y Rudolph Giuliani coordinó la operación. En junio de 2024 decenas de funcionarios republicanos y asociados de Trump habían sido imputados en cuatro estados; Chesebro se declaró culpable en Georgia el 20 de octubre de 2023 y recibió cinco años de libertad condicional. Michael Cohen, exabogado de Trump, fue condenado a tres años de prisión en diciembre de 2018 tras declararse culpable de ocho delitos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los 34 delitos constan. La multa civil, la universidad, la fundación y los electores falsos no aparecen en los pasajes buscados de estos artículos, que tratan el caso de Nueva York."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los 34 delitos graves constan, y la multa civil, la Universidad Trump, la fundación y la trama de electores falsos aparecen en los artículos leídos. Queda abierto el resultado final de la apelación penal de Nueva York y del intento de llevar el caso a la justicia federal; tampoco se sabe si la sanción civil anulada por excesiva podrá restablecerse. No se ha leído el detalle de otros procesos penales federales contra Trump ni sentencias firmes sobre todos los implicados en los electores falsos."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -38294,17 +38849,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Council of the Americas",
       "url": "https://en.wikipedia.org/wiki/Council_of_the_Americas",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Consejo de las Américas",
       "url": "https://es.wikipedia.org/wiki/Consejo_de_las_Am%C3%A9ricas",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Council of the Americas",
       "url": "https://en.wikipedia.org/wiki/Council_of_the_Americas",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -38322,29 +38877,63 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tras la revolución cubana, la administración Kennedy buscó que las empresas ayudaran a contrarrestar la influencia de Castro en América Latina."
+     "titulo": "Antecedentes: Cuba y la administración Kennedy",
+     "cuando": "1959 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la revolución cubana, la administración de John F. Kennedy impulsó la creación de un grupo empresarial como medio para que las empresas lucharan contra la influencia de Fidel Castro en América Latina."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "David Rockefeller fundó en 1963, a petición del presidente, el Grupo Empresarial para América Latina, reorganizado en 1965 como Consejo para América Latina y hoy Consejo de las Américas. Promueve el libre comercio, los mercados abiertos y la democracia y reúne a empresas de banca, energía, tecnología y otros sectores."
+     "titulo": "Fundación y nombre",
+     "cuando": "1963 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Consejo de las Américas se fundó en 1963 con el nombre de Business Group for Latin America (Grupo Empresarial para América Latina) por iniciativa de David Rockefeller, a petición del presidente Kennedy. En 1965, con casi 30 empresas participantes, el grupo se reorganizó como Council for Latin America (Consejo para América Latina), nombre que después pasó a ser Council of the Americas, el actual."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "La administración concedió garantías a las inversiones, que para 1967 costaban al gobierno cientos de millones solo en Chile; los miembros, más de doscientas grandes empresas, concentran la mayor parte de la inversión privada estadounidense en la región."
+     "titulo": "Seguir el dinero: garantías e inversión",
+     "cuando": "1963 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La administración Kennedy concedió garantías de inversión a las empresas del grupo; según la versión en inglés, para 1967 esas garantías le costarían al Gobierno 600 millones de dólares solo en el caso de Chile. Con el tiempo, el consejo pasó a reunir a más de doscientas grandes empresas, que concentran la mayor parte de la inversión privada de EE. UU. en la región."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, el consejo, manejado por los Rockefeller, es escala de futuros presidentes latinoamericanos; cita la reunión de Bolsonaro en 2017."
+     "titulo": "Qué es y a quién reúne",
+     "cuando": "1965 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es una organización empresarial estadounidense cuyo objetivo declarado es promover el libre comercio, la democracia y los mercados abiertos en las Américas, de Canadá a México, el Caribe y Sudamérica. Sus miembros se comprometen con el desarrollo económico y social, el imperio de la ley y la democracia en el hemisferio occidental. La afiliación agrupa a compañías internacionales de sectores muy diversos —banca, finanzas, consultoría, productos de consumo, energía y minería, fabricación, medios de comunicación, tecnología y transporte—. Desde 1965 el número de miembros ha crecido por encima de doscientas empresas, que representan la mayor parte de la inversión privada estadounidense en Latinoamérica."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura del control global",
+     "cuando": "2017 (lectura posterior)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Consejo de las Américas, fundado en 1963 y «manejado por los Rockefeller», es una escala para futuros presidentes latinoamericanos, y cita como muestra la reunión de Jair Bolsonaro en octubre de 2017 para afirmar que ni Brasil escapa al control global."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fundación por Rockefeller consta; que sea un instrumento de control global es tesis del autor. La visita de Bolsonaro no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación por David Rockefeller en 1963 a petición de Kennedy consta en las dos versiones leídas. Que el consejo sea un instrumento de control global es una tesis minoritaria; la reunión de Bolsonaro no aparece en las fuentes consultadas hoy y no se ha podido comprobar."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -41618,12 +42207,28 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Bank of England: Money creation in the modern economy (2014)",
-      "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+      "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Maldita.es (buloteca): la «primera sentencia» sobre el dinero que prestan los bancos, sin verificar",
       "url": "https://maldita.es/buloteca/claim/primera-sentencia-de-un-juez-espanol-que-reconoce-que-el-dinero-de-los-bancos-prestan-en-las-hipotecas-no-existe-antes-de-firmarse-el-contrato",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Wikipedia (en): Money creation",
+      "url": "https://en.wikipedia.org/wiki/Money_creation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Fractional-reserve banking",
+      "url": "https://en.wikipedia.org/wiki/Fractional-reserve_banking",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -41640,29 +42245,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Es la forma en que se crea la mayor parte del dinero que se usa: depósitos anotados en cuentas bancarias."
+     "titulo": "La banca de reserva fraccionaria",
+     "cuando": "siglo XIX – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la banca de reserva fraccionaria los bancos que reciben depósitos del público mantienen solo una parte de sus pasivos por depósitos en activos líquidos como reserva y prestan un porcentaje a los prestatarios, aumentando así la masa monetaria en la cantidad prestada. Las reservas se tienen en efectivo en el banco o en cuentas del banco en el banco central.\n\nLa mayoría de los bancos comerciales mantienen más que el mínimo exigido como reservas excedentarias; algunos países, como Estados Unidos, Reino Unido, Canadá, Australia, Nueva Zelanda y los tres escandinavos, no imponen coeficientes de reserva explícitos. Los depósitos son en gran parte a la vista, mientras que los préstamos suelen ser a más largo plazo, lo que crea el riesgo de que muchos clientes retiren a la vez más efectivo del que el banco tiene en reservas. En una corrida bancaria inesperada, el banco central puede actuar como prestamista de última instancia."
+      }
+     ]
     },
     {
-     "titulo": "Qué consta",
-     "nivel": "hecho",
-     "texto": "El boletín del Banco de Inglaterra del primer trimestre de 2014, firmado por McLeay, Radia y Thomas, explica que la mayor parte la crean los bancos comerciales al prestar; no se limitan a prestar los ahorros depositados ni a multiplicar el dinero del banco central. La cantidad creada depende en último término de la política monetaria, mediante los tipos de interés y, en su caso, la compra de activos."
+     "titulo": "El Banco de Pagos Internacionales",
+     "cuando": "1930 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Pagos Internacionales (BPI) es una institución financiera internacional propiedad de los bancos centrales de sus miembros. Su objetivo principal es fomentar la cooperación monetaria y financiera internacional y servir de banco de los bancos centrales. Fundado en 1930, es la institución financiera internacional más antigua; su propósito inicial fue supervisar el pago de las reparaciones de guerra de la Primera Guerra Mundial. Tiene su sede en Basilea (Suiza) y presta servicios bancarios a bancos centrales, autoridades monetarias y organismos internacionales."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Quien concede el préstamo crea a la vez el depósito, y de ahí que el crédito sea la fuente principal de dinero nuevo."
+     "titulo": "Lo que explicó el Banco de Inglaterra",
+     "cuando": "14 de marzo de 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Inglaterra publicó el 14 de marzo de 2014, en su Quarterly Bulletin del primer trimestre, el artículo «Money creation in the modern economy», firmado por Michael McLeay, Amar Radia y Ryland Thomas, de su Dirección de Análisis Monetario. El artículo explica que la mayor parte del dinero de la economía moderna lo crean los bancos comerciales al conceder préstamos.\n\nEl texto señala que la creación de dinero en la práctica difiere de algunas creencias extendidas: los bancos no actúan simplemente como intermediarios que prestan los depósitos que los ahorradores les confían, ni «multiplican» el dinero del banco central para crear nuevos préstamos y depósitos. La cantidad de dinero creada depende en última instancia de la política monetaria del banco central: en tiempos normales, de la fijación de los tipos de interés, y también puede afectar a la cantidad directamente comprando activos o mediante la expansión cuantitativa."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los bancos crean el dinero de la nada; una jueza de Granada habría pedido a un banco demostrar de dónde salía el dinero de un préstamo; la economía mundial sería una estafa piramidal con el Banco de Pagos Internacionales arriba."
+     "titulo": "Quién crea el dinero hoy",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La creación de dinero es el proceso por el que aumenta la oferta monetaria de un país o región. En la mayoría de las economías modernas crean dinero tanto los bancos centrales como los comerciales. Los bancos centrales emiten dinero como un pasivo, normalmente reservas, del que solo pueden disponer los titulares de cuentas en el banco central, en general grandes bancos comerciales y bancos centrales extranjeros; pueden aumentar esas reservas prestando a los titulares, comprando activos o anotando un activo y subiendo directamente sus pasivos.\n\nSin embargo, la mayor parte de la oferta de dinero que el público usa para sus transacciones la crea el sistema bancario comercial en forma de depósitos. Los préstamos concedidos por los bancos comerciales amplían la cantidad de depósitos bancarios; la creación neta de dinero se produce cuando los préstamos crecen respecto a la devolución y el impago de los préstamos existentes. Las autoridades, sobre todo los bancos centrales, influyen en esa cantidad fijando tipos de interés a corto plazo. Al contrario de lo que se cree, la mayor parte del dinero no la crean los bancos centrales, y el sistema bancario puede expandir la oferta monetaria muy por encima de las reservas que crea el banco central."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del dinero de la nada",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los bancos crean el dinero de la nada, con un simple apunte contable. Según esa versión, una jueza de Granada habría pedido a un banco, tras unos 300 juicios, que demostrara de dónde salía el dinero de un préstamo, y el banco se habría negado. La misma lectura afirma que la economía mundial es una estafa piramidal con el Banco de Pagos Internacionales arriba."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La creación de dinero al prestar consta, con límites. El relato de la sentencia figura en Maldita.es como contenido no verificado. Que sea una estafa piramidal dirigida desde el BPI no sale de las fuentes leídas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La creación de dinero por los préstamos bancarios consta en las fuentes leídas, con los límites de la regulación, la política monetaria y la demanda de crédito. El relato de la sentencia de Granada no se verificó; en lo leído hoy no aparece. Que la economía mundial sea una estafa piramidal dirigida desde el BPI no se sostiene con lo leído: el BPI se presenta como la institución que sirve de banco a los bancos centrales y fomenta su cooperación."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -46726,12 +47365,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Power (political science)",
       "url": "https://en.wikipedia.org/wiki/Power_(political_science)",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Poder (social y político)",
       "url": "https://es.wikipedia.org/wiki/Poder_(social_y_pol%C3%ADtico)",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): French and Raven's bases of power",
+      "url": "https://en.wikipedia.org/wiki/French_and_Raven%27s_bases_of_power",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -46745,24 +47389,43 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Es una clasificación propuesta por un autor para ordenar de dónde sale el poder."
+     "titulo": "Qué es el poder en la ciencia política",
+     "cuando": "siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En ciencia política, el poder es la capacidad de dirigir las acciones y la conducta de otros. Suele ejercerse mediante cargos de gobierno con autoridad sobre sociedades políticas, a menudo llamadas Estados, y no se limita a la amenaza o al uso de la fuerza: también puede ejercerse por medios difusos, como las instituciones. La autoridad se usa a menudo para el poder percibido como legítimo o aprobado socialmente, y los estudiosos distinguen entre poder blando y poder duro.\n\nEl concepto ha sido debatido y muchos pensadores han ofrecido definiciones distintas. El politólogo Robert Dahl ve el poder como una forma de «relaciones entre personas» en la que una parte tiene la capacidad de mandar sobre otra. Hannah Arendt lo definió como instrumento del dominio político y lo separó de la capacidad de un actor de emplear la violencia. Max Weber lo definió como «cualquier probabilidad (sea cual sea la base de esa probabilidad) de imponer la propia voluntad», incluso frente a una oposición abierta. El poder duro emplea medios militares y económicos para influir en otros cuerpos políticos; el blando persuade sin la fuerza."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se estudia el poder",
-     "nivel": "hecho",
-     "texto": "En la ciencia política hay varias definiciones: Robert Dahl lo ve como una relación entre personas en la que una parte puede mandar sobre otra, Max Weber como la posibilidad de imponer la propia voluntad pese a la resistencia, y Hannah Arendt como instrumento del gobierno, separado de la violencia. French y Raven propusieron en 1959 cinco grandes categorías de fuentes de poder, sin excluir otras menores, y luego se han añadido más."
+     "titulo": "Las bases de poder de French y Raven",
+     "cuando": "1959 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En un estudio notable sobre el poder, los psicólogos sociales John R. P. French y Bertram Raven dividieron en 1959 el poder en cinco formas distintas: coercitiva, de recompensa, legítima, referente y experta. En 1965 Raven añadió una sexta base, el poder informativo, y desde entonces el modelo ha tenido desarrollos importantes.\n\nFrench y Raven definieron la influencia social como un cambio en la creencia, actitud o conducta de una persona (el blanco de la influencia) que resulta de la acción de otra persona, y el poder social como el potencial de esa influencia: la capacidad del agente para provocar tal cambio con los recursos disponibles. La teoría de las bases del poder se usa mucho para identificar el tipo de poder adecuado para lograr un cambio de conducta o un resultado en la persona influida. Según el modelo, coerción y recompensa pueden tener formas personales e impersonales, el poder experto y el referente pueden ser positivos o negativos, y el poder legítimo puede apoyarse en obligaciones normativas como la reciprocidad, la equidad y la responsabilidad."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, hay 16 fuentes de poder, entre ellas salud, energía, tecnología y aprendizaje, y no el dinero, más una posible 17.ª: la vida eterna que dice buscar Google."
+     "titulo": "La propuesta de las dieciséis fuentes",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta un esquema propio de dieciséis fuentes de poder, expuesto en un libro de 296 páginas. Entre esas fuentes estarían la salud, la energía, la tecnología y el aprendizaje, y el dinero no figuraría entre ellas. La misma propuesta añade una posible decimoséptima fuente: la vida eterna, que según ella buscaría Google."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las tipologías académicas leídas no recogen este esquema. Es una propuesta del autor, que no se ha contrastado en su libro."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las tipologías académicas leídas hoy no recogen este esquema: es una propuesta propia, no contrastada en el libro. La ficha solo nombra cuatro de las dieciséis fuentes, así que las demás no pueden detallarse con lo leído. Tampoco consta que Google persiga la vida eterna."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -47857,17 +48520,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Dwight D. Eisenhower's farewell address",
       "url": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower's_farewell_address",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Discurso de despedida de Dwight D. Eisenhower",
       "url": "https://es.wikipedia.org/wiki/Discurso_de_despedida_de_Dwight_D._Eisenhower",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Dwight D. Eisenhower's farewell address",
       "url": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower's_farewell_address",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -47884,24 +48547,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Eisenhower, general y 34.º presidente (1953-1961), no podía ser reelegido; su mandato combinó expansión económica y una Guerra Fría creciente, con un gran aumento de la industria de investigación para la defensa."
+     "titulo": "Antecedentes: dos mandatos y la Guerra Fría",
+     "cuando": "1953 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dwight D. Eisenhower fue presidente de Estados Unidos dos mandatos completos, de enero de 1953 a enero de 1961, y fue el primer presidente sometido a límite de mandato, por lo que ya no podía presentarse. Dirigió un periodo de considerable expansión económica mientras se profundizaba la Guerra Fría. Tres de sus presupuestos nacionales fueron equilibrados, pero las presiones sobre el gasto aumentaron. Su política de defensa, llamada New Look y basada en estrategia de alta tecnología, contribuyó de forma importante a agrandar la industria de investigación para la defensa.\n\nLas elecciones recientes habían dado la victoria a John F. Kennedy: el presidente más anciano en un siglo estaba a punto de entregar el poder al presidente electo más joven. Ya en 1958 había redactado un borrador abandonado sobre el gasto militar equilibrado y la falta de estabilidad de la defensa, que subía y bajaba en ciclos de miedo y apatía."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Preparó el discurso desde 1959 con su hermano Milton y su redactor Malcolm Moos, a lo largo de al menos 21 borradores, y lo pronunció por televisión el 17 de enero de 1961, antes de entregar el poder a Kennedy. Advirtió contra la influencia del «complejo militar-industrial», expresión que se le atribuye, contra el gasto y el déficit, contra el dominio de la ciencia por la financiación federal y contra que la política quedara en manos de una élite científico-tecnológica."
+     "titulo": "Preparación y emisión del discurso",
+     "cuando": "1959 – 17 de enero de 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1959 Eisenhower trabajó con su hermano Milton y con sus redactores, entre ellos el redactor principal Malcolm Moos, en su declaración final al dejar la vida pública. Pasó por al menos 21 borradores. El discurso se pronunció en una transmisión televisiva el 17 de enero de 1961 y fue su último discurso público como presidente, diecisiete días antes de la toma de posesión de Kennedy."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, lo denunció en un famoso discurso de 1955 dirigido al Consejo de Seguridad estadounidense, y Kennedy hizo discursos parecidos."
+     "titulo": "El contenido: complejo militar-industrial y élite científico-tecnológica",
+     "cuando": "17 de enero de 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eisenhower advirtió a la nación contra lo que llamó el «complejo militar-industrial». Dijo que Estados Unidos había tenido que crear una industria armamentística permanente de grandes proporciones, que en el establecimiento de defensa trabajaban tres millones y medio de personas y que el gasto anual solo en seguridad militar superaba los ingresos netos de todas las corporaciones del país. La conjunción de un enorme establecimiento militar y una gran industria armamentística era nueva en la experiencia estadounidense, y su influencia —económica, política e incluso espiritual— se dejaba sentir en cada ciudad, en cada estado y en cada oficina federal. Aunque reconoció que ese desarrollo era necesario, pidió al país que comprendiera sus graves implicaciones y que en los consejos de gobierno se guardara contra la adquisición de una influencia indebida, buscada o no, de ese conjunto: existía el riesgo de un poder mal situado y las libertades y los procesos democráticos no debían quedar en peligro. Solo una ciudadanía alerta e informada podría hacer encajar la maquinaria militar e industrial con los métodos y fines pacíficos.\n\nEn el mismo discurso alertó contra el gasto masivo, en especial el déficit, y contra el dominio de la ciencia por la financiación federal y, a la inversa, el dominio de la política pública por lo que llamó una «élite científico-tecnológica». Señaló también que había que evitar vivir solo para el presente, esquilmando los recursos del mañana y sin hipotecar el patrimonio material de los nietos. Hay una ironía reconocida en que Eisenhower contribuyó de forma destacada a crear esa élite y su posición de poder y luego advirtiera contra ella. El discurso y su «A Chance for Peace» se han llamado los «extremos del libro» de su administración."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa la advertencia en un famoso discurso de 1955 dirigido al Consejo de Seguridad estadounidense, y sostiene que Kennedy pronunció discursos parecidos."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado",
+     "cuando": "1961 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque el discurso fue mucho más amplio, se recuerda sobre todo por la referencia al complejo militar-industrial. La expresión ganó aceptación durante la guerra de Vietnam, y comentaristas del siglo XXI han opinado que varios de los temores que planteó se han cumplido. El discurso se reprodujo en la apertura de la película «JFK» (1991). En 2025 el presidente Joe Biden la invocó en su propio discurso de despedida y dijo estar preocupado por el posible surgimiento de un complejo industrial-tecnológico que podría suponer peligros reales para el país."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El discurso es de 1961, no de 1955, y fue televisado a la nación; el Consejo de Seguridad estadounidense como destinatario no aparece. El fondo de la advertencia sí consta con sus palabras."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El discurso es del 17 de enero de 1961, no de 1955, y fue una transmisión televisiva a la nación; en lo leído no aparece que su destinatario fuera el Consejo de Seguridad. El fondo de la advertencia sí consta con sus palabras. Que Kennedy hiciera discursos parecidos no se ha comprobado aquí."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -48230,7 +48926,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Samson Option",
       "url": "https://en.wikipedia.org/wiki/Samson_Option",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Nuclear weapons of Israel",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_weapons_of_Israel",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -48244,24 +48945,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Es una estrategia de disuasión atribuida a Israel: una represalia nuclear masiva como último recurso contra un país que invadiera o destruyera gran parte de su territorio. El nombre remite a Sansón, que derribó el templo sobre sí y sus enemigos, y lo popularizó el libro de Seymour Hersh de 1991."
+     "titulo": "El nombre: Sansón y la bomba",
+     "cuando": "años 1960 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La «opción Sansón» es una estrategia de disuasión que consiste en una represalia masiva con armas nucleares como «último recurso» contra cualquier país cuyo ejército haya invadido o destruido gran parte de Israel. El nombre remite al juez israelita Sansón, que según la Biblia derribó las columnas de un templo filisteo y mató con el tejado a sus enemigos y a sí mismo.\n\nEl término lo popularizó el libro de Seymour Hersh de 1991 «The Samson Option: Israel's Nuclear Arsenal and American Foreign Policy». Según Hersh y el historiador israelí Avner Cohen, dirigentes israelíes como David Ben-Gurion, Shimon Peres, Levi Eshkol y Moshe Dayan acuñaron la expresión a mediados de los años sesenta, y la contrastaban con el asedio de Masada, donde los sicarios judíos se suicidaron en masa antes que ser esclavizados por los romanos."
+      }
+     ]
     },
     {
-     "titulo": "Lo que se sabe",
-     "nivel": "hecho",
-     "texto": "Israel no confirma ni desmiente que tenga armas nucleares ni explica cómo las usaría, una política de ambigüedad deliberada. Se estimaba en 2021 que tenía unas 90 cabezas, con estimaciones mucho más altas, lanzables desde tierra, mar y aire."
+     "titulo": "La ambigüedad nuclear",
+     "cuando": "1966 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Israel se niega a confirmar o desmentir que tenga armas nucleares y a explicar cómo las usaría; es una política de ambigüedad deliberada, llamada «ambigüedad nuclear» u «opacidad nuclear». Su arsenal se estima entre 90 y 400 cabezas y se cree que tiene una tríada de lanzamiento por aire, tierra y mar, con misiles Jericho, submarinos de la clase Dolphin y cazas F-15 y F-16. La primera arma nuclear entregable se habría completado a finales de 1966 o principios de 1967.\n\nAlgunos dirigentes israelíes reconocieron públicamente la capacidad nuclear: Ephraim Katzir en 1974, Moshe Dayan en 1981, Shimon Peres en 1998 y Ehud Olmert en 2006. Robert Gates lo admitió en 2006 ante el Senado de Estados Unidos y Jimmy Carter dijo en 2008 que eran «150 o más». La CIA creía ya en 1976 que Israel tenía entre 10 y 20 armas, y en 2021 se estimaban unas 90, con estimaciones mucho más altas como las de Kenneth S. Brower, de hasta 400. Israel rechaza adherirse al Tratado de No Proliferación y mantiene la doctrina Begin de ataques preventivos, como los que destruyeron reactores en Irak en 1981 y en Siria en 2007."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Trump dijo que sin EE. UU. Israel sería aniquilado y la doctrina prevé la destrucción atómica del entorno, aliados incluidos."
+     "titulo": "La doctrina en la práctica: 1967 y 1973",
+     "cuando": "1967 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según un artículo del New York Times sobre el «último secreto de la guerra de los Seis Días», en los días previos a la guerra de 1967 Israel planeó introducir por helicóptero un equipo de paracaidistas en el Sinaí para colocar y detonar a distancia una bomba nuclear en una cima como advertencia a los Estados vecinos. Israel venció antes de que la operación pudiera montarse. El general retirado Itzhak Yaakov se refirió a esa operación como la opción Sansón israelí.\n\nEn la guerra de Yom Kippur de 1973, las fuerzas árabes estaban desbordando a Israel y la primera ministra Golda Meir autorizó una alerta nuclear y ordenó preparar trece bombas atómicas para misiles y aviones. El embajador israelí advirtió al presidente Richard Nixon de que podrían producirse «conclusiones muy serias» si Estados Unidos no enviaba suministros por avión; Nixon accedió. Algunos comentaristas ven en ello la primera amenaza de uso de la opción Sansón."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se ha escrito después",
+     "cuando": "1991 – 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El libro de Hersh de 1991 sostiene que Israel se convirtió en potencia nuclear en secreto y que ese secreto fue compartido, sancionado y a veces ignorado por altos cargos políticos y militares de Estados Unidos desde la época de Eisenhower. El politólogo Louis René Beres, que presidió el Proyecto Daniel, asesor de Ariel Sharon, argumentó en 2004 que la disuasión de la opción Sansón mejoraría si Israel abandonara la ambigüedad nuclear, y recomendó usar su amenaza para apoyar ataques preventivos convencionales.\n\nEn 2012, Ron Rosenbaum escribió en «How the End Begins» que, tras un segundo Holocausto, Israel podría «derribar las columnas del mundo», atacando Moscú y capitales europeas, y los lugares santos del islam; consideraba que «abandonar la proporcionalidad» es la esencia de la opción Sansón. El artículo recoge también opiniones que subrayan la cautela israelí en lo nuclear."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura sobre el entorno y los aliados",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recuerda que Trump dijo que sin Estados Unidos Israel sería aniquilado, y sostiene que la doctrina Sansón prevé la destrucción atómica del entorno, aliados incluidos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La existencia de la expresión y la ambigüedad constan. Como Israel no declara su política, su alcance exacto no se puede saber; en lo buscado no aparece que incluya destruir a los aliados."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La existencia de la expresión y la política de ambigüedad constan. Como Israel no declara su política nuclear, su alcance exacto no puede saberse. En lo leído hoy no aparece que la doctrina incluya destruir a los aliados de Israel; las opiniones que hablan de golpear capitales europeas son interpretaciones de autores, no política declarada. Tampoco se ha verificado hoy la frase atribuida a Trump."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -50579,7 +51319,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Egregore",
       "url": "https://en.wikipedia.org/wiki/Egregore",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Thought-Forms",
+      "url": "https://en.wikipedia.org/wiki/Thought-Forms",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -50591,6 +51336,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Qué es un egregor",
+     "cuando": "esoterismo occidental",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un egregor (también escrito egregore) es un concepto del esoterismo occidental: una entidad no física o forma de pensamiento que surge de los pensamientos y emociones colectivos de un grupo distinto de personas. La palabra viene del francés égrégore, del griego antiguo egrēgoros, «vigilante» o «despierto».\n\nEn las tradiciones mágicas y ocultistas se le suele atribuir una existencia independiente; en otros tipos de esoterismo es solo la mente colectiva de una comunidad religiosa, esotérica o exotérica. En este último sentido, como mente colectiva, René Guénon prefería el término «entidad colectiva», sinónimo de egregor."
+      }
+     ]
+    },
+    {
+     "titulo": "De los ángeles vigilantes a Lévi",
+     "cuando": "Libro de Enoc – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Libro de Enoc apócrifo, el término se refería a seres angélicos llamados vigilantes, y las tradiciones enoquianas asociadas lo usaban para los rituales y prácticas vinculados a esas entidades. Obras literarias y religiosas como «El manuscrito encontrado en Zaragoza» de Jan Potocki mencionan a esos ángeles; Victor Hugo usa la palabra en «La leyenda de los siglos» (1859). El filósofo de la escuela tradicionalista Julius Evola, en «Revuelta contra el mundo moderno», llamó «los que están despiertos» a una élite espiritual que mantiene viva la Tradición, aludiendo a los vigilantes.\n\nSegún Guénon, el término se usó por primera vez para designar entidades colectivas con Éliphas Lévi, que para justificarlo dio una etimología latina improbable, de grex, «rebaño», cuando la palabra es griega. Mark Stavish señala que «Le Grand Arcane» de Lévi (1868) identifica la palabra con la tradición cabalística de los seres llamados padres de los nefilim, y Lévi los describió como seres terribles que nos aplastan sin piedad porque desconocen nuestra existencia."
+      }
+     ]
+    },
+    {
+     "titulo": "El grupo como entidad colectiva",
+     "cuando": "siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "René Guénon aclaró que nunca empleó la palabra egregor y prefirió llamar «entidad colectiva» a lo que describió en «Perspectivas de la iniciación»: cada colectividad poseería una fuerza sutil hecha de las aportaciones de todos sus miembros, pasados y presentes, tanto más considerable y capaz de producir efectos cuanto más antigua y numerosa sea la colectividad. Esa fuerza pertenecería al dominio individual y no podría actuar más allá de él.\n\nGuénon creía que la oración no se dirige directamente a entidades espirituales como dioses o ángeles, sino, consciente o inconscientemente, a la entidad colectiva, y solo a través de ella a la influencia espiritual que obra por medio de ella. Un artículo de Gaetan Delaforge en la revista Gnosis en 1987 definió el egregor como una especie de mente de grupo que se crea cuando las personas se reúnen conscientemente con un propósito común. El curso de Olavo de Carvalho de 2017 dividía los ritos religiosos en propiciatorios, sacrificiales, de agregación y de iniciación, y dirigía los de agregación al egregor de una comunidad, haciendo miembro de ella al iniciado."
+      }
+     ]
+    },
+    {
+     "titulo": "Egregores que se alimentan y pensamientos con forma",
+     "cuando": "siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Algunos autores han mezclado el concepto esotérico con el enoquiano hasta llegar a entidades espirituales que se alimentarían de los pensamientos y la energía de una multitud unificada, con mayor vida propia y rasgos y poderes que dependen de cada autor. Las «Meditaciones sobre el Tarot» describen al Anticristo como «un egregor, un ser artificial que debe su existencia a una generación colectiva desde abajo» y hablan de «demonios engendrados por la voluntad y la imaginación colectivas de las naciones».\n\nRobert Ambelain definió el egregor como una fuerza generada por una corriente espiritual poderosa y alimentada después a intervalos regulares. Gary Lachman, en «Dark Star Rising», siguió el uso de las Meditaciones y sugirió que la rana Pepe podría ser un egregor; en su uso y en el de las Meditaciones «no hay egregores buenos, solo negativos», y la ayuda del egregor tiene un precio, porque sus creadores deben satisfacer su apetito ilimitado de devoción futura. El mago del caos Peter J. Carroll usó la palabra en «Liber Null & Psychonaut», y Frater Tenebris la define en 2022 como una entidad espiritual de funcionamiento independiente creada por practicantes de magia. Para el esoterismo teosófico de Mauricio Medeiros, el egregor es una construcción astral, mental o espiritual sostenida por varias personas durante mucho tiempo; aunque no tiene vida propia, puede asociarse a lugares físicos.\n\nEn la teosofía, el libro «Thought-Forms» (1905), de A. Besant y C. W. Leadbeater, sostiene que los pensamientos se proyectan al exterior en forma de pensamientos-forma, que la calidad de los pensamientos influye en la vida de quien los crea y que pueden afectar a otras personas."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura que los vincula al miedo y la violencia",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien llama egregores a las fuerzas que alimentan el miedo y la violencia, y dice que dañan a la gente."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El egregor es un concepto del esoterismo occidental y no tiene existencia demostrada: las fuentes leídas lo presentan como creencia de distintas tradiciones, no como entidad comprobada. Tampoco hay en lo leído datos sobre egregores que causen daño a las personas al margen de esas creencias."
+      }
+     ]
+    }
+   ],
    "vista": "religion"
   },
   {
@@ -50751,12 +51557,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Eje de la Resistencia",
       "url": "https://es.wikipedia.org/wiki/Eje_de_la_Resistencia",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Axis of Resistance",
       "url": "https://en.wikipedia.org/wiki/Axis_of_Resistance",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Qasem Soleimani",
+      "url": "https://en.wikipedia.org/wiki/Qasem_Soleimani",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -50770,29 +51581,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Alianza antisionista y antiestadounidense dirigida por Irán, formada sobre todo por organizaciones chiíes como Hezbolá en Líbano, las milicias de Irak y los hutíes de Yemen, y en ocasiones por grupos palestinos suníes como Hamás y la Yihad Islámica."
+     "titulo": "De dónde viene el nombre",
+     "cuando": "2002 – 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «Eje de la Resistencia» lo usó por primera vez el diario libio Al-Zahf Al-Akhdar en respuesta a la afirmación del presidente estadounidense George W. Bush de que Irán, el Irak baazista y Corea del Norte formaban un «eje del mal». Su artículo de 2002 «Eje del mal o eje de la resistencia» decía que el único denominador común de esos países era su resistencia a la hegemonía estadounidense. El diario iraní Jomhuri-ye Eslami adoptó el término en 2004 para la insurgencia chií en Irak.\n\nEn 2006 el ministro del Interior palestino Said Saim lo usó en una entrevista para hablar de metas políticas comunes opuestas a Israel y Estados Unidos, y mencionó Siria, Irán, Hezbollah y Hamás como un eje de resistencia frente a esas presiones. En agosto de 2012, durante un encuentro entre el presidente sirio Bashar al-Asad y el secretario del Consejo Supremo de Seguridad Nacional de Irán, Saeed Jalili, se confirmó la expresión. El primer ministro israelí Benjamin Netanyahu y embajadores israelíes la llamaron «Eje del Terror»."
+      }
+     ]
     },
     {
-     "titulo": "Historia",
-     "nivel": "hecho",
-     "texto": "Según la Wikipedia en español, el nombre lo usó en 2002 el diario libio Al-Zahf Al-Akhdar como réplica al «eje del mal» de George W. Bush. Siria formó parte hasta la caída de Asad a finales de 2024. Entre 2014 y 2017, fuerzas ligadas a Irán dirigidas por Qasem Soleimani y las estadounidenses combatieron de hecho a la vez contra el Estado Islámico; el eje también ha atacado tropas de EE. UU. en Irak."
+     "titulo": "Qué es y quiénes lo forman",
+     "cuando": "2002 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Eje de la Resistencia es una coalición militar informal liderada por Irán que actúa en Asia Occidental. Reúne a grupos armados aliados de Irán y comprometidos sobre todo con contrarrestar la influencia de sus rivales en la región: Estados Unidos, Israel, Arabia Saudí y los Emiratos Árabes Unidos. Está formado principalmente por organizaciones islamistas chiíes: Hezbolá en Líbano, la Resistencia Islámica y las Fuerzas de Movilización Popular en Irak, y los hutíes en Yemen. De forma intermitente incluye a grupos militantes palestinos, normalmente islamistas suníes, como Hamás y la Yihad Islámica.\n\nLa versión en español lo describe como un tratado de seguridad antisionista, antiestadounidense y antiimperialista entre Irán y el grupo chií libanés Hezbolá, que se enfrentó a Israel en 2006, con el respaldo de la Siria baazista y con algunos grupos guerrilleros palestinos. Siria formó parte hasta finales de 2024, cuando fue derrocado Bashar al-Asad; después surgieron milicias asadistas que siguieron combatiendo contra el nuevo régimen, pero sin conexión con Irán ni con Hezbolá. Venezuela, bajo el gobierno de Nicolás Maduro hasta enero de 2026, también formó parte del eje; según Israel, además hay presencia de Hezbolá y otros grupos chiíes en Bolivia y Nicaragua."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Irán gastaba, según una estimación, unos 700 millones de dólares al año en apoyo militar y logístico, a través de la Fuerza Quds. Su apoyo se explica en parte por la «defensa avanzada», mantener el choque lejos de sus fronteras."
+     "titulo": "La red y su expansión",
+     "cuando": "1980 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Irán financiaba a militantes chiíes ya desde la guerra Irán-Irak y la guerra civil libanesa, pero una red completa de intermediarios iraníes no se formó hasta que la guerra de Irak de 2003 aumentó la influencia de Teherán. Al principio la alianza la componían la Siria baazista de Asad y Hezbolá, y años después Irán estrechó los lazos entre los tres. Los militantes iraquíes y yemeníes que se coordinaban con Irán se sumaron después.\n\nEn repetidas ocasiones el eje ha atacado directamente a tropas de Estados Unidos en Irak. Entre 2014 y 2017, durante la guerra contra el Estado Islámico, el ejército estadounidense y fuerzas iraníes bajo Qasem Soleimani ejecutaron de hecho sus ofensivas al unísono. En la crisis de Oriente Medio iniciada con los ataques del 7 de octubre de 2023, según un análisis de Associated Press, la red se debilitó: sufrió reveses en la guerra de Gaza, el conflicto Israel-Hezbolá y la guerra de los Doce Días, y las ofensivas de la oposición siria de 2024 revirtieron por completo el avance de la intervención iraní en Siria. Los hutíes y las milicias iraquíes seguían intactos en diciembre de 2024."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, mientras Israel y EE. UU. necesitan ganar, a Irán le basta resistir y además debilita el petrodólar; el martirio de Soleimani en 2020 refuerza esa resistencia."
+     "titulo": "Seguir el dinero: el coste para Irán",
+     "cuando": "2014 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A través de la Fuerza Quds de la Guardia Revolucionaria Islámica, el Gobierno iraní gastaba una estimación de 700 millones de dólares al año en apoyo militar y logístico a los miembros de la coalición; el gasto empezó a reducirse después de 2019 por las sanciones internacionales contra Irán. El apoyo se explica en parte por la doctrina de la «defensa avanzada»: mantener los enfrentamientos lejos de sus fronteras. La coalición persigue además el objetivo común de agotar militarmente a Israel e imponer un coste a la política exterior de Estados Unidos en Oriente Medio.\n\nEn julio de 2025 surgieron informes de que Irán había intensificado su apoyo a grupos intermediarios y enviaba armamento avanzado a los hutíes y a Hezbolá; fuerzas aliadas de Estados Unidos en Yemen interceptaron a finales de junio un cargamento de unos 750 toneladas de armas de origen iraní. En enero de 2026 Estados Unidos inició una acumulación militar en Oriente Medio por las protestas en Irán y las tensiones por su programa nuclear, y la guerra conjunta estadounidense-israelí contra Irán y sus aliados regionales empezó el 28 de febrero."
+      }
+     ]
+    },
+    {
+     "titulo": "El martirio de Soleimani",
+     "cuando": "2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Qasem Soleimani (1957 – 3 de enero de 2020) fue un militar iraní, comandante de la Fuerza Quds desde marzo de 1998 hasta su asesinato por Estados Unidos en enero de 2020. Fue objeto de sanciones personales de la ONU y la Unión Europea y designado terrorista por Estados Unidos en 2005. Murió en un ataque selectivo con dron ordenado por el presidente estadounidense Donald Trump el 3 de enero de 2020 en Bagdad (Irak).\n\nLos responsables del Gobierno iraní lo lloraron públicamente y lanzaron misiles contra bases militares estadounidenses en Irak, hiriendo a 110 soldados. Los medios iraníes lo presentaron después como un héroe nacional."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la resistencia que ya gana",
+     "cuando": "2020 – actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, mientras Israel y Estados Unidos necesitan ganar, a Irán le basta con resistir para ganar, y que además esa resistencia debilita el petrodólar. La misma lectura añade que el martirio chií desde la muerte de Soleimani en 2020 refuerza esa resistencia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La composición de la alianza y su financiación iraní constan. Que resistir equivalga a ganar o que debilite el petrodólar son valoraciones del autor, sin comprobar. Los hechos son recientes y pueden cambiar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La composición de la alianza y la financiación iraní constan en las fuentes leídas. Que resistir equivalga a ganar o que el eje debilite el petrodólar son valoraciones sin comprobar en lo leído hoy. Tampoco consta que el martirio de Soleimani refuerce por sí mismo la resistencia. Los hechos son recientes y pueden cambiar."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -52283,6 +53138,21 @@ window.CRONO = {
       "titulo": "EMA: First vaccine to protect against Ebola (2019)",
       "url": "https://www.ema.europa.eu/en/news/first-vaccine-protect-against-ebola",
       "consultado": "2026-11-02"
+     },
+     {
+      "titulo": "Wikipedia (en): Western African Ebola epidemic",
+      "url": "https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Ebola vaccine",
+      "url": "https://en.wikipedia.org/wiki/Ebola_vaccine",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Orsini family",
+      "url": "https://en.wikipedia.org/wiki/Orsini_family",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -52297,6 +53167,72 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El brote: Guinea, Liberia y Sierra Leona",
+     "cuando": "2013 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El brote de ébola de África occidental, causado por el virus del ébola, fue el primero de esa enfermedad en alcanzar proporciones epidémicas. Se cree que el caso inicial fue un niño de uno o dos años, Emile Ouamouno, que murió en diciembre de 2013 en la aldea de Méliandou (Guinea). El 25 de marzo de 2014 la OMS informó de un brote en cuatro distritos del sureste de Guinea, con 86 casos sospechosos y 59 muertes, y de casos en investigación en Liberia y Sierra Leona. El 8 de agosto de 2014 declaró la situación emergencia de salud pública de importancia internacional y el 29 de marzo de 2016 levantó esa declaración; la epidemia se dio por terminada el 9 de junio de 2016, tras algunos rebrotes. Al final se contaron 28 616 infectados y 11 310 muertos, con una letalidad del 40 %; la OMS considera que esas cifras subestiman el alcance real. Unos 17 000 supervivientes quedaron con secuelas, el llamado síndrome post-ébola."
+      }
+     ]
+    },
+    {
+     "titulo": "Por qué se descontroló",
+     "cuando": "2014 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pobreza extrema, unos sistemas sanitarios disfuncionales, la desconfianza hacia los gobiernos tras años de conflicto armado y la demora de varios meses en responder contribuyeron al fracaso del control. Se añadieron las costumbres de lavar el cuerpo de los difuntos, la expansión del virus a ciudades densamente pobladas y la falta de equipos y personal en hospitales que cerraron. Los diagnósticos exigían equipamiento especializado y personal muy formado, y había pocos centros adecuados en la zona."
+      }
+     ]
+    },
+    {
+     "titulo": "La respuesta internacional y las críticas a la OMS",
+     "cuando": "2014 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La OMS fue ampliamente criticada por su tardanza. En septiembre de 2014 Médicos Sin Fronteras denunció la falta de ayuda de los países miembros de la ONU. En octubre de 2014 un borrador interno citado por Associated Press admitía que «casi todos» los implicados en la respuesta pasaron por alto los factores que convirtieron el brote en el mayor registrado, con «personal incompetente, burocracia y falta de información fiable». El virólogo Peter Piot, codescubridor del ébola, calificó de «realmente incompetente» la oficina regional africana. En abril de 2015 la OMS reconoció fallos muy graves y anunció reformas; un panel de expertos de 2015 señaló que la respuesta había tardado meses, era lenta, estaba mal coordinada y mal informada, y sugirió que la OMS dudó por miedo a que le reprocharan crear pánico, como ocurrió con la gripe A de 2009. El panel propuso diez recomendaciones, entre ellas un comité sanitario del Consejo de Seguridad de la ONU y un fondo mundial para fármacos y tratamientos."
+      }
+     ]
+    },
+    {
+     "titulo": "La vacuna: rVSV-ZEBOV (Ervebo)",
+     "cuando": "2014 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No hubo vacunación masiva durante la epidemia. La vacuna rVSV-ZEBOV, desarrollada por la Agencia de Salud Pública de Canadá y cuyo desarrollo asumió después Merck, se probó en 2015 en un ensayo de vacunación en anillo en Guinea con 3537 contactos y contactos de contactos, asignados a vacunación inmediata o tras 21 días. Un estudio de diciembre de 2016 la estimó eficaz en un 70–100 %. La Comisión Europea le dio autorización condicional de comercialización con el nombre Ervebo en noviembre de 2019, y la OMS la precalificó menos de 48 horas después; Estados Unidos la aprobó en diciembre de 2019. Es decir, la vacuna no estuvo autorizada hasta tres años después del fin de la epidemia."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del pánico y los Orsini",
+     "cuando": "2014 – 2020",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la familia Orsini fue una de las principales difusoras del pánico por el ébola a principios del siglo XXI y que habría forzado una vacunación masiva en coincidencia con empresas suyas, con enormes ganancias; ese negocio «resonaría» con lo ocurrido en 2020."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo de Wikipedia sobre la familia Orsini leído hoy la presenta como una de las familias nobles más influyentes de la Italia medieval y de la Roma renacentista, con cinco papas entre sus miembros, y no menciona el ébola, las vacunas ni negocios farmacéuticos. Tampoco hubo vacunación masiva: la vacuna se probó en el ensayo de Guinea de 2015 y no se autorizó hasta 2019."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta en las fuentes leídas ningún papel de la familia Orsini en la difusión del pánico ni en la fabricación de vacunas, ni cifras de ganancias por el ébola. Queda abierto hasta qué punto las críticas a la OMS por la gripe A de 2009 explican su tardanza en 2014, y si las reformas recomendadas por el panel de expertos se aplicaron."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -54870,7 +55806,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Corentin Louis Kervran",
       "url": "https://en.wikipedia.org/wiki/Corentin_Louis_Kervran",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -54884,29 +55820,85 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "El Informe 2247, de mayo de 1978, se titula «Energy Development from Elemental Transmutations in Biological Systems». Lo firma Solomon Goldfein, del laboratorio de tecnología de materiales del mando de investigación y desarrollo de equipos del Ejército, en Fort Belvoir. El propio mando lo autorizó y financió (proyecto MTL-01901), bajo la dirección de Emil J. York y con Robert C. McMillan como asesor en física nuclear. Buscaba saber si las noticias de transmutaciones en seres vivos apuntaban a nuevas fuentes de energía."
+     "titulo": "El informe y quién lo firmó",
+     "cuando": "mayo de 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Informe 2247 del Ejército de Estados Unidos, fechado en mayo de 1978, se titula «Energy Development from Elemental Transmutations in Biological Systems». Lo firma Solomon Goldfein, del laboratorio de tecnología de materiales del mando de investigación y desarrollo de equipos del Ejército, en Fort Belvoir (Virginia). El propio mando autorizó y financió el trabajo (proyecto MTL-01901), bajo la dirección de Emil J. York y con Robert C. McMillan como asesor en física nuclear. El encargo consistía en averiguar si las noticias sobre transmutaciones en seres vivos podían apuntar a una fuente de energía nueva."
+      }
+     ]
     },
     {
-     "titulo": "Cómo trabajó",
-     "nivel": "hecho",
-     "texto": "Es una revisión de publicaciones, sobre todo de Kervran y Komaki; para la historia se apoya en un artículo de 1977 de la revista Industrial Research. Calcula la pérdida de masa de tres reacciones (sodio a magnesio, potasio a calcio y manganeso a hierro), que darían varios megaelectronvoltios cada una, busca dónde podrían ocurrir en la célula y propone que el compuesto de magnesio y ATP de las mitocondrias actuaría como un ciclotrón molecular. No presenta experimentos propios, y anota que no halló ninguno que midiera la energía a la vez que la transmutación."
+     "titulo": "Antecedentes: Kervran y la transmutación biológica",
+     "cuando": "1901 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Corentin Louis Kervran nació en Quimper (Bretaña, Francia) el 3 de marzo de 1901 y murió el 2 de febrero de 1983. Se graduó como ingeniero en 1925 y durante la Segunda Guerra Mundial formó parte de la Resistencia francesa. A partir de los años sesenta sostuvo que los organismos vivos pueden transmutar elementos: habló de fusionar potasio e hidrógeno para obtener calcio durante la formación de la cáscara del huevo y publicó sus tesis en libros como «Transmutations Biologiques» (1962) y «Preuves en biologie de transmutations à faible énergie» (1975). Llamó a esas reacciones «transmutaciones de baja energía»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés recoge que esas transmutaciones no son posibles según la física, la química y la biología conocidas; que la idea no tiene base científica y está desacreditada. Un experimento con gallinas alimentadas con avena le sirvió para afirmar que producían calcio sin calcio en la dieta, pero la avena no carece de calcio y, si falta en la dieta, el ave lo moviliza de sus huesos. Investigadores italianos que estudiaron su teoría en condiciones controladas no observaron ninguna transmutación. En 1993 Kervran recibió un premio Ig Nobel, de carácter paródico, por su investigación sobre el tema."
+      }
+     ]
     },
     {
-     "titulo": "Qué concluyó",
-     "nivel": "hecho",
-     "texto": "El resumen dice primero que, dando por supuestas esas transmutaciones, habría un excedente neto de energía. Después va más lejos: concluye que las transmutaciones ocurren de hecho en los organismos y probablemente con ganancia neta. La discusión afirma que hay numerosos indicios de que la premisa es cierta y habla de una posible fuente de energía sin límite; las conclusiones finales sostienen que las transmutaciones convierten masa en calor y que ese calor es probablemente mayor que el coste de producirlas."
+     "titulo": "Cómo trabajó Goldfein",
+     "cuando": "1977 – mayo de 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El informe es una revisión de publicaciones ajenas, sobre todo de Kervran y Komaki; para la historia se apoya en un artículo de 1977 de la revista Industrial Research. Goldfein calculó la pérdida de masa de tres reacciones (sodio a magnesio, potasio a calcio y manganeso a hierro), que según él darían varios megaelectronvoltios cada una, buscó dónde podrían ocurrir dentro de la célula y propuso que el compuesto de magnesio y ATP de las mitocondrias actuaría como un ciclotrón molecular. No presenta experimentos propios y anota que no encontró ninguno que midiera la energía a la vez que la transmutación."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, científicos militares estadounidenses hicieron en 1978 un experimento secreto sobre transmutaciones en la mitocondria, desclasificado a finales de los ochenta, que confirmó a Kervran; ellos lo explicaban por aceleración en el ATP y él prefiere la «resonancia fonónica»."
+     "titulo": "Qué concluyó el informe",
+     "cuando": "mayo de 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El resumen del Informe 2247 dice primero que, si se dan por supuestas esas transmutaciones, habría un excedente neto de energía. Después va más lejos: concluye que las transmutaciones ocurren de hecho en los organismos y probablemente con ganancia neta. La discusión afirma que hay numerosos indicios de que la premisa es cierta y habla de una posible fuente de energía sin límite; las conclusiones finales sostienen que esas reacciones convierten masa en calor y que ese calor es probablemente mayor que el coste de producirlo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El texto es de distribución pública y no contiene resultados experimentales propios: se apoya en trabajos de otros y en cálculos propios. La comunidad científica no acepta las transmutaciones biológicas, de modo que el informe no es una confirmación experimental de Kervran."
+      }
+     ]
+    },
+    {
+     "titulo": "¿Experimento secreto o revisión de literatura?",
+     "cuando": "1978 – finales de los años ochenta",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que científicos militares de Estados Unidos realizaron en 1978 un experimento secreto sobre transmutaciones en la mitocondria, que se desclasificó a finales de los años ochenta y que confirmó a Kervran. Según esa lectura, los militares explicaban el fenómeno por una aceleración de electrones en el ATP, mientras que otra explicación preferida por quienes defienden esta versión sería la «resonancia fonónica»."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída confirma que existiera tal experimento secreto ni una desclasificación a finales de los ochenta: el documento disponible es una revisión de la literatura sin ensayos propios. Tampoco consta qué acogida tuvo el informe dentro del Ejército ni si el proyecto MTL-01901 continuó después de 1978."
+      }
+     ]
+    },
+    {
+     "titulo": "La acogida científica",
+     "cuando": "desde 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La transmutación biológica quedó fuera del discurso científico aceptado. Sus defensores la incorporaron a proyectos de agricultura orgánica, como el método Lemaire-Boucher en los años sesenta, y a la dietética macrobiótica de George Ohsawa; la primera traducción al inglés de «Biological Transmutations» (1972) la hizo Michel Abehsera, discípulo de Ohsawa. El divulgador científico Joe Schwarcz escribió que el efecto Kervran no existe y que su autor sacó conclusiones erróneas de observaciones defectuosas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lectura de trabajo de Nexus: el informe respalda las transmutaciones, pero sin experimentos propios, apoyado en trabajos ajenos; no es la confirmación experimental que describe el autor.\n\nPendientes: el original en DTIC y saber qué acogida tuvo dentro del Ejército."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda abierto si el Ejército financió después nuevas investigaciones sobre el ATP y las mitocondrias o si hubo documentos relacionados sin publicar. Ninguna fuente leída permite cerrar esa pregunta."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -55135,6 +56127,21 @@ window.CRONO = {
       "titulo": "Jewish Press (26-3-2020): comunicado de Johns Hopkins sobre Event 201",
       "url": "https://jewishpress.com/news/us-news/ny/johns-hopkins-we-did-not-predict-the-coronavirus-outbreak-would-kill-65-million-people/2020/03/26",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Johns Hopkins Center for Health Security",
+      "url": "https://en.wikipedia.org/wiki/Johns_Hopkins_Center_for_Health_Security",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): World Economic Forum",
+      "url": "https://en.wikipedia.org/wiki/World_Economic_Forum",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): COVID-19 pandemic",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -55153,6 +56160,79 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El centro que lo organizó: Johns Hopkins",
+     "cuando": "1998 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Centro de Seguridad Sanitaria de la Universidad Johns Hopkins (CHS) es una organización independiente y sin ánimo de lucro vinculada a la Universidad Johns Hopkins y a su Escuela de Salud Pública Bloomberg. Trabaja en seguridad sanitaria, prevención y preparación ante epidemias y pandemias, armas biológicas y bioseguridad. Lo fundó en 1998 D. A. Henderson, el médico que dirigió la erradicación de la viruela por la OMS, con el nombre de Johns Hopkins Center for Civilian Biodefense Strategies. Es centro colaborador oficial de la OMS y de la Organización Panamericana de la Salud y asesora a gobiernos como el de Estados Unidos, la Unión Europea y la ONU."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre sus ejercicios anteriores figuran Dark Winter (junio de 2001), sobre un ataque de viruela, y Atlantic Storm (enero de 2005). Se financió primero con un año del Departamento de Salud y Servicios Humanos de Estados Unidos; después llegaron fondos de la Fundación Alfred P. Sloan y subvenciones federales. En 2017 Coefficient Giving (antes Open Philanthropy Project) le concedió 16 millones de dólares en tres años, prorrogados con 20 millones en 2019 y 10 millones en 2023. En 2023 recibió 23,5 millones de los Centros para el Control y la Prevención de Enfermedades de Estados Unidos para preparación epidémica."
+      }
+     ]
+    },
+    {
+     "titulo": "El Foro Económico Mundial y la Fundación Gates",
+     "cuando": "1971 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Foro Económico Mundial (WEF) es una organización no gubernamental internacional de defensa y un grupo de pensamiento con sede en Cologny (Ginebra, Suiza), fundado el 24 de enero de 1971 por el ingeniero alemán Klaus Schwab. Celebra su reunión anual en Davos a finales de enero con unos 3000 miembros de pago y participantes seleccionados, y se financia sobre todo con sus 1000 empresas multinacionales miembros. Ha sido criticado por la captura corporativa de instituciones democráticas, su estatus exento de impuestos y la falta de transparencia financiera y de sus criterios de adhesión."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Fundación Bill y Melinda Gates se lanzó en 2000, tiene sede en Seattle y declaraba 91 000 millones de dólares en activos al 31 de diciembre de 2025. En 2020 era el segundo contribuyente de la OMS y entre 2016 y 2020 aportó 1553 millones de dólares a la alianza de vacunas GAVI. En mayo de 2002 compró acciones de las farmacéuticas Johnson & Johnson, Merck y Pfizer, y en diciembre de 2013 anunció como directora ejecutiva a Susan Desmond-Hellmann, procedente de Genentech y Roche."
+      }
+     ]
+    },
+    {
+     "titulo": "El Evento 201: qué pasó",
+     "cuando": "18 de octubre de 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de octubre de 2019 el Centro de Seguridad Sanitaria de Johns Hopkins, asociado con el Foro Económico Mundial y la Fundación Bill y Melinda Gates, organizó en Nueva York el ejercicio de mesa Evento 201, de unas tres horas y media. Simulaba una pandemia de un coronavirus ficticio que pasaba a los humanos a través de granjas de cerdos infectadas en Brasil, con «ninguna posibilidad de que hubiera vacuna en el primer año». La simulación duraba 18 meses y proyectaba 65 millones de muertes. Según el CHS, el ejercicio mostró los ámbitos en que serían necesarias las alianzas público-privadas para responder a una pandemia grave y reducir sus consecuencias económicas y sociales."
+      }
+     ]
+    },
+    {
+     "titulo": "La aclaración de 2020 y la pandemia real",
+     "cuando": "diciembre de 2019 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pandemia real de COVID-19, causada por el SARS-CoV-2, comenzó con un brote en Wuhan (China) en diciembre de 2019. La OMS declaró la emergencia de salud pública de importancia internacional el 30 de enero de 2020 y valoró que se había convertido en pandemia el 11 de marzo de 2020. Johns Hopkins aclaró en 2020 que el Evento 201 no era una predicción y que el virus del ejercicio no se parecía al nuevo coronavirus."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del golpe de estado mundial simulado",
+     "cuando": "marzo de 2020",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que el golpe de estado mundial de marzo de 2020 se simuló además, con descaro, en el Evento 201, apenas unos meses antes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Evento 201 fue un ejercicio de mesa sobre un coronavirus ficticio, con 65 millones de muertes proyectadas y sin posibilidad de vacuna en el primer año. Las fuentes leídas no lo describen como el simulacro de un golpe de estado ni mencionan que se preparara en él la pandemia real; el propio centro organizador negó en 2020 que fuera una predicción."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído la lista de participantes del Evento 201 ni el informe completo del ejercicio, de modo que queda por comprobar quién asistió y si alguna de sus recomendaciones se trasladó después a los gobiernos. Tampoco consta en las fuentes leídas que el ejercicio simulara un golpe de estado mundial ni que guardara relación con el brote real de Wuhan."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -55814,7 +56894,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Bottle garden",
       "url": "https://en.wikipedia.org/wiki/Bottle_garden",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Closed ecological system",
+      "url": "https://en.wikipedia.org/wiki/Closed_ecological_system",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -55826,6 +56911,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Qué es un jardín en botella",
+     "cuando": "siglo XIX – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un jardín en botella es un tipo de terrario cerrado: una botella o garrafa de vidrio de cuello estrecho y boca pequeña con plantas dentro, con poca o ninguna exposición al exterior, que pueden mantenerse indefinidamente si reciben luz adecuada. Se usan como adorno o como jardín sustituto donde falta espacio, y en las escuelas para estudiar ecosistemas en miniatura y controlar el ambiente interior.\n\nPara funcionar necesita tierra, agua y luz. El agua queda atrapada dentro y no puede evaporarse; el dióxido de carbono del aire encerrado se usa en la fotosíntesis y el oxígeno producido se emplea en la respiración, que devuelve dióxido de carbono. Un ecosistema cerrado no intercambia materia con el exterior, pero sí depende de una aportación constante de energía exterior, como la luz del Sol, y necesita al menos un organismo autótrofo."
+      }
+     ]
+    },
+    {
+     "titulo": "Latimer y su garrafa",
+     "cuando": "1960 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ejemplo más antiguo que se conserva se atribuye a David Latimer, un ingeniero jubilado inglés, que habría plantado una tradescantia en una garrafa de vidrio de 10 galones en 1960 como experimento. La regó por última vez en 1972 y la selló. La botella siguió cerrada desde entonces, al menos hasta 2013, funcionando como un ecosistema autosostenido durante más de seis décadas. Wikipedia lo presenta como una creencia extendida y no como un dato documentado con un estudio."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo sobrevive la planta",
+     "cuando": "1972 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La planta sobrevive por un ciclo cerrado de fotosíntesis y descomposición. La luz del Sol aporta la energía; las plantas fijan el dióxido de carbono y el agua, y la materia de la planta procede de esas sustancias, no de materia creada de la nada. Los microorganismos del suelo descomponen restos vegetales y consumen oxígeno, devolviendo dióxido de carbono al aire. El agua se recicla dentro del recipiente. Los ecosistemas cerrados pequeños suelen ser frágiles por su baja biodiversidad."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura del éter",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta este caso diciendo que un hombre llamado Latimer plantó en 1962 una semilla en una botella cerrada y que, décadas después, la planta había crecido mucho, aislada del mundo. Esa lectura lo une a una pregunta de Lakhovsky: de dónde sale la materia de un cultivo de estafilococos que crece en un medio sin hierro ni los demás elementos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según esa misma lectura, la conclusión sería que el éter se materializa por medio de la vida. Es una interpretación ajena a la explicación del ecosistema cerrado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas sitúan la plantación en 1960 y hablan de una tradescantia, no de una semilla plantada en 1962; no ofrecen un estudio original que documente el caso, solo lo recogen como tradición o creencia extendida. No hay comprobación de que el éter se materialice por medio de la vida: la supervivencia se explica por el ciclo de fotosíntesis, respiración y descomposición dentro de un recipiente cerrado, con la luz como aporte externo de energía."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -56340,12 +57480,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Nikolai Aleksandrovich Kozyrev",
       "url": "https://en.wikipedia.org/wiki/Nikolai_Aleksandrovich_Kozyrev",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (ru): Nikolái Aleksándrovich Kózyrev",
       "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B7%D1%8B%D1%80%D0%B5%D0%B2%2C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -56360,6 +57500,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue Nikolái Kózyrev",
+     "cuando": "1908 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nikolái Alexándrovich Kózyrev nació en San Petersburgo el 2 de septiembre de 1908 y se graduó en la Universidad Estatal de Leningrado en 1928. En 1931 empezó a trabajar en el Observatorio de Púlkovo y fue considerado uno de los astrofísicos más prometedores de Rusia. Fue víctima de las purgas estalinistas de ese observatorio: detenido en noviembre de 1936 y condenado a diez años por actividad contrarrevolucionaria, en enero de 1941 recibió otra condena de diez años por «propaganda hostil». En prisión se le permitió trabajar en tareas de ingeniería. Aislado de noticias y publicaciones, pensaba en el origen del calor interno de estrellas y planetas sin conocer los avances de la mecánica cuántica y la energía nuclear; tras salir intentó recuperar su lugar en la ciencia, pero sus teorías ya no encajaban en la física de entonces."
+      }
+     ]
+    },
+    {
+     "titulo": "La Luna, la mecánica causal y la polémica de 1959",
+     "cuando": "1958 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es conocido sobre todo por su observación en 1958 de un fenómeno lunar transitorio en el cráter Alphonsus: vio una mancha blanca cuyo espectro parecía revelar una nube de emisión de partículas de carbono. Fue la primera observación de ese tipo y pareció confirmar que la Luna era volcánicamente activa. Desde finales de los años cuarenta desarrollaba ideas propias sobre las propiedades físicas del tiempo, según las cuales el tiempo genera la energía del Universo. En 1958 escribió «Mecánica causal o asimétrica en aproximación lineal». La disputa sobre su teoría de la mecánica causal llegó a las páginas de Pravda en 1959, con críticas de algunos de los principales físicos soviéticos, entre ellos Ígor Tamm."
+      }
+     ]
+    },
+    {
+     "titulo": "La comisión de la Academia de Ciencias (1960)",
+     "cuando": "enero de 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 1960 la Academia de Ciencias de la URSS y su Buró de Ciencias Físico-Matemáticas nombraron una comisión de nueve hombres para resolver la disputa. Debían investigar la teoría, las pruebas experimentales y la supuesta asimetría de los planetas que Kózyrev presentaba como indicio de un «efecto de latitud» girogravitatorio. La comisión concluyó que la teoría no se basaba en una axiomática aceptada y claramente formulada y que sus conclusiones no se desarrollaban con métodos lógicos o matemáticos lo bastante rigurosos; que la calidad y precisión de los experimentos de laboratorio no permitían sacar conclusiones concretas sobre la naturaleza del efecto, y que la asimetría de los planetas mayores no se encontraba en Saturno, mientras que en Júpiter la aparente asimetría se debía a la disposición de sus bandas y no a una asimetría geométrica del planeta."
+      }
+     ]
+    },
+    {
+     "titulo": "Reconocimiento y últimos años",
+     "cuando": "1967 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kózyrev siguió trabajando en la confirmación experimental de su teoría, con ayuda técnica de V. V. Nasonov entre 1963 y 1983, entre otros. Publicó en 1967 «Posibilidad de estudio experimental de las propiedades del tiempo». En septiembre de 1969 la Academia Internacional de Astronáutica le concedió una medalla de oro por sus observaciones telescópicas y espectrales de fenómenos luminosos en la Luna, y en diciembre de ese año recibió un diploma por el descubrimiento de la actividad tectónica de la Luna. Murió el 27 de febrero de 1983. Llevan su nombre el asteroide 2536 Kozyrev y un cráter lunar."
+      }
+     ]
+    },
+    {
+     "titulo": "Las observaciones con el telescopio tapado (años setenta – 1990)",
+     "cuando": "años setenta – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A Kózyrev se atribuyen unas observaciones hechas con un telescopio cerrado a la luz con las que se afirmaba registrar una señal instantánea de los astros en posiciones distintas de la visible. El físico P. A. Znykin, citado por la Wikipedia en ruso, sostiene que Kózyrev nunca fue esotérico, que su nombre se volvió moda incluso en círculos ocultistas y que no tuvo ninguna relación con los llamados «espejos de Kózyrev» ni con las «observaciones por el método de Kózyrev con la tapa del telescopio cerrada», ni en general con la astronomía paranormal. La Wikipedia en ruso añade que las observaciones por el método de Kózyrev las hicieron en distintos años grupos de Moscú, Novosibirsk y Kiev, y que las balanzas de torsión de Kózyrev y Nasonov se siguieron usando en el Observatorio Astronómico Principal de Ucrania.\n\nEn 1990 M. M. Lavrentiev y colaboradores publicaron en Doklady Akademii Nauk sendas notas sobre la influencia a distancia de las estrellas en un resistor y sobre el registro de la posición verdadera del Sol; en 1991 y 1992 siguieron otras publicaciones del mismo grupo. La física no reconoce una señal instantánea ni la teoría causal de Kózyrev."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Kózyrev tapó el telescopio contra toda radiación electromagnética y halló un punto de energía donde estaba el Sol ocho minutos antes y donde estaría ocho minutos después, y lo mismo con planetas, estrellas y Andrómeda: una energía que uniría los astros al instante. Se añade que la señal del pasado giraba a la izquierda y la del futuro a la derecha."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha abierto el artículo de 1990 ni los escritos originales de Kózyrev; aquí solo se ha leído el resumen que da Wikipedia. Que Kózyrev hiciera esas observaciones con el telescopio tapado es dudoso: el físico citado en la Wikipedia en rusa afirma que no tuvo relación con ellas. Que exista un punto de energía de los astros o una señal instantánea no está comprobado por la física establecida."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -58826,6 +60031,21 @@ window.CRONO = {
       "titulo": "OMS Europa: Member States, partners in sustainable financing (28-10-2026)",
       "url": "https://www.who.int/europe/news/item/28-10-2026-who-member-states---partners-in-sustainable-financing",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): World Health Organization",
+      "url": "https://en.wikipedia.org/wiki/World_Health_Organization",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bill & Melinda Gates Foundation",
+      "url": "https://en.wikipedia.org/wiki/Bill_%26_Melinda_Gates_Foundation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pan American Health Organization",
+      "url": "https://en.wikipedia.org/wiki/Pan_American_Health_Organization",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -58842,29 +60062,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La Organización Mundial de la Salud se financia con cuotas obligatorias de sus Estados y con contribuciones voluntarias, que el donante destina a lo que decide."
+     "titulo": "Cómo se financia la OMS",
+     "cuando": "1948 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Organización Mundial de la Salud se estableció el 7 de abril de 1948. La gobierna la Asamblea Mundial de la Salud, que reúne a los Estados miembros —la ficha habla de 194; la Wikipedia en inglés, con datos de marzo de 2026, cuenta 192 tras la retirada de Estados Unidos—, elige al director general, fija prioridades y aprueba el presupuesto. Se financia con contribuciones de los Estados miembros y de donantes externos. Las cuotas obligatorias se calculan según la riqueza y la población de cada Estado; las contribuciones voluntarias pueden estar asignadas a programas concretos o ser flexibles. Según la ficha, las voluntarias han llegado a ser en torno al 80 % del presupuesto: en 2014 sumaron unos 2002 millones de dólares frente a 492 millones de cuotas."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 2014 las voluntarias sumaron unos 2.002 millones de dólares, en torno al 80 % del presupuesto, frente a 492 millones de cuotas. EE. UU. aportó unos 300 millones y la Fundación Gates 256; también figuran Reino Unido, la alianza de vacunas GAVI, Canadá, Rotary y la Comisión Europea, y alguna farmacéutica."
+     "titulo": "El dinero en 2014: quién dio qué",
+     "cuando": "2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2014 Estados Unidos aportó unos 300 millones de dólares y la Fundación Gates 256 millones. También figuraban entre los contribuyentes Reino Unido, la alianza de vacunas GAVI, Canadá, Rotary y la Comisión Europea, y alguna farmacéutica. Las contribuciones voluntarias, que el donante destina a lo que decide, pesaban mucho más que las cuotas obligatorias."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2020–2021 los mayores contribuyentes fueron Alemania, la Fundación Gates, Estados Unidos, Francia, Reino Unido y la Comisión Europea. En 2021 el Consejo Ejecutivo creó un grupo de trabajo sobre financiación sostenible y en 2022 la Asamblea Mundial adoptó su propuesta principal: elevar las cuotas obligatorias hasta el 50 % del presupuesto base de 2022–2023 a finales de la década."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Según un análisis publicado en «BMJ Global Health», la Fundación Gates puso el 9,5 % de los ingresos de la OMS entre 2010 y 2023, segundo financiador tras EE. UU., y entre 2000 y 2024 dio 5.500 millones en 640 donaciones, sobre todo para enfermedades infecciosas como la polio. Los autores advierten de la dependencia del dinero condicionado."
+     "titulo": "La Fundación Gates y el dinero condicionado",
+     "cuando": "2000 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Fundación Bill y Melinda Gates se lanzó en 2000, tiene su sede en Seattle y declaraba 91 000 millones de dólares en activos al 31 de diciembre de 2025. Sus objetivos declarados son mejorar la salud y reducir la pobreza extrema. En 2002 compró acciones de las farmacéuticas Johnson & Johnson, Merck y Pfizer, y en 2013 nombró directora ejecutiva a Susan Desmond-Hellmann, procedente de Genentech y Roche. En 2020 era el segundo contribuyente de la OMS."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según un análisis publicado en «BMJ Global Health», la Fundación Gates aportó el 9,5 % de los ingresos de la OMS entre 2010 y 2023, fue su segundo financiador tras Estados Unidos y entre 2000 y 2024 dio 5500 millones de dólares en 640 donaciones, sobre todo para enfermedades infecciosas como la polio; los autores advierten de la dependencia del dinero condicionado. En 2025 la Fundación Gates fue el mayor contribuyente voluntario, con 321,7 millones de dólares de los 2455,8 del fondo general (cerca del 13 %), por delante de GAVI (295,8) y la Comisión Europea (250,8). En 2026–2027 las cuotas cubren cerca de una cuarta parte del presupuesto base, y ese año las farmacéuticas aportaron directamente al menos 32 millones de dólares (cerca del 1,3 % del fondo general), sobre todo Sanofi, GSK y Seqirus."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la mayor parte del dinero es privado y sobre todo farmacéutico; Gates habría puesto 185 millones en 2015 y cuatro fabricantes de vacunas 90; la OMS y su oficina americana reciben donaciones de empresas de bebidas y alimentos, y la cobertura universal sirve para orientar la opinión."
+     "titulo": "Las empresas de bebidas y alimentos en la OPS",
+     "cuando": "2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Organización Panamericana de la Salud (OPS) es la oficina regional de la OMS para las Américas, con 35 Estados miembros y sede en Washington. Además de su presupuesto básico, financiado con cuotas de los gobiernos miembros, busca fondos externos para programas especiales. Según la ficha, una investigación de Reuters del 19 de octubre de 2012 reveló que en 2012 la OPS aceptó 50 000 dólares de Coca-Cola y 150 000 de Nestlé y otros 150 000 de Unilever; en esa fuente no consta Pepsi. La OMS discrepó por los conflictos de interés y la OPS respondió que el sector privado no intervenía en sus decisiones."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del dinero privado y farmacéutico",
+     "cuando": "2012 – 2016",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que, aunque los estatutos de la OMS hablan de cuotas de sus 194 Estados, la mayor parte de su dinero viene de entidades privadas, sobre todo de la industria farmacéutica: la Fundación Gates habría puesto 185 millones de dólares en 2015 y cuatro grandes fabricantes de vacunas, 90 millones. Afirma también que la OMS y su oficina regional reciben donaciones de Coca-Cola, Pepsi, Nestlé y Unilever mientras combaten la obesidad en México, y cita un informe francés sobre las sustancias de las colas y sus 17 terrones de azúcar por litro. Añade que la Fundación Rockefeller, Save the Children, UNICEF y la OMS pusieron en marcha «el año pasado» el programa de Cobertura Universal de la Salud, que presenta como ejemplo de cómo se orienta a la opinión pública."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El peso de las voluntarias y de Gates está comprobado. Que la mayoría sea farmacéutica no lo muestran las fuentes leídas, encabezadas por Estados y fundaciones. Las donaciones de alimentación a la oficina americana las confirma la versión oficial con una investigación de Reuters; los 185 millones siguen sin contrastar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El peso de las contribuciones voluntarias y de la Fundación Gates está comprobado. Que la mayoría del dinero sea de la industria farmacéutica no lo muestran las fuentes leídas, encabezadas por Estados y fundaciones: en 2026 las farmacéuticas aportaron directamente al menos 32 millones, cerca del 1,3 % del fondo general. Las donaciones de bebidas y alimentos a la oficina americana las confirma la versión oficial con la investigación de Reuters, pero no consta Pepsi; los 185 millones de 2015, los 90 millones de los cuatro fabricantes y el lanzamiento del programa de Cobertura Universal en 2015 siguen sin contrastar. Tampoco se ha medido el efecto real de esas donaciones en las decisiones de la OMS."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -71240,29 +72502,77 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Concilio Vaticano II",
       "url": "https://es.wikipedia.org/wiki/Concilio_Vaticano_II",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): IESE Business School",
+      "url": "https://es.wikipedia.org/wiki/IESE_Business_School",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): IESE Business School",
+      "url": "https://en.wikipedia.org/wiki/IESE_Business_School",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Esade",
+      "url": "https://es.wikipedia.org/wiki/Esade",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En la España de finales de los cincuenta nacen en Barcelona dos escuelas de dirección de empresas ligadas a instituciones católicas."
+     "titulo": "El contexto: el mundo que rodea a 1958",
+     "cuando": "1913 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Reserva Federal de Estados Unidos se creó en 1913. Entre 1914 y 1945 tuvieron lugar las dos guerras mundiales. En 1944 se celebró la conferencia de Bretton Woods, de la que salieron el Fondo Monetario Internacional y el Banco Mundial. En 1945 nació la Organización de las Naciones Unidas e Israel se fundó en 1948."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien inscribe la fundación de las dos escuelas de Barcelona en una cronología que arranca en la Reserva Federal de 1913, sigue con las dos guerras mundiales (1914-1945) y con Bretton Woods en 1944 —con el FMI, el Banco Mundial y los paraísos fiscales—, la ONU en 1945, Israel en 1948, el IESE (Opus Dei) y ESADE (Compañía de Jesús) en 1958 y la globalización de 1991. En esa lectura, el Concilio Vaticano II, que sitúa en 1959, marcaría el momento en que el catolicismo abraza el capitalismo global."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El IESE se fundó en 1958 como escuela de posgrado de la Universidad de Navarra, con los aspectos doctrinales y espirituales confiados al Opus Dei; en 1963 lanzó, aliado con la Harvard Business School, el primer máster MBA de dos años en Europa. ESADE nació el mismo año de un grupo de empresarios con la Compañía de Jesús, según la versión oficial."
+     "titulo": "IESE: el Opus Dei y la Universidad de Navarra",
+     "cuando": "1957 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1957 Antonio Valero Vicente recibió del fundador del Opus Dei, Josemaría Escrivá de Balaguer, el encargo de crear una escuela para dirigentes de empresa basada en valores cristianos. El IESE se fundó en Barcelona en 1958 como Instituto de Estudios Superiores de la Empresa, escuela de posgrado de la Universidad de Navarra. Su primer curso fue en noviembre de 1958 y en el curso 1958-1959 lanzó su primer proyecto de formación para ejecutivos. Los aspectos doctrinales y espirituales quedaron confiados al Opus Dei."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la fundación de las dos escuelas forma parte de una cronología en la que el catolicismo abraza el capitalismo global, que fecha el Concilio Vaticano II en 1959."
+     "titulo": "ESADE: empresarios y jesuitas",
+     "cuando": "1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "ESADE se fundó también en 1958 en Barcelona, por iniciativa de un grupo de empresarios y de la Compañía de Jesús. Nació como Escuela Superior de Administración y Dirección de Empresas y su primera sede estuvo en el Pasaje Josep Llovera de Barcelona. Entre sus fundadores figuran profesores como Josep Baruel y empresarios como los hermanos Ignasi y Joan Vidal Gironella, los hermanos Antoni y Leandro Jover Lamaña, Ramon Mas-Bagà Cros, Esteve Negra Valls, Fernando del Pozo y de Querol, Albert Folch Rusiñol, Fernando Maristany Pomar, Francesc Torras Ferrer, los hermanos Antoni y Francesc Pérez Portabella y Josep I. de Anzizu Borrell."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después: Harvard, nuevos campus y Ramon Llull",
+     "cuando": "1963 – 1995",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1963 el IESE creó un comité con la Harvard Business School y puso en marcha su MBA, presentado como el primer programa de dos años de este tipo en Europa. El artículo en inglés sitúa el comité en 1963 y el lanzamiento del programa en 1964. Desde 1967 el IESE contribuyó a crear escuelas de negocios en México (IPADE) y en una decena de países más. El ESADE abrió campus en Madrid en 1982, creó su Facultad de Derecho en 1993 y en 1995 se integró en la Universidad Ramon Llull.\n\nEl órgano rector de ESADE es un Patronato compuesto por igual número de representantes de la Compañía de Jesús y de la sociedad civil, y la propuesta de su director general corresponde a la Compañía de Jesús."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las dos fundaciones de 1958 constan; la de ESADE no se ha podido releer hoy. Las fechas de 1913, 1944, 1945 y 1948 coinciden; el Concilio se anunció en 1959 y se celebró de 1962 a 1965. La relación entre esos hechos es interpretación del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos fundaciones de 1958 constan. Las fechas de 1913, 1944, 1945 y 1948 coinciden con las fuentes; el Concilio Vaticano II se anunció en 1959, pero se celebró de 1962 a 1965, no en 1959. La relación entre esos hechos y la de las dos escuelas con el capitalismo global es una interpretación, no un dato comprobado."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -74726,7 +76036,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: The Report from Iron Mountain",
       "url": "https://en.wikipedia.org/wiki/The_Report_from_Iron_Mountain",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Leonard C. Lewin",
@@ -74736,7 +76046,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): The Report from Iron Mountain",
       "url": "https://en.wikipedia.org/wiki/The_Report_from_Iron_Mountain",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Leonard C. Lewin",
@@ -74762,24 +76072,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La idea nació de Victor Navasky y otros editores de la revista satírica «Monocle» al leer que la bolsa había caído por un «susto de paz»."
+     "titulo": "Antecedentes: el «susto de paz» y la revista Monocle",
+     "cuando": "1961 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea del informe nació de Victor Navasky y otros editores de la revista satírica Monocle, después de leer en la prensa que la bolsa había caído por un «susto de paz». El libro se presenta como el informe filtrado de un Grupo de Estudio Especial encargado por la Administración Kennedy de planificar la transición desde una economía de guerra y evaluar los efectos sociales de una «paz mundial general». Toma el nombre de Iron Mountain, una mina de hierro abandonada cerca de Germantown (Nueva York) que alberga un enorme depósito de documentos, donde según el prólogo se celebró la última reunión del grupo."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Leonard Lewin escribió el libro con ayuda de Galbraith y de editores de «Monocle»; Dial Press lo publicó en 1967 como no ficción. Fingía ser el informe filtrado de un grupo del gobierno que concluía que la paz mundial podría hundir a EE. UU. y que hacían falta la guerra u otra amenaza. Galbraith lo reseñó con seudónimo para darle crédito. Fue superventas y hubo quien lo tomó por auténtico; Lewin reconoció después la farsa y la reafirmó en la reedición de 1996."
+     "titulo": "La escritura y la publicación",
+     "cuando": "1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leonard Lewin escribió el libro con ayuda del economista John Kenneth Galbraith y de tres editores de Monocle: Marvin Kitman, Richard Lingeman y Victor Navasky. E. L. Doctorow, entonces director editorial de Dial Press, aceptó publicarlo como no ficción. Para dar credibilidad a la farsa, Galbraith escribió una reseña con el seudónimo de Herschel McLandress, un personaje ficticio de un libro satírico suyo anterior, y afirmó tener conocimiento directo del informe. El libro se publicó en 1967, fue superventas del New York Times y se tradujo a quince idiomas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el golpe de estado mundial de marzo de 2020 ya lo ansiaban en este informe, de comienzos de los años sesenta."
+     "titulo": "Qué dice el supuesto informe",
+     "cuando": "1967 (contenido ficticio)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El libro es una sátira antibelicista y una parodia de los proyectos de la Rand Corporation. Finge resumir un estudio de dos años y medio que concluye que la paz mundial podría hundir a Estados Unidos y que la guerra, u otra amenaza exterior, es necesaria para la estabilidad social; recomienda crear una «Agencia Permanente de Investigación Guerra/Paz» y planificar sustitutos de la guerra. Analiza las funciones no militares de la guerra —regular los ciclos económicos, definir la existencia de las naciones, habituar a la gente a «pagar un precio en sangre» por las instituciones, como las víctimas de accidentes de automóvil— y enumera posibles sustitutos, entre ellos la investigación médica y la sanidad para todos."
+      }
+     ]
+    },
+    {
+     "titulo": "La polémica: de superventas a farsa reconocida",
+     "cuando": "1967 – 1996",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando se publicó, algunos lectores dudaron si era ficción o un informe real. En su número del 20 de noviembre de 1967, U.S. News & World Report afirmó tener confirmación de su autenticidad, y un funcionario anónimo dijo que el presidente Johnson, al leerlo, «se subió por las paredes» y ordenó suprimirlo. El 26 de noviembre de 1967 The Washington Post publicó la reseña de Herschel McLandress —el seudónimo de Galbraith—, que decía conocer el informe de primera mano y que lo habían invitado a escribirlo. En marzo de 1972 Lewin escribió en The New York Times Book Review que él había escrito el libro; el Guinness lo incluyó como la «farsa literaria más exitosa». Algunos afirman que el libro es auténtico y que la confesión de farsa fue una maniobra para tapar el asunto, y ciertos teóricos de la conspiración rechazan la declaración de Lewin.\n\nEl libro dejó de imprimirse en 1980 y circuló por internet entre grupos de milicias. Buccaneer Books lo reeditó en 1993. A comienzos de los noventa Liberty Lobby, con Noontide Press, sacó una edición que lo presentaba como documento del Gobierno de EE. UU. y, por tanto, de dominio público; Lewin los demandó por derechos de autor y llegó a un acuerdo en 1994. En 1996, ante las ediciones no autorizadas, se reeditó en tapa dura con los autores y promotores originales, y Lewin añadió un epílogo en el que insistió en su carácter de farsa satírica: «El libro es, por supuesto, una farsa satírica, un hecho no tan obvio en 1967 y que, de forma inquietante, algunos todavía no entienden hoy». En 2008 apareció por primera vez en bolsillo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el golpe de Estado mundial de marzo de 2020 ya lo ansiaban en este informe, situado a comienzos de los años sesenta."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El libro es de 1967 y es una sátira reconocida por su autor, así que no sirve como prueba de un plan. La relación con 2020 es tesis del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El libro se publicó en 1967 y Leonard Lewin lo reconoció como sátira; por tanto, no sirve como prueba de un plan del Gobierno. La relación con marzo de 2020 es una tesis minoritaria que no se ha comprobado. No se ha leído el texto íntegro del informe."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -76840,6 +78183,16 @@ window.CRONO = {
       "titulo": "China grants Ivanka Trump five more trademarks - NZ Herald",
       "url": "https://www.nzherald.co.nz/business/china-grants-ivanka-trump-five-more-trademarks/TYW7LF7RFP4U67P4CV5L22SARY/",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Ivanka Trump",
+      "url": "https://en.wikipedia.org/wiki/Ivanka_Trump",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): China–United States trade war",
+      "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -76853,29 +78206,75 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Ivanka Trump tenía una marca propia y trabajaba en la Casa Blanca de su padre mientras Washington negociaba comercio con Pekín."
+     "titulo": "Quién es Ivanka Trump y qué hacía en 2019",
+     "cuando": "1981 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ivana Marie «Ivanka» Trump nació el 30 de octubre de 1981 en Manhattan, hija de Donald Trump y de su primera esposa, Ivana. Estudió en Georgetown y se graduó en Economía en la Universidad de Pensilvania (Wharton) en 2004. Fue vicepresidenta ejecutiva de la Trump Organization y tenía una marca propia de ropa, calzado, bolsos, joyería y perfumes; en 2007 se asoció con Dynamic Diamond Corp. para crear Ivanka Trump Fine Jewelry. Entre 2010 y 2018 trabajó como consultora remunerada de la Trump Organization. En enero de 2017, al llegar su padre a la Presidencia, dejó su puesto en la organización; tras dos meses como asesora no oficial, el 29 de marzo de 2017 fue nombrada «Asesora del Presidente», empleada del Gobierno sin sueldo, y dirigió la Oficina de Iniciativas Económicas y Emprendimiento. En 2018 cerró su marca de moda por la caída de las ventas y el escrutinio sobre sus prácticas de fabricación en el extranjero."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La oficina china de marcas dio aprobación preliminar a sus empresas a nuevas marcas en enero de 2019: cuatro, entre ellas de guarderías, gafas de sol y vestidos de novia, un domingo, y otra el 6 de enero sobre intermediación, recaudación benéfica y tasación de arte. Se habían pedido en 2016 y 2017 y serían definitivas a los 90 días sin oposición."
+     "titulo": "La relación comercial con China en 2019",
+     "cuando": "2018 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra comercial entre Estados Unidos y China comenzó en enero de 2018, cuando el presidente Donald Trump empezó a imponer aranceles a productos chinos. En 2019 el conflicto se agravó: el 5 de mayo Trump anunció que subiría del 10 % al 25 % los aranceles sobre 200 000 millones de dólares en mercancías chinas, y el 1 de junio China elevó los suyos sobre 60 000 millones en productos estadounidenses. El 29 de junio, en la cumbre del G20 de Osaka, Trump y Xi Jinping acordaron una tregua y reanudar las negociaciones. En enero de 2020 firmaron el acuerdo de «fase uno», por el que China se comprometía a comprar 200 000 millones de dólares en bienes y servicios estadounidenses en dos años. A finales de 2019 Estados Unidos había impuesto aranceles a unos 350 000 millones de dólares en importaciones chinas y China a unos 100 000 millones en exportaciones estadounidenses."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según la ficha oficial, en enero de 2019 la Oficina de Marcas de China concedió a empresas de Ivanka Trump varias marcas mientras su padre era presidente y su administración negociaba con Pekín."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Preocupaba el conflicto de intereses: recibir derechos valiosos de un gobierno extranjero podía exponer a la Casa Blanca a presiones, y el catálogo mundial de marcas abría negocios para después."
+     "titulo": "Las marcas chinas: qué se concedió",
+     "cuando": "2016 – enero de 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La oficina china de marcas dio aprobación preliminar a empresas de Ivanka Trump a nuevas marcas en enero de 2019: cuatro, entre ellas de guarderías, gafas de sol y vestidos de novia, un domingo, y otra el 6 de enero sobre intermediación, recaudación benéfica y tasación de arte. Las solicitudes se habían presentado en 2016 y 2017 y las marcas serían definitivas a los 90 días si no había oposición. En total se aprobaron cinco más en enero de 2019, entre ellas para vestidos de novia, gafas de sol y servicios de intermediación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus representantes alegaron que buscaba proteger su nombre frente a registros oportunistas. La Wikipedia en inglés añade que entre 2016 y 2017 Ivanka Trump solicitó numerosas marcas en China y que varias se aprobaron alrededor de la visita del presidente Xi Jinping a Estados Unidos en 2017; un funcionario chino dijo que las solicitudes se tramitaban según el procedimiento habitual y un abogado de marcas consideró que el calendario no era inusual."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, que cita un libro de Dan Alexander, China concedió 41 marcas a empresas ligadas a Ivanka Trump en abril de 2019 y las solicitadas tras la presidencia se aprobaron un 40 % más rápido."
+     "titulo": "El conflicto de intereses",
+     "cuando": "2017 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mientras trabajaba en la Casa Blanca, Ivanka Trump conservó la propiedad de sus negocios, lo que suscitó críticas de expertos en ética por conflictos de interés. Según Wikipedia, no es posible determinar el monto exacto de sus ingresos externos durante esos años porque solo debía declarar el valor de sus activos y pasivos por rangos ante la Oficina de Ética del Gobierno. Según la ficha, preocupaba que recibir derechos valiosos de un gobierno extranjero pudiera exponer a la Casa Blanca a presiones y que el catálogo mundial de marcas abriera negocios para después. La coincidencia de las concesiones con las negociaciones comerciales suscitó dudas éticas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del libro de Dan Alexander",
+     "cuando": "abril de 2019",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura, que cita un libro del editor de Forbes Dan Alexander, sostiene que China concedió 41 marcas a empresas ligadas a Ivanka Trump en abril de 2019 y que las solicitadas después de que su padre llegara a la presidencia se aprobaron un 40 % más rápido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las 41 marcas y el 40 % no aparecen en la noticia sobre las marcas de enero de 2019 ni en el artículo de Wikipedia leído hoy, y el libro no se ha abierto. La concesión de al menos cinco marcas en enero de 2019 y la polémica por conflicto de intereses sí están documentadas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las concesiones y la polémica constan. Las 41 marcas y el 40 % no aparecen en la noticia leída y el libro no se ha abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las concesiones y la polémica constan. Las 41 marcas de abril de 2019 y el 40 % de aprobación más rápida no aparecen en la fuente leída hoy y el libro que las sostiene no se ha abierto. Tampoco consta en lo leído un acuerdo directo entre la concesión de marcas y las negociaciones comerciales: si hubo trato de favor o solo coincidencia es una pregunta abierta."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -79225,7 +80624,17 @@ window.CRONO = {
      {
       "titulo": "Alphonsus (crater)",
       "url": "https://en.wikipedia.org/wiki/Alphonsus_(crater)",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Nikolai Aleksandrovich Kozyrev",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Aleksandrovich_Kozyrev",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Transient lunar phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Transient_lunar_phenomenon",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -79237,6 +80646,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: Nikolái Kozyrev",
+     "cuando": "1908 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nikolái Aleksándrovich Kozyrev nació en San Petersburgo el 2 de septiembre de 1908 y se graduó en la Universidad Estatal de Leningrado en 1928. En 1931 empezó a trabajar en el Observatorio de Pulkovo y se le consideraba uno de los astrofísicos más prometedores de Rusia. Fue víctima de las purgas estalinistas: lo detuvieron en noviembre de 1936 y lo condenaron a diez años por actividad contrarrevolucionaria; en enero de 1941 recibió otros diez años por «propaganda hostil». Debido a las gestiones de sus colegas lo liberaron en diciembre de 1946. En prisión intentó seguir con la física teórica y formuló una teoría sobre la energía de las estrellas sin conocer el descubrimiento de la energía nuclear; después se negó a creer que las estrellas se alimentaran de fusión nuclear. Aparece en Archipiélago Gulag, de Solzhenitsyn."
+      }
+     ]
+    },
+    {
+     "titulo": "El contexto: los fenómenos lunares transitorios",
+     "cuando": "1956 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los fenómenos lunares transitorios son cambios breves de luz, color o aspecto en la superficie de la Luna. El cráter Alphonsus es un antiguo cráter de impacto, situado en las tierras altas lunares al este de Mare Nubium, cuyo nombre fue aprobado por la Unión Astronómica Internacional en 1935 en honor de Alfonso X de Castilla. Tiene cráteres de halo oscuro que algunos creen de origen volcánico y otros atribuyen a impactos.\n\nAlphonsus figura entre los lugares de fenómenos transitorios, con relatos de nubes rojizas. El 26 de octubre de 1956 el astrónomo Dinsmore Alter notó un desenfoque de las grietas del fondo en fotografías tomadas con luz violeta que no aparecía en las infrarrojas del mismo momento; pocos astrónomos profesionales consideraron convincente esa prueba de actividad volcánica. A Kozyrev le intrigaron esas observaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "La observación del 3 de noviembre de 1958",
+     "cuando": "3 de noviembre de 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 3 de noviembre de 1958 Kozyrev observó el cráter lunar Alphonsus y registró bandas de carbono en su espectro, que interpretó como una emisión de gas del interior lunar. Según el relato de Wikipedia, vio formarse una nube brumosa dentro del cráter y el espectro de la zona mostraba indicios de materia carbonosa, posiblemente gas C2, que atribuyó a actividad volcánica o relacionada. También observó una mancha blanca en el cráter. Fue la primera observación de ese tipo y parecía confirmar que la Luna era volcánicamente activa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Kozyrev descubrió la actividad volcánica de la Luna, y lo cuenta entre los logros que se le reconocen."
+      }
+     ]
+    },
+    {
+     "titulo": "La polémica científica y los reconocimientos",
+     "cuando": "1959 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La disputa sobre su teoría de la mecánica causal llegó a Pravda en 1959, criticada por físicos soviéticos destacados como Ígor Tamm. En enero de 1960 la Academia de Ciencias de la URSS nombró una comisión que concluyó que la teoría no partía de axiomas aceptados, que sus experimentos no permitían sacar conclusiones firmes y que la asimetría planetaria que Kozyrev aducía no aparecía en Saturno.\n\nEn septiembre de 1969 la Academia Internacional de Astronáutica le dio una medalla de oro honorífica por sus observaciones telescópicas y espectrales de fenómenos luminosos en la Luna, que mostraban que la Luna seguía siendo un cuerpo activo. En diciembre de 1969 el Comité Estatal de Descubrimientos e Invenciones de la URSS le entregó un diploma por el «descubrimiento de la actividad tectónica de la Luna». Un asteroide y un cráter llevan su nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La observación de 1958 está documentada, pero es discutida: las misiones lunares no han hallado pruebas del fenómeno y la emisión nunca se confirmó. Un informe de la NASA la calificó de poco convincente, y no consta como un «descubrimiento» de actividad volcánica admitido por la ciencia. Alphonsus llegó a considerarse lugar de alunizaje para el Apolo 16 y el Apolo 17, pero no fue elegido."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -79701,7 +81165,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Laudato si'",
       "url": "https://es.wikipedia.org/wiki/Laudato_si%27",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pope Francis",
+      "url": "https://en.wikipedia.org/wiki/Pope_Francis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sustainable Development Goals",
+      "url": "https://en.wikipedia.org/wiki/Sustainable_Development_Goals",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -79723,34 +81197,68 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "La encíclica",
-     "nivel": "hecho",
-     "texto": "Firmada el 24 de mayo de 2015 y presentada el 18 de junio, es la segunda de Francisco, se inscribe en la doctrina social y propone una «ecología integral», con crítica del consumismo y del desarrollo irresponsable y llamada a una acción mundial."
+     "titulo": "La encíclica: firma y presentación",
+     "cuando": "2013 – 18 de junio de 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Laudato si' es la segunda encíclica del papa Francisco y la primera escrita íntegramente por él, porque Lumen fidei (2013) procedía en gran parte de Benedicto XVI. Se firmó el 24 de mayo de 2015, solemnidad de Pentecostés, y se presentó el 18 de junio del mismo año. El título procede del Cántico de las criaturas de Francisco de Asís y su subtítulo es «Sobre el cuidado de la casa común». Consta de seis capítulos. La idea de una encíclica sobre ecología empezó a mencionarse a finales de 2013 y se confirmó el 24 de enero de 2014; el papa dijo que, aunque las encíclicas se dirigen a los obispos, esta estaba destinada a todas las personas, incluidas las no católicas. La encíclica se inscribe en el Magisterio social de la Iglesia."
+      }
+     ]
     },
     {
-     "titulo": "En la ONU",
-     "nivel": "hecho",
-     "texto": "En su discurso ante la ONU en 2015, Francisco unió ambiente y exclusión y pidió reformar organismos como el Consejo de Seguridad y las instituciones financieras."
+     "titulo": "Qué propone: la ecología integral",
+     "cuando": "2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El texto hace una «crítica mordaz del consumismo y el desarrollo irresponsable» y llama a una acción mundial rápida y unificada para combatir la degradación ambiental y el cambio climático. Su capítulo cuarto, central, propone la «ecología integral» como nuevo paradigma de justicia: un vínculo entre las cuestiones ambientales, sociales y humanas que no puede romperse, porque no hay dos crisis separadas sino una sola. Incluye la ecología ambiental, económica y social, la cultural, la de la vida cotidiana, el bien común y la justicia entre generaciones. El documento aborda la contaminación, el agua, la pérdida de biodiversidad, la inequidad planetaria y la debilidad de las reacciones."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Pidió que esos organismos no sometan a los países en desarrollo a sistemas de crédito asfixiantes, para limitar abusos y usura."
+     "titulo": "La acogida y las críticas",
+     "cuando": "2015 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La encíclica tuvo en las semanas siguientes grandes titulares y despliegue en la prensa internacional, que se concentró en las cuestiones ecológico-ambientales y descuidó, según Wikipedia, la propuesta central de la ecología integral. El físico Lawrence M. Krauss la elogió en la intención, pero la consideró incompleta como solución total al problema ambiental porque parte de una reflexión teológica más que científica; añadió que, además del consumo de los países ricos, pesan los anticonceptivos y el crecimiento de la población. Con la publicación de la encíclica nació un Movimiento Laudato Si' global e informal, que en 2022 reunía 967 organizaciones, 11 539 animadores, 204 círculos y 58 capítulos nacionales; en 2021 el Dicasterio para el Desarrollo Integral lanzó el Programa de Acción Laudato Si', y en 2022 se estrenó una película documental."
+      }
+     ]
     },
     {
-     "titulo": "Críticas",
-     "nivel": "tesis",
-     "texto": "El físico Lawrence Krauss la elogia en la intención pero la ve incompleta por partir de la teología."
+     "titulo": "El viaje a la ONU y la Agenda 2030",
+     "cuando": "25 de septiembre de 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 2015 el papa Francisco visitó la sede de la ONU en Nueva York y habló ante la Asamblea General; después visitó el Museo y Memorial del 11 de septiembre. Su intervención coincidió con la jornada en que la Asamblea, formada por 193 países, adoptó la Agenda 2030 para el Desarrollo Sostenible, «Transformar nuestro mundo», con 17 Objetivos de Desarrollo Sostenible y 169 metas. En el discurso unió ambiente y exclusión y pidió reformar organismos como el Consejo de Seguridad y las instituciones financieras. También pidió que esos organismos no sometieran a los países en desarrollo a sistemas de crédito asfixiantes, para limitar los abusos y la usura."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés ve la encíclica, el viaje a la ONU y una delegación jesuita de 2019 como presión de la Compañía por la «justicia ambiental»."
+     "titulo": "La tesis: los jesuitas y la justicia ambiental",
+     "cuando": "2015 – 2019",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que los jesuitas presionan por la «justicia ambiental» con Laudato Si', que en 2015 el papa fue a la ONU por la sostenibilidad y que en 2019 una delegación jesuita acudió al Foro de Desarrollo Sostenible. Esa lectura ve en la encíclica, el viaje a la ONU y la delegación de 2019 una presión de la Compañía de Jesús en favor de la justicia ambiental."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo de Wikipedia en español leído hoy no menciona esa delegación jesuita de 2019 ni una dirección jesuita de la agenda ambiental: describe un Movimiento Laudato Si' surgido de la sociedad civil católica y las críticas de Krauss. El respaldo público del papa a la agenda ambiental está documentado; la atribución a una dirección jesuita no procede de las fuentes leídas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El respaldo a la agenda ambiental es público; atribuirlo a una dirección jesuita es del autor."
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha comprobado qué delegación jesuita acudió al Foro de Desarrollo Sostenible de 2019 ni su grado de dirección sobre el movimiento católico por el clima. Queda abierto cuánto influyó realmente la encíclica en la Agenda 2030 y en las políticas climáticas, y si su respaldo a la agenda ambiental responde a una estrategia de la Compañía de Jesús o a la iniciativa del papa y de organizaciones católicas."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -82566,12 +84074,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Propaganda Due",
       "url": "https://es.wikipedia.org/wiki/Propaganda_Due",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Propaganda Due",
       "url": "https://es.wikipedia.org/wiki/Propaganda_Due",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Propaganda Due",
@@ -82597,29 +84105,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La logia masónica Propaganda Due existía desde el siglo XIX dentro del Gran Oriente de Italia, que le retiró el reconocimiento en 1976."
+     "titulo": "Antecedentes: una logia del siglo XIX",
+     "cuando": "1877 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Propaganda Due («Propaganda Dos» en italiano), más conocida por las siglas P2, fue una logia masónica italiana que operó desde 1877 hasta 1976. Ese año perdió el reconocimiento del Gran Oriente de Italia. Licio Gelli comenzó a presidirla en 1970, cuando fue elevado al grado de gran maestro."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Licio Gelli, al frente desde 1970, la convirtió en una red clandestina que entre 1965 y 1981 condicionó la política italiana colocando afines en la magistratura, el Parlamento, el ejército y la prensa. En marzo de 1981 la policía halló en su casa de Arezzo una lista de más de 900 nombres, con antiguos primeros ministros, parlamentarios, militares, banqueros e industriales. Fue disuelta por ley en 1982 e investigada por una comisión parlamentaria presidida por Tina Anselmi."
+     "titulo": "La logia clandestina y su influencia",
+     "cuando": "1965 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1965 y 1981 la P2 condicionó el proceso político italiano mediante la inclusión de personas de su confianza en la Magistratura, el Parlamento, las Fuerzas Armadas y la Prensa. Fuera de Italia tuvo actividades en Uruguay, Brasil y, sobre todo, Argentina. Entre sus miembros argentinos figuraron el peronista Raúl Alberto Lastiri, que llegó a ser presidente interino en 1973 entre Cámpora y Perón; Emilio Eduardo Massera, comandante general de la Armada y después miembro de la junta militar de Videla; José López Rega, ministro de Bienestar Social y fundador de la Triple A, y el represor Guillermo Suárez Mason."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El escándalo se cruzó con la quiebra del Banco Ambrosiano de Roberto Calvi, en parte del banco vaticano; Calvi apareció muerto en Londres en 1982, primero como suicidio y después como asesinato."
+     "titulo": "El descubrimiento: la lista de Arezzo",
+     "cuando": "marzo de 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las conexiones del banquero Roberto Calvi con el gran maestre Licio Gelli atrajeron la atención de la prensa y la policía y llevaron al descubrimiento de la logia. La policía encontró en marzo de 1981 en la casa de Gelli, en Arezzo, una lista de adherentes con más de 900 nombres: importantes funcionarios del Estado, dos antiguos primeros ministros, 62 senadores, 44 diputados y oficiales del Ejército, muchos enrolados en el SISMI (servicio secreto italiano), además de altos miembros del crimen organizado. Figuraba también Víctor Manuel, príncipe de Nápoles y cabeza de la casa de Saboya. Junto a la lista se halló el «Piano di Rinascita Democratica» (Plan para el Resurgimiento Democrático), que proponía formar una nueva élite política y económica para llevar a Italia hacia un mayor autoritarismo dentro de la democracia, con una coalición centrista y anticomunista; entre sus objetivos estaba dividir los sindicatos.\n\nEl escándalo obligó a dimitir al primer ministro Arnaldo Forlani, provocó la caída del Gobierno, llevó a la presidencia del Consejo a Giovanni Spadolini, primer jefe de Gobierno italiano ajeno a la Democracia Cristiana, y forzó la renuncia de todos los responsables de los servicios secretos, con su jefe Vito Miceli."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, la P2 dejó al descubierto la relación entre mafia, logias y Vaticano, y no por una filtración; la vincula a Gladio y al golpe Borghese."
+     "titulo": "La comisión Anselmi y la disolución",
+     "cuando": "1981 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La logia fue investigada por una comisión especial del Parlamento italiano presidida por Tina Anselmi, de la Democracia Cristiana. Su conclusión fue que era una organización criminal sin reconocimiento legal, aunque no se encontraron pruebas de crímenes específicos que le hubieran sido encomendados. La comisión confirmó relaciones internacionales subrepticias, especialmente con Argentina, y contactos sospechosos con la Agencia Central de Inteligencia estadounidense. La P2 fue disuelta por ley el 25 de enero de 1982 y se aprobó una nueva ley que prohibía las logias secretas en Italia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la P2 dejó al descubierto la relación entre la mafia, las logias y el Vaticano y que, como en el caso Epstein, con la magia sexual ritual, no fue una filtración: querían que se supiera."
+      }
+     ]
+    },
+    {
+     "titulo": "El Banco Ambrosiano y la muerte de Calvi",
+     "cuando": "1971 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Roberto Calvi había entrado en el Banco Ambrosiano en 1947, fue director general en 1971 y presidente en 1975. Amplió sus intereses con compañías en Bahamas y Sudamérica y filiales como el Banco Ambrosiano Andino, en Lima. Usó una compleja red de bancos y sociedades secretas de ultramar para mover dinero desde Italia, inflar precios y obtener préstamos sin garantía. El Ambrosiano era en parte propiedad del Instituto para las Obras de Religión, el banco del Vaticano, y de la ciudad de Milán. La logia P2 y la 'Ndrangheta fueron objeto de atención cuando Calvi quebró el Banco Ambrosiano, uno de los principales de Italia.\n\nCalvi desapareció de su casa de Roma el 10 de junio de 1982, tras huir con un pasaporte falso. El 18 de junio de 1982 un cartero encontró su cuerpo colgado de un andamio bajo el puente de Blackfriars, en Londres, con ladrillos en los bolsillos y unos 15.000 dólares en tres monedas. La primera investigación británica registró suicidio en 1982; una segunda, en 1983, dejó un veredicto abierto. La familia sostuvo siempre que fue asesinado y, tras la exhumación de 1998, un informe forense independiente de 2002 concluyó que las lesiones del cuello eran incompatibles con la horca y que no había tocado los ladrillos. En 2003 los fiscales italianos concluyeron que la mafia había actuado también para evitar que Calvi chantajeara a poderosas figuras políticas, religiosas, económicas y militares. Según el arrepentido Mannoia, la orden de matarlo habría venido del jefe mafioso Giuseppe Calò y del gran maestre Licio Gelli."
+      }
+     ]
+    },
+    {
+     "titulo": "Sombras: Moro, Bolonia, Gladio y Borghese",
+     "cuando": "1970 – años noventa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se ha repetido que la P2 estuvo implicada en el asesinato del primer ministro Aldo Moro, después de que los servicios de seguridad se negaran a dar un golpe contra sus secuestradores, aunque no hay pruebas concretas de que fuera cierto. También se sospecha que la P2 participó en la masacre de Bolonia de 1980 como parte de la estrategia de la tensión inducida por la estructura secreta Gladio (OTAN), investigada en los años noventa por la Cámara de Diputados de Italia. En la lista de Gelli figuraba el general Giuseppe Casero, implicado en el golpe Borghese, un intento de golpe de Estado en la noche del 7 al 8 de diciembre de 1970 organizado por Junio Valerio Borghese bajo el nombre de Frente Nacional, en estrecha relación con la extrema derecha Avanguardia Nazionale y que contó con «el silencio» y la asistencia de la CIA y de Otto Skorzeny."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el agente James Angleton rescató al príncipe Junio Valerio Borghese, de la familia papal, y que la CIA lo eligió para dirigir el ejército secreto de Gladio, financiado por las fundaciones Rockefeller y Mellon; de ahí saldría la P2 y el «golpe Borghese». Según algunos autores, ese círculo cometió abusos infantiles, lo que Pasolini habría retratado en «Saló». Se afirma también que Borghese prologó «Los hombres y las ruinas», de Evola, y que publicó sus memorias en 1954."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La lista salió de un registro policial, no de una difusión voluntaria. Un general implicado en el golpe Borghese figura en lo leído, pero eso no prueba que la logia naciera de Gladio."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La lista salió de un registro policial en la casa de Gelli en Arezzo, no de una difusión voluntaria; que su descubrimiento respondiera a un plan para que se supiera no consta. La comisión Anselmi no halló pruebas de crímenes concretos encomendados a la logia, y la implicación de la P2 en el asesinato de Moro y en la masacre de Bolonia no está probada. Que la logia naciera de Gladio tampoco consta: un general implicado en el golpe Borghese figura en la lista, pero eso no lo demuestra. Las acusaciones de abusos contra ese círculo son tesis de algunos autores, no hechos comprobados."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -82672,6 +84232,16 @@ window.CRONO = {
       "titulo": "Cambridgeshire Freemasons Volunteer for Vaccination Drive ~ Provincial Grand Lodge of Cambridgeshire",
       "url": "https://pglcambs.org.uk/cambridgeshire-freemasons-volunteer-for-vaccination-drive/",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): United Grand Lodge of England",
+      "url": "https://en.wikipedia.org/wiki/United_Grand_Lodge_of_England",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): COVID-19 vaccination in the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_vaccination_in_the_United_Kingdom",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -82685,24 +84255,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Al empezar la vacunación contra la covid, el servicio de salud británico necesitaba locales y voluntarios."
+     "titulo": "La masonería inglesa: quién es la UGLE",
+     "cuando": "1717 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Gran Logia Unida de Inglaterra (United Grand Lodge of England, UGLE) gobierna la mayoría de los masones de Inglaterra, Gales y parte de la Commonwealth. Remonta su origen a la Gran Logia formada el 24 de junio de 1717 en la taberna Goose and Gridiron de Londres, y se considera, junto con las de Escocia e Irlanda, la más antigua del mundo. La UGLE actual se constituyó el 27 de diciembre de 1813 en el Freemasons' Hall de Londres. Hoy tiene más de 200 000 miembros repartidos en más de 6800 logias, organizadas en logias provinciales —48 en Inglaterra, Gales, la isla de Man y las islas del Canal— y 33 logias de distrito fuera de esos territorios. Desde mediados de los años noventa la obediencia adoptó una política de mayor apertura ante el público y la prensa."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 2021 la Gran Logia Unida de Inglaterra animó a sus miembros a hacer voluntariado y ofreció sus edificios. Varios sirvieron de centros: Halsey Hall, en Hertfordshire, desde el 15 de enero, apoyando a tres consultorios y previsto para hasta 1.000 dosis diarias; el de Welling vacunó a más de 2.000 personas el 9 y 10 de enero. Las dosis las ponía personal sanitario."
+     "titulo": "La campaña de vacunación británica",
+     "cuando": "diciembre de 2020 – febrero de 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Reino Unido comenzó a vacunar contra la COVID-19 el 8 de diciembre de 2020: Margaret Keenan, de 90 años, fue la primera persona del mundo fuera de los ensayos en recibir la vacuna de Pfizer–BioNTech. La campaña priorizó a los más vulnerables por tramos de edad. El 4 de enero de 2021 se anunció el objetivo de administrar la primera dosis a los 15 millones de personas de los cuatro grupos prioritarios más altos antes de mediados de febrero, y se cumplió el 14 de febrero. Los puntos de vacunación incluían consultorios de médicos de familia, residencias, farmacias y hospitales; el 11 de enero de 2021 se sumaron grandes recintos, como estadios, y abrieron siete centros de vacunación masiva. A 21 de mayo de 2021 había 2057 puntos de vacunación activos en Inglaterra. Al empezar la campaña, el servicio de salud británico necesitaba locales y voluntarios."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la masonería inglesa convirtió logias en centros de vacunación, con 1.000 al día en Hertfordshire."
+     "titulo": "La cesión de logias como centros de vacunación",
+     "cuando": "enero – febrero de 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 2021 la Gran Logia Unida de Inglaterra animó a sus miembros a hacer voluntariado y ofreció sus locales para administrar las vacunas de la COVID-19. Varios edificios masónicos funcionaron como centros de vacunación atendidos por personal del NHS. Halsey Hall, en Hertfordshire, funcionó como centro desde el 15 de enero, apoyando a tres consultorios de médicos de familia y con una previsión de hasta 1000 dosis diarias. El centro de Welling vacunó a más de 2000 personas los días 9 y 10 de enero. Las dosis las ponía personal sanitario. Fue una cesión de espacios y de voluntarios, no una campaña sanitaria propia de la masonería."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: la masonería convirtió logias en vacunatorios",
+     "cuando": "2021",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura cuenta que en 2021 la masonería inglesa convirtió logias en centros de vacunación contra la COVID-19, con 1000 dosis al día en Hertfordshire."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los centros existieron, pero las 1000 dosis diarias de Halsey Hall eran la capacidad prevista a pleno rendimiento, no una cifra de vacunaciones ya realizadas. La cesión de locales fue anunciada en público por la Gran Logia Unida de Inglaterra y la atención la prestaba el personal del NHS."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los centros constan; los 1.000 diarios eran la capacidad prevista a pleno rendimiento. Fue una cesión de espacios, anunciada en público."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los centros de vacunación en logias y la convocatoria de voluntarios constan. Queda por comprobar cuántas dosis se administraron finalmente en Halsey Hall y en los demás locales, cuántos voluntarios masones participaron y si la masonería financió algo más que los locales. Ninguna fuente leída indica que la masonería inglesa diseñara la vacunación o que tuviera un papel sanitario propio."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -82761,40 +84364,88 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: London Gold Pool",
       "url": "https://en.wikipedia.org/wiki/London_Gold_Pool",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): London Gold Pool",
       "url": "https://en.wikipedia.org/wiki/London_Gold_Pool",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Markets Committee history | Bank for International Settlements",
       "url": "https://www.bis.org/committees/mc/history",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El sistema de Bretton Woods (1944) fijó monedas convertibles y un oro a 35 dólares la onza; la presión del mercado de Londres amenazaba ese precio."
+     "titulo": "Antecedentes: Bretton Woods y el precio del oro",
+     "cuando": "1944 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1944, antes de acabar la Segunda Guerra Mundial, delegados de 44 países aliados se reunieron en Bretton Woods (Nuevo Hampshire) para reorganizar el sistema financiero internacional. De allí salieron el Fondo Monetario Internacional y el Banco Internacional de Reconstrucción y Fomento (Banco Mundial). El FMI debía mantener un sistema de tipos de cambio fijos, con monedas convertibles respaldadas por oro o por una moneda convertible en oro; el dólar estadounidense era la moneda de reserva y una onza troy de oro quedó fijada en 35 dólares.\n\nSeguía existiendo un mercado libre del oro, el de Londres. Cuanto mayor era la diferencia entre su precio y el oficial, más tentaba comprar oro al precio de Bretton Woods y venderlo en el mercado. A finales de 1960, en plena campaña electoral estadounidense, las compras de pánico llevaron el precio por encima de los 40 dólares la onza; la Reserva Federal y el Banco de Inglaterra acordaron vender oro para estabilizarlo."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 1 de noviembre de 1961, la Reserva Federal y siete bancos centrales europeos acordaron juntar reservas de oro para defender el precio, vendiendo cuando subía y comprando cuando bajaba; EE. UU. aportaba la mitad. Desde 1962 sus expertos se reunían con regularidad en el BPI, y desde 1964 se sumaron Canadá, Japón y Suecia. Funcionó seis años: la inflación estadounidense, alimentada en parte por la guerra de Vietnam, y las corridas sobre el oro y las monedas lo hundieron en marzo de 1968, tras la salida de Francia."
+     "titulo": "La creación del London Gold Pool",
+     "cuando": "1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de noviembre de 1961 ocho bancos centrales —el de Estados Unidos y siete europeos— acordaron cooperar para defender el sistema de Bretton Woods y el precio de 35 dólares la onza mediante intervenciones en el mercado del oro de Londres. Cada país aportaba oro al fondo común y Estados Unidos se comprometió a igualar las aportaciones de los demás, de modo que ponía la mitad del total. También se compraba cuando el precio bajaba.\n\nEl acuerdo se gestionaba entre el Banco de Pagos Internacionales (BPI), donde se coordinaban las decisiones en Basilea, y el Banco de Inglaterra, que las ejecutaba en Londres. Desde 1962 los expertos de los países se reunían con regularidad en el BPI, y desde 1964 se sumaron Canadá, Japón y Suecia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el BPI acogió un pacto de ocho países para mantener el oro cerca de 35 dólares, hoy sustituido por el Comité de Mercado, bimestral, con 21 bancos centrales y agenda secreta."
+     "titulo": "Seis años de intervenciones",
+     "cuando": "1961 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El control funcionó durante seis años, hasta que el sistema dejó de ser viable. Hacia 1965 el fondo ya no podía compensar la salida de reservas de oro con recompras. La excesiva inflación de la masa monetaria estadounidense, en parte para financiar la guerra de Vietnam, hizo que Estados Unidos no pudiera ya canjear por oro los dólares en manos extranjeras, y el déficit comercial y de pagos creció.\n\nFrancia anunció en junio de 1967 que se retiraba del acuerdo y trasladó grandes cantidades de oro de Nueva York a París. La devaluación de la libra esterlina el 18 de noviembre de 1967, en un 14,3 %, y una nueva corrida sobre el oro y la libra fueron uno de los golpes finales."
+      }
+     ]
+    },
+    {
+     "titulo": "El colapso de marzo de 1968 y el final de Bretton Woods",
+     "cuando": "1968 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 14 de marzo de 1968, un jueves por la tarde, Estados Unidos pidió al Gobierno británico cerrar al día siguiente los mercados del oro de Londres ante la fuerte demanda. El viernes 15 se declaró festivo bancario y el fin de semana se celebró una conferencia en Washington. El Congreso estadounidense suprimió la exigencia de respaldar la moneda con reservas de oro y el mercado londinense permaneció cerrado dos semanas. El London Gold Pool quedó así disuelto.\n\nLa salida fue un sistema de dos niveles: el precio oficial de 35 dólares para los bancos centrales y el precio libre del mercado. El sistema no resistió: en mayo de 1971 Alemania Occidental abandonó Bretton Woods y en agosto de 1971 Richard Nixon suspendió unilateralmente la convertibilidad del dólar en oro (el «choque de Nixon»). El precio del oro llegaría a 850 dólares la onza en enero de 1980."
+      }
+     ]
+    },
+    {
+     "titulo": "El BPI y la lectura sobre el poder",
+     "cuando": "1962 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El BPI se fundó en 1930, es la institución financiera internacional más antigua y es propiedad de los bancos centrales miembros; tiene su sede en Basilea y acoge comités de cooperación entre bancos centrales. Según la versión oficial de la ficha, el BPI sitúa en las reuniones del Gold Pool el origen de su actual Comité de Mercado, aunque este no es heredero formal del Pool."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el BPI acogió el London Gold Pool, un pacto de ocho países para mantener el oro cerca de 35 dólares la onza conforme a Bretton Woods, y que hoy lo sustituye el Comité de Mercado, que se reúne cada dos meses con 21 bancos centrales y cuya agenda es secreta."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El pacto y el papel del BPI constan, y el propio BPI sitúa en esas reuniones el origen de su Comité de Mercados. La frecuencia, los miembros actuales y el secreto de la agenda no se han comprobado en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El pacto, el reparto de aportaciones y el papel coordinador del BPI constan, y el propio BPI sitúa en esas reuniones el origen de su Comité de Mercado. Que el Comité actual sea su heredero formal no está establecido. La frecuencia bimestral, los 21 bancos centrales y el secreto de la agenda son afirmaciones de un autor que no se han comprobado en las fuentes leídas hoy."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -85598,6 +87249,21 @@ window.CRONO = {
       "titulo": "Britannica: Nikolay Aleksandrovich Kozyrev",
       "url": "https://www.britannica.com/biography/Nikolay-Aleksandrovich-Kozyrev/article-websites",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Nikolai Aleksandrovich Kozyrev",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Aleksandrovich_Kozyrev",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (ru): Козырев, Николай Александрович",
+      "url": "https://ru.wikipedia.org/wiki/Козырев,_Николай_Александрович",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Torsion field (pseudoscience)",
+      "url": "https://en.wikipedia.org/wiki/Torsion_field_(pseudoscience)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -85621,6 +87287,69 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Kozyrev y la formulación de su teoría del tiempo",
+     "cuando": "años 1940 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nikolái Kozyrev (1908-1983), astrónomo y astrofísico soviético del Observatorio de Pulkovo, desarrolló desde finales de los años cuarenta ideas propias sobre las propiedades físicas del tiempo, según las cuales el tiempo genera energía en el universo. En 1958 publicó en Pulkovo el libro Mecánica causal o asimétrica en aproximación lineal, que exponía su teoría del tiempo. Sostenía que la energía de las estrellas no podía explicarse solo por reacciones termonucleares y trató de aplicar su teoría a ese problema. La versión oficial de la ficha resume su idea central: el tiempo es una fuerza activa."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué sostiene la mecánica causal según sus divulgadores",
+     "cuando": "1948 – 1958",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien expone así la teoría: Kozyrev negó que el Sol brille solo por fusión; si su radiación no ha bajado, algo ajeno a la segunda ley de la termodinámica lo alimenta, y concluyó que ese algo es el tiempo. Para él, el tiempo distingue las causas de los efectos y es una fuerza que hace avanzar todo, por un desequilibrio entre pasado y futuro; sería además una fuerza cargada de información."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que Kozyrev vinculó el tiempo con el giro: el espín de las partículas recogería el tiempo y lo convertiría en energía, como un molino. Con balanzas de torsión aisladas habría visto que los procesos que pierden energía —plantas que mueren, hielo que se derrite— «emiten» tiempo y los que la ganan lo «absorben»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra parte de esa exposición afirma que Kozyrev distinguió dos vórtices: uno dextrógiro y centrífugo, ligado a la entropía, la muerte, el pasado y las ondas de torsión, y otro levógiro y centrípeto, ligado a la vida y al futuro."
+      }
+     ]
+    },
+    {
+     "titulo": "La crítica de la física soviética",
+     "cuando": "1959 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La disputa sobre la mecánica causal llegó a Pravda en 1959, con críticas de físicos soviéticos destacados como Ígor Tamm. Antes, el 3 de noviembre de 1959, la escritora Marietta Shaguinián había publicado en Literaturnaia Gazeta un artículo muy elogioso con su teoría; la respuesta de tres académicos en Pravda se considera un aviso para que sus colegas le retiraran el apoyo. La versión oficial cita entre los críticos severos a Artsimovich, Kapitsa y Tamm.\n\nEn enero de 1960 la Academia de Ciencias de la URSS y su Buró de Ciencias Físico-Matemáticas nombraron una comisión de nueve miembros. Su dictamen fue que la teoría no se basaba en axiomas aceptados, que sus conclusiones no se desarrollaban con métodos lógicos o matemáticos suficientemente estrictos y que sus experimentos de laboratorio no permitían sacar conclusiones sobre la naturaleza del efecto. La asimetría planetaria que Kozyrev aducía no se encontró en Saturno y en Júpiter parecía deberse a la disposición de las bandas. La teoría no forma parte de la física aceptada, que explica la energía del Sol por fusión nuclear."
+      }
+     ]
+    },
+    {
+     "titulo": "El legado: de la Luna a la psique",
+     "cuando": "1959 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kozyrev predijo en 1959 la ausencia de campo magnético lunar, confirmada por la sonda Luna 1, y en 1963 anunció hidrógeno en la atmósfera de Mercurio. Murió el 27 de febrero de 1983. Sus ideas sobre el tiempo tuvieron continuadores, y las balanzas de torsión que diseñó con Nasonov se siguieron empleando en astronomía.\n\nEl artículo en ruso señala que Kozyrev nunca fue esotérico y que no tiene relación con los llamados «espejos de Kozyrev», divulgados después de su muerte. Añade que algunas investigaciones que prolongaron sus ideas se consideran hoy pseudocientíficas, en particular la concepción de los campos de torsión."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lleva más lejos esa lectura: las ondas de torsión de Kozyrev, ondas de tiempo-información, serían la sustancia de la psique, el alma o la consciencia, y su teoría del tiempo, entendida así, sería uno de los dos pilares de la psincronología."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La teoría de Kozyrev no forma parte de la física aceptada y las fuentes leídas no ofrecen comprobación independiente de que el tiempo genere energía ni de que las partículas lo conviertan en energía con su giro. La relación entre sus ondas de tiempo y la psique, o con los campos de torsión y los espejos que llevan su nombre, es una atribución posterior; el artículo en ruso indica que Kozyrev no participó en esas derivaciones y que algunas se tienen por pseudociencia."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -91587,6 +93316,16 @@ window.CRONO = {
       "titulo": "Historical Documents - Office of the Historian",
       "url": "https://history.state.gov/historicaldocuments/frus1969-76ve14p1/d113",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): National Security Study Memorandum 200",
+      "url": "https://en.wikipedia.org/wiki/National_Security_Study_Memorandum_200",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): NSSM 200",
+      "url": "https://es.wikipedia.org/wiki/NSSM_200",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -91604,24 +93343,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En los años setenta el crecimiento de la población mundial se trataba en EE. UU. como asunto de seguridad."
+     "titulo": "Antecedentes: población y seguridad nacional",
+     "cuando": "1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El memorando se preparó como estudio interno de seguridad nacional de Estados Unidos en vísperas de la Tercera Conferencia Mundial de Población de la ONU, celebrada en Bucarest (Rumanía) del 19 al 30 de agosto de 1974 con asistencia de 135 países. La preocupación de fondo era que el crecimiento de la población en los países menos desarrollados se consideraba un asunto de seguridad nacional estadounidense."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El 24 de abril de 1974 Kissinger firmó, por orden del presidente, el memorando que encargaba estudiar cómo afectaba ese crecimiento a la seguridad y los intereses exteriores de EE. UU. hasta el año 2000: desarrollo de los países pobres, demanda de exportaciones, competencia por recursos e inestabilidad, y qué actuaciones proponer. Pedía tener presente que la política de población toca la dignidad de la persona y evitar imponer criterios. Lo debía entregar un comité de subsecretarios; según la versión oficial el estudio se completó en diciembre."
+     "titulo": "El encargo: 24 de abril de 1974",
+     "cuando": "24 de abril de 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Memorando de Estudio de Seguridad Nacional 200 (NSSM 200), titulado «Implicaciones del crecimiento de la población mundial para la seguridad e intereses de ultramar de EE. UU.», fue un estudio de seguridad nacional pedido por el presidente Richard Nixon el 24 de abril de 1974, con la firma de Henry Kissinger. El encargo era estudiar cómo podía afectar el crecimiento de la población mundial a la seguridad y los intereses exteriores de Estados Unidos y qué actuaciones proponer. Lo elaboró el Consejo de Seguridad Nacional de EE. UU. bajo la dirección de Kissinger y por eso se le llama también Informe Kissinger."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Kissinger escribió un informe de control de población con esterilización y anticonceptivos inyectables."
+     "titulo": "El informe: diciembre de 1974",
+     "cuando": "10 – 14 de diciembre de 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El informe se completó el 10 de diciembre de 1974 y el 14 de diciembre se pasó al presidente Gerald Ford un resumen de sus recomendaciones. Su tesis básica era que el crecimiento de la población en los países menos desarrollados preocupaba a la seguridad nacional de EE. UU., porque podía provocar disturbios civiles e inestabilidad política. Añadía que Estados Unidos dependía de muchos de esos países para recursos naturales; que el exceso de población joven podía engrosar la oposición a los Gobiernos establecidos si no había medios de vida, y que las inversiones estadounidenses en el exterior serían vulnerables a la interferencia de Gobiernos desbordados. Por eso daba «máxima importancia» a las medidas de control de la población y a la promoción de la anticoncepción.\n\nRecomendaba que el liderazgo estadounidense influyera en los dirigentes nacionales y que se buscara más apoyo mundial a los programas de población mediante los medios de comunicación y la educación, con la ONU, la USIA y la USAID. Nombraba trece países como especialmente problemáticos: India, Bangladés, Pakistán, Indonesia, Tailandia, Filipinas, Turquía, Nigeria, Egipto, Etiopía, México, Colombia y Brasil, a los que atribuía el 47 % del crecimiento futuro de la población mundial. Abogaba por la educación y los métodos anticonceptivos y por otras medidas de control, como el aborto inducido, y planteaba la posibilidad de asignar preferentemente los alimentos excedentes a los Estados con medidas de control de población más constructivas. El propio informe aconsejaba evitar la apariencia de coacción y dejaba la decisión sobre el aborto a cada país. Estados Unidos adoptó el informe como política oficial en noviembre de 1975; estaba clasificado y se desclasificó en la década de 1990."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura crítica: control de la población",
+     "cuando": "1974 – años noventa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El NSSM 200 y el informe de la Conferencia Mundial de Población de la ONU fueron objeto de numerosas teorías conspirativas neomaltusianas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Kissinger escribió el NSSM 200, un informe de control de la población que incluía esterilización y anticonceptivos inyectables."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo leído hoy es el encargo, no el informe final: en él Kissinger ordena el estudio, no lo escribe, y no menciona esterilización. El contenido del informe de diciembre no se ha abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Kissinger firmó el encargo y dirigió el estudio, pero las fuentes leídas no dicen que lo escribiera personalmente. Esas fuentes mencionan la promoción de la anticoncepción, la educación y el aborto inducido, y piden evitar la apariencia de coacción; no mencionan esterilización ni anticonceptivos inyectables. Aquí solo se ha leído el resumen del informe que ofrece Wikipedia, no el texto desclasificado completo."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -92150,12 +93922,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Organización del Ejército Secreto",
       "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_del_Ej%C3%A9rcito_Secreto",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Organisation armée secrète",
       "url": "https://en.wikipedia.org/wiki/Organisation_arm%C3%A9e_secr%C3%A8te",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -92172,24 +93944,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Cuando De Gaulle se abrió a la autodeterminación de Argelia creció la oposición entre los europeos de allí, militares y grupos que ya atacaban al FLN; el referéndum del 8 de enero de 1961 aprobó esa vía."
+     "titulo": "Antecedentes: Argelia francesa y De Gaulle",
+     "cuando": "1958 – enero de 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Charles de Gaulle se mostró partidario de la autodeterminación de Argelia, creció la oposición a su política entre los ciudadanos de origen europeo y un sector minoritario de musulmanes partidarios de seguir siendo franceses. El referéndum del 8 de enero de 1961, que abría la puerta a una salida negociada, arrojó un voto negativo del 25 %. Los grupos que ya actuaban en acciones de represalia contra el Frente de Liberación Nacional (FLN) recibieron un gran impulso y aumentaron su militancia. Confluirían en la OAS, con la connivencia de militares, agentes de policía y amplios sectores de la población."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La organización armada, de extrema derecha, se formó en Madrid a comienzos de 1961, en la España de Franco, y tras el golpe fallido de abril la dirigió el general Salan. Reunió a militares, desertores, fascistas y nostálgicos de Vichy, y también otros perfiles. Pasó de acciones selectivas a un terror indiscriminado con explosivos, en Argelia y en Europa; en marzo de 1962 llegó a colocar más de cien bombas al día. Según un historiador citado, mató a unas 2.200 personas, el 85 % musulmanas."
+     "titulo": "Fundación en Madrid",
+     "cuando": "enero – abril de 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Organización del Ejército Secreto (OAS) se formó oficialmente en la España franquista, en Madrid, en enero de 1961, como respuesta al referéndum de autodeterminación. La crearon Raoul Salan, Pierre Lagaillarde y Jean-Jacques Susini junto a otros miembros del Ejército francés, entre ellos Yves Guérin-Sérac. Salan había participado en el fracasado golpe de Estado de Argel de abril de 1961, que encabezaron Maurice Challe, André Zeller y Edmond Jouhaud; la organización se presenta como nacida tras ese intento y dirigida por Salan. La OAS reunió a militares, desertores, veteranos de las guerras coloniales, comerciantes, artesanos y pequeños empleados, además de sectores fascistas y nostálgicos de la Francia de Vichy; también hubo grupos procedentes de la izquierda europea de Argelia, como españoles exiliados que habían combatido en las Brigadas Internacionales. Uno de sus fundadores, Jean-Jacques Susini, dijo que llegó a tener más de mil hombres armados y tres mil militantes. Sus principales focos fueron Orán, Constantina y Argel."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien vincula la OAS al Movimiento Social Italiano (MSI), afirma que se creó en Madrid en enero de 1961 contra la independencia de Argelia y sostiene que en Madrid se asoció con Otto Skorzeny."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, la OAS, vinculada al MSI, se creó en Madrid en enero de 1961 contra la independencia argelina y allí se asoció con Skorzeny."
+     "titulo": "La campaña de terror",
+     "cuando": "1961 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus acciones, primero selectivas, fueron derivando en actos de terror cada vez más indiscriminados con explosivos, en Francia, en Argelia y en el resto de Europa. Tras los acuerdos de Evian, la OAS intensificó la violencia contra musulmanes, europeos partidarios de De Gaulle y los grupos policiales especiales. En marzo de 1962 llegó a colocar más de cien bombas al día —una media de 120—, con objetivos como hospitales y escuelas. La estimación de víctimas varía: para Wikipedia en inglés fueron unos 2000 muertos y unos 4000 heridos entre abril de 1961 y abril de 1962; el historiador Guy Pervillé, citado en la versión española, cifra el balance en unas 2200 personas asesinadas, el 85 % de ellas musulmanas.\n\nSu objetivo de impedir el referéndum de autodeterminación fracasó: la opinión pública francesa era mayoritariamente contraria a seguir la guerra. La virulencia de sus ataques también le granjeó el rechazo nacional e internacional y coincidió con brutales represalias del FLN: entre el 19 de marzo y el 31 de diciembre de 1962 más de 3000 civiles fueron secuestrados y en su mayoría torturados, asesinados o hechos desaparecer."
+      }
+     ]
+    },
+    {
+     "titulo": "Acuerdos de Evian y final de la organización",
+     "cuando": "marzo de 1962 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los acuerdos de Evian, del 19 de marzo de 1962, concedieron la independencia a Argelia y marcaron el éxodo de los europeos de allí. La OAS intentó demostrar que el FLN reanudaba la lucha, pero el FLN mantuvo el alto el fuego y la OAS también lo declaró el 17 de junio de 1962. Su dirigente Raoul Salan había sido capturado en abril de 1962. Tras la independencia del 5 de julio de 1962 la OAS dejó de actuar en Argelia y la mayoría de sus miembros se instalaron en el sur de Francia, mientras sus dirigentes se marcharon al extranjero. Muchos de ellos, como Pierre Lagaillarde, Jacques Soustelle, Jean Gardès, Alin Sarrien y Raoul Salan, se refugiaron en la España franquista junto a unos 700 militantes con sus familias. En octubre de 1961 Lagaillarde había sido detenido en Madrid junto al activista italiano Guido Giannettini, y Franco lo desterró a Canarias. En 1963 los principales operativos de la OAS o estaban muertos, exiliados o en prisión; Roger Degueldre fue ejecutado el 6 de julio de 1962 y la organización quedó prácticamente extinguida tras la detención de Gilles Buscia en 1965. Los miembros presos fueron amnistiados por De Gaulle en julio de 1968 y los generales golpistas supervivientes fueron reincorporados al Ejército en noviembre de 1982."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La creación en Madrid y la fecha constan; en lo leído se detiene allí a un activista italiano junto a un dirigente francés, pero Skorzeny y el vínculo con el MSI no aparecen en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La creación en Madrid en enero de 1961 y la autoría de Salan, Lagaillarde y Susini constan en las versiones leídas. Allí aparece detenido un activista italiano junto a un dirigente francés, pero no se ha encontrado el vínculo de la OAS con el MSI ni la asociación con Skorzeny. Tampoco se ha comprobado con estas fuentes el papel exacto de la España de Franco en la financiación o la logística de la organización."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -92865,6 +94670,21 @@ window.CRONO = {
       "titulo": "Sowetan/AFP (2013): WHO simplifies pandemic alert system after criticism",
       "url": "https://www.sowetanlive.co.za/amp/news/world/2013-06-12-who-simplifies-pandemic-alert-system-after-criticism/",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Pandemic",
+      "url": "https://en.wikipedia.org/wiki/Pandemic",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Pandemia",
+      "url": "https://es.wikipedia.org/wiki/Pandemia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Influenza pandemic",
+      "url": "https://en.wikipedia.org/wiki/Influenza_pandemic",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -92879,6 +94699,66 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Las fases anteriores a 2013: seis etapas para la gripe",
+     "cuando": "1999 – 2009",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Organización Mundial de la Salud (OMS) publicó en 1999 una guía de preparación ante la pandemia de gripe que revisó en 2005 y en 2009. Definía las fases en un documento titulado «Descripciones de las fases de la pandemia de la OMS y acciones principales por fase»; la revisión de 2009 se cerró en febrero de ese año, antes de que apareciera el virus H1N1. Todas las versiones se referían a la gripe. La clasificación anterior tenía seis etapas, desde las primeras infecciones animales hasta la pandemia, y se basaba en la propagación de la enfermedad: la virulencia y la mortalidad no se mencionaban en la definición de entonces, aunque sí se habían incluido antes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según la ficha, con el sistema anterior una pandemia se declaraba cuando había brotes comunitarios en al menos dos regiones de la OMS y en dos países de una región. El 11 de junio de 2009 la OMS declaró la pandemia de gripe A (H1N1) tras elevar la fase a 6, ante la evidencia de propagación en el hemisferio sur; el fin se anunció el 10 de agosto de 2010."
+      }
+     ]
+    },
+    {
+     "titulo": "La revisión de 2013",
+     "cuando": "junio de 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 2013 la OMS publicó la guía provisional «Pandemic Influenza Risk Management», que sustituyó a la de 2009. El sistema pasó de seis a cuatro fases globales: interpandémica, alerta, pandemia y transición. La pandemia se definió como el periodo de propagación global de gripe humana por un nuevo subtipo, y la guía incorporó la valoración de la gravedad. La OMS declaró que cambiaba el sistema tras las críticas a su gestión de la gripe A de 2009. Se trata de una guía sobre la gripe, no de un protocolo general para cualquier enfermedad."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión que atribuye el cambio a un comité de expertos",
+     "cuando": "2013",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que en 2013 se alteró el criterio para declarar una pandemia: antes se declaraba automáticamente si había contagio sistemático entre humanos en una comunidad de dos países de una región y en uno de otra; ahora la OMS convocaría a un comité de expertos de emergencia que valora la información, calcula los riesgos y decide."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La documentación recogida en la ficha describe la revisión de 2013 como un paso de seis a cuatro fases y la incorporación de la valoración de la gravedad, dentro de una guía sobre la gripe. La Wikipedia en español señala que la OMS aplicó antes la clasificación de seis etapas y que en febrero de 2020 un portavoz aclaró que «no existe una categoría oficial para una pandemia»."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué pasó después con las fases",
+     "cuando": "2014 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés indica que la OMS utilizaba la clasificación de seis etapas para un nuevo virus de gripe y que en febrero de 2020 un portavoz aclaró que ese sistema ya no estaba en uso. La OMS usa desde entonces la figura de la emergencia de salud pública de importancia internacional (PHEIC), cuya definición es un evento extraordinario que puede constituir un riesgo para otros Estados por la propagación internacional de una enfermedad y que puede exigir una respuesta internacional coordinada; es el equivalente más cercano a una pandemia y se declara con criterios distintos. En 2014 los Centros para el Control y la Prevención de Enfermedades de Estados Unidos introdujeron su propio marco de intervalos pandémicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído hoy el texto original de la guía de 2013 ni el documento de la OMS que fijaba los criterios anteriores, de modo que queda por cotejar si el cambio fue solo de fases y gravedad o si también otorgó al comité de expertos la decisión formal de declarar la pandemia. Tampoco consta si la guía de 2013 sigue vigente ni cómo se aplicó a enfermedades distintas de la gripe, como el ébola o el zika."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -93149,6 +95029,26 @@ window.CRONO = {
       "titulo": "CIDRAP: BMJ, European group criticize WHO pandemic actions (2010)",
       "url": "https://www.cidrap.umn.edu/h1n1-2009-pandemic-influenza/bmj-european-group-criticize-who-pandemic-actions",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): 2009 swine flu pandemic",
+      "url": "https://en.wikipedia.org/wiki/2009_swine_flu_pandemic",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): 2009 flu pandemic vaccine",
+      "url": "https://en.wikipedia.org/wiki/2009_flu_pandemic_vaccine",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Western African Ebola epidemic",
+      "url": "https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): 2015–16 Zika virus epidemic",
+      "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Zika_virus_epidemic",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -93163,6 +95063,94 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La gripe A de 2009: qué pasó",
+     "cuando": "abril de 2009 – agosto de 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pandemia de gripe de 2009, causada por el virus H1N1, fue declarada por la Organización Mundial de la Salud (OMS) y se extendió oficialmente de junio de 2009 a agosto de 2010. El primer caso humano identificado se detectó en México. La OMS comunicó 18 449 muertes confirmadas por laboratorio, cifra que se considera una subestimación muy grande: diversos estudios calcularon entre 700 millones y 1400 millones de personas infectadas. La pandemia resultó menos grave de lo temido. El 10 de agosto de 2010 la directora general de la OMS, Margaret Chan, anunció su fin."
+      }
+     ]
+    },
+    {
+     "titulo": "Las vacunas y el dinero: cuántas dosis se compraron y cuántas sobraron",
+     "cuando": "2009 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las farmacéuticas desarrollaron vacunas contra el H1N1. La Agencia Europea del Medicamento aprobó Pandemrix (GlaxoSmithKline) y Focetria (Novartis) el 25 de septiembre de 2009, y Celvapan (Baxter) la semana siguiente. Ya se habían administrado 65 millones de dosis antes del 20 de noviembre de 2009. Un estudio de 2011 estimó su eficacia global en el 56 %; un estudio de los CDC de enero de 2013 calculó que la vacunación evitó unas 300 muertes y alrededor de un millón de enfermedades en Estados Unidos. En cambio, las compras fueron muy superiores al uso: hasta abril de 2010 el Gobierno de Estados Unidos había comprado 229 millones de dosis, de las que se usaron 91 millones; 5 millones quedaron almacenadas a granel, 15 millones se enviaron a países en desarrollo y 71 millones se destruyeron. Varios países europeos quedaron también con excedentes."
+      }
+     ]
+    },
+    {
+     "titulo": "La acusación de «pandemia falsa» y las investigaciones",
+     "cuando": "enero de 2010 – junio de 2013",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las grandes farmacéuticas organizaron una campaña de pánico para presionar a la OMS a declarar una «pandemia falsa» y vender vacunas, y que la propia OMS redefinió lo que era una pandemia suprimiendo el requisito de gravedad. En esa lectura, la gestión de la gripe A fue uno de los mayores escándalos médicos del siglo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La acusación la formuló en enero de 2010 el diputado alemán Wolfgang Wodarg, médico de formación y presidente de la comisión de salud de la Asamblea Parlamentaria del Consejo de Europa. La OMS respondió que el mundo atravesaba una pandemia real y que llamarla falsa era erróneo e irresponsable. En marzo de 2010 el Consejo de Europa abrió una investigación sobre la influencia de las farmacéuticas en la campaña mundial. En abril de 2010 el jefe de gripe de la OMS, Keiji Fukuda, reconoció que el sistema de declaración había causado confusión y que se comunicaron mal las incertidumbres sobre un virus menos letal de lo temido. Margaret Chan encargó la revisión a 29 expertos externos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 2010 la directora del BMJ, Fiona Godlee, publicó un editorial según el cual algunos expertos que asesoraban a la OMS tenían vínculos financieros con empresas que fabricaban antivirales y vacunas. Chan replicó que las decisiones de elevar el nivel de alerta se basaron en criterios virológicos y epidemiológicos definidos y que no era fácil doblegarlos. La ficha recoge que el comité de salud del Consejo de Europa denunció «graves deficiencias» de transparencia y la posible influencia de la industria, que la OMS y los fabricantes lo negaron y que expertos en salud pública rechazaron la acusación. En 2013 la OMS simplificó su sistema de alertas tras las críticas."
+      }
+     ]
+    },
+    {
+     "titulo": "El ébola de 2014–2016",
+     "cuando": "2013 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La epidemia de ébola en África Occidental fue la primera de esa enfermedad en alcanzar proporciones epidémicas. El 25 de marzo de 2014 la OMS informó de un brote en Guinea; el 8 de agosto de 2014 declaró la situación emergencia de salud pública de importancia internacional y el 29 de marzo de 2016 levantó esa declaración; la epidemia se dio por terminada el 9 de junio de 2016. Al final se contaron 28 616 infectados y 11 310 muertos, con una letalidad del 40 %. La pobreza extrema, unos sistemas sanitarios disfuncionales, la desconfianza hacia los gobiernos tras años de conflicto armado y la demora de varios meses en responder contribuyeron al fracaso del control."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La OMS fue muy criticada por su tardanza. Médicos Sin Fronteras denunció en septiembre de 2014 la falta de ayuda de los países miembros de la ONU. En octubre de 2014 un borrador interno citado por Associated Press admitía que «casi todos» los implicados en la respuesta pasaron por alto factores que convirtieron el brote en el mayor registrado, con «personal incompetente, burocracia y falta de información fiable». El virólogo Peter Piot, codescubridor del ébola, calificó de «realmente incompetente» la oficina regional africana de la OMS. En abril de 2015 la OMS reconoció fallos muy graves y anunció reformas. Un panel de expertos de 2015 fue muy crítico: la respuesta tardó meses, fue lenta, mal coordinada y mal informada; el panel sugirió que la OMS dudó en actuar por miedo a que se le reprochara crear pánico, como se le reprochó en la gripe A de 2009, y propuso diez recomendaciones, entre ellas un comité sanitario del Consejo de Seguridad de la ONU y un fondo mundial para fármacos y tratamientos."
+      }
+     ]
+    },
+    {
+     "titulo": "El zika de 2015–2016",
+     "cuando": "2015 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La epidemia de fiebre del zika comenzó en Brasil y afectó a otros países de América entre abril de 2015 y noviembre de 2016. Brasil notificó a la OMS en marzo de 2015 un cuadro con erupción cutánea y en mayo se identificó el virus del zika como causa. La OMS declaró la situación emergencia de salud pública internacional el 1 de febrero de 2016, ante la creciente evidencia de que el zika puede causar malformaciones congénitas y problemas neurológicos: microcefalia y otras anomalías cerebrales graves en recién nacidos y síndrome de Guillain-Barré en adultos. Se estimaron 1,5 millones de infectados en Brasil y más de 3500 casos de microcefalia infantil entre octubre de 2015 y enero de 2016. En noviembre de 2016 la OMS declaró terminada la epidemia, aunque advirtió de que el virus sigue siendo un problema grave a largo plazo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "No había vacuna segura ni eficaz ni cura conocida. Varios proyectos estaban en fase de ensayo con monos y los primeros ensayos en humanos se iniciaron a finales de 2016; expertos británicos subrayaron que las vacunas en desarrollo tardarían años en autorizarse. Estados Unidos fue criticado por su falta de preparación: la Administración de Barack Obama pidió una partida suplementaria de emergencia de 1860 millones de dólares que el Congreso tardó en aprobar."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del pánico rentable",
+     "cuando": "2009 – 2016",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la credibilidad de la OMS quedó en entredicho por su gestión de las supuestas pandemias de gripe A, ébola y zika: crisis que habrían sembrado el pánico y llenado las arcas de las farmacéuticas, que habrían vendido reservas preventivas a muchos países."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre la gripe A constan las compras masivas y las dosis destruidas, pero no una investigación judicial o parlamentaria que haya probado que la declaración de pandemia se hizo para vender vacunas. Sobre el ébola y el zika no se ha contrastado la acusación de inflar el pánico para vender reservas preventivas: en el zika no había vacuna autorizada durante la epidemia. Queda abierto si las críticas a la OMS por la gripe A influyeron en su lentitud posterior ante el ébola."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -93513,17 +95501,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): OPEC",
       "url": "https://en.wikipedia.org/wiki/OPEC",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Organización de Países Exportadores de Petróleo",
       "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_de_Pa%C3%ADses_Exportadores_de_Petr%C3%B3leo",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): OPEC",
       "url": "https://en.wikipedia.org/wiki/OPEC",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -93537,24 +95525,67 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En 1949 Venezuela invitó a Irán, Irak, Kuwait y Arabia Saudí a intercambiar información; el mercado lo dominaban las grandes petroleras llamadas las «Siete Hermanas»."
+     "titulo": "Antecedentes: las Siete Hermanas y los precios",
+     "cuando": "1949 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1949 Venezuela invitó a Irán, Irak, Kuwait y Arabia Saudí a intercambiar información y estrechar la comunicación entre países exportadores. El mercado lo dominaban las grandes petroleras multinacionales conocidas como las «Siete Hermanas», que controlaban buena parte de la producción y del comercio y tenían influencia política.\n\nEn febrero de 1959 las petroleras bajaron unilateralmente un 10 % los precios publicados del crudo venezolano y de Oriente Medio. En el Congreso Árabe del Petróleo de El Cairo, la periodista Wanda Jablonski presentó al saudí Abdullah Tariki y al venezolano Juan Pablo Pérez Alfonzo, que impulsaron el Pacto de Maadi para crear una comisión de consulta. En agosto de 1960 las compañías anunciaron nuevas rebajas y esto aceleró la coordinación."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La conferencia de Bagdad creó la organización en septiembre de 1960 con cinco países productores, para coordinar sus políticas petroleras; la ONU la reconoció en 1962. Tuvo sede en Ginebra hasta 1965 y desde entonces en Viena. Ganó peso en los años setenta, cuando sus miembros tomaron el control del sector y de los precios."
+     "titulo": "Fundación en Bagdad y primeros años",
+     "cuando": "1960 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Del 10 al 14 de septiembre de 1960 se celebró en Bagdad la conferencia fundacional, impulsada por Tariki, Pérez Alfonzo y el primer ministro iraquí Abdel Karim Qasim. El 14 de septiembre de 1960 nació la Organización de Países Exportadores de Petróleo (OPEP) con cinco miembros: Irán, Irak, Kuwait, Arabia Saudí y Venezuela. Su objetivo era coordinar las políticas petroleras de los productores y defender sus intereses frente a las compañías. La ONU la reconoció el 6 de noviembre de 1962.\n\nLa sede se fijó en Ginebra y el 1 de septiembre de 1965 se trasladó a Viena. Se fueron sumando Catar (1961), Indonesia (1962), Libia (1962), los Emiratos Árabes Unidos (1967) y Argelia (1969); en los setenta los miembros llegaron a diez. Los primeros años fueron discretos, dedicados a definir objetivos y negociar con las empresas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, es uno de los cárteles energéticos situados bajo el Consejo Mundial de la Energía en la estructura de control."
+     "titulo": "Los años setenta: control del sector y crisis del petróleo",
+     "cuando": "1970 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los setenta los Estados miembros tomaron el control de la industria y ganaron voz en la fijación de precios. Hubo dos grandes crisis: la de 1973, con el embargo del petróleo árabe y la subida unilateral de la OPEP, y la de 1979, con la revolución iraní. En 1970 Libia presionó a las concesionarias para reducir la producción y elevar los precios, y la OPEP reunida en Caracas decidió participar activamente en fijarlos. En febrero de 1971 se firmó el acuerdo de Teherán.\n\nEn octubre de 1973, tras la guerra de Yom Kippur, la OAPEC decretó recortes y un embargo contra Estados Unidos y otros países que apoyaban a Israel. El precio del barril pasó de unos 3 a 12 dólares y la OPEP multiplicó sus ingresos; tras el fin del embargo, en marzo de 1974, los precios siguieron subiendo y el mundo entró en recesión. Los países industrializados respondieron creando la Agencia Internacional de la Energía. La primera cumbre de jefes de Estado de la OPEP se celebró en Argel en marzo de 1975; ese año terroristas dirigidos por Ilich Ramírez, «Carlos», tomaron rehenes a los ministros de Petróleo reunidos en Viena. En diciembre de 1978 la OPEP acordó subidas escalonadas y en enero de 1981 el barril llegó a 36 dólares."
+      }
+     ]
+    },
+    {
+     "titulo": "Los años ochenta: cuotas y límites del poder",
+     "cuando": "1980 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los altos precios fomentaron la búsqueda de petróleo y bajó la demanda del crudo de la OPEP. En diciembre de 1982 la organización adoptó por primera vez una política de cuotas de producción. Arabia Saudí actuó como productor «bisagra» y recortó su extracción hasta menos de 2 millones de barriles diarios en 1985; a finales de ese año abandonó ese papel y subió la producción, provocando el desplome de los precios de 1986.\n\nDesde los ochenta la capacidad de la OPEP para influir en el mercado quedó condicionada por el cumplimiento de las cuotas. El politólogo Jeff Colgan encontró que los miembros incumplieron el 96 % de sus compromisos entre 1982 y 2009, y la organización no castiga esos incumplimientos. Economistas la citan como ejemplo de cártel; la propia OPEP prefiere presentarse como una fuerza de estabilización del mercado."
+      }
+     ]
+    },
+    {
+     "titulo": "La OPEP hoy y la lectura sobre el poder",
+     "cuando": "2016 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales de 2016 se creó la OPEP+, que reúne a los miembros y a otros productores. La OPEP cuenta con once miembros (Argelia, Guinea Ecuatorial, Gabón, Irán, Irak, Kuwait, Libia, Nigeria, República del Congo, Arabia Saudí y Venezuela), tras salidas como las de Angola, Ecuador, Indonesia, Catar y los Emiratos Árabes Unidos, que la dejó en 2026. En 2022 representaba el 38 % de la producción mundial de petróleo, y en sus países se estimaba el 79,5 % de las reservas probadas.\n\nLa Conferencia de la OPEP, formada normalmente por los ministros de Petróleo, es su autoridad suprema; se reúne en Viena al menos dos veces al año y decide por unanimidad con un voto por país. Arabia Saudí es su líder de facto como principal exportador."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa a la OPEP, junto a GEIDCO, entre los cárteles energéticos colocados bajo el Consejo Mundial de la Energía (WEC) dentro de una estructura de control, y sostiene que de ese organismo dependería jerárquicamente."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La coordinación de producción entre Estados es pública. La dependencia jerárquica de otro organismo es tesis del autor y no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La coordinación de la producción entre Estados y el carácter de cártel de la OPEP son públicos y están documentados. La dependencia jerárquica respecto al Consejo Mundial de la Energía es una tesis de un autor y no aparece en las fuentes leídas hoy: los artículos consultados no mencionan al WEC ni subordinan la OPEP a otro organismo."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -93899,17 +95930,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Junio Valerio Borghese (en)",
       "url": "https://en.wikipedia.org/wiki/Junio_Valerio_Borghese",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Operación Gladio",
       "url": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Gladio",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Junio Valerio Borghese",
       "url": "https://en.wikipedia.org/wiki/Junio_Valerio_Borghese",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Operation Gladio",
+      "url": "https://en.wikipedia.org/wiki/Operation_Gladio",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -93954,34 +95990,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tras la Segunda Guerra Mundial, Reino Unido y Estados Unidos decidieron crear redes clandestinas «stay-behind», con antiguos oficiales del servicio británico de operaciones especiales, para resistir tras las líneas ante una invasión soviética; primero bajo el Tratado de Bruselas y después bajo la OTAN. Gladio fue el nombre de la rama italiana, y hubo redes en otros países, incluidos neutrales como Suiza."
+     "titulo": "Antecedentes: las redes «stay-behind»",
+     "cuando": "1945 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Segunda Guerra Mundial, Reino Unido y Estados Unidos decidieron crear redes clandestinas «stay-behind» con antiguos oficiales del servicio británico de operaciones especiales (SOE), para resistir tras las líneas ante una posible invasión soviética mediante sabotaje y guerrilla. Se escondieron alijos de armas, se prepararon rutas de escape y se reclutaron miembros leales.\n\nPrimero se coordinaron en el Comité Clandestino de la Unión Occidental (1948) y después bajo la OTAN, en el Comité de Planificación Clandestino (1951), supervisado por SHAPE. Gladio fue el nombre de la rama italiana y hubo redes en otros países, incluidos neutrales como Suiza. Gladio se creó en 1956."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El primer ministro Andreotti la reveló el 24 de octubre de 1990; antiguos mandos británicos confirmaron después planes de resistencia. Italia, Bélgica y Suiza abrieron investigaciones parlamentarias, y el Parlamento Europeo concluyó que servicios secretos militares de algunos Estados estuvieron implicados en delitos graves y terrorismo, con o sin conocimiento de sus superiores. Una comisión italiana sostuvo que hombres del Estado vinculados a la inteligencia estadounidense apoyaron atentados dentro de la «estrategia de la tensión»."
+     "titulo": "Borghese, Angleton y el golpe Borghese",
+     "cuando": "1945 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Junio Valerio Borghese (1906-1974) era miembro de la casa Borghese, de la que fue papa Paulo V, y comandante de la Decima MAS de la Marina italiana. Al final de la guerra lo rescató el oficial de la OSS James Angleton, que lo sacó de Milán hacia Roma. Fue juzgado por colaboración con los nazis y condenado a doce años, rebajados a tres, y quedó libre al cabo de cuatro. Escribió un prólogo de apoyo a Los hombres y las ruinas, de Julius Evola, y publicó sus memorias de guerra en 1954 (Sea Devils). En 1970 participó en la planificación del golpe neofascista que lleva su nombre, que se deshizo tras descubrirlo la prensa; huyó a España y murió en Cádiz en 1974.\n\nSegún la versión oficial, no consta que Borghese dirigiera Gladio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la CIA eligió a Borghese para dirigir el ejército secreto de Gladio, financiado por las fundaciones Rockefeller y Mellon, y que de ahí saldrían la logia P2 y el «golpe Borghese». Según algunos autores, ese círculo cometió abusos infantiles, que Pasolini habría retratado en «Saló»; a Pasolini lo mataron, entre otras cosas, por saber de Gladio. Una lectura minoritaria ve en el cuarto Reich una repetición de Gladio y del tercer Reich: una alianza de empresarios y militares."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Angleton rescató a Borghese y la CIA lo eligió para dirigir Gladio, con dinero de fundaciones Rockefeller y Mellon, de donde saldrían la P2 y el golpe Borghese; infiltrar la izquierda y patrocinar la derecha ya se hacía en EE. UU.; a Pasolini lo mataron entre otras cosas por saber de Gladio."
+     "titulo": "Gladio en Italia y los años de plomo",
+     "cuando": "1956 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La rama italiana se organizó bajo el ministro de Defensa Paolo Taviani. En 1984 el terrorista neofascista Vincenzo Vinciguerra reveló durante un juicio la existencia de la red, antes de que lo hiciera Andreotti en 1990. El juez Guido Salvini, de la Comisión de Masacres, concluyó que organizaciones terroristas de extrema derecha de los «años de plomo» —La Fenice, Vanguardia Nacional y Ordine Nuovo— eran las tropas de trinchera de un ejército secreto vinculado a la CIA; el juez Gerardo D'Ambrosio halló instrucciones para infiltrar grupos de izquierda y provocar tensión social con atentados que se atribuían a la izquierda.\n\nUna investigación parlamentaria italiana de 2000 concluyó que las masacres y atentados fueron organizados, promovidos o apoyados por hombres dentro del Estado italiano ligados a la inteligencia estadounidense, y que Estados Unidos fue culpable de promover la «estrategia de la tensión». Nadie resultó condenado por estos hechos y no se siguieron las investigaciones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que infiltrar la izquierda y patrocinar a la derecha con empresarios y militares es lo que luego se llamó Gladio en Italia, y que eso ya se hacía en Estados Unidos desde los años veinte hasta los cincuenta. Otra lectura sostiene que la red la crearon el MI6 y la CIA tras la guerra y que, de prevenir un ataque soviético, pasó a impedir que llegaran al poder comunistas o gobiernos soberanistas."
+      }
+     ]
     },
     {
-     "titulo": "España",
-     "nivel": "tesis",
-     "texto": "Según Pit (Saliendo de la Caverna), que sigue sobre todo a Alfredo Grimaldos y a Daniele Ganser, la CIA controló la inteligencia española; neofascistas italianos hallaron refugio en España; hubo un campo de entrenamiento en Gran Canaria; y la red estaría detrás de Montejurra, El Papus y Atocha. Él mismo advierte que mucho es especulación y que hay indicios, no pruebas."
+     "titulo": "La revelación de Andreotti y las investigaciones",
+     "cuando": "1990 – 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer ministro Giulio Andreotti reveló la existencia de Gladio en la Cámara de Diputados el 24 de octubre de 1990. Habló de una estructura de información, respuesta y salvaguarda, con alijos de armas y oficiales de reserva; dio una lista de 622 civiles que, según él, formaban parte de Gladio y dijo que se habían desmantelado 127 depósitos. Sostuvo que la red no había intervenido en los atentados de los años sesenta a ochenta.\n\nAntiguos mandos británicos confirmaron después planes de resistencia. Italia, Bélgica y Suiza abrieron investigaciones parlamentarias, y el Parlamento Europeo condenó la trama el 22 de noviembre de 1990. El Estado de Estados Unidos intentó desacreditar las pruebas de que apoyó a terroristas y mantuvo que la operación solo servía para resistir una invasión soviética. En 2005 el historiador suizo Daniele Ganser publicó su libro sobre la red."
+      }
+     ]
     },
     {
-     "titulo": "España: lo que consta y lo que no",
-     "nivel": "hecho",
-     "texto": "En 1990 el ministro Narcís Serra respondió en el Parlamento que España no había formado parte de la red. España entró en la OTAN en mayo de 1982, con Leopoldo Calvo-Sotelo en la presidencia del Gobierno, no con Felipe González. La participación española en Gladio no está probada judicialmente."
+     "titulo": "España: lo que consta y lo que se sostiene",
+     "cuando": "1971 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Varios sucesos anteriores al ingreso de España en la OTAN (mayo de 1982, con Leopoldo Calvo-Sotelo en la presidencia) se han vinculado a Gladio. En mayo de 1976, medio año después de la muerte de Franco, dos militantes carlistas fueron abatidos en Montejurra por terroristas de extrema derecha, entre ellos el agente de Gladio Stefano Delle Chiaie. Según un informe del CESIS italiano, el neofascista Carlo Cicuttini participó en la matanza de Atocha de 1977.\n\nTras las revelaciones de 1990, Adolfo Suárez negó haber oído hablar de Gladio. Calvo-Sotelo dijo que España no había sido informada al entrar en la OTAN y, sobre la España franquista, que «el propio régimen era Gladio». El ministro de Defensa Narcís Serra abrió una investigación y respondió en el Parlamento que España no había formado parte de la red. La participación española no está probada judicialmente.\n\nEl exagente Alberto Volo declaró que se había entrenado en Maspalomas (Gran Canaria) en los años sesenta y setenta, y Canarias 7 situó en Gran Canaria una reunión de Gladio en agosto de 1991. El exagente belga André Moyen dijo que la red tenía bases en Madrid, Barcelona, San Sebastián y Canarias."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la CIA controlaba la inteligencia española, que España fue refugio de sus neofascistas y tuvo su propia red durmiente, y que probablemente la red asoma detrás del 23-F. La misma lectura, que sigue sobre todo a Alfredo Grimaldos y a Daniele Ganser, vincula a Gladio con Montejurra, El Papus y Atocha y recoge el testimonio del coronel italiano Alberto Bollo sobre un campo de entrenamiento en Gran Canaria; quien lo transmite avisa de que mucho es especulación y de que hay indicios, no pruebas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según el general italiano Fausto Fortunato, jefe del SISMI entre 1971 y 1974, Francia y Estados Unidos apoyaron la entrada de España en la red entre esos años e Italia se opuso. Otra versión sitúa al juez Felice Casson como quien destapó la red y recuerda que una colonia de neofascistas italianos vivió en España al final del franquismo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La red y su implicación en hechos graves constan; el alcance de la CIA y su responsabilidad en los atentados siguen en debate. El rescate de Borghese consta; que dirigiera Gladio, las fundaciones y la muerte de Pasolini por ello no aparecen en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La red y su implicación en hechos graves constan, pero el alcance de la CIA y su responsabilidad en los atentados siguen en debate. El rescate de Borghese por Angleton consta; que dirigiera Gladio, que lo financiaran las fundaciones Rockefeller o Mellon y que a Pasolini lo mataran por saber de Gladio no aparecen en las fuentes consultadas. La participación española no está probada judicialmente y las fuentes leídas discrepan sobre el nombre del militar que habló del campo de Gran Canaria (Alberto Bollo en una versión, Alberto Volo en Wikipedia)."
+      }
+     ]
     }
    ],
    "pais": [
@@ -99177,6 +101258,21 @@ window.CRONO = {
       "titulo": "Results in Chemistry 3 (2021), 100107",
       "url": "https://elib.bsu.by/bitstream/123456789/289982/1/1-s2.0-S2211715621000126-main.pdf",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (en): Parapsychology",
+      "url": "https://en.wikipedia.org/wiki/Parapsychology",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (ru): Психотронное оружие",
+      "url": "https://ru.wikipedia.org/wiki/Психотронное_оружие",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (ru): Казначеев, Влаиль Петрович",
+      "url": "https://ru.wikipedia.org/wiki/Казначеев,_Влаиль_Петрович",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -99188,6 +101284,75 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antecedentes: qué es la parapsicología",
+     "cuando": "1889 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La parapsicología estudia supuestos fenómenos psíquicos —percepción extrasensorial, telepatía, teleportación, precognición, clarividencia, telequinesis, psicometría— y otras experiencias paranormales. El término lo acuñó el filósofo Max Dessoir en 1889 y lo adoptó J. B. Rhine en los años treinta. Está criticada como pseudociencia y la mayoría de los científicos la rechaza, porque tras más de un siglo no ha aportado pruebas reproducibles.\n\nEn la Unión Soviética, el psicofisiólogo L. L. Vasíliev investigó telepatía y clarividencia en los años veinte. En los sesenta se crearon en sociedades técnico-científicas soviéticas una sección de bioinformación y otra de parapsicología técnica y biointroscopia."
+      }
+     ]
+    },
+    {
+     "titulo": "La psicotrónica: de Praga a la Guerra Fría",
+     "cuando": "finales de los 1960 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La psicotrónica nació a finales de los años sesenta en Checoslovaquia como estudio de fenómenos paranormales presentado como alternativa materialista a la parapsicología «burguesa». Su promotor fue el psicólogo checo Zdeněk Rejdák, que la describió como una ciencia física, organizó congresos y presidió la Asociación Internacional de Investigación Psicotrónica. Se hicieron famosos los «generadores psicotrónicos» de Robert Pavlita.\n\nEn 1972 el Ministerio del Interior checoslovaco pidió a la URSS especialistas para estudiarlos. Viajaron a Praga A. I. Kitaygorodski, de la Academia de Ciencias, y Y. K. Azarov, del KGB, que encontraron explicaciones racionales a sus experimentos: corrientes de convección por el calor de una mano, radiación infrarroja, anomalías magnéticas y electricidad estática. Sus resultados no tuvieron amplia difusión. En 1975 el Departamento de Defensa de Estados Unidos difundió un memorando sobre la investigación soviética y checoslovaca que daba por real el arma psicotrónica; algunos lo atribuyen a una campaña para obtener presupuestos y arrastrar a la URSS a una investigación sin futuro."
+      }
+     ]
+    },
+    {
+     "titulo": "La investigación estatal en la URSS",
+     "cuando": "años 1960 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la Unión Soviética se hizo investigación sobre fenómenos psíquicos llamada «psicotrónica», con investigaciones y congresos regulares en Europa del Este y en la URSS. Aunque incluyó métodos fantásticos e ineficaces, disfrutó de un respaldo estatal más amplio y exploró tanto medios científicos como pseudocientíficos para influir en la conciencia.\n\nLa URSS la financió durante décadas. La coordinaban en los años sesenta a ochenta la Academia de Ciencias y después el Comité Estatal de Ciencia y Técnica, con participación de Defensa y el KGB. Un repaso de 2013 estima su coste en cientos de millones de dólares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la parapsicología, la «quinta ciencia», fue carrera universitaria en la URSS con figuras como Kaznachéyev, y que se vio que las leyes físicas cambiaban con el tiempo por un campo de información modificado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura afirma que la parapsicología cumple el método científico y debería ser una quinta ciencia, y que en la URSS se estudiaba como carrera."
+      }
+     ]
+    },
+    {
+     "titulo": "Kaznachéyev y la comunicación entre cultivos de células",
+     "cuando": "1966 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vlail Petrovich Kaznachéyev (1924-2014) fue un médico, biofísico y académico ruso, rector del Instituto Médico de Novosibirsk entre 1964 y 1971 y primer director del Instituto de Medicina Clínica y Experimental, creado en 1970. En 1973 anunció el registro como descubrimiento científico de las «interacciones electromagnéticas distantes entre células» en dos cultivos de tejido, con fecha de prioridad del 15 de febrero de 1966 e inscripción en el registro estatal de descubrimientos de la URSS con el número 122.\n\nLa idea era que un cultivo expuesto a factores biológicos, químicos o físicos transmite información biológica a otro a distancia, sin contacto químico, y el segundo reacciona con un «efecto citopático en espejo». Se apoyaba en los «rayos mitogenéticos» de Alexander Gurvich y lo atribuía a una desconocida «radiación cuántica de las células» que ni él ni otros investigadores pudieron demostrar. A principios de los noventa se hicieron en su instituto experimentos de percepción extrasensorial ligados al llamado «efecto del espejo de Kozyrev»."
+      }
+     ]
+    },
+    {
+     "titulo": "Críticas y resultados dispares",
+     "cuando": "1990 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia rusa califica a Kaznachéyev de partidario activo de la pseudociencia y sus investigaciones de pseudocientíficas. Según el académico E. P. Kruglyakov, cuando surgieron dudas sobre el descubrimiento de la interacción distante entre células lo revisaron especialistas en química, bioquímica y biofísica; el efecto no se confirmó y los resultados de la revisión no se publicaron.\n\nUn repaso de 2013 consideró que el grupo de Kaznachéyev había mejorado la calidad de los experimentos frente a Gurvich, aunque el análisis estadístico y el control de factores adicionales podían ser mejores. En 2014 un profesor de ingeniería nuclear y radiobiología, Charles L. Sanders, escribió que se había demostrado una posible transmisión de señales por fotones entre cultivos. Los intentos de confirmar efectos de este tipo han dado resultados dispares."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas presentan la parapsicología como pseudociencia rechazada por la mayoría de los científicos, sin pruebas reproducibles. No recogen que existiera una carrera universitaria de parapsicología en la URSS ni pruebas de que las leyes físicas cambien con el tiempo por un campo de información modificado. Que el efecto de Kaznachéyev fuera real quedó sin confirmar y el mecanismo de una radiación cuántica celular no se demostró; el propio repaso de 2013 pide mejores controles."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -101933,12 +104098,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Institute of World Economy and International Relations",
       "url": "https://en.wikipedia.org/wiki/Institute_of_World_Economy_and_International_Relations",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Institute of World Economy and International Relations",
       "url": "https://en.wikipedia.org/wiki/Institute_of_World_Economy_and_International_Relations",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Yevgeny Primakov",
+      "url": "https://en.wikipedia.org/wiki/Yevgeny_Primakov",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -101952,24 +104122,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Continúa al Instituto de Economía y Política Mundiales, que existió de 1925 a 1948."
+     "titulo": "Antecedentes: el Instituto de Economía y Política Mundiales",
+     "cuando": "1925 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El IMEMO tiene como precedente el Instituto de Economía y Política Mundiales, que existió entre 1925 y 1948 y del que se presenta como sucesor."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Se fundó en 1956 en Moscú, como organización sin ánimo de lucro dentro de la Academia de Ciencias. Lo dirigieron entre otros Arzumanián, Inozémtsev, Alexander Yákovlev (1983-1985) y Yevgueni Primakov (1985-1989), cuyo nombre lleva desde 2015. Investiga economía y relaciones internacionales."
+     "titulo": "Fundación del IMEMO",
+     "cuando": "1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Instituto de Economía Mundial y Relaciones Internacionales (IMEMO) se fundó en 1956 en Moscú como organización sin ánimo de lucro dentro de la Academia de Ciencias de Rusia. Es un instituto de investigación sobre economía y política internacional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como el «Chatham House ruso» y ve en él la primera aparición de Rusia en la estructura global, además de compararlo con un brazo de presión o de lobby."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, es el Chatham House ruso y la primera aparición de Rusia en la estructura global."
+     "titulo": "Directores y hombres de Estado",
+     "cuando": "1956 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus directores fueron Anoushavan Arzoumanian (1956-1965), Vladimir Aboltin en funciones (1965-1966), Nikolai Inozemtsev (1966-1982), Alexander Yákovlev (1983-1985), Yevgueni Primakov (1985-1989), Vladlen Martynov (1989-2000) y Nodari Simoniya (2000-2006). Desde 2006 lo dirigió Alexander Dynkin, presidente desde 2016.\n\nPrimakov entró en el instituto como investigador sénior en 1962 y fue su subdirector entre 1970 y 1977. Después de dirigirlo entre 1985 y 1989 fue presidente del Sóviet de la Unión, director del servicio de inteligencia exterior de Rusia (1991-1996), ministro de Asuntos Exteriores (1996-1998) y primer ministro (1998-1999). Murió el 26 de junio de 2015."
+      }
+     ]
+    },
+    {
+     "titulo": "El nombre de Primakov",
+     "cuando": "2015 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 2015 el instituto cambió su nombre por el de Instituto Primakov de Economía Mundial y Relaciones Internacionales, en recuerdo de su antiguo director Yevgueni Primakov. Sigue siendo una organización sin ánimo de lucro dentro de los estatutos de la Academia de Ciencias de Rusia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El origen que cita el autor consta. La equiparación con Chatham House como instrumento de presión es suya; en el artículo leído no aparece. Que por su dirección pasaran figuras políticas de primer nivel muestra su cercanía al Estado soviético y ruso."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen del instituto y la lista de sus directores constan. La equiparación con Chatham House como instrumento de presión o de lobby es una tesis de un autor y no aparece en el artículo leído. Que por su dirección pasaran figuras políticas de primer nivel muestra cercanía al Estado soviético y ruso, pero no prueba por sí solo que funcionara como brazo de lobby."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -104539,29 +106742,101 @@ window.CRONO = {
       "titulo": "Legal information | Bank for International Settlements",
       "url": "https://www.bis.org/about/legal.htm?m=1%7C6",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Banco de Pagos Internacionales",
+      "url": "https://es.wikipedia.org/wiki/Banco_de_Pagos_Internacionales",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El BPI nació en la Conferencia de La Haya sobre las reparaciones alemanas y abrió en Basilea el 17 de mayo de 1930, con una carta y estatutos que ya le daban un trato especial."
+     "titulo": "Los orígenes: de La Haya a Basilea",
+     "cuando": "1929 – 17 de mayo de 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Pagos Internacionales (BPI, en inglés Bank for International Settlements) es una institución financiera internacional propiedad de bancos centrales, con sede en Basilea (Suiza), conocida como «el banco de los bancos centrales». Según Wikipedia en español, no rinde cuentas ante ningún gobierno. Su origen está en la Conferencia de La Haya sobre las reparaciones alemanas: el Plan Young, acordado en agosto de 1929, preveía un banco especializado para canalizar los pagos de las reparaciones. Sus estatutos se perfilaron en la Conferencia Internacional de Banqueros de Baden-Baden (noviembre de 1929), con una carta, unos estatutos y un convenio sobre sus relaciones con el país anfitrión redactados por un comité organizador presidido por Jackson Reynolds. Entre los principales impulsores figuran Montagu Norman, gobernador del Banco de Inglaterra, y Hjalmar Schacht, más tarde ministro de Economía de la Alemania nazi."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Consejo Federal suizo aprobó el Convenio y la Carta el 26 de febrero de 1930, con lo que adquirieron fuerza de ley; los gobernadores se reunieron ese día y el siguiente en Roma para aprobar y firmar los estatutos. El BPI abrió en Basilea el 17 de mayo de 1930. Su finalidad original, facilitar los pagos de las reparaciones de la Primera Guerra Mundial, quedó pronto obsoleta: las reparaciones se suspendieron en 1931 y ya no se reanudaron tras el acuerdo de Lausana de 1932, de modo que el banco se centró en la cooperación entre bancos centrales."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El Protocolo de Bruselas de 1936, firmado por dieciséis gobiernos, trata de sus inmunidades, también sobre activos depositados en terceros. El 10 de febrero de 1987 firmó con el Consejo Federal suizo el acuerdo de sede que regula su estatuto. Tiene oficinas de representación en Hong Kong (1998) y México (2002)."
+     "titulo": "Un estatuto mixto con privilegios desde 1930",
+     "cuando": "1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La condición jurídica del BPI mezclaba rasgos de una sociedad privada y de una organización internacional pública: era una sociedad de responsabilidad limitada constituida según el Derecho suizo, con acciones que podían tener particulares y entidades no gubernamentales, aunque el derecho de voto y representación en la Asamblea General quedaba reservado a los bancos centrales. Al mismo tiempo tenía personalidad jurídica internacional de hecho, estaba exento de la fiscalidad y de la supervisión bancaria suizas, y su alta dirección gozaba de estatus diplomático. La Carta estipulaba que el Banco, sus bienes y activos, y todos los depósitos y fondos confiados a él quedaban inmunes en tiempo de paz y de guerra frente a medidas como expropiación, requisa, embargo, confiscación o restricciones a la exportación e importación de oro o divisas. La ficha añade que sus estatutos ya le daban un trato especial y que la Carta de 1930 recogía exenciones fiscales."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, esos textos le dan protecciones de tipo diplomático (edificios inviolables, valijas sin abrir, exención fiscal, activos no embargables, inmunidad de por vida de los directivos), no publica actas, su apertura de archivos es insuficiente y ha recibido poco escrutinio."
+     "titulo": "El Protocolo de Bruselas de 1936 y las oficinas",
+     "cuando": "1936 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Protocolo de Bruselas de 1936, firmado por dieciséis gobiernos, regula las inmunidades del BPI, también respecto a activos depositados en terceros países. El banco fue ampliando su red: en 1998 abrió una oficina de representación para Asia y el Pacífico en Hong Kong y en 2002 una para América en Ciudad de México."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante la Segunda Guerra Mundial el banco mantuvo su actividad y su postura neutral, con operaciones que beneficiaban a la Alemania nazi: los intereses pagados por el Reichsbank llegaron a ser el 82 % de sus ingresos al final de la guerra y desde 1940 se abonaron en oro procedente en parte del expolio nazi. En 1944 la Conferencia de Bretton Woods recomendó su liquidación, que finalmente no se llevó a cabo."
+      }
+     ]
+    },
+    {
+     "titulo": "El Acuerdo de Sede de 1987",
+     "cuando": "10 de febrero de 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El estatuto jurídico del BPI en Suiza lo regula el Acuerdo de Sede firmado con el Consejo Federal suizo el 10 de febrero de 1987. El acuerdo confirma los privilegios e inmunidades que el banco tiene desde su fundación en 1930. La existencia del Acuerdo de Sede y del Protocolo de 1936 consta en la página legal del propio BPI."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién manda y quién tiene el dinero",
+     "cuando": "1930 – 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El BPI nació en parte en manos privadas: Estados Unidos, Bélgica y Francia decidieron vender a inversores privados todas o parte de las acciones asignadas a sus bancos centrales, y sus títulos cotizaban en Bolsa. A finales de 2000 los accionistas privados conservaban aún 72 648 acciones, cerca del 14 % del capital. El banco lanzó una recompra a 16 000 francos suizos por acción, pero un grupo de accionistas encabezado por First Eagle Investments demandó y obtuvo una sentencia que elevó el precio a 25 052,90 francos; la recompra terminó en 2005. Desde entonces el BPI es propiedad exclusiva de los bancos centrales miembros. En 2013 eran 60 bancos centrales, que representaban alrededor del 95 % del PIB mundial. El banco alberga los comités de Basilea, como el Comité de Supervisión Bancaria (Basilea I, II y III) y el de Mercados."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura crítica: protecciones diplomáticas y opacidad",
+     "cuando": "1987 – 2012",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura crítica sostiene que un tratado y el Acuerdo de Sede de 1987 otorgan al BPI protecciones de tipo diplomático: edificios inviolables, comunicaciones en clave, valijas que no se abren, exención de los impuestos suizos, activos no embargables e inmunidad de por vida de los directivos por sus actos oficiales. Añade que los sueldos de 2012 no se publican y que no se publican actas ni listas de asistentes a las reuniones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura recoge la defensa que hace el propio banco —archivos abiertos tras treinta años, informes y estadísticas públicas— y la rebate: casi todo ello serían datos ya públicos, mientras que las operaciones centrales y las reuniones seguirían cerradas y los particulares no pueden tener cuenta. Señala también que los movimientos de protesta han ignorado al BPI y que, a diferencia de otros bancos, apenas ha recibido escrutinio crítico."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La existencia del acuerdo y del protocolo consta en la página legal del banco; el texto del acuerdo no se ha abierto, así que el detalle de los privilegios, los sueldos y el plazo de archivos quedan por cotejar."
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La existencia del Acuerdo de Sede de 1987 y del Protocolo de 1936 consta, pero el texto del Acuerdo no se ha abierto en esta consulta: el detalle de los privilegios, las cifras de sueldos y el plazo de treinta años para abrir los archivos quedan por cotejar con el documento original. Tampoco se ha podido confirmar qué acogida han tenido las peticiones de transparencia sobre las reuniones del banco."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -105680,7 +107955,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Wilhelm Reich",
       "url": "https://en.wikipedia.org/wiki/Wilhelm_Reich",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Wilhelm Reich",
@@ -105690,7 +107965,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Wilhelm Reich",
       "url": "https://es.wikipedia.org/wiki/Wilhelm_Reich",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): The Mass Psychology of Fascism",
@@ -105709,44 +107984,71 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "1933: Alemania",
-     "nivel": "hecho",
-     "texto": "El 2 de marzo de 1933 el diario nazi Völkischer Beobachter atacó el libro de Reich sobre la lucha sexual de la juventud, y al día siguiente Reich salió para Viena. El 10 de mayo de 1933, en las quemas organizadas por el régimen, ardieron sus libros, entre ellos «La psicología de masas del fascismo». A finales de 1939 se le retiró la nacionalidad alemana y quedó apátrida hasta 1946.\n\nEse mismo año 1933 su libro le costó también la ruptura con los comunistas, que lo consideraron contrario a su línea."
+     "titulo": "Reich y la primera quema: la Alemania nazi",
+     "cuando": "1897 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wilhelm Reich (24 de marzo de 1897 – 3 de noviembre de 1957) fue un médico y psicoanalista austriaco de la segunda generación de discípulos de Freud. Escribió obras influyentes como Carácter impulsivo (1925), La función del orgasmo (1927), Análisis del carácter (1933) y La psicología de masas del fascismo (1933).\n\nEn 1929 visitó la Unión Soviética y se acercó al marxismo; se afilió al Partido Comunista de Alemania, del que acabó distanciándose. El 2 de marzo de 1933 el diario nazi Völkischer Beobachter atacó su libro sobre la lucha sexual de la juventud y al día siguiente Reich salió para Viena. El 10 de mayo de 1933, en las quemas organizadas por el régimen nazi, ardieron sus libros, entre ellos La psicología de masas del fascismo. Ese mismo año rompió también con los comunistas, que lo expulsaron por sus posiciones sobre la sexualidad y por esa obra. En 1939 le retiraron la nacionalidad alemana y quedó apátrida hasta 1946."
+      }
+     ]
     },
     {
-     "titulo": "Estados Unidos: cómo empezó el caso",
-     "nivel": "hecho",
-     "texto": "En abril y mayo de 1947 Mildred Edie Brady publicó en Harper's y The New Republic artículos contra Reich. En julio, el director médico de la Comisión Federal de Comercio pidió a la agencia de alimentos y medicamentos (FDA) que investigara las propiedades curativas atribuidas al orgón. El investigador halló que se habían construido 250 acumuladores; la agencia lo calificó de fraude de primer orden y, según el biógrafo Myron Sharaf, sospechaba además de un negocio sexual."
+     "titulo": "Exilio en Estados Unidos y los acumuladores de orgón",
+     "cuando": "1939 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reich se trasladó a Estados Unidos en parte para escapar del Gobierno nazi. Allí desarrolló la teoría del orgón y desde 1940 vendió «acumuladores de orgón», aparatos que decía con efectos curativos.\n\nEn abril y mayo de 1947 Mildred Edie Brady publicó artículos críticos en Harper's y The New Republic. En julio, el director médico de la Comisión Federal de Comercio pidió a la agencia de alimentos y medicamentos (FDA) que investigara las propiedades curativas que se atribuían al orgón. El investigador halló que se habían construido 250 acumuladores; la agencia lo calificó de fraude de primer orden y, según su biógrafo Myron Sharaf, sospechaba además de un negocio sexual."
+      }
+     ]
     },
     {
-     "titulo": "La orden judicial de 1954",
-     "nivel": "hecho",
-     "texto": "En febrero de 1954 la fiscalía federal de Maine pidió prohibir el envío de acumuladores entre estados y su publicidad, con base en la ley de alimentos, medicamentos y cosméticos. Reich se negó a comparecer: escribió al juez que ningún tribunal podía juzgar su trabajo sobre la energía orgónica. La orden se concedió en rebeldía el 19 de marzo de 1954: destruir acumuladores, piezas e instrucciones y retener varios libros que mencionaban el orgón.\n\nJSTOR Daily fecha la orden en 1947; el resto de las fuentes leídas, en 1954."
+     "titulo": "La orden judicial de 1954 y el desacato",
+     "cuando": "1954 – mayo de 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 1954 la fiscalía federal de Maine presentó una demanda de 27 páginas para prohibir el envío de acumuladores entre estados y su publicidad, con base en la ley federal de alimentos, medicamentos y cosméticos. Reich se negó a comparecer: escribió al juez que ningún tribunal podía evaluar su trabajo. La orden se concedió en rebeldía el 19 de marzo de 1954: mandaba destruir acumuladores, piezas e instrucciones y retener varios libros que mencionaban el orgón.\n\nEn mayo de 1956, con Reich en Arizona, un colaborador envió por correo a otro estado una pieza de acumulador que había pedido un inspector de la FDA haciéndose pasar por cliente. Reich y el médico Michael Silvert fueron acusados de desacato. El jurado lo declaró culpable el 7 de mayo de 1956: dos años de prisión para Reich, un año y un día para Silvert, 10.000 dólares de multa para la Fundación Wilhelm Reich y destrucción de los acumuladores y de las publicaciones relacionadas."
+      }
+     ]
     },
     {
-     "titulo": "El desacato y la condena",
-     "nivel": "hecho",
-     "texto": "En mayo de 1956, con Reich en Arizona, un colaborador envió por correo a otro estado una pieza de acumulador que le había pedido un inspector de la FDA haciéndose pasar por cliente. Reich y el médico Michael Silvert fueron acusados de desacato. Reich reconoció la infracción pero se declaró inocente. El 7 de mayo de 1956 el jurado lo declaró culpable: dos años de prisión para él, un año y un día para Silvert, 10.000 dólares de multa a su fundación y destrucción de acumuladores y publicaciones relacionadas."
+     "titulo": "La quema de 1956 en Nueva York",
+     "cuando": "junio – 23 de agosto de 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 5 de junio, ante dos agentes de la FDA, amigos de Reich y su hijo Peter destrozaron a hachazos los tres acumuladores que quedaban en Orgonon: los agentes solo podían vigilar. El 26 de junio se destruyó material de promoción, incluidos 251 ejemplares de sus libros. La asociación de libertades civiles ACLU criticó la quema, con poco eco. El 23 de julio se destruyeron los acumuladores que quedaban en Nueva York.\n\nEl 23 de agosto de 1956 ardieron en el incinerador de Gansevoort, en la calle 25 de Nueva York, seis toneladas de libros, revistas y papeles de Reich. Cayeron obras anteriores a la teoría del orgón, como La revolución sexual, Análisis del carácter y La psicología de masas del fascismo, porque en las ediciones inglesas Reich había añadido referencias al orgón. La quema se cita como uno de los peores ejemplos de censura en la historia de Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la obra de Reich la quemaron los nazis, los soviéticos y, por orden directa del Gobierno de Estados Unidos, en 1956, y lo presenta como el mayor ejemplo de cómo el materialismo tritura el conocimiento."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra versión afirma que la obra de Reich ardió primero por mano de los comunistas, después de los nazis —por ser judío y por La psicología de masas del fascismo— y por último en 1956 por orden del Gobierno de Estados Unidos, país donde llevaba dieciséis años exiliado, que mandó destruir toda su obra."
+      }
+     ]
     },
     {
-     "titulo": "La destrucción de 1956",
-     "nivel": "hecho",
-     "texto": "El 5 de junio, ante dos agentes de la FDA, amigos de Reich y su hijo Peter destrozaron a hachazos los tres acumuladores que quedaban en Orgonon. El 26 de junio se destruyó material de promoción, incluidos 251 ejemplares de sus libros, y el 23 de julio los acumuladores de Nueva York. El 23 de agosto ardieron en el incinerador de Gansevoort seis toneladas de libros, revistas y papeles.\n\nCayeron obras anteriores a la teoría del orgón, como «La revolución sexual», «Análisis del carácter» y «La psicología de masas del fascismo», porque en las ediciones inglesas Reich había añadido referencias a él. Según un colaborador, la propia editorial de Reich tuvo que pagar el transporte; los agentes debían limitarse a observar. La asociación de libertades civiles ACLU había criticado la quema de junio, con poco eco."
-    },
-    {
-     "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "El tribunal de apelación confirmó la sentencia el 11 de diciembre de 1956 y el Supremo rechazó revisarla el 25 de febrero de 1957. Reich entró en prisión el 12 de marzo y murió en la penitenciaría de Lewisburg el 3 de noviembre de 1957, de un fallo cardíaco. A partir de 1960 la editorial Farrar, Straus and Giroux reimprimió sus obras principales. La quema se cita como uno de los peores casos de censura en la historia de Estados Unidos."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, la obra de Reich ardió primero por mano de los comunistas, después de los nazis (por ser judío y por «La psicología de masas del fascismo») y en 1956 por orden directa del Gobierno de Estados Unidos. Lo presenta como el mayor ejemplo de cómo el materialismo tritura el conocimiento."
+     "titulo": "Apelaciones, prisión y muerte",
+     "cuando": "1956 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reich apeló en octubre de 1956; el Tribunal de Apelaciones confirmó la sentencia el 11 de diciembre y el Tribunal Supremo rehusó revisarla el 25 de febrero de 1957. El 12 de marzo ingresó con Silvert en la prisión federal de Danbury y después fue trasladado a la penitenciaría federal de Lewisburg. Allí murió en la noche del 3 de noviembre de 1957, de un fallo cardíaco. A partir de 1960 la editorial Farrar, Straus and Giroux reimprimió sus obras principales."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las quemas nazi y estadounidense están documentadas; de una quema comunista o soviética no aparece nada en lo leído, que sí recoge su expulsión de los partidos comunistas. En Estados Unidos la iniciativa fue de una agencia del Gobierno y la orden la dictó un juez: las dos cosas son ciertas y no son lo mismo.\n\nQuedan por leer el texto de la orden de 1954 y el expediente judicial, para saber qué libros se mandaba retener y cuáles destruir. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las quemas nazi y estadounidense están documentadas; de una quema comunista o soviética no aparece nada en lo leído, que sí recoge su expulsión de los círculos comunistas. En Estados Unidos la iniciativa fue de una agencia del Gobierno y la orden la dictó un juez: las dos cosas son ciertas y no son lo mismo. Queda por leer el texto completo de la orden de 1954 y el expediente judicial para precisar qué libros se mandó retener y cuáles destruir. El resumen del artículo en inglés fecha la orden en 1947, mientras que su relato detallado y las demás fuentes la sitúan en 1954."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -110109,29 +112411,101 @@ window.CRONO = {
       "titulo": "Mervyn King lands three BIS roles; new BCBS chair named - Risk.net",
       "url": "https://www.risk.net/node/2081789",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mervyn King, Baron King of Lothbury",
+      "url": "https://en.wikipedia.org/wiki/Mervyn_King,_Baron_King_of_Lothbury",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Ben Bernanke",
+      "url": "https://en.wikipedia.org/wiki/Ben_Bernanke",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mario Draghi",
+      "url": "https://en.wikipedia.org/wiki/Mario_Draghi",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Zhou Xiaochuan",
+      "url": "https://en.wikipedia.org/wiki/Zhou_Xiaochuan",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Jaime Caruana",
+      "url": "https://en.wikipedia.org/wiki/Jaime_Caruana",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El BPI de Basilea reúne desde su origen a los gobernadores de bancos centrales; las reuniones de gobernadores del G10 dieron paso a los foros actuales."
+     "titulo": "El escenario: el BPI y su torre de Basilea",
+     "cuando": "1930 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Pagos Internacionales (BPI) tiene su sede en Basilea y desde su origen reúne a los gobernadores de bancos centrales; las reuniones de gobernadores del G10 dieron paso a los foros actuales. Entre 1966 y 1972 adquirió terrenos junto a la estación de Basilea; en 1969 el arquitecto Martin Burckhardt presentó tres propuestas y el consejo eligió una torre circular de 82 metros de altura. La oposición ciudadana de la Sociedad Suiza de Patrimonio llevó a un referendo en 1971, en el que el 69 % de los votantes aprobó un diseño revisado de menor altura. El BPI se trasladó a la nueva sede, la Torre del BPI, en 1977."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La actividad del BPI gira desde siempre en torno a sus reuniones periódicas en Basilea: en los años treinta eran mensuales y desde 1998 se celebran cada dos meses, seis veces al año. La ficha añade que, según el propio banco, la Reunión de Economía Global reúne a unos 30 bancos centrales que suman cerca de cuatro quintos del PIB mundial, y que el Comité Consultivo Económico es un grupo informal de gobernadores del consejo del BPI, más los gobernadores de India y Brasil y el director general."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El Comité Consultivo Económico, grupo reducido de gobernadores, prepara las propuestas para la Reunión de Economía Global, con unos 30 bancos centrales que suman cerca de cuatro quintos del PIB mundial. Mervyn King, gobernador del Banco de Inglaterra, fue nombrado presidente de ambos desde noviembre de 2011 por tres años, y en septiembre de 2012 firmó un comunicado del comité sobre el escándalo del Líbor. Dejó el banco inglés en junio de 2013; Carstens presidía la reunión global desde 2013."
+     "titulo": "Quién las convoca: Mervyn King y la presidencia de 2013",
+     "cuando": "noviembre de 2011 – junio de 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mervyn Allister King, barón King of Lothbury, nació el 30 de marzo de 1948 y fue gobernador del Banco de Inglaterra de 2003 a junio de 2013; le sucedió Mark Carney. Según la ficha, King fue nombrado presidente del Comité Consultivo Económico y de la Reunión de Economía Global en noviembre de 2011 por tres años, de modo que a principios de 2013 presidía ambos foros. En septiembre de 2012 firmó el comunicado del Comité Consultivo Económico sobre el escándalo del Líbor. Dejó el Banco de Inglaterra en junio de 2013 y fue nombrado par vitalicio en julio de ese año."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, 18 banqueros centrales se reúnen cada dos meses en una torre circular, deciden en secreto asuntos políticos con dinero público y parecen más poderosos que los políticos; añade etiquetas propias sobre algunos de ellos."
+     "titulo": "La versión de los dieciocho banqueros y sus etiquetas",
+     "cuando": "principios de 2013",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que 18 banqueros centrales se reúnen cada dos meses en una torre circular de Basilea. Da como asistentes en 2013 a los presidentes de la Reserva Federal, del Banco de Inglaterra, del Banco Central Europeo y del Banco de China, y a los gobernadores de otros siete países, además de Jaime Caruana como director general del BPI. Añade etiquetas personales sobre algunos de ellos: «sionista», «masón», «peón jesuita»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los cargos que la ficha atribuye a esos cuatro presidentes y al director general corresponden a 2013: Ben Bernanke presidió la Reserva Federal de 2006 a 2014; Mervyn King fue gobernador del Banco de Inglaterra de 2003 a junio de 2013; Mario Draghi presidió el Banco Central Europeo de 2011 a 2019; Zhou Xiaochuan fue gobernador del Banco Popular de China de 2002 a 2018; y Jaime Caruana fue director general del BPI del 1 de abril de 2009 al 30 de noviembre de 2017. Las etiquetas personales no proceden de esas fuentes."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién manda y quién decide: gobernadores frente a políticos",
+     "cuando": "2011 – 2013",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura afirma que el comité de gobernadores, antes llamado Reunión de Gobernadores del G10, es el más influyente del BPI: recomienda sobre sus tres comités y prepara la Reunión de Economía Global, presidida a principios de 2013 por Mervyn King. Para esa lectura, los gobernadores son servidores públicos que fijan los tipos de interés y deciden entre austeridad y crecimiento con dinero público, de modo que su discusión secreta es un asunto político. Añade que los países representados en esas reuniones suman unas cuatro quintas partes del PIB mundial, según el propio BPI, y que The Economist habría escrito que los banqueros centrales parecen más poderosos que los políticos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El BPI es una institución financiera internacional propiedad de los bancos centrales miembros; en 2013 eran 60 bancos centrales, que representaban alrededor del 95 % del PIB mundial, y la Asamblea General reserva el voto a los bancos centrales. En la ficha figura además que Carstens presidía la reunión global desde 2013."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las reuniones, su presidencia y su peso constan. La cifra de 18 asistentes y las etiquetas personales no aparecen en lo leído; la reserva de las discusiones es la base real de la crítica."
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las reuniones, la presidencia de King y el peso económico de los miembros constan. En cambio, la cifra de 18 asistentes y las etiquetas personales no aparecen en las fuentes leídas hoy, y la ficha califica de dudosa la atribución de la frase a The Economist, porque no se ha localizado el artículo ni la fecha. Tampoco se ha confirmado quién sucedió a King en la presidencia de los foros del BPI. La reserva de las discusiones es la base real de la crítica, pero no consta que las actas estén publicadas."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -116667,12 +119041,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: BIS Tower",
       "url": "https://en.wikipedia.org/wiki/BIS_Tower",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Torre BIS",
       "url": "https://es.wikipedia.org/wiki/Torre_BIS",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "About the Bank for International Settlements | Bank for International Settlements",
@@ -116683,24 +119057,73 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Al fundarse en 1930, el Banco de Pagos Internacionales fijó su sede en Basilea y alquiló por dos años el Grand Hôtel et Savoy Hôtel Univers, junto a la estación."
+     "titulo": "Antecedentes: el BPI y el hotel de la estación",
+     "cuando": "1930 – años sesenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al fundarse en enero de 1930, el Banco de Pagos Internacionales (BPI) fijó su sede en Basilea. Durante dos años alquiló para sus reuniones el Grand Hôtel et Savoy Hôtel Univers, en la plaza de la Estación Central. Esa sede temporal se compró en 1949 y se siguió usando hasta los años setenta. Entre 1954 y 1966 el aumento de las necesidades de espacio llevó al arquitecto Martin Burckhardt a proyectar varios edificios en el terreno de 3300 metros cuadrados que el banco tenía, pero no bastaba. Entre 1966 y 1972 el BPI adquirió una parcela de 7500 metros cuadrados junto a la estación, donde está su sede actual."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Aquella sede provisional se compró en 1949 y duró hasta los años setenta. Un referéndum local aprobó con un 69 % el proyecto de torre de Martin Burckhardt, construida entre 1972 y 1977; el banco empezó a trabajar en ella el 21 de marzo de 1977 y la inauguró el 9 de mayo. Mide 69,5 metros y sigue siendo su sede, en la Centralbahnplatz."
+     "titulo": "El proyecto de la torre",
+     "cuando": "1969 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1969 Martin Burckhardt presentó tres proyectos para el nuevo solar. La junta del BPI eligió primero una torre cilíndrica de 82 metros y 24 plantas. La Sociedad del Patrimonio de Basilea objetó que esa altura estropearía la silueta histórica de la ciudad, y el diseño inicial se redujo a 69,5 metros y 20 plantas: un cilindro «ceñido» con capacidad para 300 empleados. El proyecto fue aprobado por el 69 % de la población en un referéndum y la construcción comenzó en 1972, con una excavación de hasta 15 metros para los cimientos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, de 1930 a 1977 el banco ocupó un hotel cerca de la estación, con la entrada oculta tras una chocolatería, y en 1977 se trasladó frente a la estación."
+     "titulo": "Construcción e inauguración",
+     "cuando": "1972 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera piedra se colocó el 14 de mayo de 1973 y la fiesta de coronación de la obra se celebró el 25 de abril de 1975. El banco empezó a trabajar en la torre el 21 de marzo de 1977; la primera reunión del consejo de administración fue el 19 de abril y la inauguración oficial el 9 de mayo de 1977. La Torre BIS mide 69,5 metros y es un hito de la Centralbahnplatz y de la ciudad; al construirse fue el tercer edificio más alto de Basilea y el más alto del centro, y conservó ese puesto en la ciudad hasta 2003."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué es y qué alberga",
+     "cuando": "1977 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Torre BIS es la sede administrativa y la central del Banco de Pagos Internacionales. Junto con el edificio Botta, en Aeschenplatz, alberga unos 600 puestos de trabajo; el archivo del banco en el sótano está catalogado como bien cultural de importancia nacional del cantón de Basilea-Ciudad. Es además sede habitual de reuniones bimensuales de responsables del FMI y de bancos centrales nacionales, el llamado «Proceso de Basilea», y de comités internacionales como el Comité de Supervisión Bancaria de Basilea, conocido por las normas de Basilea III. Más de 5000 participantes acuden cada año a los actos que organiza el BPI."
+      }
+     ]
+    },
+    {
+     "titulo": "El estatuto jurídico especial",
+     "cuando": "1987 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por un acuerdo especial y convenciones internacionales, el edificio y su terreno reciben un trato parecido al de una embajada: son inviolables, forman parte del territorio suizo, pero la soberanía nacional solo se aplica de forma limitada. Las autoridades suizas, incluida la policía, solo pueden acceder si el presidente o el director general del BPI lo autoriza y renuncia a la inviolabilidad. La prensa lo llama a veces estatuto extraterritorial, de forma simplificada. El acuerdo entró en vigor el 1 de enero de 1987 entre el BPI y el Consejo Federal Suizo y tiene su origen en otro de la Conferencia de La Haya del 20 de enero de 1930."
+      }
+     ]
+    },
+    {
+     "titulo": "La lectura sobre la entrada oculta",
+     "cuando": "1930 – 1977 (lectura posterior)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que de 1930 a 1977 el banco ocupó un antiguo hotel cerca de la estación, con la entrada oculta tras una chocolatería, y que en 1977 se trasladó a su sede actual frente a la estación."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El hotel y la fecha coinciden. La entrada tras una chocolatería no aparece en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El hotel junto a la estación y las fechas del traslado en 1977 constan en las fuentes leídas. La entrada oculta tras una chocolatería no aparece en ellas. Tampoco se ha comprobado que el edificio cumpla otra función que la de sede administrativa y de reuniones del BPI."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -133482,6 +135905,21 @@ window.CRONO = {
       "titulo": "Navy Decommissions \"The Big E\" > United States Navy > display-pressreleases",
       "url": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/2252799/navy-decommissions-the-big-e/",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): USS Enterprise (CVN-65)",
+      "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Prince Carlo, Duke of Castro",
+      "url": "https://en.wikipedia.org/wiki/Prince_Carlo,_Duke_of_Castro",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Neo-Bourbonism",
+      "url": "https://en.wikipedia.org/wiki/Neo-Bourbonism",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -133499,24 +135937,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El relato liga la casa de Borbón-Dos Sicilias, pretendiente a un reino desaparecido en el siglo XIX, con la marina de Estados Unidos."
+     "titulo": "Quién es Carlos de Borbón-Dos Sicilias",
+     "cuando": "1963 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El príncipe Carlos de Borbón-Dos Sicilias, duque de Castro, nació el 24 de febrero de 1963 en Saint-Raphaël (Var, Francia). Es hijo único del príncipe Fernando, duque de Castro, y de Chantal de Chevron-Villette, y uno de los dos pretendientes a la jefatura de la Casa de Borbón-Dos Sicilias. Se educó en el Colegio Stanislas y estudió en la Université Libérale de París. El 31 de octubre de 1998 se casó en la catedral de Mónaco con Camila Crociani, hija del empresario italiano Camillo Crociani y de la actriz Edy Vessel; la pareja se conoció por mediación de Alberto II de Mónaco. Tienen dos hijas, María Carolina (2003) y María Clara (2005)."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La Marina de EE. UU. dio de baja el portaaviones USS Enterprise (CVN-65) en una ceremonia el 3 de febrero de 2017. Según la versión oficial, Carlos y Camila de Borbón-Dos Sicilias visitaron Nápoles del 3 al 5 de noviembre de 2018, por su aniversario de bodas y el del movimiento neoborbónico, sin portaaviones."
+     "titulo": "El reino desaparecido y el neoborbonismo",
+     "cuando": "1861 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Reino de las Dos Sicilias cayó durante la expedición de los Mil de Garibaldi y el sitio de Gaeta terminó el 13 de febrero de 1861. El neoborbonismo es una forma de nostalgia por ese reino, nacida en los años inmediatos a su conquista, con un resurgimiento autonomista en 1993 y un aumento considerable de popularidad en torno a 2011, coincidiendo con el 150.º aniversario de la unificación de Italia. El artículo de Wikipedia lo describe como un movimiento de base sostenido por pequeños partidos, webs aficionadas y publicaciones pseudoHistóricas, con relatos falsos sobre el reino (por ejemplo, la leyenda de la prisión de Fenestrelle), desmentidos por historiadores como Alessandro Barbero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ficha añade que 2018 marcaba los 25 años del movimiento neoborbónico (desde 1993) y los 20 años de boda de Carlos y Camila."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, en 2018 un portaaviones estadounidense fue a Nápoles a buscar a Carlos de Borbón para conmemorar 150 años de alianza, con fiesta y honores."
+     "titulo": "El USS Enterprise: del servicio a la baja",
+     "cuando": "1958 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El USS Enterprise (CVN-65), antes CVA(N)-65), se botó el 24 de septiembre de 1960, se comisionó el 25 de noviembre de 1961 y fue el primer portaaviones de propulsión nuclear de Estados Unidos y del mundo. Con 342 metros de eslora es el buque de guerra más largo jamás construido, y llevaba el apodo de «Big E». Estuvo en servicio más de 55 años. El 1 de diciembre de 2012 quedó inactivado en la Estación Naval de Norfolk y el 3 de febrero de 2017 fue dado de baja en una ceremonia; ese mismo día se le dio de baja también en el Registro Naval de Buques. El combustible del último reactor se retiró en diciembre de 2016."
+      }
+     ]
+    },
+    {
+     "titulo": "El portaaviones en 2018: inactivo y sin visitar Nápoles",
+     "cuando": "2017 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 10 de abril de 2018, Newport News Shipbuilding anunció que había terminado el proceso de inactivación del Enterprise. El buque quedó almacenado en Hampton Roads mientras la Armada decidía cómo deshacerse de él: llevaba ocho reactores y numerosos compartimentos contaminados por radiación, no podía usarse como blanco de tiro y acabó destinándose al desguace, con inicio previsto en 2025. El artículo sobre el Enterprise no menciona ninguna visita a Nápoles ni viaje a Italia en 2018. Tampoco consta que la Armada de Estados Unidos enviara otro portaaviones a Nápoles ese año."
+      }
+     ]
+    },
+    {
+     "titulo": "La visita de 2018 a Nápoles",
+     "cuando": "3 – 5 de noviembre de 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la versión oficial recogida en la ficha, Carlos y Camila de Borbón-Dos Sicilias realizaron una visita oficial a Nápoles del 3 al 5 de noviembre de 2018, coincidiendo con su aniversario de bodas y con el 25.º aniversario del movimiento neoborbónico. No hubo portaaviones en esa visita. No se ha encontrado ninguna visita de un portaaviones estadounidense a Nápoles para recoger a Carlos de Borbón en 2018 ni una conmemoración de 150 años de alianza."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del portaaviones y la alianza de 150 años",
+     "cuando": "2018",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que en 2018, en la era de Trump, un portaaviones estadounidense fue a Nápoles a buscar a Carlos de Borbón para conmemorar 150 años de alianza con el reino de las Dos Sicilias, con fiesta, honores y bromas en el puente de mando."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Con el USS Enterprise no pudo ocurrir: estaba dado de baja desde febrero de 2017 y en abril de 2018 terminó su inactivación. El reino de las Dos Sicilias desapareció en 1861, de modo que 150 años de una alianza con él no cuadran con 2018. Las fuentes leídas no registran la ceremonia ni el viaje."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Con ese barco no pudo ocurrir: estaba dado de baja. No se ha hallado visita de otro portaaviones ni la conmemoración; si hubo un acto con otro buque, falta la fuente."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Con el USS Enterprise el relato es imposible: estaba dado de baja. No se ha hallado la visita de otro portaaviones estadounidense a Nápoles en 2018 ni la conmemoración de 150 años de alianza; si hubo algún acto con otro buque o con otra fecha, falta la fuente que lo documente. Tampoco consta qué relación institucional existe entre la casa Borbón-Dos Sicilias y la Armada de Estados Unidos."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -134939,12 +137434,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): One World Trade Center",
       "url": "https://en.wikipedia.org/wiki/One_World_Trade_Center",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Ground Zero - Then and Now | VOA Special Projects",
       "url": "https://projects.voanews.com/ground-zero/",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): World Trade Center (1973–2001)",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Center_(1973%E2%80%932001)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -134965,24 +137465,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El proyecto se concibió como renovación urbana para revitalizar el Bajo Manhattan, con David Rockefeller como impulsor; lo planificó la Autoridad Portuaria de Nueva York y Nueva Jersey, con el arquitecto Minoru Yamasaki."
+     "titulo": "Los orígenes: renovación urbana del Bajo Manhattan",
+     "cuando": "1943 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de un World Trade Center en Nueva York se propuso por primera vez en 1943 y quedó aparcada en 1949. A finales de los años cuarenta y en los cincuenta el crecimiento económico de la ciudad se concentraba en el Midtown. Para estimular la renovación urbana del Bajo Manhattan, David Rockefeller sugirió que la Autoridad Portuaria de Nueva York y Nueva Jersey construyera el complejo; su hermano Nelson, entonces gobernador de Nueva York, firmó la ley que lo autorizaba. El proyecto lo diseñó el arquitecto Minoru Yamasaki, con Emery Roth & Sons como asociados, y el complejo principal costó unos 400 millones de dólares. La Autoridad Portuaria eligió la orilla oeste, junto a la terminal de Hudson, en 1961; expropió los comercios de Radio Row y empezó a comprar terrenos en 1965. La primera piedra se colocó el 5 de agosto de 1966."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La obra de la torre norte empezó en agosto de 1966, los primeros inquilinos entraron en 1971 y el complejo se inauguró en 1973. Larry Silverstein lo arrendó en julio de 2001; las torres fueron destruidas el 11 de septiembre. Tras años de disputas sobre seguridad, dinero y diseño, el nuevo One World Trade Center abrió el 3 de noviembre de 2014, con 1776 pies de altura, en alusión a la Declaración de Independencia."
+     "titulo": "Construcción e inauguración",
+     "cuando": "1966 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La demolición de Radio Row comenzó el 21 de marzo de 1966. La obra de la Torre Norte empezó en agosto de 1968 y la de la Torre Sur estaba en marcha en enero de 1969. El complejo se dedicó el 4 de abril de 1973, con un coste total para la Autoridad Portuaria de unos 900 millones de dólares. Las Torres Gemelas tenían 110 plantas cada una: la Torre Norte medía 1368 pies (417 metros) y la Sur 1362 pies. Eran los edificios más altos del mundo al completarse y lo fueron hasta la apertura de las Torres Petronas en 1996. El complejo llegó a tener siete edificios, 13,4 millones de pies cuadrados de oficinas y más de 430 empresas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, pasaron 33 años exactos de la primera piedra a la caída, el día coincide con la conmemoración de la destrucción del templo, Bush citó Eclesiastés 9:11, las torres son pilares de Hermes o portal, la primera piedra cae 82 años después del pedestal de la Estatua de la Libertad, Silverstein era amigo de Netanyahu, el nuevo complejo cerraría un rito de renacimiento y la foto de un hombre cayendo evoca el ahorcado del tarot."
+     "titulo": "El arrendamiento y el 11 de septiembre de 2001",
+     "cuando": "1998 – 2001",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1998 la Autoridad Portuaria decidió privatizar el complejo arrendándolo a una empresa privada y en julio de 2001 adjudicó el contrato a Silverstein Properties. El World Trade Center había sufrido antes un incendio en 1975, un atentado con bomba en 1993 y un robo a un banco en 1998. El 11 de septiembre de 2001, diecisiete minutos después del primero, dos aviones Boeing 767 pilotados por secuestradores vinculados a Al Qaeda se estrellaron contra cada una de las Torres Gemelas. En las torres había entre 16 400 y 18 000 personas. El fuego avivado por el combustible de los aviones y los daños iniciales en las columnas estructurales provocaron el derrumbe de ambas; los ataques mataron a 2606 personas en las torres y sus alrededores y a las 157 personas de los dos aviones, incluidos los diez secuestradores. El complejo quedó destruido."
+      }
+     ]
+    },
+    {
+     "titulo": "La reconstrucción: One World Trade Center",
+     "cuando": "2001 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la destrucción se abrió un debate sobre el futuro del solar. La Corporación de Desarrollo del Bajo Manhattan organizó en 2002 un concurso que ganó Daniel Libeskind en febrero de 2003, pero el diseño sufrió revisiones por sus desacuerdos con Larry Silverstein, que tenía el arrendamiento del solar. El edificio principal lo diseñó al final David Childs, de Skidmore, Owings & Merrill. La construcción de los cimientos empezó el 27 de abril de 2006; la estructura de acero se coronó el 30 de agosto de 2012 y el 10 de mayo de 2013, con la última pieza de la aguja, la torre alcanzó 1776 pies (541 metros), una altura que alude al año de la Declaración de Independencia. En 2009 la Autoridad Portuaria confirmó el nombre oficial de One World Trade Center en lugar de Freedom Tower. Tiene 94 plantas y abrió el 3 de noviembre de 2014; la empresa Condé Nast fue su primer gran inquilino."
+      }
+     ]
+    },
+    {
+     "titulo": "Fechas, torres y símbolos",
+     "cuando": "1966 – 2001 (lecturas posteriores)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que pasaron 33 años exactos entre la primera piedra y la caída, que el 11 de septiembre se conmemora la destrucción del templo judío y que el presidente Bush citó Eclesiastés 9:11. La misma lectura ve en las torres pilares de Hermes, Jaquín y Boaz o un portal entre mundos, relacionado con Géminis, el tarot y el velo de Isis.\n\nSe subraya también que la primera piedra se colocó el 5 de agosto de 1966, 82 años después del pedestal de la Estatua de la Libertad, el 5 de agosto de 1884; que el propietario Larry Silverstein era amigo personal de Netanyahu, y que la fotografía de un hombre cayendo es indistinguible del ahorcado del tarot."
+      }
+     ]
+    },
+    {
+     "titulo": "El nuevo complejo como rito de renacimiento",
+     "cuando": "2013 – 2014 (lectura posterior)",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa la apertura del nuevo complejo un 13 de noviembre y sostiene que, tras la elección del papa jesuita Francisco, cerraría un rito de renacimiento."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La cuenta no da: de 1966 a 2001 van 35 años. La versión oficial niega que Tisha b'Av caiga el 11 de septiembre. El simbolismo del 1776 es público; las demás lecturas simbólicas son del autor y la cita de Bush y la amistad con Netanyahu no se han contrastado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cuenta de los 33 años no da: de la primera piedra del 5 de agosto de 1966 a la caída del 11 de septiembre de 2001 pasaron 35 años y algo más de un mes. La titularidad pública de la Autoridad Portuaria y el arrendamiento a Silverstein en julio de 2001 constan. La amistad personal de Silverstein con Netanyahu y la cita de Bush en Eclesiastés 9:11 no aparecen en las fuentes leídas; tampoco que el 11 de septiembre coincida con la conmemoración judía de la destrucción del templo. El simbolismo de los 1776 pies es público; las demás lecturas simbólicas son tesis minoritarias."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -159539,17 +162088,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Fritz_Springmeier",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Fritz Springmeier",
       "url": "https://en.wikipedia.org/wiki/Fritz_Springmeier",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Fritz Springmeier",
       "url": "https://es.wikipedia.org/wiki/Fritz_Springmeier",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -159564,23 +162113,46 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Autor estadounidense de literatura conspirativa (24-9-1955), nacido Viktor E. Schoof; su padre trabajaba como agrónomo para la agencia de desarrollo de EE. UU. en Pakistán. Máster en Literatura inglesa por Kansas."
+     "cuando": "1955 – años 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fritz Artz Springmeier nació el 24 de septiembre de 1955 en Garden City (Estados Unidos), con el nombre de Viktor E. Schoof. Su padre, James E. Schoof, trabajaba como agrónomo internacional para la Agencia de Estados Unidos para el Desarrollo Internacional (USAID), sobre todo en la zona de Baluchistán, en Pakistán. Obtuvo un máster en Literatura inglesa por la Universidad de Kansas y residió en Corbett, Oregón. Está casado con Patricia Springmeier."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Ha escrito y autoeditado libros sobre linajes «satánicos» de los Illuminati y sobre control mental, y da por real el supuesto proyecto Monarch de la CIA. En 2003 fue declarado culpable de un atraco a mano armada a un banco y en noviembre de ese año condenado a 51 meses por el robo y 60 por el uso de arma; la apelación confirmó la condena."
+     "titulo": "La obra conspirativa",
+     "cuando": "1996 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Escribió y autopublicó libros sobre los linajes de los Illuminati y su uso del control mental, y dio por existente el Proyecto Monarch, un supuesto programa de control mental de la CIA, apoyándose en parte en las afirmaciones de Cathy O'Brien. Definió su objetivo como «exponer la agenda del Nuevo Orden Mundial».\n\nSu primer trabajo, The Watchtower & the Masons, trataba de la relación entre los Testigos de Jehová y la francmasonería, y de Charles Taze Russell con el llamado «Establecimiento del Este». En 1998 publicó Bloodlines of the Illuminati, que antes se había titulado The Top 13 Illuminati Bloodlines. Con Cisco Wheeler firmó The Illuminati Formula Used to Create an Undetectable Total Mind Controlled Slave (1996) y Deeper Insights into the Illuminati Formula (2010)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los «trece linajes» que propuso Springmeier no encajaban con lo que encontraba, y por eso prosiguió otra investigación familia por familia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los «13 linajes» de Springmeier no le cuadraban, y por eso siguió otra investigación familia por familia."
+     "titulo": "La condena por atraco a mano armada",
+     "cuando": "2002 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 31 de enero de 2002 fue acusado en el Tribunal de Distrito de Estados Unidos en Portland (Oregón) por un robo a mano armada. El 12 de febrero de 2003 lo declararon culpable de un cargo de robo a banco armado y de otro de ayuda y complicidad en el uso de un rifle semiautomático durante un delito grave. En noviembre de 2003 lo condenaron a 51 meses por el robo y 60 meses por el segundo cargo, con una multa de 7500 dólares, 6488 de restitución y 200 adicionales. El Noveno Circuito confirmó la condena y salió de prisión el 25 de marzo de 2011."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que su obra «Bloodlines of the Illuminati» se tituló antes «los 13 linajes principales». Sus tesis no tienen respaldo en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que Bloodlines of the Illuminati se tituló antes The Top 13 Illuminati Bloodlines. Las tesis de Springmeier sobre linajes satánicos y sobre el Proyecto Monarch no tienen respaldo en las fuentes leídas: Wikipedia recoge la condena penal, pero no aporta pruebas de esas conspiraciones ni datos posteriores a su salida de prisión en 2011."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -172652,7 +175224,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia — Jean-Christophe, Prince Napoléon",
       "url": "https://en.wikipedia.org/wiki/Jean-Christophe,_Prince_Napol%C3%A9on",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Maison Napoléon Bonaparte (sitio de la casa)",
@@ -172667,12 +175239,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Jean-Christophe, Prince Napoléon",
       "url": "https://en.wikipedia.org/wiki/Jean-Christophe,_Prince_Napol%C3%A9on",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Juan Cristóbal Napoleón",
       "url": "https://es.wikipedia.org/wiki/Juan_Crist%C3%B3bal_Napole%C3%B3n",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The Imperial Family – Maison Napoléon Bonaparte",
@@ -172699,24 +175271,70 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Financiero francés (Saint-Raphaël, 11-7-1986), hijo del príncipe Charles Napoléon y de Béatrice de Borbón-Dos Sicilias, hija de un duque de Castro pretendiente a las Dos Sicilias."
+     "titulo": "Quién es: familia y nacimiento",
+     "cuando": "11 de julio de 1986",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jean-Christophe Louis Ferdinand Albéric Napoléon Bonaparte, príncipe Napoleón y príncipe de Montfort, nació el 11 de julio de 1986 en Saint-Raphaël (Var, Francia). Es hijo de Charles (Carlos María) Bonaparte, príncipe Napoleón, y de su primera esposa, Beatrice (Beatriz) de Borbón-Dos Sicilias, hija de Fernando de Borbón, duque de Castro y pretendiente a la jefatura de la antigua casa real de las Dos Sicilias. Sus padres se divorciaron el 2 de mayo de 1989. Es tataranieto del hermano menor de Napoleón I, Jerónimo, rey de Westfalia, y por vía materna desciende de Luis XIV y de Clementina de Bélgica, entre otros."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo en español lo llama Juan Cristóbal Bonaparte y señala que, por ser cabeza de la casa, sería conocido como Napoleón VII; el artículo en inglés dice que se le conocería como Napoleón VIII."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Su abuelo Louis dispuso al morir en 1997 que él, con once años, le sucediera como jefe de la Casa Imperial, saltando a su padre, de ideas republicanas; la jefatura sigue disputada. Estudió en HEC París y cursó un MBA en Harvard (2017); trabajó como analista en Morgan Stanley en Nueva York, en el capital riesgo en Londres, incluido Blackstone (2017-2022), y en 2022 fundó la firma Leon Capital. En 2019 se casó con Olympia von und zu Arco-Zinneberg, bisnieta de Carlos I de Austria."
+     "titulo": "La herencia del abuelo: una jefatura disputada",
+     "cuando": "1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su abuelo Louis (Luis Jerónimo), príncipe Napoleón, murió en 1997 y dejó dispuesto en su testamento que deseaba que su nieto Jean-Christophe, de once años, le sucediera al frente de la Casa Imperial de Francia en lugar del padre del niño, Charles, que había abrazado principios republicanos y había decidido casarse de nuevo sin el consentimiento de su padre. Por eso los partidarios del nieto lo tienen por jefe de la casa desde el 3 de mayo de 1997, mientras la jefatura sigue disputada con su padre. Charles ha declarado que «nunca habrá conflicto» entre él y su hijo por la sucesión imperial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Jean-Christophe como el jefe actual de la Casa Imperial, con su madre en la familia Borbón-Dos Sicilias y con el príncipe Carlos como tío suyo. Los artículos leídos, en cambio, documentan que Carlos (Charles) es su padre, no su tío."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, encabeza la Casa Imperial, su madre es Borbón-Dos Sicilias y el príncipe Carlos sería su tío, y trabajó en Morgan Stanley y ahora en Blackstone."
+     "titulo": "Formación y carrera: de Morgan Stanley a Leon Capital",
+     "cuando": "2001 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estudió en el Lycée Saint-Dominique de Neuilly-sur-Seine (2001-2004), se preparó en el Institut Privé de Préparation aux Études Supérieures de París (2004-2006) y se graduó en la HEC París en 2011 con un máster en gestión. En mayo de 2017 completó un MBA en la Harvard Business School. Trabajó como analista de banca de inversión en Morgan Stanley, en Nueva York; como asociado de capital riesgo en Advent International y después en el grupo Blackstone, en Londres, entre 2017 y 2022. En abril de 2022 fundó su propia firma de capital privado, Leon Capital LLP."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que trabajó en Morgan Stanley y que después pasó a Blackstone. La segunda parte es cierta solo hasta 2022: las fuentes lo sitúan en Blackstone entre 2017 y 2022 y al frente de Leon Capital desde abril de 2022, de modo que la afirmación de que sigue allí no se sostiene."
+      }
+     ]
+    },
+    {
+     "titulo": "Boda y descendencia",
+     "cuando": "2019 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 17 de octubre de 2019 se casó civilmente en Neuilly-sur-Seine con la condesa Olympia von und zu Arco-Zinneberg, bisnieta del emperador Carlos I de Austria e hija del conde Riprand de Arco-Zinneberg y de la archiduquesa María Beatriz de Austria-Este. El 19 de octubre de 2019 tuvo lugar el matrimonio religioso en la catedral de San Luis de los Inválidos de París, y el baile de la boda se celebró en el palacio de Fontainebleau. La pareja tiene dos hijos: Louis Charles Riprand Victor Jérôme Marie Napoléon, nacido el 7 de diciembre de 2022 en París, y Ferdinand Napoléon, nacido el 3 de agosto de 2026 en París."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Acude habitualmente cada 5 de mayo a la ceremonia en recuerdo de la muerte de Napoleón Bonaparte en Los Inválidos. Habla francés, inglés y español."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan la jefatura, disputada, la madre y Morgan Stanley. En Blackstone trabajó hasta 2022, según el artículo en inglés, así que el «ahora» no se sostiene."
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay una resolución judicial o dinástica que cierre la disputa entre padre e hijo por la jefatura de la casa, y las propias fuentes reconocen la controversia. Tampoco se sabe cuál será el papel público de sus hijos en la sucesión ni si la reconciliación declarada entre Charles y Jean-Christophe se mantendrá."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -173193,22 +175811,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Jerome_Powell",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Jerome Powell",
       "url": "https://es.wikipedia.org/wiki/Jerome_Powell",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Jerome Powell",
       "url": "https://en.wikipedia.org/wiki/Jerome_Powell",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Jerome Powell",
       "url": "https://es.wikipedia.org/wiki/Jerome_Powell",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -173226,24 +175844,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado, banquero de inversión y banquero central estadounidense (Washington, 4-2-1953), hijo de un abogado; estudió en la preparatoria jesuita de Georgetown, en Princeton y en Derecho en Georgetown."
+     "titulo": "Quién fue: de Washington al Tesoro",
+     "cuando": "1953 – 1993",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jerome Hayden «Jay» Powell nació en Washington D. C. el 4 de febrero de 1953, hijo de un abogado. Se graduó en 1971 en la escuela preparatoria jesuita de Georgetown, se licenció en ciencias políticas en Princeton en 1975 y se doctoró en Derecho en Georgetown en 1979, donde dirigió la revista de la facultad. Trabajó como abogado en Nueva York y en 1984 entró en el banco de inversión Dillon, Read & Co., donde llegó a vicepresidente.\n\nEntre 1990 y 1993 pasó al Tesoro de Estados Unidos con George H. W. Bush. En 1992 fue subsecretario del Tesoro para Finanzas Nacionales y dirigió la investigación y la sanción a Salomon Brothers por las pujas falsas en deuda pública; participó además en las negociaciones que llevaron a Warren Buffett a presidir el banco."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Powell, por su formación jesuita en Georgetown, figura entre los tesoreros que supervisan el Tesoro estadounidense en nombre del Vaticano."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Tras ejercer como abogado, entró en 1984 en el banco Dillon, Read; fue al Tesoro con George H. W. Bush, donde llegó a subsecretario y dirigió la sanción a Salomon Brothers; fue socio de Carlyle desde 1997 y en 2005 creó una firma de capital privado. Gobernador de la Reserva Federal desde 2012, la presidió desde 2018, nombrado por Trump y renovado por Biden; según la versión oficial dejó la presidencia en mayo de 2026."
+     "titulo": "Banca, capital privado y vuelta al Estado",
+     "cuando": "1993 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras pasar por Bankers Trust (1993-1995) y volver a Dillon, Read & Co., fue socio del Carlyle Group entre 1997 y 2005, donde creó y dirigió el grupo industrial de su fondo de compras. En 2005 dejó Carlyle y fundó Severn Capital Partners, una pequeña firma de capital privado; en 2008 fue socio gerente del Global Environment Fund.\n\nEntre 2010 y 2012 fue investigador visitante del Bipartisan Policy Center, por un salario de un dólar al año, y allí trabajó para que el Congreso subiera el techo de deuda durante la crisis de 2011. Obama lo propuso en diciembre de 2011 como gobernador de la Reserva Federal junto a Jeremy Stein. Tomó posesión el 25 de mayo de 2012 y en 2014 fue renovado para un mandato completo que termina el 31 de enero de 2028."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Powell, formado por jesuitas en Georgetown, es uno de los tesoreros que supervisan el Tesoro estadounidense en nombre del Vaticano."
+     "titulo": "Presidente de la Reserva Federal: de Trump a Biden",
+     "cuando": "2017 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trump lo nombró presidente de la Reserva Federal el 2 de noviembre de 2017. El Senado lo confirmó el 23 de enero de 2018 por 84 votos a 13 y Powell tomó posesión el 5 de febrero. Subió los tipos y redujo el balance del banco central; Trump lo criticó públicamente por subirlos y llegó a llamarlo «enemigo». En 2020, ante la covid, Powell amplió el balance y puso en marcha compras directas de deuda corporativa y programas de préstamo.\n\nBiden lo volvió a proponer en 2021. El Senado confirmó su segundo mandato el 12 de mayo de 2022 por 80 votos a 19 y juró el cargo el 23 de mayo."
+      }
+     ]
+    },
+    {
+     "titulo": "La inflación, los tipos y el dinero de Wall Street",
+     "cuando": "2019 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las compras de activos y el crédito de la Reserva coincidieron con una subida general de las bolsas y con niveles de desigualdad de riqueza no vistos en Estados Unidos desde los años veinte. En 2020 los bancos de inversión de Wall Street tuvieron su mejor año; el índice de condiciones financieras de Goldman Sachs fue el más laxo de su historia y se habló de burbujas simultáneas en bolsa, vivienda y bonos. Powell defendió las medidas y negó que buscaran aliviar a Wall Street.\n\nLa inflación llegó al 9,1 % interanual en julio de 2022. La Reserva empezó a subir los tipos el 17 de marzo de 2022, con un alza de 25 puntos básicos, y siguió hasta julio de 2023: once subidas que sumaron 5,25 puntos."
+      }
+     ]
+    },
+    {
+     "titulo": "El choque final con Trump y la salida",
+     "cuando": "2025 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2025 Trump insistió en que quería echar a Powell por mantener altos los tipos; el director de Presupuesto, Russell Vought, investigó una reforma de 2500 millones de dólares en la sede del banco. El 11 de enero de 2026 Powell denunció que el Departamento de Justicia había notificado citaciones de un gran jurado por su testimonio de junio de 2025. Los expresidentes de la Reserva Greenspan, Bernanke y Yellen y varios exsecretarios del Tesoro salieron en su defensa.\n\nEn marzo de 2026 el juez James Boasberg anuló las citaciones por considerar que su propósito era presionar a Powell. En abril el Departamento de Justicia retiró la investigación. Su mandato como presidente terminó el 22 de mayo de 2026 y siguió como gobernador hasta el 31 de enero de 2028."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta la educación jesuita en la preparatoria y su paso por el Tesoro. La supervisión en nombre del Vaticano no aparece en lo buscado y de la formación no se deduce. La trayectoria entre banca, Tesoro y capital privado es un hilo para seguir el dinero."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta su educación jesuita en la preparatoria y en la facultad de Derecho de Georgetown, y su paso por el Tesoro. La supervisión del Tesoro en nombre del Vaticano no aparece en las fuentes consultadas y de la formación recibida no se deduce. Su recorrido entre banca, Tesoro, capital privado y Reserva Federal queda como hilo para seguir el dinero, sin que las fuentes leídas establezcan una conexión vaticana."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -181697,17 +184358,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Lindsey Graham",
       "url": "https://es.wikipedia.org/wiki/Lindsey_Graham",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Lindsey Graham",
       "url": "https://en.wikipedia.org/wiki/Lindsey_Graham",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Lindsey Graham",
       "url": "https://es.wikipedia.org/wiki/Lindsey_Graham",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "NPR: Sen. Lindsey Graham of South Carolina, Trump ally and foreign policy hawk, dies at 71",
@@ -181733,24 +184394,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político, abogado y militar estadounidense (Central, Carolina del Sur, 9-7-1955 – 11-7-2026), el primero de su familia en ir a la universidad; huérfano joven, se ocupó de su hermana."
+     "titulo": "Quién fue: de Carolina del Sur a la Fuerza Aérea",
+     "cuando": "1955 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lindsey Olin Graham nació el 9 de julio de 1955 en Carolina del Sur, en una familia dueña de un restaurante, una tienda de licores y un salón de billar en Central. Fue el primero de su familia en ir a la universidad. Su madre murió cuando él tenía 20 años y su padre quince meses después; Graham se hizo cargo de su hermana pequeña, Darline. Se graduó en Psicología en la Universidad de Carolina del Sur en 1977 y en Derecho en 1981.\n\nEn 1982 entró como oficial en el Cuerpo Jurídico (JAG) de la Fuerza Aérea. Fue abogado defensor y fiscal jefe de la fuerza aérea en Europa; pasó después a la Guardia Nacional Aérea y a la reserva, de donde se retiró como coronel en 2015. Recibió la Estrella de Bronce en 2014 por su trabajo jurídico sobre Irak y Afganistán. Fue diputado estatal de Carolina del Sur entre 1993 y 1994."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Sirvió en la Fuerza Aérea desde 1982 y siguió como reservista hasta coronel; congresista, intervino en el juicio político a Clinton, y senador desde 2003 hasta su muerte. Halcón en política exterior, firme apoyo de Israel, Ucrania y la OTAN, criticó a Trump en 2016 y fue después un estrecho aliado. Pidió golpear a Irán, instó en 2026 a Trump a matar a Jameneí, asesoró a Netanyahu sobre cómo convencerlo y apoyó la guerra de 2026. Murió de una disección aórtica semanas después de ganar la candidatura a un quinto mandato."
+     "titulo": "Congresista, senador y halcón de la política exterior",
+     "cuando": "1994 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Salió elegido a la Cámara de Representantes en 1994 y ocupó el escaño desde 1995 hasta 2003; fue uno de los fiscales del juicio político a Bill Clinton. En 2002 ganó el escaño de senador por Carolina del Sur y lo revalidó en 2008, 2014 y 2020. Presidió la Comisión de Justicia del Senado de 2019 a 2021 y desde 2025 la de Presupuesto.\n\nFue un halcón de la política exterior: partidario de Israel, de Ucrania y de la OTAN, y cercano a los senadores John McCain y Joe Lieberman, con quienes formó el grupo de los «Tres Amigos». Impulsó la confirmación de los jueces propuestos por Trump. Se presentó a las primarias republicanas de 2016 y se retiró antes de que empezaran; criticó a Trump en aquella campaña y después se convirtió en uno de sus aliados más estrechos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, amenazó a Arabia Saudí con romper la alianza si no entraba en la guerra, presumió de haber tomado Venezuela e Irán y de controlar el 30 % de las reservas de petróleo, y se jactó de «matar a la gente correcta»."
+     "titulo": "Irán y la guerra de 2026",
+     "cuando": "2010 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ya en noviembre de 2010 pidió un ataque militar preventivo contra Irán. Durante la guerra de Gaza propuso amenazar la infraestructura petrolera iraní y que Estados Unidos e Israel bombardearan Irán. En enero de 2026, durante las protestas iraníes, comparó al líder supremo Alí Jameneí con Hitler e instó a Trump a matarlo. Apoyó la guerra contra Irán de 2026, dijo que apoyaría a Israel «hasta el día de mi muerte» y que convencería a los habitantes de Carolina del Sur de enviar a sus hijos a Oriente Medio. Se mostró descontento con la OTAN por no apoyar a Estados Unidos e Israel y, tras ampliarse el alto el fuego, aplaudió mantener el bloqueo naval."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Graham amenazó a Arabia Saudí con romper la alianza si no entraba en la guerra, presumió de haber tomado Venezuela e Irán y de controlar el 30 % de las reservas de petróleo, y se jactó de «matar a la gente correcta»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria le atribuye también la advertencia de que Arabia Saudí debía sumarse a la guerra contra Irán o quizá dejaran de ser socios; una revisión posterior no localizó la frase en fuente abierta y la dejó como atribución dudosa."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y sucesión",
+     "cuando": "2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 9 de junio de 2026 ganó la primaria republicana con el 56,8 % de los votos y se encaminaba a un quinto mandato en el Senado. Murió la noche del 11 de julio de 2026, a los 71 años, un día después de regresar de una visita a Kiev; había sufrido dolor en el pecho en su casa de Washington D. C. y un paro cardíaco. El forense indicó que la causa fue una disección aórtica provocada por una enfermedad cardiovascular arteriosclerótica.\n\nEl gobernador de Carolina del Sur, Henry McMaster, nombró el 13 de julio a Darline Graham, hermana del senador, para terminar su cuarto mandato; ella ganó después la segunda vuelta de la primaria especial. Trump lo despidió como «verdadero patriota estadounidense» y en el funeral afirmó que «nunca vio una guerra que no le gustara»; Netanyahu lo llamó uno de los mayores amigos de Israel."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su postura belicista consta; las frases concretas sobre Arabia Saudí, el petróleo y «matar a la gente correcta» no aparecen en lo buscado. Su muerte, el 11 de julio de 2026, la confirma NPR."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su postura belicista consta en las fuentes. Las frases concretas sobre Arabia Saudí, la toma de Venezuela e Irán, el control del 30 % de las reservas de petróleo y «matar a la gente correcta» no aparecen en los artículos leídos; su muerte el 11 de julio de 2026 y la disección aórtica sí están confirmadas."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -193736,7 +196434,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Peter J. Carroll",
       "url": "https://en.wikipedia.org/wiki/Peter_J._Carroll",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Magia del caos",
+      "url": "https://es.wikipedia.org/wiki/Magia_del_caos",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -193748,6 +196451,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y cómo nació la magia del caos",
+     "cuando": "1953 – 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Peter James Carroll nació en Inglaterra en 1953. A finales de los años setenta, él y Ray Sherwin, dos jóvenes ocultistas británicos interesados en la magia ritual, empezaron a publicar la revista The New Equinox. Ambos estaban ligados a la escena ocultista que crecía en torno a The Phoenix, una librería de ciencias ocultas del East End de Londres. Insatisfechos con el estado de las artes mágicas y con los grupos disponibles, anunciaron en un número de 1978 la creación de los Illuminates of Thanateros (IOT).\n\nLa magia del caos se había formulado en Inglaterra en los años setenta y se apoyaba sobre todo en el artista y ocultista Austin Osman Spare, del que tomó el uso de los sigilos y de los estados de gnosis. También influyeron la contracultura de los años sesenta y setenta y la difusión de la magia de Crowley y Regardie."
+      }
+     ]
+    },
+    {
+     "titulo": "Liber Null, Psiconauta y la doctrina del caos",
+     "cuando": "1978 – 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carroll publicó Liber Null en 1978 y Psychonaut en 1982; en 1987 ambos salieron juntos como Liber Null & Psychonaut, obra considerada definitoria del movimiento de la magia del caos. La primera edición de Liber Null no usaba el término «magia del caos» y hablaba de librar a la magia de ideas supersticiosas y religiosas. Carroll llamó «Kia» a la conciencia individual y «Caos» a la fuerza universal de la que aquella sería un fragmento; en su obra dividió al Ángel Guardián Sagrado en dos, el Augoeides y la incertidumbre cuántica.\n\nLa magia del caos no impone dogmas: el practicante usa sus creencias como herramienta y crea sus propios métodos. Escribió columnas en la revista Chaos International con los nombres Pete Carroll y Stokastikos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recomienda Liber Null y Psiconauta como lecturas de iniciación para quien quiera adentrarse en la magia del caos."
+      }
+     ]
+    },
+    {
+     "titulo": "De máximo referente a la ciencia especulativa",
+     "cuando": "1992 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó Liber Kaos (1992), Psybermagick (1996), The Apophenion (2008), The Octavo (2010), Epoch (2014) e Interview with a Wizard (2022). Fue fundador y canciller de Arcanorium College. En 1995 anunció en una reunión internacional del IOT su deseo de dejar los cargos de «magus y pontiff of chaos»; lo explicó en un artículo titulado «The Ice War». En 2005 impartió como instructor de magia del caos en Maybe Logic Academy, a petición de Robert Anton Wilson.\n\nCon los años le interesaron las matemáticas y la física teórica, y desarrolló hipótesis propias sobre el tiempo tridimensional y la cosmología de la hiperesfera, que publicó en libros y en su web."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y muerte",
+     "cuando": "2025 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2025 publicó This Is Chaos: Embracing the Future of Magic. Su última entrada de blog, el 1 de abril de 2026, decía que creía tener buenas posibilidades de sobrevivir a la teoría del big bang LCDM. Murió el 22 de abril de 2026."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas describen sus libros, sus ideas y las organizaciones que fundó, pero no comprueban efectos sobrenaturales de las técnicas que propone. Tampoco consta la fecha de fundación de Arcanorium College ni datos sobre su familia o su fortuna."
+      }
+     ]
+    }
+   ],
    "vista": "religion"
   },
   {
@@ -211314,9 +214072,70 @@ window.CRONO = {
       "titulo": "Killingley y otros (2022): inoculación controlada de SARS-CoV-2 en adultos jóvenes (Nature Medicine, resumen en PubMed)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35361992/",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (en): Germ theory of disease",
+      "url": "https://en.wikipedia.org/wiki/Germ_theory_of_disease",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Endogenous retrovirus",
+      "url": "https://en.wikipedia.org/wiki/Endogenous_retrovirus",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Antecedentes: cómo se explicaba la enfermedad",
+     "cuando": "1546 – 1890",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de la teoría microbiana dominaba la teoría miasmática, que atribuía enfermedades como el cólera o la peste negra a un «aire malo» procedente de materia orgánica en putrefacción y no a la transmisión entre personas. Ya en la Antigüedad Tucídides escribió que las enfermedades podían pasar de un enfermo a otros, y en 1546 Girolamo Fracastoro propuso una forma básica de teoría microbiana, ampliada por Marcus von Plenciz en 1762; en Europa esas ideas fueron despreciadas.\n\nA comienzos del siglo XIX la vacunación contra la viruela era habitual, aunque los médicos no sabían cómo funcionaba. Hacia finales de los años cincuenta Louis Pasteur inició la etapa de transición, continuada por Robert Koch en los años ochenta del siglo XIX. Al final de esa década la teoría miasmática ya no competía con la microbiana; los virus se descubrieron en la década de 1890."
+      }
+     ]
+    },
+    {
+     "titulo": "La teoría microbiana: los microbios pasan de unos a otros",
+     "cuando": "siglo XIX – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría microbiana de la enfermedad es la teoría científica actualmente aceptada para explicar la causa de las enfermedades infecciosas. Sostiene que microorganismos llamados patógenos o «gérmenes» pueden causar enfermedad: invaden animales, plantas e incluso bacterias, y su crecimiento y reproducción dentro del huésped puede enfermarle. «Germen» no designa solo a las bacterias, sino a cualquier tipo de microorganismo, como protistas, hongos, parásitos, virus, priones o viroides.\n\nLos patógenos son agentes que causan enfermedad y pueden pasar de un individuo a otro a través de varios dominios de la vida. Incluso cuando un patógeno es la causa principal de una enfermedad, factores ambientales y hereditarios influyen a menudo en su gravedad y en si una persona expuesta acaba infectándose. La teoría microbiana fue desplazando a la miasmática hasta imponerse a finales del siglo XIX."
+      }
+     ]
+    },
+    {
+     "titulo": "Retrovirus endógenos en el genoma",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los retrovirus endógenos (ERV) son elementos virales endógenos del genoma que se parecen mucho a los retrovirus y pueden derivar de ellos. Son abundantes en el genoma de los vertebrados con mandíbula y constituyen hasta un 5–8 % del genoma humano, con estimaciones más bajas del 3 %.\n\nSon secuencias provirales heredadas verticalmente y forman una subclase de los transposones. La mayoría son restos defectuosos del ciclo de replicación retroviral: típicamente no son infecciosos y han adquirido mutaciones inactivadoras, aunque pueden haber persistido millones de años y desempeñar funciones en la regulación de la expresión génica."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de que el contagio no existe",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el contagio no existe: lo que una persona exhala al toser serían exosomas o virus que solo transmiten un mensaje; quien está sano lo analizaría y lo eliminaría, y solo se activaría la reparación en quien ya está dañado.\n\nEsa versión respalda sus afirmaciones con cifras: diez bacterias por cada célula humana, más de cien virus por célula, más del 50 % del genoma de origen vírico y entre un 8 y un 15 % de retrovirus endógenos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas hoy respalda que el contagio no exista: la teoría microbiana, actualmente aceptada, afirma que los patógenos pasan de un individuo a otro. Las cifras citadas tampoco coinciden con lo leído: los retrovirus endógenos son hasta un 5–8 % del genoma humano, con estimaciones del 3 %, y la mayoría son restos inactivados no infecciosos. No se ha comprobado hoy la proporción de bacterias por célula humana ni la de virus por célula."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -211346,12 +214165,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: René Guénon",
       "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Gu%C3%A9non",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Traditionalism (perennialism)",
       "url": "https://en.wikipedia.org/wiki/Traditionalism_(perennialism)",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Theosophical Society",
+      "url": "https://en.wikipedia.org/wiki/Theosophical_Society",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -211362,6 +214186,57 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "René Guénon y la escuela tradicionalista",
+     "cuando": "1886 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "René Guénon nació en Blois (Francia) el 15 de noviembre de 1886 y murió el 7 de enero de 1951. Intelectual y filósofo francés nacionalizado egipcio, escribió de metafísica, esoterismo, ciencia sagrada, simbolismo, iniciación y crítica social. Fue uno de los principales nombres de la escuela tradicionalista y defensor de una filosofía perenne; se inició en el esoterismo islámico ya en 1910 y sus obras se tradujeron a más de veinte idiomas.\n\nEl tradicionalismo, también llamado escuela tradicionalista, nace en el pensamiento de Guénon en el siglo XX: propone que una única verdad metafísica primordial es la fuente que comparten las grandes religiones. Distingue en la tradición un aspecto exotérico, de ceremonias y reglas, y otro esotérico, espiritual e intelectual, y suele oponer «tradición» a «modernidad». Guénon rechazaba la etiqueta de tradicionalista y se llamaba solo perennialista. El historiador Mark Sedgwick señala como tradicionalistas más destacados a Guénon, Ananda Coomaraswamy, Frithjof Schuon, Seyyed Hossein Nasr, Julius Evola, Mircea Eliade y Alexandr Dugin; la corriente ha sido aplicada tanto a la ecología y el diálogo interreligioso como a la política de extrema derecha de Evola, Eliade y Dugin."
+      }
+     ]
+    },
+    {
+     "titulo": "La Sociedad Teosófica",
+     "cuando": "1875 – 1880",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Sociedad Teosófica es el cuerpo organizativo de la teosofía, un movimiento religioso nuevo esotérico. Se fundó en Nueva York en 1875. Entre sus fundadores estuvieron Helena Blavatsky, mística rusa y pensadora principal del movimiento, y Henry Steel Olcott, primer presidente de la sociedad.\n\nBebe de influencias diversas: filosofías y movimientos europeos anteriores como el neoplatonismo y el ocultismo, y partes de tradiciones religiosas orientales como el hinduismo y el budismo. Los fundadores describieron la teosofía como la síntesis de ciencia, religión y filosofía. Hacia 1880 Blavatsky y Olcott se trasladaron a la India y la organización se escindió en la Sociedad Teosófica de Adyar (India) y la de Pasadena (California)."
+      }
+     ]
+    },
+    {
+     "titulo": "La crítica de Guénon a la teosofía",
+     "cuando": "1920 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1920 el padre Peillaube pidió a Guénon que escribiera un libro contra la Sociedad Teosófica. En 1921 publicó una serie de artículos en la Revue de Philosophie que, con algunos añadidos, dieron lugar al libro «La teosofía: historia de una pseudorreligión». Su crítica fue bien recibida por los católicos conservadores, aunque su libro posterior «Oriente y Occidente» lo distanció de esos apoyos.\n\nGuénon criticaba el «neospiritualismo» de los seguidores de la teosofía de Blavatsky como interpretación errónea de las tradiciones orientales y veía en las doctrinas y símbolos de la Sociedad Teosófica un ejemplo de sincretismo. Su objetivo era presentar a los occidentales la metafísica y la espiritualidad orientales tal como las entienden los propios orientales."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la infiltración",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la teosofía, nacida con buena intención y con científicos entre sus simpatizantes, acabó infiltrada por la MI5 para destruir las escuelas tradicionales de la India y China. A ese fenómeno lo llama «contrainiciación»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído hoy no aparece ninguna prueba de que la MI5 infiltrara la Sociedad Teosófica ni de una «contrainiciación» dirigida por servicios secretos. La crítica de Guénon a la teosofía se presenta como la de una pseudorreligión sincretista, no como la de una infiltración estatal. Tampoco se encontró en los extractos leídos la noción de contra-iniciación como inversión de la iniciación auténtica."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -211491,9 +214366,80 @@ window.CRONO = {
       "titulo": "UNSW: «EZ water» (2022)",
       "url": "https://www.unsw.edu.au/news/2022/08/don_t-fall-for-the-snake-oil-claims-of-structured-water--a-chemi",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Francisco Torrent-Guasp",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Torrent-Guasp",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hexagonal water",
+      "url": "https://en.wikipedia.org/wiki/Hexagonal_water",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Quién fue Torrent-Guasp",
+     "cuando": "1931 – 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco («Paco») Torrent-Guasp nació en Gandia en 1931 y murió en Madrid en 2005. Cardiólogo español, centró su investigación en la anatomía y la fisiología del corazón. Empezó a investigar durante la carrera de Medicina en la Universidad de Salamanca y, ya graduado, trabajó como médico de familia en Dénia e investigó en su tiempo libre, al margen de la comunidad científica.\n\nA partir de los años setenta, con el apoyo de la Fundación Juan March, dio decenas de conferencias invitadas en universidades de todo el mundo. Tras describir en 1972 la banda miocárdica ventricular recibió el premio Miguel Servet en 1978 y fue propuesto ese mismo año para el Nobel de Medicina. Murió de forma súbita en 2005 tras dar la conferencia de clausura de una reunión de cardiología en Madrid."
+      }
+     ]
+    },
+    {
+     "titulo": "La banda miocárdica ventricular",
+     "cuando": "1972 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras cientos de disecciones de corazones de animales, Torrent-Guasp sostuvo que los ventrículos forman una banda muscular continua plegada sobre sí misma en forma de hélice durante el desarrollo embrionario, y que ese plegado crea el tabique que separa las dos cámaras ventriculares. Su modelo propone además una contracción muscular activa que crea succión durante la diástole: la contracción del segmento ascendente de la banda aumentaría paradójicamente el volumen ventricular.\n\nLa existencia de la banda miocárdica como estructura helicoidal es muy discutida en fisiología cardiovascular. Sus críticos señalan que la banda es resultado de una disección roma, que sus bordes no existen como entidad anatómica identificable por histología ni por resonancia magnética de fibra, y que la ecocardiografía, la resonancia y los estudios electrofisiológicos apoyan un modelo de malla miocárdica más que una banda única."
+      }
+     ]
+    },
+    {
+     "titulo": "El agua estructurada",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El «agua hexagonal», también llamada agua de gel, agua estructurada o agua de clústeres, es un término usado en una estafa de marketing que afirma poder crear una configuración del agua mejor para el cuerpo. Se le atribuyen ventajas como mejorar la absorción de nutrientes, eliminar desechos metabólicos o mejorar la comunicación celular.\n\nEl concepto choca con ideas científicas establecidas: aunque se han observado clústeres de agua, duran muy poco, porque los enlaces de hidrógeno se rompen y rehacen en escalas inferiores a 200 femtosegundos; no hay pruebas científicas de que se formen polímeros hexagonales del agua al bombardearla con energías de esas frecuencias. La espectroscopia no muestra diferencias significativas entre el supuesto «agua hexagonal», el agua ultrapura y la orina humana."
+      }
+     ]
+    },
+    {
+     "titulo": "La propuesta del corazón helicoidal",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el corazón no es una bomba, sino un estructurador del agua: el agua estructurada absorbería energía y permitiría a los glóbulos rojos pasar por capilares muy finos. La misma lectura afirma que la Sociedad Teosófica ya había «canalizado» antes esta idea."
+      }
+     ]
+    },
+    {
+     "titulo": "La muerte de Torrent-Guasp",
+     "cuando": "2005",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una versión, enunciada con dudas («creo recordar»), cuenta que el doctor Torrent-Guasp murió de un ataque al corazón justo al acabar la presentación de su modelo en la Universidad de Valencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se encontró respaldo a que el corazón funcione como estructurador del agua ni a la intervención previa de la Sociedad Teosófica. Las fuentes leídas sitúan la muerte de Torrent-Guasp en Madrid, tras una reunión de cardiología, y no en Valencia al presentar su modelo. La propia existencia de la banda miocárdica sigue siendo objeto de debate científico."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -211627,9 +214573,75 @@ window.CRONO = {
       "titulo": "Universidad de Boston: 5G no causa COVID-19, pero el rumor se propagó como un virus",
       "url": "https://www.bu.edu/hic/2021/01/04/5g-doesnt-cause-covid-19-but-the-rumor-it-does-spread-like-a-virus/",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (en): COVID-19",
+      "url": "https://en.wikipedia.org/wiki/COVID-19",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): SARS-CoV-2",
+      "url": "https://en.wikipedia.org/wiki/SARS-CoV-2",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): COVID-19 misinformation",
+      "url": "https://en.wikipedia.org/wiki/COVID-19_misinformation",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La enfermedad y su causa",
+     "cuando": "2019 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La COVID-19 es una enfermedad contagiosa causada por el coronavirus SARS-CoV-2. El primer caso conocido se identificó en Wuhan (China) en diciembre de 2019 y desde enero de 2020 la enfermedad se extendió por el mundo, dando lugar a la pandemia de COVID-19. La OMS dio los nombres oficiales COVID-19 y SARS-CoV-2 el 11 de febrero de 2020.\n\nEl SARS-CoV-2 es un coronavirus de ARN monocatenario de sentido positivo, contagioso en humanos. Se identificó por primera vez en Wuhan y es de origen zoonótico: su estrecho parecido genético con coronavirus de murciélago sugiere que surgió de uno de ellos. Los síntomas más frecuentes son fiebre, escalofríos y dolor de garganta; la mayoría de los enfermos tiene síntomas leves o moderados, pero algunos desarrollan síntomas graves o críticos, como bajo nivel de oxígeno o insuficiencia respiratoria, y los mayores tienen más riesgo de morir."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se transmite",
+     "cuando": "2020 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La COVID-19 se transmite al respirar partículas en suspensión o al entrar en contacto con ojos, nariz o boca. El riesgo es mayor cuando las personas están juntas y en espacios poco ventilados y llenos. El SARS-CoV-2 se propaga sobre todo por contacto cercano y por aerosoles y gotículas respiratorias que se exhalan al hablar, respirar, toser o estornudar, y entra en las células humanas uniéndose al receptor ACE2.\n\nLos síntomas suelen empezar entre dos y cinco días después de la exposición, y quienes enferman suelen seguir siendo contagiosos entre cinco y diez días después de los primeros síntomas. Las personas contagiosas pueden estar cerca de otras antes de notar síntomas."
+      }
+     ]
+    },
+    {
+     "titulo": "Las teorías de la conspiración sobre el 5G",
+     "cuando": "enero – abril de 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las primeras teorías conspirativas que vinculaban la COVID-19 con las redes móviles 5G ya habían aparecido a finales de enero de 2020 y se difundieron con rapidez por las redes sociales. En marzo de 2020 Thomas Cowan, practicante de medicina holística, afirmó que la COVID-19 estaba causada por el 5G, basándose en que África no se había visto muy afectada y no tenía 5G; también afirmó falsamente que los virus eran desechos de células envenenadas por campos electromagnéticos y que las pandemias víricas históricas coincidían con avances de la radio. Sus afirmaciones se difundieron en vídeo y fueron repetidas por otros, y desmentidas por Reuters, USA Today, Full Fact y la Asociación Estadounidense de Salud Pública.\n\nEl director médico nacional del NHS de Inglaterra, Steve Powis, calificó estas teorías como «el peor tipo de noticias falsas»: los virus no se transmiten por ondas de radio y la COVID-19 se propagó en muchos países sin redes 5G. En el fin de semana de Pascua de 2020 hubo veinte presuntos ataques incendiarios contra antenas de telefonía en el Reino Unido, además de amenazas a ingenieros. La desinformación también incluyó afirmaciones sin pruebas de que el virus era un arma biológica, un plan de control de la población o un efecto secundario del 5G."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la intoxicación por microondas y química",
+     "cuando": "2020",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la COVID-19 no la causó ningún coronavirus, sino un síndrome de irradiación por microondas, con el paso del 4G al 5G, que sitúa primero en Wuhan, sumado a la intoxicación de la vacuna antigripal.\n\nSegún esa lectura, la inflamación aguda agotaría el glutatión y provocaría una coagulación intravascular diseminada y una neumonía por trombos. La misma versión añade que la pandemia estaba organizada desde 2007–2008."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy respalda que la COVID-19 sea un síndrome de irradiación por microondas ni que la causen la vacuna antigripal o el 5G: los virus no se transmiten por ondas de radio y la enfermedad se extendió en países sin redes 5G. Tampoco consta el mecanismo del agotamiento del glutatión ni que la pandemia estuviera organizada desde 2007–2008."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -214435,12 +217447,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (ru): Vlail Petróvich Kaznachéyev",
       "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%B5%D0%B2%2C_%D0%92%D0%BB%D0%B0%D0%B8%D0%BB%D1%8C_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (ru): Nikolái Aleksándrovich Kózyrev",
       "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B7%D1%8B%D1%80%D0%B5%D0%B2%2C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -214455,6 +217467,68 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién era Kózyrev",
+     "cuando": "1908 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nikolái Aleksándrovich Kózyrev nació el 20 de agosto (2 de septiembre) de 1908 en San Petersburgo, en una familia noble, y murió el 27 de febrero de 1983 en Leningrado. Se graduó en la facultad de física y matemáticas de la Universidad de Leningrado en 1928 y trabajó en el observatorio de Pulkovo. Fue un astrofísico conocido por sus estudios sobre las atmósferas estelares, la Luna, Venus y Mercurio; en 1936 fue detenido y condenado en el llamado «caso de Pulkovo», pasó varios años en el Gulag y fue liberado en 1946 y rehabilitado en 1958. Desde finales de los años cuarenta desarrolló ideas propias sobre las propiedades físicas del tiempo, según las cuales el tiempo genera energía en el universo."
+      }
+     ]
+    },
+    {
+     "titulo": "Kaznachéyev y el instituto de Novosibirsk",
+     "cuando": "1924 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vlail Petrovich Kaznachéyev (Tomsk, 17 de julio de 1924 – Novosibirsk, 13 de octubre de 2014) fue médico, biofísico y académico de la Academia Rusa de Ciencias Médicas; fue rector del Instituto Médico de Novosibirsk entre 1964 y 1971 y dirigió el Instituto de Medicina Clínica y Experimental de la rama siberiana de la Academia de Ciencias Médicas de la URSS. En 1973 anunció el registro de un «fenómeno de interacciones electromagnéticas distantes entre células», inscrito en el registro estatal de descubrimientos de la URSS con prioridad de 1966. La Wikipedia en ruso indica que el fenómeno, en la práctica, se presentaba como telepatía y que Kaznachéyev lo explicaba por una «radiación cuántica de las células» que ni él ni otros pudieron demostrar. A comienzos de los años noventa dirigió en el Instituto de Medicina Experimental de la rama siberiana de la Academia de Ciencias Médicas de Rusia unos experimentos de percepción extrasensorial sobre el llamado «efecto del espejo de Kózyrev»."
+      }
+     ]
+    },
+    {
+     "titulo": "Los espejos y su nombre",
+     "cuando": "comienzos de los años 90",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la Wikipedia en ruso, el astrónomo Kózyrev no tuvo ninguna relación ni con la construcción ni con el «efecto» de los espejos que llevan su nombre. Según el físico Pável Znykin, el inventor de una supuesta máquina del tiempo, V. A. Chernobrov, afirmaba que fue Kaznachéyev quien puso en uso común el término «espejo de Kózyrev», y lo hizo después de la muerte del astrónomo. La ficha oficial sitúa las pruebas a comienzos de los años noventa en el instituto de Novosibirsk y recuerda que no consta publicación científica que confirme la telepatía ni la cifra del 95 %."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión del experimento con cascos de aluminio",
+     "cuando": "1990 – 1991",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura atribuye a Kózyrev un experimento en el que unas personas situadas dentro del espejo, con casco de aluminio, enviaban 128 símbolos a receptores situados en Siberia y obtenían hasta un 95 % de aciertos en niños de origen chamánico. Según esa versión, el casco potenciaría la telepatía, y por esa razón los faraones y los emperadores llevarían casco. Frente a ella, la Wikipedia en ruso sitúa los experimentos en los años noventa y bajo la dirección de Kaznachéyev, no de Kózyrev."
+      }
+     ]
+    },
+    {
+     "titulo": "La crítica científica",
+     "cuando": "1991 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El académico E. P. Krugliakov recordó que en agosto de 1991 el diario «Pravda» anunció una sesión telepática exitosa entre el instituto de Kaznachéyev en Novosibirsk y una universidad de Filadelfia (Estados Unidos), y comentó con ironía que ninguno de los participantes hubiera recibido el Nobel. Según Krugliakov, cuando surgieron dudas sobre el pretendido descubrimiento de las interacciones distantes entre células, químicos, bioquímicos y biofísicos lo comprobaron y el efecto no se confirmó, aunque los resultados de la comprobación no se publicaron. La Wikipedia en ruso añade que Kaznachéyev propuso un método no confirmado para transferir la «idea» de la insulina a un paciente diabético y que apoyaba teorías pseudocientíficas como los campos de torsión. Una revisión de 2013 en el American Journal of Translational Research consideró que sus experimentos podrían haber mejorado los controles y el análisis estadístico."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "cuando": "siglo XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta en las fuentes leídas ninguna publicación científica que confirme la telepatía ni el 95 % de aciertos, ni un experimento publicado con los 128 símbolos, los cascos de aluminio y los niños de origen chamánico. Tampoco se ha establecido qué instalaciones reflectantes concretas se usaron ni quién las diseñó."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -221371,6 +224445,16 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Teilhard de Chardin, Pierre",
       "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/teilhard-de-chardin-pierre",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Pierre Teilhard de Chardin",
+      "url": "https://es.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Omega Point",
+      "url": "https://en.wikipedia.org/wiki/Omega_Point",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -221386,6 +224470,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: el jesuita que unió evolución y fe",
+     "cuando": "1881 – años 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pierre Teilhard de Chardin nació el 1 de mayo de 1881 en Orcines (Auvernia, Francia), cuarto de once hermanos. Jesuita, paleontólogo y filósofo, ingresó en el noviciado de Aix-en-Provence en 1899 y se ordenó sacerdote. Sirvió como camillero en las trincheras durante la Primera Guerra Mundial y participó en el descubrimiento del hombre fósil de Pekín. A él se deben los conceptos de noosfera, que tomó de Vernadski, y de punto Omega.\n\nEn la década de 1920 empezó a llevar sus teorías del universo a conferencias que ponían en diálogo el catolicismo y la evolución. Por ello el Santo Oficio lo sospechó de negar el pecado original; le prohibieron publicar y lo destinaron a China."
+      }
+     ]
+    },
+    {
+     "titulo": "El punto Omega y El fenómeno humano",
+     "cuando": "1938 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Teilhard escribió El fenómeno humano entre 1938 y 1940 y se publicó en 1955, tras su muerte. Sostenía que la materia, la vida y el pensamiento forman un proceso evolutivo con sentido, regido por la ley de complejidad-conciencia: la evolución tiende a mayor complejidad y mayor conciencia. La conciencia forma la noosfera y converge hacia el punto Omega, que describió como «una colectividad armonizada de conciencias», una especie de superconciencia.\n\nEn su sistema, el punto Omega es real pero asintótico al desarrollo natural: su cumplimiento requiere un aporte venido de fuera del tiempo, Cristo, que él llamaba Cristogénesis. Años después, algunas figuras católicas, entre ellas los papas Benedicto XVI y Francisco, hicieron comentarios positivos sobre algunas de sus ideas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee el punto omega como un pasaje por traslación o desmaterialización a otra esfera, y no como un final ultrahumano, sino como una especie de transhumano. Es una lectura posterior, distinta de la exposición que hace Teilhard de la convergencia de la conciencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, publicación póstuma y condena",
+     "cuando": "1955 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Teilhard murió en Nueva York el 10 de abril de 1955, día de Pascua. Gran parte de su obra, trece volúmenes, se publicó después por su albacea editorial, Jeanne Mortier. En 1958 el Santo Oficio pidió a las congregaciones que retiraran sus libros de las bibliotecas, y en 1962 la Congregación para la Doctrina de la Fe condenó varias de sus obras por supuestas ambigüedades y errores doctrinales. La respuesta de los científicos ha sido mayoritariamente crítica: el neurobiólogo Steven Rose escribió que, mientras algunos lo reverencian como un místico de genio, la mayoría de los biólogos lo ve como poco más que un charlatán."
+      }
+     ]
+    },
+    {
+     "titulo": "Otros sentidos posteriores del término",
+     "cuando": "1971 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Décadas después de la muerte de Teilhard, otros autores tomaron el término. El artículo en inglés cita a John David Garcia (1971), Paolo Soleri (1981), Frank Tipler (1994) y David Deutsch (1997). Tipler lo aplicó a la cosmología: sostuvo que el universo acabaría en un punto final de inteligencia, idea que algunos científicos consideran pseudociencia. Su punto Omega guarda semejanzas con la hipótesis del Gran Colapso, hoy rechazada por la mayoría de los cosmólogos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas presentan el punto Omega como una idea filosófica y teológica de Teilhard, no como un hecho comprobado. Su obra se ve hoy como una teoría teológica o filosófica que no puede probarse científicamente. Que el punto Omega sea un pasaje a otra esfera o un tipo de transhumano es una lectura posterior; ninguna de las fuentes consultadas la comprueba."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
