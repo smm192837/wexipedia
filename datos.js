@@ -7344,7 +7344,7 @@ window.CRONO = {
      "nota": "Línea histórica según Nocera."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "detalle": [
     {
      "titulo": "Antecedentes: del Informe Brundtland a Río+20",
@@ -14211,7 +14211,7 @@ window.CRONO = {
     {
      "autor": "ruben-ndm",
      "obra": "entrevista-jorge-guerra",
-     "ubicacion": "min. 49:42",
+     "ubicacion": "49:42–50:17",
      "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=2982s",
      "resumen": "Lo crearon los Montagu, nobles de origen templario y fundadores de la Jarretera, que luego lo llevaron a la quiebra para que se hiciera cargo la familia Rothschild. Hay dos ramas Montagu, una judía y otra no; esta no lo es.",
      "contradice": []
@@ -14395,7 +14395,7 @@ window.CRONO = {
      "nota": "Montagu Norman, su gobernador, impulsó el BPI."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "naturaleza": "banca",
    "vista": "economia"
   },
@@ -165297,7 +165297,7 @@ window.CRONO = {
      "nota": ""
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "detalle": [
     {
      "titulo": "Formación de un patricio veneciano",
