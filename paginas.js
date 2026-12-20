@@ -26,8 +26,9 @@
 .pg p { font-family: var(--f-lectura); font-size: 17px; line-height: 1.6; }
 .pg a { color: var(--acento); }
 .pg .anos { font-family: var(--f-num); font-size: 13px; color: var(--tenue); }
-.pg .indice { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
-.pg .indice button { font: 12.5px var(--f-ui); color: var(--tinta); background: var(--hoja); border: 1px solid var(--linea); border-radius: 12px; padding: 3px 10px; cursor: pointer; }
+.pg .indice { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+.pg .indice button { font: 600 16px var(--f-ui); color: var(--tinta); background: var(--hoja); border: 1px solid var(--linea); border-radius: 999px; padding: 10px 20px; cursor: pointer; transition: border-color .15s, color .15s; }
+.pg .indice button:hover { border-color: var(--acento); color: var(--acento); }
 .pg .fuentes-pg { font-size: 12.5px; color: var(--tenue); }
 @media (max-width: 800px) { .puertas { grid-template-columns: 1fr 1fr; } }`;
   document.head.appendChild(css);
