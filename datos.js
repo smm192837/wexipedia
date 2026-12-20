@@ -18672,7 +18672,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Heroína",
       "url": "https://es.wikipedia.org/wiki/Hero%C3%ADna",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Bayer",
+      "url": "https://es.wikipedia.org/wiki/Bayer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerras del Opio",
+      "url": "https://es.wikipedia.org/wiki/Guerras_del_Opio",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -18684,6 +18694,97 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "detalle": [
+    {
+     "titulo": "El opio y China",
+     "cuando": "siglo XVIII – 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El opio se extrae de la adormidera. Desde el siglo XVIII Gran Bretaña exportaba ilegalmente opio a China desde la India Británica para compensar su déficit comercial: compraba té, seda y porcelana y pagaba con plata. Las exportaciones pasaron de unas 15 toneladas en 1730 a 75 toneladas en 1773, y las ganancias se acercaban al 400 %. En 1829 el emperador Daoguang prohibió su venta y consumo; en 1839 Lin Hse Tsu destruyó más de 20 000 cajas. Las guerras del Opio (1839-1842 y 1856-1860, la segunda con Francia aliada de los británicos) enfrentaron a China con el Reino Unido. La derrota china la obligó a tolerar el comercio de opio y a firmar los Tratados Desiguales, que abrieron puertos y le arrebataron Hong Kong. En 1865 se creó el banco HSBC para administrar las ganancias del tráfico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a los británicos haber anegado China de opio."
+      }
+     ]
+    },
+    {
+     "titulo": "Bayer y la aspirina",
+     "cuando": "1863 – 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bayer fue fundada en 1863 en Barmen (hoy parte de Wuppertal) por Friedrich Bayer y Johann Friedrich Weskott como fábrica de tintes. El primer producto importante de la empresa fue el ácido acetilsalicílico: Felix Hoffmann lo sintetizó y la marca Aspirina se registró en 1899. El artículo sobre Bayer recoge la controversia sobre el papel de Arthur Eichengrün, que reclamó haber descubierto la formulación, mientras Bayer atribuye a Hoffmann la síntesis para aliviar el sufrimiento de su padre."
+      }
+     ]
+    },
+    {
+     "titulo": "El nacimiento de la heroína",
+     "cuando": "1874 – 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1874 Charles Romley Alder Wright obtuvo diacetilmorfina al acetilar clorhidrato de morfina; su hallazgo no se popularizó. Veintitrés años después la sustancia fue resintetizada de forma independiente por Felix Hoffmann, químico de Bayer en Wuppertal, a instancias de su supervisor Heinrich Dreser, que quería acetilar morfina para producir codeína. El experimento dio una morfina acetilada entre un 50 % y un 100 % más potente. Bayer le puso el nombre comercial de «Heroína», derivado del alemán heroisch («heroica») y del sufijo medicinal -in, y lo registró en junio de 1898. Se lanzó al mercado ese mismo año, pocos días después que la aspirina, como sustituto de la morfina y supresor de la tos «que no crea adicción ni otros efectos secundarios»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El nombre jugaba con la palabra heroica y con el término francés femme héroïne; la publicidad de Bayer lo presentaba como un «sustituto no adictivo de la morfina»."
+      }
+     ]
+    },
+    {
+     "titulo": "Del remedio al problema",
+     "cuando": "1898 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El fármaco se comercializó entre 1898 y 1910 como sedante para la tos y sustituto de la morfina, pensando que era menos adictivo; se usó primero para la tuberculosis por su capacidad de suprimir la tos. Luego se vio que la heroína se transforma en gran medida en morfina al ser absorbida por el hígado y que la adicción que produce es mucho más intensa que la de la morfina: pronto generó una de las mayores tasas de dependencia entre sus usuarios. En 1913 Bayer suspendió su producción; en 1919 perdió parte de sus derechos de marca sobre la heroína por el Tratado de Versalles."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Estados Unidos, la Ley de Impuesto sobre la Droga de 1914 permitió su uso solo con fines terapéuticos y en 1924 el Congreso prohibió su venta, importación y fabricación. El Comité de Salud de la Sociedad de Naciones la prohibió en 1925, aunque la restricción tardó más de tres años en hacerse efectiva; aun así, se calcula que entre 1925 y 1930 se vendieron 34 toneladas en el mundo. Las farmacias alemanas pudieron venderla hasta 1971. La Convención Única sobre Estupefacientes de 1961 y su reforma de 1971 la incluyeron en la Lista I y la ilegalizaron casi en todo el mundo. El artículo sobre Bayer añade que se promovió su uso en menores para el resfriado y en adultos como tratamiento de la adicción a la morfina."
+      }
+     ]
+    },
+    {
+     "titulo": "Bayer en la guerra y después",
+     "cuando": "1925 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1925 Bayer formó parte del conglomerado IG Farben. Durante la Segunda Guerra Mundial, algunas empresas del grupo participaron en la fabricación del Zyklon B usado en las cámaras de gas nazis. Los Aliados disolvieron IG Farben en 1951 por sus crímenes de guerra y por el uso de trabajo esclavo; Bayer, BASF, Hoechst y Agfa compraron rápidamente a las empresas más pequeñas. En el Juicio a IG Farben (1947-1948), 13 de los 24 directivos acusados fueron condenados a penas de uno a ocho años de prisión; las empresas sucesoras heredaron las propiedades del conglomerado pero no las responsabilidades penales."
+      }
+     ]
+    },
+    {
+     "titulo": "Del Triángulo de Oro al fentanilo",
+     "cuando": "1945 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Segunda Guerra Mundial la mafia italiana estableció laboratorios de heroína en Sicilia. Entre finales de los años sesenta y principios de los setenta, la CIA ayudó al Kuomintang a establecerse en la frontera de la China continental y Laos, lo que contribuyó al Triángulo de Oro, que en 1973 se estimaba que producía un tercio de la heroína consumida en Estados Unidos; el historiador Alfred McCoy sostiene que la CIA fue colaborador necesario en la exportación de heroína a Estados Unidos a través de la «Conexión francesa». En los años ochenta, la guerra de Afganistán hizo crecer la producción en las zonas fronterizas con Pakistán porque los muyahidines necesitaban financiar armas; en 1980 el 60 % de la heroína vendida en Estados Unidos procedía de Afganistán. En 2000-2001 los talibanes, con la ONU, redujeron un 99 % los cultivos en las zonas que controlaban; tras la invasión encabezada por Estados Unidos en 2001 la producción volvió a dispararse. Afganistán produjo el 95 % del opio mundial en 2012 y el 66 % en 2015. En Estados Unidos, la crisis de opiáceos de los años diez se agravó por adulterantes como el fentanilo: en 2016 murieron unas 35 000 personas por heroína y en 2017 el presidente Donald Trump declaró la epidemia una emergencia nacional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recuerda que Bayer comercializó heroína en 1898 y carga sobre la CIA, el MI6 y las fuerzas armadas la transformación del opio afgano en drogas y fentanilo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta en lo leído que el MI6 ni las fuerzas armadas intervinieran en el opio afgano, ni que de él se obtuviera fentanilo. El artículo sobre la heroína menciona la ayuda de la CIA al Kuomintang y el apoyo de Estados Unidos a los muyahidines afganos, y recoge la tesis de Alfred McCoy sobre la CIA y la heroína, pero no atribuye a los servicios británicos ni a los ejércitos el fentanilo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La cronología de la heroína de Bayer tiene contradicciones en las fuentes: un pasaje fecha su comercialización con ese nombre en 1895; otro registra la marca en junio de 1898 y la sitúa en el mercado ese año, y el artículo sobre Bayer habla de promoción «a mediados del siglo XIX», antes de su síntesis. No se ha podido resolver esa discrepancia."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -68370,7 +68471,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: USS Maine (1890)",
       "url": "https://en.wikipedia.org/wiki/USS_Maine_(1890)",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): USS Maine (ACR-1)",
+      "url": "https://es.wikipedia.org/wiki/USS_Maine_(ACR-1)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -68383,34 +68489,105 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El Maine llegó a La Habana el 25 de enero de 1898 para proteger intereses estadounidenses durante la guerra de independencia cubana. El 15 de febrero a las 21:40 estalló; detonaron más de cinco toneladas de pólvora de los cañones y se destruyó el tercio delantero. De 355 tripulantes murieron 261."
+     "titulo": "Antecedentes: un acorazado para una crisis",
+     "cuando": "1886 – enero de 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El USS Maine (ACR-1) fue un acorazado pre-dreadnought de segunda clase de la Armada de Estados Unidos, el segundo en entrar en servicio y el primero en llevar el nombre del estado de Maine. Se autorizó su construcción el 3 de agosto de 1886 y su quilla se puso en grada el 17 de octubre de 1888 en el astillero naval de Brooklyn; el diseño era de Theodore D. Wilson. Junto a su gemelo, el Texas, respondía al acorazado brasileño Riachuelo y al aumento de fuerzas navales hispanoamericanas. Ya era obsoleto cuando entró en servicio, entre otras cosas por lo prolongado de su construcción y por los cambios técnicos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 1898, con la guerra de independencia cubana en curso, el Maine fue enviado desde Cayo Hueso (Florida) a La Habana para proteger los intereses estadounidenses. Llegó a las 11:00 del 25 de enero."
+      }
+     ]
+    },
+    {
+     "titulo": "La explosión del 15 de febrero",
+     "cuando": "15 de febrero de 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A las 21:40 del 15 de febrero de 1898 hubo una explosión a bordo del Maine en el puerto de La Habana. Investigaciones posteriores determinaron que detonaron más de 5 toneladas de cargas de pólvora de los cañones de 203 y 152 mm y que se destruyó el tercio delantero del buque; los restos se hundieron rápidamente en el fondo del puerto. La mayor parte de la tripulación descansaba en los alojamientos de tropa de la parte delantera. El capitán Sigsbee y la mayoría de los oficiales sobrevivieron porque sus camarotes estaban a popa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La tripulación era de 355 personas: 26 oficiales, 290 marineros y 39 infantes de marina. El recuento principal del artículo es de 261 muertos y 94 supervivientes, aunque cita también 89 supervivientes y un estudio de 2009 que suma 266 fallecidos y 89 supervivientes; la versión inglesa llega a hablar de 268 marineros muertos, tres cuartas partes de la tripulación."
+      }
+     ]
     },
     {
      "titulo": "La prensa y la guerra",
-     "nivel": "hecho",
-     "texto": "El New York Journal de Hearst y el New York World de Pulitzer explotaron el suceso, exagerando e incluso inventando noticias; Hearst ofreció 50.000 dólares por la condena de los culpables. El lema «Recordad el Maine» acompañó a la guerra hispano-estadounidense, que empezó en abril."
+     "cuando": "febrero – abril de 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El New York Journal, de William Randolph Hearst, y el New York World, de Joseph Pulitzer, dieron una cobertura intensa del hundimiento con tácticas de «prensa amarilla»: exageraron y distorsionaron la información y a veces fabricaron noticias para ajustarla a su línea editorial. En la semana siguiente al hundimiento, el Journal dedicó un promedio diario de ocho páginas y media a noticias, editoriales e imágenes, envió reporteros y dibujantes a La Habana, incluido Frederic Remington, y Hearst ofreció una recompensa de 50 000 dólares «para la condena de los criminales que enviaron a 258 marinos americanos a la muerte». El World insistió en que el Maine había sido bombardeado o minado; en privado, Pulitzer creía que nadie fuera de un manicomio podía creerse que España hubiera decidido destruirlo. La opinión pública estadounidense fue empujada a la histeria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La guerra hispano-estadounidense comenzó en abril de 1898, dos meses después del hundimiento. La administración de William McKinley no usó el episodio como casus belli, pero el suceso creó un clima que dificultaba la solución pacífica; el grito «¡Recordad el Maine, al infierno con España!» fue una consigna de los partidarios de la guerra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien califica el «desastre del Maine» de montaje: un ataque de falsa bandera que Hearst habría vendido al público y que explicaría por qué España acabó perdiendo Cuba."
+      }
+     ]
     },
     {
-     "titulo": "Las investigaciones",
-     "nivel": "hecho",
-     "texto": "La comisión española (Del Peral y De Salas) apuntó a una combustión espontánea en una carbonera junto a la munición: no hubo columna de agua, ni peces muertos, ni cables. La prensa estadounidense no publicó sus conclusiones. La comisión Sampson (1898) concluyó que fue una mina, sin poder señalar responsable. La comisión Vreeland (1911), con el casco en seco, mantuvo una explosión externa, más a popa y más débil.\n\nEl almirante Rickover (libro de 1976) descartó la mina y vio probable el fuego del carbón. El análisis de 1998 para National Geographic no fue concluyente y halló compatible una mina; un documental de 2002 apoyó el incendio."
+     "titulo": "Las investigaciones de 1898",
+     "cuando": "1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La investigación española, a cargo de los oficiales navales Del Peral y De Salas, atribuyó la explosión a la combustión espontánea del carbón de las carboneras situadas junto a los depósitos de munición, sin descartar pinturas o secantes. Adujo que, de haber sido una mina, se habría visto una columna de agua; que el agua estaba en calma y no había cables; que no aparecieron peces muertos, y que los pañoles habitualmente no estallan cuando un buque se hunde por una mina. La prensa estadounidense no informó de esas conclusiones. El capitán de artillería Severo Gómez Núñez publicó en La Habana un estudio que concluía que fue un accidente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La comisión estadounidense presidida por el capitán William T. Sampson llegó el 21 de febrero y tomó declaración a supervivientes, testigos y buzos. Concluyó que el Maine había sido volado por una mina que hizo estallar los pañoles de proa, basándose en que la mayoría de los testigos oyó dos explosiones y en que parte de la quilla estaba doblada hacia adentro. El informe se presentó al Departamento de la Armada el 21 de marzo. Según Dana Wegner, que trabajó con Rickover, la comisión dejó sin explicar el paso de testimonios a menudo incoherentes a sus conclusiones y solo llamó a un testigo técnico, el comandante George Converse, que dijo sin más que no podía imaginarse un incendio de carbonera que detonara la munición."
+      }
+     ]
     },
     {
-     "titulo": "La tesis del autoatentado",
-     "nivel": "hecho",
-     "texto": "Es la versión oficial en Cuba: el monumento de La Habana presenta a los marinos como víctimas sacrificadas a la ambición imperial. También la han defendido autores en España y Rusia."
+     "titulo": "Vreeland y el casco en seco",
+     "cuando": "1910 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1910 se decidió una segunda investigación, facilitada por la recuperación de cadáveres y por el deseo cubano de retirar el pecio. Se construyó un coferdán y se bombeó el agua; el casco quedó a la vista el 30 de junio de 1911. Entre el 20 de noviembre y el 2 de diciembre de 1911, el tribunal presidido por el almirante Charles E. Vreeland examinó los restos y concluyó que una explosión externa había provocado la de los depósitos de munición, pero situó esa explosión más a popa y con menor potencia que la comisión Sampson. También atribuyó el doblez de la cuaderna 18 a la explosión de los pañoles."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1912 el casco fue reflotado y hundido ceremonialmente en alta mar el 16 de marzo. Durante el rescate se hallaron 66 cadáveres y 229 tripulantes quedaron enterrados en el Cementerio Nacional de Arlington. El monumento de La Habana a las víctimas se erigió en 1926; dañado en 1961 tras la invasión de Bahía de Cochinos, el Gobierno cubano añadió una inscripción que atribuía el desastre a «la voracidad imperialista en su afán por apoderarse de la isla de Cuba»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, el «desastre del Maine» fue una invención y un ataque de falsa bandera vendido al público por Hearst, y por eso España perdió Cuba."
+     "titulo": "Un siglo de estudios y teorías",
+     "cuando": "1974 – 2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1974 el almirante Hyman G. Rickover inició una investigación privada, publicada en 1976 en el libro How the Battleship Maine Was Destroyed; descartó la mina y consideró más probable la autocombustión del carbón bituminoso de las carboneras junto a los pañoles. En 1998 National Geographic encargó a Advanced Marine Enterprises un análisis con modelos por ordenador, cuyos resultados fueron no concluyentes: un incendio en la carbonera pudo generar calor suficiente, pero una mina pequeña también pudo penetrar el casco y provocar explosiones. Algunos expertos del equipo de Rickover y de AME discreparon. En 2002 el documental «Death of the USS Maine» de The History Channel concluyó que el fuego del carbón causó la explosión a través de un punto débil en el mamparo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las teorías de bandera falsa también tienen recorrido: las autoridades cubanas sostienen que Estados Unidos hundió el buque para justificar la guerra contra España, y el monumento de La Habana describe a los marineros como «víctimas sacrificadas al fervor de la codicia imperialista para tomar el control de Cuba». El economista ruso Mijaíl Khazin dijo en 2008 que Estados Unidos había volado su propio barco; el historiador cubano Eliades Acosta defendió la tesis cubana, y el periodista Eric Frattini argumentó en un libro que fue una operación de falsa bandera, añadiendo que la prensa estadounidense no publicó las conclusiones españolas y que la comisión no llamó a expertos en armamento ni en ingeniería naval."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La campaña de prensa está documentada y se utilizó el suceso para ir a la guerra. La causa sigue discutida entre accidente y mina; en lo leído no hay prueba de que fuera un autoatentado.\n\nLectura de trabajo de Nexus: usar un suceso para una guerra no prueba haberlo provocado. Pendiente: qué intereses económicos estadounidenses había en Cuba."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La causa del hundimiento sigue siendo objeto de debate. Las investigaciones coinciden en que la explosión de los pañoles de proa destruyó el buque, pero discrepan entre una mina externa y un accidente por autocombustión del carbón. Ninguna fuente leída ofrece una prueba concluyente de que fuera una mina, ni de que fuera un ataque de falsa bandera ordenado o consentido por Estados Unidos; tampoco se ha determinado quién la habría colocado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los recuentos de víctimas varían según la fuente (261, 266 o 268 muertos; 89 o 94 supervivientes). Tampoco se ha consultado aquí qué intereses económicos estadounidenses había en Cuba, una cuestión que queda pendiente."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -82940,12 +83117,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mendeleev's predicted elements",
       "url": "https://en.wikipedia.org/wiki/Mendeleev's_predicted_elements",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Dmitri Mendeleev",
       "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dmitri Mendeléyev",
+      "url": "https://es.wikipedia.org/wiki/Dmitri_Mendel%C3%A9yev",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Coronium",
+      "url": "https://en.wikipedia.org/wiki/Coronium",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -82956,6 +83143,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Mendeléyev antes de la tabla",
+     "cuando": "1834 – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dmitri Ivánovich Mendeléyev nació el 27 de enero juliano (8 de febrero gregoriano) de 1834 cerca de Tobolsk, en Siberia, y murió en San Petersburgo el 2 de febrero de 1907. Fue el menor de al menos 17 hermanos. Su padre quedó ciego y perdió su puesto de director de escuela; su madre reabrió la fábrica de vidrio de la familia. Cuando tenía trece años murió su padre y la fábrica se quemó, y el joven pasó al gimnasio de Tobolsk.\n\nLlegó a ser profesor de química y en 1868 fue uno de los fundadores de la Sociedad Química Rusa. Hacia 1867 preparó su manual Principios de química, publicado en dos volúmenes entre 1868 y 1870, para su curso. En 1863 se conocían 56 elementos. Para ordenarlos elaboró unas tarjetas con sus propiedades; al clasificarlas observó que las propiedades de los elementos se repetían con regularidad según su masa atómica. No fue el primero en intentarlo: Döbereiner había intuido en 1817 las tríadas de elementos parecidos, Chancourtois publicó en 1862 su hélice telúrica y Newlands propuso en los años sesenta su ley de las octavas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tabla periódica y los huecos",
+     "cuando": "1869 – 1886",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 6 de marzo de 1869 Mendeléyev presentó formalmente a la Sociedad Química Rusa su memoria «La dependencia entre las propiedades de los pesos atómicos de los elementos», que clasificaba los elementos por peso atómico y valencia. Su tabla dejaba huecos para elementos aún desconocidos. Con prefijos sánscritos (eka-, dvi-, tri-) nombró a los que faltaban uno, dos o tres puestos por debajo de otro conocido de su grupo. Predijo así el eka-boro, el eka-aluminio, el eka-silicio y el eka-manganeso, con masas atómicas respectivas de 44, 68, 72 y 100.\n\nLas predicciones se cumplieron: el eka-aluminio resultó ser el galio (descubierto por Lecoq de Boisbaudran en 1875), el eka-boro el escandio (Lars Fredrick Nilson, 1879) y el eka-silicio el germanio (1886)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la periodicidad de los elementos se debe a su vibración en el éter y que Mendeléyev ya lo vislumbraba al escribir la tabla periódica."
+      }
+     ]
+    },
+    {
+     "titulo": "El coronio y los elementos más ligeros que el hidrógeno",
+     "cuando": "1887 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La línea verde que se atribuía al coronio se había observado en el eclipse total de Sol del 7 de agosto de 1869: Charles Augustus Young y William Harkness la vieron de forma independiente en el espectro de la corona, a 530,3 nm, y como no correspondía a ningún material conocido se propuso que la emitía un elemento desconocido. Anton Gruenwald le dio el nombre de coronio en 1887. En 1898 un equipo italiano dirigido por Raffaello Nasini creyó encontrar el supuesto elemento en gases del Vesubio, pero la observación, sin registro fotográfico, quedó sin confirmar.\n\nEn 1902, poco después del descubrimiento de varios gases nobles, Mendeléyev propuso dos gases nobles de peso atómico inferior al del hidrógeno, según la entrada en inglés sobre el coronio. Al primero lo llamó «elemento x» o newtonio, como intento de explicación química del éter luminífero, y le atribuyó un peso atómico de 0,14. Al segundo lo llamó «elemento y» o coronio, para explicar las líneas verdes del Sol, y le atribuyó 0,4. Ese mismo año, tras aceptar las pruebas del helio y del argón, había colocado los gases nobles en el grupo 0 y sugerido que un miembro más ligero de esos gases inertes, inadvertido, podría ser el responsable de la radiactividad. La entrada en castellano recoge, con aviso de que falta cita, que en 1902, tras visitar a Marie y Pierre Curie en París, Mendeléyev concluyó que en los cuerpos radiactivos hay «un gas etéreo que provoca vibraciones luminosas» y que entra y sale de los cuerpos como un cometa del sistema solar."
+      }
+     ]
+    },
+    {
+     "titulo": "El folleto de 1904: «A Chemical Conception of the Ether»",
+     "cuando": "1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1904 Mendeléyev publicó un pequeño folleto titulado A Chemical Conception of the Ether, una exposición teórica del éter en términos químicos. Volvía a proponer dos elementos atómicos más pequeños y ligeros que el hidrógeno y trataba el «gas etéreo» como una atmósfera interestelar compuesta por al menos dos elementos más ligeros que el hidrógeno. Según él, esos gases se originaban en bombardeos violentos en el interior de las estrellas, y el Sol era la fuente más prolífica de ellos; la atmósfera interestelar estaría formada probablemente por varias especies elementales más.\n\nEl más ligero de los gases del grupo 0 sería el newtonio, un gas que todo lo penetra y todo lo impregna. La entrada sobre los elementos predichos le atribuye una masa atómica teórica entre 5,3×10⁻¹¹ y 9,6×10⁻⁷ Da y una velocidad cinética calculada por Mendeléyev de 2 500 000 m/s; imaginaba que esos gases casi sin masa permeaban toda la materia y rara vez interactuaban químicamente. La entrada sobre el coronio, en cambio, le asigna un peso atómico de 0,14 al newtonio, y 0,4 al coronio. El más pesado de los dos se identificaba con el coronio, nombre asociado a una línea espectral inexplicada de la corona solar."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se comprobó después",
+     "cuando": "1907 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mendeléyev murió en San Petersburgo el 2 de febrero de 1907, casi ciego. Las dos especies que había imaginado no se confirmaron. La entrada sobre los elementos predichos afirma que ningún elemento de ese lugar ultraligero ha sido detectado; hoy algunas tablas sitúan allí al neutrón aislado, el «neutronio». El eka-manganeso, en cambio, correspondió al tecnecio, aislado en 1937 por Carlo Perrier y Emilio Segrè. La línea verde de 530,3 nm que sustentaba al coronio se debía en realidad al hierro altamente ionizado Fe XIV (Fe13+): Walter Grotrian y Bengt Edlén lo identificaron en 1939; la calibración inicial, defectuosa, daba 531,68 nm. La entrada sobre el coronio sitúa el hallazgo en los años treinta y añade que otras líneas inusuales de la corona procedían de iones muy cargados, como el níquel. En 1955, en honor de Mendeléyev, se dio su nombre al mendelevio, elemento de número atómico 101."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos consultados no respaldan que la periodicidad de los elementos provenga de vibraciones en el éter: presentan el éter como una hipótesis de Mendeléyev, no como una explicación aceptada. La entrada en castellano sí menciona un «gas etéreo» que provocaría vibraciones luminosas en los cuerpos radiactivos, pero advierte de que falta la cita y no lo relaciona con la periodicidad. Tampoco hay confirmación de que existieran el newtonio ni el coronio: el primero no ha sido detectado y la línea del segundo corresponde al hierro ionizado. Queda por aclarar la discrepancia entre las dos entradas en inglés sobre las masas atómicas que Mendeléyev atribuyó a esos gases: 0,14 y 0,4 en una, frente a un intervalo de 5,3×10⁻¹¹ a 9,6×10⁻⁷ Da para el más ligero en la otra. Ninguna fuente leída sitúa esa idea del éter antes de 1902, más de treinta años después de su tabla."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -95698,17 +95950,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Nikola Tesla",
       "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Wardenclyffe Tower",
       "url": "https://en.wikipedia.org/wiki/Wardenclyffe_Tower",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: World Wireless System",
       "url": "https://en.wikipedia.org/wiki/World_Wireless_System",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Nikola Tesla",
@@ -95734,44 +95986,105 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El documento",
-     "nivel": "hecho",
-     "texto": "«Arte de transmitir energía eléctrica a través de los medios naturales». Nikola Tesla lo solicitó el 16 de mayo de 1900, la solicitud se renovó el 17 de junio de 1902 y la patente 787.412 se concedió el 18 de abril de 1905."
+     "titulo": "Quién era Tesla y de qué partía",
+     "cuando": "1856 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nikola Tesla nació el 10 de julio de 1856 en Smiljan, entonces en el Imperio austríaco, y murió en Nueva York el 7 de enero de 1943. Ingeniero e inventor serbio-estadounidense, es conocido sobre todo por sus aportaciones al sistema de corriente alterna. Desde la década de 1890 investigó la transmisión inalámbrica de energía y construyó grandes bobinas y transformadores resonantes; en 1899 instaló un laboratorio en Colorado Springs para estudiar la conducción eléctrica a través del aire y de la Tierra."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según el propio texto de la patente, la idea nació de sus observaciones sobre los efectos de los rayos en la Tierra: a veces sus receptores dejaban de responder cuando deberían haberlo hecho, y lo achacó a ondas con zonas nodales que seguían a distancia a la tormenta. De sus mediciones dedujo que esas ondas podían medir entre 25 y 70 kilómetros y viajar por todo el globo, reflejándose en sus límites, por lo que concibió producirlas artificialmente."
+      }
+     ]
     },
     {
-     "titulo": "De dónde parte: las tormentas",
-     "nivel": "hecho",
-     "texto": "Tesla cuenta que, estudiando el efecto de los rayos sobre la tierra, sus receptores a veces dejaban de responder cuando debían hacerlo. Lo atribuyó a ondas estacionarias: zonas de máximo y de nulo que seguían a la tormenta al alejarse, con longitudes de entre 25 y 70 kilómetros aproximadamente. De ahí concluyó que el globo, pese a su tamaño, puede comportarse como un conductor de dimensiones limitadas, en el que las ondas llegan lejos, se reflejan y vuelven. La patente no nombra el lugar; según Wikipedia, sus grandes experimentos de esa época fueron en Colorado Springs, en 1899."
+     "titulo": "El documento: qué es y qué reivindica",
+     "cuando": "1900 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La patente estadounidense n.º 787.412 se titula «Art of transmitting electrical energy through the natural mediums» («Arte de transmitir energía eléctrica a través de los medios naturales»). Tesla la solicitó el 16 de mayo de 1900, la solicitud se renovó el 17 de junio de 1902 y la oficina se la concedió el 18 de abril de 1905. Las reivindicaciones se refieren a establecer ondas eléctricas estacionarias en la Tierra, utilizarlas para accionar receptores lejanos, variar su longitud y desplazar sus nodos y vientres."
+      }
+     ]
     },
     {
-     "titulo": "El aparato y sus usos",
-     "nivel": "hecho",
-     "texto": "El emisor es un transformador: una bobina primaria de pocas vueltas alimentada por oscilaciones potentes y una secundaria en espiral con un extremo unido a tierra y el otro a un terminal elevado, afinada en resonancia, con un conductor de un cuarto de longitud de onda o un múltiplo impar. Tesla afirma haber alcanzado así flujos de energía de decenas de miles de caballos. El receptor acumula los impulsos en un condensador y los descarga a intervalos.\n\nLos usos que propone son de señal tanto como de energía: transmitir mensajes, dar la hora, manejar aparatos a distancia y calcular la posición, la distancia o la velocidad de un barco leyendo las ondas fijas sobre el globo. Las reivindicaciones protegen establecer ondas estacionarias en la tierra, utilizarlas en receptores lejanos y variar o desplazar su posición."
+     "titulo": "El aparato y sus aplicaciones",
+     "cuando": "1900 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El emisor descrito es un transformador: una bobina primaria de pocas vueltas, alimentada por oscilaciones eléctricas potentes, y una bobina secundaria espiral dentro de ella, con un extremo a tierra y el otro en un terminal elevado. El conjunto se afina en resonancia, y la longitud total del conductor desde la placa de tierra al terminal debe ser un cuarto de la longitud de onda o un múltiplo impar de ella. El receptor descrito en la figura 2 acumula los impulsos en un condensador y los descarga a intervalos mediante un mecanismo giratorio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tesla dice haber alcanzado así movimientos eléctricos de decenas de miles de caballos de fuerza. Propone aprovechar las ondas estacionarias para transmitir mensajes, dar la hora, accionar aparatos a distancia y calcular la posición, la distancia, la latitud, la longitud o la velocidad de un barco; el texto incluye tanto comunicación como transmisión de energía."
+      }
+     ]
     },
     {
-     "titulo": "Las condiciones y la famosa velocidad",
-     "nivel": "hecho",
-     "texto": "Tesla fija requisitos para que la Tierra resuene: el diámetro que pasa por el punto de emisión debe ser un múltiplo impar del cuarto de longitud de onda; la frecuencia debe ser menor de 20.000 por segundo, con un mínimo de 6, para que se irradie muy poco en forma de ondas hertzianas; y el tren de ondas debe durar al menos unos 0,08484 segundos, que es lo que tardaría en ir sobre la superficie hasta las antípodas y volver a una velocidad media de unos 471.240 kilómetros por segundo.\n\nSostiene que el planeta transmite esas oscilaciones lentas como un conductor liso, sin distorsión ni atenuación apreciables, y que las proyecciones de todos los nodos y vientres sobre el diámetro terrestre son iguales. En el texto leído no aparece ninguna mención a ondas longitudinales ni al éter."
+     "titulo": "Las condiciones de resonancia y la cifra de 471.240 km/s",
+     "cuando": "1900 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para que la Tierra resuene, la patente exige tres condiciones: que el diámetro terrestre que pasa por el punto de emisión sea un múltiplo impar de un cuarto de la longitud de onda; que la frecuencia sea inferior a 20.000 oscilaciones por segundo, con un mínimo de seis, para que se irradie muy poca energía en forma de ondas hertzianas; y que el tren de ondas dure al menos una doceava parte de segundo, o probablemente 0,08484 segundos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ese tiempo es el que se tardaría en ir y volver de la región diametralmente opuesta por la superficie terrestre a una velocidad media de unos 471.240 kilómetros por segundo. Tesla sostiene que el planeta se comporta como un conductor liso, sin distorsión ni atenuación apreciables, y que las proyecciones de todos los nodos y vientres sobre el diámetro terrestre son iguales. La cifra es una estimación del solicitante, no una medición experimental; en el texto de la patente no aparece mención a ondas longitudinales ni al éter."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en la patente la descripción de ondas terrestres cuyo avance alcanzaría π/2 veces la velocidad de la luz, unos 471.000 km/s, y toma esa cifra como indicio de que Tesla trabajaba con otra clase de electricidad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para otra lectura, el documento llevaría fecha del 23 de abril de 1905 y en él se afirmaría un avance de la energía a 1,6 veces la velocidad de la luz, cifra que plantearía un desafío a Einstein."
+      }
+     ]
     },
     {
-     "titulo": "El dinero: Morgan y la torre",
-     "nivel": "hecho",
-     "texto": "Para los experimentos de Colorado, John Jacob Astor IV invirtió 100.000 dólares en la compañía de Tesla. En marzo de 1901 J. P. Morgan firmó la entrega de 150.000 dólares para una estación en Long Island (Wardenclyffe) a cambio del 51 % de la empresa y de las patentes inalámbricas, según los artículos consultados, que no describen igual el reparto. George Westinghouse no quiso asociarse, pero prestó 6.000 dólares.\n\nEl encargo era enviar mensajes a Inglaterra y a los barcos. En julio de 1901 Tesla amplió el proyecto para incluir transmisión de energía y competir con la radio de Marconi, y pidió más dinero; Morgan se negó. En diciembre Marconi transmitió la letra S a través del Atlántico. En 1903 Morgan reiteró su negativa, el pánico bursátil secó otras inversiones y en 1905 expiraron patentes de corriente alterna que daban ingresos a Tesla.\n\nLa actividad cesó entre 1905 y 1906. Tesla hipotecó la propiedad a George Boldt, dueño del hotel Waldorf-Astoria, y la torre se derribó para chatarra en 1917. Sobre la pérdida de la propiedad las fuentes difieren: la Wikipedia en español la sitúa en 1915 y la inglesa habla de la ejecución hipotecaria, con una apelación de Tesla perdida en 1922."
+     "titulo": "Morgan, Wardenclyffe y el final del proyecto",
+     "cuando": "1900 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para los experimentos de Colorado, John Jacob Astor IV invirtió 100.000 dólares en la compañía de Tesla. George Westinghouse no quiso asociarse al proyecto, pero le prestó 6000 dólares. En marzo de 1901, J. P. Morgan firmó la entrega de 150.000 dólares para construir una estación inalámbrica en Long Island, la futura Wardenclyffe; los artículos consultados no describen igual el reparto: uno habla del 51 % de la compañía y de las patentes inalámbricas, y otro de una participación de control y la mitad de los ingresos por patentes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El encargo inicial era enviar mensajes a Inglaterra y a los barcos. En julio de 1901 Tesla amplió el proyecto para incluir la transmisión de energía y competir con la telegrafía inalámbrica de Marconi, y pidió más dinero; Morgan se negó. En diciembre de 1901 Marconi transmitió la letra S a través del Atlántico. En julio de 1903 Morgan reiteró que no aportaría más fondos; el pánico bursátil de ese año cerró otras vías de inversión y en mayo de 1905 expiraron patentes de corriente alterna que daban ingresos a Tesla. La actividad de Wardenclyffe cesó entre 1905 y 1906 y el proyecto se abandonó en 1906 sin haber entrado en servicio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tesla hipotecó la propiedad a George C. Boldt, dueño del Waldorf-Astoria. Cuando no pudo pagar, Boldt ejecutó la hipoteca; la torre se derribó para chatarra en 1917 y en 1922 Tesla perdió la apelación contra la sentencia. Para entonces su situación financiera era desesperada: la mayoría de sus patentes habían expirado y estaba prácticamente arruinado."
+      }
+     ]
     },
     {
      "titulo": "¿Llegó a funcionar?",
-     "nivel": "hecho",
-     "texto": "Está documentado con fotografías que en Colorado Springs encendió lámparas cercanas al laboratorio, a distancias de hasta 591 metros. Hay afirmaciones de mayores alcances (Tesla dijo en 1916 haber recogido datos de transmisión y recepción a unos 16 kilómetros, y su biógrafo John O'Neill escribió que encendió lámparas a 42), pero sus notas no aclaran que lograra transmitir a gran distancia y Wardenclyffe nunca entró en servicio.\n\nLa opinión científica actual es que su plan para transmitir grandes potencias no habría funcionado: entendía mal parte de la física, sobreestimaba la conductividad de la tierra y de la atmósfera e infravaloraba mucho las pérdidas con la distancia. Tesla había descartado las ondas de radio porque, como muchos físicos entonces, creía que viajarían en línea recta y se perderían en el espacio."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, en la patente 787.412 Tesla describe ondas que se propagan por la Tierra a π/2 veces la velocidad de la luz (unos 471.000 km/s), prueba de que manejaba otra forma de electricidad."
+     "cuando": "1905 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Colorado Springs está documentado con fotografías que encendió lámparas de incandescencia situadas cerca de su gran bobina, hasta 591 metros del transmisor; hay poca evidencia directa de que transmitiera energía más lejos. Tesla afirmó en 1916 que en 1899 había recogido datos cuantitativos de transmisión y recepción a unos 16 km, y su biógrafo John J. O'Neill escribió en 1944 que había encendido 200 lámparas a 42 km. Sus notas de Colorado Springs no aclaran si tuvo éxito a larga distancia, y Wardenclyffe nunca funcionó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La opinión científica actual es que su plan para transmitir grandes potencias a distancia no habría funcionado: Tesla entendía mal parte de la física, sobreestimaba la conductividad de la Tierra y de la atmósfera e infravaloraba mucho las pérdidas con la distancia. Había descartado las ondas hertzianas porque creía, como muchos físicos de su tiempo, que viajarían en línea recta y se perderían en el espacio."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Una cuenta propia ayuda a leer la cifra. 471.240 es, redondeando, π/2 por 300.000. Si algo recorriera a la velocidad de la luz el diámetro de la Tierra, ida y vuelta (unos 25.450 km), tardaría cerca de 0,085 segundos, el tiempo que da la patente; repartir sobre la superficie el recorrido hasta las antípodas y la vuelta (unos 40.000 km) en ese mismo tiempo da unos 471.000 km/s. La patente dice además que los nodos quedan igualmente espaciados si se proyectan sobre el diámetro.\n\nEso apunta a que la cifra es un promedio geométrico sobre la superficie: la proyección de un avance uniforme a la velocidad de la luz a lo largo del diámetro, que sobre la superficie parece más rápido cerca del emisor y de las antípodas. Si esta lectura es correcta, el número no exige otra electricidad. No demuestra que la Tierra transmita así la energía, ni se ha comprobado con un estudio especializado sobre la patente. Es una hipótesis de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Una lectura geométrica de la cifra queda como hipótesis de trabajo, no como dato: 471.240 es casi π/2 por 300.000; el tiempo de 0,08484 s equivale a recorrer el diámetro terrestre de ida y vuelta, unos 25.450 km, a la velocidad de la luz, y repartir sobre la superficie el trayecto hasta las antípodas y la vuelta, unos 40.000 km, en ese mismo tiempo da unos 471.000 km/s. Si fuera así, el número sería la proyección de un avance uniforme a lo largo del diámetro y no exigiría otra electricidad. No se ha comprobado con un estudio especializado sobre la patente ni demuestra que la Tierra transmita energía así. Tampoco coinciden con el documento la fecha del 23 de abril de 1905 ni el factor de 1,6 de una de las lecturas: la patente está fechada el 18 de abril y dice 471.240 km/s, unas 1,57 veces la velocidad de la luz."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -100369,7 +100682,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Los protocolos de los sabios de Sion",
       "url": "https://es.wikipedia.org/wiki/Los_protocolos_de_los_sabios_de_Sion",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): The Protocols of the Elders of Zion",
+      "url": "https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): La Civiltà Cattolica",
+      "url": "https://es.wikipedia.org/wiki/La_Civilt%C3%A0_Cattolica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): La Civiltà Cattolica",
+      "url": "https://en.wikipedia.org/wiki/La_Civilt%C3%A0_Cattolica",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -100387,29 +100715,129 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Libelo antisemita compilado en el Imperio ruso a principios del siglo XX a partir de textos ficticios, para justificar los pogromos. Finge recoger reuniones de supuestos «sabios» que planean una conspiración judeomasónica para dominar el mundo. Es falso."
+     "titulo": "Civiltà Cattolica y los precedentes de la conjura",
+     "cuando": "1850–1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Civiltà Cattolica es una revista católica italiana fundada en Nápoles en 1850 por un grupo de jesuitas, con Carlo Maria Curci como primer director. Su primer número data del 6 de abril de 1850 y contó con el apoyo del papa Pío IX; de tono polémico, pasó a publicarse en Roma y se convirtió en intérprete de las orientaciones de la Santa Sede.\n\nLa Wikipedia en español dice que fue durante décadas «la más abiertamente antisemita» y una de las revistas católicas más influyentes del mundo: publicaba propaganda antijudía mucho antes de que Italia se tornara fascista y su línea no se mostró afectada por la actitud anticristiana de los nazis. La Wikipedia en inglés añade que entre febrero de 1881 y diciembre de 1882 publicó artículos que reavivaban la acusación del crimen ritual, que en 1890 lanzó una campaña sobre «la cuestión judía en Europa» y que en 1938 comentó favorablemente el Manifiesto de la Raza del régimen fascista."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El mito de una conjura judía internacional para dominar el mundo se fraguó en la Rusia de mediados del siglo XIX. Jacob Brafman, un judío lituano de Minsk que rompió con dirigentes de su comunidad y se convirtió a la Iglesia ortodoxa rusa, sostuvo en «Las hermandades judías locales y universales» (1868) y «El libro del kahal» (1869) que un kahal secreto se proponía arruinar a los empresarios cristianos ortodoxos, quedarse con sus propiedades y alcanzar el poder político, bajo la dirección central de la Alianza Israelita Universal de París, entonces presidida por Adolphe Crémieux, un destacado masón. Le siguieron «La conquista del mundo por los judíos», de Osman Bey, y «El Talmud y los judíos» (1879), de Hippolytus Lutostansky, que afirmaba que los judíos querían repartirse Rusia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los materiales directos de los Protocolos son dos obras anteriores. La primera es la sátira política de Maurice Joly «Diálogo en el infierno entre Maquiavelo y Montesquieu» (1864), un ataque velado a las ambiciones de Napoleón III: unos 160 pasajes de los Protocolos proceden de ella y sus protocolos 1 a 19 siguen de cerca el orden de los diálogos 1 a 17. Joly, republicano que después sirvió en la Comuna de París, fue condenado a 15 meses de prisión por publicarla y se suicidó en 1878.\n\nLa segunda es el capítulo «El cementerio judío de Praga» de la novela «Biarritz» (1868), de Hermann Goedsche, escrita bajo el seudónimo de Sir John Retcliffe. Goedsche imagina una reunión nocturna clandestina de supuestos rabinos que planean una conspiración diabólica; en 1872 el capítulo se tradujo al ruso como folleto y se presentó como si no fuera ficción."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se fabricó",
-     "nivel": "hecho",
-     "texto": "No pudo escribirse antes de 1901, porque alude a los asesinatos de Humberto I (1900) y McKinley (1901); la edición de Serguéi Nilus lleva las fechas 1902-1903. Cesare De Michelis sostiene que nació meses después de un congreso sionista ruso de 1902 como parodia para círculos antisemitas y luego se publicó como auténtico. En 1921 The Times mostró que plagiaba el Diálogo en el infierno de Maurice Joly, una sátira contra Napoleón III."
+     "titulo": "Qué es y cómo se fabricó",
+     "cuando": "1901–1906",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Protocolos de los Sabios de Sion son un libelo panfletario antisemita y una falsificación. Se presentan como las actas de unas supuestas reuniones de los «sabios de Sion», que detallarían un plan de dominación mundial mediante el control de la masonería y de los movimientos comunistas en todas las naciones. Constan de 24 protocolos. La conspiración y sus supuestos líderes nunca existieron: el texto es una obra de ficción escrita intencionadamente para culpar a los judíos de toda clase de males, y su objeto era justificar ideológicamente los pogromos que sufrían en la Rusia zarista."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La evidencia textual muestra que no pudo escribirse antes de 1901: alude como planeados de antemano a los asesinatos de Humberto I de Italia (1900) y del presidente estadounidense William McKinley (1901). La edición de Serguéi Nilus lleva en el título las fechas «1902–1903», cuando probablemente se redactó en Rusia. Cesare G. De Michelis sostiene que se fabricó en los meses posteriores al congreso sionista ruso de septiembre de 1902 y que era originalmente una parodia del idealismo judío destinada a circular entre círculos antisemitas, hasta que se decidió publicarla como si fuera auténtica. Las contradicciones de los testimonios muestran que los implicados —entre ellos el primer editor, Pavel Krushevan— ocultaron deliberadamente los orígenes y mintieron sobre ellos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La primera mención conocida es de 1902, en un artículo de Mijaíl Ménshikov en el diario conservador de San Petersburgo «Novoye Vremya»; Ménshikov se mostró muy escéptico sobre su autenticidad. En 1903 se publicó por entregas en «Znamya», diario de las Centurias Negras propiedad de Pavel Krushevan, que cuatro meses antes había iniciado el pogromo de Kishinev. En 1905 apareció como capítulo final (el XII) de la segunda edición de «Lo grande en lo pequeño y el Anticristo», de Nilus, quien dijo que era obra del Primer Congreso Sionista de Basilea (1897); cuando se le señaló que ese congreso había sido público y con muchos no judíos, cambió su versión y lo atribuyó a reuniones de 1902–1903, contradiciendo su propia afirmación de haber recibido una copia en 1901. En 1906 lo editó como folleto Georgy Butmi de Katzman. Las primeras impresiones en ruso sirvieron para culpar a los judíos de la derrota frente a Japón y de la revolución de 1905."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1905 una investigación secreta ordenada por Piotr Stolypin, presidente del Consejo de Ministros, concluyó que los Protocolos habían aparecido por primera vez en París, en círculos antisemitas, hacia 1897–1898. Al conocer el resultado, Nicolás II dijo que los ejemplares «deberían ser confiscados, una buena causa no puede defenderse por medios sucios». A pesar de la orden, las copias proliferaron; el zar llegó a leer los Protocolos a su familia durante su cautiverio y se encontró un ejemplar entre sus efectos personales tras su ejecución.\n\nEn 2020 la historiadora rusa Ljubov Vladimirovna Ulianova-Bibikova halló en los fondos de manuscritos de la Biblioteca Central de Moscú una versión mecanografiada de los Protocolos con correcciones y añadidos manuscritos que coinciden con la edición de Butmi de 1906; la letra se parece a otros manuscritos de Butmi. Esa copia confirma que el texto se escribió al menos en parte en Rusia y no solo se tradujo en Francia, y De Michelis señaló la importancia del hallazgo."
+      }
+     ]
     },
     {
-     "titulo": "Efectos",
-     "nivel": "hecho",
-     "texto": "Es la publicación antisemita más difundida de la época contemporánea. Hitler la usaba como ilustración de supuestos designios judíos y sigue circulando en redes extremistas e internet."
+     "titulo": "De la Revolución rusa a The Times",
+     "cuando": "1917–1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hasta 1917 los Protocolos tuvieron escasa influencia. La Revolución rusa los convirtió en arma política: los rusos del Movimiento Blanco que huyeron a Occidente los usaron contra los bolcheviques, presentados como abrumadoramente judíos que ejecutaban el «plan» del texto. El objetivo era desacreditar la Revolución de Octubre, impedir que Occidente reconociera la Unión Soviética y provocar la caída de Lenin. En algo más de quince años se vendieron millones de ejemplares en más de veinte idiomas.\n\nEn enero de 1920 se publicó en Gran Bretaña la primera traducción al inglés. En Estados Unidos el texto circuló mecanografiado desde 1918 por círculos diplomáticos y militares, y el 27 y 28 de octubre de 1919 el «Philadelphia Public Ledger» publicó extractos como la «Biblia roja», suprimiendo las referencias a la supuesta autoría judía y presentándolo como un manifiesto bolchevique."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1920–1921 Lucien Wolf, periodista inglés judío, rastreó los conceptos de los Protocolos hasta las obras de Goedsche y Jacques Crétineau-Joly y publicó sus conclusiones en Londres en agosto de 1921. Ese mismo año el corresponsal de «The Times» en Constantinopla, Philip Graves, descubrió que el texto plagiaba a Maurice Joly y lo expuso en una serie de artículos. El primero se tituló «Una falsificación literaria»: los editores del diario escribieron que Graves presentaba por primera vez «pruebas concluyentes» de que el documento era en lo esencial un «plagio torpe». El mismo año Herman Bernstein publicó en Estados Unidos un libro que documentaba la estafa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según el escritor Peter Grose, Allen Dulles, entonces en la embajada de Estados Unidos en Estambul y más tarde primer director civil de la CIA, descubrió la fuente de la documentación y se la proporcionó a «The Times». El historiador Colin Holmes identificó al emigrado ruso que la facilitó como Mijaíl Raslovlev, que se calificaba a sí mismo de antisemita y dijo haber dado la información a Graves para no «dar un arma de ningún tipo a los judíos». Dulles intentó sin éxito que el Departamento de Estado denunciara públicamente la falsificación. A pesar del amplio desmentido, los antisemitas siguieron considerando los Protocolos como una prueba importante."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que Europa estaba corrompida por un veneno que atribuye sobre todo a esta falsificación y a la revista jesuita Civiltà Cattolica."
+     "titulo": "Alemania, Ford y la expansión mundial",
+     "cuando": "1920–1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Alemania, con el seudónimo de Gottfried zur Beek, apareció en enero de 1920 como parte de un tratado antisemita más amplio; después de que «The Times» lo comentara respetuosamente en mayo de 1920 se convirtió en un éxito de ventas. En Alemania se reeditaron en cinco ocasiones en pocos meses y antes de 1933 había más de 33 ediciones alemanas, difundidas por la prensa völkisch.\n\nEn El Cairo apareció en 1927–1928, en forma de libro, una traducción hecha por un cristiano árabe."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Estados Unidos, el industrial Henry Ford publicó durante casi dos años, desde 1920, una serie de artículos antisemitas en su periódico «The Dearborn Independent» que citaban profusamente los Protocolos; se cree que el redactor era el editor William J. Cameron. En 1922 la tirada llegó a 270 000 ejemplares pagados. Ford reunió después los artículos en el libro «El judío internacional: el problema más importante del mundo». En 1927, ante la presión legal y económica, se retractó y se disculpó —aunque negó su responsabilidad personal— y cerró el periódico."
+      }
+     ]
+    },
+    {
+     "titulo": "Los nazis, el exterminio y el juicio de Berna",
+     "cuando": "1921–1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hitler conoció los Protocolos al menos desde mediados de agosto de 1921, cuando los mencionó en discursos en Múnich y Rosenheim. Fueron difundidos por la prensa völkisch y dieron apoyo adicional a la «teoría de la puñalada por la espalda». Entre las pocas fuentes que Hitler reconoció haber usado en «Mi lucha» estaban los Protocolos: escribió que, aunque fueran una falsificación, revelaban con certeza aterradora la naturaleza y los fines últimos del pueblo judío. Dejó casi por completo de citarlos en público desde mediados de los años veinte, aunque en 1943 dijo a Goebbels que los creía «rigurosamente auténticos».\n\nEn 1923 Alfred Rosenberg publicó «Los Protocolos de los Sabios de Sion y la política mundial judía». En el apogeo de la Segunda Guerra Mundial, Joseph Goebbels proclamó: «Los protocolos de los sionistas son tan actuales hoy como lo fueron el día en que fueron publicados por primera vez». El texto se convirtió en lectura obligatoria para los estudiantes y las Juventudes Hitlerianas y se imprimieron cientos de miles de ejemplares. Formó parte de la propaganda nazi que justificó la persecución de los judíos; Norman Cohn dijo que sirvió a los nazis como «autorización del genocidio»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Europa estaba corrompida por un «veneno» que atribuye sobre todo a esta falsificación antisemita y a la revista jesuita Civiltà Cattolica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La venta de una edición de los Protocolos por el Frente Nacional en una reunión política en el Casino de Berna el 13 de junio de 1933 dio lugar al juicio de Berna, que empezó el 29 de octubre de 1934. Los demandantes eran la Asociación Judía Suiza y la Comunidad Judía de Berna; por la defensa trabajaba el propagandista antisemita Ulrich Fleischhauer. El 19 de mayo de 1935 dos acusados fueron declarados culpables de infringir una ley bernesa que prohibía difundir textos «inmorales, obscenos o brutalizantes», y el tribunal declaró que los Protocolos eran falsificaciones, plagios y literatura obscena. En apelación, el Tribunal Superior Cantonal absolvió a los acusados el 1 de noviembre de 1937 al considerar que, aunque falsos, eran «publicaciones políticas» y no las «publicaciones inmorales» que castigaba la ley; el juez presidente no dudó de la falsificación y lamentó que la ley no protegiera a los judíos. La versión presentada en el juicio, según la cual agentes de la Ojrana los habían escrito en francés, fue cuestionada por historiadores posteriores."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de 1945: el libelo sigue circulando",
+     "cuando": "1945–años 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después de la Segunda Guerra Mundial, los Protocolos siguieron circulando y fueron respaldados como auténticos por varios regímenes y dirigentes de países musulmanes, entre ellos los presidentes egipcios Gamal Abdel Nasser y Anwar Sadat, el presidente iraquí Abdul Salam Arif, el rey Faisal de Arabia Saudita y el coronel Muamar el Gadafi de Libia. En 1951 se publicó en El Cairo la primera traducción hecha por un musulmán árabe. La carta de Hamás de 1988 afirmaba que los Protocolos encarnaban el plan de los sionistas; la referencia se eliminó en su nuevo pacto de 2017. En 2001–2002 la televisión egipcia emitió una miniserie en 30 capítulos basada en ellos, condenada por Estados Unidos. En el siglo XXI el gran muftí de Jerusalén, el jeque Ekrima Sa'id Sabri, y el Ministerio de Educación de Arabia Saudita respaldaron su autenticidad, mientras el antiguo gran muftí de Egipto Ali Gomaa lo calificó de falsificación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El texto sigue disponible en imprenta, en internet y en redes sociales, y se han creado versiones modernas que responsabilizan falsamente a los judíos de la pandemia de COVID-19, de guerras y de atentados terroristas, o que incorporan elementos de negacionismo y distorsión del Holocausto. El tribunal del distrito Leninski de Orenburgo lo declaró publicación extremista el 26 de julio de 2010 y en noviembre de 2012 se añadió a la lista federal rusa de materiales extremistas. En 2012 el diputado griego Ilias Kasidiaris, de Amanecer Dorado, lo leyó en voz alta en el Parlamento."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La falsedad del texto está probada. En lo leído no se trata de Civiltà Cattolica.\n\nPendiente: revisar qué publicó la revista sobre los judíos en esos años."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No está resuelto quién redactó materialmente el texto, aunque su falsedad y el plagio principal están documentados. En 1921 la princesa Catherine Radziwill aseguró en una conferencia privada en Nueva York que lo habían compuesto entre 1904 y 1905 los periodistas rusos Matvei Golovinski y Manasevich-Manuilov a las órdenes de Piotr Rachkovsky, jefe del servicio secreto ruso en París. Konrad Heiden identificó a Golovinski en 1944, y el historiador ruso Mijaíl Lepekhine defendió esa atribución en 1999. Cesare G. De Michelis, Michael Hagemeister y Richard Levy la consideran históricamente no verificable y en gran parte desmentida; Charles Ruud y Sergei Stepanov no hallaron pruebas sustanciales de la intervención de la Ojrana."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco hay acuerdo sobre el lugar y el momento exactos de la redacción: la investigación de Stolypin de 1905 la situaba en París hacia 1897–1898, frente a la hipótesis más extendida hoy, que la lleva a la Rusia de 1902–1903. El hallazgo en 2020 de una copia mecanografiada en Moscú confirma que se escribió al menos en parte en Rusia, pero no cierra por sí solo la cuestión de la fecha ni de quién la redactó."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy no muestran que Civiltà Cattolica publicara, citara o inspirara los Protocolos: la revista tuvo su propia campaña antisemita, pero el vínculo directo entre ambas publicaciones no está documentado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El peso real de los Protocolos en el pensamiento de Hitler está discutido. La Wikipedia en inglés recoge la afirmación de la historiadora Nora Levin de que Hitler los usó como manual en su guerra de exterminio de los judíos; Richard S. Levy critica esa idea por basarse sobre todo en testimonios dudosos y carecer de pruebas sólidas, y Randall Bytwerk señala que la mayoría de los dirigentes nazis no creían que fueran auténticos aunque los utilizaran por su «verdad interior» como propaganda."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -103922,7 +104350,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Teoría de la relatividad especial",
       "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_de_la_relatividad_especial",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Special relativity",
+      "url": "https://en.wikipedia.org/wiki/Special_relativity",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -103946,6 +104379,73 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "El éter, Michelson y Morley, y las transformaciones de Lorentz",
+     "cuando": "1864 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales del siglo XIX la mecánica de Newton, basada en la relatividad de Galileo, parecía describir por igual a todos los observadores. Las ecuaciones del electromagnetismo de Maxwell, presentadas en 1864, no cumplían esas transformaciones y predecían una velocidad de la luz en el vacío constante. Para conciliarlo se postuló un éter, un medio fijo en el que la luz se propagaría."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El experimento de Michelson y Morley, en 1887, no detectó el efecto esperado del movimiento de la Tierra a través del éter y se interpretó como confirmación de que la velocidad de la luz no cambiaba. Hendrik Lorentz y, antes, Woldemar Voigt habían comprobado la incompatibilidad entre Maxwell y Galileo; Lorentz encontró unas transformaciones que dejaban invariantes las ecuaciones de Maxwell. Henri Poincaré, Joseph Larmor y otros aportaron piezas, y la formulación actual de las transformaciones de Lorentz se atribuye a Poincaré en 1905."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según una lectura, Einstein habría arrancado del resultado nulo que obtuvieron Michelson y Morley al buscar el éter y de la constancia de la velocidad de la luz, y con esas premisas habría construido una relatividad especial que ya no necesita medio alguno para la propagación luminosa en el vacío."
+      }
+     ]
+    },
+    {
+     "titulo": "1905: Einstein y los dos postulados",
+     "cuando": "1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 26 de septiembre de 1905 Albert Einstein publicó «Zur Elektrodynamik bewegter Körper» («Sobre la electrodinámica de los cuerpos en movimiento»), el artículo que presentó la teoría. Einstein era un físico poco conocido hasta entonces y había sido influido, entre otros, por Ernst Mach. La teoría se apoya en dos postulados: las leyes de la física son las mismas en todos los sistemas de referencia inerciales (el principio de relatividad, ya formulado por Galileo) y la velocidad de la luz en el vacío es la misma para todos los observadores, con independencia del movimiento de la fuente y del observador. De ahí dedujo las transformaciones de Lorentz y reescribió el momento y la energía cinética."
+      }
+     ]
+    },
+    {
+     "titulo": "Consecuencias: tiempo relativo, espacio contraído y masa-energía",
+     "cuando": "1905 – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría se llama «especial» porque no incluye la gravedad: vale cuando la curvatura del espacio-tiempo producida por ella es despreciable; Einstein incorporó la gravedad en la relatividad general en 1915. De los postulados se siguen la relatividad de la simultaneidad, la dilatación del tiempo, la contracción de la longitud, una nueva composición de velocidades, la equivalencia entre masa y energía (E = mc²) y un límite universal: ninguna partícula con masa puede alcanzar la velocidad de la luz. El espacio y el tiempo absolutos de Newton dejan paso a un espacio-tiempo relativo al observador."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hermann Minkowski dio a la teoría su forma geométrica de espacio-tiempo en 1907. La masa y la energía resultan equivalentes: en 1905 Einstein publicó también «¿Depende la inercia de un cuerpo de su contenido de energía?», y la fórmula E = mc² se convirtió en la expresión más conocida de esa relación. A velocidades pequeñas comparadas con la de la luz, las fórmulas relativistas se reducen a las de Newton."
+      }
+     ]
+    },
+    {
+     "titulo": "Recepción, pruebas y legado",
+     "cuando": "1907 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría se ha comprobado con gran precisión en experimentos con partículas a velocidades cercanas a la de la luz y en pruebas como las de Ives–Stilwell o Kennedy–Thorndike; el artículo inglés la considera la descripción más exacta del movimiento cuando la gravedad y los efectos cuánticos son despreciables. En 1912 Wilhelm Wien propuso a Lorentz y a Einstein para el premio Nobel por la relatividad, pero Einstein no lo recibió por esta teoría: el premio de 1921 fue por su trabajo sobre el efecto fotoeléctrico."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La relatividad especial se combinó con la mecánica cuántica para dar la mecánica cuántica relativista y la electrodinámica cuántica; en 1928 Paul Dirac formuló su ecuación, que predecía la antipartícula del electrón. La teoría sigue siendo parte de las teorías físicas modernas, y unificar la relatividad general con la mecánica cuántica es uno de los problemas abiertos de la física."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El peso del experimento de Michelson y Morley en el camino de Einstein no está cerrado. El artículo inglés habla de pruebas contradictorias sobre hasta qué punto influyó; los historiadores concluyen que al menos conocía el experimento desde 1899, aunque él sostuvo en sus últimos años que no desempeñó ningún papel en su desarrollo. El resultado nulo ayudó a que la constancia de la velocidad de la luz se aceptara pronto, pero no demuestra por sí solo cuál fue el origen de la teoría. Queda abierta además la discusión sobre si hace falta postular c como principio independiente: hay tratamientos que parten solo de la relatividad y de la isotropía del espacio, y obtienen una velocidad límite que los experimentos identifican con la de la luz."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -109297,12 +109797,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Rudolf Steiner and the Theosophical Society",
       "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner_and_the_Theosophical_Society",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Anthroposophical Society",
       "url": "https://en.wikipedia.org/wiki/Anthroposophical_Society",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopedia.com: Steiner, Rudolf",
@@ -109329,34 +109829,91 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Entrada",
-     "nivel": "hecho",
-     "texto": "Un artículo de Steiner sobre un cuento de Goethe, en 1899, hizo que los teósofos lo invitaran; desde 1902 dirigió la sección alemana. Desde el principio puso en el centro a Cristo, que en la teosofía era un maestro entre otros."
+     "titulo": "Los primeros pasos: Goethe y la invitación de los teósofos",
+     "cuando": "1899 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1899 Rudolf Steiner publicó en la «Magazin für Literatur» un artículo titulado «Goethe's Secret Revelation» sobre el sentido esotérico del cuento de Goethe «La serpiente verde y el lirio bello». El artículo le valió una invitación del conde y la condesa Brockdorff para hablar a un grupo de teósofos sobre Friedrich Nietzsche, a la que siguió una segunda; esta última sería, según Steiner, su primera conferencia plenamente «esotérica», de nuevo sobre el cuento de Goethe.\n\nSteiner siguió hablando con regularidad ante los miembros de la Sociedad Teosófica y en 1902 pasó a dirigir su recién constituida sección alemana. El artículo sobre la Sociedad Antroposófica lo sitúa ese año como secretario general de la rama alemana de la Sociedad Teosófica y fija en agosto de 1900 la primera conferencia ante un público que incluía a teósofos alemanes, bajo los auspicios del conde y la condesa Brockdorff. La sección creció rápidamente mientras Steiner daba conferencias por buena parte de Europa sobre su «ciencia espiritual». En esa labor conoció a Marie von Sievers, propietaria de la sede teosófica de Berlín, que llegaría a ser su pareja espiritual y segunda esposa; desde finales de 1903 ambos eran el centro inseparable de la teosofía berlinesa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Steiner entró en la Sociedad Teosófica en 1904 —aunque antes había dicho hacia 1902— y que permaneció en ella unos once años; veía en la teosofía una base para ampliar su pensamiento sobre el cuerpo, el alma y el espíritu, la reencarnación y el karma."
+      }
+     ]
     },
     {
-     "titulo": "Roces",
-     "nivel": "hecho",
-     "texto": "En el congreso de Múnich de 1907 se vieron sus diferencias con Annie Besant: Steiner quería una vía occidental propia."
+     "titulo": "Una vía occidental propia: Escuela Esotérica y Múnich",
+     "cuando": "1903 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Steiner hizo de la figura de Jesucristo el centro de su doctrina desde el principio; en la teosofía, Cristo era solo uno de los muchos maestros ascendidos. En 1904 Annie Besant lo nombró jefe de una Escuela Esotérica para Alemania y Austria. Steiner dejó claro que allí se enseñaría una vía espiritual occidental, armoniosa con otras vías teosóficas pero distinta en su enfoque.\n\nLas diferencias con Besant se agudizaron en el congreso teosófico de Múnich de 1907, organizado por Steiner, centrado en la expresión artística y muy alejado de la tradición de Blavatsky; incluyó una representación artística con la traducción de Marie von Sievers de un drama eleusino de Schuré. Buena parte de los antiguos miembros de Inglaterra, Francia y sobre todo Países Bajos se disgustó con las novedades. Ese mismo año, de común acuerdo, el círculo esotérico que Steiner había fundado como derivación de la Sección Esotérica de la Sociedad Teosófica se convirtió en una institución completamente independiente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1909 sus ciclos de conferencias insistieron en la investigación sobre el cristianismo, hacia el que Blavatsky había sido notablemente hostil. Las tensiones entre la sociedad central, con sede en Adyar (India), y la sección alemana fueron en aumento. La fama de Steiner como conferenciante se extendió a Suiza, Países Bajos, Noruega, Austria y otros países; Besant intentó restringirlo a Alemania, lo que contravenía tanto los estatutos de la Sociedad Teosófica como una declaración suya anterior que había saludado esa actividad. Por 1907 Steiner había pasado de la terminología teosófica a su propio vocabulario; el artículo sobre la Sociedad Antroposófica sitúa en el congreso internacional de Múnich de mayo de 1907 la creciente evidencia de su enfoque propio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien explica el choque porque la Sociedad Teosófica daba más peso al pensamiento oriental que al occidental, mientras Steiner reivindicaba a Jesucristo como iniciado y eje del momento."
+      }
+     ]
     },
     {
-     "titulo": "Ruptura",
-     "nivel": "hecho",
-     "texto": "Leadbeater y Besant presentaron al joven Krishnamurti como instructor del mundo y encarnación de Maitreya. Steiner lo rechazó y vetó en su sección a los miembros de la Orden de la Estrella de Oriente, lo que contravenía los estatutos; fundó la Sociedad Antroposófica a finales de 1912 y Besant retiró la carta a la sección alemana. La mayoría de los teósofos de habla alemana lo siguió. Krishnamurti repudió ese papel en 1929."
+     "titulo": "El caso Krishnamurti y la Orden de la Estrella de Oriente",
+     "cuando": "1911 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las tensiones estallaron a propósito de Jiddu Krishnamurti, un niño indio al que C. W. Leadbeater, seguido por Annie Besant, atribuyó la condición de nuevo Instructor del Mundo y encarnación del Señor Maitreya. El artículo sobre la Sociedad Antroposófica cuenta que la dirección de la Sociedad Teosófica declaró haber encontrado al Cristo reencarnado en Krishnamurti y que sus seguidores fundaron en 1911 la Orden de la Estrella de Oriente.\n\nSteiner rechazó rápidamente esa atribución mesiánica. Sostenía que la encarnación terrestre de Cristo en Jesús fue un acontecimiento único: aunque el ser humano reencarna repetidamente, el ser espiritual Cristo solo se encarnó una vez en un cuerpo físico, y reaparecería en lo «etérico», el ámbito que vive entre las personas y en la vida comunitaria, no como individuo físico. En 1912 declaró que ningún miembro de la nueva Orden podía seguir perteneciendo a la sección alemana de la Sociedad Teosófica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En su propio relato, Steiner explicó que tras 1906 los acontecimientos de la sociedad le recordaban un brote de espiritismo, que alcanzó su colmo con la afirmación de que Cristo reaparecería en la vida terrestre en un niño hindú; la Sociedad Teosófica creó una sociedad especial, la Estrella de Oriente, para propagar esa «absurdidad», y ello hacía imposible que él y sus amigos aceptaran a sus miembros como querían. También le empujaron a la escisión otros elementos doctrinales, como el uso teosófico de una base atomista y por tanto materialista del conocimiento espiritual: reprochaba que se explicaran los fenómenos espirituales con leyes y sustancias físicas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ata la ruptura al momento en que la Sociedad Teosófica presentó a Krishnamurti casi como un nuevo Mesías: él mismo lo rechazó después y Steiner se marchó para iniciar su etapa final."
+      }
+     ]
     },
     {
-     "titulo": "La guerra de acusaciones",
-     "nivel": "hecho",
-     "texto": "Steiner acusó a la presidenta de arbitrariedad; los antropósofos se ofendieron cuando Besant afirmó falsamente que a Steiner lo habían educado los jesuitas."
+     "titulo": "La ruptura: nueva sociedad y expulsión",
+     "cuando": "1912 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales de 1912, entre agosto y diciembre según el artículo sobre Steiner y la Sociedad Teosófica, la abrumadora mayoría de los teósofos de habla alemana siguió a Steiner en una nueva Sociedad Antroposófica; el artículo sobre la Sociedad Antroposófica data su fundación el 28 de diciembre de 1912 en Colonia, con unos 3000 miembros, aunque en otro pasaje del mismo artículo dice que se fundó en febrero de 1913. En la fundación, Steiner actuó como asesor y conferenciante; el primer consejo ejecutivo lo formaron Marie von Sivers, Michael Bauer y Carl Unger. La primera reunión general se celebró en Berlín en enero de 1913.\n\nEn un telegrama a la Sociedad Teosófica justificaron el paso por su convencimiento de que la presidenta, Besant, había violado continua y sistemáticamente el principio supremo «No hay religión más alta que la verdad» y había abusado de su poder presidencial de modo arbitrario, impidiendo el trabajo positivo. La exclusión de los miembros de la Estrella de Oriente que hizo Steiner contravino directamente los estatutos de la Sociedad Teosófica y dio pie a que se revocara la carta de la sección alemana. El 7 de marzo de 1913 la Sociedad Teosófica lo expulsó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los antroposofos se ofendieron cuando Besant afirmó falsamente que a Steiner lo habían educado los jesuitas. La mayoría de las logias alemanas cambió de bando: de las 69 logias que tenía la sección alemana en 1913, 55 (unos 2500 miembros) se fueron con Steiner a la nueva sociedad; el Consejo General de la Sociedad Teosófica concedió una nueva carta a las 14 logias que se quedaron, de nuevo bajo la dirección de Wilhelm Hübbe-Schleiden. La nueva sociedad era sobre todo de habla alemana, con fundadores de otros países europeos, en particular los Países Bajos. La antroposofía anglófona quedó reducida a un pequeño club anónimo hasta después de la Primera Guerra Mundial.\n\nTiempo después, cuando Krishnamurti repudió en 1929 la condición de Instructor del Mundo, se abrió una crisis en la Sociedad Teosófica. El artículo recuerda que era un principio básico de la sociedad admitir a seguidores de todas las religiones."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Artur Sala sitúa su entrada en 1904 (o 1902), explica el choque por el peso del pensamiento oriental frente a Jesucristo y ata la ruptura al caso Krishnamurti."
+     "titulo": "Qué vino después: el legado teosófico y la Sociedad General",
+     "cuando": "1913 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Sociedad Antroposófica se refundó formalmente en diciembre de 1923 en Dornach (Suiza), tras un cisma entre miembros jóvenes y veteranos, y pasó a llamarse Sociedad Antroposófica General, con sociedades nacionales afiliadas; en la llamada Conferencia de Navidad Steiner propuso la Meditación de la Piedra Fundamental como piedra angular espiritual y estableció la Escuela de Ciencias Espirituales. Su sede es el Goetheanum de Dornach. En 1935 el régimen nacionalsocialista prohibió la sociedad en Alemania por sus «estrechas relaciones con francmasones, judíos y pacifistas extranjeros», en una orden de Reinhard Heydrich; fueron despedidos los profesores judíos de las escuelas Waldorf."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Steiner mantuvo un interés muy vivo por la Sociedad Teosófica y siguió comprando publicaciones suyas; de los centenares de libros en inglés de su biblioteca, la mitad eran teosóficos. Sus esquemas cosmológicos y su descripción del ser humano en varios aspectos físicos y espirituales se basaban en el esquema de Blavatsky, deuda que reconoció, aunque en «Teosofía» y «Bosquejo de la ciencia oculta» se apartó de las presentaciones teosóficas en estilo y fondo. Después diría que nunca se había considerado parte del movimiento teosófico; ante los hechos vividos afirmó que, aparte de lo aleccionador y doloroso, los experimentaba como «una gran liberación de la estrechez opresiva que ha caracterizado la vida de la Sociedad Teosófica durante años»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El relato del autor coincide en lo esencial. Según la misma fuente, Steiner dijo después que nunca se consideró parte del movimiento teosófico, y se discute su afiliación formal."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda sin resolver la afiliación formal de Steiner. El artículo sobre su relación con la Sociedad Teosófica dice que en 1899 se unió a la sección teosófica alemana y que años más tarde pasó a dirigirla; el artículo sobre la Sociedad Antroposófica lo hace secretario general de la rama alemana en 1902 y sitúa en agosto de 1900 su primera conferencia ante teósofos alemanes. El propio Steiner afirmó después que nunca se había considerado parte del movimiento teosófico. Las fuentes consultadas tampoco coinciden en la fecha de fundación de la Sociedad Antroposófica: el artículo que la trata da el 28 de diciembre de 1912 en un pasaje y febrero de 1913 en otro, y el artículo sobre Steiner la sitúa a finales de 1912."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -121759,12 +122316,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: H. G. Wells",
       "url": "https://es.wikipedia.org/wiki/H._G._Wells",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: A Modern Utopia",
       "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121779,24 +122336,81 @@ window.CRONO = {
    "naturaleza": "ideales-sociales",
    "detalle": [
     {
-     "titulo": "La obra",
-     "nivel": "hecho",
-     "texto": "A Modern Utopia (1905) es una novela ensayo de H. G. Wells, de estructura narrativa compleja. Es conocida por la idea de que una orden nobiliaria voluntaria, los samuráis, podría gobernar un Estado mundial «cinético y no estático» y resolver cómo combinar progreso y estabilidad política."
+     "titulo": "Wells, el escritor que imaginó el Estado mundial",
+     "cuando": "1866 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Herbert George Wells nació en Bromley (Inglaterra) el 21 de septiembre de 1866, según la biografía del artículo español, que en su introducción da 1867, y murió en Londres el 13 de agosto de 1946. Fue escritor, novelista, periodista, sociólogo e historiador, conocido sobre todo por sus novelas de ciencia ficción y por su crítica social. Estudió biología en el Royal College of Science de Londres, tuvo entre otros profesores a Thomas Henry Huxley y fue durante un tiempo miembro de la Sociedad Fabiana. Entre sus obras anteriores figuran La máquina del tiempo (1895), La isla del doctor Moreau (1896), El hombre invisible (1897) y La guerra de los mundos (1898); también anticipó aviones, tanques, armas nucleares y viajes espaciales."
+      }
+     ]
     },
     {
-     "titulo": "El autor",
-     "nivel": "hecho",
-     "texto": "Wells (1866-1946) fue escritor y crítico social, de visión progresista a escala global, pionero de la ciencia ficción y breve miembro de la Sociedad Fabiana. Anticipó en sus obras aviones, tanques, armas nucleares y viajes espaciales."
+     "titulo": "La novela de 1905: un relato híbrido",
+     "cuando": "1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A Modern Utopia (Una utopía moderna), publicada en 1905, es una novela de Wells de estructura narrativa compleja, en parte relato y en parte ensayo. Está narrada por un personaje apenas descrito, el «Dueño de la Voz», acompañado por «el botánico»; entre la ficción se intercalan digresiones filosóficas y comparaciones con utopías anteriores. Wells dijo que debía a Platón la forma dialogada y que, como la Utopía de Tomás Moro, procedía de la República. La premisa es un planeta igual que la Tierra, con la misma geografía y biología y con dobles de las mismas personas, aunque con costumbres, ideas y tecnología distintas. Los protagonistas llegan a él en los Alpes suizos y, en Londres, el doble del narrador resulta ser miembro de los samuráis, una orden nobiliaria voluntaria que constituye el verdadero cuerpo del Estado. La obra se inspiró en parte en un viaje a los Alpes que Wells hizo con su amigo Graham Wallas, miembro prominente de la Sociedad Fabiana."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra describe en ella un Estado mundial con samuráis, humanidad vegana y sin razas, trabajo físico casi obsoleto y moneda de energía."
+     "titulo": "Economía y gobierno: samuráis, energía y máquinas",
+     "cuando": "1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En esa utopía el mundo entero comparte lengua, moneda, costumbres y leyes, y hay libertad general de movimiento. La propiedad personal está permitida, pero las fuentes naturales de energía y los productos naturales pertenecen a las autoridades locales y el Estado mundial es «el único terrateniente de la tierra». La moneda se basa en unidades de energía, de modo que el empleo se desplaza a donde la energía es barata. La humanidad está casi por completo liberada del trabajo físico: «no parece haber límite a la invasión de la vida por la máquina»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La orden de los samuráis sigue una regla ascética: prohíbe el alcohol y las drogas y exige una semana anual de retiro solitario en la naturaleza. La teoría social de la utopía distingue cuatro clases de mentalidad: la poiética (creativa o inventiva), la cinética (capaz pero no inventiva), la obtusa y la baja. En la novela las mujeres deben ser tan libres como los hombres y la maternidad está subvencionada por el Estado; solo pueden casarse quienes se mantienen por sí mismos, las mujeres a los 21 años y los hombres a los 26 o 27, y los matrimonios sin hijos caducan a los tres o cinco años. No se reconoce la existencia de la homosexualidad."
+      }
+     ]
+    },
+    {
+     "titulo": "Los límites del paraíso: carne, razas y exilio",
+     "cuando": "1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La utopía ha suprimido la carne: el narrador oye que ya no queda carne en el mundo, aunque sus habitantes siguen consumiendo pescado y no se da una explicación racional de la contradicción. También han desaparecido de las ciudades los perros y los gatos, y los caballos, por una campaña mundial contra las enfermedades infecciosas. El capítulo 10, «Race in Utopia», condena el discurso racialista de la época como tosco, ignorante y extravagante, y afirma que Wells se inclina a descartar los juicios adversos y las supuestas diferencias insalvables entre razas; no dice que las razas hayan desaparecido. Los inadaptados son desterrados periódicamente a islas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Quienes no encajan en la sociedad son enviados a islas de exilio, donde pueden conservar instituciones y costumbres ya obsoletas en el resto del mundo."
+      }
+     ]
+    },
+    {
+     "titulo": "Una lectura que la resume",
+     "cuando": "1905",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume la novela como un Estado mundial gobernado por samuráis, con una humanidad vegana y sin razas, un mundo donde el trabajo físico casi ha desaparecido y la moneda es la energía."
+      }
+     ]
+    },
+    {
+     "titulo": "Recepción e influencia",
+     "cuando": "1907 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La novela fue leída por estudiantes universitarios y en abril de 1907 Wells conoció en el New Reform Club a miembros de una de las varias sociedades de samuráis que se formaron en su honor. En el servicio en memoria de Wells de 1946, William Beveridge leyó pasajes del libro y lo llamó la obra que más lo había influido. Hubo también críticas: Joseph Conrad le reprochó que no tenía bastante en cuenta la imbecilidad humana; E. M. Forster satirizó su conformismo en «The Machine Stops»; Marie-Louise Berneri le atribuyó demasiada legislación y una idea muy estrecha de la libertad. El biógrafo Michael Sherborne lo criticó por describir un Estado de partido único antidemocrático."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El Estado mundial y los samuráis constan. En lo leído hoy no se han comprobado la dieta, las razas ni la moneda de energía.\n\nSe puede comprobar leyendo la propia obra."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El Estado mundial, los samuráis, la economía basada en unidades de energía y la práctica desaparición del trabajo físico constan en el artículo inglés. En cambio, no aparece que la humanidad sea vegana en sentido estricto: la novela dice que ya no se come carne pero que se sigue comiendo pescado, y tampoco afirma que las razas hayan desaparecido; tiene un capítulo sobre las razas que condena el discurso racialista. Si la lectura de una humanidad vegana y sin razas se sostiene en otros pasajes solo puede comprobarse leyendo la propia obra. Queda además la discrepancia sobre el nacimiento de Wells: la introducción del artículo español da 1867 y su biografía da 1866."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -122443,7 +123057,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Union of International Associations",
       "url": "https://en.wikipedia.org/wiki/Union_of_International_Associations",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Paul Otlet",
+      "url": "https://es.wikipedia.org/wiki/Paul_Otlet",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Henri La Fontaine",
+      "url": "https://es.wikipedia.org/wiki/Henri_La_Fontaine",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): International Federation for Information and Documentation",
+      "url": "https://en.wikipedia.org/wiki/International_Federation_for_Information_and_Documentation",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -122457,24 +123086,87 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Es un instituto de investigación y centro de documentación sin ánimo de lucro, con sede en Bruselas, que reúne información sobre organizaciones internacionales, tanto de gobiernos como no gubernamentales, sus reuniones y los problemas mundiales, y apoya a las asociaciones con formación y contactos. Tiene estatuto consultivo ante el ECOSOC y la UNESCO."
+     "titulo": "Dos belgas de la paz y del documento",
+     "cuando": "1854 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Henri-Marie La Fontaine nació en Bruselas el 22 de abril de 1854 y murió en la misma ciudad el 14 de mayo de 1943. Jurisconsulto, bibliógrafo y político, estudió Derecho en la Universidad Libre de Bruselas, fue profesor de derecho internacional y en 1895 entró en el Senado belga por el Partido Social-Demócrata; fue vicepresidente del Senado entre 1919 y 1932. En 1913 recibió el premio Nobel de la Paz por su labor a favor de las buenas relaciones entre Francia y Alemania y por su pacifismo desde 1882. Fue representante de Bélgica en la Asamblea de la Sociedad de Naciones (1920–1921), perteneció al Consejo Interparlamentario (1927–1932), fundó la revista «La Vida Internacional» y fue coautor, con Paul Otlet, de la Clasificación Decimal Universal."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Paul Marie Ghislain Otlet nació en Bruselas el 23 de agosto de 1868 y murió allí el 10 de diciembre de 1944. Abogado graduado en 1890, bibliógrafo y documentalista, es considerado el fundador de lo que hoy se entiende por ciencia de la documentación. Se interesó por la bibliografía a comienzos de los años noventa; creó con La Fontaine la Clasificación Decimal Universal y fue escritor, empresario y activista por la paz. Más tarde creó el Palais Mondial y el Mundaneum para guardar las colecciones de sus organismos."
+      }
+     ]
     },
     {
-     "titulo": "Cómo nació",
-     "nivel": "hecho",
-     "texto": "Henri La Fontaine, Nobel de la Paz de 1913, y Paul Otlet, uno de los padres de la ciencia de la documentación, crearon en 1895 el Instituto Internacional de Bibliografía, del que la unión se considera heredera, y en 1907 la Oficina Central de Asociaciones Internacionales, que en 1910 pasó a llamarse Unión de Asociaciones Internacionales. Empezaron inventariando las organizaciones con sede en Bélgica y, con el sociólogo Cyril van Overbergh, las ampliaron a otros países. Colaboraron con Alfred Fried en un anuario y luego sacaron el suyo. En 1923 publicó una recopilación de resoluciones de organismos internacionales, con prólogo de La Fontaine."
+     "titulo": "El Instituto Internacional de Bibliografía",
+     "cuando": "1895 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 12 de septiembre de 1895 se estableció en Bruselas el Instituto Internacional de Bibliografía (IIB), fundado por los dos abogados belgas Paul Otlet y Henri La Fontaine; se le conocía como el Instituto de Bruselas. Su sede pasó a La Haya después de 1934. En 1931 cambió su nombre por el de Instituto Internacional de Documentación; en 1937, por el de Federación Internacional de Documentación (FID, por sus siglas francesas). En 1988 adoptó el nombre de Federación Internacional de Información y Documentación y se disolvió en 2002. Su objetivo era promover el acceso universal a todo el conocimiento registrado mediante la creación de un sistema internacional de clasificación, y fue uno de los patrocinadores del primer Congreso Mundial de Documentación Universal, celebrado en París en 1937."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1895 Henri La Fontaine —a quien describe como «socialista y masón»— y Paul Otlet fundaron el Instituto Internacional de Bibliografía, del que harían descender después la Unión de Asociaciones Internacionales."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, en 1895 La Fontaine, «socialista y masón», y Otlet fundaron el Instituto Internacional de Bibliografía, luego Unión de Asociaciones Internacionales («la mesa redonda»); en 1920 La Fontaine fue relator de una comisión de la Sociedad de Naciones y hoy la unión acoge los 17 objetivos de la Agenda 2030: «solo han cambiado de nombre»."
+     "titulo": "La Oficina Central y el nacimiento de la Unión",
+     "cuando": "1907 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1907 La Fontaine y Otlet crearon la Oficina Central de Asociaciones Internacionales. La Wikipedia en inglés fecha ahí la fundación de la Unión, con ese nombre de Oficina Central; la voz sobre Otlet dice que en 1910 fue rebautizada como «Unión de Asociaciones Universales», mientras que la Wikipedia inglesa y la ficha oficial hablan de Unión de Asociaciones Internacionales. Empezaron inventariando las organizaciones internacionales con sede en Bélgica; con la ayuda del sociólogo Cyril van Overbergh ampliaron el censo a las de otros países. Colaboraron con Alfred Fried en la elaboración del «Annuaire de la Vie Internationale» y después publicaron su propia edición sin él. En 1923 la UIA publicó el «Code des voeux internationaux», una codificación general de los deseos y resoluciones de los organismos internacionales, con prefacio de Henri La Fontaine."
+      }
+     ]
+    },
+    {
+     "titulo": "La paz, la guerra y la Sociedad de Naciones",
+     "cuando": "1913 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A La Fontaine le concedieron el premio Nobel de la Paz en 1913. En 1920 fue representante de Bélgica en la Asamblea de la Sociedad de Naciones (1920–1921) y más tarde perteneció al Consejo Interparlamentario (1927–1932). Otlet fue un activista de la paz cuyas ideas internacionalistas se incorporaron más adelante a la Sociedad de Naciones y a su Instituto Internacional de Cooperación Intelectual, precursor de la UNESCO. El Mundaneum de Otlet fue destruido por los nazis durante la Segunda Guerra Mundial. La Fontaine murió en Bruselas en 1943 y Otlet en 1944."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que en 1920 La Fontaine fue relator de una comisión de la Sociedad de Naciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué es hoy la UIA y qué lectura se hace de su historia",
+     "cuando": "1945 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Unión de Asociaciones Internacionales es hoy una organización no gubernamental sin ánimo de lucro: un instituto de investigación y centro de documentación con sede en Bruselas que opera bajo mandato de las Naciones Unidas. Tiene dos propósitos principales: documentar y dar a conocer el trabajo de las organizaciones internacionales —gubernamentales y no gubernamentales—, sus reuniones y los problemas mundiales, y apoyar a las asociaciones internacionales con formación y contactos. Tiene estatuto consultivo ante el ECOSOC y la UNESCO."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Unión —a la que llama «la mesa redonda»— es la continuación directa del instituto fundado en 1895 y que hoy acoge los 17 objetivos de la Agenda 2030; según esa lectura, «no ha cambiado nada, solo han cambiado de nombre»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La propia unión fecha su origen en 1907 (la Oficina Central) y su nombre actual en 1910; el Instituto Internacional de Bibliografía de 1895 figura en su historia como la organización madre, y se convirtió después en la Federación Internacional de Información y Documentación (FID).\n\nDocumentar organizaciones no equivale a dirigirlas. Que «acoge plenamente» los 17 objetivos de la Agenda 2030 es la lectura que hace Nocera del sitio de la unión, no algo que cuente su historia; la masonería que le atribuye a La Fontaine no aparece en ella (lo llama socialista). Pendiente: fuentes sobre la financiación de ambos y sobre el instituto a partir de 1937."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy no aclaran si la UIA es heredera formal del Instituto Internacional de Bibliografía: la Wikipedia en inglés funda la Unión en 1907, mientras que el instituto de 1895 siguió su propia trayectoria y se transformó en la FID. Identificar ambos como una sola cosa es una lectura, no un dato de la historia de la UIA."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha encontrado en lo leído prueba de que La Fontaine fuera masón: su artículo lo adscribe al Partido Social-Demócrata y no habla de masonería. Tampoco se ha comprobado que en 1920 fuera relator de una comisión de la Sociedad de Naciones; se le acredita como representante de Bélgica en su Asamblea (1920–1921) y en el Consejo Interparlamentario (1927–1932)."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la UIA «acoja» los 17 objetivos de la Agenda 2030 no figura en los artículos leídos, y documentar organizaciones no equivale a dirigirlas. Tampoco hay en lo leído datos sobre la financiación de La Fontaine y Otlet ni sobre la actividad del instituto durante la ocupación nazi, salvo que el Mundaneum de Otlet fue destruido."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -131011,7 +131703,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Albert Hartl",
       "url": "https://en.wikipedia.org/wiki/Albert_Hartl",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "CIA Reading Room: Hartl, Albert",
@@ -131026,7 +131718,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Albert Hartl",
       "url": "https://en.wikipedia.org/wiki/Albert_Hartl",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Albert Hartl",
+      "url": "https://de.wikipedia.org/wiki/Albert_Hartl",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -131040,24 +131737,129 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Antiguo sacerdote católico alemán (13-11-1904 – 14-12-1982), formado en el seminario de Freising y la Universidad de Múnich y ordenado en 1929 por el cardenal Faulhaber."
+     "titulo": "Origen y formación de un sacerdote",
+     "cuando": "1904–1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Albert Hartl nació el 13 de noviembre de 1904 en Roßholzen. Su padre, maestro de escuela, era librepensador y estaba muy influido por el anticlericalismo liberal; murió en 1916. Su madre, piadosa y de fe estricta, convenció a su marido para enviarlo a los diez años a una escuela conventual de benedictinos en Scheyern. En el seminario arzobispal de Freising hizo el bachillerato en 1923 y estudió allí teología católica; fue siempre un estudiante excelente, con las mejores notas, y participó activamente en el movimiento católico de juventud."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se ordenó sacerdote en 1929 en la catedral de Freising por imposición del cardenal de Múnich Michael von Faulhaber. La Wikipedia inglesa precisa que estudió para el sacerdocio entre 1916 y 1929 en el seminario de Freising y en la Universidad Ludwig-Maximilians de Múnich. Trabajó como profesor y, desde 1931, como prefecto en el seminario católico de chicos de Freising, en Pasing y en la Ludwigrealschule. Por entonces parecía todavía un académico católico y un clérigo modélico, pero ya tenía dudas sobre su vocación sacerdotal."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se afilió al partido nazi y en 1933 se hizo informante pagado del SD, el servicio de inteligencia de las SS. Denunció por actividad antinazi al sacerdote Josef Rossberger, al parecer su mejor amigo, que fue juzgado y encarcelado; Hartl pasó a ser protegido de Heydrich, dejó el sacerdocio e ingresó en el SD. Según Gitta Sereny, desde 1935 dirigió la información sobre las iglesias, y en 1941 quedó al frente de la oficina de la Gestapo dedicada a las sectas."
+     "titulo": "Del nacionalsocialismo a la denuncia de su amigo",
+     "cuando": "1929–1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su apoyo al nacionalsocialismo, al principio oculto, se remontaba a 1929. Culminó con su afiliación al NSDAP el 1 de mayo de 1933 (número de militante 3.201.046) y lo llevó en julio de 1933 a la ruptura definitiva con la Iglesia católica y con su anterior visión cristiana. La Wikipedia inglesa dice que se involucró entonces con un grupo de sacerdotes que se habían afiliado al partido nazi y que en 1933 se inscribió como informante pagado del SD."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1933 denunció al sacerdote Joseph Roßberger, director del seminario de chicos de Freising, por sus críticas al nacionalsocialismo; Roßberger había sido antes un buen amigo suyo. La versión inglesa lo llama «al parecer su mejor amigo» y precisa que la denuncia le costó a Roßberger un juicio y la cárcel, mientras Hartl se convirtió en protegido de Reinhard Heydrich, jefe del SD. El 5 de enero de 1934 abandonó el servicio eclesiástico, salió de la Iglesia e ingresó en la SS (número 107.050); por ello fue excomulgado públicamente en 1934. Trabajó temporalmente en la obra social de las SS en Dachau y en noviembre de 1935 fue contratado en la sede central del SD en Berlín como jefe del grupo II 113, «Corrientes políticas confesionales», dentro de la sección central II 1, «Adversarios ideológicos», dirigida por Franz Six."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 29 de abril de 1937 se casó con Marianne Schürer-Stolle, unos doce años más joven que él y estrecha amiga de Lina Heydrich, mujer de Reinhard Heydrich."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue un sacerdote renegado activo entre 1934 y 1945 en los servicios de información nazis, buen conocedor de los jesuitas, que estuvo en Rusia en 1941-1943."
+     "titulo": "La guerra contra la Iglesia y la Aktion T4",
+     "cuando": "1935–1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Reichssicherheitshauptamt (RSHA) se creó el 27 de septiembre de 1939 por la unión de la policía de seguridad (Gestapo y Kripo) con el SD. Hartl figura en él como referente de la Amtsgruppe IV B 2, «Catolicismo político», entre 1935 y 1941, encargado de espiar a la Iglesia católica. Para ello levantó una red de confidentes. «Nuestro fin último es la destrucción total de todo el cristianismo», declaró en 1941. Además de dar conferencias contra la Iglesia católica, su jerarquía y los jesuitas, se ocupó de recabar dictámenes sobre la postura de la Iglesia ante el plan de matar a enfermos mentales y discapacitados (la «Aktion T4»)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el proceso de posguerra contra el médico de la Aktion T4 Horst Schumann, Hartl declaró como testigo en la sesión pública del tribunal de Fráncfort del Meno del 24 de febrero de 1970. Según el acta, contó que desde 1935 debía construir y dirigir el servicio de información eclesiástica del Gobierno, con el encargo de mantener y anudar contactos con las más altas dignidades eclesiásticas; su superior era Heydrich y su último grado, Sturmbannführer de las SS. Relató que Heydrich lo envió a la Cancillería del Führer, donde el jefe de gabinete de la KdF, Brack, le pidió un dictamen sobre los principios de la Iglesia ante el «trato misericordioso» (eutanasia) de los enfermos incurables. Hartl dice que se negó a elaborarlo y propuso a especialistas: primero Wilhelm Patin, primo de Himmler y doctor en teología, cuyo informe brevísimo le pareció insuficiente, y luego el profesor de teología moral Mayer, de Paderborn. Como tampoco el nuevo dictamen servía para decidir, se encargó al sacerdote Josef Roth, del Ministerio del Reich para Asuntos de la Iglesia, que informara al episcopado; la reacción de los obispos llevó a Hitler a creer que no habría un rechazo frontal y la Aktion T4 comenzó en otoño de 1939."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Bajo el seudónimo de Anton Holzner publicó en 1939 en la editorial Nordland de Berlín la autobiografía «Das Gesetz Gottes»; le siguieron «Ewige Front», «Priestermacht» y «Zwinge das Leben». También participó, en un puesto destacado, en las acciones del SD contra los jesuitas de Cracovia durante la campaña de Polonia."
+      }
+     ]
+    },
+    {
+     "titulo": "Jefe de la Amtsgruppe IV B del RSHA",
+     "cuando": "1941–1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1941 Hartl ascendió a Sturmbannführer de las SS y se puso al frente de la Amtsgruppe IV B del RSHA. Esta comprendía los grupos IV B 1, «Catolicismo político»; IV B 2, «Protestantismo político, sectas»; IV B 3, «Otras iglesias, masonería», e IV B 4, «Asuntos judíos, asuntos de desalojo», a cargo de Adolf Eichmann. Hartl era así formalmente superior inmediato de Eichmann, aunque la sentencia contra Eichmann estableció que su verdadero superior directo era el jefe de Amt Müller."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1941 se abrió contra Hartl un procedimiento disciplinario de las SS por un supuesto acoso sexual a una librera. A causa de la pérdida de autoridad que ello le acarreó, el jefe del Amt de Personal del RSHA, Bruno Streckenbach, lo destinó en 1942 a los grupos de intervención de la policía de seguridad y del SD en Rusia."
+      }
+     ]
+    },
+    {
+     "titulo": "Rusia: Einsatzgruppe C y Babi Yar",
+     "cuando": "1942–1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue asignado a la Einsatzgruppe C, que debía asegurar en Ucrania la «pacificación policial de seguridad» del territorio oriental ocupado. Permaneció en el estado mayor de esa unidad hasta el verano de 1943. Según su declaración de posguerra, se negó a hacerse cargo de la jefatura de un Einsatzkommando, sin que ello le reportara consecuencias apreciables."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En una declaración jurada del 9 de octubre de 1947 (NO-5384) y en una conversación con la periodista británica Gitta Sereny, Hartl contó que en marzo de 1942 llegó junto con el jefe del Einsatzkommando 4a, Paul Blobel, a la hondonada de Babi Yar, cerca de Kiev. En la misma declaración se refirió a la ejecución de más de cien personas dirigida por el comandante de la policía de seguridad y del SD de Kiev, Erich Ehrlinger."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo describe como sacerdote renegado, activo entre 1934 y 1945 en los servicios de información nazis —SS, policía secreta y oficina central de seguridad del Reich—, buen conocedor de los jesuitas y presente en Rusia en 1941–1943."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Pocos meses después sufrió una crisis nerviosa, real o fingida. Tras ser tratado en un hospital de Kiev y reponerse durante varios meses, regresó en 1943 al RSHA, donde fue empleado en el grupo I, «Cultura», de la Amtsgruppe VI (SD-Ausland). En septiembre de 1943, tras la ocupación alemana de Roma, se entrevistó en el Vaticano con el obispo Alois Hudal, que después de la guerra se haría conocido como facilitador de la huida de jerarcas nazis."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de la guerra: condena, testigo y olvido",
+     "cuando": "1945–1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al final de la guerra, tropas británicas lo capturaron en Carintia, pero no lo reconocieron como miembro destacado del RSHA. En la zona de ocupación soviética sus escritos «Priestermacht», «Das Gesetz Gottes», «Ewige Front» y «Zwinge das Leben» fueron incluidos en la lista de literatura que debía retirarse. A mediados de los años sesenta, en un procedimiento de la Spruchkammer del Tribunal de Berlín, fue condenado junto con otros acusados a cuatro años de prisión por el asesinato de sacerdotes católicos polacos. Después de cumplir la pena pudo comparecer como testigo en los procesos de posguerra contra médicos de campos de concentración y participantes en la Aktion T4."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Después de la guerra vivió como publicista independiente en Bodman-Ludwigshafen, a orillas del lago de Constanza. En 1960 se hizo miembro de la Comunidad Religiosa de los Unitarios Alemanes y en 1965 publicó, por encargo de esta, el folleto «Religión unitaria»; antes había sacado varios escritos unitarios en la editorial de Helmut Soltsien, entre ellos «Eutanasia desde el punto de vista religioso». En 1983 el entonces presidente de la comunidad, Horst Prem, lo elogió en una breve necrológica como «guía y pensador independiente» que «siempre estaba de camino hacia nuevas orillas». Sus últimos años los dedicó a la obra artística de su mujer, pintora conocida con el seudónimo de Maria Elisabeth von Uderwangen. Hartl murió el 14 de diciembre de 1982 en Ludwigshafen."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2004 la película de Volker Schlöndorff «Der neunte Tag» se inspiró manifiestamente en Hartl para su personaje ficticio, el SS-Untersturmführer Gebhardt, antagonista del abate Henri Kremer, preso en un campo de concentración y basado en el luxemburgués Jean Bernard."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El paso por el SD y la Gestapo consta. El artículo leído es muy breve y no menciona los jesuitas, Rusia ni lo que hizo después de 1941."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El paso de Hartl por la SS, el SD, el RSHA y la policía secreta consta en las Wikipedias alemana e inglesa. En cambio, las fuentes leídas hoy no lo sitúan en Rusia en 1941: la alemana retrasa su traslado a la Einsatzgruppe C hasta 1942 y lo mantiene allí hasta el verano de 1943; la inglesa ni siquiera menciona la campaña rusa."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco está claro el alcance de su intervención directa en las ejecuciones. Lo que se sabe de su estancia en Babi Yar procede de su propio testimonio de 1947 y de su conversación con Gitta Sereny; él negó haber mandado un Einsatzkommando y su crisis nerviosa se describe como «real o fingida». Las fuentes leídas no permiten medir cuánto hubo de observador y cuánto de participante."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La calificación de «buen conocedor de los jesuitas» es una valoración: lo leído documenta sus conferencias contra la Iglesia y los jesuitas y su papel destacado en las acciones del SD contra ellos en Cracovia, no una formación o un conocimiento especializado que permita confirmarla."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo alemán no detalla qué pruebas sustentaron la condena de los años sesenta por el asesinato de sacerdotes católicos polacos ni la fecha exacta; la Wikipedia inglesa no recoge esa condena."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -136540,13 +137342,88 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Ayn Rand",
       "url": "https://es.wikipedia.org/wiki/Ayn_Rand",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "De San Petersburgo a Hollywood",
+     "cuando": "1905 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alisa Zinóvievna Rosenbaum nació el 2 de febrero de 1905 en San Petersburgo, entonces Imperio ruso. Era la mayor de tres hermanas de una familia judía cuyos padres no eran practicantes. De niña se interesó por la literatura y el cine; empezó a escribir novelas y guiones a los siete años y leyó a Alejandro Dumas, Walter Scott y, desde los trece, a Víctor Hugo. En 1917 presenció las revoluciones de Febrero y Bolchevique; su familia se trasladó a Crimea para escapar de los combates y allí terminó la secundaria.\n\nSe matriculó en la Universidad de San Petersburgo para estudiar filosofía e historia y se graduó en 1924. Ese mismo año ingresó en el Instituto Estatal de Artes Cinematográficas para aprender a escribir guiones. Publicó entonces dos folletos, uno sobre la actriz Pola Negri (1925) y otro titulado Hollywood: American Movie City (1926). En la universidad leyó a Nietzsche, de quien apreció su exaltación del individuo heroico aunque después criticó su irracionalismo; su mayor influencia fue Aristóteles.\n\nA finales de 1925 obtuvo permiso para salir de la URSS y visitar a su familia en Estados Unidos. Llegó en febrero de 1926, con veintiún años, y aunque dijo a las autoridades soviéticas que la visita sería corta estaba decidida a no regresar. Pasó seis meses con sus parientes en Chicago, obtuvo una prórroga del visado y marchó a Hollywood. Allí conoció a Cecil B. De Mille, trabajó como extra en «Rey de reyes» y conoció al actor Frank O'Connor, con quien se casó en 1929. En 1931 obtuvo la ciudadanía estadounidense."
+      }
+     ]
+    },
+    {
+     "titulo": "Guiones, teatro y primeras novelas",
+     "cuando": "1932 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1932 vendió a Universal su primer guion cinematográfico, Red Pawn (Peón rojo). En 1934 escribió la obra La noche del 16 de enero, que incluía la novedad de hacer participar al público como jurado para decidir la inocencia o la culpabilidad de la protagonista; la obra sigue representándose en el repertorio de compañías aficionadas de Estados Unidos.\n\nEn 1936 publicó Los que vivimos, novela con contenido en parte autobiográfico sobre una mujer independiente bajo el régimen soviético. Fue recibida inicialmente mal en Estados Unidos, sumido en la Gran Depresión y en la llamada «década roja», pero en 1942 la Italia de Mussolini rodó sin permiso de Rand dos películas basadas en ella, Noi vivi y Addio, Kira, como propaganda antisoviética. Los nazis advirtieron a los italianos de que el mensaje era antitotalitario y no solo antisoviético. Las películas también se proyectaron sin su permiso en la España de Franco. Rand reclamó sus derechos en ambos países y más tarde autorizó una reedición, comercializada para vídeo doméstico en 1986.\n\nHimno (Anthem) es una novela corta distópica en la que un individualista lucha contra una sociedad colectivista que ha eliminado, por ejemplo, el pronombre «yo». No encontró editor en Estados Unidos y se publicó primero en el Reino Unido en 1938. En 1936 Rand escribió que era estadounidense «por elección y convicción»."
+      }
+     ]
+    },
+    {
+     "titulo": "El manantial y La rebelión de Atlas",
+     "cuando": "1943 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1943 apareció El manantial, su primer gran éxito como novelista. Había tardado siete años en escribirla y fue rechazada por doce editores hasta que la publicó Bobbs-Merrill. La novela contrapone individualismo y colectivismo en las vidas de cinco personajes; su héroe, el arquitecto Howard Roark, se niega a comprometer sus principios. En 1949 King Vidor la llevó al cine con Gary Cooper, Patricia Neal, Raymond Massey y Kent Smith; Rand escribió el guion y lo defendió frente a los estudios, aunque luego dijo que lo único bueno de la película era que atraería nuevos lectores.\n\nLa rebelión de Atlas (1957) está considerada por muchos su obra de ficción más completa sobre la filosofía objetivista. La escribió entre 1946 y 1957. Rand quería titularla La huelga; el título final se lo sugirió su marido, que equiparaba al empresario con el titán que carga a sus espaldas los destinos del mundo. La novela narra la decadencia de Estados Unidos por el excesivo intervencionismo del gobierno y divide a la sociedad entre «saqueadores» —la clase política y los cultos religiosos— y «no saqueadores» —emprendedores e intelectuales—; John Galt, filósofo y científico, lidera una huelga de empresarios acompañada de sabotajes y desapariciones. Poco después de salir se vendieron cuatro millones de ejemplares. Después solo escribió ensayos; La virtud del egoísmo (1964) se considera uno de los manifiestos principales de su corriente. En los años ochenta, una encuesta de la Biblioteca del Congreso de Estados Unidos preguntó por el libro que más había influido en la vida de los encuestados: La Biblia quedó primero y La rebelión de Atlas segundo. La fuente añade que es el principal motivo por el que más personas confiesan haberse hecho libertarias."
+      }
+     ]
+    },
+    {
+     "titulo": "El objetivismo: egoísmo racional y capitalismo",
+     "cuando": "1957 – años 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El objetivismo es el sistema filosófico que Rand desarrolló. Defendía el egoísmo racional, el individualismo y el capitalismo de libre mercado (laissez faire) como el único sistema que permite al ser humano vivir como tal, haciendo uso de su facultad de razonar; rechazaba el socialismo, el altruismo y la religión. Sostenía que cada individuo debe elegir sus valores y sus acciones solo mediante la razón, que tiene derecho a existir para sí mismo sin sacrificarse por los demás ni sacrificarlos, y que nadie puede iniciar el uso de la fuerza física contra otro. Afirmaba que la realidad existe de forma objetiva y que los hechos son los hechos con independencia de sentimientos, deseos o temores.\n\nEn política no se consideraba de derechas ni de izquierdas; decía «no soy conservadora» y se oponía a Ronald Reagan, aunque solía situársela en la derecha por su individualismo capitalista. Defendía el ateísmo, la libertad para producir, distribuir (solo a adultos) y consumir cualquier tipo de drogas —aunque condenaba su consumo—, el derecho absoluto de las mujeres a abortar y la libertad de expresión, incluso para propaganda nazi o comunista. Condenaba el reclutamiento forzoso de soldados, al que equiparaba con la esclavitud. Rechazaba a los libertarios, a los que llamaba «hippies de derecha», y defendía un Estado limitado. Desarrolló sus ideas económicas junto a Alan Greenspan en Capitalismo: el ideal desconocido (1966). Su pensamiento tuvo más eco en Estados Unidos que en Europa.\n\nEn estética propuso el «realismo romántico», el arte que representa a los seres humanos «como podrían ser y deberían ser»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en el objetivismo la base de la idea de una sociedad dirigida como una empresa, y en la conversación se asiente a esa lectura."
+      }
+     ]
+    },
+    {
+     "titulo": "Ruptura, acusaciones de secta y críticas",
+     "cuando": "1961 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El movimiento objetivista se expandió desde finales de los años cincuenta a través del Instituto Nathaniel Branden, fundado por el psicoterapeuta Nathaniel Branden. En 1968 Rand se separó de él y lo expulsó del movimiento; el instituto se disolvió. Desde entonces se ha acusado al entorno de Rand de ser una secta destructiva con ella como figura de culto. Ella lo negó en una entrevista televisiva de 1979 («yo no soy una secta») y dijo que ni siquiera había querido tener un movimiento organizado. El término «randroide» se ha usado para ridiculizar a los imitadores de Galt.\n\nVarios críticos describieron el objetivismo como una religión o una secta: Terry Teachout habló de «una casi secta» en torno a la adoración de Rand y sus héroes; Albert Ellis publicó en 1968 un libro que la definía como religión; Murray Rothbard circuló en 1972 su ensayo «La sociología de la secta de Ayn Rand»; Michael Shermer escribió en 1993 «La secta más improbable de la historia»; y Jeff Walker publicó en 1999 The Ayn Rand Cult, que la comparaba con la cienciología. Chris Matthew Sciabarra, Mimi Reisel Gladstein y R. W. Bradford cuestionaron el libro de Walker; Thomas Szasz (2004) respaldó a Rothbard y Walter Block la llamó «una diminuta secta implosiva».\n\nTambién hubo críticas filosóficas y literarias. El filósofo libertario Robert Nozick criticó en Socratic Puzzles que Rand no explicara por qué alguien no podría preferir racionalmente morir, y consideró que su defensa del egoísmo era una petición de principio. El escritor Gore Vidal criticó en 1961 su ataque al altruismo. La crítica literaria tildó sus novelas de «terribles» o «simplemente malas», aunque Harold Bloom la incluyó en su antología de escritoras estadounidenses de ficción (1998). Dos personas que convivieron con ella escribieron libros que mezclan elogio y crítica personal: Barbara Branden en The Passion of Ayn Rand y Nathaniel Branden en My Years with Ayn Rand; James Valliant los criticó en The Passion of Ayn Rand's Critics."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, muerte y legado",
+     "cuando": "1973 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1973, en una conferencia en West Point, proclamó que Estados Unidos era «el más grande, noble y, en sus principios fundadores originales, el único país moral en la historia del mundo». En 1974 se sometió a una cirugía por cáncer de pulmón a causa de su tabaquismo. En 1976 dejó de escribir en su periódico y, pese a sus objeciones iniciales, permitió que Evva Pryor, trabajadora social de la oficina de su abogado, la inscribiera en Medicare. Murió el 6 de marzo de 1982 en Nueva York y fue enterrada junto a su marido en el cementerio de Valhalla (estado de Nueva York); no tuvieron hijos.\n\nSu herencia intelectual quedó en manos de Leonard Peikoff, su heredero, fundador del Instituto Ayn Rand y responsable de los derechos de autor de casi toda su obra —salvo Himno—, así como del control de las traducciones y de las ediciones. Entre quienes se declararon admiradores suyos figuran el expresidente de la Reserva Federal Alan Greenspan, que la conoció en 1952, estuvo varios años en el núcleo del «Colectivo Objetivista» y asistió a su entierro, aunque después se negó a comentar esa relación; el creador de Wikipedia, Jimmy Wales; el empresario Elon Musk; el presidente argentino Javier Milei; el empresario mexicano Ricardo Salinas Pliego; y, en Silicon Valley, Steve Jobs, Jack Dorsey y Travis Kalanick, además del baterista de Rush Neil Peart. La serie Los Simpson ha parodiado su filosofía."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo consultado no da cifras sobre el dinero que Rand ganó por sus libros ni sobre el valor de su herencia; solo dice que La rebelión de Atlas vendió cuatro millones de ejemplares al poco de salir. Tampoco permite medir cuánto pesaron sus ideas en las decisiones de quienes la admiraban: cita a Alan Greenspan, presidente de la Reserva Federal, o a empresarios y políticos seguidores, pero no aporta pruebas de que actuaran siguiendo el objetivismo. La tesis que ve en el objetivismo la base de una sociedad dirigida como una empresa es una interpretación de quienes conversan, no un hecho comprobado. Queda sin aclarar si la descripción del movimiento como secta fue justa o exagerada: la fuente recoge tanto las acusaciones como las críticas a esos libros."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -140449,12 +141326,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Charles Lindbergh",
       "url": "https://es.wikipedia.org/wiki/Charles_Lindbergh",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Charles Lindbergh",
       "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -140471,24 +141348,83 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Aviador e ingeniero estadounidense (Detroit, 7-2-1902 – Hawái, 26-8-1974), de familia de origen sueco; su padre fue congresista y se opuso a la entrada de EE. UU. en la Primera Guerra Mundial."
+     "titulo": "Quién fue: infancia y primeros vuelos",
+     "cuando": "1902 – 1926",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Augustus Lindbergh nació en Detroit (Míchigan) el 4 de febrero de 1902, hijo de Charles August Lindbergh, congresista entre 1907 y 1917 que se opuso a la entrada de Estados Unidos en la Primera Guerra Mundial, y de una profesora de química; la familia era de origen sueco. Pasó buena parte de la infancia en Little Falls (Minnesota). En 1922 abandonó los estudios de ingeniería mecánica y se formó como piloto en la escuela de la Nebraska Aircraft Corporation, en Lincoln, donde hizo su primer vuelo el 1 de abril de ese año. En 1924 ingresó en el cuerpo aéreo del Ejército, terminó primero de su promoción y trabajó como piloto del correo aéreo en la línea de San Luis."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1927 voló sin escalas y en solitario de Nueva York a París en el «Spirit of St. Louis», en unas 33 horas y media, y ganó el premio Orteig de 25.000 dólares; su relato del vuelo le valió el Pulitzer en 1954. A finales de 1940 se convirtió en portavoz del comité aislacionista America First; en abril de 1941 dejó el cuerpo aéreo del ejército tras una reprimenda pública de Roosevelt, y el 11 de septiembre de 1941, en Des Moines, acusó a británicos, judíos y a la administración Roosevelt de empujar al país a la guerra. Según la Wikipedia en inglés, nunca apoyó en público a los nazis y los condenó varias veces, pero se relacionó con ellos en numerosas ocasiones en los años treinta."
+     "titulo": "El vuelo de 1927 y la fama mundial",
+     "cuando": "1927 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El hotelero de origen francés Raymond Orteig había ofrecido en 1919 un premio de 25 000 dólares a quien uniera Nueva York y París sin escalas. Lindbergh consiguió el respaldo de dos empresarios de San Luis, que obtuvieron un préstamo bancario de 15 000 dólares; él puso 2000 de su sueldo de piloto y la Robertson Aircraft Corporation, otros 1000. La Ryan Airline Company le fabricó por 10 580 dólares el monoplano «Spirit of St. Louis». El 20 de mayo de 1927 despegó de Roosevelt Field (Long Island) y, tras treinta y tres horas y media y unos 5800 kilómetros, aterrizó el 21 de mayo en Le Bourget (París). No fue el primer cruce transatlántico —Alcock y Brown lo habían logrado en 1919—, pero sí el primero en solitario y sin escalas, y el más largo hasta entonces. Ganó el premio Orteig y una fama mundial inmediata: la revista Time lo nombró su primer Hombre del Año, y recibió la Medalla de Honor y la Cruz de Vuelo Distinguido de Estados Unidos y la Legión de Honor francesa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su libro «WE» vendió más de 650 000 ejemplares en un año y le reportó más de 250 000 dólares; recorrió 82 ciudades de Estados Unidos y después visitó 16 países de América Latina. La hazaña desató el llamado «boom Lindbergh»: en seis meses el correo aéreo creció un 50 %, se triplicaron las solicitudes de licencia de piloto y se cuadruplicó el número de aviones. En 1929 se casó con Anne Morrow, hija del embajador estadounidense en México, con quien tuvo seis hijos; en 1931 empezó a trabajar con el cirujano Alexis Carrel en una bomba de perfusión."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Lindbergh, piloto profascista y progermánico, pronunció el 11-9-1941 un discurso contra la entrada en la guerra, que resumía el ideario de America First, y se declaraba contra los británicos, los judíos y la administración Roosevelt."
+     "titulo": "El secuestro de su hijo y los años en Europa",
+     "cuando": "1932 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de marzo de 1932 su hijo de veinte meses, Charles Jr., fue secuestrado de la casa familiar en Highfields (Nueva Jersey) y el 12 de mayo se encontraron sus restos en un bosque cercano. El caso, llamado «el crimen del siglo», llevó al Congreso a convertir en delito federal el secuestro cuando el raptor cruza las fronteras de un estado. Richard Hauptmann, carpintero inmigrante alemán de 34 años, fue detenido en 1934, condenado en 1935 y electrocutado en 1936; su culpabilidad sigue siendo discutida."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Acosada por la publicidad del caso, la familia se trasladó en secreto a Europa en diciembre de 1935 y regresó en abril de 1939. Entre 1936 y 1938 Lindbergh visitó Alemania varias veces, a petición de la cúpula militar estadounidense, para evaluar la aviación nazi, y en 1938 Hermann Göring le impuso la Cruz de la Orden del Águila Alemana; Lindbergh aceptó la condecoración y después se negó a devolverla. También estudió la aviación de la Unión Soviética en 1938."
+      }
+     ]
+    },
+    {
+     "titulo": "America First y el discurso de Des Moines",
+     "cuando": "1938 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Convencido de que Estados Unidos no debía entrar en la guerra, Lindbergh se convirtió a finales de 1940 en portavoz del comité aislacionista America First y llegó a hablar ante multitudes en el Madison Square Garden y el Soldier Field. En abril de 1941, después de que el presidente Roosevelt lo llamara «derrotista y apaciguador», renunció a su despacho de coronel en la reserva del Cuerpo Aéreo del Ejército. El 11 de septiembre de 1941 pronunció en el coliseo de Des Moines un discurso en el que acusó a «los británicos, los judíos y la administración Roosevelt» de empujar al país a la guerra, con tópicos antisemitas; la condena pública fue fuerte. Sus escritos y discursos reflejaban ideas sobre raza y eugenesia próximas a las nazis, y Roosevelt lo tenía por nazi; sin embargo, Lindbergh nunca apoyó públicamente a los nazis y los condenó varias veces, aunque se relacionó con ellos en numerosas ocasiones en los años treinta."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien pinta a Lindbergh como un aviador afín al fascismo y favorable a Alemania y le atribuye un discurso pronunciado el 11 de septiembre de 1941 en el que habría rechazado la entrada de Estados Unidos en la guerra, desplegado el ideario de America First y arremetido contra los británicos, los judíos y la administración Roosevelt."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra y los últimos años",
+     "cuando": "1941 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el ataque japonés a Pearl Harbor y la declaración de guerra alemana, Lindbergh apoyó el esfuerzo bélico, pero Roosevelt se negó a devolverle la graduación militar. Como consultor civil de compañías aeronáuticas viajó al Pacífico en 1944 y voló 50 misiones de combate con las fuerzas estadounidenses; se le acreditó el derribo de un avión japonés el 28 de julio de 1944. En 1954 el presidente Eisenhower le restituyó el grado de general de brigada de la reserva de la Fuerza Aérea y ese año ganó el Premio Pulitzer con «The Spirit of St. Louis»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus últimos años los dedicó a la conservación de la naturaleza y a la defensa de pueblos indígenas: ayudó a crear parques nacionales y a proteger especies amenazadas en Hawái, África y Filipinas. Murió de linfoma en Kipahulu (Hawái) el 26 de agosto de 1974, a los 72 años."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El discurso, la fecha y los tres grupos señalados constan. El calificativo de profascista es del autor: lo leído habla de relaciones con los nazis y de que nunca los apoyó en público."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La etiqueta de profascista es discutida: la Wikipedia en inglés dice que Lindbergh nunca apoyó públicamente a los nazis y que los condenó varias veces, aunque se relacionó con ellos en los años treinta; la española afirma que se declaró partidario de Hitler y de los partos selectivos y que fue obligado a dimitir de sus cargos. Queda abierto hasta qué punto esas simpatías llegaron a ser apoyo activo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los dos artículos difieren también sobre su participación bélica: la versión inglesa solo documenta un derribo japonés en el Pacífico, como civil; la española habla de derribos de aviones japoneses en el Pacífico y en Europa al servicio de las fuerzas aéreas estadounidenses. La autoría del secuestro de su hijo también sigue discutida: Hauptmann fue ejecutado, pero su culpabilidad está cuestionada."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -148688,17 +149624,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Fernand Braudel",
       "url": "https://es.wikipedia.org/wiki/Fernand_Braudel",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Fernand Braudel",
       "url": "https://es.wikipedia.org/wiki/Fernand_Braudel",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Académie française: Fernand Braudel",
       "url": "https://www.academie-francaise.fr/les-immortels/fernand-braudel",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (fr): Fernand Braudel",
+      "url": "https://fr.wikipedia.org/wiki/Fernand_Braudel",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -148712,24 +149653,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Historiador francés (Luméville-en-Ornois, 24-8-1902 – Cluses, 27-11-1985), de origen campesino según sus propias palabras e hijo de un profesor de matemáticas. Uno de los miembros más destacados de la escuela de los Annales, renovó la historiografía del siglo XX al meter la economía y la geografía en la historia total."
+     "titulo": "Quién fue: de Lorena a São Paulo",
+     "cuando": "1902 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fernand Braudel nació el 24 de agosto de 1902 en Luméville-en-Ornois (Mosa, Lorena). Pasó la infancia en casa de su abuela y se definió siempre como de origen campesino. Estudió en el liceo Voltaire y en la Sorbona, donde fue alumno de Henri Hauser; se agregó en historia en 1923 y enseñó en liceos de Argelia, primero en Constantina y luego en Argel, desde donde se aficionó al Mediterráneo. En 1932 obtuvo una plaza en París y dio clase en los liceos Pasteur, Condorcet y Henri IV; ya mantenía correspondencia con Lucien Febvre, cofundador de la revista Annales. En 1935 marchó a São Paulo, invitado por Júlio de Mesquita Filho, para contribuir a fundar la Universidad de São Paulo junto a otros profesores como Claude Lévi-Strauss; allí permaneció hasta 1937 y decidió centrar definitivamente su tesis en el Mediterráneo."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Profesor en Bar-le-Duc desde 1923 y después en Argel y en liceos de París; hacia 1935 viajó a São Paulo para fundar la cátedra de historia de la universidad. Prisionero en Alemania desde 1940, sentó allí, trabajando de memoria, las bases de su libro sobre el Mediterráneo en la época de Felipe II, que defendió como tesis doctoral en 1947. En 1947-1948 participó con Lucien Febvre y Charles Morazé en la creación de la sexta sección de la École pratique des hautes études, dedicada a economía y sociedades, fundada en parte gracias al mecenazgo de la Fundación Rockefeller y de la que fue secretario. En «Civilización material, economía y capitalismo» (1979) defendió que el capitalismo no es una ideología, sino un sistema económico desarrollado poco a poco por estrategias de poder."
+     "titulo": "La guerra, la cautividad y «El Mediterráneo»",
+     "cuando": "1939 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Segunda Guerra Mundial se alistó; fue hecho prisionero en junio de 1940 y pasó la guerra en campos de Alemania, primero en Maguncia y luego en Lübeck. Sin sus fichas y trabajando de memoria, escribió allí las bases de su tesis sobre el Mediterráneo en la época de Felipe II; la defendió el 1 de marzo de 1947 y la publicó en 1949 con el título «El Mediterráneo y el mundo mediterráneo en la época de Felipe II». El libro oponía a la historia política tradicional tres niveles de tiempo: la larga duración geográfica, la coyuntura económica y el tiempo corto de los acontecimientos, al que llamó «la espuma» de la historia. Con esa historia total, que incorporaba la geografía y la economía, renovó la historiografía del siglo XX."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1947-1948 participó con Lucien Febvre y Charles Morazé en la creación de la sexta sección de la École pratique des hautes études, dedicada a economía, sociedades y civilizaciones, abierta a todas las ciencias humanas y sostenida en parte por la Fundación Rockefeller; Braudel fue su secretario. En noviembre de 1949 fue elegido para la cátedra de civilización moderna del Colegio de Francia, por delante de André Leroi-Gourhan y Claude Lévi-Strauss."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Braudel ve en Venecia el gran triunfo comercial medieval: una ciudad que, sin otra industria que sus astilleros, dominaba el Mediterráneo en el siglo XIV."
+     "titulo": "Los Annales y la larga duración",
+     "cuando": "1950 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte de Lucien Febvre en 1956 quedó al frente de los Annales y de la sexta sección. En 1958 publicó el artículo «Historia y ciencias sociales: la larga duración», un manifiesto para unir las ciencias humanas en torno a ese concepto, y en 1963 asumió la administración de la Casa de las Ciencias del Hombre. En 1962 el Ministerio francés de Educación rechazó su «Historia de las civilizaciones» por demasiado ajena a la narración tradicional de acontecimientos. Impulsó a una generación de historiadores, entre ellos Jacques Le Goff, Georges Duby y Emmanuel Le Roy Ladurie. Las corrientes estructuralistas y el mayo del 68 debilitaron su influencia: en 1969 dejó la dirección de los Annales, aunque siguió en el comité y en el consejo de administración, y en 1972 se retiró. También se le ha objetado que su división del tiempo en niveles quedaba demasiado compartimentada y sin puentes entre ellos."
+      }
+     ]
+    },
+    {
+     "titulo": "El capitalismo y los últimos años",
+     "cuando": "1979 – 1985",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1979 aparecieron los tres volúmenes de «Civilización material, economía y capitalismo, siglos XV-XVIII», la otra gran obra de Braudel. Sostenía que el capitalismo no es una ideología sino un sistema económico desarrollado poco a poco por estrategias de poder. El primer volumen recorría las estructuras de la vida cotidiana; el segundo, los juegos del intercambio; el tercero, el «tiempo del mundo», con la noción de economía-mundo y polos como Venecia, Génova, Amberes, Ámsterdam y Londres. En febrero de 1979 figuró entre los firmantes de una declaración contra la retórica negacionista de Robert Faurisson. En 1984 fue elegido miembro de la Academia Francesa. Murió el 27 de noviembre de 1985 en Cluses (Alta Saboya) y está enterrado en el cementerio del Père-Lachaise; su última obra, «La identidad de Francia», apareció en 1986."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Braudel una lectura de Venecia como gran éxito comercial de la Edad Media: una urbe que en el siglo XIV habría dominado el Mediterráneo sin más industria que los astilleros."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo leído nombra a Venecia entre los centros sucesivos del capitalismo, pero en los pasajes leídos no aparece la frase sobre los astilleros ni el siglo XIV. El lugar de nacimiento, Luméville-en-Ornois (Mosa), lo confirma la biografía de la Académie française."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La idea de que Braudel presenta a Venecia como el gran triunfo comercial medieval, con los astilleros como única industria y dominio del Mediterráneo en el siglo XIV, no aparece en los pasajes consultados de las Wikipedia en español y en francés. La española menciona Venecia entre los polos sucesivos del capitalismo; la francesa la sitúa como primer polo. Queda por comprobar en la obra original."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Hay discrepancias menores entre las dos versiones: la española dice que su padre era profesor de matemáticas y que fue profesor en Bar-le-Duc desde 1923; la francesa dice que su padre era maestro de escuela y que en 1923 fue destinado a Constantina (Argelia). La española sitúa la muerte en la noche del 27 al 28 de noviembre en Saint-Gervais y la francesa el 27 en Cluses."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -153693,7 +154675,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Gueorgui Zhúkov",
       "url": "https://es.wikipedia.org/wiki/Gueorgui_Zh%C3%BAkov",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Georgy Zhukov",
+      "url": "https://en.wikipedia.org/wiki/Georgy_Zhukov",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Death of Adolf Hitler",
+      "url": "https://en.wikipedia.org/wiki/Death_of_Adolf_Hitler",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "National Archives (The Text Message): «Hunting Hitler Part VII: The Search Continues, June-September 1945»",
+      "url": "https://text-message.blogs.archives.gov/2015/12/17/hunting-hitler-part-vii-the-search-continues-june-september-1945/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -153711,24 +154708,119 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Mariscal soviético (1896-1974), de una familia campesina muy pobre."
+     "titulo": "Quién fue: de Strelkovka al Estado Mayor",
+     "cuando": "1896 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gueorgui Konstantínovich Zhúkov nació el 1 de diciembre de 1896 (19 de noviembre del calendario juliano) en Strelkovka, una aldea de campesinos pobres de la gobernación de Kaluga, a unos 100 kilómetros al este de Moscú. Su padre, Konstantín, era zapatero, y su madre, Ustinia, trabajadora agrícola. Tuvo una hermana mayor, María. Completó tres cursos de primaria y a los once años fue aprendiz de peletero en Moscú con un tío; siguió formándose en clases nocturnas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1915 fue reclutado por el Ejército Imperial ruso y sirvió en caballería en la Primera Guerra Mundial; en octubre de 1916 fue herido por la explosión de una mina y recibió dos veces la Cruz de San Jorge, hasta llegar a suboficial. Tras la Revolución de Octubre se afilió a los bolcheviques y combatió en la guerra civil rusa; en 1921 recibió la Orden de la Bandera Roja por su actuación contra la rebelión de Tambov. En los años veinte y treinta fue ascendiendo en la caballería, se graduó en la Academia Militar Frunze en 1930 y sobrevivió a las purgas de 1937–1939."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1939 recibió el mando de un grupo de ejércitos en el Extremo Oriente y derrotó a los japoneses en la batalla de Jaljin Gol, una victoria de guerra móvil con brigadas acorazadas que le valió su primer título de Héroe de la Unión Soviética. En febrero de 1941 Stalin lo nombró jefe del Estado Mayor General del Ejército Rojo, y en marzo comisario del Pueblo de Defensa adjunto."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Soldado del ejército imperial y del Ejército Rojo, venció a Japón en Jaljin Gol (1939) y fue jefe del Estado Mayor en 1941. Organizó la defensa de Leningrado, Moscú y Stalingrado, planificó Kursk y Bagration, tomó Berlín y aceptó la rendición alemana. Stalin lo relegó por su popularidad; volvió y fue ministro de Defensa hasta que Jruschov lo destituyó."
+     "titulo": "La Gran Guerra Patria: de Kiev a Berlín",
+     "cuando": "1941 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la invasión alemana del 22 de junio de 1941, Zhúkov perdió el puesto de jefe del Estado Mayor el 29 de julio tras discrepar con Stalin sobre la defensa de Kiev; en septiembre más de 600.000 soldados soviéticos fueron capturados o muertos en la batalla de Kiev. Mandó el Frente de Reserva, con el que obtuvo la primera victoria soviética en Yelnya, y luego el Frente de Leningrado; desde el 10 de octubre el Frente Occidental, que defendió Moscú. La contraofensiva de diciembre de 1941 alejó a la Wehrmacht de la capital."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1942 fue nombrado comandante en jefe adjunto, subordinado solo a Stalin, y enviado a la defensa de Stalingrado; con Vasílevski planificó la contraofensiva. En enero de 1943 fue ascendido a mariscal. Coordinó la Stavka en la batalla de Kursk (julio de 1943), participó en la operación que rompió el cerco de Leningrado y en la Operación Bagratión (1944). En 1945 mandó el 1.er Frente Bielorruso, participó en la ofensiva Vístula-Óder y en la toma de Berlín (22 de abril–2 de mayo). La noche del 8 al 9 de mayo de 1945 aceptó en Berlín la rendición de la Alemania nazi, firmada por el mariscal Wilhelm Keitel."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El coste humano fue enorme: más de veinte millones de soldados y civiles soviéticos murieron. La marcha soviética hacia el oeste estuvo marcada por saqueos, incendios y violaciones masivas contra civiles alemanes. Zhúkov había firmado el 22 de junio de 1941 la directiva n.º 3, que ordenaba una contraofensiva general que fracasó y desorganizó a las unidades; él afirmó después que Stalin lo obligó a firmarla."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, anunció el 9 de junio de 1945, por orden de Stalin, que Hitler había huido."
+     "titulo": "La rendición, la ocupación y el anuncio sobre Hitler",
+     "cuando": "mayo – junio de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la capitulación alemana, Zhúkov fue el primer comandante de la zona soviética de ocupación en Alemania y se convirtió en su gobernador militar en 1945; lo sustituyó Vasili Sokolovski el 10 de abril de 1946. En mayo firmó resoluciones para mejorar el abastecimiento de la población civil y pidió a Moscú el envío urgente de cereales, patatas, ganado y otros alimentos; ordenó a sus subordinados «odiar al nazismo pero respetar al pueblo alemán». El 24 de junio de 1945 comandó el Desfile de la Victoria en la Plaza Roja de Moscú."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 9 de junio de 1945, en una conferencia de prensa en Berlín junto a Andréi Vyshinski, Zhúkov dijo: «No hemos encontrado ningún cadáver que pueda ser el de Hitler» y «no hemos identificado el cuerpo de Hitler y no puedo decir nada sobre su suerte». Añadió que Hitler y Eva Braun tuvieron buenas oportunidades de escapar de Berlín, porque había un aeródromo a su disposición, y que correspondía a británicos y estadounidenses encontrarle. El Archivo Nacional de Estados Unidos recuerda que cuatro días antes, el 5 de junio, la Unión Soviética había afirmado que el cuerpo fue examinado y que Hitler murió por intoxicación con cianuro; y que el 6 de junio Stalin dijo a Hopkins, Harriman y Bohlen que estaba seguro de que Hitler seguía vivo. La Wikipedia en inglés señala que en la conferencia del 9 de junio los soviéticos dijeron que no habían identificado el cuerpo y que Hitler probablemente había escapado, y que en julio Stalin afirmó que vivía «en España o Argentina»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la misma conferencia Zhúkov reveló que Hitler se había casado con Eva Braun dos días antes de la caída de Berlín, según los diarios de sus ayudantes. El general Nikolai Berzarin, comandante soviético de Berlín, dijo que no habían encontrado el cuerpo de Hitler y que su opinión personal era que había desaparecido en alguna parte de Europa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Zhúkov anunció el 9 de junio de 1945, por orden de Stalin, que Hitler había huido."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída y el regreso: de Stalin a Jruschov",
+     "cuando": "1946 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La popularidad de Zhúkov hizo que Stalin lo viera como una amenaza. En 1946 fue destituido como comandante en jefe del Ejército soviético y enviado al mando del distrito militar de Odesa; en 1948 pasó al de los Urales. Fue acusado de egoísmo, de bonapartismo y de apropiarse de bienes procedentes de Alemania; en 1948 registraron sus viviendas y aparecieron joyas, pieles, alfombras, cuadros y armas. Él reconoció por escrito su culpa. En 1953 Stalin lo llamó de nuevo a Moscú, pero no le dio ningún encargo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "A la muerte de Stalin el 5 de marzo de 1953, Zhúkov apoyó a Nikita Jruschov. Participó en la detención de Lavrenti Beria el 26 de junio de 1953, con fuerzas al mando de Kirill Moskalenko, y fue miembro del tribunal que lo condenó a muerte. En 1955 fue nombrado ministro de Defensa y miembro del Presidium; en 1956 recibió su cuarto título de Héroe de la Unión Soviética. En junio de 1957, en el pleno del Comité Central, respaldó a Jruschov frente al «grupo antipartido» y le aseguró el apoyo del Ejército: «Ni un solo tanque se moverá sin mi orden»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés fecha su caída en octubre y noviembre de 1957: fue expulsado del Presidium, acusado de comportamiento antipartido, de llevar una política exterior aventurera y de cultivar su propio culto a la personalidad, y obligado a retirarse a los 61 años. La Wikipedia en español la sitúa en 1958, durante un viaje oficial a Albania, y la atribuye a sus diferencias con Jruschov sobre las armas nucleares y a la presión de los estalinistas conservadores dirigidos por Nikolái Bulganin."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, memorias y muerte",
+     "cuando": "1958 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras su retiro escribió sus memorias, «Memorias y reflexiones». En 1964, después de la destitución de Jruschov, Leonid Brézhnev lo devolvió a la vida pública sin darle poder; el 9 de mayo de 1965 fue invitado a la tribuna del Mausoleo de Lenin durante el desfile. Sus memorias se publicaron en 1969 y fueron un éxito de ventas, con más de 10.000 cartas de lectores en pocos meses; la censura de Mijaíl Súslov le obligó a quitar críticas a Stalin y a otros dirigentes. En diciembre de 1967 sufrió un derrame cerebral que lo dejó paralizado del lado izquierdo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Zhúkov murió en Moscú el 18 de junio de 1974, a los 77 años. Su cuerpo fue incinerado y sus cenizas reposan en la necrópolis de la Muralla del Kremlin. En 1995 se erigió una estatua ecuestre suya ante el Museo Histórico del Estado, en Moscú. El planeta menor 2132 Zhukov, descubierto en 1975 por Lyudmila Chernykh, lleva su nombre, y en 1996 Rusia creó la Orden de Zhúkov y la Medalla de Zhúkov."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sus partidarios y varios contemporáneos, como Dwight D. Eisenhower, lo consideran uno de los mayores jefes militares de todos los tiempos; algunos historiadores, como Konstantin Zaleski, sostienen que exageró su propio papel, y Konstantin Rokossovski dijo que en Kursk las decisiones se tomaron sin él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparece ese anuncio.\n\nPendiente: la rueda de prensa de Berlín de esa fecha, que se puede comprobar en prensa."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre el anuncio del 9 de junio constan la conferencia de prensa y las palabras de Zhúkov, pero no se ha leído una fuente que documente que actuara «por orden de Stalin». El enviado de Stalin en Berlín era Vyshinski, y Stalin sostenía en privado que Hitler seguía vivo. Ninguna de las dos wikipedias sobre Zhúkov menciona el anuncio."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La muerte de Hitler: la Wikipedia en inglés presenta como hecho que se suicidó el 30 de abril de 1945 y recoge que la Unión Soviética mantuvo versiones contradictorias por motivos políticos; la huida fue una versión oficial soviética, no un hecho. No se ha leído una fuente que explique por qué Zhúkov dijo lo que dijo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El plan de ataque preventivo soviético de mayo de 1941 procede de un documento sin firma y de fecha discutida, y los historiadores discrepan sobre si Stalin lo conoció o lo aprobó. La Wikipedia en inglés dice que no hay documentos originales que permitan verificar su existencia ni pruebas de que Stalin lo aceptara, y que Zhúkov declaró en 1965 que no lo aprobó. Su papel en Kursk también está discutido."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos wikipedias difieren sobre la fecha y la causa de su destitución (1957 en la inglesa, 1958 en la española). Tampoco coinciden en el año de su nombramiento como ministro de Defensa: la española dice 1956 y la inglesa 1955."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -159079,12 +160171,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Howard Hughes",
       "url": "https://es.wikipedia.org/wiki/Howard_Hughes",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Howard Hughes",
       "url": "https://en.wikipedia.org/wiki/Howard_Hughes",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -159101,24 +160193,89 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario, aviador, ingeniero autodidacta y productor y director de cine estadounidense (Houston o Humble, Texas, 1905 – 5-4-1976), heredero del negocio familiar; llegó a ser considerado el hombre más rico del mundo."
+     "titulo": "Quién fue y de dónde salió el dinero",
+     "cuando": "1905 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Howard Robard Hughes Jr. nació el 24 de diciembre de 1905 en Texas, hijo único de Allene Stone Gano y de Howard R. Hughes Sr., inventor y empresario que patentó una broca de perforación y fundó Hughes Tool Company. Su madre murió en marzo de 1922 y su padre en 1924; el joven heredó el 75 % de la fortuna familiar. Abandonó la universidad, se casó en junio de 1925 con Ella Rice y se mudó a Los Ángeles para abrirse camino en el cine."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Produjo y dirigió cine desde los años veinte, fundó Hughes Aircraft en 1932 como división de Hughes Tool y batió récords de vuelo. En 1939 invirtió siete millones de dólares en la aerolínea TWA y la controló, y peleó contra el privilegio de Pan Am en los vuelos transatlánticos. En 1946 sufrió un grave accidente probando un avión espía para el ejército. Con un trastorno obsesivo-compulsivo cuyos síntomas el artículo fecha hacia 1950, acabó recluido y desaparecido de la vida pública; fue dueño de grandes negocios en Las Vegas. Murió cuando lo trasladaban en avión de Acapulco a Houston, con una fortuna estimada en unos 1500 millones de dólares."
+     "titulo": "El cine, los aviones y los récords",
+     "cuando": "1925 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como productor se hizo famoso con películas de gran presupuesto y a veces polémicas, como The Racket (1928), Hell's Angels (1930) y Scarface (1932). En 1932 fundó Hughes Aircraft Company, al principio como división de Hughes Tool, en un hangar de Burbank. En 1935 batió con su Hughes H-1 el récord de velocidad para aviones de tierra: 566 km/h. En enero de 1937 cruzó sin escalas de Los Ángeles a Newark en 7 horas, 28 minutos y 25 segundos, y en julio de 1938 dio la vuelta al mundo en 91 horas con un Lockheed 14. Por estos logros recibió, entre otros, el trofeo Harmon, el Collier y la Medalla de Oro del Congreso."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, su muerte trajo una reorganización de su poder y circulan teorías de que lo manipularon y encerraron; una empresa (Resorts International) habría pasado de las Bahamas a Atlantic City, donde Trump levantó después casinos, y Robert Maheu, exagente del FBI ligado a la mafia y a los planes de la CIA contra Castro, trabajó para Hughes y para Trump."
+     "titulo": "La guerra, el accidente y el Hércules",
+     "cuando": "1939 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1939 empezó a comprar acciones de Transcontinental & Western Air, la futura TWA, y llegó a controlarla; también impulsó la compra de los Lockheed Constellation. Durante la Segunda Guerra Mundial Hughes Aircraft se convirtió en un gran contratista de defensa. El 7 de julio de 1946 sufrió un accidente casi mortal a los mandos del XF-11, un avión de reconocimiento encargado por el ejército: el aparato se estrelló contra varias casas de Beverly Hills y se incendió, y Hughes salvó la vida con graves heridas. El 2 de noviembre de 1947 hizo volar una sola vez el enorme hidroavión H-4 Hercules, conocido como Spruce Goose, a lo largo de kilómetro y medio sobre el agua."
+      }
+     ]
+    },
+    {
+     "titulo": "RKO, TWA y el Instituto Médico",
+     "cuando": "1948 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1948 tomó el control de los estudios RKO, que atravesaron dificultades bajo su mando y que acabó vendiendo a General Tire and Rubber. En 1953 donó sus acciones de Hughes Aircraft al Instituto Médico Howard Hughes, una entidad sin ánimo de lucro creada ese año; el instituto vendería la empresa a General Motors en 1985 por 5200 millones de dólares. En 1960 fue apartado de la gestión de TWA aunque seguía teniendo el 78 % de las acciones; en 1966 un tribunal le obligó a venderlas, por unos 547 millones de dólares."
+      }
+     ]
+    },
+    {
+     "titulo": "El aislamiento, Las Vegas y la muerte",
+     "cuando": "1957 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde finales de los años cincuenta su salud mental y física se deterioró. El trastorno obsesivo-compulsivo, el dolor crónico de sus accidentes y una sordera creciente lo llevaron a recluirse; en 1957 pasó más de cuatro meses sin salir de una sala de proyección. Se hizo adicto a la codeína. En 1966 se instaló en el Desert Inn de Las Vegas y compró hoteles, casinos y medios de comunicación: la fuente inglesa calcula que gastó unos 300 millones de dólares en la ciudad. Sus últimos cuatro años los vivió en Grand Bahama."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1972 la CIA lo abordó, a través de su socio David Charnay, para que prestara su nombre y los recursos de su empresa como cobertura en la recuperación secreta del submarino soviético K-129; según la fuente inglesa, Hughes y sus empresas no tuvieron participación operativa. Murió el 5 de abril de 1976 a bordo de un avión que lo llevaba de Acapulco a Houston, por un fallo renal. Su cuerpo estaba tan deteriorado que hubo de ser identificado por las huellas dactilares. Al morir, su fortuna se estimaba en unos 1500 millones de dólares; en 1983 el patrimonio se valoró en 2500 millones y se repartió entre 22 primos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que sostienen otras versiones",
+     "cuando": "1976 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las wikipedias leídas sí confirman que Robert Maheu fue jefe de las operaciones de Hughes en Nevada y que acabó enfrentado a él: la española cuenta que le puso una demanda por difamación y que cobró una indemnización de 2,2 millones de dólares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que a Howard Hughes lo manipularon y lo tuvieron encerrado por haberse enfrentado a un conglomerado de poder, y que al morir, el 5 de abril de 1976, se recompuso el reparto de ese poder."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra versión sitúa después de su muerte el traslado de una compañía —que identifica con Resorts International— desde las Bahamas hasta Atlantic City, la ciudad donde más tarde Donald Trump construiría casinos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se menciona asimismo a Robert Maheu, que habría sido agente del FBI y aparecería relacionado con la mafia y con las tentativas de la CIA para asesinar a Fidel Castro, y que estuvo al servicio de Hughes y también de Trump."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que Maheu dirigió las operaciones de Hughes en Nevada y que acabaron en pleitos. En los pasajes buscados no aparecen la empresa Resorts International, Atlantic City, Trump ni los planes contra Castro."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy confirman que Maheu dirigió las operaciones de Hughes en Nevada y que cobró una indemnización de 2,2 millones de dólares tras un pleito, pero no mencionan Resorts International, Atlantic City, Donald Trump ni los planes de la CIA y la mafia contra Castro. Tampoco confirman que lo manipularan o encerraran por oponerse a un conglomerado. Todo eso procede de las versiones recogidas y sigue sin comprobarse aquí. La fecha de nacimiento no es unánime: el artículo inglés cita un registro bautismal que la fija el 24 de septiembre de 1905, y el español señala que algunos biógrafos la ponen en duda. Tampoco coinciden sobre si murió antes de despegar de México o ya en vuelo."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -161611,7 +162768,47 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): John Edgar Hoover",
       "url": "https://es.wikipedia.org/wiki/John_Edgar_Hoover",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): J. Edgar Hoover",
+      "url": "https://en.wikipedia.org/wiki/J._Edgar_Hoover",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Kansas City massacre",
+      "url": "https://en.wikipedia.org/wiki/Kansas_City_massacre",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Lindbergh kidnapping",
+      "url": "https://en.wikipedia.org/wiki/Lindbergh_kidnapping",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Osage Indian murders",
+      "url": "https://en.wikipedia.org/wiki/Osage_Indian_murders",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Roy Cohn",
+      "url": "https://en.wikipedia.org/wiki/Roy_Cohn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): America First Committee",
+      "url": "https://en.wikipedia.org/wiki/America_First_Committee",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Guy Banister",
+      "url": "https://en.wikipedia.org/wiki/Guy_Banister",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Federal Bureau of Investigation",
+      "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -161644,24 +162841,185 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Funcionario estadounidense (Washington, 1895 – 1972), criado en Capitol Hill."
+     "titulo": "Quién fue: de Capitol Hill al Bureau",
+     "cuando": "1895 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Edgar Hoover nació en Washington D. C. el 1 de enero de 1895, hijo de Dickerson Naylor Hoover, jefe de la división de imprenta del Servicio Geodésico y Costero de Estados Unidos, y de Anne Marie Scheitlin. Creció en el barrio de Capitol Hill, estudió en Central High School —donde cantó en el coro, pasó por el cuerpo de instrucción militar y compitió en debate— y se graduó en Derecho en la Universidad George Washington. De joven trabajó como mensajero en la Biblioteca del Congreso, experiencia que él mismo vinculó después a la ordenación de fichas y evidencias en el FBI. Su certificado de nacimiento no se presentó hasta 1938."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ingresó en el Departamento de Justicia en 1917 y pronto encabezó su Buró de Enemigos Extranjeros. En 1919 pasó a dirigir la División General de Inteligencia del Bureau of Investigation, conocida como División Radical, encargada de vigilar y desbaratar a radicales domésticos, y participó en las redadas de Palmer. En 1920 se inició en la masonería. El 10 de mayo de 1924, con 29 años, el presidente Calvin Coolidge lo nombró quinto director del Bureau of Investigation, la agencia creada en 1908 como predecesora del FBI, en parte por las acusaciones de corrupción contra el director anterior."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Director del Bureau of Investigation desde 1924 y primer director del FBI hasta su muerte, 48 años. Modernizó la agencia con huellas y laboratorios. Persiguió a disidentes y al movimiento de derechos civiles, con infiltración, amenazas y pruebas ilegales, y acumuló archivos sobre dirigentes; Truman lo acusó de crear una policía secreta. Su biógrafo Ackerman considera un mito los archivos sobre presidentes. Tras su muerte se limitó el mandato del cargo."
+     "titulo": "Reformar la policía: huellas, laboratorio y fama",
+     "cuando": "1924 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al tomar posesión, el Bureau tenía unos 650 empleados, 441 de ellos agentes especiales. Hoover despidió a todas las mujeres agentes y prohibió contratar más; también cesó a agentes por motivos arbitrarios y trasladó a quienes le incomodaban a destinos sin futuro. Visitó en 1929 y 1932 el laboratorio del forense canadiense Wilfrid Derome para planear el suyo, y en 1932 se creó el Laboratorio del FBI para analizar pruebas. En 1924 la agencia puso en marcha su sistema de fichas dactilares; hacia 1939, tras unir y ampliar archivos en la División de Identificación, reunía la mayor colección de huellas hasta la fecha y el FBI se había convertido en el principal servicio de inteligencia interior del país."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la década de 1930 la agencia persiguió a las bandas que asaltaban bancos en el Medio Oeste. La redada de «Little Bohemia» (Wisconsin) acabó con un agente y un civil muertos y los gánsteres fugados; la agencia reaccionó y en julio de 1934 agentes a las órdenes de Melvin Purvis mataron a John Dillinger a las puertas del teatro Biograph de Chicago. Se le atribuyen también las capturas de Machine Gun Kelly (1933) y Alvin Karpis (1936). En 1935 el Bureau pasó a llamarse Federal Bureau of Investigation (FBI)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el fichero nacional de huellas dactilares que impulsó Hoover es un antecedente de los sistemas actuales de identificación y control, como el reconocimiento facial o el rastreo por telefonía móvil."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien le atribuye la creación de una policía de ámbito nacional, profesional y científica, formada por jóvenes universitarios, y la inserta en la exaltación del Estado y de la tecnociencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos relatos sostienen que en 1932 compró publicidad en un programa de radio para lavar la imagen del FBI y defender sus hazañas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Hoover apartaba a los agentes que alcanzaban fama, caso de Melvin Purvis, y que nunca le perdonó haber matado a Dillinger."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano le atribuye extorsión con escándalos sexuales, informes sobre el respaldo alemán a America First, la colaboración de Roy Cohn y el fichero de huellas como antecedente del control actual; incluye afirmaciones sobre su vida privada."
+     "titulo": "Los casos que construyeron su prestigio",
+     "cuando": "1925 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1918 y 1931 murieron de forma violenta o sospechosa al menos 24 osages de sangre completa, la mayoría entre 1921 y 1926, en muchos casos por sus derechos sobre el petróleo. Las autoridades locales no resolvían los crímenes; en 1925 los ancianos de la tribu pidieron ayuda al Bureau of Investigation, que envió a Tom White para dirigir una investigación con agentes encubiertos. William Hale, un ranchero que mandó matar a parientes de su sobrino para quedarse con sus derechos y su dinero, y varios cómplices fueron condenados en juicios estatales y federales entre 1926 y 1929, aunque la mayoría de los asesinatos nunca se juzgó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de marzo de 1932 fue secuestrado Charles Augustus Lindbergh Jr., hijo de veinte meses del aviador Charles Lindbergh; su cadáver apareció el 12 de mayo. Hoover contactó al día siguiente con la policía de Trenton y ofreció los recursos del FBI; en mayo el presidente declaró la agencia a disposición de Nueva Jersey y en octubre de 1933 Roosevelt anunció que tomaría el caso. Bruno Richard Hauptmann fue detenido en septiembre de 1934, condenado por asesinato en 1935 y ejecutado en la silla eléctrica el 3 de abril de 1936; su culpabilidad sigue debatiéndose. El caso impulsó al Congreso a aprobar la ley federal contra el secuestro. El 17 de junio de 1933, en la estación Union de Kansas City (Misuri), una banda que intentaba liberar al preso federal Frank Nash mató a tiros a cuatro agentes de la ley y al propio Nash; entre las víctimas había un agente del FBI, dos policías de Kansas City y el jefe de policía de McAlester (Oklahoma). La agencia no tenía autoridad para portar armas ni practicar detenciones: un año después, en mayo y junio de 1934, el Congreso se la dio y el FBI adquirió sus primeros subfusiles Thompson."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta el caso Osage como uno de los casos fundacionales del prestigio del FBI y lo evoca a través de libros y películas posteriores."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos relatos recuerdan el secuestro y la muerte del hijo de Lindbergh en 1932 y su investigación por el FBI; quien los cuenta se queda con la versión oficial por falta de información."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume la matanza de Kansas City como la muerte de cuatro agentes del FBI y sostiene que aquello dio a la agencia armas, jurisdicción interestatal y poder de detención."
+      }
+     ]
+    },
+    {
+     "titulo": "Anticomunismo, archivos y la acusación de policía secreta",
+     "cuando": "1939 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde finales de los años treinta Roosevelt encargó al FBI la investigación del espionaje extranjero y de comunistas y fascistas del interior. La agencia investigó redes de saboteadores alemanes desembarcados en Florida y Long Island y participó en el proyecto Venona de escucha a espías soviéticos, cuyos interceptos Hoover guardó en una caja fuerte sin informar a Truman, al fiscal general ni a los secretarios de Estado y Defensa. En 1946 el fiscal general Tom C. Clark le autorizó a preparar listas de estadounidenses supuestamente desleales; en 1950, al estallar la guerra de Corea, Hoover propuso a Truman suspender el recurso de habeas corpus y detener a 12.000 sospechosos, y Truman no actuó. También propuso crear un servicio de inteligencia mundial, que la administración Truman rechazó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El FBI investigó a decenas de miles de presuntos subversivos; según sus críticos, Hoover exageraba la amenaza y sobrepasaba sus competencias. En 1957 el Partido Comunista de Estados Unidos tenía menos de 10.000 miembros, unos 1.500 de ellos informantes del FBI. Hoover ratificó la condena de los Rosenberg y en 1954 apoyó la acusación contra el físico Robert Oppenheimer. Después de su muerte, el expresidente Harry S. Truman acusó a Hoover de haber convertido al FBI en una policía secreta privada: «No queremos una policía secreta o Gestapo. El FBI está avanzando en esa dirección. Está interviniendo en escándalos sexuales y usando el chantaje (...) J. Edgar Hoover daría su ojo derecho para aferrarse al cargo, y todos los representantes y senadores tienen miedo de él»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre Roy Cohn, la Wikipedia en inglés lo describe como abogado y fiscal: actuó en el caso Rosenberg y fue consejero jefe de McCarthy en 1954, con apoyo de Hoover, con quien intercambiaba regalos de Navidad y coincidía en fiestas. Sobre Guy Banister, la misma enciclopedia dice que fue agente del FBI hasta 1955, que se le ha señalado como miembro de la milicia Minutemen y que el fiscal de Nueva Orleans Jim Garrison lo implicó en el asesinato de Kennedy, pero que el acusado y juzgado fue Clay Shaw: Banister había muerto en 1964."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que informes desclasificados del FBI señalan que detrás de America First estaba el gobierno alemán, interesado en que Lindbergh, Hearst y otros se opusieran a la guerra contra Alemania."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos relatos sitúan en 1952 el inicio de la colaboración de Roy Cohn, abogado de la mafia, con Hoover como informante en un caso de comunistas en la ONU, y dicen que duró hasta la muerte de Cohn."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Hoover imitó a los Minutemen de Nueva Orleans, grupo que sitúa en torno a Guy Banister, a quien presenta como principal acusado del juicio de Garrison, para limpiar las calles de izquierdistas y homosexuales."
+      }
+     ]
+    },
+    {
+     "titulo": "Derechos civiles y COINTELPRO",
+     "cuando": "1956 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1956 Hoover formalizó COINTELPRO, un programa encubierto, a veces ilegal, contra organizaciones de izquierda, de derechos civiles y contrarias a la guerra de Vietnam. Se usó primero contra el Partido Comunista y luego contra la Nación del Islam, el Partido Pantera Negra, la Conferencia de Liderazgo Cristiano del Sur y también contra el Ku Klux Klan. Los métodos incluían infiltración, allanamientos, escuchas ilegales, documentos falsificados y rumores; algunos autores han denunciado además incitación a la violencia y asesinatos. El programa se conoció en 1971 tras el robo de documentos en Media (Pensilvania), y el Comité Church del Senado lo declaró ilegal en 1975."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hoover se opuso al movimiento por los derechos civiles y vinculó falsamente a figuras como Martin Luther King con el comunismo. En 1956 escribió una carta abierta contra las críticas de T. R. M. Howard; en los años sesenta el FBI vigiló a John Lennon, Malcolm X y Muhammad Ali. Antes de que King recibiera el Nobel en 1964 la agencia le envió una carta anónima que él interpretó como una incitación al suicidio; esa interpretación no está probada, y partes divulgadas en 2014 mostraban además elogios a dirigentes veteranos y la sugerencia de que dejara el liderazgo. El Comité Church encontró en 1976 que se pretendía apartar a King de la dirección de la SCLC. Documentos leídos muestran que Hoover ordenó frenar la investigación federal del atentado racista de la iglesia de la calle 16 de Birmingham (1963) y selló los expedientes; en 1965 el FBI difundió rumores contra la activista Viola Liuzzo, asesinada por miembros del Klan. En 1970 autorizó allanamientos «black bag» contra Weather Underground."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante los años treinta y cuarenta Hoover negó la existencia de la mafia; tras la reunión de Apalachin de 1957 ya no pudo sostenerlo y creó el programa «Top Hoodlum» contra los jefes del crimen organizado. En 1964 el presidente Lyndon B. Johnson le permitió seguir en el cargo más allá de los 70 años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recuerda que el FBI nació en 1908 y que Hoover lo dirigió de 1924 a 1972, a lo largo de muchos presidentes y con adversarios como Martin Luther King y Malcolm X."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que COINTELPRO llegó a incitar la violencia y a proyectar asesinatos."
+      }
+     ]
+    },
+    {
+     "titulo": "Vida privada, poder y muerte",
+     "cuando": "1940 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hoover nunca se casó y desde los años cuarenta circularon rumores sobre su homosexualidad. Documentos desclasificados muestran que agentes del FBI le informaban con detalle de la actividad sexual de políticos y otras personalidades. La propia agencia puso en marcha desde 1950 un programa para apartar de la función pública a supuestos «desviados sexuales», que Hoover amplió en 1951. La Wikipedia en inglés recoge que guardaba una gran colección de películas, fotografías y escritos pornográficos y que supuestamente la usaba para su propia excitación y para chantajear. Su relación con Clyde Tolson, director asociado del FBI, está documentada: Hoover lo describió como su «alter ego» y ambos, solteros, trabajaban juntos, comían, iban a clubes nocturnos y veraneaban juntos. Hoover le dejó su herencia; Tolson aceptó la bandera de su ataúd y fue enterrado a unos metros de él en el Cementerio del Congreso."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hoover murió de un ataque al corazón en su casa de Washington en la noche del 1 al 2 de mayo de 1972. Su cuerpo estuvo expuesto en la rotonda del Capitolio; Nixon pronunció uno de los elogios fúnebres y fue enterrado en el Cementerio del Congreso. Su secretaria Helen Gandy destruyó los expedientes que consideró confidenciales. Tolson murió en 1975. En 1971 Nixon había sido grabado diciendo que una de las razones para no despedir a Hoover era el miedo a sus represalias. Tras la muerte de Hoover, los directores del FBI quedaron limitados a un mandato de diez años. Hoover había cuidado su imagen en el cine y la televisión —asesoró a Warner Brothers en «The FBI Story» (1959) y en la serie «The F.B.I.» (1965)— y su nombre se dio a la sede del FBI en 1973."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Hoover y Cohn eran homosexuales que se presentaban como enemigos de la homosexualidad y que llegaron a su poder extorsionando con escándalos sexuales, sobre todo contra homosexuales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Cuentan algunos que Hoover tuvo un «novio», su ayudante Clyde Tolson, y que lo marcó una madre dominante; incluso quien lo relata admite que no se sabe si hubo algo más."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien dice que Hoover reunió un archivo de escándalos sobre Roosevelt, Martin Luther King y Kennedy, que por eso aguantó 48 años en el cargo y que llegó a tener más poder que la mayoría de dictadores del siglo XX."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Su biógrafo Kenneth Ackerman sostiene que la idea de que sus archivos secretos impedían a los presidentes despedirlo es un mito."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los archivos, la persecución y las huellas constan; la crítica de chantaje la hizo Truman. Lo relativo a su vida privada es especulación sin prueba concluyente, como dice la versión oficial. America First y Cohn no se han comprobado hoy."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas confirman los archivos reservados, la vigilancia y el acoso a disidentes, pero no un fichero de escándalos que explicara por sí solo sus 48 años en el cargo: su biógrafo Kenneth Ackerman lo llama mito. Que llegara a tener más poder que la mayoría de dictadores del siglo XX es una valoración, no un dato comprobado."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No está probado que Hoover y Roy Cohn fueran pareja ni que llegaran al poder extorsionando con escándalos sexuales. Sobre la vida privada de Hoover, la Wikipedia en inglés recoge opiniones en ambos sentidos y advierte de que muchos rumores se basan en la asociación de culpas y chismes sin verificar. De Tolson consta la estrecha relación y que le dejó su herencia, no una relación amorosa. Tampoco aparece en lo leído la colaboración de Cohn como informante de Hoover en un caso de la ONU en 1952 ni que durara hasta su muerte: el artículo sobre Cohn lo sitúa como fiscal del caso Rosenberg y consejero de McCarthy, con apoyo de Hoover."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los informes desclasificados que supuestamente vinculan al gobierno alemán con America First no aparecen en las fuentes consultadas; el artículo sobre America First describe una financiación de empresarios y millonarios estadounidenses, sin mencionar dinero alemán."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La atribución de Hoover a los Minutemen de Nueva Orleans y a Guy Banister no se sostiene tal como se cuenta: Banister fue agente del FBI, se le ha señalado como miembro de los Minutemen, y Jim Garrison lo implicó en el asesinato de Kennedy, pero el acusado fue Clay Shaw y Banister murió en 1964. Tampoco se ha comprobado en lo leído la publicidad radiofónica de 1932 ni que el caso Osage fuera «fundacional» del prestigio de la agencia: sí constan las condenas de 1926 a 1929."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre el secuestro de Lindbergh, la fuente que lo relata dice quedarse con la versión oficial por falta de información, y la culpabilidad de Hauptmann sigue debatiéndose. La sospecha de que Hoover tuvo que ver en el asesinato de Martin Luther King no pasa de sospecha en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -166352,7 +167710,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Joseph Goebbels",
       "url": "https://es.wikipedia.org/wiki/Joseph_Goebbels",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166374,24 +167732,105 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político alemán (Rheydt, 1897 – Berlín, 1945), de familia católica; su padre pasó de obrero a contable. Doctor en Filología Germánica por Heidelberg en 1921, quiso ser escritor."
+     "titulo": "Origen y formación",
+     "cuando": "1897 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paul Joseph Goebbels nació el 29 de octubre de 1897 en Rheydt, ciudad industrial al sur de Mönchengladbach (Alemania), en una familia católica. Era hijo de Friedrich Goebbels, que había trabajado en una fábrica de pabilos y luego como contable, y de Katharina Maria Odenhausen, de origen neerlandés. Tuvo cinco hermanos. La infancia estuvo marcada por la estrechez económica; padeció problemas de salud y tenía el pie derecho zambo a consecuencia de una infección ósea a los cuatro años, por lo que llevaba un aparato ortopédico metálico y zapatos especiales. Quiso servir en la Primera Guerra Mundial, pero el ejército lo rechazó por su discapacidad; más tarde se presentó como veterano y llamó herida de guerra a su cojera."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Estudió en el gymnasium cristiano de Rheydt, donde obtuvo el Abitur en marzo de 1917; aprendió piano y fue un alumno sobresaliente. Acarició la teología católica, pero lo dejó tras un breve internado franciscano en Kerkrade, y estudió germanística, historia y filología clásica en Bonn, Wurzburgo, Friburgo, Múnich, Colonia, Fráncfort, Berlín y Heidelberg. En 1921 se doctoró en Filología Germánica en Heidelberg con una tesis sobre el dramaturgo romántico Wilhelm von Schütz. Quiso ser escritor: escribió la novela semiautobiográfica Michael, publicada en 1929 por Eher-Verlag, y trabajó como tutor, periodista y empleado de banca; lo despidieron del Dresdner Bank en agosto de 1923."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En el partido nazi desde 1924, jefe del partido en Berlín desde 1926 y ministro de Propaganda (1933-1945), controló prensa, artes e información y usó radio y cine para el antisemitismo y la moral de guerra, con un papel en el camino al Holocausto. En 1943 promovió la «guerra total» y en 1944 fue su plenipotenciario. Se suicidó con su familia tras la muerte de Hitler."
+     "titulo": "Entrada en el nazismo y ascenso en Berlín",
+     "cuando": "1924 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se interesó por Hitler y el nazismo en 1924, después del proceso por el putsch de la cervecería, y se unió al NSDAP el 25 de febrero de 1925. Trabajó para Gregor Strasser en el norte del partido y en su semanario Völkische Freiheit. En agosto de 1926 fue propuesto como Gauleiter de Berlín-Brandeburgo y en octubre aceptó el cargo: tomó el mando de las SA y las SS de la zona y respondía únicamente a Hitler. Su método fue la provocación —peleas callejeras, mítines y publicidad agresiva—, y en 1927 fundó el periódico Der Angriff. En 1928 fue elegido diputado al Reichstag. En abril de 1930 Hitler lo nombró director de propaganda del NSDAP; ese año el partido obtuvo 107 escaños y se convirtió en la segunda fuerza parlamentaria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En diciembre de 1931 se casó con Magda Ritschel, divorciada y militante del partido desde hacía unos meses; Hitler fue padrino de la boda."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, el testamento de Hitler lo nombró canciller y se suicidó poco después con su familia."
+     "titulo": "Ministro de Propaganda del Reich",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 14 de marzo de 1933, tras la llegada de Hitler a la cancillería y el incendio del Reichstag, Goebbels fue nombrado ministro para la Ilustración Pública y Propaganda; con 35 años era el miembro más joven del Gabinete. Su ministerio, instalado en el Ordenspalais, concentró el control de la prensa, la radio, el cine, el teatro, la música y las artes. La Cámara de Cine del Reich (junio de 1933) y la Cámara de Cultura del Reich (septiembre de 1933) obligaban a los profesionales del sector a afiliarse; los judíos fueron excluidos de la vida cultural y el 10 de mayo de 1933 se quemaron libros en Berlín con un discurso suyo. La ley de redactores de octubre de 1933 sometió la prensa. La radio fue un instrumento central: los receptores baratos Volksempfänger se vendieron cerca de diez millones hasta 1938. Goebbels impulsó el culto al Führer, películas de propaganda como El triunfo de la voluntad y la «Exposición de Arte Degenerado» de 1937."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su ministerio combatió también a las Iglesias, sobre todo a la católica, con censura, arrestos y campañas difamatorias; tras la encíclica Mit brennender Sorge de 1937 redobló la represión. En 1938 hizo campaña masiva a favor de la anexión de Austria y en 1939 orquestó una campaña contra Polonia con supuestas atrocidades contra alemanes étnicos en Dánzig y otras ciudades."
+      }
+     ]
+    },
+    {
+     "titulo": "Antisemitismo y Holocausto",
+     "cuando": "1938 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Goebbels fue antisemita desde joven y, ya en el poder, promovió activamente la persecución de los judíos con leyes, prohibiciones y pogromos. En noviembre de 1938, tras el asesinato del diplomático alemán Ernst vom Rath a manos de Herschel Grynszpan, un discurso suyo en una reunión del partido llamó indirectamente a estimular la violencia: en la «noche de los cristales rotos» murió un centenar de judíos, fueron detenidos unos 80 000 y alrededor de 30 000 hombres fueron enviados a campos de concentración, con cientos de sinagogas dañadas y miles de comercios destruidos. Desde 1941 ordenó que los judíos alemanes llevaran la estrella amarilla a partir del 5 de septiembre y participó en la preparación de las deportaciones, iniciadas en octubre. El 6 de marzo de 1942 recibió una copia de las actas de la Conferencia de Wannsee. El 27 de marzo de 1942 escribió en su diario que aproximadamente el 60 % de los judíos sería liquidado y el 40 % quedaría en trabajos forzados: «una barbaridad, pero bien merecida». Estuvo al tanto del genocidio, lo apoyó y fue uno de los pocos altos funcionarios nazis que lo mencionaron públicamente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre su antisemitismo, el historiador Helmut Heiber lo describió como adquirido al entrar en el partido y usado como herramienta política, menos metafísico que el de Hitler; Christian T. Barth lo vio como una mezcla de elementos políticos pragmáticos e ideológicos fanatizados."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra y la guerra total",
+     "cuando": "1939 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Segunda Guerra Mundial, su ministerio controló la información, la radio y el cine en Alemania y en los países ocupados; como Hitler redujo sus apariciones públicas, Goebbels se convirtió poco a poco en la voz del régimen. En febrero de 1943, tras la derrota de Stalingrado, pronunció en el Sportpalast el discurso de la «guerra total»: exigió al público comprometerse con la guerra total como única forma de salvar al pueblo alemán, con un fuerte componente antisemita, y el acto se filmó y se retransmitió en directo. El 1 de abril de 1943 fue nombrado Stadtpräsident de Berlín."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 20 de julio de 1944, tras el atentado contra Hitler, su llamada telefónica permitió que Hitler hablara con el comandante Otto Ernst Remer; los historiadores Aristotle Kallis y Peter Hoffmann consideran que el papel de Goebbels en el fracaso del golpe se sobrestimó. El 25 de julio de 1944 fue nombrado «plenipotenciario para la guerra total», con la oposición de Göring; liberó casi medio millón de hombres para el servicio militar, aunque el traslado chocó con la industria de armamentos de Albert Speer."
+      }
+     ]
+    },
+    {
+     "titulo": "El testamento de Hitler y el suicidio",
+     "cuando": "1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los últimos meses de la guerra su propaganda se volvió apocalíptica. El 22 de abril de 1945 se trasladó con su mujer y sus hijos al Vorbunker, conectado al búnker de Hitler bajo el jardín de la Cancillería del Reich. Cerca de la medianoche del 29 de abril, Hitler dictó su testamento con Goebbels y Bormann como testigos: no nombró un nuevo Führer y dejó la cancillería del Reich a Goebbels, con Karl Dönitz como presidente del Reich y Bormann al frente del Ministerio del NSDAP. Goebbels añadió una posdata en la que se negaba a obedecer la orden de abandonar Berlín y decía que con su esposa e hijos acabaría sus días junto al Führer."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de abril Hitler se suicidó. Goebbels intentó negociar un armisticio con los soviéticos mediante el general Hans Krebs, que se encontró con la exigencia de rendición incondicional. La noche del 1 de mayo, un dentista de las SS, Helmut Kunz, inyectó morfina a los seis hijos de los Goebbels; según su testimonio, Magda y el médico de Hitler, Ludwig Stumpfegger, les administraron el cianuro. Alrededor de las 20:30-20:40, Joseph y Magda salieron al jardín de la Cancillería y se suicidaron. Los relatos difieren: la versión más conocida dice que él disparó a su mujer y luego se mató; otra, que tomaron cianuro y unos soldados les dieron el tiro de gracia. Los cadáveres, parcialmente quemados, fueron identificados por Hans-Erich Voss; en 1970 la KGB exhumó los restos y los destruyó."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que Hitler lo nombró canciller en su testamento y que, poco después, Goebbels se quitó la vida junto a los suyos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La versión oficial confirma que fue canciller un día."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza cómo se produjo la muerte de la pareja: las fuentes recogen varias versiones sobre quién disparó y cuándo. Tampoco hay acuerdo sobre el peso real de Goebbels en el régimen: el historiador Peter Longerich, autor de una biografía de 2010, cuestiona su amistad íntima con Hitler y sostiene que fue una figura sobrevalorada y que no era el «gran propagandista» que aparentaba."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los diarios de Goebbels, fuente principal para su biografía, son también objeto de debate: Longerich advierte de que representan el intento consciente del propagandista de crear una fuente para influir en la interpretación futura de su propio papel histórico. No consta en lo leído si Hitler tomó en serio el «milagro de la providencia» que Goebbels le anunció tras la muerte de Franklin D. Roosevelt."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -166598,7 +168037,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Joshua N. Haldeman",
       "url": "https://es.wikipedia.org/wiki/Joshua_N._Haldeman",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Joshua N. Haldeman",
+      "url": "https://en.wikipedia.org/wiki/Joshua_N._Haldeman",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166612,24 +168056,81 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Quiropráctico, aviador y político (Pequot Lakes, Minnesota, 25-11-1902 – Pretoria, 13-1-1974), criado en Canadá y abuelo materno de Elon Musk."
+     "titulo": "Quién fue: de Minnesota a Saskatchewan",
+     "cuando": "1902 – 1926",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Joshua Norman Haldeman (Pequot Lakes, Minnesota, 25 de noviembre de 1902 – Pretoria, 13 de enero de 1974) fue un quiropráctico, aviador, explorador y político nacido en Estados Unidos y criado en Canadá, abuelo materno de Elon Musk. Hijo de John Elon Haldeman y de Almeda Jane Norman, sus antepasados paternos eran menonitas suizos que habían emigrado a Estados Unidos en el siglo XVIII huyendo de la persecución religiosa. Cuando tenía dos años su padre fue diagnosticado de diabetes; su madre estudió quiropráctica en la escuela de E. W. Lynch en Minneapolis y obtuvo el título en enero de 1905. La familia se trasladó entonces a Saskatchewan, donde la madre se convirtió en la primera quiropráctica registrada de Canadá.\n\nSu padre murió en 1909 y la madre se volvió a casar con Heseltine Wilson, en cuyo rancho se crió Joshua. Estudió en varios centros, entre ellos el Moose Jaw College, el Regina College, el Manitoba Agricultural College y la Universidad de Chicago, y se graduó en 1926 en la escuela de quiropráctica de B. J. Palmer en Iowa. Mantuvo la amistad con Palmer y fue usuario del neurocalómetro, un aparato que Palmer alquilaba a los profesionales."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se graduó en la escuela de quiropráctica Palmer en 1926, perdió su rancho en la Gran Depresión y volvió a la quiropráctica; fue vicepresidente de la asociación canadiense del ramo en 1947. De 1936 a 1941 militó en el movimiento tecnócrata de Howard Scott; en 1940 fue detenido por pertenencia a una organización ilegal, quedó libre con una fianza de ocho mil dólares y fue condenado por difundir un escrito del movimiento. Defendió la publicación de «Los protocolos de los sabios de Sion» en la prensa de su partido; en 1943 pasó al Partido del Crédito Social, por el que fue candidato en 1948. En 1950 se trasladó a Sudáfrica, abrió una clínica en Pretoria, presidió la asociación de quiroprácticos (1959-1969) y apoyó en público el apartheid y al Partido Nacional, además de difundir teorías conspirativas contra los judíos. Murió al estrellarse con su avión."
+     "titulo": "La Gran Depresión y el oficio de quiropráctico",
+     "cuando": "1926 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras un breve ejercicio como quiropráctico se pasó a la agricultura, pero la Gran Depresión le hizo perder la granja a mediados de los años treinta. Trabajó entonces como vaquero y en espectáculos de rodeo antes de retomar la quiropráctica.\n\nRepresentó a Saskatchewan en la fundación del Dominion Council of Canadian Chiropractors (más tarde Asociación Canadiense de Quiropráctica), fue representante provincial desde 1943 y miembro fundador del consejo del Canadian Memorial Chiropractic College. En 1947 lo eligieron vicepresidente del consejo y de 1948 a 1950 fue su representante designado ante la Junta de Control de la Asociación Internacional de Quiroprácticos.\n\nSe casó con Eve Peters; su primer hijo, Joshua Jerry Noel Haldeman, nació en 1934 y el matrimonio se había separado en 1937. En 1942 se volvió a casar con Winnifred Josephine Fletcher, profesora de danza, con la que tuvo cuatro hijos, entre ellos las gemelas Maye y Kaye, nacidas en 1948. Maye fue la madre de Elon Musk."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el abuelo materno de Musk fue nazi, apoyó el movimiento tecnócrata en Canadá y en 1950 se fue a Sudáfrica, donde defendió el apartheid."
+     "titulo": "Tecnocracia, detención y paso al Crédito Social",
+     "cuando": "1936 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1936 y 1941 estuvo implicado en Technocracy Incorporated, el movimiento tecnócrata de Howard Scott. El 8 de octubre de 1940 la Real Policía Montada de Canadá lo detuvo en Vancouver acusado de pertenecer a una organización ilegal: Technocracy Incorporated había sido prohibida al estallar la Segunda Guerra Mundial por considerarse subversiva para el esfuerzo de guerra. Fue trasladado a Regina y liberado con una fianza de 8000 dólares; en el juicio le multaron con 200 dólares por «escribir, publicar o difundir» el escrito «Statement of Patriotism by Those Who Were Technocrats», que el tribunal juzgó capaz de provocar desafección hacia Su Majestad.\n\nEn 1941 dimitió del grupo y durante dos años intentó crear su propio partido político, con un boletín titulado «Total War & Defence». Anticomunista declarado, le disgustó que Technocracy Incorporated hubiera dado su apoyo a la Unión Soviética tras la invasión alemana de 1941."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1943 ingresó en el Partido del Crédito Social de Canadá y llegó a dirigir el partido en Saskatchewan. Fue candidato sin éxito en las elecciones provinciales de Saskatchewan de 1948 por Yorkton; en las federales de 1945 quedó cuarto en Prince Albert con el 4,3 % de los votos, por detrás del primer ministro William Lyon Mackenzie King, y en las de 1949 perdió en Lake Centre frente al futuro primer ministro John Diefenbaker. Presidió el consejo nacional del partido hasta su dimisión en 1949.\n\nPor entonces hizo declaraciones formales desaconsejando airear el antisemitismo extendido en el partido; sin embargo, también pronunció un discurso en defensa de la decisión de un periódico del partido de publicar «Los protocolos de los sabios de Sion», una falsificación antisemita que atribuía a los judíos una conspiración mundial. En ese discurso sostuvo que el plan descrito en los protocolos se estaba desplegando rápidamente ante su generación. Su yerno Errol Musk declaró en 2024 que Haldeman simpatizó con la Alemania nazi durante la Segunda Guerra Mundial."
+      }
+     ]
+    },
+    {
+     "titulo": "El traslado a Sudáfrica y la defensa del apartheid",
+     "cuando": "1950 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1950 emigró con su familia a Sudáfrica y se estableció en Pretoria, donde abrió una clínica de quiropráctica. Fue secretario de la Asociación Sudafricana de Quiroprácticos de 1952 a 1959 y después su presidente hasta 1969.\n\nSu marcha estuvo motivada por su apoyo al apartheid y al Partido Nacional, que gobernaba el país. A un reportero del periódico afrikáner Die Transvaler le dijo que la actitud del Gobierno, en vez de mantenerlo fuera de Sudáfrica, había tenido el efecto contrario: lo había animado a venir y establecerse allí. Errol Musk describió a la familia política de su mujer como muy fanática a favor del apartheid y dijo que los padres de Maye habían llegado desde Canadá porque simpatizaban con el gobierno afrikáner.\n\nEn 1951 escribió un artículo sobre Sudáfrica para el Regina Leader-Post en el que defendía el apartheid y afirmaba de los sudafricanos negros que eran «muy primitivos y no debían tomarse en serio», que ni los mejores podían asumir responsabilidades y que el Gobierno sudafricano sabía «encargarse de la cuestión nativa»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el abuelo materno de Elon Musk fue nazi, apoyó al movimiento tecnócrata en Canadá y en 1950 se trasladó a Sudáfrica, donde defendió el apartheid."
+      }
+     ]
+    },
+    {
+     "titulo": "Sharpeville y los libros de conspiración",
+     "cuando": "1960 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Semanas después de la matanza de Sharpeville, el 21 de marzo de 1960, publicó por su cuenta «The International Conspiracy to Establish a World Dictatorship and the Menace to South Africa». En él afirmaba que se estaba librando una campaña internacional coordinada de propaganda contra los blancos, presentaba a la Sudáfrica del apartheid como la principal «civilización blanca cristiana» y dique frente a los «males del internacionalismo», y acusaba a los movimientos negros de liberación de intentar expulsar al blanco, a quien atribuía haber llevado a «su pueblo» de la «salvajería primitiva» a una gran medida de paz y seguridad. La versión española recoge además que hablaba de una «conspiración internacional de los banqueros judíos» y de una «horda de gente de color» dirigida por judíos.\n\nMás tarde publicó por su cuenta un segundo libro, «The International Conspiracy in Health», dirigido contra la fluoración del agua, las vacunas y los seguros de salud. Si para la población blanca rechazaba que el Estado le impusiera sistemas, para la negra escribió que el Estado tenía derecho a hacer por ellos lo que creyera mejor, «los mismos derechos que los padres tienen sobre sus hijos»."
+      }
+     ]
+    },
+    {
+     "titulo": "El aviador: expediciones, premios y muerte",
+     "cuando": "1948 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para facilitar sus desplazamientos entre su casa y consulta de Regina y otros compromisos, entre ellos la Asociación Internacional de Quiroprácticos en Davenport (Iowa), tomó clases de vuelo y obtuvo la licencia de piloto en 1948; compró un avión monomotor. Él y su segunda mujer se hicieron conocidos como entusiastas de la aviación, recorrieron Norteamérica y a mediados de los años cincuenta escribieron a cuatro manos «The Flying Haldemans: Pity the Poor Private Pilots».\n\nSiguieron volando después de instalarse en Sudáfrica. En 1954 recorrieron unas 30 000 millas hasta Australia y regresaron por Asia, probablemente el viaje más largo hecho por un piloto privado en un avión monomotor. A partir de 1953 también emprendieron una docena de expediciones en busca de la «Ciudad Perdida del Kalahari». Haldeman cofundó la Asociación de Propietarios y Pilotos de Aviones de Sudáfrica, fue representante en el Consejo Asesor de Aviación Civil y en el Comité de Normas de Navegación Aérea, y en 1956 empató en el primer puesto del tercer rally transafricano Argel-Ciudad del Cabo al volante de un Ford Ranch-Wagon 5.4 L.\n\nEl 13 de enero de 1974 murió junto a un pasajero cuando las ruedas de su avión se engancharon en una línea eléctrica durante un aterrizaje de práctica. La versión española sitúa la muerte en Pretoria."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La militancia tecnócrata, la marcha a Sudáfrica y la defensa del apartheid constan. Sobre lo de nazi, lo leído solo recoge que su yerno Errol Musk declaró en 2024 que fue simpatizante del Partido Nazi durante la guerra; no consta militancia. Su antisemitismo sí aparece documentado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La militancia tecnócrata, el traslado a Sudáfrica y la defensa del apartheid constan en las fuentes. Sobre la acusación de nazismo, lo leído solo recoge la declaración de su yerno Errol Musk en 2024 de que simpatizó con la Alemania nazi durante la guerra; no consta que militara en el partido. Su antisemitismo y sus teorías conspirativas sí aparecen documentados.\n\nLas dos versiones de Wikipedia consultadas discrepan en el año de su primer matrimonio con Eve Peters: la inglesa dice 1934 y la española, 1927. Tampoco se ha consultado hoy la fuente periodística de CBC que figura en la ficha, por lo que los datos de la estancia en Canadá se apoyan en las dos voces de Wikipedia."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -169386,7 +170887,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Karl, Prince of Löwenstein-Wertheim-Rosenberg",
       "url": "https://en.wikipedia.org/wiki/Charles,_Prince_of_L%C3%B6wenstein-Wertheim-Rosenberg_(1904%E2%80%931990)",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Neue Deutsche Biographie: Alois Fürst zu Löwenstein (su hijo Karl, elegido presidente del Comité Central en 1948)",
@@ -169401,12 +170902,32 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Charles, Prince of Löwenstein-Wertheim-Rosenberg (1904–1990)",
       "url": "https://en.wikipedia.org/wiki/Charles,_Prince_of_L%C3%B6wenstein-Wertheim-Rosenberg_(1904%E2%80%931990)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Karl zu Löwenstein-Wertheim-Rosenberg",
       "url": "https://de.wikipedia.org/wiki/Karl_zu_L%C3%B6wenstein-Wertheim-Rosenberg",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Alois Konstantin zu Löwenstein-Wertheim-Rosenberg",
+      "url": "https://de.wikipedia.org/wiki/Alois_Konstantin_zu_L%C3%B6wenstein-Wertheim-Rosenberg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Merck Finck Privatbankiers",
+      "url": "https://de.wikipedia.org/wiki/Merck_Finck_Privatbankiers",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Zentralkomitee der deutschen Katholiken",
+      "url": "https://de.wikipedia.org/wiki/Zentralkomitee_der_deutschen_Katholiken",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Thomas Bernhard",
+      "url": "https://es.wikipedia.org/wiki/Thomas_Bernhard",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -169419,24 +170940,113 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Noble católico alemán (Kleinheubach, 8-2-1904 – 23-8-1990), tercero de nueve hermanos, formado con los jesuitas y doctor en Derecho por Würzburg en 1928; jefe de la casa principesca desde 1952."
+     "titulo": "Quién fue: noble, jurista y católico",
+     "cuando": "1904–1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Karl Friedrich, príncipe (Fürst) zu Löwenstein-Wertheim-Rosenberg, nació el 8 de febrero de 1904 en Kleinheubach y murió el 23 de agosto de 1990. Era el tercero de los nueve hijos del príncipe Aloys zu Löwenstein-Wertheim-Rosenberg (1871–1952) y de Josephine, condesa Kinsky von Wchinitz und Tettau (1874–1946). La casa nobiliaria procede del Wittelsbach Federico I, elector del Palatinado (1425–1476), y de su hijo Luis. Fue príncipe heredero (Erbprinz) y, a la muerte de su padre en 1952, pasó a encabezar la casa principesca.\n\nSe educó en el colegio jesuita Stella Matutina de Feldkirch y estudió Filosofía y Derecho en Innsbruck, Múnich y Wurzburgo. En 1928 se doctoró en Derecho en la Universidad Julius-Maximilians de Wurzburgo con un trabajo sobre el «Erbverzicht und Abfindungsvertrag» (renuncia a la herencia y contrato de compensación). Fue portavoz de la Juventud Católica. En 1935 se casó en Roma con Carolina dei Conti Rignon (1904–1975), con la que tuvo siete hijos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En la república de Weimar se unió a organizaciones del entorno de la prensa de Hugenberg, de extrema derecha, y en el Katholikentag de 1931 expresó admiración por aspectos del régimen fascista italiano, aunque criticó los excesos raciales del nazismo. Presidió la federación de asociaciones estudiantiles católicas Unitas de 1933 a 1938, cuando el régimen la disolvió. Según el artículo, fue miembro de las SA, animó en 1934 a los estudiantes a seguirle y en 1937 denunció a su primo Hubertus, que criticaba en EE. UU. la persecución de los católicos. De 1948 a 1967 presidió el Comité Central de los Católicos Alemanes."
+     "titulo": "En la República de Weimar: Hugenberg y Mussolini",
+     "cuando": "1929–1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la República de Weimar Löwenstein se unió a varias organizaciones del entorno de la prensa de Hugenberg, de extrema derecha; según la Wikipedia inglesa figuró como miembro destacado del Club Nacional de Berlín. En el Katholikentag (congreso católico) de Núremberg de 1931 expresó su admiración por algunos aspectos de la política del régimen fascista italiano. Opinionaba que la «desfachatez» de la prensa, el arte, el teatro y el cine alemanes iba demasiado lejos y que los valores de la Iglesia católica le importaban más que la democracia parlamentaria. La Italia de Mussolini le parecía en 1931 la alternativa preferible, también de cara a un papel oficial de dirección de la nobleza en una sociedad estamental. En cambio, criticó los excesos extremos de la ideología nazi, sobre todo su teoría racial."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, su hijo Alois Konstantin dirigió Merck Finck, el banco alemán que tomó el banco austriaco de los Rothschild en la guerra; Karl fue miembro de las SA, financió en Weimar prensa católica que apoyó al fascismo y al nazismo y tras la guerra siguió al frente del comité central de los católicos, con títulos vaticanos, connivencia que denunció Thomas Bernhard."
+     "titulo": "Unitas, las SA y la denuncia de su primo",
+     "cuando": "1933–1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Presidió de 1933 a 1938 la Federación de Asociaciones Científicas Católicas de Estudiantes Unitas, hasta que el régimen nazi la disolvió en 1938. Durante la época nazi fue miembro de las SA y en 1934 pidió a los estudiantes de Unitas que siguieran su ejemplo. En 1937 denunció a su primo liberal Hubertus, príncipe de Löwenstein-Wertheim-Freudenberg, que en un viaje por América denunciaba la persecución de los católicos por los nacionalsocialistas. Después de 1945 quitó importancia a ese episodio presentándolo como un tributo necesario a la época del nacionalsocialismo."
+      }
+     ]
+    },
+    {
+     "titulo": "El banco Merck Finck y la toma del banco Rothschild",
+     "cuando": "1938–1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El banco privado alemán Merck Finck & Co., fundado en 1870 y con sede en Múnich, estaba dirigido desde 1924 por August von Finck senior, que según la Wikipedia alemana fue uno de los primeros partidarios y financiadores de Adolf Hitler. Tras la anexión de Austria al Reich en 1938, el banco aprovechó la ocasión para quedarse con el banco privado vienés S. M. v. Rothschild, propiedad de Louis Nathaniel von Rothschild y que hasta 1931 había controlado la Creditanstalt austriaca. Desde julio de 1938 Merck Finck & Co lo administró de forma provisional; en 1940 fue «arizado» mediante el banco vienés de nueva creación E. v. Nicolai, en el que Merck Finck tenía el 71 % y el Deutsche Industrie-Bank de Düsseldorf el 19 %. Louis Nathaniel von Rothschild recuperó los valores restantes después de la Segunda Guerra Mundial, pero renunció a reconstruir su banco."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1938 Merck Finck & Co se había quedado también con la sucursal berlinesa del banco privado J. Dreyfus & Co. y con todas sus actividades, dentro de la «arización» de los bienes judíos. Su accionista Paul Wallich fue obligado a liquidar la entidad hasta mayo de 1938; seis meses después, al día siguiente de los pogromos de noviembre, se suicidó. La propia presentación de Merck Finck no menciona esa implicación con el nacionalsocialismo. Después de la guerra el banco quedó paralizado, entre otras razones por la implicación de sus propietarios y directivos en la política económica nazi, y no reanudó el negocio hasta 1949."
+      }
+     ]
+    },
+    {
+     "titulo": "Presidente del Comité Central de los Católicos Alemanes",
+     "cuando": "1948–1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 6 de septiembre de 1948, un día después del fin del Katholikentag de Maguncia, Karl von Löwenstein fue elegido presidente del Comité Central de los Católicos Alemanes (Zentralkomitee der deutschen Katholiken). El cargo lo habían ocupado antes su padre Aloys y su abuelo Karl, que fundó el comité en 1868. La elección satisfacía tanto a los dignatarios de la Iglesia como a las potencias aliadas de ocupación, y Löwenstein pudo beneficiarse del prestigio de su nombre pese a sus declaraciones políticas de los años treinta. La Wikipedia alemana sobre el Zentralkomitee dice que este fue apartado de la vida pública durante la época del nacionalsocialismo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Como presidente mostró un compromiso incondicional con la Iglesia y con el papa y se ganó el respeto de amplios círculos de la sociedad de Alemania Occidental durante la era de Adenauer. Antes del Concilio Vaticano II promovió el diálogo interconfesional: junto con el presidente del Kirchentag evangélico, Reinhold von Thadden-Trieglaff, organizó encuentros ecuménicos entre católicos y protestantes. Como su padre, apoyó a los misioneros alemanes y la cooperación internacional de los cristianos.\n\nEntre sus condecoraciones figuran la Orden del Toisón de Oro, la Orden de Malta y, desde 1955, la Gran Cruz de la Orden de San Gregorio Magno, una distinción pontificia, además de la Gran Cruz del Mérito de la República Federal con estrella y banda y la Orden Bávara del Mérito, ambas también de 1955."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1967, tras ser nombrado miembro del Consejo Mundial de los Laicos, su comportamiento durante el nacionalsocialismo volvió a discutirse en público. El periodista Leo Waltermann le recordó su pasado nazi en un programa de la WDR con graves acusaciones; Waltermann había obtenido material que le enviaron católicos del extranjero que no querían aceptar en ese consejo a un miembro con pasado nazi. Löwenstein dimitió ese mismo año como presidente del Comité Central. Terminó así una tradición de tres generaciones de la familia al frente de los días católicos alemanes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Karl fue miembro de las SA, financió en Weimar prensa católica favorable al fascismo y al nazismo, siguió tras la guerra al frente del comité central de los católicos y tenía títulos vaticanos; según esta lectura, Thomas Bernhard denunció esa connivencia."
+      }
+     ]
+    },
+    {
+     "titulo": "El hijo, el banco y el foro católico",
+     "cuando": "1941–siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alois Konstantin, príncipe de Löwenstein-Wertheim-Rosenberg, nació el 16 de diciembre de 1941 en Wurzburgo. Estudió Derecho en las universidades de Múnich y Wurzburgo; trabajó después en un banco de Estados Unidos y más tarde, entre otras empresas, para Gulf Oil en Pittsburgh. En Fráncfort del Meno y Múnich desempeñó puestos directivos en el banco privado Merck Finck & Co. y en el banco LGT de la casa principesca de Liechtenstein. Hasta 2005 fue gerente de Federated Asset Management GmbH. Es propietario y administrador de las explotaciones de la familia, dedicadas a la silvicultura, la agricultura y la viticultura."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Es miembro del consejo del Foro de Católicos Alemanes y desde 2001 preside sus congresos anuales «Freude am Glauben», planteados como alternativa conservadora al Katholikentag; con ello continúa la tradición familiar. La Wikipedia alemana de Alois añade que es miembro del consejo de administración de la Fundación Pontificia Centesimus Annus pro Pontifice y que desde 1996 es caballero de la Orden del Toisón de Oro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Alois Konstantin dirigió Merck Finck, el banco alemán que tomó el banco austriaco de los Rothschild en la guerra."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La militancia en las SA la afirman las Wikipedias en alemán y en inglés, sin nota al pie en esa frase en la alemana; no se ha hallado una fuente primaria. Lo leído habla de organizaciones del entorno de la prensa de Hugenberg, no de que él financiara prensa católica. Merck Finck, los Rothschild y Thomas Bernhard no aparecen."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La militancia en las SA la afirman las Wikipedias alemana e inglesa, pero la alemana no añade nota al pie a esa frase. En las fuentes leídas hoy no aparece una fuente primaria que la documente."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco se ha comprobado que financiara en Weimar prensa católica que apoyara el fascismo o el nazismo: lo leído habla de organizaciones del entorno de la prensa de Hugenberg, no de que él financiara prensa católica. Las dos Wikipedias no mencionan a Thomas Bernhard ni una denuncia suya de esa connivencia; la Wikipedia en español de Bernhard, consultada hoy, no menciona a Löwenstein."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La afirmación de que tenía títulos vaticanos no se concreta en las fuentes leídas. Lo que consta es que en 1955 recibió la Gran Cruz de la Orden de San Gregorio Magno, una condecoración pontificia, y que su hijo forma parte del consejo de una fundación pontificia; no consta que Karl desempeñara cargos en la Curia."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Alois Konstantin dirigiera Merck Finck no se confirma con ese verbo: la Wikipedia alemana lo sitúa en puestos directivos del banco, sin fechas, y nació en 1941, después de la toma del banco Rothschild (1938–1940). La entrada sobre el banco dice que quien lo dirigía entonces era August von Finck senior."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos Wikipedias discrepan sobre el lugar de la muerte: la alemana dice Neutrauchburg y la inglesa Kleinheubach. También hay una diferencia de fechas sobre el Comité Central: la Wikipedia alemana del Zentralkomitee afirma que no reanudó su actividad con el nuevo nombre y estatuto hasta 1952, mientras la biografía de Löwenstein lo hace su presidente en 1948; no se ha leído hoy la fuente que aclare esa diferencia."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -170254,12 +171864,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Léon Degrelle",
       "url": "https://es.wikipedia.org/wiki/L%C3%A9on_Degrelle",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Léon Degrelle",
       "url": "https://en.wikipedia.org/wiki/L%C3%A9on_Degrelle",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -170280,24 +171890,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político belga valón (Bouillon, 15-6-1906 – Málaga, 31-3-1994) y colaborador nazi, nacido en una familia católica burguesa de origen francés; su padre, cervecero, había emigrado de Francia. Influido por los jesuitas y, en Lovaina, por Charles Maurras."
+     "titulo": "Infancia, formación católica y primeros pasos",
+     "cuando": "1906 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Léon Joseph Marie Ignace Degrelle nació el 15 de junio de 1906 en Bouillon (Bélgica), quinto hijo de Édouard Degrelle, un cervecero de origen francés emigrado a Bélgica, y de Marie Boever. La familia era católica y burguesa; estudió en un colegio de la Compañía de Jesús, según la Wikipedia española, y en el Collège Notre-Dame de la Paix de Namur leyó y admiró, entre otros, a Charles Maurras. Empezó Derecho en Namur, lo abandonó en 1925 tras suspender, y en 1927 la Universidad Católica de Lovaina le dio un diploma de candidatura en Filosofía y Letras. Ese año empezó a militar en el periodismo y en organizaciones católicas."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Convirtió una pequeña editorial católica en el Partido Rexista, que obtuvo el 11 % en las elecciones de 1936; ese año se reunió con Mussolini y Hitler, de quienes obtuvo financiación, y añadió el antisemitismo a su programa. En 1941 organizó la Legión Valona, luchó en el frente oriental y pasó a las Waffen-SS. En 1945 escapó a España; Bélgica lo condenó a muerte en ausencia y pidió en vano su extradición durante años. En 1954 recibió la nacionalidad española como José León Ramírez Reina. Siguió en la escena neonazi y negó el Holocausto, lo que dio lugar a la demanda de Violeta Friedman que acabó en el Tribunal Constitucional."
+     "titulo": "Christus Rex, el partido Rex y las elecciones de 1936",
+     "cuando": "1927 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1930 se hizo cargo de la pequeña editorial católica Christus Rex, que bajo su dirección se convirtió en el partido Rex, autoritario, populista y fuertemente clerical. En las elecciones del 24 de mayo de 1936 obtuvo el 11,5 % de los votos y 21 de los 202 escaños de la Cámara, según la Wikipedia inglesa; la española da un 11,49 %. Ese año viajó a Italia y Alemania, se reunió con dirigentes fascistas y nazis y recibió financiación de ambos regímenes, e incorporó el antisemitismo a su programa. Conoció también a otros líderes de la ultraderecha europea, como Corneliu Codreanu y José Antonio Primo de Rivera. El apoyo decayó después: en 1939 Rex cayó al 4,4 % de los votos. Amigo del dibujante Hergé, Degrelle dijo más tarde que había inspirado a Tintín; Hergé siempre afirmó que el modelo era su propio hermano, Paul Remi."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo tiene por creador tanto del movimiento rexista como de las Waffen-SS, y lo describe formado por los jesuitas y seguidor de las ideas de Maurras."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "También hay quien repite que trató a José Antonio y a Codreanu y que presumía de ser el modelo de Tintín."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, fundó el rexismo y las Waffen-SS, fue educado por jesuitas y admiraba a Maurras; Hitler habría dicho que querría un hijo como él; conoció a José Antonio y a Codreanu, decía haber inspirado Tintín, Skorzeny lo llevó a Madrid como ayudante y en 1954 obtuvo la nacionalidad española."
+     "titulo": "La guerra, la Legión Valona y las Waffen-SS",
+     "cuando": "1940 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1940, cuando Alemania invadió Bélgica, Degrelle fue detenido por el gobierno belga y entregado a las autoridades francesas, que lo internaron en el campo de Vernet. Liberado en julio de 1940, volvió a Bélgica y se puso al servicio de la ocupación alemana: en enero de 1941 declaró públicamente su apoyo al régimen nazi. En el verano de 1941 organizó la Legión Valona, se alistó como soldado y combatió en el frente oriental. La unidad pasó al Ejército alemán y en junio de 1943 se integró en las Waffen-SS como brigada de asalto; Degrelle no fundó las Waffen-SS. En 1944 fue herido en la bolsa de Cherkasy y condecorado por Hitler con la Cruz de Caballero; la propaganda nazi lo convirtió en modelo para los colaboradores extranjeros. La Wikipedia inglesa añade que en 1943 se enriqueció junto con su familia con bienes confiscados por los alemanes en Bélgica y Francia y que compró una empresa de perfumes propiedad de judíos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se repite la frase, atribuida a Hitler, de que le habría gustado tener un hijo como él."
+      }
+     ]
+    },
+    {
+     "titulo": "Fuga, condena y nacionalidad española",
+     "cuando": "1945 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1945 huyó en avión a España; el aparato cayó en la bahía de La Concha, en San Sebastián, y Degrelle resultó herido. El régimen franquista le dio asilo. Bélgica lo condenó a muerte en ausencia y le retiró la nacionalidad el 29 de diciembre de 1945, y reclamó sin éxito su extradición durante años. En agosto de 1946 desapareció con ayuda del gobierno español y se ocultó en la provincia de Málaga. En 1954 una mujer local, Matilde Ramírez Reina, lo adoptó, y así obtuvo la nacionalidad española con el nombre de José León Ramírez Reina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se dice también que fue Otto Skorzeny quien lo trasladó a Madrid con funciones de ayudante, y que en 1954 obtuvo la nacionalidad española con el nombre de José León Ramírez Reina."
+      }
+     ]
+    },
+    {
+     "titulo": "Propaganda neonazi, demandas y muerte",
+     "cuando": "1954 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En diciembre de 1954 hizo su primera aparición pública desde la guerra. En los años sesenta volvió a la escena neonazi, se relacionó con otros antiguos nazis como Otto Skorzeny y publicó libros y artículos que glorificaban el régimen nazi y negaban el Holocausto. En 1979 escribió una carta abierta al Papa Juan Pablo II en la que negaba las matanzas sistemáticas en Auschwitz. En 1985 una entrevista en la revista Tiempo en la que repitió esas ideas fue demandada por Violeta Friedman, superviviente de Auschwitz. Los tribunales fallaron finalmente a favor de ella: la fuente inglesa habla del Tribunal Supremo en 1991 y la española del Tribunal Constitucional, que lo condenó a una multa. La fuente inglesa añade que en los años ochenta vivía cómodamente con una empresa constructora que ayudó a construir bases aéreas estadounidenses en España. Murió en Málaga el 31 de marzo de 1994."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan los jesuitas, Maurras, José Antonio, Codreanu, que decía haber inspirado Tintín (Hergé lo negó) y la nacionalidad de 1954. No fundó las Waffen-SS: su legión pasó a ellas. Skorzeny no aparece en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas confirman los jesuitas, la admiración por Maurras, el conocimiento de José Antonio Primo de Rivera y Codreanu, que Degrelle decía haber inspirado a Tintín —Hergé lo negó— y que en 1954 obtuvo la nacionalidad española como José León Ramírez Reina. No confirman, en cambio, que fundara las Waffen-SS: su Legión Valona fue integrada en ellas en 1943. Tampoco aparece que Skorzeny lo llevara a Madrid como ayudante; solo consta que se relacionó con él en los años sesenta. La frase de Hitler sobre tener un hijo como él solo se conoce por el propio Degrelle, que la recogía en sus escritos, y no hay testimonio independiente, por lo que debe tomarse como dudosa. Las wikipedias discrepan sobre sus estudios: la española dice que se doctoró en Derecho por Lovaina; la inglesa, que abandonó Derecho en Namur y que Lovaina solo le dio un diploma de candidatura en Filosofía y Letras en 1927. También difieren en las cifras de 1937 y en el tribunal que confirmó su condena por negacionismo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -171637,12 +173302,103 @@ window.CRONO = {
       "titulo": "Linus Carl Pauling (1901–1994) — Stanford Department of Chemistry",
       "url": "https://chemistry.stanford.edu/people/linus-carl-pauling",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Linus Pauling",
+      "url": "https://es.wikipedia.org/wiki/Linus_Pauling",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Linus Pauling",
+      "url": "https://en.wikipedia.org/wiki/Linus_Pauling",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "conexiones": [],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue: de Portland a Caltech",
+     "cuando": "1901 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Linus Carl Pauling nació en Portland (Oregón) el 28 de febrero de 1901. Su padre, Herman Henry William Pauling, era farmacéutico y murió en 1910; su madre, Lucy Isabelle Darling, crio sola a Linus y a sus dos hermanas. Empezó en 1917 en la Universidad Agrícola de Oregón, donde se pagó los estudios trabajando de repartidor de leche, proyeccionista de cine y obrero en un astillero, y se graduó en 1922 en ingeniería de procesos. Ese mismo año pasó al California Institute of Technology (Caltech), donde se doctoró summa cum laude en 1925 con trabajos sobre la estructura de los cristales mediante difracción de rayos X. En 1923 se casó con Ava Helen Miller, con quien tuvo tres hijos y una hija."
+      }
+     ]
+    },
+    {
+     "titulo": "La naturaleza del enlace químico",
+     "cuando": "1927 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con una beca Guggenheim viajó a Europa para estudiar con Arnold Sommerfeld en Múnich, Niels Bohr en Copenhague y Erwin Schrödinger en Zúrich. Al volver en 1927 fue profesor asistente de química teórica en el Caltech y en 1930 ya era catedrático. Allí aplicó la mecánica cuántica al estudio de los átomos y las moléculas: en 1932 propuso la escala de electronegatividad y el concepto de hibridación de los orbitales atómicos, y explicó el benceno mediante la resonancia de dos estructuras. En 1939 publicó «The Nature of the Chemical Bond» («La naturaleza del enlace químico»), su obra más conocida, citada más de 16 000 veces en sus primeros treinta años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que en «La naturaleza del enlace químico» se describen ya dos estados del agua."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra, proteínas y el primer Nobel",
+     "cuando": "1939 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la Segunda Guerra Mundial Pauling trabajó en explosivos y combustibles para misiles, en un detector de oxígeno para submarinos y en sustitutos del plasma sanguíneo. Robert Oppenheimer le ofreció dirigir el departamento de química del Proyecto Manhattan y rechazó la oferta por su pacifismo. En 1948 el presidente Harry Truman le entregó la Medalla Presidencial al Mérito."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde mediados de los años treinta se había interesado por las moléculas biológicas. En 1951, con sus colegas del Caltech, propuso la hélice alfa y la lámina beta como estructuras secundarias de las proteínas. Poco antes de que en 1953 James Watson y Francis Crick publicaran la doble hélice, presentó un modelo erróneo de triple hélice para el ADN. En noviembre de 1949, con Harvey Itano, S. J. Singer e Ibert Wells, había demostrado que la hemoglobina de los enfermos de anemia falciforme estaba alterada: era la primera prueba de que una enfermedad humana podía deberse a un cambio en una proteína concreta. En 1954 recibió el Premio Nobel de Química por sus investigaciones sobre la naturaleza del enlace químico y su aplicación a la determinación de la estructura de sustancias complejas."
+      }
+     ]
+    },
+    {
+     "titulo": "Del pacifismo al Nobel de la Paz",
+     "cuando": "1946 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra y los bombardeos de Hiroshima y Nagasaki le llevaron al activismo pacifista. En 1946 se unió al Comité de Emergencia de Científicos Atómicos, que Albert Einstein y Leó Szilárd habían fundado dos años antes, y en 1955 firmó el Manifiesto Russell-Einstein. En 1958 presentó junto a su esposa ante la ONU una carta con más de 11 000 firmas de científicos que pedía suspender las pruebas nucleares. La presión pública condujo a una moratoria de los ensayos en superficie y al Tratado de Prohibición Parcial de Pruebas Nucleares, firmado el 5 de agosto de 1963 por 113 países y en vigor en octubre; entonces recibió el Premio Nobel de la Paz de 1962."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su activismo le costó caro: en 1952 le confiscaron el pasaporte cuando salía hacia un congreso en Londres y no lo recuperó hasta 1954; en 1955 el subcomité de Seguridad Interior del Senado lo describió como «la personalidad científica número uno» de la ofensiva pacifista-comunista. La revista Life describió el Nobel de la Paz que recibió como «un extraño insulto de Noruega». En 1964 renunció a su plaza en el Caltech por la desaprobación de la institución y en 1969 recibió el Premio Lenin de la Paz de la URSS."
+      }
+     ]
+    },
+    {
+     "titulo": "La vitamina C y la medicina ortomolecular",
+     "cuando": "1965 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1968 publicó en Science un artículo en el que acuñó el término «ortomolecular» para el control de las concentraciones de sustancias del cuerpo con el fin de prevenir y tratar enfermedades. Tras conocer los trabajos de Irwin Stone sobre dosis altas de vitamina C, comenzó a tomar varios gramos al día y en 1970 publicó «Vitamin C and the Common Cold» («La vitamina C y el resfriado común»). Después colaboró con el oncólogo británico Ewan Cameron en el uso de vitamina C en enfermos de cáncer terminal. En 1973 fundó con dos colegas el Instituto de Medicina Ortomolecular, que pronto pasó a llamarse Instituto Linus Pauling de Ciencia y Medicina. En 1986 publicó «How to Feel Better and Live Longer», donde presentaba la vitamina C casi como una panacea, capaz de combatir el cáncer y de detener el envejecimiento; él llegó a tomar entre 6 y 18 gramos diarios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La comunidad médica recibió sus ideas sobre las vitaminas con fuerte crítica y algunos las consideraron charlatanería. Pauling murió en Big Sur (California) el 19 de agosto de 1994."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las versiones de Wikipedia en español e inglés consultadas no mencionan que «La naturaleza del enlace químico» describa el agua en dos estados: esa afirmación queda pendiente de comprobar en el texto original."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco hay una respuesta cerrada sobre las dosis altas de vitamina C: la Wikipedia en español recoge que algunos médicos han pedido revalorizarlas, sobre todo por vía intravenosa en el cáncer, y que siguen siendo motivo de investigación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -172051,7 +173807,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Corentin Louis Kervran",
       "url": "https://en.wikipedia.org/wiki/Corentin_Louis_Kervran",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "ChemistryViews: How to Launch a Hen Suddenly into Near-earth Orbit",
@@ -172061,7 +173817,7 @@ window.CRONO = {
      {
       "titulo": "Wikipédia (fr) : Corentin Louis Kervran",
       "url": "https://fr.wikipedia.org/wiki/Corentin_Louis_Kervran",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Corentin Louis Kervran",
@@ -172086,7 +173842,12 @@ window.CRONO = {
      {
       "titulo": "IdRef (ABES): registro de autoridad de Louis Tanon (1876-1969)",
       "url": "https://www.idref.fr/074631969",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Jacques Monod",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Monod",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -172107,34 +173868,109 @@ window.CRONO = {
    ],
    "detalle": [
     {
-     "titulo": "Formación y guerra",
-     "nivel": "hecho",
-     "texto": "Nació en Quimper el 3 de marzo de 1901 y se tituló como ingeniero en 1925. En 1936 publicó un artículo que pretendía demostrar que la electricidad en el cuerpo humano no cumple la ley de Ohm. Participó en la Resistencia; la Wikipedia en francés cuenta que la Gestapo lo capturó en 1940, que estuvo preso en Lyon y que luego organizó una red en el suroeste."
+     "titulo": "Quién fue: ingeniero, resistente y funcionario",
+     "cuando": "1901 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Corentin Louis Kervran nació en Quimper (Bretaña) el 3 de marzo de 1901. Estudió física y obtuvo el título de ingeniero en 1925. Durante la Segunda Guerra Mundial participó en la Resistencia: la Gestapo lo capturó en 1940, estuvo preso en Lyon algunos años y, ya libre, organizó una red en el suroeste de Francia. Desde 1945 trabajó como funcionario en varios ministerios, encargado de los efectos de las radiaciones en la medicina del trabajo; en 1946 fue nombrado director de investigación sobre las posibles consecuencias del programa nuclear francés y dio conferencias en la Escuela de Física y Química de París. Fue miembro del consejo de higiene del Sena y se jubiló de la función pública en 1966."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde joven se interesó por explicaciones no convencionales: en 1936 publicó un artículo en el que intentaba demostrar que la electricidad que circula por el cuerpo humano no obedece la ley de Ohm. Las fuentes sobre su vida son escasas y se apoyan en gran parte en sus propios escritos."
+      }
+     ]
     },
     {
-     "titulo": "El funcionario",
-     "nivel": "hecho",
-     "texto": "Desde 1945 trabajó en varios ministerios, en protección laboral y efectos de las radiaciones; según la Wikipedia en francés, en 1946 fue nombrado director de investigación sobre las posibles consecuencias del programa nuclear francés. Dio conferencias en la universidad de París y en la escuela de física y química, fue miembro del consejo de higiene del Sena y se retiró de la función pública en 1966. Murió en Quimperlé el 2 de febrero de 1983."
+     "titulo": "El origen del efecto Kervran",
+     "cuando": "1935 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La hipótesis de las transmutaciones biológicas le habría surgido a raíz de casos de intoxicación por monóxido de carbono entre soldadores en 1935 y 1936, cuando era miembro del comité de higiene del Sena. Al no encontrar la fuente del gas en numerosos controles, concluyó que se producía dentro del organismo: el nitrógeno del aire, calentado por la soldadura, se habría convertido en monóxido de carbono. El remedio que propuso fue una mascarilla con un tubo para respirar el aire situado detrás del soldador."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1959 amplió la idea: varias observaciones se explicarían por transmutaciones biológicas, es decir, por fusión o fisión de átomos sin radiactividad detectable, en seres vivos o en geología. Puso como ejemplo que el calcio de los huesos procediera del magnesio absorbido. En los años sesenta sostuvo que los organismos podían transmutar potasio en calcio durante la formación de la cáscara del huevo: gallinas alimentadas con avena, según él, habrían producido cáscaras de carbonato de calcio sin calcio en la dieta. En 1962 publicó su primer libro sobre estas ideas, «Transmutations Biologiques»."
+      }
+     ]
     },
     {
-     "titulo": "La obra",
-     "nivel": "hecho",
-     "texto": "Desde 1959 defendió las transmutaciones de baja energía en seres vivos y en rocas, y publicó una serie de libros entre 1962 y 1982, varios traducidos a otros idiomas. Las fuentes sobre su vida son pocas y se apoyan en buena parte en sus propios escritos."
+     "titulo": "Una obra al margen de la ciencia",
+     "cuando": "1962 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kervran divulgó sus ideas en una serie de libros entre 1962 y 1982, varios traducidos al inglés, como «Biological Transmutations» (1972). Entre ellos están «Transmutations à Faible Énergie» (1964), «Preuves Relatives à l'Existence de Transmutations Biologiques» (1968), «Preuves en Géologie et Physique de Transmutations à Faible Énergie» (1973) y «Preuves en Biologie de Transmutations à Faible Énergie» (1975). No publicó artículos en revistas científicas de primer nivel, y los partidarios de las transmutaciones biológicas quedaron fuera del discurso científico aceptado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las transmutaciones de baja energía ya se habían propuesto desde el siglo XIX y no se han demostrado a satisfacción de la comunidad científica. Kervran sostenía que las enzimas podían facilitarlas mediante la fuerza nuclear débil, con lo que llamó «corrientes neutras»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien considera a Kervran tan importante que divide la historia de las transmutaciones nucleares a baja temperatura en tres tramos: uno anterior, del siglo XIX y ligado a la agronomía; el periodo Kervran, del siglo XX y centrado en elementos alcalinos; y uno posterior que intenta entender transmutaciones más complejas. Añade que ese saber cambiaría por completo la imagen que se tiene de la química, la biología, la geología y la cosmología."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma corriente le atribuye este mapa de reacciones: el sodio con el oxígeno daría potasio; el sodio con el hidrógeno, magnesio; el magnesio con el oxígeno, calcio; el silicio con el carbono, calcio; y el calcio con el carbono, hierro. Y sostiene que esas reacciones se habrían reproducido en Moscú y Leningrado sin radiactividad detectable."
+      }
+     ]
     },
     {
-     "titulo": "Apoyos y reconocimientos",
-     "nivel": "hecho",
-     "texto": "Lo respaldó el físico Olivier Costa de Beauregard, que desde 1962 mantuvo correspondencia con él y defendía también fenómenos parapsicológicos no demostrados.\n\nLa Wikipedia en francés dice que en 1975 fue propuesto al Nobel de Medicina por Hiroshi Maruyama, de la facultad de Osaka, con el apoyo de Louis Tanon, presidente de la Academia de Medicina. Pero según el registro de autoridad IdRef, Louis Tanon, miembro de esa academia, murió en 1969: ese apoyo no pudo darse en 1975 tal como se cuenta. El informe militar estadounidense de 1978 habla de una candidatura conjunta reciente de Kervran y Komaki.\n\nEn 1993 recibió a título póstumo el Ig Nobel de Física, premio satírico, que lo presentó como admirador de la alquimia. Sus ideas se consideran sin base científica."
+     "titulo": "Apoyos, candidatura al Nobel y muerte",
+     "cuando": "1962 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En sus últimos años Kervran mantuvo relación con el físico Olivier Costa de Beauregard, conocido por su teoría de la causalidad retroactiva y por defender la psicokinesis, la telepatía y la precognición, fenómenos no validados por la ciencia. La Wikipedia en francés recoge que en 1975 fue propuesto para el Premio Nobel de Fisiología o Medicina por Hiroshi Maruyama, de la facultad de medicina de Osaka, con el apoyo de Louis Tanon, presidente de la Academia de Medicina de París. Kervran murió en Quimperlé el 2 de febrero de 1983."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que su obra recibió dos candidaturas al Nobel; una de ellas, la de 1975, habría llegado mediante una carta de dos genetistas, uno de ellos Jacques Monod, a quien esa versión concede el Premio Nobel de Medicina de 1968. Quienes sostienen esto sitúan la muerte de Kervran en 1984."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, es tan importante que divide la historia de las transmutaciones a baja temperatura; habría sido nominado dos veces al Nobel, entre otras por una carta de 1975 firmada por dos genetistas, uno de ellos Monod. Sitúa su muerte en 1984."
+     "titulo": "La acogida: críticas y agricultura orgánica",
+     "cuando": "1962 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La comunidad científica rechazó sus hipótesis. Investigadores italianos que las estudiaron en condiciones controladas no observaron ninguna transmutación; la avena no carece de calcio y, si a una gallina le falta calcio en la dieta, lo moviliza de sus huesos. El divulgador científico Joe Schwarcz escribió que el efecto Kervran no existe y que su conclusión venía de observaciones defectuosas. Las transmutaciones biológicas no son posibles según la física, la química y la biología conocidas, y las ideas de Kervran se consideran desacreditadas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fuera del laboratorio, sus tesis encontraron eco en la agricultura orgánica y en la dietética alternativa. Los agricultores Raoul Lemaire y Jean Boucher las incorporaron en los años sesenta a su método Lemaire-Boucher y sostuvieron que su abono Calmagol, a base de Lithothamnion, transmutaba calcio en potasio. Kervran colaboró en la revista La Vie Claire, de Henri-Charles Geffroy, e influyó en la dieta macrobiótica de George Ohsawa."
+      }
+     ]
+    },
+    {
+     "titulo": "La estela: Ig Nobel y Proton-21",
+     "cuando": "1984 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1993 recibió a título póstumo el Ig Nobel de Física, un premio paródico a la investigación improbable, que lo presentó como «ardiente admirador de la alquimia»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que, tras la muerte de Kervran en 1984, el grupo ucraniano Proton-21 habría bombardeado muestras de cobre o de plomo puro con aceleradores de electrones y habría obtenido todos los elementos de la tabla. Un preparado de levaduras llamado MCT habría acortado la semivida del cesio 137 de treinta años a uno, y la de un isótopo de bario a días. La tecnología estaría patentada y se habría perdido hacia 2013–2014."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lectura de trabajo de Nexus: en lo leído no aparece Monod en ninguna candidatura (su Nobel fue en 1965) y las fuentes fechan la muerte en 1983. La propia candidatura de 1975 no está comprobada.\n\nPendientes: el archivo de nominaciones del Nobel y la nota autobiográfica «Hors-d'œuvre» de su libro de 1975."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos biografías consultadas fechan la muerte el 2 de febrero de 1983, aunque la versión que le atribuye importancia histórica la sitúa en 1984. La propuesta de 1975 para el Nobel solo aparece en la Wikipedia en francés, atribuida a Hiroshi Maruyama y apadrinada por Louis Tanon, y no está confirmada por fuente primaria. El artículo sobre Jacques Monod indica que su Premio Nobel de Fisiología o Medicina fue el de 1965, no el de 1968 que le atribuye la versión de las nominaciones, y Monod no aparece en ninguna candidatura de las que he leído. A ello se añade otro reparo: el registro de autoridad IdRef fecha la muerte de Louis Tanon en 1969, de modo que no pudo dar ese apoyo en 1975 tal como se cuenta."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco consta en las fuentes leídas una replicación independiente de las reacciones que se atribuyen a la URSS ni de las de Proton-21. Sigue pendiente consultar el archivo de nominaciones del Nobel y la nota autobiográfica «Hors-d'œuvre» incluida en «Preuves en Biologie de Transmutations à Faible Énergie» (1975)."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -176636,7 +178472,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Menachem Mendel Schneerson",
       "url": "https://en.wikipedia.org/wiki/Menachem_Mendel_Schneerson",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Menachem Mendel Schneerson",
+      "url": "https://es.wikipedia.org/wiki/Menachem_Mendel_Schneerson",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -176650,34 +178491,101 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Nikolaev (hoy Mykolaiv) en 1902, hijo de un rabino talmudista y cabalista, estudió ingeniería y emigró a Estados Unidos en 1941."
+     "titulo": "Quién fue: infancia y formación",
+     "cuando": "1902 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Menachem Mendel Schneerson nació el 18 de abril de 1902 (5 de abril del calendario juliano) en Nikoláyev, puerto del mar Negro entonces en el Imperio ruso y hoy Mykolaiv (Ucrania). Su padre, el rabino Levi Yitzchak Schneerson, era un reconocido talmudista y autoridad en kábala y ley judía; su madre fue Chana Schneerson (de soltera Yanovski). Le pusieron el nombre de su antepasado el tercer rebe de Jabad, Menajem Mendel Schneersohn, conocido como el Tzemach Tzedek.\n\nEn 1907 la familia se trasladó a Yekaterinoslav (hoy Dnipró), donde el padre fue nombrado rabino jefe; ocupó el cargo hasta 1939, cuando las autoridades soviéticas lo exiliaron cinco años a Kazajistán por su labor en favor del judaísmo. Tuvo dos hermanos menores: Dov Ber, asesinado en 1944 por colaboradores nazis, e Yisroel Aryeh Leib, que murió en 1952 mientras completaba estudios de doctorado en la Universidad de Liverpool."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Recibió educación privada. Entre 1909 y 1913 fue alumno de Zalman Vilenkin, que a los once años del niño advirtió al padre de que ya no tenía nada que enseñarle; desde entonces Levi Yitzchak se encargó de su formación en Talmud, literatura rabina y kábala. Se le consideró un prodigio: a los diecisiete años dominaba todo el Talmud, unas 5422 páginas, y todos sus comentarios tempranos. Recibió ordenaciones rabínicas independientes de Joseph Rosen (el Rogatchover Gaon) y Yechiel Yaakov Weinberg, autor de «Sridei Aish».\n\nEn 1923 visitó por primera vez al sexto rebe de Jabad, Yosef Yitzchak Schneersohn, y conoció a su hija mediana, Chaya Mushka, prima lejana suya. Se prometieron y se casaron en Varsovia; el enlace duró sesenta años y no tuvieron hijos. Después de la boda se instalaron en Berlín."
+      }
+     ]
     },
     {
-     "titulo": "Séptimo Rebe",
-     "nivel": "hecho",
-     "texto": "Muerto su suegro en 1950, se resistió un año y asumió el 17 de enero de 1951, declarando como misión traer al Mesías."
+     "titulo": "Berlín, París y la huida a Nueva York",
+     "cuando": "1928 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Berlín estudió matemáticas superiores, física y filosofía en la universidad; según el artículo, obtuvo en filosofía la nota más alta de la historia del centro y disfrutó de las clases de Erwin Schrödinger. Su suegro le encargó tareas en la comunidad y le pagó los estudios. En 1933, con la llegada de los nazis al poder, los Schneerson se trasladaron a París: allí hizo un curso de dos años de ingeniería mecánica y eléctrica en una escuela vocacional y estudió matemáticas en la Sorbona.\n\nEl 11 de junio de 1940, tres días antes de que París cayera en manos nazis, huyeron a Vichy y luego a Niza. En 1941 escaparon de Europa vía Lisboa; en vísperas de la partida escribió un tratado con su visión del porvenir del judaísmo y de la humanidad. Él y su esposa llegaron a Nueva York el 23 de junio de 1941."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Poco después de llegar, su suegro lo nombró director y presidente de las tres organizaciones centrales de Jabad: Merkos L'Inyonei Chinuch, Machneh Israel y la editorial Kehot. En esa década se convirtió en su representante personal y su suegro le fue remitiendo consultas rabínicas. En Estados Unidos se naturalizó ciudadano y trabajó en el Astillero Naval de Brooklyn, donde aplicó su formación de ingeniería eléctrica a dibujar los esquemas de cableado del acorazado USS Missouri y a supervisar trabajos eléctricos en buques militares, además de otras tareas clasificadas.\n\nEn 1942 puso en marcha el programa Merkos Shlichus, que enviaba en verano parejas de estudiantes de yeshivá a enseñar a judíos de comunidades aisladas. Como presidente y redactor jefe de Kehot publicó obras de los rebbes anteriores, además de las suyas propias, como el «Hayom Yom» (1943) y la Hagadá (1946). En 1947 viajó a París, donde fundó una escuela para niñas y colaboró con organizaciones locales en el alojamiento de refugiados y desplazados, y se llevó consigo a su madre a Nueva York."
+      }
+     ]
     },
     {
-     "titulo": "Obra",
-     "nivel": "hecho",
-     "texto": "Convirtió un grupo jasídico casi destruido por el Holocausto en una red de más de 5.000 centros; sus enseñanzas ocupan más de 400 volúmenes y se le considera pionero de la divulgación religiosa judía."
+     "titulo": "El séptimo Rebe de Jabad",
+     "cuando": "1950 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Yosef Yitzchak Schneersohn murió en 1950, sus seguidores empezaron a persuadir a Schneerson para que lo sucediera como rebe, aduciendo su saber, su piedad y su linaje. Él se mostró reacio y se negó a aceptar el liderazgo; siguió ocupándose de las actividades comunitarias que ya dirigía. Los ancianos tardaron un año entero en convencerlo.\n\nEl 17 de enero de 1951, primer aniversario de la muerte de su suegro (10 de shevat de 5711), asumió el cargo en una ceremonia ante cientos de rabinos y dirigentes judíos de Estados Unidos y Canadá. Pronunció un discurso jasídico (ma'amar) titulado «Bosi L'gani» («He entrado en mi jardín»), que equivale al juramento de un presidente electo, y en él declaró que su misión era traer al Mesías (Moshiach). Aquella noche recibió mensajes de felicitación de miembros del Gabinete israelí y del rabino jefe de Israel, Yitzhak HaLevi Herzog."
+      }
+     ]
     },
     {
-     "titulo": "Controversia",
-     "nivel": "hecho",
-     "texto": "Muchos fieles lo creyeron Mesías en vida; se discute su propia postura. Murió en 1994."
+     "titulo": "La red mundial: emisarios y campañas",
+     "cuando": "1951 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como rebe recibía visitas privadas (yechidus) los domingos y jueves por la noche, desde las ocho hasta las cinco o las seis de la mañana, abiertas a cualquiera; hablaba varios idiomas y daba consejo sobre asuntos espirituales y materiales. Políticos y dirigentes de todo el mundo pasaron por allí. Esas reuniones se suspendieron en 1982, salvo para ocasiones especiales, cuando ya no podían atender a tanta gente. Durante cuatro décadas pronunció discursos regulares sobre la parashá semanal y tratados del Talmud, sin texto ni notas, que duraban horas, a veces ocho o nueve seguidas. Trabajaba más de dieciocho horas al día y nunca tomaba vacaciones; en 1972, al cumplir setenta años, propuso crear 71 instituciones nuevas en lugar de anunciar su jubilación, que rechazaba."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1951 creó en Israel una organización femenina y juvenil de Jabad; en 1953 abrió sedes en Nueva York, Londres y Toronto. Envió su primer emisario a Marruecos y estableció escuelas y una sinagoga para la comunidad judía marroquí; en 1958 fundó escuelas y sinagogas en Detroit, Milán y Londres. Desde los años sesenta impulsó campañas para que los judíos cumplieran diez preceptos básicos, como las filacterias (tefilín) para los hombres o las velas de sábado para las mujeres; se le ha llamado «el gran divulgador moderno del tefilín». Tras la muerte de su madre en 1964 inició un sermón semanal en su memoria, con comentarios originales sobre el comentario de Rashi a la Torá, que mantuvo hasta 1992.\n\nFuera de contadas salidas, no se movió de Brooklyn, y dirigió sus enseñanzas por igual a hombres y mujeres, considerando el aumento del estudio de la Torá por mujeres una de las «innovaciones positivas de las generaciones posteriores»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano (en voz de Iván) lo presenta como artífice de la red y cita un vídeo en que insta a Netanyahu a acelerar la venida mesiánica."
+     "titulo": "El Rebe y el mundo: Israel, Estados Unidos y la URSS",
+     "cuando": "1950 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1950 animó la creación de la primera empresa automovilística de Israel, Autocars, en Haifa, que en 1956 aportaba el 28 % de las exportaciones del país; estableció una red de escuelas profesionales para jóvenes, inmigrantes y supervivientes del Holocausto (carpintería en 1954, agricultura en 1955, imprenta en 1956, textiles en 1957). Nunca visitó Israel, pero recibió en su residencia a dirigentes como el presidente Zalman Shazar, el primer ministro Menachem Begin, Ariel Sharon, Yitzhak Rabin, Shimon Peres y Benjamin Netanyahu. Ante la Guerra de los Seis Días llamó a una campaña mundial de tefilín como protección divina; el 28 de mayo de 1967 aseguró a una multitud que Israel vencería. Se opuso a ceder territorios conquistados y al «intercambio de tierra por paz», que llamó «ilusión de paz». En 1976, tras el rescate de Entebbe, elogió públicamente el valor de las Fuerzas de Defensa de Israel. Netanyahu contó que en 1984, al ser nombrado representante de Israel ante la ONU, Schneerson le dijo que serviría en una «casa de oscuridad», pero que incluso en el lugar más oscuro la luz de una sola vela puede verse de lejos y por todas partes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Estados Unidos defendió la educación moral y abogó por un departamento de Educación separado del de Salud, Educación y Bienestar; el Congreso proclamó 1978 el Año de la Educación y el 18 de abril de 1978 «Día de la Educación, EE. UU.», que cada presidente ha vuelto a proclamar en su cumpleaños. Se reunió con presidentes, gobernadores, senadores y alcaldes, entre ellos John F. Kennedy, Robert Kennedy, Ronald Reagan, Jimmy Carter, Jacob Javits, Ed Koch, Rudy Giuliani, David Dinkins y Joe Lieberman. Según el libro de Howard Mortman «When Rabbis Bless Congress», fue el rabino más mencionado en el Congreso.\n\nCon los judíos de la Unión Soviética preconizó la diplomacia discreta y no las manifestaciones públicas, que según él perjudicaban a los judíos rusos; envió emisarios secretos y mantuvo correspondencia por mensajeros que lo llamaban «Abuelo». Después del desastre de Chernóbil, en 1986, impulsó el rescate de niños judíos ucranianos; el primer vuelo de rescate salió el 3 de agosto de 1990 con 196 niños rumbo a Israel. Natan Sharansky dijo que Jabad fue un enlace esencial con los judíos soviéticos y Shimon Peres afirmó que se debía a Schneerson que «el judaísmo en la Unión Soviética se haya conservado»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta al Rebe como la figura que convirtió a Jabad en una red influyente y alude a un vídeo en el que habría instado a Netanyahu a acelerar la venida del Mesías."
+      }
+     ]
+    },
+    {
+     "titulo": "Mesianismo, últimos años, muerte y legado",
+     "cuando": "1977 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1977 sufrió un infarto durante la ceremonia de hakafot de Shemini Atzeret; a petición suya no lo trasladaron al hospital, sino que instalaron un minihospital en su despacho, donde lo trataron durante cuatro semanas. Se recuperó sin secuelas apreciables. Quince años después, mientras rezaba ante la tumba de su suegro, sufrió un derrame cerebral que le dejó sin habla y paralizado el lado derecho del cuerpo. En 1991 un coche de su comitiva se saltó un semáforo en rojo y atropelló a dos niños guyaneses-estadounidenses; uno murió. El incidente desencadenó los disturbios de Crown Heights.\n\nMurió la mañana del 12 de junio de 1994 en el Beth Israel Medical Center de Nueva York y fue enterrado en el Ohel, junto a su suegro, en el cementerio Montefiore de Queens. Poco después de su muerte sus albaceas encontraron en un cajón varios cuadernos con reflexiones que había escrito desde su juventud, la mayoría fechados entre 1928 y 1950, que se publicaron."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Murió sin nombrar sucesor, lo que abrió una disputa en Jabad sobre su testamento. Dejó un testamento legal que traspasaba la administración de las principales instituciones de Jabad y todos sus bienes a Agudas Chasidei Chabad; otro testamento, del que no se conocen copias firmadas, designaba a tres rabinos mayores de Jabad como directores de la organización.\n\nMuchos de sus admiradores esperaban que se revelara como el Mesías en vida y algunos siguen creyendo que está vivo. El artículo afirma que nunca dijo explícitamente que lo fuera, aunque lo insinuó en sus alocuciones y entre 1993 y 1994 alentó el canto de «Yechi», que le atribuye esa condición, y aprobó el uso del título «Melech Hamoshiach» («rey Mesías») referido a su nombre. Los detractores criticaron una canción infantil que decía «Queremos al Mesías ahora / no queremos esperar», que Schneerson elogió. Un grupo minoritario lo deificó y llegó a considerarlo creador del universo. En 1991 había dicho que ya había hecho su parte por traer la paz y la redención y que a partir de entonces tocaba a sus seguidores continuar; a un periodista de la CNN le declaró que el Mesías estaba listo para venir y que solo faltaba hacer algo más de bien y bondad.\n\nDesde los años setenta el rabino Elazar Shach, de la yeshivá Ponevezh de Bnei Brak, lo atacó públicamente, le acusó de crear un culto de criptomesianismo en torno a sí y pidió boicotear a Jabad. Schneerson no respondió en público a esos ataques."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su obra y su influencia fueron reconocidas por todos los presidentes de Estados Unidos desde Richard Nixon hasta Donald Trump. En 1978 fue el primer rabino al que el Congreso y el presidente Jimmy Carter dedicaron un día nacional, el «Education Day USA», y en 1994 recibió a título póstumo la Medalla de Oro del Congreso. Sus enseñanzas publicadas ocupan más de 250 volúmenes según el apartado sobre su legado (la introducción del mismo artículo dice más de 400); se le considera pionero de la divulgación religiosa judía, uno de los dirigentes judíos más influyentes del siglo XX, y su red internacional supera los 5000 centros educativos y sociales. Su tumba atrae a judíos de todo el mundo, que acuden a rezar y a enviar peticiones por fax o correo electrónico; entre sus visitantes citados están el presidente argentino Javier Milei, Ben Shapiro, Eric Adams, Robert F. Kennedy, Naomi Campbell, Jared Kushner, Ivanka Trump y Donald Trump."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El vídeo no se ha localizado ni comprobado. La Britannica no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy no recogen ningún vídeo en el que Schneerson instara a Netanyahu a acelerar la venida del Mesías; ese punto queda sin comprobar. Sigue abierto si el propio Schneerson afirmó ser el Mesías: el artículo dice que nunca lo dijo de manera explícita, aunque lo insinuó y alentó el canto «Yechi» y el título de rey Mesías. Tampoco es un dato cerrado el número de volúmenes: la introducción del artículo habla de más de 400 y el apartado de legado de más de 250. Las dos versiones de Wikipedia tampoco coinciden en el año de la boda: la inglesa da 1928 y la española, 1929. La entrada de Britannica que figura en la ficha no se ha consultado hoy."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -177077,17 +178985,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Muhammad Naguib",
       "url": "https://es.wikipedia.org/wiki/Muhammad_Naguib",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Muhammad Naguib",
       "url": "https://es.wikipedia.org/wiki/Muhammad_Naguib",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Otto Skorzeny",
       "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mohamed Naguib",
+      "url": "https://en.wikipedia.org/wiki/Mohamed_Naguib",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -177105,24 +179018,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar y político egipcio, nacido en Jartum en febrero de 1901 en una familia de oficiales y fallecido en El Cairo en agosto de 1984. Además de la carrera militar estudió traducción, Derecho y ciencia política."
+     "titulo": "Quién fue: infancia, estudios y guerra",
+     "cuando": "1901 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mohamed Naguib nació en Jartum (Sudán angloegipcio) el 19 de febrero de 1901, según la Wikipedia en inglés; la española da el 20. Era el mayor de nueve hermanos, hijo de un oficial egipcio destinado en Sudán y de una mujer de una familia militar de Omdurmán. Su padre no quería que siguiera sus pasos, porque veía el ejército egipcio sometido a los británicos, pero Naguib se alistó igualmente. Estudió primero traducción y luego Derecho, con posgrados en ciencia política y Derecho civil; hablaba inglés, francés, italiano y alemán. En 1942 presentó su dimisión tras el acuerdo entre el rey Faruq y los británicos, que no le fue aceptada. En la guerra árabe-israelí de 1948 destacó como oficial, fue herido siete veces y se ganó fama de héroe nacional."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se adhirió en secreto al Movimiento de Oficiales Libres en 1949, fue ascendido a general de división y gozaba de prestigio por la guerra de 1948. Tras el golpe del 23 de julio de 1952, que forzó la abdicación de Faruq, fue comandante en jefe y en septiembre primer ministro; al proclamarse la república, el 18 de junio de 1953, se convirtió en el primer presidente. Nasser lo derrocó en noviembre de 1954 y lo aisló en una casa de campo hasta que Sadat lo liberó en 1972."
+     "titulo": "Los Oficiales Libres y la revolución de 1952",
+     "cuando": "1949 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1949 se adhirió en secreto al Movimiento de Oficiales Libres y al año siguiente fue ascendido a general de división. El grupo, dirigido por Gamal Abdel Nasser, reunía a oficiales jóvenes opuestos a la presencia británica y a la corrupción de la monarquía; Nasser buscaba un oficial veterano y respetado que diera credibilidad al movimiento y lo eligió como cabeza visible. El 6 de enero de 1952 Naguib ganó las elecciones del Club de Oficiales del Ejército, un paso excepcional frente a los candidatos designados por el rey."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de julio de 1952 los Oficiales Libres dieron el golpe de Estado y forzaron la abdicación de Faruq en favor de su hijo de seis meses, Fuad II. Naguib fue nombrado comandante en jefe del Ejército y, en septiembre, primer ministro y miembro del Consejo de Regencia; Nasser actuaba como ministro del Interior. El 18 de junio de 1953, tras abolirse la monarquía, Naguib se convirtió en el primer presidente de la República de Egipto."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, en 1953 Skorzeny se convirtió en asesor militar de Naguib."
+     "titulo": "Presidente y lucha por el poder con Nasser",
+     "cuando": "1953 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Naguib fue a la vez jefe de Estado, primer ministro y presidente del consejo de regencia, pero necesitaba la mayoría del consejo para cada decisión y su opinión a menudo se ignoraba. Quiso reducir la influencia política de los militares y volver a un régimen civil; Nasser pensaba que cualquier apertura o retirada del ejército permitiría al Wafd y a los Hermanos Musulmanes recuperar terreno. El 25 de febrero de 1954 el consejo anunció la renuncia de Naguib, pero las protestas callejeras lo devolvieron al día siguiente; Nasser pasó a primer ministro y jefe del consejo, y el cargo de Naguib quedó reducido a lo ceremonial. A finales de año Nasser lo acusó de apoyar a los Hermanos Musulmanes, ilegalizados, y de ambición dictatorial; en la pugna por el control del Ejército y de Egipto se impuso Nasser, y Naguib fue obligado a dejar la presidencia en noviembre de 1954."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa a Otto Skorzeny en 1953 como consejero militar de Naguib."
+      }
+     ]
+    },
+    {
+     "titulo": "El aislamiento y los últimos años",
+     "cuando": "1954 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras su renuncia, Naguib quedó bajo arresto domiciliario en una villa de los suburbios de El Cairo propiedad de Zeinab Al-Wakil, esposa del antiguo primer ministro Mustafa El-Nahas. El presidente Anwar el-Sadat lo liberó en 1971, según la versión inglesa, o en 1972, según la española. Murió el 28 de agosto de 1984 en El Cairo, de cirrosis hepática, a los 83 años; tuvo un funeral militar al que asistió el presidente Hosni Mubarak. En 1984 aparecieron sus memorias, «Yo fui presidente de Egipto», reimpresas varias veces; una estación del metro de El Cairo y una calle de Jartum llevan su nombre, y en 2013 recibió a título póstumo la Orden del Nilo, recogida por sus herederos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo sobre Naguib no menciona a Skorzeny; el artículo en inglés sobre Skorzeny sí dice que fue enviado a Egipto en 1953 como asesor militar de Naguib. La fecha de muerte es el 28 de agosto en la versión oficial y el 29 en el artículo sobre Naguib."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las biografías de Naguib en español e inglés no mencionan a Otto Skorzeny. El artículo inglés sobre Skorzeny dice en su cuerpo que fue enviado a Egipto en 1953 por Reinhard Gehlen para actuar como asesor militar de Naguib, mientras que su entradilla afirma que ese año se convirtió en asesor del presidente Nasser; la discrepancia y el alcance real del papel de Skorzeny quedan por aclarar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas varían ligeramente entre las versiones: 19 o 20 de febrero de 1901 para el nacimiento, 28 o 29 de agosto de 1984 para la muerte y 1971 o 1972 para la liberación. También queda abierto si Naguib fue dirigente de pleno derecho o una figura decorativa: la Wikipedia en inglés recoge que los historiadores lo ven como jefe genuino del movimiento, mientras que los oficiales jóvenes lo tomaban por una cabeza visible."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -179320,7 +181274,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Oswald Mosley",
       "url": "https://es.wikipedia.org/wiki/Oswald_Mosley",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Oswald Mosley",
+      "url": "https://en.wikipedia.org/wiki/Oswald_Mosley",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): European Social Movement",
+      "url": "https://en.wikipedia.org/wiki/European_Social_Movement",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): New European Order",
+      "url": "https://en.wikipedia.org/wiki/New_European_Order",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -179334,23 +181303,108 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político británico (Londres, 1896 – Orsay, 1980), sexto baronet, de familia de terratenientes; formado en Sandhurst."
+     "cuando": "1896 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Oswald Ernald Mosley nació el 16 de noviembre de 1896 en Mayfair, Londres, hijo mayor de Sir Oswald Mosley, quinto baronet, y de Katharine Maud Edwards-Heathcote. Su familia, de origen angloirlandés, era de terratenientes acomodados de Staffordshire. Los padres se separaron cuando él era pequeño y lo criaron su madre y su abuelo paterno. Estudió en Winchester y en la Real Academia Militar de Sandhurst, de la que fue expulsado en junio de 1914 por un acto de represalia. Durante la Primera Guerra Mundial sirvió en el decimosexto batallón de Lanceros en el frente occidental; resultó herido y pasó el resto de la guerra en trabajos de oficina."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En las elecciones generales de 1918 ganó con los conservadores un escaño por Harrow, en gran parte por la popularidad de su familia en el distrito. Fue el miembro más joven de la Cámara de los Comunes y destacó como orador."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Herido en la Primera Guerra Mundial, diputado conservador, independiente y laborista, ministro en 1929-1931. Tras estudiar el movimiento de Mussolini fundó en 1932 la Unión Británica de Fascistas, anticomunista y proteccionista, con hasta 50.000 miembros. Gastó mucha fortuna en ella y, mediante Diana Mitford, negoció con Hitler una radio comercial en Alemania para financiarse. Desde 1939 pidió una paz negociada."
+     "titulo": "De los conservadores al laborismo",
+     "cuando": "1920 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1920 se casó con Cynthia Curzon, hija de lord Curzon, exvirrey de la India; la ceremonia se celebró en la capilla real del palacio de St. James y asistieron miembros de la realeza europea. Tuvieron tres hijos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En desacuerdo con la política irlandesa de los conservadores, pasó a sentarse como independiente en la oposición y en 1924 se afilió al Partido Laborista Independiente. En las elecciones de 1924 se presentó en Birmingham Ladywood contra Neville Chamberlain y perdió por 77 votos (la introducción del artículo dice «a 100 votos»). En 1926 ganó por Smethwick y volvió al Parlamento. En 1928 heredó el título de sexto baronet. Fue canciller del ducado de Lancaster en el gobierno laborista de 1929-1931, encargado del desempleo, y dimitió en 1930 por desacuerdo con la política económica del Gobierno. En 1931 no defendió Smethwick, se presentó sin éxito por Stoke-on-Trent y su Nuevo Partido no obtuvo ningún escaño."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, su idea de «Europa, una nación» inspiró en 1951 el Movimiento Social Europeo y el Nuevo Orden Europeo."
+     "titulo": "La Unión Británica de Fascistas",
+     "cuando": "1932 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras un viaje de estudio de los movimientos de Mussolini y otros semejantes, Mosley volvió convencido de que el fascismo era la alternativa y fundó en 1932 la Unión Británica de Fascistas (BUF), anticomunista y proteccionista, que llegó a tener hasta 50 000 miembros. Entre sus seguidores estuvieron el novelista Henry Williamson y el teórico militar J. F. C. Fuller. Organizó un cuerpo paramilitar uniformado, los camisas negras, y el partido se vio envuelto en frecuentes enfrentamientos violentos, sobre todo con grupos comunistas y judíos. El Gobierno aprobó una ley que prohibía los movimientos políticos paramilitares y sus actos públicos, en vigor desde el 1 de enero de 1937."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su primera mujer, Cimmie, murió de peritonitis en 1933. En 1936 se casó en secreto con Diana Mitford en la casa de Joseph Goebbels, con Adolf Hitler como invitado; tuvieron dos hijos, Alexander y Max, que presidió la FIA entre 1994 y 2009. Mosley había gastado grandes sumas de su fortuna en la BUF y, a través de Diana, negoció con Hitler un permiso para establecer una radio comercial en Alemania. Tras el estallido de la Segunda Guerra Mundial, en 1939, hizo campaña por una paz negociada con la Alemania nazi; al principio fue bien recibido, pero tras la invasión de Noruega fue detenido y encarcelado por las autoridades de su país acusado de colaboracionismo."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra y el internamiento",
+     "cuando": "1940 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de mayo de 1940, ya con Winston Churchill como primer ministro, Mosley fue internado bajo la regulación de defensa 18B, sin cargos formales, junto con la mayoría de los fascistas activos del Reino Unido; la BUF fue proscrita poco después. Su esposa Diana fue internada también poco después del nacimiento de su hijo. La pareja pasó junta la mayor parte de la guerra en una casa en los terrenos de la prisión de Holloway. Mosley leyó mucho sobre civilizaciones clásicas. Fue liberado en noviembre de 1943 tras un debate en la Cámara de los Comunes, que sostuvo la decisión por 327 votos a 26, y pasó el resto de la guerra bajo arresto domiciliario y vigilancia policial."
+      }
+     ]
+    },
+    {
+     "titulo": "Europa, una nación",
+     "cuando": "1948 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1948 formó el Union Movement, que propuso una única nación europea bajo la doctrina «Europa, una nación» (Europe a Nation). Mantuvo contactos con el Movimiento Social Italiano (MSI) y contribuyó a la revista romana Asso di bastoni."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El European Social Movement (Movimiento Social Europeo) fue una alianza política neofascista paneuropea creada en 1951 para promover el nacionalismo paneuropeo. Tenía su origen en el MSI, que desde finales de los años cuarenta estableció contactos con grupos afines y organizó una conferencia en Roma en 1950 a la que asistió Mosley, con representantes de la Falange y otras figuras de la extrema derecha. En 1951 se celebró un segundo congreso en Malmö (Suecia), donde se acordó crear el ESB como alianza; Per Engdahl fue elegido jefe de un consejo de cuatro miembros junto con el líder del MSI Augusto De Marsanich, el escritor francés Maurice Bardèche y el activista alemán Karl-Heinz Priester. Pronto tuvo reveses: René Binet y Maurice Bardèche abandonaron el ESB y contribuyeron a formar el Nuevo Orden Europeo. Hacia 1957 el ESB estaba casi moribundo y su papel lo asumió después el National Party of Europe."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El New European Order (Nuevo Orden Europeo) fue una alianza neofascista paneuropea creada en 1951, más radical, escindida del ESB, y dirigida por René Binet y Gaston-Armand Amaudruz. Surgió de la conferencia de Malmö de 1951, cuando Binet y otros se negaron a unirse al ESB por considerarlo poco radical en racismo y anticomunismo; en Zúrich se acordó crear otro grupo, inicialmente European Liaison Bureau, que en 1954 tomó el nombre de New European Order. El Centro Europeo de Enlace de las Fuerzas Nacionales (EVS, 1953) y su secretariado permanente en Lausana organizaron reuniones a las que asistieron miembros de la Falange, del MSI, del Partido Socialista del Reich y de otros grupos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1951 nació, por iniciativa del MSI, el Movimiento Social Europeo inspirado en la idea de Mosley de «Europa, una nación», junto con el Nuevo Orden Europeo, más radical, en el que estuvieron la Falange y el Partido Socialista del Reich: sería el regreso del «nuevo orden europeo» anunciado por Hitler."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años",
+     "cuando": "1951 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1951 decidió salir del Reino Unido; se instaló en Irlanda y luego en Francia. Volvió brevemente para presentarse en las elecciones de 1959 por Kensington North con una campaña centrada en la inmigración «excesiva»; obtuvo el 8,1 % de los votos. Se presentó por última vez en 1966, escribió su autobiografía, My Life (1968), y se retiró. En 1977 lo nominaron rector de la Universidad de Glasgow."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Figuró entre los pioneros del negacionismo del Holocausto: sin negar la existencia de los campos de concentración, sostuvo que eran necesarios para alojar a una población desafecta y que las cámaras de gas y los hornos se debían al tifus y a la falta de suministros, no a un plan de exterminio; achacó el Holocausto a los judíos, afirmó que Hitler no sabía nada y criticó los Juicios de Núremberg."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Murió el 3 de diciembre de 1980 en Orsay, en las afueras de París. Su cuerpo fue incinerado en una ceremonia en el cementerio de Père Lachaise y las cenizas se esparcieron en el estanque de Orsay."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su defensa de la unidad europea en la posguerra la recoge la versión oficial. En lo leído hoy no se ha comprobado la genealogía de esos movimientos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha comprobado que el Movimiento Social Europeo naciera por inspiración directa de la idea de Mosley de «Europa, una nación», ni que el Nuevo Orden Europeo fuera un regreso del «nuevo orden europeo» anunciado por Hitler. Tampoco consta que Mosley fundara o dirigiera esas organizaciones o las financiara."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda por precisar el alcance real de la idea de «Europa, una nación» en los grupos neofascistas europeos de posguerra y si la coincidencia de nombres y asistentes equivale a una continuidad organizativa; las fuentes leídas describen contactos y afinidades, no una dirección única."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -184421,7 +186475,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Prescott Bush",
       "url": "https://en.wikipedia.org/wiki/Prescott_Bush",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Prescott Bush",
@@ -184431,7 +186485,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Prescott Bush",
       "url": "https://es.wikipedia.org/wiki/Prescott_Bush",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Union Banking Corporation",
+      "url": "https://en.wikipedia.org/wiki/Union_Banking_Corporation",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -184449,24 +186508,101 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero y político estadounidense (Columbus, 1895 – Nueva York, 1972), hijo de un empresario ferroviario y del acero; en Yale entró en Skull and Bones."
+     "titulo": "Quién fue: de Columbus a Wall Street",
+     "cuando": "1895 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Prescott Sheldon Bush nació el 15 de mayo de 1895 en Columbus (Ohio), hijo de Samuel Prescott Bush —directivo ferroviario, luego presidente de una acería y funcionario federal de enlace con los contratistas de armas durante la Primera Guerra Mundial— y de Flora Sheldon. Estudió en St. George's School (1908–1913) y en Yale College desde 1913, donde fue admitido en la fraternidad Zeta Psi y en la sociedad secreta Skull and Bones. Jugó al golf y al béisbol, fue animador y presidió el Yale Glee Club. Según una leyenda de Skull and Bones, en 1918 participó en la exhumación del cráneo de Gerónimo en Fort Sill; el historiador David L. Miller cree que los miembros desenterraron a alguien, pero no a Gerónimo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sirvió como capitán de artillería de campaña en la Fuerza Expedicionaria estadounidense (1917–1919), recibió instrucción de inteligencia en Verdún y combatió en la ofensiva de Mosa-Argonne. En 1921 se casó con Dorothy Walker, hija de George Herbert Walker; tuvieron cinco hijos, entre ellos George H. W. Bush, nacido en 1924. Pasó por Simmons Hardware, Hupp Products, Stedman Products y U.S. Rubber, donde fue gerente de su división exterior. En 1926 entró como vicepresidente de la banca A. Harriman & Co., de la que su suegro era presidente. En 1931, con la fusión que creó Brown Brothers Harriman & Co., se convirtió en socio de ese banco."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue un golfista entusiasta y presidente de la Asociación de Golf de Estados Unidos en 1935; entre 1944 y 1956 formó parte del consejo de gobierno de Yale y fue consejero de CBS."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ven en su iniciación en Skull and Bones algo más que un rito universitario: la pertenencia a una red cerrada de poder."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Oficial en la Primera Guerra Mundial, ejecutivo de Brown Brothers Harriman y senador republicano por Connecticut. Fue director de la Union Banking Corporation (1934-1943), controlada sobre todo por los Harriman, que según lo leído financió a Hitler y cuyos activos se incautaron en 1942 por la ley de comercio con el enemigo. The Guardian publicó en 2004 que esos negocios dieron lugar a una demanda en Alemania de antiguos trabajadores esclavos de Auschwitz. Padre y abuelo de presidentes."
+     "titulo": "La Union Banking Corporation y el dinero de Thyssen",
+     "cuando": "1924 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Union Banking Corporation (UBC) era un banco de inversión neoyorquino constituido en 1924. Prescott Bush figura entre sus fundadores y fue uno de sus siete consejeros; la Wikipedia en español sitúa su paso por el consejo entre 1934 y 1943. La UBC actuaba como cámara de compensación de activos y empresas del industrial alemán Fritz Thyssen, partidario temprano de Hitler y financiador del partido nazi. Según el artículo en inglés, Bush tenía una sola acción de las 4.000 del banco, y las participaciones de los siete consejeros pertenecían por entero al imperio Thyssen a través del Banco de Comercio y Navegación de Róterdam."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1942 el banco fue sospechoso de guardar oro para dirigentes nazis; una investigación posterior del Gobierno desmintió esa sospecha pero confirmó el control de los Thyssen. En octubre de 1942 Estados Unidos incautó el banco en virtud de la Ley de Comercio con el Enemigo y retuvo los activos mientras duró la guerra. El expediente de la Oficina del Custodio de Bienes de Extranjeros lo describe como propiedad del banco neerlandés Bank voor Handel en Scheepvaart; un informe de 1941 no halló pruebas sobre la propiedad de ese banco holandés, y el propio expediente decía que no podía establecerse si parte de los fondos pertenecía a Fritz Thyssen. Los activos se devolvieron al terminar la guerra y la UBC se disolvió en los años cincuenta."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en español añade que fue socio de Fritz Thyssen y que The Guardian informó en 2004 de que sus negocios, continuados hasta la incautación de 1942, llevaron más de sesenta años después a una acción civil por daños presentada en Alemania contra la familia Bush por dos antiguos trabajadores esclavos de Auschwitz. Ese artículo se titulaba «Cómo el abuelo de Bush ayudó al ascenso de Hitler al poder»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Prescott Bush se benefició de empresas ligadas a la Alemania nazi, en particular de su relación con el entramado de Fritz Thyssen."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Un artículo de Harper's Magazine de 2007, firmado por el abogado Scott Horton, sostuvo que Bush estuvo implicado en la fracasada trama empresarial de 1934 para derribar a Roosevelt."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue iniciado en Skull and Bones y se benefició de empresas ligadas a la Alemania nazi."
+     "titulo": "Senador republicano por Connecticut",
+     "cuando": "1950 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1947 y 1950 fue tesorero del Partido Republicano de Connecticut. En 1950 se presentó al Senado y perdió frente a William Benton por 1.102 votos; sus vínculos con la American Birth Control League y Planned Parenthood, de los que fue tesorero en 1947, fueron usados en su contra desde púlpitos católicos. En 1952 ganó un escaño en una elección especial al Senado, derrotando al demócrata Abraham Ribicoff, y lo ocupó hasta enero de 1963. Fue reelegido en 1956 con el 55% de los votos y decidió no presentarse en 1962."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Apoyó al presidente Dwight D. Eisenhower: ayudó a aprobar la ley del Sistema Interestatal de Autopistas, respaldó el programa de submarinos Polaris y la creación de los Cuerpos de Paz, y votó a favor de las leyes de derechos civiles de 1957 y 1960 y de la Enmienda 24 a la Constitución. El 2 de diciembre de 1954 estuvo entre los 67 senadores que censuraron a Joseph McCarthy. Eisenhower lo incluyó en una lista manuscrita de posibles candidatos presidenciales republicanos para 1960. En 1962 fundó, con su hijo Prescott Bush Jr., William Casey y Leo Cherne, el National Strategy Information Center."
+      }
+     ]
+    },
+    {
+     "titulo": "Los Bush después de Prescott",
+     "cuando": "1963 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su hijo George H. W. Bush y su nieto George W. Bush llegaron a ser presidentes de Estados Unidos; otro nieto, Jeb Bush, fue gobernador de Florida. La sociedad Skull and Bones siguió presente en la familia: también pertenecieron a ella George H. W. y George W., aunque no a Zeta Psi."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Prescott Bush murió de cáncer el 8 de octubre de 1972 en Nueva York, a los 77 años, y está enterrado en el cementerio Putnam de Greenwich (Connecticut)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Ambos puntos tienen apoyo en lo leído. El alcance de su beneficio personal y de su conocimiento no queda establecido.\n\nEs de los casos donde seguir el dinero tiene documentación pública; pendiente el expediente de incautación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Está documentado que fue miembro de Skull and Bones, fundador y consejero de la Union Banking Corporation y que el banco fue incautado en 1942. No queda establecido cuánto se benefició personalmente ni si conocía el alcance de los negocios de Thyssen; el artículo de Wikipedia en inglés destaca que su participación directa era una sola acción de 4.000."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El expediente de la Oficina del Custodio de Bienes de Extranjeros no pudo establecer la propiedad última de todos los fondos ni si parte pertenecía a Fritz Thyssen; la investigación desmintió la sospecha de oro nazi pero confirmó el control de los Thyssen. Los activos se devolvieron después de la guerra."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La acusación de Scott Horton (Harper's Magazine, 2007) sobre la trama empresarial de 1934 es una afirmación periodística no confirmada en lo leído. La leyenda del cráneo de Gerónimo tampoco tiene prueba; el historiador David L. Miller cree que los miembros de Skull and Bones desenterraron a otra persona."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La acción civil alemana de 2004 se conoce por la Wikipedia en español, que cita a The Guardian; no se ha leído el texto original ni su resolución. El alcance del beneficio personal de Bush y de su conocimiento de los negocios alemanes sigue siendo la cuestión abierta principal."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -184826,22 +186962,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Reinhard Gehlen",
       "url": "https://en.wikipedia.org/wiki/Reinhard_Gehlen",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Reinhard Gehlen",
       "url": "https://es.wikipedia.org/wiki/Reinhard_Gehlen",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Reinhard Gehlen",
       "url": "https://es.wikipedia.org/wiki/Reinhard_Gehlen",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Otto Skorzeny",
       "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -184863,24 +186999,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar alemán (Erfurt, 3-4-1902 – Starnberg, 8-6-1979), de familia católica, hijo de un librero. Es considerado uno de los espías más importantes de la Guerra Fría."
+     "titulo": "Quién fue: de Erfurt al Estado Mayor",
+     "cuando": "1902 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reinhard Gehlen nació el 3 de abril de 1902 en Erfurt. Las versiones de Wikipedia discrepan sobre su familia: la española dice que nació en una familia católica, hijo de un librero; la inglesa, que era una familia protestante, que su padre, Walther Gehlen, fue oficial del Ejército Imperial y luego editor de libros escolares, y que su madre, Katharina Margaret, era una noble flamenca. Creció en Breslau.\n\nEn 1920, a los dieciocho años, terminó el bachillerato y se alistó en el Reichswehr. En 1923 era teniente y pasó por las escuelas de infantería y artillería; entre 1926 y 1928 estuvo en la escuela de caballería de Hannover. En 1931 se casó con Herta von Seydlitz-Kurzbach, secretaria del ejército e hija de una familia militar prusiana. En octubre de 1933 ingresó en el curso de formación de ayudantes de mando, del que se graduó en junio de 1935 como segundo de su promoción; aquel año fue ascendido a capitán y destinado al Estado Mayor del Ejército. En 1939 era mayor y oficial de Estado Mayor en la 213.ª División de Infantería durante la invasión de Polonia; su división quedó en reserva y no entró en combate, pero le dieron la Cruz de Hierro de segunda clase."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En el ejército desde 1920, llegó a mayor general y dirigió la inteligencia sobre el Frente Oriental. El 22 de mayo de 1945 se rindió a la contrainteligencia estadounidense y ofreció sus archivos y su red de contactos a cambio de la libertad suya y de sus colegas. Los militares de EE. UU. le encargaron la Organización Gehlen contra la Unión Soviética, con una empresa tapadera en Pullach; reclutó a antiguos oficiales de inteligencia nazis, 350 al principio y hasta 4000, y trabajó estrechamente con la CIA. En 1956 su organización pasó a ser el núcleo del BND, que presidió hasta 1968; el artículo dice que fue forzado a dejarlo por escándalos."
+     "titulo": "La guerra: Fremde Heere Ost y los archivos de la URSS",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales de 1939 pasó al Estado Mayor del general Franz Halder, jefe del Alto Mando del Ejército, y se convirtió en uno de sus principales ayudantes. Participó en la planificación de operaciones en Grecia, Yugoslavia y la Unión Soviética. El 1 de abril de 1942 Halder lo nombró jefe de Ejércitos Extranjeros del Este (Fremde Heere Ost, FHO), el servicio de inteligencia militar encargado de analizar a las Fuerzas Armadas soviéticas, pese a no tener experiencia previa en inteligencia. Según sus propias memorias, en 1942 se acercó a los coroneles Henning von Tresckow y Claus von Stauffenberg y al general Adolf Heusinger para participar en el complot contra Hitler, aunque su papel fue menor y quedó oculto tras el atentado fallido del 20 de julio de 1944.\n\nLa FHO produjo informes precisos sobre el Ejército Rojo que contradecían la ideología nazi; Hitler los despreciaba por «derrotistas». Tras ascenderlo a mayor general en diciembre de 1944, según la versión española, Hitler lo destituyó en abril de 1945 por sus informes, precisos pero pesimistas, sobre la superioridad soviética.\n\nEn marzo de 1945, viendo próximo el fin del Tercer Reich, Gehlen y un pequeño grupo de oficiales microfilmaron los archivos de la FHO sobre la URSS, los guardaron en recipientes herméticos y los enterraron en varios puntos de los Alpes austriacos. Eran unos cincuenta cajones de información que le servirían como moneda de cambio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Skorzeny reclutó para la Organización Gehlen, precursora del BND y muy unida a la CIA, y Gehlen recomendó a Skorzeny cuando Nasser pidió ayuda."
+     "titulo": "La rendición ante los estadounidenses y la Organización Gehlen",
+     "cuando": "1945 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 22 de mayo de 1945 se rindió al Cuerpo de Contrainteligencia (CIC) del Ejército de Estados Unidos en Baviera. Lo llevaron al campamento King, cerca de Oberursel, donde lo interrogó el capitán John R. Boker. A cambio de su libertad y de la de sus antiguos subordinados presos, ofreció a los estadounidenses los archivos de la FHO y su capacidad de reunir información sobre la Unión Soviética. Boker borró su nombre y los de sus oficiales de las listas oficiales de prisioneros de guerra y trasladó al campamento a siete antiguos jefes de la FHO; los archivos se desenterraron y llevaron en secreto, en teoría sin conocimiento del comandante del campo.\n\nA finales del verano de 1945 Boker contaba con el respaldo del general de brigada Edwin Sibert, jefe de inteligencia G-2 del Duodécimo Grupo de Ejércitos, y de sus superiores, entre ellos el general Walter Bedell Smith, que trabajaba con William Donovan y Allen Dulles. El 20 de septiembre de 1945 Gehlen y tres colaboradores fueron trasladados en avión a Estados Unidos. La versión española añade que reveló que varios miembros de la OSS eran comunistas encubiertos.\n\nA mediados de 1946 fue liberado oficialmente y devuelto a Alemania. El 6 de diciembre de 1946 inició las operaciones de espionaje contra la Unión Soviética con la llamada Organización Gehlen, un servicio secreto formado por ex oficiales de inteligencia de la Wehrmacht y miembros de las SS y del SD. Tuvo primero su sede en Oberursel, cerca de Fráncfort, y luego en Pullach, cerca de Múnich, con el nombre de cobertura de «Organización de Desarrollo Industrial del Sur de Alemania». Gehlen eligió inicialmente a 350 oficiales; la organización llegó a reclutar unos 4000 agentes anticomunistas."
+      }
+     ]
+    },
+    {
+     "titulo": "La Organización Gehlen y la CIA",
+     "cuando": "1947 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1947 Gehlen consiguió pasar de depender de la inteligencia del Ejército estadounidense (G-2) a la Agencia Central de Inteligencia (CIA), que mantuvo un control estrecho sobre su organización. En los primeros años de la Guerra Fría, los agentes de Gehlen proporcionaban al Gobierno estadounidense más del 70 % de su información sobre las fuerzas armadas soviéticas. La organización interrogaba a los prisioneros alemanes que volvían del Gulag, realizó informes sobre la remilitarización secreta de Alemania Oriental y sobre el avión de reacción soviético MiG-15, y desplegó redes en los países ocupados por la URSS; en 1948 logró la fuga a Occidente de tres oficiales de la inteligencia militar checoslovaca.\n\nLa versión española subraya que la organización aportaba el personal mientras la CIA ponía los fondos y los materiales para las operaciones clandestinas, y la sitúa como eje de la operación secreta Gladio de la OTAN.\n\nSu existencia y su relación con la CIA se hicieron públicas en marzo de 1952, cuando el «Daily Express» y su corresponsal Sefton Delmer publicaron un reportaje titulado «El general de Hitler ahora espía por dólares». La seguridad de la red quedó comprometida por topos como Johannes Clemens, Erwin Tiebel y Heinz Felfe, descubiertos y condenados en 1963."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Skorzeny se encargó de reclutar efectivos para la Organización Gehlen —germen del BND y estrechamente ligada a la CIA— y que, cuando Nasser pidió ayuda, fue Gehlen quien le recomendó a Skorzeny."
+      }
+     ]
+    },
+    {
+     "titulo": "El BND: presidencia y salida",
+     "cuando": "1956 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de abril de 1956 el Gobierno estadounidense y la CIA cedieron formalmente la Organización Gehlen a la República Federal de Alemania, gobernada por Konrad Adenauer, y se convirtió en el núcleo del Bundesnachrichtendienst (BND), el servicio federal de inteligencia. Gehlen fue su primer presidente hasta 1968. Aunque el cargo era civil, llegó a teniente general de la reserva de la Bundeswehr, el rango más alto de la reserva militar de Alemania Occidental; el artículo inglés lo cuenta también entre los fundadores de la Bundeswehr.\n\nSu salida se atribuye a la confluencia de la exposición del topo del KGB Heinz Felfe en la sede del BND, su distanciamiento político de Adenauer desde 1963 y la ineficiencia acumulada por su dirección y su falta de atención al contraespionaje. El artículo inglés añade que se negaba a corregir informes dudosos, que el nepotismo fue extendido (llegó a tener 16 familiares en nómina) y que, según una fuente, lo forzaron a salir por un «escándalo político interno». La versión española lo resume diciendo que fue obligado a renunciar por los escándalos. Se jubiló en 1968 como funcionario con categoría de Ministerialdirektor y una pensión generosa; su sucesor, el general de brigada Gerhard Wessel, pidió modernizar y racionalizar el servicio. En 1968 recibió la Gran Cruz de la Orden del Mérito de la República Federal de Alemania."
+      }
+     ]
+    },
+    {
+     "titulo": "Críticas por los ex nazis, memorias y muerte",
+     "cuando": "1949 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La organización empleó a centenares de antiguos miembros del partido nazi y a antiguos oficiales de la Wehrmacht, las SS y el SD. La versión inglesa cita un artículo de «The Independent» de 2018 según el cual la Organización Gehlen pudo emplear a por lo menos cien antiguos oficiales de la Gestapo o las SS, entre ellos Alois Brunner, adjunto de Adolf Eichmann, Emil Augsburg y Silberbauer, el captor de Ana Frank; el Archivo de Seguridad Nacional de Estados Unidos afirma que «empleó a numerosos ex nazis y a conocidos criminales de guerra». La versión española cita a Robert Wolfe, historiador del Archivo Nacional, para quien la inteligencia del Ejército aceptó la oferta de Gehlen y así «muchos asesinos masivos fueron empleados».\n\nLa defensa de Gehlen la asumió James H. Critchfield, de la CIA, que trabajó con la organización entre 1949 y 1956; en 2001 declaró que casi todo lo negativo escrito sobre Gehlen como ex nazi convencido o criminal de guerra estaba lejos de la verdad, y que contrató a los hombres del SD a regañadientes, presionado por el canciller Adenauer para frenar la «avalancha de subversión» procedente de Alemania Oriental. La versión inglesa recoge que Gehlen obedeció una orden directa de Adenauer de contratar a antiguos oficiales de las SS y del SD.\n\nSus memorias se publicaron en 1977. Murió el 8 de junio de 1979 en Starnberg, a los setenta y siete años."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El vínculo de la organización con la CIA y su paso al BND constan. El artículo sobre Gehlen no menciona a Skorzeny ni a Nasser; el artículo en inglés sobre Skorzeny dice que reclutó para la Organización Gehlen y que Gehlen lo envió en 1953 a Egipto como asesor militar de Naguib. La recomendación a petición de Nasser, tal como la cuenta el autor, no aparece."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El vínculo de la Organización Gehlen con la CIA, su paso al BND y el empleo de antiguos nazis están documentados. En cambio, el artículo sobre Gehlen no menciona a Skorzeny ni a Nasser. El artículo en inglés sobre Skorzeny dice que este reclutó para la Organización Gehlen junto con Hartmann Lauterbacher y que Gehlen lo envió en 1953 a Egipto como asesor militar de Naguib, no de Nasser; no recoge que Nasser pidiera ayuda ni que la recomendación se hiciera a petición suya.\n\nLas dos versiones de Wikipedia discrepan sobre la familia de Gehlen: la española lo hace hijo de un librero y de familia católica; la inglesa, hijo de un oficial y editor protestante. Su papel en el complot contra Hitler se conoce por sus propias memorias. La fecha de su liberación oficial también varía: la versión española dice junio de 1946 y la inglesa, julio."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -185526,6 +187715,26 @@ window.CRONO = {
       "titulo": "Museo de Bellas Artes de Montreal: R. Buckminster Fuller",
       "url": "https://collection.mmfa.org/artist-maker/info/186",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Richard Buckminster Fuller",
+      "url": "https://es.wikipedia.org/wiki/Richard_Buckminster_Fuller",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Buckminster Fuller",
+      "url": "https://en.wikipedia.org/wiki/Buckminster_Fuller",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Tensegrity",
+      "url": "https://en.wikipedia.org/wiki/Tensegrity",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Kenneth Snelson",
+      "url": "https://en.wikipedia.org/wiki/Kenneth_Snelson",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -185537,6 +187746,131 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: de Milton a la crisis de 1927",
+     "cuando": "1895 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Richard Buckminster Fuller nació el 12 de julio de 1895 en Milton (Massachusetts), hijo de Richard Buckminster Fuller, próspero comerciante de cuero y té, y de Caroline Wolcott Andrews; era sobrino nieto de Margaret Fuller. Pasó buena parte de su juventud en Bear Island (Maine). Estudió en Milton Academy y desde 1913 en Harvard, de donde fue expulsado dos veces: la primera por gastar su dinero de fiesta con una compañía de vodevil y la segunda por «irresponsabilidad y falta de interés». Se certificó como maquinista y aprendió a manejar prensas y otras herramientas de chapa metálica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre sus estancias en Harvard trabajó en Canadá en un molino textil y en la industria del envasado de carne. Durante la Primera Guerra Mundial sirvió en la Marina de Estados Unidos como radiotelegrafista, editor de una publicación y comandante de una lancha de rescate. En 1917 se casó con Anne Hewlett. A comienzos de los años veinte desarrolló con su suegro el Stockade Building System, para fabricar viviendas ligeras, resistentes a la intemperie y al fuego; la empresa fracasó en 1927."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1927, a los 32 años, perdió su puesto de presidente de Stockade, la familia no tenía ahorros y acababa de nacer otra hija, Allegra. Fuller bebía mucho y llegó a pensar en ahogarse en el lago Míchigan para que su familia cobrara el seguro de vida. Decidió entonces emprender «un experimento para descubrir qué podía aportar un solo individuo a cambiar el mundo y beneficiar a toda la humanidad». La muerte de su hija Alexandra, por complicaciones de la polio y de la meningitis espinal antes de cumplir cuatro años, está fechada en 1922 por la Wikipedia en inglés y en 1927 por la española."
+      }
+     ]
+    },
+    {
+     "titulo": "El experimento de una vida y el diseño Dymaxion",
+     "cuando": "1928 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1928 vivía en Greenwich Village, daba conferencias informales en el café Romany Marie's a cambio de comida y allí expuso modelos de su casa Dymaxion; conoció al escultor Isamu Noguchi, con quien colaboraría durante décadas. Desarrolló la casa Dymaxion —una vivienda ligera, metálica y transportable, de la que solo se hicieron dos prototipos—, el coche Dymaxion, el mapa Dymaxion y el Dymaxion Deployment Unit. Para el coche, con el arquitecto naval Starling Burgess, construyó tres prototipos con herencia familiar y dinero donado; uno volcó y murió su conductor. Fuller atribuyó el accidente a otro vehículo; los testigos declararon que fue al revés."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Difundió términos como «Spaceship Earth» («nave espacial Tierra»), «synergetics» o «efemeralización» («hacer más con menos»). Escribió veintiocho libros y llegó a tener 28 patentes estadounidenses. Durante medio siglo registró su vida en un diario, el Dymaxion Chronofile. La Wikipedia en español lo considera uno de los primeros activistas medioambientales y le atribuye la idea de que el petróleo es energía solar almacenada cuyo consumo despilfarra un presupuesto energético enorme."
+      }
+     ]
+    },
+    {
+     "titulo": "Black Mountain y la cúpula geodésica",
+     "cuando": "1943 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1943 la revista Time publicó un artículo sobre sus ideas y por entonces aceptó enseñar en Black Mountain College (Carolina del Norte), donde con profesores y estudiantes empezó a trabajar en la cúpula geodésica. Lo hizo en los veranos de 1948 y 1949, y en 1949 dirigió el instituto estival. No era el primero: Walther Bauersfeld había construido y patentado en Alemania una cúpula autoportante el 19 de junio de 1925, y la solicitud estadounidense de Fuller no la mencionó. La Wikipedia en inglés dice que Fuller popularizó el diseño pero que se le atribuye por error su invención."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1949 erigió una cúpula geodésica de 4,3 metros de diámetro con tubos de aluminio y cubierta de vinilo; para probarla suspendió de su estructura a varios estudiantes que le habían ayudado a construirla. El Gobierno estadounidense contrató a su empresa Geodesics, Inc. para hacer pequeñas cúpulas para los marines, y en pocos años había miles en el mundo. En 1954 se le concedió la patente estadounidense de la cúpula geodésica (n.º 2.682.235). En 1959, en la escuela de arquitectura de la Universidad de Oregón, construyó con estudiantes su primera cúpula de «tensión continua y compresión discontinua»."
+      }
+     ]
+    },
+    {
+     "titulo": "Tensegridad: el nombre y la idea",
+     "cuando": "1948 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tensegridad es un principio estructural basado en componentes aislados sometidos a compresión dentro de una red de tensión continua: las barras comprimidas no se tocan entre sí y unos cables pretensados las mantienen en su sitio. La Wikipedia en inglés atribuye a Fuller la acuñación del término en los años sesenta, como contracción de «tensional integrity» («integridad tensional»), y dice que contribuyó de forma significativa al desarrollo de la técnica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1948 el artista Kenneth Snelson, que estudiaba en Black Mountain College mientras Fuller enseñaba allí, produjo su «X-Piece», una escultura de barras y cables que pronto llevó a Fuller a encargarle un mástil. En 1949 Fuller desarrolló un icosaedro de tensegridad y él y sus estudiantes siguieron construyendo estructuras. Snelson dijo más tarde que su antiguo profesor se atribuyó el descubrimiento del concepto al que Fuller puso nombre; él prefería llamarlo «compresión flotante». Snelson patentó en 1965 una «estructura de tensión continua y compresión discontinua» (patente 3.169.611); Fuller ya había patentado en 1962 sus «Tensile-Integrity Structures» (patente 3.063.521)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los orígenes no son universalmente aceptados. El artista soviético Kārlis Johansons expuso estructuras de barras y cables en 1921, años antes de que naciera Snelson. El artista ruso Viatcheslav Koleichuk y el ingeniero francés David Georges Emmerich han señalado que Johansons se anticipó; Maria Gough documentó una de aquellas obras de 1921, y Snelson reconoció la influencia de los constructivistas. La Wikipedia en inglés añade que las pieles de kayak y las puertas shoji ya combinaban tensión y compresión de modo parecido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El principio se ha aplicado en arquitectura (entre otros, el pabellón Spodek de Katowice, el Georgia Dome, el Tropicana Field y el puente Kurilpa de Brisbane), en robótica (el Super Ball Bot de la NASA) y en biología. El término «biotensegridad» lo acuñó Stephen Levin para aplicar la tensegridad a estructuras biológicas: los huesos estarían en compresión y los tejidos conectivos en tensión, y Levin afirma que la columna vertebral humana es una estructura de tensegridad. Donald Ingber ha modelado el citoesqueleto celular como una tensegridad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el término tensegridad es de Buckminster Fuller y que ese principio —elementos de compresión discontinuos sostenidos por una red continua de tensión— describe el cuerpo humano."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el descubrimiento del concepto corresponde a Kenneth Snelson y que Fuller solo le puso nombre."
+      }
+     ]
+    },
+    {
+     "titulo": "Maestro, gurú y legado",
+     "cuando": "1959 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El reconocimiento internacional le llegó con las grandes cúpulas geodésicas de los años cincuenta. En 1964 fundó con el arquitecto Shoji Sadao la firma Fuller & Sadao; su primer proyecto fue la gran cúpula del pabellón de Estados Unidos en la Expo 67 de Montreal, hoy Biosfera de Montreal. En 1965 inauguró en París, con el diseñador John McHale, la Década Mundial de la Ciencia del Diseño (1965–1975), dedicada a «aplicar los principios de la ciencia a resolver los problemas de la humanidad». Desde 1959 enseñó en la Universidad del Sur de Illinois en Carbondale, donde fue profesor universitario en 1968 y distinguido en 1972."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En los años sesenta desarrolló el World Game, una simulación colaborativa sobre el mapa Dymaxion para resolver problemas mundiales, y en 1976 participó en Hábitat I, la primera conferencia de la ONU sobre asentamientos humanos. La AIA le concedió su Medalla de Oro en 1970. Recibió muchos doctorados honoríficos y fue considerado un gurú del diseño; la revista Time le dedicó su portada el 10 de enero de 1964."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Murió de un ataque al corazón el 1 de julio de 1983, en un hospital de Los Ángeles, mientras visitaba a su esposa Anne, en coma por cáncer; ella murió 36 horas después. Tenía 87 años. Está enterrado en el cementerio Mount Auburn de Cambridge (Massachusetts); su lápida lleva la inscripción «Trim tab»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los fullerenos, moléculas de carbono de 60 átomos, se llaman así por su parecido con las esferas geodésicas; el Nobel de Química de 1996 se concedió a Kroto, Curl y Smalley por su descubrimiento. En 2004 el Servicio Postal de Estados Unidos emitió un sello en su honor."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sus críticos lo tachan de utópico y señalan que la mayoría de sus invenciones nunca llegó a fabricarse; sus partidarios aseguran que su obra no ha recibido toda la atención que merece."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El término «tensegridad» se atribuye a Fuller y así lo recogen las fuentes, pero la idea no tiene un inventor único: Snelson hizo su X-Piece en 1948 y Johansons había expuesto estructuras semejantes en 1921. La propia Wikipedia en inglés dice que los orígenes no están universalmente aceptados."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la tensegridad describa el cuerpo humano es una extensión teórica de la biotensegridad, no un consenso: la Wikipedia advierte de que la comparación con materiales inertes dentro de un marco biológico no tiene una premisa ampliamente aceptada en fisiología. Que la columna sea una estructura de tensegridad es una afirmación de Stephen Levin."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La cúpula geodésica no nació con Fuller: Bauersfeld la había patentado en Alemania en 1925. La autoría del término y la de la idea no son la misma cosa, y no se ha leído una fuente que zanje cuánto corresponde a Fuller, a Snelson y a los precedentes constructivistas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos wikipedias no coinciden en la fecha de la muerte de su hija Alexandra (1922 en la inglesa, 1927 en la española); no se ha leído hoy una fuente que las concilie."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -187109,12 +189443,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Rosalie Rayner",
       "url": "https://en.wikipedia.org/wiki/Rosalie_Rayner",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Feminist Voices: Rosalie Rayner",
       "url": "https://feministvoices.com/profiles/rosalie-rayner",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Little Albert experiment",
+      "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187130,6 +189469,95 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1898 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rosalie Alberta Rayner nació el 25 de septiembre de 1898 en Baltimore (Maryland). Su padre, Albert William Rayner, y su abuelo, William Solomon Rayner, fueron empresarios prósperos en ferrocarriles, minería y construcción naval; su madre era Rebecca Selner Rayner y tuvo una hermana, Evelyn. La familia apoyó a la Universidad Johns Hopkins con 10 000 dólares para investigación. Su tío Isidor Rayner fue senador de Maryland, fiscal general del estado durante cuatro años y dirigió las investigaciones públicas sobre el hundimiento del Titanic."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Estudió en Vassar College (Nueva York), donde se graduó con un Bachelor of Arts en 1919; fue compañera de Mary Cover Jones, después psicóloga destacada. Al graduarse se matriculó en Johns Hopkins, pero no tomó ninguna clase: la contrataron como ayudante de John B. Watson, conocido por impulsar el conductismo, término que él introdujo en la psicología para describir el propósito de predecir y controlar la conducta observable."
+      }
+     ]
+    },
+    {
+     "titulo": "El pequeño Albert",
+     "cuando": "1919 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Johns Hopkins, Rayner y Watson se propusieron que la vida familiar reflejara un medio empírico, convencidos de que la conducta no viene fijada al nacer sino que se adquiere por condicionamiento. El del pequeño Albert fue su único intento de experimento psicológico y hoy no se consideraría como tal. Al bebé, de nueve meses, lo condicionaron a temer una rata blanca que antes le resultaba neutra: cada vez que la tocaba, Watson y Rayner golpeaban con un martillo una barra de acero suspendida. Después el niño se angustiaba ante la rata y otros objetos peludos —un conejo, un perro, un abrigo de piel, una máscara de Papá Noel—, aunque la generalización no llegó a todo lo peludo: el conejo era marrón y, vistos con cuidado el experimento y su película, la fuerza y la duración del miedo no parecen impresionantes en retrospectiva."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los resultados se publicaron en febrero de 1920 en el Journal of Experimental Psychology. Watson admitió en el artículo que el miedo que generó no era ni fuerte ni duradero. Por los estándares actuales el estudio se consideraría gravemente poco ético; la fuente señala que solo tuvo un participante, sin sujetos de control, y que no se repitió."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores escriben «Rosalie Wayner» al referirse a la colaboradora de Watson en el experimento del pequeño Albert; es una grafía incorrecta de Rayner."
+      }
+     ]
+    },
+    {
+     "titulo": "El escándalo y el adiós a la universidad",
+     "cuando": "1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La colaboración con Watson derivó en una relación amorosa. Watson se divorció de su primera mujer, Mary Ickes; el divorcio fue públicamente amargo y las cartas de amor que escribió a Rayner salieron en los periódicos. El escándalo y la negativa de Watson a enviar a Rayner al extranjero hasta que pasara la tormenta le costaron la academia: Rayner dejó también la universidad y se casaron el 31 de diciembre de 1920."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se mudaron a Connecticut. Watson trabajó para la agencia de publicidad J. Walter Thompson y tuvieron dos hijos, William y James."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tras el despido de Watson de Johns Hopkins en 1920 corrió el rumor de que el motivo era otro: que Watson y Rayner investigaban sus propias respuestas fisiológicas durante el sexo. El psicólogo James V. McConnell lo publicó en 1974 en su manual de introducción a la psicología, después de que se lo contara en los años cincuenta Deke Coleman, que había trabajado con Watson en publicidad. La historia desató una polémica menor y fue desmentida definitivamente en 2007."
+      }
+     ]
+    },
+    {
+     "titulo": "Los libros y la vida después",
+     "cuando": "1920 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rayner y Watson trabajaron juntos en un artículo en el que decían haber estudiado a más de 500 niños en distintas etapas del desarrollo. Concluían que la conducta era siempre resultado de algún tipo de estímulo y que, si se veía la relación entre estímulo y conducta, se podrían enseñar más formas de expresión emocional; creían que la personalidad de los niños podía quedar fijada a los dos años."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Rayner contribuyó a un libro práctico, Psychological Care of Infant and Child, que animaba a las madres a criar con principios científicos. En el capítulo «Too Much Motherly Love» abordaba el vínculo materno: describía cómo demasiada ternura y amor hacia un niño podían perjudicar su desarrollo y hasta su futura satisfacción matrimonial. En 1930 publicó su primer artículo sin Watson, «I Am the Mother of a Behaviorist's Son», en el que animaba a romper los lazos de apego materno lo antes posible, aunque afirmaba su cariño hacia sus propios hijos. El psicólogo e historiador de la Universidad de New Hampshire Ben Harris dio a conocer otro artículo de Rayner sobre el matrimonio y la familia que, para algunos, presenta un análisis feminista."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y legado",
+     "cuando": "1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rayner murió el 18 de junio de 1935 en el hospital de Norwalk (Connecticut), por disentería contraída al comer fruta contaminada. Watson quedó muy afectado y no volvió a casarse. Sus dos hijos sufrieron depresión de adultos e intentaron suicidarse; solo William murió por suicidio. James atribuyó a los principios conductistas de su padre, aplicados con disciplina estricta, el no haber aprendido a manejar sus emociones y la pérdida de autoestima."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza quién fue el pequeño Albert. En 2009 los psicólogos Hall P. Beck y Sharman Levinson sostuvieron que era Douglas Merritte, hijo de una nodriza del Harriet Lane Home; se ha señalado que Merritte tenía hidrocefalia y que pudo tener graves problemas de visión, lo que choca con la descripción de un niño sano. Otros investigadores —Russ Powell, Nancy Digdon y Ben Harris— proponen a Albert Barger, de edad y desarrollo compatibles con el informe; su sobrina contó que le desagradaban los animales, sobre todo los perros, aunque no hay forma de saber si eso procedía del experimento."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco está claro qué respondía exactamente el bebé ni si llegó a tener una fobia a las ratas: un repaso de 1979 de Ben Harris encontró pocas pruebas de una fobia estable, calificó los resultados de «interesantes pero ininterpretables» y señaló que los manuales suelen exagerar o distorsionar el alcance de sus miedos. Se ignora si el temor persistió después, pues la madre retiró al niño del estudio antes de que se intentara revertirlo y no hay constancia de seguimiento."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -202714,17 +205142,32 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Atomic hydrogen welding",
       "url": "https://en.wikipedia.org/wiki/Atomic_hydrogen_welding",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Irving Langmuir",
       "url": "https://en.wikipedia.org/wiki/Irving_Langmuir",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Hidrógeno naciente",
       "url": "https://es.wikipedia.org/wiki/Hidr%C3%B3geno_naciente",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hydrogen atom",
+      "url": "https://en.wikipedia.org/wiki/Hydrogen_atom",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Nascent hydrogen",
+      "url": "https://en.wikipedia.org/wiki/Nascent_hydrogen",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sun",
+      "url": "https://en.wikipedia.org/wiki/Sun",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -202739,6 +205182,87 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El hidrógeno naciente: una idea del siglo XIX",
+     "cuando": "mediados del siglo XIX – 1896",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de que el hidrógeno podía estar en un estado «naciente» con propiedades químicas distintas de las del hidrógeno molecular se desarrolló a mediados del siglo XIX. Alexander Williamson la empleaba en su manual Chemistry for Students: para sustituir el hidrógeno en el tetracloruro de carbono y obtener cloroformo y diclorometano, decía que el hidrógeno debía estar en estado naciente, porque el hidrógeno libre no producía ese efecto. Williamson también describía el uso del hidrógeno naciente en trabajos anteriores de Marcellin Berthelot. Ya en 1875, Johnson había propuesto el mecanismo de la fragilización por hidrógeno. En 1896, Franchot publicó un artículo sobre el concepto que provocó una respuesta airada de Tommasi, quien remitía a su propio trabajo para concluir que «el hidrógeno naciente no es otra cosa que H + x calorías». El término siguió usándose en el siglo XX."
+      }
+     ]
+    },
+    {
+     "titulo": "Langmuir: del filamento incandescente al átomo de hidrógeno",
+     "cuando": "1881 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Irving Langmuir, químico, físico e ingeniero metalúrgico estadounidense, nació el 31 de enero de 1881 en Brooklyn (Nueva York) y murió el 16 de agosto de 1957 en Woods Hole (Massachusetts). Se graduó en ingeniería metalúrgica en la Escuela de Minas de Columbia en 1903 y se doctoró en 1906 en Gotinga con Friedrich Dolezalek por una investigación sobre la recombinación parcial de gases disueltos durante el enfriamiento. Tras enseñar en el Instituto Stevens hasta 1909, entró en el laboratorio de investigación de General Electric en Schenectady, donde trabajó hasta 1950.\n\nEstudiando las lámparas incandescentes descubrió que el hidrógeno molecular introducido en una bombilla de filamento de tungsteno se disociaba en hidrógeno atómico y formaba sobre la superficie de la bombilla una capa de un átomo de grosor. Descubrió así el hidrógeno atómico y lo aprovechó para inventar la soldadura de hidrógeno atómico, la primera soldadura por plasma que se hizo; el procedimiento se desarrolló después como soldadura de arco con gas tungsteno. En 1932 recibió el Premio Nobel de Química por sus descubrimientos e investigaciones en química de superficies. Se había casado en 1912 con Marion Mersereau, con quien adoptó dos hijos."
+      }
+     ]
+    },
+    {
+     "titulo": "La llama de hidrógeno atómico: cómo funciona la soldadura",
+     "cuando": "1909 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La soldadura de hidrógeno atómico (AHW, también llamada soldadura de arco atómico) usa un arco eléctrico entre dos electrodos de tungsteno dentro de una atmósfera de hidrógeno que protege la soldadura. El arco rompe con eficacia las moléculas de hidrógeno; a más de 6000 °C cerca del arco, el hidrógeno pasa a su forma atómica absorbiendo gran cantidad de calor del arco. Al chocar con una superficie relativamente fría, como la zona que se suelda, los átomos se recombinan en molécula y liberan la energía asociada a la formación del enlace. Sin el arco, un soplete de oxihidrógeno solo alcanza 2800 °C; la llama de hidrógeno atómico llega a 3400–4000 °C, es la tercera más caliente después de las de dicianoacetileno (4987 °C) y cianógeno (4525 °C), y supera a la del soplete de acetileno (3300 °C).\n\nEse calor basta para soldar tungsteno (3422 °C), el metal más refractario. El hidrógeno actúa además como gas protector frente a la oxidación y a la contaminación con carbono, nitrógeno u oxígeno, y elimina la necesidad de fundente. El arco se mantiene independiente de la pieza; el metal de aporte es opcional y la energía se regula variando la distancia entre el chorro del arco y la superficie. El proceso se llama también soplete de hidrógeno atómico, soplete de hidrógeno naciente o soplete de Langmuir, y está siendo sustituido por la soldadura de arco con gas metálico gracias a la disponibilidad de gases inertes baratos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que a 3500 °C el hidrógeno está disociado en átomos y que su recombinación liberaría más energía de la necesaria para separarlos, a veces hasta 900 veces más, y que el gas se absorbería en tungsteno y en los metales centrales de la tabla."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué es el hidrógeno atómico",
+     "cuando": "siglo XX – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El hidrógeno atómico, o hidrógeno naciente, consiste en un átomo individual de hidrógeno que no está unido a otro como en la molécula normal de hidrógeno (H2). Se escribe H, por contraste con el H2 habitual. Se dice que existe de forma transitoria, pero lo bastante como para afectar a las reacciones químicas; se genera in situ, normalmente en reacciones de zinc con un ácido, de aluminio con hidróxido sódico o por electrólisis en el cátodo. Al ser monoatómico, el hidrógeno atómico es un agente reductor mucho más reactivo y eficaz que el H2, aunque la clave está en si los átomos de H existen en las condiciones requeridas.\n\nUn átomo neutro de hidrógeno tiene un protón en el núcleo y un electrón ligado a él. El hidrógeno atómico constituye alrededor del 74 % de la masa bariónica del universo, pero en la Tierra los átomos aislados de hidrógeno son extremadamente raros: tienden a combinarse con otros átomos en compuestos o con otro átomo de hidrógeno para formar H2. El uso corriente distingue entre «átomo de hidrógeno» y «hidrógeno atómico»: una molécula de agua contiene dos átomos de hidrógeno, pero no hidrógeno atómico. El isótopo más abundante, el protio (1H), no tiene neutrones y supone el 99,985 % de los átomos de hidrógeno naturales; el deuterio (2H) es estable, constituye el 0,0156 % del hidrógeno natural y se usa en reactores nucleares y espectroscopía de resonancia magnética nuclear; el tritio (3H) es inestable, con una vida media de 12,32 años, y solo existe en la naturaleza en trazas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el 75 % del universo es hidrógeno y que su disociación, de molecular a atómico, sería la fuente del calor que llega del Sol."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo sobre el Sol explica que su energía procede de reacciones de fusión nuclear en el núcleo: cada segundo fusiona unos 600 000 millones de kilogramos de hidrógeno en helio y convierte unos 4000 millones de kilogramos de materia en energía; el 99 % de la potencia solar se genera en el 24 % más interno de su radio. La fotosfera solar se compone sobre todo de hidrógeno (alrededor del 73 %) y helio (alrededor del 25 %)."
+      }
+     ]
+    },
+    {
+     "titulo": "Usos, límites y promesas",
+     "cuando": "siglo XX – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo en castellano señala que el concepto de hidrógeno naciente es más popular en ingeniería y en catálisis. En química analítica se usaba la aleación de Devarda (aluminio, cobre y zinc) para generar in situ el llamado hidrógeno naciente en medio alcalino y determinar nitratos tras reducirlos a amoníaco; en el ensayo de Marsh, para detectar arsénico, el hidrógeno se obtenía haciendo reaccionar zinc en polvo con ácido clorhídrico. El término «hidrógeno naciente» se consideró durante tiempo una explicación de las reacciones de reducción con metales que se disuelven, como las de Clemmensen y Bouveault–Blanc, porque los compuestos orgánicos no reaccionan con H2; hoy se entiende que esas reacciones ocurren en la superficie del metal y el concepto está desacreditado en química orgánica. En cambio, la formación de hidrógeno atómico se invoca en química inorgánica y en ciencias de la corrosión para explicar la fragilización por hidrógeno de metales expuestos a electrólisis y corrosión anaerobia. Metales como el platino, el paladio, el rodio, el rutenio o el níquel disocian el H2 en hidrógeno atómico; los átomos de H pueden difundirse al instante en la red de metales comunes como el acero o el titanio.\n\nLa soldadura de hidrógeno atómico está siendo sustituida por otros procedimientos. La entrada en castellano no menciona la limpieza de motores ni la reducción del consumo de combustible."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que Kanarev desarrolló, a partir del hidrógeno atómico, patentes que permitirían transmutar elementos a voluntad y descontaminar residuos nucleares, y que parte de esa investigación rusa habría sido declarada secreta."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la soldadura y la limpieza de motores con hidrógeno atómico son aplicaciones reconocidas, mientras que otras —reducir el consumo de combustible, descontaminar residuos nucleares o mejorar la salud— serían extraoficiales."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no confirman que la recombinación del hidrógeno atómico rinda más energía que la empleada en disociarlo: el artículo sobre la soldadura describe que el átomo absorbe calor del arco y lo libera al recombinarse, sin hablar de rendimiento superior, y ninguna fuente consultada menciona el factor de 900 veces. Tampoco hay en lo leído respaldo a las patentes de Kanarev, a la transmutación de elementos, a la descontaminación de residuos nucleares ni a las mejoras de salud; son afirmaciones que la ficha atribuye a algunos autores. El artículo sobre el hidrógeno naciente en inglés considera el concepto desacreditado en química orgánica, aunque sí se invoca la formación de hidrógeno atómico en química inorgánica y ciencias de la corrosión. Sobre el Sol, el artículo consultado atribuye su energía a la fusión nuclear del hidrógeno en helio, no a su disociación molecular. No se sabe, con lo leído, cuánta de la aplicación industrial de la limpieza de motores o de la reducción del consumo de combustible está documentada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
