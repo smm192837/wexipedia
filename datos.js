@@ -4826,7 +4826,7 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90",
      "referencia": "Canal de YouTube Plural-21. Entrevista realizada por Alish (Alícia Ninou) en 2010; publicada como extracto el 4-5-2025. Título, canal, fecha y duración leídos en YouTube el 20-12-2026. Transcripción con minutos y descripción pegadas por SMiguel1 el 20-12-2026; el modelo de transcripción no consta.",
      "resumen": "Entrevista de Alícia Ninou (Alish) a Máximo Sandín, doctor en Biología y profesor de Evolución Humana en la Universidad Autónoma de Madrid. Según Sandín, el darwinismo no es una teoría científica consistente sino una creencia al servicio del orden económico y social; propone una «otra biología» en la que bacterias y virus, integrados en los genomas, serían los motores de los cambios de organización por estrés ambiental, y critica la eugenesia, el determinismo genético, la medicina antiviral y las vacunas. Repasa también el viaje del Beagle, el X Club, la genética, el cáncer, el sida y la docencia universitaria.",
-     "estado": "en-proceso"
+     "estado": "procesada"
     }
    ],
    "ambito": [
@@ -51674,6 +51674,154 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "el-gen-egoista",
+   "tipo": "hecho",
+   "titulo": "El gen egoísta, de Richard Dawkins",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1976,
+    "fuente": "oficial"
+   },
+   "resumen": "El gen egoísta (The Selfish Gene) es un libro de divulgación científica de Richard Dawkins publicado en 1976. Expone la perspectiva centrada en el gen de la evolución: los genes son los replicadores que perduran y los organismos, vehículos a su servicio; «egoísta» es una metáfora sobre la propagación de los replicadores y no implica conciencia ni una propuesta moral. La obra se apoya en las ideas de George C. Williams y W. D. Hamilton y popularizó el término «meme».",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 39:22–41:44",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2362s",
+     "resumen": "Según Sandín, El gen egoísta de Dawkins es la «segunda gran catástrofe» de la biología: un «invento» de un zoólogo «sobre todo darvinista» que presenta el gen o ADN como unidad de la evolución, egoísta por naturaleza, que compite con otros genes y del que se produciría la naturaleza. Añade que una molécula de ADN aislada es inerte y que Dawkins ya lo sabía; cita pasajes del libro sobre hijos cuyos genes compiten con los de sus padres y sobre genes que sobrevivieron en un mundo competitivo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 41:36–42:01",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2496s",
+     "resumen": "Según Sandín, la tesis de El gen egoísta es una traducción literal de la teoría del libre mercado de Adam Smith: del egoísmo del carnicero y del cervecero surgirían el alimento y la sociedad, y del egoísmo del gen, la naturaleza. Le parece «una cosa delirante».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 43:21–43:37",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2601s",
+     "resumen": "Según Sandín, un artículo que le parece muy interesante afirma que el efecto de Dawkins («Akin» en la transcripción) ha sido nefasto porque ha obstaculizado la profundización del conocimiento: la parte fundamental del genoma habría estado sin estudiar por considerarse basura. Lo considera por eso una catástrofe, también por lo que transmite a los jóvenes sobre la vida como competencia.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adn-basura",
+     "nota": "Sandín atribuye al influjo de Dawkins el paradigma del «ADN basura» y su supuesto freno al estudio del genoma no codificante."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "La tesis de los cambios evolutivos por saltos es la alternativa que Sandín contrapone a la visión del gen egoísta."
+    },
+    {
+     "id": "darwinismo-social",
+     "nota": "Sandín ve en El gen egoísta una traslación del egoísmo del mercado de Adam Smith y del darwinismo social."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "El gen egoísta (The Selfish Gene) es un libro de divulgación científica de Richard Dawkins publicado en 1976. Expone la perspectiva centrada en el gen de la evolución: los genes son los replicadores que perduran y los organismos, vehículos a su servicio; «egoísta» es una metáfora sobre la propagación de los replicadores y no implica conciencia ni una propuesta moral. La obra se apoya en las ideas de George C. Williams y W. D. Hamilton y popularizó el término «meme».",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): El gen egoísta",
+      "url": "https://es.wikipedia.org/wiki/El_gen_ego%C3%ADsta",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): The Selfish Gene",
+      "url": "https://en.wikipedia.org/wiki/The_Selfish_Gene",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
+   "id": "el-origen-del-hombre",
+   "tipo": "hecho",
+   "titulo": "«El origen del hombre» (Darwin, 1871)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1871,
+    "fuente": "oficial"
+   },
+   "resumen": "Libro de Charles Darwin publicado en 1871 («The Descent of Man, and Selection in Relation to Sex»), que aplica la teoría de la evolución a la evolución humana y expone su teoría de la selección sexual.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 23:05–23:50",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1385s",
+     "resumen": "Frente a quienes, en el aniversario de Darwin, lo retrataban como combatiente contra el racismo, aduce que «El origen del hombre» anuncia que, andando el tiempo, las naciones civilizadas acabarán con los pueblos salvajes repartidos por el planeta y que el hueco («laguna») evolutivo se agrandará cuando quede únicamente entre el papión y el ser humano actual, cuando entonces se situaba entre la persona negra y el gorila. Tilda de «auténtica tortura», para quien no sigue al darwinismo, la celebración de aquel aniversario.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 23:50–24:06",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1430s",
+     "resumen": "Afirma que Darwin, en «El origen del hombre», atribuía a la mujer cualidades de imitación y rápida percepción propias de los pueblos primitivos y deducía que estaba en un estado evolutivo inferior al hombre.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 24:06–24:33",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1446s",
+     "resumen": "Afirma que Darwin escribía de los trabajadores y pobres que, para controlar sus «malas disposiciones», o se les ejecuta o se les mete mucho tiempo en la cárcel, porque consideraba que las disposiciones malévolas eran intrínsecas a los pobres. Sandín llama a «El origen del hombre» «una auténtica bazofia intelectual y científica» y a los libros de Darwin «auténticos engendros».",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "«El origen del hombre» (en inglés, «The Descent of Man, and Selection in Relation to Sex») es un libro de Charles Darwin publicado el 24 de febrero de 1871. Aplica su teoría de la evolución a la evolución humana, con especial atención a la selección sexual, y trata cuestiones de psicología y ética evolutivas y las diferencias entre razas y entre sexos. Contiene afirmaciones sobre las «razas salvajes» y sobre la supuesta inferioridad de la mujer que la historiografía actual considera prejuicios de su época; Darwin fue abolicionista y defendió que todos los seres humanos pertenecen a una sola especie.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): El origen del hombre",
+      "url": "https://es.wikipedia.org/wiki/El_origen_del_hombre",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): The Descent of Man, and Selection in Relation to Sex",
+      "url": "https://en.wikipedia.org/wiki/The_Descent_of_Man,_and_Selection_in_Relation_to_Sex",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "Charles Darwin es su autor."
+    },
+    {
+     "id": "eugenesia",
+     "nota": "Sandín relaciona el libro con las ideas eugenésicas y con Hitler."
+    },
+    {
+     "id": "maximo-sandin",
+     "nota": "Sandín expone en su entrevista sus pasajes racistas y sexistas."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "el-terror",
    "tipo": "hecho",
    "titulo": "El Terror (1793-1794)",
@@ -81413,6 +81561,58 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "lamarck-y-los-mensajeros",
+   "tipo": "hecho",
+   "titulo": "«Lamarck y los mensajeros: la función de los virus en la evolución»",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": {
+    "desde": 1995,
+    "fuente": "oficial"
+   },
+   "resumen": "Libro de Máximo Sandín (Istmo, 1995) que propone que los virus y la transferencia de información genética pudieron tener un papel importante en la evolución.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 2:28–2:45",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=148s",
+     "resumen": "Relata que su obra de 1995, titulada «Lamarck y los mensajeros» y centrada en el papel evolutivo de los virus, nació de su propósito de examinar el darwinismo y de proponer una explicación distinta. Confiesa que aguardaba un escándalo mayúsculo y que, en cambio, obtuvo un mutismo total.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "«Lamarck y los mensajeros: la función de los virus en la evolución» es un libro de Máximo Sandín publicado por Istmo en 1995 (ISBN 84-7090-298-9). Según la descripción de Dialnet, sintetiza hallazgos de la genética y la biología molecular en un contexto evolutivo y sostiene que los datos sobre mecanismos víricos de transferencia de información genética y sobre secuencias de origen viral en los genomas animales y vegetales apuntan a que los virus pudieron desempeñar un papel importante en la evolución como fuente de variación genética.",
+    "fuentes": [
+     {
+      "titulo": "Dialnet: Lamarck y los mensajeros: la función de los virus en la evolución",
+      "url": "https://dialnet.unirioja.es/servlet/libro?codigo=58817",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Google Books: Lamarck y los mensajeros: la función de los virus en la evolución",
+      "url": "https://books.google.com.sg/books/about/Lamarck_y_los_mensajeros.html?id=XASBb5SvwgEC",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "maximo-sandin",
+     "nota": "Máximo Sandín es su autor."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "La obra desarrolla la propuesta de virus y elementos móviles como fuente de cambios evolutivos."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "larga-marcha-1934",
    "tipo": "hecho",
    "titulo": "La Larga Marcha (1934–1935)",
@@ -97449,6 +97649,60 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "optimum-population",
+   "tipo": "hecho",
+   "titulo": "Optimum Population / Population Matters",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": {
+    "desde": 1991,
+    "fuente": "oficial"
+   },
+   "resumen": "Population Matters, antes Optimum Population Trust, es una organización benéfica británica fundada en 1991 que trabaja sobre población, sostenibilidad ambiental y derechos humanos; no consta que defienda la eugenesia.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 29:32–29:54",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1772s",
+     "resumen": "Dice que la eugenesia no es cosa pasada: hay sociedades a las que pertenecen científicos prestigiosos, como «Optimum Population», a la que pertenece «Davidboruch» —nombre dudoso en la transcripción—, famoso divulgador del darwinismo; y que el «gobernante Custó» —nombre dudoso en la transcripción— también era eugenista y sostenía que había que eliminar a gran cantidad de personas en el mundo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Population Matters es una organización benéfica del Reino Unido que trabaja en la intersección de la población, la sostenibilidad ambiental y los derechos humanos, incluidas la autonomía de las mujeres, la salud y los derechos sexuales y reproductivos y el desarrollo internacional. Se fundó el 24 de julio de 1991 como Optimum Population Trust y adoptó su nombre actual en 2011. Promueve medidas voluntarias y basadas en derechos, como la planificación familiar, la educación, la igualdad de género y la reducción del consumo en los países ricos. No hay respaldo en las fuentes consultadas a que defienda la eugenesia ni la reducción forzada de la población; no consta una entidad llamada «Optimum Population» con los rasgos que describe Sandín. Los nombres «Davidboruch» y «gobernante Custó» son dudosos en la transcripción y no se han identificado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Population Matters",
+      "url": "https://en.wikipedia.org/wiki/Population_Matters",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Population Matters: «Happy birthday, but more to do before we blow out the candles» (24-7-2021)",
+      "url": "https://populationmatters.org/news/2021/07/happy-birthday-but-more-to-do-before-we-blow-out-the-candles/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "eugenesia",
+     "nota": "Sandín atribuye a esta organización ideas eugenésicas y de reducción de población; la versión oficial no lo respalda."
+    },
+    {
+     "id": "maximo-sandin",
+     "nota": "Sandín es quien la menciona en la entrevista."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "opus-dei",
    "tipo": "hecho",
    "titulo": "Opus Dei",
@@ -99900,6 +100154,42 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=L0CdIxr-FZU",
      "resumen": "Dice que es la única obra traducida a todos los idiomas y que su éxito se debe a Thomas Huxley.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 4:43–5:31",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=283s",
+     "resumen": "Afirma que el darwinismo carece de una base teórica claramente formulada: el libro final de Darwin es un «batiburrillo» de uso y desuso, condiciones del ambiente, selección natural y competencia, y basó erróneamente la selección natural en la observación de animales domésticos, pues los criadores seleccionan variedades aberrantes útiles para ellos y en la naturaleza se reproducen los normales.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 5:31–6:33",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=331s",
+     "resumen": "Rememora el título extenso de la obra: aludía al origen de las especies mediante la selección natural y a la conservación de las estirpes privilegiadas en la pugna por vivir. Le parece muy elocuente y lo relaciona con el respaldo que recibió de la burguesía victoriana acomodada y de todo el orbe. Añade que los darwinistas más frecuentes no han leído a Darwin y se forman con libros anglosajones que reducen a Lamarck al «truco del cuello de la jirafa».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 15:25–15:50",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=925s",
+     "resumen": "Destaca que al final de «El origen de las especies» Darwin habla de «grandeza» en una visión de la vida «infundida por el creador» en una o unas pocas formas. Añade que, asesorado por Huxley, en unas ediciones ponía «por el creador» y en otras lo quitaba, y que siempre estuvo entre la duda.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 15:50–16:22",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=950s",
+     "resumen": "Denuncia que el darwinismo haya pasado a ocupar el lugar de una religión y que se le atribuya la capacidad de aclararlo absolutamente todo; le replica que tampoco él ofrece una explicación completa. Recuerda que el trabajo científico reconoce sus límites y solo se aproxima a la verdad, y pone de ejemplo a los físicos frente a los biólogos que dan por explicado todo con la selección natural.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -108359,6 +108649,15 @@ window.CRONO = {
      "ubicacion": "min. 1:19:32",
      "url": "https://www.youtube.com/watch?v=pFFTjUbH2Iw&t=4772s",
      "resumen": "Calcula que, sumado a lo gastado en el acelerador de partículas, se habrían invertido unos 80.000 millones de euros, y dice que parte de una base reduccionista: el ADN depende de factores epigenéticos y externos y sería una antena.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 42:42–43:21",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2562s",
+     "resumen": "Según Sandín, lo secuenciado cuando se anunció el Genoma Humano era sólo el 1,5% del genoma, los genes codificantes de proteína, y el 98,5% restante quedó sin estudiar; por eso cifras como compartir el 90% de los genes con el ratón o el 40% con Arabidopsis no expresarían la información, que residiría en el conjunto no codificante que coordina el empalme y la expresión.",
      "contradice": [],
      "coincide": []
     }
@@ -135565,6 +135864,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Argumenta que la inyección salta las defensas digestivas y que las vacunas son «un caballo de Troya»; compara la inyección con el veneno de la serpiente.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:24:49–1:25:44",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5089s",
+     "resumen": "Según Sandín, el sistema inmunitario tiene una primera barrera exterior y una segunda que produce la memoria inmunitaria; la vacuna se saltaría la primera al inyectar en la sangre un virus atenuado o una proteína, lo que podría debilitar a largo plazo la inmunidad del niño. Añade que la cantidad de vacunas de los primeros meses impresiona y relaciona el aumento de alergias y asma con factores modernos, también la contaminación.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -136022,6 +136330,78 @@ window.CRONO = {
    "estado": "aprobado",
    "solo_oficial": true,
    "nueva": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "viaje-del-beagle",
+   "tipo": "hecho",
+   "titulo": "El segundo viaje del HMS Beagle (1831–1836)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1831,
+    "hasta": 1836,
+    "texto": "27-12-1831 – 2-10-1836",
+    "fuente": "oficial"
+   },
+   "resumen": "Expedición de levantamiento hidrográfico del HMS Beagle entre 1831 y 1836 al mando del capitán Robert FitzRoy; Charles Darwin viajó a bordo como naturalista y caballero de compañía.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 8:08–9:15",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=488s",
+     "resumen": "Sostiene que el naturalista del Beagle era McCormick y que Darwin no fue como naturalista, sino como «señorito de compañía» del capitán FitzRoy, porque la Marina exigía que el capitán compartiera mesa con alguien de su nivel social. Fue avisado por su mentor, el reverendo Henslow, que le dijo que FitzRoy necesitaba un caballero; Darwin, aficionado a la naturaleza, iba a empezar como pastor anglicano y se embarcó.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 9:15–9:58",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=555s",
+     "resumen": "Dice que Darwin escribió en su libro de viaje con desprecio de los mestizos de españoles e indios y de los fueguinos, «como si fueran animales». Contrataba aborígenes para que le hicieran recolecciones y enviaba lo recogido a Londres, lo que lo hizo famoso; añade que su padre era un médico extremadamente rico, con cuentas abiertas en todos los sitios donde atracaban.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 9:58–10:31",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=598s",
+     "resumen": "Afirma que Darwin no sabía que sus pinzones eran pinzones y los consideró gorriones. Los estudió a la vuelta el ornitólogo del Museo Británico John Gould, que tuvo que usar la colección del capitán FitzRoy, más científica y etiquetada por isla; los de Darwin estaban todos revueltos («abontonados») y no valieron para nada. Concluye que «nos han contado un cuento chino».",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "El segundo viaje del HMS Beagle (27 de diciembre de 1831 – 2 de octubre de 1836) fue una expedición de levantamiento hidrográfico de las costas de América del Sur y circunnavegación del globo al mando del capitán Robert FitzRoy. Charles Darwin, graduado en Cambridge y con la intención de hacerse párroco, aceptó embarcar como naturalista y caballero de compañía; FitzRoy buscaba un naturalista que fuera también un caballero con quien compartir la mesa. El cirujano Robert McCormick también se ocupaba de las colecciones naturalistas a bordo; la historiografía reciente discute que fuera el naturalista oficial. Darwin pasó la mayor parte del tiempo en tierra, reunió observaciones geológicas y colecciones de fósiles y fauna, y publicó su diario de viaje, que le dio prestigio como escritor.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segundo viaje del HMS Beagle",
+      "url": "https://es.wikipedia.org/wiki/Segundo_viaje_del_HMS_Beagle",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Second voyage of HMS Beagle",
+      "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "Viajó a bordo como naturalista y caballero de compañía."
+    },
+    {
+     "id": "maximo-sandin",
+     "nota": "Sandín relata el viaje desde su crítica a Darwin."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -139043,6 +139423,33 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2561s",
      "resumen": "Era un club de élite de los mejores economistas de la época, como Spencer y Malthus, de ideas eugenistas; Darwin era un miembro esencial, y también Tyndall.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 10:31–11:18",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=631s",
+     "resumen": "Dice que «El origen de las especies» fue apoyado por Huxley (transcrito «Hasley»), «John Hooker» y Herbert Spencer, que según él habían fundado el X Club, un club que él no conocía hasta hacía dos años y que, afirma, tampoco conoce ningún biólogo. Lo describe como científicos poderosos con Huxley a la cabeza —miembro de diez comisiones reales y presidente de las sociedades Geológica, de Historia Natural y Linneana— y dice que lo fundaron para promover el darwinismo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 11:18–11:34",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=678s",
+     "resumen": "Atribuye a los científicos del X Club ideas eugenistas y racistas: se tenían por la culminación de la evolución, situaban a los pobres «un salón más abajo» y más abajo aún a los negros y los hispanos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 14:20–14:38",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=860s",
+     "resumen": "Atribuye a Huxley (transcrito «Hasley») la idea de que el evolucionismo desbancó a las viejas doctrinas sobre un origen sobrenatural de las especies y puso en su lugar una confianza cuasi religiosa en la evolución; Sandín apostilla que eso equivale a una creencia.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -139702,6 +140109,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3274s",
      "resumen": "Según el autor, la Escuela de Salamanca influyó en Adam Smith.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 11:49–11:57",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=709s",
+     "resumen": "Sostiene que el darwinismo es «el apéndice científico» de la teoría del libre mercado de Adam Smith.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 12:45–13:19",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=765s",
+     "resumen": "Señala que Darwin tomó de Malthus la idea de una pugna por sobrevivir y que la trasladó, con enorme intensidad, al mundo de los animales y las plantas. Añade que, al hacerlo, prolongaba la doctrina de Adam Smith (transcrito «An Smith») según la cual la búsqueda egoísta de cada cual redunda en beneficio común.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -139738,6 +140163,10 @@ window.CRONO = {
     {
      "id": "escuela-de-salamanca",
      "nota": ""
+    },
+    {
+     "id": "thomas-robert-malthus",
+     "nota": "Malthus tomó de él ideas económicas que Sandín relaciona con Darwin."
     }
    ],
    "estado": "aprobado",
@@ -150725,6 +151154,51 @@ window.CRONO = {
      "resumen": "Según Román, la teoría de la evolución de Darwin es falsa porque presenta una lucha constante y la supervivencia del más apto, frente a la biología real, que es cooperación y adaptación.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 7:06–10:31",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=426s",
+     "resumen": "Presenta a Darwin como naturalista aficionado, no científico profesional, graduado en teología y de estilo «espeso»; cita su autobiografía para señalar que él mismo se atribuía cualidades mediocres y que Huxley era su protector. Sobre el viaje del Beagle, dice que el naturalista era McCormick y que Darwin fue como «señorito de compañía» del capitán FitzRoy, avisado por Henslow; que su padre era médico muy rico, que contrataba aborígenes para recolectar y que habló de mestizos y fueguinos con desprecio, «como si fueran animales». Sostiene que confundió sus pinzones con gorriones y que Gould los estudió con la colección de FitzRoy porque la de Darwin no sirvió.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 14:38–16:22",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=878s",
+     "resumen": "Dice que Darwin era teólogo y que, embarcado en el Beagle, comenzó a poner en cuestión que las Escrituras debieran tomarse al pie de la letra; que siguió siendo creyente y que en sus últimos años fue sacristán del reverendo de su parroquia. Señala que al final de «El origen de las especies» habla de una visión de la vida «infundida por el creador» y que la fórmula varió entre ediciones, y sostiene que han convertido el darwinismo en un sustituto de la religión que pretende explicarlo todo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 21:29–22:01",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1289s",
+     "resumen": "Frente al determinismo genético, Sandín defiende, siguiendo a Lamarck, que el ambiente influye en los organismos y modela el cerebro y el desarrollo embrionario. Lo ilustra con un ejemplo de clase: el niño nacido en un barrio «chavolista» probablemente acabará siendo delincuente, mientras que ese mismo niño nacido en la calle Serrano «puede ser un Yupi».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 23:05–24:33",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1385s",
+     "resumen": "Contrapone a los historiadores que en el año de Darwin lo presentaban como luchador contra el racismo lo que, según él, dicen «El origen del hombre»: que las razas civilizadas exterminarán a las salvajes y que la brecha evolutiva será mayor cuando esté entre un papión y el hombre moderno, frente a la que había entre el negro y el gorila. Le atribuye también que situaba a la mujer en un estado evolutivo inferior y que escribía de los trabajadores y pobres que, para controlar sus «malas disposiciones», o se les ejecuta o se les encarcela mucho tiempo. Llama al libro «una auténtica bazofia intelectual y científica».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 25:51–26:32",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1551s",
+     "resumen": "Dice que Darwin se casó con su prima Emma Wedgwood, nieta de Josiah Wedgwood, dueño de la fábrica de porcelanas Etruria, y que antes de casarse calculó las rentas que le correspondían. Añade que en estas familias se casaban entre primos, que «la West Guz» —nombre dudoso en la transcripción— era una Galton y que «Galton se casaba con una Darwin», y que tuvieron hijos con problemas atribuidos a la endogamia.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -152937,6 +153411,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=8490s",
      "resumen": "Dice que David Rockefeller, miembro de los Peregrinos, fundador de Bilderberg y de la Trilateral, era accionista de International Resorts.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 20:20–20:49",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1220s",
+     "resumen": "Incluye a los Rockefeller entre los grandes poderes económicos que, según él, están detrás de la ciencia actual: los grandes propietarios de laboratorios farmacéuticos, de la biotecnología y de los transgénicos «siguen siendo» Rockefeller, «Rochar» y «Carnaggi».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 29:54–30:19",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1794s",
+     "resumen": "Afirma que la familia Rockefeller («Rocafeles») ha sido «fundamentalmente» la bandera de los genes y que un grupo formado por David Rockefeller y Ted Turner («Testarner», «el dueño de la CNN») dice que estorba el noventa por ciento de los habitantes del planeta y que, de ese modo, los suyos podrían mantener su tren de vida.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -161335,8 +161827,35 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Explorador, antropólogo y eugenista inglés, primo de Darwin.",
-   "segun": [],
-   "solo_oficial": true,
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 24:33–25:01",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1473s",
+     "resumen": "Dice que Francis Galton fundó la eugenesia y que esta nació de la idea, que Sandín tacha de estúpida, de que las clases altas anglosajonas eran la culminación de la evolución y de que los rasgos de comportamiento son innatos; de ahí que se presentara a los pobres como viciosos, degradados y borrachos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 25:18–25:51",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1518s",
+     "resumen": "Galton publicó «El genio hereditario», donde afirmaba que la descendencia de los varones ilustres acostumbraba a ser igualmente ilustre. A Sandín le parece una obviedad: en la Inglaterra del momento, quien nacía en familia de albañiles terminaba siendo albañil, y quien venía de casa de un lord, lord. Añade que la idea eugenésica era cruzarse solo entre «gente elevada», aunque se casaban con sus primas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 26:32–26:58",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1592s",
+     "resumen": "Afirma que el siguiente presidente de la Sociedad Eugenésica fue un hijo de Darwin —sin nombre en la transcripción— y que introdujo la eugenesia negativa, la prohibición de reproducirse a los considerados imperfectos; añade que varios hijos de Darwin eran eugenistas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Explorador, antropólogo y eugenista inglés (cerca de Birmingham, 16-2-1822 – Haslemere, Surrey, 17-1-1911), pionero del estudio de la inteligencia humana y de los primeros en ver las implicaciones de la evolución de Darwin, su primo. En «Inquiries into Human Faculty and Its Development» (1883) acuñó el término «eugenesia». Britannica advierte que la eugenesia suele tratarse como expresión de prejuicio de clase. Armado caballero en 1909; en su testamento dejó fondos para una cátedra de eugenesia en el University College de Londres.",
     "fuentes": [
@@ -170213,6 +170732,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2561s",
      "resumen": "Economista del X Club, autor de la teoría del libre mercado y de ideas eugenistas.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 10:31–11:34",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=631s",
+     "resumen": "Según Sandín, Herbert Spencer, junto con Huxley y «John Hooker», fundó el X Club, que describe como científicos poderosos con el fin de promover el darwinismo. Les atribuye ideas eugenistas y racistas: se tenían por la culminación de la evolución y situaban a los pobres, los negros y los hispanos por debajo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 11:49–13:19",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=709s",
+     "resumen": "Enmarca el darwinismo como «el apéndice científico» de la teoría del libre mercado de Adam Smith y como continuación de la idea de que del egoísmo individual viene el bien general; presenta a Malthus como «alumno de Adam Smith» y dice que Darwin aplicó la teoría de Malthus a los reinos animal y vegetal.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -176091,6 +176628,24 @@ window.CRONO = {
      "ubicacion": "min. 9:01–9:17",
      "url": null,
      "resumen": "Según Román, Lamarck defendió que los seres vivos viven en cooperación y adaptación al medio, frente a la competencia de Darwin.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 4:04–4:43",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=244s",
+     "resumen": "Presenta a Lamarck (transcrito «L. Mark») como «el verdadero primer científico», profesor de la Sorbona que escribió una teoría evolutiva coherente para ser base de la biología: los organismos reaccionan al ambiente y sus genes y proteínas responden a agresiones ambientales mediante «estrés genómico», remodelaciones y cambios de sitio que producen grandes cambios genéticos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 21:05–22:01",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1265s",
+     "resumen": "Sitúa a principios del siglo XX un gran debate entre científicos lamarckistas y se declara seguidor de Lamarck, de quien dice que fundó la biología y la teoría de la evolución. Sostiene que el ambiente influye en los organismos y modela el cerebro y el desarrollo embrionario; lo ilustra con el niño nacido en un barrio «chavolista» que probablemente acabará siendo delincuente frente al mismo niño nacido en la calle Serrano, que «puede ser un Yupi».",
      "contradice": [],
      "coincide": []
     }
@@ -190986,6 +191541,73 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "maximo-sandin",
+   "tipo": "persona",
+   "titulo": "Máximo Sandín",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1950,
+    "hasta": null,
+    "vivo": true,
+    "fuente": "oficial"
+   },
+   "resumen": "Biólogo español (1950), doctor en Ciencias Biológicas y en Bioantropología y profesor de Evolución Humana y Ecología en la Universidad Autónoma de Madrid; crítico del darwinismo y autor de «Lamarck y los mensajeros».",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 0:00–1:24",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=0s",
+     "resumen": "Se identifica como Máximo Sandín y afirma ser docente titular en el área de Biología de la UAM. Dice que su formación es de zoólogo, que su tesis doctoral fue sobre antropología biológica y que su investigación se dedicó a la ecología humana, la interacción del hombre con el ambiente. Montó un equipo de 11 personas y dirigió 12 tesis doctorales.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:24–1:56",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=84s",
+     "resumen": "Cuenta que en sus clases de ecología humana y de origen y evolución del hombre encontró crecientes inconsistencias en la base teórica convencional, el darwinismo. Al ver que sus becarios no tenían futuro en la universidad, disolvió el equipo de investigación; ellos siguieron en trabajos relacionados y él se dedicó a estudiar la teoría evolutiva.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Máximo Sandín (1950) es doctor en Ciencias Biológicas y en Bioantropología y fue profesor de Evolución Humana y Ecología en el Departamento de Biología de la Universidad Autónoma de Madrid. Ha escrito, entre otros libros, «Lamarck y los mensajeros» y «Pensando la evolución, pensando la vida». Sostiene que el darwinismo es una justificación ideológica del orden económico y propone una explicación alternativa de la evolución; la comunidad científica considera la evolución por selección natural y otros mecanismos el marco establecido y no acepta sus críticas.",
+    "fuentes": [
+     {
+      "titulo": "20minutos: «Máximo Sandín: “El darwinismo convirtió la biología en una visión sórdida y cruel de la vida”» (31-10-2013)",
+      "url": "https://www.20minutos.es/noticia/1960566/0/biologia/evolucion/darwinismo/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Objeciones a la teoría de la evolución",
+      "url": "https://es.wikipedia.org/wiki/Objeciones_a_la_teor%C3%ADa_de_la_evoluci%C3%B3n",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "Sandín critica la figura y la teoría de Darwin en su entrevista."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Recoge tesis alternativas sobre la evolución por saltos, que Sandín defiende frente al gradualismo."
+    },
+    {
+     "id": "lamarck-y-los-mensajeros",
+     "nota": "Libro de Sandín de 1995 sobre los virus y la evolución."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "mayer-amschel-rothschild",
@@ -207702,6 +208324,24 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=L0CdIxr-FZU",
      "resumen": "Dice que el éxito de El origen de las especies se debe en buena parte a su amistad con Darwin.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 10:31–11:34",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=631s",
+     "resumen": "Según Sandín, Huxley (transcrito «Hasley») fue uno de los fundadores del X Club y su cabeza visible: lo llama persona tremendamente poderosa, miembro de diez comisiones reales y presidente de las sociedades Geológica, de Historia Natural y Linneana. Dice que Huxley, «John Hooker» y Herbert Spencer apoyaron mucho el libro de Darwin, que fundaron el X Club para promover el darwinismo y que aquellos científicos tenían ideas eugenistas y racistas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 14:20–14:38",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=860s",
+     "resumen": "Atribuye a Huxley (transcrito «Hasley») la idea de que el evolucionismo desbancó a las viejas doctrinas sobre un origen sobrenatural de las especies y puso en su lugar una confianza cuasi religiosa en la evolución; Sandín apostilla que eso equivale a una creencia.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -208153,6 +208793,74 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "thomas-robert-malthus",
+   "tipo": "persona",
+   "titulo": "Thomas Robert Malthus",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": {
+    "desde": 1766,
+    "hasta": 1834,
+    "fuente": "oficial"
+   },
+   "resumen": "Clérigo anglicano y economista inglés (1766–1834), autor de «Ensayo sobre el principio de la población» (1798); su tesis sobre la población y los medios de subsistencia influyó en Darwin y Wallace.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 11:57–12:45",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=717s",
+     "resumen": "Presenta a Malthus (transcrito «Maltus») como «alumno de Adam Smith» y autor de la tesis de que la población crece en progresión geométrica y los alimentos en progresión aritmética, lo que llevaría a una lucha por la existencia. Dice que su libro le indigna por cómo habla de los pobres: si nadie los mantiene no tendrían derecho a la menor ración; en el banquete no se les ha puesto cubierto y quien se levante y deje sitio será imitado y la armonía se convertirá en escasez. Considera el pasaje «francamente terrible».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 12:45–13:19",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=765s",
+     "resumen": "Señala que, según la autobiografía de Darwin, la lectura de Malthus le proporcionó la teoría que buscaba y que la pugna por la vida procede de él. Añade que en «El origen de las especies» Darwin declara que su propia explicación consiste en la doctrina malthusiana trasladada a los reinos animal y vegetal con vigor acrecentado, y que el darwinismo prosigue la idea de Adam Smith de que el egoísmo de cada uno acaba produciendo un bien colectivo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Thomas Robert Malthus (1766–1834) fue un clérigo anglicano y economista inglés, influyente en economía política y demografía. En su «Ensayo sobre el principio de la población» (1798) sostuvo que la población tiende a crecer en progresión geométrica mientras los alimentos lo hacen en progresión aritmética, de modo que la población queda limitada por los medios de subsistencia. Se educó en el Jesus College de Cambridge y fue ordenado pastor anglicano; no fue alumno de Adam Smith, que murió en 1790. Su obra influyó en Charles Darwin y Alfred Russel Wallace en su camino hacia la selección natural. El Ensayo incluye el pasaje del «gran banquete de la naturaleza», sin cubierto para quien nace sin medios.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Thomas Malthus",
+      "url": "https://es.wikipedia.org/wiki/Thomas_Malthus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Thomas Robert Malthus",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Robert_Malthus",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "Sandín dice que Darwin tomó de Malthus la lucha por la vida."
+    },
+    {
+     "id": "adam-smith",
+     "nota": "Sandín lo presenta como alumno de Adam Smith, vínculo que la versión oficial no respalda."
+    },
+    {
+     "id": "maximo-sandin",
+     "nota": "Sandín le dedica este comentario en su entrevista."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "tilman-fertitta",
@@ -212368,6 +213076,100 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "adn-basura",
+   "tipo": "saber",
+   "titulo": "ADN basura y genoma no codificante",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Alrededor del 1,5% del genoma humano corresponde a exones que codifican proteínas; el resto es ADN no codificante, que incluye intrones, elementos reguladores, ARN no codificantes, pseudogenes y secuencias repetidas. Parte de ese ADN no codificante regula la transcripción y la traducción, y el proyecto ENCODE (2012) detectó actividad bioquímica en cerca del 80% del genoma, cifra cuya interpretación como «función» está discutida. «ADN basura» designa en sentido estricto las secuencias sin función conocida y no equivale a todo el ADN no codificante; no es cierto que el 98,5% restante quedara sin estudiar, pues el Proyecto Genoma Humano secuenció también el genoma no codificante.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 42:01–42:50, 43:05–43:37",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2521s",
+     "resumen": "Según Sandín, cuando se halló gran cantidad de ADN repetido no codificante los genetistas, siguiendo a Dawkins, lo llamaron ADN egoísta o basura; sólo el 1,5% del genoma codifica proteínas y el 98,5% restante —intrones y secuencias que coordinan el empalme alternativo— sería la parte fundamental que da expresión a los genes y quedó sin estudiar. Recuerda haber oído a científicos españoles «muy prestigiosos» que limpiando la basura de los genomas se viviría 200 años, lo que le parece una estupidez.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 42:42–43:21",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2562s",
+     "resumen": "Según Sandín, lo secuenciado cuando se anunció el Genoma Humano era sólo el 1,5% del genoma, los genes codificantes de proteína, y el 98,5% restante quedó sin estudiar; por eso cifras como compartir el 90% de los genes con el ratón o el 40% con Arabidopsis no expresarían la información, que residiría en el conjunto no codificante que coordina el empalme y la expresión.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 43:21–43:37",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2601s",
+     "resumen": "Según Sandín, un artículo que le parece muy interesante afirma que el efecto de Dawkins («Akin» en la transcripción) ha sido nefasto porque ha obstaculizado la profundización del conocimiento: la parte fundamental del genoma habría estado sin estudiar por considerarse basura. Lo considera por eso una catástrofe, también por lo que transmite a los jóvenes sobre la vida como competencia.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "proyecto-genoma-humano",
+     "nota": "Sandín sostiene que el Proyecto Genoma Humano sólo secuenció el 1,5% codificante y dejó sin estudiar el resto."
+    },
+    {
+     "id": "el-gen-egoista",
+     "nota": "Sandín atribuye al influjo de Dawkins el paradigma del «ADN basura»."
+    },
+    {
+     "id": "informacion-genetica-relacional",
+     "nota": "El carácter funcional del ADN no codificante forma parte de su visión relacional de la información genética."
+    },
+    {
+     "id": "retrovirus-endogenos-genoma-humano",
+     "nota": "Sandín sostiene que buena parte del ADN repetido y de los intrones que se llamaron basura es de origen viral."
+    },
+    {
+     "id": "virus-bacterias-arquitectos-evolucion",
+     "nota": "Sandín relaciona el ADN no codificante con virus y elementos móviles."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Alrededor del 1,5% del genoma humano corresponde a exones que codifican proteínas; el resto es ADN no codificante, que incluye intrones, elementos reguladores, ARN no codificantes, pseudogenes y secuencias repetidas. Parte de ese ADN no codificante regula la transcripción y la traducción, y el proyecto ENCODE (2012) detectó actividad bioquímica en cerca del 80% del genoma, cifra cuya interpretación como «función» está discutida. «ADN basura» designa en sentido estricto las secuencias sin función conocida y no equivale a todo el ADN no codificante; no es cierto que el 98,5% restante quedara sin estudiar, pues el Proyecto Genoma Humano secuenció también el genoma no codificante.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): ADN no codificante",
+      "url": "https://es.wikipedia.org/wiki/ADN_no_codificante",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NHGRI Talking Glossary: Exome",
+      "url": "https://www.genome.gov/genetics-glossary/Exome",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): ENCODE",
+      "url": "https://en.wikipedia.org/wiki/ENCODE",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Non-coding DNA",
+      "url": "https://en.wikipedia.org/wiki/Non-coding_DNA",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Junk DNA",
+      "url": "https://en.wikipedia.org/wiki/Junk_DNA",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "adn-como-antena",
    "tipo": "saber",
    "titulo": "El ADN como antena de señales no materiales",
@@ -213727,6 +214529,64 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "biologia-situacion-esquizofrenica",
+   "tipo": "saber",
+   "titulo": "La biología en «situación esquizofrénica» (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La biología evolutiva moderna se articula en torno a la síntesis evolutiva de los años treinta y cuarenta, que integró la selección natural, la genética mendeliana, la mutación y la genética de poblaciones, y se ha ampliado con la genómica, la biología evolutiva del desarrollo, la epigenética y el estudio de la simbiosis y la transferencia horizontal. La evolución es el principio organizador de la biología y cuenta con múltiples líneas de evidencia; dentro de la disciplina hay debates y propuestas como la síntesis extendida, que no equivalen a una «situación esquizofrénica» ni a un abandono de la teoría evolutiva. La formación universitaria y las condiciones de la investigación son objeto de crítica y reforma, pero la caracterización de Sandín como «adiestramiento» es una valoración personal.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 45:55–46:28, 47:18–47:57",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2755s",
+     "resumen": "Según Sandín, la biología está en una «situación esquizofrénica»: la mayoría de biólogos piensa que todo sigue normal y controlado, pero, según él, porque en la universidad se forma a los biólogos como adiestramiento y no como científicos —deberían dudar de todo, analizar las teorías convencionales y buscar puntos flacos— y porque la carrera, las becas y la especialización no dejan tiempo para leer a Darwin. Afirma que mucha gente de investigación básica pide replantearse la teoría evolutiva y que no asumir que la visión convencional es errónea entorpece el avance del conocimiento.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "La tesis alternativa que Sandín opone al marco darwinista que considera en crisis."
+    },
+    {
+     "id": "el-gen-egoista",
+     "nota": "Sandín sitúa en El gen egoísta la segunda gran catástrofe de la biología."
+    },
+    {
+     "id": "pensando-la-evolucion-sandin",
+     "nota": "Libro de Sandín sobre la evolución y la vida en el que desarrolla su crítica al darwinismo."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La biología evolutiva moderna se articula en torno a la síntesis evolutiva de los años treinta y cuarenta, que integró la selección natural, la genética mendeliana, la mutación y la genética de poblaciones, y se ha ampliado con la genómica, la biología evolutiva del desarrollo, la epigenética y el estudio de la simbiosis y la transferencia horizontal. La evolución es el principio organizador de la biología y cuenta con múltiples líneas de evidencia; dentro de la disciplina hay debates y propuestas como la síntesis extendida, que no equivalen a una «situación esquizofrénica» ni a un abandono de la teoría evolutiva. La formación universitaria y las condiciones de la investigación son objeto de crítica y reforma, pero la caracterización de Sandín como «adiestramiento» es una valoración personal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Biología evolutiva",
+      "url": "https://es.wikipedia.org/wiki/Biolog%C3%ADa_evolutiva",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Síntesis evolutiva moderna",
+      "url": "https://es.wikipedia.org/wiki/S%C3%ADntesis_evolutiva_moderna",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Extended evolutionary synthesis",
+      "url": "https://en.wikipedia.org/wiki/Extended_evolutionary_synthesis",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "bomba-sodio-potasio-pappas",
    "tipo": "saber",
    "titulo": "La bomba sodio-potasio según Pappas",
@@ -214180,6 +215040,113 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "vista": "ciencia"
+  },
+  {
+   "id": "cancer-desarrollo-embrionario-desatado",
+   "tipo": "saber",
+   "titulo": "El cáncer como desarrollo embrionario desatado (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El cáncer es un conjunto de enfermedades en las que células anormales crecen sin control y pueden invadir tejidos y extenderse a distancia. La ciencia lo explica por alteraciones genéticas y epigenéticas y factores ambientales; los tumores pueden mostrar semejanzas con programas del desarrollo embrionario, pero no se considera que sean un desarrollo embrionario desatado.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:27:10–1:27:43",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5230s",
+     "resumen": "Según Sandín, el cáncer no es algo natural ni lógico ni obedece a unos «genes malos»: para él los tumores sólidos guardan rasgos comunes con el desarrollo del embrión y, por tanto, el cáncer consiste en un programa embrionario que se desencadena fuera de lugar y sin control a causa de una agresión del entorno.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:27:35–1:27:52",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5255s",
+     "resumen": "Según Sandín, los virus estarían asociados al cáncer porque también lo están al desarrollo embrionario; cuando el tejido está alterado saldrían virus endógenos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:27:52–1:28:07",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5272s",
+     "resumen": "Según Sandín, un estudio «muy bien hecho» sobre cáncer de mama mostraba que este emite partículas retrovirales de origen endógeno, lo que podría relacionarse con la metástasis; no identifica el estudio.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:28:07–1:28:29",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5287s",
+     "resumen": "Según Sandín, la metástasis podría deberse a secuencias embrionarias que circulan por el tejido y activan en otro órgano el programa embrionario que produjo el cáncer; las células de un cáncer de hígado que llega al pulmón serían de hígado.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:28:29–1:28:59",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5309s",
+     "resumen": "Según Sandín, no hay oncogenes «malvados» ni genes de enfermedad que sean causa: serían consecuencias, secuencias alteradas por agresiones ambientales. Propone estudiar los factores ambientales y sus sinergias (aditivos, conservas, herbicidas, insecticidas o productos de limpieza).",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:28:59–1:29:50",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5339s",
+     "resumen": "Según Sandín, las emociones influyen mucho en el sistema inmunitario y el organismo es un todo; dice haber oído a médicos que mujeres divorciadas tuvieron cáncer de mama y cuenta que su abuelo murió tres días después de morir su mujer. Algunas medicinas alternativas le parecen dignas de tenerse en cuenta.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "El cáncer es un conjunto de enfermedades en las que células anormales crecen sin control y pueden invadir tejidos y extenderse a distancia. La ciencia lo explica por alteraciones genéticas y epigenéticas y por factores ambientales; existen oncogenes y genes supresores cuya alteración contribuye causalmente al cáncer, además de variantes hereditarias de riesgo. Los tumores pueden mostrar semejanzas con programas del desarrollo embrionario (por ejemplo, genes oncofetales y transición epitelio-mesénquima), objeto de estudio, pero no implican que el cáncer sea un desarrollo embrionario desatado. El estrés puede afectar al sistema inmunitario, aunque no hay evidencia de que las emociones causen cáncer; las medicinas alternativas no sustituyen al tratamiento oncológico.",
+    "fuentes": [
+     {
+      "titulo": "NCI: What Is Cancer?",
+      "url": "https://www.cancer.gov/about-cancer/understanding/what-is-cancer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cáncer",
+      "url": "https://es.wikipedia.org/wiki/C%C3%A1ncer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NCI: Stress and Cancer",
+      "url": "https://www.cancer.gov/about-cancer/coping/feelings/stress-fact-sheet",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "cancer-incinerador-de-toxicos",
+     "nota": "Otra tesis alternativa sobre el cáncer, la de Ignacio Román: el cáncer como incinerador de tóxicos."
+    },
+    {
+     "id": "sobrediagnostico-cancer-mama",
+     "nota": "Otra tesis alternativa sobre el cáncer de mama y la metástasis, de Ignacio Román."
+    },
+    {
+     "id": "tratamientos-oficiales-cancer-critica",
+     "nota": "Críticas a los tratamientos oficiales del cáncer en la misma línea de cuestionar la oncología convencional."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Otra visión heterodoxa del papel de los virus y los exosomas, de Ignacio Román."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -216514,6 +217481,138 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "darwinismo-como-religion",
+   "tipo": "saber",
+   "titulo": "El darwinismo como religión o pensamiento único (crítica de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [
+    "religion",
+    "politica-economia"
+   ],
+   "fecha": null,
+   "resumen": "La evolución biológica es una teoría científica consolidada, con abundante evidencia, y no una religión ni una simple creencia. La comunidad científica no es un bloque uniforme: admite críticas y disenso, y no hay evidencia de una conspiración de silencio ni de científicos comprados en torno al darwinismo.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:39:40–1:40:19",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5980s",
+     "resumen": "Según Sandín, quienes dirigen la información aplican una suerte de «vacuna» para restar crédito a las críticas al darwinismo: si alguien lo cuestiona, lo tildan de creacionista. Sostiene que el enfrentamiento entre creacionistas y darwinistas se importó desde Estados Unidos y ha persuadido a mucha gente de que quien no es darwinista es creacionista. Refiere además que un blog se burló de un artículo suyo sobre el posible origen del sida llamándolo «muy divertida anécdota conspiranoica».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:40:13–1:40:33",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6013s",
+     "resumen": "Según Sandín, le han dicho y ha leído que él habla de que los virus fueron enviados por extraterrestres; lo cuenta como ejemplo de las atribuciones que le hacen para descalificarlo, sin desarrollar ni defender esa idea en este pasaje.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:40:33–1:41:19",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6033s",
+     "resumen": "Según Sandín, muchas ideas se aceptan porque la población ha sido aleccionada por los medios oficiales y por pura repetición; si alguien presenta un dato, lo llaman conspiranoico. Afirma que hasta amigos inteligentes suyos reproducen las consignas oficiales como si les pertenecieran, y que la manipulación informativa vuelve a la gente autómata; indagar en las falsedades de la biología, sostiene, conduce a otras falsedades y deja angustia.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:41:19–1:42:32",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6079s",
+     "resumen": "Según Sandín, unas pocas personas tienen un poder terrorífico; sostiene que quien tiene dinero tiene poder y que hay datos de que esos grupos controlan organismos internacionales como la OMS y la FAO (esta con los transgénicos, aquella con las farmacéuticas). Habla de grupos de presión más o menos secretos que deciden sobre el control del tamaño de la población y dice que no tiene inconveniente en denunciar públicamente que unos cuantos poderosos se sienten capacitados para dirigir el destino de la humanidad.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:46:17–1:46:45",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6377s",
+     "resumen": "Según Sandín, juntar «la teoría absurda» del darwinismo con datos científicos da un batiburrillo sin sentido; para los biólogos la selección natural sería un dogma basado en que los animales se pegan y compiten, y no tendría nada que ver con la evolución orgánica, los cambios genómicos ni los cambios de organización.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:49:38–1:50:16",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6578s",
+     "resumen": "Según Sandín, quienes piden replantear el darwinismo son gente lateral y muchos son creacionistas; en EE. UU. hay muchos científicos creacionistas que critican el darwinismo porque son creacionistas, lo que califica de «berenjenal tremendo»: aunque lo critican de forma inteligente por simple, ellos dan «la alternativa de Dios».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:50:09–1:50:32",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6609s",
+     "resumen": "Según Sandín, su propósito es exponer una perspectiva científica y proponer opciones también científicas. Dice mantener respeto hacia la religión —más hacia unas confesiones que hacia otras, aunque no revela cuáles—, pero la considera ajena al terreno científico: cada cual puede creer o no, mientras que la ciencia se apoyaría en pruebas concretas, empíricas y comprobables.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:51:30–1:52:17",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6690s",
+     "resumen": "Según Sandín, entre los jóvenes hay fanáticos del darwinismo y se adoctrina a los chicos diciéndoles que eso es así por narices y que quien piense lo contrario es un peligroso creacionista. Dice que se hace venerar a Darwin como a un profeta que trajo la verdad, un viejecito con barba, y que sus seguidores se sienten agredidos cuando se dice que era «justito».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:52:17–1:53:43",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=6737s",
+     "resumen": "Según Sandín, a veces se siente «telepredicador» o «profeta del desastre» porque cuenta cosas poco intuitivas sin apoyo visual y la gente piensa «qué cosas más raras dice este hombre»; se siente abrumado por el poder del darwinismo y su presencia en los medios. Se considera con la obligación moral y ética de seguir luchando, porque además de entorpecer el conocimiento tendría consecuencias negativas para la gente pobre, y dice que seguirá transmitiéndolo mientras le quede «un soplo de vida».",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "La evolución por selección natural es una teoría científica con evidencia abrumadora de la genética, la paleontología, la embriología y la observación; no es una religión ni una creencia basada en la fe. El método científico acepta el disenso y la crítica, y la comunidad científica no es un bloque uniforme: existen críticas y debate legítimos, pero no hay evidencia de una conspiración de silencio ni de científicos comprados que impongan el darwinismo. La ciencia y la religión son formas distintas de conocimiento; que el darwinismo funcione como una visión del mundo es una tesis ideológica, no una propiedad de la teoría.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Evolución biológica",
+      "url": "https://es.wikipedia.org/wiki/Evoluci%C3%B3n_biol%C3%B3gica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Royal Society: Why creationism is wrong and evolution is right",
+      "url": "https://royalsociety.org/science-events-and-lectures/2006/creationism-evolution/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "pensando-la-evolucion-sandin",
+     "nota": "Libro de Sandín que critica el darwinismo."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Ficha sobre su alternativa a la evolución darwinista."
+    },
+    {
+     "id": "darwinismo-social",
+     "nota": "Otra ficha sobre los usos ideológicos del darwinismo."
+    },
+    {
+     "id": "universidades-centros-de-control",
+     "nota": "Crítica de la universidad como centro de control del conocimiento (de Jorge Guerra)."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "darwinismo-social",
    "tipo": "saber",
    "titulo": "El darwinismo social",
@@ -216546,6 +217645,51 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
      "resumen": "Según el autor, Inglaterra, ya potencia económica en el siglo XIX, creó una disciplina científica a la medida de su hegemonía: el darwinismo científico llegó nueve años después del darwinismo social y económico, y de ese clima positivista nació la eugenesia.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 11:49–13:35",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=709s",
+     "resumen": "Sostiene que el darwinismo es «el apéndice científico» de la teoría del libre mercado de Adam Smith. Presenta a Malthus como «alumno de Adam Smith» y autor de la tesis de que la población crece en progresión geométrica y los alimentos en progresión aritmética, lo que llevaría a una lucha por la existencia; dice que Darwin aplicó esa teoría a la naturaleza y que el darwinismo continúa la idea de que del egoísmo individual viene el bien general. Considera el darwinismo una justificación del statu quo —los que están en el poder serían los más aptos— y añade que muchos darwinistas creen en Darwin y dicen que «trajo la verdad».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 18:50–20:00",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1130s",
+     "resumen": "Resume la formulación darwinista como una lucha por la vida y una competencia permanente de todos los organismos, incluso los hermanos de camada: los más aptos, según sus genes, dejarían más descendencia y con el tiempo se produciría la evolución; objeta que eso no explica la evolución. Llama al determinismo genético el componente fundamental e ideológico del darwinismo y «una falacia absoluta» a las características de comportamiento genéticas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 20:00–20:20",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1200s",
+     "resumen": "Dice que el darwinismo sirve para justificar a los poderosos y pone como ejemplo a John D. Rockefeller (transcrito «John Rockeferner»), de quien afirma que comprendió a la perfección que sostener una gran empresa equivale a que perdure el más apto, algo que presentaba como norma natural y también querida por Dios.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 20:20–21:13",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1220s",
+     "resumen": "Dice que la ciencia actual está en manos de grandes poderes económicos —Rockefeller y los que transcribe como «Rochar» y «Carnaggi»—, dueños de laboratorios farmacéuticos, biotecnología y transgénicos. Confiesa que antes creía el darwinismo una teoría obsoleta y mejorable, pero ahora lo cree imposible de cambiar porque es una forma de ver la vida, una creencia que justifica científicamente la situación.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 22:01–22:31",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1321s",
+     "resumen": "Dice que el orden existente se legitima presentando el vivir como una pugna en la que vence el más «acto» —léase apto— y suponiendo que quienes ocupan la cima son los mejores; muchos defensores del darwinismo lo traducen en sus textos en un «yo soy el más apto, soy el mejor, soy el número uno», y a los poderosos les interesa mantener esa visión.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -217990,6 +219134,100 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "enfermedad-ambiente-no-genes",
+   "tipo": "saber",
+   "titulo": "La enfermedad como consecuencia del ambiente, no de genes malos (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Las enfermedades tienen causas genéticas y ambientales que interactúan: algunas, como la fibrosis quística o la anemia falciforme, se deben a variantes en un solo gen, mientras que las enfermedades comunes resultan de muchos genes junto con exposiciones, dieta, infecciones y estilo de vida. El ambiente puede dañar el ADN (radiación, químicos, virus) y modificar la expresión génica mediante mecanismos epigenéticos; el cáncer, por ejemplo, se origina por alteraciones genéticas somáticas, muchas veces aleatorias, a las que se suman factores ambientales. El consumo de tabaco, la contaminación y las exposiciones ocupacionales son factores de riesgo establecidos para distintas enfermedades. Los genes importan: no es cierto que la enfermedad esté sólo en el ambiente ni que las mutaciones no sean en gran parte aleatorias.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 36:55–37:42, 38:22–38:42",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2215s",
+     "resumen": "Según Sandín, las enfermedades no están en genes malos: están en el ambiente, que altera los genes; la enfermedad no sería causa sino consecuencia. Después de la alteración aparecerían genes alterados, no porque fueran malos ni hubieran mutado al azar, sino como respuesta al ambiente.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 37:34–38:22",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2254s",
+     "resumen": "Según Sandín, la población moderna está sometida a cientos o miles de sustancias químicas sintéticas con las que antes no había contactado, con efectos a largo plazo y sinérgicos; cita los organofosforados («órganos fosforados») y su relación con la ELA, el glifosato («supertóxico»), las fumigaciones de alimentos, las radiaciones electromagnéticas y los rayos X.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 38:57–39:22",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2337s",
+     "resumen": "Según Sandín, introducir una secuencia génica de un organismo en otro da un resultado totalmente distinto del esperado porque la misma secuencia se expresa de forma diferente y hay muchas interacciones; está convencido de que la manipulación genética nunca se podrá controlar por los condicionamientos ambientales.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 46:46–47:18",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2806s",
+     "resumen": "Según Sandín, muchos científicos creen de buena fe que los transgénicos acabarán con el hambre, pero en realidad enriquecerían a las grandes compañías de biotecnología; el hambre mundial habría seguido aumentando mientras aumentaban sus ingresos, y los cultivos serían peligrosísimos para el ambiente, el consumo y la alimentación futura porque, al ser muy delicados, un gran cambio ambiental podría causar una catástrofe alimentaria.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "informacion-genetica-relacional",
+     "nota": "La crítica al determinismo genético se apoya en su visión relacional de la información genética."
+    },
+    {
+     "id": "virus-bacterias-arquitectos-evolucion",
+     "nota": "Su tesis de la patogenicidad por desequilibrio ambiental comparte la misma explicación."
+    },
+    {
+     "id": "helicobacter-pylori-ulcera-sandin",
+     "nota": "Caso concreto en que atribuye la úlcera a la alteración ambiental del equilibrio bacteriano."
+    },
+    {
+     "id": "glifosato-glicina-autoinmunes",
+     "nota": "Otra lectura alternativa sobre el glifosato y las enfermedades."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Las enfermedades tienen causas genéticas y ambientales que interactúan: algunas, como la fibrosis quística o la anemia falciforme, se deben a variantes en un solo gen, mientras que las enfermedades comunes resultan de muchos genes junto con exposiciones, dieta, infecciones y estilo de vida. El ambiente puede dañar el ADN (radiación, químicos, virus) y modificar la expresión génica mediante mecanismos epigenéticos; el cáncer, por ejemplo, se origina por alteraciones genéticas somáticas, muchas veces aleatorias, a las que se suman factores ambientales. El consumo de tabaco, la contaminación y las exposiciones ocupacionales son factores de riesgo establecidos para distintas enfermedades. Los genes importan: no es cierto que la enfermedad esté sólo en el ambiente ni que las mutaciones no sean en gran parte aleatorias.",
+    "fuentes": [
+     {
+      "titulo": "MedlinePlus: Genetic Disorders",
+      "url": "https://medlineplus.gov/geneticdisorders.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "National Cancer Institute: Research on Causes of Cancer",
+      "url": "https://www.cancer.gov/research/areas/causes",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "OMS: Cáncer (nota descriptiva)",
+      "url": "https://www.who.int/es/news-room/fact-sheets/detail/cancer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Epigenética",
+      "url": "https://es.wikipedia.org/wiki/Epigen%C3%A9tica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "epiciclo",
    "tipo": "saber",
    "titulo": "El epiciclo (finales del siglo III a. C.)",
@@ -218953,6 +220191,72 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "esterilizaciones-eugenicas",
+   "tipo": "saber",
+   "titulo": "Esterilizaciones eugenésicas",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": {
+    "desde": 1901,
+    "hasta": 2000,
+    "aprox": true,
+    "texto": "siglo XX",
+    "fuente": "oficial"
+   },
+   "resumen": "Esterilizaciones forzadas de personas consideradas inferiores al amparo de leyes eugenésicas, practicadas en Estados Unidos y en varios países nórdicos durante el siglo XX.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 28:44–29:32",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1724s",
+     "resumen": "Afirma que en Estados Unidos las políticas eugenésicas llevaron a esterilizar a varias decenas de miles de individuos al amparo de normas que achacaban a la herencia el alcoholismo y la degeneración; las víctimas eran fundamentalmente negros, hispanos y pobres (a los ricos no se los esterilizaba). Añade que ocurrió algo semejante en los países nórdicos, con los lapones, y en Dinamarca.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "La eugenesia inspiró leyes y programas de esterilización forzada durante el siglo XX. En Estados Unidos, varios estados aprobaron leyes de esterilización compulsiva desde principios del siglo XX; el Tribunal Supremo las avaló en Buck v. Bell (1927). Se estima que decenas de miles de personas fueron esterilizadas sin consentimiento, muchas de ellas pobres, con discapacidad, indígenas o de minorías raciales. También hubo programas en países nórdicos como Suecia, Noruega, Dinamarca y Finlandia. Tras la Segunda Guerra Mundial estas prácticas quedaron desacreditadas y fueron derogadas o abandonadas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Eugenics in the United States",
+      "url": "https://en.wikipedia.org/wiki/Eugenics_in_the_United_States",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Compulsory sterilization",
+      "url": "https://en.wikipedia.org/wiki/Compulsory_sterilization",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sterilization law in the United States",
+      "url": "https://en.wikipedia.org/wiki/Sterilization_law_in_the_United_States",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "eugenesia",
+     "nota": "La eugenesia es la corriente que justificó estos programas."
+    },
+    {
+     "id": "francis-galton",
+     "nota": "Galton acuñó el término «eugenesia»."
+    },
+    {
+     "id": "maximo-sandin",
+     "nota": "Sandín las presenta como prueba de que la eugenesia no es solo cosa del pasado."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "estoicismo",
    "tipo": "saber",
    "titulo": "El estoicismo",
@@ -219371,9 +220675,142 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "eugenesia",
+   "tipo": "saber",
+   "titulo": "Eugenesia",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [
+    "politica-economia"
+   ],
+   "fecha": {
+    "desde": 1883,
+    "fuente": "oficial"
+   },
+   "resumen": "Corriente de pensamiento y conjunto de prácticas que pretenden «mejorar» la herencia humana; Francis Galton acuñó el término en 1883 y la eugenesia inspiró esterilizaciones forzadas y políticas nazis y quedó ampliamente desacreditada.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 24:33–25:01",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1473s",
+     "resumen": "Dice que Francis Galton fundó la eugenesia y que esta nació de la idea, que Sandín tacha de estúpida, de que las clases altas anglosajonas eran la culminación de la evolución y de que los rasgos de comportamiento son innatos; de ahí que se presentara a los pobres como viciosos, degradados y borrachos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 25:01–25:18",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1501s",
+     "resumen": "Describe las condiciones brutales de los obreros ingleses de la Revolución Industrial: jornadas de 12 horas, niños de hasta 12 años y deformaciones que permitían saber en qué fábrica y con qué máquina trabajaban. Cuenta que los eugenistas hablaban de cruzar solo a la «gente bien» para que la raza no degenerase.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 25:18–25:51",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1518s",
+     "resumen": "Galton publicó «El genio hereditario», donde afirmaba que la descendencia de los varones ilustres acostumbraba a ser igualmente ilustre. A Sandín le parece una obviedad: en la Inglaterra del momento, quien nacía en familia de albañiles terminaba siendo albañil, y quien venía de casa de un lord, lord. Añade que la idea eugenésica era cruzarse solo entre «gente elevada», aunque se casaban con sus primas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 26:32–26:58",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1592s",
+     "resumen": "Afirma que el siguiente presidente de la Sociedad Eugenésica fue un hijo de Darwin —sin nombre en la transcripción— y que introdujo la eugenesia negativa, la prohibición de reproducirse a los considerados imperfectos; añade que varios hijos de Darwin eran eugenistas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 27:41–28:03",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1661s",
+     "resumen": "Afirma que Fisher, «Haldan», «Dorsasky» e «incluso Me» figuraban como eugenistas y socios de la entidad eugenésica («genésica»). Sostiene que el credo de esa corriente es que el planeta tiene población sobrante y que conviene deshacerse, en la medida de lo posible, de quienes tienen peor calidad.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 28:03–28:44",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1683s",
+     "resumen": "Dice que Hitler, en la obra que la transcripción llama «Main Camp» (Mein Kampf), toma como referencia el libro darwiniano sobre el origen humano. Añade que leyó la obra en un PDF enviado por un alumno y que allí se advierten las alusiones al darwinismo en relación con suprimir a los no aptos, con párrafos «prácticamente idénticos».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 28:44–29:32",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1724s",
+     "resumen": "Afirma que en Estados Unidos las políticas eugenésicas llevaron a esterilizar a varias decenas de miles de individuos al amparo de normas que achacaban a la herencia el alcoholismo y la degeneración; las víctimas eran fundamentalmente negros, hispanos y pobres (a los ricos no se los esterilizaba). Añade que ocurrió algo semejante en los países nórdicos, con los lapones, y en Dinamarca.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "La eugenesia es una corriente de pensamiento que pretende mejorar los rasgos hereditarios humanos mediante intervenciones y métodos selectivos. Francis Galton (1822–1911) formuló sus ideas en la segunda mitad del siglo XIX («Hereditary Genius», 1869) y acuñó el término «eugenesia» en 1883. Sus partidarios intentaron alterar la frecuencia de determinados rasgos inhibiendo la fertilidad de los considerados inferiores, a menudo mediante esterilización forzosa, o promoviendo la de los considerados superiores. Tuvo gran influencia en el siglo XX, con leyes y programas de esterilización forzada en Estados Unidos y varios países europeos, y formó parte de la ideología racial del nazismo. Después de la Segunda Guerra Mundial quedó ampliamente desacreditada; la genética actual rechaza las pretensiones eugenésicas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Eugenesia",
+      "url": "https://es.wikipedia.org/wiki/Eugenesia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Eugenics",
+      "url": "https://en.wikipedia.org/wiki/Eugenics",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica: Eugenics",
+      "url": "https://www.britannica.com/topic/eugenics",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "francis-galton",
+     "nota": "Galton acuñó el término y es considerado el fundador de la eugenesia."
+    },
+    {
+     "id": "charles-darwin",
+     "nota": "Sandín vincula la eugenesia con Darwin y su hijo."
+    },
+    {
+     "id": "el-origen-del-hombre",
+     "nota": "Según Sandín, Hitler se habría basado en este libro."
+    },
+    {
+     "id": "esterilizaciones-eugenicas",
+     "nota": "Programas de esterilización forzada mencionados por Sandín."
+    },
+    {
+     "id": "darwinismo-social",
+     "nota": "Ideología que aplica conceptos evolutivos a la sociedad y comparte con la eugenesia la «supervivencia del más apto»."
+    },
+    {
+     "id": "maximo-sandin",
+     "nota": "Sandín expone su versión de la historia de la eugenesia."
+    },
+    {
+     "id": "optimum-population",
+     "nota": "Sandín menciona a Optimum Population al hablar de la eugenesia actual."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "evolucion-por-saltos-genes-hox",
    "tipo": "saber",
-   "titulo": "Evolución por saltos, Lamarck y Darwin (tesis de Román)",
+   "titulo": "Evolución por saltos, Lamarck y Darwin (tesis de Sandín y Román)",
    "carril": "ciencia-saber",
    "naturaleza": "teoria-alternativa",
    "temas": [],
@@ -219386,6 +220823,42 @@ window.CRONO = {
      "ubicacion": "min. 27:57–32:02",
      "url": null,
      "resumen": "Según Román, Darwin impuso azar y competencia en la Inglaterra colonialista, mientras que Lamarck vio adaptación y colaboración. Para él la evolución avanza a saltos tras cataclismos e intoxicaciones, por reordenamiento de genes Hox en el desarrollo embrionario, y asocia el darwinismo con el eugenismo, el nazismo y el «postcapitalismo». Los microzimas y los virus habrían originado las primeras bacterias y las cianobacterias.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:04:13–1:04:42",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3853s",
+     "resumen": "Según Sandín, los genes homeóticos o Hox controlan el desarrollo embrionario y la morfología; subraya que la expresión genética resulta de la interacción de genes y proteínas, no sólo de los genes.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:04:42–1:05:21",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3882s",
+     "resumen": "Según Sandín, los grandes cambios de organización animal se asocian con grandes disturbios ambientales, y los periodos geológicos están separados por catástrofes ambientales producidas fundamentalmente por caída de grandes asteroides.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:05:21–1:06:03",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3921s",
+     "resumen": "Según Sandín, las inversiones de los polos magnéticos habrían dejado a la Tierra sin protección frente a radiaciones solares dañinas para los genomas; la radiación produciría experimentalmente «estrés genómico» y saltos o cambios de elementos móviles, que tenderían a ir a «hotspots» y estarían más o menos controlados por el organismo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:06:03–1:06:31",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3963s",
+     "resumen": "Según Sandín, los cambios de organización se asocian con apariciones bruscas de nuevas morfologías; aunque es extraño pensar en un cambio en una generación, sería la única forma posible porque la organización se forma en el desarrollo embrionario: un cambio exigiría que el embrión «tirara» hacia un ave o un mamífero y sólo podría darse en una generación.",
      "contradice": [],
      "coincide": []
     }
@@ -220863,6 +222336,235 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "gripe-estres-reaccion",
+   "tipo": "saber",
+   "titulo": "La gripe como reacción al estrés y sin contagio: la «gripe del ejecutivo» (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La gripe es una enfermedad contagiosa causada por los virus de la gripe, que se transmiten principalmente por gotículas respiratorias y aerosoles. El estrés puede influir en la respuesta inmunitaria, pero no causa la gripe ni permite contraerla sin exposición al virus.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:08:46–1:09:07",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4126s",
+     "resumen": "Según Sandín, igual que el herpes aparecería con un estrés emocional, el virus de la gripe tendría otras funciones además de ser patógeno: produciría una caída de las funciones del organismo como reacción ante un estrés muy fuerte o una situación delicada.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:09:07–1:09:33",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4147s",
+     "resumen": "Según Sandín, la llamada «gripe del Yupi» o «gripe del ejecutivo» sería ejemplo de que, tras una semana de estrés, al relajarse el sistema inmunitario el fin de semana se coge la gripe sin que nadie contagie.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:09:33–1:09:48",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4173s",
+     "resumen": "Según Sandín, vincular un virus a la gripe lleva a proponer acabar con el virus y con la enfermedad; califica de reduccionista y competitiva esa idea, que atribuye al darwinismo, según la cual habría que exterminar a cualquier ser vivo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "La gripe es una enfermedad respiratoria contagiosa causada por los virus de la gripe A y B; se transmite sobre todo por gotículas y aerosoles que expulsan las personas infectadas al toser, estornudar o hablar. El estrés psicológico puede modular la respuesta inmunitaria y la susceptibilidad a infecciones, pero no es causa de gripe ni explica su aparición sin contagio. No existe una entidad clínica reconocida como «gripe del ejecutivo» o «gripe del Yupi».",
+    "fuentes": [
+     {
+      "titulo": "CDC: About Influenza",
+      "url": "https://www.cdc.gov/flu/about/index.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "OMS Europa: Seasonal influenza (preguntas y respuestas)",
+      "url": "https://www.who.int/europe/news-room/questions-and-answers/item/seasonal-influenza-faq",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "gripe-vacunas-embriones-pollo",
+     "nota": "Otra tesis de Sandín sobre la gripe en la misma entrevista: las vacunas antigripales y supuestos virus híbridos."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Otra lectura alternativa de los virus como mensajeros y no solo patógenos (Román)."
+    },
+    {
+     "id": "priones-esenciales-vacas-locas",
+     "nota": "Sandín atribuye también al estrés un papel causal en la enfermedad de las vacas locas."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "gripe-vacunas-embriones-pollo",
+   "tipo": "saber",
+   "titulo": "Vacunas antigripales cultivadas en embriones o líneas celulares: virus endógenos, H5N1/H1N1 y cáncer (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Las vacunas antigripales se fabrican principalmente en huevos embrionados o en líneas celulares controladas; los virus se inactivan y los antígenos se purifican. No hay evidencia de que los virus endógenos de esos tejidos generen H5N1 o H1N1 artificiales ni de que estas vacunas causen cáncer.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:10:02–1:10:25",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4202s",
+     "resumen": "Según Sandín, las vacunas antigripales se producen haciendo crecer cepas humanas de gripe en huevos de pollo embrionados; sostiene que esos tejidos contienen numerosos virus endógenos activados que contribuyen a regular el desarrollo del embrión.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:09:54–1:10:50",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4194s",
+     "resumen": "Según Sandín, el H5N1 —que antes ha llamado «híbrido de ave de y de hombre»— podría haberse producido al cultivar gripe humana en embriones de pollo: el virus de la gripe se hibridaría con un virus semejante del pollo presente en el tejido embrionario y daría lugar al H5N1, «híbrido de pollo de aveano» (sic).",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:10:42–1:11:17",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4242s",
+     "resumen": "Según Sandín, el virus de la gripe H1N1 sería un «virus muy extraño», «híbrido de cerdo, aveintético de laboratorio» (sic); asegura que virólogos especialistas dicen que no es normal y que pudo escaparse de un experimento o haberse hecho premeditadamente, aunque él no expone ahora su propia opinión.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:11:17–1:11:56",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4277s",
+     "resumen": "Según Sandín, la vacuna de la gripe H1N1 se cultivó en una nueva modalidad llamada «líneas celulares»; como en los tejidos celulares humanos y animales se expresan virus endógenos, cultivar virus en ellos podría tener consecuencias muy peligrosas, y dice haber visto artículos sobre el riesgo de cáncer a medio y largo plazo de esta vacuna.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "Las vacunas antigripales inactivadas se producen cultivando virus de la gripe en huevos embrionados o en líneas celulares como MDCK; después se purifican e inactivan y las autoridades reguladoras prueban cada lote. El H5N1 es un virus de gripe aviar identificado por primera vez en aves en 1996 y el H1N1 pandémico de 2009 resultó de la recombinación natural de virus de origen humano, aviar y porcino; no hay evidencia de que se generaran en embriones usados para vacunas ni de creación deliberada. Las vacunas antigripales autorizadas se someten a controles de seguridad y no hay evidencia de un riesgo de cáncer atribuible a su fabricación en cultivos celulares.",
+    "fuentes": [
+     {
+      "titulo": "CDC: How Influenza (Flu) Vaccines Are Made (2022)",
+      "url": "https://www.cdc.gov/flu/vaccine-process/index.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "CDC: Cell-Based Flu Vaccines (2023)",
+      "url": "https://www.cdc.gov/flu/vaccine-types/cell-based.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "CDC: Origin of 2009 H1N1 Flu (Swine Flu): Questions and Answers (archivo, 2009)",
+      "url": "https://archive.cdc.gov/www_cdc_gov/h1n1flu/information_h1n1_virus_qa.htm",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "CDC: About Bird Flu (2024)",
+      "url": "https://www.cdc.gov/bird-flu/about/index.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "OMS: Avian influenza A(H5N1) virus",
+      "url": "https://www.who.int/teams/global-influenza-programme/avian-influenza/avian-a-h5n1-virus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia en español: Vacuna contra la gripe",
+      "url": "https://es.wikipedia.org/wiki/Vacuna_contra_la_gripe",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Críticas generales a la seguridad y eficacia de las vacunas."
+    },
+    {
+     "id": "neuraminidasa-endogena-mielina",
+     "nota": "Sandín enlaza su crítica a las vacunas antigripales con la neuraminidasa y el Tamiflu."
+    },
+    {
+     "id": "gripe-estres-reaccion",
+     "nota": "Otra tesis de Sandín sobre la gripe en la misma entrevista: la enfermedad como reacción al estrés."
+    },
+    {
+     "id": "sida-tesis-sandin",
+     "nota": "Otra tesis de Sandín que involucra cultivos de virus en tejidos animales como supuesto origen de una enfermedad."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "helicobacter-pylori-ulcera-sandin",
+   "tipo": "saber",
+   "titulo": "Helicobacter pylori y la úlcera de estómago: la negación de Sandín",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Helicobacter pylori es un bacilo gramnegativo helicoidal que coloniza la mucosa gástrica humana y causa gastritis crónica; es la causa principal de las úlceras pépticas gástricas y duodenales y un factor de riesgo establecido del cáncer gástrico. La erradicación de la bacteria con antibióticos reduce las recaídas ulcerosas; en 2005 Barry Marshall y Robin Warren recibieron el Premio Nobel de Medicina por su descubrimiento. El tabaco, el alcohol, los antiinflamatorios y el estrés pueden agravar o favorecer las úlceras, pero no sustituyen a la infección por H. pylori como causa principal.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 52:52–53:24",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3172s",
+     "resumen": "Según Sandín, es mentira que la úlcera de estómago la produzca una infección por Helicobacter pylori: dice que esa bacteria es de la flora intestinal y que tabaco, alcohol, otras sustancias o el estrés emocional alterarían las condiciones y provocarían una patogenización de la bacteria.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-bacterias-arquitectos-evolucion",
+     "nota": "Ejemplo de su tesis de que la patogenicidad bacteriana surge al romperse el equilibrio."
+    },
+    {
+     "id": "enfermedad-ambiente-no-genes",
+     "nota": "Comparte la explicación de la enfermedad como consecuencia del ambiente."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Helicobacter pylori es un bacilo gramnegativo helicoidal que coloniza la mucosa gástrica humana y causa gastritis crónica; es la causa principal de las úlceras pépticas gástricas y duodenales y un factor de riesgo establecido del cáncer gástrico. La erradicación de la bacteria con antibióticos reduce las recaídas ulcerosas; en 2005 Barry Marshall y Robin Warren recibieron el Premio Nobel de Medicina por su descubrimiento. El tabaco, el alcohol, los antiinflamatorios y el estrés pueden agravar o favorecer las úlceras, pero no sustituyen a la infección por H. pylori como causa principal.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Helicobacter pylori",
+      "url": "https://es.wikipedia.org/wiki/Helicobacter_pylori",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Nobel Prize in Physiology or Medicine 2005: Press release",
+      "url": "https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Nobel Prize in Physiology or Medicine 2005: J. Robin Warren – Facts",
+      "url": "https://www.nobelprize.org/prizes/medicine/2005/warren/facts/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "hemisferios-cerebrales-sincronizacion",
    "tipo": "saber",
    "titulo": "Hemisferios cerebrales, educación y sincronización",
@@ -221456,6 +223158,100 @@ window.CRONO = {
      "texto": "La mayoría sitúa la composición en la segunda mitad del siglo VIII a. C. (la segunda fuente, hacia 750), pero hay quien la lleva al VI o cree que partes como el catálogo de las naves son muy anteriores. Se discute la autoría y si el canto X es un añadido posterior."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "informacion-genetica-relacional",
+   "tipo": "saber",
+   "titulo": "Información genética: ADN, ARN, proteínas y ambiente",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La información hereditaria se almacena en la secuencia del ADN; el dogma central de la biología molecular describe su transcripción a ARN y su traducción a proteínas. El ADN aislado no realiza ninguna función: la expresión génica depende de ARN, proteínas y señales ambientales. La epigenética (metilación del ADN, modificaciones de histonas) y el empalme alternativo regulan qué proteínas se producen sin cambiar la secuencia, y una misma secuencia puede dar lugar a distintas isoformas según el tejido y las condiciones. Las enfermedades resultan de la interacción entre variantes genéticas y factores ambientales; el ambiente puede modificar la expresión y causar mutaciones, pero no es cierto que la enfermedad esté sólo en el ambiente ni que los genes no importen.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 35:24–35:50 (y 45:10–45:35)",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2124s",
+     "resumen": "Según Sandín, el ADN en estado libre es una molécula inerte y no basta para explicar la vida: la información genética sería el resultado de la interacción entre ADN, ARN y proteínas, influida por el ambiente. Compara el genoma con una radio: el sonido no está en la lámpara, el cable ni el reostato, sino en la interacción de sus componentes; la información no existiría en el ADN aislado.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 35:50–36:47",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2150s",
+     "resumen": "Según Sandín, factores del entorno —entre ellos los epigenéticos y ciertas alteraciones químicas de las proteínas que guardan el ADN— hacen que un gen se exprese de otra manera sin que cambie su secuencia; influirían en el cáncer y en modificaciones de los organismos sin mutación del ADN. Sostiene además que el genoma reúne segmentos para fabricar proteínas y que una misma secuencia origina cientos de proteínas distintas según el tejido y el ambiente (splicing alternativo).",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 36:15–36:47, 43:59–44:45",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2175s",
+     "resumen": "Según Sandín, lo que llamamos genes no son unidades discretas con un significado propio, sino fragmentos dispersos por el genoma, como sílabas que el conjunto del genoma combina (splicing alternativo) para producir proteínas concretas en cada momento y según el ambiente. Cita un artículo de Nature según el cual cuanto más profundizan los científicos en genética molecular, más difícil es asegurar qué es un gen, y afirma que ya no existe «el gen de tal» sino sumas de secuencias que se agrupan según las necesidades del organismo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 36:55–37:42, 38:22–38:42",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2215s",
+     "resumen": "Según Sandín, las enfermedades no están en genes malos: están en el ambiente, que altera los genes; la enfermedad no sería causa sino consecuencia. Después de producirse la alteración aparecerían genes alterados, no porque fueran malos ni hubieran mutado al azar, sino como respuesta al ambiente.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "enfermedad-ambiente-no-genes",
+     "nota": "Aplica su visión relacional de la información genética a la enfermedad y al ambiente."
+    },
+    {
+     "id": "adn-basura",
+     "nota": "El ADN no codificante y su regulación de la expresión son parte de esta visión."
+    },
+    {
+     "id": "retrovirus-endogenos-genoma-humano",
+     "nota": "Sandín considera que elementos virales integrados participan en la regulación y la evolución del genoma."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Su tesis de los cambios por saltos se apoya en esta visión interactiva de la expresión génica."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La información hereditaria se almacena en la secuencia del ADN; el dogma central de la biología molecular describe su transcripción a ARN y su traducción a proteínas. El ADN aislado no realiza ninguna función: la expresión génica depende de ARN, proteínas y señales ambientales. La epigenética (metilación del ADN, modificaciones de histonas) y el empalme alternativo regulan qué proteínas se producen sin cambiar la secuencia, y una misma secuencia puede dar lugar a distintas isoformas según el tejido y las condiciones. Las enfermedades resultan de la interacción entre variantes genéticas y factores ambientales; el ambiente puede modificar la expresión y causar mutaciones, pero no es cierto que la enfermedad esté sólo en el ambiente ni que los genes no importen.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Epigenética",
+      "url": "https://es.wikipedia.org/wiki/Epigen%C3%A9tica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Empalme alternativo",
+      "url": "https://es.wikipedia.org/wiki/Empalme_alternativo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Expresión génica",
+      "url": "https://es.wikipedia.org/wiki/Expresi%C3%B3n_g%C3%A9nica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dogma central de la biología molecular",
+      "url": "https://es.wikipedia.org/wiki/Dogma_central_de_la_biolog%C3%ADa_molecular",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -223636,7 +225432,7 @@ window.CRONO = {
   {
    "id": "neuraminidasa-endogena-mielina",
    "tipo": "saber",
-   "titulo": "La neuraminidasa endógena y la vacuna de la gripe (tesis de Román)",
+   "titulo": "La neuraminidasa endógena, la vacuna de la gripe y el Tamiflu (tesis de Román y Sandín)",
    "carril": "ciencia-saber",
    "naturaleza": "teoria-alternativa",
    "temas": [],
@@ -223649,6 +225445,51 @@ window.CRONO = {
      "ubicacion": "min. 57:43–59:45",
      "url": null,
      "resumen": "Según Román, el virus de la gripe nos insertó hace miles de años un gen de neuraminidasa que regenera la vaina de mielina; la vacuna crearía anticuerpos contra ella y llevaría a Parkinson, Alzheimer, esclerosis múltiple o ELA.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:13:14–1:13:36",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4394s",
+     "resumen": "Según Sandín, el Tamiflu sería «una falacia absoluta» de antiviral; cuenta que al leer el prospecto vio que se presentaba como unas proteínas contra la neuraminidasa y critica la concepción antiviral de «matar todo lo posible».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:13:36–1:14:02",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4416s",
+     "resumen": "Según Sandín, «N1H1» designa neuraminidasa 1 y hemaglutinina 1; esta última sería un elemento esencial del mecanismo de aglutinación de la sangre y estaría dentro de la cápside del virus, mientras que la neuraminidasa resultaría fundamental para formar las vainas de mielina que envuelven las neuronas y para el desarrollo del cerebro.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:14:02–1:14:36",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4442s",
+     "resumen": "Según Sandín, en Japón se habrían producido suicidios de niños medicados con Tamiflu y en Gran Bretaña se habría prohibido su uso en niños por problemas neurológicos graves; él concluye que el fármaco atacaría la neuraminidasa necesaria para la vaina de mielina y causaría daño neuronal a niños que aún la forman. Supone que en adultos el efecto sería menor porque la formación está más completada, pero dice desconocer el largo plazo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:14:36–1:14:51",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4476s",
+     "resumen": "Según Sandín, la concepción reduccionista de que hay que matar a otro viviente hace mucho más daño que no hacer nada.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:20:12–1:20:38",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4812s",
+     "resumen": "Según Sandín, los antirretrovirales genéricos («antietaminales genéricos», sic) son muy peligrosos y los compara con el Tamiflu («TI Blue», sic), un anti-neuraminidasa que considera tremendamente dañino; sostiene que esa concepción es absurda porque atacarían virus endógenos que están en los organismos, se expresan en los tejidos y forman parte constituyente de su funcionamiento.",
      "contradice": [],
      "coincide": []
     }
@@ -224544,6 +226385,178 @@ window.CRONO = {
      "texto": "No coinciden en cuándo recibió el nombre: Wikipedia dice que en la Edad Media; la Stanford Encyclopedia atribuye la agrupación bajo ese título a los comentaristas antiguos. La ficha mantiene el texto anterior hasta contrastarlo con una tercera fuente. Wikipedia menciona además que la tradición árabe incluía la Retórica y la Poética en el aparato lógico."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "origen-de-la-vida",
+   "tipo": "saber",
+   "titulo": "Origen de la vida: abiogénesis, mundo de ARN y panspermia",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La abiogénesis es la hipótesis de que la vida surgió en la Tierra a partir de materia no viva mediante un proceso natural de evolución química; entre las hipótesis principales están el mundo de ARN y escenarios metabólicos o hidrotermales. La panspermia, que propone que la vida llegó del espacio, no tiene evidencia directa, y el Big Bang es el modelo cosmológico estándar.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:30:21–1:30:50",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5421s",
+     "resumen": "Según Sandín, la vida procede de la unión de piezas muy intricadas: bacterias junto con virus. El origen de estos últimos, afirma, todavía resulta imposible de establecer. Añade que nuestras células serían fruto de la fusión de una bacteria con material viral y que aquellos organismos ya habitaban la Tierra cuando el planeta aún no permitía la vida.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:30:50–1:31:05",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5450s",
+     "resumen": "Según Sandín, los distintos organismos brotaron casi de golpe durante el Cámbrico, hace unos 550 millones de años, y ya entonces coexistían todas las clases de organización que vemos hoy; para explicarlo, arguye, se necesitan programas de desarrollo embrionario capaces de dar cuenta de semejante diversidad repentina.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:37:02–1:37:29",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5822s",
+     "resumen": "Según Sandín, no se puede saber cuál es el origen de la vida. Califica de estupidez explicarlo por un ADN que creó una membrana y compitió con otro ADN, porque la vida necesita ADN, ARN, proteínas y membranas; dice que la Tierra apareció ya con sus semillas, las bacterias y los virus, y menciona una sonda a Marte en busca de ribosomas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:37:49–1:38:16",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5869s",
+     "resumen": "Según Sandín, decir que la vida vino del exterior solo cambia el problema de sitio: la vida podría ser un fenómeno inherente al universo y otra forma de materia, como los metales o los gases.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:38:16–1:38:47",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5896s",
+     "resumen": "Según Sandín, para formar la vida hizo falta un proceso de gran energía; menciona teorías del universo estacionario y pulsante, llama «mentira» al Big Bang, alude a universos paralelos y dice que la ciencia no biológica llevaría 200 años de ventaja a la biología darwinista.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:38:38–1:39:05",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5918s",
+     "resumen": "Según Sandín, la vida apareció en la Tierra nada más formarse, ya en forma de bacterias y virus; con eso dice poder explicar la evolución sin el «invento del mundo ARN» ni LUCA.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "La abiogénesis es el proceso natural por el que la vida surge de materia no viva; el origen de la vida sigue siendo un problema abierto que se investiga con hipótesis como el mundo de ARN, el metabolismo primero o las fuentes hidrotermales. LUCA es el último antepasado común universal del que procede toda la vida conocida; los virus no son células y su origen está debatido. La panspermia es una hipótesis sin evidencia directa; el Big Bang es el modelo cosmológico estándar, apoyado por múltiples pruebas, y las teorías estacionarias están descartadas. La Tierra se formó hace unos 4.540 millones de años y la vida más antigua conocida es muy posterior.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Abiogénesis",
+      "url": "https://es.wikipedia.org/wiki/Abiog%C3%A9nesis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Hipótesis del mundo de ARN",
+      "url": "https://es.wikipedia.org/wiki/Hip%C3%B3tesis_del_mundo_de_ARN",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Panspermia",
+      "url": "https://es.wikipedia.org/wiki/Panspermia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Big Bang",
+      "url": "https://es.wikipedia.org/wiki/Big_Bang",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NASA Astrobiology: Ask an Astrobiologist (origins of life)",
+      "url": "https://astrobiology.nasa.gov/ask-an-astrobiologist/?id=2759",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "simbiogenesis-margulis",
+     "nota": "Teoría de la simbiosis bacteriana en el origen de las células eucariotas."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Otra de las tesis de Sandín sobre la evolución, conexa con su rechazo del gradualismo."
+    },
+    {
+     "id": "pensando-la-evolucion-sandin",
+     "nota": "Libro de Sandín sobre evolución."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "panspermia-vida-inherente-universo",
+   "tipo": "saber",
+   "titulo": "Panspermia: la vida como fenómeno inherente al universo (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La abiogénesis es la línea de investigación principal sobre el origen de la vida: estudia cómo moléculas inorgánicas pudieron formar compuestos orgánicos, redes químicas y, con el tiempo, las primeras células en la Tierra. La panspermia es una hipótesis que propone que la vida, o sus precursores, puede ser transportada entre planetas o sistemas estelares por meteoritos, cometas o polvo; algunos investigadores la consideran plausible para explicar la rápida aparición de la vida terrestre, pero no hay evidencia directa de que haya ocurrido ni se ha demostrado vida fuera de la Tierra. La panspermia no explica cómo se originó la vida, sino que traslada el problema a otro lugar del universo.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:01:12–1:02:02",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3672s",
+     "resumen": "Según Sandín, la aparición de las bacterias es tan repentina que empieza a investigarse si vinieron del espacio: la vida sería un fenómeno inherente al universo que germina donde hay condiciones favorables; considera absurda y egocéntrica la idea de un origen único, casual y gradual en la Tierra. Añade que las bacterias forman esporas, pueden viajar por el universo y que bacterias normales habrían subido y bajado en una cápsula espacial y vuelto indemnes; sus capacidades extremófilas las harían estar «preparadas para generar vida».",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-bacterias-arquitectos-evolucion",
+     "nota": "Sandín encuadra su tesis sobre virus y bacterias como motores evolutivos en un origen cósmico de la vida."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "La aparición repentina de las bacterias forma parte de su crítica al gradualismo."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La abiogénesis es la línea de investigación principal sobre el origen de la vida: estudia cómo moléculas inorgánicas pudieron formar compuestos orgánicos, redes químicas y, con el tiempo, las primeras células en la Tierra. La panspermia es una hipótesis que propone que la vida, o sus precursores, puede ser transportada entre planetas o sistemas estelares por meteoritos, cometas o polvo; algunos investigadores la consideran plausible para explicar la rápida aparición de la vida terrestre, pero no hay evidencia directa de que haya ocurrido ni se ha demostrado vida fuera de la Tierra. La panspermia no explica cómo se originó la vida, sino que traslada el problema a otro lugar del universo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Panspermia",
+      "url": "https://es.wikipedia.org/wiki/Panspermia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Abiogénesis",
+      "url": "https://es.wikipedia.org/wiki/Abiog%C3%A9nesis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NASA Astrobiology: In Search of Panspermia (2017)",
+      "url": "https://astrobiology.nasa.gov/news/in-search-of-panspermia/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NASA Astrobiology: Why Microbes Matter (2001)",
+      "url": "https://astrobiology.nasa.gov/news/why-microbes-matter/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -226175,6 +228188,79 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "priones-esenciales-vacas-locas",
+   "tipo": "saber",
+   "titulo": "Los priones como proteínas esenciales y el mal de las vacas locas por estabulación y estrés (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Los priones son proteínas mal plegadas capaces de inducir ese plegamiento anormal en otras proteínas; la encefalopatía espongiforme bovina (EEB) se transmitió principalmente por piensos contaminados con harina de carne y hueso. La proteína priónica normal existe en muchas células, pero no consta que sea esencial para la vida ni que la EEB se deba al estrés.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:11:49–1:12:05",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4309s",
+     "resumen": "Según Sandín, los virus tienen en su ADN y en su cápsida moléculas esenciales para la vida; pone como ejemplo los priones, que serían proteínas esenciales para la vida y la comunicación celular, no patógenas salvo cuando se alteran.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:12:15–1:12:43",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4335s",
+     "resumen": "Según Sandín, las vacas criadas en estabulación, alimentadas con piensos de origen animal y estresadas alteran sus priones y producen priones patógenos que dañan el cerebro; las criadas en extensivo, a pasto y en condiciones saludables no habrían cogido el mal de las vacas locas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "La proteína priónica normal (PrP^C) es una glucoproteína presente en muchas células, sobre todo neuronales; su conversión a una conformación anormal y agregada (PrP^Sc) causa las encefalopatías espongiformes transmisibles. La EEB clásica se transmitió al ganado por piensos contaminados con harinas de carne y hueso de rumiantes; el estrés no es causa establecida y la versión oficial no respalda que las vacas de pasto nunca la padecieran. La función de la PrP^C no se conoce del todo, pero no consta que sea esencial para la vida ni que funcione como proteína de comunicación celular.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Eight questions consumers should ask on the threat of mad cow disease (2003)",
+      "url": "https://www.who.int/news/item/30-01-2003-eight-questions-consumers-should-ask-on-the-threat-of-mad-cow-disease",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "OMSA-WOAH: Encefalopatía espongiforme bovina",
+      "url": "https://www.woah.org/es/enfermedad/encefalopatia-espongiforme-bovina/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "EFSA: Encefalopatía espongiforme bovina (EEB)",
+      "url": "https://www.efsa.europa.eu/es/topics/topic/bovine-spongiform-encephalopathy-bse",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia en español: Encefalopatía espongiforme bovina",
+      "url": "https://es.wikipedia.org/wiki/Encefalopat%C3%ADa_espongiforme_bovina",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia en español: Prion",
+      "url": "https://es.wikipedia.org/wiki/Prion",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "gripe-estres-reaccion",
+     "nota": "Sandín atribuye también al estrés un papel causal en la gripe."
+    },
+    {
+     "id": "virus-abundancia-genes-nuevos",
+     "nota": "Misma idea de Sandín de que componentes biológicos tenidos por dañinos son en realidad esenciales para la vida."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "programacion-predictiva-cine-11s",
    "tipo": "saber",
    "titulo": "Programación predictiva del 11S en el cine y la televisión (según el autor)",
@@ -227171,6 +229257,122 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "retrovirus-endogenos-genoma-humano",
+   "tipo": "saber",
+   "titulo": "Retrovirus endógenos y material viral en el genoma humano",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Los retrovirus endógenos (ERV) son restos de retrovirus que se integraron en el genoma germinal y se transmiten de padres a hijos; constituyen aproximadamente el 5–8% del genoma humano. La mayoría son secuencias defectuosas e inactivadas, silenciadas epigenéticamente, aunque algunas conservan genes o elementos reguladores que el huésped ha cooptado: las sincitinas (sincitina-1 y -2), proteínas de envoltura de HERV-W y HERV-FRD, intervienen en la formación del trofoblasto y la placenta, y las LTR pueden actuar como promotores o reguladores. No está demostrado que los telómeros ni la separación entre transcripción y traducción sean de origen viral; la telomerasa comparte un dominio de transcriptasa inversa con retrotransposones, lo que sugiere un origen relacionado con retroelementos. No es correcto decir que el «10% de los genes humanos» sean retrovirus endógenos: el 5–8% se refiere al genoma y la mayoría son restos no funcionales.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 55:27–56:21",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3327s",
+     "resumen": "Según Sandín, un virus no es una célula: en estado libre es inerte, semejante a un cristal; lo describe como una cápside de proteínas con ADN o ARN dentro, empaquetado casi cristalinamente, que podría permanecer en una roca o viajar por el espacio millones de años y se activaría al entrar en contacto con un organismo. Fue descubierto por su aspecto patógeno.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 56:21–56:49",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3381s",
+     "resumen": "Según Sandín, un virus sólo puede entrar en células que llevan el receptor adecuado; a continuación su material hereditario se incorpora al genoma del huésped en una ubicación precisa, nada casual, de modo que existirían lugares preferidos para la inserción viral.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 56:57–57:30",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3417s",
+     "resumen": "Según Sandín, el aspecto patógeno de los virus aparecería cuando hay un desequilibrio ambiental o del organismo: entonces se reproducen con materiales de la célula, fabrican más virus, matan la célula y causan enfermedad; al estudiarlos genéticamente se habría visto que su capacidad de insertarse en los genomas explica la enorme cantidad de virus endógenos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 57:30–58:38",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3450s",
+     "resumen": "Según Sandín, los virus endógenos son ADN viral integrado en los cromosomas y forman parte de nuestro ADN; dice que el 10% de los genes humanos son retrovirus endógenos (cientos de miles) y que las secuencias repetidas, intrones y elementos móviles que Dawkins llamaba basura son de origen viral. Los genes no bacterianos serían de origen viral y los virus, componentes fundamentales de los genomas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:02:25–1:03:01",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3745s",
+     "resumen": "Según Sandín, los telómeros —las terminaciones de los cromosomas— serían de procedencia viral, y también lo sería la separación entre transcripción y traducción en las células con núcleo (en las bacterias ambos procesos son directos). Los virus habrían colaborado en el surgimiento de la célula eucariota, y los virólogos ya los considerarían compañeros de las bacterias desde el principio.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:03:01–1:04:13",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3781s",
+     "resumen": "Según Sandín, un 45% del genoma son elementos móviles o transposones de origen viral, un 10% virus endógenos completos y hay multitud de fragmentos virales, incluidas las LTR, elementos reguladores de la expresión; los intrones, LINE y SINE, tenidos por basura, serían también de origen viral, de modo que los genomas son una suma de genomas bacterianos y virales.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:04:26–1:04:42",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3866s",
+     "resumen": "Según Sandín, muchas proteínas celulares son de origen viral; cita las sincitinas y otros nombres deformados en la transcripción («ricos trasferas», «prones»: nombres dudosos en la transcripción).",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-bacterias-arquitectos-evolucion",
+     "nota": "Los restos virales integrados son parte de la tesis de Sandín sobre virus y bacterias como motores evolutivos."
+    },
+    {
+     "id": "vph-sincitina-fertilidad",
+     "nota": "Sandín menciona las sincitinas como proteínas celulares de origen viral."
+    },
+    {
+     "id": "adn-basura",
+     "nota": "Sandín sostiene que secuencias tenidas por basura son restos virales y elementos reguladores."
+    },
+    {
+     "id": "informacion-genetica-relacional",
+     "nota": "La visión de un genoma interactivo y regulado por elementos no codificantes enlaza ambas fichas."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Los retrovirus endógenos (ERV) son restos de retrovirus que se integraron en el genoma germinal y se transmiten de padres a hijos; constituyen aproximadamente el 5–8% del genoma humano. La mayoría son secuencias defectuosas e inactivadas, silenciadas epigenéticamente, aunque algunas conservan genes o elementos reguladores que el huésped ha cooptado: las sincitinas (sincitina-1 y -2), proteínas de envoltura de HERV-W y HERV-FRD, intervienen en la formación del trofoblasto y la placenta, y las LTR pueden actuar como promotores o reguladores. No está demostrado que los telómeros ni la separación entre transcripción y traducción sean de origen viral; la telomerasa comparte un dominio de transcriptasa inversa con retrotransposones, lo que sugiere un origen relacionado con retroelementos. No es correcto decir que el «10% de los genes humanos» sean retrovirus endógenos: el 5–8% se refiere al genoma y la mayoría son restos no funcionales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Retrovirus endógeno",
+      "url": "https://es.wikipedia.org/wiki/Retrovirus_end%C3%B3geno",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Endogenous retrovirus",
+      "url": "https://en.wikipedia.org/wiki/Endogenous_retrovirus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Durnaoglu, Lee y Ahnn (2022): Syncytin, envelope protein of human endogenous retrovirus (HERV): no longer 'fossil' in human genome (PMC8765258)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8765258/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "sarampion-vitamina-a-escorbuto",
    "tipo": "saber",
    "titulo": "Sarampión y escorbuto como carencias (tesis de Román)",
@@ -227641,6 +229843,174 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "sida-tesis-sandin",
+   "tipo": "saber",
+   "titulo": "La tesis de Sandín sobre el sida: vacuna oral de la polio, ELISA y antirretrovirales",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El sida es causado por el VIH, un retrovirus que se originó a partir de virus de inmunodeficiencia de chimpancés (SIV) en África central a principios del siglo XX; los antirretrovirales suprimen el virus y salvan vidas. La hipótesis de que el sida naciera de una vacuna oral contra la polio está refutada.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:15:55–1:16:13",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4555s",
+     "resumen": "Según Sandín, mientras buscaba los orígenes del sida topó con una obra de Hooper, periodista de Estados Unidos, titulada «Un viaje hacia el origen del sida y del VIH»; siguiendo el rastro retrospectivamente, el autor del libro se remontó hasta el Congo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:16:13–1:16:29",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4573s",
+     "resumen": "Según Sandín, hacia 1950 un grupo encabezado por Hilary Koprowski trabajaba en un laboratorio congoleño, en Stanleyville («Stanley Bill» en la transcripción), e intentaba desarrollar una vacuna antipoliomielítica. Lo presenta como un investigador célebre y adinerado, dueño del récord mundial de patentes.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:16:29–1:16:57",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4589s",
+     "resumen": "Según Sandín, Hooper lo averiguó conversando con ayudantes negros que habían estado empleados en el laboratorio congoleño, después de que ciertos colaboradores se negaran a declarar; allí la vacuna antipoliomielítica se habría preparado con riñones de chimpancé como sustrato para hacer crecer el virus, del mismo modo que se recurre a embriones de pollo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:16:57–1:17:15",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4617s",
+     "resumen": "Según Sandín, Hooper ignoraba cómo se fabricaba, pero después la vacuna se ensayó en África —algo que atribuye a la práctica habitual de las farmacéuticas y compara con una película «de Janinero» (sic) sobre experimentación con africanos—; se administró a más de un millón de niños que vivían en zonas próximas al Congo, en condiciones de vida precarias y muy vulnerables.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:17:25–1:17:42",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4645s",
+     "resumen": "Según Sandín, lo razonable sería que la vacuna se hubiera preparado juntando virus endógenos propios del ser humano con otros procedentes del mono; como el virus del sida sería un cruce entre chimpancé y persona, deduce que ambos se hibridaron y dieron un agente patógeno cuya acción inmunosupresora explica la enfermedad.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:17:59–1:18:23",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4679s",
+     "resumen": "Según Sandín, hay debate sobre si el sida existe; como habría muchos virus endógenos activándose continuamente, el test de ELISA —que describe como «muy genérico»— daría positivo donde no lo hay.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:18:15–1:18:39",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4695s",
+     "resumen": "Según Sandín, hay artículos que mostrarían que muchos retrovirus endógenos («hibros endógenos», sic) se activan en los tejidos durante el desarrollo embrionario y que experimentos prueban que el estrés, incluso problemas de alimentación, los hace expresarse y «reconstruir la cápsida».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:19:04–1:19:18",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4744s",
+     "resumen": "Según Sandín, encajan las piezas: un virus endógeno relacionado con la inmunodepresión materna y presente en todos los mamíferos; la vacuna antipoliomielítica producida en riñones de chimpancé; y la pista sobre el origen del sida que el periodista Hooper siguió hasta ese lugar. En este punto afirma que los inmunizados fueron «cientos de miles de niños», mientras que antes había hablado de «más de un millón» (E22).",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:19:41–1:19:56",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4781s",
+     "resumen": "Según Sandín, un hombre en buenas condiciones podría aguantar los antivirales y quizá no morir, pero a un «yonqui» en malas condiciones lo matarían «seguro».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:19:48–1:20:05",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4788s",
+     "resumen": "Según Sandín, el antiviral sería «muy genérico» y atacaría muchos virus que se expresan en los tejidos; al matar secuencias fundamentales haría fallar el riñón, el corazón y el pulmón, produciendo la muerte.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:20:05–1:20:12",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4805s",
+     "resumen": "Según Sandín, tiene «casos concretos» de trabajadores de hospitales que le habrían dicho que a los pobres a quienes administran antirretrovirales («antipetrovirales», sic) les duran muy poco tiempo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "El VIH es un retrovirus que infecta el sistema inmunitario y, sin tratamiento, puede causar el sida. El VIH-1 se originó por transmisión zoonótica de virus de inmunodeficiencia de chimpancés (SIVcpz) en África central a principios del siglo XX; la hipótesis de que una vacuna oral contra la polio cultivada en riñones de chimpancé originara la pandemia (Hooper, 1999) fue refutada por análisis genéticos y de muestras de vacuna. Los antirretrovirales suprimen la replicación del VIH, permiten recuperar la inmunidad y reducen la mortalidad.",
+    "fuentes": [
+     {
+      "titulo": "OMS: VIH y sida (ficha descriptiva)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "CDC: About HIV",
+      "url": "https://www.cdc.gov/hiv/about/index.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Sharp y Hahn (2011): Origins of HIV and the AIDS Pandemic (Cold Spring Harbor Perspectives in Medicine; PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22229120/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Worobey et al. (2008): Direct evidence of extensive diversity of HIV-1 in Kinshasa by 1960 (Nature)",
+      "url": "https://www.nature.com/articles/nature07390",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "JAMA (2001): AIDS–Polio Vaccine Link Refuted",
+      "url": "https://jamanetwork.com/journals/jama/article-abstract/193826",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Science (2001): Disputed AIDS Theory Dies Its Final Death",
+      "url": "https://www.science.org/doi/full/10.1126/science.292.5517.615a",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "ScienceNOW: AIDS Debate Declared Dead",
+      "url": "https://www.science.org/content/article/aids-debate-declared-dead",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "sida-intoxicacion-retrovirus-endogeno",
+     "nota": "Otra ficha reúne tesis alternativas sobre el sida y los antirretrovirales (Román)."
+    },
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Críticas generales a la seguridad y eficacia de las vacunas."
+    },
+    {
+     "id": "gripe-vacunas-embriones-pollo",
+     "nota": "Otra tesis de Sandín en la misma entrevista sobre virus de vacunas cultivados en tejidos animales."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "siete-metales-y-siete-planetas",
    "tipo": "saber",
    "titulo": "Siete metales y siete planetas (según Trallero)",
@@ -227976,6 +230346,15 @@ window.CRONO = {
      "ubicacion": "min. 1:30:09",
      "url": null,
      "resumen": "Según el autor, la célula actual solo pudo formarse por simbiosis y cooperación, lo que desmonta la idea de la competencia como motor de la naturaleza.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 50:38–51:02",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3038s",
+     "resumen": "Según Sandín, las células de nuestro cuerpo serían agrupaciones de bacterias: una habría quedado englobada en otra y de esa unión procederían la célula y su mitocondria, mientras que en los vegetales ciertas bacterias capaces de fotosintetizar habrían originado los plastos. Algunos elementos celulares serían, además, de procedencia viral.",
      "contradice": [],
      "coincide": []
     }
@@ -231009,6 +233388,146 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "vacuna-tetanos-esterilizacion-indigenas",
+   "tipo": "saber",
+   "titulo": "Acusación de vacunas antitetánicas con hormonas anticonceptivas",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Las vacunas contra el tétanos contienen toxoide tetánico y no hormonas anticonceptivas ni sustancias esterilizantes. Las denuncias de que se aplicaban vacunas antitetánicas con gonadotropina coriónica humana (hCG) para esterilizar a mujeres en México, Filipinas y otros países fueron investigadas y rechazadas por la OMS, UNICEF y la literatura científica.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 31:32–32:29",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1892s",
+     "resumen": "Según Sandín, se elaboraron vacunas presentadas como antitetánicas pero con hormonas anticonceptivas, que se aplicaron sólo a mujeres jóvenes e indígenas en México y Filipinas; una asociación católica lo encontró extraño y, según él, se comprobó que la vacuna contenía hormonas anticonceptivas. Sostiene que se usaban para esterilizar a las indígenas y que hay motivos para pensar que el fenómeno continúa, aunque advierte de que los datos deben contrastarse y prefiere no hablar hasta tenerlos más concretos.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Otra ficha sobre la seguridad de las vacunas."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Las vacunas antitetánicas contienen toxoide tetánico, la toxina de Clostridium tetani inactivada, y no hormonas anticonceptivas ni sustancias esterilizantes. Las acusaciones de que la OMS y UNICEF administraban vacunas antitetánicas con gonadotropina coriónica humana (hCG) para controlar la natalidad circularon en México, Tanzania, Nicaragua y Filipinas en los años noventa y fueron declaradas falsas; los análisis independientes no encontraron hCG. Según una verificación de ColombiaCheck, la Organización Panamericana de la Salud y los gobiernos de México y Nicaragua comprobaron que las pruebas de laboratorio de los denunciantes eran inapropiadas y daban falsos positivos; en India se había probado en investigación una vacuna anticonceptiva experimental con hCG y toxoide tetánico, nunca comercializada ni usada en campañas de vacunación. En 2014 la OMS y UNICEF desmintieron de nuevo el rumor en Kenia y confirmaron la seguridad de la vacuna, que se recomienda a mujeres embarazadas y en edad fértil para prevenir el tétanos neonatal.",
+    "fuentes": [
+     {
+      "titulo": "OMS y UNICEF: Statement from WHO and UNICEF on the Tetanus Vaccine in Kenya (2014)",
+      "url": "https://www.afro.who.int/news/statement-who-and-unicef-tetanus-vaccine-kenya",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Milstien, Griffin y Lee (1995): Damage to immunisation programmes from misinformation on contraceptive vaccines, Reproductive Health Matters 3(6):24–28",
+      "url": "https://www.tandfonline.com/doi/abs/10.1016/0968-8080%2895%2990155-8",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "ColombiaCheck: Es falso que haya vacunas aprobadas con una hormona del embarazo para causar esterilidad (2021)",
+      "url": "https://colombiacheck.com/chequeos/es-falso-que-haya-vacunas-aprobadas-con-una-hormona-del-embarazo-para-causar-esterilidad",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
+   "id": "vacuna-vph-critica-sandin",
+   "tipo": "saber",
+   "titulo": "La vacuna del VPH y el papilomavirus (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El virus del papiloma humano (VPH) es un virus de transmisión sexual que puede causar verrugas y varios cánceres, sobre todo el de cuello uterino. Las vacunas contra el VPH son seguras y eficaces y la OMS recomienda vacunar a las niñas de 9 a 14 años; el cribado sigue siendo necesario.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:23:06–1:23:14",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4986s",
+     "resumen": "Según Sandín, es un «absurdo increíble» que el premio Nobel Harald zur Hausen («Harald Fulhauser» en la transcripción) diga que los virus pasan al hombre por comer carne cruda o poco hecha: el hombre la ha comido siempre y, si los virus no pasan por ahí, pasan por otras vías.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:23:14–1:23:36",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4994s",
+     "resumen": "Según Sandín, al ver un artículo de un gran periódico que pedía vacunar al 100 % de la población, también a los varones, se indignó, se puso a investigar y escribió un artículo advirtiendo del peligro de la vacuna contra el papilomavirus. No identifica el periódico ni el artículo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:23:28–1:23:44",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5008s",
+     "resumen": "Según Sandín, los genomas de las personas contienen fragmentos parciales del virus del papiloma que, según él, guardarían relación con la embriogénesis cutánea; si tales fragmentos se activan a destiempo, explicarían la formación de un tumor.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:23:44–1:24:07",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5024s",
+     "resumen": "Según Sandín, en España la incidencia del papilomavirus era bajísima y se podía resolver con las revisiones ginecológicas; los casos de muerte serían escasísimos y se darían en mujeres en condiciones extremas. Por eso no ve sentido a la vacunación masiva.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:24:07–1:24:24",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5047s",
+     "resumen": "Según Sandín, en Estados Unidos habrían pagado a gobernadores estatales para imponer la inmunización contra el VPH; añade que en el jurado que concedió el Nobel por ese hallazgo había dos personas ligadas a una compañía del sector farmacéutico. No identifica a nadie ni aporta prueba alguna.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "El virus del papiloma humano (VPH) es un virus de transmisión sexual que causa verrugas y varios cánceres, sobre todo el de cuello uterino; las vacunas contra el VPH son seguras y eficaces y la OMS recomienda vacunar a las niñas de 9 a 14 años. El cribado sigue siendo necesario después de la vacunación. El VPH no se transmite por comer carne cruda: se transmite por contacto sexual y perinatal; no hay papilomavirus endógenos humanos reconocidos como componente del desarrollo embrionario de la piel. Zur Hausen, premio Nobel de Medicina 2008 por relacionar el VPH con el cáncer de cuello uterino, defendió la vacuna y propuso después que factores de carne y leche bovina poco tratadas podrían influir en otros cánceres, hipótesis no confirmada. No se ha podido verificar que miembros del tribunal del Nobel que premió a zur Hausen pertenecieran a una farmacéutica.",
+    "fuentes": [
+     {
+      "titulo": "OMS: Cáncer de cuello uterino",
+      "url": "https://www.who.int/es/news-room/fact-sheets/detail/cervical-cancer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Vacuna contra el VPH",
+      "url": "https://es.wikipedia.org/wiki/Vacuna_contra_el_VPH",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "PNAS: QnAs with Harald zur Hausen (PMC3277186)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3277186/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "vph-sincitina-fertilidad",
+     "nota": "Otra crítica a la vacuna del VPH, la de Ignacio Román, centrada en la sincitina y la fertilidad."
+    },
+    {
+     "id": "vacunas-seguridad-eficacia-ndm",
+     "nota": "Ficha general sobre la seguridad de las vacunas, a la que se añade la afirmación de Sandín sobre la inmunidad."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "verbo-creador",
    "tipo": "saber",
    "titulo": "La palabra como origen de la creación",
@@ -231062,6 +233581,398 @@ window.CRONO = {
      }
     ]
    },
+   "vista": "ciencia"
+  },
+  {
+   "id": "virus-abundancia-genes-nuevos",
+   "tipo": "saber",
+   "titulo": "Abundancia y diversidad genética de los virus: la lectura de Sandín",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Los virus son las entidades biológicas más abundantes y diversas del planeta. La metagenómica ambiental encuentra una gran proporción de genes virales sin homología conocida, pero no hay evidencia de que «esperen su oportunidad» para provocar un salto evolutivo.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:06:52–1:07:35",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4012s",
+     "resumen": "Según Sandín, los virus no son solo patógenos: en la tierra, el mar y el interior habría «5 o 25 veces más» virus que bacterias; en el suelo se encontrarían cifras astronómicas, unos 500 millones por miligramo o gramo (él mismo duda de la unidad), como una «sopa de virus y bacterias».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:07:35–1:08:08",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4055s",
+     "resumen": "Según Sandín, el 80 % de los genes hallados en virus del suelo y del mar no tienen ningún parecido con genes de organismos conocidos; serían genes nuevos, con posible función actual, que quizá estén «esperando su oportunidad» para el siguiente salto evolutivo, posiblemente a raíz de una catástrofe tan estresante que provoque «la relación de los organismos» (sic).",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "Los virus son las entidades biológicas más abundantes y diversas del planeta, con estimaciones del orden de 10^31 partículas en la Tierra. Los estudios metagenómicos hallan una fracción elevada de genes virales sin homología conocida («materia oscura viral»), lo que refleja diversidad y funciones por descubrir, no una reserva teleológica. Los cambios evolutivos de organización no se explican por virus que esperen una catástrofe; la evolución procede por mecanismos como mutación, recombinación, selección y endosimbiosis, entre otros.",
+    "fuentes": [
+     {
+      "titulo": "Suttle (2005): Viruses in the sea (Nature; PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16163346/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Liang y Bushman (2021): The human virome: assembly, composition and host interactions (Nature Reviews Microbiology; PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33785903/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Viral Dark Matter: Illuminating Protein Function, Ecology, and Biotechnological Promises (revisión, 2025; PMC12713726)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12713726/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia en español: Virus",
+      "url": "https://es.wikipedia.org/wiki/Virus",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Otra lectura alternativa del papel de los virus en la biología (Román)."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Otra tesis sobre cambios evolutivos por saltos, aquí por genes Hox."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "virus-bacterias-arquitectos-evolucion",
+   "tipo": "saber",
+   "titulo": "Virus y bacterias como «arquitectos» de la evolución (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Las bacterias y los virus son componentes mayoritarios y esenciales de la biosfera: las bacterias originaron las mitocondrias y los cloroplastos por endosimbiosis, la microbiota interviene en funciones del huésped y los virus marinos regulan las poblaciones microbianas (viral shunt) y liberan compuestos de azufre que pueden contribuir a la formación de nubes. Los virus y elementos virales endógenos participan en la transferencia horizontal de genes y algunos han sido cooptados para funciones celulares, como las sincitinas de la placenta. Sin embargo, no hay respaldo científico a que los grandes saltos evolutivos o los cambios de organización se deban a saltos de elementos móviles inducidos por estrés genómico o a la acción de virus y bacterias; la biología evolutiva integra la endosimbiosis y la transferencia horizontal en el marco de la selección natural y otros mecanismos.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 48:27–49:23",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2907s",
+     "resumen": "Según Sandín, vista científicamente la naturaleza es una red de interconexiones y relaciones asimétricas de dependencia, un equilibrio en el que todos los componentes son necesarios; los documentales que muestran animales que matan y comen no reflejarían esa realidad. La visión de todos contra todos llevaría a ver bacterias y virus como competidores egoístas y tendría consecuencias negativas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 49:42–50:38",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2982s",
+     "resumen": "Según Sandín, las bacterias son organismos unicelulares —una cadena de ADN simplificada con proteínas y membrana— y fueron los primeros organismos de la Tierra, ya presentes cuando el planeta se estaba formando, con sus fagos asociados. Sostiene que hicieron posible la vida porque el oxígeno atmosférico sería en su mayor parte producto de bacterias fotosintéticas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 50:38–51:02",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3038s",
+     "resumen": "Según Sandín, las células de nuestro cuerpo serían agrupaciones de bacterias: una habría quedado englobada en otra y de esa unión procederían la célula y su mitocondria, mientras que en los vegetales ciertas bacterias capaces de fotosintetizar habrían originado los plastos. Algunos elementos celulares serían, además, de procedencia viral.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 51:02–51:36",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3062s",
+     "resumen": "Según Sandín, las bacterias pueden vivir en rocas, alimentarse de minerales como el titanio, aguantar radiaciones tremendas y sobrevivir en reactores nucleares reconstruyendo su ADN; en una sonda —«la Waller 3», nombre dudoso en la transcripción— habrían subido bacterias a la Luna y vuelto vivas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 51:36–52:52, 53:47–54:18",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3096s",
+     "resumen": "Según Sandín, las bacterias en conjunto no son patógenas sino esenciales para la vida: da cifras (10.000 millones de veces más que estrellas; 4 millones por gramo de tierra; un millón por gota de agua de mar; diez bacterias por cada célula humana) y afirma que «somos colonias de bacterias». La piel tendría ecosistemas bacterianos protectores y el intestino bacterias fundamentales para vitaminas y degradación de materiales; en el mar y el suelo reciclarían desechos y se usarían en biorremediación.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 52:52–53:47",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3172s",
+     "resumen": "Según Sandín, una bacteria adopta una forma patógena cuando se rompe el equilibrio natural en que vive; la patogenicidad sería una respuesta ante una agresión del entorno o un estímulo externo. Añade que las bacterias intercambian «islotes de patogenicidad» (transcrito «ilotes») —fragmentos de material hereditario—, lo que permite que unas conviertan en patógenas a otras.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 55:27–56:21",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3327s",
+     "resumen": "Según Sandín, un virus no es una célula: en estado libre es inerte, semejante a un cristal; lo describe como una cápside de proteínas con ADN o ARN dentro, empaquetado casi cristalinamente, que podría permanecer en una roca o viajar por el espacio millones de años y se activaría al entrar en contacto con un organismo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 56:21–56:49",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3381s",
+     "resumen": "Según Sandín, un virus sólo puede entrar en células que llevan el receptor adecuado; a continuación su material hereditario se incorpora al genoma del huésped en una ubicación precisa, nada casual, de modo que existirían lugares preferidos para la inserción viral.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 56:57–57:30",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3417s",
+     "resumen": "Según Sandín, el aspecto patógeno de los virus aparecería cuando hay un desequilibrio ambiental o del organismo: entonces se reproducen con materiales de la célula, fabrican más virus, matan la célula y causan enfermedad; al estudiarlos genéticamente se habría visto que su capacidad de insertarse en los genomas explica la enorme cantidad de virus endógenos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 58:47–59:54",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3527s",
+     "resumen": "Según Sandín, en aguas marinas superficiales hay hasta 10.000 millones de virus por litro, de modo que en la costa estaríamos en una «sopa de virus y bacterias»; esos virus serían esenciales porque controlan la base de la pirámide trófica marina: destruyen bacterias y fitoplancton cuando hay demasiada densidad para dejar pasar la luz y, al ser inertes, dejan de actuar cuando no encuentran huéspedes.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 59:54–1:00:18",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3594s",
+     "resumen": "Según Sandín, la digestión viral de plancton y bacterias produce derivados del azufre que contribuyen a la formación de nubes; los virus marinos contribuirían a formarlas, ejemplo de que la naturaleza está toda interconectada.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:00:41–1:01:35",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3641s",
+     "resumen": "Según Sandín, tras quince años recopilando información y «limpiándola» de las interpretaciones darwinistas (competencia, egoísmo, virus que secuestran genes), el papel de los virus, sus derivados y las bacterias concuerda bastante bien con los procesos reales de la evolución; serían los «arquitectos de la vida».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:03:01–1:04:13",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3781s",
+     "resumen": "Según Sandín, un 45% del genoma son elementos móviles o transposones de origen viral, un 10% virus endógenos completos y hay multitud de fragmentos virales, incluidas las LTR, elementos reguladores de la expresión; los intrones, LINE y SINE, tenidos por basura, serían también de origen viral, de modo que los genomas son una suma de genomas bacterianos y virales.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:04:13–1:04:42",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3853s",
+     "resumen": "Según Sandín, los genes que controlan el desarrollo embrionario y la morfología se llaman genes homeóticos o Hox; insiste en que la expresión genética no depende sólo de los genes, sino de la interacción de genes y proteínas.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:04:42–1:05:21",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3882s",
+     "resumen": "Según Sandín, los grandes cambios de organización animal a lo largo de la evolución están asociados con grandes disturbios ambientales; los periodos geológicos (carbonífero, cretácico, jurásico), nombrados según sus faunas fósiles, están separados por grandes catástrofes ambientales, fundamentalmente caídas de grandes asteroides.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:05:21–1:06:03",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3921s",
+     "resumen": "Según Sandín, las inversiones de los polos magnéticos habrían dejado temporalmente a la Tierra sin protección frente a radiaciones solares dañinas para los genomas; experimentalmente, la radiación produciría «estrés genómico» y saltos o cambios de elementos móviles, que no irían a cualquier sitio sino a «hotspots», con la variabilidad más o menos controlada por el organismo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:06:03–1:06:31",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3963s",
+     "resumen": "Según Sandín, el estrés genómico y los elementos móviles se asocian con apariciones bruscas de nuevas morfologías: aunque es extraño pensar en un cambio de organización en una generación, desde el punto de vista biológico sería la única forma posible, porque la organización se produce en el desarrollo embrionario y un cambio exigiría que el embrión «tirara» hacia un ave o un mamífero; sería un cambio embrionario y sólo podría darse en una generación.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "simbiogenesis-margulis",
+     "nota": "Sandín se apoya en el origen bacteriano de mitocondrias y plastos."
+    },
+    {
+     "id": "retrovirus-endogenos-genoma-humano",
+     "nota": "Parte de los restos virales integrados en el genoma que Sandín considera motores de la evolución."
+    },
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Los saltos evolutivos por estrés genómico y cambios embrionarios son la otra cara de su tesis."
+    },
+    {
+     "id": "panspermia-vida-inherente-universo",
+     "nota": "Sandín prolonga el papel de las bacterias hacia un origen cósmico de la vida."
+    },
+    {
+     "id": "helicobacter-pylori-ulcera-sandin",
+     "nota": "Aplica la tesis de la patogenicidad por desequilibrio al caso de la úlcera."
+    },
+    {
+     "id": "informacion-genetica-relacional",
+     "nota": "La visión relacional de la información genética enmarca su crítica al genocentrismo."
+    },
+    {
+     "id": "adn-basura",
+     "nota": "Considera que el ADN no codificante de origen viral es fundamental y no basura."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Las bacterias y los virus son componentes mayoritarios y esenciales de la biosfera: las bacterias originaron las mitocondrias y los cloroplastos por endosimbiosis, la microbiota interviene en funciones del huésped y los virus marinos regulan las poblaciones microbianas (viral shunt) y liberan compuestos de azufre que pueden contribuir a la formación de nubes. Los virus y elementos virales endógenos participan en la transferencia horizontal de genes y algunos han sido cooptados para funciones celulares, como las sincitinas de la placenta. Sin embargo, no hay respaldo científico a que los grandes saltos evolutivos o los cambios de organización se deban a saltos de elementos móviles inducidos por estrés genómico o a la acción de virus y bacterias; la biología evolutiva integra la endosimbiosis y la transferencia horizontal en el marco de la selección natural y otros mecanismos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Simbiosis",
+      "url": "https://es.wikipedia.org/wiki/Simbiosis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Transferencia genética horizontal",
+      "url": "https://es.wikipedia.org/wiki/Transferencia_gen%C3%A9tica_horizontal",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Endosimbiosis seriada",
+      "url": "https://es.wikipedia.org/wiki/Endosimbiosis_seriada",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Microbiota",
+      "url": "https://es.wikipedia.org/wiki/Microbiota",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Viral shunt",
+      "url": "https://en.wikipedia.org/wiki/Viral_shunt",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Marine viruses",
+      "url": "https://en.wikipedia.org/wiki/Marine_viruses",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Endogenous retrovirus",
+      "url": "https://en.wikipedia.org/wiki/Endogenous_retrovirus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Durnaoglu, Lee y Ahnn (2022): Syncytin, envelope protein of human endogenous retrovirus (HERV): no longer 'fossil' in human genome (PMC8765258)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8765258/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
+   "id": "virus-endogenos-extinciones-selectivas",
+   "tipo": "saber",
+   "titulo": "Virus endógenos y extinciones selectivas (tesis de Sandín)",
+   "carril": "ciencia-saber",
+   "naturaleza": "teoria-alternativa",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Las extinciones masivas son episodios de desaparición rápida y generalizada de especies; las más estudiadas se asocian a causas como impactos de asteroides, vulcanismo, cambios climáticos y cambios en el oxígeno y los océanos. No hay evidencia de que la activación de virus o bacterias endógenos las causara.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:26:17–1:26:40",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5177s",
+     "resumen": "Según Sandín, la misión de bacterias y virus consiste en sostener el equilibrio del ecosistema y el funcionamiento del conjunto de los organismos; su lado dañino surgiría únicamente si algo perturba el modo en que actúan de forma habitual.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:26:33–1:26:56",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5193s",
+     "resumen": "Según Sandín, algunas grandes crisis de extinción fueron selectivas: ciertos animales desaparecieron y otros resistieron, sin explicación conocida. Lo atribuye como posible causa a que se pusieran en marcha microbios o virus latentes dentro de los propios organismos, o a factores del entorno.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:26:49–1:27:10",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5209s",
+     "resumen": "Según Sandín, virus y bacterias actuarían como creadores de vida y, llegado el caso, también como sus destructores; si el desorden del entorno alcanza gran magnitud, recuperarían su carácter dañino y facilitarían un nuevo salto, un nuevo cambio.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "oficial": {
+    "resumen": "Las extinciones masivas son episodios de desaparición rápida y generalizada de al menos el 75 % de las especies; se han identificado cinco en los últimos 540 millones de años. La extinción del Cretácico-Paleógeno (hace unos 66 millones de años) se asocia sobre todo al impacto de un gran asteroide y a erupciones volcánicas; la del Pérmico-Triásico (hace unos 250 millones de años), la mayor, se atribuye a una combinación de vulcanismo extremo, cambio climático y otras perturbaciones. No hay evidencia de que la activación de virus o bacterias endógenos causara estas extinciones ni de que actúen como agentes que construyan o destruyan la vida a conveniencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Extinción masiva",
+      "url": "https://es.wikipedia.org/wiki/Extinci%C3%B3n_masiva",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Extinción masiva del Pérmico-Triásico",
+      "url": "https://es.wikipedia.org/wiki/Extinci%C3%B3n_masiva_del_P%C3%A9rmico-Tri%C3%A1sico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Extinción masiva del Cretácico-Paleógeno",
+      "url": "https://es.wikipedia.org/wiki/Extinci%C3%B3n_masiva_del_Cret%C3%A1cico-Pale%C3%B3geno",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NASA Science: Deep Impact and the Mass Extinction of Species 65 Million Years Ago",
+      "url": "https://science.nasa.gov/earth/deep-impact-and-the-mass-extinction-of-species-65-million-years-ago/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Alternativa de Sandín a la evolución darwinista, con saltos y cambios de organización."
+    },
+    {
+     "id": "virus-exosomas-mensajeros",
+     "nota": "Otra visión heterodoxa del papel de los virus, de Ignacio Román."
+    },
+    {
+     "id": "sida-intoxicacion-retrovirus-endogeno",
+     "nota": "Otra tesis sobre retrovirus endógenos, de Ignacio Román."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -231553,6 +234464,15 @@ window.CRONO = {
      "ubicacion": "min. 52:19–57:01",
      "url": null,
      "resumen": "Según Román (segunda entrevista), el VPH activa un retrovirus endógeno («RV3») que forma el trofoblasto y la placenta; la vacuna bloquearía este proceso y vacunar a varones cortaría la transmisión. Atribuye el cáncer de cuello uterino a metales pesados de tampones y compresas, con el VPH como reparador.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-en-situacion-esquizofrenica",
+     "ubicacion": "min. 1:04:26–1:04:42",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3866s",
+     "resumen": "Según Sandín, muchas proteínas celulares son de origen viral; cita las sincitinas y otros nombres deformados en la transcripción («ricos trasferas», «prones»: nombres dudosos en la transcripción).",
      "contradice": [],
      "coincide": []
     }
