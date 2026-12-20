@@ -77228,6 +77228,31 @@ window.CRONO = {
       "titulo": "ChemistryViews: Antoine Lavoisier",
       "url": "https://www.chemistryviews.org/?p=40134",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Wikipedia (es): Ley de conservación de la materia",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_conservaci%C3%B3n_de_la_materia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Conservation of mass",
+      "url": "https://en.wikipedia.org/wiki/Conservation_of_mass",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Antoine Lavoisier",
+      "url": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Louis Nicolas Vauquelin",
+      "url": "https://en.wikipedia.org/wiki/Louis_Nicolas_Vauquelin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Biological transmutation",
+      "url": "https://en.wikipedia.org/wiki/Biological_transmutation",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -77239,6 +77264,83 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Que nada surge de la nada ni desaparece ya lo decían la filosofía jainista y griegos como Empédocles y Epicuro. En el siglo XVIII los químicos lo daban por supuesto en sus experimentos; Jean Rey lo había apuntado en 1630 y Lomonósov lo formuló en 1748-1756, aunque se discute si lo probó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El problema práctico era la combustión: los metales ganaban peso al calentarse en recipientes abiertos, como vio Boyle, y la teoría del flogisto lo explicaba mal."
+      }
+     ],
+     "cuando": "antigüedad-1756"
+    },
+    {
+     "titulo": "Lavoisier: la balanza y el dinero",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Noble y miembro de la Academia de Ciencias, compró a los 26 años una participación en la Ferme générale, la compañía que adelantaba al rey los impuestos a cambio del derecho a cobrarlos. Esos ingresos pagaron su investigación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Pesando con cuidado reactivos y productos en recipientes cerrados, mostró hacia 1774 que el aumento de peso de los metales venía del aire y que la masa total no cambia. Su «Tratado elemental de química» (1789) enunció la ley, rechazó el flogisto y definió el elemento químico. Muchos químicos destacados tardaron en aceptarlo."
+      }
+     ],
+     "cuando": "1768-1789"
+    },
+    {
+     "titulo": "La Revolución contra el recaudador",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Ferme générale, odiada por sus beneficios y por la violencia de sus agentes, fue abolida en 1791. En noviembre de 1793 se ordenó detener a los antiguos recaudadores, acusados de defraudar al Estado y de aguar el tabaco. El tribunal contaba con recuperar grandes sumas al condenarlos. Lavoisier fue guillotinado el 8 de mayo de 1794."
+      }
+     ],
+     "cuando": "1791-1794"
+    },
+    {
+     "titulo": "El debate sobre la vida",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vauquelin anotó que, calculada la cal de la avena que comía una gallina, encontraba más en las cáscaras de sus huevos, y concluyó que había creación de materia sin que se supiera cómo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Lavoisier tenía razón en las reacciones donde no interviene la vida, pero que los seres vivos escapan a su ley, como planteaba Vauquelin; el debate se habría vivido en la agronomía del siglo XIX, cuando aún se ignoraba que materia y energía son equivalentes."
+      }
+     ],
+     "cuando": "siglo XIX"
+    },
+    {
+     "titulo": "Qué vino después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ley es una aproximación: vale para la química, pero en las reacciones nucleares la masa no se conserva por sí sola, por la equivalencia entre masa y energía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En los años sesenta Corentin Kervran defendió que los organismos transmutan elementos, por ejemplo potasio en calcio en la cáscara del huevo. La ciencia lo rechaza: investigadores italianos no observaron ninguna transmutación, la avena sí tiene calcio y la gallina puede sacarlo de sus huesos."
+      }
+     ],
+     "cuando": "siglo XX"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas varían según la fuente: una da 1773 para la conclusión de Lavoisier, otra 1785 para su demostración, y el tratado es de 1789. No se sabe, por lo leído, si alguien repitió la experiencia de Vauquelin midiendo también el calcio de los huesos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -105342,60 +105444,104 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Revolución francesa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_francesa",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Augustin Barruel",
+      "url": "https://en.wikipedia.org/wiki/Augustin_Barruel",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La Revolución francesa es el proceso político y social que entre 1789 y 1799 acabó con el Antiguo Régimen en Francia y fundó un régimen basado en la soberanía nacional. Se suele dividir en tres etapas: la monarquía constitucional (1789-1792), la República radical (1792-1794) y la República conservadora (1794-1799), que terminó con el golpe de Estado del 18 de brumario (9 de noviembre de 1799), cuando Napoleón Bonaparte puso fin al Directorio.\n\nNo fue un bloque homogéneo: dentro de la Revolución hubo al menos dos, la de la burguesía que quería una constitución y derechos, y la de las clases populares urbanas y campesinas que querían además pan y tierra. El pulso entre ambas, y entre los distintos grupos revolucionarios, explica sus giros."
+     "titulo": "Causas: ideas, privilegios, deuda y hambre",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Ilustración (Montesquieu, Voltaire, Rousseau y la Enciclopedia) dio el vocabulario: ciudadano, nación, voluntad general, derechos. Los campesinos, el 85 % de la población, pagaban derechos señoriales, diezmo e impuestos; la burguesía era rica pero no tenía peso político."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Hacienda estaba rota, sobre todo tras la guerra de 1778-1783: en 1788 se preveían 629 millones de libras de gasto, más de la mitad para pagar deuda, contra 503 de ingresos, y la deuda rondaba los 5.000 millones, el triple que en 1774. La nobleza y el clero frenaron los intentos de hacerles pagar. Se sumaron dos malas cosechas, el trigo al doble y el paro tras el tratado de libre comercio con Inglaterra de 1786."
+      }
+     ],
+     "cuando": "hasta 1789"
     },
     {
-     "titulo": "Las causas: deuda, hambre y privilegios",
-     "nivel": "hecho",
-     "texto": "El detonante fue financiero. La Hacienda real acumulaba déficit desde hacía décadas y la guerra con Gran Bretaña (1778-1783) lo agravó: en 1788 los gastos eran de 629 millones de livres y los ingresos de 503, con un déficit de 126 millones, y la deuda acumulada en 1789 rondaba los 5.000 millones, el triple que en 1774. Luis XVI intentó hacer pagar impuestos a la nobleza y al clero, exentos, y fracasó ante su oposición.\n\nA eso se sumó la crisis de subsistencias: dos malas cosechas en 1787-1789 duplicaron el precio del trigo, y el tratado de libre comercio con Inglaterra (1786) había inundado el mercado de productos más baratos. El campesinado era el 85 % de la población y soportaba diezmos, censos, corveas y monopolios señoriales; la población había pasado de 20 a 26 millones en el siglo. La burguesía, más rica pero sin peso político en una sociedad de estamentos, se sumó al descontento."
+     "titulo": "1789: de los Estados Generales a la abolición del feudalismo",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Tercer Estado se proclamó Asamblea Nacional en junio. El 14 de julio una milicia de unos 48.000 hombres asaltó la Bastilla, donde estaba la pólvora. Con el campo en revuelta, la noche del 4 de agosto la Asamblea abolió el feudalismo y los privilegios, y el 26 aprobó la Declaración de los Derechos del Hombre y del Ciudadano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde julio había dos revoluciones a la vez: la de la burguesía, que quería una constitución que limitara al rey, y la de las clases populares, que querían sobre todo comer."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores, apoyándose en la historiografía del derecho natural, sostienen que la expresión «derecho natural» de las Declaraciones de 1789 y 1793 resume la teoría misma de las revoluciones."
+      }
+     ],
+     "cuando": "mayo-agosto de 1789"
     },
     {
-     "titulo": "1789: de los Estados Generales a la Bastilla",
-     "nivel": "hecho",
-     "texto": "Los Estados Generales se abrieron el 5 de mayo de 1789. El Tercer Estado exigió el voto por cabeza y, ante la negativa del rey, se proclamó Asamblea Nacional el 16 de junio; el clero se le unió por 149 votos contra 137 y el 20 de junio los diputados juraron en la sala del Juego de Pelota no separarse hasta dar una constitución. El 7 de julio la Asamblea se declaró Constituyente, atribuyéndose un poder superior al del rey.\n\nLa reacción popular llegó el 14 de julio: tras la destitución de Necker y la concentración de 20.000 soldados en torno a París, una milicia de unos 48.000 hombres asaltó la Bastilla, donde se guardaba la pólvora. Hubo un centenar de muertos entre los asaltantes y el gobernador Launay fue asesinado por la multitud. El 15 de julio el rey retiró las tropas y el 17 aceptó la escarapela tricolor. La revolución había triunfado en la capital y se extendió por el país."
+     "titulo": "Seguir el dinero: los bienes de la Iglesia y el asignado",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1789, a propuesta de Talleyrand, los bienes del clero, estimados en unos 3.000 millones, pasaron a la nación. Sobre ellos se emitió el asignado, que en 1790 se convirtió en papel moneda forzoso; las emisiones repetidas dispararon la inflación. Los bienes se subastaron con pagos a plazos de hasta doce años."
+      }
+     ],
+     "cuando": "1789-1793"
     },
     {
-     "titulo": "La abolición del feudalismo y la Declaración de Derechos",
-     "nivel": "hecho",
-     "texto": "A finales de julio el «Gran Miedo» se extendió por el campo: los campesinos asaltaron castillos y quemaron archivos señoriales. Para calmar el campo, la Asamblea celebró una sesión urgente la noche del 4 de agosto y acordó la abolición del feudalismo y de los privilegios del clero y la nobleza, además de las aduanas interiores. El decreto, sin embargo, declaró rescatables los derechos señoriales, y los campesinos lo rechazaron con violencia.\n\nEl 26 de agosto se aprobó la Declaración de los Derechos del Hombre y del Ciudadano, con un preámbulo y 17 artículos: igualdad jurídica y ante el impuesto, libertad de opinión y de imprenta, propiedad, seguridad, presunción de inocencia, soberanía nacional y separación de poderes. Dejó fuera a las mujeres: Olympe de Gouges denunció en 1791 esa exclusión con su Declaración de los Derechos de la Mujer y de la Ciudadana, que fue rechazada."
+     "titulo": "De la monarquía constitucional a la República",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El rey intentó huir en junio de 1791 y fue detenido en Varennes. En abril de 1792 Francia declaró la guerra a Austria; el 10 de agosto el pueblo de París asaltó las Tullerías, en septiembre murieron unos 1.500 presos, el ejército venció en Valmy y el día 22 se proclamó la República. Luis XVI fue guillotinado en enero de 1793."
+      }
+     ],
+     "cuando": "1791-1793"
     },
     {
-     "titulo": "1791-1792: constitución, Varennes y caída de la monarquía",
-     "nivel": "hecho",
-     "texto": "La Constitución de 1791 consagró la soberanía nacional y la separación de poderes, pero con sufragio censitario: unos 3 millones de ciudadanos «pasivos» sin voto, 4,5 millones de «activos» y solo unas 40.000 personas con renta suficiente para ser diputados. El rey conservaba el veto suspensivo y la Asamblea no podía ser disuelta. La fuga de Luis XVI a Varennes (junio de 1791) rompió la confianza en la monarquía.\n\nEn abril de 1792 la Asamblea declaró la guerra a Austria y Prusia. La guerra fue un desastre al principio: los ejércitos invasores avanzaron hacia París y el manifiesto del duque de Brunswick (25 de julio), que amenazaba con destruir la capital, provocó la insurrección del 10 de agosto: los sans-culottes y los federados asaltaron las Tullerías y la Asamblea suspendió al rey. Se convocaron elecciones por sufragio universal masculino para una Convención Nacional."
+     "titulo": "El Terror y Termidor",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la guerra, la Vendée y las revueltas, los jacobinos aplazaron su constitución y gobernaron mediante el Comité de Salvación Pública, con Robespierre desde julio de 1793, y la Ley de Sospechosos. A la vez abolieron sin indemnización los derechos señoriales y fijaron un máximo de precios y salarios. Cayeron hebertistas y dantonistas, y el 9 de termidor (27 de julio de 1794) cayó Robespierre."
+      }
+     ],
+     "cuando": "1793-1794"
     },
     {
-     "titulo": "La República: Valmy y la ejecución del rey",
-     "nivel": "hecho",
-     "texto": "Antes de que la Convención se reuniera hubo las masacres de septiembre: entre el 2 y el 5 de septiembre de 1792 se asaltaron las cárceles de París y otras ciudades y murieron unos 1.500 presos, en su mayoría aristócratas y sacerdotes refractarios. El 20 de septiembre el ejército revolucionario detuvo a los prusianos en Valmy y al día siguiente la Convención, elegida por sufragio universal masculino, abrió sus sesiones; el 22 proclamó la República.\n\nEn la Convención chocaron girondinos y jacobinos (La Montaña), con La Llanura en medio. El primer choque fue el juicio del rey: Luis XVI fue declarado culpable de conspiración contra la libertad pública por 387 votos contra 334 y guillotinado el 21 de enero de 1793. La ejecución unió a las cortes europeas en la Primera Coalición y radicalizó la guerra."
+     "titulo": "El Directorio y Bonaparte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los termidorianos desmontaron el Terror y el máximo; hubo hambre y Terror Blanco. La Constitución de 1795 devolvió el voto a los propietarios. El ejército se volvió árbitro y la conquista, una fuente de ingresos; aun así, en 1797 hubo bancarrota. Con la complicidad de dirigentes del propio régimen, Bonaparte dio el golpe del 18 de brumario (9 de noviembre de 1799)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fuentes financieras ligadas a los jesuitas ayudaron a derribar la monarquía y llevaron a Napoleón al poder. Otra lectura ve la Revolución como la jugada final de la nobleza negra veneciana contra los reinos unidos a Roma: convertirlos en repúblicas con banca central y manejarlos con deuda y préstamos, según el modelo de Sarpi."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las explicaciones por conspiración empezaron pronto: en 1797 el jesuita exiliado Augustin Barruel publicó que era obra de una conjura de ilustrados, masones e Illuminati contra la Iglesia y los tronos."
+      }
+     ],
+     "cuando": "1794-1799"
     },
     {
-     "titulo": "El Terror",
-     "nivel": "hecho",
-     "texto": "En 1793 la República estuvo a punto de caer: derrotas militares, la sublevación realista de la Vendée (marzo) y la revuelta federalista tras la detención de los girondinos el 31 de mayo. La Convención creó el Tribunal Revolucionario y el Comité de Salvación Pública (6 de abril) y aprobó una Constitución (Año I) que nunca se aplicó: «El gobierno de Francia es revolucionario hasta la paz».\n\nCon Robespierre en el Comité desde julio, la Ley de Sospechosos permitió detener y ejecutar por indicios. Entre finales de 1793 y los primeros meses de 1794 se detuvo a unas 400.000 personas y se ejecutó a unas 50.000, muchas sin juicio. Al mismo tiempo se tomaron medidas sociales: abolición definitiva del feudalismo (17 de julio de 1793), máximo de precios y salarios (29 de septiembre) y abolición de la esclavitud en las colonias (4 de febrero de 1794). El Terror se cobró también a María Antonieta, a los hebertistas y a los «indulgentes» de Danton."
-    },
-    {
-     "titulo": "Termidor y el Directorio",
-     "nivel": "hecho",
-     "texto": "El 9 de termidor (27 de julio de 1794) la Convención acusó de tiranía a Robespierre y a sus aliados; fueron detenidos, liberados por la Comuna y apresados de nuevo la madrugada siguiente en el Hôtel de Ville, y guillotinados sin juicio. Con ellos terminó la Revolución jacobina.\n\nLos termidorianos desmontaron el Terror: cerraron el club de los jacobinos, abrieron las prisiones y abolieron el maximum, lo que disparó la inflación y el hambre del «gran invierno» del año III. Hubo después el «Terror Blanco» contra los jacobinos y dos intentos realistas, uno en Quiberon y otro en París el 13 de vendimiario (5 de octubre de 1795), reprimido por el joven general Bonaparte. La Constitución del Año III (1795) instauró el Directorio, con sufragio censitario y dos cámaras. El régimen se sostuvo cuatro años y cayó con el 18 de brumario de 1799."
-    },
-    {
-     "titulo": "El dinero: la deuda que abrió la revolución",
-     "nivel": "hecho",
-     "texto": "La Revolución empezó como una crisis fiscal. El Estado no podía subir más impuestos ni obtener nuevos empréstitos en condiciones razonables, y la nobleza y el clero se negaban a pagar. Cuando la Asamblea abolió los privilegios fiscales, el problema no desapareció: la guerra de 1792 contra Austria y Prusia exigió un esfuerzo enorme y se financió con emisión de asignados, el papel moneda revolucionario, cuya inflación se descontroló.\n\nEn 1793 la Convención intentó frenarla con el maximum general de precios y salarios, y decretó penas de muerte contra los «acaparadores». Al abolirse el maximum tras Termidor, la inflación volvió y el año III fue el del hambre. La guerra, la deuda y el papel moneda son el hilo económico de todo el periodo: cada facción prometió estabilidad y ninguna la consiguió hasta que Bonaparte, con el Consulado, cerró la etapa revolucionaria."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto el reparto exacto de la responsabilidad en el estallido: cuánto pesó la crisis fiscal, cuánto la crisis de subsistencias y cuánto la ofensiva política del Tercer Estado y de la nobleza en la révolte nobiliaire. También las cifras del Terror, que la fuente da globales (unas 400.000 detenciones y unas 50.000 ejecuciones) sin desglose por regiones ni por tipo de juicio.\n\nEl dinero merece un rastro más fino que esta ficha no tiene: la composición de la deuda de 1789 y sus acreedores, la emisión real de asignados año a año, quién ganó y quién perdió con la inflación y con la venta de bienes, y el coste de las guerras. Eso exige fuentes de archivo y series fiscales que aquí no se han consultado."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se discute cuánto pesaron las ideas, la crisis fiscal, el hambre y la pugna política. Ninguna fuente leída hoy documenta dinero jesuita ni veneciano detrás de la Revolución; las dos lecturas tampoco coinciden entre sí en quién la movió. Falta saber quiénes eran los acreedores de la deuda de 1789 y quién compró los bienes nacionales."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -118369,12 +118515,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Tratado de París (1783)",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Treaty of Paris (1783)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Archivos Nacionales de EE. UU.: Tratado de París",
@@ -118402,29 +118548,79 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Qué se firmó y cómo",
-     "nivel": "hecho",
-     "texto": "El Tratado de París se firmó el 3 de septiembre de 1783 entre el Reino de Gran Bretaña y los Estados Unidos y puso fin a la guerra de Independencia. Según la fuente, el cansancio de los participantes y el predominio inglés en el mar hacían imposible un desenlace militar. Lo firmaron David Hartley, parlamentario británico, en nombre de Jorge III, y John Adams, Benjamin Franklin y John Jay por Estados Unidos; el Congreso de la Confederación lo ratificó el 14 de enero de 1784 y los británicos el 9 de abril de 1784. Se negoció en la embajada británica en Francia, pero Franklin se negó a firmar en suelo británico y los ministros se trasladaron al Hotel de York, en el número 56 de la rue Jacob."
+     "titulo": "La negociación",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las conversaciones empezaron en París en abril de 1782, después de la derrota británica en Yorktown y de la caída del gobierno de lord North. Negociaron por Estados Unidos Franklin, Jay, Laurens y Adams, y por Gran Bretaña David Hartley y Richard Oswald."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El ministro francés Vergennes propuso dejar a los estadounidenses al este de los Apalaches. La delegación americana calculó que sacaría más tratando directamente con Londres, y Jay se saltó a Francia y España. El primer ministro Shelburne aceptó: vio la ocasión de separar a Estados Unidos de Francia y ganarse un socio comercial."
+      }
+     ],
+     "cuando": "1782"
     },
     {
-     "titulo": "Qué acordaron los dos países",
-     "nivel": "hecho",
-     "texto": "Reconoció la independencia de las Trece Colonias (art. 1) y dio a la nueva nación todo el territorio al norte de Florida, al sur de Canadá y al este del Misisipi, con el paralelo 31º como frontera sur entre el Misisipi y el Apalachicola; Gran Bretaña renunció al valle del Ohio y dio a Estados Unidos plenos derechos de pesca en Terranova (arts. 2 y 3). Las deudas legítimas debían pagarse a los acreedores de ambas partes (art. 4), Estados Unidos evitaría nuevas confiscaciones de bienes de los «leales» a la Corona (art. 6), se liberaría a los prisioneros (art. 7) y británicos y estadounidenses tendrían libre acceso al Misisipi (art. 8). Canadá siguió siendo dominio de la Corona."
+     "titulo": "La firma",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se firmó en el Hotel de York, en la rue Jacob de París, porque Franklin se negó a hacerlo en la embajada británica. Firmaron Hartley, Adams, Franklin y Jay. El preámbulo invoca a la «Santísima e Indivisible Trinidad». El Congreso de la Confederación lo ratificó el 14 de enero de 1784 y Gran Bretaña el 9 de abril."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Reconoció la independencia de las trece colonias; les dio el territorio hasta el Misisipi, con derechos de pesca en Terranova; dejó que los acreedores de ambos lados cobraran en libras esterlinas las deudas anteriores; comprometió al Congreso a recomendar a los estados que devolvieran los bienes confiscados a los leales a la Corona; prohibió nuevas confiscaciones y abrió el Misisipi a las dos partes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Estados Unidos no ganó de verdad su independencia. Se apoya en que el encabezado da a Jorge III títulos del Sacro Imperio (duque de Brunswick-Luneburgo, architesorero y príncipe elector), que esa lectura entiende como sujeción al Vaticano, y en que los artículos 4 y 5 protegen deudas y propiedades de súbditos británicos."
+      }
+     ],
+     "cuando": "3 de septiembre de 1783"
     },
     {
-     "titulo": "Los acuerdos con Francia, España y los Países Bajos",
-     "nivel": "hecho",
-     "texto": "El mismo día los británicos firmaron en Versalles acuerdos separados con España y con Francia, y con los Países Bajos el 20 de mayo de 1784. España conservó Menorca y la Florida Occidental, recibió la Florida Oriental (12 de julio de 1784) y recuperó la costa de los Mosquitos (por la Convención de Londres de 1786); se reconoció su soberanía sobre Providencia y la inglesa sobre Bahamas, pero Gran Bretaña mantuvo Gibraltar, porque Londres consideraba impracticable el control del Mediterráneo sin el Peñón. Francia recibió San Pedro y Miquelón, Santa Lucía y Tobago, derechos de pesca en Terranova, y recuperó Puducherry y las plazas del Senegal. Los Países Bajos recibieron Sumatra (salvo Bengkulu), recuperaron Trincomalee y el Ceilán neerlandés, y debían entregar Negapatnam y reconocer a los ingleses la navegación libre por el Índico."
+     "titulo": "Las paces con las otras potencias",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gran Bretaña pactó aparte con España, Francia y los Países Bajos. España conservó Menorca y recibió las Floridas, pero no Gibraltar. Francia obtuvo poco: Tobago, plazas en Senegal y derechos de pesca. Los Países Bajos recuperaron posesiones en las Indias a cambio de ventajas comerciales para los británicos."
+      }
+     ],
+     "cuando": "1783-1784"
     },
     {
-     "titulo": "Consecuencias",
-     "nivel": "hecho",
-     "texto": "Según la fuente, los logros fueron favorables sobre todo para España y, en menor medida, para Francia, a pesar del alto coste de la guerra y de la paralización del comercio con América, un lastre para la economía francesa. El triunfo de los rebeldes norteamericanos iba a influir en los virreinatos españoles y en otras colonias británicas por emulación, por la ambición de los antiguos colonos sobre territorios españoles y por la intervención de otras potencias interesadas en destruir la Monarquía Española en América, aspectos que se manifestaron con claridad en las guerras napoleónicas."
+     "titulo": "Seguir el dinero: deudas y comercio",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los historiadores señalan que las fronteras concedidas fueron muy generosas: Londres esperaba mercados lucrativos para sus comerciantes sin gastos militares ni administrativos. Vergennes resumió que los ingleses compraban la paz en lugar de hacerla."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las cláusulas de dinero se cumplieron mal. Los estados ignoraron la recomendación de restituir bienes a los leales, y Virginia mantuvo leyes contra el pago de deudas a acreedores británicos; casi todos los leales que reclamaron en los tribunales fracasaron. Gran Bretaña, por su parte, siguió ocupando fuertes en territorio estadounidense, alegando esos incumplimientos, hasta el Tratado Jay de 1794."
+      }
+     ],
+     "cuando": "1783-1794"
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo breve de una enciclopedia abierta; no copia el texto de los artículos 4 y 5 y no discute la lectura de Nocera de esos artículos. Siguiendo la regla de seguir el dinero y el poder, queda abierto cómo se pagaron en la práctica las deudas del artículo 4, quiénes eran los acreedores británicos y qué peso tuvieron los intereses de los bancos y de los comerciantes en la negociación. No consta aquí y queda como tema abierto, no como dato."
+     "titulo": "Qué vino después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tratado de comercio que los estadounidenses esperaban en 1784 no llegó. España usó el control de Florida para cerrarles el acceso al Misisipi y la frontera se resolvió en 1795. Para Francia, el coste de la guerra y la paralización del comercio fueron un lastre económico. Hoy solo sigue en vigor el artículo 1."
+      }
+     ],
+     "cuando": "desde 1784"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los incumplimientos conocidos van contra los acreedores y los leales británicos, lo que no encaja bien con la idea de un país sometido; pero eso no prueba nada sobre los títulos del rey. Ninguna fuente leída hoy sostiene que esos títulos supeditaran al Vaticano, ni detalla quiénes eran los acreedores ni cuánto llegaron a cobrar."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -164959,7 +165155,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Lord Palmerston",
       "url": "https://es.wikipedia.org/wiki/Lord_Palmerston",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Henry John Temple, 3rd Viscount Palmerston",
+      "url": "https://en.wikipedia.org/wiki/Henry_John_Temple,_3rd_Viscount_Palmerston",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Giuseppe Mazzini",
+      "url": "https://en.wikipedia.org/wiki/Giuseppe_Mazzini",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -164974,23 +165180,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Henry John Temple (Westminster, 1784 – 1865), tercer vizconde de Palmerston, noble angloirlandés; su madre era hija de un comerciante londinense."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Henry John Temple nació en Westminster el 20 de octubre de 1784, en la rama irlandesa de la familia Temple, y heredó en 1802 el título de tercer vizconde de Palmerston. Era un título irlandés que no le daba asiento en los Lores, así que hizo su carrera en los Comunes, donde entró como tory en 1807."
+      }
+     ],
+     "cuando": "1784-1807"
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Diputado desde 1807, secretario de Guerra veinte años, a cargo de las finanzas del ejército; secretario de Exteriores en 1830-34, 1835-41 y 1846-51, y primer ministro en 1855-58 y 1859-65. Pasó de tory a whig y liberal. Su política es prototipo de intervencionismo liberal; en su etapa se libró la primera guerra del Opio (1839-42). Se opuso a la ocupación austriaca del noreste de Italia. Desahució a unos 2.000 arrendatarios en Irlanda durante la hambruna."
+     "titulo": "Las finanzas del ejército y el salto a los whigs",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rechazó ser canciller del Exchequer y prefirió la secretaría de Guerra, encargada del dinero del ejército, donde siguió casi veinte años. Cercano al ala liberal de Canning, salió del gobierno en 1828, defendió la emancipación católica y la reforma parlamentaria y acabó con los whigs."
+      }
+     ],
+     "cuando": "1809-1830"
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Mazzini, instalado en Inglaterra en los años treinta, estaba en contacto con «gurús del libre comercio» como Palmerston."
+     "titulo": "Secretario de Exteriores",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ocupó el cargo en 1830-1834, 1835-1841 y 1846-1851. Apoyó la independencia de Bélgica y en la primera guerra del Opio (1839-1842) usó la fuerza cuando China persiguió el contrabando de opio traído de la India: el Tratado de Nankín dio a Gran Bretaña una indemnización y cinco puertos abiertos. Sus críticos, con Gladstone, le acusaron de mirar solo los beneficios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1848 simpatizó con los revolucionarios del continente y con la causa italiana: apoyó a los sicilianos y dejó que se les enviaran armas del arsenal de Woolwich, aunque consideraba necesaria a Austria al norte de los Alpes. En cambio fue hostil a la independencia irlandesa. En 1850 bloqueó el Pireo por las reclamaciones de un súbdito británico. Cayó en 1851 tras felicitar por su cuenta a Luis Napoleón por su golpe."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Como terrateniente ausente expulsó durante la hambruna irlandesa a unos 2.000 arrendatarios por impago y financió su emigración a América."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Mazzini, instalado en Inglaterra en los años treinta, estaba en contacto con destacados defensores del libre comercio, Palmerston entre ellos."
+      }
+     ],
+     "cuando": "1830-1851"
+    },
+    {
+     "titulo": "Primer ministro",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes fue ministro del Interior (1852-1855). Llegó al gobierno en plena guerra de Crimea, con 70 años, y lo presidió en 1855-1858 y 1859-1865. En su etapa se libró la segunda guerra del Opio y, en la guerra civil estadounidense, Gran Bretaña se declaró neutral. Manejó la prensa y el nacionalismo para ganarse a la opinión pública. Murió en 1865."
+      }
+     ],
+     "cuando": "1855-1865"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta su oposición a la política austriaca en Italia y su defensa del libre comercio con China. En lo leído no aparece ningún contacto con Mazzini.\n\nPendiente: la correspondencia o las biografías de Mazzini."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Mazzini llegó a Londres en 1837. La relación con el gobierno británico que aparece en lo leído es de otro signo: tras la expedición de los hermanos Bandiera (1844) se admitió que sus cartas habían sido abiertas y su contenido pasado a Austria y a Nápoles; Palmerston no estaba entonces en el gobierno. Ninguna fuente leída hoy recoge un contacto directo entre Mazzini y Palmerston."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
