@@ -85833,6 +85833,64 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "owen-palabra-dinosaurio-1842",
+   "tipo": "hecho",
+   "titulo": "Richard Owen crea la palabra «dinosaurio»",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1842,
+    "fuente": "oficial"
+   },
+   "resumen": "En 1842 el anatomista inglés Richard Owen agrupó bajo el nombre Dinosauria («lagartos terribles») tres animales conocidos por restos incompletos: Megalosaurus, Iguanodon e Hylaeosaurus.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Qué es: el nombre «dinosaurio» lo acuñó Richard Owen en 1842 al ver que Megalosaurus (nombrado en 1824), Iguanodon (1825) e Hylaeosaurus compartían rasgos. En 1854 se inauguraron en Crystal Palace, Londres, las primeras esculturas de dinosaurios, hechas por Benjamin Waterhouse Hawkins bajo la dirección científica de Owen; hoy se sabe que son inexactas. Los hallazgos posteriores corrigieron la imagen: la púa del Iguanodon, por ejemplo, está en el pulgar. Owen, contemporáneo de Darwin, criticó su teoría de la selección natural, aunque admitía que había evolución.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Dinosauria",
+      "url": "https://en.wikipedia.org/wiki/Dinosauria",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Richard Owen",
+      "url": "https://en.wikipedia.org/wiki/Richard_Owen",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Iguanodon",
+      "url": "https://en.wikipedia.org/wiki/Iguanodon",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Megalosaurus",
+      "url": "https://en.wikipedia.org/wiki/Megalosaurus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Crystal Palace Dinosaurs",
+      "url": "https://en.wikipedia.org/wiki/Crystal_Palace_Dinosaurs",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "origen-de-las-especies",
+     "nota": "Owen fue uno de sus críticos."
+    },
+    {
+     "id": "charles-darwin",
+     "nota": "Contemporáneo y adversario científico."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "citas": [],
+   "vista": "ciencia"
+  },
+  {
    "id": "pacto-de-san-sebastian-1930",
    "tipo": "hecho",
    "titulo": "El Pacto de San Sebastián (1930)",
