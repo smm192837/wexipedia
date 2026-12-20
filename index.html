@@ -808,13 +808,13 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "eje" && p !== "anual" && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220015243"></script>
-<script src="cielo.js?v=20261220015243"></script>
-<script src="datos.js?v=20261220015243"></script>
-<script src="transitos-datos.js?v=20261220015243"></script>
-<script src="transitos.js?v=20261220015243"></script>
-<script src="controversias.js?v=20261220015243"></script>
-<script src="paginas.js?v=20261220015243"></script>
+<script src="cielo-datos.js?v=20261220015302"></script>
+<script src="cielo.js?v=20261220015302"></script>
+<script src="datos.js?v=20261220015302"></script>
+<script src="transitos-datos.js?v=20261220015302"></script>
+<script src="transitos.js?v=20261220015302"></script>
+<script src="controversias.js?v=20261220015302"></script>
+<script src="paginas.js?v=20261220015302"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -953,7 +953,7 @@ function listarNuevas() {
   const grupos = new Map(eps.map(e => [e, []]));
   nuevas.forEach(f => grupos.get(eps.find(e => f.fecha.desde <= e.hasta) || eps[eps.length - 1]).push(f));
   const anio = y => y < 1 ? `${1 - y} a.C.` : String(y);
-  resultados.innerHTML = `<header><b>Fichas nuevas</b><span>${nuevas.length}</span><small>Escribe para buscar en todas</small></header>` + [...grupos].filter(([, l]) => l.length).map(([e, l]) =>
+  resultados.innerHTML = `<header><b>Relatos históricos</b><span>${nuevas.length}</span><small>Escribe para buscar en todas</small></header>` + [...grupos].filter(([, l]) => l.length).map(([e, l]) =>
     `<section><h4><b>${esc(e.nombre)}</b><small>${anio(e.desde)} – ${anio(e.hasta)}</small><span>${l.length}</span></h4>` + l.map(f =>
       `<button type="button" data-r="${f.id}" style="--c:${colorFicha(f)}" title="${esc(nombreVista(vistaDe(f)))}"><em>${anio(f.fecha.desde)}</em><i></i><strong>${esc(f.titulo)}</strong></button>`).join("") + `</section>`).join("");
   resultados.querySelectorAll("[data-r]").forEach(b => b.onclick = () => elegir(b.dataset.r));
