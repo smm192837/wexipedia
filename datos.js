@@ -27517,7 +27517,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia — House of Bonaparte",
       "url": "https://en.wikipedia.org/wiki/House_of_Bonaparte",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia — Jean-Christophe, Prince Napoléon",
@@ -27556,29 +27556,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "Los Buonaparte eran patricios de Sarzana, San Miniato y Florencia; no se conoce la relación entre la rama florentina y las otras. El primero conocido en Sarzana es Gianfaldo, hacia 1200.\n\nFrancesco Buonaparte, mercenario a caballo al servicio del Banco de San Jorge de Génova, pasó en 1490 a Córcega, que ese banco controlaba, y se casó con la hija del representante del banco en Ajaccio. Sus descendientes ocuparon cargos municipales. Carlo, padre de Napoleón, obtuvo patente de nobleza del rey de Francia en 1771."
+     "titulo": "Orígenes italianos",
+     "cuando": "h. 1200 – 1771",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Buonaparte fueron patricios de Sarzana, San Miniato y Florencia; no se conoce la relación entre la familia florentina y las otras. El primero conocido en Sarzana es Gianfaldo, hacia 1200. Jacopo Buonaparte, de San Miniato, fue amigo y consejero del papa Clemente VII, un Médici; dos sobrinos suyos se rebelaron contra los Médici en 1527, fueron desterrados y luego rehabilitados.\n\nFrancesco Buonaparte, mercenario a caballo del Banco de San Jorge de Génova, pasó en 1490 a Córcega, que ese banco controlaba, y en 1493 se casó con la hija del representante del banco en Ajaccio. Sus descendientes ocuparon cargos municipales. Carlo, padre de Napoleón, obtuvo patente de nobleza del rey de Francia en 1771."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la familia nació en secreto en Florencia, que pertenecía a un grupo de casas florentinas cuyo apellido empieza por «Bon» (Bonciani, Bonsi, Buondelmonti, Buonarroti) y que sigue muy unida a los Médici y a los Corsini, algo que relacionan con la cercanía de Córcega a la costa toscana."
+      }
+     ]
     },
     {
-     "titulo": "El imperio",
-     "nivel": "hecho",
-     "texto": "Napoleón I transformó la República en Imperio en 1804, cinco años después del golpe del 18 de brumario. Puso a parientes en tronos de Estados dependientes: España, Nápoles, Holanda y Westfalia, entre otros. La dinastía cayó tras Waterloo y la restauración borbónica.\n\nLuis Napoleón fue presidente de la República y después emperador como Napoleón III (1852-1870), depuesto durante la guerra franco-prusiana."
+     "titulo": "El Primer Imperio",
+     "cuando": "1799 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón tomó el poder con el golpe del 18 de brumario (1799) y en 1804 convirtió la República en Imperio. Puso a parientes en tronos de España, Nápoles, Holanda y Westfalia, entre otros. Austria, Gran Bretaña, Rusia, Prusia y los realistas fueron sus enemigos; la dinastía cayó tras Waterloo y volvieron los Borbones."
+      }
+     ]
     },
     {
-     "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "El hijo de Napoleón III murió en 1879 combatiendo contra los zulúes. La jefatura de la familia está hoy disputada entre Charles Napoléon y su hijo Jean-Christophe, nombrado heredero en el testamento de su abuelo."
+     "titulo": "Segundo Imperio",
+     "cuando": "1848 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luis Napoleón, sobrino de Napoleón I, fue presidente de la República y desde 1852 emperador como Napoleón III, hasta que cayó en la guerra franco-prusiana."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En la lectura de algunos autores, a los Bonaparte los respalda una red de casas nobles y banqueras: los Noailles, los banqueros Fould (uno fue ministro de Finanzas de Napoleón III), los Maupeou, los La Rochefoucauld y una rama de los Dreyfus. Añaden los matrimonios con las familias italianas Gabrielli y Colonna."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la casa seguiría gobernando Francia sin mostrarse, con apoyo de Roma, de la nobleza italiana, de casas banqueras francesas y de la Legión de Honor, y el presidente sería una pantalla. La vincula a familias florentinas y les atribuye actividades criminales sin que el vídeo aporte pruebas. El detalle está en «Según los autores»."
+     "titulo": "Casa pretendiente",
+     "cuando": "1879 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El hijo de Napoleón III murió en 1879 combatiendo contra los zulúes, y con él la familia perdió buena parte de su fuerza política. La jefatura se disputa desde 1997 entre Charles Napoléon y su hijo Jean-Christophe, nombrado heredero en el testamento de su abuelo. Los otros varones son Jérôme, hermano de Charles, y Louis, hijo de Jean-Christophe, nacido en 2022."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la casa sigue gobernando Francia sin mostrarse, con apoyo de Roma y de la nobleza italiana, y que el presidente de la República es su pantalla; recuerdan que el primer presidente francés fue un Bonaparte. La misma lectura atribuye a los Bonaparte, los Médici y los Corsini el control de las mafias corsas, y presenta a la familia y a la nobleza italiana como una organización criminal para dominar la sociedad. No aporta pruebas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El origen italiano y el paso a Córcega constan, y el de Córcega pasa por un banco genovés, algo que la tesis no menciona. En lo leído no hay gobierno oculto ni actividad criminal.\n\nLectura de trabajo de Nexus: el vínculo documentado con el Banco de San Jorge es una pista que se puede seguir, referida al siglo XV, no al presente."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan el origen italiano y el paso a Córcega al servicio de un banco genovés, una pista del siglo XV que no dice nada del presente. Ninguna fuente leída muestra un gobierno oculto ni actividad criminal."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -77055,6 +77091,16 @@ window.CRONO = {
       "titulo": "Wikipedia (fr): Ordre national de la Légion d'honneur",
       "url": "https://fr.wikipedia.org/wiki/Ordre_national_de_la_L%C3%A9gion_d'honneur",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Legion of Honour",
+      "url": "https://en.wikipedia.org/wiki/Legion_of_Honour",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Legión de Honor",
+      "url": "https://es.wikipedia.org/wiki/Legión_de_Honor",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -77076,24 +77122,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo se creó",
-     "nivel": "hecho",
-     "texto": "La Revolución de 1789 había abolido las condecoraciones del Antiguo Régimen. El primer cónsul, Napoleón Bonaparte, volvió a una distinción pública con la ley del 29 floreal del año X (19 de mayo de 1802), que premia méritos civiles y militares. Hubo críticas: se la llamó chupete para adultos.\n\nLas primeras entregas solemnes fueron en 1804: el 15 de julio en los Inválidos de París y el 16 de agosto en el campamento de Boulogne, donde se preparaba el desembarco en Inglaterra."
+     "titulo": "Antecedentes",
+     "cuando": "1789 – 1802",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Revolución abolió las órdenes de caballería del Antiguo Régimen y las sustituyó por armas de honor. El primer cónsul, Napoleón Bonaparte, quiso una recompensa para civiles y militares que no fuera una nueva nobleza, aunque copió parte de la organización de las órdenes antiguas, como la de San Luis, con su cinta roja."
+      }
+     ]
     },
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Es una comunidad formada por sus miembros, con personalidad jurídica de derecho público, patrimonio y estatuto propios, regida por un código. La entrega el presidente de la República y se concede a franceses y extranjeros.\n\nSe calcula en torno a un millón de condecorados desde 1804; en 2016 había unos 93.000 vivos y el máximo permitido es 125.000. La primera mujer fue la sargento Marie-Angélique Duchemin, en 1851."
+     "titulo": "Cómo se creó y para qué",
+     "cuando": "1802 – 1804",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón la instituyó el 19 de mayo de 1802. A diferencia de las órdenes de la monarquía, limitadas a menudo a católicos y nobles, quedaba abierta a hombres de toda condición, y era laica. Hubo críticas: se la llamó chupete para adultos, y a Napoleón se le atribuye la respuesta de que con esas fruslerías se gobierna a los hombres.\n\nSegún Wikipedia en inglés, nació también para asegurar lealtad política, como vía para repartir favores y concesiones. Sus miembros cobraban: de 250 francos al legionario a 5.000 al gran oficial. Las primeras entregas solemnes fueron el 15 de julio de 1804 en los Inválidos de París y el 16 de agosto en el campamento de Boulogne."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, es el cuerpo con el que los Bonaparte reúnen a banqueros y empresarios afines: junta a muchos multimillonarios y directivos de grandes empresas y bancos. Recuerda además que el presidente francés es gran maestre y canónigo honorario de San Juan de Letrán."
+     "titulo": "Bajo todos los regímenes",
+     "cuando": "1814 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luis XVIII cambió las insignias pero no la suprimió: habría enfadado a sus 35.000 o 38.000 miembros. La conservaron la monarquía de Julio, la Segunda República, el Segundo Imperio y las repúblicas siguientes. En 1885-1887 se descubrió que Daniel Wilson, yerno del presidente Grévy, traficaba con condecoraciones, y el escándalo acabó en la dimisión de Grévy."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién la recibe hoy",
+     "cuando": "2008 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El jefe del Estado es su gran maestre y nombra a los miembros a propuesta del Gobierno; la gestiona una gran cancillería, dirigida por lo común por un general retirado. Se concede por méritos civiles o militares a empresarios, altos funcionarios, científicos, artistas, deportistas y personas con contactos en el poder ejecutivo, y también a extranjeros. Se calcula en torno a un millón de condecorados desde su creación.\n\nSe ha retirado a algunos, como Noriega, Weinstein, El Asad o Sarkozy. Wikipedia en inglés recoge además que en 2026 la policía detuvo para interrogarlo a Benoît Puga, gran canciller entre 2016 y 2023, en una investigación sobre posible corrupción en la elección de condecorados. Es una investigación, no una condena."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ven en ella el cuerpo con el que los Bonaparte reúnen a banqueros y empresarios afines: señalan que entre sus caballeros hay muchos multimillonarios y directivos de grandes empresas y bancos, como Christine Lagarde, Alan Greenspan, la familia Mulliez, dueña de Auchan, o los máximos responsables de Total y Servier. Recuerdan también que el presidente francés, además de gran maestre, es canónigo honorario de San Juan de Letrán, sede del papa como obispo de Roma."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Que haya empresarios y banqueros condecorados es compatible con una orden que premia también méritos civiles. En lo leído no consta ningún control de la familia Bonaparte sobre la orden: su máxima autoridad es el jefe del Estado.\n\nLectura de trabajo de Nexus: para probar la tesis habría que comparar la proporción de banqueros y empresarios entre los condecorados con la de otros grupos. No se ha hecho."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que haya empresarios y banqueros condecorados es compatible con una orden que premia también méritos civiles. Ninguna fuente leída da control alguno de la familia Bonaparte sobre ella. Para probar la tesis habría que comparar la proporción de banqueros y empresarios con la de otros grupos; no se ha hecho."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -138561,7 +138640,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Clinton Roosevelt",
       "url": "https://en.wikipedia.org/wiki/Clinton_Roosevelt",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -138576,23 +138655,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado, político e inventor de Nueva York (1804-1898), de la familia Roosevelt, primo lejano de los presidentes Theodore y Franklin D. Roosevelt y emparentado con los Goelet."
+     "cuando": "1804 – 1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Clinton Roosevelt nació en Nueva York el 3 de noviembre de 1804 y se crio en Pelham. Estudió Derecho y destacó como abogado. Era primo lejano de los presidentes Theodore y Franklin D. Roosevelt y, por su abuela materna, de la familia Goelet, socia en negocios de su abuelo. Ya en 1832 y 1833 publicó escritos de economía política sobre la moneda y el choque entre Norte y Sur."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Cofundó los Locofocos, ala radical del Partido Demócrata, y fue diputado estatal (1837-1840). Se opuso al monopolio bancario y culpaba al papel moneda de los bancos de los males económicos; tras el pánico de 1837 pasó a pedir un sistema económico comunista con más intervención pública. Habló en 1845 en un congreso mundial organizado por Robert Owen, estuvo en Rusia durante la guerra de Crimea como correo diplomático y escribió sobre geología y economía."
+     "titulo": "Contra los bancos",
+     "cuando": "1836 – 1840",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue uno de los fundadores de los Locofocos, ala radical del Partido Demócrata, dirigió su periódico y fue diputado estatal de Nueva York. Se oponía al monopolio bancario y culpaba de los males económicos al papel moneda de los bancos. Tras el pánico de 1837 cambió de postura y pasó a pedir un sistema económico comunista con más intervención del gobierno."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, es autor de un tratado de 1841 sobre el gobierno basado en el derecho natural que Marx habría copiado."
+     "titulo": "El libro",
+     "cuando": "1841",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó «The Science of Government, Founded on Natural Law». Tuvo mala acogida: Edgar Allan Poe lo reseñó con dureza por su tono pomposo. De la primera edición solo se conocen dos ejemplares, en la Biblioteca del Congreso y en Harvard. En 1955 Emmanuel Josephson lo reeditó con comentarios bajo el título «Roosevelt's Communist Manifesto»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Marx copió este tratado."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "1845 – 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1845 habló en el congreso mundial que Robert Owen organizó en Nueva York. Estaba en Rusia al estallar la guerra de Crimea y llevó los despachos oficiales entre San Petersburgo, París, Viena y Berlín. Inventó un diseño de buque de guerra blindado que nadie adoptó, pidió reformar las patentes y escribió sobre geología y economía. En 1885 solicitó disolver la corporación de Trinity Church. Murió el 8 de agosto de 1898 sin haberse casado.\n\nHa sido objeto de teorías conspirativas: Salem Kirban afirmó, sin fuente, que pertenecía a una logia de los Illuminati."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su giro hacia ideas comunistas anterior a 1848 está documentado y hace comprensible la comparación, pero no prueba copia. En lo leído no aparece relación con Marx.\n\nPendiente: comparar el tratado de 1841 con el Manifiesto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su giro hacia ideas comunistas antes de 1848 está documentado y hace comprensible la comparación, pero no prueba copia. La fuente leída hoy no menciona a Marx. Falta comparar el tratado de 1841 con el Manifiesto."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -147512,6 +147624,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Franklin Pierce",
       "url": "https://es.wikipedia.org/wiki/Franklin_Pierce",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Franklin Pierce",
+      "url": "https://en.wikipedia.org/wiki/Franklin_Pierce",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): George Nicholas Sanders",
+      "url": "https://en.wikipedia.org/wiki/George_Nicholas_Sanders",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -147526,23 +147648,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Presidente de Estados Unidos de 1853 a 1857, demócrata del norte (Nuevo Hampshire, 1804-1869), hijo de un oficial de la Independencia que fue gobernador."
+     "cuando": "1804 – 1842",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Franklin Pierce nació en Hillsborough (Nuevo Hampshire) el 23 de noviembre de 1804, hijo de un teniente de la Independencia que llegó a gobernador. Estudió en Bowdoin College, donde hizo amistad con Nathaniel Hawthorne, y ejerció de abogado. Demócrata y seguidor de Jackson, fue congresista desde 1833 y senador desde 1837 hasta dimitir en 1842. En el Congreso se opuso a renovar el Segundo Banco de Estados Unidos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Congresista y senador, abogado y general de brigada en la guerra de México; salió candidato en la votación 49 de la convención de 1852. Opuesto al banco nacional y al abolicionismo, firmó la ley Kansas-Nebraska y aplicó la de esclavos fugitivos, lo que agravó la fractura hacia la guerra civil. Ligado al expansionismo de la Joven América, compró La Mesilla, intentó sin éxito adquirir Cuba y firmó tratados con Gran Bretaña y Japón."
+     "titulo": "Del despacho a la candidatura",
+     "cuando": "1842 – 1852",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Concord ganó dinero como abogado, fue fiscal federal con Polk y combatió como general de brigada en la guerra con México. En la convención de 1852, bloqueada entre los favoritos, salió como candidato de compromiso entre Norte y Sur."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Mazzini se alojó en Londres en casa de George Sanders, cónsul de Pierce y miembro de la «Joven América»."
+     "titulo": "Presidencia",
+     "cuando": "1853 – 1857",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Decimocuarto presidente. Semanas antes de asumir murió su único hijo vivo en un accidente de tren. Intentó repartir cargos entre todas las facciones y no contentó a ninguna. Ligado al expansionismo de la Joven América, compró La Mesilla a México para un ferrocarril, intentó sin éxito adquirir Cuba (el manifiesto de Ostende indignó al Norte) y firmó tratados comerciales con Gran Bretaña y Japón. La ley Kansas-Nebraska de 1854 y el cumplimiento estricto de la ley de esclavos fugitivos agravaron la fractura que llevó a la guerra civil. Su partido no lo volvió a nominar."
+      }
+     ]
+    },
+    {
+     "titulo": "El cónsul Sanders y Mazzini",
+     "cuando": "1853 – 1854",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "George Nicholas Sanders, activista de la Joven América, fue nombrado cónsul en Londres en 1853; el Senado no lo confirmó y fue retirado al año siguiente. Apoyó tramas revolucionarias en Europa, defendió en público el asesinato de jefes de Estado y trató con Kossuth y Mazzini. Después sirvió a la Confederación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores cuentan que Mazzini se alojó en Londres en casa de Sanders, cónsul de Pierce y miembro de la Joven América."
+      }
+     ]
+    },
+    {
+     "titulo": "Final",
+     "cuando": "1857 – 1869",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguió atacando a republicanos y abolicionistas y apoyó al Sur. Murió de cirrosis el 8 de octubre de 1869. La historiografía lo suele situar entre los peores presidentes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La vinculación de Pierce con la Joven América consta. En lo leído no aparecen Sanders ni Mazzini.\n\nPendiente: la biografía de George Sanders."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El trato de Sanders con Mazzini consta; el alojamiento en su casa no aparece en lo leído. Nada indica que Pierce conociera o dirigiera ese trato."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -150233,6 +150398,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Giuseppe Mazzini",
       "url": "https://es.wikipedia.org/wiki/Giuseppe_Mazzini",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Giuseppe Mazzini",
+      "url": "https://en.wikipedia.org/wiki/Giuseppe_Mazzini",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): George Nicholas Sanders",
+      "url": "https://en.wikipedia.org/wiki/George_Nicholas_Sanders",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -150258,24 +150433,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político y periodista italiano (Génova, 1805 – Pisa, 1872), hijo de un médico jacobino y de una madre de fervor jansenista; se graduó en Leyes en 1826 y ejerció como abogado de pobres."
+     "titulo": "Formación",
+     "cuando": "1805 – 1830",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giuseppe Mazzini nació en Génova el 22 de junio de 1805, recién anexionada al Imperio francés. Su padre, profesor universitario, había abrazado el jacobinismo; su madre era de fervor jansenista. Se graduó en Leyes en 1826 y ejerció como abogado de pobres mientras escribía en periódicos que las autoridades cerraban. En 1827 entró en los carbonarios y en 1830 fue detenido; eligió el exilio."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró en los carbonarios, fue detenido y eligió el exilio. En Marsella fundó la Joven Italia para unificar el país mediante levantamientos populares y una república. Expulsado de Suiza y detenido en París, se instaló en Londres en 1837, en gran pobreza, y rehízo allí la organización. Se sucedieron intentos fallidos de revuelta. Vio cómo la unificación la asumía la monarquía de Piamonte."
+     "titulo": "La Joven Italia",
+     "cuando": "1831 – 1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Marsella fundó la Joven Italia, sociedad secreta para lograr por levantamiento popular una Italia unida y republicana, con el lema «Dios y el pueblo». En 1833 contaba unos 60.000 adeptos. Las insurrecciones de 1833 y 1834 fracasaron, hubo ejecuciones y fue condenado a muerte en ausencia. En 1834 fundó en Berna la Joven Europa. Expulsado de Suiza y detenido en París, salió libre a condición de irse a Inglaterra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como el masón que después lideró la unificación, y dicen que entre los jóvenes inquietos circulaba su mito revolucionario y el modelo republicano de inspiración angloveneciana."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta como el masón que lideró la unificación; se habría ido a Inglaterra en los años treinta para dirigir desde allí las insurrecciones, alojado en casas de clase alta, con trato con Palmerston y hospedado por George Sanders, y propugnando el modelo republicano anglo-veneciano."
+     "titulo": "Londres",
+     "cuando": "1837 – 1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Llegó en enero de 1837 en muy mala situación económica. En 1840 rehízo la Joven Italia, abrió una escuela para italianos pobres e hizo amistad con Thomas Carlyle y su esposa. En 1844 los hermanos Bandiera, a quienes apoyaba, fueron ejecutados en Calabria; acusó al Gobierno británico de haber avisado, y se admitió que el Foreign Office había abierto sus cartas y pasado su contenido a Austria y a Nápoles. El escándalo le ganó el apoyo de los liberales británicos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según otra lectura, se trasladó a Inglaterra para dirigir desde allí las insurrecciones, alojado en casas de clase alta, con trato con Palmerston y con un tal sir John Bowie, y hospedado por George Sanders, cónsul del presidente Pierce."
+      }
+     ]
+    },
+    {
+     "titulo": "La República Romana",
+     "cuando": "1848 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a Italia con las revoluciones de 1848 y en marzo de 1849 fue triunviro y jefe efectivo de la República Romana, con reformas sociales. Las tropas francesas llamadas por Pío IX la aplastaron y regresó al exilio."
+      }
+     ]
+    },
+    {
+     "titulo": "La unificación sin él",
+     "cuando": "1850 – 1872",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las revueltas de Mantua (1852), Milán (1853) y la de Pisacane (1857) fracasaron y su prestigio no se recuperó. La iniciativa pasó a Víctor Manuel II y a Cavour, que lo llamó jefe de los asesinos; el reino nació en 1861 como monarquía de los Saboya, contra su idea. Rechazó un escaño, fue preso en 1870 y murió en Pisa en 1872. Se opuso al marxismo y a la Comuna de París.\n\nSobre la masonería hay discusión: una lista de masones célebres lo da incluso por gran maestre del Gran Oriente de Italia, pero artículos de la propia web de ese Gran Oriente dudan de que fuera masón regular."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que detrás de la unificación italiana estuvieron los barcos británicos, la mafia recién creada, que Mazzini habría asumido, y el Imperio británico, que buscaba una república con banca central privada."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La base inglesa consta desde 1837, pero lo leído describe pobreza, no casas de clase alta. No aparecen masonería, Palmerston ni Sanders.\n\nPendiente: biografías sobre sus apoyos económicos en Londres."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan la base londinense, el carbonarismo y el trato con Sanders. Lo leído describe pobreza, no casas de clase alta, y un Gobierno británico que llegó a entregar sus cartas a sus enemigos. No aparecen Palmerston, Bowie ni relación con la mafia. Falta una biografía sobre quién lo financió en Londres."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
