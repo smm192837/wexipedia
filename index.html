@@ -98,6 +98,22 @@ button, input, select { font: inherit; color: inherit; }
 .resultados button small { color: var(--tenue); font-size: 12px; }
 .resultados button:hover, .resultados button.activo { background: var(--banda); }
 .resultados p { margin: 0; padding: 7px 9px; color: var(--tenue); font-size: 12.5px; }
+/* Desplegable de fichas nuevas (20-12-2026) */
+.resultados.nuevas { width: min(520px, 92vw); max-height: 72vh; padding: 0; border-color: var(--acento); border-radius: 12px; box-shadow: 0 18px 50px rgba(0,0,0,.55); }
+.nuevas header { display: flex; align-items: baseline; gap: 10px; padding: 12px 16px 10px; }
+.nuevas header b { font: 600 19px var(--f-lectura); }
+.nuevas header span, .nuevas h4 span { font: 600 11px var(--f-ui); color: var(--acento); border: 1px solid var(--acento); border-radius: 999px; padding: 1px 8px; }
+.nuevas header small { margin-left: auto; color: var(--tenue); font-size: 12px; }
+.nuevas h4 { position: sticky; top: 0; z-index: 1; display: flex; align-items: baseline; gap: 9px; margin: 0; padding: 9px 16px 7px; background: var(--hoja); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+.nuevas h4 b { font: italic 600 15px var(--f-lectura); color: var(--acento); }
+.nuevas h4 small { color: var(--tenue); font-size: 11.5px; font-weight: 400; }
+.nuevas h4 span { margin-left: auto; }
+.nuevas section { padding-bottom: 4px; }
+.resultados.nuevas button { scroll-margin-top: 40px; grid-template-columns: 74px 9px 1fr; align-items: center; gap: 10px; padding: 6px 16px; border-radius: 0; }
+.resultados.nuevas button em { font: normal 11.5px ui-monospace, Consolas, monospace; color: var(--tenue); text-align: right; white-space: nowrap; }
+.resultados.nuevas button i { grid-row: auto; width: 9px; height: 9px; margin: 0; }
+.resultados.nuevas button strong { font: 400 15px var(--f-lectura); }
+.resultados.nuevas button.activo strong, .resultados.nuevas button:hover strong { color: var(--acento); }
 
 .carriles-sw { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--linea); border-radius: 999px;
@@ -792,13 +808,13 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "eje" && p !== "anual" && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220015132"></script>
-<script src="cielo.js?v=20261220015132"></script>
-<script src="datos.js?v=20261220015132"></script>
-<script src="transitos-datos.js?v=20261220015132"></script>
-<script src="transitos.js?v=20261220015132"></script>
-<script src="controversias.js?v=20261220015132"></script>
-<script src="paginas.js?v=20261220015132"></script>
+<script src="cielo-datos.js?v=20261220015243"></script>
+<script src="cielo.js?v=20261220015243"></script>
+<script src="datos.js?v=20261220015243"></script>
+<script src="transitos-datos.js?v=20261220015243"></script>
+<script src="transitos.js?v=20261220015243"></script>
+<script src="controversias.js?v=20261220015243"></script>
+<script src="paginas.js?v=20261220015243"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -929,8 +945,23 @@ function puntuar(f, ws) {
   if (ws.every(w => re(w, true).test(f.nt + " " + f.nr))) return 3;
   return 4;
 }
+// Buscador vacío: las fichas nuevas, agrupadas por época (20-12-2026, smiguel1)
+function listarNuevas() {
+  const eps = D.relatos || [], nuevas = todas.filter(f => f.nueva && coincide(f) && deAutor(f)).sort((a, b) => a.ini - b.ini);
+  if (!nuevas.length || !eps.length) { resultados.hidden = true; return; }
+  resultados.classList.add("nuevas");
+  const grupos = new Map(eps.map(e => [e, []]));
+  nuevas.forEach(f => grupos.get(eps.find(e => f.fecha.desde <= e.hasta) || eps[eps.length - 1]).push(f));
+  const anio = y => y < 1 ? `${1 - y} a.C.` : String(y);
+  resultados.innerHTML = `<header><b>Fichas nuevas</b><span>${nuevas.length}</span><small>Escribe para buscar en todas</small></header>` + [...grupos].filter(([, l]) => l.length).map(([e, l]) =>
+    `<section><h4><b>${esc(e.nombre)}</b><small>${anio(e.desde)} – ${anio(e.hasta)}</small><span>${l.length}</span></h4>` + l.map(f =>
+      `<button type="button" data-r="${f.id}" style="--c:${colorFicha(f)}" title="${esc(nombreVista(vistaDe(f)))}"><em>${anio(f.fecha.desde)}</em><i></i><strong>${esc(f.titulo)}</strong></button>`).join("") + `</section>`).join("");
+  resultados.querySelectorAll("[data-r]").forEach(b => b.onclick = () => elegir(b.dataset.r));
+  resultados.hidden = false; resultados.scrollTop = 0; marcarActivo(0);
+}
 function listar() {
-  if (!st.q) { resultados.hidden = true; return; }
+  if (!st.q) { listarNuevas(); return; }
+  resultados.classList.remove("nuevas");
   const ws = palabras(st.q);
   const hallados = todas.filter(f => coincide(f) && deAutor(f)).map(f => [puntuar(f, ws), f])
     .sort((a, b) => a[0] - b[0] || a[1].titulo.length - b[1].titulo.length || (a[1].ini ?? 1e9) - (b[1].ini ?? 1e9));
@@ -952,8 +983,8 @@ function marcarActivo(n) {
 function elegir(id) { resultados.hidden = true; st.q = ""; buscar.blur(); ir(id, st.sel || undefined); }
 const alEscribir = () => { st.q = norm(buscar.value).trim(); pintar(); listar(); };
 buscar.oninput = alEscribir;
-buscar.onfocus = () => { if (buscar.value.trim()) alEscribir(); };
-buscar.onclick = () => { if (resultados.hidden && buscar.value.trim()) alEscribir(); };
+buscar.onfocus = alEscribir;
+buscar.onclick = () => { if (resultados.hidden) alEscribir(); };
 buscar.onkeydown = e => {
   if (resultados.hidden) return;
   if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); marcarActivo(activo + (e.key === "ArrowDown" ? 1 : -1)); }

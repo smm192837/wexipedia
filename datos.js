@@ -5805,6 +5805,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -6330,6 +6331,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -8345,6 +8347,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -8665,6 +8668,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -9336,6 +9340,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -11955,6 +11960,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -16329,6 +16335,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -16832,6 +16839,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -16867,6 +16875,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -16966,6 +16975,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -17447,6 +17457,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -17538,6 +17549,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -17636,6 +17648,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -17799,6 +17812,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -17903,6 +17917,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -19989,6 +20004,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -20789,6 +20805,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -21737,6 +21754,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -21961,6 +21979,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -22066,6 +22085,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -22198,6 +22218,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -22505,6 +22526,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -29086,6 +29108,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -29716,6 +29739,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -29745,6 +29769,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -30027,6 +30052,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -30059,6 +30085,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -30091,6 +30118,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -30295,6 +30323,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -30884,6 +30913,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -31571,6 +31601,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -33502,6 +33533,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -35625,6 +35657,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -35833,6 +35866,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -36180,6 +36214,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -40768,6 +40803,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -40798,6 +40834,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -41187,6 +41224,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -41219,6 +41257,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -41251,6 +41290,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -41283,6 +41323,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -42337,6 +42378,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -42941,6 +42983,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44275,6 +44318,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44311,6 +44355,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44347,6 +44392,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44383,6 +44429,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44414,6 +44461,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44446,6 +44494,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44482,6 +44531,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44513,6 +44563,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44544,6 +44595,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -44976,6 +45028,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -46807,6 +46860,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -46972,6 +47026,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -49005,6 +49060,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -49036,6 +49092,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -49261,6 +49318,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -49407,6 +49465,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -50855,6 +50914,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -55190,6 +55250,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -55296,6 +55357,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -56529,6 +56591,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -57736,6 +57799,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -58461,6 +58525,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -58943,6 +59008,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -59491,6 +59557,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -63158,6 +63225,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -65095,6 +65163,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -65192,6 +65261,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -65304,6 +65374,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -65793,6 +65864,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -65828,6 +65900,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -68185,6 +68258,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68216,6 +68290,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68423,6 +68498,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68459,6 +68535,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68597,6 +68674,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68629,6 +68707,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68661,6 +68740,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68692,6 +68772,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68724,6 +68805,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68761,6 +68843,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68792,6 +68875,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68824,6 +68908,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68855,6 +68940,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68887,6 +68973,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -68924,6 +69011,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -69187,6 +69275,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -69223,6 +69312,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -69260,6 +69350,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -69348,6 +69439,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -70030,6 +70122,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -70116,6 +70209,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -71841,6 +71935,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -72530,6 +72625,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -73735,6 +73831,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -73849,6 +73946,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -74237,6 +74335,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -76444,6 +76543,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -77128,6 +77228,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "economia"
   },
   {
@@ -77868,6 +77969,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -78461,6 +78563,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -80604,6 +80707,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -93622,6 +93726,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -93791,6 +93896,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -94059,6 +94165,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -94090,6 +94197,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -94173,6 +94281,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -95669,6 +95778,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -96195,6 +96305,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -96230,6 +96341,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -97642,6 +97754,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -97996,6 +98109,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -100338,6 +100452,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -100504,6 +100619,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -100768,6 +100884,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -100863,6 +100980,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -100899,6 +101017,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -100988,6 +101107,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -101074,6 +101194,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -102609,6 +102730,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -106096,6 +106218,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -106128,6 +106251,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "economia"
   },
   {
@@ -106534,6 +106658,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -106774,6 +106899,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -107078,6 +107204,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -108438,6 +108565,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -109082,6 +109210,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -109118,6 +109247,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -110703,6 +110833,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -110789,6 +110920,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -111827,6 +111959,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -113143,6 +113276,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
@@ -114674,6 +114808,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -116362,6 +116497,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -121358,6 +121494,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -121389,6 +121526,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -121420,6 +121558,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "politica"
   },
   {
@@ -123820,6 +123959,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -124196,6 +124336,7 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "nueva": true,
    "vista": "religion"
   },
   {
