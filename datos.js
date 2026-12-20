@@ -85713,7 +85713,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: French invasion of Malta",
       "url": "https://en.wikipedia.org/wiki/French_invasion_of_Malta",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Ocupación francesa de Malta",
@@ -85736,34 +85736,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La orden antes de la invasión",
-     "nivel": "hecho",
-     "texto": "La Orden de San Juan declinaba en el siglo XVIII porque su función de combatir a los musulmanes quedaba anticuada. Dependía de Francia para sus ingresos y la mayoría de sus miembros eran franceses; la Revolución le quitó buena parte de las rentas y en 1792 tenía graves apuros. Su posición y sus fortificaciones interesaban a las potencias."
+     "titulo": "La Orden antes de la invasión",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de San Juan declinaba porque su función de combatir a los musulmanes quedaba anticuada. Dependía de Francia para sus ingresos y la mayoría de sus miembros eran franceses; en 1792 tenía graves apuros. La posición y las fortificaciones de la isla interesaban a las potencias."
+      }
+     ],
+     "cuando": "siglo XVIII-1798"
     },
     {
      "titulo": "La toma de la isla",
-     "nivel": "hecho",
-     "texto": "La flota de Bonaparte, con más de 30.000 hombres, iba camino de Egipto y llegó a La Valeta el 9 de junio de 1798. El gran maestre, Ferdinand von Hompesch, solo permitió entrar los barcos de dos en dos. Los franceses desembarcaron el 11 de junio; muchos caballeros franceses abandonaron la orden, otros resistieron poco, y unos 2.000 milicianos malteses aguantaron un día.\n\nHompesch entregó Malta a cambio de propiedades y pensiones en Francia para él y sus caballeros."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La flota francesa, camino de Egipto, apareció el 6 de junio. El gran maestre Hompesch solo autorizó que entraran cuatro barcos a la vez para hacer aguada. Los franceses desembarcaron el 10 y el 12 se firmó la capitulación. Influyó el descontento entre los caballeros franceses, algunos republicanos, y entre los malteses."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Seguir el dinero: la convención prometía al gran maestre un principado y pensiones a él y a los caballeros franceses. Francia se quedó con la flota, unos 1.200 cañones y 40.000 mosquetes."
+      }
+     ],
+     "cuando": "junio de 1798"
     },
     {
-     "titulo": "Reformas, rebelión y final",
-     "nivel": "hecho",
-     "texto": "Bonaparte pasó seis días en la isla, abolió la nobleza, la esclavitud, el feudalismo y la Inquisición y reorganizó el gobierno. Los franceses no pagaron las deudas de la orden ni las pensiones, subieron impuestos, limitaron privilegios de la Iglesia y empezaron a saquear templos. En tres meses los malteses se rebelaron, con ayuda británica, napolitana y portuguesa. La guarnición se rindió a los británicos en 1800, que gobernaron 164 años."
+     "titulo": "Reformas, rebelión y británicos",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón estuvo seis días y dictó una reforma del gobierno y la sociedad. Los franceses no pagaron deudas ni pensiones, subieron impuestos, limitaron a la Iglesia y empezaron a saquearla; en tres meses los malteses se rebelaron con ayuda británica, napolitana y portuguesa. Vaubois se rindió en 1800 y empezaron 164 años de dominio británico."
+      }
+     ],
+     "cuando": "1798-1814"
     },
     {
-     "titulo": "Qué fue de la orden",
-     "nivel": "hecho",
-     "texto": "El gran maestre y muchos caballeros salieron con pocos bienes. Los acogió el zar Pablo I de Rusia, a quien algunos proclamaron gran maestre. La orden evolucionó hasta la actual Orden Soberana de Malta, con soberanía pero sin territorio."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Napoleón, «el peón anglo-veneciano», expulsó a los caballeros, tras lo cual la orden tuvo poco protagonismo hasta la Primera Guerra Mundial; la conquista habría permitido a los jesuitas subordinar a la Orden de Malta hasta hoy."
+     "titulo": "Qué fue de la Orden",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gran maestre y muchos caballeros salieron con pocos bienes. Los acogió el zar Pablo I, a quien algunos proclamaron gran maestre. La Orden derivó en la actual Orden Soberana de Malta, con soberanía y sin territorio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores llaman a Napoleón el peón anglo-veneciano que expulsó a los caballeros, y señalan que la Orden tuvo poco protagonismo hasta la Primera Guerra Mundial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que la conquista permitió a los jesuitas subordinar a la Orden de Malta hasta hoy."
+      }
+     ],
+     "cuando": "desde 1798"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La expulsión consta. En lo leído no aparece ninguna intervención jesuita ni subordinación posterior; además la Compañía estaba suprimida entre 1773 y 1814, salvo en algunos países como Rusia, donde acabó refugiándose parte de la orden de Malta.\n\nLectura de trabajo de Nexus: esa coincidencia en Rusia es una pista que se puede mirar, no una prueba. Pendiente la historia de la orden entre 1798 y 1834."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído no menciona ninguna intervención jesuita ni subordinación posterior. Tampoco documenta un plan británico o veneciano detrás de la expedición francesa. Falta la historia de la Orden entre 1798 y 1834."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -85814,40 +85845,63 @@ window.CRONO = {
      {
       "titulo": "Vatican Apostolic Archive (Wikipedia, resultado de búsqueda)",
       "url": "https://en.wikipedia.org/wiki/Vatican_Apostolic_Archive",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Roman Republic (1798–1799)",
       "url": "https://en.wikipedia.org/wiki/Roman_Republic_(1798%E2%80%931799)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los Estados Pontificios formaban parte de la Primera Coalición. En febrero de 1797 los franceses vencieron en Faenza y Pío VI firmó el tratado de Tolentino. El 27 de diciembre de 1797 el general Duphot, agregado de la embajada francesa en Roma, murió en un tumulto, y el Directorio decidió responder."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Estados Pontificios estaban en la Primera Coalición. El armisticio de 1796 exigió al papa cien obras de arte y quinientos manuscritos; en febrero de 1797 los franceses vencieron en Faenza y Pío VI firmó el tratado de Tolentino, con exigencias mayores. El 27 de diciembre de 1797 el general Duphot murió en un tumulto en Roma y el Directorio decidió responder."
+      }
+     ],
+     "cuando": "1796-1797"
     },
     {
      "titulo": "La República Romana",
-     "nivel": "hecho",
-     "texto": "Berthier ocupó Roma el 11 de febrero de 1798 y proclamó la República el 15. Pío VI fue apresado, sacado de Roma el 20 y llevado a Francia, donde murió. Gaspard Monge y Pierre Daunou organizaron las instituciones según el modelo francés.\n\nEl ejército de ocupación se amotinó pronto por las pagas atrasadas y por los saqueos. Nápoles invadió la república en noviembre de 1798, los franceses recuperaron Roma en diciembre, y la restauración pontificia llegó entre 1799 y 1800."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Berthier, no Napoleón en persona, ocupó Roma el 11 de febrero de 1798 y proclamó la República el 15. Pío VI fue apresado, sacado el 20 y llevado a Francia, donde murió. Los soldados se amotinaron enseguida por las pagas atrasadas. Nápoles tomó Roma en noviembre, los franceses la recuperaron en diciembre y el dominio pontificio volvió en 1800."
+      }
+     ],
+     "cuando": "1798-1800"
     },
     {
-     "titulo": "El botín y los archivos",
-     "nivel": "hecho",
-     "texto": "Desde el armisticio de 1796 Francia exigió al papa obras de arte y quinientos manuscritos, y el tratado de Tolentino aumentó las exigencias. En 1809 Napoleón ordenó trasladar a París todo el Archivo Vaticano; para 1813 habían salido más de 3.000 cajas. En 1814 se ordenó devolverlo con poco dinero, y se perdió una parte importante; un estudioso de la época la calculaba entre un cuarto y un tercio."
+     "titulo": "Los archivos: botín y regreso",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1612 Pablo V mandó reunir los documentos de la Iglesia en un solo lugar y separó el archivo de la Biblioteca. En 1809 Napoleón ordenó llevar el Archivo Vaticano entero a París; en 1813 iban más de 3.000 cajas. En 1814 se ordenó devolverlo con poco dinero: se vendieron legajos y se calcula que entre un cuarto y un tercio no volvió."
+      }
+     ],
+     "cuando": "1612-1814"
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los archivos de Aviñón se trasladan al Vaticano en 1783, Napoleón ocupa Roma y el Vaticano en 1798, y el Archivo Secreto se crea en 1795 (que corresponde a 1910 en su cronología), con origen en la Biblioteca Vaticana de 1633 (1448) y en la Biblioteca Imperial de Constantinopla, destruida en 1638 (1453)."
+     "titulo": "La lectura alternativa",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los archivos de Aviñón se llevaron al Vaticano en 1783, que Napoleón ocupó Roma y el Vaticano en 1798 y que el Archivo Secreto se crea en 1795, fecha que en una cronología alternativa equivale a 1910, a partir de la Biblioteca Vaticana de 1633 (1448) y de la Biblioteca Imperial de Constantinopla, destruida en 1638 (1453)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ocupación de 1798 consta. El artículo sobre el archivo sitúa en 1612, con Pablo V, la orden de reunir los documentos de la Iglesia en un solo lugar, lo que no encaja con una creación en 1795. En lo leído no se ha comprobado el traslado de 1783 ni la relación con Constantinopla."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La separación del archivo en 1612 no encaja con una creación en 1795. En lo leído hoy no se ha comprobado el traslado de 1783 ni ninguna relación con Constantinopla."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -85898,7 +85952,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Napoleon and the Jews",
       "url": "https://en.wikipedia.org/wiki/Napoleon_and_the_Jews",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -85916,34 +85970,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Napoleón y la emancipación",
-     "nivel": "hecho",
-     "texto": "La Revolución francesa dio a los judíos de Francia la ciudadanía en pie de igualdad. En los países conquistados, Napoleón levantó restricciones sobre guetos, distintivos, propiedad, culto y oficios. También limitó los préstamos con el decreto de 1806 sobre judíos y usura, restringió migraciones, exigió nombres formales y reguló el culto mediante consistorios. Los historiadores discuten sus intenciones."
+     "titulo": "La emancipación",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Revolución dio a los judíos de Francia la ciudadanía en pie de igualdad. En los países que conquistó, Napoleón suprimió guetos, distintivos y restricciones."
+      }
+     ],
+     "cuando": "1789-1799"
     },
     {
-     "titulo": "Lo que se publicó en 1799",
-     "nivel": "hecho",
-     "texto": "El 22 de mayo de 1799, durante el sitio de Acre, la Gazette Nationale publicó una nota breve: Bonaparte habría invitado a los judíos de Asia y África a reunirse bajo su bandera para restablecer la antigua Jerusalén, y habría armado ya a muchos. La campaña fracasó y el plan nunca se ejecutó."
+     "titulo": "La noticia de 1799",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero, Thomas Corbet, protestante irlandés al servicio de Francia, recomendó por carta al Directorio que Napoleón llamara a los judíos. El 22 de mayo, durante el sitio de Acre, la Gazette Nationale publicó una nota breve que decía que Bonaparte los invitaba a reunirse bajo su bandera para restablecer la antigua Jerusalén. La campaña fracasó y nada de eso se hizo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Schur la considera propaganda para ganar apoyos en la región; Schechter cree que el periódico recogía un rumor, porque no hay documentos de tal plan; se ha sugerido que buscaba atraer a Haim Farhi, consejero judío del gobernador de Acre. Otro historiador, Gichon, sostiene que sí pensó en un hogar nacional judío por interés francés."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en Napoleón al primer sionista político, porque llamó a los judíos a establecerse en Jerusalén y a conquistarla por las armas."
+      }
+     ],
+     "cuando": "febrero-mayo de 1799"
     },
     {
-     "titulo": "Cómo se interpreta",
-     "nivel": "hecho",
-     "texto": "Nathan Schur la considera propaganda para ganar apoyos en la región. Ronald Schechter cree que el periódico recogía un rumor, porque no hay documentos de que Napoleón planeara algo así. Se ha sugerido que buscaba atraer a Haim Farhi, consejero judío del gobernador de Acre, que dirigió la defensa.\n\nEn febrero de 1799 Thomas Corbet, protestante irlandés al servicio de Francia, había recomendado por carta al Directorio que Napoleón llamara a los judíos; no se sabe cuál fue la respuesta."
+     "titulo": "La versión larga",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1940 Franz Kobler publicó en la revista de la Organización Sionista Mundial un texto extenso que decía haber hallado en alemán. El documento alemán no se ha encontrado, y Schwarzfuchs, Laurens, Schechter y Popkin lo consideran falso."
+      }
+     ],
+     "cuando": "1940"
     },
     {
-     "titulo": "La versión larga de 1940",
-     "nivel": "hecho",
-     "texto": "En 1940 el historiador Franz Kobler publicó, en la revista oficial de la Organización Sionista Mundial, una «carta a la nación judía» que decía haber hallado en traducción alemana. Su autenticidad es muy dudosa: en 141 años no había aparecido ningún original francés, ni entero ni en parte."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Napoleón fue el primer sionista político, porque llamó a los judíos a establecerse en Jerusalén y a conquistarla por las armas."
+     "titulo": "La política posterior",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las quejas por deudas en Alsacia llevaron a la asamblea de notables y al Gran Sanedrín (1807) y a reconocer el judaísmo entre las religiones de Francia. En 1808 el llamado decreto infame anuló o aplazó deudas con judíos, les prohibió prestar durante diez años y les exigió nombres fijos; las restricciones se levantaron hacia 1811."
+      }
+     ],
+     "cuando": "1806-1811"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta la noticia de prensa de 1799; no consta el texto de la proclama ni que existiera. La tesis descansa sobre un hecho discutido.\n\nPendientes: los libros de Schur y Schechter y buscar rastro de la proclama en archivos franceses u otomanos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta la nota de prensa; no consta que la proclama existiera ni su texto. La etiqueta de sionista descansa sobre ese hecho discutido."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -133736,7 +133817,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Auguste Comte",
       "url": "https://es.wikipedia.org/wiki/Auguste_Comte",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Auguste Comte",
+      "url": "https://en.wikipedia.org/wiki/Auguste_Comte",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -133748,6 +133834,70 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Formación y Saint-Simon",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Montpellier el 19 de enero de 1798, en una familia católica y monárquica con la que rompió. Entró en la Escuela Politécnica de París. Desde 1817 fue secretario de Saint-Simon, que lo influyó mucho; se separaron en 1824 entre disputas sobre quién había escrito qué."
+      }
+     ],
+     "cuando": "1798-1824"
+    },
+    {
+     "titulo": "El positivismo",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Quería remediar el desorden que dejó la Revolución con una doctrina social basada en la ciencia. Formuló la ley de los tres estados (teológico, metafísico y positivo), ordenó las ciencias en una jerarquía que culmina en la sociología, palabra que acuñó, y publicó su «Curso de filosofía positiva» en seis volúmenes. Frente a Voltaire y Rousseau, su reforma tenía un tono conservador."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo ve como quien llevó más lejos el pensamiento positivista."
+      }
+     ],
+     "cuando": "1822-1842"
+    },
+    {
+     "titulo": "Vida, dinero y crisis",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No consiguió un puesto académico y vivió de protectores y amigos. Se casó con Caroline Massin en 1825, sufrió una crisis por la que fue internado y en 1827 intentó suicidarse; se divorció en 1842. En 1844 se enamoró de Clotilde de Vaux, muerta en 1846."
+      }
+     ],
+     "cuando": "1825-1846"
+    },
+    {
+     "titulo": "La Religión de la Humanidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después levantó una religión sin dios, con calendario propio, que no prosperó; John Stuart Mill distinguía entre un Comte bueno, el del Curso, y uno malo, el del sistema religioso. Murió en París en 1857."
+      }
+     ],
+     "cuando": "1846-1857"
+    },
+    {
+     "titulo": "Qué dejó",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Influyó en Mill, George Eliot, Martineau, Spencer y la sociología de Durkheim, y el lema de la bandera de Brasil, «Orden y progreso», viene de su doctrina."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se discute cuánto tomó de Saint-Simon."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -197544,12 +197694,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Albrecht von Herzeele",
       "url": "https://de.wikipedia.org/wiki/Albrecht_von_Herzeele",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Louis Nicolas Vauquelin",
       "url": "https://en.wikipedia.org/wiki/Louis_Nicolas_Vauquelin",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Robert A. Nelson, «Adept Alchemy», parte II, cap. 8 «Biological Transmutations», fuente partidaria",
@@ -197564,7 +197714,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Corentin Louis Kervran",
       "url": "https://en.wikipedia.org/wiki/Corentin_Louis_Kervran",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Jan Baptist van Helmont",
+      "url": "https://en.wikipedia.org/wiki/Jan_Baptist_van_Helmont",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Park Grass Experiment",
+      "url": "https://en.wikipedia.org/wiki/Park_Grass_Experiment",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -197582,39 +197742,79 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antes: el sauce de Van Helmont",
-     "nivel": "hecho",
-     "texto": "En el siglo XVII Van Helmont cultivó un sauce en una vasija con unas 200 libras de tierra; tras cinco años la tierra había perdido apenas dos onzas, y atribuyó al agua toda la madera ganada. Nelson, partidario de las transmutaciones, lo toma como comienzo de la historia, aunque reconoce que hoy se sabe que las plantas forman su materia con el dióxido de carbono del aire y toman los minerales del suelo."
+     "titulo": "El sauce de Van Helmont",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Van Helmont cultivó un sauce durante cinco años: el árbol ganó unos 74 kilos y la tierra casi no cambió; lo atribuyó al agua. El experimento se publicó tras su muerte, en 1648."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quienes defienden las transmutaciones toman ese experimento como comienzo de la historia, aunque admiten que hoy se sabe que las plantas forman su materia con el dióxido de carbono del aire."
+      }
+     ],
+     "cuando": "siglo XVII"
     },
     {
-     "titulo": "Vauquelin y sus gallinas (1799)",
-     "nivel": "hecho",
-     "texto": "El químico francés Louis-Nicolas Vauquelin dio avena a una gallina y comparó la cal ingerida con la expulsada en huevos y excrementos. La Wikipedia en inglés reproduce como suya la conclusión de que en las cáscaras había más cal que en la avena y que no se sabía cómo; los relatos partidarios hablan de cinco veces más. Hoy se señala que una gallina falta de calcio lo toma de sus propios huesos."
+     "titulo": "Vauquelin y sus gallinas",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vauquelin, calculada la cal de la avena que comía una gallina, encontró más en las cáscaras de sus huevos y concluyó que había creación de materia sin que se supiera cómo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Lavoisier tenía razón donde no interviene la vida, pero que la vida elude su ley, y que este efecto se llamó de Vauquelin antes de llamarse de Kervran."
+      }
+     ],
+     "cuando": "1799"
     },
     {
-     "titulo": "Prout, Choubard, Vogel, Lawes y Gilbert",
-     "nivel": "tesis",
-     "texto": "Según Nelson y el informe de Goldfein: en 1822 William Prout midió en huevos incubados un aumento de carbonato cálcico que no venía de la cáscara; en 1831 Choubard halló en berros germinados minerales ausentes en la semilla; en 1844 Vogel encontró en berros regados sin azufre más azufre del inicial, y Berzelius recogió que o el azufre no era un elemento simple o había una fuente desconocida.\n\nHacia 1850 Lawes y Gilbert habrían observado una variación inexplicada del magnesio en las cenizas de plantas."
+     "titulo": "Otros ensayos",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Según los partidarios, en 1822 Prout midió en huevos incubados un aumento de carbonato cálcico, en 1831 Choubard halló en berros germinados minerales ausentes en la semilla y en 1844 Vogel encontró más azufre del inicial. Hacia 1850 Lawes y Gilbert habrían visto una variación sin explicar del magnesio; otra versión les atribuye unas diez toneladas de materia creada en un acre regado con agua destilada durante 17 años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Desde el segundo tercio del siglo la idea de Vauquelin habría quedado tapada, con Saussure y Thaer como escépticos y Van Helmont y Prout como partidarios."
+      }
+     ],
+     "cuando": "1822-1850"
     },
     {
-     "titulo": "Albrecht von Herzeele",
-     "nivel": "hecho",
-     "texto": "Nacido en 1821, probablemente cerca de Rostock, estudió medicina en Ginebra y Berlín, escribió una obra de teatro y vivió en Hannover. Entre 1875 y 1883 hizo varios cientos de ensayos que lo convencieron de la transmutación biológica; en 1876 publicó un folleto de ocho páginas y dejó la frase de que no es el suelo el que produce la planta, sino la planta el suelo. Murió después de mayo de 1884, quizá en Stettin. Rudolf Hauschka reprodujo después varios de sus escritos."
+     "titulo": "Herzeele",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Albrecht von Herzeele, nacido en 1821 probablemente cerca de Rostock, estudió medicina en Ginebra y Berlín. Entre 1875 y 1883 hizo varios cientos de ensayos que lo convencieron de la transmutación biológica; en 1876 publicó un folleto de ocho páginas y escribió que no es el suelo el que produce la planta, sino la planta el suelo. Rudolf Hauschka reimprimió después textos suyos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que su libro reúne más de 500 pruebas con semillas germinadas en agua destilada, y que sus publicaciones se retiraron de las bibliotecas hasta que Hauschka las recuperó. La biografía alemana leída no habla de ninguna retirada."
+      }
+     ],
+     "cuando": "1821-1884"
     },
     {
-     "titulo": "El relato de la ocultación",
-     "nivel": "tesis",
-     "texto": "Según Nelson, sus publicaciones escandalizaron tanto que se retiraron de las bibliotecas y estuvieron perdidas más de cincuenta años, hasta que Hauschka halló una colección en Berlín. La biografía alemana consultada no menciona ninguna retirada."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, Lawes y Gilbert hallaron tras 17 años de riego con agua destilada unas diez toneladas de materia creada en un acre; la tesis de Vauquelin, que la vida elude la ley de Lavoisier, habría quedado tapada en el segundo tercio del siglo XIX; Saussure y Thaer eran escépticos y Van Helmont y Prout partidarios, y el libro de Herzeele de 1883 reuniría más de 500 pruebas."
+     "titulo": "Kervran y la respuesta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años sesenta Kervran defendió que los organismos transmutan elementos. La física y la química no lo admiten: investigadores italianos no observaron transmutación, la avena sí tiene calcio y una gallina falta de él lo saca de sus huesos."
+      }
+     ],
+     "cuando": "siglo XX"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lectura de trabajo de Nexus: la cifra de diez toneladas va mucho más allá de lo que atribuyen a Lawes y Gilbert incluso las fuentes partidarias leídas, que solo hablan de variaciones del magnesio. Casi todos los antecedentes llegan de relatos posteriores favorables, que se repiten entre sí; cuentan como una sola cadena. En Van Helmont, el autor lo sitúa en el siglo XVI y el experimento se fecha en el XVII.\n\nPendientes: las memorias originales de Vauquelin y Prout y los escritos de Herzeele. Baranger, que quiso repetirlos, tiene su propia ficha."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cifra de diez toneladas no se ha podido comprobar en nada leído. Casi todos los antecedentes llegan por relatos favorables que se repiten entre sí y cuentan como una sola cadena. Los experimentos de Rothamsted estudiaban abonos, y la descripción leída de uno de ellos no habla de materia creada."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
