@@ -13237,7 +13237,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Banco de España",
       "url": "https://es.wikipedia.org/wiki/Banco_de_Espa%C3%B1a",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): List of central banks",
@@ -13253,6 +13253,11 @@ window.CRONO = {
       "titulo": "Vozpópuli: el oro que vendió Zapatero antes de la crisis de 2007",
       "url": "https://www.vozpopuli.com/economia/banca/el-oro-que-vendio-zapatero-antes-de-la-crisis-de-2007-ya-valdria-13000-millones-mas.html",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Banco Nacional de San Carlos",
+      "url": "https://es.wikipedia.org/wiki/Banco_Nacional_de_San_Carlos",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -13270,14 +13275,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo nació",
-     "nivel": "hecho",
-     "texto": "El Banco de San Carlos tenía como principal función descontar los vales reales, títulos de deuda pública que circulaban en grandes pagos y se consideran el primer papel moneda en España. Lo apoyaron Floridablanca, Múzquiz y Campomanes; Francisco Cabarrús, creador de los vales, fue su fundador y miembro de la dirección."
+     "titulo": "Cómo nació: el Banco de San Carlos",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlos III creó en Madrid el 2 de junio de 1782 el Banco Nacional de San Carlos, una sociedad por acciones de particulares e instituciones, con protección de la Corona. Lo apoyaron Floridablanca, Múzquiz y Campomanes, y Francisco Cabarrús fue su director.\n\nDebía convertir en metálico los vales reales (títulos de deuda pública), contratar el suministro del ejército con una comisión del 10 % y pagar la deuda exterior con un beneficio del 1 %. En 1783 empezó a emitir billetes, llamados cédulas, que tuvieron poco éxito."
+      }
+     ],
+     "cuando": "1782 – 1783"
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "No era un banco público: la propiedad era de instituciones y particulares, con estrechos lazos financieros con el Estado, al que también financiaba."
+     "titulo": "Seguir el dinero: un banco privado atado al Estado",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se quería que el capital lo pusieran particulares, pero los inversores se resistieron y se obligó a comprar acciones a funcionarios e instituciones. Hubo irregularidades y pérdidas; Cabarrús fue encarcelado en 1790 y rehabilitado en 1796.\n\nEntre 1793 y 1814 las guerras cargaron al Tesoro con una gran deuda con el banco. En 1829 el ministro López Ballesteros acordó saldarla con 40 millones de reales, y con ellos los accionistas fundaron el Banco de San Fernando."
+      }
+     ],
+     "cuando": "1782 – 1829"
+    },
+    {
+     "titulo": "De San Fernando a Banco de España",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de San Fernando emitía billetes en monopolio en Madrid. En 1847, en plena crisis financiera, el Gobierno lo fusionó con el Banco de Isabel II. La legislación de 1856 le permitió llamarse Banco de España.\n\nEn 1874, con las arcas apretadas por la tercera guerra carlista y la guerra de Cuba, el ministro Echegaray le dio el monopolio de la emisión al absorber los bancos emisores locales. Seguía siendo una sociedad privada, con gobernador nombrado por el Gobierno."
+      }
+     ],
+     "cuando": "1829 – 1874"
+    },
+    {
+     "titulo": "El oro y el euro",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su actividad se regula por la Ley de Autonomía de 1994 y forma parte del Eurosistema. Entre 2005 y 2007, con Pedro Solbes de ministro, se vendió una parte grande de las reservas de oro, que quedaron en unas 283 toneladas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha señalado que aquella venta, hecha para tener dólares, se produjo justo antes de una gran subida del precio del oro."
+      }
+     ],
+     "cuando": "1994 – 2007"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído hoy no consta quiénes eran los principales accionistas del Banco de San Carlos ni cuánto ganaron. La venta del oro no se ha vuelto a contrastar hoy: procede de las fuentes que ya tenía la ficha."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -36152,12 +36200,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Illuminati",
       "url": "https://en.wikipedia.org/wiki/Illuminati",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Strikte Observanz",
       "url": "https://de.wikipedia.org/wiki/Strikte_Observanz",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Rite of Strict Observance",
@@ -36179,29 +36227,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Por qué se convocó",
-     "nivel": "hecho",
-     "texto": "La Estricta Observancia, un sistema masónico de altos grados que afirmaba descender de los templarios y obedecer a unos «superiores desconocidos», había sometido a buena parte de las logias alemanas y a muchas europeas. A finales de la década de 1770 estaba en crisis: no se sostenía la leyenda templaria y se desconfiaba de su gran maestre nominal, el príncipe Carlos de Södermanland. Las logias alemanas miraban a Fernando de Brunswick."
+     "titulo": "Antecedentes: la Estricta Observancia",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Estricta Observancia era un sistema masónico de altos grados fundado por el barón von Hund, que se decía heredero de los templarios y obediente a unos «superiores desconocidos». Sometió a buena parte de las logias alemanas y a muchas europeas.\n\nEn 1772 Fernando de Brunswick pasó a dirigirlo, y en 1775 ya tenía 26 príncipes. Daba títulos, contactos y red política a la nobleza y a altos funcionarios."
+      }
+     ],
+     "cuando": "1751 – 1775"
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Aplazado desde octubre de 1781, se abrió el 16 de julio de 1782 en Wilhelmsbad, cerca de Hanau, con 35 delegados. Se enfrentaban los místicos alemanes, con Fernando de Brunswick y el anfitrión, Carlos de Hesse-Kassel, y los martinistas de Jean-Baptiste Willermoz.\n\nFranz Dietrich von Ditfurth, miembro de los Iluminados y apoyado por Knigge, bloqueó los nuevos grados superiores al exigir que se revelara su contenido, y se marchó antes del final sin lograr apoyo para su propia propuesta."
+     "titulo": "La crisis",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La leyenda templaria no se sostenía y hubo fraudes. Además, se temía que el duque Carlos de Södermanland, hermano del rey de Suecia y jefe nominal, lo absorbiera en el rito sueco, lo que inquietaba a daneses y príncipes alemanes. En 1781 se rompió con el sistema sueco."
+      }
+     ],
+     "cuando": "1776 – 1782"
     },
     {
-     "titulo": "Resultado",
-     "nivel": "hecho",
-     "texto": "Se renunció al origen templario, aunque se conservaron títulos y estructura; se reforzó la labor benéfica y se confirmaron las reformas de Willermoz. Brunswick y Hesse siguieron al frente, pero las logias quedaron casi independientes. En la práctica fue el declive de la Estricta Observancia.\n\nDespués, Bode y Carlos de Hesse entraron en los Iluminados (enero y febrero de 1783)."
+     "titulo": "El convento",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aplazado desde octubre de 1781, se abrió en Wilhelmsbad, junto a Hanau, con 35 delegados. Se enfrentaban los místicos alemanes, con Fernando de Brunswick y Carlos de Hesse-Kassel, y los martinistas de Jean-Baptiste Willermoz.\n\nFranz Dietrich von Ditfurth, juez y miembro de los Iluminados, apoyado por Knigge, bloqueó los nuevos grados al exigir que se revelara su contenido. No logró apoyo para reducirlos a uno y se marchó antes del final."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que allí se juntaron jesuitas, masones, iluminados y aristócratas para dar forma a la masonería, y remite a un libro sin identificar sobre un grado 22 o 23 creado para controlarla."
+      }
+     ],
+     "cuando": "16 de julio de 1782"
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, allí se reunieron jesuitas, masones, illuminati y aristócratas para dar forma a la masonería; recomienda además un libro, de autor que no recuerda, sobre la creación de un grado 22 o 23 para controlarla."
+     "titulo": "Qué se acordó y qué vino después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se abandonó la filiación templaria literal, sustituida por una caballería espiritual, y se reforzó la beneficencia. Se confirmaron las reformas de Willermoz, de las que salió el Rito Escocés Rectificado, y las logias tuvieron un año para adherirse. Fue el final de la Estricta Observancia.\n\nLos Iluminados ganaron adeptos entre los descontentos."
+      }
+     ],
+     "cuando": "1782 – 1783"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La presencia de masones, iluminados y aristócratas consta. En lo leído no figura ningún jesuita entre los participantes ni la creación de un grado de control.\n\nPendientes: la lista completa de delegados y el estudio de Ludwig Hammermayer sobre el convento (1980), no leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La presencia de masones, iluminados y aristócratas está documentada. La de jesuitas no: la Compañía estaba suprimida desde 1773 y ninguna de las fuentes leídas menciona jesuitas entre los asistentes. El libro sobre el grado 22 o 23 no está identificado."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -43998,12 +44074,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Funding Act of 1790",
       "url": "https://en.wikipedia.org/wiki/Funding_Act_of_1790",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): History of the United States public debt",
       "url": "https://en.wikipedia.org/wiki/History_of_the_United_States_public_debt",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Financial costs of the American Revolutionary War",
@@ -44013,7 +44089,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Bankruptcy Act of 1800",
       "url": "https://en.wikipedia.org/wiki/Bankruptcy_Act_of_1800",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): History of bankruptcy law in the United States",
@@ -44057,38 +44133,72 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "De dónde venía la deuda",
-     "nivel": "hecho",
-     "texto": "El Congreso Continental no podía cobrar impuestos y financió la guerra imprimiendo papel moneda y pidiendo préstamos. Hacia 1780 había emitido más de 400 millones de dólares en papel, que se depreció con fuerte inflación. Francia, España y los Países Bajos prestaron más de 10 millones. Al acabar la guerra se habían gastado 37 millones a nivel nacional y 114 en los estados."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Congreso Continental no podía cobrar impuestos ni aranceles, y financió la guerra con papel moneda y préstamos; al terminar arrastraba una deuda enorme que no podía pagar. Francia, España y los Países Bajos habían prestado dinero. Según el Tesoro, la deuda pública de enero de 1783 era de unos 43 millones de dólares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha calculado que eso suponía unos 11 dólares por habitante, casi una onza de oro."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Con el precio de 19,39 dólares la onza que acompaña ese cálculo, 11 dólares son unas 0,57 onzas."
+      }
+     ],
+     "cuando": "1775 – 1783"
     },
     {
-     "titulo": "El plan de Hamilton (1790)",
-     "nivel": "hecho",
-     "texto": "La Constitución dio al gobierno federal capacidad de recaudar. El 9 de enero de 1790 Alexander Hamilton, secretario del Tesoro, presentó su informe sobre el crédito público. La ley de 4 de agosto de 1790 canjeó la deuda de la Confederación por títulos nuevos y autorizó asumir hasta 21,5 millones de deudas de los estados; se asumieron 18,3.\n\nLa asunción fue muy discutida y se negoció junto con la ubicación de la capital. Según el historiador Max Edling, la idea era que los ricos compraran los bonos, quedaran interesados en el éxito del gobierno federal y que los intereses se pagaran con aranceles."
+     "titulo": "La Constitución y el plan de Hamilton",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo VI de la Constitución declara las deudas anteriores tan válidas como bajo la Confederación. El 9 de enero de 1790 Hamilton presentó su informe sobre el crédito público, y la ley de 4 de agosto canjeó la deuda por títulos federales a la par y autorizó asumir 21,5 millones de deudas de los estados (se asumieron 18,3). La asunción fue muy discutida y formó parte del Compromiso de 1790."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien subraya que el artículo VI asegura el cobro a los acreedores y lee el conjunto como un sistema que obliga a las personas a depender del «favor» del Estado."
+      }
+     ],
+     "cuando": "1787 – 1790"
     },
     {
-     "titulo": "Las cifras del Tesoro",
-     "nivel": "hecho",
-     "texto": "La serie histórica del Tesoro da 71,06 millones de dólares a 1 de enero de 1790 y 75,46 millones a 1 de enero de 1791 (unos 40 de deuda interna, 12 externa y 18,3 asumida de los estados). Bajó hasta 45,2 millones a comienzos de 1812 y, con la guerra de 1812, subió a 99,8 millones en 1815."
+     "titulo": "Seguir el dinero",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los tenedores de los viejos títulos recibieron títulos nuevos respaldados por el crédito federal. La serie del Tesoro da 75,46 millones a comienzos de 1791, baja a 45,2 en 1812 y sube a 99,8 en 1815, con la guerra de 1812."
+      }
+     ],
+     "cuando": "1790 – 1815"
     },
     {
      "titulo": "Deudores y bancarrota",
-     "nivel": "hecho",
-     "texto": "Antes de la independencia, quien no pagaba podía perder sus bienes o ir a prisión. La primera ley federal de bancarrota, de 1800, se limitaba a comerciantes y solo a instancia de los acreedores; se derogó en 1803, entre otras cosas con quejas de fraude y desorden en su aplicación."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, el artículo VI de la Constitución asegura la validez de las deudas anteriores; en 1783 la deuda pública era de 43 millones de dólares, unos 11 por habitante (casi una onza de oro); en las leyes del Congreso de 1799 a 1845 «deuda» aparece 147 veces y «deudor» más de 30, y en 1813 EE. UU. y el Reino Unido adoptaron leyes de bancarrota para evitar la prisión de miles de personas. Lo lee como un sistema que obliga a las personas al «favor» del Estado."
-    },
-    {
-     "titulo": "La fuente del recuento",
-     "nivel": "hecho",
-     "texto": "En la página 55 el autor remite, para las 147 apariciones de «deuda» y las más de 30 de «deudor», a un archivo de la Biblioteca del Congreso sobre el 6.º Congreso. La figura 21 reproduce la portada de los Public Statutes at Large, que anuncian la colección hasta el 3 de marzo de 1845.\n\nEl archivo actual de ese Congreso tiene 163 páginas: la portada, la lista de leyes públicas del tomo II (páginas 1 a 38, con leyes hasta marzo de 1813) y las leyes del 6.º Congreso, de 1799 a 1801. Su texto reconocido está repetido en cada página, así que cada aparición se ha contado una sola vez: «debt» 62, «debts» 54, «debtor» 25 y «debtors» 6, en total 147. Aparte hay un «indebted» y un fragmento mal leído; con ellos serían 149. De las 147, 17 están en la lista de leyes y el resto en los textos, unas 95 de ellas en las páginas de la ley de quiebras (capítulo 19, de 1800).\n\nEs un recuento automático sobre el texto escaneado; no se ha cotejado palabra por palabra con la imagen de las páginas, y no consta que el archivo que enlazó el autor fuera idéntico al actual."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de la independencia se seguía el derecho inglés, y los deudores podían acabar en la cárcel. La primera ley federal de bancarrota, de 1800, solo afectaba a comerciantes; se pensó para cinco años y se derogó en 1803."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que en las leyes del Congreso de 1799 a 1845 «deuda» aparece 147 veces y «deudor» más de 30, y que en 1813 Estados Unidos y el Reino Unido adoptaron leyes de bancarrota para evitar la prisión de miles de personas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El archivo del 6.º Congreso al que remite ese recuento reúne la lista de leyes hasta 1813 y las leyes de 1799 a 1801: las 147 apariciones se reproducen sumando «debt», «debts», «debtor» y «debtors», y la mayor parte está en la ley de quiebras de 1800. No mide las leyes de 1799 a 1845."
+      }
+     ],
+     "cuando": "1800 – 1813"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La cifra de 43 millones a 1 de enero de 1783 la da el Tesoro en su historia de la deuda (TreasuryDirect); su serie anual de datos empieza en 1790. En lo leído no consta ninguna ley federal de bancarrota de 1813 en EE. UU.; la británica sí consta: la Insolvent Debtors (England) Act, sobre presos por deudas. La cifra de 147 queda reproducida, pero no mide las leyes de 1799 a 1845: contarlas exigiría los demás tomos.\n\nLectura de trabajo de Nexus, al seguir el dinero: la ley de 1790 convirtió deudas dispersas en títulos federales respaldados por aranceles, a favor de quienes los tuvieran en la mano. Pendiente saber quién los compró antes del canje."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta una ley federal de bancarrota de 1813 en Estados Unidos; sí una británica sobre presos por deudas. Falta saber quién compró la deuda antes del canje. La idea de un sistema deliberado de control no forma parte de la versión académica.\n\nLas cifras del Tesoro y el recuento de palabras proceden de comprobaciones anteriores de la ficha, no se han repetido hoy."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -123588,6 +123698,26 @@ window.CRONO = {
       "titulo": "Hartung, tesis sobre la introducción de la vacunación en Turingia (Hufeland y Weimar)",
       "url": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00039359/Hartung_Diss.pdf",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Variolation",
+      "url": "https://en.wikipedia.org/wiki/Variolation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Variolation",
+      "url": "https://de.wikipedia.org/wiki/Variolation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Pocken",
+      "url": "https://de.wikipedia.org/wiki/Pocken",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Christoph Wilhelm Hufeland",
+      "url": "https://en.wikipedia.org/wiki/Christoph_Wilhelm_Hufeland",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -123599,6 +123729,65 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "detalle": [
+    {
+     "titulo": "Antes: qué era la variolación",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La variolación consistía en inocular a una persona sana materia de las pústulas o costras de un enfermo de viruela, para provocar una forma leve que dejara inmunidad. Se practicó en China, India y el Imperio otomano; Lady Montagu la difundió en Europa y en Inglaterra se usó desde la década de 1720.\n\nMoría en torno al 1–3 % de los inoculados, frente a cerca del 30 % de quienes contraían la viruela de forma natural. Fue sustituida por la vacuna de Jenner."
+      }
+     ],
+     "cuando": "siglos XVI – XVIII"
+    },
+    {
+     "titulo": "La inoculación en Alemania",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre los primeros médicos alemanes que se ocuparon de la inoculación figura Wilhelm Bernhard Nebel, de Heidelberg, desde 1729. En 1767 se probó en el Juliusspital de Würzburg, primero en niños pobres antes de aplicarla a personas de rango, y Struensee la practicaba en Altona desde 1758."
+      }
+     ],
+     "cuando": "1729 – 1770"
+    },
+    {
+     "titulo": "Weimar y las ciudades del norte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Christoph Wilhelm Hufeland (1762–1836), hijo del médico de la corte de Weimar, se fue en 1781 a estudiar a Gotinga, se graduó en 1783 y ayudó después a su padre en Weimar hasta 1793."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la implantación de la variolación en Weimar en 1781 provocó allí una epidemia, y que las de Hamburgo y Berlín de 1794 y 1795 se debieron a la misma práctica."
+      }
+     ],
+     "cuando": "1781 – 1795"
+    },
+    {
+     "titulo": "El riesgo de contagio",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El inoculado podía contagiar: la literatura médica admite que la variolación podía desencadenar una epidemia de viruela verdadera, además de transmitir otras enfermedades, como la sífilis."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que pudiera ocurrir no demuestra que ocurriera en estas ciudades: la viruela era endémica y los brotes se repetían con o sin inoculación."
+      }
+     ],
+     "cuando": "siglo XVIII"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas hoy atribuye a la variolación las epidemias de Weimar, Hamburgo o Berlín. No encaja la fecha de 1781 con la biografía de Hufeland, que ese año salió a estudiar fuera y aún no era médico; conviene revisarlo en la versión oficial de la ficha.\n\nNo se han leído cifras de inoculados ni de muertos en esos brotes."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -130222,6 +130411,11 @@ window.CRONO = {
       "titulo": "Wikipedia: André Marie Jean Jacques Dupin",
       "url": "https://en.wikipedia.org/wiki/André_Marie_Jean_Jacques_Dupin",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): André Marie Jean Jacques Dupin",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Marie_Jean_Jacques_Dupin",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -130236,23 +130430,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y político francés (Varzy, 1783 – 1865), llamado Dupin el Mayor, formado por su padre, también jurista."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "André Dupin, «el Mayor», nació en Varzy (Nièvre) el 1 de febrero de 1783. Lo educó su padre, abogado. Se hizo abogado en 1800 y doctor en Derecho tras reabrirse las facultades. Su hermano Charles fue matemático."
+      }
+     ],
+     "cuando": "1783 – 1810"
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Abogado desde 1800, trabajó en la clasificación de las leyes del Imperio. Diputado liberal en 1815, defendió a víctimas de la reacción, entre ellas el mariscal Ney. Apoyó la revolución de 1830, presidió la Cámara durante ocho años desde 1832 y fue procurador general. En 1848 intentó que se proclamara rey al conde de París y luego se adaptó a la República; entró en la Asamblea de 1849."
+     "titulo": "Abogado y diputado liberal",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabajó en la clasificación de las leyes del Imperio. En 1815 entró en la Cámara en la oposición liberal y se opuso a que el hijo de Napoleón fuera proclamado emperador. Tras la segunda Restauración defendió a víctimas de la represión, entre ellas, con Berryer, al mariscal Ney. Volvió a la Cámara en 1827."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores le atribuyen haber comparado a la Compañía de Jesús con un arma cuyo mango está en Roma y cuyo filo llega a cualquier parte; presentan a Dupin como magistrado próximo a Luis Felipe de Orleans."
+      }
+     ],
+     "cuando": "1811 – 1827"
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Dupin, próximo a Luis Felipe, comparó a la Compañía de Jesús con un arma cuyo mango está en Roma y cuyo filo llega a todas partes (cita pendiente de comprobar)."
+     "titulo": "En el poder con la monarquía de Julio",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Apoyó la revolución de 1830. Desde finales de 1832 presidió la Cámara de Diputados durante ocho años y fue procurador general. Al abdicar Luis Felipe en 1848 intentó que se proclamara rey al conde de París."
+      }
+     ],
+     "cuando": "1830 – 1848"
+    },
+    {
+     "titulo": "República e Imperio",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fracasado el intento, se adaptó a la República sin dejar el cargo; en 1849 fue elegido a la Asamblea. Tras el golpe de 1851 siguió como procurador general hasta que se aplicaron los decretos que confiscaban los bienes de los Orleans. En 1857 aceptó volver al cargo con Napoleón III. Murió en 1865."
+      }
+     ],
+     "cuando": "1848 – 1865"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparece la cita ni nada sobre jesuitas.\n\nPendiente: localizar el discurso o escrito original."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La frase sobre los jesuitas sigue sin localizar: no aparece en lo leído ni se conoce el discurso o escrito original."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
