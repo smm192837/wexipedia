@@ -6490,7 +6490,7 @@ window.CRONO = {
      {
       "titulo": "Haavara Agreement",
       "url": "https://en.wikipedia.org/wiki/Haavara_Agreement",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopedia.com: Haavara",
@@ -6504,29 +6504,71 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "El contexto",
-     "nivel": "hecho",
-     "texto": "Hitler fue nombrado canciller en enero de 1933 y enseguida empezó la persecución: boicot a negocios judíos el 1 de abril, expulsión de la función pública y cuotas en la enseñanza. En el extranjero creció un boicot a los productos alemanes."
+     "titulo": "Persecución y boicot",
+     "cuando": "enero – junio de 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hitler fue nombrado canciller el 30 de enero de 1933 y la persecución empezó enseguida: boicot nazi a los negocios judíos el 1 de abril, expulsión de los judíos de la función pública y cuotas en escuelas y universidades. Los judíos de fuera respondieron con un boicot a los productos alemanes, que el Gobierno veía como una amenaza para la economía. En Palestina, bajo mandato británico, la comunidad judía crecía (174 610 personas en 1931) y levantaba las estructuras de un futuro Estado."
+      }
+     ]
     },
     {
-     "titulo": "El acuerdo",
-     "nivel": "hecho",
-     "texto": "Se firmó el 25 de agosto de 1933, tras tres meses de conversaciones, entre la Federación Sionista de Alemania, el Anglo-Palestine Bank, bajo la Agencia Judía, y las autoridades económicas nazis. Quienes emigraban vendían sus bienes en Alemania para pagar mercancías alemanas que se enviaban a Palestina, y recuperaban así parte del patrimonio."
+     "titulo": "Los tratos",
+     "cuando": "marzo – agosto de 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde marzo, la empresa citrícola Hanotea, de Netanya, negoció con el Ministerio de Economía del Reich un ensayo: dinero bloqueado de emigrantes compraba mercancías alemanas y ellos recibían en Palestina una casa o una plantación. Sobre ese modelo se firmó el 25 de agosto de 1933, tras tres meses de conversaciones, el acuerdo entre la Federación Sionista de Alemania, el Anglo-Palestine Bank (por encargo de la Agencia Judía) y las autoridades económicas nazis."
+      }
+     ]
     },
     {
-     "titulo": "Quién ganaba y quién criticó",
-     "nivel": "hecho",
-     "texto": "Permitió emigrar a unos 60.000 judíos alemanes entre 1933 y 1939. A ellos les daba una salida; a la comunidad judía de Palestina, trabajo y capital; al gobierno alemán, emigración y una brecha en el boicot. Lo criticaron Jabotinsky, judíos no sionistas, miembros del partido nazi y parte del público alemán."
+     "titulo": "Seguir el dinero",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El emigrante vendía sus bienes en Alemania para pagar mercancías alemanas enviadas a Palestina. Según la fuente, en torno al 39 % de sus fondos iba a proyectos económicos de la comunidad judía y le quedaba alrededor del 43 %. Alemania ganaba exportaciones (105 millones de marcos hasta 1939) y rompía el boicot; la comunidad de Palestina, inmigrantes, mano de obra y capital; los judíos alemanes, una salida. Con 1000 libras de capital se podía entrar pese a las restricciones británicas. Ayudó a que unos 60 000 judíos alemanes emigraran entre 1933 y 1939."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés lo interpreta como ayuda del régimen nazi a la formación del Estado de Israel."
+     "titulo": "La pelea en el mundo judío",
+     "cuando": "1933 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lo atacaron Jabotinsky y los sionistas revisionistas, que llamaron traidores a sus autores; poco después fue asesinado uno de los negociadores, Haim Arlosoroff. También se opusieron dirigentes estadounidenses como Stephen Wise y Abba Hillel Silver, partidarios del boicot, que no lograron que el Congreso Sionista de 1935 lo rechazara. Hubo críticas asimismo entre miembros del partido nazi y del público alemán."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué quería Alemania y final",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Parte de la administración alemana lo veía como una vía para su «problema judío»: el responsable de Oriente Próximo en Exteriores, Werner Otto von Hentig, antinazi, apoyaba el asentamiento en Palestina. La postura de Hitler fue poco clara y cambiante; lo respaldó entre septiembre de 1937 y 1939. El apoyo alemán fue menguando y el programa terminó con la guerra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo interpreta como una ayuda del régimen nazi a la formación del Estado de Israel."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde la posguerra, distintas voces antisionistas han usado el acuerdo como prueba de apoyo nazi al sionismo. Contra esa lectura se ha respondido que pactar con sionistas no convirtió a Hitler en partidario del sionismo, igual que el pacto germano-soviético no lo hizo comunista."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El efecto económico a favor del asentamiento judío consta. El motivo alemán descrito era expulsar y romper el boicot, no crear un Estado, y los emigrantes actuaban bajo persecución.\n\nConviene leer el acuerdo con las dos cosas a la vez."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El efecto a favor del asentamiento judío en Palestina consta; el propósito alemán descrito era sacar judíos y romper el boicot, no crear un Estado, y los emigrantes actuaban bajo persecución. No se sabe por lo leído que el asesinato de Arlosoroff se debiera al acuerdo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -8079,7 +8121,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): America First Committee",
       "url": "https://en.wikipedia.org/wiki/America_First_Committee",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): America First (policy)",
+      "url": "https://en.wikipedia.org/wiki/America_First_(policy)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): William Randolph Hearst",
+      "url": "https://en.wikipedia.org/wiki/William_Randolph_Hearst",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -8112,29 +8164,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "Grupo de presión aislacionista contra la entrada en la guerra, lanzado en septiembre de 1940; superó 800.000 miembros en 450 secciones. Reunió republicanos, demócratas, progresistas, agricultores, industriales, comunistas, anticomunistas, estudiantes y periodistas."
+     "titulo": "El lema antes del comité",
+     "cuando": "años cincuenta del XIX – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«America First» era ya un lema del nativista American Party en los años cincuenta del siglo XIX. Al estallar la Primera Guerra Mundial lo usaron el presidente Woodrow Wilson, para definir su neutralidad, y el magnate de la prensa William Randolph Hearst; después, Harding en 1920 y el Ku Klux Klan. Hearst combatió el internacionalismo de Wilson y la Sociedad de Naciones, lució el lema en la cabecera de sus periódicos, celebró el nuevo régimen nazi, entrevistó a Hitler en 1934, publicó columnas de dirigentes nazis y condenó la Noche de los Cristales Rotos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos describen America First como una corriente patriótica y germanófila nacida tras la Primera Guerra Mundial a partir de una frase de Wilson de 1917, con Hearst como primera figura: proalemán declarado desde 1920, implicado en ella desde 1932 y en busca de dinero de Morgan, Astor, Rockefeller y Whitney."
+      }
+     ]
     },
     {
-     "titulo": "Quién lo dirigía",
-     "nivel": "hecho",
-     "texto": "Lo impulsó el estudiante R. Douglas Stuart, heredero de la fortuna de Quaker Oats, y lo presidió el general retirado Robert Wood, presidente de Sears. Henry Ford fue miembro destacado al principio y dimitió con polémica. Charles Lindbergh se convirtió en su orador principal, lo que avivó las críticas de antisemitismo y simpatías fascistas."
+     "titulo": "El comité",
+     "cuando": "septiembre de 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El America First Committee nació el 4 de septiembre de 1940 en Chicago como sede nacional, fundado por R. Douglas Stuart, estudiante de Derecho de Yale y heredero de Quaker Oats, y presidido por el general retirado Robert E. Wood, presidente de Sears. Sostenía que un país bien defendido no podía ser atacado y que ayudar a Gran Bretaña arrastraba a la guerra. Llegó a 800 000 miembros en 450 secciones, con republicanos, demócratas, progresistas, comunistas y anticomunistas."
+      }
+     ]
     },
     {
-     "titulo": "Argumentos y final",
-     "nivel": "hecho",
-     "texto": "Sostenía que un país bien defendido no podía ser atacado y que ayudar a Gran Bretaña arrastraba a la guerra; combatió el préstamo y arriendo. Se disolvió el 11 de diciembre de 1941."
+     "titulo": "Seguir el dinero",
+     "cuando": "1940 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Recaudó unos 370 000 dólares de unos 25 000 donantes, y casi la mitad vino de unos pocos millonarios: William Regnery, H. Smith Richardson, el propio Wood y los editores Joseph Patterson y Robert McCormick (Chicago Tribune). También aportaron directivos de Montgomery Ward, Hormel e Inland Steel. Henry Ford entró en el comité nacional y fue apartado por las críticas de antisemitismo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las afirmaciones sobre dirección alemana y apoyos."
+     "titulo": "Lindbergh y los nazis",
+     "cuando": "abril – septiembre de 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Lindbergh entró en abril de 1941 y fue su principal orador. El 11 de septiembre, en Des Moines, señaló a los británicos, al gobierno de Roosevelt y a los judíos estadounidenses como las fuerzas que empujaban a la guerra; fue muy criticado. Los nazis intentaron usar el comité: la oradora Laura Ingalls, condenada como agente nazi no registrada, había sido animada a participar por un diplomático alemán."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve a Lindbergh como profascista y progermánico y lee aquel discurso, contrario a británicos, judíos y Roosevelt, como resumen del ideario del movimiento. También se afirma que informes desclasificados del FBI muestran detrás al gobierno alemán, interesado en que Lindbergh, Hearst y otros se opusieran a la guerra."
+      }
+     ]
+    },
+    {
+     "titulo": "Disolución",
+     "cuando": "diciembre de 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras Pearl Harbor apoyó el esfuerzo de guerra y votó disolverse el 11 de diciembre de 1941, el día en que Alemania e Italia declararon la guerra a Estados Unidos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lecturas sobre su herencia",
+     "cuando": "desde 1941",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria liga el movimiento, a través de Carroll Quigley y «Tragedia y esperanza», con la Mesa Redonda de los herederos de Cecil Rhodes y con la Liga Anticomunista Mundial, y lo hace antecesor de un Consejo de Seguridad estadounidense. Sostiene que las ligas anticomunistas, la Mesa Redonda, America First y los Peregrinos llevan un siglo dominando a la izquierda mediante el trotskismo, la socialdemocracia y el «wokismo», y tacha de simulacros el mayo del 68, el 15M y las primaveras árabes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La composición variada, la dirección empresarial y las simpatías de parte de sus dirigentes constan. En lo leído no aparece que lo dirigiera una potencia extranjera."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Están comprobados los donantes, las simpatías fascistas de parte de sus miembros y al menos un intento alemán de usarlo a través de una oradora. En los artículos leídos no aparece que Alemania lo dirigiera o financiara, ni que Hearst, Morgan o Rockefeller lo montaran; tampoco los informes del FBI citados ni nada que sostenga la influencia sobre la izquierda."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -21789,7 +21893,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (it): Villa Torlonia (Roma)",
       "url": "https://it.wikipedia.org/wiki/Villa_Torlonia_(Roma)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Villa Torlonia, Rome",
+      "url": "https://en.wikipedia.org/wiki/Villa_Torlonia,_Rome",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -21807,23 +21916,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "La villa",
-     "nivel": "hecho",
-     "texto": "Propiedad de los Pamphilj y luego de los Colonna, la compró en 1797 el banquero Giovanni Raimondo Torlonia; Valadier la transformó y Alessandro añadió, desde 1832, entre otras cosas un templo de Saturno. Es parque público desde 1978."
+     "cuando": "siglo XVII – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La finca fue de los Pamphilj y luego de los Colonna, que la cedieron en 1797 al banquero Giovanni Raimondo Torlonia. Giuseppe Valadier convirtió desde comienzos del XIX el edificio principal en palacio y Alessandro Torlonia siguió ampliando el parque desde 1832. En 1919 se descubrió bajo el terreno una catacumba judía de los siglos III y IV."
+      }
+     ]
+    },
+    {
+     "titulo": "La casa del Duce",
+     "cuando": "años veinte – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giovanni Torlonia cedió la residencia a Mussolini, que pagaba un alquiler simbólico de una lira al año y vivió allí con su familia; el príncipe se trasladó a la Casina delle Civette. Tras morir el príncipe en 1939, el heredero mantuvo las mismas condiciones."
+      }
+     ]
     },
     {
      "titulo": "Los refugios",
-     "nivel": "hecho",
-     "texto": "Mussolini y el príncipe Carlo Torlonia construyeron un refugio contra bombardeos; desde el sótano del edificio principal se accede además a un búnker antiaéreo que mandó hacer Mussolini. La familia dejó la villa tras el 25 de julio de 1943, y de 1944 a 1947 la ocupó el mando angloestadounidense."
+     "cuando": "1940 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hubo tres estructuras: un refugio en la bodega, habilitado hacia mediados de 1940; otro en la sala central del sótano del Casino Nobile, y un búnker antiaéreo bajo la villa, construido entre 1942 y 1943. Este, mucho mayor y más complejo, era estanco, pensado para resistir bombardeos y ataques químicos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien describe dos refugios, de 80 y 6 metros cuadrados, de forma cilíndrica y con paredes de 4 metros de grosor (6 en la parte superior), concebidos para soportar una bomba atómica."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra da medidas de dos refugios y el grosor de sus paredes."
+     "titulo": "Después",
+     "cuando": "1943 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La familia Mussolini dejó la villa tras el 25 de julio de 1943. De 1944 a 1947 la ocupó el mando angloestadounidense, y quedó muy deteriorada. El municipio de Roma la adquirió en los años setenta, la abrió como parque público en 1978 y la restauró desde los noventa; en 2004 apareció bajo el Casino Nobile una sala subterránea de estilo etrusco, cuya galería sur corta el búnker."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La existencia de refugio y búnker consta. En los pasajes leídos no aparecen medidas ni resistencia.\n\nPendiente: la documentación del museo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La existencia de los refugios y del búnker está comprobada. Los artículos leídos no dan sus superficies ni el grosor de las paredes y no hablan de resistencia a una bomba atómica; harían falta la documentación del museo o los planos."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -34859,7 +35001,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pietro Tacchi Venturi",
       "url": "https://it.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Archivo Apostólico Vaticano",
@@ -34869,7 +35011,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Pietro Tacchi Venturi",
       "url": "https://en.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Pactos de Letrán",
+      "url": "https://es.wikipedia.org/wiki/Pactos_de_Letr%C3%A1n",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -34890,29 +35037,47 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Antecedentes: Letrán",
+     "cuando": "1870 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde que Italia tomó Roma en 1870, el papado y el Estado vivían enfrentados. Los Pactos de Letrán (11 de febrero de 1929) crearon el Estado de la Ciudad del Vaticano, dieron a la Santa Sede una compensación económica y un concordato: la Iglesia obtuvo el rango de religión del Estado, efectos civiles para su matrimonio y mucho peso en la escuela, a cambio de que los obispos juraran lealtad y el clero no hiciera política."
+      }
+     ]
+    },
+    {
      "titulo": "El intermediario",
-     "nivel": "hecho",
-     "texto": "Pietro Tacchi Venturi (1861-1956), jesuita e historiador tenido por antisemita, hizo de enlace oficioso entre Mussolini y Pío XI y Pío XII, fue confesor del dictador y su consejero religioso."
+     "cuando": "1922 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El jesuita Pietro Tacchi Venturi (1861-1956), historiador de la Compañía de Jesús y su secretario general entre 1914 y 1921, conocía a Mussolini desde 1922. Logró que regalara al Vaticano la biblioteca Chigi, participó en la negociación de Letrán y en 1931 cerró la disputa sobre la Acción Católica: se reabrieron sus círculos, pero bajo límites y ligados a las organizaciones juveniles fascistas. Fue el enlace oficioso habitual entre el papa y el Duce, con un acceso que no tenían los diplomáticos. Sus ideas encajaban en el clericofascismo y la fuente inglesa lo tiene por antisemita."
+      }
+     ]
     },
     {
-     "titulo": "Cómo ganó ese papel",
-     "nivel": "hecho",
-     "texto": "Conocía a Mussolini desde 1922, empezó el acercamiento logrando que regalara al Vaticano la biblioteca Chigi y participó en la negociación de Letrán, donde nominalmente el jefe negociador era Francesco Pacelli."
-    },
-    {
-     "titulo": "Seguir el poder",
-     "nivel": "hecho",
-     "texto": "Según Susan Zuccotti, tenía una habilidad notable para llegar donde no llegaban los diplomáticos oficiales; él se presentaba como simple mensajero."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra recoge una carta de marzo de 1937 a Pacelli con compromisos de Mussolini sobre una publicación, una hoja protestante, la blasfemia en el ejército de África Oriental, bodas en Venecia Julia y parroquias de Milán."
+     "titulo": "Las gestiones de los años treinta",
+     "cuando": "1935 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la guerra de Etiopía fue a ver a Mussolini cuatro veces como enviado del papa para buscar una salida pacífica. También le llevaba peticiones menores, como la moralidad de los espectáculos o el trato a presos antifascistas, y en 1938 intentó suavizar las leyes raciales, sobre todo en lo que afectaba a los católicos, con poco éxito."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien relata que en una carta de marzo de 1937 a Eugenio Pacelli, secretario de Estado, Tacchi Venturi dio cuenta de lo concedido por Mussolini: acabar con los artículos tenidos por heréticos de «Ilmerlo», incautar una hoja protestante, ordenar a las fuerzas armadas de África Oriental que cumplieran las normas contra la blasfemia, admitir el derecho de las mujeres de Venecia Julia a casarse con miembros de la Guardia di Finanza y permitir al arzobispo de Milán dividir parroquias sin el consentimiento de los párrocos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes leídos no aparece esa carta ni sus puntos: haría falta el documento del archivo de Pío XI."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En las fuentes leídas no aparecen esa carta ni sus puntos; para comprobarlos haría falta el documento de los archivos vaticanos del pontificado de Pío XI. Tampoco hay acuerdo sobre si Tacchi Venturi fue confesor de Mussolini: se ha dicho, pero la Wikipedia italiana lo niega."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -37959,12 +38124,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): American Security Council Foundation",
       "url": "https://en.wikipedia.org/wiki/American_Security_Council_Foundation",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): America First Committee",
       "url": "https://en.wikipedia.org/wiki/America_First_Committee",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Congressional Record, 10-9-1998: homenaje a John M. Fisher",
@@ -37975,6 +38140,11 @@ window.CRONO = {
       "titulo": "Spartacus Educational: American Security Council",
       "url": "https://spartacus-educational.com/JFKamericansc.htm",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Georg Gyssling",
+      "url": "https://en.wikipedia.org/wiki/Georg_Gyssling",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -37995,24 +38165,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El Consejo",
-     "nivel": "hecho",
-     "texto": "El American Security Council nació en 1955, impulsado por Robert E. Wood, presidente del consejo de Sears; John Fisher, antiguo agente del FBI y jefe de seguridad de la empresa, lo organizó. Una fundación asociada, creada en 1958 por John Fisher como instituto de estrategia, se fusionó con él en 1997 y busca influir en la política exterior con el lema de la paz por la fuerza."
+     "titulo": "El antecedente: America First",
+     "cuando": "1940 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El America First Committee, fundado en septiembre de 1940 para que Estados Unidos no entrara en la guerra, lo presidió el general retirado Robert E. Wood, presidente de Sears, y se disolvió en diciembre de 1941. Entre sus donantes estuvo el editor Robert R. McCormick, y Henry Ford pasó brevemente por su comité nacional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta el Consejo de Seguridad estadounidense como deudor de America First, lo fecha ya en septiembre de 1940 bajo la dirección de Wood y señala como participantes a McCormick, al que liga con la inteligencia; a Ford, antisemita y progermánico, y a Georg Gyssling, miembro del partido nazi."
+      }
+     ]
+    },
+    {
+     "titulo": "Nacimiento del Consejo",
+     "cuando": "mediados de los años cincuenta – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El American Security Council lo fundó Wood a mediados de los años cincuenta (la versión de Wikipedia leída dice 1954; otras fuentes de la ficha, 1955). En 1958 John M. Fisher creó una organización asociada, el Institute for American Strategy, hoy American Security Council Foundation. Gyssling, cónsul alemán en Los Ángeles hasta 1941 y afiliado nazi desde 1931, murió en España en 1965; según documentos posteriores, despreciaba a Hitler y pasó información a la inteligencia estadounidense antes de la guerra."
+      }
+     ]
     },
     {
      "titulo": "Influencia",
-     "nivel": "hecho",
-     "texto": "En 1963 publicó una guía para vencer en la guerra fría que pedía abandonar el acomodo con la URSS; en 1978 lanzó una coalición por esa estrategia, cuya resolución pasó al programa republicano, y Reagan le atribuyó el tema de su presidencia."
+     "cuando": "1963 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1963 la fundación publicó una guía para ganar la guerra fría que pedía abandonar el acomodo con la URSS, y logró que el expresidente Eisenhower la elogiara por radio. En 1978 lanzó la coalición de la «paz mediante la fuerza», cuya resolución pasó al programa republicano de defensa; Reagan le atribuyó el tema de su presidencia. En 1997 se fusionó con el Consejo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en la versión oficial que el autor parece mezclar este consejo con America First."
+     "titulo": "Lecturas sobre su significado",
+     "cuando": "años sesenta a hoy",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación ve en estas reuniones patrióticas de militares y empresarios la esencia de un Cuarto Reich, y enlaza esa alianza con la muerte de Kennedy y con la política actual de Trump."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La continuidad personal existe: Wood presidió America First y fundó el consejo. Son organizaciones distintas.\n\nContrastado el año: el Congressional Record (1998) y Spartacus Educational dan 1955; el 1954 de la Wikipedia en inglés queda aislado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La continuidad de personas existe: Wood presidió America First y fundó el Consejo, pero son organizaciones distintas y separadas por más de una década. Nada de lo leído sitúa a Gyssling, Ford o McCormick en el Consejo, ni relaciona a este con el asesinato de Kennedy."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -42257,6 +42460,21 @@ window.CRONO = {
       "titulo": "CSIC: Historia",
       "url": "https://www.csic.es/es/el-csic/sobre-el-csic/historia",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (es): Consejo Superior de Investigaciones Científicas",
+      "url": "https://es.wikipedia.org/wiki/Consejo_Superior_de_Investigaciones_Cient%C3%ADficas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Junta para Ampliación de Estudios e Investigaciones Científicas",
+      "url": "https://es.wikipedia.org/wiki/Junta_para_Ampliaci%C3%B3n_de_Estudios_e_Investigaciones_Cient%C3%ADficas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): José María Albareda",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Albareda",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -42264,6 +42482,67 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1907 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Junta para Ampliación de Estudios se creó por real decreto en 1907, en el entorno de la Institución Libre de Enseñanza. La presidió Santiago Ramón y Cajal hasta 1934, con José Castillejo como secretario; becó estudios en el extranjero y levantó una red de centros. Los sectores que apoyaron el golpe de 1936 no la veían con simpatía: el gobierno de Burgos la disolvió el 19 de mayo de 1938 y pasó sus funciones al Instituto de España y a las universidades."
+      }
+     ]
+    },
+    {
+     "titulo": "La fundación",
+     "cuando": "24 de noviembre de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Franco promulgó la ley que creaba el CSIC sobre la estructura de la Junta: fue su heredero material, no intelectual. La propia ley quería imponer en la cultura las ideas del «Glorioso Movimiento», unidas a la tradición católica y a la modernidad. Se quedó con la sede de los Altos del Hipódromo y con centros como el Museo de Ciencias Naturales, el Centro de Estudios Históricos y el Instituto Rockefeller."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién mandaba",
+     "cuando": "1939 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer presidente fue José Ibáñez Martín, ministro de Educación; el vicepresidente, fray José López Ortiz. El secretario general e ideólogo, José María Albareda, miembro del Opus Dei desde 1937, ocupó el cargo hasta su muerte en 1966 y controló personalmente desde la selección de becarios hasta las líneas de investigación. En 1959 fue ordenado sacerdote y en 1960 pasó a ser además rector de la Universidad de Navarra."
+      }
+     ]
+    },
+    {
+     "titulo": "Crecimiento y estatuto actual",
+     "cuando": "años cuarenta – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la autarquía, el Patronato Juan de la Cierva apoyó a la industria; desde los años cincuenta creció la biología, después en colaboración con la Universidad Autónoma de Madrid. En 2007 pasó a ser agencia estatal y en 2021 integró los institutos de investigación agraria, geológico y oceanográfico. Hoy depende del ministerio de Ciencia, tiene 121 institutos y tres centros nacionales y, con datos de 2009, firmaba cerca del 20 % de la producción científica española."
+      }
+     ]
+    },
+    {
+     "titulo": "Una crítica sobre el presente",
+     "cuando": "sin fecha precisa",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Desde un testimonio personal, de alguien que dice haber sido letrado del organismo durante cinco años, se sostiene que el Opus Dei lo controla, que la ciencia subvencionada se reparte según la filiación y que las convocatorias empujan la investigación hacia agendas globalistas. Se presenta sin datos que lo respalden."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El peso de un miembro del Opus Dei en la dirección durante las primeras décadas está documentado. En los artículos leídos no hay nada que muestre que la obra controle hoy el CSIC ni que las ayudas se repartan por filiación; comprobarlo exigiría datos de nombramientos y concesiones que no se han visto."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -51429,7 +51708,7 @@ window.CRONO = {
      {
       "titulo": "Marxists Internet Archive: entrevista con Emil Ludwig",
       "url": "https://www.marxists.org/reference/archive/stalin/works/1931/dec/13a.htm",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Spartacus Educational: Joseph Stalin",
@@ -51439,7 +51718,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Emil Ludwig",
       "url": "https://es.wikipedia.org/wiki/Emil_Ludwig",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Emil Ludwig",
+      "url": "https://en.wikipedia.org/wiki/Emil_Ludwig",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -51469,23 +51753,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El entrevistador",
-     "nivel": "hecho",
-     "texto": "Emil Ludwig (1881-1948), escritor alemán de origen judío, famoso por sus biografías psicológicas; había entrevistado a Mussolini."
+     "cuando": "1881 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Emil Ludwig nació en Breslavia en 1881 como Emil Cohn, en una familia judía no practicante. Estudió Derecho, se instaló en Suiza en 1906 y fue corresponsal del Berliner Tageblatt durante la Primera Guerra Mundial. En los años veinte se hizo famoso con biografías psicológicas (Goethe, Napoleón, Bismarck). Antes o después de Stalin entrevistó también a Mussolini y a Atatürk."
+      }
+     ]
     },
     {
      "titulo": "La entrevista",
-     "nivel": "hecho",
-     "texto": "Habló con Stalin en Moscú el 13 de diciembre de 1931. Un extracto se incluyó en el libro de Stalin sobre Lenin, y Ludwig la contó en su biografía de Stalin; el texto se publicó con su nombre como conversación con el escritor alemán."
+     "cuando": "13 de diciembre de 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se celebró en Moscú, en el Kremlin. Ludwig preguntó, entre otras cosas, por Pedro el Grande, el papel de las personas en la historia, quién decide en la URSS, el miedo como base del gobierno, el igualitarismo y las relaciones con Alemania y Polonia. Stalin se presentó como discípulo de Lenin, negó que mandara una sola persona y defendió la represión de los enemigos del régimen."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra recoge que Stalin dijo haberse hecho revolucionario por protesta contra el régimen y los métodos jesuíticos del seminario."
+     "titulo": "El seminario y los «jesuitas»",
+     "cuando": "lo que Stalin contó de su juventud",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stalin dijo que entró en el movimiento revolucionario a los quince años, al conectar con grupos marxistas clandestinos del Transcáucaso. Negó que la causa fuera el trato de sus padres: fue la protesta contra el régimen humillante y los métodos «jesuíticos» del seminario teológico donde estudiaba. Ludwig le preguntó si no veía nada bueno en los jesuitas; respondió que son metódicos y perseverantes, pero que su método se basa en espiar y atormentar con minucias, y puso de ejemplo los registros de las cajas de los internos mientras desayunaban.\n\nEl seminario era ortodoxo: el adjetivo es figurado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien subraya estas respuestas: la rebelión nacida del rechazo al seminario y la idea de que el método jesuítico consiste en espiar e infiltrarse."
+      }
+     ]
+    },
+    {
+     "titulo": "Publicación y después",
+     "cuando": "1932 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El texto se publicó en 1932 como conversación de Stalin con el escritor alemán; un extracto entró en el libro de Stalin sobre Lenin y Ludwig la contó en su biografía de Stalin. Ludwig obtuvo la ciudadanía suiza en 1932, emigró a EE. UU. en 1940 y murió en Suiza en 1948."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La entrevista consta. El texto de las respuestas no se ha abierto hoy; la versión oficial recoge la frase y explica que el seminario era ortodoxo, así que el adjetivo es figurado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La entrevista y las frases constan en la versión publicada por el lado soviético. No se sabe por las fuentes leídas si el texto se revisó antes de imprimirse. Una crítica figurada a la disciplina del seminario no dice nada sobre una relación real de Stalin o del seminario con la Compañía de Jesús."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -52646,7 +52963,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Otto Skorzeny",
       "url": "https://es.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Léon Degrelle",
@@ -52656,7 +52973,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Ratlines (World War II)",
       "url": "https://en.wikipedia.org/wiki/Ratlines_(World_War_II)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Léon Degrelle",
+      "url": "https://es.wikipedia.org/wiki/L%C3%A9on_Degrelle",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Juan Domingo Perón",
+      "url": "https://es.wikipedia.org/wiki/Juan_Domingo_Per%C3%B3n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Organización del Ejército Secreto",
+      "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_del_Ej%C3%A9rcito_Secreto",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -52677,24 +53009,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Las rutas",
-     "nivel": "hecho",
-     "texto": "Tras la guerra funcionaron dos rutas de huida que acabaron colaborando: una de Alemania a España y de ahí a Argentina, y otra por Roma y Génova a Sudamérica. Hasta 9.000 criminales y colaboradores habrían escapado, hasta 5.000 a Argentina."
+     "titulo": "Antecedentes",
+     "cuando": "1936 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Franco ganó la guerra civil con apoyo militar de Alemania e Italia. En la guerra mundial España se declaró neutral. Desde 1944 funcionaban en España redes de huida para nazis; entre sus primeros organizadores estuvieron el francés Charles Lescat, de Acción Francesa, y el belga Pierre Daye, con contactos en el gobierno español."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Franco, que debía su victoria a Hitler y Mussolini, hizo de España desde 1939 un bastión del espionaje alemán."
+      }
+     ]
+    },
+    {
+     "titulo": "Las rutas de huida",
+     "cuando": "1945 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Surgieron dos vías principales que acabaron colaborando: una de Alemania a España y de ahí a Argentina, y otra por Roma y Génova a Sudamérica, apoyada por clérigos como el obispo Alois Hudal. En 1946 vivían en España cientos de criminales de guerra y miles de antiguos nazis y fascistas. Hasta 9000 criminales y colaboradores habrían escapado a Sudamérica, unos 5000 de ellos a Argentina, cuyo gobierno había recibido pagos nazis desde hacia 1943 para proteger a sus agentes."
+      }
+     ]
+    },
+    {
+     "titulo": "El caso Degrelle",
+     "cuando": "1945 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Léon Degrelle, jefe del rexismo belga, educado en un colegio jesuita y mando de las Waffen-SS, llegó a España en 1945 y fue condenado a muerte en ausencia en Bélgica. Los Aliados exigieron su entrega: Franco entregó al francés Pierre Laval, pero en 1946 fingió ceder, dejó escapar a Degrelle y entregó a un doble. Bélgica pidió en vano la extradición durante quince años. En 1954 recibió la nacionalidad española como José León Ramírez Reina y, con ayuda de la Falange, dirigió una constructora con obras para el régimen."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos relatan que Hitler habría querido un hijo como él, que trató a José Antonio y a Codreanu, que presumía de haber inspirado a Tintín y que fue Skorzeny quien lo llevó a Madrid como ayudante."
+      }
+     ]
     },
     {
      "titulo": "El caso Skorzeny",
-     "nivel": "hecho",
-     "texto": "Otto Skorzeny (Viena, 1908 – Madrid, 1975), coronel de las SS famoso por rescatar a Mussolini, llegó a España en 1948, se estableció en Madrid como ingeniero representando a siderúrgicas alemanas y fue bien tratado y popular bajo el régimen. Se cree que fue uno de los organizadores de ODESSA en España."
+     "cuando": "1948 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Otto Skorzeny, coronel de las Waffen-SS famoso por rescatar a Mussolini, salió de su campo de reclusión con ayuda de antiguos SS y llegó a España en 1948. Se instaló en Madrid como ingeniero representante de siderúrgicas alemanas; el régimen lo trató bien y gozó de popularidad. Se sospechó que ayudó a huir a otros a través de ODESSA, de la que se le cree organizador en España, y ayudó a montar la agencia de seguridad Paladin. Murió en Madrid en 1975."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que vivió bajo la protección directa de Franco."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano dice que Perón huyó a España en 1955 con ayuda de Skorzeny y que Franco, que debía su victoria a Hitler y Mussolini, convirtió España en bastión del espionaje alemán."
+     "titulo": "Perón y la OAS",
+     "cuando": "1955 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Derrocado en 1955, Perón pasó por varios países americanos y no llegó a España hasta enero de 1960; desde la República Dominicana aterrizó en Sevilla y se instaló en Madrid. La OAS, organización terrorista francesa de extrema derecha contra la independencia de Argelia, nació en 1961."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sostiene que Perón, viudo de Evita, huyó a España ya en 1955 con ayuda de Skorzeny, y que la OAS, ligada al neofascista MSI italiano, se creó en Madrid en enero de 1961, donde se asoció con él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La protección a Skorzeny y la ruta española constan. Perón no llegó a España en 1955 sino en 1960, según la versión oficial.\n\nPendiente: las demandas de extradición."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La acogida y la negativa a extraditar a Degrelle constan. La fecha de 1955 para la llegada de Perón no coincide con la fuente leída. Ninguno de los artículos leídos relaciona a Skorzeny con el viaje de Perón ni con la instalación de Degrelle, ni sitúa en Madrid la fundación de la OAS."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -54610,12 +54997,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Nueva Suabia",
       "url": "https://es.wikipedia.org/wiki/Nueva_Suabia",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): German Antarctic Expedition (1938–1939)",
       "url": "https://en.wikipedia.org/wiki/German_Antarctic_Expedition_(1938%E2%80%931939)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Operation Highjump",
+      "url": "https://en.wikipedia.org/wiki/Operation_Highjump",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -54629,28 +55021,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Alemania ya había enviado a la Antártida las expediciones de Drygalski (1901-1903) y Filchner (1911-1912). Una flota ballenera salió en 1937 y a su regreso, en 1938, se planeó la tercera expedición."
+     "cuando": "1901 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alemania ya había enviado dos expediciones antárticas: la de Erich von Drygalski (1901-1903) y la de Wilhelm Filchner (1911-1912). En 1937 salió una flota ballenera alemana y, a su regreso a comienzos de 1938, se planeó la tercera expedición.\n\nEl aceite de ballena era entonces la materia prima principal para fabricar margarina y jabón en Alemania, que era la segunda compradora del aceite noruego, con unas 200 000 toneladas al año. Esa dependencia consumía divisas en vísperas de la guerra."
+      }
+     ]
     },
     {
-     "titulo": "La expedición",
-     "nivel": "hecho",
-     "texto": "La mandó Alfred Ritscher, capitán de la marina, por orden de Göring como comisario del plan cuatrienal; planificó Helmuth Wohlthat. Con el viejo MS Schwabenland e hidroaviones de Lufthansa hizo un programa científico en la costa y llamó Nueva Suabia a la región."
+     "titulo": "Quién la mandó y para qué",
+     "cuando": "julio – diciembre de 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La orden partió de Hermann Göring, como comisario del Plan Cuatrienal; Helmuth Wohlthat se encargó de planificarla y el capitán de la marina de guerra Alfred Ritscher la dirigió. El objetivo principal era económico: una estación ballenera y caladeros para depender menos de grasas y aceites importados.\n\nSe preparó en secreto porque debía estudiar además una futura ocupación del territorio entre 20° Oeste y 20° Este. Se usó el MS Schwabenland, un barco ya anticuado capaz de catapultar aviones, con dos hidroaviones Dornier. Salió de Hamburgo el 17 de diciembre de 1938."
+      }
+     ]
     },
     {
-     "titulo": "El interés",
-     "nivel": "hecho",
-     "texto": "El objetivo principal era económico: una estación ballenera y caladeros para depender menos de grasas y aceites importados. Se preparó en secreto porque debía valorar además una futura ocupación. Noruega se enteró de la actividad alemana."
+     "titulo": "En el hielo",
+     "cuando": "enero – abril de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Llegó a la costa de la Princesa Marta el 19 de enero de 1939. Cartografió desde el aire unos 350 000 km², sobrevoló unos 600 000 y tomó unas 11 600 fotografías; Ritscher llamó Nueva Suabia a la región. Ningún miembro llegó a pisar el interior. Desde aviones se soltaron marcas con la esvástica para apoyar una posible reclamación.\n\nNoruega se enteró y el 14 de enero proclamó suyo el sector entre 20° Oeste y 45° Este. En el viaje de vuelta hubo además una misión militar secreta: explorar las islas brasileñas de Trindade y Martim Vaz como posibles bases navales. El barco llegó a Hamburgo el 11 de abril."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano la relaciona, junto con la expedición estadounidense de Byrd, con los rumores y leyendas sobre bases nazis en la Antártida. El detalle está en «Según los autores»."
+     "titulo": "Qué quedó",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1939 Alemania decretó un Sector Antártico Alemán, pero nunca presentó una reclamación oficial, y la abandonó del todo en 1945. No construyó estación ballenera ni ninguna otra instalación duradera hasta la base científica Neumayer, en 1981. La nueva expedición que se preparaba se canceló por la guerra, durante la cual se perdió gran parte de las fotografías."
+      }
+     ]
+    },
+    {
+     "titulo": "La leyenda de la base nazi",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El secreto y la escasez de información alimentaron durante décadas mitos y teorías conspirativas: una gran base militar en Nueva Suabia, refugio de jerarcas, a veces con ovnis. La operación estadounidense Highjump (agosto de 1946 – febrero de 1947), organizada por el almirante Richard Byrd, movilizó unos 4700 hombres, 13 barcos y 33 aviones; sus fines declarados eran entrenar, probar material, cartografiar y establecer la base Little America IV en la barrera de Ross, además de afianzar posibles derechos de Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien enlaza la expedición de 1938-1939 y una frase atribuida al almirante Dönitz con los rumores de bases alemanas en la Antártida, y recuerda que, según la leyenda, la expedición de Byrd fue en realidad una invasión que platillos volantes nazis rechazaron."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El motivo económico y la evaluación territorial constan. En lo leído no hay base militar permanente."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El motivo económico y la evaluación territorial constan. En lo leído no hay base militar alemana ni combate alguno durante la operación Highjump, que se retiró antes por la llegada del invierno y el mal tiempo. No se ha comprobado la frase atribuida a Dönitz. Las cifras de tripulantes y fotografías varían según la versión de Wikipedia consultada."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -56803,7 +57233,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Gambino crime family",
       "url": "https://en.wikipedia.org/wiki/Gambino_crime_family",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -56820,29 +57250,76 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Nacimiento",
-     "nivel": "hecho",
-     "texto": "Es una de las cinco familias de Nueva York surgidas de la guerra de Castellammare. Asesinado Masseria en abril de 1931, Salvatore Maranzano se proclamó jefe de jefes y reorganizó las bandas en cinco familias."
+     "titulo": "Orígenes",
+     "cuando": "1910 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La banda nace de los mafiosos palermitanos de East Harlem que encabezaba Ignazio Lupo. Cuando Lupo y Giuseppe Morello fueron encarcelados por falsificación en 1910, tomó el mando Salvatore D'Aquila, que llegó a dirigir la mayor banda italiana de Nueva York. La Ley Seca (1920) abrió un negocio enormemente lucrativo. En 1928 pistoleros de su rival Joe Masseria lo mataron."
+      }
+     ]
     },
     {
-     "titulo": "De segundo plano a primera",
-     "nivel": "hecho",
-     "texto": "Durante un cuarto de siglo fue un actor menor; destacó Albert Anastasia, jefe de la maquinaria de asesinatos del hampa, muerto en 1957 en una barbería, quizá con ayuda de Carlo Gambino, que tomó la familia y se asoció con Meyer Lansky en el juego de Cuba. La fortuna creció hasta 1976, cuando nombró sucesor a su cuñado Paul Castellano."
+     "titulo": "Nacimiento de las cinco familias",
+     "cuando": "1930 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la guerra de Castellammare entre Masseria y Salvatore Maranzano, Masseria fue asesinado en abril de 1931. Maranzano reorganizó las bandas en cinco familias y murió en septiembre; Lucky Luciano, organizador de ambos golpes, mantuvo las cinco, creó la Comisión para arbitrar disputas y puso a Vincent Mangano al frente de la antigua banda de D'Aquila, con asiento en ella.\n\nMangano, al acabar la Ley Seca, pasó a la extorsión, el control de sindicatos y el juego. A través del sindicato de estibadores dominó los muelles de Manhattan y Brooklyn. Su segundo, Albert Anastasia, dirigía Murder, Inc., el grupo de sicarios del hampa, y en 1951 tomó la familia tras, según todos los indicios, matar a Mangano."
+      }
+     ]
     },
     {
-     "titulo": "Gotti",
-     "nivel": "hecho",
-     "texto": "John Gotti, criado en la pobreza, organizó el asesinato de Castellano en diciembre de 1985 y dirigió la familia; murió en 2002."
+     "titulo": "Carlo Gambino: la más poderosa",
+     "cuando": "1957 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Anastasia fue asesinado en una barbería de Manhattan en 1957; algunos historiadores creen que su segundo, Carlo Gambino, ayudó a organizarlo. Gambino dio nombre a la familia, se asoció con Meyer Lansky en el juego de Cuba y la convirtió en la más poderosa del país. Ganó peso en la construcción controlando el local 282 del sindicato de camioneros, que podía parar casi cualquier obra de la ciudad, e influyó en las familias Lucchese, Colombo y Genovese. Murió en 1976 y dejó el mando a su cuñado Paul Castellano."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés dice que pertenece a nobles romanos, sobre todo a los Massimo, que está emparentada con los Lucchese y que controla la empresa Dynamic Worldwide."
+     "titulo": "Castellano y Gotti",
+     "cuando": "1976 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Castellano se centró en delitos de «cuello blanco» y en el hormigón, donde los contratistas pagaban comisión a la Comisión. John Gotti, capo de Queens, organizó su asesinato a las puertas de un restaurante el 16 de diciembre de 1985. Entonces la familia ingresaba unos 500 millones de dólares al año.\n\nGotti fue absuelto en 1987 con un jurado comprado. En 1992 cayó al declarar contra él su segundo, Salvatore Gravano. Murió en prisión el 10 de junio de 2002; su hermano Peter ya había tomado el mando y la familia decayó."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Gotti",
+     "cuando": "2002 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La facción siciliana recuperó el control. Frank Cali, considerado jefe, fue asesinado en 2019 ante su casa de Staten Island. Las acusaciones posteriores muestran que la familia sigue activa en extorsión, juego, usura, drogas y sobornos en la construcción."
+      }
+     ]
+    },
+    {
+     "titulo": "Nobleza, parentescos y empresas",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, pese al relato de que la mafia acabó tras la muerte de Gotti, la familia pertenece a nobles romanos, sobre todo a los Massimo, aunque la administren los Gaetani; que está emparentada con los Lucchese, bajo los cuales trabajaría la mafia rusa; y que es dueña de la empresa de carga Dynamic Worldwide, presidida por Thomas Gambino desde mediados de los noventa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés recoge alianzas, influencia y choques entre los Gambino y los Lucchese, pero no menciona a los Massimo, a los Gaetani ni Dynamic Worldwide. La prensa sí ha vinculado esa empresa con la familia, según la ficha oficial, que no se ha vuelto a comprobar hoy."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La historia documentada es de bandas y asesinatos entre ellas, sin nobleza. En lo leído no aparecen los Massimo ni esa empresa."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída sostiene que la familia pertenezca a la nobleza romana: su historia documentada es la de bandas de inmigrantes y sucesiones a tiros."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -63076,7 +63553,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Segunda guerra italo-etíope",
       "url": "https://es.wikipedia.org/wiki/Segunda_guerra_italo-et%C3%ADope",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Second Italo-Ethiopian War",
+      "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pietro Tacchi Venturi",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -63109,29 +63596,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Antecedentes",
+     "cuando": "1896 – septiembre de 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Italia arrastraba la derrota de Adua ante Etiopía en 1896. Mussolini decidió la agresión en noviembre de 1932 y, con la caída de precios agrícolas e industria y el aumento del paro, buscó en la expansión colonial prestigio y una salida. El incidente de Wal Wal (diciembre de 1934) sirvió de pretexto. En enero de 1935 pactó con el ministro francés Laval y salió convencido de que Francia consentiría; los británicos evitaron durante meses el asunto, aunque en junio Eden expresó su oposición.\n\nEl 27 de agosto de 1935 Pío XI condenó la guerra que se preparaba ante un congreso de enfermeras católicas, pero la frase no apareció en el texto que publicó L'Osservatore Romano."
+      }
+     ]
+    },
+    {
      "titulo": "La invasión",
-     "nivel": "hecho",
-     "texto": "El 3 de octubre de 1935 unos 100.000 soldados italianos al mando de De Bono atacaron desde Eritrea sin declarar la guerra, y Graziani desde Somalia. Tomaron Adua, donde Italia había sido derrotada en 1896, y Aksum, de donde se llevaron un obelisco a Roma. Badoglio sustituyó a De Bono. La guerra duró hasta mayo de 1936."
+     "cuando": "octubre de 1935 – mayo de 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 3 de octubre unos 100.000 soldados al mando de De Bono atacaron desde Eritrea sin declarar la guerra, y Graziani desde la Somalia italiana. Cayeron Adua y Aksum, de donde se llevaron un obelisco a Roma. Badoglio sustituyó a De Bono y empleó gas mostaza desde el aire, contra las convenciones de Ginebra, también sobre civiles; se denunciaron ataques a ambulancias y hospitales de la Cruz Roja. Haile Selassie partió al exilio el 2 de mayo, las tropas entraron en Adís Abeba el 5 y el 7 Italia se anexionó el país."
+      }
+     ]
     },
     {
-     "titulo": "Gas contra civiles",
-     "nivel": "hecho",
-     "texto": "Badoglio empleó gas mostaza desde el aire, contra las convenciones de Ginebra, también contra civiles; hubo además ataques denunciados contra ambulancias."
+     "titulo": "Las sanciones que no frenaron",
+     "cuando": "octubre de 1935 – julio de 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Sociedad de Naciones declaró agresora a Italia y aprobó sanciones que entraron en vigor el 18 de noviembre: armas, créditos y parte del comercio. Dejaron fuera el petróleo, el carbón y el acero, que además vendían empresas de Estados Unidos (ajeno a la Sociedad), Reino Unido, Francia y Alemania; Londres tampoco cerró el canal de Suez. En diciembre se filtró el pacto Hoare-Laval, que repartía Etiopía, y la indignación obligó a dimitir a Hoare. Las sanciones se levantaron en julio de 1936.\n\nEl régimen las presentó como un asedio a una Italia proletaria, lo que disparó su popularidad, y el 18 de diciembre organizó la entrega de oro «a la patria», con obispos y cardenales dando sus anillos; pese a la condena del papa, el Vaticano fue legitimando la guerra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien relata que en noviembre de 1935 el jesuita Tacchi Venturi, enlace entre el papa y Mussolini, le comentó un artículo de la prensa francesa sobre la agresión y sostuvo que demostraba un frente único de masonería, comunistas y bolcheviques para acabar con el fascismo y llevar el bolchevismo a Italia, y que todo era una trampa de la Sociedad de Naciones. Según ese relato, Mussolini escuchó serio y contestó casi con brusquedad que, si querían guerra, la tendrían."
+      }
+     ]
     },
     {
-     "titulo": "Las potencias",
-     "nivel": "hecho",
-     "texto": "La guerra se ve como muestra del expansionismo del Eje y de la ineficacia de la Sociedad de Naciones. Londres apoyaba a Etiopía de palabra y a la posible sanción, pero no tomó medidas decisivas. El régimen presentó las sanciones como agresión contra una Italia «proletaria»."
+     "titulo": "Seguir el dinero",
+     "cuando": "1935 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ministro de Hacienda cifró en 1937 el coste de la campaña en 12.111 millones de liras; el historiador Alberto Sbacchi lo eleva a no menos de 40.000 millones. Según un estudio de 1969, el gasto colonial de 1935 a 1940 llegó a 57.303 millones: apenas un 4,3 % se cubrió con impuestos nuevos, el 80 % con préstamos, sobre todo internos, y el resto imprimiendo dinero."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra relata una conversación de noviembre de 1935 en que Tacchi Venturi comentó a Mussolini un artículo sobre un frente de masonería y comunismo contra el fascismo, y la respuesta de este."
+     "titulo": "Qué vino después",
+     "cuando": "desde mayo de 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Víctor Manuel III fue proclamado emperador y Etiopía se unió a Eritrea y Somalia en el África Oriental Italiana. La resistencia continuó y Graziani, nuevo virrey, tuvo grandes dificultades para dominar el territorio. La Sociedad de Naciones quedó desacreditada: la guerra se ve como muestra del expansionismo del futuro Eje y de su ineficacia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La guerra y la debilidad de las sanciones constan. En lo leído no aparece la conversación; la versión oficial documenta otra el 29 de septiembre."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En las fuentes leídas hoy no aparecen la conversación de noviembre de 1935 ni la respuesta atribuida a Mussolini, que sigue sin original localizado. La versión oficial de la ficha recoge en cambio una entrevista de Tacchi Venturi con él el 29 de septiembre, para transmitirle los argumentos de Pío XI contra la guerra; esa fuente no se ha podido abrir hoy. Sí consta que Tacchi Venturi creía en una conjura judeomasónica contra la Iglesia, lo que no prueba que existiera."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -64327,12 +64852,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: The War of the Worlds (1938 radio drama)",
       "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Orson Welles",
       "url": "https://en.wikipedia.org/wiki/Orson_Welles",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -64354,24 +64879,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "El contexto",
+     "cuando": "septiembre – octubre de 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de octubre de 1938 la crisis de Múnich estaba reciente y el público llevaba semanas siguiendo por radio noticias que parecían llevar a una guerra mundial. El programa de CBS The Mercury Theatre on the Air, sin patrocinador y de audiencia relativamente pequeña, preparó con Orson Welles una adaptación de la novela de H. G. Wells, escrita por Howard Koch con ayuda del equipo.\n\nWelles buscaba que la crisis pareciera real. La idea no era nueva: la BBC había emitido en 1926 una falsa crónica de disturbios, obra de Ronald Knox. La dirección jurídica de la cadena vio el guion demasiado creíble y obligó a cambiar unas 28 expresiones, sobre todo nombres de instituciones."
+      }
+     ]
+    },
+    {
      "titulo": "La emisión",
-     "nivel": "hecho",
-     "texto": "El 30 de octubre de 1938, a las 20:00, el programa The Mercury Theatre on the Air emitió en CBS una adaptación de la novela de H. G. Wells dirigida y narrada por Orson Welles. La primera mitad imitaba boletines de noticias y la primera pausa llegó tras describir la invasión y la caída de Nueva York."
+     "cuando": "30 de octubre de 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezó a las 20:00. La primera parte imitaba boletines que interrumpían un programa de música: explosiones en Marte, un objeto caído en Grovers Mill (Nueva Jersey), la destrucción de Nueva York. La primera pausa llegó a los treinta minutos. El carácter de ficción se anunció cuatro veces durante el programa y se repitió esa noche."
+      }
+     ]
     },
     {
      "titulo": "La reacción",
-     "nivel": "hecho",
-     "texto": "Hubo confusión y miedo, pero la escala del pánico se discute; la idea de que muchos sintonizaron tarde desde otro programa popular ocurrió, según la investigación moderna, solo en casos raros. La prensa se indignó, se pidió regulación y Welles se disculpó al día siguiente sin sanciones. El episodio le dio fama con 23 años."
+     "cuando": "30 y 31 de octubre de 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hubo confusión y miedo, y miles de personas llamaron a la CBS, a los periódicos o a la policía. Pero el pánico de masas nunca se extendió. Una encuesta telefónica a 5000 hogares hecha esa noche por la empresa Hooper halló que solo el 2 % escuchaba la obra. El estudio de Hadley Cantril (Princeton, 1940) calculó seis millones de oyentes y 1,2 millones asustados; investigadores posteriores, Pooley y Socolow, lo consideran muy defectuoso. No consta ningún suicidio consumado.\n\nWelles se disculpó a la mañana siguiente y no hubo sanciones."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que el francmasón Orson Welles causó pánico masivo con un falso noticiario y que parece un experimento social."
+     "titulo": "Quién salió ganando",
+     "cuando": "noviembre de 1938 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los periódicos, que habían perdido publicidad en favor de la radio durante la Depresión, exageraron los pocos casos reales para desacreditarla; en tres semanas publicaron al menos 12 500 artículos. Welles, con 23 años, saltó a la fama y después alimentó él mismo la leyenda. El 8 de noviembre Hitler la citó en Múnich como prueba de la decadencia de la democracia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lecturas posteriores",
+     "cuando": "décadas después",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Welles como francmasón y ve en aquel falso noticiario, con su pánico masivo, algo parecido a un experimento social. La misma lectura lo compara con la campaña de miedo en torno a la COVID de los años recientes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La emisión consta; el pánico masivo está discutido. Ni en lo leído ni en una búsqueda sobre el asunto ha aparecido prueba de que Welles fuera masón, lo que no demuestra que no lo fuera; tampoco un diseño experimental.\n\nEl interés de la prensa en agrandar el pánico es un dato a considerar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La emisión consta; el pánico masivo quedó muy por debajo de la leyenda. En los dos artículos leídos no aparece que Welles fuera masón ni que la emisión fuese un experimento diseñado, lo que no basta para descartarlo. La comparación con la pandemia es una opinión que estas fuentes no tratan."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -68253,35 +68817,77 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Bengal famine of 1943",
       "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En las provincias de Bengala y Orissa de la India británica murieron entre 800.000 y 3,8 millones de personas de hambre, malaria y otras enfermedades; muchas muertes llegaron en 1944. Millones se empobrecieron y mujeres y niños emigraron a Calcuta."
+     "titulo": "Un campo frágil",
+     "cuando": "antes de 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bengala vivía del arroz, que daba entre el 75 y el 85 % de su comida diaria. La productividad estaba estancada y la población crecía; muchos campesinos pobres vivían medio hambrientos, endeudados a interés de usura, y acababan perdiendo la tierra o en servidumbre por deudas."
+      }
+     ]
     },
     {
-     "titulo": "Causas",
-     "nivel": "hecho",
-     "texto": "La economía agraria arrastraba pobreza, endeudamiento y servidumbre por deudas. La inflación por la guerra hundió el salario real. Se sumaron la pérdida de arroz tras la ocupación japonesa, restricciones al comercio entre provincias y un reparto preferente a militares, industria de guerra, funcionarios y otras «clases prioritarias»."
+     "titulo": "La guerra golpea",
+     "cuando": "marzo – agosto de 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La caída de Rangún en marzo de 1942 cortó el arroz de Birmania. Ante el temor a una invasión japonesa, las autoridades británicas aplicaron políticas de «negación»: retiraron arroz y confiscaron unas 45 000 barcas rurales, lo que desorganizó el transporte y el crédito. Desde mediados de 1942 las provincias levantaron barreras al comercio de grano. En agosto el Congreso Nacional Indio lanzó el movimiento «Quit India» y los británicos encarcelaron a sus dirigentes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene además que se ordenó matar a 2000 dirigentes de los partidos indios tras prohibirlos y que Gandhi era un masón al servicio de la Corona."
+      }
+     ]
     },
     {
-     "titulo": "Responsabilidad",
-     "nivel": "hecho",
-     "texto": "Se critica la mala política británica en guerra y la falta de atención sanitaria, y a Churchill por sus prioridades y por negarse a desviar alimentos."
+     "titulo": "Seguir el dinero: quién comió",
+     "cuando": "1942 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gasto militar se financió con una inflación que hundió el salario real y transfirió poder de compra de la gente corriente al ejército. Un plan de la Cámara de Comercio de Bengala, formada sobre todo por empresas británicas, aprobado por el gobierno provincial, dio reparto preferente a militares, industria de guerra, funcionarios y otras «clases prioritarias». Hubo especulación, acaparamiento y corrupción: la comisión oficial de 1945, suponiendo 1,5 millones de muertos, calculó casi mil rupias de beneficio por cada uno."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha de Churchill recoge la tesis de Rubén Avilés de unos 5 millones de muertos por desviar el arroz."
+     "titulo": "Londres y el grano",
+     "cuando": "diciembre de 1942 – octubre de 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los controles de precios crearon mercado negro y, al levantarse en marzo de 1943, se disparó la inflación. Desde diciembre de 1942 el virrey y después el secretario para la India, Leo Amery, pidieron alimentos; el gabinete de guerra de Churchill rechazó o recortó las peticiones, alegando falta de barcos, y tampoco permitió a la colonia importar con sus reservas o sus barcos. En agosto de 1943 ofreció solo un envío simbólico. El virrey Wavell insistió y volvió a recibir negativas. La ayuda creció cuando el ejército asumió la financiación en octubre."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura acusa a Churchill de la muerte por hambre de unos 5 millones de bengalíes por desviar el arroz al frente, con entre 10 000 y 12 000 muertos diarios, y le atribuye frases despectivas sobre los indios ante el Parlamento."
+      }
+     ]
+    },
+    {
+     "titulo": "Muertos y después",
+     "cuando": "1943 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murieron entre 800 000 y 3,8 millones de personas de hambre, malaria y otras enfermedades en Bengala y Orissa; más de la mitad en 1944, ya pasado el peor momento de la escasez. Millones se empobrecieron, se rompieron familias y muchas mujeres y niños emigraron a Calcuta. Los historiadores discuten el peso de cada causa; unos cargan la decisión a la animadversión de Churchill hacia los indios y otros a las pérdidas de barcos o a rivalidades administrativas. Un estudio de 2019 concluyó que las políticas de guerra agravaron una hambruna que no se explica por sequía."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las causas combinan guerra, política y estructura económica. La cifra de 5 millones queda por encima del rango leído.\n\nEl reparto preferente es un mecanismo concreto de quién comió y quién no."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cifra de 5 millones queda por encima del rango de la fuente leída. No hay en ella respaldo para los 10 000-12 000 muertos diarios, la orden de matar a 2000 dirigentes ni la masonería de Gandhi. Las frases atribuidas a Churchill figuran en la ficha como de verificación dudosa."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -77813,12 +78419,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Koljós",
       "url": "https://es.wikipedia.org/wiki/Kolj%C3%B3s",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Misiones jesuíticas en América",
       "url": "https://es.wikipedia.org/wiki/Misiones_jesu%C3%ADticas_en_Am%C3%A9rica",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Colectivización en la Unión Soviética",
+      "url": "https://es.wikipedia.org/wiki/Colectivizaci%C3%B3n_en_la_Uni%C3%B3n_Sovi%C3%A9tica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Misiones jesuíticas guaraníes",
+      "url": "https://es.wikipedia.org/wiki/Misiones_jesu%C3%ADticas_guaran%C3%ADes",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Albert Hartl",
+      "url": "https://en.wikipedia.org/wiki/Albert_Hartl",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -77840,24 +78461,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El koljós",
-     "nivel": "hecho",
-     "texto": "Granja colectiva soviética que sustituyó al artel, con derecho de uso y no de propiedad sobre la tierra, nacionalizada, y obligación de entregar cuotas al Estado. Las primeras surgieron tras 1917 y se promovieron también durante la NEP."
+     "titulo": "El modelo jesuita",
+     "cuando": "1609 – siglo XVII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las reducciones jesuíticas guaraníes fueron una treintena de pueblos misioneros en la provincia del Paraguay (hoy Paraguay, Argentina, Brasil y zonas vecinas), creados por la Compañía de Jesús desde comienzos del siglo XVII para evangelizar a los indígenas; la primera, San Ignacio Guazú, es de 1609. Sus estancias sostuvieron la producción y el comercio de ganado, yerba mate, cuero y lana."
+      }
+     ]
+    },
+    {
+     "titulo": "La idea colectiva en Rusia y el koljós",
+     "cuando": "1861 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Rusia ya existían comunas campesinas que repartían periódicamente la tierra, y tras la abolición de la servidumbre (1861) los campesinos reclamaban más. En los años veinte los bolcheviques se inclinaron por la agricultura colectiva. El koljós era una granja colectiva que sustituyó al artel: daba derecho de uso, no propiedad, sobre una tierra nacionalizada, y obligaba a entregar cuotas al Estado. Los primeros surgieron tras 1917."
+      }
+     ]
     },
     {
      "titulo": "La colectivización forzosa",
-     "nivel": "hecho",
-     "texto": "Desde 1928 se impuso la integración obligatoria, con detenciones masivas, deportaciones a campos y ejecuciones; desorganizó la producción y las cuotas se volvieron muy difíciles de cumplir, con penas duras contra la «ocultación» de cosechas."
+     "cuando": "1928 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stalin impuso la colectivización para asegurar grano a las ciudades y materias primas y exportaciones con las que pagar la industrialización. La integración fue obligatoria, con detenciones, deportaciones y ejecuciones; desorganizó el campo y, con las requisas, provocó una hambruna muy grave, sobre todo en Ucrania. A comienzos de los años treinta más del 90 % de la tierra estaba colectivizada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, pese a la reforma agraria y a las granjas al estilo jesuita-guaraní, la mayoría de los campesinos quedó igual o más pobre que en tiempos de los zares."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» la tesis de que los koljoses copiaron las reducciones jesuíticas."
+     "titulo": "Hartl y la comparación",
+     "cuando": "1933 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Albert Hartl, sacerdote católico alemán, se hizo confidente del servicio de inteligencia de las SS (SD) en 1933, dejó el sacerdocio e ingresó en él; fue responsable de la información sobre las Iglesias y en 1941 pasó a dirigir una sección de la Gestapo dedicada a las «sectas»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha contado que Hartl, enviado a Rusia entre 1941 y 1943, escribió que los koljoses y sovjoses se basaban en las reducciones jesuitas del Paraguay, y que así consta en un informe del ejército estadounidense del 9 de enero de 1947."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído sobre el koljós no hay referencia a las reducciones. Un parecido entre formas de trabajo comunal no prueba copia.\n\nLa versión oficial dice que el informe de interrogatorio citado existe pero no se ha localizado el pasaje."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Existe un informe de interrogatorio de Hartl en los archivos de la CIA, pero no se ha localizado en él ese pasaje. Ninguna de las fuentes leídas sobre el koljós, la colectivización o las misiones relaciona unos con otras: un parecido entre formas de trabajo comunal no prueba copia."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -77999,7 +78657,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: The Shape of Things to Come",
       "url": "https://en.wikipedia.org/wiki/The_Shape_of_Things_to_Come",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -78014,24 +78672,67 @@ window.CRONO = {
    "naturaleza": "ideales-sociales",
    "detalle": [
     {
-     "titulo": "La obra",
-     "nivel": "hecho",
-     "texto": "The Shape of Things to Come (1933) es una novela de H. G. Wells que narra una historia futura del mundo."
+     "titulo": "El autor y el momento",
+     "cuando": "1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "H. G. Wells publicó «The Shape of Things to Come» en 1933, dos años después de «Un mundo feliz» de Huxley, cuando en los años treinta parecía dudosa la supervivencia de la democracia europea, de la que él no era gran partidario. Se presenta como las notas de un diplomático, Philip Raven, que soñó con un manual de historia publicado en 2106."
+      }
+     ]
     },
     {
-     "titulo": "El autor",
-     "nivel": "hecho",
-     "texto": "Wells (1866-1946), escritor y crítico social de visión progresista global, izquierdista toda su vida y breve miembro de la Sociedad Fabiana, anticipó en sus obras aviones, tanques, armas nucleares y viajes espaciales."
+     "titulo": "Guerra, peste y derrumbe",
+     "cuando": "en la novela: 1933 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La crisis económica se alarga treinta años. En enero de 1940 estalla una guerra por Danzig entre alemanes y polacos que dura diez años sin vencedor. Caen casi todos los gobiernos y en 1955-1956 una peste mata a cerca de la mitad de la humanidad."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que imagina un mundo en ruinas tras una guerra y un Estado mundial sin religiones ni clases que acaba marchitándose al estilo marxista."
+     "titulo": "La Dictadura del Aire",
+     "cuando": "en la novela: desde los años cincuenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los aviadores y técnicos que controlan los transportes toman el poder mundial: suprimen las naciones, imponen el inglés básico, fomentan la ciencia y eliminan todas las religiones, con la resistencia más larga de la Iglesia católica. Los judíos, asimilados a la fuerza, pierden su identidad propia. A los condenados a muerte se les da una pastilla de veneno. No es la dictadura del proletariado, que Wells rechazaba: la clase obrera desaparece por ascenso social."
+      }
+     ]
+    },
+    {
+     "titulo": "La utopía",
+     "cuando": "en la novela: hasta 2106",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras unos cien años la dictadura es depuesta sin sangre y el Estado mundial «se marchita». Queda una humanidad de clase media intelectual cuyo fin es que todos sean polímatas al nivel de los grandes genios. Wells quiso mostrar, contra Huxley, a quien llama escritor reaccionario, que una sociedad de «Alfas» sin clase inferior puede ser armoniosa si una élite controla la educación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume la trama así: mundo en ruinas, Estado mundial sin religiones ni clases y final de extinción del Estado al estilo marxista."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1936 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wells la adaptó como guion de «Things to Come» (1936), producida por Alexander Korda y dirigida por William Cameron Menzies. Influyó en autores de ciencia ficción como Asimov, Heinlein y Poul Anderson. Acertó en los bombardeos de ciudades y las armas de destrucción masiva, no en la desaparición del Islam ni en la derrota del poder estatal."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hoy solo se ha leído la biografía general del autor, no la novela ni una entrada sobre ella; la versión oficial recoge la guerra, la pandemia, la utopía tecnocrática y la película de 1936.\n\nPendiente: contrastar el argumento con el libro."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas describen una obra de ficción. Que fuera un programa a ejecutar y no una especulación es algo que no prueban. Sigue sin contrastarse el argumento con el propio libro."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -80253,7 +80954,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Leyes raciales fascistas",
       "url": "https://es.wikipedia.org/wiki/Leyes_raciales_fascistas",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Brill: «Pouring Jewish Water into Fascist Wine», vol. II (139 cartas del archivo de Tacchi Venturi)",
@@ -80263,7 +80964,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (it): Leggi razziali fasciste",
       "url": "https://it.wikipedia.org/wiki/Leggi_razziali_fasciste",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Crux (2024): artículo sobre Pietro Tacchi Venturi, que cita las 44 cartas del libro de Maryks",
@@ -80274,6 +80975,11 @@ window.CRONO = {
       "titulo": "AbeBooks: sinopsis del segundo volumen de «Pouring Jewish Water into Fascist Wine» (139 cartas)",
       "url": "https://www.abebooks.com/9789004329690/Pouring-Jewish-Water-Fascist-Wine-9004329692/plp",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (it): Pietro Tacchi Venturi",
+      "url": "https://it.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -80294,34 +81000,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La emancipación previa",
-     "nivel": "hecho",
-     "texto": "Los judíos italianos habían logrado la igualdad con el proceso de unidad, desde el Estatuto Albertino de 1848 hasta Roma en 1870."
+     "titulo": "Antecedentes",
+     "cuando": "1848 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los judíos italianos lograron la igualdad con el proceso de unidad del país. En los primeros dieciséis años de gobierno fascista no hubo leyes raciales contra ellos; Mussolini sostenía que debían vivir sin ser molestados y algunos militaban en el Partido Nacional Fascista. En 1929 los Pactos de Letrán dejaron los demás cultos por debajo del católico, y en 1937 se prohibieron las uniones con súbditas de las colonias africanas.\n\nVarios historiadores explican el giro como un gesto político de acercamiento a la Alemania de Hitler."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la cuestión judía apenas inquietó a Mussolini durante mucho tiempo y que todo cambió a partir de los años treinta."
+      }
+     ]
     },
     {
      "titulo": "Las leyes",
-     "nivel": "hecho",
-     "texto": "Entre 1938 y los primeros años cuarenta se dictaron medidas sobre todo contra los judíos; Mussolini las anunció en Trieste el 18 de septiembre de 1938. Expulsaron a alumnos y maestros judíos a escuelas separadas, vetaron libros con autores judíos y prohibieron el servicio militar, la tutela de menores, la propiedad de empresas de interés para la defensa y limitaron tierras y edificios."
+     "cuando": "julio – noviembre de 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 14 de julio se publicó el llamado «Manifiesto de la raza», firmado por diez científicos; según el diario de Ciano, Mussolini le dijo que lo había redactado casi entero él. Siguieron decretos en septiembre sobre la escuela y los judíos extranjeros, la declaración del Gran Consejo Fascista de octubre y el decreto del 17 de noviembre. Mussolini anunció la política en Trieste el 18 de septiembre.\n\nProhibieron los matrimonios mixtos, echaron a alumnos y maestros de la escuela pública y a los judíos del ejército, la administración, bancos y seguros, limitaron las profesiones y ordenaron salir a muchos judíos extranjeros. Científicos como Emilio Segrè o Salvatore Luria emigraron; Enrico Fermi, casado con una judía, también se fue."
+      }
+     ]
     },
     {
-     "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "El Reino del Sur las derogó en enero de 1944; en la República Social siguieron hasta abril de 1945."
+     "titulo": "Seguir el dinero",
+     "cuando": "1938 – años sesenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La normativa sobre bienes y trabajo fue un expolio: se prohibió a los judíos poseer o dirigir empresas de interés nacional o de más de cien empleados y se limitaron sus inmuebles. En 1939 se creó un ente público, el EGELI, para gestionar y liquidar lo incautado, con colaboración de autoridades y bancos locales. La restitución a los supervivientes y sus familias fue lenta y llegó en los años sesenta."
+      }
+     ]
     },
     {
-     "titulo": "Tacchi Venturi",
-     "nivel": "hecho",
-     "texto": "Una anotación recogida en la fuente cuenta que Mussolini, irritado por un discurso del papa contra el racismo, convocó al jesuita y amenazó con represalias si el pontífice seguía."
+     "titulo": "El papa, el Duce y Tacchi Venturi",
+     "cuando": "julio de 1938 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pío XI criticó el Manifiesto en julio de 1938 y protestó por escrito porque los decretos violaban el Concordato. Según Ciano, Mussolini convocó al jesuita Pietro Tacchi Venturi, su interlocutor habitual con el Vaticano desde los años veinte, y amenazó con volver anticlericales a los italianos si el papa seguía. Según De Felice, la jerarquía católica casi dejó de polemizar en público, y algunos católicos, como Agostino Gemelli o la revista La Civiltà Cattolica, escribieron en términos antijudíos.\n\nTacchi Venturi puso reparos sobre todo a lo que afectaba a católicos (matrimonios mixtos y conversos) y, al no lograr apenas cambios, pidió excepciones para casos concretos, tanto de conversos como de judíos practicantes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos presentan al jesuita escribiendo 44 cartas a favor de judíos o de casos que debían quedar fuera de las leyes, contrapuestas a la línea antijudía de la orden aprobada por el Vaticano, cuando Mussolini ya se había inclinado hacia el bando católico."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que Tacchi Venturi escribió 44 cartas a favor de judíos o para señalar a Mussolini casos que debían quedar fuera de las leyes, y que la cuestión judía no preocupó al dictador durante mucho tiempo. El detalle está en «Según los autores»."
+     "titulo": "Derogación",
+     "cuando": "1943 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1943, con Badoglio, Tacchi Venturi gestionó que se derogase solo lo que afectaba a los conversos, y escribió que la ley contenía disposiciones que según la tradición católica merecían mantenerse. El cardenal Maglione no se opuso a la derogación. El Reino del Sur las abolió el 20 de enero de 1944; en la República Social siguieron hasta abril de 1945."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El choque entre el papa y Mussolini por el racismo aparece en lo leído, con el jesuita de intermediario.\n\nLas dos cifras tienen apoyo y cuentan cosas distintas: 44 cartas del jesuita a Mussolini (volumen de 2012, según un artículo de Crux) y 139 cartas cruzadas con los afectados (segundo volumen, según su sinopsis). El libro no se ha abierto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Están documentadas las gestiones del jesuita por casos concretos y también que no quiso pedir la derogación total. La cifra de 44 cartas del jesuita a Mussolini y la de 139 cartas cruzadas con los afectados cuentan cosas distintas; el libro que las edita no se ha abierto y los artículos leídos hoy no las recogen."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -83585,7 +84328,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Kansas City massacre",
       "url": "https://en.wikipedia.org/wiki/Kansas_City_massacre",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -83598,24 +84341,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El hecho",
-     "nivel": "hecho",
-     "texto": "La mañana del 17 de junio de 1933, en la estación Union de Kansas City, una banda dirigida por Verne Miller intentó liberar a Frank Nash, preso federal fugado de Leavenworth que los agentes llevaban de vuelta. Murieron cuatro agentes de la ley y el propio Nash."
+     "titulo": "Quién era Frank Nash",
+     "cuando": "1913 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Frank Nash acumulaba condenas desde 1913: por matar a su cómplice de un robo, por robar cajas fuertes con explosivos y por agredir a un funcionario de correos. En octubre de 1930 se fugó del penal federal de Leavenworth, y el FBI concluyó que después ayudó a escapar de él a siete presos."
+      }
+     ]
     },
     {
-     "titulo": "Nash y los acusados",
-     "nivel": "hecho",
-     "texto": "Nash tenía un largo historial desde 1913, con asesinato, robos con explosivos y agresión a un funcionario de correos, y el FBI le atribuía haber ayudado a otras fugas. El FBI identificó a «Pretty Boy» Floyd como uno de los tiradores, aunque hay indicios de que no participó."
+     "titulo": "Captura y plan de rescate",
+     "cuando": "16 de junio de 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dos agentes del FBI y el jefe de policía de McAlester (Oklahoma), Otto Reed, lo detuvieron en Hot Springs (Arkansas) y lo llevaron en tren a Kansas City. Amigos suyos se enteraron de la hora de llegada y organizaron su liberación; Vernon «Verne» Miller fue el encargado. Según el FBI, se le unieron Charles «Pretty Boy» Floyd y Adam Richetti."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano dice que murieron cuatro agentes del FBI y que aquello dio al FBI armas, jurisdicción interestatal y poder de detención."
+     "titulo": "El tiroteo",
+     "cuando": "17 de junio de 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al subir Nash, esposado, a un coche frente a la estación Union, varios hombres armados abrieron fuego. En unos 30 segundos murieron dos policías de Kansas City (Grooms y Hermanson), el agente del FBI Raymond Caffrey, el jefe Reed y el propio Nash: cuatro agentes de la ley y un preso. Otro agente quedó gravemente herido."
+      }
+     ]
+    },
+    {
+     "titulo": "Los culpables",
+     "cuando": "1933 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Miller apareció muerto en noviembre de 1933 cerca de Detroit, al parecer por un choque con otra banda. Floyd cayó abatido en Ohio en octubre de 1934, negando haber participado. Richetti fue condenado en 1935 y ejecutado en 1938. Cuatro organizadores recibieron dos años de cárcel.\n\nLa versión del FBI se discute: algunos libros sostienen que Floyd y Richetti fueron inculpados falsamente; otro historiador cree que Floyd participó casi con seguridad. Otros autores proponen que no fue un rescate, sino un ajuste para silenciar a Nash."
+      }
+     ]
+    },
+    {
+     "titulo": "Más poder para el FBI",
+     "cuando": "1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hasta entonces los agentes del FBI no estaban autorizados a llevar armas (aunque algunos las llevaban) ni a detener. En mayo y junio de 1934 el Congreso les dio por ley ambas facultades, y el FBI compró sus primeros subfusiles Thompson."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que en la matanza murieron cuatro agentes del FBI y que de ahí salieron sus armas, su jurisdicción entre estados y su poder de detención."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Murieron cuatro agentes de la ley, no cuatro del FBI, según la versión oficial, que sí recoge el cambio legal de 1934.\n\nLa participación de Floyd sigue discutida."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hubo cuatro muertos del FBI, sino uno. La participación de Floyd sigue discutida y no se sabe con certeza si fueron tres o cuatro los tiradores. La jurisdicción entre estados no se atribuye a este suceso en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -87430,12 +88216,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Un mundo feliz",
       "url": "https://es.wikipedia.org/wiki/Un_mundo_feliz",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Spartacus Educational: Aldous Huxley",
       "url": "https://spartacus-educational.com/Jhuxley.htm",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Brave New World",
+      "url": "https://en.wikipedia.org/wiki/Brave_New_World",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -87454,24 +88245,47 @@ window.CRONO = {
    "naturaleza": "ideales-sociales",
    "detalle": [
     {
-     "titulo": "La novela",
-     "nivel": "hecho",
-     "texto": "Publicada en 1932, es la obra más famosa de Aldous Huxley. Anticipa la tecnología reproductiva, los cultivos humanos, la enseñanza durante el sueño y el manejo de las emociones con una droga, el soma. La humanidad se ordena en castas aceptadas por todos, sana, avanzada y sexualmente libre, sin guerra ni pobreza, a costa de la familia, la diversidad cultural, el arte, la ciencia, la religión, la filosofía y el amor."
+     "titulo": "De dónde salió",
+     "cuando": "1921 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aldous Huxley ya había esbozado en 1921, en «Crome Yellow», un futuro de incubadoras estatales y sin familia. Escribió la novela en Sanary-sur-Mer (Francia) entre mayo y agosto de 1931. Dijo que le inspiraron las utopías de H. G. Wells: empezó como una parodia de «Hombres como dioses» y acabó siendo una «utopía negativa». También se han señalado como influencias «Daedalus», del biólogo J. B. S. Haldane, y la crisis de 1931. En su familia había biólogos destacados, entre ellos su hermano Julian, implicado en el movimiento eugenésico."
+      }
+     ]
     },
     {
-     "titulo": "Escenario y secuela",
-     "nivel": "hecho",
-     "texto": "Empieza en el año 632 «después de Ford», el 2540, en un centro de condicionamiento de Londres, bajo un Estado mundial que controla la reproducción. El título viene de La tempestad de Shakespeare. En 1958 Huxley volvió sobre el tema en Nueva visita a un mundo feliz, donde repasa los problemas que la inspiraron."
+     "titulo": "El mundo que describe",
+     "cuando": "publicada en 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Transcurre en el año 632 «después de Ford» (2540). Un Estado Mundial fabrica seres humanos en laboratorio, los divide en castas de Alfa a Épsilon, los condiciona con exposiciones químicas y térmicas y con enseñanza durante el sueño, y los calma con la droga soma. No hay guerra ni pobreza, a costa de la familia, el arte, la ciencia, la religión, la filosofía y el amor. Se organiza como una cadena de montaje: producción en serie y consumo. No hay ingeniería genética (no se conocía la estructura del ADN) y pesa más el condicionamiento que la herencia. El título viene de «La tempestad» de Shakespeare."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra la liga a la Sociedad Fabiana y destaca que describe humanos diseñados biológicamente."
+     "titulo": "Cómo se leyó",
+     "cuando": "1932 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rebecca West, Joseph Needham y Bertrand Russell la elogiaron, aunque Russell escribió a su editor que ampliaba dos capítulos de su libro «The Scientific Outlook» (1931). Chesterton la vio como una rebelión contra la «era de las utopías», y Ludwig von Mises como una sátira del paraíso socialista. Wells publicó dos años después «La forma de las cosas futuras», que respondía a la idea de que una sociedad solo de Alfas se desharía en luchas. En 1958 Huxley volvió al tema en «Nueva visita a un mundo feliz»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien liga la novela con la Sociedad Fabiana y subraya sus humanos diseñados biológicamente."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El diseño biológico consta. En lo leído no aparece relación con la Sociedad Fabiana.\n\nUna distopía advierte de lo que describe; leerla como plan requiere pruebas aparte."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los dos artículos leídos menciona a la Sociedad Fabiana. Una distopía advierte de lo que describe; leerla como un plan exigiría pruebas aparte."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -88672,9 +89486,79 @@ window.CRONO = {
       "titulo": "UNSW: «EZ water» (2022)",
       "url": "https://www.unsw.edu.au/news/2022/08/don_t-fall-for-the-snake-oil-claims-of-structured-water--a-chemi",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Linus Pauling",
+      "url": "https://en.wikipedia.org/wiki/Linus_Pauling",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Exclusion zone (physics)",
+      "url": "https://en.wikipedia.org/wiki/Exclusion_zone_(physics)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hexagonal water",
+      "url": "https://en.wikipedia.org/wiki/Hexagonal_water",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Cómo nació el libro",
+     "cuando": "finales de los años veinte – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Linus Pauling empezó a publicar artículos sobre la naturaleza del enlace químico a finales de los años veinte, con una serie con ese título desde 1931. Entre 1937 y 1938 dio en Cornell diecinueve conferencias y allí completó la mayor parte del libro."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dice",
+     "cuando": "1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«The Nature of the Chemical Bond and the Structure of Molecules and Crystals» lo publicó la editorial de la Universidad de Cornell en 1939. Desarrolla la hibridación de orbitales, el enlace iónico y el covalente como dos extremos entre los que está la mayoría de los enlaces, la electronegatividad para medir cuánto tiene de iónico cada uno y la resonancia para explicar moléculas como el benceno."
+      }
+     ]
+    },
+    {
+     "titulo": "El peso que tuvo",
+     "cuando": "1939 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se lo ha llamado la biblia de la química y en treinta años fue citado más de 16 000 veces. Sobre todo por este trabajo Pauling recibió el premio Nobel de Química de 1954."
+      }
+     ]
+    },
+    {
+     "titulo": "El agua en dos estados",
+     "cuando": "desde los años sesenta hasta hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de un agua distinta junto a las superficies aparece en revisiones de Walter Drost-Hansen de finales de los sesenta y principios de los setenta; en 2006 el grupo de Gerald Pollack llamó «zona de exclusión» a una capa de agua junto a superficies que repele partículas en suspensión. Varios grupos la han observado, pero la explicación de que sea agua con estructura en láminas hexagonales no la apoya la mayoría de los físicos. El «agua estructurada» que se vende como más sana es un fraude comercial: los agrupamientos de moléculas de agua se deshacen en menos de 200 femtosegundos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el libro de Pauling ya describía el agua en dos estados, uno muy ordenado, el que Pollack llamaría después agua EZ, y otro menos ordenado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El libro no se ha abierto. Ninguno de los artículos leídos le atribuye dos estados del agua ni relaciona a Pauling con la zona de exclusión; para zanjarlo habría que revisar lo que dice sobre el agua y el enlace de hidrógeno."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -91700,7 +92584,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Operación Barbarroja",
       "url": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Barbarroja",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -91722,29 +92606,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Preparación",
-     "nivel": "hecho",
-     "texto": "Alemania y la URSS habían firmado pactos políticos y económicos. Tras la ocupación soviética de Besarabia y Bucovina, el mando alemán empezó a planificar en julio de 1940 y Hitler autorizó el plan el 18 de diciembre."
+     "titulo": "El pacto y la ruptura",
+     "cuando": "1939 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alemania y la URSS habían firmado en agosto de 1939 el pacto Molotov-Ribbentrop, que repartía esferas de influencia en Europa oriental, y después acuerdos económicos. En noviembre de 1940 Molótov discutió la entrada soviética en el Eje y reclamó influencia en Finlandia, los Balcanes y Turquía; Hitler ordenó preparar la invasión. La expansión al este en busca de «espacio vital», unida al antieslavismo y al anticomunismo, ya estaba en «Mi lucha»."
+      }
+     ]
     },
     {
-     "titulo": "Objetivos",
-     "nivel": "hecho",
-     "texto": "Conquistar la URSS occidental para repoblarla con alemanes: el plan general del Este preveía trabajo esclavo, petróleo del Cáucaso y trigo de Ucrania, y exterminio, esclavización y deportación de pueblos eslavos."
+     "titulo": "Los preparativos: el botín económico",
+     "cuando": "julio de 1940 – junio de 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El mando alemán empezó a planificar en julio de 1940 y Hitler autorizó el plan el 18 de diciembre. Con el bloqueo naval británico, Alemania quería el grano de Ucrania y el petróleo del Cáucaso; Göring creó en 1941 una organización para explotar la economía soviética y Herbert Backe diseñó el «plan del hambre», que daba por hecho que alimentar al ejército sobre el terreno mataría a millones de soviéticos. El Plan General del Este preveía esclavizar, deportar y exterminar a los pueblos eslavos.\n\nStalin, avisado por los británicos y por su espía Richard Sorge, no tomó medidas preventivas: no creía que Hitler abriera un segundo frente antes de acabar con Gran Bretaña."
+      }
+     ]
     },
     {
-     "titulo": "Desarrollo y balance",
-     "nivel": "hecho",
-     "texto": "Empezó el 22 de junio de 1941 con unos tres millones de soldados en un frente de más de 2.900 km, la mayor invasión hasta entonces. Logró victorias y ocupó zonas económicas clave, pero fracasó, lo que selló la suerte del Reich. Los escuadrones nazis y colaboradores asesinaron a más de un millón de judíos soviéticos."
+     "titulo": "La invasión",
+     "cuando": "22 de junio – diciembre de 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 22 de junio de 1941 unos tres millones de soldados del Eje atacaron en un frente de más de 2900 km, la mayor invasión conocida hasta entonces. En cinco semanas el Ejército Rojo perdió cerca de un millón de hombres entre el Bug y Smolensk. La campaña se había pensado para un par de meses, sin equipo de invierno; la ofensiva se atascó ante Moscú a finales de año y la contraofensiva soviética hizo retroceder a los alemanes unos 250 km. Los fusilamientos y el gaseado de nazis y colaboradores mataron a más de un millón de judíos soviéticos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura de la campaña la resume así: Alemania puso fin al pacto al invadir en 1941 y, pese a los reveses iniciales, el Ejército Rojo rechazó la invasión."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra comenta el fin del entendimiento de 1939; el detalle está en «Según los autores»."
+     "titulo": "Qué cambió",
+     "cuando": "1941 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gran Bretaña y Estados Unidos apoyaron enseguida a la URSS: en julio se acordó el envío a gran escala de armas y materias primas y Washington ofreció un préstamo de mil millones de dólares sin intereses. El fracaso selló la suerte del Reich: las grandes ofensivas posteriores, en 1942 y 1943, también acabaron mal para Alemania."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los motivos económicos y raciales están documentados."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los motivos raciales y económicos están documentados. El peso del temor a un ataque soviético o de la esperanza británica en la URSS lo valoran de distinta forma los historiadores."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -94042,12 +94954,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Orden Ejecutiva 6102",
       "url": "https://es.wikipedia.org/wiki/Orden_Ejecutiva_6102",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Federal Reserve History: Roosevelt's Gold Program",
       "url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
-      "consultado": "2026-11-29"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The American Presidency Project: Executive Order 6102",
@@ -94058,6 +94970,16 @@ window.CRONO = {
       "titulo": "Federal Reserve History: Gold Reserve Act of 1934",
       "url": "https://www.federalreservehistory.org/essays/gold-reserve-act",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Wikipedia (en): Executive Order 6102",
+      "url": "https://en.wikipedia.org/wiki/Executive_Order_6102",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Gold Reserve Act",
+      "url": "https://en.wikipedia.org/wiki/Gold_Reserve_Act",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -94079,19 +95001,68 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Excepciones",
-     "nivel": "hecho",
-     "texto": "Quedaban fuera joyeros, artistas, dentistas y quienes usaran oro en su trabajo. Cada ciudadano podía conservar hasta 100 dólares en monedas de oro, unas cinco onzas."
+     "titulo": "Antecedentes: el oro se acaba",
+     "cuando": "1913 – marzo de 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estados Unidos tenía un patrón oro de hecho desde la década de 1830 y por ley desde 1900. La Reserva Federal debía respaldar con oro el 40 % de los billetes que emitía y cambiarlos a 20,67 dólares la onza, lo que limitaba cuánto dinero podía crear en plena depresión.\n\nEn la crisis bancaria de 1933 salió mucho oro: particulares y empresas lo preferían a los depósitos y los extranjeros temían una devaluación. Cuando el Banco de la Reserva Federal de Nueva York ya no pudo cumplir la conversión, Roosevelt decretó el cierre temporal de los bancos. La Ley Bancaria de Urgencia de marzo le dio control sobre los movimientos de oro y permitió al Tesoro exigir su entrega."
+      }
+     ]
+    },
+    {
+     "titulo": "La orden",
+     "cuando": "5 de abril – 1 de mayo de 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 5 de abril Roosevelt firmó la orden 6102, basada en la Ley de Comercio con el Enemigo de 1917 tal como la había modificado la ley de marzo. Prohibía «acumular» oro y obligaba a particulares y sociedades a entregar antes del 1 de mayo monedas, lingotes y certificados de oro a la Reserva Federal o a un banco miembro, a cambio de 20,67 dólares la onza. Las penas llegaban a 10 000 dólares de multa, diez años de cárcel o ambas.\n\nQuedaban fuera el oro de uso industrial, profesional o artístico (joyeros, artistas, dentistas), hasta 100 dólares en monedas por persona (unas cinco onzas), las monedas de coleccionista y el oro de gobiernos y bancos centrales extranjeros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume el efecto así: con Roosevelt se prohibió a los particulares tener o retirar oro, y este quedó en manos de los bancos centrales."
+      }
+     ]
+    },
+    {
+     "titulo": "El final del patrón oro interior",
+     "cuando": "abril de 1933 – enero de 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 20 de abril se suspendió formalmente el patrón oro: se prohibió exportar oro y convertir moneda o depósitos en oro. En mayo, la enmienda Thomas permitió al presidente reducir hasta un 50 % el contenido en oro del dólar, y el 5 de junio el Congreso anuló las cláusulas de pago en oro de los contratos públicos y privados. Desde octubre el Gobierno compró oro a precios crecientes, a través de la Reconstruction Finance Corporation, para devaluar el dólar y subir los precios."
+      }
+     ]
     },
     {
      "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El gobierno pagó 20,67 dólares por onza y, una vez reunidas grandes cantidades de oro, elevó su precio a 35 dólares para las transacciones con el exterior."
+     "cuando": "enero de 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Ley de Reserva de Oro (30 de enero de 1934) obligó a la Reserva Federal a ceder al Tesoro la propiedad de todo su oro. A continuación Roosevelt subió el precio oficial de 20,67 a 35 dólares la onza. Quien había entregado oro cobró el precio antiguo; la ganancia de la revalorización fue para el Gobierno federal y financió el nuevo Fondo de Estabilización de Cambios, en manos del Tesoro.\n\nLa Reserva Federal quedó en segundo plano, aplicando lo que decidían el Gobierno y el Tesoro. El precio de 35 dólares atrajo a Estados Unidos grandes cantidades de oro extranjero, que ampliaron la oferta monetaria."
+      }
+     ]
     },
     {
-     "titulo": "El camino",
-     "nivel": "hecho",
-     "texto": "La ley bancaria de urgencia de marzo de 1933 dio poder para exigir la entrega del oro; el 20 de abril se suspendió formalmente el patrón oro y se prohibió exportarlo; en mayo el presidente pudo reducir hasta un 50 % el contenido en oro del dólar."
+     "titulo": "Pleitos, persecuciones y críticas",
+     "cuando": "1933 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El único procesamiento con la orden 6102, contra el abogado neoyorquino Frederick Barber Campbell, fracasó porque debía haberla firmado el secretario del Tesoro y no el presidente; aun así, se le confiscó el oro. Nuevas órdenes de agosto de 1933 la sustituyeron y con ellas, y con la ley de 1934, hubo detenciones y condenas. En 1935 el Tribunal Supremo avaló las medidas, con cuatro jueces en contra.\n\nLos críticos la tacharon de inmoral, de violar las promesas hechas en 1900 y a los compradores de bonos de guerra, y predijeron una inflación seguida de depresión. Los historiadores económicos consideran en general que la reflación aceleró la recuperación. Circula un texto falso según el cual se sellaron y registraron las cajas de seguridad: la orden no lo disponía."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1971 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los 35 dólares la onza duraron hasta agosto de 1971, cuando Nixon suspendió la convertibilidad exterior. La posesión privada de oro volvió a ser legal el 31 de diciembre de 1974, por una ley firmada por Gerald Ford, y en 1977 se permitieron de nuevo las cláusulas oro en los contratos."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -95306,7 +96277,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pacto Ribbentrop-Mólotov",
       "url": "https://es.wikipedia.org/wiki/Pacto_Ribbentrop-M%C3%B3lotov",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): German–Soviet economic relations (1934–1941)",
+      "url": "https://en.wikipedia.org/wiki/German%E2%80%93Soviet_economic_relations_(1934%E2%80%931941)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): German–Soviet Commercial Agreement (1940)",
+      "url": "https://en.wikipedia.org/wiki/German%E2%80%93Soviet_Commercial_Agreement_(1940)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -95328,29 +96309,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El tratado",
-     "nivel": "hecho",
-     "texto": "Lo firmaron en Moscú el 23 de agosto de 1939 los ministros Ribbentrop y Mólotov, nueve días antes de la guerra: no agresión, arreglo pacífico de disputas, trato económico preferente y no entrar en alianzas contra el otro. Lo precedió un acuerdo de crédito."
+     "titulo": "Antecedentes",
+     "cuando": "1933 – agosto de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la llegada de los nazis al poder las relaciones con la URSS se deterioraron y el comercio cayó; la ideología nazi señalaba al Este como espacio de expansión. Stalin negoció durante meses un acuerdo de seguridad colectiva con Londres y París. En 1939 los dos regímenes se acercaron y el 19 de agosto firmaron un acuerdo de comercio y crédito: materias primas soviéticas a cambio de armas, tecnología militar y maquinaria alemanas."
+      }
+     ]
     },
     {
-     "titulo": "El protocolo secreto",
-     "nivel": "hecho",
-     "texto": "Un anexo no publicado repartía Europa central y oriental en zonas de influencia; empezada la guerra, se repartieron Polonia."
+     "titulo": "El pacto y el protocolo secreto",
+     "cuando": "23 de agosto de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lo firmaron en Moscú los ministros de Exteriores, Ribbentrop y Mólotov, nueve días antes de la guerra: no agresión, arreglo pacífico de disputas, trato económico preferente y no entrar en alianzas contra el otro. Un protocolo que no se publicó repartía Europa oriental en zonas de influencia: Polonia se dividiría y Alemania reconocía el interés soviético en Finlandia, Estonia, Letonia, Besarabia y, después, Lituania."
+      }
+     ]
     },
     {
-     "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "Siguieron un tratado de amistad y conversaciones sobre la entrada soviética en el Eje; la hostilidad creció hasta la invasión alemana de 1941, decidida en julio de 1940."
+     "titulo": "La invasión de Polonia",
+     "cuando": "septiembre de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alemania invadió Polonia el 1 de septiembre. La URSS no lo condenó y el 17 lanzó su propia invasión por el este; ambos se repartieron el país. La Komintern hizo que los partidos comunistas dejaran de atacar al fascismo y cargaran contra las democracias occidentales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume el episodio así: el gobierno de Stalin y la Alemania nazi se comprometieron a no atacarse, y de ello resultó la entrada soviética en Polonia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra comenta el entendimiento de 1939 entre los regímenes de Stalin y Hitler; el detalle está en «Según los autores»."
+     "titulo": "Quién ganó y hasta cuándo",
+     "cuando": "1939 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La URSS atacó Finlandia en diciembre de 1939 y en junio de 1940 se anexionó los países bálticos y territorios rumanos. Alemania recibió petróleo, grano, caucho y manganeso para su guerra, ampliados con un acuerdo comercial en febrero de 1940 y otro en enero de 1941; entre enero de 1940 y la invasión, la URSS exportó unos 598 millones de marcos y recibió 437. Hitler decidió atacar en julio de 1940 y lo hizo el 22 de junio de 1941."
+      }
+     ]
+    },
+    {
+     "titulo": "La negación del protocolo",
+     "cuando": "1945 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tropas británicas hallaron los documentos alemanes tras la guerra. La URSS los llamó falsificaciones durante décadas; en 1989 una comisión admitió que el protocolo existía y el Congreso de los Diputados del Pueblo lo condenó. Rusia publicó imágenes del original en 2019."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos historiadores defienden que el pacto dio a la URSS el tiempo necesario para rearmarse y acabar venciendo a Alemania."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El pacto y el reparto constan. El acuerdo de crédito previo apunta a intereses económicos mutuos que merece seguir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El pacto, el protocolo y el reparto están documentados. Sigue discutiéndose si Stalin lo firmó para ganar tiempo o para expandirse, cuestión que estos artículos no resuelven."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -103077,12 +104100,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://en.wikipedia.org/wiki/Pulkovo_Observatory",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Nikolai Aleksandrovich Kozyrev",
       "url": "https://en.wikipedia.org/wiki/Nikolai_Aleksandrovich_Kozyrev",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Boris Gerasimovich",
+      "url": "https://en.wikipedia.org/wiki/Boris_Gerasimovich",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -103096,24 +104124,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La purga",
-     "nivel": "hecho",
-     "texto": "En el observatorio de Púlkovo, al sur de Leningrado, las purgas estalinistas empezaron con las acusaciones de un estudiante de posgrado resentido; según lo leído, la mayoría del personal murió como consecuencia."
+     "titulo": "Antecedentes",
+     "cuando": "1839 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El observatorio de Púlkovo, al sur de Leningrado, abierto en 1839, era el principal de Rusia. En 1935 estalló un escándalo por los trabajos fraudulentos de Nikolái Voronov, un supuesto prodigio contratado por el director, Borís Gerasimóvich, que lo despidió en marzo de 1936. El día anterior había despedido a dos astrónomos enfrentados con él, Dmitri Eropkin y Nikolái Kozyrev, que usaron el caso para pedir su destitución y su readmisión. Desde junio el diario Leningradskaya Pravda atacó al observatorio: lo acusó de encubrir el fraude, de servilismo ante la ciencia extranjera y de albergar a un agente trotskista."
+      }
+     ]
+    },
+    {
+     "titulo": "Las detenciones",
+     "cuando": "octubre de 1936 – febrero de 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 20 de octubre el NKVD detuvo al astrónomo Borís Númerov, denunciado por un estudiante de posgrado resentido al que había suspendido; a golpes le sacaron una confesión inventada de espionaje para la Alemania nazi y sabotaje. La noche del 6 al 7 de noviembre detuvieron en bloque a varios astrónomos, entre ellos Vera Gaze, Balanovski, Idelson y Kozyrev; en diciembre y febrero siguieron otros, incluido el secretario científico. Varias comisiones investigaron faltas políticas y filosóficas, en una de ellas un ideólogo contrario a la relatividad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1936 Stalin mandó detener a todos los científicos del observatorio."
+      }
+     ]
+    },
+    {
+     "titulo": "Las condenas",
+     "cuando": "mayo – noviembre de 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 25 de mayo de 1937 un tribunal militar condenó a casi todos los detenidos a diez años de prisión. Gerasimóvich fue arrestado en junio y ejecutado en noviembre, tras un juicio de exhibición."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma versión afirma que todos murieron en campos de trabajo salvo Kozyrev, que habría sobrevivido a una celda de castigo a la intemperie."
+      }
+     ]
     },
     {
      "titulo": "Kozyrev",
-     "nivel": "hecho",
-     "texto": "Nikolái Kozyrev (1908-1983), uno de los astrofísicos jóvenes más prometedores, trabajaba allí desde 1931. Detenido en noviembre de 1936, fue condenado a diez años por actividad contrarrevolucionaria y en 1941 a otros diez por propaganda. Por la presión de colegas salió en diciembre de 1946. Preso, teorizó sobre la energía de las estrellas sin conocer la fusión, que después rechazó. En 1958 observó una emisión en el cráter lunar Alphonsus."
+     "cuando": "1941 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1941 le cayeron otros diez años por «propaganda hostil». Preso, elaboró una teoría sobre la energía de las estrellas sin conocer los avances en energía nuclear. Gracias a la presión de colegas salió en diciembre de 1946, pero nunca aceptó que las estrellas brillen por fusión. En 1958 observó una emisión en el cráter lunar Alphonsus; su teoría causal del tiempo fue criticada por físicos destacados y rechazada por una comisión de la Academia en 1960."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Nacho López Cabanas dice que Stalin mandó detener en 1936 a todos los científicos y que todos murieron en campos salvo Kozyrev."
+     "titulo": "Qué vino después",
+     "cuando": "1941 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los bombardeos alemanes del sitio de Leningrado destruyeron todos los edificios, aunque se salvaron los principales instrumentos y parte de la biblioteca. El observatorio se reconstruyó y reabrió en mayo de 1954."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La purga y la supervivencia de Kozyrev constan. Lo leído dice «la mayoría», no todos, y la versión oficial niega que murieran todos. No consta una orden personal de Stalin."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La purga está comprobada y una de las fuentes dice que la mayoría del personal murió como consecuencia, pero no todos: la versión oficial de la ficha lo niega y Kozyrev no fue necesariamente el único superviviente. En las fuentes leídas no consta una orden personal de Stalin ni la celda a la intemperie."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -111690,7 +112765,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Wilhelm Reich",
       "url": "https://en.wikipedia.org/wiki/Wilhelm_Reich",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Wilhelm Reich",
@@ -111710,7 +112785,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Vegetotherapy",
       "url": "https://en.wikipedia.org/wiki/Vegetotherapy",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -111733,38 +112808,82 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El discípulo prometedor",
-     "nivel": "hecho",
-     "texto": "Reich se formó en la Viena de Freud. Su primer libro, sobre el carácter impulsivo (1925), le dio reconocimiento, y en 1927 Freud gestionó su entrada en la directiva de la Sociedad Psicoanalítica de Viena, pese a la objeción de Paul Federn, que había sido analista de Reich."
+     "cuando": "1922 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1922 Wilhelm Reich entró en el ambulatorio psicoanalítico de Viena, que atendía gratis o a precio reducido, y en 1924 pasó a subdirector y a dirigir la formación técnica. Trabajar con obreros, campesinos y estudiantes le llevó a fijarse en el carácter entero, no solo en los síntomas: la «coraza del carácter». Su primer libro, sobre el carácter impulsivo (1925), le dio prestigio, y en 1927 Freud promovió su entrada en la directiva de la Sociedad Psicoanalítica de Viena, pese a la objeción de Paul Federn, que había sido su analista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se cuenta que Freud llegó a tenerlo por su alumno más importante y que la relación acabó muy mal."
+      }
+     ]
     },
     {
-     "titulo": "El desacuerdo sobre el orgasmo",
-     "nivel": "hecho",
-     "texto": "Desde 1924 Reich publicó sobre la «potencia orgástica»: la salud psíquica dependería de la capacidad de descargar por completo la excitación sexual, y su falta estaría en la raíz de las neurosis. Freud lo llamaba el caballo de batalla de Reich. En 1927 Reich le dedicó «La función del orgasmo»; Freud respondió tarde y con tibieza, y en 1928 escribió que las neurosis no tenían una causa única. La Wikipedia alemana sitúa el origen del conflicto hacia 1926 y subraya que Reich se negaba a ver la represión sexual como una necesidad de la cultura."
-    },
-    {
-     "titulo": "La política",
-     "nivel": "hecho",
-     "texto": "La matanza de manifestantes de julio de 1927 en Viena radicalizó a Reich, y lo llevó al partido comunista austriaco. Abrió consultas de orientación sexual gratuitas para trabajadores, viajó a la Unión Soviética en 1929 y trató de unir a Marx y Freud. En Berlín, desde 1930, militó en el partido comunista alemán y organizó la «Sexpol».\n\nEl partido dejó de publicarle por su defensa de la sexualidad adolescente. El 24 de marzo de 1933 Freud le comunicó que la editorial psicoanalítica cancelaba el contrato de «Análisis del carácter», según Sharaf casi seguro por esa misma postura."
+     "titulo": "El orgasmo y la política",
+     "cuando": "1924 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1924 sostuvo que la salud psíquica dependía de la «potencia orgástica», la descarga completa de la excitación. Freud lo llamó su caballo de batalla y en 1928 escribió que las neurosis no tienen una causa única.\n\nTras la matanza de manifestantes de julio de 1927 en Viena se hizo comunista, abrió consultas sexuales gratuitas para trabajadores y en 1929 viajó a la URSS; quería unir a Marx y Freud. En 1930 se instaló en Berlín. Su defensa de la sexualidad adolescente chocó con el partido alemán, que dejó de publicarle. El 24 de marzo de 1933 Freud le comunicó que la editorial psicoanalítica cancelaba el contrato de «Análisis del carácter», casi seguro por esa postura según su biógrafo Sharaf. En noviembre fue excluido del partido comunista danés, en el que nunca había ingresado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el fondo del choque era que Reich rechazaba que el individuo tuviera que adaptarse a la sociedad: la enfermedad estaría en la sociedad, en línea con la idea del terreno y de la epigenética. Esta lectura es muy crítica con el psicoanálisis."
+      }
+     ]
     },
     {
      "titulo": "La vegetoterapia",
-     "nivel": "hecho",
-     "texto": "Desde 1930 trabajó fuera de las reglas del psicoanálisis: se sentaba frente al paciente, contestaba sus preguntas y, tras observar que el cuerpo cambiaba con la terapia, empezó a tocar. Pedía desnudarse en parte, presionaba con fuerza las zonas tensas para disolver la «coraza muscular» y buscaba lo que llamó el reflejo del orgasmo. Presentó los principios en agosto de 1934, en el congreso de Lucerna.\n\nEl psicoanalista Otto Fenichel le reconoció efectos positivos, pero objetó que el cambio corporal podía quedar disociado de la mente y que el material liberado necesitaba elaboración posterior. Cuando Reich creyó haber descubierto el orgón, el método dio paso a la «terapia psiquiátrica del orgón»."
+     "cuando": "1930 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1930 rompió las reglas: se sentaba frente al paciente, contestaba sus preguntas y, al observar que el cuerpo cambiaba con la terapia, empezó a tocar. Hacía que el paciente se desvistiera en parte y presionaba con fuerza las zonas tensas para disolver la «coraza muscular», hasta provocar lo que llamó el «reflejo del orgasmo». Su texto fundamental es «Contacto psíquico y corriente vegetativa».\n\nEl psicoanalista Otto Fenichel admitió efectos positivos, pero advirtió que el cambio corporal podía quedar desligado de la mente y que lo liberado necesitaba elaboración posterior."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien explica el método como la busca de un equilibrio entre expansión y contracción, entre los sistemas simpático y parasimpático, emparentado con la homeostasis de Claude Bernard, y sitúa ahí el origen de las sustancias usadas en los experimentos con biones."
+      }
+     ]
     },
     {
-     "titulo": "Lucerna, 1934: fuera de la Asociación",
-     "nivel": "hecho",
-     "texto": "Las tres Wikipedias leídas coinciden en que Reich salió de la Asociación Psicoanalítica Internacional en 1934. La inglesa cuenta que en el congreso de Lucerna, tras presentar su ponencia, se le pidió que se fuera o se le comunicó que quedaba excluido, por anteponer sus ideas políticas comunistas a las de Freud; señala también un clima de apaciguamiento ante el nazismo y la oposición de Ernest Jones, presidente de la Asociación, de Federn y de Max Eitingon. Antes, su nombre se había omitido de la lista de miembros alemanes.\n\nLa alemana habla de exclusión sin debate de fondo. Según su biógrafo Sharaf y su hija Lore, quien decidió fue Anna Freud, más que su padre. En Londres, los analistas que lo entrevistaron para un posible traslado lo juzgaron insuficientemente analizado. En octubre de 1934 se instaló en Oslo."
+     "titulo": "Lucerna: fuera de la Asociación",
+     "cuando": "agosto de 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Presentó la vegetoterapia en el XIII Congreso Internacional de Psicoanálisis. Allí se le pidió que dimitiera o se le comunicó que quedaba excluido, por anteponer sus ideas políticas comunistas a las de Freud. Además de las diferencias teóricas pesaba un clima de apaciguamiento ante el nazismo, y se le habían vuelto en contra Ernest Jones, presidente de la Asociación, Federn y Max Eitingon. Según su hija Lore, fue Anna Freud quien acabó con su carrera. Los analistas que lo entrevistaron en Londres lo habían juzgado insuficientemente analizado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según otra versión, fue expulsado y ya en 1931 se le había impedido hablar."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, Freud tuvo a Reich por su alumno más importante y la relación acabó muy mal: el choque venía de que Reich rechazaba que el individuo debiera adaptarse a la sociedad, porque las enfermedades serían de la sociedad, en línea con la idea del terreno. Fue expulsado de la sociedad psicoanalítica (en 1931 se le impidió hablar), llegó a Noruega en 1935, y la vegetoterapia, que entiende la salud como equilibrio entre expansión y contracción, le dio las sustancias de los experimentos con biones. El autor valora el psicoanálisis de forma muy crítica."
+     "titulo": "Noruega: biones",
+     "cuando": "1934 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En octubre de 1934 se instaló en Oslo, invitado por el psicólogo Harald Schjelderup. Intentó dar base biológica a su teoría y dijo haber observado «biones», vesículas a medio camino entre lo vivo y lo no vivo. El patólogo Leiv Kreyberg examinó una preparación y halló estafilococos comunes, fruto de contaminación; la prensa hizo campaña contra él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fecha su llegada a Noruega en 1935."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes leídas sitúan la salida de la Asociación en 1934, pero difieren en la forma (petición de dimisión o exclusión). El motivo tampoco es único: teoría, política y estrategia ante el nazismo aparecen juntas.\n\nNo consta en lo leído que en 1931 se le impidiera hablar, y la llegada a Oslo se fecha en 1934, no en 1935 (un apartado de la Wikipedia alemana dice 1935). Faltan por leer las actas del congreso y la biografía de Sharaf. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes difieren en la forma de la salida (dimisión pedida o exclusión) y el motivo no fue único: teoría, política y estrategia ante el nazismo. En lo leído no consta que en 1931 se le impidiera hablar, y la llegada a Oslo se fecha en 1934."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -113914,6 +115033,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Secuestro del hijo de Lindbergh",
       "url": "https://es.wikipedia.org/wiki/Secuestro_del_hijo_de_Lindbergh",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Lindbergh kidnapping",
+      "url": "https://en.wikipedia.org/wiki/Lindbergh_kidnapping",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -113930,29 +115054,66 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El crimen",
-     "nivel": "hecho",
-     "texto": "El 1 de marzo de 1932 el hijo de veinte meses de Charles Lindbergh y Anne Morrow fue secuestrado de su casa en Nueva Jersey. El 12 de mayo apareció su cadáver cerca, muerto por fractura de cráneo."
+     "titulo": "El secuestro",
+     "cuando": "1 de marzo de 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia las nueve de la noche la niñera descubrió que faltaba de su cuna Charles Augustus Lindbergh Jr., de 20 meses, hijo del aviador Charles Lindbergh y de la aviadora y escritora Anne Morrow. La casa estaba en East Amwell (Nueva Jersey). En el alféizar había una nota de rescate mal escrita que pedía 50 000 dólares, y bajo la ventana, restos de una escalera de madera."
+      }
+     ]
     },
     {
-     "titulo": "Juicio",
-     "nivel": "hecho",
-     "texto": "Tras más de dos años de investigación se detuvo a Bruno Hauptmann, juzgado en enero y febrero de 1935, condenado y ejecutado el 3 de abril de 1936; proclamó su inocencia hasta el final. La fuente leída añade que después se apuntó a un posible inquilino suyo como culpable, con quien se relacionaban objetos y dinero del rescate."
+     "titulo": "Rescate y hallazgo del cadáver",
+     "cuando": "marzo – junio de 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lindbergh usó su influencia para dirigir la investigación y buscó intermediarios con el crimen organizado. El 2 de abril un intermediario voluntario, John Condon, entregó 50 000 dólares, con los números de serie anotados, a un desconocido en un cementerio del Bronx. El 12 de mayo un camionero encontró el cadáver a unos 7 km de la casa, con el cráneo fracturado. Una criada de la familia Morrow, Violet Sharpe, se suicidó antes de un nuevo interrogatorio; su coartada se confirmó después."
+      }
+     ]
+    },
+    {
+     "titulo": "Detención, juicio y ejecución",
+     "cuando": "1933 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En octubre de 1933 Roosevelt encargó el caso al FBI. Billetes del rescate fueron apareciendo en Nueva York durante 30 meses y en septiembre de 1934 uno llevó hasta Bruno Richard Hauptmann, carpintero alemán con antecedentes en su país. En su garaje había más de 14 000 dólares del rescate. Dijo que se los había dejado su socio Isidor Fisch, muerto en marzo de 1934, y sostuvo siempre que era inocente.\n\nSe aportaron además la coincidencia de una pieza de la escalera con la madera de su desván, los dictámenes de ocho grafólogos y la dirección de Condon escrita en un armario de su casa. El juicio se celebró del 2 de enero al 13 de febrero de 1935; fue condenado a muerte y ejecutado en la silla eléctrica el 3 de abril de 1936."
+      }
+     ]
     },
     {
      "titulo": "Consecuencias",
-     "nivel": "hecho",
-     "texto": "Mencken lo llamó la historia más grande desde la Resurrección. El Congreso aprobó la «ley Lindbergh», que hizo delito federal llevar a un secuestrado a otro estado."
+     "cuando": "1932 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mencken lo llamó la mayor noticia desde la Resurrección. El Congreso aprobó la Ley federal de Secuestro, la «pequeña ley Lindbergh», que hizo delito federal trasladar a un secuestrado de un estado a otro."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano relata el caso y la investigación del FBI y dice quedarse con la versión oficial por falta de información."
+     "titulo": "Las dudas",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La culpabilidad de Hauptmann se sigue discutiendo. Varios libros defienden su inocencia alegando mala investigación, injerencia de Lindbergh, una defensa ineficaz y pruebas y testigos débiles; otros, como los del exagente del FBI Jim Fisher, lo consideran sin duda culpable, y alguno plantea que no actuó solo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien, a falta de información para otra cosa, se queda con la versión oficial del secuestro y de la investigación del FBI."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El relato coincide. Que Hauptmann no fuera el culpable es una cuestión que la entrada plantea sin resolver; la afirmación sobre otro responsable no se ha contrastado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe si Hauptmann tuvo cómplices ni cómo murió exactamente el niño más allá del golpe en la cabeza. Ninguna de las teorías alternativas está probada en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -120139,12 +121300,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Alemania nazi",
       "url": "https://es.wikipedia.org/wiki/Alemania_nazi",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Tercer Reich",
       "url": "https://es.wikipedia.org/wiki/Tercer_Reich",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Secret Meeting of 20 February 1933",
+      "url": "https://en.wikipedia.org/wiki/Secret_Meeting_of_20_February_1933",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Wewelsburg",
+      "url": "https://es.wikipedia.org/wiki/Wewelsburg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): New Order (Nazism)",
+      "url": "https://en.wikipedia.org/wiki/New_Order_(Nazism)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -120181,29 +121357,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La toma del poder",
-     "nivel": "hecho",
-     "texto": "El partido nazi fue el más votado en 1932, con 230 escaños y el 37,4 %, sin mayoría. Hindenburg nombró canciller a Hitler el 30 de enero de 1933 y el partido fue eliminando a la oposición."
+     "titulo": "Antecedentes",
+     "cuando": "1919 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La República de Weimar arrastró las reparaciones del Tratado de Versalles, la hiperinflación, la violencia política y gobiernos de coalición frágiles. El Partido Nazi, fundado en 1920, prometía romper Versalles, combatir el bolchevismo, ganar «espacio vital» y expulsar a los judíos de la comunidad nacional. La crisis de 1929 dejó a millones sin trabajo y en 1932 el partido fue el más votado, con 230 escaños y el 37,4 %, sin mayoría."
+      }
+     ]
     },
     {
-     "titulo": "El régimen",
-     "nivel": "hecho",
-     "texto": "Totalitario, racista y ultranacionalista. Combatió el paro con gasto militar y economía mixta; con déficit emprendió un rearme secreto masivo y obras como las autopistas, y la estabilidad dio popularidad. El racismo, la eugenesia y sobre todo el antisemitismo fueron centrales, hasta el Holocausto."
+     "titulo": "La toma del poder y quién la pagó",
+     "cuando": "enero de 1933 – agosto de 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bajo presión de políticos, industriales y medios de negocios, Hindenburg nombró canciller a Hitler el 30 de enero de 1933. El 20 de febrero, Hitler y Göring se reunieron en secreto con unos 25 empresarios (entre ellos Krupp, y representantes de IG Farben y Siemens); Hjalmar Schacht les pidió tres millones de marcos para la campaña y consta el pago de 2 071 000.\n\nTras el incendio del Reichstag (27 de febrero) se anularon las libertades civiles, y la Ley Habilitante de marzo permitió gobernar sin el Parlamento. Los sindicatos fueron disueltos y en julio el partido nazi quedó como único legal. En 1934 la Noche de los cuchillos largos liquidó a la jefatura de las SA y, muerto Hindenburg, Hitler sumó la jefatura del Estado."
+      }
+     ]
     },
     {
-     "titulo": "El final",
-     "nivel": "hecho",
-     "texto": "Invadido por la URSS desde el este y los aliados desde el oeste, capituló en mayo de 1945. La negativa de Hitler a rendirse multiplicó la destrucción. Siguió la desnazificación."
+     "titulo": "Seguir el dinero: rearme y gran industria",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Schacht financió el gasto con déficit mediante los bonos Mefo, pagarés que el Reichsbank acababa cubriendo con dinero nuevo. El paro cayó de unos seis millones a menos de uno en 1937, en parte por sacar a las mujeres del mercado laboral; los salarios reales bajaron un 25 % entre 1933 y 1938. En 1935 el gasto militar suponía el 73 % de las compras del Gobierno.\n\nEl régimen privatizó empresas públicas, entre ellas grandes bancos y los ferrocarriles, garantizó a IG Farben un 5 % sobre su planta de combustible sintético de Leuna e impuso condiciones a quien no encajaba: Hugo Junkers, tenido por pacifista, fue obligado a ceder sus patentes y el 51 % de sus acciones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que ni el Reich ni el fascismo fueron una alternativa al gran capital, sino que sirvieron a las mismas familias que todos los movimientos de masas del siglo XX; por eso no tendría sentido llamar traidores a quienes, como Ernst Jünger, se apartaron."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano sostiene que no fue alternativa al gran capital, que sirvió a las mismas familias, que proyectó un nuevo orden europeo centrado en Wewelsburg y que fue la versión avanzada del sueño de la nobleza negra."
+     "titulo": "El nuevo orden europeo",
+     "cuando": "1934 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Himmler arrendó en 1934 el castillo de Wewelsburg para las SS y proyectó convertirlo en el «centro del nuevo mundo» tras la victoria; en la obra trabajaron presos de campos de concentración. Hitler proclamó un «nuevo orden europeo» el 30 de enero de 1941: un Estado racial al servicio de la supuesta raza superior, con colonización del este y exterminio, expulsión o esclavización de pueblos enteros. Las ideas de Karl Haushofer sobre el control de Eurasia habían influido en su programa de expansión. Los historiadores discuten si el plan era solo europeo o apuntaba al dominio mundial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria presenta ese nuevo orden, con el Reich al frente de Europa y Wewelsburg como centro espiritual, como la versión más avanzada de un antiguo sueño de la llamada nobleza negra."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra, genocidio y derrota",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La invasión de Polonia, el 1 de septiembre de 1939, abrió la guerra en Europa; en 1940 cayeron Francia y los Países Bajos y en 1941 Alemania atacó la URSS. La ocupación rindió unos 104 000 millones de marcos en costes y transferencias, además del saqueo de oro, arte y materias primas, y unos 12 millones de personas fueron llevadas como mano de obra forzada. El antisemitismo de Estado, que arrancó con exclusiones y las leyes de Núremberg, desembocó en el Holocausto. Invadida por el este y el oeste, Alemania perdió Berlín en mayo de 1945; Hitler se suicidó el 30 de abril y el 8 de mayo se firmó la capitulación. Murieron entre 5,5 y 6,9 millones de alemanes."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "desde 1945",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Hitler y el Reich quedaron como chivo expiatorio del mundo posterior, mientras el mismo proyecto seguía bajo otra forma: un nuevo orden mundial, imperio tecnocrático que se consolidaría al disolverse las democracias liberales y en el que ya habríamos entrado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El rearme a crédito y las obras constan y plantean quién financió y quién se benefició. En lo leído no aparecen la nobleza negra ni un plan de familias.\n\nPendiente: la gran industria bajo el régimen."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El apoyo de grandes empresarios y su beneficio con el rearme tienen base documental, y los historiadores discuten cuánto pesó la gran empresa en el ascenso nazi. En las fuentes leídas no aparecen la «nobleza negra», un plan de familias ni una continuidad entre el Reich y un orden tecnocrático actual."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -130891,27 +132119,27 @@ window.CRONO = {
      {
       "titulo": "USHMM: German Radio, the People's Receiver",
       "url": "https://www.ushmm.org/information/exhibitions/online-exhibitions/propaganda/german-radio-the-peoples-receiver",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "JSTOR Daily: An Affordable Radio Brought Nazi Propaganda Home",
       "url": "https://daily.jstor.org/an-affordable-radio-brought-nazi-propaganda-home/",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Deutsches Historisches Museum (LeMO): Volksempfänger",
       "url": "https://www.dhm.de/lemo/kapitel/ns-regime/alltagsleben/volksempfaenger",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Volksempfänger",
       "url": "https://es.wikipedia.org/wiki/Volksempf%C3%A4nger",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Volksempfänger",
       "url": "https://en.wikipedia.org/wiki/Volksempf%C3%A4nger",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -130937,24 +132165,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El aparato",
-     "nivel": "hecho",
-     "texto": "Los Volksempfänger fueron receptores de radio diseñados por Otto Griessing para la empresa Seibt a petición de Goebbels. El primer modelo, VE301, se presentó el 18 de agosto de 1933 en la feria de la radio de Berlín, con caja de baquelita de Walter Kersting, a 76 marcos (65 el de batería); luego llegó el DKE38, de 35."
+     "titulo": "Antecedentes",
+     "cuando": "República de Weimar – enero de 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Weimar, Alemania iba por detrás de otros países industriales en número de radios: eran caras, propias de clases altas y medias, la señal no llegaba a todo el país y muchas casas rurales no tenían electricidad. En 1932 el Gobierno de Franz von Papen ya había estatalizado la radiodifusión, lo que facilitó a los nazis controlarla en cuanto llegaron al poder."
+      }
+     ]
     },
     {
-     "titulo": "El propósito",
-     "nivel": "hecho",
-     "texto": "Que todo el mundo pudiera escuchar la radio, porque Goebbels vio su potencial para la propaganda. Se pensaron para emisoras cercanas: casi sin onda corta, diales sin emisoras extranjeras y menos sensibilidad, aunque con dificultad podían captarlas."
+     "titulo": "El aparato del pueblo",
+     "cuando": "1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Ministerio de Propaganda de Joseph Goebbels negoció con los fabricantes un receptor barato, desarrollado por el ingeniero Otto Griessing. Todas las firmas de radio del país quedaron obligadas a producirlo igual. El modelo VE301, con caja de baquelita diseñada por Walter Maria Kersting, se presentó el 18 de agosto de 1933 en la feria de la radio de Berlín. Las siglas remitían al 30 de enero, día en que Hitler fue nombrado canciller. Costaba 76 marcos, el sueldo medio de unas dos semanas, cuando los aparatos de gama alta valían de 200 a 400."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la radio, y en concreto este receptor popular de 1933, son una pista de cómo el nazismo usó el medio para llegar a las masas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Tesis de SMiguel1: la radio y el receptor popular de 1933 son una pista del uso de la radio por el nazismo para llegar a las masas; pidió buscar fuente."
+     "titulo": "Seguir el dinero",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las empresas dudaron al principio de que el aparato rentara, pero las ventas se dispararon: el VE301 fue cerca de la mitad de las radios vendidas en 1933 y el 75 % en 1934. La industria ganó con el volumen y el Estado obtuvo acceso directo a los hogares; los oyentes pagaban además una cuota mensual de 2 marcos. En 1938 llegó un modelo aún más barato, el DKE38, a 35 marcos, que el público apodó «el hocico de Goebbels»."
+      }
+     ]
+    },
+    {
+     "titulo": "Propaganda y entretenimiento",
+     "cuando": "1933 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El objetivo era que todo el país pudiera oír al régimen. Para evitar el hartazgo, Goebbels mandó mezclar la propaganda con conciertos a petición, programas de entretenimiento y radioteatro, y en la guerra con los partes militares. Para abaratarlo, carecía en general de onda corta, en el dial solo figuraban emisoras alemanas y, desde 1938, austriacas, y era poco sensible; aun así, de noche y con antena podían captarse emisoras extranjeras como la BBC. Desde que empezó la guerra escucharlas fue delito, castigado hasta con campo de concentración o muerte, y aun así muchos lo hacían.\n\nLos hogares alemanes con radio pasaron del 25 % en 1933 al 65 % en 1941."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "desde 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Albert Speer dijo en Núremberg que medios como la radio y los altavoces habían privado a 80 millones de personas de pensamiento propio. El historiador Oliver Rathkolb lo considera un elemento decisivo en la difusión de la ideología nazi, y las exposiciones lo usan como símbolo de aquella propaganda."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fuente leída apoya la tesis: Goebbels impulsó el aparato con fin propagandístico y se limitó su recepción.\n\nLas cifras de difusión varían según la fuente, como dice la versión oficial."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El fin propagandístico está documentado. Lo que las fuentes leídas no permiten medir es cuánto cambió la radio las opiniones de quienes la escuchaban, ni cuánto ganó cada fabricante."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -136385,7 +137656,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Alois-Konstantin,_Prince_of_L%C3%B6wenstein-Wertheim-Rosenberg",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Alois Konstantin zu Löwenstein-Wertheim-Rosenberg",
@@ -136396,6 +137667,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Alois Konstantin zu Löwenstein-Wertheim-Rosenberg",
       "url": "https://en.wikipedia.org/wiki/Alois_Konstantin_zu_L%C3%B6wenstein-Wertheim-Rosenberg",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (de): Alois Konstantin zu Löwenstein-Wertheim-Rosenberg",
+      "url": "https://de.wikipedia.org/wiki/Alois_Konstantin_zu_L%C3%B6wenstein-Wertheim-Rosenberg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Merck Finck & Co",
+      "url": "https://en.wikipedia.org/wiki/Merck_Finck_%26_Co",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -136413,24 +137694,47 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario alemán (Würzburg, 16-12-1941), único hijo varón de Karl zu Löwenstein y Carolina dei Conti Rignon; jefe desde 1990 de la casa católica de Löwenstein-Wertheim-Rosenberg."
+     "titulo": "Quién es",
+     "cuando": "1941 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alois Konstantin zu Löwenstein-Wertheim-Rosenberg nació en Wurzburgo el 16 de diciembre de 1941, único hijo varón de Karl zu Löwenstein y Carolina Rignon. La casa desciende de los Wittelsbach del Palatinado. Creció en Bronnbach, estudió Derecho en Múnich y Wurzburgo y en 1965 se casó con Anastasia de Prusia, nieta de un hijo del káiser."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Licenciado en Derecho por Würzburg, trabajó para Gulf Oil en Pittsburgh y fue director de Merck Finck & Co y del banco LGT. Comendador de la orden del Santo Sepulcro y caballero del Toisón de Oro, es consejero de la fundación pontificia Centesimus Annus y dirigió el Foro de Católicos Alemanes. Se casó en 1965 con Anastasia de Prusia."
+     "titulo": "Seguir el dinero: la banca",
+     "cuando": "hasta 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabajó en un banco en Estados Unidos y para Gulf Oil en Pittsburgh. Ocupó puestos directivos en Fráncfort y Múnich en la banca privada Merck Finck y en LGT, el banco de la casa de Liechtenstein, y dirigió hasta 2005 Federated Asset Management en Fráncfort.\n\nMerck Finck, de Múnich, pertenecía a la familia von Finck, cercana al régimen nazi. Tras la anexión de Austria administró desde julio de 1938 la banca vienesa S. M. v. Rothschild y en 1940 participó con un 71 % en la firma que la «arianizó». Los von Finck vendieron Merck Finck en torno a 1990."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se recuerda que dirigió Merck Finck, el banco alemán que durante la guerra se quedó con el banco austriaco de los Rothschild."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, dirigió Merck Finck, el banco alemán que tomó en la guerra el banco austriaco de los Rothschild."
+     "titulo": "Jefe de la casa y redes católicas",
+     "cuando": "desde 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1990 encabeza la línea católica de los Löwenstein, propietaria de unas 7000 hectáreas de bosque y de viñedos en Alemania y Hungría y del castillo de Kleinheubach. Es caballero del Santo Sepulcro (1971) y del Toisón de Oro (1996), consejero de la fundación pontificia Centesimus Annus y ha presidido los congresos del Foro de Católicos Alemanes. En 2005 recibió la Cruz del Mérito alemana. Su esposa murió en agosto de 2026."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La dirección de Merck Finck consta, décadas después de la guerra (nació en 1941). El artículo leído no menciona a los Rothschild; la versión oficial recoge por su parte que Merck Finck administró desde 1938 y compró después el banco vienés de los Rothschild."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La toma del banco Rothschild es de 1938-1940, antes de que él naciera: su paso por la dirección de Merck Finck es muy posterior y las fuentes leídas no lo relacionan con aquella operación. No dan los años exactos en que estuvo en el banco."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -136657,12 +137961,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Amancio Ortega",
       "url": "https://es.wikipedia.org/wiki/Amancio_Ortega",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Amancio Ortega",
       "url": "https://es.wikipedia.org/wiki/Amancio_Ortega",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Inditex",
+      "url": "https://es.wikipedia.org/wiki/Inditex",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Massimo Dutti",
+      "url": "https://es.wikipedia.org/wiki/Massimo_Dutti",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -136676,24 +137990,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario textil español (Busdongo de Arbas, León, 28-3-1936), hijo de un ferroviario; de niño se trasladó a Tolosa."
+     "titulo": "Quién es",
+     "cuando": "1936 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Busdongo de Arbas (León) el 28 de marzo de 1936, hijo de un ferroviario. A los pocos meses la familia se trasladó a Tolosa (Guipúzcoa), donde el padre fue jefe de estación, y más tarde a Galicia, por un nuevo destino de este. Empezó a trabajar de muy joven como empleado en tiendas de ropa."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Empezó a los doce años como empleado de tiendas de ropa, creó en 1963 Confecciones GOA, de albornoces, y fundó con Rosalía Mera Inditex y la cadena Zara; sumó marcas como Pull & Bear, Bershka y Oysho, compró Massimo Dutti (1995) y Stradivarius (1999) y sacó el grupo a bolsa en 2001. Dejó la presidencia en 2011. Conserva casi el 60 % de Inditex, reúne su patrimonio en Pontegadea, con inversiones inmobiliarias y financieras, y su fundación donó 20 millones a Cáritas en 2012 y equipos contra el cáncer a hospitales. Ha recibido críticas por sus proveedores."
+     "titulo": "De las batas a Zara",
+     "cuando": "1963 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1963 creó Confecciones GOA, dedicada a albornoces, con la idea de fabricar y distribuir además de vender. Con su primera esposa, Rosalía Mera, abrió en 1975 la primera tienda Zara en A Coruña; en 1985 nació el grupo Inditex como sociedad matriz y en 1988 salió al extranjero con una tienda en Oporto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien asegura que se mudó a Galicia para blanquear dinero de la familia Osorio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, compró Massimo Dutti, cuyo nombre honra a la familia Massimo a la que sirve; se mudó a Galicia para blanquear dinero de los Osorio y paga tributo al Vaticano a través de Cáritas."
+     "titulo": "Las compras y la Bolsa",
+     "cuando": "1991 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Inditex creó o desarrolló Pull & Bear, Bershka y Oysho y compró marcas: Massimo Dutti, nacida en Barcelona en 1985, de la que tomó el 65 % en 1991 y el total en 1995, y Stradivarius en 1999. Salió a Bolsa el 23 de mayo de 2001. Ortega dejó la presidencia en 2011 a Pablo Isla; en 2022 la asumió su hija Marta. El grupo ha recibido críticas por sus proveedores en países como Bangladés, China o Marruecos y por no publicar sus nombres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que compró Massimo Dutti y que ese nombre honra a la familia Massimo, a la que serviría."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "cuando": "2001 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es el máximo accionista de Inditex, con casi el 60 %, y Forbes lo sitúa entre las mayores fortunas del mundo. A través de Pontegadea reúne su patrimonio en inmuebles de las principales calles de Madrid, Barcelona y otras capitales europeas, y en participaciones en Enagás, Red Eléctrica y la portuguesa REN. Su fundación, creada en 2001, donó 20 millones a Cáritas en 2012 y 320 millones en 2017 para equipos contra el cáncer en la sanidad pública; en 2024 puso 100 millones para los afectados por la dana de Valencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que, a través de Cáritas, paga tributo al Vaticano."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan la compra de Massimo Dutti y la donación a Cáritas, presentada como filantropía. El origen del nombre, los Osorio, el blanqueo y el tributo al Vaticano no aparecen en lo leído y no tienen respaldo: son acusaciones del autor sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan la compra de Massimo Dutti y la donación a Cáritas. Las fuentes leídas no explican el origen del nombre Massimo Dutti ni mencionan a los Osorio, blanqueo alguno o tributo al Vaticano; el traslado a Galicia consta como un destino laboral del padre. Son acusaciones sin comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -146834,7 +148189,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Donald_Rumsfeld",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Donald Rumsfeld",
@@ -146849,7 +148204,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Donald Rumsfeld",
       "url": "https://en.wikipedia.org/wiki/Donald_Rumsfeld",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (it): Elvina Pallavicini",
+      "url": "https://it.wikipedia.org/wiki/Elvina_Pallavicini",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -146868,23 +148228,76 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político y empresario estadounidense (Chicago, 9-7-1932 – Taos, 29-6-2021), licenciado en Ciencias Políticas por Princeton en 1954; sirvió tres años en la Marina."
+     "cuando": "1932 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Donald Rumsfeld nació en Chicago el 9 de julio de 1932. Se licenció en Ciencias Políticas en Princeton en 1954, sirvió en la Marina como aviador e instructor hasta 1957 y trabajó como ayudante de congresistas y dos años en un banco de inversión."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Congresista republicano por Illinois desde 1962, dirigió la Oficina de Oportunidades Económicas con Nixon, fue embajador ante la OTAN y jefe de gabinete de Ford, y secretario de Defensa en 1975-1977 y 2001-2006. Entre ambos periodos dirigió la farmacéutica G. D. Searle, después General Instrument y presidió Gilead Sciences, y fue enviado de Reagan en Oriente Próximo. Fue el principal defensor de las guerras de Afganistán e Irak; afirmó que Irak tenía armas de destrucción masiva, que nunca se encontraron."
+     "titulo": "La carrera política",
+     "cuando": "1962 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue elegido congresista republicano por Illinois en 1962. Con Nixon dirigió la Oficina de Oportunidades Económicas y fue embajador ante la OTAN. Ford lo nombró en 1974 jefe de gabinete, puesto en el que le sucedió su antiguo colaborador Dick Cheney, y en 1975 secretario de Defensa, el más joven hasta entonces."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, antes de la guerra de Irak (o de Afganistán) Rumsfeld visitó a Elvina Pallavicini en su palacio de Roma."
+     "titulo": "Empresa y diplomacia",
+     "cuando": "1977 – 2000",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Presidió la farmacéutica G. D. Searle (1977-1985), vendida a Monsanto; un periodista de Harper's sostuvo que usó sus contactos en la agencia de medicamentos para tapar riesgos del aspartamo, producto clave de la casa. Después dirigió General Instrument (1990-1993) y presidió Gilead Sciences (1997-2001), creadora del antiviral Tamiflu; el valor de sus acciones subió mucho con la alarma por la gripe aviar, cuando ya era ministro, y se apartó de las decisiones sobre la empresa.\n\nComo enviado de Reagan se reunió con Sadam Husein en Bagdad en diciembre de 1983. En 1998 firmó la carta del Proyecto para el Nuevo Siglo Americano que pedía acción militar para derrocarlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Afganistán e Irak",
+     "cuando": "2001 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a Defensa con George W. Bush y tuvo un papel central en las invasiones de Afganistán (2001) e Irak (2003). Afirmó que Irak tenía un programa activo de armas de destrucción masiva; no se hallaron arsenales. Su mandato quedó marcado por el uso de la tortura y el escándalo de Abu Ghraib; dijo ser responsable y ofreció dimitir, pero Bush no lo aceptó. Perdió apoyo y dimitió a finales de 2006."
+      }
+     ]
+    },
+    {
+     "titulo": "La visita a Roma",
+     "cuando": "antes de la guerra de Irak o de Afganistán",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que antes de una de esas guerras Rumsfeld visitó a la princesa Elvina Pallavicini en su palacio de Roma."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Pallavicini (1914-2004) encabezó desde 1977 a la nobleza «negra» romana favorable al arzobispo Lefebvre y, a principios de los 2000, apoyó las políticas de Cheney y Rumsfeld. El artículo italiano sobre ella no menciona ninguna visita."
+      }
+     ]
+    },
+    {
+     "titulo": "Retiro y muerte",
+     "cuando": "2006 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó unas memorias, «Known and Unknown», y un libro de reglas de liderazgo. Murió en Taos (Nuevo México) el 29 de junio de 2021."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La visita no aparece en lo leído sobre Rumsfeld. El artículo italiano sobre Pallavicini solo dice que ella apoyó sus políticas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La visita al palacio Pallavicini no consta en ninguno de los dos artículos leídos. Que ella respaldara su política no prueba que se vieran."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -147722,17 +149135,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Eduardo de Kent (1935)",
       "url": "https://es.wikipedia.org/wiki/Eduardo_de_Kent_(1935)",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Eduardo de Kent (1935)",
       "url": "https://es.wikipedia.org/wiki/Eduardo_de_Kent_(1935)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Prince Edward, Duke of Kent",
       "url": "https://en.wikipedia.org/wiki/Prince_Edward,_Duke_of_Kent",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sacred Military Constantinian Order of Saint George",
+      "url": "https://en.wikipedia.org/wiki/Sacred_Military_Constantinian_Order_of_Saint_George",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -147750,24 +149168,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Miembro de la familia real británica (Londres, 9-10-1935), nieto de Jorge V y primo de Isabel II; duque de Kent desde la muerte de su padre en 1942."
+     "titulo": "Quién es",
+     "cuando": "1935 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eduardo nació en Londres el 9 de octubre de 1935. Es nieto de Jorge V y primo hermano de Isabel II; su madre fue la princesa Marina de Grecia y Dinamarca. A los seis años, en 1942, heredó el ducado al morir su padre, Jorge, en un accidente de avión en Escocia. Estudió en Ludgrove, Eton, Le Rosey (Suiza) y la academia militar de Sandhurst."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Formado en la academia militar de Sandhurst, hizo carrera en el ejército desde 1955 hasta los grados más altos y representó a la reina en actos oficiales. Se casó en 1961 con Katharine Worsley. Francmasón activo, es gran maestre de la Gran Logia Unida de Inglaterra desde 1967. En 2015 recibió el premio Dresde por su labor de reconciliación británico-alemana."
+     "titulo": "El ejército y la familia",
+     "cuando": "1955 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ingresó en 1955 en los Royal Scots Greys y sirvió más de veinte años, con destinos en Hong Kong, Chipre (fuerzas de la ONU, 1970) e Irlanda del Norte. Dejó el servicio activo en 1976; después recibió los grados honorarios de mayor general (1983) y mariscal de campo (1993). En 1961 se casó con Katharine Worsley, que se convirtió al catolicismo en 1994 y murió en 2025."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el duque de Kent, gran maestre de la masonería, es caballero de la orden de los Borbón-Dos Sicilias."
+     "titulo": "El masón",
+     "cuando": "desde 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se inició en 1963 en la logia Royal Alpha n.º 16. En 1967 fue elegido e instalado gran maestre de la Gran Logia Unida de Inglaterra, que gobierna la masonería de Inglaterra y Gales; es el que más tiempo ha ocupado el cargo y presidió en 2017 el tricentenario."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el duque, además de gran maestre de la masonería, es caballero de la orden de los Borbón-Dos Sicilias."
+      }
+     ]
+    },
+    {
+     "titulo": "Su papel público y económico",
+     "cuando": "1960 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Representó a la reina durante más de cincuenta años, entre otras cosas en varias independencias de la Commonwealth, y actuó como consejero de Estado en sus ausencias. Fue vicepresidente del organismo británico de comercio exterior y luego representante especial del Reino Unido para el Comercio y la Inversión, hasta 2001; en 1979 fue el primer miembro de la familia real en visitar China. Ha presidido la Federación Inglesa de Fútbol, el club de Wimbledon, los Scouts, la comisión de tumbas de guerra de la Commonwealth y el instituto de estudios de defensa RUSI. Es caballero de la Jarretera y en 2015 recibió el premio Dresde de la Paz."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La jefatura masónica consta. La orden de los Borbón-Dos Sicilias no aparece en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La jefatura masónica está comprobada. La orden de la casa de Borbón-Dos Sicilias (la Constantiniana de San Jorge, reservada a católicos practicantes) no figura entre las condecoraciones del duque en la fuente leída."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -149476,15 +150927,93 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Emilio Del Giudice",
       "url": "https://en.wikipedia.org/wiki/Emilio_Del_Giudice",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Pressenza: È morto il fisico Emilio Del Giudice (2014)",
       "url": "https://www.pressenza.com/it/2014/02/e-morto-il-fisico-emilio-del-giudice/",
-      "consultado": "2026-12-04"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (it): Emilio Del Giudice",
+      "url": "https://it.wikipedia.org/wiki/Emilio_Del_Giudice",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Treccani, Dizionario Biografico: Preparata, Giuliano",
+      "url": "https://www.treccani.it/enciclopedia/giuliano-preparata_(Dizionario-Biografico)/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Martin Fleischmann",
+      "url": "https://en.wikipedia.org/wiki/Martin_Fleischmann",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1940 – años setenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Emilio Del Giudice nació en Nápoles el 1 de enero de 1940 y fue físico teórico. En los años setenta, junto a Sergio Fubini, Paolo Di Vecchia y Gabriele Veneziano, formó parte de una escuela italiana muy activa que hizo trabajo pionero en teoría de cuerdas. Trabajó en el Instituto Niels Bohr de Copenhague y en el Instituto Nacional de Física Nuclear (INFN) italiano."
+      }
+     ]
+    },
+    {
+     "titulo": "Del núcleo al agua",
+     "cuando": "años ochenta y noventa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasó a estudiar con teoría cuántica de campos los procesos colectivos y coherentes, primero en sistemas biológicos y después en el agua líquida. En 1988 firmó con Giuliano Preparata y Giuseppe Vitiello, en «Physical Review Letters», un artículo que describe el agua como un láser de dipolos eléctricos libres. Con Preparata desarrolló en los años noventa la electrodinámica cuántica coherente del agua."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios defensores de una nueva ciencia del agua presentan el modelo de dominios coherentes que Del Giudice elaboró con Preparata como una de las bases de esa corriente."
+      }
+     ]
+    },
+    {
+     "titulo": "Fusión fría y pleito",
+     "cuando": "1989 – 2001",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1989 publicó con Tullio Bressani y Preparata un primer intento de explicar la «fusión fría», de la que fue un conocido defensor. En 1991 «La Repubblica» publicó un artículo muy duro contra esas investigaciones; Del Giudice, Preparata, Martin Fleischmann y Stanley Pons demandaron al periódico por difamación. Perdieron en primera instancia en 1996, y en la apelación de 2001 solo Fleischmann y Pons obtuvieron indemnización. Fleischmann firmó además trabajos sobre fusión fría con investigadores de laboratorios italianos (INFN y ENEA) después de retirarse en 1995."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Fleischmann dedicó sus últimos años a trabajar con el grupo italiano de Del Giudice sobre la coherencia del agua."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años",
+     "cuando": "2009 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2009 recibió la medalla Prigogine y ese año propuso llamar «cuarta fase del agua» al agua de la zona de exclusión descrita junto a superficies afines al agua. Fue miembro del instituto de biofísica de Neuss (Alemania) y colaboró con Luc Montagnier y Vitiello en experimentos sobre la llamada memoria del agua. Escribió con el periodista Maurizio Torrealta «El secreto de las tres balas», sobre nuevas armas nucleares. Murió en Milán el 31 de enero de 2014, pocos días después de participar en Roma en un congreso sobre la memoria del agua."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha contado también que murió en 2013; las fuentes consultadas dan 2014."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni la fusión fría ni la memoria del agua tienen aceptación general, y la fase coherente del agua sigue siendo controvertida según la propia enciclopedia Treccani en la voz de Preparata. Ninguna fuente leída precisa hasta dónde llegó el trabajo de Fleischmann con Del Giudice sobre el agua."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -150892,13 +152421,68 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Eugenio Trías",
       "url": "https://es.wikipedia.org/wiki/Eugenio_Tr%C3%ADas",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1942 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eugenio Trías Sagnier nació en Barcelona el 31 de agosto de 1942, hijo del político falangista Carlos Trías Bertrán. Se licenció en Filosofía en la Universidad de Barcelona en 1964 y siguió estudios en Pamplona, Madrid, Bonn y Colonia."
+      }
+     ]
+    },
+    {
+     "titulo": "Las sombras de la razón",
+     "cuando": "1969 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su primer libro, «La filosofía y su sombra» (1969), fue recibido como el de una nueva generación. Sin ser irracionalista, quiso abrir la razón a lo que se le resiste: la locura, el pensamiento mítico y mágico («Metodología del pensamiento mágico»), la pasión («Tratado de la pasión») y lo siniestro («Lo bello y lo siniestro», Premio Nacional de Ensayo en 1983)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "De su ensayo sobre el pensamiento mágico se ha tomado la relación entre la magia y el terror."
+      }
+     ]
+    },
+    {
+     "titulo": "La filosofía del límite",
+     "cuando": "años ochenta – 2007",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde comienzos de los años ochenta puso en el centro el concepto de límite: el ser es frontera entre lo que aparece y lo que no se muestra, y el hombre es un habitante de esa frontera. Fue catedrático en la Escuela de Arquitectura de Barcelona (1986-1992) y después en la Universidad Pompeu Fabra. En 1995 recibió el Premio Internacional Friedrich Nietzsche."
+      }
+     ]
+    },
+    {
+     "titulo": "Obra y muerte",
+     "cuando": "hasta 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó más de treinta libros, entre ellos «Los límites del mundo», «La edad del espíritu» y «El canto de las sirenas», donde propone que la filosofía gire del lenguaje a la música. Murió en Barcelona el 10 de febrero de 2013."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fuente leída nombra el ensayo sobre el pensamiento mágico pero no resume lo que dice de la magia y el terror; el libro no se ha leído."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -158162,12 +159746,12 @@ window.CRONO = {
      {
       "titulo": "Gerald Pollack — Department of Bioengineering, University of Washington",
       "url": "https://bioe.uw.edu/portfolio-items/pollack/",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Currículo de Gerald H. Pollack (pollacklab.org)",
       "url": "https://www.pollacklab.org/_files/ugd/4c5fa1_30be9ec99d074261ae36e21e0a62b9b1.pdf",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Library of Congress, autoridad de nombres n79091575 (sin año de nacimiento)",
@@ -158183,6 +159767,11 @@ window.CRONO = {
       "titulo": "Prabook: Gerald Harvey Pollack (da 1940; resultado de búsqueda, página no abierta)",
       "url": "https://prabook.com/web/gerald_harvey.pollack/834848",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): Exclusion zone (physics)",
+      "url": "https://en.wikipedia.org/wiki/Exclusion_zone_(physics)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -158190,6 +159779,55 @@ window.CRONO = {
    "estado": "borrador",
    "citas": [],
    "vivo": true,
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1961 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gerald H. Pollack se licenció en ingeniería eléctrica en el Instituto Politécnico de Brooklyn en 1961 y se doctoró en ingeniería biomédica en la Universidad de Pensilvania en 1968. Ese año entró en la Universidad de Washington (Seattle), en anestesiología y bioingeniería, y es catedrático de Bioingeniería desde 1981."
+      }
+     ]
+    },
+    {
+     "titulo": "El agua de la zona de exclusión",
+     "cuando": "2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2006 su grupo describió junto a superficies afines al agua una franja, de micras a un milímetro, de la que quedan excluidas las partículas en suspensión. Había antecedentes (Walter Drost-Hansen en los años sesenta y setenta, Boris Derjaguin en 1986) y varios grupos independientes la han observado después. Una explicación propone que allí el agua forma láminas hexagonales, pero la mayoría de los físicos no la respalda; hay además un modelo basado en electrodinámica cuántica."
+      }
+     ]
+    },
+    {
+     "titulo": "La «cuarta fase» y su difusión",
+     "cuando": "2006 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pollack sostiene que su laboratorio ha descubierto una cuarta fase del agua con un papel central en la salud, y la expone en libros como «The Fourth Phase of Water». Fundó el congreso anual sobre física, química y biología del agua y la revista «WATER», es director ejecutivo del Institute for Venture Science (desde 2013) y cofundador de la empresa 4th-Phase (desde 2016). Recibió en 2009 un premio de investigación transformadora de los institutos de salud de EE. UU. (NIH) y en 2012 la medalla Prigogine, junto a galardones de organizaciones ajenas a la ciencia académica convencional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como la figura más conocida de una nueva ciencia del agua y destacan un trabajo suyo sobre «respirar electrones»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le atribuye un artículo reciente según el cual, al estrujarse en los capilares del pulmón, los glóbulos rojos no tomarían oxígeno sino que arrancarían un electrón; quien lo expone lo ve como el arranque de una visión nueva de la vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La zona de exclusión está observada; que sea una fase distinta del agua y que influya en la salud como se afirma no está aceptado por la mayoría. La hipótesis del electrón en lugar del oxígeno no consta en las fuentes leídas. El currículo no da el año de nacimiento."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -158733,10 +160371,75 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Giuliano Preparata",
       "url": "https://en.wikipedia.org/wiki/Giuliano_Preparata",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (it): Giuliano Preparata",
+      "url": "https://it.wikipedia.org/wiki/Giuliano_Preparata",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Treccani, Dizionario Biografico: Preparata, Giuliano",
+      "url": "https://www.treccani.it/enciclopedia/giuliano-preparata_(Dizionario-Biografico)/",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1942 – 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giuliano Preparata nació en Padua el 10 de marzo de 1942. Estudió en el liceo Umberto I de Roma y en 1964 se licenció en física teórica en la Universidad de Roma."
+      }
+     ]
+    },
+    {
+     "titulo": "Física de partículas",
+     "cuando": "1964 – 1986",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabajó en Florencia con Raoul Gatto y entre 1967 y 1972 en Estados Unidos (Harvard, Princeton, Rockefeller y Universidad de Nueva York). Fue miembro de la división teórica del CERN (1974-1980), catedrático en Bari y desde 1980 profesor en Milán. Contribuyó a la construcción del Modelo Estándar y propuso una solución al confinamiento de los quarks."
+      }
+     ]
+    },
+    {
+     "titulo": "La coherencia en el agua",
+     "cuando": "1987 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1987 se volcó en la materia condensada y la física nuclear. Sostuvo que los sistemas suficientemente densos y fríos desarrollan estados coherentes por la electrodinámica cuántica, y aplicó la idea al agua líquida, a la superfluidez y a la fusión fría; en 1988 firmó con Emilio Del Giudice y Giuseppe Vitiello un artículo sobre el agua como láser de dipolos libres, y en 1995 publicó «QED Coherence in Matter». Con Cecilia Saccone creó además un modelo estadístico de evolución molecular. Encontró la oposición de buena parte de los físicos teóricos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le presenta como un pionero italiano de la nueva ciencia del agua."
+      }
+     ]
+    },
+    {
+     "titulo": "Fin y legado",
+     "cuando": "2000 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió en Frascati el 24 de abril de 2000. Publicó unos cuatrocientos trabajos. Su viuda, Emilia Campochiaro, fundó una asociación con su nombre; la Sociedad Italiana de Física concede un premio G. Preparata, y la sociedad internacional de fusión fría (ISCMNS) entrega medallas que lo recuerdan."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Según la voz de Treccani, algunos grupos han confirmado la fase ferroeléctrica y superradiante del agua que se deducía de su teoría, pero sigue siendo controvertida. La fusión fría no ha logrado aceptación general."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -159442,12 +161145,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Gro Harlem Brundtland",
       "url": "https://es.wikipedia.org/wiki/Gro_Harlem_Brundtland",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Gro Harlem Brundtland",
       "url": "https://es.wikipedia.org/wiki/Gro_Harlem_Brundtland",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Gro Harlem Brundtland",
+      "url": "https://en.wikipedia.org/wiki/Gro_Harlem_Brundtland",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -159461,24 +161169,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Política noruega del Partido Laborista (Bærum, área de Oslo, 20-4-1939), hija de un médico que fue ministro laborista y de madre sueca."
+     "titulo": "Quién es",
+     "cuando": "1939 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Política laborista noruega y médica, nacida el 20 de abril de 1939 en Bærum, área de Oslo. Su padre, Gudmund Harlem, médico, fue ministro laborista de Asuntos Sociales y de Defensa; su madre era sueca. Militó de joven en organizaciones socialistas, se licenció en Medicina en Oslo (1963), hizo un máster en salud pública en Harvard (1965) y trabajó en la sanidad pública."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Ministra de Medio Ambiente de 1974 a 1979, fue en 1981 la primera mujer primera ministra de Noruega, por encargo del rey Olaf V tras la renuncia de Nordli; volvió a gobernar en 1986-1989 y 1990-1996, con austeridad impopular ante la crisis y una propuesta de entrada en la Unión Europea rechazada en referéndum. Su informe «Nuestro futuro común» (1987) desarrolló la idea de sostenibilidad. Dirigió la OMS de 1998 a 2003 y en 2007 fue enviada especial de la ONU para el cambio climático. En 2011 había estado en Utøya horas antes de la matanza de Breivik, que dijo tenerla como objetivo."
+     "titulo": "Ministra y primera ministra",
+     "cuando": "1974 – 1996",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue ministra de Medio Ambiente de 1974 a 1979. En 1981, al dimitir Odvar Nordli, el rey Olaf V le encargó formar gobierno: fue la primera mujer en ese cargo, de febrero a octubre. Volvió en 1986-1989, con una austeridad impopular ante la crisis del petróleo y del crédito, y en 1990-1996. Su gran proyecto, entrar en la Unión Europea, perdió el referéndum de 1994. Dirigió el Partido Laborista de 1981 a 1992. En 1993 su gobierno auspició las conversaciones secretas que llevaron a los Acuerdos de Oslo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue primera ministra y directora de la OMS por la casa de Glücksburg."
+     "titulo": "Poder internacional y dinero",
+     "cuando": "1983 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Presidió la comisión de la ONU sobre medio ambiente cuyo informe «Nuestro futuro común» (1987) popularizó el desarrollo sostenible. Dirigió la OMS de 1998 a 2003: impulsó la lucha contra el tabaco y la respuesta al SARS, y en su etapa se criticó la creciente influencia de las farmacéuticas en el organismo. En 2007 fue enviada especial de la ONU para el clima y ese año trabajaba como consultora de Pepsi. Asistió a las reuniones Bilderberg de 1982 y 1983."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "2007 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es miembro fundadora de The Elders, grupo convocado por Nelson Mandela, y del Club de Madrid. El 22 de julio de 2011 había estado en Utøya horas antes de la matanza de Breivik, que declaró que ella era su objetivo principal. En 2023 volvió a la política como concejala en Oslo."
+      }
+     ]
+    },
+    {
+     "titulo": "Una lectura sobre su ascenso",
+     "cuando": "1981 – 2003",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que llegó a primera ministra y a la dirección de la OMS por obra de la casa de Glücksburg."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que el rey Olaf V le encargó formar gobierno en 1981, por la dimisión de su antecesor. Nada de lo leído atribuye sus cargos a la casa de Glücksburg."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que el rey de Noruega le encargó formar gobierno en 1981 tras la dimisión de su antecesor. Los artículos leídos explican su carrera por el Partido Laborista y no dicen nada de que la casa real interviniera en ella ni en su nombramiento en la OMS."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -161321,12 +163068,22 @@ window.CRONO = {
      {
       "titulo": "Encyclopedia.com",
       "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/puthoff-harold-e-1936",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Psi Encyclopedia (SPR)",
       "url": "https://psi-encyclopedia.spr.ac.uk/articles/harold-puthoff/",
       "consultado": "2026-11-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Harold E. Puthoff",
+      "url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Physical Review D: Ground state of hydrogen as a zero-point-fluctuation-determined state (1987), resumen",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.35.3266",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -161338,6 +163095,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1936 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Chicago el 20 de junio de 1936. Estudió ingeniería eléctrica en la Universidad de Florida, sirvió en la Marina y se doctoró en Stanford en 1967 sobre láseres; desarrolló un láser Raman sintonizable y coescribió un manual de electrónica cuántica (1969)."
+      }
+     ]
+    },
+    {
+     "titulo": "Cienciología y visión remota",
+     "cuando": "finales de los sesenta – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se acercó a la Cienciología, en la que alcanzó en 1971 el nivel entonces más alto y con la que rompió a finales de los setenta. En el Stanford Research Institute dirigió con Russell Targ un programa sobre capacidades paranormales, con Uri Geller, Ingo Swann y otros, que en 1977 la prensa ligó a la CIA; la financiación inicial vino de un cienciólogo. Dieron por buenos los poderes de Geller, que en otras ocasiones usó trucos de prestidigitación.\n\nLos psicólogos David Marks y Richard Kammann no lograron replicar la visión remota en 35 estudios y hallaron en las transcripciones pistas que ayudaban a los jueces; al quitarlas, los aciertos caían al azar. Puthoff y Targ no les facilitaron los datos. Sus defensores citan réplicas posteriores sin esas pistas y con resultados positivos."
+      }
+     ]
+    },
+    {
+     "titulo": "La energía del punto cero",
+     "cuando": "1985 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1985 fundó el Institute for Advanced Studies at Austin, después integrado en EarthTech, para investigar energía y propulsión. En mayo de 1987 publicó en Physical Review D que, en el marco de la electrodinámica estocástica y al nivel de la teoría de Bohr, el estado fundamental del hidrógeno puede definirse como un equilibrio entre la radiación que el electrón emite al acelerar y la que absorbe de las fluctuaciones del vacío, lo que evitaría que caiga al núcleo. Firmó además trabajos sobre gravedad e inercia a partir de ese campo, discutidos por errores de cálculo, y sobre extraer energía con el efecto Casimir; otros autores consideran que sacar energía del vacío vulnera la termodinámica. En 1998 obtuvo una patente sobre transmisión de información que un estudio jurídico usa como ejemplo de lo difícil que es distinguir innovación y pseudociencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recoge de él que el electrón no cae al núcleo porque absorbe y disipa energía del punto cero, lo que coincide en esencia con su artículo de 1987."
+      }
+     ]
+    },
+    {
+     "titulo": "Ovnis y dinero privado",
+     "cuando": "1995 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1995 entró en el instituto de investigación paranormal y ovni financiado por el empresario aeroespacial Robert Bigelow, y en 2008 en una firma de Bigelow ligada a un programa ovni del Gobierno de EE. UU. En 2017 cofundó To the Stars con Tom DeLonge para estudiar, entre otras cosas, supuestos restos metálicos. Sostiene que los ovnis son de origen extraterrestre y en 2026 repitió, sin acceso directo, que funcionarios habían recuperado formas de vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo de 1987 existe y dice lo que se le atribuye, pero es un modelo teórico en un nivel simplificado; la física habitual explica la estabilidad del átomo con la mecánica cuántica. La visión remota y la extracción de energía del vacío no están demostradas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -166878,7 +168690,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Jacob Rothschild, 4th Baron Rothschild",
       "url": "https://en.wikipedia.org/wiki/Jacob_Rothschild,_4th_Baron_Rothschild",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Duchy of Cornwall",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Cornwall",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166897,23 +168714,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero, inversor y filántropo británico de la dinastía Rothschild (29-4-1936 – Londres, 26-2-2024), IV barón e hijo mayor de Victor Rothschild."
+     "cuando": "1936 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nathaniel Charles Jacob Rothschild nació en Cambridge el 29 de abril de 1936, hijo mayor de Victor, III barón Rothschild; fue el IV barón. Estudió en Eton y en Christ Church (Oxford), donde obtuvo las máximas calificaciones en historia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Trabajó desde 1963 en el banco familiar N M Rothschild & Sons y salió en 1980 por una disputa familiar, después de que la presidencia pasara a su primo Evelyn. Tomó el control del fondo que hoy es RIT Capital Partners, fundó en 1991 con Mark Weinberg la aseguradora que después fue St. James's Place y participó en sociedades como BSkyB, de la que fue vicepresidente. Fue miembro del consejo del Ducado de Cornualles y de la junta asesora de Blackstone, y un mecenas destacado: presidió los fideicomisarios de la National Gallery y el fondo del patrimonio nacional."
+     "titulo": "El banco y la ruptura",
+     "cuando": "1963 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabajó desde 1963 en el banco familiar N M Rothschild & Sons. Su padre, dedicado a la ciencia, había perdido el control de las acciones con voto y la presidencia pasó a un primo lejano, Evelyn de Rothschild. En 1980, tras una disputa familiar, Jacob dimitió, vendió su participación y se quedó con el control independiente del Rothschild Investment Trust, hoy RIT Capital Partners."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, formó parte del comité de finanzas del ducado de Cornualles, prueba de que los Rothschild británicos trabajan para los Windsor."
+     "titulo": "Seguir el dinero",
+     "cuando": "1980 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Presidió RIT Capital Partners, con unos 2.000 millones de libras en activos; cofundó con Mark Weinberg la aseguradora que hoy es St. James's Place (1991); intentó sin éxito, con James Goldsmith y Kerry Packer, comprar British American Tobacco (1989); fue vicepresidente de BSkyB y miembro de la junta asesora internacional de Blackstone.\n\nEn 2003 se informó de que las acciones de Yukos de Mijaíl Jodorkovski pasaron a él por un acuerdo previo a la detención del ruso, con cuya fundación ya colaboraba junto a Henry Kissinger. En 2010 una entidad vinculada a él compró el 5 % de Genie Energy, cuya filial obtuvo en 2013 de Israel derechos de exploración de petróleo y gas en los Altos del Golán ocupados."
+      }
+     ]
+    },
+    {
+     "titulo": "El Ducado de Cornualles",
+     "cuando": "hasta 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue miembro del Consejo del Príncipe, el órgano no ejecutivo que asesora sobre la gestión del Ducado de Cornualles, patrimonio cuyas rentas sostienen al heredero de la Corona, entonces Carlos. En 2020 fue nombrado comendador de la Real Orden Victoriana por esos servicios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que formó parte del comité de finanzas del ducado y lo presenta como prueba de que los Rothschild británicos trabajan para los Windsor."
+      }
+     ]
+    },
+    {
+     "titulo": "El mecenas",
+     "cuando": "1985 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Presidió los fideicomisarios de la National Gallery, el fondo del patrimonio nacional y el reparto del dinero de la lotería para el patrimonio, restauró Spencer House y la mansión de Waddesdon y presidió Yad Hanadiv, la fundación familiar que financió en Israel los edificios del Parlamento y del Tribunal Supremo. Recibió la Orden del Mérito en 2002. Murió en Londres el 26 de febrero de 2024."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta su pertenencia al consejo del Ducado de Cornualles. El artículo no habla de un comité de finanzas, y de un puesto de consejero no se sigue que la familia trabaje para los Windsor. El lugar de nacimiento figura como Cambridge y como Berkshire."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta su pertenencia al consejo del Ducado. La fuente leída no habla de un comité de finanzas, y de un puesto de consejero no se sigue que la familia trabaje para los Windsor."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -167170,17 +169030,17 @@ window.CRONO = {
      {
       "titulo": "Nature, Philip Ball, «The memory of water» (2004)",
       "url": "https://www.nature.com/news/2004/041004/full/news041004-19.html",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Jacques Benveniste",
       "url": "https://en.wikipedia.org/wiki/Jacques_Benveniste",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipédia (fr) : Jacques Benveniste",
       "url": "https://fr.wikipedia.org/wiki/Jacques_Benveniste",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Jacques Benveniste",
@@ -167213,44 +169073,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Formación",
-     "nivel": "hecho",
-     "texto": "Nació en París el 12 de marzo de 1935. La Wikipedia en español lo sitúa en una familia acomodada de origen sefardí y cuenta que fue piloto de carreras hasta que una lesión de espalda lo llevó a la medicina. Se tituló en París en 1960 y desde 1965 investigó sobre el cáncer en Villejuif; en 1969 pasó a la Scripps Clinic de California."
+     "titulo": "El inmunólogo del sistema",
+     "cuando": "1935 – 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en París el 12 de marzo de 1935. Estudió medicina en París, donde se tituló en 1960, investigó sobre el cáncer desde 1965 y trabajó en la Scripps Clinic de California. A comienzos de los setenta descubrió el factor activador de plaquetas (PAF), el primer fosfolípido conocido con función de mensajero, importante en la inflamación. De vuelta en Francia entró en el INSERM y dirigió su unidad 200, de inmunología de la alergia y la inflamación. Asesoró al ministro de Investigación Jean-Pierre Chevènement (1981-1983), recibió la Orden Nacional del Mérito y la medalla de plata del CNRS y firmó más de 300 artículos."
+      }
+     ]
     },
     {
-     "titulo": "El inmunólogo reconocido",
-     "nivel": "hecho",
-     "texto": "A comienzos de los setenta descubrió el factor activador de plaquetas (PAF), el primer fosfolípido conocido con función de mensajero, importante en la inflamación. Volvió a Francia al INSERM (1972 según la Wikipedia en inglés, 1973 según la francesa) y desde 1980 dirigió la unidad 200, de inmunología de la alergia y la inflamación. Asesoró al ministro de Investigación Jean-Pierre Chevènement entre 1981 y 1983, recibió la Orden Nacional del Mérito (1984) y la medalla de plata del CNRS, y firmó más de 300 artículos."
-    },
-    {
-     "titulo": "1988: la publicación en Nature",
-     "nivel": "hecho",
-     "texto": "Publicó con su equipo que disoluciones extremas de un anticuerpo seguían activando glóbulos blancos. La propia revista envió a John Maddox, Walter Stewart y James Randi a presenciar repeticiones; con las muestras ocultas el efecto no apareció. Benveniste denunció una caza de brujas y no se retractó. El episodio completo está en la ficha de la memoria del agua."
+     "titulo": "La memoria del agua",
+     "cuando": "junio – julio de 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó con su equipo en Nature que disoluciones de un anticuerpo tan extremas que no quedaba ninguna molécula seguían activando glóbulos blancos, lo que parecía dar apoyo a la homeopatía; un periodista acuñó «memoria del agua». La revista añadió una reserva editorial y envió a su director, John Maddox, al químico Walter Stewart y al ilusionista James Randi a presenciar repeticiones. Las primeras salieron en parte favorables; con las muestras ocultas, en doble ciego, el efecto desapareció. Benveniste no se retractó y habló de caza de brujas. Otros grupos tampoco lograron reproducirlo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Benveniste demostró, como también Dankachov, que el agua puede memorizar información, y que su trabajo apoyaría el secreto de la homeopatía."
+      }
+     ]
     },
     {
      "titulo": "Las consecuencias",
-     "nivel": "hecho",
-     "texto": "En 1989, tras una evaluación rutinaria, el INSERM consideró ejemplar en conjunto la actividad de su laboratorio, pero criticó los trabajos de altas diluciones: análisis poco crítico, interpretaciones temerarias y uso abusivo de su autoridad al informar al público. Ese año pasó además a dirigir en la editorial Albin Michel una colección con ensayos que la Wikipedia en francés califica de pseudocientíficos.\n\nRecibió dos premios Ig Nobel de Química, parodia de los Nobel: en 1991 por la memoria del agua y en 1998 por sostener que se transmitía por teléfono e internet. Perdió financiación externa y tuvo que sostener su trabajo por su cuenta.\n\nSobre el final en el INSERM no hay acuerdo: según la Wikipedia en francés la unidad 200 cerró en diciembre de 1993 y él dejó el instituto en 1995; la española dice que siguió en la unidad hasta 2000, y la inglesa que en 2002 era director de investigación emérito."
+     "cuando": "1989 – 1995",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1989, tras una evaluación rutinaria, el INSERM juzgó ejemplar en conjunto su laboratorio pero criticó los trabajos de altas diluciones: análisis poco crítico, interpretaciones temerarias y uso abusivo de su autoridad ante el público. Ese año pasó a dirigir en la editorial Albin Michel una colección de ensayos que la Wikipedia francesa califica de pseudocientíficos. En 1991 la Academia de Ciencias publicó nuevos resultados suyos, rebajados a la categoría de derecho de réplica. La financiación externa se le retiró y tuvo que sostener la investigación por su cuenta. Según la Wikipedia francesa, su unidad cerró en 1993 y dejó el INSERM en 1995; la inglesa lo sitúa como director de investigación emérito en 2002."
+      }
+     ]
     },
     {
-     "titulo": "DigiBio y el final",
-     "nivel": "hecho",
-     "texto": "En 1997 fundó la empresa DigiBio para desarrollar y comercializar la «biología digital», con el apoyo público del físico y premio Nobel Brian Josephson. La réplica encargada por DARPA, en la que participó, concluyó en 2006 que las señales digitales no producían efectos replicables.\n\nMurió en París el 3 de octubre de 2004 tras una operación de corazón. En 2005 apareció su libro póstumo «Ma vérité sur la mémoire de l'eau», prologado por Josephson."
+     "titulo": "La «biología digital»",
+     "cuando": "1997 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sostuvo después que la actividad de una molécula podía grabarse como señal digital y enviarse por teléfono o internet a otra muestra de agua. En 1997 fundó la empresa DigiBio para desarrollarlo y comercializarlo, con el apoyo del premio Nobel de Física Brian Josephson. La agencia militar estadounidense DARPA encargó una réplica, en cuyo diseño participó su equipo; en 2006 concluyó que las señales digitales no producían efectos replicables. Recibió dos premios Ig Nobel, parodia de los Nobel, en 1991 y 1998. Murió en París el 3 de octubre de 2004 tras una operación de corazón; en 2005 apareció su libro «Ma vérité sur la mémoire de l'eau». Más tarde el Nobel Luc Montagnier retomó su trabajo y afirmó, con otros, haberlo reproducido."
+      }
+     ]
     },
     {
-     "titulo": "El balance de Philip Ball",
-     "nivel": "tesis",
-     "texto": "Para Ball, columnista de Nature, en 1988 Benveniste pertenecía al sistema científico y luego se presentó como un Galileo frente a una ortodoxia inquisidora. Cree que estaba convencido de haber hallado algo revolucionario, pero que no simplificó su sistema experimental lo bastante para aclarar qué veía; su aislamiento, al que quizá contribuyó, y las poses de todos los bandos impidieron una investigación en serio."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Nacho López Cabanas, Benveniste demostró que el agua puede memorizar información, como Dankachov, y su trabajo apoyaría el secreto de la homeopatía."
+     "titulo": "El balance",
+     "cuando": "2004",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Un columnista de Nature sostiene que en 1988 Benveniste pertenecía de lleno al sistema científico, aunque luego se presentó como un Galileo frente a una ortodoxia inquisidora. Cree que estaba convencido de haber hallado algo revolucionario, pero que no simplificó sus experimentos lo bastante para aclarar qué veía."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lectura de trabajo de Nexus: el verbo «demostrar» no se sostiene con lo leído, porque el efecto no se ha reproducido de forma independiente en condiciones controladas. No consta en lo leído quién decidió retirar la financiación ni con qué argumentos.\n\nPendientes de leer: su libro de 2005 y los de Michel Schiff, Francis Beauvais y Michel de Pracontal."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El verbo «demostrar» no se sostiene con lo leído: el efecto no superó las pruebas ciegas ni la réplica de 2006, y las reproducciones que se atribuyen Montagnier y otros no bastan en las fuentes leídas para darlo por establecido. Tampoco consta quién decidió retirarle la financiación."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -168677,12 +170560,12 @@ window.CRONO = {
      {
       "titulo": "EcuRed",
       "url": "https://www.ecured.cu/La_fuerza_de_lo_invisible",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "CASYS (Universidad de Lieja): Garnier-Malet, The Doubling Theory (2000)",
       "url": "https://popups.uliege.be/3041-539x/index.php?id=743",
-      "consultado": "2026-12-04"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -168698,6 +170581,55 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jean-Pierre Garnier Malet nació en 1940 en el departamento francés de la Vienne. Se presenta como físico, doctor en mecánica de fluidos, y es autor de la «teoría del desdoblamiento del tiempo»."
+      }
+     ]
+    },
+    {
+     "titulo": "La teoría",
+     "cuando": "1998 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Expuso su modelo en comunicaciones publicadas en CASYS, una revista de actas editada por la Universidad de Lieja, entre ellas «The Doubling Theory» (2000). Propone que el tiempo es estroboscópico, con periodos observables y no observables, y dice que su geometría explica de otro modo las leyes de Kepler y la precesión de Mercurio. Anunciaba el fin de un ciclo solar de 24 840 años hacia 2017. También publicó allí que la teoría podría explicar la homeopatía (2002)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la teoría del desdoblamiento llega por otro camino a la misma conclusión que otras propuestas sobre el tiempo: que los tres tiempos coexisten."
+      }
+     ]
+    },
+    {
+     "titulo": "Divulgación",
+     "cuando": "hasta 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Junto a Lucile Garnier Malet ha llevado la teoría al público general, en libros como «La fuerza de lo invisible» (edición en castellano de 2014), una fábula que sostiene que unas «aperturas temporales» imperceptibles permiten hallar equilibrio diario y un objetivo de vida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha equiparado su «doble cuántico» con la idea de un yo arquetípico."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída recoge que la teoría haya sido comprobada de forma independiente ni aceptada por la física. Wikipedia, en francés y en español, no le dedica artículo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -171258,12 +173190,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Arg%C3%BCelles",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: José Argüelles",
       "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Arg%C3%BCelles",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Harmonic Convergence",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_Convergence",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -171275,6 +173212,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1939 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Escritor y artista estadounidense de la Nueva Era, nacido Joseph Anthony Argüelles el 24 de enero de 1939 en Rochester (Minnesota), hijo de un mexicano de Guadalajara y de una estadounidense, y gemelo del poeta Ivan Argüelles. Se doctoró en Historia del Arte por la Universidad de Chicago y enseñó en Princeton, Davis, San Francisco y Evergreen. A mediados de los sesenta experimentó con LSD y pintó obras psicodélicas. En 1970 fundó en Davis el Whole Earth Festival y figura entre los iniciadores del Día de la Tierra."
+      }
+     ]
+    },
+    {
+     "titulo": "Maestros e influencias",
+     "cuando": "años setenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su principal maestro fue el budista tibetano Chögyam Trungpa, con quien estudió a mediados de los setenta. Le influyeron también la teosofía, Jung, Eliade, el astrólogo Dane Rudhyar y varios líderes indígenas norteamericanos."
+      }
+     ]
+    },
+    {
+     "titulo": "El movimiento y el calendario",
+     "cuando": "1983 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con su mujer Lloydine fundó en 1983 la Planet Art Network, presente después en más de 90 países. Ambos organizaron la Convergencia Armónica del 16 y 17 de agosto de 1987, una meditación mundial cuyas fechas venían de las profecías aztecas reconstruidas por Tony Shearer. Ese año publicó «El factor maya», que mezclaba el calendario maya con el I Ching y el chamanismo, y en 1990 crearon el Dreamspell, un calendario de 13 lunas de 28 días. Se hacía llamar Valum Votan."
+      }
+     ]
+    },
+    {
+     "titulo": "La «ley del tiempo»",
+     "cuando": "1989 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sostenía que la humanidad vive desajustada por el calendario gregoriano y el reloj (frecuencia «12:60») frente a un orden natural maya («13:20»), y proponía sustituirlos. Atribuía el calendario a unos «mayas galácticos», antiguos astronautas. Tuvo un papel central en difundir 2012 como cambio de ciclo. Murió el 23 de marzo de 2011."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recoge su «ley del tiempo» como enseñanza maya: el tiempo sería una fuerza llena de información que ordena todo lo existente, representada con la misma figura que el yin y el yang."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se le discutió",
+     "cuando": "1987 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Historiadores, arqueólogos y astrónomos especializados rechazaron sus ideas sobre el gran ciclo por apropiarse de los calendarios maya y azteca y malinterpretarlos. Críticos señalan que buena parte del Dreamspell no procede de los mayas, sino de fuentes como el I Ching, la numerología o los antiguos astronautas de Erich von Däniken. El antropólogo Will Black documentó en 2010 la pérdida de interés por el movimiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo que él llamó ley maya del tiempo es una elaboración propia: nada de lo leído la demuestra como ley física ni como doctrina de los antiguos mayas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -175351,12 +177353,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Karel Schwarzenberg",
       "url": "https://es.wikipedia.org/wiki/Karel_Schwarzenberg",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Karel Schwarzenberg",
       "url": "https://es.wikipedia.org/wiki/Karel_Schwarzenberg",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Karel Schwarzenberg",
+      "url": "https://en.wikipedia.org/wiki/Karel_Schwarzenberg",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -175375,23 +177382,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político, diplomático y aristócrata checo (Praga, 10-12-1937 – Viena, 12-11-2023), primogénito del príncipe Karel VI de Schwarzenberg y de Antonie von Fürstenberg, jefe de su casa y caballero del Toisón de Oro."
+     "cuando": "1937 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Karel Schwarzenberg nació en Praga el 10 de diciembre de 1937, primogénito del príncipe Karel VI de Schwarzenberg y de Antonie von Fürstenberg, en una de las familias más ricas y con más tierras de Bohemia y de Austria-Hungría. Una adopción dentro de la familia unió en él las dos ramas de la casa. Tras el golpe comunista de 1948 la familia perdió sus bienes y emigró a Austria."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Canciller de Václav Havel (1990-1992), senador por Praga desde 2004, ministro de Exteriores en 2007-2009 y 2010-2013, cofundador y líder de TOP 09, diputado de 2010 a 2021 y finalista de las presidenciales de 2013 con el 45,19 %. Era uno de los principales terratenientes de Austria, y su fortuna creció al recuperar tras el comunismo buena parte de los bienes confiscados a la familia en 1948."
+     "titulo": "El exilio",
+     "cuando": "1948 – 1989",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estudió Derecho e Ingeniería Forestal en Viena, Múnich y Graz sin terminar, militó en el Partido Popular austriaco y desde 1979 fue jefe de su casa. Se convirtió en crítico de los regímenes del Este: presidió la Federación Internacional de Helsinki para los Derechos Humanos (1984-1991), creó en 1986 un centro de documentación de literatura checoslovaca independiente y en 1989 recibió en nombre de la federación el premio de derechos humanos del Consejo de Europa."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el príncipe Schwarzenberg tendría a Soros como factor de corte."
+     "titulo": "El poder en Praga",
+     "cuando": "1990 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue canciller, jefe de la oficina del presidente Václav Havel (1990-1992), senador por Praga desde 2004, ministro de Exteriores en 2007-2009 y 2010-2013, cofundador y líder del partido TOP 09 y diputado de 2010 a 2021. En 2008 firmó con Condoleezza Rice el acuerdo del escudo antimisiles. En las presidenciales de 2013 perdió la segunda vuelta ante Miloš Zeman con el 45,19 %. Asistía con regularidad a la Comisión Trilateral y a las reuniones de Bilderberg."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el príncipe Schwarzenberg tendría a Soros como «factor de corte»."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "cuando": "desde 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída del comunismo recuperó buena parte de los bienes confiscados a la familia. Era uno de los principales terratenientes de Austria; la familia figuraba con unos 280 millones de euros en la lista de los austriacos más ricos, con bosques y fincas en Austria y Chequia y 21 castillos, cifras que la propia fuente marca como pendientes de cita. Murió en Viena el 12 de noviembre de 2023."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Soros no aparece en el artículo, y el de Soros tampoco recoge vínculo con la familia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las biografías leídas no mencionan a Soros ni ninguna relación de dependencia. La asistencia a la Trilateral y Bilderberg no prueba por sí sola que nadie lo dirigiera."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -175728,7 +177768,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Larry McDonald",
       "url": "https://en.wikipedia.org/wiki/Larry_McDonald",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Korean Air Lines Flight 007",
+      "url": "https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Gary Allen",
+      "url": "https://en.wikipedia.org/wiki/Gary_Allen",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -175744,6 +177794,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1935 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lawrence Patton McDonald nació en Atlanta el 1 de abril de 1935; era pariente lejano del general Patton. Estudió historia en Davidson College y medicina en Emory, donde se graduó en 1957, sirvió como médico de vuelo de la Marina en Islandia (1959-1961) y ejerció de urólogo en Atlanta. Hacia 1966 ingresó en la John Birch Society, organización anticomunista."
+      }
+     ]
+    },
+    {
+     "titulo": "En el Congreso",
+     "cuando": "1974 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1974 ganó por sorpresa las primarias demócratas y fue representante por el séptimo distrito de Georgia desde 1975 hasta su muerte. Un estudio lo sitúa como el segundo congresista más conservador entre 1937 y 2002: veía el comunismo como una conspiración internacional, quería sacar a EE. UU. de la ONU, defendía la economía austriaca y la vuelta al patrón oro, y pidió auditar cada año el oro del Estado.\n\nDefendió el laetrile, un fármaco no aprobado contra el cáncer, y en 1976 fue condenado a pagar miles de dólares en un pleito por mala práctica relacionado con él."
+      }
+     ]
+    },
+    {
+     "titulo": "El prólogo sobre los Rockefeller",
+     "cuando": "1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Prologó «The Rockefeller File», de Gary Allen, portavoz de la John Birch Society que sostenía que una élite financiera y política trabajaba por un nuevo orden mundial y contra la soberanía nacional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "McDonald denunció allí, según recogen algunos autores, un proyecto de concentración del poder mundial en torno a los Rockefeller."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero y los archivos",
+     "cuando": "1979 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1979 cofundó con John Rees y el general John Singlaub la Western Goals Foundation, para vigilar la subversión y suplir al desaparecido Comité de Actividades Antiamericanas. Al morir, la fundación afrontaba una demanda de la ACLU por hacerse con ficheros de inteligencia de la policía de Los Ángeles que se había ordenado destruir e informatizarlos; se especuló con que servían para presionar a miembros del Gobierno de Reagan, sin que la fuente leída lo dé por probado. En 1983 sucedió a Robert Welch al frente de la John Birch Society."
+      }
+     ]
+    },
+    {
+     "titulo": "El vuelo 007",
+     "cuando": "1 de septiembre de 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Viajaba a Corea del Sur a conmemorar el tratado de defensa con EE. UU. El vuelo 007 de Korean Air Lines se desvió de su ruta por un error de navegación de la tripulación y entró en espacio aéreo soviético; un caza, tomándolo por un avión espía, lo derribó junto a la isla de Moneron. Murieron las 269 personas a bordo. Moscú lo negó al principio, después lo presentó como una provocación estadounidense y retuvo las cajas negras hasta 1992."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien entre sus partidarios sostiene que fue asesinado en una conjura comunista y lo tiene por mártir."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El prólogo está comprobado; el proyecto de dominio mundial que denunciaba, no. Tampoco hay en las fuentes leídas prueba de que el avión fuera derribado para matarlo: la explicación documentada es el error de navegación y la reacción soviética."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -178544,12 +180663,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Luc Montagnier",
       "url": "https://en.wikipedia.org/wiki/Luc_Montagnier",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipédia (fr) : Luc Montagnier",
       "url": "https://fr.wikipedia.org/wiki/Luc_Montagnier",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: DNA teleportation",
@@ -178574,43 +180693,80 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Formación y primeros trabajos",
-     "nivel": "hecho",
-     "texto": "Nació el 18 de agosto de 1932 en Chabris, en el centro de Francia, y estudió en Poitiers y París. Entró en el CNRS en 1960, se formó en laboratorios de virología de Carshalton y Glasgow y desarrolló un medio de cultivo en agar blando para virus. En el Instituto Curie estudió un retrovirus, el del sarcoma de Rous, y en 1972, invitado por Jacques Monod, creó la unidad de oncología viral del Instituto Pasteur."
+     "cuando": "1932 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luc Montagnier nació el 18 de agosto de 1932 en Chabris, en el centro de Francia, y estudió ciencias y medicina en Poitiers y París. Entró en el CNRS en 1960 y se formó en virología en Carshalton y Glasgow, donde desarrolló un medio de cultivo en agar blando. En el Instituto Curie estudió el retrovirus del sarcoma de Rous y en 1972, invitado por Jacques Monod, creó la unidad de oncología viral del Instituto Pasteur. De joven fue comunista y en 1957 impulsó una petición sobre el caso Audin, durante la guerra de Argelia."
+      }
+     ]
     },
     {
-     "titulo": "1983: el virus del sida",
-     "nivel": "hecho",
-     "texto": "El clínico Willy Rozenbaum pidió ayuda para hallar la causa del nuevo síndrome. El equipo del Pasteur, con Françoise Barré-Sinoussi y Jean-Claude Chermann, encontró en un ganglio de un paciente un retrovirus que llamó LAV y lo publicó en Science el 20 de mayo de 1983, el mismo número en que publicaba el grupo de Robert Gallo. Entonces su papel en el sida quedaba por determinar. Hoy se admite que el grupo francés lo aisló primero, y al de Gallo se le reconoce haber establecido que causa la enfermedad."
+     "titulo": "El virus del sida",
+     "cuando": "1982 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El clínico Willy Rozenbaum pidió ayuda para hallar la causa del nuevo síndrome. En el Pasteur, con Françoise Barré-Sinoussi y Jean-Claude Chermann, se encontró en un ganglio de un enfermo un retrovirus nuevo, llamado LAV, y se publicó en Science el 20 de mayo de 1983, en el mismo número que un trabajo del grupo de Robert Gallo. Entonces su papel en el sida estaba por determinar. Hoy se admite que el grupo francés lo aisló primero, y al de Gallo se le reconoce haber establecido que causa la enfermedad.\n\nLas fuentes difieren sobre el mérito dentro del equipo. La Wikipedia inglesa dice que Montagnier y su grupo tenían amplia experiencia con retrovirus; la francesa, que quien trabajaba con ellos era el equipo de Chermann y que Montagnier quedó ligado al hallazgo en parte como su superior."
+      }
+     ]
     },
     {
      "titulo": "La disputa con Gallo y la patente",
-     "nivel": "hecho",
-     "texto": "Estaba en juego algo más que el prestigio: una patente estadounidense de la prueba del sida basada en el aislamiento de Gallo. En 1987 los dos gobiernos, tras intervenir Reagan y Mitterrand, repartieron a medias el reconocimiento y los ingresos de la patente.\n\nEn 1993 un análisis de muestras archivadas, publicado en Nature, concluyó que el virus del laboratorio estadounidense procedía del francés: el grupo del Pasteur había enviado un cultivo contaminado con el aislado de otro paciente. La oficina de integridad científica había atribuido al laboratorio de Gallo una falta menor; ese estudio lo exoneró. La Wikipedia en francés precisa que fue Chermann quien envió el virus en julio de 1983 y que Gallo nunca admitió haber hecho trampa. En 2002 Gallo y Montagnier firmaron en Science textos reconociendo el papel de cada uno."
+     "cuando": "1983 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Además del prestigio estaba en juego una patente estadounidense de la prueba del sida basada en el aislamiento de Gallo. En 1987, tras intervenir Reagan y Mitterrand, los dos gobiernos repartieron a medias el reconocimiento y los ingresos.\n\nEn 1993 un análisis de muestras archivadas, publicado en Nature, concluyó que el virus estadounidense procedía del francés: el Pasteur había enviado un cultivo contaminado con el aislado de otro paciente, lo que exoneró al laboratorio de Gallo, antes acusado de una falta menor. En 2002 Gallo y Montagnier firmaron en Science textos reconociendo el papel de cada uno."
+      }
+     ]
     },
     {
-     "titulo": "El Nobel y quién quedó fuera",
-     "nivel": "hecho",
-     "texto": "Compartió el Nobel de Medicina de 2008 con Barré-Sinoussi (la otra mitad fue para Harald zur Hausen, por el papilomavirus). Quedaron fuera Gallo, cuya ausencia dijo lamentar, y Chermann.\n\nLas fuentes difieren sobre el mérito dentro del propio equipo. La Wikipedia en inglés atribuye a Montagnier y su grupo amplia experiencia con retrovirus; la francesa sostiene que en 1983 su equipo no trabajaba con ellos, que quien lo hacía era el de Chermann, y que Montagnier quedó asociado al hallazgo en parte como su superior administrativo. Según esta, Montagnier y Barré-Sinoussi lamentaron no compartir el premio con Chermann."
+     "titulo": "El Nobel",
+     "cuando": "2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Compartió el Nobel de Medicina con Barré-Sinoussi; la otra mitad del premio fue para Harald zur Hausen, por el papilomavirus. Quedaron fuera Gallo, cuya ausencia dijo lamentar, y Chermann, cuya exclusión lamentaron los dos premiados franceses."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que esperó a tener el premio para investigar la huella del ADN en el agua, por miedo a correr la suerte de Jacques Benveniste o de Rupert Sheldrake."
+      }
+     ]
     },
     {
-     "titulo": "El giro: agua y señales del ADN",
-     "nivel": "hecho",
-     "texto": "En julio de 2005, con un aparato diseñado por el equipo de Benveniste y con su antiguo colaborador Jamal Aïssa, registró lo que interpretó como señales electromagnéticas de disoluciones muy diluidas. Lo presentó en Lugano en 2007 y lo publicó en 2009. En 2010 expuso estas ideas en la reunión de premios Nobel de Lindau, entre el escepticismo de sus colegas, y llamó a Benveniste un «Galileo moderno». Al no conseguir financiación, y alegando un «terror intelectual», anunció que se iba a dirigir un instituto en la universidad Jiao Tong de Shanghái."
+     "titulo": "El agua y las señales del ADN",
+     "cuando": "2009 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2009 publicó que ADN de microbios muy diluido en agua emitía ondas electromagnéticas, en una revista cuyo comité editorial presidía; se le criticó la falta de revisión y de rigor. En 2010, en la reunión de premios Nobel de Lindau, sus colegas reaccionaron con escepticismo; llamó a Benveniste «Galileo moderno» y, alegando un «terror intelectual» y falta de fondos, se fue a la universidad Jiao Tong de Shanghái. Negó que sus resultados sirvieran para justificar los productos homeopáticos, aunque sostuvo que las altas diluciones «son reales». En 2015 su equipo anunció que había enviado las señales por correo electrónico y reconstruido el ADN en otro laboratorio; la comunidad científica no lo tomó en serio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien replica que quienes lo atacan por el asunto del VIH desconocen la ciencia del agua que desarrolló a partir de los trabajos de Benveniste, y hay quien lo ve como una figura polémica cuyo papel está aún por aclarar."
+      }
+     ]
     },
     {
-     "titulo": "Otras polémicas y muerte",
-     "nivel": "hecho",
-     "texto": "En 2002 propuso al papa Juan Pablo II un preparado de papaya fermentada contra el párkinson; la agencia francesa de seguridad alimentaria concluyó en 2004 que no había demostración alguna. En 2009 declaró en un documental que negaba la relación entre VIH y sida que un buen sistema inmunitario podía librarse del virus en semanas. En 2012, cuando se le barajaba para presidir un laboratorio en Camerún, otros 44 premios Nobel escribieron al presidente del país contra sus propuestas.\n\nDefendió una causa microbiana del autismo tratable con antibióticos, sin estudios con grupo de control, y cofundó la asociación Chronimed, que según la Wikipedia en francés acabó bajo investigación en 2020. Propuso diagnosticar la enfermedad de Lyme captando ondas de la sangre; los análisis, enviados a la sociedad que dirigía, Nanectis, habrían costado entre 300 y 400 euros, pagados como donativo.\n\nEn 2017 apoyó argumentos contra la vacunación; las academias de Medicina y de Farmacia los condenaron y 106 académicos le reprocharon usar su Nobel para difundir mensajes de salud peligrosos. En 2020 sostuvo que el coronavirus había salido de un laboratorio con secuencias del VIH, y después que la vacunación creaba las variantes; ambas cosas fueron rechazadas, entre otras razones porque había variantes anteriores a las campañas. Murió en Neuilly-sur-Seine el 8 de febrero de 2022."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, es una figura polémica cuyo papel querría aclarar, y quienes lo critican por lo del VIH desconocen la ciencia del agua que desarrolló a partir de Benveniste."
+     "titulo": "Salud, vacunas y pandemia",
+     "cuando": "2002 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2002 propuso a Juan Pablo II papaya fermentada contra el párkinson; la agencia francesa de seguridad alimentaria no halló demostración alguna. En un documental de 2009 dijo que un buen sistema inmunitario podía librarse del VIH en semanas. En 2012 otros 44 premios Nobel escribieron al presidente de Camerún contra sus propuestas. Defendió una causa microbiana del autismo tratable con antibióticos, sin estudios controlados, y una prueba de Lyme por ondas que vendía una sociedad que él dirigía.\n\nEn 2017 apoyó argumentos contra las vacunas; las academias de Medicina y Farmacia los condenaron y 106 académicos le reprocharon usar su Nobel para difundir mensajes peligrosos. En 2020 sostuvo que el coronavirus había salido de un laboratorio con secuencias del VIH, lo que los virólogos rechazaron, y que la vacunación creaba las variantes, cuando estas eran anteriores a las campañas. Murió en Neuilly-sur-Seine el 8 de febrero de 2022."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lectura de trabajo de Nexus: conviene separar tres cosas que se mezclan al juzgarlo: el hallazgo de 1983, premiado y discutido solo en cuanto al reparto del mérito; los experimentos con agua y ADN, sin confirmación independiente; y sus afirmaciones sobre salud, rechazadas por las instituciones citadas.\n\nPendientes de leer: su conferencia Nobel, el relato de Chermann y el libro de Schwartz y Castex sobre el caso Gallo-Montagnier."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Conviene separar el hallazgo de 1983, discutido solo en el reparto del mérito; los experimentos con agua y ADN, sin confirmación independiente en lo leído; y sus afirmaciones sobre salud, rechazadas por las instituciones citadas. Ninguna fuente leída dice que retrasara esas investigaciones hasta recibir el Nobel; sus publicaciones sobre el ADN son de 2009, pero eso solo no prueba el motivo."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -179531,15 +181687,70 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mae-Wan Ho",
       "url": "https://en.wikipedia.org/wiki/Mae-Wan_Ho",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Times Higher Education: Objector on the road to gene hell",
       "url": "https://www.timeshighereducation.com/node/95907",
-      "consultado": "2026-12-08"
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1941 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mae-Wan Ho nació en Hong Kong el 12 de noviembre de 1941 y se educó con monjas italianas. Se doctoró en bioquímica en la Universidad de Hong Kong en 1967, investigó genética bioquímica en la Universidad de California en San Diego (1968-1972) y pasó después al Queen Elizabeth College de Londres."
+      }
+     ]
+    },
+    {
+     "titulo": "Contra la biología ortodoxa",
+     "cuando": "años setenta – 1993",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dio clase de genética en la Open University desde 1976 y fue «reader» de biología desde 1985. Criticó la ciencia reduccionista y el neodarwinismo, con su marido Peter Saunders, y defendió una forma de evolución lamarckiana; la comunidad científica le reprochó que atacaba una caricatura de la selección natural, aunque algunas de sus ideas lamarckianas han entrado después en la corriente principal."
+      }
+     ]
+    },
+    {
+     "titulo": "El organismo como cristal líquido",
+     "cuando": "1993 – 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En «The Rainbow and the Worm» (1993, ampliado en 1998) propuso una física de los organismos vivos; volvió sobre el agua en «Living Rainbow H2O» (2012). Desde que se jubiló en 2000 fue profesora visitante de biofísica en la Universidad de Catania."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la tiene por una gran bioquímica que vio el agua cristalina de los gusanos: observó una larva viva con un microscopio de luz polarizada de los que usan los geólogos, halló los mismos patrones de color (birrefringencia) que en un mineral y lo interpretó como señal de que el agua de las células está ordenada como un cristal."
+      }
+     ]
+    },
+    {
+     "titulo": "Transgénicos e instituto propio",
+     "cuando": "1994 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde una conferencia en Malasia en 1994, organizada por Third World Network, se convirtió en una de las voces más duras contra la ingeniería genética; advirtió de la transferencia horizontal de genes, especulaciones que una revisión de 2008 dio por ampliamente refutadas. Cofundó y dirigió el Institute of Science in Society, que publicó artículos marginales sobre clima, transgénicos, homeopatía y memoria del agua; fue acusado de difundir pseudociencia y figura en la lista de organizaciones dudosas de Quackwatch. Murió de cáncer el 24 de marzo de 2016."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída confirma que lo observado en la larva demuestre que el agua celular sea cristalina. Se la ha dado por fallecida en 2018; las fuentes dicen 2016."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -180168,7 +182379,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Marcello Truzzi",
       "url": "https://en.wikipedia.org/wiki/Marcello_Truzzi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopedia.com: Truzzi, Marcello",
@@ -180184,6 +182395,55 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1935 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Copenhague el 6 de septiembre de 1935, hijo único del malabarista Massimiliano Truzzi, que en 1940 se trasladó con la familia a Estados Unidos para actuar en el circo Ringling. Estudió sociología en Florida State (1957) y la Universidad de Florida (1962), sirvió en el ejército, se nacionalizó en 1961 y se doctoró en Cornell en 1970."
+      }
+     ]
+    },
+    {
+     "titulo": "El comité escéptico",
+     "cuando": "1974 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Profesor de sociología en la Eastern Michigan University desde 1974, fundó la revista escéptica «Explorations» y en 1976 fue miembro fundador y copresidente, con Paul Kurtz, del comité CSICOP. Su revista pasó a ser la del comité con el nombre de «The Zetetic», que dirigió hasta agosto de 1977. Quería dar cabida a investigadores y trabajos favorables a lo paranormal; el consejo ejecutivo le dio un voto de falta de confianza y salió cerca de un año después de la fundación. La revista se convirtió en «Skeptical Inquirer»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume que aquel movimiento escéptico, del que Truzzi fue cofundador, solo le duró medio año, hasta verse que no buscaba estudiar los fenómenos con espíritu crítico."
+      }
+     ]
+    },
+    {
+     "titulo": "El escéptico de los escépticos",
+     "cuando": "1977 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Creó la revista «Zetetic Scholar» y popularizó el término «seudoescepticismo» para quienes dan por falsa una afirmación sin molestarse en investigarla; acusó a CSICOP de mover las exigencias de prueba. Se le atribuye la fórmula de que las afirmaciones extraordinarias requieren pruebas extraordinarias, que tiene antecedentes. Fundó la Society for Scientific Exploration, dirigió el Center for Scientific Anomalies Research y asesoró a la asociación internacional de visión remota. En un libro sobre detectives psíquicos, escrito en colaboración, concluyó que había indicios en ambos sentidos pero que no bastaban para lo que se afirmaba. Murió de cáncer el 2 de febrero de 2003."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como el creador, a mediados de los años ochenta, de la sociedad que edita «EdgeScience»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su salida de CSICOP está documentada; que el comité no buscara investigar es la lectura de una de las partes del desacuerdo. La fuente leída hoy confirma que fundó la Society for Scientific Exploration, pero no menciona «EdgeScience» ni la fecha."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -183118,12 +185378,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Michael_Bar-Zohar",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Michael Bar-Zohar",
       "url": "https://en.wikipedia.org/wiki/Michael_Bar-Zohar",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -183142,23 +185402,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Historiador, novelista y político israelí nacido en Sofía el 30-1-1938, que emigró a Israel en 1948."
+     "cuando": "1938 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Historiador, novelista y político israelí, nacido en Bulgaria (Sofía) el 30 de enero de 1938 y emigrado a Israel en 1948. Estudió Economía y Relaciones Internacionales en la Universidad Hebrea de Jerusalén y se doctoró en París."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Estudió Economía y Relaciones Internacionales en la Universidad Hebrea y se doctoró en París; periodista desde 1958 y premio Sokolov en 1965. Militó en Rafi y después en el Partido Laborista, y fue diputado de la Knéset desde 1981. Autor de biografías de Ben-Gurión y Peres, de libros sobre los servicios de seguridad israelíes, la caza de científicos alemanes y el rescate de los judíos búlgaros; un libro sobre el Mosad escrito con otro autor motivó una reclamación por plagio del periodista Bergman, resuelta con un acuerdo con compensación."
+     "titulo": "Periodista e historiador",
+     "cuando": "1958 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue redactor de ciencia del periódico Davar en 1958 y escribió desde París para LaMerhav entre 1960 y 1964. Ganó el premio Sokolov de periodismo en 1965, fue portavoz del Ministerio de Defensa en 1967 y enseñó en la Universidad de Haifa de 1970 a 1973. De esos años son sus libros sobre las relaciones franco-israelíes, la caza de científicos alemanes y «The Avengers» (1968)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien toma de «Los vengadores» una declaración de Dönitz fechada en 1943: la flota submarina habría levantado para el Führer, en algún rincón lejano del planeta, una fortaleza que nadie podría tomar."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, que lo toma de «Los vengadores» de Bar-Zohar, Dönitz dijo en 1943 que los submarinos habían construido para el Führer una fortaleza inexpugnable en otro lugar del mundo."
+     "titulo": "Su paso por la política",
+     "cuando": "1965 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se unió a Rafi, partido fundado en 1965, que acabó integrado en el Partido Laborista, donde se le consideraba de la línea dura, como protegido de Moshe Dayan. Fue diputado de la Knéset desde 1981 hasta 1984 y de 1988 a 1992, y presidió la comisión de Educación y Cultura."
+      }
+     ]
+    },
+    {
+     "titulo": "Obra posterior y polémica",
+     "cuando": "1978 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Escribió biografías de David Ben-Gurión y de Shimon Peres, libros sobre los servicios de seguridad israelíes y sobre el rescate de los judíos búlgaros. En «Mossad: las grandes operaciones» (2010), escrito con Nissim Mishal, el diario Haaretz halló largos pasajes copiados del periodista Ronen Bergman, incluidos nombres ficticios que este había inventado. Se pactó una compensación; en 2013 hubo después demandas cruzadas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El libro «The Avengers» (1968) consta en su bibliografía; no se ha abierto, así que la frase atribuida a Dönitz queda sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "«The Avengers» figura en su bibliografía, pero no se ha abierto: la frase atribuida a Dönitz queda sin comprobar, y los artículos leídos no la recogen. Tampoco dicen cómo acabaron las demandas de 2013."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -183201,7 +185494,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Prince Michael of Kent",
       "url": "https://en.wikipedia.org/wiki/Prince_Michael_of_Kent",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: United Grand Lodge of England",
@@ -183216,7 +185509,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Prince Michael of Kent",
       "url": "https://en.wikipedia.org/wiki/Prince_Michael_of_Kent",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -183229,24 +185522,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Príncipe británico (Coppins, Buckinghamshire, 4-7-1942), hijo menor de Jorge, duque de Kent, y de Marina de Grecia, nieto de Jorge V y primo de Isabel II."
+     "titulo": "Quién es",
+     "cuando": "1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El príncipe Miguel de Kent nació en Coppins (Buckinghamshire) el 4 de julio de 1942. Es hijo menor de Jorge, duque de Kent, y de Marina de Grecia, nieto de Jorge V y primo de Isabel II. Su padre murió en un accidente de avión siete semanas después."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Representó en ocasiones a la reina, tiene una consultoría y realiza trabajos comerciales en todo el mundo, y ha colaborado en documentales sobre familias reales. Se casó en Viena en 1978 con María Cristina de Reibnitz. Francmasón activo, es gran maestre de la Gran Logia de Maestros Masones de la Marca y gran maestre provincial de Middlesex."
+     "titulo": "Ejército y matrimonio",
+     "cuando": "1963 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estudió en Eton y entró en el ejército en 1963; sirvió en Alemania, Hong Kong y Chipre, pasó por el estado mayor de inteligencia militar y se retiró como comandante en 1981. En 1978 se casó en Viena con la baronesa María Cristina de Reibnitz, católica; por ello perdió su puesto en la sucesión, que recuperó en 2015. Sus hijos son Frederick (1979) y Gabriella (1981)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, preside la masonería inglesa y es caballero de la casa Borbón-Dos Sicilias; su hijo Frederick Windsor sería amigo de Valerio Massimo."
+     "titulo": "Masonería y órdenes",
+     "cuando": "hasta 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Masón en activo, es gran maestre de la Gran Logia de Maestros Masones de la Marca y gran maestre provincial de Middlesex. En 2017 recibió la gran cruz de la Real Orden de Francisco I de las Dos Sicilias."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha dicho de él que preside la masonería inglesa y que pertenece como caballero a la casa de Borbón-Dos Sicilias."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "También que su hijo Frederick Windsor es amigo de Valerio Massimo."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: negocios y Rusia",
+     "cuando": "2002 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No recibe asignación pública: tiene una consultoría con negocios en todo el mundo. En 2002 se criticó que pagara 69 libras semanales por su piso en el palacio de Kensington; la reina pasó a abonar 120 000 libras al año. Entre 2002 y 2008 recibió 320 000 libras del oligarca exiliado Borís Berezovski a través de sociedades extraterritoriales. Habla ruso, presidió como patrono la Cámara de Comercio ruso-británica y recibió la Orden de la Amistad, que devolvió en 2022 tras la invasión de Ucrania. En 2021 unos periodistas encubiertos lo grabaron ofreciendo acceso al Kremlin a cambio de dinero; él dijo que no había tenido contacto con Putin desde 2003. Anunció su retirada de la vida pública en 2022."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Preside la logia de la Marca, no la Gran Logia Unida de Inglaterra, que encabeza su hermano Eduardo. La orden de Borbón-Dos Sicilias y la amistad con Massimo no aparecen en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La masonería inglesa no la preside él: la logia que dirige es la de la Marca, y la Gran Logia Unida de Inglaterra la ha encabezado su hermano Eduardo, duque de Kent, según la versión oficial de la ficha. La condecoración de las Dos Sicilias sí consta; la amistad de su hijo con Valerio Massimo no aparece en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -190541,6 +192871,11 @@ window.CRONO = {
       "titulo": "Life.ru: sobre Piotr Gariáyev",
       "url": "https://life.ru/p/1854208",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (ru): Гаряев, Пётр Петрович",
+      "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D1%8F%D0%B5%D0%B2,_%D0%9F%D1%91%D1%82%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -190551,6 +192886,69 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1942 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Piotr Petróvich Gariáyev nació en Mólotov el 1 de febrero de 1942. En 1969 obtuvo en Moscú el grado de candidato a doctor en Biología con una tesis sobre la piocina R, sin relación con sus teorías posteriores."
+      }
+     ]
+    },
+    {
+     "titulo": "El «genoma ondulatorio»",
+     "cuando": "años noventa – 2009",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde los años noventa defendió que buena parte de la información del ADN viaja en forma de ondas, que la molécula puede recibirla de la voz humana y transmitirla mediante un láser, y que queda un «fantasma» del ADN cuarenta días después de retirarlo. Lo expuso sobre todo en «El genoma ondulatorio» (1994) y libros posteriores."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que halló que la señal de biofotones del ADN diluido crece con cada dilución."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le atribuye además haber obtenido una salamandra a partir de un embrión de rana, emitiendo sobre él la señal de un embrión de salamandra."
+      }
+     ]
+    },
+    {
+     "titulo": "El negocio y la crítica",
+     "cuando": "1994 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Difundió sus ideas a través de organizaciones comerciales, libros, congresos y televisión, y llegó a convencer a enfermos incurables de que podían ayudarles. Se presentaba como doctor con un diploma de una entidad privada sin facultad para otorgarlo, y alegaba puestos en laboratorios de la Academia de Ciencias que no existen. Dos científicos que figuraban como coautores suyos lo desmienten o no constan como tales. Su único artículo sobre el tema en una revista revisada de la lista oficial rusa (2007, sobre diabetes en ratas) fue puesto como ejemplo de pseudociencia por el presidente de la comisión rusa de titulaciones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quienes lo siguen le atribuyen haber fundado la empresa Wave Genetics."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y balance",
+     "cuando": "2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió el 17 de noviembre de 2020. La comunidad científica considera su «genética ondulatoria» pseudocientífica: no hay ninguna prueba experimental reconocida y sus trabajos sobre ella no se han publicado en revistas internacionales revisadas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni el aumento de la señal con la dilución ni la salamandra obtenida de un embrión de rana aparecen en lo leído, ni consta que nadie los haya reproducido. Tampoco consta en lo leído la empresa Wave Genetics."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -192979,12 +195377,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Robert Ader",
       "url": "https://en.wikipedia.org/wiki/Robert_Ader",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Psychoneuroimmunology",
       "url": "https://en.wikipedia.org/wiki/Psychoneuroimmunology",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -192996,6 +195394,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1932 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Ader nació en el Bronx (Nueva York) el 20 de febrero de 1932. Se licenció en Psicología en Tulane (1953), se doctoró en Cornell (1957) y entró en la Universidad de Rochester, donde hizo toda su carrera."
+      }
+     ]
+    },
+    {
+     "titulo": "El experimento de la sacarina",
+     "cuando": "1974 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estudiando en ratas la aversión a un sabor, él y el inmunólogo Nicholas Cohen les dieron agua con sacarina seguida de ciclofosfamida, un fármaco que provoca náuseas y deprime las defensas. Al obligarlas después a tomar solo sacarina, muchas murieron, más cuanta más habían tomado. Ader propuso que el sabor bastaba para activar la supresión inmunitaria aprendida. En 1975 lo demostraron como condicionamiento clásico, contra la idea de que el sistema inmune funcionaba por su cuenta."
+      }
+     ]
+    },
+    {
+     "titulo": "Nacimiento de una disciplina",
+     "cuando": "1980 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Acuñó el término «psiconeuroinmunología» y lo usó en 1980 en su discurso presidencial ante la American Psychosomatic Society. En 1981 editó con Cohen y David Felten el libro «Psychoneuroimmunology», que presentaba cerebro y sistema inmune como un solo sistema de defensa. Ese año Felten describió nervios que llegan a vasos y células inmunitarias, una primera pista de cómo se comunican."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume su aportación diciendo que probó que el sistema inmune puede aprender."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1981 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Firmó más de doscientos artículos y capítulos, fundó la revista Brain, Behavior, and Immunity y presidió varias sociedades científicas, entre ellas la de psiconeuroinmunología. Se jubiló en julio de 2011 y murió el 20 de diciembre de ese año, a los 79."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no dicen hasta qué punto el condicionamiento de la inmunidad sirve para tratar enfermedades en personas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -197335,7 +199788,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Stefan Marinov",
       "url": "https://en.wikipedia.org/wiki/Stefan_Marinov",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Nature 316 (1985): Stefan Marinov wins friends",
@@ -197351,6 +199804,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1931 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stefan Marinov nació en Sofía el 1 de febrero de 1931, en una familia de intelectuales comunistas. Terminó el colegio soviético en Praga en 1948 y estudió Física en Praga y Sofía, donde fue profesor ayudante de 1960 a 1974. Por su disidencia política fue sometido a tratamiento psiquiátrico forzoso en 1966-67, 1974 y 1977. En 1977 emigró a Bruselas; vivió después en Washington, Italia y Austria, y al final se ganó la vida como mozo de cuadra."
+      }
+     ]
+    },
+    {
+     "titulo": "Contra la relatividad",
+     "cuando": "1974 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Quiso refutar la relatividad midiendo la velocidad de la luz en distintas direcciones con espejos y obturadores acoplados, y en 1974 anunció que variaba según la dirección. La comunidad científica no lo aceptó, aunque logró publicar en varias revistas, algunas con revisión.\n\nSe peleó públicamente con John Maddox, director de Nature, que no publicaba ni sus artículos ni sus cartas; Marinov reunió dinero y pagó un anuncio a página completa en la revista contra lo que llamaba dogmatismo. Editó su propia revista, Deutsche Physik."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que repitió el experimento del interferómetro, que confirmó los resultados de Dayton Miller y que, como no le publicaban, pagó 10 000 dólares por un anuncio de tres páginas en Nature."
+      }
+     ]
+    },
+    {
+     "titulo": "La energía libre",
+     "cuando": "1990 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se volcó en el movimiento perpetuo. Aseguró haber visto funcionar el generador «Testatika» de la comuna religiosa suiza Methernitha y conocer su secreto. En 1992 escribió al canciller Helmut Kohl en apoyo de la empresa de «energía libre» Becocraft, objeto de demandas, y amenazó con prenderse fuego ante el Parlamento alemán si no intervenía."
+      }
+     ]
+    },
+    {
+     "titulo": "El último resultado y la muerte",
+     "cuando": "1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el último número de su revista publicó que la máquina que él mismo había construido no daba movimiento perpetuo y que la ley de Ampère era correcta. Se quitó la vida en Graz el 15 de julio de 1997, a los 66 años. Su hijo era entonces viceministro de Industria de Bulgaria."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída confirma que Marinov validara a Miller ni las cifras del anuncio (precio y tres páginas; la fuente habla de una página). Tampoco que su suicidio tuviera relación con el rechazo a sus trabajos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -198228,7 +200736,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Theodore Olson",
       "url": "https://en.wikipedia.org/wiki/Theodore_Olson",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Theodore Olson",
@@ -198238,7 +200746,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Theodore Olson",
       "url": "https://en.wikipedia.org/wiki/Theodore_Olson",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -198256,23 +200764,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado estadounidense (Chicago, 11-9-1940 – 13-11-2024), criado en California, titulado en la Universidad del Pacífico y en Derecho por Berkeley en 1965."
+     "cuando": "1940 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Theodore Bevry Olson nació en Chicago el 11 de septiembre de 1940 y creció en Mountain View (California). Estudió en la Universidad del Pacífico y se graduó en Derecho en Berkeley en 1965; en 1964 había hecho campaña por el republicano Barry Goldwater."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró en 1965 en el bufete Gibson Dunn, del que fue socio; fue subsecretario de Justicia en la Oficina de Asesoría Legal (1981-1984) con Reagan, durante la investigación del caso Irán-Contra. En 2000 fue el abogado de Bush en el caso Bush contra Gore y de 2001 a 2004 procurador general ante el Tribunal Supremo. Su tercera esposa, la abogada y comentarista Barbara Olson, murió el 11-9-2001 en el vuelo 77. Después defendió con su antiguo rival David Boies el matrimonio entre personas del mismo sexo contra la Proposición 8 de California."
+     "titulo": "El abogado del Partido Republicano",
+     "cuando": "1965 – 2000",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en 1965 en el bufete Gibson Dunn, del que fue socio desde 1972. Con Reagan dirigió la Oficina de Asesoría Legal del Departamento de Justicia (1981-1984) y asesoró al presidente durante la investigación del caso Irán-Contra. Aconsejó invocar el privilegio ejecutivo frente al Congreso por el programa de residuos tóxicos; un fiscal independiente lo investigó por su testimonio, que calificó de engañoso, y Olson perdió en el Supremo su recurso contra esa figura (Morrison contra Olson). Fue miembro fundador de la Federalist Society, defendió en apelación al espía Jonathan Pollard y participó en el «Arkansas Project» contra Bill Clinton. En diciembre de 2000 ganó para George W. Bush el caso Bush contra Gore, que puso fin al recuento."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, nació el 11-9-1940, fue nombrado un 11 de junio y perdió a su esposa en el vuelo 77 el 11-9-2001: «tres 11» en su vida."
+     "titulo": "Procurador general y el 11-S",
+     "cuando": "2001 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bush lo propuso como procurador general el 14 de febrero de 2001; el Senado lo confirmó el 24 de mayo y tomó posesión el 11 de junio. Su tercera esposa, la abogada y comentarista Barbara Olson, murió el 11 de septiembre en el vuelo 77, estrellado contra el Pentágono; antes lo llamó para avisarle. Había retrasado el viaje un día para estar con él en su cumpleaños. En 2002 sostuvo ante el Supremo que el Gobierno puede tener motivos legítimos para dar información falsa. Dejó el cargo en julio de 2004."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan tres «onces» en su vida: nació un 11 de septiembre, asumió el cargo un 11 de junio y perdió a su esposa el 11 de septiembre de 2001."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "2004 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a Gibson Dunn. Con David Boies, su rival en Bush contra Gore, litigó desde 2009 contra la Proposición 8 de California, que prohibía el matrimonio entre personas del mismo sexo; también argumentó en el caso Citizens United, que abrió la puerta al gasto electoral ilimitado de las empresas. Representó a Apple frente al FBI. Murió de un ictus el 13 de noviembre de 2024 en Falls Church (Virginia)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las tres fechas constan: nacimiento el 11-9-1940, toma de posesión el 11-6-2001 (el nombramiento fue propuesto el 14 de febrero y confirmado el 24 de mayo) y la muerte de su esposa el 11-9-2001. Las coincidencias de fechas no demuestran por sí mismas ninguna relación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las tres fechas constan, pero la coincidencia no demuestra por sí sola ninguna relación entre ellas."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -198311,7 +200852,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Thomas Bernhard",
       "url": "https://es.wikipedia.org/wiki/Thomas_Bernhard",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Thomas Bernhard",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Bernhard",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -198325,24 +200871,62 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Novelista, dramaturgo y poeta austriaco (Heerlen, 9 o 10-2-1931 – Gmunden, 12-2-1989), hijo natural de Herta Bernhard y un carpintero, con una infancia de carencias y enfermedad crónica; su abuelo, el escritor Johannes Freumbichler, orientó su formación artística."
+     "titulo": "Infancia bajo el nazismo",
+     "cuando": "1931 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Bernhard nació en Heerlen (Países Bajos) en febrero de 1931, hijo de Herta Bernhard, austriaca soltera que trabajaba allí de criada, y de un carpintero que no lo reconoció. Se crio en buena parte con sus abuelos maternos; su abuelo, el novelista Johannes Freumbichler, lo introdujo en la literatura y la filosofía. En 1937 pasó a Traunstein, en la Alemania nazi, donde detestó la escuela y la obligación de entrar en las juventudes hitlerianas. Lo enviaron a un hogar para niños inadaptados y a un internado de Salzburgo, primero nacionalsocialista y luego católico, que dejó en 1947 para hacer de aprendiz de tendero."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Pasó por un internado nacionalsocialista y después católico que dejó asqueado en 1947, estuvo recluido en un sanatorio entre 1949 y 1951 y estudió música y teatro en el Mozarteum. Escribió novelas como «Helada» y «Trastorno», teatro y una saga autobiográfica, con una relación amarga con Austria; recibió el premio Büchner en 1970. Antinacionalista radical, prohibió en su testamento nuevas representaciones y la publicación de inéditos en Austria."
+     "titulo": "Enfermedad y comienzos",
+     "cuando": "1949 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enfermó de pleuresía y tuberculosis y estuvo en hospitales y sanatorios hasta 1951; las secuelas le duraron toda la vida. En el sanatorio de Grafenhof conoció en 1950 a Hedwig Stavianicek, heredera acaudalada mucho mayor que él, que lo sostuvo con dinero y le abrió contactos en la cultura. Fue cronista de tribunales y periodista cultural en Salzburgo, estudió canto y teatro en el Mozarteum y publicó poesía antes de su primera novela, «Helada» (1963)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Bernhard denunció la connivencia de los Löwenstein con el nazismo."
+     "titulo": "El escritor contra su país",
+     "cuando": "1965 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vivió entre una granja de Alta Austria y Viena. Escribió novelas como «Trastorno», «Corrección» y «Extinción», teatro dirigido en gran parte por Claus Peymann y cinco tomos de memorias. Recibió el premio Georg Büchner en 1970.\n\nAtacó en público lo que veía en la Austria de posguerra: el antisemitismo, la negación de su pasado nazi, el provincianismo, las pretensiones culturales y un catolicismo en quiebra moral. Sus críticos lo llamaban el que ensucia su propio nido. Su última obra, «Heldenplatz» (1988), encargo del centenario del Burgtheater, desató un escándalo por esos mismos ataques."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y testamento",
+     "cuando": "1989",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió de un paro cardíaco en Gmunden el 12 de febrero de 1989. Su testamento prohibió representar y publicar sus obras en Austria mientras durasen los derechos de autor."
+      }
+     ]
+    },
+    {
+     "titulo": "La nobleza y el nazismo",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Bernhard denunció la connivencia de la familia Löwenstein con el nazismo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su crítica a Austria consta; los Löwenstein no aparecen en el artículo leído, en línea con la versión oficial."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su denuncia del pasado nazi de Austria está documentada. En cambio, ninguno de los dos artículos leídos menciona a los Löwenstein; no se sabe en qué obra o declaración se basaría esa afirmación."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -199505,7 +202089,7 @@ window.CRONO = {
      {
       "titulo": "Natural Philosophy Wiki: Tom Bearden (cita la esquela de la funeraria)",
       "url": "https://www.wiki.naturalphilosophy.org/index.php?title=Tom_Bearden",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Perpetual motion (cita la crítica de Martin Gardner)",
@@ -199521,6 +202105,11 @@ window.CRONO = {
       "titulo": "From the High Desert (archivo de Art Bell): Tom Bearden",
       "url": "https://artbellarchive-org.pages.dev/guests/tom-bearden",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (en): History of perpetual motion machines",
+      "url": "https://en.wikipedia.org/wiki/History_of_perpetual_motion_machines",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -199532,6 +202121,69 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1930 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Eugene Bearden nació el 17 de diciembre de 1930 en Cheniere (Luisiana). Se licenció en Matemáticas, con especialidad secundaria en ingeniería, en la Northeast Louisiana University (1953) y obtuvo un máster en ingeniería nuclear en el Georgia Institute of Technology (1971).\n\nDesde alrededor de 2001 usó el título de «doctor», por un doctorado del Trinity College and University, centro sin acreditación reconocida. Martin Gardner lo atribuyó a una fábrica de diplomas."
+      }
+     ]
+    },
+    {
+     "titulo": "Carrera militar",
+     "cuando": "1954 – hacia 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró como oficial en el ejército de EE. UU. en junio de 1954 y sirvió unos veinte años, con destinos en Corea, Vietnam y Canadá. Trabajó con sistemas de misiles (Nike, Hawk, Patriot, entre otros), recibió la Legión del Mérito y se retiró como teniente coronel. Después trabajó en defensa aérea, inteligencia técnica y análisis de armas electromagnéticas soviéticas, y fue científico principal de Colsa Corporation."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que este militar le influyó mucho a partir de 2009."
+      }
+     ]
+    },
+    {
+     "titulo": "La energía del vacío",
+     "cuando": "hacia 1980 – 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Defendió que el electromagnetismo que se enseña es una versión recortada de la teoría de Maxwell y que la parte «escalar» que falta permitiría extraer energía del vacío. Sostenía que sus aparatos no eran móviles perpetuos, sino sistemas abiertos que entregan más de lo que se les aporta. También redactó informes según los cuales la URSS había desarrollado armas escalares; ningún gobierno ni fuente independiente lo confirmó.\n\nDirigió la empresa privada CTEC, dedicada a aparatos de «energía libre», y colaboró más de veinte años con el inventor John Bedini. Publicó sobre todo en su web y en libros autoeditados."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Con otros cuatro inventores presentó el «generador electromagnético sin movimiento» (MEG), que obtuvo en 2002 la patente estadounidense 6.362.718. La American Physical Society protestó contra su concesión y la oficina de patentes dijo que la reexaminaría. Una patente no demuestra que el aparato funcione, y no hay réplicas independientes que muestren ganancia neta de energía. La física rechaza la idea; Gardner escribió que los físicos consideran sus teorías disparates."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte",
+     "cuando": "2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió en Huntsville (Alabama) el 3 de febrero de 2022, a los 91 años, según la esquela de la funeraria; algunas fuentes posteriores dan el 6 de febrero."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión sostiene que murió en circunstancias extrañas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída apoya que su muerte fuera extraña: la Natural Philosophy Wiki solo recoge la fecha y el lugar, y la ficha oficial habla de una larga enfermedad. No hay artículo sobre él en la Wikipedia inglesa; lo dicho aquí sale sobre todo de una wiki cercana a las ciencias alternativas y conviene contrastarlo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -205437,12 +208089,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Paul Niehans",
       "url": "https://en.wikipedia.org/wiki/Paul_Niehans",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "American Cancer Society: «Unproven methods of cancer treatment» (1963)",
       "url": "https://acsjournals.onlinelibrary.wiley.com/doi/pdf/10.3322/canjclin.13.6.248",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Wikipedia (de): Frischzellentherapie",
+      "url": "https://de.wikipedia.org/wiki/Frischzellentherapie",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -205453,6 +208110,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién la ideó",
+     "cuando": "1882 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paul Niehans (Berna, 1882 – 1971), hijo de un médico, estudió primero teología y luego medicina, se alistó en el ejército suizo en 1912 y ejerció como médico en la Primera Guerra Mundial. En 1931 hizo la primera prueba de su «método», después llamado terapia de células frescas o celuloterapia."
+      }
+     ]
+    },
+    {
+     "titulo": "En qué consiste",
+     "cuando": "desde 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se inyectan en el músculo suspensiones de células, frescas o desecadas y también congeladas, sobre todo de fetos o ejemplares jóvenes de vaca y oveja. La idea es que las células jóvenes sustituyan a las viejas y reparen el cuerpo. Niehans la ofreció contra muchas dolencias: cáncer, anemia, diabetes, problemas de corazón, impotencia e incluso la homosexualidad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la describe como el uso de células de riñón, hígado o pulmón de animales, tratadas y liofilizadas, para curar el mismo órgano en la persona, y atribuye el efecto a unas «biostimulinas» o «biones»."
+      }
+     ]
+    },
+    {
+     "titulo": "La fama y el negocio",
+     "cuando": "1954 – años 2000",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Niehans trató al papa Pío XII en 1954, lo que hizo popular el método; en 1955 fue nombrado miembro de la Academia Pontificia de las Ciencias. Se sometieron a él, entre otros, el emperador Haile Selassie, Hirohito, Konrad Adenauer y el editor Axel Springer. Los rumores no probados sobre pacientes famosos llenaron su clínica.\n\nEn Europa se usó bastante hasta los años ochenta. En 2000 la ofrecían unos diez sanatorios alemanes y una cura de una semana costaba hasta 10 000 marcos."
+      }
+     ]
+    },
+    {
+     "titulo": "Pruebas, riesgos y prohibiciones",
+     "cuando": "1963 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Sociedad Estadounidense del Cáncer no halló en 1963 ningún beneficio objetivo. No hay prueba científica de que sirva para ningún problema de salud, y puede causar choque alérgico, enfermedades autoinmunes y transmisión de infecciones animales; ha habido muertes.\n\nAlemania la prohibió en 1997; el Tribunal Constitucional anuló la prohibición en 2000 por una cuestión de competencias. Suiza actuó en 2015 contra proveedores ilegales, un tribunal de Múnich la consideró en 2020 un medicamento peligroso y en mayo de 2021 un reglamento alemán prohibió usar células frescas en medicamentos inyectables."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída respalda la existencia de las «biostimulinas» o «biones» ni que las células de un órgano reparen ese mismo órgano en quien las recibe."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -205775,7 +208487,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Ciclo de Krebs",
       "url": "https://es.wikipedia.org/wiki/Ciclo_de_Krebs",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Citric acid cycle",
+      "url": "https://en.wikipedia.org/wiki/Citric_acid_cycle",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -205792,6 +208509,57 @@ window.CRONO = {
      "atribuida_a": "Rudolf Steiner",
      "verificacion": "dudosa",
      "fuente": "El autor no cita obra; no se ha localizado en la obra de Steiner. Contrastador (28-11-2026): revisada y no localizada en fuente abierta; queda como atribución dudosa (REGLAS §2.4)."
+    }
+   ],
+   "detalle": [
+    {
+     "titulo": "El descubrimiento",
+     "cuando": "años treinta – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Buena parte de las piezas las estableció en los años treinta Albert Szent-Györgyi, estudiando músculo pectoral de paloma; recibió el Nobel en 1937 por hallazgos sobre el ácido fumárico. Ese año Hans Krebs y William Johnson identificaron el ciclo completo en la Universidad de Sheffield, y de forma independiente lo hicieron Carl Martius y Franz Knoop. Krebs recibió el Nobel en 1953, compartido con Fritz Lipmann."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué es",
+     "cuando": "según la bioquímica actual",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es una sucesión de reacciones, a cargo de ocho enzimas, que en las células con oxígeno oxida el acetil-CoA procedente de azúcares, grasas y proteínas hasta dióxido de carbono; en las eucariotas ocurre en la matriz de la mitocondria. Cada vuelta produce directamente muy poco compuesto energético (un GTP o un ATP): la mayor parte de la energía sale en forma de NADH y FADH2, que se convierten en ATP en otra fase, la fosforilación oxidativa."
+      }
+     ]
+    },
+    {
+     "titulo": "Las cuentas del ATP",
+     "cuando": "según la bioquímica actual",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El máximo teórico por molécula de glucosa, sumando glucólisis, ciclo y fosforilación oxidativa, es de 38 ATP con las equivalencias clásicas de 3 por NADH y 2 por FADH2. En las células eucariotas, el transporte y las pérdidas, como la fuga de protones, lo rebajan: con 2,5 y 1,5 ATP se obtienen unos 30, y una estimación revisada da 29,85. Que circulen cifras distintas se debe a las equivalencias empleadas."
+      }
+     ]
+    },
+    {
+     "titulo": "La objeción",
+     "cuando": "sin fecha precisa",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien, sin negar el ciclo, sostiene que solo tres de sus reacciones estarían confirmadas y que las cuentas de ATP no bastan para explicar la energía que manejan los seres vivos. Lo apoya en una reflexión atribuida a Rudolf Steiner: beber con sed da placer antes de que el agua llegue a las células porque el cuerpo etérico absorbería su energía."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas describen las reacciones con sus ocho enzimas y no respaldan que solo tres estén confirmadas. No mencionan ninguna «energía etérica», y la frase atribuida a Steiner no se ha localizado en su obra: queda como atribución dudosa."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -207162,17 +209930,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Orgone",
       "url": "https://en.wikipedia.org/wiki/Orgone",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Wilhelm Reich",
       "url": "https://en.wikipedia.org/wiki/Wilhelm_Reich",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Orgon",
       "url": "https://de.wikipedia.org/wiki/Orgon",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Wilhelm Reich",
@@ -207200,38 +209968,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "De los biones al orgón",
-     "nivel": "hecho",
-     "texto": "La idea salió de los biones. Al principio Reich intentó explicarlos con la física conocida, como fenómenos eléctricos o radiactivos; al no conseguirlo postuló una energía biológica propia. Según la Wikipedia alemana, en el verano de 1939 se convenció de que un cultivo de biones obtenido de arena de mar movía un electroscopio; la inglesa sitúa su primer anuncio poco después de llegar a Nueva York ese año.\n\nEl nombre combina la raíz de «orgasmo» y «organismo». El anuncio es anterior a 1942, que es año de publicaciones: entonces apareció en inglés «La función del orgasmo», presentada como primer volumen de «El descubrimiento del orgón»."
+     "cuando": "1934 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reich, médico y psicoanalista, había sido expulsado de las asociaciones psicoanalíticas en 1934. Partiendo de la idea de libido buscó una energía vital medible en el laboratorio, y la idea concreta salió de los «biones», unas vesículas que decía observar. Al principio intentó explicarlos con la física conocida; al no lograrlo postuló una energía biológica propia. En el verano de 1939 se convenció de que un cultivo de biones obtenido de arena de mar movía un electroscopio. El nombre, acuñado en sus años de Oslo, combina «orgasmo» y «organismo»."
+      }
+     ]
     },
     {
-     "titulo": "Qué sostenía Reich",
-     "nivel": "hecho",
-     "texto": "Para Reich el orgón estaba en el suelo y en el aire, en todas partes, y era azul o gris azulado. Decía que la humanidad había partido en dos su conocimiento de él: el éter para el aspecto físico y Dios para el espiritual. Veía manifestaciones en el color del cielo, las auroras o el fuego de San Telmo, y lo consideraba presente en protozoos, glóbulos rojos, células cancerosas y clorofila.\n\nLo concebía como un principio contrario a la entropía, creador de organización, y atribuía a su falta o bloqueo muchas enfermedades, sobre todo el cáncer."
+     "titulo": "Qué sostenía",
+     "cuando": "1939 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para Reich el orgón estaba en todas partes, sin masa, parecido al éter pero ligado a la vida: un principio contrario a la entropía, creador de organización desde los seres microscópicos hasta las galaxias. A su falta o bloqueo atribuía muchas enfermedades, sobre todo el cáncer. Fundó hacia 1942 el Orgone Institute para investigarlo y difundirlo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se lee en su artículo de 1942, «El descubrimiento del orgón», una energía contraria al segundo principio de la termodinámica, que crea estados más organizados, y otra, la «descarga mecánica», ligada a la apoptosis y la muerte celular, que favorece la entropía: dos energías en competencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos presentan el orgón como un mar de energía virtual, un éter, que se divide en una a favor del orden y otra a favor del caos, y lo comparan con el yin y el yang y las medicinas de Oriente. Ven en la orgonomía un intento de sortear la segunda ley, tratada como un tabú por la física y la biología."
+      }
+     ]
     },
     {
-     "titulo": "Los acumuladores",
-     "nivel": "hecho",
-     "texto": "En 1940 empezó a construir cajas con capas de material orgánico y metal sobre la idea de la jaula de Faraday; la primera de tamaño humano es de diciembre de ese año. Afirmaba que dentro la concentración era de tres a cinco veces mayor que en el aire. En julio de 1941 escribió a sus seguidores que el orgón destruía tumores y, sin licencia para ejercer la medicina en Estados Unidos, probó las cajas con enfermos de cáncer y de esquizofrenia.\n\nEn mayo de 1941 perdió su puesto en la New School tras comunicar al director que había salvado vidas con el aparato. Hacia 1942 fundó el Orgone Institute y en noviembre de ese año compró en Maine la finca que llamó Orgonon."
+     "titulo": "Los acumuladores y Einstein",
+     "cuando": "1940 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1940 empezó a construir acumuladores, jaulas de Faraday modificadas, que presentó como beneficiosos para enfermos de cáncer. El 30 de diciembre escribió a Albert Einstein; se vieron en enero de 1941, casi cinco horas. Einstein probó un acumulador pequeño en su sótano unos diez días y observó una subida de temperatura, pero un ayudante le hizo notar que el suelo estaba más frío que el techo y concluyó que se debía al gradiente de la habitación; el 7 de febrero de 1941 dio el asunto por resuelto. Reich replicó con una carta de 25 páginas para descartar la convección. En noviembre de 1942 compró en Maine la finca que llamó Orgonon."
+      }
+     ]
     },
     {
-     "titulo": "La prueba de Einstein",
-     "nivel": "hecho",
-     "texto": "Reich escribió a Albert Einstein el 30 de diciembre de 1940 y se reunieron el 13 de enero de 1941, durante unas cinco horas. Le entregó un acumulador pequeño y Einstein lo estudió en su sótano unos diez días. Comprobó que había una diferencia de temperatura. Un ayudante le hizo notar que el suelo estaba más frío que el techo, y Einstein concluyó que el efecto se debía a la convección y al gradiente de temperatura de la habitación. El 7 de febrero escribió que daba el asunto por resuelto.\n\nReich contestó con una carta de 25 páginas en la que describía variantes del montaje (con una placa encima, envuelto, colgado, enterrado, al aire libre) en las que la diferencia seguía. Einstein no respondió hasta que, tres años después, Reich amenazó con publicar el intercambio; pidió que no se usara su nombre como propaganda. Reich lo publicó en 1953."
+     "titulo": "Prohibición y cárcel",
+     "cuando": "1947 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras dos artículos críticos en 1947, la agencia estadounidense de alimentos y medicamentos (FDA) logró una orden judicial contra la venta entre estados de los acumuladores y sus publicaciones, a los que calificó de fraude. Un colaborador de Reich la incumplió; en 1956 fue condenado a dos años, se destruyeron por orden judicial más de seis toneladas de publicaciones y murió en prisión en 1957."
+      }
+     ]
     },
     {
-     "titulo": "Qué ha dicho la ciencia después",
-     "nivel": "hecho",
-     "texto": "La comunidad científica considera el orgón un concepto pseudocientífico, sin apoyo empírico en medicina ni en física. El centro estadounidense de salud complementaria lo cita entre las «energías supuestas», que no se han podido medir con métodos reproducibles.\n\nLa Wikipedia alemana recoge un proyecto de la Universidad Libre de Berlín (1990-1994) que reconstruyó los experimentos: se observaron los mismos fenómenos descritos por Reich, pero el análisis del diseño y la medición moderna los explicaron con efectos físicos clásicos, sin indicio de una energía vital. Menciona además trabajos universitarios en Marburgo y Viena."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, la orgonomía intentó eludir el segundo principio de la termodinámica, que presenta como un tabú: en su artículo de 1942 Reich habla de una energía que crea orden y de una «descarga mecánica» ligada a la muerte celular. El orgón sería un mar de energía virtual, un éter, que se divide en ambas, comparable al yin y el yang."
+     "titulo": "Qué ha dicho la ciencia",
+     "cuando": "1982 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El orgón se considera un concepto pseudocientífico, sin apoyo empírico en medicina ni en física; el centro estadounidense de salud complementaria lo cita entre las energías «supuestas», no medidas con métodos reproducibles. Seguidores suyos fundaron en 1982 un instituto de orgonomía en Nueva York. Un proyecto de la Universidad Libre de Berlín (1990-1994) reprodujo los experimentos: observó los mismos fenómenos, pero los explicó todos con física clásica, sin indicio de una energía vital."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay una distinción que conviene no perder: que se mida una diferencia de temperatura no dice a qué se debe. Einstein la atribuyó a la habitación, Reich sostuvo que persistía al cambiar las condiciones, y el estudio de Berlín que se cita la explica con física clásica.\n\nNo se han leído el artículo de 1942, la correspondencia con Einstein ni los trabajos de Berlín, Marburgo y Viena; los resultados de estos dos últimos no constan en lo leído. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que se mida una diferencia de temperatura no dice a qué se debe: Einstein la atribuyó a la habitación, Reich sostuvo que persistía y el estudio de Berlín la explica con física clásica. No se han leído el artículo de 1942 ni los trabajos de Berlín."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -218662,12 +221462,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Craniosacral therapy",
       "url": "https://en.wikipedia.org/wiki/Craniosacral_therapy",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: William Garner Sutherland",
       "url": "https://en.wikipedia.org/wiki/William_Garner_Sutherland",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Andrew Taylor Still",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Taylor_Still",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -218690,6 +221495,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La osteopatía de Still",
+     "cuando": "1828 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Andrew Taylor Still, médico estadounidense, perdió a varios hijos por meningitis en 1864 y concluyó que la medicina de su época era a menudo ineficaz o dañina. Fundó la osteopatía y la primera escuela de la disciplina, en Kirksville (Misuri)."
+      }
+     ]
+    },
+    {
+     "titulo": "Sutherland y el cráneo",
+     "cuando": "1900 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Garner Sutherland (1873-1954), graduado en esa escuela en 1900, observó un cráneo desarticulado y concluyó que las suturas permitían movimiento, como las agallas de un pez. En los años treinta ideó la osteopatía craneal: fue el primero en afirmar que notaba un movimiento rítmico en los huesos del cráneo, que llamó «respiración primaria». Se ha conjeturado que tomó ideas de los escritos de Swedenborg sobre el cerebro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien describe así ese sistema: los huesos del cráneo no estarían fusionados, sino separados por fisuras; el líquido cefalorraquídeo subiría y bajaría como una marea entre cráneo y sacro, movido por una energía animadora, el «Aliento de Vida». El mecanismo tendría cinco elementos (el líquido, la motilidad del sistema nervioso, las membranas durales, los huesos craneales y el sacro) y los traumas dejarían tensiones en los tejidos que el terapeuta liberaría."
+      }
+     ]
+    },
+    {
+     "titulo": "La terapia craneosacral",
+     "cuando": "1975 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Upledger la derivó de la osteopatía craneal. Entre 1975 y 1983 investigó en la Universidad Estatal de Míchigan con Ernest Retzlaff el supuesto pulso craneal; revisiones independientes posteriores concluyeron que esos estudios no aportaban buenas pruebas de eficacia ni del movimiento de los huesos. Se practica con un toque suave y sus defensores la ofrecen para muy diversas dolencias, también en bebés."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se ha comprobado",
+     "cuando": "1990 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los huesos del cráneo no pueden moverse con esa manipulación y las pruebas muestran que los terapeutas no identifican el supuesto pulso: distintos terapeutas dan resultados distintos en el mismo paciente. Una revisión de Edzard Ernst (2012) no halló efectos más allá de los inespecíficos; otra de 2019 vio un alivio limitado del dolor crónico, discutido por la mala calidad de los estudios. Puede ser dañina, sobre todo en niños, y se han notificado al menos dos muertes por manipulación de la columna. Se considera una pseudociencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Puede aliviar estrés o tensión, pero no se ha demostrado un mecanismo ni una eficacia frente a enfermedades. No se ha localizado la obra de Still de la que saldría la frase sobre la anatomía que suele encabezar estas exposiciones."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
