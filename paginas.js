@@ -17,6 +17,9 @@
 .puerta[href="#/relatos"] { border-top-color: #9a9a9a; }
 .puerta b { display: block; font-family: var(--f-lectura); font-size: 19px; margin-bottom: 6px; }
 .puerta span { font-size: 13px; color: var(--tenue); }
+.rel-n { border-left: 3px solid var(--nc); padding-left: 12px; }
+.rel-n b { display: inline-block; font: 600 11px/1 var(--f-ui, sans-serif); letter-spacing: .04em; text-transform: uppercase; color: #fff; background: var(--nc); border-radius: 9px; padding: 3px 8px; margin-bottom: 4px; }
+.rel-poder { --nc: #2f7a3f; } .rel-tesis { --nc: #2b68ad; } .rel-hipotesis { --nc: #8a4670; }
 .pg { max-width: 820px; margin: 0 auto; padding: 22px 18px 60px; }
 .pg h1 { font-family: var(--f-lectura); font-size: 28px; margin: 14px 0 6px; }
 .pg h2 { font-family: var(--f-lectura); font-size: 21px; margin: 30px 0 2px; }
@@ -77,6 +80,10 @@
     "guerra-civil": "Entreguerras", "franquismo": "Segunda Guerra Mundial y posguerra" };
   const tambien = e => { const k = Object.keys(TAMBIEN).find(k => e.id.includes(k)); return k ? TAMBIEN[k] : ""; };
   const enlazar = t => esc(t).replace(/\{\{([^|}]+)\|([^}]+)\}\}/g, (m, id, txt) => F[id] ? `<a href="#/${id}">${txt}</a>` : txt);
+  // Nivel de un párrafo de Relatos: «[poder] », «[tesis] » o «[hipotesis] » al principio; sin marca es hecho.
+  const NIV = { poder: "Dinero y poder", tesis: "Según algunos autores", hipotesis: "Hipótesis de Nexus / tema abierto" };
+  const parr = t => { const m = /^\[(poder|tesis|hipotesis)\]\s*/.exec(t);
+    return m ? `<p class="rel-n rel-${m[1]}"><b>${NIV[m[1]]}</b><br>${enlazar(t.slice(m[0].length))}</p>` : `<p>${enlazar(t)}</p>`; };
   const volver = `<a href="#/eje">← Eje principal</a>`;
 
   function autores() {
@@ -88,7 +95,7 @@
     return `<div class="pg">${volver}<h1>España, un relato</h1>
       <div class="indice">${E.map(e => `<button type="button" data-ep="${esc(e.id)}">${esc(tambien(e) || e.corto || e.nombre)} · ${ano(e.desde)}</button>`).join("")}</div>
       ${E.map(e => `<section id="ep-${esc(e.id)}"><h2>${esc(e.nombre)}</h2><div class="anos">${ano(e.desde)} – ${ano(e.hasta)}${tambien(e) ? ` · ${tambien(e)}` : ""}</div>
-        ${e.relato.parrafos.map(t => `<p>${enlazar(t)}</p>`).join("")}
+        ${e.relato.parrafos.map(parr).join("")}
         <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || []).map(x =>
           `<li>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}</li>`).join("")}</ul></details></section>`).join("")}</div>`;
   }
@@ -102,7 +109,7 @@
     return `<div class="pg">${volver}<h1>Relatos</h1>
       <div class="indice">${E.map(e => `<button type="button" data-ep="${esc(e.id)}">${esc(e.nombre)} · ${ano(e.desde)}</button>`).join("")}</div>
       ${E.map(e => `<section id="ep-${esc(e.id)}"><h2>${esc(e.nombre)}</h2><div class="anos">${ano(e.desde)} – ${ano(e.hasta)}</div>
-        ${e.relato.parrafos.map(t => `<p>${enlazar(t)}</p>`).join("")}${ejemplos(e)}
+        ${e.relato.parrafos.map(parr).join("")}${ejemplos(e)}
         <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || [e.fuente]).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a></li>`).join("")}</ul></details></section>`).join("")}
       <p><a href="#/relato-espana">España, un relato →</a></p></div>`;
   }
