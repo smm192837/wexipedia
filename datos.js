@@ -54790,7 +54790,7 @@ window.CRONO = {
      {
       "titulo": "OMS mhGAP 2023: antipsicóticos y mantenimiento (PSY1)",
       "url": "https://bigg-rec.bvsalud.org/en/recommendations/d4fa325fcb01b97934000a8f381c9d0dd5156a82",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Neura: Treatments for relapse prevention (hoja informativa)",
@@ -54800,7 +54800,7 @@ window.CRONO = {
      {
       "titulo": "Harrow y Jobe (2007): resumen en PubMed del seguimiento de 15 años",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17502806/",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Cohen y otros (2008): Questioning an axiom (LSHTM Research Online)",
@@ -54815,6 +54815,26 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Neuroléptico",
       "url": "https://es.wikipedia.org/wiki/Neurol%C3%A9ptico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Cohen y otros (2008): Questioning an Axiom: Better Prognosis for Schizophrenia in the Developing World? (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2632419/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Jablensky y Sartorius (2008): What Did the WHO Studies Really Find? (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2632391/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Soteria (psychiatric treatment)",
+      "url": "https://en.wikipedia.org/wiki/Soteria_(psychiatric_treatment)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Open Dialogue",
+      "url": "https://en.wikipedia.org/wiki/Open_Dialogue",
       "consultado": "2026-12-20"
      }
     ]
@@ -54859,6 +54879,14 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El tratamiento farmacológico de primera línea son los antipsicóticos, con dosis en general más bajas que en las primeras décadas de su uso; la psicoterapia y la rehabilitación profesional y social también son importantes. En casos graves con riesgo para el paciente o para otros puede indicarse la hospitalización involuntaria. Existen antipsicóticos típicos y atípicos (clozapina, olanzapina, risperidona), todos con efectos secundarios posibles: aumento de peso, resistencia a la insulina, sedación, acatisia, discinesia tardía o agranulocitosis en el caso de la clozapina.\n\nLa enciclopedia recoge que sin tratamiento el 75 % de los pacientes diagnosticados sufre recaídas al cabo de un año, frente a un 15 % con tratamiento controlado con neurolépticos; a los cinco años en tratamiento continuo, solo el 20 % de los pacientes no presenta recaída."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La recomendación de la OMS de 2023 (guía mhGAP) es ofrecer terapia de mantenimiento con antipsicóticos durante un mínimo de 7 a 12 meses a los adultos con un primer episodio de psicosis, incluida la esquizofrenia, que estén en remisión, sopesando eficacia, efectos secundarios y preferencia individual. La medicación debe combinarse con intervenciones psicosociales y su retirada, si se hace, siempre gradual y con seguimiento clínico para detectar pronto la reaparición de los síntomas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fuera del tratamiento estándar existen alternativas con poca o ninguna medicación. Las casas Soteria, iniciadas por el psiquiatra Loren Mosher en 1971 en California, son espacios comunitarios con personal principalmente no médico, sin sujeción y sin administrar antipsicóticos; hay casas Soteria en varios países. El Diálogo Abierto surgió en los servicios de salud mental de la Laponia occidental finesa en los años ochenta y noventa. Una revisión de ensayos controlados sobre Soteria halló resultados similares y en ciertos casos mejores que el tratamiento estándar, pero con pocos estudios y de calidad cuestionable; una revisión sistemática de 2018 sobre Diálogo Abierto señaló que la mayoría de los estudios tenían alto riesgo de sesgo y baja calidad. En 2026 el ensayo aleatorizado por conglomerados ODDESSI, con 494 adultos en Inglaterra y seguimiento de dos años, halló que el Diálogo Abierto con apoyo de pares se asociaba a menos ingresos psiquiátricos y a mejor salud general y recuperación percibida, sin diferencia significativa en el tiempo hasta la recaída."
       }
      ]
     },
@@ -54877,6 +54905,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "El seguimiento de Harrow y Jobe, publicado en 2007, es un estudio longitudinal prospectivo de 15 años con 145 pacientes, 64 de ellos con esquizofrenia, evaluados en cinco seguimientos. Un mayor porcentaje de los pacientes con esquizofrenia que no tomaban antipsicóticos mostró períodos de recuperación y mejor funcionamiento global (p < 0,001). Harrow y Jobe asocian ese resultado a características previas del paciente —mejores logros premórbidos de desarrollo, personalidad y actitudes favorables, menor vulnerabilidad y mayor resiliencia— y sugieren que no todos los pacientes con esquizofrenia necesitan antipsicóticos de forma continua. No es un ensayo aleatorizado: compara pacientes según tomen o no la medicación.\n\nLos estudios de la OMS fueron observacionales y de seguimiento. En el estudio sobre determinantes del resultado (DOSMeD), con 1379 pacientes de primer episodio en 12 centros de 10 países, hubo remisión clínica completa en el 37 % de los casos de países en desarrollo frente al 15,5 % de los desarrollados, y el 16 % de los primeros tomaba antipsicóticos de forma continua frente al 61 % de los segundos; las proporciones de enfermedad continua (11,1 % y 17,4 %) no diferían de forma significativa. Jablensky y Sartorius, dos investigadores de esos estudios, rechazaron la revisión de Cohen y otros (2008), que analizó 23 estudios longitudinales en 11 países de ingresos bajos y medios y concluyó que los resultados variaban y que debían revisarse las conclusiones de la OMS."
+      },
+      {
        "nivel": "tesis",
        "texto": "La misma tesis se apoya en un estudio de la OMS que habría hallado mejor evolución en países en desarrollo, donde según esa lectura no se medicaba, y en el seguimiento de Martin Harrow a quince años, que habría mostrado mejor recuperación entre los no medicados.\n\nQuien sostiene esta lectura propone centros donde vivir el brote sin peligro y reconoce que retirar la medicación es difícil. A la vez advierte que nadie debe dejar la medicación de golpe ni por su cuenta, sino poco a poco y con un profesional, y afirma que hoy es necesaria porque no existen esos centros; dice que no pide a nadie que deje de medicarse."
       }
@@ -54887,7 +54919,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas presentan los antipsicóticos como el tratamiento de primera línea y no recogen la tesis de que medicar crónicamente genere la esquizofrenia. Tampoco confirman la lectura de que los estudios de la OMS compararan pacientes medicados y no medicados ni que el seguimiento de Harrow pruebe que dejar la medicación mejora la evolución; la propia enciclopedia señala que la causa de la esquizofrenia sigue siendo desconocida."
+       "texto": "Ninguna de las fuentes leídas respalda la tesis de que medicar crónicamente genere la esquizofrenia; la causa de la enfermedad sigue siendo desconocida. Los estudios de la OMS no compararon pacientes medicados y no medicados de forma experimental: eran estudios observacionales, y en el de resultados los pacientes de países en desarrollo tomaban menos antipsicóticos de forma continua y tenían más remisiones completas, pero también influían el tipo de inicio y el entorno. La revisión de Cohen y otros cuestiona que la evolución sea uniformemente mejor en los países pobres, y Jablensky y Sartorius defienden los hallazgos de la OMS. El seguimiento de Harrow halló más períodos de recuperación entre los pacientes no medicados, pero es observacional y Harrow y Jobe lo atribuyen en parte a características previas de esos pacientes; no prueba que dejar la medicación cause la recuperación. Las alternativas con poca medicación existen, pero su evidencia es limitada. Qué pacientes pueden suspender la medicación y cómo hacerlo sigue siendo una cuestión clínica abierta."
       }
      ]
     }
@@ -60541,6 +60573,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Rothschild family",
       "url": "https://en.wikipedia.org/wiki/Rothschild_family",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "PolitiFact (2019): Meme way off in claim that the Rothschild family holds '80 percent of the world's wealth'",
+      "url": "https://politifact.com/factchecks/2019/jan/09/viral-image/meme-way-rothschild-family-wealth-they-do-not-cont/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -60608,6 +60645,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "Los verificadores han rechazado afirmaciones parecidas. PolitiFact calificó en 2019 de falsa («Pants on Fire») la versión de que la familia poseyera aproximadamente el 80 % de la riqueza mundial: recordó que la fortuna se ha repartido entre cientos de descendientes y que no hay un patrimonio familiar centralizado; citó una estimación no oficial de unos 400 000 millones de dólares frente a una riqueza mundial de unos 317 billones en 2018, y señaló que en la lista de Forbes de milmillonarios solo figuraba un Rothschild. La enciclopedia inglesa recoge que hoy los negocios de la familia son de menor escala que en el siglo XIX y que en 2006 la banca Rothschild registró un beneficio antes de impuestos de 83,2 millones de libras con activos de 5500 millones."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien afirma que la familia Rothschild posee más de la mitad de la riqueza mundial, un 56 % que repartido daría dos millones de dólares por habitante, y que casi todos los gobiernos les deben dinero. La misma versión sostiene que los Rothschild y sus franquicias norteamericanas controlan la economía. Quien la sostiene reconoce no haberlo comprobado del todo."
       }
@@ -60618,7 +60659,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Ninguna de las dos páginas leídas da una cifra del 56 % de la riqueza mundial ni calcula dos millones de dólares por habitante; la tesis reconoce además que no lo ha constatado. Lo que sí consta es la enorme fortuna privada del siglo XIX, su declive durante el siglo XX y su reparto entre muchos descendientes. No se encontró en lo leído una estimación actual y completa del patrimonio familiar."
+       "texto": "Ninguna fuente leída da una cifra del 56 % de la riqueza mundial ni calcula dos millones de dólares por habitante; la tesis reconoce además que no lo ha constatado. PolitiFact rechazó en 2019 una afirmación parecida (el 80 % de la riqueza mundial) y recordó que la fortuna está repartida entre muchos descendientes y no hay un patrimonio familiar centralizado. Lo que sí consta es la enorme fortuna privada del siglo XIX, su declive durante el siglo XX y su reparto entre muchos descendientes. Las estimaciones actuales del patrimonio familiar son dispersas y no hay una cifra consolidada y fiable; ninguna de las fuentes leídas se acerca a la mitad de la riqueza mundial."
       }
      ]
     }
@@ -61383,7 +61424,7 @@ window.CRONO = {
      {
       "titulo": "Science Feedback: Gates and vaccines in Africa and India",
       "url": "https://science.feedback.org/review/no-bill-gates-is-not-funding-covid-19-vaccines-as-a-way-to-conduct-global-surveillance-or-to-depopulate-the-world/",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Africa Check (2016): old false claim about tetanus vaccine",
@@ -61408,6 +61449,21 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Tetanus vaccine",
       "url": "https://en.wikipedia.org/wiki/Tetanus_vaccine",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "The Guardian (29-09-2010): Why is the Gates foundation investing in GM giant Monsanto?",
+      "url": "https://www.theguardian.com/global-development/poverty-matters/2010/sep/29/gates-foundation-gm-monsanto",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Bill & Melinda Gates Foundation: formulario 990-PF de 2005, anexo de inversiones (copia archivada)",
+      "url": "https://web.archive.org/web/2012id_/http://www.gatesfoundation.org/about/Documents/2005_Attachments_A-L.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Bill & Melinda Gates Foundation Trust: formulario 990-PF de 2007 (copia archivada)",
+      "url": "https://web.archive.org/web/2012id_/http://www.gatesfoundation.org/about/Documents/2007-trust-form-990-pf-public-disclosure.pdf",
       "consultado": "2026-12-20"
      }
     ]
@@ -61441,6 +61497,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "En mayo de 2002 la fundación compró acciones de las farmacéuticas Johnson & Johnson, Merck y Pfizer. En 2003 donó 27 millones de dólares al programa de vacunas infantiles de PATH, entre otras partidas sanitarias. En enero de 2005 dio 750 millones a la Alianza GAVI; entre 2016 y 2020 aportó a GAVI 1553 millones, y en la cumbre de vacunas de junio de 2020 prometió 1600 millones para los cinco años siguientes, casi el 20 % del total. En septiembre de 2016 dio 17,25 millones a Pfizer para desarrollar una vacuna contra el estreptococo del grupo B, renovada en 2022.\n\nLa enciclopedia atribuye a las campañas de vacunación financiadas por Gates una caída del 90 % de las muertes por sarampión en África desde 2000. Desde 2017 la fundación apoya también la Coalición para las Innovaciones en Preparación ante Epidemias (CEPI)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las inversiones en Bayer y Monsanto constan en declaraciones fiscales y en prensa. El formulario 990-PF de la Fundación Gates de 2005 registra 32 400 acciones de Bayer AG con un valor de mercado de 1 348 693 dólares, y el del Gates Foundation Trust de 2007 registra 57 319 acciones de Bayer AG por 5 240 218 dólares. En 2010 el periódico The Guardian informó de que el fideicomiso había comprado 500 000 acciones de Monsanto por unos 23 millones de dólares. No se ha comprobado si la Fundación mantiene esas inversiones en la actualidad."
       }
      ]
     },
@@ -61465,6 +61525,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Las páginas consultadas califican esas acusaciones de teorías conspirativas sin fundamento: la enciclopedia inglesa dice que Gates ha sido acusado de forma increíble de despoblar el mundo, distribuir vacunas dañinas o poco éticas e implantar microchips. Las compras de acciones de Johnson & Johnson, Merck y Pfizer en 2002 están documentadas, y también las donaciones a GAVI, PATH y Pfizer para vacunas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Science Feedback revisó las acusaciones. La vacuna contra el tétanos de las campañas financiadas por la Fundación no contenía hCG. El origen del rumor fue un pequeño ensayo clínico realizado en India en 1994 para desarrollar una vacuna anticonceptiva que unía la gonadotropina coriónica humana (hCG) a una toxina tetánica modificada; aquel ensayo se vinculó erróneamente a las campañas de vacunación contra el tétanos en Kenia. Unos kits de embarazo, inadecuados para medir la hCG en vacunas, dieron falsos positivos; un análisis de laboratorio con una técnica más adecuada no halló hCG en la vacuna.\n\nSobre el virus del papiloma humano (VPH), la revisión señala que las vacunas Gardasil y Cervarix no eran experimentales cuando se realizó el estudio de PATH en India en 2009, que las muertes investigadas no se relacionaron con la vacuna y que el Gobierno indio absolvió a las organizaciones implicadas y nunca demandó ni prohibió a PATH ni a la Fundación Gates; PATH recibió una advertencia por no gestionar adecuadamente el consentimiento ético."
       }
      ]
     },
@@ -61473,7 +61537,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "No se ha podido comprobar en las páginas leídas la procedencia de las cifras ni de las acusaciones concretas de esterilización. Tampoco aparece en ellas el ensayo indio sobre la vacuna del tétanos con la hormona hCG, ni el estudio indio sobre la vacuna del papiloma, ni el estado de las inversiones de la fundación en Bayer y Monsanto; todo ello queda sin verificar en esta pasada."
+       "texto": "Las verificaciones leídas desmienten la acusación de esterilización: la vacuna contra el tétanos de las campañas en Kenia no contenía hCG y la acusación procede de un ensayo anticonceptivo distinto mal relacionado con ella. Sobre el VPH, el estudio de PATH en India no prohibió ni demandó a la Fundación, aunque PATH fue advertida por irregularidades en el consentimiento. Las fuentes no confirman que las donaciones a vacunas se hicieran para beneficiar a empresas en las que la Fundación tuviera intereses ni la creación de un terreno para experimentar con la población de África; esa motivación sigue sin respaldo en lo leído. Las inversiones en Bayer y Monsanto existieron al menos en 2005-2010, pero no se ha comprobado si siguen vigentes ni se ha establecido un vínculo causal con las donaciones a vacunas."
       }
      ]
     }
@@ -63657,6 +63721,21 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Revisionist Zionism",
       "url": "https://en.wikipedia.org/wiki/Revisionist_Zionism",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NBC News (22-02-2026): Outcry after Ambassador Mike Huckabee suggests Israel has God-given right to Middle East land",
+      "url": "https://www.nbcnews.com/world/israel/outcry-us-ambassador-mike-huckabee-israel-god-right-middle-east-rcna260133",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "JNS (05-08-2025): Johnson: Judea, Samaria belong to Israel 'by right'",
+      "url": "https://www.jns.org/israel-news/johnson-judea-samaria-belong-to-israel-by-right",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Responsible Statecraft (19-08-2025): Ted Cruz thinks you're stupid",
+      "url": "https://responsiblestatecraft.org/tucker-carlson-ted-cruz/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -63718,6 +63797,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "En febrero de 2026 el embajador de Estados Unidos en Israel, Mike Huckabee, habló con Tucker Carlson sobre la promesa bíblica a los descendientes de Abraham de una tierra «desde el arroyo de Egipto hasta el gran río, el Éufrates». Preguntado si estaría bien que Israel tomara todo ese territorio, respondió: «Estaría bien si se lo tomara todo, pero no creo que de eso se trate hoy»; añadió que Israel no intenta tomar Jordania, Siria ni Irak. No era un embajador israelí, sino el de Estados Unidos.\n\nEn agosto de 2025 el presidente de la Cámara de Representantes, Mike Johnson, declaró en una visita a Ariel (Cisjordania), según el comunicado de la municipalidad de Ariel, que «la Biblia enseña que las colinas de Judea y Samaria fueron prometidas al pueblo judío y os pertenecen por derecho». No se localizó en las fuentes consultadas a ningún congresista llamado Mark Johnson; el citado es Mike Johnson. En junio de 2025 el senador Ted Cruz dijo a Tucker Carlson que había aprendido de la Biblia que quienes bendicen a Israel serán bendecidos y quienes lo maldicen serán maldecidos, y que él quería estar del lado de la bendición; al preguntarle Carlson, Cruz no supo localizar el versículo, que Carlson identificó con el Génesis."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que un embajador israelí invocó las promesas bíblicas a Abraham para justificar la expansión territorial, y que políticos estadounidenses como Ted Cruz y el congresista Mark Johnson repiten ese marco bíblico. La misma lectura sostiene que el Gran Israel no sería un imperio secular sino una teocracia, y que construir el tercer templo exige acabar con el islam en la zona, empezando por la Cúpula de la Roca.\n\nLa misma lectura considera imposible conquistar y conservar el territorio del Éufrates al Nilo: solo se sostendría como guerra permanente o como profecía autocumplida."
       }
@@ -63728,7 +63811,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas no recogen las declaraciones concretas atribuidas al embajador israelí, a Ted Cruz ni a Mark Johnson sobre las promesas a Abraham, ni relacionan el Gran Israel con el tercer templo, la Cúpula de la Roca o una teocracia. Lo que sí consta es que la reivindicación del Nilo al Éufrates pertenece a sectores del sionismo religioso y a grupos minoritarios, no a la frontera oficial reclamada por el Estado de Israel en lo leído. La imposibilidad de conquistar y conservar ese territorio es una valoración política, no un dato comprobado."
+       "texto": "Las declaraciones localizadas son de Mike Huckabee, embajador de Estados Unidos en Israel, que en febrero de 2026 invocó la promesa bíblica de Abraham sobre una tierra hasta el Éufrates y dijo que estaría bien que Israel se la quedara; de Mike Johnson, presidente de la Cámara de Representantes, que en agosto de 2025 afirmó que la Biblia promete Judea y Samaria al pueblo judío; y del senador Ted Cruz, que en junio de 2025 aplicó a Israel la fórmula bíblica de bendecir y ser bendecido. No se localizó en las fuentes consultadas a ningún congresista llamado Mark Johnson ni constancia de que Huckabee fuera un embajador israelí. Las fuentes leídas no vinculan esas declaraciones con un plan para construir el tercer templo ni con la Cúpula de la Roca, ni describen el Gran Israel como una teocracia; la reivindicación del Nilo al Éufrates pertenece a sectores del sionismo religioso y a grupos minoritarios, no a la frontera oficial reclamada por el Estado de Israel en lo leído. La imposibilidad de conquistar y conservar ese territorio es una valoración política, no un dato comprobado."
       }
      ]
     }
@@ -64142,6 +64225,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): European Central Bank",
       "url": "https://en.wikipedia.org/wiki/European_Central_Bank",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Banco de Pagos Internacionales: About the BIS (web oficial)",
+      "url": "https://www.bis.org/about",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Banco de Pagos Internacionales",
+      "url": "https://es.wikipedia.org/wiki/Banco_de_Pagos_Internacionales",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -64188,6 +64281,16 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "El Banco de Pagos Internacionales",
+     "cuando": "1930 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Pagos Internacionales (BPI, en inglés BIS) se creó en 1930 con sede en Basilea (Suiza) y es conocido como el «banco de los bancos centrales». Según su propia web, está establecido desde 1930 y es propiedad de 63 bancos centrales que representan en conjunto alrededor del 95 % del PIB mundial. Su misión declarada es apoyar a los bancos centrales en la búsqueda de la estabilidad monetaria y financiera mediante la cooperación internacional, y actúa como banco de los bancos centrales. Alberga comités de regulación y supervisión, entre ellos el Comité de Supervisión Bancaria de Basilea. Su capital está formado por acciones en manos de los bancos centrales miembros, que votan en proporción a las acciones suscritas; las instituciones y personas privadas quedaron excluidas como accionistas a partir de 2000, según la enciclopedia."
+      }
+     ]
+    },
+    {
      "titulo": "El Banco Central Europeo",
      "cuando": "1998 – 2026",
      "partes": [
@@ -64212,7 +64315,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas describen el FMI como organización de la ONU, el Banco Mundial como institución creada al mismo tiempo que él, la Reserva Federal como banco central independiente de Estados Unidos y el BCE como institución de la UE. Ninguna afirma que la Reserva Federal y el Banco de Pagos Internacionales dirijan el mundo ni que la ONU marque políticas que esos bancos financien. Del Banco de Pagos Internacionales no se leyó artículo en esta pasada y su papel queda sin comprobar."
+       "texto": "Las páginas leídas describen el FMI como organización de la ONU, el Banco Mundial como institución creada al mismo tiempo que él, la Reserva Federal como banco central independiente de Estados Unidos y el BCE como institución de la UE. El BPI es una organización propiedad de los bancos centrales, con funciones de cooperación, banca de bancos centrales y sede de comités reguladores; ninguna fuente lo presenta como un gobierno mundial oculto ni afirma que la Reserva Federal y el BPI dirijan el mundo o que la ONU marque políticas que esos bancos financien. La tesis sobre quién manda de verdad es una interpretación política sin respaldo en lo leído."
       }
      ]
     }
@@ -79140,12 +79243,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Chigi family",
       "url": "https://en.wikipedia.org/wiki/Chigi_family",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Guardia Suiza Pontificia",
       "url": "https://es.wikipedia.org/wiki/Guardia_Suiza_Pontificia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Compañía de Jesús",
@@ -79209,6 +79312,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "Los Chigi son una familia principesca italiana de origen sienés establecida en Roma, con un papa, Alejandro VII, y varios cardenales. Agostino Chigi recibió en 1659 el título de príncipe del Sacro Imperio y la familia adquirió en 1658 el principado de Farnese, entre otros; Ludovico Chigi Albani della Rovere fue gran maestre de la Soberana Orden de Malta entre 1931 y 1951. La enciclopedia no menciona que los Chigi tuvieran autoridad sobre los Borbones ni que administraran o supervisaran a los Borbones italianos.\n\nLa Guardia Suiza Pontificia es un cuerpo militar encargado de la seguridad del papa y de la Santa Sede, creado el 21 de enero de 1506 por Julio II; tiene 135 soldados y su comandante, con rango de coronel, es la máxima autoridad militar del cuerpo. Es el ejército profesional más pequeño del mundo. Las fuentes leídas no la sitúan en una cadena de mando bajo la Orden de Malta ni junto a la Orden Constantiniana o la Compañía de Jesús."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que la cúpula militar de Roma se ordena en tres escalones: en lo alto la Soberana Orden de Malta, después la Orden Constantiniana de San Jorge y por último la Compañía de Jesús. Según esa lectura, los Borbones italianos serían caballeros de Malta y los Chigi estarían por encima de ellos: serían los príncipes de Farnese y quienes administran y supervisan a los Borbones italianos."
       }
@@ -79219,7 +79326,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas describen por separado la Orden de Malta como orden hospitalaria y sujeto de derecho internacional, la Constantiniana como orden de caballería vinculada a los Borbón-Dos Sicilias y la Compañía de Jesús como orden religiosa dedicada a la evangelización y la enseñanza; ninguna establece una cadena de mando entre las tres ni menciona funciones militares de los jesuitas. Tampoco se encontró que los Chigi sean príncipes de Farnese ni que tengan autoridad sobre los Borbones, ni que estos sean caballeros de Malta. No se leyó artículo sobre la familia Chigi ni sobre la Guardia Suiza en esta pasada."
+       "texto": "Las fuentes describen por separado la Orden de Malta como orden hospitalaria y sujeto de derecho internacional, la Constantiniana como orden de caballería vinculada a los Borbón-Dos Sicilias y la Compañía de Jesús como orden religiosa dedicada a la evangelización y la enseñanza; ninguna establece una cadena de mando entre las tres ni menciona funciones militares de los jesuitas. Los Chigi son una familia principesca romana de origen sienés que adquirió el principado de Farnese en 1658 y dio un papa y varios cardenales; uno de ellos fue gran maestre de la Orden de Malta, pero ninguna fuente leída dice que los Chigi tuvieran autoridad sobre los Borbones ni que administraran o supervisaran a los Borbones italianos. La Guardia Suiza es el cuerpo militar encargado de la seguridad del papa y de la Santa Sede, con 135 soldados, y su comandante es la máxima autoridad militar del cuerpo; no aparece subordinada a las órdenes de caballería ni a los jesuitas. Que los Borbones italianos fueran caballeros de Malta no se confirmó en lo leído. La tesis de los tres escalones es una interpretación sin respaldo en las fuentes consultadas."
       }
      ]
     }
@@ -79383,6 +79490,26 @@ window.CRONO = {
       "titulo": "Wikipedia: Jesuit conspiracy theories",
       "url": "https://en.wikipedia.org/wiki/Jesuit_conspiracy_theories",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Society of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Society_of_Jesus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bill Clinton",
+      "url": "https://en.wikipedia.org/wiki/Bill_Clinton",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Donald Trump",
+      "url": "https://en.wikipedia.org/wiki/Donald_Trump",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Antonin Scalia",
+      "url": "https://en.wikipedia.org/wiki/Antonin_Scalia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -79457,6 +79584,10 @@ window.CRONO = {
      "cuando": "Siglo XX – XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "Que algunos dirigentes estadounidenses estudiaron en universidades jesuitas está documentado. Bill Clinton se graduó en Georgetown en 1968; Donald Trump estudió en Fordham desde 1964 y se trasladó a la escuela Wharton en su tercer año, y el juez Antonin Scalia se graduó en Georgetown en 1957.\n\nLa Compañía de Jesús es una orden religiosa dirigida por un superior general, elegido por la Congregación General y confirmado por el papa. En Estados Unidos tiene lazos históricos con 27 universidades, pero su implicación en la administración de cada una varía: en septiembre de 2018, quince de las 27 tenían presidentes laicos no jesuitas."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que la Compañía de Jesús dirige una larga cadena de instituciones mediante antiguos alumnos colocados en ellas. La cadena empezaría en la jefatura del Estado y el Tribunal Supremo de Estados Unidos y llegaría a la Reserva Federal, la CIA y la NASA, a la banca de inversión y a la distribución minorista, y a los grandes organismos financieros internacionales."
       }
@@ -79467,7 +79598,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Que haya antiguos alumnos de colegios jesuitas en cargos de esas instituciones se puede comprobar caso por caso. Que la orden los dirija para actuar como red no tiene prueba en las fuentes leídas; el artículo consultado describe estas acusaciones como teorías conspirativas."
+       "texto": "Que haya antiguos alumnos de universidades jesuitas en altos cargos se puede comprobar caso por caso y en algunos casos consta, como los de Bill Clinton, Donald Trump y Antonin Scalia. Que la orden los dirija para actuar como red no tiene prueba en las fuentes leídas; las fuentes de referencia consultadas describen estas acusaciones como teorías conspirativas."
       }
      ]
     }
@@ -79525,6 +79656,21 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Robert Gates",
       "url": "https://en.wikipedia.org/wiki/Robert_Gates",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Michael Morell",
+      "url": "https://en.wikipedia.org/wiki/Michael_Morell",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): James Clapper",
+      "url": "https://en.wikipedia.org/wiki/James_Clapper",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Georgetown University",
+      "url": "https://en.wikipedia.org/wiki/Georgetown_University",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -79585,6 +79731,10 @@ window.CRONO = {
      "cuando": "Siglo XX – XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "Michael Morell, director adjunto de la CIA entre 2010 y 2013 y dos veces director interino, se licenció en Economía por la Universidad de Akron y obtuvo un máster en Economía en Georgetown. James Clapper, director de inteligencia nacional de 2010 a 2017, estudió en la Universidad de Maryland y en la Universidad de St. Mary's de Texas, y en el curso 2006-2007 ocupó en Georgetown la cátedra distinguida de Práctica de la Inteligencia. Georgetown es una universidad privada jesuita de Washington D. C., la capital del país."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que una serie de responsables de la agencia pasaron por aulas jesuitas: Robert Gates, George Tenet, Leon Panetta, Michael Morell, David Petraeus y John Brennan. La misma lectura añade que James Clapper impartió clases en Washington, en un centro de la orden, y ve en esos pasos por centros jesuitas una señal de la influencia de la Compañía de Jesús en la CIA."
       }
@@ -79595,7 +79745,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El paso de Tenet por Georgetown, el de Panetta por Santa Clara y el de Brennan por Fordham constan, igual que el doctorado de Gates en Georgetown y la estancia de Petraeus, que no fue un título. No se ha comprobado en las fuentes leídas el paso de Morell por aulas jesuitas ni las clases de Clapper. Que alguien estudie en una universidad jesuita no prueba que pertenezca a la orden ni que esta dirija la agencia."
+       "texto": "El paso de Tenet por Georgetown, el de Panetta por Santa Clara y el de Brennan por Fordham constan, igual que el doctorado de Gates en Georgetown, la estancia de Petraeus, que no fue un título, el máster de Morell en Georgetown y las clases de Clapper en esa misma universidad en el curso 2006-2007. Que alguien estudie o enseñe en una universidad jesuita no prueba que pertenezca a la orden ni que esta dirija la agencia."
       }
      ]
     }
@@ -81348,6 +81498,31 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Komnenos",
       "url": "https://en.wikipedia.org/wiki/Komnenos",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): House of Habsburg",
+      "url": "https://en.wikipedia.org/wiki/House_of_Habsburg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Casa de Habsburgo",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Habsburgo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Succession to the Byzantine Empire",
+      "url": "https://en.wikipedia.org/wiki/Succession_to_the_Byzantine_Empire",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Institución Fernando el Católico: «Eugenio Láscaris-Comneno: el aragonés que pretendió el trono de Grecia» (Carlos Sancho Domingo, 2017)",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/36/43/_ebook.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "elDiario.es: «Un príncipe bizantino en Zaragoza» (Paco Sanz, 8-7-2025)",
+      "url": "https://www.eldiario.es/aragon/el-prismatico/principe-bizantino-zaragoza_132_12443968.html",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -81379,6 +81554,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El apellido Láscaris siguió fuera del trono imperial. Lo llevaron humanistas griegos del Renacimiento como Constantine Lascaris (1434-1501) y Janus Lascaris (hacia 1445-1535), y nobles como Giovanni Paolo Lascaris (1560-1657), gran maestre de la Orden de Malta.\n\nYa en el siglo XX, Eugenio Láscaris, nacido Eugenio Lascorz y Labastida, abogado español, se presentó como pretendiente imperial con el nombre de Eugenio II Láscaris Comneno. Teodoro Láscaris-Comneno (1921-2006), profesor español de Filosofía, hizo lo mismo como Teodoro IX Láscaris Comneno."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El abogado zaragozano Eugenio Lascorz y Labastida (1886-1962) logró en 1935 el cambio registral de su apellido, de Lascorz a Láscaris. En 1954 la revista Hidalguía publicó un artículo que lo acusaba de haber falsificado su identidad entre 1917 y 1935 para emparentarse con la casa bizantina de los Láscaris; su familia respondió defendiendo su tradición genealógica. El historiador Carlos Sancho Domingo relató esos hechos en una biografía suya publicada en 2017. La Wikipedia inglesa lo incluye entre los falsificadores de ascendencia Láscaris y explica que se fabricó una genealogía detallada que alteraba los nombres y las vidas incluso de sus parientes cercanos."
       }
      ]
     },
@@ -81388,7 +81567,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Los Habsburgo son una casa dinástica centroeuropea que toma su nombre del castillo suizo de Habsburgo, en Argovia. El águila bicéfala fue un emblema imperial bizantino que reapareció en otros escudos, entre ellos el de los Habsburgo. No hay parentesco documentado entre los Habsburgo y los linajes Láscaris y Comneno."
+       "texto": "Los Habsburgo son una casa dinástica centroeuropea que toma su nombre del castillo suizo de Habsburgo, en Argovia. El castillo lo construyó hacia la década de 1020 Radbot de Klettgau, y el primer uso documentado del nombre por la dinastía data de 1108; Rodolfo I fue elegido rey de los romanos en 1273. El águila bicéfala fue un emblema imperial bizantino que reapareció en otros escudos, entre ellos el de los Habsburgo. No hay parentesco documentado entre los Habsburgo y los linajes Láscaris y Comneno."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre la Orden Constantiniana que la tesis atribuye a Isaac II Ángelo, el artículo sobre la sucesión del Imperio bizantino considera fantásticas las afirmaciones de que fuera una institución imperial antigua: no hay relatos bizantinos de que existiera una orden así."
       },
       {
        "nivel": "tesis",
@@ -81401,7 +81584,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Los Comnenos y los Láscaris constan como familias distintas, y en las fuentes leídas no hay prueba de parentesco entre ellos ni con los Habsburgo. Compartir el águila bicéfala no basta para identificarlos. Tampoco se ha comprobado en lo leído la documentación que la tesis considera artificial ni los intentos de reconstruir derechos de 1922, 1935 y 1945."
+       "texto": "Los Comnenos y los Láscaris constan como familias distintas, y en las fuentes leídas no hay prueba de parentesco entre ellos ni con los Habsburgo; la historia de la casa de Habsburgo no menciona vínculo alguno con Bizancio. Compartir el águila bicéfala no basta para identificarlos. Sí consta que Eugenio Lascorz cambió su apellido en 1935 y que el artículo sobre la sucesión bizantina lo describe como falsificador de su propia genealogía. No se ha comprobado el parentesco de los Ángelos con los Anjou, la Espuela de Oro ni los intentos de reconstruir derechos de 1922, 1935 y 1945."
       }
      ]
     }
@@ -83260,6 +83443,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Black Legend",
       "url": "https://en.wikipedia.org/wiki/Black_Legend",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Aurelio Musi: «Antiespañolismo y decadencia en la cultura italiana» (trad. Javier Sánchez Márquez), capítulo en el repositorio de la Universidad Autónoma de Madrid",
+      "url": "https://repositorio.uam.es/bitstream/handle/10486/690496/3-%20antiespa%c3%b1olismo_musi_felipeIV_2015.pdf?sequence=1&isAllowed=y",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -83311,6 +83499,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El papel de Bartolomé de Las Casas es muy discutido. Algunos historiadores presentaron sus escritos como el origen de la leyenda y los acusaron de exagerar o de inexactitud; otros lo exoneran y culpan del mal uso posterior de sus textos. Los editores y traductores de sus obras las convirtieron en muchas ediciones en un ataque contra España, cuando el texto original era una defensa de los indios y una protesta humanitaria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El historiador Aurelio Musi sitúa en Venecia el centro más importante de difusión del antiespañolismo en el siglo XVII. Allí se publicaron entre 1612 y 1613 los «Ragguagli» de Traiano Boccalini, que divulgaron lugares comunes de la leyenda negra; el obispo Alvise Lollino retomó las denuncias de Las Casas y los embajadores venecianos describieron la decadencia del imperio español. Musi lo presenta como un fenómeno del Seiscientos, no como un origen medieval ni anterior a la conquista de América."
       }
      ]
     },
@@ -83339,7 +83531,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "La versión académica más extendida sitúa el fenómeno en el siglo XVI y lo relaciona con la rivalidad inglesa y neerlandesa. Arnoldsson defendió raíces medievales antiaragonesas, lo que en parte apoya la idea de un origen anterior, pero su tesis es discutida. En lo leído no hay apoyo para atribuir el origen en particular a Venecia, ni para el papel que la tesis da al capital veneciano, a Las Casas o a los Orange. Tampoco se ha comprobado que el enemigo principal fuera Aragón, frente a la variante que habla de Castilla."
+       "texto": "La versión académica más extendida sitúa el fenómeno en el siglo XVI y lo relaciona con la rivalidad inglesa y neerlandesa. Arnoldsson defendió raíces medievales antiaragonesas, lo que en parte apoya la idea de un origen anterior, pero su tesis es discutida. Hay constancia de que Venecia fue un centro importante de difusión del antiespañolismo en el siglo XVII, con textos como los «Ragguagli» de Boccalini (1612-1613) y los escritos de embajadores venecianos; en lo leído no hay apoyo para situar en Venecia el origen medieval de la leyenda, ni para el papel que la tesis da al capital veneciano, a Las Casas o a los Orange. Tampoco se ha comprobado que el enemigo principal fuera Aragón, frente a la variante que habla de Castilla."
       }
      ]
     }
@@ -88830,6 +89022,31 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Cancer survival rates",
       "url": "https://en.wikipedia.org/wiki/Cancer_survival_rates",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NHS: «What is autism?»",
+      "url": "https://www.nhs.uk/conditions/autism/what-is-autism/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NHS: «Flu»",
+      "url": "https://www.nhs.uk/conditions/flu/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "CDC: «Treatment of Flu»",
+      "url": "https://www.cdc.gov/flu/treatment/index.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FDA: «Frequently Asked Questions on Patents and Exclusivity»",
+      "url": "https://www.fda.gov/drugs/development-approval-process-drugs/frequently-asked-questions-patents-and-exclusivity",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "PNAS (2018): «Contribution of NIH funding to new drug approvals 2010–2016» (Galkina Cleary et al.)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5878010/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -88860,6 +89077,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El cáncer no es una sola enfermedad: la supervivencia varía según el tipo, el estadio en que se diagnostica, el tratamiento y el país. En Estados Unidos, la supervivencia relativa a cinco años del conjunto de los cánceres subió del 48,9 % en los diagnosticados entre 1975 y 1977 al 69,2 % entre 2007 y 2013. La Sociedad Americana del Cáncer informó en 2026 de que la cifra llegó al 70 % en los diagnosticados entre 2015 y 2021, frente a cerca del 49 % a mediados de los setenta.\n\nAlgunos cánceres tienen supervivencias altas, como los de mama, próstata, testículo y colon. Los de cerebro y páncreas tienen tasas mucho menores y no han mejorado tanto en los últimos cuarenta años. La diabetes tipo 1 no tiene cura: la insulina es un tratamiento, no una cura, según el NIDDK. El asma tampoco tiene cura, aunque se controla con tratamiento."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El NHS británico describe el autismo como una diferencia en el desarrollo del cerebro, no como una enfermedad: dice que no tiene tratamiento ni cura, aunque hay formas de manejarlo y de recibir apoyo, y que no está causado por vacunas ni medicamentos. Sobre la gripe, el NHS señala que a menudo se cura sola y que los antibióticos no funcionan; los CDC indican que los antivirales recetados pueden aliviar los síntomas y acortar la enfermedad alrededor de un día si se empiezan en los dos primeros días, además de reducir algunas complicaciones. Existen vacunas antigripales anuales."
       }
      ]
     },
@@ -88870,6 +89091,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El coste de desarrollo de un fármaco es el gasto total de llevar un medicamento nuevo al mercado, desde el descubrimiento hasta la aprobación. Normalmente se habla de decenas a cientos de millones de dólares. Un estudio calculó unos 1800 millones de dólares de coste capitalizado y unos 870 millones de gastos directos. En un análisis de 98 empresas a lo largo de una década, el coste medio por fármaco desarrollado y aprobado por una empresa de un solo producto fue de 350 millones de dólares; en las que aprobaron entre 8 y 13 fármacos en diez años llegó hasta 5500 millones por fármaco.\n\nUn estudio de 2020 estimó una mediana de 985 millones de dólares y una media de 1300 millones, por debajo de estudios anteriores que situaban la media en 2800 millones. El Centro Tufts para el Estudio del Desarrollo de Fármacos calculó 802 millones en 2001, unos 2600 millones en 2014 y 2870 millones en 2016. Médicos Sin Fronteras criticó el cálculo de 2014 porque la industria no hace públicos sus gastos de investigación. Un estudio de 2022 no encontró correlación entre la inversión en un fármaco y su precio cuando había transparencia suficiente.\n\nEl desarrollo exige ensayos clínicos en tres fases, cada una de las cuales puede costar más de 100 millones de dólares. En 2014 la FDA cobraba entre 1 y 2 millones por la solicitud de comercialización. El proceso completo dura unos doce años y solo alrededor del 10 % de los fármacos que inician los ensayos preclínicos llegan a probarse en humanos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La FDA distingue las patentes, que concede la Oficina de Patentes de Estados Unidos y duran 20 años desde la presentación de la solicitud, de los períodos de exclusividad que otorga la propia agencia (por ejemplo, cinco años para una nueva entidad química, tres años para nuevas investigaciones clínicas o siete para medicamentos huérfanos). No exige una patente para aprobar un fármaco: algunos tienen patente y exclusividad, otros solo una de las dos y otros ninguna. El dinero público sostiene buena parte de la investigación básica: un estudio publicado en PNAS en 2018 halló que la financiación de los Institutos Nacionales de Salud de Estados Unidos contribuyó a las 210 nuevas entidades moleculares aprobadas por la FDA entre 2010 y 2016, con más de 100 000 millones de dólares en proyectos, más del 90 % de ellos de investigación básica sobre las dianas biológicas."
       }
      ]
     },
@@ -88910,7 +89135,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El gasto sanitario oficial es mayor que el 15 % del PIB que cita la tesis, y las estimaciones de coste de desarrollo leídas superan ampliamente la horquilla de 20 a 100 millones de dólares. Que el sistema evite curar no se desprende de las fuentes consultadas: la supervivencia del cáncer ha mejorado mucho y la diabetes tipo 1 y el asma, aunque no tienen cura, se controlan con tratamiento. Tampoco se ha comprobado la afirmación sobre el autismo, la gripe o el control de las noticias médicas por esas organizaciones."
+       "texto": "El gasto sanitario oficial es mayor que el 15 % del PIB que cita la tesis, y las estimaciones de coste de desarrollo leídas superan ampliamente la horquilla de 20 a 100 millones de dólares. Que el sistema evite curar no se desprende de las fuentes consultadas: la supervivencia del cáncer ha mejorado mucho y la diabetes tipo 1 y el asma, aunque no tienen cura, se controlan con tratamiento. El NHS señala que el autismo no es una enfermedad y no tiene cura, y que la gripe suele pasar sola; los antivirales recetados pueden acortar la gripe alrededor de un día. Que la ausencia de cura en el autismo o la gripe responda a un plan industrial no está respaldado por lo leído. La FDA no exige patentes para aprobar un fármaco, y hay constancia de que dinero público de los NIH financió investigación asociada a todos los nuevos fármacos aprobados entre 2010 y 2016. Tampoco se ha comprobado que esas organizaciones controlen las noticias médicas."
       }
      ]
     }
@@ -95508,6 +95733,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): ICD-11",
       "url": "https://en.wikipedia.org/wiki/ICD-11",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "OMS: «WHO traditional medicine strategy: 2014-2023» (texto completo, Ginebra, 2013)",
+      "url": "https://iris.who.int/server/api/core/bitstreams/e9f2b230-14bd-4449-9401-50268cc2c8f3/content",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -95546,6 +95776,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La OMS publicó la Estrategia sobre Medicina Tradicional 2014–2023, un plan para integrar la medicina tradicional y complementaria en los sistemas de salud. La estrategia apoya a los países en políticas, regulación y normas de formación en prácticas como la acupuntura, y pide pruebas de seguridad y eficacia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El texto original de la Estrategia, publicado en 2013, incluye la quiropráctica y la osteopatía entre las terapias manuales. Cita como ejemplo un ensayo clínico aleatorizado con evaluación económica sobre dolor de cuello: la terapia manual mejoró más rápido y costó unos 447 euros, frente a 1297 de la fisioterapia y 1379 de la atención del médico general. La Estrategia propone ampliar la base de conocimientos, regular la seguridad, la calidad y la eficacia, y promover la cobertura sanitaria universal integrando estas terapias; insiste en la investigación sobre seguridad y eficacia y en el uso basado en pruebas, sin dar por probadas todas las prácticas."
       }
      ]
     },
@@ -95574,7 +95808,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las fuentes leídas muestran a la OMS apoyando la integración de la medicina tradicional y complementaria, con advertencias sobre riesgos y exigencia de evidencia, no combatiéndola. La afirmación de que persigue los tratamientos que no coinciden con los fármacos que fomenta no se ha podido contrastar. Tampoco se ha comprobado que la OMS reconozca pruebas científicas de beneficios para las terapias manuales o las plantas medicinales en general. La evidencia sobre la acupuntura es en buena parte negativa o débil."
+       "texto": "Las fuentes leídas muestran a la OMS apoyando la integración de la medicina tradicional y complementaria, con advertencias sobre riesgos y exigencia de evidencia, no combatiéndola. El texto original de la Estrategia sí cita un ensayo clínico aleatorizado sobre dolor de cuello en el que la terapia manual mejoró más rápido y costó menos que la fisioterapia o la atención del médico general, y pide investigar la seguridad y eficacia de estas prácticas. No afirma que todas las terapias manuales ni todas las plantas medicinales tengan beneficio probado. La afirmación de que la OMS persigue los tratamientos que no coinciden con los fármacos que fomenta no se ha podido contrastar. La evidencia sobre la acupuntura es en buena parte negativa o débil."
       }
      ]
     }
@@ -125863,6 +126097,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Temple Institute",
       "url": "https://en.wikipedia.org/wiki/Temple_Institute",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Israel National News (Arutz Sheva): «Pete Hegseth: 'No reason why the reestablishment of the Temple is not possible'» (14-11-2024)",
+      "url": "https://www.israelnationalnews.com/news/399181",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "JNS: «Trump's nominee for secretary of defense once suggested a temple could be built on Temple Mount» (14-11-2024)",
+      "url": "https://www.jns.org/u.s.-news/trumps-nominee-for-secretary-of-defense-once-suggested-a-temple-could-be-built-on-temple-mount",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -125924,6 +126168,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "En una conferencia de Arutz Sheva (Israel National News) celebrada en Jerusalén en 2018, Pete Hegseth, designado después por Donald Trump para dirigir el Departamento de Defensa de Estados Unidos, dijo: «1917 fue un milagro, 1948 fue un milagro, 1967 fue un milagro, 2017, la declaración de Jerusalén como capital de Israel fue un milagro, y no hay razón para que el milagro del restablecimiento del templo en el monte del Templo no sea posible. No sé cómo ocurriría, tú tampoco sabes cómo ocurriría, pero sé que podría ocurrir, eso es todo lo que sé». Israel National News publicó las declaraciones el 14 de noviembre de 2024, y JNS las recogió ese mismo día."
+      },
+      {
        "nivel": "tesis",
        "texto": "Una lectura difundida en medios atribuye a Pete Hegseth haber llamado milagros a 1917, 1948 y 1967 y haber sostenido que no hay razón para que no se restablezca el tercer templo en el monte del Templo. La tesis presenta la sucesión de esos acontecimientos como señales que harían posible la reconstrucción."
       }
@@ -125934,7 +126182,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "No hay en lo leído un plan de Estado para construir el templo; las iniciativas documentadas son de grupos minoritarios, con subsidios públicos a actividades culturales y educativas. La cita atribuida a Pete Hegseth no se ha comprobado en los artículos consultados. Tampoco está resuelta la disputa sobre la ubicación exacta del santuario histórico ni la oposición mayoritaria de las autoridades religiosas musulmanas, judías y de la comunidad internacional."
+       "texto": "No hay en lo leído un plan de Estado para construir el templo; las iniciativas documentadas son de grupos minoritarios, con subsidios públicos a actividades culturales y educativas. La cita de Pete Hegseth está comprobada en el artículo de Israel National News, pero no consta que anuncie un plan de Estado para construir el templo. Tampoco está resuelta la disputa sobre la ubicación exacta del santuario histórico ni la oposición mayoritaria de las autoridades religiosas musulmanas, judías y de la comunidad internacional."
       }
      ]
     }
@@ -129625,6 +129873,31 @@ window.CRONO = {
       "titulo": "Wikipedia (en): War on cancer",
       "url": "https://en.wikipedia.org/wiki/War_on_cancer",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Instituto Nacional del Cáncer de EE. UU.: Cancer Trends Progress Report, «Financial Burden of Cancer Care» (revisado en abril de 2025)",
+      "url": "https://progressreport.cancer.gov/after/economic_burden",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "American Cancer Society (23-09-2024): «High Healthcare Spending and Out-of-Pocket Burden for Working-age Patients Newly Diagnosed With Cancer, Latest Research Suggests»",
+      "url": "https://pressroom.cancer.org/releases?item=1357",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FDA: Orange Book, IMATINIB MESYLATE, solicitud abreviada ANDA 078340",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_No=078340&Appl_Type=A",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FDA: Generic Drug Facts",
+      "url": "https://www.fda.gov/drugs/generic-drugs/generic-drug-facts",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FDA: Think It Through: Managing the Benefits and Risks of Medicines",
+      "url": "https://www.fda.gov/drugs/information-consumers-and-patients-drugs/think-it-through-managing-benefits-and-risks-medicines",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -129683,6 +129956,20 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Costes, genéricos y la FDA",
+     "cuando": "2015 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Instituto Nacional del Cáncer de EE. UU. estimó el coste nacional atribuible al cáncer en 190 200 millones de dólares en 2015 y lo proyectó en 208 900 millones para 2020 (dólares de 2020), incluidos los servicios médicos y los medicamentos orales con receta. Para el conjunto de los tumores, el gasto médico medio anualizado por paciente fue de 43 516 dólares en el primer año tras el diagnóstico, 5518 en los años intermedios y 109 727 en el último año de vida; los medicamentos orales supusieron, en promedio, 1874, 1041 y 4372 dólares en esas mismas fases. Son costes atribuibles a la enfermedad, no ingresos de la industria.\n\nUn estudio de la Sociedad Americana del Cáncer con 31 179 adultos de 22 a 63 años diagnosticados en Colorado entre 2012 y 2021 encontró un gasto total mediano en los seis meses siguientes al diagnóstico de 59 022 dólares para quienes tenían un seguro privado no-HMO, 26 887 para Medicaid y 19 152 para Medicare Advantage. En el primer grupo, el gasto de su bolsillo fue de 3582 dólares (unos 511 al mes). La mayor parte del gasto correspondió a atención médica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La FDA sí ha aprobado medicamentos oncológicos sin patente: el 3 de diciembre de 2015 aprobó una versión genérica del imatinib mesilato (solicitud abreviada ANDA 078340), cuyas presentaciones figuran después como discontinuadas en el Orange Book. La agencia exige a los genéricos los mismos estándares de calidad, seguridad y eficacia que al medicamento original. No tiene una categoría de fármacos «no tóxicos»: explica que todos los medicamentos, con o sin receta, tienen riesgos y beneficios y que considera seguro un medicamento cuando sus beneficios superan sus riesgos conocidos."
+      }
+     ]
+    },
+    {
      "titulo": "La tesis: toxicidad, negocio y fraude",
      "cuando": "Siglo XXI",
      "partes": [
@@ -129697,7 +129984,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Que la quimioterapia y la radioterapia pueden dañar células sanas y provocar segundos cánceres está documentado, sobre todo con dosis altas y combinaciones. Ninguna fuente leída hoy cuantifica el gasto anual de la industria en 110 000 millones ni el desembolso medio de 100 000 dólares por paciente, ni confirma que la FDA no haya aprobado agentes no tóxicos o no patentados. Tampoco se ha comprobado que la cirugía extienda el tumor por sangrado. La frase atribuida a James Watson no aparece en los artículos consultados; que los tratamientos tengan efectos tóxicos no demuestra por sí solo que sean un fraude."
+       "texto": "Que la quimioterapia y la radioterapia pueden dañar células sanas y provocar segundos cánceres está documentado, sobre todo con dosis altas y combinaciones. Sobre las cifras, el Instituto Nacional del Cáncer de EE. UU. proyectó para 2020 unos 208 900 millones de dólares de coste nacional atribuible al cáncer, no de ingresos de la industria, y el gasto medio anualizado por paciente solo superó los 100 000 dólares en el último año de vida (109 727), no en el primer año (43 516). La FDA sí ha aprobado medicamentos oncológicos genéricos sin patente y no hay una categoría regulatoria de fármacos «no tóxicos». Tampoco se ha comprobado que la cirugía extienda el tumor por sangrado. La frase atribuida a James Watson no aparece en los artículos consultados; que los tratamientos tengan efectos tóxicos no demuestra por sí solo que sean un fraude."
       }
      ]
     }
@@ -134788,6 +135075,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): University",
       "url": "https://en.wikipedia.org/wiki/University",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "LSE Impact Blog (Tom Fryer, 10-10-2022): «Contrary to media narratives, higher education has little impact on students’ political views»",
+      "url": "https://blogs.lse.ac.uk/impactofsocialsciences/2022/10/10/contrary-to-media-narratives-higher-education-has-little-impact-on-students-political-views/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -134834,6 +135126,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Desde la Edad Moderna, la universidad europea de estilo latino se extendió por todo el mundo y se convirtió en el modelo dominante de enseñanza superior. Hoy es una institución de educación terciaria e investigación que otorga títulos académicos en varias disciplinas y ofrece estudios de grado y posgrado. La libertad académica se considera una de sus ideas definitorias, con antecedentes en el fuero de Bolonia de 1155 o 1158; en 1988, 430 rectores firmaron la Magna Charta Universitatum. Se discute en qué medida las universidades financiadas con fondos públicos deben rendir cuentas por el uso de esos recursos, y si la investigación y la docencia deben servir a bienes públicos o al conocimiento por sí mismo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Un estudio descriptivo con 574 estudiantes británicos, encuestados en tres cursos consecutivos entre 2016 y 2020, encontró cambios políticos modestos durante la universidad: un aumento de 3,1 puntos porcentuales de quienes se identificaban de izquierdas en tercer curso frente al primero, un desplazamiento medio de 0,2 puntos hacia la izquierda en una escala de 11 puntos y un aumento de 8,1 puntos porcentuales de quienes expresaban actitudes proinmigración. Solo el 1,6 % pasó de situarse a la derecha en primero a situarse a la izquierda en tercero. El autor concluyó que hay poco apoyo a la idea de que las universidades sean lugares de cambio político radical y de adoctrinamiento; el estudio es descriptivo y no establece cómo influyen los estudios. No mide la finalidad de la universidad ni si forma solo técnicos de mantenimiento del sistema."
       }
      ]
     },
@@ -135257,7 +135553,7 @@ window.CRONO = {
      {
       "titulo": "OMS: análisis del GACVS sobre vacunas y autismo (11-12-2025)",
       "url": "https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "CIDRAP: resumen del análisis",
@@ -135277,7 +135573,7 @@ window.CRONO = {
      {
       "titulo": "OMS: la inmunización ha salvado al menos 154 millones de vidas (24-4-2024)",
       "url": "https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): MMR vaccine and autism",
@@ -135330,6 +135626,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La reticencia vacunal es retrasar o rechazar las vacunas pese a su disponibilidad y a las pruebas de su eficacia; la Organización Mundial de la Salud la considera una de las diez principales amenazas sanitarias globales, y puede provocar brotes y muertes por enfermedades prevenibles. El consenso científico de que las vacunas son en general seguras y eficaces es abrumador: como cualquier tratamiento pueden causar reacciones alérgicas graves, pero estas son extremadamente raras y mucho menos frecuentes que los riesgos de las enfermedades que previenen.\n\nLa literatura contraria a las vacunas afirma que la reducción de las enfermedades infecciosas se debe a la mejora del saneamiento y la higiene, o que esas enfermedades ya estaban en declive antes de cada vacuna. Los datos científicos no respaldan esa afirmación: la incidencia de las enfermedades prevenibles oscilaba con el tiempo hasta la introducción de cada vacuna concreta, momento en que caía casi a cero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La OMS, en un estudio liderado por ella y publicado en 2024 en «The Lancet», estimó que la inmunización salvó al menos 154 millones de vidas en los cincuenta años anteriores (1974–2024), 101 millones de ellas de lactantes, y que la vacuna del sarampión contribuyó a cerca de 94 millones de las vidas salvadas. Gavi, la Alianza para las Vacunas, se creó en 2000 con la OMS, UNICEF y la Fundación Bill y Melinda Gates como miembros fundadores para ampliar la cobertura en los países más pobres; según la OMS, ha ayudado a proteger a más de mil millones de niños."
       }
      ]
     },
@@ -135340,6 +135640,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "En febrero de 1998 «The Lancet» publicó un artículo de Andrew Wakefield y otros sobre doce casos de niños con trastorno del espectro autista aparecidos poco después de la vacuna triple vírica. En rueda de prensa Wakefield sugirió separar las tres dosis, algo que el artículo no respaldaba. Estudios posteriores no hallaron asociación. Se supo que había recibido dinero de demandantes contra fabricantes de vacunas sin declararlo y que podía ganar hasta 43 millones de dólares al año vendiendo pruebas diagnósticas. Diez de sus trece coautores retiraron la interpretación en 2004 y la revista retiró el artículo por completo en 2010; Wakefield fue expulsado del registro médico británico y en 2011 el «British Medical Journal» describió los datos como falsificados. El CDC, la Academia Americana de Pediatría, el Instituto de Medicina de EE. UU., el NHS británico y la revisión Cochrane concluyeron que no hay vínculo entre la triple vírica y el autismo.\n\nEl tiomersal, un conservante con mercurio, se retiró por precaución en 1999 y la incidencia de autismo siguió subiendo después; un tribunal especial de EE. UU. dictaminó en 2009 que las pruebas no demostraban que causara autismo ni disfunción inmune. El formaldehído residual de las vacunas está muy por debajo de los niveles nocivos y el organismo produce de forma natural entre 50 y 70 veces más. La idea de que muchas vacunas a la vez «sobrecargan» el sistema inmune se considera biológicamente implausible."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Comité Asesor Mundial sobre Seguridad de las Vacunas de la OMS (GACVS) discutió el 27 de noviembre de 2025 una revisión basada en 31 estudios primarios publicados entre enero de 2010 y agosto de 2025, en estudios sobre adyuvantes de aluminio y en una cohorte danesa de niños nacidos entre 1997 y 2018. Concluyó que no hay vínculo causal entre las vacunas y el autismo y reafirmó sus conclusiones de 2002, 2004 y 2012: las vacunas, incluidas las que contienen tiomersal o aluminio, no causan autismo."
       }
      ]
     },
@@ -218070,6 +218374,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Arsénico",
       "url": "https://es.wikipedia.org/wiki/Ars%C3%A9nico",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Arroz",
+      "url": "https://es.wikipedia.org/wiki/Arroz",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Consejo de la Unión Europea: The future of EU rice sector: a common strategy (nota 15328/25, 12-11-2025)",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-15328-2025-INIT/en/pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Revista Pediatría de Atención Primaria (2000): Programa de vacunación frente a la enfermedad meningocócica por serogrupo C: situación epidemiológica y utilización de la vacuna conjugada como instrumento de control",
+      "url": "https://pap.es/files/1116-133-pdf/137.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cuencas Mineras (Asturias)",
+      "url": "https://es.wikipedia.org/wiki/Cuencas_Mineras_(Asturias)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -218109,6 +218433,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "El arroz se cultiva en Europa desde hace siglos: la enciclopedia sitúa su llegada a España y Sicilia en el siglo VIII con los árabes y a Italia entre los siglos XIII y XVI. Según el Consejo de la Unión Europea, en un documento de noviembre de 2025 la superficie arrocera de la UE era de unas 401 000 hectáreas, con una producción estimada de 1,5 millones de toneladas, y las importaciones desde terceros países se calculaban en otros 1,5 millones de toneladas, principalmente de la India y Pakistán y de países del régimen «Todo menos armas», sobre todo Myanmar y Camboya."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que la escarlatina procede del arsénico que contiene el arroz y que, según esa versión, el 80 % del arroz europeo llega del delta del Ganges. La misma lectura afirma que la bacteria cambia de forma para eliminar ese arsénico."
       }
@@ -218118,6 +218446,10 @@ window.CRONO = {
      "titulo": "La tesis: la meningitis de Asturias y la minería",
      "cuando": "Siglo XXI",
      "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un trabajo publicado en 2000 en la Revista Pediatría de Atención Primaria, con datos del Boletín Epidemiológico de Asturias, describe que la incidencia de enfermedad meningocócica por serogrupo C en Asturias disminuyó un 87 % como resultado de la aplicación masiva de la vacuna polisacarídica en España en 1997. Las tasas anuales por 100 000 habitantes en el grupo de 11 a 15 años pasaron de 7,29 en 1996-97 a 0,00 en 1998-2000, y en el de 16 a 20 años, de 6,46 a 1,07. La minería asturiana siguió activa después: hubo cierres de pozos desde los años ochenta y noventa, pero la última mina no cerró hasta 2019, salvo el pozo Nicolasa, y en 2011 la Unión Europea fijó el cierre de las minas no rentables para 2018."
+      },
       {
        "nivel": "tesis",
        "texto": "La misma lectura sostiene que la caída de la meningitis en Asturias se explica por el fin de la minería y no por la vacunación."
@@ -218129,7 +218461,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Ninguna de las páginas leídas relaciona el arsénico del arroz con la escarlatina ni con la meningitis, ni explica el cambio de forma de la bacteria. Tampoco hay en ellas datos sobre la procedencia del arroz que se consume en Europa ni sobre la evolución de la meningitis en Asturias y su relación con la minería o con las vacunas. Las fuentes consultadas describen la escarlatina como una infección por Streptococcus pyogenes y la meningitis meningocócica como infección por Neisseria meningitidis."
+       "texto": "Ninguna de las fuentes leídas relaciona el arsénico del arroz con la escarlatina ni con la meningitis, ni explica el cambio de forma de la bacteria. Los datos de la Unión Europea no respaldan que el 80 % del arroz que se consume en Europa llegue del delta del Ganges: la UE produce en torno a 1,5 millones de toneladas e importa otra cantidad parecida, sobre todo de la India, Pakistán, Myanmar y Camboya. En Asturias, la caída de la incidencia de meningitis por serogrupo C coincide con la vacunación masiva de 1997, no con el fin de la minería, que continuó hasta 2019. Queda sin comprobar si el arsénico del arroz puede tener algún papel en la escarlatina o en la meningitis."
       }
      ]
     }
@@ -219060,12 +219392,12 @@ window.CRONO = {
      {
       "titulo": "Stanford Encyclopedia of Philosophy: Darwin, del Origen de las especies al Descenso del hombre",
       "url": "https://plato.stanford.edu/entries/origin-descent/",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Hox genes and evolution (F1000Research, 2016)",
       "url": "https://f1000research.com/articles/5-859",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Británica: Francis Galton",
@@ -219091,6 +219423,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Selección natural",
       "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_natural",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Eugenesia",
+      "url": "https://es.wikipedia.org/wiki/Eugenesia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Francis Galton",
+      "url": "https://es.wikipedia.org/wiki/Francis_Galton",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Antoine Béchamp",
+      "url": "https://es.wikipedia.org/wiki/Antoine_B%C3%A9champ",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Teoría negacionista de los gérmenes",
+      "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_negacionista_de_los_g%C3%A9rmenes",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -219112,6 +219464,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Charles Darwin explicó la evolución por selección natural en «El origen de las especies», formulación que también alcanzó de forma independiente Alfred Russel Wallace. La idea se inspiró en el «Ensayo sobre el principio de la población» de Thomas Malthus. La selección natural parte de tres premisas: el rasgo debe ser heredable, debe existir variabilidad entre los individuos y esa variabilidad debe dar lugar a diferencias de supervivencia o éxito reproductor.\n\nEn la síntesis evolutiva moderna, formulada en los años treinta, la selección natural es la causa más destacada de evolución, con genetistas de poblaciones como Ronald Fisher, J. B. S. Haldane y Sewall Wright. La enciclopedia señala que la selección natural se estudia hoy con experimentos de laboratorio y de campo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La revisión de la Stanford Encyclopedia of Philosophy sobre Darwin señala que, coherente con el gradualismo geológico de Lyell, rechazó el papel de grandes «monstruosidades» u otras fuentes de cambio discontinuo en la evolución; más tarde admitió que las especies podían permanecer largos períodos sin cambios y luego modificarse. La selección natural actúa sobre la variación individual y no describe saltos causados por cataclismos."
       }
      ]
     },
@@ -219122,6 +219478,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El término «homeosis» lo acuñó William Bateson en 1894 para las variaciones en que unas partes del cuerpo muestran características de otras regiones. Calvin Bridges encontró en 1923 mutaciones homeóticas en la mosca Drosophila melanogaster; unas décadas después Edward Lewis aisló y caracterizó el gen responsable del fenotipo bithorax, y se hallaron otras mutaciones como antennapedia, en la que donde deberían estar las antenas crece un par de patas.\n\nLos genes Hox son un grupo de genes selectores homeóticos, uno de los conjuntos más implicados en el desarrollo embrionario. Expresan factores de transcripción con un dominio de unión al ADN muy conservado, el homeodominio, y actúan como control maestro del eje anteroposterior del cuerpo: su orden en el cromosoma se corresponde casi exactamente con el orden en que se expresan a lo largo de ese eje. Los vertebrados tienen cuatro complejos, Hox a, b, c y d. Una alteración de su expresión produce mutaciones homeóticas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Una revisión de Hrycaj y Wellik publicada en F1000Research en 2016 describe los genes Hox como factores de transcripción con un dominio de unión al ADN muy conservado, cruciales para establecer la identidad de los segmentos a lo largo del eje anteroposterior. Señala que los cambios en sus patrones de expresión se asocian a la regionalización de ese eje y han ayudado a modelar nuevos planes corporales en los animales bilaterales; no presenta la evolución como saltos tras cataclismos ni intoxicaciones. La misma revisión indica que el origen de los cromosomas con Hox de los mamíferos sigue siendo discutido."
       }
      ]
     },
@@ -219129,6 +219489,10 @@ window.CRONO = {
      "titulo": "La tesis sobre Lamarck, Darwin y la sociedad",
      "cuando": "Siglo XXI",
      "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «eugenesia» lo acuñó en 1883 Francis Galton, primo de Darwin, que sostenía una visión elitista de la sociedad y creía que había que favorecer la reproducción de los más aptos. El movimiento eugenésico se extendió por Europa y Estados Unidos y se relaciona con el darwinismo social de finales del siglo XIX; la enciclopedia señala que sus ideas se usaron para justificar esterilizaciones forzosas y el programa racial del nazismo, que incluyó la llamada Aktion T4. Esa es una relación histórica y política: las fuentes leídas no presentan el nazismo ni el «postcapitalismo» como consecuencias necesarias de la teoría de Darwin."
+      },
       {
        "nivel": "tesis",
        "texto": "Una lectura sostiene que Darwin impuso las ideas de azar y competencia propias de la Inglaterra colonialista, mientras que Lamarck veía adaptación y colaboración. La misma lectura asocia el darwinismo con el eugenismo, el nazismo y el «postcapitalismo»."
@@ -219140,6 +219504,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "El biólogo y químico francés Antoine Béchamp (1816-1908) llamó «microzimas» a unas granulaciones moleculares que consideraba las unidades elementales de la vida y que, en condiciones favorables, podían evolucionar en bacterias. Su teoría microzimiana y su oposición a la teoría de los gérmenes de Pasteur quedaron marginadas de la ciencia establecida y han sido conservadas por pequeños grupos negacionistas de la teoría de los gérmenes; la enciclopedia las describe como no aceptadas por la ciencia moderna. Ninguna fuente leída afirma que los microzimas y los virus originaran las primeras bacterias y las cianobacterias."
+      },
+      {
        "nivel": "tesis",
        "texto": "La misma lectura defiende que la evolución avanza a saltos tras cataclismos e intoxicaciones, mediante la reordenación de genes Hox durante el desarrollo embrionario. Añade que los microzimas y los virus habrían originado las primeras bacterias y las cianobacterias."
       }
@@ -219150,7 +219518,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas describen los genes Hox como reguladores del desarrollo embrionario cuyas alteraciones producen mutaciones homeóticas; no presentan la evolución como una sucesión de saltos tras cataclismos ni explican el origen de las bacterias por microzimas y virus. Tampoco tratan la relación del darwinismo con el eugenismo, el nazismo o el postcapitalismo, ni respaldan que la herencia de los caracteres adquiridos esté demostrada."
+       "texto": "Las fuentes leídas describen los genes Hox como reguladores del desarrollo embrionario cuyas alteraciones producen mutaciones homeóticas y cuyos cambios de expresión ayudan a explicar la evolución de nuevos planes corporales; no presentan la evolución como una sucesión de saltos tras cataclismos ni explican el origen de las bacterias por microzimas y virus. La relación histórica entre eugenesia y darwinismo social está documentada, incluido el uso de ideas eugenésicas por el nazismo, pero no consta que Darwin formulara el nazismo ni el «postcapitalismo». Sigue sin respaldo que la herencia de los caracteres adquiridos esté demostrada."
       }
      ]
     }
@@ -220034,6 +220402,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): René Descartes",
       "url": "https://es.wikipedia.org/wiki/Ren%C3%A9_Descartes",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Electrón",
+      "url": "https://es.wikipedia.org/wiki/Electr%C3%B3n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dualidad onda corpúsculo",
+      "url": "https://es.wikipedia.org/wiki/Dualidad_onda_corp%C3%BAsculo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Astrología",
+      "url": "https://es.wikipedia.org/wiki/Astrolog%C3%ADa",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Ciencia básica",
+      "url": "https://es.wikipedia.org/wiki/Ciencia_b%C3%A1sica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Toroidal ring model",
+      "url": "https://en.wikipedia.org/wiki/Toroidal_ring_model",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -220112,6 +220505,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "La física describe el electrón como una partícula elemental sin subestructura conocida, puntual y sin extensión espacial; los experimentos con trampas de Penning imponen un límite superior a su radio de 10⁻²² metros. El modelo de anillo toroidal es una propuesta histórica de Alfred Lauck Parson (1915): el Modelo Estándar describe un electrón puntual con espín y momento magnético intrínsecos, y todos los experimentos hasta la fecha concuerdan con él, sin subestructura alguna, de anillo o de otro tipo. La dualidad onda-partícula está comprobada experimentalmente, por ejemplo en la difracción y en la doble rendija de electrones.\n\nLa astrología carece de validez científica: sus predicciones se consideran pseudocientíficas y los estudios controlados no han demostrado eficacia. La ciencia básica se define como la investigación sin fines prácticos inmediatos, se realiza sobre todo en las universidades, a medio o largo plazo encuentra aplicaciones prácticas y la ONU proclamó 2022 Año Internacional de las Ciencias Básicas para el Desarrollo Sostenible. Ninguna de estas fuentes respalda que la ciencia de base esté muerta ni que la materia resulte de la conciencia."
+      },
+      {
        "nivel": "tesis",
        "texto": "La misma lectura distingue entre ciencia y técnica y afirma que no puede hacerse investigación fundamental partiendo de la tecnología, citando el MIT, y que la ciencia de base sigue tan muerta como en el siglo XIX.\n\nConcluye además que el materialismo es una creencia, que la materia resulta de la conciencia, que no hay dualidad onda-partícula y que el electrón sería un toroide; sostiene que la astrología ya podría demostrarse y que quien esto afirma era materialista en 2008."
       }
@@ -220122,7 +220519,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas describen la revolución científica como un proceso prolongado entre los siglos XVI y XVIII, en el que intervienen Bacon, Copérnico, Galileo, Descartes y Newton, y presentan el positivismo como un movimiento del siglo XIX, no como una secuencia única de tres momentos. No hay en ellas datos sobre el electrón como toroide, sobre la ausencia de dualidad onda-partícula, sobre la demostrabilidad de la astrología, sobre la inversión entre materia y conciencia ni sobre la parálisis de la ciencia de base en el siglo XXI."
+       "texto": "Las fuentes describen la revolución científica como un proceso prolongado entre los siglos XVI y XVIII, en el que intervienen Bacon, Copérnico, Galileo, Descartes y Newton, y presentan el positivismo como un movimiento del siglo XIX, no como una secuencia única de tres momentos. La física actual describe el electrón como una partícula puntual sin subestructura conocida, con dualidad onda-partícula comprobada; el modelo toroidal de 1915 no es el aceptado. La astrología se considera pseudociencia sin validez científica y los estudios controlados no han demostrado su eficacia. La investigación básica sigue activa y la ONU le dedicó un año internacional en 2022. No se encontró respaldo para la inversión entre materia y conciencia ni para la afirmación de que la ciencia de base siga «tan muerta como en el siglo XIX»; la cita al MIT sobre la imposibilidad de hacer investigación fundamental desde la tecnología no se ha verificado."
       }
      ]
     }
@@ -220187,7 +220584,7 @@ window.CRONO = {
      {
       "titulo": "Full Fact: glifosato, vacunas y cáncer (afirmaciones engañosas)",
       "url": "https://fullfact.org/online/monsanto-glyphosate-cancer-vaccines/",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Glifosato",
@@ -220202,6 +220599,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Glicina",
       "url": "https://es.wikipedia.org/wiki/Glicina",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Antoniou y otros (2019): Glyphosate does not substitute for glycine in proteins of actively dividing mammalian cells (BMC Research Notes, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686468/",
       "consultado": "2026-12-20"
      }
     ]
@@ -220252,6 +220654,10 @@ window.CRONO = {
      "cuando": "Siglo XXI",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "Un estudio de proteómica de Antoniou y otros publicado en BMC Research Notes en 2019 probó la hipótesis en células mamíferas en división (MDA-MB-231, células de cáncer de mama humano) cultivadas con 100 mg/L de glifosato durante seis días. Analizó el proteoma con espectrometría de masas y buscó péptidos con glicina sustituida por glifosato; todos los candidatos resultaron falsos positivos y no se halló sustitución. Antoniou y otros concluyen que la afirmación de que el glifosato sustituye a la glicina en las cadenas polipeptídicas es incorrecta. El estudio utilizó una sola línea celular y no mide la acumulación de glifosato en tejidos."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que el glifosato es una glicina modificada que sustituye a la glicina en proteínas como la tiroglobulina, las peroxidasas, la insulina o la vaina de mielina. Según esa lectura, los anticuerpos serían «pegatinas» para sacar el glifosato del organismo y no ataques al propio cuerpo, de modo que no habría enfermedades autoinmunes sino cuadros por intoxicación. Las enfermedades autoinmunes tiroideas y hepática vendrían de esa sustitución en la tiroglobulina y en las peroxidasas."
       }
@@ -220261,6 +220667,10 @@ window.CRONO = {
      "titulo": "La tesis de las alergias, la celiaquía y las vacunas",
      "cuando": "Siglo XXI",
      "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La afirmación de que el glifosato está en las vacunas procede de análisis de la asociación Moms Across America (2016) y de Anthony Samsel (2017), que usaron un método de cribado poco específico. Full Fact explica que esos resultados no son fiables para líquidos como las vacunas y que la agencia reguladora británica MHRA indicó que no consta que los fabricantes le hayan comunicado análisis de glifosato en vacunas; no hay confirmación independiente revisada por pares. Sobre la celiaquía, la enciclopedia española recoge que la hipótesis de Samsel y Seneff de 2013 no estaba respaldada por evidencia científica y la califica de bulo."
+      },
       {
        "nivel": "tesis",
        "texto": "La misma lectura afirma que las alergias y la celiaquía serían reacciones al glifosato, no enfermedades por otras causas. Añade que el glifosato iría en el vial de una vacuna."
@@ -220272,7 +220682,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas no describen al glifosato como una glicina modificada que sustituya a la glicina en proteínas humanas ni recogen la tesis de los anticuerpos como «pegatinas», la del origen del glifosato de las alergias o la presencia de glifosato en vacunas. La enfermedad celíaca aparece, en cambio, entre las enfermedades autoinmunitarias reconocidas, y la hipótesis de que el glifosato la causara se califica de bulo sin respaldo científico."
+       "texto": "Un estudio de proteómica de 2019 no encontró sustitución de glicina por glifosato en proteínas de células mamíferas, y la tesis de que el glifosato es una glicina modificada que ocupa el lugar de la glicina en proteínas humanas queda sin respaldo. Las fuentes leídas no recogen la tesis de los anticuerpos como «pegatinas» ni evidencia de que las alergias comunes sean reacciones al glifosato. Sobre las vacunas, los análisis que se citan no son fiables y no tienen confirmación independiente revisada por pares. La enfermedad celíaca aparece, en cambio, entre las enfermedades autoinmunitarias reconocidas, y la hipótesis de que el glifosato la causara se califica de bulo sin respaldo científico."
       }
      ]
     }
@@ -220348,6 +220758,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Vacuna contra la gripe",
       "url": "https://es.wikipedia.org/wiki/Vacuna_contra_la_gripe",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): History of radar",
+      "url": "https://en.wikipedia.org/wiki/History_of_radar",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Short, Kedzierska y van de Sandt (2018): Back to the Future: Lessons Learned From the 1918 Influenza Pandemic (Frontiers in Cellular and Infection Microbiology, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6187080/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -220359,6 +220779,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La pandemia de gripe de 1918, conocida como gripe española, fue causada por un brote del virus de la gripe tipo A, subtipo H1N1. Sus víctimas incluyeron a jóvenes y adultos sanos, y en solo un año acabó con la vida de entre 20 y 40 millones de personas. Se notificó por primera vez el 4 de marzo de 1918 en Fort Riley (Kansas), aunque en el otoño de 1917 hubo una primera oleada en al menos catorce campamentos militares de Estados Unidos.\n\nSe llamó gripe española porque España no participaba en la Primera Guerra Mundial y no censuraba la información. La segunda oleada de 1918 concentró alrededor del 75 % de las muertes; en 1919 la enfermedad fue mucho menos virulenta y en 1920 hubo un último repunte. La tasa de mortalidad no se conoce con exactitud y el origen del virus sigue siendo objeto de debate."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Una revisión de 2018 sobre las lecciones de la pandemia señala que la desnutrición y el hambre influyeron en la gravedad de la gripe en la India en 1918: la pandemia coincidió con una sequía que arruinó cosechas y provocó hambruna en varias provincias del norte, oeste y centro, que fueron también las de mayor mortalidad. No dice que el hambre causara la pandemia, sino que agravó su gravedad."
       }
      ]
     },
@@ -220379,6 +220803,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Las bases de la propagación de ondas electromagnéticas las describió Maxwell entre 1861 y 1865, y Hertz demostró su existencia en 1888. Desde 1894 Marconi construyó un sistema comercial de telegrafía inalámbrica y en 1906 Fessenden hizo la primera radiodifusión de audio. La primera emisora que retransmitió regularmente un programa radiofónico de entretenimiento empezó el 20 de agosto de 1920 en Míchigan (WWJ).\n\nLa página sobre la pandemia de 1918 no menciona la radio ni las ondas electromagnéticas entre sus causas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El radar no existía como tecnología práctica en 1918. La historia del radar sitúa los primeros experimentos con ondas de radio reflejadas a finales del siglo XIX, el primer dispositivo sencillo de detección de barcos en 1904 y el desarrollo del radar propiamente dicho, con dirección y distancia, en las dos décadas siguientes; los sistemas modernos se desarrollaron entre 1934 y 1939 y el término «radar» se acuñó en 1939."
       }
      ]
     },
@@ -220407,7 +220835,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las páginas leídas identifican la pandemia como gripe A (H1N1) y describen la reconstrucción del virus; no atribuyen la pandemia a la radio, al radar ni a vacunas. Subrayan además que en 1918 no existía vacuna antigripal y que las primeras se desarrollaron en las décadas de 1930 y 1940. No se ha encontrado en lo leído ningún dato que relacione las ondas de radio con la gripe de 1918 ni con las posteriores, ni que respalde la hambruna o el invierno duro como causa."
+       "texto": "Las fuentes identifican la pandemia como gripe A (H1N1) y describen la reconstrucción del virus; no atribuyen la pandemia a la radio, al radar ni a vacunas, y en 1918 no existía vacuna antigripal. El radar no existía como tecnología práctica: los sistemas modernos se desarrollaron entre 1934 y 1939. La hambruna y la desnutrición no constan como causa de la pandemia; una revisión de 2018 señala que en la India coincidió con una sequía y hambruna que agravaron la gravedad. No se encontró respaldo para un invierno duro ni para la hambruna como desencadenantes de la gripe de 1918 ni para relacionar las ondas de radio con la gripe."
       }
      ]
     }
@@ -221198,7 +221626,7 @@ window.CRONO = {
      {
       "titulo": "NCCIH (NIH), «Detoxes and Cleanses: What You Need To Know»",
       "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "NOAA, «Can humans drink seawater?»",
@@ -221218,6 +221646,16 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Liver",
       "url": "https://en.wikipedia.org/wiki/Liver",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Nuevo Desorden Mundial: «Limpieza orgánica renal y hepática. Cómo mejorar el funcionamiento del hígado y los riñones» (17-1-2021, actualizado 30-1-2021)",
+      "url": "https://nuevodesordenmundial.com/?p=18749",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "EMA (HMPC): «Assessment report on Peumus boldus Molina, folium» (22-11-2016)",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-peumus-boldus-molina-folium_en.pdf",
       "consultado": "2026-12-20"
      }
     ]
@@ -221257,7 +221695,15 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "tesis",
-       "texto": "Una pauta difundida el 1 de febrero de 2021 propone «limpiar» el hígado y los riñones con infusiones de hierbas administradas por ciclos. La misma fuente sostiene que la «mafia farmacéutica» persigue a quienes informan de estas pautas."
+       "texto": "Una pauta difundida en enero de 2021 propone «limpiar» el hígado y los riñones con infusiones de hierbas administradas por ciclos. La misma fuente sostiene que la «mafia farmacéutica» persigue a quienes informan de estas pautas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo original de la pauta figura publicado el 17 de enero de 2021 y actualizado el 30 de enero; el pódcast del mismo título está fechado el 2 de febrero. El artículo detalla las hierbas y los ciclos. Para la limpieza renal enumera arenaria, hierbabuena, bayas de enebro, fresera —o frambuesa en su lugar—, corteza de tilo y rompepiedras; recomienda las dos o cuatro primeras semanas sin rompepiedras, descansar unas dos semanas a los veinte días y dice que la limpieza dura unos dos meses. La hepática lleva boldo, albahaca, ajedrea, anís verde, romero, camomila romana, hinojo y hierbabuena. En conjunto recomienda hacerla de forma progresiva, con tres semanas de toma, dos o tres de descanso y repetir el proceso dos o tres veces, dejando pasar un año antes de volver a empezar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El NCCIH estadounidense señala que solo hay un pequeño número de estudios sobre programas de «desintoxicación» en personas, con resultados positivos en algunos casos pero de baja calidad, y que no hay estudios sobre sus efectos a largo plazo. La Agencia Europea de Medicamentos, en su informe de 2016 sobre la hoja de boldo, no localizó estudios clínicos con preparados de boldo solo ni datos que lo respalden como medicamento bien establecido, aunque recoge su uso tradicional para el alivio sintomático de la dispepsia y trastornos espasmódicos leves del aparato digestivo. No se ha localizado un ensayo clínico de la pauta completa."
       }
      ]
     },
@@ -221286,7 +221732,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "No hay pruebas sólidas de que las limpiezas con infusiones eliminen toxinas; el hígado y los riñones ya cumplen esa función. Las fuentes leídas no identifican qué hierbas concretas ni qué ciclos comprende la pauta, ni se ha localizado un ensayo clínico sobre ella. La afirmación de que una mafia farmacéutica persigue a quienes difunden estas pautas no tiene respaldo en lo consultado."
+       "texto": "No hay pruebas sólidas de que las limpiezas con infusiones eliminen toxinas; el hígado y los riñones ya cumplen esa función. El artículo original sí identifica las hierbas y los ciclos de la pauta, pero no se ha localizado un ensayo clínico sobre ella. La afirmación de que una mafia farmacéutica persigue a quienes difunden estas pautas no tiene respaldo en lo consultado."
       }
      ]
     }
@@ -223321,6 +223767,36 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Vaccines and autism",
       "url": "https://en.wikipedia.org/wiki/Vaccines_and_autism",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Salford et al. (1994): «Permeability of the blood-brain barrier induced by 915 MHz electromagnetic radiation, continuous wave and modulated at 8, 16, 50, and 200 Hz», Microsc Res Tech (PubMed 8012056)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8012056/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Taspinar Simsek et al. (2026): «Experimental and clinical evidence on radiofrequency electromagnetic field effects on the blood–brain barrier: a scoping review», Phys. Med. Biol.",
+      "url": "https://doi.org/10.1088/1361-6560/ae6e17",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Lintas et al. (2010): «Association of autism with polyomavirus infection in postmortem brains», J Neurovirol (PubMed 20345322)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20345322/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Vargas et al. (2005): «Neuroglial activation and neuroinflammation in the brain of patients with autism», Ann Neurol (PubMed 15546155)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15546155/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Doyon-Plourde et al. (2026): «Aluminium adjuvants in vaccines and potential health effects: systematic review», BMJ",
+      "url": "https://www.bmj.com/content/393/bmj-2025-088921",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Children's Hospital of Philadelphia: «Vaccine Ingredients: SV40»",
+      "url": "https://www.chop.edu/vaccine-education-center/vaccine-safety/vaccine-ingredients/sv40",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -223332,6 +223808,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La barrera hematoencefálica es una frontera muy selectiva y semipermeable de células endoteliales que regula el paso de solutos y sustancias químicas entre la sangre y el sistema nervioso central. La forman células endoteliales de la pared capilar, pies de astrocitos y pericitos. Deja pasar algunas moléculas pequeñas por difusión pasiva y transporta de forma activa nutrientes como la glucosa y los aminoácidos. Restringe patógenos, moléculas grandes o hidrófilas y factores inmunitarios periféricos, y permite el paso de oxígeno, dióxido de carbono, hormonas y pequeñas moléculas no polares.\n\nLa barrera parece ser funcional en el momento del nacimiento. La glicoproteína P, un transportador, ya existe en el endotelio embrionario, y las mediciones de captación cerebral de solutos en sangre mostraron que las células endoteliales del recién nacido son funcionalmente similares a las adultas. No todos los vasos del cerebro tienen estas propiedades: los órganos circunventriculares poseen capilares muy permeables."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En animales hay resultados contradictorios sobre las microondas. Un estudio de 1994 expuso ratas a microondas de 915 MHz durante dos horas y halló fuga de albúmina en el cerebro de 56 de 184 animales expuestos frente a 5 de 62 controles. Una revisión de 2026 que examinó estudios in vivo, in vitro y humanos sobre radiofrecuencia encontró resultados mixtos: 17 estudios informaron de mayor permeabilidad o de alteraciones moleculares y 18 no vieron efectos; los que no vieron efectos solían aplicar una dosimetría más estricta y controles térmicos. La revisión concluye que la evidencia actual no establece una relación causal entre la exposición a radiofrecuencia y la alteración de la barrera hematoencefálica, y que los datos en humanos son escasos."
       }
      ]
     },
@@ -223352,6 +223832,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La idea de un vínculo entre la vacuna triple vírica (MMR) y el autismo se hizo popular tras un artículo de Andrew Wakefield y otros publicado en The Lancet en 1998. El artículo se retiró en 2010 y Wakefield fue expulsado del registro médico británico; se ha descrito como uno de los fraudes médicos más dañinos del último siglo. En 2009 se informó de que había manipulado datos de pacientes, y un artículo del British Medical Journal de 2011 describió cómo lo hizo para llegar a una conclusión predeterminada. La investigación posterior atribuyó a errores de laboratorio el resultado que Wakefield presentó como propio.\n\nInvestigaciones amplias sobre vacunas e ingredientes han mostrado que no causan autismo. La Organización Mundial de la Salud, el NHS británico, los CDC, la FDA y grandes estudios epidemiológicos mantienen que las vacunas son seguras y que el autismo no puede atribuirse a la vacunación. En 2004, el Instituto de Medicina de Estados Unidos concluyó que las pruebas epidemiológicas favorecían rechazar una relación causal entre la triple vírica o las vacunas con timerosal y el autismo. Un tribunal de 2009 negó indemnizaciones a padres que alegaban esa relación.\n\nEl timerosal es un conservante con etilmercurio que se usó en pequeñas cantidades en algunas vacunas de varias dosis. Se retiró de las vacunas comunes de Estados Unidos y la Unión Europea, salvo algunas de gripe, y la idea de que cause autismo se considera refutada. Las sales de aluminio se usan como adyuvante en varias vacunas, entre ellas las de la difteria, el tétanos y la tos ferina, la neumocócica conjugada, la del papiloma humano y la de la hepatitis B, con décadas de seguimiento de seguridad. No hay evidencia científica sustancial de que los adyuvantes de aluminio se relacionen con el autismo. La normativa estadounidense limita el aluminio por dosis a 0,85 mg si se mide por análisis, 1,14 mg si se calcula por lo añadido y 1,25 mg con autorización expresa; los CDC señalan que los adyuvantes pueden causar más reacciones locales y sistémicas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Algunas vacunas contra la polio usadas en Estados Unidos entre 1955 y 1963 estuvieron contaminadas con SV40, un virus de los monos; desde comienzos de los años sesenta las vacunas usadas en ese país se producen con células confirmadas libres de SV40, y los estudios epidemiológicos no han visto un aumento de cánceres en los expuestos. Un estudio de 2010 halló ADN de poliomavirus (BK, JC y SV40 en conjunto) en tejido cerebral de autopsia de 15 personas autistas y 13 controles con más frecuencia (67 % frente a 23 %), pero era una muestra muy pequeña y no examinaba vacunas. En cuanto a la neuroinflamación, un estudio de 2005 describió activación de microglía y astroglía y un perfil inflamatorio en tejido cerebral y líquido cefalorraquídeo de un grupo de personas autistas, sin relacionarlo con vacunas. Una revisión sistemática de 2026 de 59 estudios en humanos concluyó que la evidencia de mayor calidad no muestra asociación entre las vacunas con adyuvante de aluminio y trastornos del espectro autista; las reacciones más consistentes fueron nódulos o granulomas localizados, poco frecuentes y autolimitados."
       }
      ]
     },
@@ -223384,7 +223868,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "La evidencia epidemiológica no apoya que las vacunas causen autismo, y la barrera hematoencefálica parece funcional al nacer. El artículo consultado no menciona las microondas como causa de mayor permeabilidad. Sobre el ácido fólico sintético, las revisiones consideran plausible que el ácido sin metabolizar compita con el folato natural por el receptor alfa, pero no lo han demostrado; la cuestión sigue abierta. El ácido fólico periconcepcional continúa recomendado. No se ha comprobado la neuroinflamación, la recombinación con el ADN del niño ni los trastornos del habla o la dislexia que sostiene la tesis."
+       "texto": "La evidencia epidemiológica y las revisiones sistemáticas no apoyan que las vacunas causen autismo, y la barrera hematoencefálica parece funcional al nacer. Sobre las microondas, hay estudios en animales con resultados mixtos: algunos observaron mayor permeabilidad y otros no; una revisión de 2026 concluye que no está establecida una relación causal con la alteración de la barrera. Se ha descrito neuroinflamación en tejido cerebral de algunas personas autistas y se hallaron poliomavirus en un estudio pequeño de autopsias, pero ninguna de esas fuentes los atribuye a las vacunas ni demuestra recombinación con el ADN del niño, dislexia o retraso del habla. El SV40 contaminó algunas vacunas de la polio hasta comienzos de los años sesenta, no las vacunas actuales. Sobre el ácido fólico sintético, las revisiones consideran plausible que el ácido sin metabolizar compita con el folato natural por el receptor alfa, pero no lo han demostrado; la cuestión sigue abierta. El ácido fólico periconcepcional continúa recomendado."
       }
      ]
     }
@@ -224894,6 +225378,31 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Polio eradication",
       "url": "https://en.wikipedia.org/wiki/Polio_eradication",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Lead hydrogen arsenate",
+      "url": "https://en.wikipedia.org/wiki/Lead_hydrogen_arsenate",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Calcium arsenate",
+      "url": "https://en.wikipedia.org/wiki/Calcium_arsenate",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Foà et al. (1976): «Lead arsenate as an underestimated cause of polyneuropathy in rural environment: description of two cases», Riv Patol Nerv Ment (PubMed 1023347)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1023347/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Gear (1984): «Nonpolio causes of polio-like paralytic syndromes», Rev Infect Dis (PubMed 6740077)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6740077/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "OIT/OMS: Ficha internacional de seguridad química ICSC 0765, «Arseniato de calcio»",
+      "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_lang=es&p_card_id=0765&p_version=2",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -224915,6 +225424,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El DDT se sintetizó por primera vez en 1874. Su acción insecticida la descubrió en 1939 el químico suizo Paul Hermann Müller, que recibió el Nobel de Medicina en 1948. Se usó en la segunda mitad de la Segunda Guerra Mundial contra enfermedades transmitidas por insectos, como el tifus y la malaria, y en octubre de 1945 ya estaba a la venta al público en Estados Unidos. Desde los años cuarenta y cincuenta se roció también contra la polio, sin efecto.\n\nEntre 1950 y 1980 se utilizó ampliamente en agricultura, con más de 40 000 toneladas al año en el mundo. En Estados Unidos se aplicaron más de 600 000 toneladas antes de la prohibición de 1972. El uso agrícola alcanzó su máximo en 1959 y la producción en 1963. La publicación en 1962 de «Primavera silenciosa», de Rachel Carson, centró la oposición al DDT. En 1972 se prohibió su uso agrícola en Estados Unidos. El Convenio de Estocolmo sobre contaminantes orgánicos persistentes, en vigor desde 2004, prohibió mundialmente su uso agrícola, pero eximió el uso en salud pública dentro de las directrices de la OMS. El DDT sigue teniendo un uso limitado para controlar vectores de enfermedades como la malaria."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los arseniatos de plomo y de calcio también se usaron como insecticidas. El de plomo se introdujo a finales del siglo XIX y el artículo de Wikipedia data su uso frutícola en Washington entre 1892 y 1947; el de calcio se produjo en grandes cantidades desde los años veinte y en 1942 se fabricaron unos 38 millones de kilogramos, sobre todo para el algodón. Ambos son tóxicos: el arseniato de calcio puede afectar al sistema nervioso periférico y provocar neuropatía, anemia y cáncer, y se han descrito casos de polineuropatía en dos agricultores expuestos a arseniato de plomo. Una revisión de 1984 sobre síndromes paralíticos parecidos a la polio incluye el arsénico entre los tóxicos que pueden causar parálisis, sin atribuirle los brotes de poliomielitis."
       }
      ]
     },
@@ -224953,7 +225466,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "La cronología no encaja con la tesis: la polio existe desde la antigüedad, hubo epidemias desde finales del siglo XIX y el virus se transmitió a monos en 1908, décadas antes de que el DDT se usara como insecticida en los años cuarenta. El DDT se roció contra la polio sin efecto, y la caída de los casos coincidió con la vacuna. No se ha encontrado respaldo a que los arseniatos de plomo y calcio causaran la enfermedad. Las vacunas orales sí pueden causar casos rarísimos de polio paralítica asociada a la vacuna y poliovirus derivado de la vacuna, pero no explican el descenso histórico."
+       "texto": "La cronología no encaja con la tesis: la polio existe desde la antigüedad, hubo epidemias desde finales del siglo XIX y el virus se transmitió a monos en 1908, décadas antes de que el DDT se usara como insecticida en los años cuarenta. El DDT se roció contra la polio sin efecto, y la caída de los casos coincidió con la vacuna. Los arseniatos son tóxicos y pueden dañar los nervios periféricos, pero no se ha encontrado respaldo a que causaran la enfermedad ni los brotes epidémicos. Las vacunas orales sí pueden causar casos rarísimos de polio paralítica asociada a la vacuna y poliovirus derivado de la vacuna, pero no explican el descenso histórico."
       }
      ]
     }
@@ -225757,12 +226270,12 @@ window.CRONO = {
      {
       "titulo": "Chaplin (LSBU): Water anomalies",
       "url": "https://water.lsbu.ac.uk/water/water_anomalies.html",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Chaplin: Mpemba effect",
       "url": "https://water.lsbu.ac.uk/water/mpemba_effect.html",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Chemistry World: Mpemba effect in hot water",
@@ -225804,6 +226317,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El efecto Mpemba es la observación de que un líquido muy caliente puede congelarse antes que uno más frío, con volúmenes y condiciones similares. Lleva el nombre del estudiante tanzano Erasto Mpemba, que lo describió en 1963 al notar que una mezcla de helado caliente se congelaba antes que una fría. El físico Denis Osborne repitió el experimento y publicó los resultados con él en 1969. En su prueba, con muestras de 70 ml en vasos de 100 ml, el tiempo hasta empezar a congelarse fue mayor con una temperatura inicial de 25 °C y mucho menor con unos 90 °C.\n\nEl efecto se observó primero en helado y agua, y después en otros coloides, aleaciones magnéticas y sistemas cuánticos. No se da en todos los ambientes ni en todos los montajes experimentales. Los estudios con agua arrojan resultados mezclados: algunos no encuentran un efecto reproducible y los físicos siguen divididos sobre su definición precisa y sus mecanismos. En 2016, Burridge y Linden concluyeron que no había evidencia que apoyara observaciones significativas del efecto; en 2021 se describió una forma de reproducirlo de manera fiable y en 2024 se halló que gotas calientes se congelaban antes que las frías en determinadas condiciones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre los mecanismos propuestos para el efecto Mpemba están la evaporación, que enfría y reduce la masa; las corrientes de convección; la distinta cantidad de gases disueltos o microburbujas; la escarcha que puede cubrir el recipiente frío; la precipitación de sales al hervir el agua, y sobre todo las diferencias en el sobreenfriamiento. La página de Chaplin considera probable que el agua que empieza caliente se sobreenfríe menos y empiece a congelarse antes en ciertas condiciones, aunque parte del hielo aparente sea una capa con agua líquida atrapada; si se sigue enfriando, el agua que empezó fría acaba congelándose por completo antes. La Wikipedia inglesa recoge esas explicaciones y señala que el efecto depende de muchos parámetros (impurezas, gases disueltos, forma del recipiente, método de enfriamiento) y que los físicos siguen divididos sobre su definición y mecanismos. Chaplin critica el estudio de Burridge y Linden de 2016 porque midió el enfriamiento hasta 0 °C sin observar la congelación."
       }
      ]
     },
@@ -225813,7 +226330,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El catálogo de Martin Chaplin, de la London South Bank University, recoge unas 70-74 anomalías del agua, no más de 200. Todas se atribuyen sobre todo al enlace de hidrógeno. En el agua, cada molécula puede formar hasta cuatro enlaces de hidrógeno y se crea una red tridimensional abierta. Otros compuestos como el fluoruro de hidrógeno, el amoniaco o el metanol también forman enlaces de hidrógeno, pero no muestran propiedades anómalas parecidas porque no pueden formar cuatro.\n\nPor ese enlace el hielo es menos denso que el agua líquida, la densidad del agua alcanza su máximo a 3,98 °C y disminuye al enfriarse por debajo, y el agua tiene un punto de ebullición de 100 °C relativamente alto para su masa molecular y una gran capacidad calorífica: 4184 J/(kg·K) a 20 °C, la segunda más alta entre las sustancias heteroatómicas. Su calor de vaporización también es alto. Estas propiedades permiten al agua moderar las variaciones de temperatura del clima terrestre."
+       "texto": "El catálogo de Martin Chaplin, de la London South Bank University, recoge unas 75 propiedades anómalas con enlace a su explicación, no más de 200. Todas se atribuyen sobre todo al enlace de hidrógeno. En el agua, cada molécula puede formar hasta cuatro enlaces de hidrógeno y se crea una red tridimensional abierta. Otros compuestos como el fluoruro de hidrógeno, el amoniaco o el metanol también forman enlaces de hidrógeno, pero no muestran propiedades anómalas parecidas porque no pueden formar cuatro.\n\nPor ese enlace el hielo es menos denso que el agua líquida, la densidad del agua alcanza su máximo a 3,98 °C y disminuye al enfriarse por debajo, y el agua tiene un punto de ebullición de 100 °C relativamente alto para su masa molecular y una gran capacidad calorífica: 4184 J/(kg·K) a 20 °C, la segunda más alta entre las sustancias heteroatómicas. Su calor de vaporización también es alto. Estas propiedades permiten al agua moderar las variaciones de temperatura del clima terrestre."
       }
      ]
     },
@@ -225832,7 +226349,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El catálogo consultado recoge unas 70-74 anomalías, no más de 200. El efecto Mpemba es discutido: hay experimentos a favor en condiciones muy concretas y otros que dudan de su existencia; el artículo leído no fija el ejemplo de 60 °C frente a 20 °C. Que el agua pueda seguir líquida a −40 °C se debe al sobreenfriamiento de agua pura y libre de núcleos de cristalización, no a una propiedad general. Que las anomalías sean la razón de que exista la vida es una afirmación de la tesis que no se ha comprobado en lo leído."
+       "texto": "El catálogo consultado, actualizado en 2020, lista unas 75 propiedades anómalas con explicación, no más de 200. El efecto Mpemba es discutido: hay experimentos a favor en condiciones muy concretas y otros que dudan de su existencia; se han propuesto mecanismos como la evaporación, la convección, los gases disueltos y, sobre todo, las diferencias de sobreenfriamiento, sin consenso. El artículo leído no fija el ejemplo de 60 °C frente a 20 °C. Que el agua pueda seguir líquida a −40 °C se debe al sobreenfriamiento de agua pura y libre de núcleos de cristalización, no a una propiedad general. Que las anomalías sean la razón de que exista la vida es una afirmación de la tesis que no se ha comprobado en lo leído."
       }
      ]
     }
@@ -226400,6 +226917,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Chief Seattle",
       "url": "https://en.wikipedia.org/wiki/Chief_Seattle",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Spider Grandmother",
+      "url": "https://en.wikipedia.org/wiki/Spider_Grandmother",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wilcox LS (2007): «Grandmother Spider: Connecting All Things», Preventing Chronic Disease (CDC)",
+      "url": "https://www.cdc.gov/pcd/issues/2007/jan/06_0011.htm",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -226468,6 +226995,14 @@ window.CRONO = {
      "cuando": "Actualidad",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "La Abuela Araña o Mujer Araña es una figura de la mitología y las tradiciones orales de varios pueblos indígenas del suroeste de Estados Unidos, especialmente los hopi, los navajo y los pueblo. En las versiones hopi crea con Tawa, el Sol, a los seres vivos, los guía y les enseña a tejer; en las navajo es protectora y auxiliar de los humanos, y en un relato hopi teje una red mágica para proteger una aldea del fuego. Un ensayo de la revista Preventing Chronic Disease de los CDC (2007) la usa como metáfora de los vínculos que unen a las personas. Ninguna de las fuentes leídas la relaciona con la red de Indra, con el budismo ni con una matriz holográfica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo de Wikipedia sobre la red de Indra recoge lecturas modernas comparadas: David Loy la usa como metáfora ecológica de la interdependencia; Douglas Hofstadter, como imagen de redes complejas; Rajiv Malhotra la presenta como cosmología hindú que pasó al budismo, y Alexander Owens le critica que exagere su importancia en el Atharva Veda. Ninguna de esas lecturas la identifica con una matriz holográfica ni con la Abuela Araña."
+      },
+      {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que la red de Indra describe una matriz de información holográfica en la que cada punto contiene el todo. La misma lectura la relaciona con la abuela araña de los indios norteamericanos y con las palabras del jefe Seattle sobre la trama de la vida, y afirma que los antiguos lo sabían por mirar dentro."
       },
@@ -226482,7 +227017,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "La red de Indra consta como metáfora budista de la escuela Huayan, basada en el «Buddhāvataṃsaka Sūtra», para hablar de la interconexión de los fenómenos, no como una matriz física de información. En lo leído no hay apoyo al vínculo con la abuela araña ni a que los antiguos la conocieran mirando dentro. Las palabras del jefe Seattle sobre la trama de la vida son de 1971 y las escribió Ted Perry. Leerla como macrosistema psíquico colectivo es una interpretación contemporánea que no figura en las fuentes consultadas."
+       "texto": "La red de Indra consta como metáfora budista de la escuela Huayan, basada en el «Buddhāvataṃsaka Sūtra», para hablar de la interconexión de los fenómenos, no como una matriz física de información. La Abuela Araña es una figura de las mitologías hopi, navajo y pueblo; ninguna fuente leída la vincula a la red de Indra ni al budismo, y no hay apoyo a que los antiguos la conocieran mirando dentro. Las palabras del jefe Seattle sobre la trama de la vida son de 1971 y las escribió Ted Perry. Leerla como macrosistema psíquico colectivo o como matriz holográfica es una interpretación contemporánea que no figura en las fuentes consultadas."
       }
      ]
     }
@@ -227133,6 +227668,26 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Metals of antiquity",
       "url": "https://en.wikipedia.org/wiki/Metals_of_antiquity",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Planetary symbols",
+      "url": "https://en.wikipedia.org/wiki/Planetary_symbols",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "M. M. Pattison Muir: «Heroes of Science: Chemists» (capítulo «Alchemy and the Dawn of Chemistry»), archive.org",
+      "url": "https://archive.org/details/heroesofsciencec00muirrich",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Nuclear transmutation",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_transmutation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Synthesis of precious metals",
+      "url": "https://en.wikipedia.org/wiki/Synthesis_of_precious_metals",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -227164,6 +227719,14 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La tabla de correspondencias más común, heredada de la Antigüedad, asigna el oro al Sol; la plata a la Luna; el hierro a Marte; el mercurio a Mercurio; el estaño a Júpiter; el cobre a Venus, y el plomo a Saturno. Las asociaciones se explicaban por las propiedades de cada metal: el brillo amarillo del oro con el Sol; el lustre blanco de la plata con la Luna; el uso del hierro en armas con Marte, dios de la guerra; el mercurio líquido y en movimiento continuo con el dios del comercio; la resistencia del estaño a la herrumbre con Júpiter, protector de Roma; el uso cosmético del cobre con Venus, diosa de la belleza, y la densidad del plomo con Saturno.\n\nEn los escritos alquímicos aparecen los siete planetas clásicos, los siete metales y los dioses romanos asociados a los astros. La alquimia occidental nace de la cosmovisión de la Antigüedad tardía, con elementos de neoplatonismo y cosmología griega. Entre sus objetivos estaban la crisopeya o transmutación de metales viles, como el plomo, en nobles, sobre todo oro; el elixir de inmortalidad; las panaceas y la perfección del cuerpo y del alma mediante la Gran Obra y la piedra filosofal."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo de Wikipedia sobre los símbolos planetarios no respalda que los glifos se formen todos con un círculo, una media luna y una cruz. El de Marte representa un escudo con una lanza; el de Júpiter procede de la letra griega zeta y el de Saturno de las iniciales de Cronos. El de Venus es un círculo con una cruz pequeña debajo, añadida tarde, y el de Mercurio procede de un caduceo al que se añadió una cruz después del siglo XI. El Sol se representa con un círculo con punto o rayo, y la Luna con un creciente. Las cruces de varios símbolos actuales datan de finales del siglo XV o principios del XVI."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La clasificación lunar o solar de los metales tiene precedente histórico. Un manual de historia de la química de Pattison Muir explica que el oro se representaba con el círculo del Sol y la plata con el semicírculo de la Luna, que el cobre y el hierro se consideraban de la misma clase que el oro y el estaño y el plomo de la clase lunar, y que el mercurio era a la vez solar y lunar. La química moderna considera imposible transmutar plomo en oro por medios químicos; sí es posible por reacciones nucleares. La Wikipedia inglesa recoge que en 1980 se convirtieron unos miles de átomos de bismuto en oro y que en 2002 y 2004 se produjeron núcleos de oro en colisiones de iones de plomo en el CERN, en cantidades ínfimas y a un coste estimado de un billón de veces el precio del oro. No hay prueba de que un alquimista lo lograra."
       }
      ]
     },
@@ -227186,7 +227749,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "La correspondencia entre los siete planetas clásicos y los siete metales está documentada en la alquimia occidental. Que sean los mismos principios universales, o que el oro madure por el Sol, es una lectura simbólica que no se ha comprobado. Que los glifos representen un círculo, una media luna y una cruz, y el orden de las obras lunar y solar, no aparece en las fuentes leídas. Tampoco hay en lo leído prueba de que algún alquimista transmutara plomo en oro."
+       "texto": "La correspondencia entre los siete planetas clásicos y los siete metales está documentada en la alquimia occidental. Que sean los mismos principios universales, o que el oro madure por el Sol, es una lectura simbólica que no se ha comprobado. Los glifos planetarios no son todos una combinación de círculo, media luna y cruz: tienen orígenes distintos, como la zeta de Júpiter, las iniciales de Cronos para Saturno o el escudo y la lanza de Marte. La clasificación de los metales en clases lunares y solares tiene precedente histórico, pero no se ha encontrado la distinción concreta entre una «obra menor, lunar» y una «obra mayor, solar» tal como la formula la tesis. Tampoco hay prueba de que algún alquimista transmutara plomo en oro; la ciencia moderna solo lo ha logrado con reacciones nucleares, en cantidades ínfimas."
       }
      ]
     }
@@ -227819,12 +228382,12 @@ window.CRONO = {
      {
       "titulo": "Panel Independiente del Reino Unido sobre cribado de cáncer de mama (PMC, 2012)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/3693450/",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Cochrane: cribado de cáncer de mama con mamografía (PubMed, 2013)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23737396/",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Overdiagnosis",
@@ -227865,7 +228428,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En mamografía, el seguimiento a largo plazo del ensayo aleatorizado de Malmö encontró un exceso persistente de 115 cánceres de mama en el grupo cribado quince años después de terminado el ensayo, un 10 % de sobrediagnóstico. Otros análisis de los mismos datos sostuvieron que una cuarta parte de los cánceres detectados por mamografía serían sobrediagnósticos, y una revisión sistemática de programas de cribado habló de un 50 % de sobrediagnóstico, equivalente a que un tercio de los cánceres diagnosticados lo fueran. Las estimaciones, por tanto, varían mucho según el estudio y la forma de calcularlas.\n\nEl daño del sobrediagnóstico es solo perjuicio: físico, por efectos adversos de cirugía, radioterapia y quimioterapia innecesarias; psicológico, por la etiqueta de «paciente con cáncer», y económico, por los costes del tratamiento y del seguro. Cuando se informa a las pacientes del concepto, muchas se preocupan más por el sobrediagnóstico que por los falsos positivos."
+       "texto": "En mamografía, el seguimiento a largo plazo del ensayo aleatorizado de Malmö encontró un exceso persistente de 115 cánceres de mama en el grupo cribado quince años después de terminado el ensayo, un 10 % de sobrediagnóstico. Otros análisis de los mismos datos sostuvieron que una cuarta parte de los cánceres detectados por mamografía serían sobrediagnósticos, y una revisión sistemática de programas de cribado habló de un 50 % de sobrediagnóstico, equivalente a que un tercio de los cánceres diagnosticados lo fueran. Las estimaciones, por tanto, varían mucho según el estudio y la forma de calcularlas.\n\nEl panel independiente del Reino Unido sobre el cribado del cáncer de mama, encargado por Cancer Research UK y el Departamento de Salud de Inglaterra (informe de octubre de 2012, publicado en 2013 en el «British Journal of Cancer»), revisó once ensayos aleatorizados y estimó que invitar al cribado reduce un 20 % la mortalidad por cáncer de mama. A partir de tres ensayos calculó que cerca del 11 % de los cánceres diagnosticados a lo largo de la vida de las mujeres invitadas serían sobrediagnosticados, o en torno al 19 % de los diagnosticados durante el periodo de cribado: por cada 10 000 mujeres invitadas desde los 50 años durante 20 años, 681 cánceres diagnosticados, 129 de ellos sobrediagnosticados y 43 muertes evitadas. El propio panel advirtió de que las estimaciones procedentes de estudios de observación variaban entre el 0 % y el 36 % según el método y de que las cifras daban una falsa impresión de precisión.\n\nLa revisión Cochrane de 2013, con siete ensayos y unas 600 000 mujeres, halló que los tres ensayos con aleatorización adecuada no mostraban una reducción estadísticamente significativa de la mortalidad por cáncer de mama a trece años. Los autores calcularon que, si se asumía una reducción de la mortalidad del 15 % y un sobrediagnóstico del 30 %, por cada 2000 mujeres invitadas durante diez años se evitaría una muerte y diez mujeres sanas recibirían tratamiento innecesario; más de 200 sufrirían ansiedad e incertidumbre importantes durante años por falsos positivos.\n\nEl daño del sobrediagnóstico es solo perjuicio: físico, por efectos adversos de cirugía, radioterapia y quimioterapia innecesarias; psicológico, por la etiqueta de «paciente con cáncer», y económico, por los costes del tratamiento y del seguro. Cuando se informa a las pacientes del concepto, muchas se preocupan más por el sobrediagnóstico que por los falsos positivos."
       }
      ]
     },
@@ -230555,17 +231118,17 @@ window.CRONO = {
      {
       "titulo": "Extracellular Vesicles and Their Membranes: Exosomes vs. Virus-Related Particles (Membranes, 2023)",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10146078/",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The Role of Extracellular Vesicles as Allies of HIV, HCV and SARS Viruses (Viruses, 2020)",
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7291340/",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Kafetzopoulou y otros (2018): genomas de chikunguña y dengue secuenciados directamente de muestras clínicas (Eurosurveillance)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299504/",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Metanálisis de pruebas de amplificación de ácidos nucleicos para coronavirus (PMC)",
@@ -230622,6 +231185,14 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El cultivo viral es una técnica de laboratorio que pone muestras en distintas líneas celulares para ver si el virus consigue infectarlas. Si las células muestran cambios llamados efectos citopáticos, el cultivo se considera positivo. El cultivo viral tradicional fue sustituido en gran parte por el cultivo en vial, que centrifuga la muestra sobre una monocapa de células y reduce el tiempo de detección; en ambos se emplean células humanas y de mono. Así se identifican, entre otros, adenovirus, citomegalovirus, enterovirus, herpes simple, gripe, parainfluenza, rinovirus, virus respiratorio sincitial, varicela zóster, sarampión y paperas; la identificación final suele hacerse por inmunofluorescencia.\n\nLos exosomas, en cambio, son vesículas que la propia célula produce y libera, también en cultivo, sin necesidad de un virus. Los artículos leídos los describen como estructuras distintas de los viriones, con genoma y cápside propios los virus y con carga de la célula huésped los exosomas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La secuenciación directa de virus desde muestras de pacientes está documentada. En un estudio de 2018 con 26 muestras de suero o plasma positivas por RT-PCR para chikunguña o dengue, se secuenciaron los ácidos nucleicos extraídos de las muestras sin enriquecimiento vírico, mediante las plataformas Illumina MiSeq y Oxford Nanopore MinION, y se obtuvieron genomas completos o casi completos para análisis filogenético. Se secuenció el material genético extraído; el estudio no describe purificación ni aislamiento de partículas víricas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La frontera entre exosomas y virus envueltos no es nítida en todos los rasgos. Una revisión de 2023 señala que los exosomas comparten propiedades físicas, químicas y biológicas con los viriones envueltos, sobre todo con las partículas lentivirales, que un virus envuelto puede ser infeccioso sin cápside y que las diferencias aparecen en su biogénesis; una revisión de 2020 describe que el VIH y el virus de la hepatitis C secuestran el contenido y la liberación de vesículas extracelulares para favorecer la infección. Que se parezcan no los hace lo mismo: los exosomas se forman en la célula sin necesidad de un virus y los virus tienen genoma propio."
       }
      ]
     },
@@ -230640,7 +231211,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Los artículos leídos hoy describen los exosomas como vesículas de la propia célula y los virus como partículas con genoma y cápside que infectan y se replican en células vivas; ninguno sostiene que los virus sean solo exosomas ni que no causen enfermedad. No se ha verificado la afirmación de que nunca se haya aislado un virus a partir de una muestra de paciente, ni que las secuencias sean solo errores de cultivos intoxicados. Tampoco se han comprobado las toxinas que se atribuyen al ébola ni el carácter «a la carta» de las pruebas."
+       "texto": "Las revisiones leídas describen los exosomas como vesículas que la propia célula forma y los virus como partículas con genoma propio que infectan y se replican en células vivas; admiten parecidos y solapamientos con los viriones envueltos, pero ninguna sostiene que los virus sean solo exosomas ni que no causen enfermedad. La afirmación de que nunca se ha secuenciado un virus a partir de una muestra directa de paciente está contradicha por el estudio de 2018 con suero o plasma, que secuenció ácido nucleico sin cultivar ni purificar partículas; no se ha verificado que las secuencias sean solo errores de cultivos intoxicados ni que nunca se haya aislado un virus a partir de una muestra de paciente. Tampoco se han comprobado las toxinas que se atribuyen al ébola ni el carácter «a la carta» de las pruebas."
       }
      ]
     }
@@ -230851,12 +231422,12 @@ window.CRONO = {
      {
       "titulo": "EMA: el uso de paracetamol en el embarazo no cambia en la UE",
       "url": "https://www.ema.europa.eu/en/news/use-paracetamol-during-pregnancy-unchanged-eu",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "AAP: los recién nacidos necesitan vitamina K poco después del nacimiento (declaración de política, 2022)",
       "url": "https://aap.org/en/news-room/news-releases/aap/2022/american-academy-of-pediatrics-policy-statement-newborns-require-vitamin-k-shortly-after-birth-to-prevent-bleeding-disease",
-      "consultado": "2026-12-06"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Sociedad Canadiense de Pediatría: profilaxis con vitamina K en recién nacidos",
@@ -230887,7 +231458,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La vitamina K es una familia de vitaminas liposolubles que el cuerpo necesita para modificar determinadas proteínas imprescindibles en la coagulación de la sangre. Sin ella, la coagulación se altera gravemente y se producen hemorragias incontroladas. Al recién nacido se le administra vitamina K1 inyectada para prevenir la enfermedad hemorrágica por déficit de vitamina K: sus factores de coagulación están aproximadamente entre el 30 % y el 60 % de los valores del adulto, por la escasa transferencia de la vitamina a través de la placenta y su baja concentración en plasma.\n\nEl sangrado por déficit de vitamina K en la primera semana se calcula entre 1 de cada 60 y 1 de cada 250 recién nacidos. La forma tardía, que aparece entre las dos y las doce semanas, se da sobre todo en lactantes alimentados exclusivamente al pecho sin profilaxis; en ellos se han notificado unos 35 casos por cada 100 000 nacidos vivos. Puede ser grave y provocar hospitalización, daño cerebral y muerte. La inyección intramuscular, administrada poco después del nacimiento, es más eficaz que la vía oral, que exige dosis semanales hasta los tres meses."
+       "texto": "La vitamina K es una familia de vitaminas liposolubles que el cuerpo necesita para modificar determinadas proteínas imprescindibles en la coagulación de la sangre. Sin ella, la coagulación se altera gravemente y se producen hemorragias incontroladas. Al recién nacido se le administra vitamina K1 inyectada para prevenir la enfermedad hemorrágica por déficit de vitamina K: sus factores de coagulación están aproximadamente entre el 30 % y el 60 % de los valores del adulto, por la escasa transferencia de la vitamina a través de la placenta y su baja concentración en plasma.\n\nEl sangrado por déficit de vitamina K en la primera semana se calcula entre 1 de cada 60 y 1 de cada 250 recién nacidos. La forma tardía, que aparece entre las dos y las doce semanas, se da sobre todo en lactantes alimentados exclusivamente al pecho sin profilaxis; en ellos se han notificado unos 35 casos por cada 100 000 nacidos vivos. Puede ser grave y provocar hospitalización, daño cerebral y muerte. La inyección intramuscular, administrada poco después del nacimiento, es más eficaz que la vía oral, que exige dosis semanales hasta los tres meses.\n\nLa Academia Americana de Pediatría recomienda desde 1961 la profilaxis con vitamina K y, en su declaración de política de 2022, una dosis intramuscular única de 1 mg en las seis primeras horas de vida para todos los recién nacidos de más de 1500 g; para los prematuros de 1500 g o menos, de 0,3 a 0,5 mg por kilogramo. La declaración constata que el aumento de negativas de algunos padres ha elevado los casos de la forma tardía de la enfermedad, que puede causar hemorragia intracraneal."
       }
      ]
     },
@@ -230898,6 +231469,10 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El paracetamol o acetaminofén es un analgésico y antipirético que se usa para la fiebre y el dolor leve o moderado. Se vende sin receta con muchos nombres comerciales, es el medicamento más usado para el dolor y la fiebre en Estados Unidos y Europa y figura en la lista de medicamentos esenciales de la Organización Mundial de la Salud. Se sintetizó por primera vez en 1878. A dosis estándar reduce ligeramente la fiebre, aunque es inferior al ibuprofeno en ese efecto y los beneficios de usarlo para la fiebre son discutidos, sobre todo si es de origen vírico.\n\nEs el tratamiento de primera línea del dolor y la fiebre en el embarazo; no se ha establecido una asociación causal con trastornos del neurodesarrollo, mientras que el dolor y la fiebre sin tratar pueden dañar a la madre y al feto. En el adulto, a la dosis máxima diaria recomendada de tres a cuatro gramos, es seguro y eficaz a corto plazo cuando se usa como indica; dosis mayores pueden causar toxicidad e insuficiencia hepática. El paracetamol es hepatotóxico y agota las reservas de glutatión del hígado, que se consume más rápido de lo que se repone. La intoxicación por paracetamol es una de las principales causas de envenenamiento en países ricos y la primera causa de insuficiencia hepática aguda en muchos países; el antídoto, la N-acetilcisteína, ayuda a regenerar el glutatión."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Agencia Europea de Medicamentos (EMA) publicó el 23 de septiembre de 2025 que el paracetamol puede usarse en el embarazo si es necesario, a la dosis eficaz más baja y durante el menor tiempo posible. En 2019 había revisado los estudios sobre neurodesarrollo y los consideró inconcluyentes, sin poder establecer un vínculo. El 20 de enero de 2026 añadió que una revisión sistemática y un metaanálisis publicados en «The Lancet Obstetrics, Gynaecology & Women's Health» no encontraron evidencia de que el paracetamol a dosis recomendadas durante el embarazo aumente el riesgo de autismo, TDAH o discapacidad intelectual, y que no hay pruebas nuevas que exijan cambiar las recomendaciones europeas."
       }
      ]
     },
@@ -231060,7 +231635,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El zodiaco o zodíaco es una región del cielo en forma de cinturón o banda de la esfera celeste que se extiende aproximadamente 8° al norte y al sur de la eclíptica, la trayectoria aparente del Sol a través de la esfera celeste a lo largo del año. Dentro de esa banda se encuentran los caminos orbitales de la Luna y de los planetas principales.\n\nEl zodiaco se divide a lo largo de la eclíptica en doce partes iguales llamadas signos, de 30° cada una, que se corresponden aproximadamente con las constelaciones de Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis. El sistema y su medida angular de 360° se originaron en la astronomía babilónica durante el primer milenio antes de Cristo; hacia el final del siglo V a. C. los astrónomos babilónicos dividieron la eclíptica en doce signos iguales, según cálculos modernos entre el 409 y el 398 a. C. Los signos astrológicos no coinciden con las constelaciones astronómicas: hay trece constelaciones que tocan la eclíptica, con Ofiuco, y las fechas en que el Sol está en una constelación no son las del signo correspondiente."
+       "texto": "El zodiaco o zodíaco es una región del cielo en forma de cinturón o banda de la esfera celeste que se extiende aproximadamente 8° al norte y al sur de la eclíptica, la trayectoria aparente del Sol a través de la esfera celeste a lo largo del año. Dentro de esa banda se encuentran los caminos orbitales de la Luna y de los planetas principales.\n\nEl zodiaco se divide a lo largo de la eclíptica en doce partes iguales llamadas signos, de 30° cada una, que se corresponden aproximadamente con las constelaciones de Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis. El sistema y su medida angular de 360° se originaron en la astronomía babilónica durante el primer milenio antes de Cristo; hacia el final del siglo V a. C. los astrónomos babilónicos dividieron la eclíptica en doce signos iguales, según cálculos modernos entre el 409 y el 398 a. C. Los signos astrológicos no coinciden con las constelaciones astronómicas: hay trece constelaciones que tocan la eclíptica, con Ofiuco, y las fechas en que el Sol está en una constelación no son las del signo correspondiente.\n\nEl artículo de la Wikipedia en inglés añade que esa división babilónica de la eclíptica en doce signos iguales se hizo por analogía con doce meses esquemáticos de treinta días cada uno."
       }
      ]
     },
